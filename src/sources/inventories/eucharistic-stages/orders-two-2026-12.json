@@ -663,6 +663,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "This retrospective dates the rule. It supplies no act adopting a particular edition of the Roman Missal."
+    },
+    {
+      "id": "orders-two-2026-12:franciscan-chapter-texts",
+      "title": "Les décisions relatives à la liturgie et au chant chez les Franciscains (1217–1307)",
+      "url": "https://www.musmed.fr/CMN/statofm1.htm",
+      "kind": "critical-edition",
+      "inspection": "Read the Latin entries headed Paris 1292 and Lyon 1299 and checked their references to Van Dijk.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The collection reproduces edited texts. It does not demonstrate observance in every friary."
     }
   ],
   "stages": [
@@ -1543,7 +1553,8 @@
       "scope": "The celebration of Mass, confession and Communion for the friars.",
       "components": [
         "rubrics",
-        "calendar"
+        "calendar",
+        "chant"
       ],
       "witness_ids": [],
       "witness_label": "Vita e regola dei frati, chapter IV",
@@ -2076,6 +2087,39 @@
       ],
       "limitations": "What Tiraboschi names is the prayer book for the hours. He speaks of the sisters’ rites as a whole.",
       "reception": "The prayer book was printed once more in 1751."
+    },
+    {
+      "id": "orders-two-2026-12:ofm-1292-1299",
+      "tradition_id": "orders-two-2026-12:franciscans",
+      "label": "The Franciscan chapters of Paris and Lyon",
+      "date_label": "1292 and 1299",
+      "start_year": 1292,
+      "end_year": 1299,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Weekly votive Masses among the Friars Minor.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Latin chapter extracts, Paris and Lyon",
+      "summary": "The Paris chapter provides another day for the Saturday Mass of Mary when necessary. Lyon also directs a weekly Mass of Francis where practicable.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "orders-two-2026-12:franciscan-chapter-texts",
+          "locus": "Paris, 1292, §2, Van Dijk I, p. 447",
+          "claim": "The Mass of Mary is to be celebrated in every convent on Saturday or on another day when Saturday is impracticable."
+        },
+        {
+          "source_id": "orders-two-2026-12:franciscan-chapter-texts",
+          "locus": "Lyon, 1299, §2, Van Dijk I, p. 449",
+          "claim": "The minister general and chapter direct one Mass of Francis each week in each house when and where it can be done suitably."
+        }
+      ],
+      "limitations": "The decisions regulate celebration without specifying a new prayer text or identifying an edition.",
+      "reception": "The directions name every convent or house and qualify what is practicable."
     }
   ],
   "transitions": [
@@ -6428,6 +6472,75 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "orders-two-2026-12:ofm-1269-to-1299",
+      "from_stage": "orders-two-2026-12:chapters-1263-1269",
+      "to_stage": "orders-two-2026-12:ofm-1292-1299",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The chapter texts give a fallback day for Mary’s Mass and call for a weekly Mass of Francis.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "An earlier report calls for a solemn Mass of Mary on Saturday where feasible.",
+          "after": "The order is to celebrate Mary’s Mass on Saturday or on another day when Saturday is impracticable.",
+          "locus_before": "Ehrle, pp. 37, 40, reports of the earlier chapters",
+          "locus_after": "Paris 1292, §2",
+          "evidence": [
+            {
+              "source_id": "orders-two-2026-12:ehrle-1892",
+              "locus": "Ehrle, pp. 37, 40, reports of the earlier chapters",
+              "claim": "An earlier report calls for a solemn Mass of Mary on Saturday where feasible."
+            },
+            {
+              "source_id": "orders-two-2026-12:franciscan-chapter-texts",
+              "locus": "Paris 1292, §2",
+              "claim": "The order is to celebrate Mary’s Mass on Saturday or on another day when Saturday is impracticable."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Paris provision concerns the weekly Mass of Mary.",
+          "after": "The Lyon chapter also prescribes one Mass of Francis each week in each friary where and when practicable.",
+          "locus_before": "Paris 1292, §2",
+          "locus_after": "Lyon 1299, §2",
+          "evidence": [
+            {
+              "source_id": "orders-two-2026-12:franciscan-chapter-texts",
+              "locus": "Paris 1292, §2",
+              "claim": "The Paris provision concerns the weekly Mass of Mary."
+            },
+            {
+              "source_id": "orders-two-2026-12:franciscan-chapter-texts",
+              "locus": "Lyon 1299, §2",
+              "claim": "The Lyon chapter also prescribes one Mass of Francis each week in each friary where and when practicable."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "orders-two-2026-12:ehrle-1892",
+          "locus": "Ehrle, pp. 37, 40, reports of the earlier chapters",
+          "claim": "An earlier report calls for a solemn Mass of Mary on Saturday where feasible."
+        },
+        {
+          "source_id": "orders-two-2026-12:franciscan-chapter-texts",
+          "locus": "Paris 1292, §2",
+          "claim": "The order is to celebrate Mary’s Mass on Saturday or on another day when Saturday is impracticable."
+        }
+      ],
+      "limitations": "These are directions for celebration. They do not establish which prayers changed when the missals were corrected.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -6435,9 +6548,9 @@
       "id": "orders-two-2026-12:gap-bursfelde-1498",
       "tradition_id": "bursfelde-observance",
       "period": "1481–1518",
-      "missing": "The Bursfelde Ordinarius quoted by Martène and the remaining portions of the 1498 Ordinary, particularly the full offertory and Canon.",
-      "next_source": "The Bursfelde Ordinarius and the intervening leaves of bsb00030079 between images 308 and 340.",
-      "consequence": "The selected prayers at the cup, confession, Communion and dismissal now agree across 1481, 1498 and 1518. Their origin within a particular monastic congregation remains uncertain."
+      "missing": "The Bursfelde Ordinarius quoted by Martène and the detailed comparison of prefaces and chant in the 1498 Ordinary.",
+      "next_source": "Locate the Ordinarius and collate the prefatory series on images 310–330 of bsb00030079 with the books of 1481 and 1518.",
+      "consequence": "The offering is present on images 309–310. The Canon through the prayer of mixing on images 331–340 agrees in sequence with 1518. The source of the congregation’s practice is still uncertain."
     },
     {
       "id": "orders-two-2026-12:gap-gilbertine-date",
@@ -6451,9 +6564,9 @@
       "id": "orders-two-2026-12:gap-franciscan-books",
       "tradition_id": "orders-two-2026-12:franciscans",
       "period": "1223–1500",
-      "missing": "A Franciscan Missal from before and after 1260, to see what the correction changed; the statutes between 1292 and 1500.",
-      "next_source": "The manuscripts listed by Van Dijk; the edition of the general constitutions by Cenci and Mailleux.",
-      "consequence": "What the friars did to the Missal of the papal court is told here by rules only."
+      "missing": "Franciscan missals before and after 1260 and the remaining legislation between 1292 and 1500 beyond the weekly Mass provisions of 1292 and 1299.",
+      "next_source": "Check the books listed by Van Dijk and the chapter texts in Cenci and Mailleux.",
+      "consequence": "The weekly requirements can be dated independently of the correction of the missal or any change to individual prayers."
     },
     {
       "id": "orders-two-2026-12:gap-osa-german-prayers",
@@ -6469,7 +6582,7 @@
       "period": "1500–1756",
       "missing": "When did the Minims adopt the Roman Missal for Mass?",
       "next_source": "The order’s ceremonial and chapter acts naming the Roman Missal, or a dated missal from an early Minim house.",
-      "consequence": "The 1506 rule governs Communion and the manner of celebrating. Its Roman Office rubric and approved calendar do not identify a missal edition."
+      "consequence": "The 1506 rule governs Communion and the manner of celebrating. Its Roman Office rubric and approved calendar do not identify a missal edition. In 1756 three Marian entries name the Roman Gradual. A reference to that chant book cannot date adoption of the altar book."
     },
     {
       "id": "orders-two-2026-12:gap-teutonic-canon",

@@ -432,10 +432,10 @@
       "title": "Royal Danish Library, LN 178a 2° copy 1, [Missale Hafniense vetus] (Roskilde c. 1484 fragments), Internet Archive den-kbd-pil-130018162076-001",
       "url": "https://archive.org/details/den-kbd-pil-130018162076-001",
       "kind": "primary-book",
-      "inspection": "Item metadata (74 images; Mainz, Peter Schöffer, 1484) read and all 74 images thumbnailed on 2026-10-22; image 8 viewed at full size: a two-column printed missal leaf with the Lenten ferial Mass whose lesson is the widow of Sarepta (3 Kings 17), gradual Bonum est confidere and Gospel of Lazarus (John 11), i.e. the Friday after the fourth Sunday of Lent. About twenty images carry printed leaves; the rest are blank mounts.",
-      "checked_on": "2026-10-22",
+      "inspection": "Metadata and thumbnail survey of 74 images on 2026-10-22. One-based PDF pp. 8–11, 16–19, 24–27, 32–35, 40–41, 46–49, 54–55, 60–63 and 68–71, selected readings, prefaces, Gloria, propers and rubrics, checked 2026-12-27.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Fragments only; one leaf read. Images supplied by the Royal Library through Early European Books (ProQuest copyright notice on each image); the identity with GW M2439810 rests on the Royal Library's own attribution of date and printer."
+      "limitations": "The scan permits identification of several prayers and readings. Neither the arrangement of the mounts nor their presence at Copenhagen proves original order, origin or use. The edition identification follows the catalogues."
     },
     {
       "id": "northwest-round2:source-aarhus",
@@ -486,6 +486,36 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "A list from a catalogue. Nothing on this page rests on it."
+    },
+    {
+      "id": "northwest-round2:aarhus-angel-photo",
+      "title": "Aarhus Cathedral, Haandskrift 1, leaf with a lesson about the angel",
+      "url": "https://aarhusdomkirke.dk/wordpress/wp-content/uploads/Haandskrift_1.jpg",
+      "kind": "primary-book",
+      "inspection": "Full photograph, middle lines and GR at the bottom.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "One photographed face of a reconstructed leaf. No date of local use can be read from the photograph."
+    },
+    {
+      "id": "northwest-round2:aarhus-aufer-photo",
+      "title": "Aarhus Cathedral, Haandskrift noder, notated leaf with Aufer a nobis",
+      "url": "https://aarhusdomkirke.dk/wordpress/wp-content/uploads/Haandskrift_noder.jpg",
+      "kind": "primary-book",
+      "inspection": "Full photograph, opening, Miserere and invocations in the lower half.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The image shows music on the staves. The precise occasion and original position of this leaf remain undetermined."
+    },
+    {
+      "id": "northwest-round2:odense-1501-images",
+      "title": "Odense, Syddansk Universitetsbibliotek, RARA Musik L 46, photographs of the two pieces",
+      "url": "https://fragmentarium.ms/view/page/F-lcqd/12085/87624",
+      "kind": "primary-book",
+      "inspection": "Fragmentarium F-lcqd, canvases 1–4, the two sides of each of the two pieces.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The red and black types survive in very narrow strips. Assignment and date are catalogue judgements. No complete Mass is legible on these pieces."
     }
   ],
   "stages": [
@@ -675,6 +705,11 @@
           "source_id": "northwest-round2:source-odense1501",
           "locus": "General Information; Current Condition; History, Remarks",
           "claim": "Identifies the exact fragments, printer, date and attribution history."
+        },
+        {
+          "source_id": "northwest-round2:odense-1501-images",
+          "locus": "F-lcqd, canvases 1–4",
+          "claim": "The first piece has a slit and only parts of lines beside a fold. The narrower second piece has a red ornamental initial and, on the reverse, red headings and black text that break off at the cut edge."
         }
       ],
       "limitations": "The fragments cannot prove a complete printed missal or a revision of the text since 1483. The later binding in which they were found does not date their use at Mass.",
@@ -1204,13 +1239,17 @@
       "status": "documented",
       "scope": "One identified missal printed before 1501, of which only fragments survive. It is not said that the entire text of the Mass is known.",
       "components": [
-        "propers"
+        "propers",
+        "lectionary",
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [
         "western:roscildense-c1484"
       ],
       "witness_label": "GW M2439810 / ISTC im00717700, Peter Schöffer incunable",
-      "summary": "The GW record explicitly corrects older Missale Hafniense attribution to Roskilde for this same Mainz c.1484 printing. Copenhagen, Oslo and other fragments are copies of that edition, not separately dated recensions.",
+      "summary": "The Copenhagen fragments preserve readings, prefaces, two forms of the Gloria, Masses of saints and prayers in time of pestilence. GW assigns the print formerly called Hafniense to Roskilde.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1220,11 +1259,61 @@
         },
         {
           "source_id": "northwest-round2:source-kb-roskilde-fragments",
-          "locus": "Internet Archive den-kbd-pil-130018162076-001 image 8",
-          "claim": "A surviving printed leaf of the Copenhagen fragments has the Mass for the Friday after the fourth Sunday of Lent."
+          "locus": "PDF pp. 8–9, Friday after the fourth Sunday of Lent",
+          "claim": "The lesson of Elijah and the widow at Sarepta begins on p. 8. The gradual Bonum est confidere and the Gospel of Lazarus, John 11, follow on p. 9."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 10–11",
+          "claim": "Another passage from John 11 concerns the council and Caiaphas. The rubric names the Saturday before Palm Sunday. The next page has Jeremiah and the Gospel from John 12 beginning with those who went up to the feast."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 16–19",
+          "claim": "The readings include the paralytic told to take up his bed, the question about tribute to Caesar and the payment of the temple tax."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 24–27",
+          "claim": "The double commandment of love appears on p. 24. The Mass Si iniquitates on p. 26 pairs the Epistle to the Philippians with the parable of the unforgiving servant."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 32–35",
+          "claim": "These pages include the Beatitudes with their corresponding woes in Luke 6, the royal official’s sick son in John 4 and the healing of the man with a withered hand in Luke 6."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 40–41",
+          "claim": "A single column survives on each face. Page 40 tells of the two sons asked to work in the vineyard. Page 41 includes De profundis and Si iniquitates."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 46–47",
+          "claim": "The Gospel readings include the sending of the disciples as lambs among wolves in Luke 10, the instruction to keep watch in Mark 13 and the prediction of the destruction of the Temple in Matthew 24."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 48–49",
+          "claim": "Page 48 includes the Prefaces for Ascension, Pentecost, the Trinity and the Virgin, with directions for the Canon. Page 49 has the Preface of the Apostles, a Gloria with Marian additions and another Gloria for after Salve sancta parens."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 54–55",
+          "claim": "The vigil of Andrew and the Mass of Thomas the Apostle appear on p. 54. Page 55 has the call of the fishermen and an entry for Barbara."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 60–63",
+          "claim": "The saints’ Masses include those of Philip and James. Their Gospel on p. 61 includes Philip’s request to see the Father. The rubric for the translation of Anne’s head is on p. 62."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "One-based PDF pp. 68–71",
+          "claim": "The prayers include those for a bishop, the sick and relief from pestilence. A Mass in time of pestilence has an account of the plague among the people on p. 70."
         }
       ],
-      "limitations": "The year is an estimate, not the date of a promulgation. One leaf of a fragment (a Lenten Mass) was seen on 22 October 2026, but no page was compared with another copy. A fragment kept at Oslo does not show use in Norway. It is not said that the Canon of 1522 comes from this edition.",
+      "limitations": "Several Danish fragments can be identified by their readings. The association of every piece with the same edition and its place of use, and the relationship to 1522, remain to be established.",
       "reception": "That the book was made for Roskilde is a correction by bibliographers. Whether each church actually used it is not confirmed."
     },
     {
@@ -1236,25 +1325,36 @@
       "end_year": 1400,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Two notated leaves: one de angelis Mass chant and one tentatively assigned to preparation/Ordo of Mass.",
+      "scope": "Two reconstructed leaves. One gives Mass texts concerning angels. The other has notated petitions.",
       "components": [
+        "propers",
         "chant",
-        "ordinary"
+        "lectionary"
       ],
       "witness_ids": [
         "western:aarhus-missal-leaves"
       ],
       "witness_label": "Aarhus Cathedral leaves found reused in the pulpit",
-      "summary": "The cathedral dates the leaves to 1350–1400 and describes their liturgical content; they are one unresolved fragment group, not a demonstrated complete Missale Arosiense.",
+      "summary": "The angel leaf has a lesson from Revelation and a gradual. On the other leaf the opening Aufer a nobis, the plea for mercy and the invocations of Mary and Michael share a page with musical notation.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "northwest-round2:source-aarhus",
           "locus": "Article paragraphs 1–6, especially de angelis and Aufer a nobis descriptions",
           "claim": "Identifies the two leaves, their estimated date, what they contain and their discovery in 1955."
+        },
+        {
+          "source_id": "northwest-round2:aarhus-angel-photo",
+          "locus": "Haandskrift_1.jpg, between the chant sections",
+          "claim": "After a collect invoking angelic aid, the reading recounts the invitation to the wedding supper of the Lamb and the command to worship God, Revelation 19:9–10. The gradual begins Benedicite Dominum omnes angeli eius."
+        },
+        {
+          "source_id": "northwest-round2:aarhus-aufer-photo",
+          "locus": "Haandskrift_noder.jpg, upper lines and lower invocations",
+          "claim": "Musical signs are visible above the words in several lines. Aufer a nobis and Miserere precede the invocations Sancta Maria and Sancte Michael with ora pro nobis."
         }
       ],
-      "limitations": "It is not proved that both leaves come from the same book, and the source ascribes the second leaf to an Ordo only with reserve. Neither the date when they were reused in the pulpit nor the breviary of 1519 dates this Mass book.",
+      "limitations": "The second photograph shows notes on staves, although the accompanying article describes blank staves and proposes a private preparation prayer. The photographs do not settle the liturgical occasion of this chant or prove that the leaves came from one book.",
       "reception": "Cathedral possession of reused leaves is documented; their original local celebration context is not."
     },
     {
@@ -1646,18 +1746,18 @@
     {
       "id": "northwest-round2:danish-print-gap",
       "tradition_id": "odense-missal-prints",
-      "period": "1483–1522 Danish printed witnesses",
-      "missing": "A comparison, on images, of the parts of the Mass in the prints of Odense, Roskilde, Copenhagen and Viborg, and a check of the title and colophon of several copies; also whether the two Aarhus leaves come from one book. On 22 October 2026 the last leaves and the colophon in verse of the Copenhagen copy of 1510 (LN 179 2° copy 1), and one leaf of the Roskilde fragments of c.1484, were read in images on the Internet Archive. The originals of Odense, Viborg and Roskilde 1522 and the Aarhus leaves have not been read.",
-      "next_source": "Compare original pages of Usuarium 433, Fragmentarium F-lcqd, Royal Library LN 179, Usuarium 47 and 870, plus the Copenhagen fragment linked by GW M2439810; read both leaves of Aarhus Cathedral.",
-      "consequence": "The order of the publications comes from bibliographies. No revision of the text and no common source is stated."
+      "period": "1350–1522, Aarhus manuscript leaves and Danish printed witnesses",
+      "missing": "Do the two Aarhus pieces belong together, and what was the function of the notated petitions? Compare the remaining Danish prints and check their titles and colophons.",
+      "next_source": "Compare the reconstructed faces photographed by Aarhus Cathedral with their reverses. Seek parallels for Aufer a nobis followed by invocations. Check Schleswig Abt. 400.6 Nr. 88, Copenhagen LN 179, Usuarium 47 and 870 and the GW M2439810 copies.",
+      "consequence": "Aarhus shows a lesson and gradual on one leaf and notated petitions on the other. The two Odense pieces in F-lcqd preserve portions of lines and leave the full order uncertain."
     },
     {
       "id": "northwest-round2:roskilde1484-gap",
       "tradition_id": "roskilde-mass-books",
       "period": "Circa 1484 Roskilde print",
-      "missing": "An exact list of which fragments belong to the edition of c.1484, and a comparison with another copy. The 74-image Copenhagen scan (LN 178a 2° copy 1) could be opened on the Internet Archive on 22 October 2026: all the images were looked at in small size and one leaf (Friday after the fourth Sunday of Lent) read; the remaining leaves are unidentified.",
-      "next_source": "Inspect the Royal Library fragment linked by GW M2439810 and compare its printed contents with the 1522 Canon's original leaves.",
-      "consequence": "The two identified books are not linked; the older name Hafniense does not make a second edition of c.1484."
+      "missing": "Which surviving leaves belong to the edition of about 1484? Establish the original sequence and check each against another copy.",
+      "next_source": "Compare the identified Copenhagen PDF pages of LN 178a 2° copy 1 with fragments listed under GW M2439810. In particular match pp. 8–11 and 24–27 against the separate Swedish and Norwegian holdings.",
+      "consequence": "The Copenhagen pieces include multiple Lenten and later Gospel readings. The widow and Lazarus passages occupy successive PDF pages 8 and 9. The page order does not assign every piece to an original gathering."
     },
     {
       "id": "northwest-round2:iceland-extra-gap",
@@ -1687,9 +1787,9 @@
       "id": "northwest-round2:nordic-direct-text-collation",
       "tradition_id": "odense-missal-prints",
       "period": "1483–1537",
-      "missing": "A comparison, leaf by leaf, of Odense 1483 with the novum of 1501 and of Roskilde c. 1484 with 1522, and a check online of the fragments of the vetus of c. 1484 at Stockholm and Uppsala.",
-      "next_source": "Royal Danish Library & Uppsala University Library early printed incunable scans.",
-      "consequence": "For Uppsala, Lund, Odense and Roskilde the books are now linked in the order of their dates. How their texts differ in detail is still open."
+      "missing": "Can another copy supply overlapping text for Odense 1483 and 1501, and for Roskilde about 1484 and 1522? Which fragments survive at Stockholm and Uppsala?",
+      "next_source": "Match Schleswig Abt. 400.6 Nr. 88 with RARA Musik L 46 and check the Stockholm and Uppsala holdings in GW M2439810. Seek overlaps in the Masses accompanying the 1522 Roskilde Canon.",
+      "consequence": "The Odense photographs preserve parts of lines. Several Roskilde readings are identifiable, but they cannot establish the ancestry of a later Canon or supply a matched set of leaves."
     }
   ]
 }

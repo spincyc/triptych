@@ -29,7 +29,7 @@
       "id": "england-north:venice-st-mark",
       "label": "Venice: the patriarchate and St Mark’s",
       "family": "latin",
-      "scope": "The end of the old rite in the patriarchate in 1456 and at St Mark’s in 1807, with some of its Holy Week.",
+      "scope": "Roman permission for the patriarch and cathedral canons in 1456, survival of the old rite in Venice and Holy Week at St Mark’s before 1807.",
       "coverage_note": "No Mass book of St Mark’s was read. The rites are taken from a study of 1907."
     }
   ],
@@ -323,6 +323,56 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "The rest of the article was not open."
+    },
+    {
+      "id": "england-north:meneghetti-contarini",
+      "title": "Francesca Meneghetti, “Contarini, Maffeo”, Dizionario Biografico degli Italiani 28 (1983)",
+      "url": "https://www.treccani.it/enciclopedia/maffeo-contarini_(Dizionario-Biografico)/",
+      "kind": "scholarship",
+      "inspection": "Read the account of the election in January 1456 and the paragraph beginning “Il governo pastorale”, on the bull and the parishes.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A biography. It gives the date and beneficiaries of the bull without reproducing the instrument."
+    },
+    {
+      "id": "england-north:hoye-nidaros",
+      "title": "Marit Høye, “Sequences of German Origin at Nidaros”",
+      "url": "https://diva-portal.org/smash/get/diva2%3A770575/FULLTEXT02.pdf",
+      "kind": "scholarship",
+      "inspection": "Read pp. 248–249 (PDF 256–257), especially note 6 on the two counts in Gjerløw pp. 431–432.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "An account of selected sequences and their assignments. It does not reproduce the whole ordinal."
+    },
+    {
+      "id": "england-north:ingolfsson-iceland",
+      "title": "Árni Heimir Ingólfsson, “Tvö íslensk söngbókarbrot frá 16. öld í Stokkhólmi”, Gripla 29 (2018)",
+      "url": "https://gripla.arnastofnun.is/gripla/en/article/download/93/103/103",
+      "kind": "scholarship",
+      "inspection": "Read pp. 19–20 (PDF 13–14), Christmas chants and references to the Orðubók.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The article identifies the chants in the ordinal. It compares later witnesses to their music. No notation is transcribed here."
+    },
+    {
+      "id": "england-north:ordinance-iceland",
+      "title": "Christian III, Church Ordinance of 2 September 1537, Icelandic translation of 1541, Diplomatarium Islandicum X, no. 95",
+      "url": "https://archive.org/download/diplomatariumisl10kaupuoft/diplomatariumisl10kaupuoft.pdf",
+      "kind": "critical-edition",
+      "inspection": "Inspected printed p. 117, heading and editorial notice, and pp. 130–132, directions for Mass, in PDF views 125 and 138–140.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The Icelandic translation is preserved through manuscript witnesses. The adoption dates belong to the editorial notice. They are distinct from the date of the royal act."
+    },
+    {
+      "id": "england-north:thorarinsson-iceland",
+      "title": "Jón Þórarinsson, Íslensk tónlistarsaga 1000–1800 (2012)",
+      "url": "https://geymd.arnastofnun.is/ismus/person/image/6331-T%C3%B3nlistarsaga_%C3%8Dslands_-_J%C3%9E.pdf",
+      "kind": "scholarship",
+      "inspection": "Read title and pp. 193–194, including notes 1–3, on regional adoption and the languages of Mass.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A retrospective history. It points to the same Icelandic text in Diplomatarium Islandicum X."
     }
   ],
   "stages": [
@@ -1201,16 +1251,26 @@
       ],
       "witness_ids": [],
       "witness_label": "The Nidaros ordinal, as described in the introduction to the Missal",
-      "summary": "The oldest book that sets out the services of Nidaros. It contains the blessing and procession of palms and names many sequences.",
+      "summary": "The oldest book that sets out the services of Nidaros. It contains the blessing and procession of palms and names many sequences. The main hands give 111 sequences and later hands add seven. The Christmas Mass includes the Alleluia Dies sanctificatus.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "northern-central-regional:nidaros-introduction",
           "locus": "sections on content and on sequences",
           "claim": "Dates the ordinal to the early thirteenth century, names the palm rite in it and counts 118 sequences with additions."
+        },
+        {
+          "source_id": "england-north:hoye-nidaros",
+          "locus": "pp. 248–249, especially n. 6",
+          "claim": "Høye distinguishes 111 sequences from seven later additions. Among those included are Iohannes Iesu Christo, Sancti spiritus and Laudes salvatori."
+        },
+        {
+          "source_id": "england-north:ingolfsson-iceland",
+          "locus": "pp. 19–20",
+          "claim": "The study locates Puer natus est nobis in the ordinal and assigns Dies sanctificatus to Mass on Christmas Day."
         }
       ],
-      "limitations": "Gjerløw’s edition of 1968 was not opened.",
+      "limitations": "The assignments and layers are reported by scholars. The complete text of the ordinal has not been checked against its manuscript witnesses.",
       "reception": "The Missal of 1519 develops its tradition."
     },
     {
@@ -1411,19 +1471,19 @@
     {
       "id": "england-north:venice-1456",
       "tradition_id": "england-north:venice-st-mark",
-      "label": "The patriarchate of Venice leaves the old rite",
-      "date_label": "1456",
+      "label": "Roman permission at the cathedral of Venice",
+      "date_label": "12 December 1456, according to Meneghetti",
       "start_year": 1456,
       "end_year": 1456,
       "date_kind": "approval",
       "status": "documented",
-      "scope": "The churches of the patriarchate of Venice, without St Mark’s.",
+      "scope": "The patriarch and canons of the cathedral of Venice.",
       "components": [
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "A newer study that follows Righetti’s handbook",
-      "summary": "Patriarch Matteo Contarini asks Pope Callixtus III to be allowed the Roman rite. Only St Mark’s, the chapel of the doge, keeps the old one.",
+      "witness_label": "Accounts by Meneghetti and Paulovich",
+      "summary": "Pope Callixtus III authorized Patriarch Maffeo Contarini and the cathedral canons to use the Roman rite. Meneghetti reports that parish churches held on to the older rite of Grado. Paulovich records its survival at St Mark’s.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1435,10 +1495,15 @@
           "source_id": "england-north:paulovich-2020",
           "locus": "p. 179",
           "claim": "The rite ended at Venice in 1456, except at St Mark’s."
+        },
+        {
+          "source_id": "england-north:meneghetti-contarini",
+          "locus": "“Il governo pastorale”, sentences on the rito gradense",
+          "claim": "The bull of 12 December 1456 authorized the patriarch and cathedral canons to use the Roman rite. Parish churches resisted abandoning the older rite."
         }
       ],
-      "limitations": "The act of the pope was not seen.",
-      "reception": "St Mark’s had its own head and did not belong to the diocese."
+      "limitations": "Paulovich gives a broader account of the change than Meneghetti. The papal instrument and any orders to the parishes remain to be examined.",
+      "reception": "Parish resistance is reported. St Mark’s was the chapel of the doge and had its own head."
     },
     {
       "id": "england-north:st-mark-holy-week",
@@ -1737,6 +1802,50 @@
       ],
       "limitations": "What the books contained is inferred from manuscripts a little later.",
       "reception": "The Missal of Mateus, copied in France, shows this kind of book."
+    },
+    {
+      "id": "england-north:iceland-ordinance",
+      "tradition_id": "nidaros-provincial-missal",
+      "label": "The Church Ordinance in Iceland",
+      "date_label": "Skálholt in 1541 and Hólar in 1551",
+      "start_year": 1541,
+      "end_year": 1551,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The replacement of the medieval Mass in the two dioceses of Iceland.",
+      "components": [
+        "ordinary",
+        "rubrics",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Icelandic translation of the Church Ordinance of Christian III",
+      "summary": "The Althing adopted the ordinance for Skálholt in 1541 and Hólar in 1551. It removed the Canon and ended private Masses. Canons at a church without a parish could still celebrate one Sunday Mass in Latin if there were communicants. Even in a cathedral the words of institution and the Lord’s Prayer had to be in the vernacular.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "england-north:ordinance-iceland",
+          "locus": "no. 95, p. 117, introductory notice",
+          "claim": "The royal ordinance dates from 2 September 1537. The edition identifies Gizur Einarsson’s Icelandic translation of 1541 and gives the years of adoption by the Althing for Skálholt and Hólar as 1541 and 1551 respectively."
+        },
+        {
+          "source_id": "england-north:thorarinsson-iceland",
+          "locus": "pp. 193–194",
+          "claim": "The two dioceses adopted the ordinance a decade apart. Latin was still permitted, with the Lord’s Prayer and the words of institution in the vernacular."
+        },
+        {
+          "source_id": "england-north:ordinance-iceland",
+          "locus": "no. 95, pp. 130 and 132",
+          "claim": "The canons of churches without a parish may celebrate one Latin Mass on Sunday if there are communicants. The Canon is to be omitted. The Lord’s Prayer and words of institution must be in the vernacular. The choir answers Amen to the Lord’s Prayer."
+        },
+        {
+          "source_id": "england-north:ordinance-iceland",
+          "locus": "no. 95, p. 131",
+          "claim": "The priest begins the Gloria in Latin or the vernacular. The collect, Epistle and Gospel are in the vernacular. The seasonal sequences named are Grates nunc omnes, Victime paschali laudes and Veni sancte Spiritus."
+        }
+      ],
+      "limitations": "These are dates of legal adoption. Individual churches may have changed at different times. The ordinance permits some Latin in the reformed service.",
+      "reception": "The dates apply separately to the two dioceses. The ordinance distinguishes a public celebration with communicants from private Masses."
     }
   ],
   "transitions": [
@@ -3903,7 +4012,7 @@
       "kind": "reception",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "The patriarchate of Venice asks for the Roman rite.",
+      "summary": "The patriarch and cathedral canons of Venice receive permission to use the Roman rite.",
       "components": [
         "rubrics"
       ],
@@ -3911,9 +4020,9 @@
         {
           "component": "rubrics",
           "before": "The old rite of the patriarchs.",
-          "after": "Patriarch Matteo Contarini asks Pope Callixtus III for the Roman rite.",
+          "after": "Pope Callixtus III authorizes Patriarch Maffeo Contarini and the cathedral canons to use the Roman rite. Some parishes continue to follow the rite of Grado.",
           "locus_before": "Paulovich 2002, p. 133",
-          "locus_after": "Paulovich 2002, p. 133, note",
+          "locus_after": "“Il governo pastorale”, sentences on the rito gradense",
           "evidence": [
             {
               "source_id": "england-north:paulovich-2002",
@@ -3923,7 +4032,12 @@
             {
               "source_id": "england-north:paulovich-2020",
               "locus": "p. 179",
-              "claim": "The rite was dropped in 1456, except at St Mark’s."
+              "claim": "Paulovich dates the change to 1456 and singles out St Mark’s as an exception."
+            },
+            {
+              "source_id": "england-north:meneghetti-contarini",
+              "locus": "“Il governo pastorale”, sentences on the rito gradense",
+              "claim": "The bull of 12 December 1456 authorized the patriarch and cathedral canons to use the Roman rite. Parish churches resisted abandoning the older rite."
             }
           ]
         }
@@ -3937,10 +4051,15 @@
         {
           "source_id": "england-north:paulovich-2020",
           "locus": "p. 179",
-          "claim": "The rite was dropped in 1456, except at St Mark’s."
+          "claim": "Paulovich dates the change to 1456 and singles out St Mark’s as an exception."
+        },
+        {
+          "source_id": "england-north:meneghetti-contarini",
+          "locus": "“Il governo pastorale”, sentences on the rito gradense",
+          "claim": "The bull of 12 December 1456 authorized the patriarch and cathedral canons to use the Roman rite. Parish churches resisted abandoning the older rite."
         }
       ],
-      "limitations": "The pope’s act was not seen.",
+      "limitations": "Paulovich gives a broader account of the change than Meneghetti. The papal instrument and any orders to the parishes remain to be examined.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5047,6 +5166,101 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "england-north:nidaros-to-iceland",
+      "from_stage": "northern-central-regional:nidaros1519",
+      "to_stage": "england-north:iceland-ordinance",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The Icelandic ordinance removes the Canon and specifies which parts of the new service must be in the vernacular.",
+      "components": [
+        "ordinary",
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The printed provincial Missal gives the Canon of the Mass.",
+          "after": "The Canon is omitted. After the exhortation the minister sings the Lord’s Prayer in the vernacular. The choir answers Amen and the words of institution follow in the vernacular.",
+          "locus_before": "pp. 367–374",
+          "locus_after": "no. 95, pp. 130 and 132",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-edition",
+              "locus": "pp. 367–374",
+              "claim": "The Canon in 1519."
+            },
+            {
+              "source_id": "england-north:ordinance-iceland",
+              "locus": "no. 95, pp. 130 and 132",
+              "claim": "The canons of churches without a parish may celebrate one Latin Mass on Sunday if there are communicants. The Canon is to be omitted. The Lord’s Prayer and words of institution must be in the vernacular. The choir answers Amen to the Lord’s Prayer."
+            },
+            {
+              "source_id": "england-north:ordinance-iceland",
+              "locus": "no. 95, p. 117, introductory notice",
+              "claim": "The royal ordinance dates from 2 September 1537. The edition identifies Gizur Einarsson’s Icelandic translation of 1541 and gives the years of adoption by the Althing for Skálholt and Hólar as 1541 and 1551 respectively."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The Missal of Nidaros has 42 sequences.",
+          "after": "The ordinance restricts the sequences to three seasonal assignments, for Christmas to Candlemas, Easter to Pentecost and Pentecost. It also gives vernacular song cues.",
+          "locus_before": "Introduction, section on sequences",
+          "locus_after": "no. 95, p. 131",
+          "evidence": [
+            {
+              "source_id": "northern-central-regional:nidaros-introduction",
+              "locus": "Introduction, section on sequences",
+              "claim": "The 1519 book has 42 sequences."
+            },
+            {
+              "source_id": "england-north:ordinance-iceland",
+              "locus": "no. 95, p. 131",
+              "claim": "The priest begins the Gloria in Latin or the vernacular. The collect, Epistle and Gospel are in the vernacular. The seasonal sequences named are Grates nunc omnes, Victime paschali laudes and Veni sancte Spiritus."
+            },
+            {
+              "source_id": "england-north:ordinance-iceland",
+              "locus": "no. 95, p. 117, introductory notice",
+              "claim": "The royal ordinance dates from 2 September 1537. The edition identifies Gizur Einarsson’s Icelandic translation of 1541 and gives the years of adoption by the Althing for Skálholt and Hólar as 1541 and 1551 respectively."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "northern-central-regional:nidaros-edition",
+          "locus": "pp. 367–374",
+          "claim": "The Canon in 1519."
+        },
+        {
+          "source_id": "england-north:ordinance-iceland",
+          "locus": "no. 95, pp. 130 and 132",
+          "claim": "The canons of churches without a parish may celebrate one Latin Mass on Sunday if there are communicants. The Canon is to be omitted. The Lord’s Prayer and words of institution must be in the vernacular. The choir answers Amen to the Lord’s Prayer."
+        },
+        {
+          "source_id": "england-north:ordinance-iceland",
+          "locus": "no. 95, p. 117, introductory notice",
+          "claim": "The royal ordinance dates from 2 September 1537. The edition identifies Gizur Einarsson’s Icelandic translation of 1541 and gives the years of adoption by the Althing for Skálholt and Hólar as 1541 and 1551 respectively."
+        },
+        {
+          "source_id": "northern-central-regional:nidaros-introduction",
+          "locus": "Introduction, section on sequences",
+          "claim": "The 1519 book has 42 sequences."
+        },
+        {
+          "source_id": "england-north:ordinance-iceland",
+          "locus": "no. 95, p. 131",
+          "claim": "The priest begins the Gloria in Latin or the vernacular. The collect, Epistle and Gospel are in the vernacular. The seasonal sequences named are Grates nunc omnes, Victime paschali laudes and Veni sancte Spiritus."
+        }
+      ],
+      "limitations": "These are dates of legal adoption. Individual churches may have changed at different times. The ordinance permits some Latin in the reformed service.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -5063,31 +5277,23 @@
       "tradition_id": "nidaros-provincial-missal",
       "period": "early 13th century",
       "missing": "The text of the ordinal of Nidaros.",
-      "next_source": "Lilli Gjerløw, Ordo Nidrosiensis Ecclesiae (Oslo, 1968).",
+      "next_source": "Gjerløw, Ordo Nidrosiensis Ecclesiae (1968), National Library of Norway URN:NBN:no-nb_digibok_2017062948052, especially pp. 431–432 and the Christmas and Palm Sunday orders.",
       "consequence": "It cannot be said here how the Mass of Nidaros began, nor what came from England or Normandy."
-    },
-    {
-      "id": "england-north:iceland-end-gap",
-      "tradition_id": "nidaros-provincial-missal",
-      "period": "1541–1551",
-      "missing": "An act that ended the Latin Mass in the two dioceses of Iceland.",
-      "next_source": "Diplomatarium Islandicum; histories of the Icelandic Reformation.",
-      "consequence": "The page for the North can give no date for Iceland."
     },
     {
       "id": "england-north:venice-1456-act-gap",
       "tradition_id": "england-north:venice-st-mark",
       "period": "1456",
       "missing": "The act of Pope Callixtus III for the patriarch of Venice.",
-      "next_source": "Vatican registers; Flaminio Corner’s collection on the churches of Venice.",
-      "consequence": "The date rests on handbooks."
+      "next_source": "Search the registers of Callixtus III under 12 December 1456, Maffeo Contarini and the canons of the cathedral of Venice. Check Corner, Ecclesiae Venetae VII, p. 71.",
+      "consequence": "Meneghetti dates a permission for the patriarch and cathedral chapter. Its exact terms and the extent of parish observance remain uncertain."
     },
     {
       "id": "england-north:zagreb-1689-act-gap",
       "tradition_id": "zagreb-diocesan-missal",
       "period": "1689",
       "missing": "The text of the agreement between Zagreb and Esztergom.",
-      "next_source": "The works of Kniewald and Dankó cited by Csomó.",
+      "next_source": "Kniewald, Proprium de tempore zagrebačke stolne crkve (1941), pp. 96–98, and Dankó, “Magyar szertartási régiségek”, Új Magyar Sion II (1871), pp. 81–107. Check the chapter records of 1689 against their references.",
       "consequence": "It cannot be said what the cathedral was allowed to keep at Mass."
     }
   ]

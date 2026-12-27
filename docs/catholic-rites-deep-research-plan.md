@@ -15,6 +15,54 @@ The baseline figures below come from an audit executed on `2026-12-03` across Tr
 
 ---
 
+## Review of the outstanding questions on 27 December 2026
+
+The [70 dossiers](../src/sources/inventories/eucharistic-stages) contained 524 questions at `3d5e1262d7`. We answered **3**, narrowed **275** and left **246** open without a partial answer. **521 remain unresolved**. These counts describe the questions already recorded. They cannot tell us how many prayers, lost books or local uses have yet to be identified.
+
+Each review below pairs a question identifier with the sources checked, a finding and, where work remains, the next source to seek. Look up that identifier in the named dossier for the current question. Closed questions retain the original wording in the review. The nine reviews record 1,120 file checks covering 1,099 distinct SHA-256 digests. The same book can support several findings. Some online readings, including the Hanoi pages, have a URL and passage reference only.
+
+| Review | Examined | Answered | Narrowed | Still open without a partial answer |
+| --- | ---: | ---: | ---: | ---: |
+| [Alexandria, Eastern councils and the Mass at Milan](../src/sources/inventories/eucharistic-research-reviews/questions-alexandria-milan-2026-12-27.json) | 52 | 0 | 30 | 22 |
+| [Armenia, local Eastern churches and Italian books](../src/sources/inventories/eucharistic-research-reviews/questions-local-eastern-books-2026-12-27.json) | 54 | 0 | 19 | 35 |
+| [Greek and Slavonic books, missionary languages and Western witnesses](../src/sources/inventories/eucharistic-research-reviews/questions-byzantine-and-western-2026-12-27.json) | 55 | 0 | 26 | 29 |
+| [East and West Syriac books, the Maronite missions and regional uses](../src/sources/inventories/eucharistic-research-reviews/questions-syriac-and-regional-2026-12-27.json) | 55 | 2 | 22 | 31 |
+| [Central and northern European dioceses](../src/sources/inventories/eucharistic-research-reviews/questions-central-north-2026-12-27.json) | 58 | 0 | 24 | 34 |
+| [Iberian books, local uses and mission formularies](../src/sources/inventories/eucharistic-research-reviews/questions-iberia-missions-2026-12-27.json) | 57 | 1 | 22 | 34 |
+| [Rome, early Western books and sources of the 1970 prayers](../src/sources/inventories/eucharistic-research-reviews/questions-rome-west-2026-12-27.json) | 50 | 0 | 33 | 17 |
+| [Religious orders, Central European books and Lyon](../src/sources/inventories/eucharistic-research-reviews/questions-orders-lyon-2026-12-27.json) | 59 | 0 | 23 | 36 |
+| [French diocesan books and the Paris postcommunion](../src/sources/inventories/eucharistic-research-reviews/questions-france-2026-12-27.json) | 84 | 0 | 76 | 8 |
+| **Total** | **524** | **3** | **275** | **246** |
+
+### What the three answers establish
+
+- **Braga, 1558 and 1924.** [Pinheiro’s comparative tables, appendices E and F](https://repositorio.ucp.pt/server/api/core/bitstreams/19d2210e-bb76-4098-8372-a267621f492e/content#page=245) and the [1924 Missal](https://archive.org/details/missale-bracarense-1924) distinguish the division of the Hail Mary, the alternative prayer over the host, the colour at the high altar on Palm Sunday and the instructions for distributing branches. On p. 274 the 1558 column allows green or violet and provides a fallback. The 1924 direction specifies violet. These are differences at the two endpoints. Checking the original 1558 leaves and dating the changes still require work.
+- **Iceland, 1541 and 1551.** The [editorial notice for the Church Ordinance](https://archive.org/details/diplomatariumisl10kaupuoft/page/117/mode/1up) dates its adoption for Skálholt to 1541 and for Hólar to 1551. The [directions for worship, pp. 130–132](https://archive.org/details/diplomatariumisl10kaupuoft/page/130/mode/1up) remove the Canon and permit limited Latin. The dates tell us when the rule changed. They cannot date the last Catholic Mass in each parish.
+- **Maronite missions, 1578 and 1580.** The [three instructions printed by Rabbath, pp. 140–151](https://books.google.com/books?id=4Jotaz5Bj24C&pg=PA140) require inspection, correction and reporting. The specific prescriptions for the Trisagion and Eucharist appear in the [ensuing synodal text, pp. 155 and 160–161](https://books.google.com/books?id=4Jotaz5Bj24C&pg=PA155). The distinction matters when dating the rules given to the envoys.
+
+### Following particular prayers
+
+The [Mass parts inventory](../src/sources/inventories/mass-parts-v1.toml) now has 3,181 entries across 66 uses. The dossiers add 219 inspected source records, 134 stages (111 documented and 23 provisional) and 45 transitions. Of 265 new comparisons within transitions, 257 have a place in the Mass and eight remain under `set_aside`. For instance, a shared name in a prayer cannot establish that the entire text stayed the same. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) now draws on 1,996 stages and 1,665 transitions.
+
+**Paris, Holy Thursday.** [Reg. lat. 317, f. 148r–v](https://digi.vatlib.it/view/MSS_Reg.lat.317/0301) has the two parallels in separate prayers. [Pal. lat. 493, ff. 83v–84r](https://digi.vatlib.it/view/bav_pal_lat_493/0175) places the first on Easter Wednesday. Both have *praemium* (reward). [Paris 1738, p. 200](https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA200) joins the petitions and reads *pretium* (price). [Paris 1777, pp. 160–161](https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA160) retains both source marks and writes one more word of the conclusion. The Paris editors credit the second petition to their own missal. The older parallel leaves the immediate source and the date of combination open.
+
+**Rome, before Communion.** The [1969 General Instruction, §§ 114–116, 196 and 227](https://www.piauniosanctipauliapostoli.com/wp-content/uploads/2024/06/InstitutioGeneralis-1969.pdf) already gives the priest a choice of two private prayers. The extract supplies their openings and the short formulas at reception. For the full endings, compare the 1969 Order of Mass in Trier, Deutsches Liturgisches Institut, EDB 103, accession 1969/484, with the 1970 printing, p. 474.
+
+**Hanoi, Tết.** The [February 2026 calendar](https://www.tonggiaophanhanoi.org/thang-hai-2026/) links five formularies for 16–19 February. The [second day](https://www.tonggiaophanhanoi.org/mung-hai-tet-kinh-nho-to-tien/) remembers parents and ancestors. The [third day](https://www.tonggiaophanhanoi.org/mung-ba-tet-thanh-hoa-cong-viec/) brings the coming year’s work into the prayer over the gifts. Compare the five sets with the 1992 edition and obtain the decisions of 1971 and 1991 identified by the [Vietnamese liturgical commission](https://hdgmvietnam.com/chi-tiet/hoi-dap-ve-thanh-le-trong-dip-tet-nguyen-dan-41422). The [1969 confirmation, p. 288](https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-047-1969.pdf#page=74) covers translated Eucharistic prayers and prefaces. The [2005 confirmation, p. 322](https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2000/notitiae-41-%282005%29/Notitiae-467-468-2005.pdf#page=36) covers the translated Order of Mass with sacramental formula. Neither notice identifies the Tết propers.
+
+### What the written responses can tell us
+
+| Witnesses | Evidence in the books | Question that remains |
+| --- | --- | --- |
+| [Coptic Basil, Vat. copt. 17, images 0043–0044](https://digi.vatlib.it/view/MSS_Vat.copt.17/0043) and [Tuki 1736, II, p. 118](https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/253288) | The manuscript continues through the list of ministers. The print inserts a separate bidding by the deacon and an answer by the people. | Did another book or oral practice supply a response in the earlier service? |
+| [Otranto 1177, ff. 155r–158v](https://digi.vatlib.it/view/MSS_Ott.gr.344) and [Barb. gr. 443, ff. 10r–12r](https://digi.vatlib.it/view/MSS_Barb.gr.443) | Both Greek witnesses write three Amens during the invocation of the Spirit. Otranto also gives an Amen after the words over each gift. The later book passes over those two replies. | What did the choir sing, and which written forms reached print? |
+| [Baghdad 2014, p. 25](https://archive.org/download/chaldeancatholicholymasstextwitharabicandsyriac/Chaldean-catholic-holy-mass-text-with-arabic-and-syriac.pdf#page=25) and [the 2020 Sunday and feast order, PDF p. 32](https://files.ecatholic.com/32718/documents/2022/8/03%20Arabic%20Mass%20-%202020%20-%20St%20Peters.pdf?t=1659997972000#page=32) | The Arabic petition changes the verb for the Spirit resting on the offering. Both ask the Spirit to bless and sanctify it. | How do the Syriac texts and the other orders compare? |
+| [Syro-Malabar committee proposal of 1993, nos. 43–59](https://kerala-digital-archive.sgp1.digitaloceanspaces.com/original/f7b64bb69da5eacec2e0af6aba78622e4d8e9f98.pdf#page=33) | The longer thanksgiving includes repeated responses. The proposal places the invocation before the account of the Last Supper and gives an Amen after the words over the bread and another after the cup. | Which of these readings occur in the 1989 Malayalam book, and which proposals were adopted? |
+
+Even the date of a single book may be contested. [Brightman, pp. xcviii–xcix](https://archive.org/details/b29353233) gives 1427 for Munich Cod.armen. 6. [Schmitt-Garibian, PDF p. 4](https://arar.sci.am/Content/266257/The_Armenian_Holdings_of_the_Bavarian_State_Library.pdf#page=4) gives 1432. The [Armenian dossier](../src/sources/inventories/eucharistic-stages/armenian.json) keeps both reports pending inspection of the colophon and liturgy leaves.
+
+---
+
 ## Prayer and Mass history reviewed on 26 December 2026
 
 The two latest reviews closed **11 questions** and narrowed **46 others**. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) still lists **524 open questions**, including the 46. The [French findings](#french-missals-and-local-observance) bring the total to 1,862 stages, 1,620 transitions and 2,924 prayer and rubric entries across 66 uses.

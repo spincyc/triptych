@@ -582,8 +582,8 @@
       "title": "Arkivat Shkodër, Meshari i Gjon Buzukut, item 513, photographic copies",
       "url": "https://adsh.unishk.edu.al/items/show/513",
       "kind": "primary-book",
-      "inspection": "Inspected the linked viewer, images 195 and 196 of 244, manifest names output-194 and output-195. Read the lower right column on the first and the upper left on the second against TITUS part 125.",
-      "checked_on": "2026-12-26",
+      "inspection": "Inspected the linked viewer, images 195 and 196 of 244, manifest names output-194 and output-195. Read the lower right column on the first and the upper left on the second against TITUS part 125. Compared the right column of viewer 196 and both columns of viewer 197 (output-195 and output-196) with parts 126–127.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "Photographic copies in an archival collection. There are ink obstructions. Neither the authority of the copies nor the identity of each damaged letter has been established."
     },
@@ -592,10 +592,50 @@
       "title": "Robert Lippe, Missale Romanum Mediolani 1474, vol. I, 1899",
       "url": "https://archive.org/details/missaleromanumme01cath",
       "kind": "critical-edition",
-      "inspection": "Read pp. 355–356 (PDF 389–390), the propers of Apollinaris and James.",
-      "checked_on": "2026-12-26",
+      "inspection": "Read pp. 355–356 (PDF 389–390), the propers of Apollinaris and James. Checked pp. 69, 364–365, 368–369 and 498 for the Transfiguration, Lawrence and the Assumption.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The edition of the Roman missal printed at Milan is an earlier comparison. No direct dependency is established."
+    },
+    {
+      "id": "languages-missions:feulner-2015",
+      "title": "Hans-Jürgen Feulner, Unity of Faith in Diversity of Liturgical Expression, Liturgy 30 (2015)",
+      "url": "https://ordinariateexpats.wordpress.com/wp-content/uploads/2015/07/liturgy-artikel-0458063x-2015.pdf",
+      "kind": "scholarship",
+      "inspection": "Read notes 13–14 on p. 18. The approvals for Baptism and for Mass have different dates and numbers.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The author cites the decrees. Their text and the service booklet await direct comparison."
+    },
+    {
+      "id": "languages-missions:amarante-2022",
+      "title": "Dennis C. Amarante, A Survey of Literatures on Post-Vatican II Liturgical Reforms in the Philippines, Philippiniana Sacra 57 (2022)",
+      "url": "https://philsacra.ust.edu.ph/admin/downloadarticle?id=72150A474D13BD9C975F18F68F7D57B8",
+      "kind": "scholarship",
+      "inspection": "Read p. 278 and nn. 6–8 for the texts, subsequent revisions and the state of recognition in 2022.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A survey of the literature through 2022. The June submission and the Roman correspondence were not reproduced."
+    },
+    {
+      "id": "languages-missions:buzuku-titus-126",
+      "title": "Gjon Buzuku, Missale, TITUS digital edition, part 126",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk126.htm",
+      "kind": "critical-edition",
+      "inspection": "Compared the transcription of the readings with Shkodër images 196 and 197.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The numbered pages and folios are the editor’s references. Their relationship to the surviving Vatican copy needs verification."
+    },
+    {
+      "id": "languages-missions:buzuku-titus-127",
+      "title": "Gjon Buzuku, Missale, TITUS digital edition, part 127",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk127.htm",
+      "kind": "critical-edition",
+      "inspection": "Checked the headings, readings and references to the common against Shkodër image 197.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Ink obscures individual words in the photograph. The printed chapter and verse boundaries are identified by comparison with the readings."
     }
   ],
   "stages": [
@@ -1871,16 +1911,21 @@
       ],
       "witness_ids": [],
       "witness_label": "First public Mass at Warwick Street, London",
-      "summary": "A new Order of Mass is used in public. It joins prayers of the Book of Common Prayer to the Roman Canon.",
+      "summary": "Feulner dates the temporary approval of the Order of Mass to 7 May 2013, pending completion of the missal. Its public use in London in October brought together prayers of the Book of Common Prayer and the Roman Canon.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "languages-missions:icn-2013",
           "locus": "whole text",
           "claim": "Describes the Mass, names the prayers and says that a working party set up by Rome had made the text."
+        },
+        {
+          "source_id": "languages-missions:feulner-2015",
+          "locus": "p. 18, notes 13–14",
+          "claim": "Feulner reports temporary approval of the Order of Mass on 7 May 2013 under protocols 274/13/L, 275/13/L and 276/13/L for the United States, England and Wales, and Australia. An explanatory letter followed on 15 May."
         }
       ],
-      "limitations": "The decree of approval and the booklet were not seen.",
+      "limitations": "The temporary approval is known here from Feulner’s references. The London report describes the celebration. The decrees and the booklet still need inspection.",
       "reception": "Replaced by the Missal of 2015."
     },
     {
@@ -1930,14 +1975,14 @@
       "end_year": 1555,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "The proper for Apollinaris in a collection of Albanian liturgical texts.",
+      "scope": "Selected prayers and readings from Apollinaris through the Assumption in a collection of Albanian liturgical texts.",
       "components": [
         "propers",
         "lectionary"
       ],
       "witness_ids": [],
       "witness_label": "Vatican Library, R.G. Liturgia III, 194, as transcribed in TITUS",
-      "summary": "Buzuku gives the opening prayer, Gospel and prayer after Communion for Apollinaris in Albanian. The Epistle refers the reader to the common. The Gospel concludes with a Latin acclamation.",
+      "summary": "Buzuku gives the opening prayer, Gospel and prayer after Communion for Apollinaris in Albanian. The Epistle refers the reader to the common. The Gospel concludes with a Latin acclamation. The Transfiguration and Assumption have both readings. Lawrence has the Epistle and directs the reader to the common for the Gospel and prayer.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1974,6 +2019,46 @@
           "source_id": "languages-missions:buzuku-lippe",
           "locus": "James, p. 356, lines 13–40",
           "claim": "A collect precedes the reference for the Epistle. The Gospel also runs from the request of the mother of the sons of Zebedee to the seats prepared by the Father."
+        },
+        {
+          "source_id": "languages-missions:buzuku-shkoder",
+          "locus": "Viewer 196, right column, and 197, left column to the heading of Lawrence",
+          "claim": "The Transfiguration starts after the Latin acclamation closing James. The Gospel continues across the page and closes with another acclamation before Lawrence."
+        },
+        {
+          "source_id": "languages-missions:buzuku-titus-126",
+          "locus": "Part 126, lines 49–90, then p. 330 lines 1–16",
+          "claim": "The heading introduces the passage about eyewitnesses to divine majesty from 2 Peter 1. Matthew 17 follows, from the ascent with the three disciples to the command to wait until the Resurrection."
+        },
+        {
+          "source_id": "languages-missions:buzuku-lippe",
+          "locus": "pp. 498 and 69",
+          "claim": "The Transfiguration entry gives 2 Peter 1:16–21 and refers back to the Saturday Gospel, Matthew 17:1–9."
+        },
+        {
+          "source_id": "languages-missions:buzuku-shkoder",
+          "locus": "Viewer 197, both columns",
+          "claim": "The heading and reading for Lawrence precede the Assumption. The Assumption Gospel ends at the heading for the Beheading of John the Baptist."
+        },
+        {
+          "source_id": "languages-missions:buzuku-titus-127",
+          "locus": "Part 127, p. 330 lines 17–41",
+          "claim": "For Lawrence the lesson is the passage on sowing and reaping from 2 Corinthians 9. After the response the Gospel and prayer are referred to the common of a martyr."
+        },
+        {
+          "source_id": "languages-missions:buzuku-lippe",
+          "locus": "pp. 364–365, feast of Lawrence",
+          "claim": "The day Mass has the corresponding lesson from 2 Corinthians. Its Gospel about the grain of wheat refers to the common of one martyr. It prints its own collect, Secret and postcommunion."
+        },
+        {
+          "source_id": "languages-missions:buzuku-titus-127",
+          "locus": "Part 127, p. 330 lines 42–90",
+          "claim": "The Assumption has the passage from Wisdom about finding rest and the Gospel of Martha and Mary from Luke 10. The next heading follows the acclamation."
+        },
+        {
+          "source_id": "languages-missions:buzuku-lippe",
+          "locus": "pp. 368–369, feast of the Assumption",
+          "claim": "The Mass beginning Gaudeamus gives Sirach 24 under the heading of Wisdom and Luke 10:38–42. An offertory, Secret, Communion and postcommunion follow."
         }
       ],
       "limitations": "The photographs allow a check of selected prayers and their order. The imprint is lost. These pages cannot identify the exact Latin model or the language of the Canon.",
@@ -4908,9 +4993,14 @@
           "source_id": "languages-missions:icn-2013",
           "locus": "whole text",
           "claim": "Describes the Mass."
+        },
+        {
+          "source_id": "languages-missions:feulner-2015",
+          "locus": "p. 18, notes 13–14",
+          "claim": "Feulner reports temporary approval of the Order of Mass on 7 May 2013 under protocols 274/13/L, 275/13/L and 276/13/L for the United States, England and Wales, and Australia. An explanatory letter followed on 15 May."
         }
       ],
-      "limitations": "Known here from a press report. The record of a Roman approval in 2013 stays unconfirmed.",
+      "limitations": "The temporary approval is known here from Feulner’s references. The London report describes the celebration. The decrees and the booklet still need inspection.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5043,7 +5133,7 @@
       "tradition_id": "languages-missions:language",
       "period": "16th century",
       "missing": "Evidence for a Roman Mass translated into Ge’ez, further Albanian propers and the precise relation of the photographed pages to the Vatican volume.",
-      "next_source": "Compare Vatican R.G. Liturgia III, 194 with Shkodër item 513, images 195–196, and TITUS part 125. For Ge’ez distinguish the Ethiopian rites in alexandrian-stages-geez1548 from Modus baptizandi (Rome, 1549). Its title in https://books.google.com/books?id=AjT7zwEACAAJ describes a translation from Ethiopic into Latin. Seek evidence for the opposite direction in mission records.",
+      "next_source": "Check Vatican R.G. Liturgia III, 194 at the Transfiguration and Lawrence against Shkodër 196–197. Compare the common of one martyr with the direction under Lawrence. Seek a Ge’ez copy identifying a Roman order and its use separately from Ethiopian anaphoras.",
       "consequence": "The Apollinaris proper is verified against images. Its Latin exemplar and the language of the Canon remain open. The Ethiopian books do not settle the direction of translation."
     },
     {
@@ -5067,8 +5157,8 @@
       "tradition_id": "global-mission-philippines-adaptations",
       "period": "1975–1980",
       "missing": "The revised Misa ng Bayang Pilipino submitted in June 1976 and the reply from Rome, if any.",
-      "next_source": "Check the files of the Philippine bishops and the Roman office for worship for the June submission described in Boletin Eclesiastico de Filipinas 54 (1980), p. 41, cited in global-mission-regional-2026-11:philippines-mbp-1976.",
-      "consequence": "The report distinguishes the bishops’ January acceptance and June submission from the experimental prayer for First Communion of 1971. It records no approval of the Filipino Mass."
+      "next_source": "Compare the June submission in the Philippine bishops’ files with Chupungco, Towards a Filipino Liturgy (1976), especially pp. 88–95. Trace the later revisions in Amarante’s 2019 thesis, pp. 144–146, cited in his 2022 survey, p. 278 n. 7.",
+      "consequence": "Amarante reports that recognition was still outstanding in 2022. His distinction between the original text and revisions in the 1980s and 1990s matters when identifying the June submission."
     },
     {
       "id": "languages-missions:gap-broome-rome",
@@ -5090,9 +5180,9 @@
       "id": "languages-missions:gap-ordinariate-2013-decree",
       "tradition_id": "ordinariate-divine-worship",
       "period": "2013",
-      "missing": "The Roman decree that approved the Order of Mass of 2013, and the booklet itself.",
-      "next_source": "The ordinariates; the archive of the Roman office for doctrine.",
-      "consequence": "The row rests on a press report of the first Mass."
+      "missing": "The text of the temporary approvals of the 2013 Order of Mass and the booklet used in London.",
+      "next_source": "Obtain the 7 May 2013 decrees, Prot. 274/13/L, 275/13/L and 276/13/L, and the explanatory letter of 15 May (one copy cited as 526/2012–42871). Compare them with the booklet used at Warwick Street in October.",
+      "consequence": "Feulner gives the date and numbers of the approvals. The wording of the approved Order still needs to be checked."
     }
   ]
 }

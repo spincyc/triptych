@@ -132,6 +132,26 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Catalogue details only, without a description of the contents or an image. The record itself puts a question mark to the origin at Ravenna."
+    },
+    {
+      "id": "ravenna-fragments:sodi-suski-2022",
+      "title": "Manlio Sodi and Andrzej W. Suski, Sacramentari manoscritti editi e concordanze, Latinitas X (2022)",
+      "url": "https://www.pontificiaacademialatinitatis.org/wp-content/uploads/rivista-latinitas/interno_Latinitas_1_2022.pdf",
+      "kind": "scholarship",
+      "inspection": "Title on p. 45 and descriptions on pp. 57 and 65 of Montecassino, Stockholm with Wrocław, and Stuttgart.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "This is a repertory of editions. Origin attributions are not a demonstration of local use. The Wrocław identifier diverges from that of the library."
+    },
+    {
+      "id": "ravenna-fragments:ward-rotulus-1989",
+      "title": "Anthony Ward, Entry-point to the Rotulus of Ravenna, Notitiae 25 (1989)",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-25-%281989%29/Notitiae-273-1989.pdf",
+      "kind": "scholarship",
+      "inspection": "PDF 43–44, printed pp. 351–352, introduction and editorial method.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "This presentation regularizes spelling and combines two entries. It does not identify a Ravenna missal or prove the original function of each prayer."
     }
   ],
   "stages": [
@@ -169,6 +189,11 @@
           "source_id": "ravenna-fragments:stockholm-cla",
           "locus": "CLA XI 1596 shelfmarks, date and provenance",
           "claim": "The joint record dates the codex to 701-750 and locates it only probably in Northern Italy."
+        },
+        {
+          "source_id": "ravenna-fragments:sodi-suski-2022",
+          "locus": "p. 65, Stockholm",
+          "claim": "The repertory queries Ravenna and cites Wrocław as Akc. 1955 K/4. Check this form against the library’s Akc. 1955/3 before identifying it independently."
         }
       ],
       "limitations": "Numeric bounds preserve the two catalogue ranges rather than selecting Gamber's narrow dating as settled. Not a complete Canon/anaphora, not two liturgical versions, and not an annual Ravenna Missal.",
@@ -203,6 +228,11 @@
           "source_id": "ravenna-fragments:suski",
           "locus": "printed p. 196 item 145",
           "claim": "A distinct reused liturgical manuscript with its own shelfmark is catalogued, with references to its edition."
+        },
+        {
+          "source_id": "ravenna-fragments:sodi-suski-2022",
+          "locus": "p. 65, Stuttgart, Fragm. 100 A",
+          "claim": "The authors label this pre-Hadrianic Gregorian and give Ravenna without a question mark. They cite the edition in Catella, Dell’Oro and Martini, pp. 513–515. This identification differs from other listings."
         }
       ],
       "limitations": "This shows only that the fragment exists. It has been called Leonine in form, mixed Gelasian and Gregorian before the Hadrianum, and these names conflict. Neither a local text nor a complete Eucharistic prayer is established.",
@@ -243,6 +273,11 @@
           "source_id": "ravenna-fragments:westwell",
           "locus": "printed p. 42, note 121 / PDF p. 68",
           "claim": "The early book combined Mass prayers with readings, while Ravenna remains Gamber's supposition."
+        },
+        {
+          "source_id": "ravenna-fragments:sodi-suski-2022",
+          "locus": "p. 57, Montecassino 271",
+          "claim": "The authors query Ravenna and cite Dold’s edition of the palimpsest. They list ff. 193–206 and 273–276, yet give a total of 26 leaves, so this cannot serve as a complete concordance."
         }
       ],
       "limitations": "The date is one catalogue's interpretation, not a new judgment on the script. ELMSS 715 gives the 680–720 shown here; Usuarium 6351 gives 675–700; the IRHT entry 599830, as a search index shows it, gives 691–710 and Ravenna(?). The IRHT page itself could not be opened (https://liturgicum.irht.cnrs.fr/manuscrit/599830). The catalogues disagree, and no single date is made from them. The complete lower text, how much of the Canon it has and its use at Ravenna are not proved.",
@@ -290,7 +325,7 @@
       "tradition_id": "ravenna-fragments:associated-fragments",
       "period": "late antique and early medieval",
       "missing": "No original local-use or copying-place evidence identifies these fragments as a Ravenna recension.",
-      "next_source": "Look again at Gamber CLLA646, 650-651, 659-660, 701 and the critical editions named there, beside the leaves themselves; find where the fragments were kept and evidence from their own time that a church used them. A further fragment was found in a catalogue on 22 October 2026: Stuttgart WLB Cod. fragm. 5, two leaves of a missal with all the texts in one book, 926–950, whose origin is given as 'Ravenna (?)' (the WLB's list; Handschriftenportal). Images and a description of its contents are needed before it can be entered here.",
+      "next_source": "Look again at Gamber CLLA646, 650-651, 659-660, 701 and the critical editions named there, beside the leaves themselves; find where the fragments were kept and evidence from their own time that a church used them. A further fragment was found in a catalogue on 22 October 2026: Stuttgart WLB Cod. fragm. 5, two leaves of a missal with all the texts in one book, 926–950, whose origin is given as 'Ravenna (?)' (the WLB's list; Handschriftenportal). Images and a description of its contents are needed before it can be entered here. Resolve the Wrocław identifier in Sodi and Suski, p. 65, against the present holding record. Check their differing degrees of certainty about Ravenna against the leaves.",
       "consequence": "The fragments are grouped only because they are attributed to Ravenna; this is not evidence of local use. It does not follow that one comes from another or revises it."
     },
     {
@@ -298,7 +333,7 @@
       "tradition_id": "ravenna-fragments:associated-fragments",
       "period": "seventh to tenth centuries",
       "missing": "Complete Eucharistic-prayer extent and literal readings for 100A, the Stockholm-Wroclaw codex, Montecassino lower 2 and Ink.15370. For Ink. 15370 the dating itself is disputed: USUARIUM 6349 and IRHT give 900–1000, while the WLB holding list (July 2026) gives the sacramentary fragment Cod. fragm. 4, removed from Inc. 15370b, as 11th/12th century; no image is public.",
-      "next_source": "Dold 1923 pp. 10-11; Gamber 1960 pp. 455-460; Gamber 1958 pp. 111-126 and 1966 pp. 242-250; Dold 1943 pp. 1*-52*; Catella-Dell'Oro-Martini 2005 pp. 513-525. Compare the surviving leaves before saying how much of the Eucharistic prayer they have.",
+      "next_source": "Dold 1923 pp. 10-11; Gamber 1960 pp. 455-460; Gamber 1958 pp. 111-126 and 1966 pp. 242-250; Dold 1943 pp. 1*-52*; Catella-Dell'Oro-Martini 2005 pp. 513-525. Compare the surviving leaves before saying how much of the Eucharistic prayer they have. Sodi and Suski, pp. 57 and 65, locate the printed texts of 100 A on pp. 513–515, Stockholm on pp. 515–519 and Ink. 15370 b on pp. 522–525 of Catella, Dell’Oro and Martini. Their tenth-century dating for the last item remains disputed. Verify the Montecassino folio total separately.",
       "consequence": "It is not said here that any of them has a Eucharistic prayer or a complete text."
     },
     {
@@ -313,8 +348,8 @@
       "id": "ravenna-fragments:roll-and-context",
       "tradition_id": "ravenna-fragments:associated-fragments",
       "period": "late antique to medieval",
-      "missing": "The Rotulus is evidence only for prayers of Advent. Ceriani's first description of 1884 (pp. 2–3) says that its prayers served the Office rather than Mass, concern Advent and were meant for a church of the Roman rite; that it belonged to Ravenna is only somewhat probable, from the documents of the archbishop on the back. The sermon, the diptych (USUARIUM 6346, CLLA 646, no shelfmark), the ritual and the lectionary that are reported do not identify Mass books for the year.",
-      "next_source": "Read Benz 1967 pp. 20–31 and his analysis of the prayers, Olivar 1969 pp. 40-58 and the appendix of Mohlberg pp. 173-178; find Caronti 1922 pp. 114-118 and which object Usuarium 6346 is. The Munich fragments have now been checked in BSB/Hauke/ELMSS. The strips of a sixth-century northern Italian Comes duplex, Clm 29303(1 (formerly Clm 29155 c, CLA IX 1334 / CLLA 1201), are not the Gospel fragments Clm 29270(8 / bsb00001710, which the BSB assigns to Salzburg in the first half of the ninth century. Usuarium 6411 gives a different label and link. See all surviving sides of Clm 29303(1, and look for where it was kept and who in fact used it. Study the fragments at Ravenna in the IRHT list from their leaves. Ward 1989 printed pp. 351–352 / PDF pp. 43–44 has now been read: his numbers go up to 42 and include a fragmentary no. 1 and combined nos. 40/41; his spelling is adapted. The official announcement of a modern diocesan Proper is a separate matter and does not show that the ancient Rotulus or fragments were used.",
+      "missing": "The Rotulus is evidence only for prayers of Advent. Ceriani's first description of 1884 (pp. 2–3) says that its prayers served the Office rather than Mass, concern Advent and were meant for a church of the Roman rite; that it belonged to Ravenna is only somewhat probable, from the documents of the archbishop on the back. The sermon, the diptych (USUARIUM 6346, CLLA 646, no shelfmark), the ritual and the lectionary that are reported do not identify Mass books for the year. Ward counts 42 liturgical texts and describes their Roman character and Incarnation themes. His edited grouping does not settle their original service.",
+      "next_source": "Read Benz 1967 pp. 20–31 and his analysis of the prayers, Olivar 1969 pp. 40-58 and the appendix of Mohlberg pp. 173-178; find Caronti 1922 pp. 114-118 and which object Usuarium 6346 is. The Munich fragments have now been checked in BSB/Hauke/ELMSS. The strips of a sixth-century northern Italian Comes duplex, Clm 29303(1 (formerly Clm 29155 c, CLA IX 1334 / CLLA 1201), are not the Gospel fragments Clm 29270(8 / bsb00001710, which the BSB assigns to Salzburg in the first half of the ninth century. Usuarium 6411 gives a different label and link. See all surviving sides of Clm 29303(1, and look for where it was kept and who in fact used it. Study the fragments at Ravenna in the IRHT list from their leaves. Ward 1989 printed pp. 351–352 / PDF pp. 43–44 has now been read: his numbers go up to 42 and include a fragmentary no. 1 and combined nos. 40/41; his spelling is adapted. The official announcement of a modern diocesan Proper is a separate matter and does not show that the ancient Rotulus or fragments were used. Ward, Notitiae 25 (1989), pp. 351–352, notes the fragmentary first item and joins nos. 40 and 41. Allow for this when comparing the edited numbering.",
       "consequence": "No Rotulus, sermon collection, diptychon or unspecified Exultet roll is admitted as a complete annual Eucharistic book."
     }
   ]

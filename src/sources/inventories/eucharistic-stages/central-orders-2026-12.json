@@ -23,7 +23,7 @@
       "label": "Mass books of Constance",
       "family": "latin",
       "scope": "The diocesan missals of Constance before and after the adoption of the Roman form.",
-      "coverage_note": "The printed directions for the Gloria can be compared in 1505 and 1603. The earlier scan skips from the chant of the Lord’s Prayer to a Gospel in the Masses of saints. The complete older Order of Mass remains to be located."
+      "coverage_note": "The Vienna copy of 1505 preserves the eight unnumbered leaves omitted in the Munich scan. The Gloria, offertory, Canon and conclusion can be compared with the missal of 1603. Part of the final leaf of the older Ordinary is obscured."
     },
     {
       "id": "central-orders-2026-12:passau",
@@ -49,20 +49,20 @@
       "title": "Missale Trevirense (Cologne: Quentell, 1 June 1498), copy of the Cathedral Library in Cologne, Inc.d.151",
       "url": "https://digital.dombibliothek-koeln.de/ddbkhd/content/pageview/68984",
       "kind": "primary-book",
-      "inspection": "Page images 12, 260–266 and 294–300 read.",
-      "checked_on": "2026-12-23",
+      "inspection": "Page images 12, 260–266 and 294–300 read. Compared the first Sunday of Advent and Easter Day on ff. Ir–IIr and CXIIIr–v.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The day of printing is the catalogue’s. The other pages were not read."
+      "limitations": "These pages give two seasonal comparisons. The wider annual cycle and the date of any change in practice remain uncertain."
     },
     {
       "id": "central-orders-2026-12:trier-1608-book",
       "title": "Missale Trevirense of Archbishop Lothar von Metternich (1608), Rhineland-Palatinate digital library",
       "url": "https://www.dilibri.de/rlbdfg/content/titleinfo/300557",
       "kind": "primary-book",
-      "inspection": "The archbishop’s letter and printed pages 215–222 and 262–267 read as images.",
-      "checked_on": "2026-12-23",
+      "inspection": "The archbishop’s letter and printed pages 215–222 and 262–267 read as images. Compared the first Sunday of Advent and Easter Day on pp. 1–4 and 277–278.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The proper Masses were not read."
+      "limitations": "These pages give two seasonal comparisons. The wider annual cycle and the date of any change in practice remain uncertain."
     },
     {
       "id": "central-orders-2026-12:moeller-trier",
@@ -109,8 +109,8 @@
       "title": "Missale Constantiense ad Romani formam et normam revocatum (1603), Bavarian State Library (MDZ bsb10869678)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10869678",
       "kind": "primary-book",
-      "inspection": "The initial reading used machine text from the title, preface and pp. 213–218. The title on image 5, the bishop’s preface on images 9–10 and the Gloria and Creed on images 274–276 were checked on the page.",
-      "checked_on": "2026-12-26",
+      "inspection": "The initial reading used machine text from the title, preface and pp. 213–218. The title on image 5, the bishop’s preface on images 9–10 and the Gloria and Creed on images 274–276 were checked on the page. Compared the Gloria, Creed and offering on pp. 215–218 and selected Canon and Communion passages on pp. 253, 255–256, 260–262 and 264 with the Vienna copy of 1505.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "Parts of p. 214 are obscured by paper repairs. The title reports papal approval. The separate act of Clement VIII remains to be located."
     },
@@ -203,6 +203,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The catalogue lists eight leaves after CXXXII and then CXXXIII. Images 270–271 pass straight from CXXXII verso to CXXXIIII recto. No complete Ordinary can be recovered from this sequence alone."
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505-vienna",
+      "title": "Missale Constantiense, Erhard Ratdolt, Augsburg, 1505, Austrian National Library",
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA2",
+      "kind": "primary-book",
+      "inspection": "Checked the bishop’s letter (PP5), the cross-reference in the blessing of wine (PP30), CXXXIIv and all eight unnumbered leaves between CXXXII and CXXXIII (PR132-IA1 to IA17), the opening of the saints’ Masses (PR133) and the colophon after f. XL of the second series (RA1-PT1).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The lower parts of the final leaf are obscured on both sides. The text after Communion breaks off in Corpus tuum and the Gospel heading on the other side can be read only through the title. No concealed words have been supplied."
     }
   ],
   "stages": [
@@ -219,7 +229,8 @@
       "components": [
         "ordinary",
         "propers",
-        "rubrics"
+        "rubrics",
+        "chant"
       ],
       "witness_ids": [],
       "witness_label": "Cathedral Library, Cologne, Inc.d.151",
@@ -235,6 +246,11 @@
           "source_id": "central-orders-2026-12:trier-1498-book",
           "locus": "images 260–266 and 294–300",
           "claim": "The opening, the preparation of the cup before the Gospel, the offertory and the prayers at Communion."
+        },
+        {
+          "source_id": "central-orders-2026-12:trier-1498-book",
+          "locus": "ff. Ir–IIr and CXIIIr–v",
+          "claim": "Advent opens with Ad te levavi, Romans and the entry into Jerusalem from Matthew. Easter has Resurrexi, 1 Corinthians 5 and the women at the tomb from Mark. The Creed is prescribed through the octave. The Easter Secret asks God to receive the people’s prayers with the offerings. The final prayer asks for charity and concord."
         }
       ],
       "limitations": "The calendar and the proper Masses were not read.",
@@ -301,6 +317,11 @@
           "source_id": "central-orders-2026-12:heinz-2016",
           "locus": "pp. 345–347",
           "claim": "Describes what was kept and what was cut, and the reprint of 1610."
+        },
+        {
+          "source_id": "central-orders-2026-12:trier-1608-book",
+          "locus": "pp. 1–4 and 277–278",
+          "claim": "Advent opens with Ad te levavi, Romans and the entry into Jerusalem from Matthew. Easter has Resurrexi, 1 Corinthians 5 and the women at the tomb from Mark. The Creed is prescribed through the octave. The Easter Secret asks God to receive the people’s prayers with the offerings. The final prayer asks for charity and concord."
         }
       ],
       "limitations": "The proper Masses were not read. For the sequences and the readings Heinz is the witness.",
@@ -580,21 +601,32 @@
       "components": [
         "ordinary",
         "propers",
-        "calendar"
+        "calendar",
+        "anaphoras"
       ],
       "witness_ids": [],
-      "witness_label": "No copy opened",
-      "summary": "Printed at Paris for two booksellers of Cologne.",
+      "witness_label": "ULB Münster, VD16 ZV 25950, urn:nbn:de:hbz:6:1-311469",
+      "summary": "The title dates the Münster Missal to 1520 and names two sellers at Cologne. The book gives a Marian Gloria alongside the ordinary text, names the king in the Canon and prints John’s Gospel after the Placeat.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "central-orders-2026-12:heinz-2016",
           "locus": "pp. 333–334",
           "claim": "Names the book and its printing."
+        },
+        {
+          "source_id": "german-regional:muenster-1520-ulb",
+          "locus": "Title and Praeparationes missae, ULB 5624822, PDF 2 and 5624824, PDF 3–4",
+          "claim": "The title names the diocese and year. The preparation includes a confession and the instructions following Mass include a blessing formula."
+        },
+        {
+          "source_id": "german-regional:muenster-1520-ulb",
+          "locus": "ULB 5897933, ff. CXXXVIIIr, CLIIIr, CLXr",
+          "claim": "The Marian Gloria, mention of the king and ending of Mass appear in the printed Ordinary."
         }
       ],
-      "limitations": "The book was not opened: the library’s site refused.",
-      "reception": "In use until the Missal of 1632."
+      "limitations": "The preparation, selected propers and parts of the Ordinary have been read. The date of the marks in the Canon remains unknown.",
+      "reception": "The episcopal letter of 1631 refers to an earlier edition without naming it. It gives no parish dates for this copy."
     },
     {
       "id": "central-orders-2026-12:muenster-1835",
@@ -776,20 +808,21 @@
       "id": "central-orders-2026-12:constance-1505",
       "tradition_id": "central-orders-2026-12:constance",
       "label": "The Constance Missal printed at Augsburg",
-      "date_label": "1505",
+      "date_label": "8 October 1505, with a letter of 8 May 1504",
       "start_year": 1505,
       "end_year": 1505,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "The diocesan use named at the opening of the temporal cycle.",
+      "scope": "The diocesan use of Constance in two copies of Ratdolt’s missal.",
       "components": [
         "ordinary",
         "rubrics",
-        "propers"
+        "propers",
+        "anaphoras"
       ],
       "witness_ids": [],
-      "witness_label": "Bavarian State Library, MDZ bsb00017927",
-      "summary": "The First Sunday of Advent gives rules for the Gloria and Creed. The book supplies eight ways to begin the Gloria and music for the Prefaces and the Lord’s Prayer.",
+      "witness_label": "Bavarian State Library, MDZ bsb00017927, and Austrian National Library, Google Books jh9JAAAAcAAJ",
+      "summary": "The First Sunday of Advent gives rules for the Gloria and Creed. The book supplies eight ways to begin the Gloria and music for the Prefaces and the Lord’s Prayer. In Masses of Mary the Gloria has extra praises of her. The priest prays over the gifts and asks both brothers and sisters to pray. The Canon includes a king. The blessing precedes the Placeat.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -811,9 +844,29 @@
           "source_id": "central-orders-2026-12:constance-1505-book",
           "locus": "BSB manifest, fields Published, Date and Extent",
           "claim": "The library dates the Ratdolt printing at Augsburg to 1505 and lists eight leaves after CXXXII before the numbered sequence resumes with CXXXIII."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PP5, Hugh of Landenberg to the diocesan clergy, final paragraphs, and RA1-PT1, colophon",
+          "claim": "On 8 May 1504 the bishop explains that clerics reviewed divergent missals for conformity. With the chapter’s consent he had Ratdolt print them and ordered the letter to stand at the front. The colophon names Constance and Ratdolt at Augsburg and dates completion to the eighth day before the Ides of October 1505."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PR132-IA1 to IA6, after the sung Lord’s Prayer",
+          "claim": "The regular and Marian Gloria and two Creed openings precede the offertory. The prefaces include proper Communicantes for Christmas, Epiphany, Holy Thursday, Easter, Ascension and Pentecost and special Hanc igitur texts for Holy Thursday, Easter and Pentecost. The everyday preface ends in Sanctus."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PR132-IA7 to IA13, Crucifixion and Canon to the Lord’s Prayer",
+          "claim": "After the Crucifixion, Te igitur names pope, bishop and king. The Memento of the living introduces Communicantes. Directions for bowing at Hanc igitur, raising the arms and taking the Host precede the institution narrative. The priest extends his arms like a cross for Unde et memores. Supplices includes an altar kiss. The dead, Nobis quoque and the doxology precede the sung Lord’s Prayer."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PR132-IA13 to IA17, Libera nos to the Gospel heading. Compare PP30 and PR133.",
+          "claim": "The priest takes the paten, kisses it and breaks the Host in three. The mixing prayer and Agnus Dei precede prayers for peace and Communion. After the forms for receiving the Host and chalice the start of Corpus tuum survives. The reverse places Placeat after the blessing and introduces John, as the wine blessing also indicates. The next leaf starts the vigil of Andrew."
         }
       ],
-      "limitations": "The scan passes from the chant ending with Et ne nos inducas in tentationem to the middle of a Gospel among the Masses of saints. This gap cannot establish what the complete edition contained.",
+      "limitations": "The Munich scan skips the Ordinary after CXXXII. The Vienna copy supplies those eight leaves. Damage at the foot of the last one hides the end of the prayer after Communion and text below the title of John’s Gospel.",
       "reception": "The opening specifies the use of Constance. The book alone cannot date its introduction in individual parishes."
     },
     {
@@ -829,7 +882,8 @@
       "components": [
         "ordinary",
         "rubrics",
-        "propers"
+        "propers",
+        "anaphoras"
       ],
       "witness_ids": [],
       "witness_label": "Bavarian State Library, MDZ bsb10869678",
@@ -860,6 +914,11 @@
           "source_id": "central-orders-2026-12:constance-1603-book",
           "locus": "BSB bsb10869678, p. 216, image 276, foot of left column and head of right",
           "claim": "The priest genuflects at Et incarnatus est until Crucifixus and signs himself at Et vitam venturi."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1603-book",
+          "locus": "pp. 217–218, 253, 255–256, 260–262 and 264",
+          "claim": "The priest offers Host and cup separately. The Canon names the emperor and directs the showing of each gift. The prayer for protection before Communion and the Placeat before the blessing are printed here."
         }
       ],
       "limitations": "The title and the diocesan order were read on the page. Clement VIII’s separate instrument of approval remains unchecked.",
@@ -1047,10 +1106,11 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The Order of Mass of 1608 puts Roman prayers in place of most of Trier’s own at the offertory and at Communion. “May this sacrifice be acceptable”, “In a humble spirit” and “In peace is his place” stay at the offertory, and the words of peace and the words about Mary in the Gloria stay as well.",
+      "summary": "The Order of Mass of 1608 puts Roman prayers in place of most of Trier’s own at the offertory and at Communion. “May this sacrifice be acceptable”, “In a humble spirit” and “In peace is his place” stay at the offertory, and the words of peace and the words about Mary in the Gloria stay as well. On Easter Day Victimae paschali laudes takes the place of Laudes salvatori.",
       "components": [
         "rubrics",
-        "ordinary"
+        "ordinary",
+        "chant"
       ],
       "changes": [
         {
@@ -1223,6 +1283,44 @@
               "claim": "The last Gospel."
             }
           ]
+        },
+        {
+          "component": "chant",
+          "before": "The reference to Laudes salvatori stands before the Gospel of Mark.",
+          "after": "Victimae paschali laudes is printed between the Alleluia and the same Gospel.",
+          "locus_before": "f. CXIIIr, image 301, after the Easter Alleluia",
+          "locus_after": "p. 277, image 335, after the Easter Alleluia",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:trier-1498-book",
+              "locus": "f. CXIIIr, image 301, after the Easter Alleluia",
+              "claim": "The reference to Laudes salvatori stands before the Gospel of Mark."
+            },
+            {
+              "source_id": "central-orders-2026-12:trier-1608-book",
+              "locus": "p. 277, image 335, after the Easter Alleluia",
+              "claim": "Victimae paschali laudes is printed between the Alleluia and the same Gospel."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The direction extends Ite missa est to Sundays, weekdays and saints’ Masses even without Gloria. It exempts Masses for the dead.",
+          "after": "The page directs Ite missa est with Alleluia every day until the octave of Pentecost, even without Gloria, except at Masses for the dead.",
+          "locus_before": "f. CXIIIv, image 302, after the final Easter prayer",
+          "locus_after": "p. 278, image 336, after the final Easter prayer",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:trier-1498-book",
+              "locus": "f. CXIIIv, image 302, after the final Easter prayer",
+              "claim": "The direction extends Ite missa est to Sundays, weekdays and saints’ Masses even without Gloria. It exempts Masses for the dead."
+            },
+            {
+              "source_id": "central-orders-2026-12:trier-1608-book",
+              "locus": "p. 278, image 336, after the final Easter prayer",
+              "claim": "The page directs Ite missa est with Alleluia every day until the octave of Pentecost, even without Gloria, except at Masses for the dead."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1285,6 +1383,16 @@
           "source_id": "central-orders-2026-12:trier-1608-book",
           "locus": "p. 267",
           "claim": "The last Gospel."
+        },
+        {
+          "source_id": "central-orders-2026-12:trier-1498-book",
+          "locus": "ff. Ir–IIr and CXIIIr–v",
+          "claim": "Advent opens with Ad te levavi, Romans and the entry into Jerusalem from Matthew. Easter has Resurrexi, 1 Corinthians 5 and the women at the tomb from Mark. The Creed is prescribed through the octave. The Easter Secret asks God to receive the people’s prayers with the offerings. The final prayer asks for charity and concord."
+        },
+        {
+          "source_id": "central-orders-2026-12:trier-1608-book",
+          "locus": "pp. 1–4 and 277–278",
+          "claim": "Advent opens with Ad te levavi, Romans and the entry into Jerusalem from Matthew. Easter has Resurrexi, 1 Corinthians 5 and the women at the tomb from Mark. The Creed is prescribed through the octave. The Easter Secret asks God to receive the people’s prayers with the offerings. The final prayer asks for charity and concord."
         }
       ],
       "limitations": "Only the Order of Mass was compared. What is missing in 1498 may have been done without being printed. The Missal of 1547 lies between the two, so each change may be older than 1608.",
@@ -1714,20 +1822,31 @@
       "components": [
         "ordinary",
         "calendar",
-        "propers"
+        "propers",
+        "anaphoras"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "Münster’s own Order of Mass, not read here.",
+          "before": "The Münster Ordinary includes a separate Marian Gloria and local directions for the Canon and Communion.",
           "after": "The rules for saying Mass and the Order of Mass are taken from the Roman Missal of 1604.",
-          "locus_before": "Heinz, p. 334",
+          "locus_before": "ULB 5897933, ff. CXXXVIIIr, CLIIIr–CLVr, CLVIIIr–CLXr",
           "locus_after": "Heinz, p. 335",
           "evidence": [
             {
               "source_id": "central-orders-2026-12:heinz-2016",
               "locus": "p. 335",
               "claim": "Names the two parts taken from the Roman Missal."
+            },
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5624824, PDF 3–4 and 5897933, ff. CXXXVIIIr, CLIIIr–CLVr, CLVIIIr–CLXr",
+              "claim": "Preparation, Marian Gloria, Canon, peace, Communion and end of Mass."
+            },
+            {
+              "source_id": "german-regional:ferdinand-1631",
+              "locus": "A3v–A4r, ULB 4830965–4830966",
+              "claim": "The earlier book gave too little detail about ceremonies. Ferdinand directed that Roman rubrics be adapted as far as possible. He exhorts those bound to celebrate according to Münster’s rite to follow the new book henceforth. Dated 26 April 1631."
             }
           ]
         },
@@ -1758,6 +1877,215 @@
               "claim": "Reports the loss."
             }
           ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest confesses to God, Mary, all the saints and those present. He says “mea culpa” once.",
+          "after": "The text adds the four named saints, repeats “mea culpa” and ends the admission with “mea maxima culpa”.",
+          "locus_before": "ULB 5624824, PDF 3, right column, Confessio",
+          "locus_after": "pp. 214–215, Ordo Missae",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5624824, PDF 3, right column, Confessio",
+              "claim": "The priest confesses to God, Mary, all the saints and those present. He says “mea culpa” once."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 214–215, Ordo Missae",
+              "claim": "The text adds the four named saints, repeats “mea culpa” and ends the admission with “mea maxima culpa”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "For Marian Saturdays and feasts a second Gloria calls Christ Mary’s firstborn and says that he sanctifies, governs and crowns her.",
+          "after": "The shorter text is expressly prescribed even in Masses of Mary when the Gloria is said.",
+          "locus_before": "ULB 5897933, f. CXXXVIIIr, Alius hymnus angelicus",
+          "locus_after": "p. 218, Hymnus Angelicus and rubric",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CXXXVIIIr, Alius hymnus angelicus",
+              "claim": "For Marian Saturdays and feasts a second Gloria calls Christ Mary’s firstborn and says that he sanctifies, governs and crowns her."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 218, Hymnus Angelicus and rubric",
+              "claim": "The shorter text is expressly prescribed even in Masses of Mary when the Gloria is said."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The prayer opens “Excita Domine potentiam tuam”.",
+          "after": "The prayer opens “Excita, quæsumus, Domine”.",
+          "locus_before": "ULB 5894250, f. Ir, Collecta",
+          "locus_after": "p. 1, Collecta",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5894250, f. Ir, Collecta",
+              "claim": "The prayer opens “Excita Domine potentiam tuam”."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 1, Collecta",
+              "claim": "The prayer opens “Excita, quæsumus, Domine”."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The priest bows at Hanc igitur and straightens up at Quam oblationem.",
+          "after": "He holds his hands over the gifts at Hanc igitur and joins them before the conclusion.",
+          "locus_before": "ULB 5897933, f. CLIIIIr, Hanc igitur",
+          "locus_after": "p. 272, Hanc igitur",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CLIIIIr, Hanc igitur",
+              "claim": "The priest bows at Hanc igitur and straightens up at Quam oblationem."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 272, Hanc igitur",
+              "claim": "He holds his hands over the gifts at Hanc igitur and joins them before the conclusion."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the words over the bread the priest raises the Body of the Lord and takes the chalice.",
+          "after": "He genuflects in adoration, rises, shows the Host to the people, puts it down and genuflects again.",
+          "locus_before": "ULB 5897933, f. CLIIIIv, Qui pridie",
+          "locus_after": "p. 273, Qui pridie",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CLIIIIv, Qui pridie",
+              "claim": "After the words over the bread the priest raises the Body of the Lord and takes the chalice."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 273, Qui pridie",
+              "claim": "He genuflects in adoration, rises, shows the Host to the people, puts it down and genuflects again."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "At Unde et memores the priest stretches out his arms in the form of a cross.",
+          "after": "The rubric specifies hands apart without the earlier direction about the form of a cross.",
+          "locus_before": "ULB 5897933, f. CLVr, Unde et memores",
+          "locus_after": "p. 274, Unde et memores",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CLVr, Unde et memores",
+              "claim": "At Unde et memores the priest stretches out his arms in the form of a cross."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 274, Unde et memores",
+              "claim": "The rubric specifies hands apart without the earlier direction about the form of a cross."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The greeting invokes peace for the recipient and God’s Church. Its answer asks that the bond of peace and charity be kept.",
+          "after": "The exchange reads “Pax tecum” and “Et cum spiritu tuo”. The rubric excludes the exchange and the preceding prayer at Masses for the dead.",
+          "locus_before": "ULB 5897933, ff. CLVIIIr–v, De pace",
+          "locus_after": "p. 280, Si danda est pax",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, ff. CLVIIIr–v, De pace",
+              "claim": "The greeting invokes peace for the recipient and God’s Church. Its answer asks that the bond of peace and charity be kept."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 280, Si danda est pax",
+              "claim": "The exchange reads “Pax tecum” and “Et cum spiritu tuo”. The rubric excludes the exchange and the preceding prayer at Masses for the dead."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest says “Fiat hæc commixtio” and asks that it bring all who receive it health of mind and body unto eternal life.",
+          "after": "The prayer begins “Hæc commixtio et consecratio” and asks that it bring those who receive it to eternal life.",
+          "locus_before": "ULB 5897933, f. CLVIIIr, after Pax Domini",
+          "locus_after": "p. 280, Particulam ipsam",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CLVIIIr, after Pax Domini",
+              "claim": "The priest says “Fiat hæc commixtio” and asks that it bring all who receive it health of mind and body unto eternal life."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 280, Particulam ipsam",
+              "claim": "The prayer begins “Hæc commixtio et consecratio” and asks that it bring those who receive it to eternal life."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest strikes his breast three times. The rubric here does not specify how many times to say the prayer.",
+          "after": "The priest strikes his breast three times, saying Domine, non sum dignus three times.",
+          "locus_before": "ULB 5897933, f. CLIXr, after Panem celestem",
+          "locus_after": "p. 281, after Panem cælestem",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CLIXr, after Panem celestem",
+              "claim": "The priest strikes his breast three times. The rubric here does not specify how many times to say the prayer."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 281, after Panem cælestem",
+              "claim": "The priest strikes his breast three times, saying Domine, non sum dignus three times."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The preparation section places a blessing before Placeat. At the end of the Canon the printed Placeat leads straight to the greeting and John’s Gospel.",
+          "after": "After Placeat the priest kisses the altar, gives the blessing and reads John or another appointed Gospel. For the dead Requiescant precedes Placeat and the priest goes on to John without a blessing.",
+          "locus_before": "ULB 5624824, PDF 4 and 5897933, f. CLXr",
+          "locus_after": "pp. 282–283, after the dismissals",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5624824, PDF 4 and 5897933, f. CLXr",
+              "claim": "The preparation section places a blessing before Placeat. At the end of the Canon the printed Placeat leads straight to the greeting and John’s Gospel."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 282–283, after the dismissals",
+              "claim": "After Placeat the priest kisses the altar, gives the blessing and reads John or another appointed Gospel. For the dead Requiescant precedes Placeat and the priest goes on to John without a blessing."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer concludes “Qui vivis et regnas Deus. Per omnia secula seculorum”.",
+          "after": "The ending reads “Per Christum Dominum nostrum”.",
+          "locus_before": "ULB 5897933, f. CLXr, top right",
+          "locus_after": "p. 283, left column",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1520-ulb",
+              "locus": "ULB 5897933, f. CLXr, top right",
+              "claim": "The prayer concludes “Qui vivis et regnas Deus. Per omnia secula seculorum”."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 283, left column",
+              "claim": "The ending reads “Per Christum Dominum nostrum”."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1765,9 +2093,24 @@
           "source_id": "central-orders-2026-12:heinz-2016",
           "locus": "p. 335",
           "claim": "Names the two parts taken from the Roman Missal."
+        },
+        {
+          "source_id": "german-regional:ferdinand-1631",
+          "locus": "A3v–A4r, ULB 4830965–4830966",
+          "claim": "The earlier book gave too little detail about ceremonies. Ferdinand directed that Roman rubrics be adapted as far as possible. He exhorts those bound to celebrate according to Münster’s rite to follow the new book henceforth. Dated 26 April 1631."
+        },
+        {
+          "source_id": "german-regional:muenster-1520-ulb",
+          "locus": "ULB 5624824, PDF 3–4 and 5897933, ff. CXXXVIIIr, CLIIIr–CLVr, CLVIIIr–CLXr",
+          "claim": "Preparation, Marian Gloria, Canon, peace, Communion and end of Mass."
+        },
+        {
+          "source_id": "german-regional:muenster-1632-ulb",
+          "locus": "pp. 214–215, 218, 271–274 and 280–283",
+          "claim": "Corresponding passages in the revised Münster book."
         }
       ],
-      "limitations": "Known from a study that follows Lengeling. The two books were not compared here.",
+      "limitations": "The attribution to the Roman Missal of 1604, the account of the whole calendar and the extent of the change in common Masses follow Heinz. The individual prayers below were compared in the two Münster books.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -1780,11 +2123,13 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "A supplement of 28 pages brings the Missal closer to Rome.",
+      "summary": "The supplement directs priests to specific pages of the 1632 book. It limits the sequences, changes several prayers and readings and replaces the king with the emperor-elect in the Canon.",
       "components": [
         "chant",
         "propers",
-        "calendar"
+        "calendar",
+        "anaphoras",
+        "lectionary"
       ],
       "changes": [
         {
@@ -1798,6 +2143,16 @@
               "source_id": "central-orders-2026-12:heinz-2016",
               "locus": "p. 336",
               "claim": "Reports the cut."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 299 and 338",
+              "claim": "Alternative Easter sequences and the Trinity sequence are printed."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 605, no. 16",
+              "claim": "Sequences are restricted to Victimæ paschali, Veni sancte Spiritus, Lauda Sion, Stabat Mater and Dies iræ on their appointed occasions."
             }
           ]
         },
@@ -1812,6 +2167,16 @@
               "source_id": "central-orders-2026-12:heinz-2016",
               "locus": "p. 336",
               "claim": "Reports the change."
+            },
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 299–301, especially p. 300, left column",
+              "claim": "The Mass Resurrexi is repeated on the other Sundays until Ascension. A separate form Quasi modo is already printed on p. 300."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 604, no. 12",
+              "claim": "The priest uses the assigned Mass of each Sunday, omits the commemoration of the Resurrection and on the first Sunday turns to Quasi modo on p. 300."
             }
           ]
         },
@@ -1826,6 +2191,201 @@
               "source_id": "central-orders-2026-12:heinz-2016",
               "locus": "p. 336",
               "claim": "Names the added saints."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "pp. 616, 621 and 624",
+              "claim": "The supplement provides for John Nepomuk, Ignatius and Teresa."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Te igitur names the pope and bishop and then “& Rege nostro N.”.",
+          "after": "The final order of Bishop Maximilian Franz directs that “Et Imperatore nostro electo” replace the words naming the king.",
+          "locus_before": "Canon Missae, p. 271, right column",
+          "locus_after": "p. 630, final order of Maximilian Franz",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "Canon Missae, p. 271, right column",
+              "claim": "Te igitur names the pope and bishop and then “& Rege nostro N.”."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 630, final order of Maximilian Franz",
+              "claim": "The final order of Bishop Maximilian Franz directs that “Et Imperatore nostro electo” replace the words naming the king."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "After the Marian collect the third collect is left to choice.",
+          "after": "On Sundays and weekdays when the Mass is of Advent the second collect is Marian and the third is for the Church.",
+          "locus_before": "pp. 1–2, 16, Advent Sundays I and IV",
+          "locus_after": "p. 603, no. 1",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 1–2, 16, Advent Sundays I and IV",
+              "claim": "After the Marian collect the third collect is left to choice."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 603, no. 1",
+              "claim": "On Sundays and weekdays when the Mass is of Advent the second collect is Marian and the third is for the Church."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The repeated Easter Mass has a second collect of the current Sunday. The Sunday forms in turn include a second collect of the Resurrection.",
+          "after": "The Sunday forms are used until Ascension without the commemoration of the Resurrection.",
+          "locus_before": "pp. 299–300, 303 and 305",
+          "locus_after": "p. 604, no. 12",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 299–300, 303 and 305",
+              "claim": "The repeated Easter Mass has a second collect of the current Sunday. The Sunday forms in turn include a second collect of the Resurrection."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 604, no. 12",
+              "claim": "The Sunday forms are used until Ascension without the commemoration of the Resurrection."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "Resurrexi has Easter Alleluias. The separate Quasi modo sends the reader to the weekday table for the second Alleluia.",
+          "after": "The second Alleluia now begins “Post dies octo” and ends with the greeting of peace.",
+          "locus_before": "pp. 299–301, Dominica in Albis and Dominica prima post Pascha",
+          "locus_after": "p. 604, Dominica in Albis",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 299–301, Dominica in Albis and Dominica prima post Pascha",
+              "claim": "Resurrexi has Easter Alleluias. The separate Quasi modo sends the reader to the weekday table for the second Alleluia."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 604, Dominica in Albis",
+              "claim": "The second Alleluia now begins “Post dies octo” and ends with the greeting of peace."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "The Gospel begins with the coming of the Advocate and ends with Jesus telling the disciples to remember his warning when the hour comes (John 15.26–16.4).",
+          "after": "The rule keeps the Mass on p. 337 but changes the Gospel. Christ sends the disciples to teach and baptize all nations (Matthew 28.18–20).",
+          "locus_before": "p. 338, In festo SS. Trinitatis",
+          "locus_after": "pp. 604–605, In festo SS. Trinitatis",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 338, In festo SS. Trinitatis",
+              "claim": "The Gospel begins with the coming of the Advocate and ends with Jesus telling the disciples to remember his warning when the hour comes (John 15.26–16.4)."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "pp. 604–605, In festo SS. Trinitatis",
+              "claim": "The rule keeps the Mass on p. 337 but changes the Gospel. Christ sends the disciples to teach and baptize all nations (Matthew 28.18–20)."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "A sequence praising the Trinity follows the Alleluia.",
+          "after": "The list of permitted sequences excludes the Trinity sequence.",
+          "locus_before": "p. 338, Sequentia",
+          "locus_after": "p. 605, no. 16",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 338, Sequentia",
+              "claim": "A sequence praising the Trinity follows the Alleluia."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 605, no. 16",
+              "claim": "The list of permitted sequences excludes the Trinity sequence."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The collect names Saturninus, Maurus, Chrysanthus and Daria and invokes their merits.",
+          "after": "The prayer now names Saturninus alone and invokes his merits.",
+          "locus_before": "p. 387, second collect for the martyrs",
+          "locus_after": "p. 606, Pro commemoratione S. Saturnini",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 387, second collect for the martyrs",
+              "claim": "The collect names Saturninus, Maurus, Chrysanthus and Daria and invokes their merits."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 606, Pro commemoratione S. Saturnini",
+              "claim": "The prayer now names Saturninus alone and invokes his merits."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The Secret asks for the intercession of the four martyrs as the gifts are sanctified.",
+          "after": "The prayer invokes Saturninus alone.",
+          "locus_before": "p. 388, Pro SS. Saturnino, &c., Secreta",
+          "locus_after": "p. 606, Secreta",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 388, Pro SS. Saturnino, &c., Secreta",
+              "claim": "The Secret asks for the intercession of the four martyrs as the gifts are sanctified."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 606, Secreta",
+              "claim": "The prayer invokes Saturninus alone."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The prayer asks that the sacrament sanctify those who received it and names Saturninus, Maurus, Chrysanthus and Daria.",
+          "after": "The prayer retains the petition and speaks of the intercession of God’s saints without listing the names.",
+          "locus_before": "p. 388, Pro SS. Saturnino, &c., Complenda",
+          "locus_after": "p. 606, Complenda",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "p. 388, Pro SS. Saturnino, &c., Complenda",
+              "claim": "The prayer asks that the sacrament sanctify those who received it and names Saturninus, Maurus, Chrysanthus and Daria."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "p. 606, Complenda",
+              "claim": "The prayer retains the petition and speaks of the intercession of God’s saints without listing the names."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The December section begins with Barbara on 4 December.",
+          "after": "Francis Xavier has a Mass on 3 December. Its collect asks that the faithful imitate his virtues. The Secret asks that the offering in honour of the saints purify body and mind.",
+          "locus_before": "pp. 390–391, opening of the December Masses",
+          "locus_after": "pp. 606–607, In festo S. Francisci Xaverii",
+          "evidence": [
+            {
+              "source_id": "german-regional:muenster-1632-ulb",
+              "locus": "pp. 390–391, opening of the December Masses",
+              "claim": "The December section begins with Barbara on 4 December."
+            },
+            {
+              "source_id": "german-regional:muenster-supplement-ulb",
+              "locus": "pp. 606–607, In festo S. Francisci Xaverii",
+              "claim": "Francis Xavier has a Mass on 3 December. Its collect asks that the faithful imitate his virtues. The Secret asks that the offering in honour of the saints purify body and mind."
             }
           ]
         }
@@ -1835,9 +2395,19 @@
           "source_id": "central-orders-2026-12:heinz-2016",
           "locus": "p. 336",
           "claim": "Reports the cut."
+        },
+        {
+          "source_id": "german-regional:muenster-1632-ulb",
+          "locus": "pp. 1–2, 271, 299–305, 337–338, 387–388",
+          "claim": "The Missal names the king, prescribes Resurrexi on Sundays through to Ascension and gives Trinity Sunday a sequence and a Gospel from John."
+        },
+        {
+          "source_id": "german-regional:muenster-supplement-ulb",
+          "locus": "pp. 603–607 and 630",
+          "claim": "The revised directions specify the prayers, the Gospel and the change to the Canon."
         }
       ],
-      "limitations": "Known from a study. The supplement came out in 1784 or, at the latest, in 1785.",
+      "limitations": "The dates of the print follow the ULB catalogue and Heinz. The supplement refers to a Breviary revision in 1784 and has an undated imprint. Its rules do not give a date for first use. The examples of saints added to the calendar follow Heinz.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -2496,10 +3066,11 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The Order of Mass in the book of 1580 has the Roman prayers. The confession stays the monks’ own.",
+      "summary": "The Order of Mass in the book of 1580 has the Roman prayers. The confession stays the monks’ own. The German printing names the king in the Canon. The Cassinese printing omits him.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "anaphoras"
       ],
       "changes": [
         {
@@ -2596,6 +3167,25 @@
               "claim": "Three prayers."
             }
           ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After pope and bishop the Bamberg book names a king.",
+          "after": "The Cassinese Canon goes from pope and bishop directly to all who hold the Catholic faith.",
+          "locus_before": "BSB bsb00030076, image 287, Te igitur",
+          "locus_after": "Naples copy, f. 109r, Te igitur",
+          "evidence": [
+            {
+              "source_id": "bursfelde:bsb-1481-book",
+              "locus": "BSB bsb00030076, image 287, Te igitur",
+              "claim": "After pope and bishop the Bamberg book names a king."
+            },
+            {
+              "source_id": "western-uses-orders-2026-11:cassinese-1580-naples",
+              "locus": "Naples copy, f. 109r, Te igitur",
+              "claim": "The Cassinese Canon goes from pope and bishop directly to all who hold the Catholic faith."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -2633,6 +3223,11 @@
           "source_id": "central-orders-2026-12:cassinese-1580-text",
           "locus": "about folios 110–112",
           "claim": "Three prayers."
+        },
+        {
+          "source_id": "western-uses-orders-2026-11:cassinese-1580-naples",
+          "locus": "ff. 109r and 112r, Canon and Communion",
+          "claim": "The Canon names pope and bishop. At Domine non sum dignus the priest strikes his breast and repeats the prayer three times. For the dead Requiescant in pace precedes Placeat."
         }
       ],
       "limitations": "The two books come from different groups of monasteries, Germany and Italy. The table shows two uses at two dates and does not prove that one book was changed into the other. The book of 1506 lies between them and was not compared.",
@@ -2846,10 +3441,11 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The printed assignments for singing the Gloria differ. The bishop’s preface separately states how the Roman form was to govern the diocese.",
+      "summary": "The Roman form removes the additions in the Gloria of Mary. It changes the prayers over the gifts, names an emperor in the Canon, specifies both elevations and puts the Placeat before the blessing.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "anaphoras"
       ],
       "changes": [
         {
@@ -2870,6 +3466,234 @@
               "claim": "The book gives a separate opening for Masses of Mary, groups Sundays with semidoubles and non-Marian octaves and gives another for simple feasts. The rubric applies the printed words of the Gloria even to Masses of Mary."
             }
           ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The Marian Gloria calls Mary a virgin mother and adds praise of Christ as the one who sanctifies, governs and crowns her.",
+          "after": "The rubric prescribes the ordinary text of the Gloria even for Masses of Mary.",
+          "locus_before": "Vienna, PR132-IA2, Gloria of Mary",
+          "locus_after": "Munich, p. 215",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA2, Gloria of Mary",
+              "claim": "The Marian Gloria calls Mary a virgin mother and adds praise of Christ as the one who sanctifies, governs and crowns her."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 215",
+              "claim": "The rubric prescribes the ordinary text of the Gloria even for Masses of Mary."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Acceptabile sit asks that the sacrifice be acceptable, blessed and ratified. The priest signs the gifts.",
+          "after": "The priest takes the paten and offers the Host for his own sins, those present and all faithful Christians living and dead.",
+          "locus_before": "Vienna, PR132-IA3, first prayer after the offertory",
+          "locus_after": "Munich, p. 217",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA3, first prayer after the offertory",
+              "claim": "Acceptabile sit asks that the sacrifice be acceptable, blessed and ratified. The priest signs the gifts."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 217",
+              "claim": "The priest takes the paten and offers the Host for his own sins, those present and all faithful Christians living and dead."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Raising the chalice and Host, the priest asks that the offering become Christ’s body and blood. He sets down the Host with a prayer of praise and lifts his arms at Veni invisibilis.",
+          "after": "The priest mixes water and wine with a prayer for a share in Christ’s divine life. The offering of the chalice and prayer of humility come before Veni sanctificator.",
+          "locus_before": "Vienna, PR132-IA3, Sanctifica, Immolo and Veni",
+          "locus_after": "Munich, p. 217",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA3, Sanctifica, Immolo and Veni",
+              "claim": "Raising the chalice and Host, the priest asks that the offering become Christ’s body and blood. He sets down the Host with a prayer of praise and lifts his arms at Veni invisibilis."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 217",
+              "claim": "The priest mixes water and wine with a prayer for a share in Christ’s divine life. The offering of the chalice and prayer of humility come before Veni sanctificator."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Before the incense the priest recalls the Incarnation, Passion, Resurrection and Ascension, and asks for mercy for the dead.",
+          "after": "After the handwashing he recalls the Passion, Resurrection and Ascension and names John the Baptist, Peter and Paul after Mary.",
+          "locus_before": "Vienna, PR132-IA3, Suscipe sancta Trinitas",
+          "locus_after": "Munich, pp. 217–218",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA3, Suscipe sancta Trinitas",
+              "claim": "Before the incense the priest recalls the Incarnation, Passion, Resurrection and Ascension, and asks for mercy for the dead."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, pp. 217–218",
+              "claim": "After the handwashing he recalls the Passion, Resurrection and Ascension and names John the Baptist, Peter and Paul after Mary."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Turning to the people, the priest asks brothers and sisters to pray for him and says “my sacrifice and yours”.",
+          "after": "The priest addresses the brothers and still says “my sacrifice and yours”. The response asks the Lord to accept it from his hands.",
+          "locus_before": "Vienna, PR132-IA3, Orate pro me",
+          "locus_after": "Munich, p. 218",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA3, Orate pro me",
+              "claim": "Turning to the people, the priest asks brothers and sisters to pray for him and says “my sacrifice and yours”."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 218",
+              "claim": "The priest addresses the brothers and still says “my sacrifice and yours”. The response asks the Lord to accept it from his hands."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The prayer names the king after the pope and bishop.",
+          "after": "The emperor occupies that place.",
+          "locus_before": "Vienna, PR132-IA8, Te igitur",
+          "locus_after": "Munich, p. 253",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA8, Te igitur",
+              "claim": "The prayer names the king after the pope and bishop."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 253",
+              "claim": "The emperor occupies that place."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The book marks the taking of the Host and has the priest stretch out his arms like a cross before Unde et memores. It gives no instruction here to show either gift.",
+          "after": "The priest genuflects in adoration, shows the Host and adores again. He also shows the chalice, then parts his hands for Unde et memores.",
+          "locus_before": "Vienna, PR132-IA10, institution narrative and Unde et memores",
+          "locus_after": "Munich, pp. 255–256",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA10, institution narrative and Unde et memores",
+              "claim": "The book marks the taking of the Host and has the priest stretch out his arms like a cross before Unde et memores. It gives no instruction here to show either gift."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, pp. 255–256",
+              "claim": "The priest genuflects in adoration, shows the Host and adores again. He also shows the chalice, then parts his hands for Unde et memores."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest kisses the paten between pacem and in diebus nostris during the petition for peace. He signs himself with it at securi.",
+          "after": "He signs himself with the paten from forehead to breast before asking for peace. No kiss is directed here.",
+          "locus_before": "Vienna, PR132-IA14, Libera nos",
+          "locus_after": "Munich, p. 260",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA14, Libera nos",
+              "claim": "The priest kisses the paten between pacem and in diebus nostris during the petition for peace. He signs himself with it at securi."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 260",
+              "claim": "He signs himself with the paten from forehead to breast before asking for peace. No kiss is directed here."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer asks for peace, preservation and unity of the Church. The greeting bids those present keep the bond of peace and charity.",
+          "after": "When the peace is given the priest kisses the altar and says Pax tecum. The other person replies. At Masses for the dead both the prayer and the peace are omitted.",
+          "locus_before": "Vienna, PR132-IA15, prayer and greeting of peace",
+          "locus_after": "Munich, p. 261",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA15, prayer and greeting of peace",
+              "claim": "The prayer asks for peace, preservation and unity of the Church. The greeting bids those present keep the bond of peace and charity."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 261",
+              "claim": "When the peace is given the priest kisses the altar and says Pax tecum. The other person replies. At Masses for the dead both the prayer and the peace are omitted."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The prayer for deliverance and obedience leads to Panem caelestem.",
+          "after": "Perceptio corporis tui intervenes, asking for protection and healing instead of judgement and condemnation.",
+          "locus_before": "Vienna, PR132-IA15, Domine Iesu Christe, Fili Dei vivi to Panem caelestem",
+          "locus_after": "Munich, pp. 261–262",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA15, Domine Iesu Christe, Fili Dei vivi to Panem caelestem",
+              "claim": "The prayer for deliverance and obedience leads to Panem caelestem."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, pp. 261–262",
+              "claim": "Perceptio corporis tui intervenes, asking for protection and healing instead of judgement and condemnation."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks that the Body and Blood avail us for eternal life.",
+          "after": "He asks that each preserve his soul for eternal life.",
+          "locus_before": "Vienna, PR132-IA16, forms for receiving the Host and chalice",
+          "locus_after": "Munich, p. 262",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA16, forms for receiving the Host and chalice",
+              "claim": "The priest asks that the Body and Blood avail us for eternal life."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 262",
+              "claim": "He asks that each preserve his soul for eternal life."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the blessing the priest bows at the middle of the altar for Placeat. Its conclusion mentions eternal life. The title of John follows.",
+          "after": "Placeat precedes the blessing and closes through Christ our Lord. For the dead the priest says Placeat after Requiescant, omits the blessing and proceeds to John.",
+          "locus_before": "Vienna, PR132-IA17, Placeat",
+          "locus_after": "Munich, p. 264",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-vienna",
+              "locus": "Vienna, PR132-IA17, Placeat",
+              "claim": "After the blessing the priest bows at the middle of the altar for Placeat. Its conclusion mentions eternal life. The title of John follows."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 264",
+              "claim": "Placeat precedes the blessing and closes through Christ our Lord. For the dead the priest says Placeat after Requiescant, omits the blessing and proceeds to John."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -2887,9 +3711,29 @@
           "source_id": "central-orders-2026-12:constance-1603-book",
           "locus": "BSB bsb10869678, pp. 214–215, images 274–275, Gloria",
           "claim": "The book gives a separate opening for Masses of Mary, groups Sundays with semidoubles and non-Marian octaves and gives another for simple feasts. The rubric applies the printed words of the Gloria even to Masses of Mary."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PP5, Hugh of Landenberg to the diocesan clergy, final paragraphs, and RA1-PT1, colophon",
+          "claim": "On 8 May 1504 the bishop explains that clerics reviewed divergent missals for conformity. With the chapter’s consent he had Ratdolt print them and ordered the letter to stand at the front. The colophon names Constance and Ratdolt at Augsburg and dates completion to the eighth day before the Ides of October 1505."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PR132-IA1 to IA6, after the sung Lord’s Prayer",
+          "claim": "The regular and Marian Gloria and two Creed openings precede the offertory. The prefaces include proper Communicantes for Christmas, Epiphany, Holy Thursday, Easter, Ascension and Pentecost and special Hanc igitur texts for Holy Thursday, Easter and Pentecost. The everyday preface ends in Sanctus."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PR132-IA7 to IA13, Crucifixion and Canon to the Lord’s Prayer",
+          "claim": "After the Crucifixion, Te igitur names pope, bishop and king. The Memento of the living introduces Communicantes. Directions for bowing at Hanc igitur, raising the arms and taking the Host precede the institution narrative. The priest extends his arms like a cross for Unde et memores. Supplices includes an altar kiss. The dead, Nobis quoque and the doxology precede the sung Lord’s Prayer."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-vienna",
+          "locus": "PR132-IA13 to IA17, Libera nos to the Gospel heading. Compare PP30 and PR133.",
+          "claim": "The priest takes the paten, kisses it and breaks the Host in three. The mixing prayer and Agnus Dei precede prayers for peace and Communion. After the forms for receiving the Host and chalice the start of Corpus tuum survives. The reverse places Placeat after the blessing and introduces John, as the wine blessing also indicates. The next leaf starts the vigil of Andrew."
         }
       ],
-      "limitations": "The comparison concerns the printed openings. It cannot establish when singers changed practice, whether the words differed in 1505 or which intervening editions the compilers used.",
+      "limitations": "The differences are between two printed orders. Neither first introduction nor local performance can be dated from them. The lower portion of the final leaf in the older Ordinary is obscured.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -2901,9 +3745,9 @@
       "id": "central-orders-2026-12:trier-gap",
       "tradition_id": "central-orders-2026-12:trier",
       "period": "1345–1888",
-      "missing": "The Missal of 1547, the proper Masses of 1498 and 1608, the booklet of 1706 and the order of 1888.",
-      "next_source": "The copy of 1547 behind the German national link service, which would not open; Trier diocesan archive for 1888.",
-      "consequence": "The changes in the Order of Mass are dated between 1498 and 1608, no closer."
+      "missing": "The 1547 missal, the rest of the proper Masses in 1498 and 1608 beyond Advent I and Easter Day, the booklet of 1706 and the order of 1888.",
+      "next_source": "Locate the 1547 copy in Koblenz, AB Rara 140, for the Easter sequence between the two readings. Consult the Trier diocesan archive for the act of 1888.",
+      "consequence": "The Easter sequence differs in the two prints. Dating its replacement and dating the subsequent move to the Roman Missal require distinct evidence."
     },
     {
       "id": "central-orders-2026-12:cologne-gap",
@@ -2917,9 +3761,9 @@
       "id": "central-orders-2026-12:constance-gap",
       "tradition_id": "central-orders-2026-12:constance",
       "period": "before 1603",
-      "missing": "The complete Order of Mass before the Roman revision, particularly the offertory, Canon and Communion prayers.",
-      "next_source": "Another copy of Ratdolt’s 1505 printing, especially the eight leaves listed after CXXXII and fol. CXXXIII, or a diocesan manuscript with the complete Ordinary.",
-      "consequence": "The Gloria openings and selected directions survive. The break between images 270 and 271 of bsb00017927 prevents a continuous comparison through the Canon and Communion."
+      "missing": "The end of Corpus tuum and what follows the heading of John’s Gospel in the 1505 missal.",
+      "next_source": "Compare the lower portions of both sides of the last unnumbered leaf after CXXXII with an intact copy of Ratdolt’s 1505 printing.",
+      "consequence": "The intact portions in Vienna supply the offertory, Canon and Communion prayers missing in the Munich scan. The words under the repair are still uncertain."
     },
     {
       "id": "central-orders-2026-12:passau-gap",

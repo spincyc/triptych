@@ -30,7 +30,7 @@
       "label": "Crosier use",
       "family": "latin",
       "scope": "Order of the Holy Cross.",
-      "coverage_note": "No missal yet: only the permission of 1248 has a source."
+      "coverage_note": "Van de Pasch distinguishes papal authorization on 23 October 1248 from episcopal approval on 31 December of the rule of Augustine and the constitutions. Neither supplies the text of a Crosier missal."
     },
     {
       "id": "western-collations-2026-12:bangor",
@@ -507,6 +507,46 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The catalogue places this edition in Italy. The colophon gives the date and use but names no printer or city. Only selected leaves were compared."
+    },
+    {
+      "id": "western-collations-2026-12:van-de-pasch-1952",
+      "title": "A. van de Pasch, De tekst van de constituties der Kruisheren van 1248, Bulletin de la Commission royale d’histoire 117 (1952)",
+      "url": "https://www.persee.fr/doc/bcrh_0001-415x_1952_num_117_1_1524?pageId=T2_7",
+      "kind": "scholarship",
+      "inspection": "Persée pp. 7–8, discussion of the papal letters and approval by the bishop of Liège.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The approval concerns a rule and constitutions. A specific Crosier missal has not been identified."
+    },
+    {
+      "id": "western-collations-2026-12:vela-berlin-2025",
+      "title": "Jozo Vela, Wedding Rites in Surviving Croatian Glagolitic Manuscripts from the 14th to 16th Centuries, Bogoslovska smotra 95 (2025)",
+      "url": "https://hrcak.srce.hr/file/496379",
+      "kind": "scholarship",
+      "inspection": "PDF p. 11, printed p. 975, § 2.4, Berlin Ms. Ham. 444.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The description gives the scribe, patron and date. The separate marriage rite does not furnish a collation of the Canon."
+    },
+    {
+      "id": "western-collations-2026-12:berlin-ham444",
+      "title": "Berlin, Staatsbibliothek, Ms. Ham. 444, public-domain facsimile",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/DE-1_Ms._ham._444.pdf",
+      "kind": "primary-book",
+      "inspection": "PDF of 455 images, sampled openings and closing leaves including image 445, f. 218r.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The final leaf contains Glagolitic text and later writing. No independent reading of the date or translation of a prayer is claimed."
+    },
+    {
+      "id": "western-collations-2026-12:andrieu-order-numbers",
+      "title": "Michel Andrieu, Les Ordines Romani du haut moyen âge, I, Les manuscrits",
+      "url": "https://caeremonialeromanum.com/wp-content/uploads/2025/03/Andrieu_Ordines_Romani_vol_1.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 3–6, PDF 24–27, list of orders I–VII.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A concordance of editions and witnesses, without direct verification of each manuscript."
     }
   ],
   "stages": [
@@ -548,6 +588,11 @@
           "source_id": "roman-origins:mabillon-pl78",
           "locus": "Ordo III §§ 15–16, cols. 981–982, PDF p. 495",
           "claim": "The parallel passage also has the pontiff rise alone, without the adverb tacite at this point. It describes the archdeacon lifting the cup at Per ipsum and the breaking of the bread after the peace."
+        },
+        {
+          "source_id": "western-collations-2026-12:andrieu-order-numbers",
+          "locus": "pp. 3–6, nos. I–VI",
+          "claim": "Andrieu II and III are supplements to the first order. Mabillon II and III are instead Andrieu V and VI. Both of the latter editions follow Cassander. Andrieu describes the four manuscript entries under VI as copies of Cassander’s edition."
         }
       ],
       "limitations": "The two sources disagree and the range covers both. This dates the described rite, not a manuscript. No manuscript was opened. In the parallel orders printed by Mabillon, II § 10 explicitly directs a silent opening of the Canon. III § 15 describes the pontiff rising alone.",
@@ -1382,14 +1427,14 @@
       "end_year": 1456,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Three Croatian manuscript Missals and the location of the Canon in Hrvoje’s book.",
+      "scope": "Croatian manuscript missals, including Berlin Ms. Ham. 444, and the location of the Canon in Hrvoje’s book.",
       "components": [
         "ordinary",
         "anaphoras"
       ],
       "witness_ids": [],
       "witness_label": "Vienna Cod. Slav. 8, Hrvoje’s Missal in Istanbul and the first Vrbnik Missal",
-      "summary": "Novak copied his Missal in 1368. Butko of Zadar wrote Hrvoje’s Missal in the early fifteenth century. Its full-page Crucifixion marks the Canon. In 1456 Toma of Senj copied a Missal for Vrbnik.",
+      "summary": "Novak copied his Missal in 1368. Butko of Zadar wrote Hrvoje’s Missal in the early fifteenth century. Its full-page Crucifixion marks the Canon. In 1456 Toma of Senj copied a Missal for Vrbnik. Vela dates the Berlin missal to 1402, names Bartol Krbavac as scribe and Vlk as the priest who commissioned it.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1406,6 +1451,16 @@
           "source_id": "western-collations-2026-12:borg-ill-4",
           "locus": "Borg. ill. 4, canvases 2, 3 and 5, including f. 1r",
           "claim": "A further Roman Missal in Glagolitic script has an old label with 1387 and a note with 1371 above the two red and black columns of f. 1r."
+        },
+        {
+          "source_id": "western-collations-2026-12:vela-berlin-2025",
+          "locus": "p. 975, § 2.4",
+          "claim": "The study dates Ms. Ham. 444 to 1402 and identifies its scribe and patron. The precise place of copying is uncertain."
+        },
+        {
+          "source_id": "western-collations-2026-12:berlin-ham444",
+          "locus": "PDF 445, f. 218r",
+          "claim": "The main text stops part way down the first column. Additional writing occupies some of the remaining space."
         }
       ],
       "limitations": "The bounds cover the dated examples. The date of Hrvoje’s Missal remains debated. The annotations in Borg. ill. 4 cannot settle its date. No prayers have been collated here.",
@@ -2847,8 +2902,8 @@
       "tradition_id": "western-collations-2026-12:crosier",
       "period": "1248 onward",
       "missing": "Any Crosier missal, and the act of 1248 itself.",
-      "next_source": "Bonniwell p. 164 says Innocent IV let the Crosiers of Huy take the Dominican rite in 1248. Look for printed Crosier missals in Liège and Dutch libraries.",
-      "consequence": "The order has a permission but no book on this page."
+      "next_source": "Compare Bonniwell p. 164 with Van de Pasch pp. 7–8. The latter distinguishes papal authority to approve the rule in 1247 and again on 23 October 1248 from the letter of Henry of Liège on 31 December 1248. Check the letters and any explicit provision about the Mass, then the books of Huy.",
+      "consequence": "The rule and constitutions were approved. The precise provisions for Mass and the text of a Crosier missal remain to be established."
     },
     {
       "id": "western-collations-2026-12:bangor-gap",
@@ -2871,7 +2926,7 @@
       "tradition_id": "western-collations-2026-12:roman-orders-of-mass",
       "period": "700-1100",
       "missing": "The recensions of II and III and the remaining early Roman orders, especially the prayers of the Rhenish order in its manuscripts.",
-      "next_source": "Compare Andrieu, Les Ordines Romani, and the Rhenish manuscripts with the printed directions in Mabillon II § 10 and III §§ 15–16.",
+      "next_source": "Compare Andrieu, Les Ordines Romani, and the Rhenish manuscripts with the printed directions in Mabillon II § 10 and III §§ 15–16. In Andrieu I, pp. 4–6, follow V and VI for Mabillon II and III. Andrieu II and III belong instead to supplements of Mabillon I. For directions at Te igitur see also Andrieu VII.",
       "consequence": "The order for the pope alone to rise and the order to begin the Canon silently can be distinguished. The transmission of private prayers still needs manuscript evidence."
     },
     {
@@ -2887,7 +2942,7 @@
       "tradition_id": "western-collations-2026-12:roman-orders-of-mass",
       "period": "before 1216",
       "missing": "The words of the papal court’s order of Mass under Innocent III. The commentary itself is dated: it was written before he became pope in January 1198.",
-      "next_source": "De sacro altaris mysterio, PL 217, prologue col. 774 and book II. Do NOT use the 'Ordo Missae' at PL 217:763-774: it comes from a 1575 Cologne edition and prints a later text.",
+      "next_source": "Compare the Deusto printing at II.19–22 and V.16 with a separately dated copy of the court order. Keep the later Ordo at PL 217, cols. 763–774, separate.",
       "consequence": "The commentary describes the Mass of the curia shortly before 1198, but it does not print the whole order."
     },
     {
@@ -2910,16 +2965,16 @@
       "id": "western-collations-2026-12:glagolitic-manuscripts-gap",
       "tradition_id": "slavonic-roman",
       "period": "14th century to 1483",
-      "missing": "The Berlin Missal of 1402, dating of Borg. ill. 4 and the prayers of the manuscript Missals beside the 1483 print.",
-      "next_source": "Locate the colophons and Canon in the Berlin, Vatican, Vienna, Istanbul and Vrbnik manuscripts. Compare each with the 1483 printing.",
-      "consequence": "Three handwritten books now precede the print. The image at the Canon in Hrvoje’s Missal identifies its position without establishing its wording."
+      "missing": "An independent reading of the date and Canon of Berlin Ms. Ham. 444, the dating of Borg. ill. 4 and a comparison of the manuscript prayers with the 1483 print.",
+      "next_source": "Locate the colophons and Canon in the Berlin, Vatican, Vienna, Istanbul and Vrbnik manuscripts. Compare each with the 1483 printing. Start with Vela § 2.4 for Berlin and distinguish the closing Glagolitic text on f. 218r from later writing.",
+      "consequence": "Named handwritten books precede the print. The image at the Canon in Hrvoje’s Missal identifies its position without establishing its wording."
     },
     {
       "id": "western-collations-2026-12:krakow-1484-second-reader",
       "tradition_id": "polish-historic-uses:krakow",
       "period": "1484-1532",
       "missing": "The separate Kraków printings of 1487–1516, especially the Offertory and the change of Communion prayers.",
-      "next_source": "Read the earliest available diocesan edition beside the joint Gniezno and Kraków book of 1492, BSB images 192–195. Distinguish print and annotations.",
+      "next_source": "Read the earliest available diocesan edition beside the joint Gniezno and Kraków book of 1492, BSB images 192–195. Distinguish print and annotations. Compare USTC 240477 (Kraków 1509) with the illustrated Ossolineum copy identified as Missale Cracoviensis dyocesis, variant A, dated 1515–1516 in its exhibition caption. Verify both colophons and the actual Communion section.",
       "consequence": "In 1492 the printed commixture still follows the Agnus Dei and the prayer before Communion has obedire. The marginal Perceptio in this copy cannot date its entry in print."
     }
   ]

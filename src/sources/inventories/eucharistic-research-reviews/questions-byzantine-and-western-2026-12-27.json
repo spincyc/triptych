@@ -1,0 +1,1725 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "questions-byzantine-and-western-2026-12-27",
+  "title": "Greek and Slavonic books, missionary languages and Western witnesses",
+  "lane": "byzantine-and-western",
+  "side": "eastern and western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+  "coverage_rows": [
+    "belarusian",
+    "bulgarian",
+    "croatia-serbia",
+    "greek",
+    "melkite",
+    "italo-albanian",
+    "russian",
+    "ruthenian",
+    "slovak",
+    "ukrainian",
+    "hungarian",
+    "modern-source-adaptations",
+    "iberian-index-gap",
+    "slavonic-roman",
+    "cosenza",
+    "roman-lay-latin-comparison",
+    "roman-historical-vernacular-witness-controls",
+    "italian-aquileia",
+    "italian-aosta",
+    "italian-benevento",
+    "italian-messina"
+  ],
+  "baseline": "3d5e1262d7",
+  "assessment": {
+    "open": 29,
+    "narrowed": 26
+  },
+  "scope": "Every question in the listed dossiers at the baseline receives one assessment. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Byzantine Catholic liturgies: collated text changes, missing acts and declared gaps (December 2026 review)",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "byzantine-collations-2026-12:florence-1439-no-book",
+          "period": "1439–1526",
+          "status": "open",
+          "finding": "Searched for Greek books associated with Isidore or Bessarion at the council. The conciliar dossier and existing decree establish the union and clauses on the rites, without linking a Greek Eucharistic copy to their use.",
+          "checked": [
+            "https://agiosmarkoseugenikos.gr/wp-content/uploads/free-download/free6.pdf",
+            "byzantine-collations-2026-12:florence-laetentur-caeli-1439"
+          ],
+          "next": "Greek manuscripts of Uniate communities in Crete, Venice and the Aegean; Gill, The Council of Florence."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:kyiv-1439-1595",
+          "period": "1439–1595",
+          "status": "open",
+          "finding": "The UGCC history names Isidore and his legatine mission in the passage on Florence. Neither that account nor the shared 1519 and 1583 printings supplies proof of a copy used in communion with Rome.",
+          "checked": [
+            "https://ugcc.ua/church/history/union-of-brest/",
+            "byzantine-collations-2026-12:slavonic-venice-1519",
+            "byzantine-collations-2026-12:slavonic-vilnius-1583"
+          ],
+          "next": "Manuscripts linked to Metropolitan Isidore (Vat. slav. 14 is already catalogued) and later fifteenth-century metropolitans."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:vilnius-1691-1692-prints",
+          "period": "1691–1695",
+          "status": "open",
+          "finding": "The 1691 Ostroh search hit is a Lviv imprint. Results for the Belarus copy return the known 1692 sections. A separate Vilnius imprint and an intact binding remain to be seen.",
+          "checked": [
+            "https://starodruky.ostrohcastle.com.ua/lviv/",
+            "byzantine-stages:vilnius-nlb-part-7",
+            "https://files.knihi.com/Knihi/Biblijahrafija/Kniha_Belarusi_1517-1917.pdf"
+          ],
+          "next": "Distinguish the reported single Liturgy from Wroblewski L-17/2-100, dated 1692. Compare the complete copy described in Żurawińska and Jaroszewicz-Pieresławcew, Katalog druków cyrylickich (Warsaw, 2004), no. 174, pp. 161–163, with the Kyiv and Belarus copies."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:zhovkva-1917-1927",
+          "period": "1917–1928",
+          "status": "open",
+          "finding": "Searched both dates with the Ukrainian forms Літурґікон and Служебник. Results on liturgical translation and language supply neither Zhovkva imprint nor the prayer for the ruler.",
+          "checked": [
+            "https://ugcc-littexts-ukr.blogspot.com/2012/11/blog-post_8823.html",
+            "byzantine-stages:raes-ocp1942 p. 115"
+          ],
+          "next": "Internet Archive and Lviv library scans; Raes, OCP 8 (1942), p. 115."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:lviv-1891-acts-not-online",
+          "period": "1891–1905",
+          "status": "narrowed",
+          "finding": "Glevaňák supplies exact references for the synodal prescription and a vernacular printing of the section on the liturgy. His discussion distinguishes the source book and omission of the Third Hour troparion.",
+          "checked": [
+            "byzantine-depth-2026-12:glevanak-2006 p. 119 nn. 56–58",
+            "byzantine-stages:raes-ocp1942"
+          ],
+          "next": "Check the Latin acts, p. 78, against O svjatoj liturhii, pp. 3 and 24 in the 1896 Lviv Postanovy, as cited by Glevaňák, p. 119 nn. 56–58. Verify the Roman title leaf and compare the direction on the Third Hour troparion with 1905."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:ukrainian-english-1988-onward",
+          "period": "1988–2026",
+          "status": "open",
+          "finding": "The Ukrainian Weekly article reports withdrawal of the Filioque in North America without giving an American decree. The Philadelphia archeparchy search yielded no corresponding text. This leaves both the jurisdiction and the missing English leaves open.",
+          "checked": [
+            "https://subscription.ukrweekly.com/latinized/",
+            "byzantine-collations-2026-12:ukrainian-toronto-1988",
+            "site:ukrarcheparchy.us Filioque Creed bishops omission"
+          ],
+          "next": "Congregation for the Oriental Churches, Prot. 353/67, 10 August 1984. Compare the English section of ISBN 0-9618683-0-9 with Edmonton 2012. Check the Philadelphia metropolitan decrees and any approval following the translation project of 1 September 2026."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:italo-greek-1371-1595",
+          "period": "1371–1595",
+          "status": "open",
+          "finding": "The Pinakes bibliography for Barb. gr. 428 points to Parenti on Chrysostom and on the Greek Confiteor. The catalogue does not date the change of hand in the Creed.",
+          "checked": [
+            "https://pinakes.irht.cnrs.fr/notices/cote/64971/",
+            "byzantine-collations-2026-12:calabria-barb-gr-428 images 0006 and 0036"
+          ],
+          "next": "Compare the hands in Barb.gr.428, especially the dated note on image 0006 and the Creed on 0036. Seek other dated euchologia from the dioceses addressed by the orders."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:mukachevo-books",
+          "period": "Union era to 20th century",
+          "status": "narrowed",
+          "finding": "Glevaňák reports the Lviv Liturgikon for Mukachevo as well as Prešov. His statement concerns the later synodal book and cannot identify the 1748 copies.",
+          "checked": [
+            "byzantine-depth-2026-12:glevanak-2006 p. 119 nn. 56–58",
+            "byzantine-small-2026-12:mukachevo-visit-1748",
+            "byzantine-small-2026-12:mukachevo-euchologion-16c"
+          ],
+          "next": "Look for parish copies of the Lviv book identified at p. 119 n. 57 of Glevaňák and compare earlier inventories with the original visitation returns from 1748."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:pittsburgh-parma-passaic-texts",
+          "period": "1970–2007",
+          "status": "open",
+          "finding": "The Detroit PDF found under Passaic is explicitly a May 2015 study draft. Its foreword discusses the intereparchial translation. It cannot substitute for either eparchial printing.",
+          "checked": [
+            "https://www.stnicksdetroit.com/_files/ugd/a0331e_cb4e2d3f9c4f4ac9937a84b59612350f.pdf",
+            "byzantine-collations-2026-12:mci-service-books-history"
+          ],
+          "next": "The chanceries of Parma and Passaic; the Metropolitan Cantor Institute library."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:slovak-1976-1986-texts",
+          "period": "1976–1998",
+          "status": "narrowed",
+          "finding": "The 1976 printed prayers can now be checked against Boháč’s account of the 1986 book. The second copy of the 1976 text confirms the two institution formulas and the petition for the Spirit.",
+          "checked": [
+            "byzantine-depth-2026-12:slovak-liturgikon-1976 pp. 27–30, 32–33",
+            "byzantine-collations-2026-12:bohac-2014-read pp. 118–119, 123",
+            "https://librinostri.catholica.cz/download/Liturgikon1976-r0.pdf"
+          ],
+          "next": "Check the 1986 book against the quotations on p. 123 of Boháč. Locate the prohibition in the Prešov archive and compare the 1998 book with the 1976 texts."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:russian-after-2018",
+          "period": "2018–2026",
+          "status": "open",
+          "finding": "Russian searches for the approval and its extension returned a Moscow Patriarchate publication. That publication has no authority to renew the Catholic permission for five years.",
+          "checked": [
+            "https://patriarchia.ru/db/text/2944167",
+            "byzantine-collations-2026-12:russian-modern-2013"
+          ],
+          "next": "The Dicastery for the Eastern Churches; the Russian Catholic ordinary."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:czech-books",
+          "period": "before 2006 and after",
+          "status": "narrowed",
+          "finding": "The exarchate lists a study devoted to the Czech translation in its own 2006 anniversary volume. This entry does not identify an altar text.",
+          "checked": [
+            "byzantine-collations-2026-12:prague-exarchate-publications ISBN 80-239-8531-0",
+            "byzantine-collations-2026-12:czech-chrysostom-2006"
+          ],
+          "next": "Read “Český překlad liturgie svatého Jana Zlatoústého” in 10 let Apoštolského exarchátu (2006), ISBN 80-239-8531-0. Check the editions it names against the file of the approved translation."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:german-2010-recognitio",
+          "period": "2010",
+          "status": "open",
+          "finding": "German searches for the Chrysostom translation and recognitio returned liturgical texts and a Catholica Unio holdings list. I could not tie either to the 3 December register entry or its petitioners.",
+          "checked": [
+            "https://www.andreas-petrus-werk.at/wp-content/uploads/2024/12/Catholica-Unio-Buecher-Restbestaende.pdf",
+            "byzantine-depth-2026-12:oriental-approvals-register"
+          ],
+          "next": "The Holy See register entry; the German and Austrian bishops' conferences."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:melkite-before-1612",
+          "period": "Before 1612",
+          "status": "narrowed",
+          "finding": "The two Sinai shelfmarks supply an earlier Melkite comparison, including the anaphora. Their local origin is uncertain. The publisher’s PDF was inspected online at pp. 323–324. Direct file retrieval returned no bytes.",
+          "checked": [
+            "byzantine-collations-2026-12:sinai-x239",
+            "byzantine-collations-2026-12:sinai-syr-x11n",
+            "byzantine-collations-2026-12:galadza-neroth-abstract",
+            "byzantine-collations-2026-12:galadza-multilingualism pp. 323–324, figure 2 and nn. 76–77"
+          ],
+          "next": "Compare Sinai NE gr. Χ 239 and NE syr. Χ 11 N directly with Vatican Borg. syr. 13. Check ownership notes and local commemorations for a connection to the patriarchate of Antioch before 1612."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:slovak-1818-1968",
+          "period": "1818–1968",
+          "status": "narrowed",
+          "finding": "Glevaňák identifies the Lviv Liturgikon used in Prešov and Mukachevo and reports two attempts to bring the Roman directions into use. He does not identify individual copies throughout the period.",
+          "checked": [
+            "byzantine-depth-2026-12:glevanak-2006 pp. 117–121"
+          ],
+          "next": "Compare the GBA Prešov Prezidiálne spisy, inventory 77, signature 38, 1942, leaves 14–16, and Hopko’s 1966 typescript with the Lviv and Roman books. Check earlier parish inventories back to 1818."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:pittsburgh-before-1964",
+          "period": "Before 1964",
+          "status": "open",
+          "finding": "The cantor institute’s historical account and the Detroit foreword identify common printed models. Neither identifies which parish held a Slavonic copy before 1964.",
+          "checked": [
+            "https://mci.archpitt.org/liturgy/Liturgikon.html",
+            "https://www.stnicksdetroit.com/_files/ugd/a0331e_cb4e2d3f9c4f4ac9937a84b59612350f.pdf PDF 9",
+            "byzantine-depth-2026-12:mci-pittsburgh-liturgikon-history"
+          ],
+          "next": "Compare parish inventories and the correspondence on the exceptions of 1953 with the account in eastern-local-2026-12:pittsburgh-exceptions-1953 and the approvals in byzantine-stages:lviv1930, images 2–4."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:georgian-before-1861",
+          "period": "Before 1861",
+          "status": "narrowed",
+          "finding": "The eighteenth-century example at Akhaltsikhe is Latin. Natsvlishvili distinguishes the permission limited to the monasteries at Feriköy in 1875. The earlier Byzantine manuscript remains unidentified.",
+          "checked": [
+            "byzantine-depth-2026-12:natsvlishvili-ferikoy pp. 2–3",
+            "byzantine-small-2026-12:georgian-catholics-before-1848",
+            "byzantine-small-2026-12:georgian-1914"
+          ],
+          "next": "Check the 1875 permission and Feriköy inventories for older Georgian books brought from the Caucasus. Require evidence of both Byzantine content and Catholic ownership before 1861."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:lviv-1929-pencil-notes",
+          "period": "1929–1942",
+          "status": "open",
+          "finding": "Searches for the 1929 Lviv edition and an annotated copy led to the Lviv digital collections and histories of Sheptytsky’s reforms. No handwriting attribution for the specific Italian notes emerged.",
+          "checked": [
+            "https://www.lsl.lviv.ua/index.php/uk/resursi-i-fondi/tsyfrovi-kolektsiyi/",
+            "https://synod.ugcc.ua/data/liturgiyna-identychnist-ugkts-u-spadshchyni-mytropolyta-andreya-sheptytskogo-u-lvovi-vidbulasya-mizhnarodna-konferentsiya-20720/",
+            "byzantine-collations-2026-12:lviv-1929-chrysostom-images"
+          ],
+          "next": "The written opinion of Cyril Korolevskij on the Ruthenian liturgy, printed at the Vatican in 1937. The minutes of the Roman commission, in the archive of the Basilian Fathers in Rome. The library in Lviv that owned the copy."
+        }
+      ]
+    },
+    {
+      "use": "Byzantine Catholic depth & breadth dossier: Patristic–Renaissance strata and all 14 sui iuris Churches (2026-12)",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine-depth-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "byzantine-depth-2026-12:patristic-to-barberini-manuscript-hiatus",
+          "period": "5th century to mid-8th century",
+          "status": "open",
+          "finding": "Checked a second study treating Barberini as the early witness and the 2025 reappraisal of Sinai NF MG 53. The latter discusses possible missing liturgies. A conjectural lost gathering cannot supply a pre-Barberini Greek anaphora.",
+          "checked": [
+            "https://www.edusc.pub/wp-content/uploads/2024/05/The-Consecration-of-Holy-Myron_30p.pdf",
+            "https://www.austriaca.at/0xc1aa5572%200x00416253.pdf"
+          ],
+          "next": "Add the fragments on papyrus (e.g., Strasbourg gr. 254 / the early Sahidic Basil) and the critical notes of Parenti–Velkovska."
+        },
+        {
+          "gap": "byzantine-depth-2026-12:albanian-catholic-altar-book-gap",
+          "period": "1939 (Inter regiones) through 1991–2026",
+          "status": "open",
+          "finding": "The Albanian-language Chrysostom book pictured in the image search is identified as Palermo 1964 for Piana degli Albanesi. It supplies no evidence that the Elbasan community had an approved altar copy.",
+          "checked": [
+            "https://commons.wikimedia.org/wiki/File%3ALiturgy_of_Saint_John_Chrysostom_in_Albanian%2C_Italo-Albanian_Catholic_Church.png",
+            "byzantine-depth-2026-12:sbn-albanian-elbasan-bve0501507"
+          ],
+          "next": "Inspect the Grottaferrata copy of SBN BVE0501507, especially the title and approval leaves. Compare Scarpelli’s 1930 report in ACCO Prot. 441/28 with Southern Albanian parish inventories since 1992."
+        },
+        {
+          "gap": "byzantine-depth-2026-12:bulgarian-pre1985-and-vulgata-gap",
+          "period": "1860–1985 (Union of Constantinople through Eldarov 1985) and 2005–2019",
+          "status": "open",
+          "finding": "The Bulgarian listings again point to the 1985 Roman book prepared by Eldarov. Its permission concerns that publication. It does not identify an earlier edition or an act adopting the Vulgata.",
+          "checked": [
+            "https://knizhen-pazar.net/sold_products/books/4358614-sluzhebnik",
+            "eastern-local-round2:bulgarian-1985-permission"
+          ],
+          "next": "Find the Bulgarian Catholic archives of parishes and the eparchy in Sofia and Plovdiv, and read all the opening pages of Eldarov 1985 (not the Synodal Sluzhebnik of the Bulgarian Orthodox Church of 1985)."
+        },
+        {
+          "gap": "byzantine-depth-2026-12:macedonian-2009-physical-book-gap",
+          "period": "1918–2001 (under Križevci) and 2009–2026 (post-recognitio)",
+          "status": "open",
+          "finding": "The Macedonian Cyrillic search surfaced a Serbian Liturgikon index and ecclesiastical discussions. The 2009 Roman record still cannot be matched to a title or approval leaf in Strumica.",
+          "checked": [
+            "https://svetosavlje.org/liturgikon-index/",
+            "byzantine-stages:sico-macedonian-recognitio-2009"
+          ],
+          "next": "Read copies of the Macedonian Liturgikon of Strumica–Skopje from after 2009, or library catalogues that are open, and the pages of the jubilee book of 2024 by Kostov and Stojanov."
+        },
+        {
+          "gap": "byzantine-depth-2026-12:hungarian-post1965-modern-editions-gap",
+          "period": "1965–2026 (post-Vatican II Hungarian altar Liturgikons)",
+          "status": "narrowed",
+          "finding": "Ivancsó distinguishes the earlier draft revisions from the instructions of 1976 and 1984. He identifies a specific booklet distributed in 1984.",
+          "checked": [
+            "byzantine-depth-2026-12:ivancso-2005 pp. 42–46"
+          ],
+          "next": "Locate the booklet sent with Hajdúdorogegyházmegyei Körlevelek no. 259 (1984), pp. 1–8. Compare it with nos. 1654 (1968) and 1400 (1969) and the later altar editions. Check the eparchial correspondence for the Roman rescripts."
+        },
+        {
+          "gap": "byzantine-depth-2026-12:slovak-1976-2004-leaf-collation-gap",
+          "period": "1976–2026",
+          "status": "narrowed",
+          "finding": "The 1976 title, approval, colophon and passages from Chrysostom and Basil are now checked. The earlier book already contains Basil.",
+          "checked": [
+            "byzantine-depth-2026-12:slovak-liturgikon-1976 imprimatur, pp. 27–30, 32–33, 40, 45 and contents",
+            "byzantine-collations-2026-12:bohac-2014-read pp. 118–119, 123"
+          ],
+          "next": "Compare the two liturgies in the 1976 book with the 1986 edition and the Prešov books printed after the approvals of 1997 and 2004. Check the Presanctified in the later books."
+        }
+      ]
+    },
+    {
+      "use": "Bounded Byzantine book states: Greek, Ruthenian, Vulgata and early Slavonic witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine.json",
+      "dispositions": [
+        {
+          "gap": "byzantine-stages:greek-medieval",
+          "period": "eighth century to early print",
+          "status": "narrowed",
+          "finding": "The two scribes record different replies in the anaphora. Both write three Amens in the invocation of the Spirit. The Otranto book twice commemorates the bishops, the later book once.",
+          "checked": [
+            "byzantine-collations-2026-12:otranto-euchologion-1177 Ff. 155r–v, images 0339–0340",
+            "byzantine-stages:barberini443-images F. 10r, image 0013, first five lines",
+            "byzantine-collations-2026-12:otranto-euchologion-1177 F. 156r, image 0341",
+            "byzantine-stages:barberini443-images Ff. 10r–v, images 0013–0014",
+            "byzantine-collations-2026-12:otranto-euchologion-1177 F. 156v, image 0342, upper half",
+            "byzantine-stages:barberini443-images F. 10v, image 0014, lower half",
+            "byzantine-collations-2026-12:otranto-euchologion-1177 Ff. 156v–157r, images 0342 and 0345",
+            "byzantine-stages:barberini443-images F. 11r, image 0014, first seven lines",
+            "byzantine-collations-2026-12:otranto-euchologion-1177 Ff. 157v–158v, images 0346–0348",
+            "byzantine-stages:barberini443-images Ff. 11v–12r, image 0015"
+          ],
+          "next": "Collate the preparations, invitations and replies in Radle’s edition of Sinai ΜΓ 22, St Petersburg gr. 226 and Grottaferrata Γ.β. IV with Otranto and the earliest Greek printings. Compare the opening with Vatican gr. 2258 (1580), f. 22v."
+        },
+        {
+          "gap": "byzantine-stages:greek-original",
+          "period": "1738–1873, beyond the bounded inspected loci",
+          "status": "open",
+          "finding": "The Crete library search for the title, date and Venetian printer returned collection lists. I could not establish a second complete 1738 witness to compare against the 202 images or a statement naming the later exemplar.",
+          "checked": [
+            "https://anemi.lib.uoc.gr/hierarchy/material/010/index.tkl?cclfield1=&cclfield2=&cclfield3=&cclfield4=&cclfield5=&cclfield6=&cclfield7=&cclfield8=&cclop1=&cclop2=&cclop3=&cclop4=&cclop5=&cclop6=&cclop7=&cclterm1=&cclterm2=&cclterm3=&cclterm4=&cclterm5=&cclterm6=&cclterm7=&cclterm8=&display_help=0&display_mode=detail&display_mode=overview&dtab=m&export_method=none&ioffset=1&isp=&keep_number=100&lang=el&number=1&number=100&offset=5144&offset=5154&old_offset=5101&old_offset=5144&rss=0&search_coll%5Bmetadata%5D=1&search_help=detail&search_type=advanced&show_form=&show_hidden=0&skin=print&stored_cclquery=&wf_step=init",
+            "byzantine-stages:greek-book-1738",
+            "BnF extent [2]-128-100"
+          ],
+          "next": "Compare a second 1738 copy against the BnF extent of [2]-128-100 and the 202 images here. Inspect the intervening Greek printings, the two abbreviated forms in the 1754 petition for rest on p. 53 and the corresponding places in Basil and the Presanctified gifts."
+        },
+        {
+          "gap": "byzantine-stages:sinai-followers",
+          "period": "eleventh century onward",
+          "status": "open",
+          "finding": "The Austrian Academy PDF discusses the omission on f. 17v and the St Petersburg text on PDF 7. This is the existing Miklas argument under another URL. The manuscript image pair remains necessary.",
+          "checked": [
+            "https://austriaca.at/0xc1aa5576_0x003e8cb3.pdf",
+            "byzantine-stages:miklas"
+          ],
+          "next": "Miklas gives the Sinai project's item as no. 82 and the places of the diptychs as Sin. slav. NF 5 f. 17v and RNB glag. 2. The official site of the Sinai Palimpsests says (17 October 2026) that an account is needed to see the images; none was available."
+        },
+        {
+          "gap": "byzantine-stages:ruth-long-gap",
+          "period": "1733–1905",
+          "status": "narrowed",
+          "finding": "The 1755 copy preserves an intermediate set of anaphora readings and a six-page order for the read Liturgy. The scan skips pp. 23–24. The date in the catalogue is 1755, distinct from the 1744 printing sought.",
+          "checked": [
+            "byzantine-stages:pochaiv1755-nibu",
+            "byzantine-stages:pochaiv1755-book PDF 29–31 and 362–368",
+            "byzantine-stages:nbuv-univ1733 images 640–646, existing passage record",
+            "byzantine-collations-2026-12:pochaiv-1734-to-1778"
+          ],
+          "next": "For Univ consult NBUV Кир. 5645п, 5646п and 1268 and Zabolotna’s study at https://conference.nbuv.gov.ua/report/view/id/2038. For Przemyśl compare the full 1840 Liturgikon with the separate Chrysostom text in byzantine-collations-2026-12:przemysl-1840. Find other copies of Lviv 1866 and 1905. Images 317–408 of sluzebnik_1866 are pages 49–140 of Lviv 1929, with 1866 resuming on image 410. The copy labelled 1905 is a Canadian reprint. Check another copy of Pochaiv 1755 for printed pp. 23–24. Compare the order on images 363–368 of 2 С49 with Pochaiv 1744 and Supraśl 1758."
+        },
+        {
+          "gap": "byzantine-stages:ruth-original-acts",
+          "period": "1905–1944",
+          "status": "narrowed",
+          "finding": "Glevaňák cites Prešov correspondence on the Roman book. The Lviv scans in the comparison dossier do not secure the 1905 title. The 1953 Ordo and signed originals still require inspection.",
+          "checked": [
+            "byzantine-depth-2026-12:glevanak-2006 pp. 117–121",
+            "byzantine-collations-2026-12:lviv-1905-chrysostom-images",
+            "byzantine-stages:circulars-ocp1942"
+          ],
+          "next": "Check the signed originals against the Italian circulars in Raes, OCP 8 (1942), pp. 136–143 and an original 1942 copy against the 1952 photolithographic reissue, colophon p. 678. Obtain the 133-page Ordo described in Museum Bollandianum record 123110 and an actual copy of the 1953 edition. Compare the 1941 circular with Prešov GBA, Prezidiálne spisy, inventory 77, signature 38, 1942, leaf 16, cited by Glevaňák on p. 120 n. 63."
+        },
+        {
+          "gap": "byzantine-stages:vulgata-exemplar",
+          "period": "before 1940 and 1942–1953",
+          "status": "open",
+          "finding": "Re-read Semenenko-Basin and Caprio in the search results. The 1950 priest’s prayer book provides a check on the calendar, while the movable commemoration belongs to a separately numbered supplement. The study does not supply the missing original leaves.",
+          "checked": [
+            "https://slovene.ru/2021_1_Semenenko-Basin_Caprio.pdf",
+            "byzantine-stages:calendar"
+          ],
+          "next": "Check the 1950 prayer book, pp. 833–1151, against the 1953 Sluzhebnik, pp. 493–622 and second pagination 47–48. Seek the stated Synodal model on the 1940 and 1942 preliminary leaves."
+        },
+        {
+          "gap": "byzantine-stages:reception",
+          "period": "1941 onward",
+          "status": "narrowed",
+          "finding": "The 1943 communication and Hopko’s letter of 1966 add evidence for Prešov. The latter expressly challenges continued older practice.",
+          "checked": [
+            "byzantine-depth-2026-12:glevanak-2006 pp. 117–121",
+            "byzantine-stages:ugcc-synod-2006"
+          ],
+          "next": "Check Prešov GBA inventory 77, signature 38, leaves 14–16, and compare surviving parish copies against Hopko’s appeal. Identify actual copies used in other jurisdictions separately."
+        }
+      ]
+    },
+    {
+      "use": "Historical Slavonic Roman celebrant-book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
+      "dispositions": [
+        {
+          "gap": "slavonic-roman:original-copies",
+          "period": "1483–1905",
+          "status": "open",
+          "finding": "The Glagolitic portal entry identifies the 1631 Roman book and two sequences of pages. It does not supply a diplomatic transcription aligning its Ordinary with Karaman and the 1893 edition.",
+          "checked": [
+            "https://glagolitic.eu/?books=i&id=15281",
+            "slavonic-roman:nsk1741",
+            "slavonic-roman:1893"
+          ],
+          "next": "NSK public copies online: 1631 urn:nbn:hr:238:717907, 1706 urn:nbn:hr:238:647033, 1741 urn:nbn:hr:238:090215 (composite copy with a later supplement, NSK record 15504), 1893 (NSK item 575139; the full archive.org PDF is held) and 1896 (NSK item 579116); a full 1893 PDF also at dlib.si URN:NBN:SI:DOC-1EWY36NZ. Next compare the remaining calendar months and the proper of saints of 1741, 1893 and 1896 (the number of pages for the saints in 1896), then the 1905 printing; the Senj copies 15.724/15.795 for the appendices of 1741; the copies of 1631 in Vienna and Senj, to see how copies differ. archive.org had no copy of 1905 (search by title for 'missale romanum slavonico', 22 October 2026)."
+        },
+        {
+          "gap": "slavonic-roman:1483-to-1531-full-collation",
+          "period": "1483–1531",
+          "status": "open",
+          "finding": "Nazor’s description identifies a two-column Senj text, calendar and order and Canon. This is a useful guide to the copy but does not provide a four-way transcription.",
+          "checked": [
+            "https://hrcak.srce.hr/file/238381",
+            "slavonic-roman:mihaljevic2012",
+            "NSK RI-4-62a, 22254, 15228 and 15235"
+          ],
+          "next": "Acquired NSK RI-4-62a 1483 scan and NSK glagolitic.eu scans (22254, 15228, 15235)."
+        }
+      ]
+    },
+    {
+      "use": "The language of the Mass and its local forms",
+      "inventory": "src/sources/inventories/eucharistic-stages/languages-missions-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "languages-missions:gap-kiev-folia",
+          "period": "9th–11th century",
+          "status": "open",
+          "finding": "The generic Fragmenta Vindobonensia image search led to Gothic fragments. Badurina’s Vienna survey turned up a bibliographical mention rather than a usable image of the Mass prayers. Methodius’s possession is a separate question.",
+          "checked": [
+            "https://commons.wikimedia.org/wiki/Category%3AFragmenta_Vindobonensia",
+            "https://proxy.ipu.hr/content/radovi-ipu/RIPU-28-2004_038-051_Badurina.pdf",
+            "languages-missions:kuhar-glagolitic"
+          ],
+          "next": "Compare V. Jagić, Glagolitica (Vienna, 1890), cited by Kuhar p. 372 n. 42, with the Vienna leaves. Check the dating arguments against J. Schaeken, Die Kiever Blätter (1987)."
+        },
+        {
+          "gap": "languages-missions:gap-china-use",
+          "period": "1615–1755",
+          "status": "open",
+          "finding": "The Jesuit archive study returned under Chinese liturgy concerns Brancati in Canton in 1668–1669. The French search on the Beijing mission yielded no verbatim testimony identifying the speaker of the Chinese words in 1755.",
+          "checked": [
+            "https://arsi.jesuits.global/wp-content/uploads/2023/04/1_AHSI-2022-II-Canaris-Meynard-SJ-Danieluk-SJ.pdf",
+            "7 janvier 1755 Pékin messe en chinois langue liturgique",
+            "languages-missions:notitiae-2011-vernacular"
+          ],
+          "next": "Bontinck, La lutte autour de la liturgie chinoise (1962); letters of the Jesuits at Beijing."
+        },
+        {
+          "gap": "languages-missions:gap-china-1949-text",
+          "period": "1949",
+          "status": "open",
+          "finding": "Barry’s introductory history treats the earlier permission and Buglio’s 1670 book. The French search for the date and indult did not identify the later decree or a book printed under it.",
+          "checked": [
+            "https://hsstudyc.org.hk/wp-content/uploads/2022/02/T143_13.pdf",
+            "12 avril 1949 Chine indult liturgie chinoise",
+            "languages-missions:notitiae-2011-vernacular"
+          ],
+          "next": "Archive of the Holy Office; Chinese mission journals of 1949–1950."
+        },
+        {
+          "gap": "languages-missions:gap-geez-albanian",
+          "period": "16th century",
+          "status": "narrowed",
+          "finding": "Checked three further Albanian propers against the photographs and Lippe. The Latin comparison identifies matching readings and differing directions. The literature on missionary vernaculars still does not supply a Roman Ge’ez altar text.",
+          "checked": [
+            "languages-missions:buzuku-titus-126",
+            "languages-missions:buzuku-titus-127",
+            "languages-missions:buzuku-shkoder images 196–197",
+            "languages-missions:buzuku-lippe pp. 69, 364–365, 368–369, 498",
+            "languages-missions:notitiae-2011-vernacular"
+          ],
+          "next": "Check Vatican R.G. Liturgia III, 194 at the Transfiguration and Lawrence against Shkodër 196–197. Compare the common of one martyr with the direction under Lawrence. Seek a Ge’ez copy identifying a Roman order and its use separately from Ethiopian anaphoras."
+        },
+        {
+          "gap": "languages-missions:gap-refusals",
+          "period": "1615–1900",
+          "status": "open",
+          "finding": "Checked Ward again at the disputed Persian request. The source expressly gives a possible confusion with Armenian. Searches for the original Latin decisions returned this same study. The North American cases still require separate identification.",
+          "checked": [
+            "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-47-%282011%29/Notitiae-541-542-2011.pdf",
+            "languages-missions:notitiae-2011-vernacular"
+          ],
+          "next": "Follow Ward, pp. 553–554 nn. 23–24, to N. Kowalsky, Römische Entscheidungen, pp. 243–246, and the Propaganda archives."
+        },
+        {
+          "gap": "languages-missions:gap-knox-1975",
+          "period": "1975",
+          "status": "open",
+          "finding": "Search by exact date, signatory and prayer again led to a polemical republication. I found no issuing-office copy to compare the salutation, protocol and operative words.",
+          "checked": [
+            "https://ephesians511blog.com/2013/12/04/the-paganized-catholic-church-in-india-by-victor-j-f-kulanday-1985-2/",
+            "14 June 1975 Knox Indian Eucharistic prayer letter Bombay",
+            "languages-missions:india-1973"
+          ],
+          "next": "The archive of the Indian bishops, or the official journal."
+        },
+        {
+          "gap": "languages-missions:gap-philippines",
+          "period": "1975–1980",
+          "status": "narrowed",
+          "finding": "Amarante reports no recognitio as of 2022 and distinguishes the original Tagalog and English texts from later revisions. This does not identify the text sent in June 1976 or a specific reply.",
+          "checked": [
+            "languages-missions:amarante-2022 p. 278",
+            "global-mission-regional-2026-11:philippines-mbp-1976"
+          ],
+          "next": "Compare the June submission in the Philippine bishops’ files with Chupungco, Towards a Filipino Liturgy (1976), especially pp. 88–95. Trace the later revisions in Amarante’s 2019 thesis, pp. 144–146, cited in his 2022 survey, p. 278 n. 7."
+        },
+        {
+          "gap": "languages-missions:gap-broome-rome",
+          "period": "2024–2026",
+          "status": "open",
+          "finding": "The Australian conference’s separate plenary record explicitly describes subsequent submission for recognitio. A search for later confirmation returned accounts of the same local approval and celebrations.",
+          "checked": [
+            "https://s3.ap-southeast-2.amazonaws.com/acbcwebsite/Plenary%20Meetings/Summary%20of%20Bishops%20Plenary%20-%20May%202024%20b.pdf",
+            "languages-missions:acbc-2024",
+            "Missa Terra Spiritus Sancti Broome 2025 2026 recognitio"
+          ],
+          "next": "The Australian bishops’ notices; the journal of the Roman office for worship."
+        },
+        {
+          "gap": "languages-missions:gap-amazon-text",
+          "period": "2019–2026",
+          "status": "open",
+          "finding": "The CEAMA page and framework still describe the process of developing the rite. Recent reporting on inculturation did not supply an authorized Eucharistic formulary or specify a territory and commencement date for a trial.",
+          "checked": [
+            "https://ceama.org/rito-amazonico/",
+            "languages-missions:ceama-marco",
+            "https://www.acidigital.com/noticia/67331/conferencia-de-bispos-da-amazonia-reforca-ideia-de-liturgia-em-dialogo-com-cosmovisoes-dos-povos-amazonicos"
+          ],
+          "next": "Look for the sacramental texts anticipated on p. 11 of CEAMA’s Marco general and for a dated decision from the competent authority."
+        },
+        {
+          "gap": "languages-missions:gap-ordinariate-2013-decree",
+          "period": "2013",
+          "status": "narrowed",
+          "finding": "Feulner supplies three protocol numbers and the date of the temporary approvals. The act and booklet were not reproduced in this study.",
+          "checked": [
+            "languages-missions:feulner-2015 p. 18 n. 13",
+            "languages-missions:icn-2013"
+          ],
+          "next": "Obtain the 7 May 2013 decrees, Prot. 274/13/L, 275/13/L and 276/13/L, and the explanatory letter of 15 May (one copy cited as 526/2012–42871). Compare them with the booklet used at Warwick Street in October."
+        }
+      ]
+    },
+    {
+      "use": "Italian local Eucharistic book witnesses: Aquileia, Aosta, Benevento and Messina, with Padua, Monza and Ravenna gaps",
+      "inventory": "src/sources/inventories/eucharistic-stages/italian-local-round2.json",
+      "dispositions": [
+        {
+          "gap": "italian-local-round2:aquileia-collation",
+          "period": "before 1494 through 1519",
+          "status": "open",
+          "finding": "Usuarium 164 associates Liechtenstein and Peressotti with the Munich shelfmark. This conflicts with the Pentius colophon previously read in the Munich scan. The catalogue link cannot serve as a second 1517 text.",
+          "checked": [
+            "https://usuarium.elte.hu/book/164/view",
+            "https://www.archiviodiocesano.it/pubblicazioni/",
+            "italian-local-round2:aquileia1517-bsb image 530"
+          ],
+          "next": "Check a second Pentius copy for the gathering preceding signature q. In the Munich scan image 294 leads directly to the temporal on 295. Compare the two Communion prayers with the Braidense 1508 book and Peressotti’s 1517 facsimile."
+        },
+        {
+          "gap": "italian-local-round2:aosta-authority",
+          "period": "1617–1733",
+          "status": "open",
+          "finding": "The Saint Bernard archive request returned HTTP 503. The Aosta diocesan library and Cordela searches did not yield the Arsenal decree leaf, either Ordinary or the instrument ending the use.",
+          "checked": [
+            "https://www.digi-archives.org/fonds/agsb/static/0034.html",
+            "https://www.diocesiaosta.it/biblioteca-diocesana/",
+            "italian-local-round2:aosta-amiet1976 p. 201"
+          ],
+          "next": "Read Arsenal FOL-Z-1397 decree (p. 7) and Ordinary; USTC 4029699 (Turin, Cavalleri 1617, novissime recognitum); compare FOL-Z-1399 (1733) and the 1828 instrument."
+        },
+        {
+          "gap": "italian-local-round2:benevento-identity",
+          "period": "eleventh–twelfth centuries",
+          "status": "narrowed",
+          "finding": "The panel identifies a destination and reports conflicting dates within the twelfth century. It gives no Holy Week collation.",
+          "checked": [
+            "italian-local-round2:benevento-advisory-panel §§1, 5, 53–54",
+            "italian-local-round2:benevento29"
+          ],
+          "next": "Check which folios survive in the Solesmes microfilm cited in §54. Compare the Vigil and Sunday texts of VI.29 with VI.33. Check the dating of VI.29 against the two estimates and the later hands in VI.33 at ff. 68v and 72v."
+        },
+        {
+          "gap": "italian-local-round2:messina-remaining",
+          "period": "1480–1568",
+          "status": "narrowed",
+          "finding": "Dondi supplies the sequence of Alleluia verses as a group for four Messina editions. Her table cannot assign the final alternative to a specific copy.",
+          "checked": [
+            "italian-local-round2:dondi-messina pp. 18–19, 143–146",
+            "italian-local-round2:messina1480-rylands"
+          ],
+          "next": "Read the 1480 copy at Manchester, Inc. 1 at Catania (1499), the Venice 1527 printing and Naples S.Q.21.D21 (1538) for the alternatives at the end of Dondi’s series. Check the other USTC printings for their calendars, Ordinary, reform claims and approvals."
+        },
+        {
+          "gap": "italian-local-round2:aquileia-1596-primary-text",
+          "period": "1596–1598 (Udine Provincial Council & Como enforcement)",
+          "status": "narrowed",
+          "finding": "The papal initiative before the council, the approval of the conciliar acts and the appeal debated in Como in 1598 are distinct. Neither account reproduces the requested papal documents.",
+          "checked": [
+            "italian-local-round2:trebbi-aquileia pp. 192, 194",
+            "italian-local-round2:como-synods p. 4"
+          ],
+          "next": "Follow Trebbi’s reference on p. 194 to the correspondence with Cinzio Aldobrandini. Check the Roman registers for approval before publication in 1598, the separate brief for Como and the response to the September 1598 appeal."
+        }
+      ]
+    },
+    {
+      "use": "Iberian and Cosenza local Missal witnesses, a Roman Latin lay-book comparison, and a deferred Albanian control",
+      "inventory": "src/sources/inventories/eucharistic-stages/residual-western-round3.json",
+      "dispositions": [
+        {
+          "gap": "residual-western-round3:barcelona-gaps",
+          "period": "before and after the 1498 printing",
+          "status": "narrowed",
+          "finding": "Read the Vigil and Easter Day in both copies. The Vigil directions agree on the Creed, offertory and Vespers. Easter Day differs in the Alleluia and the extent of the printed prayers.",
+          "checked": [
+            "residual-western-round3:barcelona1498-bc-images images 16–18",
+            "residual-western-round3:barcelona1521-bc-images images 238–241"
+          ],
+          "next": "Compare the January saints in Inc. 46-Fol. and 1-VI-35 and check the other ISTC copies for a title and colophon. Search the Barcelona synodal records for a local mandate."
+        },
+        {
+          "gap": "residual-western-round3:salamanca-gaps",
+          "period": "before and after the 1533 printing",
+          "status": "narrowed",
+          "finding": "Located catalogue records for a manuscript before the 1533 edition and a printed missal after it. No textual dependence or date of use follows from the shelfmarks.",
+          "checked": [
+            "residual-western-round3:salamanca-manuscript",
+            "residual-western-round3:salamanca1563"
+          ],
+          "next": "Compare Palacio Real Madrid Ms. 1815 (Janini 247) and Segovia Cathedral B-166 (1563, USTC 349018) with the 1533 order of Mass. Seek the act bringing it into force and parish inventories for actual possession."
+        },
+        {
+          "gap": "residual-western-round3:seville-gaps",
+          "period": "before and after the 1565 printing",
+          "status": "narrowed",
+          "finding": "The search index of the 1969 article gives the 1507 London copy as C. 36.1.11, with a Calvary on f. CXXXVv. Full PDF retrieval timed out. Check the ambiguous shelfmark character against the British Library catalogue before using the lead as evidence.",
+          "checked": [
+            "https://archivohispalense.dipusevilla.es/1969/1969_153-158_9.pdf indexed opening paragraph, PDF 11, search result only",
+            "residual-western-round3:seville-blume",
+            "Casanatense, Missale Hispalense 1507"
+          ],
+          "next": "Check the opening note of Adiciones a la Tipografía Hispalense del siglo XVI, Archivo Hispalense 153–158 (1969), PDF 11, for the London copy. Verify the shelfmark indexed as C. 36.1.11 and match the Calvary at f. CXXXVv before comparing it with the Casanatense copy. Check intermediate printings and Valdés’s registers."
+        },
+        {
+          "gap": "residual-western-round3:toledo-gaps",
+          "period": "before and after the 1551 printing",
+          "status": "narrowed",
+          "finding": "The 1534 printing gives an earlier comparison. Three Masses appear at new places and the prayers of Ildefonsus change. Antoninus already had prayers despite his absence from the earlier calendar. The later March index misses the Guardian Angel.",
+          "checked": [
+            "residual-western-round3:toledo1534-alcala PP5, PP7–18, PP272–273, PP283–284, PP287, PP351, PP354–355, PP403–404",
+            "residual-western-round3:toledo1551-lyon PP6–19, PP21, PT11–13, PR214–215, PR221-IA1, PR223-IA1–PR224-IA1, PR263–PR263-IA1, PR272-IA1"
+          ],
+          "next": "Compare the remaining Masses directly in Madrid BH DER 01450 and Lyon SJ L 013/14, especially those with damaged or missing leaves in Madrid. Seek the breviary and exemplar used by the printers and Silíceo’s authorization and implementation records."
+        },
+        {
+          "gap": "residual-western-round3:cosenza-gaps",
+          "period": "before and after the 1549 printing",
+          "status": "narrowed",
+          "finding": "Legg actually names the Memento of the living as a place with additional prayers in the 1549 Cosenza Missal. His abbreviated imprint does not resolve the printer’s identity or identify an ancestor.",
+          "checked": [
+            "residual-western-round3:cosenza-legg p. 253",
+            "residual-western-round3:cosenza-card",
+            "italian-local-round2:dondi-messina pp. 18, 143–146 and 177"
+          ],
+          "next": "Inspect the title, colophon and Memento of the living in BL Legg88. Compare the added prayers there and the opening order of Mass with Burchard and earlier local copies. Check episcopal records for use."
+        },
+        {
+          "gap": "residual-western-round3:cummiskey-gaps",
+          "period": "1861 comparison horizon",
+          "status": "narrowed",
+          "finding": "Matched the two disputed places to the 1843 Cummiskey printing. The abbreviated directions predate 1861. The earlier printing is itself a lay missal.",
+          "checked": [
+            "residual-western-round3:cummiskey1843 pp. xxvii, xliv",
+            "residual-western-round3:cummiskey-facsimile PDF 38 and 55"
+          ],
+          "next": "Check the remaining Latin lines against the Philadelphia 1843 and 1861 impressions and compare contemporary altar editions predating 1843. Seek a statement naming the exemplar used by Cummiskey."
+        },
+        {
+          "gap": "residual-western-round3:buzuku-deferred",
+          "period": "1554–1555 and later reception",
+          "status": "narrowed",
+          "finding": "Transfiguration, Lawrence and Assumption checked in languages-missions:buzuku-1555. The prayer for Lawrence points elsewhere. The Assumption entry ends after Luke 10 without the four following texts of the Roman comparator.",
+          "checked": [
+            "languages-missions:buzuku-shkoder images 196–197",
+            "languages-missions:buzuku-titus-126",
+            "languages-missions:buzuku-titus-127",
+            "languages-missions:buzuku-lippe pp. 364–365, 369, 498"
+          ],
+          "next": "Compare Vatican R.G. Liturgia III, 194 with Shkodër images 195–197 and test the common of one martyr as the destination of the Lawrence rubric. Check candidate Latin missals at the Assumption and diocesan permissions."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Searched for Greek books associated with Isidore or Bessarion at the council. The conciliar dossier and existing decree establish the union and clauses on the rites, without linking a Greek Eucharistic copy to their use.",
+    "The 1691 Ostroh search hit is a Lviv imprint. Results for the Belarus copy return the known 1692 sections. A separate Vilnius imprint and an intact binding remain to be seen.",
+    "Searched both dates with the Ukrainian forms Літурґікон and Служебник. Results on liturgical translation and language supply neither Zhovkva imprint nor the prayer for the ruler.",
+    "The Ukrainian Weekly article reports withdrawal of the Filioque in North America without giving an American decree. The Philadelphia archeparchy search yielded no corresponding text. This leaves both the jurisdiction and the missing English leaves open.",
+    "The Pinakes bibliography for Barb. gr. 428 points to Parenti on Chrysostom and on the Greek Confiteor. The catalogue does not date the change of hand in the Creed.",
+    "Russian searches for the approval and its extension returned a Moscow Patriarchate publication. That publication has no authority to renew the Catholic permission for five years.",
+    "German searches for the Chrysostom translation and recognitio returned liturgical texts and a Catholica Unio holdings list. I could not tie either to the 3 December register entry or its petitioners.",
+    "Searches for the 1929 Lviv edition and an annotated copy led to the Lviv digital collections and histories of Sheptytsky’s reforms. No handwriting attribution for the specific Italian notes emerged.",
+    "Checked a second study treating Barberini as the early witness and the 2025 reappraisal of Sinai NF MG 53. The latter discusses possible missing liturgies. A conjectural lost gathering cannot supply a pre-Barberini Greek anaphora.",
+    "The Albanian-language Chrysostom book pictured in the image search is identified as Palermo 1964 for Piana degli Albanesi. It supplies no evidence that the Elbasan community had an approved altar copy.",
+    "The Macedonian Cyrillic search surfaced a Serbian Liturgikon index and ecclesiastical discussions. The 2009 Roman record still cannot be matched to a title or approval leaf in Strumica.",
+    "The Crete library search for the title, date and Venetian printer returned collection lists. I could not establish a second complete 1738 witness to compare against the 202 images or a statement naming the later exemplar.",
+    "Re-read Semenenko-Basin and Caprio in the search results. The 1950 priest’s prayer book provides a check on the calendar, while the movable commemoration belongs to a separately numbered supplement. The study does not supply the missing original leaves.",
+    "The generic Fragmenta Vindobonensia image search led to Gothic fragments. Badurina’s Vienna survey turned up a bibliographical mention rather than a usable image of the Mass prayers. Methodius’s possession is a separate question.",
+    "The Jesuit archive study returned under Chinese liturgy concerns Brancati in Canton in 1668–1669. The French search on the Beijing mission yielded no verbatim testimony identifying the speaker of the Chinese words in 1755.",
+    "Barry’s introductory history treats the earlier permission and Buglio’s 1670 book. The French search for the date and indult did not identify the later decree or a book printed under it.",
+    "Checked Ward again at the disputed Persian request. The source expressly gives a possible confusion with Armenian. Searches for the original Latin decisions returned this same study. The North American cases still require separate identification.",
+    "Search by exact date, signatory and prayer again led to a polemical republication. I found no issuing-office copy to compare the salutation, protocol and operative words.",
+    "The Australian conference’s separate plenary record explicitly describes subsequent submission for recognitio. A search for later confirmation returned accounts of the same local approval and celebrations.",
+    "Usuarium 164 associates Liechtenstein and Peressotti with the Munich shelfmark. This conflicts with the Pentius colophon previously read in the Munich scan. The catalogue link cannot serve as a second 1517 text.",
+    "The Saint Bernard archive request returned HTTP 503. The Aosta diocesan library and Cordela searches did not yield the Arsenal decree leaf, either Ordinary or the instrument ending the use."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json": "456e1f0ce04739ae66b98196ea38e650887dc792cbc764d05bd00b99d5ed860d",
+    "src/sources/inventories/eucharistic-stages/byzantine-depth-2026-12.json": "5eca647a303730906187e91b3d95a4184a155db147fbbd0f8373c223fe170107",
+    "src/sources/inventories/eucharistic-stages/byzantine.json": "75c75246e70afd892158ef983cbab149a11fdf4609d255e21e0e3534dcc44595",
+    "src/sources/inventories/eucharistic-stages/slavonic-roman.json": "399ce73a6eeffdfbb17813cd18639aa27b1248b75842c321c191bd8d3158d1c0",
+    "src/sources/inventories/eucharistic-stages/languages-missions-2026-12.json": "f0c56d7f5b3209fe712a4b28dd49282277ffac512387f6009cf44cb7605d6999",
+    "src/sources/inventories/eucharistic-stages/italian-local-round2.json": "410b8060c0aa7d3109c437788189a6259411c0e4a4564ef324280578f4326bc5",
+    "src/sources/inventories/eucharistic-stages/residual-western-round3.json": "bb252fa57355410d60bbad14efb68450318afa85735b92b5862089105e1c2e06"
+  },
+  "versions": [
+    {
+      "id": "byzantine-collations-2026-12:slovak-liturgikon-1986",
+      "label": "Slovak Gréckokatolícky liturgikon of 1986",
+      "date_label": "approved no. 800/85, 27 August 1985; published 1986",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Gréckokatolícky liturgikon (Trnava: Spolok sv. Vojtecha, 1986)"
+    },
+    {
+      "id": "byzantine-collations-2026-12:melkite-sinai-x239",
+      "label": "A Greek and Syriac Melkite Liturgy at Sinai",
+      "date_label": "About the thirteenth century, according to Galadza",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Sinai NE gr. Χ 239 and the anaphora identified by Galadza as Sinai NE syr. Χ 11 N"
+    },
+    {
+      "id": "byzantine-depth-2026-12:lungro-roma-1967-1968-arberesh",
+      "label": "The Greek and Albanian Chrysostom of 1967 and Lungro’s decree of 1968",
+      "date_label": "Printing completed 15 December 1967, decree dated 6 August 1968, Albanian from 13 October 1968",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Liturgjia Hyjnore e Atit tonë ndër Shejtrat Joan Hrysostomit (Roma 1967 / Grottaferrata S. Nilo 15 Dec 1967)"
+    },
+    {
+      "id": "byzantine-depth-2026-12:slovak-presov-relata-semper-1818",
+      "label": "Erection of the Greek Catholic Eparchy of Prešov (Relata semper, 22 September 1818)",
+      "date_label": "22 September 1818 (Pope Pius VII)",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Pope Pius VII, Bull Relata semper, 22 September 1818"
+    },
+    {
+      "id": "byzantine-depth-2026-12:slovak-restoration-1968-liturgikon-1976-1986",
+      "label": "First Slovak Gréckokatolícky liturgikon (1976)",
+      "date_label": "1976",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Gréckokatolícky liturgikon (Trnava: Spolok sv. Vojtecha, 1976), 80 pp."
+    },
+    {
+      "id": "byzantine-depth-2026-12:hungarian-timko-1976",
+      "label": "Timkó retains the earlier directions at Hajdúdorog",
+      "date_label": "1976",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Hajdúdorogegyházmegyei Körlevelek IV (1976), p. 1, reported by Ivancsó"
+    },
+    {
+      "id": "byzantine-depth-2026-12:hungarian-timko-1984",
+      "label": "Timkó distributes a liturgy booklet and regulates gestures and readings",
+      "date_label": "1984",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Hajdúdorogegyházmegyei Körlevelek (1984), no. 259, pp. 1–8, reported by Ivancsó"
+    },
+    {
+      "id": "byzantine-depth-2026-12:georgian-ferikoy-1875",
+      "label": "Reported approval of Byzantine worship in Georgian at Feriköy",
+      "date_label": "1875",
+      "date_kind": "approval",
+      "status": "provisional",
+      "witness_label": "Reported permission for the monasteries, described by Natsvlishvili"
+    },
+    {
+      "id": "byzantine-depth-2026-12:presov-gojdic-1943",
+      "label": "Gojdič urges observance of the Roman directions in Prešov",
+      "date_label": "13 June 1943",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Gojdič’s letter to his clergy, 13 June 1943, and the related correspondence described by Glevaňák"
+    },
+    {
+      "id": "byzantine-depth-2026-12:presov-hopko-1966",
+      "label": "Hopko asks the clergy to follow the Roman Liturgikon",
+      "date_label": "1966",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Hopko’s letter from Osek (1966), quoted in Glevaňák"
+    },
+    {
+      "id": "byzantine-stages:barberini",
+      "label": "Basil and Chrysostom in an early Greek euchologion",
+      "date_label": "second half of eighth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Barberini gr. 336"
+    },
+    {
+      "id": "byzantine-stages:otranto-chrysostom-1177",
+      "label": "Chrysostom in the cathedral book of Otranto",
+      "date_label": "1177",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Ott.gr.344, ff. 139–162"
+    },
+    {
+      "id": "byzantine-stages:pochaiv1755",
+      "label": "Pochaiv Sluzhebnik with a separate order for the read Liturgy",
+      "date_label": "1755",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Pochaiv 1755, National Historical Library of Ukraine 2 С49"
+    },
+    {
+      "id": "byzantine-stages:sinai-mg22",
+      "label": "Opening blessings in the Sinai Euchologion",
+      "date_label": "Late ninth or early tenth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Sinai NE gr. ΜΓ 22, Diktyon 61060"
+    },
+    {
+      "id": "byzantine-stages:barberini443",
+      "label": "Chrysostom in the Barberini euchologion of the thirteenth century",
+      "date_label": "Thirteenth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, Barb.gr.443, ff. 1r, 5r, 10r–12r"
+    },
+    {
+      "id": "languages-missions:ordinariate-use-2013",
+      "label": "An Order of Mass for the ordinariate in England",
+      "date_label": "10 October 2013",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "First public Mass at Warwick Street, London"
+    },
+    {
+      "id": "languages-missions:buzuku-1555",
+      "label": "Gjon Buzuku’s Albanian Mass prayers",
+      "date_label": "Completed 5 January 1555",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Library, R.G. Liturgia III, 194, as transcribed in TITUS"
+    },
+    {
+      "id": "italian-local-round2:italian-benevento-vi29",
+      "label": "Benevento VI.29 Missal",
+      "date_label": "1100–1200 manuscript dating, approximate",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Benevento VI.29 = former BL Egerton 3511"
+    },
+    {
+      "id": "italian-local-round2:italian-messina-1480",
+      "label": "1480 Messina Missal print",
+      "date_label": "31 May 1480 printing completion, original colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Messanense, John Rylands Library 18620"
+    },
+    {
+      "id": "italian-local-round2:italian-messina-1499",
+      "label": "1499 Messina Missal print",
+      "date_label": "1499 printing, catalogue date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Messanense, Catania Agatina Inc.1"
+    },
+    {
+      "id": "italian-local-round2:italian-messina-1538",
+      "label": "1538 Messina Missal print",
+      "date_label": "1538 printing, catalogue date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Gallicanum et Messanensis Ecclesie, BN Napoli S.Q.21.D21"
+    },
+    {
+      "id": "italian-local-round2:italian-aquileia-1596-suppression",
+      "label": "1596 Udine provincial council: the Aquileian use has lapsed; Roman Missal and Breviary ordered",
+      "date_label": "October 1596 (acts close 20 October 1596; printed 1598)",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Concilium provinciale Aquileiense primum (Udine, October 1596; printed Udine: Natolini, 1598), De divinis officiis, ff. 13r-v"
+    },
+    {
+      "id": "residual-western-round3:barcelona1498",
+      "label": "1498 Barcelona Missal fragment",
+      "date_label": "1498 printing, catalogue date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Barcinonense, Biblioteca de Catalunya Inc. 46-Fol."
+    },
+    {
+      "id": "residual-western-round3:barcelona1521",
+      "label": "1521 Barcelona Missal printed at Lyon",
+      "date_label": "29 April 1521 printing (colophon read)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale secundum usum almae sedis sanctae Crucis Barcinone, Lyon 1521; Biblioteca de Catalunya 1-VI-35"
+    },
+    {
+      "id": "residual-western-round3:toledo1534",
+      "label": "1534 Roman-type Toledo Missal",
+      "date_label": "1534",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale mixtum, Madrid, Universidad Complutense, BH DER 01450"
+    },
+    {
+      "id": "residual-western-round3:toledo1551",
+      "label": "1551 Roman-type Toledo Missal print",
+      "date_label": "1551 title, 1550 final colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Toletanum, BM Lyon SJ L 013/14"
+    },
+    {
+      "id": "residual-western-round3:cosenza1549",
+      "label": "1549 Cosenza Missal print",
+      "date_label": "1549 printing, catalogue date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Cosentinum, BL London Legg88"
+    },
+    {
+      "id": "residual-western-round3:cummiskey1861",
+      "label": "1861 Cummiskey lay-book Latin Ordinary",
+      "date_label": "1861 lay-book publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Cummiskey 1861 Philadelphia first revised lay missal"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "byzantine-collations-2026-12:pochaiv-1734-to-1778",
+      "from_stage": "byzantine-collations-2026-12:pochaiv-1734",
+      "to_stage": "byzantine-collations-2026-12:pochaiv-1778",
+      "change_count": 5
+    },
+    {
+      "transition": "byzantine-collations-2026-12:slovak-1976-to-1986",
+      "from_stage": "byzantine-depth-2026-12:slovak-restoration-1968-liturgikon-1976-1986",
+      "to_stage": "byzantine-collations-2026-12:slovak-liturgikon-1986",
+      "change_count": 5
+    },
+    {
+      "transition": "byzantine-collations-2026-12:slovak-1986-to-1997-anaphora",
+      "from_stage": "byzantine-collations-2026-12:slovak-liturgikon-1986",
+      "to_stage": "byzantine-depth-2026-12:slovak-chrysostom-approval-1997",
+      "change_count": 2
+    },
+    {
+      "transition": "byzantine-stages:univ-1733-to-pochaiv-1755",
+      "from_stage": "byzantine-stages:univ1733",
+      "to_stage": "byzantine-stages:pochaiv1755",
+      "change_count": 1
+    },
+    {
+      "transition": "byzantine-stages:barberini-to-sinai-mg22",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "byzantine-stages:sinai-mg22",
+      "change_count": 1
+    },
+    {
+      "transition": "byzantine-stages:otranto-to-barberini443",
+      "from_stage": "byzantine-stages:otranto-chrysostom-1177",
+      "to_stage": "byzantine-stages:barberini443",
+      "change_count": 5
+    },
+    {
+      "transition": "languages-missions:2009-to-2013",
+      "from_stage": "global-mission-regional-2026-11:anglicanorum-coetibus-2009",
+      "to_stage": "languages-missions:ordinariate-use-2013",
+      "change_count": 1
+    },
+    {
+      "transition": "residual-western-round3:barcelona-1498-to-1521",
+      "from_stage": "residual-western-round3:barcelona1498",
+      "to_stage": "residual-western-round3:barcelona1521",
+      "change_count": 9
+    },
+    {
+      "transition": "residual-western-round3:toledo-1534-to-1551",
+      "from_stage": "residual-western-round3:toledo1534",
+      "to_stage": "residual-western-round3:toledo1551",
+      "change_count": 7
+    }
+  ],
+  "independent_review": "The 1976 Slovak book includes Basil. The comparisons with 1986 concern Chrysostom. Missing pages in the Pochaiv copy prevent a complete comparison of the institution narrative. A second reading of the Greek images distinguishes the general petition for bishops from the archbishop’s commemoration and the cue for the living diptychs.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://ordinariateexpats.wordpress.com/wp-content/uploads/2015/07/liturgy-artikel-0458063x-2015.pdf",
+      "sha256": "b52fa69d96234e11cf3d8b5e718fa88d5a0f1d91c74d5d6ff8e55c817079bbe9",
+      "locus": "PDF 11, printed p. 18, notes 13–14. Approvals of the Order of Mass and the completed missal."
+    },
+    {
+      "url": "https://philsacra.ust.edu.ph/admin/downloadarticle?id=72150A474D13BD9C975F18F68F7D57B8",
+      "sha256": "69413e854a4f8d19c4ffdcc4a1803ab3110bebdb516d8072bd8c55a1805b7080",
+      "locus": "PDF 4, p. 278 and notes 6–8, on the Tagalog and English texts, revisions and recognitio."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/incunableBC/14663/full/990,/0/default.jpg",
+      "sha256": "0383c2e1752e8eb4a251a6b498d46921c588dd58838721b69958ec77b41efe4b",
+      "locus": "Barcelona Inc. 46-Fol. image 16. Vigil, collect through Secret."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/incunableBC/14664/full/990,/0/default.jpg",
+      "sha256": "3bfd902cc365e129c16f8bb6b1b10ce4e2c26aa8acfe5d002e05741daccf892c",
+      "locus": "Barcelona Inc. 46-Fol. image 17. Vigil Canon and Vespers, Easter Day Introit and collect."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/incunableBC/14665/full/990,/0/default.jpg",
+      "sha256": "850458abeb088d7aaaa644c62b0dab639a3c4e09ef92334f12852276c5190668",
+      "locus": "Barcelona Inc. 46-Fol. image 18. Easter Day through beginning of Monday."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/llibimps16/272650/full/990,/0/default.jpg",
+      "sha256": "d34e07a66302b0dc6f53012570cde3966b31e54319627f76b8e3338b4b2fc392",
+      "locus": "Barcelona 1-VI-35 image 238. Vigil, collect through Secret."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/llibimps16/272651/full/990,/0/default.jpg",
+      "sha256": "72e75048e537321dffc1079861ca8d77ce5b06ffb9f7c408f26292e30d3d3c1a",
+      "locus": "Barcelona 1-VI-35 image 239. Vigil Canon and Vespers, opening of Easter Day Introit."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/llibimps16/272652/full/990,/0/default.jpg",
+      "sha256": "a47dbf0491297d3cd9956a9c88e693f61b3a23a96b5df39eafb50e6780dd195d",
+      "locus": "Barcelona 1-VI-35 image 240. Easter Day, Introit through Communion."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/iiif/llibimps16/272653/full/990,/0/default.jpg",
+      "sha256": "78f37095353402d1932905617cfe2d6dbc43aa49660dc013d38f646cc67be5a6",
+      "locus": "Barcelona 1-VI-35 image 241. Easter postcommunion and start of Monday."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/api/singleitem/collection/incunableBC/id/14914",
+      "sha256": "74b1d7d326ed13e14159fcee6ed2a40a282777a923653099e6396ba980fca95d",
+      "locus": "Biblioteca de Catalunya, compound object, ordered page labels and image identifiers for Inc. 46-Fol., images 16–18."
+    },
+    {
+      "url": "https://mdc.csuc.cat/digital/api/singleitem/collection/llibimps16/id/273153",
+      "sha256": "d4049bc28e160ca2163e9b0f644005e40494c52d50d6b669dc939e96e862f8e6",
+      "locus": "Biblioteca de Catalunya, compound object, ordered page labels and image identifiers for 1-VI-35, images 238–241."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP5",
+      "sha256": "2fd2f0d7658f6af7fdf42a469e8c5c62b7229711736b18ae3c51bdeebbd3b9b9",
+      "locus": "Toledo 1551, Google PP5, title."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP6",
+      "sha256": "ab614f808bdbd1f2277859965204f8a4f900177b4f8c776981f15d34ce807646",
+      "locus": "Toledo 1551, Google PP6, printer’s explanation of the two tables and the breviary."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP7",
+      "sha256": "9944162d78db9182bf569c49a383bab0569a51a24fd3f90e5a93de212e5393c2",
+      "locus": "Toledo 1551, Google PP7, calendar, month 1 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP19",
+      "sha256": "f8d8548410c0c5731a598968533db8517dfa72fae515c997bd35dace666219a6",
+      "locus": "Toledo 1551, Google PP19, fifty years of movable feasts."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP21",
+      "sha256": "a7e2b9d38a5ac9fde1ad6c50f311053941c7589dc788d2c52cb1198713af9eb5",
+      "locus": "Toledo 1551, Google PP21, lunar conjunctions."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT11",
+      "sha256": "bac4b760673c061b5186a651901d7f45433c76eed8ad8a4d5364a3c8aa990516",
+      "locus": "Toledo 1551, Google PT11, sanctoral index, January."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR214",
+      "sha256": "fe7ccdd9c9357068694da9b4e4ad804f54c39bb2f7e1838d37c7883c68aeb081",
+      "locus": "Toledo 1551, Google PR214, Ildefonsus and the start of Our Lady of Peace."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR214-IA1",
+      "sha256": "b4dca95f6f11711a57e1625489938db3cb4fdd5210ca685bb1ac0bb29e79e4da",
+      "locus": "Toledo 1551, Google PR214-IA1, Our Lady of Peace and commemorations of Ildefonsus."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR215",
+      "sha256": "e5e8b70ee79106584f72ab5bf7f49545fef007912df1b1e6ddae0768386b9daa",
+      "locus": "Toledo 1551, Google PR215, Conversion of Paul and commemoration of Ildefonsus."
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/5a7f9043e5274a2e8ab4cefb/Report_of_the_Spoliation_Advisory_Panel_concerning_a_claim_in_respect_of_a_12th_century_Manuscript_now_in_the_possession_of_the_British_Library.pdf",
+      "sha256": "eca15270e37c6b5b96aadbd62f31bb026f700ad1f02e9f13171cba6ff938bd60",
+      "locus": "Printed pp. 1–2 and 14, §§1, 5, 53–54, PDF pp. 5–6 and 18. Identification, intended users and dating of the missal."
+    },
+    {
+      "url": "https://www.archiviodiocesano.it/wp-content/uploads/sites/20/Trebbi_Concilio_provinciale_1596.pdf",
+      "sha256": "10462cdb43fc285f820b83c6b34cfbad7eb3be253ee4d2f8d4c7cff9028bd540",
+      "locus": "Printed pp. 192 and 194, PDF 2 and 4. Approval of the acts and the exchange with Barbaro before the council."
+    },
+    {
+      "url": "https://www.parrocchiasanfedelecomo.it/home/wp-content/uploads/2018/11/Breve-storia-dei-sinodi-di-Como.pdf",
+      "sha256": "4c555fd34788a5f739e1bb1c3710c8c0c20d7ddd7cbe981068898f8aa1e68e20",
+      "locus": "p. 4, III Sinodo diocesano (1598), especially paragraphs 1–4 and the concluding note on publication."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/4775/view",
+      "sha256": "564c3b340a06f32f39cf852454888a655f45b67a29e103f5bebd4e4e08cc4ad6",
+      "locus": "Usuarium 4775, Origin through Catalogue."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7475/view",
+      "sha256": "ba57ccac8c11d4624c38e49c0c9a6c07a385a413ceb16dd1d0197bb566eec756",
+      "locus": "Usuarium 7475, Origin through Catalogue."
+    },
+    {
+      "url": "https://cloud.grkathe.sk/kniznica/greckokatolicky-liturgikon-1976.pdf",
+      "sha256": "130a55081283065bba77912714c6887352ba049615d71340ee44c02ca9e620b7",
+      "locus": "PDF 2–3, 26–29, 31–32, 39, 44, 76–77. Title, imprimatur, pp. 27–30, 32–33, 40, 45, contents and colophon."
+    },
+    {
+      "url": "https://librinostri.catholica.cz/download/Liturgikon1976-r0.pdf",
+      "sha256": "8318c2e6dabbf74f4f392a84bc70b82504f6f8dad58a9ae1df9e2cd80e89c69e",
+      "locus": "Libri nostri copy, PDF 1–2, 24–27, 29, 37, 42, 73. Cross-check of the 1976 approval, Chrysostom, Basil and colophon."
+    },
+    {
+      "url": "https://www.unipo.sk/public/files/GTF/2014/Theologos/Theologos2014_2.pdf",
+      "sha256": "1e920b3393b451019165646f1468c4f7b1d6d2ce439634cdf14a422ced63a9f5",
+      "locus": "Article pp. 118–119 and 123, including the quotations from the 1986 book in the paragraph on the anaphora and the description of rubrics."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP5",
+      "sha256": "145eb60639bd26685ac6c1f7a2293dbcebd35d009a99782f7377233f439bd52b",
+      "locus": "Toledo 1534, Google PP5, title and imprint."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP272",
+      "sha256": "fad9de2436e90f503e815bfd74082dde41b942ebd7e9bf038715a5533886a921",
+      "locus": "Toledo 1534, Google PP272, Ildefonsus and start of Our Lady of Peace."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP273",
+      "sha256": "1488c29ddb8c67d3ab5efc76551c195eb16cc004a52b866c7c99dbf2513a9722",
+      "locus": "Toledo 1534, Google PP273, Our Lady of Peace and Conversion of Paul."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP283",
+      "sha256": "8a0ef243a0ea2a9f3917a2fe0f004931ac9ebd242930a358c9c822cd78bc0a18",
+      "locus": "Toledo 1534, Google PP283, Blaise and Agatha."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP284",
+      "sha256": "88e8bed995189939a34106ef6ce11c4d681eb058bd298ddb146ac4fc8cc87907",
+      "locus": "Toledo 1534, Google PP284, Agatha, Scholastica and Translation of Eugene."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP287",
+      "sha256": "4cb2a9c07af8483efb954973dd25a050e8a498700d56da133c0f0378582332b5",
+      "locus": "Toledo 1534, Google PP287, Matthias and Emeterius."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP351",
+      "sha256": "28d7fdb3677937a9ee4c62c0f691e681fe3752681651e29270acd074efca1007",
+      "locus": "Toledo 1534, Google PP351, Antoninus, Obdulia and the Vigil of the Nativity of Mary."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP354",
+      "sha256": "2b4bd3bba78ed6673a1ca68e61883a3134b935969b975d1aee369417f0a52108",
+      "locus": "Toledo 1534, Google PP354, Gerald and Callistus."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP355",
+      "sha256": "22ad85d0a5f481d14c65ea6321bcca9412100f9e97aea343690a9f158acd63cf",
+      "locus": "Toledo 1534, Google PP355, Luke and Caprasius."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP403",
+      "sha256": "80f60e847b37e27087eeb012910b25d5e71c109dd24fdd516b428e2504385c27",
+      "locus": "Toledo 1534, Google PP403, January to May index."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP404",
+      "sha256": "2467ce952ac9568fdd16648157c93d04c0f20f716fe19ab562fba00742d6a44f",
+      "locus": "Toledo 1534, Google PP404, June to December index."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP7",
+      "sha256": "d0820cee9096ef48c0da80906e6685ed0135121aafdf8a1b68ab0243bc0cc770",
+      "locus": "Toledo 1534, Google PP7, calendar, month 1 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP8",
+      "sha256": "67d73d0f20bcd732e0fb3d5904d140274b896e5b25b9717a19f4f5e7780dee53",
+      "locus": "Toledo 1534, Google PP8, calendar, month 2 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP9",
+      "sha256": "384f089187e452881a4284681d5b9f00d8262b368ee740ce220a5fe3b9c44701",
+      "locus": "Toledo 1534, Google PP9, calendar, month 3 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP10",
+      "sha256": "2180884a6919655bc05b00348fcac24a7a85171d02ec206a517b89ce6964788d",
+      "locus": "Toledo 1534, Google PP10, calendar, month 4 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP11",
+      "sha256": "7d7352be5c819637780cc6e14e3b44aa318efad45d16be5fe80b0d6b10a8c31b",
+      "locus": "Toledo 1534, Google PP11, calendar, month 5 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP12",
+      "sha256": "1d793c1798fb432179bdebd5104ff8e708f6a66d8355b09d60aa9cb45808fa3a",
+      "locus": "Toledo 1534, Google PP12, calendar, month 6 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP13",
+      "sha256": "0d26a53421c046ec7ebcf87b2b1c1c34022e1eadd8fc358d7a5302187eb83055",
+      "locus": "Toledo 1534, Google PP13, calendar, month 7 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP14",
+      "sha256": "47e62546b3563c670a3f3eabf8a1c66292a89b70c5f504f2694b63cb9c44d2b3",
+      "locus": "Toledo 1534, Google PP14, calendar, month 8 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP15",
+      "sha256": "2b4f4958d63c1c347210c078b3e1a70d98568cd8ebfdd64294a3510051748c46",
+      "locus": "Toledo 1534, Google PP15, calendar, month 9 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP16",
+      "sha256": "6088965b403ebe296d1c4f55525b3c2633466da1f37d71fa98bd3cc3ec646ba1",
+      "locus": "Toledo 1534, Google PP16, calendar, month 10 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP17",
+      "sha256": "fa899bd1eae1a9fe9a02fdf497e98b0c45f3b3e3d8822c9c14c2c022aa619c25",
+      "locus": "Toledo 1534, Google PP17, calendar, month 11 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=m3F2-WeWYYwC&pg=PP18",
+      "sha256": "d47761fe73e882ba2874b63bf7109ce054be6a5eb24cc4bf4d9318de99fd736b",
+      "locus": "Toledo 1534, Google PP18, calendar, month 12 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR221-IA1",
+      "sha256": "b819bba0dff44af8ace3e3a4e595355676702bbca78b33652927a08a026a3dc3",
+      "locus": "Toledo 1551, Google PR221-IA1, Agatha, Apollonia and Scholastica."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR223-IA1",
+      "sha256": "fcd8a2c574b7d25505c97077419de0fb0699df15b9f817bbeb5425e3c97e47f4",
+      "locus": "Toledo 1551, Google PR223-IA1, Matthias and opening of the Guardian Angel."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR224",
+      "sha256": "f1a0a058c4f042a927c034ad508de45b3700072de5b75432ed185cb55c97b1a1",
+      "locus": "Toledo 1551, Google PR224, Guardian Angel, collect through Communion."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR224-IA1",
+      "sha256": "8d1b87fe865bd0198bf46807aca77fe00bfacdc0a00fc4482eeef240d1aa86e6",
+      "locus": "Toledo 1551, Google PR224-IA1, Guardian Angel postcommunion and Emeterius."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR263",
+      "sha256": "ffd5e84c15e0190d6d9d2fd29e1bbd2691079efefcb85a2907e8073beb9e9aa0",
+      "locus": "Toledo 1551, Google PR263, Antoninus, heading and Introit."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR263-IA1",
+      "sha256": "8b90203ba3f4b5036edaa00fbf44e7a4f8e0c91751e3f01dfe7d59d7c6e391df",
+      "locus": "Toledo 1551, Google PR263-IA1, Antoninus and Obdulia."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PR272-IA1",
+      "sha256": "c6a76c35f22d37edacd44809d3d4fc33d52f8f3481863c8a81ae7d1e0b12349a",
+      "locus": "Toledo 1551, Google PR272-IA1, Leonard and Luke."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT12",
+      "sha256": "4e549784fde22d06f0037587d7ef7523fdcdd96e0a162799208e3f500cef836f",
+      "locus": "Toledo 1551, Google PT12, April to July index."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PT13",
+      "sha256": "ec3093e075d036ddb3e1882fe9d92d6d09392541fa9ee0fa205c0987a184b060",
+      "locus": "Toledo 1551, Google PT13, August to November index."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP8",
+      "sha256": "14c51701b3e838346ccfe35667607d5b24546c67332fcc5e7851d2af51270805",
+      "locus": "Toledo 1551, Google PP8, calendar, month 2 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP9",
+      "sha256": "cf08796fb8c0a8e0f43d95a0864296460ca8bd09baa255c70f19b63211d0763a",
+      "locus": "Toledo 1551, Google PP9, calendar, month 3 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP10",
+      "sha256": "04b6bdf3536b62bb8dda8b6a8120afe99d7f0ddd49ea89709e68a60ab45c31e5",
+      "locus": "Toledo 1551, Google PP10, calendar, month 4 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP11",
+      "sha256": "b76e605abd0648f80b16769f2413b5e8c0d1e2e2fedf9977032df7fc6ecac3a7",
+      "locus": "Toledo 1551, Google PP11, calendar, month 5 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP12",
+      "sha256": "0e47dfa64803a3dea28d8cd52a6810a4448a006c66600531c0468fc736933606",
+      "locus": "Toledo 1551, Google PP12, calendar, month 6 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP13",
+      "sha256": "a41cbd7425c8cd8e818f4d2cbedff81e0c7baa7eab4349eb8bcb5ea1a89b0ee9",
+      "locus": "Toledo 1551, Google PP13, calendar, month 7 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP14",
+      "sha256": "cb9a7af56e55fc345a66ae67957466a0a69eca4fe0192a07ad4157263976e94c",
+      "locus": "Toledo 1551, Google PP14, calendar, month 8 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP15",
+      "sha256": "05927f2e23a1d9df97cba974a50c5d5a91859d162c254ecfef58bddf2f22fff4",
+      "locus": "Toledo 1551, Google PP15, calendar, month 9 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP16",
+      "sha256": "bb58e2c2753fe71c3cfb37d6495f5061a3f8bd9aa5e1752a21f653e9fb0e1c3d",
+      "locus": "Toledo 1551, Google PP16, calendar, month 10 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP17",
+      "sha256": "9090fe814f59e536b5cbaccf171e34804f31eb3dedaa7e1df672550c35288f2a",
+      "locus": "Toledo 1551, Google PP17, calendar, month 11 (comparison of printed saints)."
+    },
+    {
+      "url": "https://books.google.com/books?id=hrsbdnfW1NIC&pg=PP18",
+      "sha256": "fb7faa2cc1289e970306b079f01bc0e462e5fc137424d5dd19c6e32219ba3931",
+      "locus": "Toledo 1551, Google PP18, calendar, month 12 (comparison of printed saints)."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/609/view",
+      "sha256": "943302ca41c9e96bc2731fb431df6698b6d645da4a90622f6a3321b500aaf2d7",
+      "locus": "Title, origin, printer, shelfmark, catalogue number and book link."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Tracts_on_the_Mass_%28IA_tractsonmass00leggrich%29.pdf",
+      "sha256": "a39506bcc4c0007a0c7163d86846990938e338525d7419aa6f536c27aba51cb6",
+      "locus": "Printed p. 253, PDF 293, note to p. 213, De Memento."
+    },
+    {
+      "url": "https://epa.oszk.hu/05200/05207/00020/pdf/EPA05207_athanasiana_2005_20.pdf",
+      "sha256": "5a88e6fa2983cf6195feb0b0e4f031d762cfdf5311bdbd2b0e9fd119bab60a94",
+      "locus": "pp. 35–36, 42–46, especially nn. 36–38 and 44–48. Drafts, current norms, 1984 directions and booklet."
+    },
+    {
+      "url": "https://www.farig.org/images/pdfs/2014/NatiaNatsvlishvili.pdf",
+      "sha256": "74992b349248d54fd6ccd2597d6547e8aa1cb996488ca80bc484b3d256a597d8",
+      "locus": "pp. 2–3, Akhaltsikhe, imperial restrictions, founding of Feriköy and approval."
+    },
+    {
+      "url": "https://www.exarchat.cz/publikace-ae/",
+      "sha256": "c9e6e16c67b26b1d994b2d5465d5f9382c9674956909d0244095644127bcc6f0",
+      "locus": "Publications, paragraph beginning V roce 2006, title and ISBN of the anniversary collection."
+    },
+    {
+      "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2930621/340388_vol1.pdf",
+      "sha256": "c681c092c98012cd4c5158605ecb9911ef80a65679c8604dae4811ef30bdf346",
+      "locus": "Printed pp. 18–19, 143–146 and 177, PDF 19–20, 144–147, 178. Sigla and series for Sundays after the octave of Pentecost."
+    },
+    {
+      "url": "https://omeka.nibu.kyiv.ua/s/nibu/item/2473",
+      "sha256": "955d7fe95fafff0f842fd0c64bc48bf8ddc5fa58be984128ce11f32de845c41b",
+      "locus": "Catalogue record, place, date, format, extent, shelfmark and link to media 2908."
+    },
+    {
+      "url": "https://omeka.nibu.kyiv.ua/s/nibu/media/2908",
+      "sha256": "05e32f210380448e09f2a2a94ad6f3dc8635200a8bc114803c682397ec26fef8",
+      "locus": "Media item 2908. Link to the 370-image liturgiarion.pdf."
+    },
+    {
+      "url": "https://omeka.nibu.kyiv.ua/files/original/8404669d055352aeff2376503346850f72709749.pdf",
+      "sha256": "2fc14d275d6813ce6b50ef50772e289607bc92142a6a201643974670a3fb0bbc",
+      "locus": "PDF images 2–5, 12, 16, 22, 29–34 and 361–368. Dedication, Creed and anaphora, end of contents, six pages for the read Liturgy and colophon."
+    },
+    {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk126.htm",
+      "sha256": "bd3196a0f2ebb26483962daa7da50f71019a7e86d8e342979b746b67fd94c06c",
+      "locus": "Lines 49–90 and p. 330, A 88v or B 98v, lines 1–16. Heading and lessons for the Transfiguration."
+    },
+    {
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/alban/buzuku/buzuk127.htm",
+      "sha256": "b3c8915d2af8de8cfb7d8135a9a8e40af21781c39b09e48effdecd33bbd13b4f",
+      "locus": "p. 330, lines 17–90, Lawrence, the Assumption and heading for the Beheading of John."
+    },
+    {
+      "url": "https://archive.org/download/TheRomanMissal1843/TheRomanMissal1843.pdf",
+      "sha256": "0ed7f95f78f332844fa29eb994d0b8de4be6fd03c4e5b6e535e7693c53b8f364",
+      "locus": "Title PDF 8, printed xxvii and xliv, PDF 142 and 159. Latin reply at the offering and dismissal for the dead."
+    },
+    {
+      "url": "https://www.unipo.sk/sites/default/files/content/73727/theologos-2006_1.pdf",
+      "sha256": "c3b079684262da9cb39eb9b9644e7a3628f102ccdd3f4284736920afd867db67",
+      "locus": "pp. 106, 117–121, sections 5–6, notes 53–60 and 63–67. Prešov practice and episcopal correspondence."
+    },
+    {
+      "url": "https://www.dimarcomezzojuso.it/download.php?as=-TheInitialBlessingoftheByzantineDivineLiturgyin%3AExFonte%E2%80%93JournalofEcumenicalStudiesinLiturgy2%282023%29181%E2%80%93209.pdf&file=pubs%2F1975%2Flibro.pdf",
+      "sha256": "08e31585bd975df4311a2dc7bd9d0cf9f2d907ea965b7db6f861c6360d702c5d",
+      "locus": "pp. 185–188, §§3–4 and nn. 9–23, on Brightman, Sinai, St Petersburg and the Salentine copies."
+    },
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/61060/",
+      "sha256": "0a2261d5a8a5d3ad513db94fb695eb6b25e39fa9af04e4bf5bf7744b9f69d4ca",
+      "locus": "Shelfmark, identifier and bibliography, Radle 2011."
+    },
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/61429/",
+      "sha256": "c9d6df1633b977d649a238c5e5bbc5a16e0b925f97511cb5770f63af3ac1dda0",
+      "locus": "Shelfmark and Diktyon 61429."
+    },
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/60747/",
+      "sha256": "133e1829821a29b396d5482d8e1ea2b0be348147553e7d4f611556f91b20ec78",
+      "locus": "Shelfmark and Diktyon 60747."
+    },
+    {
+      "url": "https://araborthodoxy.blogspot.com/2020/08/galadza-and-van-vogelpoel.html",
+      "sha256": "b18068e195d62b8a188dc21a162ee74361fc3d6cec1102c99a896dd85c1c1d58",
+      "locus": "Abstract, paragraph on the fourteen paper folios, use of Syriac and Greek, zeon and Arabic marginal notes."
+    },
+    {
+      "url": "https://ugcc.ua/church/history/union-of-brest/",
+      "sha256": "ea3f459c4e0cc99dd4d0bdcfa6cfc50709a760d238b8cf6a3008251fd0b53e17",
+      "locus": "UGCC history, chapter 4, paragraph on the Florentine union and Isidore."
+    },
+    {
+      "url": "https://subscription.ukrweekly.com/latinized/",
+      "sha256": "bf430071f66f83165dd8fb47847cb580bc4737b57afb80d1f86ed9165d71f709",
+      "locus": "Latinized?, paragraph on the Filioque after Zamość."
+    },
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/64971/",
+      "sha256": "18d464fe8d4139e9114c1f134f3794a9141c6e6908241956b7613b792916e376",
+      "locus": "Diktyon 64971, bibliography under Parenti 2020 and 2025."
+    },
+    {
+      "url": "https://www.stnicksdetroit.com/_files/ugd/a0331e_cb4e2d3f9c4f4ac9937a84b59612350f.pdf",
+      "sha256": "502f5a1ee5ccaa21de340cc60655b5fe22f421a1d06acf7cb51aad9af6674b96",
+      "locus": "PDF 9, draft date and foreword on the Slavonic edition and English translation."
+    },
+    {
+      "url": "https://www.edusc.pub/wp-content/uploads/2024/05/The-Consecration-of-Holy-Myron_30p.pdf",
+      "sha256": "696a35ed24309e2c544d82fa78f3e504ae1f892d38a60a6a619cf1b3bc2bffb3",
+      "locus": "PDF 9, description of the eighth-century Barberini book."
+    },
+    {
+      "url": "https://www.austriaca.at/0xc1aa5572%200x00416253.pdf",
+      "sha256": "428aa7c00d635ac70d01f4d1d475fe0ea56ffb62b6bcd16609aaf9a24436ba56",
+      "locus": "Rossetto and Galadza, PDF 1, 3 and 24, on surviving prayers and conjectured missing liturgies."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File%3ALiturgy_of_Saint_John_Chrysostom_in_Albanian%2C_Italo-Albanian_Catholic_Church.png",
+      "sha256": "773ea017c9679c8d7d994caa04248042f16ba5328620f0ffc89fd1196669ab5b",
+      "locus": "Wikimedia image description, printer location and eparchy."
+    },
+    {
+      "url": "https://knizhen-pazar.net/sold_products/books/4358614-sluzhebnik",
+      "sha256": "161aa04bb208f566143fd6acf36f16770beb041d49d017160b298ed2c943d4ed",
+      "locus": "Knizhen Pazar sold listing 4358614, publication data and printer’s statement."
+    },
+    {
+      "url": "https://austriaca.at/0xc1aa5576_0x003e8cb3.pdf",
+      "sha256": "4b0245774d47745afc7e9b45c78dde741cdb77543fc41ec52826a9e35edb51b1",
+      "locus": "PDF 7, n. on RNB glag. 2 and discussion of f. 17v."
+    },
+    {
+      "url": "https://slovene.ru/2021_1_Semenenko-Basin_Caprio.pdf",
+      "sha256": "7b4d023739f17d9c855b142922b38f2c43b49c28e65365743ea7cbe94017dd12",
+      "locus": "PDF 8–9 and 15–16. Comparison with the 1950 book and 1953 supplement."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=15281",
+      "sha256": "523e80d2abcf3d0d7a4bcdde2499a67077a122654b56963eb1c8d42d2b42a164",
+      "locus": "Glagolitic portal 15281, publication and physical extent."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/238381",
+      "sha256": "60f454fdf80ca7508a20bb79aaa173cf18cefe612ece6db1313a1022c9153311",
+      "locus": "Nazor, first PDF page, description of Senj missal and sections."
+    },
+    {
+      "url": "https://proxy.ipu.hr/content/radovi-ipu/RIPU-28-2004_038-051_Badurina.pdf",
+      "sha256": "f29b43aa47aa3a6fb9d5635870d2978b5beb9ac9336c9353a014c22fd06b4574",
+      "locus": "PDF 13, bibliographical occurrence of the Vienna leaves."
+    },
+    {
+      "url": "https://arsi.jesuits.global/wp-content/uploads/2023/04/1_AHSI-2022-II-Canaris-Meynard-SJ-Danieluk-SJ.pdf",
+      "sha256": "96293c00eeca662d1b862d11ea0b28ca6680c7297683f80f39d36bdde22fca2b",
+      "locus": "First page, dates and setting of the two letters."
+    },
+    {
+      "url": "https://hsstudyc.org.hk/wp-content/uploads/2022/02/T143_13.pdf",
+      "sha256": "e062104577a7037412ddc58205588de6680bd096baf0a8b3de533b84200bcf5e",
+      "locus": "PDF 1–2, earlier permissions and Buglio."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-47-%282011%29/Notitiae-541-542-2011.pdf",
+      "sha256": "ca01d9412474d205fbe089782dd5c53b6a3112ae1ba6fde6b9bf7b4a6c088d53",
+      "locus": "PDF 107–108 and 110, especially p. 553 n. 23."
+    },
+    {
+      "url": "https://s3.ap-southeast-2.amazonaws.com/acbcwebsite/Plenary%20Meetings/Summary%20of%20Bishops%20Plenary%20-%20May%202024%20b.pdf",
+      "sha256": "8a3a5f3f8c2a307686653dc2e37d4d09497ff27d9f5befa7c19c3b53774243be",
+      "locus": "May 2024 plenary summary, PDF 3, Liturgy."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/164/view",
+      "sha256": "7fd7af28daa1ff9008e5643533a367d4b72baeeb5e00aa49f90783fff171bd4a",
+      "locus": "Record 164, printer, shelfmark and cited edition."
+    },
+    {
+      "url": "https://www.archiviodiocesano.it/pubblicazioni/",
+      "sha256": "9087eabcc73dfcb324c476c059d100cdeb52341001354a8d7bb7d30f77076fdb",
+      "locus": "Udine publication list, Peressotti 2007 entry."
+    },
+    {
+      "url": "https://archive.org/download/missaleromanumme01cath/missaleromanumme01cath.pdf",
+      "sha256": "c6e1420df4a5345c25cc4371ddc7c09f3dc3117a6d6b27ab2d77e9e1113cc5b2",
+      "locus": "Lippe, vol. I, pp. 69, 364–365, 368–369 and 498. Gospel of the Ember Saturday, Lawrence, Assumption and the Transfiguration entry."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/0_0.jpg",
+      "sha256": "f7a75511cdfe54557e17135db7d8c0c33d5d22a9d30afbf5b7ffbc32e08efa6c",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 0_0. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/0_1.jpg",
+      "sha256": "6ad5a7a43b7557a045f3ed525debe2800fdec1ee37c374d449c217ed46d8a9e8",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 0_1. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/0_2.jpg",
+      "sha256": "d644de2c1b4d2494a26af24a4bf248e3a84e64af9884ec6b9d12cfe727a31356",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 0_2. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/0_3.jpg",
+      "sha256": "5c936bceaba202199c953a646be19bb9dc6b99a1a125f5e5330baf6711eda73f",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 0_3. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/1_0.jpg",
+      "sha256": "4a01c0c56eae7ab9d9021f0fbf8ad3e9c24a776e877d7f58b391b16e57624504",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 1_0. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/1_1.jpg",
+      "sha256": "936dc72142aef3f6a71ad1149c9343d47433014a19f976b96c2ca4d94c3bf44a",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 1_1. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/1_2.jpg",
+      "sha256": "88a1b78ce108eba57104a6d4c246b9fef540c08b3060f613d78b9f2ceae38d80",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 1_2. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/1_3.jpg",
+      "sha256": "1fb95be6d215235b145e06958dace53c405e1268f4799cf2537af8b4be824aa7",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 1_3. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/2_0.jpg",
+      "sha256": "1c2fd984348aa8c3fc60c135efff00e1be8bdd264dd12cfb30ad941adc4d054d",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 2_0. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/2_1.jpg",
+      "sha256": "e77b470c3dee85da6d90672e8aa8d46632ae3dd2d3edfd32d139d4203a2d2364",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 2_1. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/2_2.jpg",
+      "sha256": "818655f8ad768dbc7722b7884bd1a9e0cb45a191b6bf9f7517930dc24e52681a",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 2_2. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://adsh.unishk.edu.al/digitized/513/dzi/output-196_files/10/2_3.jpg",
+      "sha256": "7c1e2712335c0dc5d9c0768d166512f1429953ca2303fd1b4636f31555e5fd74",
+      "locus": "Shkodër item 513, viewer 197, output-196, level 10, tile 2_3. Read together as the conclusion of the Transfiguration, Lawrence and Assumption."
+    },
+    {
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/64986/",
+      "sha256": "f144a283b44a76ea4bbcf4903145913aaff0174d61c81fd3f30b936d91df4836",
+      "locus": "Shelfmark and date under Contenu, unit 0."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Barb.gr.443/manifest.json",
+      "sha256": "bbbc73f2bdbfc3f7f46289b7d186e33c9692775aff5c4ea819df5f9e7cbfb162",
+      "locus": "Shelfmark and canvas labels 0004, 0008 and 0013–0015."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.443/Barb.gr.443_0004_cr_0002v-1r.jp2/full/2300,/0/default.jpg",
+      "sha256": "05e511a4526ff85a002281e2ab1a52aaf96a57340169a29934b1b4d3e4080bf5",
+      "locus": "Barb.gr.443, image 0004, IIv-1r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.443/Barb.gr.443_0008_fa_0004v-5r.jp2/full/2200,/0/default.jpg",
+      "sha256": "80ccc3e13ec967a193c1bc0d51f9c4c84dea870a85150ec611c2db8dd00b78d3",
+      "locus": "Barb.gr.443, image 0008, 4v-5r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.443/Barb.gr.443_0013_fa_0009v-10r.jp2/full/2200,/0/default.jpg",
+      "sha256": "01d33f34dc598f9b14f087e918f63ab5ff47fdec0256af8860b9f8bff09dfc9d",
+      "locus": "Barb.gr.443, image 0013, 9v-10r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.443/Barb.gr.443_0014_fa_0010v-11r.jp2/full/2500,/0/default.jpg",
+      "sha256": "5e56f5afd4fc0d3067c74ab3236846dfa1e9ff4ab711829065bb371293d3a6fc",
+      "locus": "Barb.gr.443, image 0014, 10v-11r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Barb.gr.443/Barb.gr.443_0015_fa_0011v-12r.jp2/full/2100,/0/default.jpg",
+      "sha256": "3b4c8fff24bf77492bd189249272ef98bca6dffcd2ff67b7255d7775b936269a",
+      "locus": "Barb.gr.443, image 0015, 11v-12r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0339_fa_0155r.jp2/full/700,/0/default.jpg",
+      "sha256": "5e70655ecc4c33d6405c0b44d8de2146698b367310633d30f561cfc8e6f6ac0a",
+      "locus": "Ott.gr.344, f. 155r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0340_fa_0155v.jp2/full/700,/0/default.jpg",
+      "sha256": "872778217bfd420cb2f837c7b457e51bf3d8271a25f5c82c5ee1e072052274d6",
+      "locus": "Ott.gr.344, f. 155v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0341_fa_0156r.jp2/full/700,/0/default.jpg",
+      "sha256": "36af96b7ae8a2c5fd73d12faf668d3c6350e184d85274f9bf236c462c8f4b179",
+      "locus": "Ott.gr.344, f. 156r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0342_fa_0156v.jp2/full/700,/0/default.jpg",
+      "sha256": "ba5de0f0d89f203e439af6860acf6a2709e3994c06230a8e51f17743a9d76305",
+      "locus": "Ott.gr.344, f. 156v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0345_fa_0157r.jp2/full/700,/0/default.jpg",
+      "sha256": "309e41868e06b771c2b6b4a66284b77a3d52a12f630bc80bb8e5cf27cb363359",
+      "locus": "Ott.gr.344, f. 157r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0346_fa_0157v.jp2/full/700,/0/default.jpg",
+      "sha256": "8db46b166500efc90c2e742a5d61ea635472545927e7e828fcab2941b71c018a",
+      "locus": "Ott.gr.344, f. 157v"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0347_fa_0158r.jp2/full/700,/0/default.jpg",
+      "sha256": "e96c8203c6a7a426204d4ad80d333ffd2528c42404e737cfb00c8b6b56886dae",
+      "locus": "Ott.gr.344, f. 158r"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.344/Ott.gr.344_0348_fa_0158v.jp2/full/700,/0/default.jpg",
+      "sha256": "6fbbe9d6e8439dd1d6ae62fa956b9306cd3d490e32507192541340e4b9ec7ca0",
+      "locus": "Ott.gr.344, f. 158v"
+    }
+  ]
+}

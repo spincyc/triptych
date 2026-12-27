@@ -20,10 +20,10 @@
       "title": "Tamás Véghseő, Az 1773. évi bécsi szinódus, Teológia 2025/1–2",
       "url": "https://real.mtak.hu/229337/1/veghseo_becsiszinodus_teologia_2025_1-2.pdf",
       "kind": "scholarship",
-      "inspection": "Read in the text layer: PDF pp. 5, 7 and 9, on the primer of 1770, the Creed and the empress’s marginal note.",
-      "checked_on": "2026-12-23",
+      "inspection": "Read in the text layer: PDF pp. 5, 7 and 9, on the primer of 1770, the Creed and the empress’s marginal note. Rechecked pp. 58–59 including the distinction between books for clergy and laity.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "A scholar’s account. The printed page numbers were not noted; the places are given by PDF page."
+      "limitations": "An account of the deliberations and instructions, without proof of printing or use in each parish."
     },
     {
       "id": "eastern-local-2026-12:dobos-2020-books",
@@ -204,6 +204,26 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The public broadcaster describes local practice. The distinction between the two liturgical languages is the reporter’s. The priest speaks more generally about the use of Rusyn."
+    },
+    {
+      "id": "eastern-local-2026-12:burman-1966",
+      "title": "Deacon Vasilii, Leonid Fedorov, life and work (1966), pp. 90–91",
+      "url": "https://library.unavoce.ru/RusCath/books/burman1966.pdf",
+      "kind": "scholarship",
+      "inspection": "Read both page images. The book dates the appointment decree and quotes its instruction for the Russian mission. The date recurs in the account of the subsequent confirmation.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A retrospective Russian quotation. Neither the original decree nor the letter of the Secretary of State appears here in full."
+    },
+    {
+      "id": "eastern-local-2026-12:lviv-commission-2024",
+      "title": "Ukrainian Greek Catholic Patriarchal Liturgical Commission, explanation of the changes for the faithful, Archeparchy of Lviv, 21 March 2024",
+      "url": "https://ugcc.lviv.ua/2024/03/21/poyasnennya-zmin-v-tekstah-liturgij-u-novij-redaktsiyi-sluzhebnyka-ugkts-chynnij-vid-25-bereznya-2024-v-chastyni-dlya-virnyh/",
+      "kind": "primary-act",
+      "inspection": "Read the chronology of the translations and approval, then the previous and revised passages and the explanations. The heading gives the effective date of 25 March 2024.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Official explanation with extracts from the parts for the faithful. The second edition circulated with variants. The comparison cannot be assigned to a particular Toronto printing."
     }
   ],
   "stages": [
@@ -257,7 +277,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Acts of the synod of Vienna, 1773",
-      "summary": "The bishops settle which service books are to be printed and after which models, that the pope is named three times in the Liturgy, and that “and the Son” stays in the Creed.",
+      "summary": "The bishops determine which books to print, which models to use and where to name the pope. They require the Creed to include “and the Son”. Véghseő reports that the empress ordered a marginal explanation permitting omission in recitation by those who accepted the teaching.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -269,6 +289,11 @@
           "source_id": "eastern-local-2026-12:veghseo-2025",
           "locus": "PDF pp. 7 and 9",
           "claim": "Describes the debate on the Creed and the empress’s order."
+        },
+        {
+          "source_id": "eastern-local-2026-12:veghseo-2025",
+          "locus": "p. 59, PDF 7, discussion of the Lord’s Prayer and the Creed, notes 22–23",
+          "claim": "At Mukachevo the faithful also said the doxology of the Lord’s Prayer. The other two bishops reported priestly use alone. Future books for the clergy were to include it and those for the laity to omit it. The empress distinguished printing the Creed clause from saying it."
         }
       ],
       "limitations": "The minutes were not read. It is not known here whether the service book that was planned was printed, or how far the parishes followed the decisions.",
@@ -767,6 +792,104 @@
       ],
       "limitations": "The report gives no prayer text or approval and does not identify which parts the celebrant said in Rusyn.",
       "reception": "The report places the use of Rusyn at one cathedral by 2009. The starting date remains unknown."
+    },
+    {
+      "id": "eastern-local-2026-12:russian-mission-1908",
+      "tradition_id": "eastern-local-round2:russian",
+      "label": "Instructions to the head of the Russian Catholic mission",
+      "date_label": "22 May 1908 in the Russian biography",
+      "start_year": 1908,
+      "end_year": 1908,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The mission entrusted to Aleksei Zerchaninov and those subject to him.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Quotation of the decree in a biography of Leonid Fedorov",
+      "summary": "According to the quoted direction Zerchaninov was to preserve the Greek Slavonic rite without introducing additions from Latin or other rites. He was also to ensure that the clergy and Catholics under him observed this rule.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:burman-1966",
+          "locus": "pp. 90–91, following the list of five faculties and in the confirmation quoted on the next page",
+          "claim": "The biography dates the decree of the Congregation for Extraordinary Ecclesiastical Affairs to 22 May 1908 and quotes the direction on the rite. The same date is given for a separate letter of the Secretary of State."
+        }
+      ],
+      "limitations": "The original text and date still need verification against the register. No missal edition is named.",
+      "reception": "The instruction concerns Zerchaninov’s mission. The book does not show compliance in individual parishes."
+    },
+    {
+      "id": "eastern-local-2026-12:ukrainian-previous-1988",
+      "tradition_id": "byzantine-ruthenian",
+      "label": "The second Ukrainian edition of Chrysostom and Basil",
+      "date_label": "1988, described by the commission in 2024",
+      "start_year": 1988,
+      "end_year": 1988,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The Ukrainian wording in use before March 2024.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Earlier readings in the commission’s comparison",
+      "summary": "The 1988 revision served both liturgies. The two acclamations of Hosanna in the Sanctus used different expressions for “in the highest”.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Introduction, paragraph naming Slipyj and the editions of 1968, 1980, 1988 and 2024",
+          "claim": "The commission identifies the second edition of 1988 as the one used with some variations until the third edition of 2024."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Серафимська пісня, previous text",
+          "claim": "The second Hosanna has во вишніх where the first has на висотах."
+        }
+      ],
+      "limitations": "This account does not identify the precise printing behind each earlier reading.",
+      "reception": "The commission reports continued use with variants."
+    },
+    {
+      "id": "eastern-local-2026-12:ukrainian-lviv-2024",
+      "tradition_id": "byzantine-ruthenian",
+      "label": "Lviv publishes the changes to the prayers of the faithful",
+      "date_label": "21 March 2024, for use from 25 March",
+      "start_year": 2024,
+      "end_year": 2024,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The commission’s explanation of the Ukrainian texts of Chrysostom and Basil.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "The Lviv account of the revised Ukrainian service book",
+      "summary": "The explanation compares the opening prayers, the Creed, both Hosannas and the prayers around Communion. In the Creed the Son becomes human. The first Hosanna is made to agree with the second.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Introduction, paragraph naming Slipyj and the editions of 1968, 1980, 1988 and 2024",
+          "claim": "The commission identifies the second edition of 1988 as the one used with some variations until the third edition of 2024."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Heading, introduction and final four comparisons beginning with Символ віри",
+          "claim": "The instructions for 25 March cover the liturgies of Chrysostom and Basil. They compare the Creed, the Sanctus and prayers before and after Communion."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:ugcc-decree-ba24-027",
+          "locus": "Decree BA 24/027, promulgation and effective dates",
+          "claim": "The new Ukrainian text takes effect on 25 March 2024."
+        }
+      ],
+      "limitations": "The explanation gives neither the complete Creed nor the priest’s entire anaphora.",
+      "reception": "Published in Lviv before the effective date. Actual use in each parish is unverified."
     }
   ],
   "transitions": [
@@ -2667,6 +2790,318 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "eastern-local-2026-12:ukrainian-1988-to-lviv-2024",
+      "from_stage": "eastern-local-2026-12:ukrainian-previous-1988",
+      "to_stage": "eastern-local-2026-12:ukrainian-lviv-2024",
+      "kind": "revision",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The commission compares the Ukrainian words used before March 2024 with those of the third edition, from the opening blessing through Communion.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The opening blessing ends with “eternal ages”.",
+          "after": "It ends with “ages of ages”.",
+          "locus_before": "First pair, Благословенний Бог наш, previous text",
+          "locus_after": "First pair, Благословенний Бог наш, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "First pair, Благословенний Бог наш, previous text",
+              "claim": "The opening blessing ends with “eternal ages”."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "First pair, Благословенний Бог наш, new translation",
+              "claim": "It ends with “ages of ages”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The Spirit is addressed as the treasure of good things.",
+          "after": "The invocation calls the Spirit the treasury of good things.",
+          "locus_before": "Царю небесний, previous text",
+          "locus_after": "Царю небесний, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Царю небесний, previous text",
+              "claim": "The Spirit is addressed as the treasure of good things."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Царю небесний, new translation",
+              "claim": "The invocation calls the Spirit the treasury of good things."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The speakers know no answer.",
+          "after": "They have no justification.",
+          "locus_before": "Penitential troparia, first prayer, previous text",
+          "locus_after": "Penitential troparia, first prayer, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Penitential troparia, first prayer, previous text",
+              "claim": "The speakers know no answer."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Penitential troparia, first prayer, new translation",
+              "claim": "They have no justification."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Those praying say they trusted in God.",
+          "after": "They express their trust in the present tense.",
+          "locus_before": "Penitential troparia, after Glory, previous text",
+          "locus_after": "Penitential troparia, after Glory, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Penitential troparia, after Glory, previous text",
+              "claim": "Those praying say they trusted in God."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Penitential troparia, after Glory, new translation",
+              "claim": "They express their trust in the present tense."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The object of mercy is in the dative.",
+          "after": "A preposition with the genitive expresses “to me”.",
+          "locus_before": "Prayer of the publican, previous text",
+          "locus_after": "Prayer of the publican, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Prayer of the publican, previous text",
+              "claim": "The object of mercy is in the dative."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Prayer of the publican, new translation",
+              "claim": "A preposition with the genitive expresses “to me”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The older text joins the negative to the word for created and says that through him everything happened.",
+          "after": "The negative is separate and everything comes into being through the Son.",
+          "locus_before": "Символ віри, article on the Son, previous text",
+          "locus_after": "Символ віри, article on the Son, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Символ віри, article on the Son, previous text",
+              "claim": "The older text joins the negative to the word for created and says that through him everything happened."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Символ віри, article on the Son, new translation",
+              "claim": "The negative is separate and everything comes into being through the Son."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The incarnation clause uses чоловіком.",
+          "after": "It uses людиною, emphasizing humanity.",
+          "locus_before": "Символ віри, incarnation, previous text",
+          "locus_after": "Символ віри, incarnation, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Символ віри, incarnation, previous text",
+              "claim": "The incarnation clause uses чоловіком."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Символ віри, incarnation, new translation",
+              "claim": "It uses людиною, emphasizing humanity."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The two Hosannas use different phrases for “in the highest”.",
+          "after": "Both Hosannas now use the wording of the second.",
+          "locus_before": "Серафимська пісня, previous text",
+          "locus_after": "Серафимська пісня, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Серафимська пісня, previous text",
+              "claim": "The two Hosannas use different phrases for “in the highest”."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Серафимська пісня, new translation",
+              "claim": "Both Hosannas now use the wording of the second."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The communicant speaks of confessing to Christ.",
+          "after": "Like the thief, the communicant professes Christ himself.",
+          "locus_before": "Святе причастя, previous text",
+          "locus_after": "Святе причастя, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Святе причастя, previous text",
+              "claim": "The communicant speaks of confessing to Christ."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Святе причастя, new translation",
+              "claim": "Like the thief, the communicant professes Christ himself."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The petition asks for preservation in God’s sanctuary.",
+          "after": "It asks for preservation in God’s holiness.",
+          "locus_before": "Після Святого Причастя, previous text",
+          "locus_after": "Після Святого Причастя, new translation",
+          "evidence": [
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Після Святого Причастя, previous text",
+              "claim": "The petition asks for preservation in God’s sanctuary."
+            },
+            {
+              "source_id": "eastern-local-2026-12:lviv-commission-2024",
+              "locus": "Після Святого Причастя, new translation",
+              "claim": "It asks for preservation in God’s holiness."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "First pair, Благословенний Бог наш, previous text",
+          "claim": "The opening blessing ends with “eternal ages”."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "First pair, Благословенний Бог наш, new translation",
+          "claim": "It ends with “ages of ages”."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Царю небесний, previous text",
+          "claim": "The Spirit is addressed as the treasure of good things."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Царю небесний, new translation",
+          "claim": "The invocation calls the Spirit the treasury of good things."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Penitential troparia, first prayer, previous text",
+          "claim": "The speakers know no answer."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Penitential troparia, first prayer, new translation",
+          "claim": "They have no justification."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Penitential troparia, after Glory, previous text",
+          "claim": "Those praying say they trusted in God."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Penitential troparia, after Glory, new translation",
+          "claim": "They express their trust in the present tense."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Prayer of the publican, previous text",
+          "claim": "The object of mercy is in the dative."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Prayer of the publican, new translation",
+          "claim": "A preposition with the genitive expresses “to me”."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Символ віри, article on the Son, previous text",
+          "claim": "The older text joins the negative to the word for created and says that through him everything happened."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Символ віри, article on the Son, new translation",
+          "claim": "The negative is separate and everything comes into being through the Son."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Символ віри, incarnation, previous text",
+          "claim": "The incarnation clause uses чоловіком."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Символ віри, incarnation, new translation",
+          "claim": "It uses людиною, emphasizing humanity."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Серафимська пісня, previous text",
+          "claim": "The two Hosannas use different phrases for “in the highest”."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Серафимська пісня, new translation",
+          "claim": "Both Hosannas now use the wording of the second."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Святе причастя, previous text",
+          "claim": "The communicant speaks of confessing to Christ."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Святе причастя, new translation",
+          "claim": "Like the thief, the communicant professes Christ himself."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Після Святого Причастя, previous text",
+          "claim": "The petition asks for preservation in God’s sanctuary."
+        },
+        {
+          "source_id": "eastern-local-2026-12:lviv-commission-2024",
+          "locus": "Після Святого Причастя, new translation",
+          "claim": "It asks for preservation in God’s holiness."
+        }
+      ],
+      "limitations": "The previous readings are those the commission quotes for the usage of the second edition, which it says circulated with variants. They have not been checked against a specific 1988 imprint.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -2675,7 +3110,7 @@
       "tradition_id": "byzantine-collations-2026-12:mukachevo-uzhhorod",
       "period": "1773–1800",
       "missing": "Whether the service book planned at Vienna was printed, and the minutes of the synod.",
-      "next_source": "M. Lacko, Synodus episcoporum, Orientalia Christiana Analecta 199 (1975), pp. 25–68.",
+      "next_source": "M. Lacko, Synodus episcoporum, Orientalia Christiana Analecta 199 (1975), pp. 25–68. For the doxology decision compare Lacko pp. 38–39, cited by Véghseő p. 59 n. 22. The minutes were kept by József Keresztúry.",
       "consequence": "The decisions are known, but not what reached the altars."
     },
     {
@@ -2690,9 +3125,9 @@
       "id": "eastern-local-2026-12:bulgarian-book-changes",
       "tradition_id": "eastern-local-round2:bulgarian",
       "period": "1861 to today",
-      "missing": "Any description of what the Bulgarian Catholic books of 1985, 2005 and 2007 changed: language, Creed, names.",
-      "next_source": "The books themselves; the exarchate’s printed bulletin. The site of the diocese says nothing of it.",
-      "consequence": "There is not enough for a page of its own."
+      "missing": "The Creed and the names commemorated in the Bulgarian Catholic books of 1985, 2005 and 2007, and which passages changed. The photographed preparation page attributed to 1985 has the opening prayers in Bulgarian.",
+      "next_source": "Chrysostom from p. 20 and Basil from p. 63 of the Sluzhebnik, then the books of Burgas 2005 and Holy Week 2007.",
+      "consequence": "The preparation page alone cannot establish the language of every prayer in each of the books."
     },
     {
       "id": "eastern-local-2026-12:albanian-byzantine-liturgy-today",
@@ -2707,7 +3142,7 @@
       "tradition_id": "eastern-expansion-2026-11:belarusian-uniate",
       "period": "1970s to today",
       "missing": "The Roman act for Nadson’s translations, the first editions and the relationship of the Minsk book to the reported London issue of 2005.",
-      "next_source": "Compare the title, approval and both Creeds in the London copy at the Skaryna Library with Minsk 2004, pp. 62 and 140.",
+      "next_source": "Compare the title, approval and both Creeds in the London copy at the Skaryna Library with Minsk 2004, pp. 62 and 140. The Skaryna Library’s draft finding aid indexes Nadson correspondence in 24P and miscellaneous documents in Series 1, Subseries 4, box 28P.",
       "consequence": "The Creed is known for both liturgies in Minsk 2004. The generic ecclesiastical blessing cannot identify a Roman act."
     },
     {
@@ -2730,7 +3165,7 @@
       "id": "eastern-local-2026-12:ukrainian-abroad-creed",
       "tradition_id": "byzantine-ruthenian",
       "period": "1968 to today",
-      "missing": "The Creed and anaphora of the Ukrainian Chrysostom books of 1968 and 2024 and the corresponding English leaves of the Toronto printing of 1988.",
+      "missing": "The complete Creed and anaphora in Ukrainian in the 1968 and 2024 Chrysostom books and the English leaves of Toronto 1988. The commission quotes the article on the Son and the two Hosannas in the older usage and in 2024. The quoted passages do not settle the procession clause.",
       "next_source": "Compare Rome 1968 and the full 2024 service book with Toronto 1988, Ukrainian pp. 50–59. Check the English section of ISBN 0-9618683-0-9 against Edmonton 2012, pp. 79–89.",
       "consequence": "Basil 1980 and Chrysostom 1988 both bracket “and the Son” in Ukrainian. Edmonton 2012 names the 1988 translation but leaves the words out in both languages. Its English Creed cannot be assumed to reproduce the earlier printing exactly."
     },
@@ -2738,8 +3173,8 @@
       "id": "eastern-local-2026-12:russian-decree-1908",
       "tradition_id": "eastern-local-round2:russian",
       "period": "1908",
-      "missing": "The decree of May 1908 that bade the Russian Catholics keep their rite without Latin additions. It was met only in later retellings, which differ on the day.",
-      "next_source": "The archive of the Secretariat of State; C. Korolevsky, Metropolite André Szeptyckyj (1964).",
+      "missing": "The decree of May 1908 that bade the Russian Catholics keep their rite without Latin additions. It was met only in later retellings, which differ on the day. The Russian biography gives 22 May for both the appointment and a separate letter.",
+      "next_source": "The Congregation for Extraordinary Ecclesiastical Affairs register of appointments and the Secretary of State’s letter to Metropolitan Andrei, both dated 22 May 1908 in the account on pp. 90–91.",
       "consequence": "It is left out of the page."
     }
   ]

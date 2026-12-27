@@ -168,10 +168,10 @@
       "title": "Missale Coloniense (Cologne, 1494), Bavarian State Library (bsb00032044)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00032044",
       "kind": "primary-book",
-      "inspection": "The Canon with its directions was read on images 366–374.",
-      "checked_on": "2026-12-23",
+      "inspection": "The Canon with its directions was read on images 366–374. Canvases 364, 366, 368–369 compared with the Utrecht Canon. Checked 2026-12-27.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The rest of the book was not read for this page."
+      "limitations": "This comparison covers selected directions in the Canon. It cannot establish how either diocese used the printed rubrics."
     },
     {
       "id": "germany-2026-12:trier-1498-canon-book",
@@ -332,6 +332,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "Selected leaves. The letter dates the bishop’s decision. The imprint information comes from the catalogue."
+    },
+    {
+      "id": "germany-2026-12:malaspina-1581",
+      "title": "Grazer Nuntiatur, vol. 1, no. 104, Malaspina to the visitors, Graz, before 15 July 1581",
+      "url": "https://grazer-nuntiatur.acdh.oeaw.ac.at/L1_00104.html",
+      "kind": "critical-edition",
+      "inspection": "Heading, Nunz. Germ. 100, ff. 266r–268r, paragraphs Primo igitur and Ut eligant, editorial nn. 3–4.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The editors supply the attribution and dating. The notes are secondary evidence for grants, the Bavarian prohibition and the rebuke of Gurk. The directions do not revoke the permission."
     }
   ],
   "stages": [
@@ -610,7 +620,7 @@
       ],
       "witness_ids": [],
       "witness_label": "A letter printed in Concilia Germaniae, vol. VII",
-      "summary": "The pope refuses the cup. The permission of 1564 ended in Bavaria in 1571, in Austria from 1584 and in Hungary in 1604.",
+      "summary": "The pope refuses the cup in his reply to Passau. Later prohibitions and announcements varied by place.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -622,10 +632,15 @@
           "source_id": "germany-2026-12:hartzheim-6",
           "locus": "VI, p. XX (scan leaf 27)",
           "claim": "Says that Pius V and Gregory XIII took the permission back."
+        },
+        {
+          "source_id": "north-danube-2026-12:fazekas-olah-2003",
+          "locus": "p. 151 n. 35",
+          "claim": "Fazekas reports publication of the papal revocation at Passau on 3 October 1600 and in the diocese of Vienna on 4 August 1607."
         }
       ],
-      "limitations": "The acts that ended the permission were read only as Constant reports them.",
-      "reception": "Gregory XIII again took the permission back."
+      "limitations": "The 1568 reply was read in print. Later dates of public announcement come from historical studies. They do not show when the last communicants received the cup.",
+      "reception": "Fazekas puts the publication of the revocation at Passau in 1600 and Vienna in 1607."
     },
     {
       "id": "germany-2026-12:haarlem-1571",
@@ -2144,6 +2159,38 @@
       ],
       "limitations": "The summary does not allocate each provision between the two documents. It gives no permission for the Canon.",
       "reception": "The dates concern Roman confirmation. They do not date first celebration in each diocese."
+    },
+    {
+      "id": "germany-2026-12:grazer-cup-1581",
+      "tradition_id": "germany-2026-12:german-dioceses",
+      "label": "Conditions for giving the cup in the Graz instructions",
+      "date_label": "Before 15 July 1581",
+      "start_year": 1581,
+      "end_year": 1581,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Communion in both kinds where the papal grant applied.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Instructions attributed to Malaspina, Grazer Nuntiatur no. 104",
+      "summary": "Bishops are to choose the priests. The priest should encourage reception under one kind even where a Catholic may ask for both.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "germany-2026-12:malaspina-1581",
+          "locus": "No. 104, Primo igitur, Ut eligant and Ut curati",
+          "claim": "The directions require authorised priests, consideration for communicants receiving either way and exhortation towards one kind in preaching and confession."
+        },
+        {
+          "source_id": "germany-2026-12:malaspina-1581",
+          "locus": "Editorial nn. 3–4",
+          "claim": "The editors date the grant for the Inner Austrian parts of Aquileia to 24 September 1565. They report a Bavarian prohibition in 1571 and a rebuke of the bishop of Gurk on 12 November 1584 for tolerating the cup."
+        }
+      ],
+      "limitations": "The instruction gives conditions. The dates in the editorial notes belong to separate places and documents.",
+      "reception": "The instruction alone cannot establish the frequency of Communion under either form."
     }
   ],
   "transitions": [
@@ -2665,7 +2712,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "The pope refuses the cup. The permission of 1564 ended in Bavaria in 1571, in Austria from 1584 and in Hungary in 1604.",
+      "summary": "The pope refuses the cup in his reply to Passau. Later prohibitions and announcements varied by place.",
       "components": [
         "rubrics"
       ],
@@ -6364,16 +6411,76 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "germany-2026-12:cologne-1494-to-utrecht-delft",
+      "from_stage": "central-orders-2026-12:cologne-1494",
+      "to_stage": "central-europe-round3:stage-utrecht-1495",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Both books name the king in Te igitur. At Hanc igitur Cologne directs joined hands and Utrecht a bow.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The instruction at Hanc igitur directs the priest to keep his hands joined.",
+          "after": "The rubric before Hanc igitur directs the priest to bow at the altar. At Quam oblationem he stands upright again.",
+          "locus_before": "MDZ bsb00032044 canvas 366",
+          "locus_after": "BAV Prop. Fide III.125 canvas 268",
+          "evidence": [
+            {
+              "source_id": "germany-2026-12:cologne-1494-canon-book",
+              "locus": "MDZ bsb00032044 canvas 366",
+              "claim": "The instruction at Hanc igitur directs the priest to keep his hands joined."
+            },
+            {
+              "source_id": "central-europe-round3:source-bav-utrecht1495",
+              "locus": "BAV Prop. Fide III.125 canvas 268",
+              "claim": "The rubric before Hanc igitur directs the priest to bow at the altar. At Quam oblationem he stands upright again."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "germany-2026-12:cologne-1494-canon-book",
+          "locus": "MDZ bsb00032044 canvas 366",
+          "claim": "The instruction at Hanc igitur directs the priest to keep his hands joined."
+        },
+        {
+          "source_id": "central-europe-round3:source-bav-utrecht1495",
+          "locus": "BAV Prop. Fide III.125 canvas 268",
+          "claim": "The rubric before Hanc igitur directs the priest to bow at the altar. At Quam oblationem he stands upright again."
+        },
+        {
+          "source_id": "germany-2026-12:cologne-1494-canon-book",
+          "locus": "Canvases 364 and 369",
+          "claim": "The intercession includes the king and the priest extends his arms at Unde et memores."
+        },
+        {
+          "source_id": "central-europe-round3:source-bav-utrecht1495",
+          "locus": "Canvases 266 and 270",
+          "claim": "The prayer includes the king. The extended arms at Unde et memores form a cross."
+        }
+      ],
+      "limitations": "A comparison of two diocesan books. The year of the Delft print is supplied, and the differences do not prove transmission.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
     {
       "id": "germany-2026-12:gap-lay-cup-end",
       "tradition_id": "germany-2026-12:german-dioceses",
-      "period": "1564–1584",
-      "missing": "The acts that ended the cup for lay people in Bavaria and Austria, and the list of dioceses that used the permission.",
-      "next_source": "The letters of Pius IV, Pius V and Gregory XIII in the edition of the nuncios’ reports from Germany.",
-      "consequence": "The page gives the start of the permission and one refusal of 1568, but no last day for any diocese."
+      "period": "1564–1607",
+      "missing": "Recover the text and territorial reach of each prohibition and identify dioceses and parishes actually giving Communion in both kinds.",
+      "next_source": "Read the Venetian dispatch cited by the editors of no. 104, n. 4, and Theiner, Annales III, p. 532. Check the underlying promulgations at Passau on 3 October 1600 and Vienna on 4 August 1607.",
+      "consequence": "The Graz instructions regulate both forms. The reported Bavarian ban of 1571 and rebuke of Gurk in 1584 do not supply a general Austrian end date. The reported public announcements at Passau and Vienna came later."
     },
     {
       "id": "germany-2026-12:gap-adoption-other-dioceses",
@@ -6387,9 +6494,9 @@
       "id": "germany-2026-12:gap-low-countries-books",
       "tradition_id": "central-europe-round3:utrecht",
       "period": "1450–1853",
-      "missing": "A comparison of the Order of Mass in the Missals of Utrecht with those of Cologne, and the Mass of Catholics in the Dutch Republic.",
-      "next_source": "The Utrecht Missal of 1495 on the page images of the Vatican Library.",
-      "consequence": "The Order of Mass of the Utrecht Missal of 1514 is on the page of the Low Countries. It is not compared with Cologne or with the Missal of 1495, and the Mass of Catholics in the Dutch Republic is still missing."
+      "missing": "Which other parts of the Order of Mass in the Utrecht and Cologne books agree? Which Mass books did Catholics of the Dutch Republic actually use?",
+      "next_source": "Compare the preparatory prayers, the prayers at Communion and the ends of the two Orders. Check Catholic mission statutes and clergy inventories in the Republic.",
+      "consequence": "The Cologne and Delft Canons include the king in Te igitur. Their directions at Hanc igitur differ. The Utrecht Missal of 1514 adds directions for the hands and elevation."
     }
   ]
 }

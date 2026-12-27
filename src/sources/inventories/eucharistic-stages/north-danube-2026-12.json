@@ -113,14 +113,14 @@
       "id": "north-danube-2026-12:nordic-vernacular",
       "label": "Mass in the languages of the Nordic countries",
       "family": "latin",
-      "scope": "The parts of the Roman Mass permitted in Denmark, Finland, Iceland and Norway in 1964 and 1965.",
+      "scope": "The permissions for Denmark, Finland, Iceland and Norway in 1964–1965 and the Oslo directions for 1966.",
       "coverage_note": "The Consilium reports different permissions for sung and read Mass. Sweden has its own chronology."
     },
     {
       "id": "north-danube-2026-12:baltic-vernacular",
       "label": "Mass in Latvian and Estonian",
       "family": "latin",
-      "scope": "Modern Roman Missals in Latvia and a dated programme of Masses in Estonia.",
+      "scope": "Modern Latvian books, an Estonian translator’s account of the 1990 books and a Tallinn programme.",
       "coverage_note": "The Latvian notices date books and decisions. The Tallinn programme records which languages a cathedral offered."
     }
   ],
@@ -564,6 +564,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The author quotes the bishops’ instruction on the arrival of the books. The circulars and the copies distributed to individual churches have not been examined separately."
+    },
+    {
+      "id": "north-danube-2026-12:fazekas-olah-2003",
+      "title": "István Fazekas, Oláh Miklós reformtörekvései az esztergomi egyházmegyében 1553–1568 között (2003)",
+      "url": "https://tti.abtk.hu/images/kiadvanyok/folyoiratok/tsz/tsz2003-1-2/139-153_Fazekas.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 150–151, particularly p. 151 n. 35 on publication at Nagyszombat, Passau and Vienna, and on Mannersdorf.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The author reports local promulgations and controversy. Neither parish totals nor the original documents of revocation are given here."
+    },
+    {
+      "id": "north-danube-2026-12:gran-oslo-1966",
+      "title": "John W. Gran, Om messeliturgien, Oslo, 15 February 1966, transcribed by Oddvar, 4 April 2011",
+      "url": "https://aomoi.net/blogg/2011/04/om-innforingen-av-messen-delvis-pa-norsk-i-februar-1966/",
+      "kind": "primary-act",
+      "inspection": "Opening, Den stille Messe, Dialogmessen, Forbønnene, Høymessen and signature. The editor cites St Olav no. 4, 19 February 1966.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A later transcription of the episcopal letter. The original issue and parish reports still require inspection. The letter distinguishes read, dialogue and sung Mass."
+    },
+    {
+      "id": "north-danube-2026-12:ounapuu-2024",
+      "title": "Rein Õunapuu, Avalik kiri uue eestikeelse rooma-katoliku missa tõlke küsimuses, Meie Kirik, 20 September 2024",
+      "url": "https://www.meiekirik.net/index.php/art/2676-avalik-kiri-uue-eestikeelse-rooma-katoliku-missa-tolke-kuesimuses",
+      "kind": "scholarship",
+      "inspection": "First-person paragraphs beginning Mina sain and See esimene eestikeelne missatõlge, before the move to the new translation.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A retrospective account by the translator. The reported permission is for publication on trial. Neither an original decree nor the altar book was inspected."
     }
   ],
   "stages": [
@@ -1470,10 +1500,15 @@
           "source_id": "north-danube-2026-12:constant-1",
           "locus": "p. 628",
           "claim": "The archbishop of Gran published the grant in Hungary."
+        },
+        {
+          "source_id": "north-danube-2026-12:fazekas-olah-2003",
+          "locus": "p. 151 and n. 35",
+          "claim": "Fazekas dates publication at Nagyszombat to 3 October 1564 and attributes limited results to the conditions and resistance from some clergy. He reports a papal rebuke to Bishop Kutassy of Győr for extending the privilege at Mannersdorf."
         }
       ],
       "limitations": "A leave and advice. How many people in Hungary took the cup is not known from this source.",
-      "reception": "The archbishop made the leave known in Hungary, says Constant."
+      "reception": "Fazekas dates the announcement at Nagyszombat to 3 October. A later extension at Mannersdorf provoked criticism, but the number of communicants is unknown."
     },
     {
       "id": "north-danube-2026-12:cup-1604",
@@ -2755,6 +2790,69 @@
       ],
       "limitations": "The book is known here through a description.",
       "reception": "No date of first parish use is given."
+    },
+    {
+      "id": "north-danube-2026-12:norway-1966",
+      "tradition_id": "north-danube-2026-12:nordic-vernacular",
+      "label": "Oslo announces a new Norwegian text for dialogue Mass",
+      "date_label": "27 February 1966",
+      "start_year": 1966,
+      "end_year": 1966,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The rules announced in Bishop Gran’s letter of 15 February.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Gran’s letter in a later transcription",
+      "summary": "Gran sets the first Sunday of Lent for the obligatory Norwegian version at dialogue Mass. The Canon remains Latin.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "north-danube-2026-12:gran-oslo-1966",
+          "locus": "Dialogmessen and Den stille Messe",
+          "claim": "The translation was already in print through St Olav. Spoken parts normally use Norwegian, silent prayers and the Canon remain Latin. A private low Mass with one or few present may remain in Latin."
+        },
+        {
+          "source_id": "north-danube-2026-12:gran-oslo-1966",
+          "locus": "Forbønnene and Høymessen",
+          "claim": "The prayer of the faithful becomes obligatory at Sunday and holy day Masses with a congregation. Sung Mass is treated separately."
+        }
+      ],
+      "limitations": "A stated effective date does not demonstrate performance in every parish.",
+      "reception": "This is an implementation instruction attested in Oslo. The letter calls the translation official for the country."
+    },
+    {
+      "id": "north-danube-2026-12:estonian-1990",
+      "tradition_id": "north-danube-2026-12:baltic-vernacular",
+      "label": "An Estonian altar book and a booklet for the congregation",
+      "date_label": "1990",
+      "start_year": 1990,
+      "end_year": 1990,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Partial translation described by its priest-translator.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Rein Õunapuu’s account of the first translation",
+      "summary": "Õunapuu says the Finnish Church printed an altar book and a smaller Order of Mass. His translation covered the Ordinary, four Eucharistic Prayers and a year of Sunday proper prayers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "north-danube-2026-12:ounapuu-2024",
+          "locus": "Mina sain and the paragraph dating the translation to 1990",
+          "claim": "The translator names Jüri Pärn as his consultant and describes the scope of the work. He reports that Bishop Paul Verschuren of Helsinki granted an imprimatur ad experimentum and that regular Latin Mass continued."
+        }
+      ],
+      "limitations": "The report concerns a partial translation. The imprimatur is not evidence for a universal decree of vernacular use.",
+      "reception": "The book made participation in Estonian possible. The writer does not date a first celebration here."
     }
   ],
   "transitions": [
@@ -5657,6 +5755,56 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "north-danube-2026-12:norway-1964-to-1966",
+      "from_stage": "north-danube-2026-12:norway-1964",
+      "to_stage": "north-danube-2026-12:norway-1966",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The reported permissions are followed by an instruction on the language of dialogue Mass.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The notice permits Norwegian for readings, the Lord’s Prayer and Communion formulas, and provides for further local permissions.",
+          "after": "The printed translation for dialogue Mass becomes obligatory on 27 February 1966. As a rule, audible prayers are in Norwegian and silent ones in Latin. The whole Canon remains Latin.",
+          "locus_before": "p. 30, Norvegia I–IV",
+          "locus_after": "Dialogmessen and Den stille Messe, letter dated 15 February 1966",
+          "evidence": [
+            {
+              "source_id": "north-danube-2026-12:notitiae-1965-summary",
+              "locus": "p. 30, Norvegia I–IV",
+              "claim": "The notice permits Norwegian for readings, the Lord’s Prayer and Communion formulas, and provides for further local permissions."
+            },
+            {
+              "source_id": "north-danube-2026-12:gran-oslo-1966",
+              "locus": "Dialogmessen and Den stille Messe, letter dated 15 February 1966",
+              "claim": "The printed translation for dialogue Mass becomes obligatory on 27 February 1966. As a rule, audible prayers are in Norwegian and silent ones in Latin. The whole Canon remains Latin."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "north-danube-2026-12:notitiae-1965-summary",
+          "locus": "p. 30, Norvegia I–IV",
+          "claim": "The notice permits Norwegian for readings, the Lord’s Prayer and Communion formulas, and provides for further local permissions."
+        },
+        {
+          "source_id": "north-danube-2026-12:gran-oslo-1966",
+          "locus": "Dialogmessen and Den stille Messe, letter dated 15 February 1966",
+          "claim": "The printed translation for dialogue Mass becomes obligatory on 27 February 1966. As a rule, audible prayers are in Norwegian and silent ones in Latin. The whole Canon remains Latin."
+        }
+      ],
+      "limitations": "The letter does not establish what intermediate approvals may have been given. Actual dates of first parish use remain unknown.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -5664,33 +5812,33 @@
       "id": "north-danube-2026-12:gap-roskilde-schleswig",
       "tradition_id": "north-danube-2026-12:denmark",
       "period": "before 1536",
-      "missing": "The Order of Mass in the surviving books of Roskilde, Schleswig, Odense, Aarhus, Linköping and Skara, with a comparison of Mass and Office sources where both survive.",
-      "next_source": "Copenhagen’s Roskilde fragments and Canon of 1522, the Odense fragments of 1483 and 1501, and the manuscript A 97 for Linköping. Check the Kiel holdings for Schleswig.",
-      "consequence": "One Lenten leaf of the Roskilde print of about 1484 has been read. It does not supply the whole Ordinary. The Aarhus leaves predate the breviary of 1519."
+      "missing": "How do the surviving parts of the Ordinary in Roskilde compare with the books of Schleswig, Odense, Aarhus, Linköping and Skara, and with Office witnesses where these survive?",
+      "next_source": "Start with Copenhagen LN 178a 2° copy 1, PDF pp. 48–49, then Schleswig Hielmst. 41 2° and Roskilde Hielmst. 525 4°. Compare the Aarhus pieces separately.",
+      "consequence": "The Roskilde pieces include prefaces and two forms of the Gloria. The Aarhus photographs show notated petitions and a Mass reading. A complete sequence of prayers for the six churches has yet to be assembled."
     },
     {
       "id": "north-danube-2026-12:gap-nordic-1965",
       "tradition_id": "north-danube-2026-12:nordic-vernacular",
       "period": "1600 to 1969",
-      "missing": "Which books did the earlier Catholic missions use, and when did parishes begin to celebrate under the permissions of 1964 and 1965?",
-      "next_source": "Mission inventories and diocesan circulars from Copenhagen, Oslo, Helsinki and Reykjavík. Compare first local notices with Consilium protocols 1672/64, 2281/64, 524/65 and 1578/65.",
-      "consequence": "The Roman permissions for four countries are dated. They do not establish the first local celebrations."
+      "missing": "Which books did the earlier missions use, and when did parishes first act on the Nordic permissions and the later Oslo directions?",
+      "next_source": "Compare St Olav no. 4 of 19 February 1966 with Oslo parish reports for 27 February. Identify the printed St Olav edition, then check implementation in the other Nordic jurisdictions.",
+      "consequence": "Gran’s letter sets a date and names a publisher for Norway. It distinguishes dialogue Mass from a private low Mass and the sung service. Actual first use remains open."
     },
     {
       "id": "north-danube-2026-12:gap-latvia",
       "tradition_id": "north-danube-2026-12:baltic-vernacular",
       "period": "after 1428",
-      "missing": "Identify earlier permissions for Latvian and Estonian, the first altar books and dated celebrations before the editions and programmes now recorded.",
-      "next_source": "The preliminary decrees of the 1987 Latvian Missal, Tallinn diocesan circulars and the early Estonian altar texts.",
-      "consequence": "The Latvian notices identify two printed editions. The Tallinn programme supplies a local attestation without the date of first use."
+      "missing": "Verify the Estonian books and the authority for their use, identify earlier Latvian permissions and books, and date actual celebrations in both languages.",
+      "next_source": "Find the altar book and Ordo Missae printed in Finland in 1990 and the imprimatur attributed to Paul Verschuren. Check pre-1987 Latvian material separately and contemporary parish notices in both countries.",
+      "consequence": "The translator dates completion of the Estonian translation to 1990 and describes a printed altar book and people’s booklet. That retrospective report does not provide the first celebration date."
     },
     {
       "id": "north-danube-2026-12:gap-hungary-1564-1604",
       "tradition_id": "north-danube-2026-12:hungary",
       "period": "1564 to 1604",
-      "missing": "How far the cup was used in Hungary between the leave and the ban was not found.",
-      "next_source": "Constant, volume II, and the visitation books of the archdiocese of Esztergom",
-      "consequence": "The rows tell the rules and not the use."
+      "missing": "At which altars did people receive from the cup and how frequently after the announcement at Nagyszombat?",
+      "next_source": "Trace the dispute about Mannersdorf in Tomek II, pp. 328–329 and 512–513 and Galla, p. 18, cited by Fazekas p. 151 n. 35. Check visitation and Jesuit reports against the conditions of 1564.",
+      "consequence": "Fazekas dates local publication to 3 October 1564 and identifies an extension at Mannersdorf. These are decisions about the cup rather than a count of those who received it."
     },
     {
       "id": "north-danube-2026-12:gap-hungary-1967-1970",

@@ -482,6 +482,26 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The record treats the earlier account of Novatian’s career. The Communion passage comes from Eusebius directly."
+    },
+    {
+      "id": "roman-origins:ward-vernacular-2011",
+      "title": "Anthony Ward, The Western Experience of the Vernacular before the Second Vatican Council, Notitiae 47 (2011)",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-47-%282011%29/Notitiae-541-542-2011.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed p. 549 and note 3, PDF 103.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A proposed period, not a dated act. The article distinguishes the general language of the church from that of the Eucharistic Prayer."
+    },
+    {
+      "id": "roman-origins:innocent-deusto",
+      "title": "Innocent III, De sacro altaris mysterio, Universidad de Deusto, 991006577889803351",
+      "url": "https://loyola.biblioteca.deusto.es/server/api/core/bitstreams/56e8751b-9190-4f8e-8a54-a677bc799a92/content",
+      "kind": "primary-book",
+      "inspection": "Deusto scan, PDF openings 18–19, 53–55 and 136, prologue, book II chapters 19–22 and book V chapter 16.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A later printing of a commentary that predates the pontificate. It is not a freestanding Roman court missal."
     }
   ],
   "stages": [
@@ -675,6 +695,11 @@
           "source_id": "roman-origins:srawley-1913",
           "locus": "p. 176",
           "claim": "Victorinus taught at Rome, but his words do not tell us whether the prayer was used “at Rome or elsewhere”."
+        },
+        {
+          "source_id": "roman-origins:ward-vernacular-2011",
+          "locus": "p. 549 and n. 3",
+          "claim": "Ward places the likely shift of the Eucharistic Prayer at Rome in 360–382 or by the pontificate of Damasus, allowing for continuing bilingualism."
         }
       ],
       "limitations": "The place where the prayer was used is not named. The dates are those given by the two scholars, rounded.",
@@ -1705,7 +1730,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Innocent III, On the Holy Mystery of the Altar",
-      "summary": "He describes the custom of the Roman court as it is now, and says that it was once different.",
+      "summary": "He describes the custom of the Roman court as it is now, and says that it was once different. His account gives the nine invocations of the Kyrie, divides the Gloria between pontiff and choir, and describes the break in silence at Nobis quoque.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1717,6 +1742,26 @@
           "source_id": "roman-origins:gesta-pl214",
           "locus": "cols. xvii–xviii",
           "claim": "He wrote the book “ante pontificatum”; he had been made a cardinal by Clement III."
+        },
+        {
+          "source_id": "roman-origins:innocent-deusto",
+          "locus": "PDF 19, f. 2r, end of prologue",
+          "claim": "The author distinguishes the present custom of the Apostolic See from earlier practice."
+        },
+        {
+          "source_id": "roman-origins:innocent-deusto",
+          "locus": "PDF 53–54, II.19–20",
+          "claim": "The choir sings Kyrie three times, Christe three times and Kyrie three times. The pontiff begins Gloria and the choir continues it."
+        },
+        {
+          "source_id": "roman-origins:innocent-deusto",
+          "locus": "PDF 55, II.22",
+          "claim": "The pontiff goes to the seat and says the collect standing. A contrasting custom of other bishops at the right of the altar is also described."
+        },
+        {
+          "source_id": "roman-origins:innocent-deusto",
+          "locus": "PDF 136, V.16, left page",
+          "claim": "At Nobis quoque peccatoribus the priest interrupts the silence, making his voice more distinct and striking his breast. The choir answers Amen after the concluding Per omnia. The priest says the Lord’s Prayer aloud."
         }
       ],
       "limitations": "The lower limit is the start of Clement III’s years as pope, which was not checked in a source opened here.",
@@ -4995,8 +5040,8 @@
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "350–390",
       "missing": "A dated act on the change from Greek to Latin.",
-      "next_source": "Klauser’s article of 1946 and the later studies of Christine Mohrmann and Maura Lafferty.",
-      "consequence": "The timeline can only show the last Greek and the first Latin quotation."
+      "next_source": "Klauser’s article of 1946 and the later studies of Christine Mohrmann and Maura Lafferty. Ward, Notitiae 47 (2011), p. 549 n. 3, provides the precise reference for Klauser. Test the proposed period 360–382 against direct testimony to the Eucharistic Prayer.",
+      "consequence": "The quotations and the historical estimate give a period for comparison. They do not date a formal decision."
     },
     {
       "id": "roman-origins:gap-gelasius-mass",
@@ -5011,7 +5056,7 @@
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "750–1100",
       "missing": "The distribution of the directions about silence, private prayers and the breaking of bread across copies of the later Roman orders.",
-      "next_source": "Compare the corresponding recensions and manuscript variants in Andrieu with Mabillon II § 10 and III §§ 15–16, PL 78, cols. 973–974 and 981–982.",
+      "next_source": "Use Andrieu I, pp. 5–6, nos. V and VI, for Mabillon II and III. Check Bamberg Lit. 54 and Cambridge Corpus Christi College 265 for V. The four entries under VI reproduce Cassander’s edition and cannot count as four independent early readings. Then compare silence, private prayer and fraction.",
       "consequence": "The printed text of II explicitly distinguishes the silent opening from the louder Nobis quoque. III gives directions for the fraction. Neither establishes when the practices began."
     },
     {
@@ -5019,7 +5064,7 @@
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "1198–1243",
       "missing": "The words of the papal court’s order of Mass before 1227 and of Haymo’s “Indutus planeta”.",
-      "next_source": "Van Dijk’s editions of 1963 and 1975.",
+      "next_source": "Van Dijk’s editions of 1963 and 1975. Compare Gloria, the collect and Nobis quoque with Innocent III, De sacro altaris mysterio, II.19–22 and V.16. Distinguish the pre-pontifical commentary from any surviving text of the ordinal.",
       "consequence": "The step from the papal court to the friars’ missal cannot yet be shown prayer by prayer."
     },
     {

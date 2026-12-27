@@ -199,10 +199,10 @@
       "title": "V. Boháč, study of the Slovak Greek Catholic service books, Theologos 2014/2, pp. 118–130",
       "url": "https://www.unipo.sk/public/files/GTF/2014/Theologos/Theologos2014_2.pdf",
       "kind": "scholarship",
-      "inspection": "The whole article read in the PDF text layer.",
-      "checked_on": "2026-12-23",
+      "inspection": "The whole article read in the PDF text layer. Checked pp. 118–119 and 123 again against the 1976 edition.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The 1976, 1986 and 1998 books were not seen; the 1986 readings are quoted from this article."
+      "limitations": "The 1986 readings are quoted from this article. The 1976 book has since been checked independently. The 1986 and 1998 books remain to be inspected."
     },
     {
       "id": "byzantine-collations-2026-12:openlibrary-ukrainian-1988",
@@ -323,6 +323,56 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "These are monochrome images of openings. The date in a note at the front of the volume cannot date either the writing of the Creed or its correction."
+    },
+    {
+      "id": "byzantine-collations-2026-12:prague-exarchate-publications",
+      "title": "Apoštolský exarchát, Publikační činnost Apoštolského exarchátu",
+      "url": "https://www.exarchat.cz/publikace-ae/",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the list of contributions in the 2006 anniversary volume.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The catalogue identifies an article on the translation. The book and its relation to the approval still require inspection."
+    },
+    {
+      "id": "byzantine-collations-2026-12:sinai-x239",
+      "title": "Pinakes, Sinai NE gr. Χ 239, Diktyon 61429",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/61429/",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the shelfmark and manuscript identifier.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "No local place of origin established."
+    },
+    {
+      "id": "byzantine-collations-2026-12:sinai-syr-x11n",
+      "title": "Pinakes, Sinai NE syr. Χ 11 N, Diktyon 60747",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/60747/",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the separate identifier of the Syriac quire.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The connection between the shelfmarks comes from Galadza."
+    },
+    {
+      "id": "byzantine-collations-2026-12:galadza-multilingualism",
+      "title": "Daniel Galadza, Liturgical Multilingualism in and Around Jerusalem",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112253113-021/pdf",
+      "kind": "scholarship",
+      "inspection": "Read the publisher’s online PDF, pp. 323–324, especially nn. 76–77 and the caption of figure 2.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The author describes a manuscript of unknown provenance. The assignment and date of the separately catalogued anaphora require comparison with the manuscripts."
+    },
+    {
+      "id": "byzantine-collations-2026-12:galadza-neroth-abstract",
+      "title": "Daniel Galadza and Alex C. J. Neroth van Vogelpoel, Multilingualism in the Divine Liturgy of St. John Chrysostom Among the Melkites, ARAM 31 (2019), published abstract",
+      "url": "https://araborthodoxy.blogspot.com/2020/08/galadza-and-van-vogelpoel.html",
+      "kind": "scholarship",
+      "inspection": "Read the abstract reproduced in Notes on Arab Orthodoxy.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The summary does not identify the church for which the book was written."
     }
   ],
   "stages": [
@@ -809,7 +859,7 @@
       "evidence": [
         {
           "source_id": "byzantine-collations-2026-12:bohac-2014-read",
-          "locus": "pp. 118–123, quoting the 1986 book, p. 36, for the anaphora",
+          "locus": "pp. 118–123, especially the discussion of the anaphora on p. 123",
           "claim": "Gives the approval number and date, quotes the altered readings and reports the prohibition by the Holy See."
         }
       ],
@@ -1109,6 +1159,50 @@
       ],
       "limitations": "The book postdates Melfi and the fourteenth-century orders about the Canon. The date of the addition to the Creed relative to 1595 is unknown. The prayer at the epiclesis shows no cancellation on the image.",
       "reception": "The two passages document different treatments within this copy. No act can be identified as the cause of either reading."
+    },
+    {
+      "id": "byzantine-collations-2026-12:melkite-sinai-x239",
+      "tradition_id": "eastern-local-round2:melkite",
+      "label": "A Greek and Syriac Melkite Liturgy at Sinai",
+      "date_label": "About the thirteenth century, according to Galadza",
+      "start_year": 1201,
+      "end_year": 1300,
+      "date_kind": "attestation",
+      "status": "provisional",
+      "scope": "A medieval comparison for the later Melkite books, with uncertain place of origin.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Sinai NE gr. Χ 239 and the anaphora identified by Galadza as Sinai NE syr. Χ 11 N",
+      "summary": "Galadza describes a single column alternating languages in the order of the service. Most quiet prayers are in Syriac. Litanies and audible conclusions are generally in Greek. He identifies the anaphora under a separate shelfmark.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:sinai-x239",
+          "locus": "Diktyon 61429",
+          "claim": "The Greek catalogue number is Χ 239."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:sinai-syr-x11n",
+          "locus": "Diktyon 60747",
+          "claim": "The second shelfmark is NE syr. Χ 11 N."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:galadza-neroth-abstract",
+          "locus": "Abstract, Sinai Gr. N.E. X 239",
+          "claim": "The authors situate the bilingual Chrysostom booklet in Melkite practice and note Arabic annotations and a rite of hot water at Communion."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:galadza-multilingualism",
+          "locus": "pp. 323–324, nn. 76–77 and fig. 2, ff. 4v–5r",
+          "claim": "The prayers of the antiphons and small litanies illustrate the division of languages. Galadza associates the missing anaphora with the Syriac quire and cites earlier datings which differ."
+        }
+      ],
+      "limitations": "Galadza dates the booklet approximately to the thirteenth century. The catalogue cited for the separate anaphora places it around the tenth century. Neither the date nor the original location is settled.",
+      "reception": "Medieval Melkite comparison. Use at Antioch or inheritance by the Catholics of 1724 has not been demonstrated."
     }
   ],
   "transitions": [
@@ -1618,7 +1712,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "Between the two Pochaiv books the wording of the anaphora changes. The memorial moves from the genitive to the accusative, the epiclesis asks God to “send down” the Spirit, and the choir's answer before the anaphora becomes the long Trinitarian one.",
+      "summary": "Between the two Pochaiv books the wording of the anaphora changes. The memorial moves from the genitive to the accusative, the epiclesis asks God to “send down” the Spirit, and the choir's answer before the anaphora becomes the long Trinitarian one. The 1755 book still has the earlier forms in the memorial, invocation and response at the thanksgiving.",
       "components": [
         "ordinary",
         "anaphoras",
@@ -1736,9 +1830,14 @@
           "source_id": "byzantine-stages:raes-ocp1942",
           "locus": "Printed pp. 105–106 and 114",
           "claim": "Describes the 1778 turn in the rubrics and says the second Cherubic hymn it prints was made in Patriarch Nikon's reform at Moscow. He does not mention the wording of the anaphora."
+        },
+        {
+          "source_id": "byzantine-stages:pochaiv1755-book",
+          "locus": "PDF 29–31, printed pp. 21–22 and 25",
+          "claim": "The Creed has the Filioque. The choir replies “Достойно и право есть”. The memorial names the cross and tomb in the genitive. The prayer for the Spirit has “посли” and the blessing includes “я” after “Преложивъ”."
         }
       ],
-      "limitations": "Selected leaves, one reader. Pochaiv 1735, 1744 and 1755 were not read, so the change may be older than 1778. It did not reach every press: Lviv 1842 still prints the older wording. That the new readings come from the corrected Moscow or Kyiv books is likely but was not tested.",
+      "limitations": "Selected leaves, one reader. The Pochaiv books of 1735 and 1744 remain unchecked. The 1755 scan skips printed pp. 23–24, leaving part of the institution unexamined. The short response and the earlier readings of the memorial and invocation survive in 1755. The first appearance of the later readings and any debt to Moscow or Kyiv remain uncertain. Lviv still prints the older wording in 1842.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -2402,20 +2501,166 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "The 1986 book revises and restyles the Slovak text of its predecessor of 1976 and adds the liturgies of Basil and of the Presanctified.",
+      "summary": "Basil already appears in the 1976 book. Boháč identifies the 1986 edition as the first with all three liturgies. His quotations also show changes to the words over the bread and cup and the invocation of the Spirit in Chrysostom.",
       "components": [
         "ordinary",
         "anaphoras"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "After the invitation to stand, the Creed includes the procession from the Father and the Son. No restriction to Sundays or feasts appears here.",
+          "after": "Boháč reports a rubric limiting the Creed to Sundays and holy days of obligation. It retains the Filioque.",
+          "locus_before": "pp. 27–28",
+          "locus_after": "p. 123",
+          "evidence": [
+            {
+              "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+              "locus": "pp. 27–28",
+              "claim": "After the invitation to stand, the Creed includes the procession from the Father and the Son. No restriction to Sundays or feasts appears here."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+              "locus": "p. 123",
+              "claim": "Boháč reports a rubric limiting the Creed to Sundays and holy days of obligation. It retains the Filioque."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Over the bread the priest speaks of the body broken for the hearers.",
+          "after": "Boháč quotes the body offered for the hearers.",
+          "locus_before": "p. 29, first institution formula",
+          "locus_after": "p. 123, paragraph on the anaphora",
+          "evidence": [
+            {
+              "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+              "locus": "p. 29, first institution formula",
+              "claim": "Over the bread the priest speaks of the body broken for the hearers."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+              "locus": "p. 123, paragraph on the anaphora",
+              "claim": "Boháč quotes the body offered for the hearers."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Over the cup the priest speaks of blood poured out for the hearers and for many.",
+          "after": "Boháč gives the last group as all.",
+          "locus_before": "p. 29, second institution formula",
+          "locus_after": "p. 123, paragraph on the anaphora",
+          "evidence": [
+            {
+              "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+              "locus": "p. 29, second institution formula",
+              "claim": "Over the cup the priest speaks of blood poured out for the hearers and for many."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+              "locus": "p. 123, paragraph on the anaphora",
+              "claim": "Boháč gives the last group as all."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The priest asks God to send the Spirit upon the people and the gifts. He blesses the bread and cup and asks for their transformation.",
+          "after": "The passage quoted by Boháč recalls the sending of the Spirit and the transformation of the gifts as past acts.",
+          "locus_before": "p. 30, after the people’s acclamation",
+          "locus_after": "p. 123, paragraph on the anaphora",
+          "evidence": [
+            {
+              "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+              "locus": "p. 30, after the people’s acclamation",
+              "claim": "The priest asks God to send the Spirit upon the people and the gifts. He blesses the bread and cup and asks for their transformation."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+              "locus": "p. 123, paragraph on the anaphora",
+              "claim": "The passage quoted by Boháč recalls the sending of the Spirit and the transformation of the gifts as past acts."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Before the Lord’s Prayer a litany includes petitions for a peaceful day, a guardian angel, a life of repentance and a Christian death.",
+          "after": "Boháč reports the omission of the litany. The rubric says that the petitions were already being left out.",
+          "locus_before": "pp. 32–33",
+          "locus_after": "p. 123",
+          "evidence": [
+            {
+              "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+              "locus": "pp. 32–33",
+              "claim": "Before the Lord’s Prayer a litany includes petitions for a peaceful day, a guardian angel, a life of repentance and a Christian death."
+            },
+            {
+              "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+              "locus": "p. 123",
+              "claim": "Boháč reports the omission of the litany. The rubric says that the petitions were already being left out."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "byzantine-collations-2026-12:bohac-2014-read",
           "locus": "p. 118",
           "claim": "Says the text is a revised and restyled form of the previous Liturgikon and that this was the first Slovak Liturgikon with all three liturgies."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+          "locus": "pp. 27–28",
+          "claim": "After the invitation to stand, the Creed includes the procession from the Father and the Son. No restriction to Sundays or feasts appears here."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+          "locus": "p. 123",
+          "claim": "Boháč reports a rubric limiting the Creed to Sundays and holy days of obligation. It retains the Filioque."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+          "locus": "p. 29, first institution formula",
+          "claim": "Over the bread the priest speaks of the body broken for the hearers."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+          "locus": "p. 123, paragraph on the anaphora",
+          "claim": "Boháč quotes the body offered for the hearers."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+          "locus": "p. 29, second institution formula",
+          "claim": "Over the cup the priest speaks of blood poured out for the hearers and for many."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+          "locus": "p. 123, paragraph on the anaphora",
+          "claim": "Boháč gives the last group as all."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+          "locus": "p. 30, after the people’s acclamation",
+          "claim": "The priest asks God to send the Spirit upon the people and the gifts. He blesses the bread and cup and asks for their transformation."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+          "locus": "p. 123, paragraph on the anaphora",
+          "claim": "The passage quoted by Boháč recalls the sending of the Spirit and the transformation of the gifts as past acts."
+        },
+        {
+          "source_id": "byzantine-depth-2026-12:slovak-liturgikon-1976",
+          "locus": "pp. 32–33",
+          "claim": "Before the Lord’s Prayer a litany includes petitions for a peaceful day, a guardian angel, a life of repentance and a Christian death."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:bohac-2014-read",
+          "locus": "p. 123",
+          "claim": "Boháč reports the omission of the litany. The rubric says that the petitions were already being left out."
         }
       ],
-      "limitations": "Boháč does not say which of the altered readings of 1986 were already in the book of 1976.",
+      "limitations": "The 1976 prayers have been checked in the book. The later readings depend on Boháč’s account and quotations. The change in the printed litany does not date its disappearance in practice.",
       "comparison_ids": [],
       "historical_parentage": "established"
     },
@@ -2436,7 +2681,7 @@
           "component": "anaphoras",
           "before": "Bread: “sa obetuje za vás”, where the Slavonic has the bread broken for you; chalice: “za všetkých”, where the Slavonic has for many. The epiclesis is in the past tense: “keď si zoslal … a premenil”.",
           "after": "An exact translation of the 1940 Slavonic text. The article does not quote the new wording.",
-          "locus_before": "1986 book, p. 36, quoted by Boháč, p. 123",
+          "locus_before": "Boháč, p. 123, paragraph on the anaphora",
           "locus_after": "Decree of 14 September 1997, described by Boháč, p. 128",
           "evidence": [
             {
@@ -2695,7 +2940,7 @@
       "tradition_id": "byzantine-ruthenian",
       "period": "1891–1905",
       "missing": "The acts of the Lviv synod of 1891, title V, which ordered the changes of the 1905 book.",
-      "next_source": "Check title V in the Roman printing. The record at https://books.google.com/books?id=-s3DoQEACAAJ dates the 247-page Acta et decreta to 1895. Check the imprint against references to 1896.",
+      "next_source": "Check the Latin acts, p. 78, against O svjatoj liturhii, pp. 3 and 24 in the 1896 Lviv Postanovy, as cited by Glevaňák, p. 119 nn. 56–58. Verify the Roman title leaf and compare the direction on the Third Hour troparion with 1905.",
       "consequence": "The claim about the 1905 revision rests on Raes. The date of the Roman printing needs verification on the title page."
     },
     {
@@ -2719,8 +2964,8 @@
       "tradition_id": "byzantine-collations-2026-12:mukachevo-uzhhorod",
       "period": "Union era to 20th century",
       "missing": "The altar books actually used in the Greek Catholic parishes of Mukachevo, especially those in use at the visitation reported in July 1748.",
-      "next_source": "Compare the parish inventories and visitation returns with the sixteenth-century manuscript described in byzantine-small-2026-12:mukachevo-euchologion-16c and the findings in byzantine-small-2026-12:mukachevo-visit-1748.",
-      "consequence": "The older manuscript records a form of the Liturgy. The visitor reports hot water in the chalice and Communion of infants in the eighteenth century. Neither identifies the books from which those priests celebrated."
+      "next_source": "Look for parish copies of the Lviv book identified at p. 119 n. 57 of Glevaňák and compare earlier inventories with the original visitation returns from 1748.",
+      "consequence": "A later Lviv book is reported for the eparchy. The visitor’s evidence for hot water in the chalice and Communion of infants still does not identify an altar book in 1748."
     },
     {
       "id": "byzantine-collations-2026-12:pittsburgh-parma-passaic-texts",
@@ -2734,9 +2979,9 @@
       "id": "byzantine-collations-2026-12:slovak-1976-1986-texts",
       "tradition_id": "byzantine-depth-2026-12:slovak-presov",
       "period": "1976–1998",
-      "missing": "Page images of the books of 1976, 1986 and 1998, and the act by which the Holy See forbade the 1986 text.",
-      "next_source": "The Slovak National Library; the eparchial archive in Prešov.",
-      "consequence": "The strongest twentieth-century change to a Byzantine Catholic anaphora is known only by quotation."
+      "missing": "Direct inspection of the 1986 and 1998 Slovak books and the act by which the Holy See forbade the 1986 text.",
+      "next_source": "Check the 1986 book against the quotations on p. 123 of Boháč. Locate the prohibition in the Prešov archive and compare the 1998 book with the 1976 texts.",
+      "consequence": "The altered anaphora of 1986 is known by quotation. Its differences from the 1976 edition can be identified."
     },
     {
       "id": "byzantine-collations-2026-12:russian-after-2018",
@@ -2751,7 +2996,7 @@
       "tradition_id": "byzantine-collations-2026-12:czech-language",
       "period": "before 2006 and after",
       "missing": "The earlier Czech text and the updated book approved in 2006.",
-      "next_source": "The Apostolic Exarchate in the Czech Republic; the Czech National Library.",
+      "next_source": "Read “Český překlad liturgie svatého Jana Zlatoústého” in 10 let Apoštolského exarchátu (2006), ISBN 80-239-8531-0. Check the editions it names against the file of the approved translation.",
       "consequence": "Only an approval is recorded."
     },
     {
@@ -2767,16 +3012,16 @@
       "tradition_id": "eastern-local-round2:melkite",
       "period": "Before 1612",
       "missing": "Any Eucharistic book of the Antiochene Melkites, in Greek, Syriac or Arabic, before the revision of Meletios Karmé.",
-      "next_source": "Catalogues of the Sinai, Vatican, Berlin and Balamand collections for Melkite Syriac and Arabic liturgy manuscripts.",
-      "consequence": "The Melkite line starts in mid-course; what the Catholics of 1724 inherited is known only from 1612 onward."
+      "next_source": "Compare Sinai NE gr. Χ 239 and NE syr. Χ 11 N directly with Vatican Borg. syr. 13. Check ownership notes and local commemorations for a connection to the patriarchate of Antioch before 1612.",
+      "consequence": "An earlier Melkite book survives. Galadza gives no secure place of origin, so its relation to the Antiochene revision and to Catholic use in 1724 remains open."
     },
     {
       "id": "byzantine-collations-2026-12:slovak-1818-1968",
       "tradition_id": "byzantine-depth-2026-12:slovak-presov",
       "period": "1818–1968",
       "missing": "The Slavonic books used in the eparchy of Prešov between its erection and the first Slovak altar book of 1976. Two Slovak books for the people came out earlier, in 1933 and 1942.",
-      "next_source": "Parish inventories and the eparchial archive in Prešov; the bibliography of Boháč, Theologos 2014/2.",
-      "consequence": "No altar book is recorded between the erection of 1818 and the book of 1976. The erection must not be read as the start of a new text."
+      "next_source": "Compare the GBA Prešov Prezidiálne spisy, inventory 77, signature 38, 1942, leaves 14–16, and Hopko’s 1966 typescript with the Lviv and Roman books. Check earlier parish inventories back to 1818.",
+      "consequence": "There is evidence of the Lviv book and episcopal efforts to introduce Roman directions. The editions in individual parishes and the course of adoption remain uncertain."
     },
     {
       "id": "byzantine-collations-2026-12:pittsburgh-before-1964",
@@ -2791,7 +3036,7 @@
       "tradition_id": "eastern-expansion-2026-11:georgian-byzantine",
       "period": "Before 1861",
       "missing": "A Georgian Byzantine Eucharistic book linked to a named Catholic community before 1861.",
-      "next_source": "Check the account in byzantine-small-2026-12:georgian-catholics-before-1848 against Tamarati and the descriptions of Georgian liturgical manuscripts at Sinai, Athos and Tbilisi.",
+      "next_source": "Check the 1875 permission and Feriköy inventories for older Georgian books brought from the Caucasus. Require evidence of both Byzantine content and Catholic ownership before 1861.",
       "consequence": "There is a report of Byzantine worship in Georgian before 1848. It does not name a book or say where those Catholics worshipped."
     },
     {

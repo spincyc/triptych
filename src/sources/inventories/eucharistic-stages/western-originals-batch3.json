@@ -8,15 +8,15 @@
       "id": "beauvais-diocesan-missal",
       "label": "Beauvais diocesan missal",
       "family": "latin",
-      "scope": "The 1756 Paris and Beauvais Fratres Desaint Missale Bellovacense, as offered by Numelyo from Lyon SJ L 013/12.",
-      "coverage_note": "One printing and the bishop's mandate for it were read. A later bibliography of Noyon says that the Roman liturgy replaced 'the old Noyon liturgy' at Pentecost 1857, but not whether this touched the Beauvais books. The earlier versions, the end of the Beauvais books, how far they were really used and the complete liturgical text are not known."
+      "scope": "The 1756 Paris and Beauvais Fratres Desaint Missale Bellovacense, as offered by Numelyo from Lyon SJ L 013/12. The order to use the Roman liturgy throughout the diocese is reported in 1856 for Pentecost 1857.",
+      "coverage_note": "One printing and its mandate were read. Bergier describes the later order for the whole diocese and some customs retained. The earlier versions, the last Beauvais printing used in particular churches and the complete liturgical text are still unknown."
     },
     {
       "id": "historic-toul-use",
       "label": "Missals of Toul",
       "family": "latin",
-      "scope": "A Toul missal of 1750: its title, the bishop's mandate for it, and certain places in the Order of Mass and the Canon.",
-      "coverage_note": "One publication is attested. The complete text, a comparison with the book before it and its actual use have still to be studied."
+      "scope": "A Toul missal of 1750: its title, the bishop's mandate for it, and certain places in the Order of Mass and the Canon. Bergier reports the later use of the Toul liturgy at Nancy.",
+      "coverage_note": "One printing is attested. The later rule for Nancy is reported. Neither a complete comparison nor uptake of this particular edition is known."
     },
     {
       "id": "historic-tournai-use",
@@ -29,15 +29,15 @@
       "id": "historic-liege-use",
       "label": "Missals of Liège",
       "family": "latin",
-      "scope": "A copy of the Liège missal of 1499 that has lost leaves; the words that name the local use and the printer's colophon were read.",
-      "coverage_note": "One publication is attested. The complete text, a comparison with the book before it and its actual use have still to be studied."
+      "scope": "The Liège missals of 1499, 1502 and 1540, including selected entries in November and the Canon.",
+      "coverage_note": "Two early printings agree in directions at the consecration. Their full contents, the date of the additional Masses and the pattern of local use remain open."
     },
     {
       "id": "historic-tarazona-use",
       "label": "Missals of Tarazona",
       "family": "latin",
-      "scope": "A copy of the Tarazona missal of 1500 that has lost leaves; its instruction for use, the opening words of the Masses of the seasons, the preparation for Mass and the colophon on the printing and who ordered it were read.",
-      "coverage_note": "One publication is attested. The complete text, a comparison with the book before it and its actual use have still to be studied."
+      "scope": "The Pamplona printing of 1500 and Zaragoza printing of 1529 for Tarazona.",
+      "coverage_note": "The two books can be compared at several places in the Canon. Both copies have losses. Their sources, the full extent of the differences and actual use in the diocese are still open."
     },
     {
       "id": "historic-huesca-use",
@@ -50,8 +50,8 @@
       "id": "historic-besancon-use",
       "label": "Missals of Besançon",
       "family": "latin",
-      "scope": "The original 1485 Salins printing identified by the Besançon holding catalogue as Missale Bisuntinense, INC.98; later books of Besançon are kept separate.",
-      "coverage_note": "One publication is attested, with an undated printed notice of who ordered it. The complete original, its full text and evidence that it was received locally have still to be found."
+      "scope": "The Salins printing of 1485 and Besançon printing of 1589.",
+      "coverage_note": "A printed commissioning notice survives for 1485. The 1589 letter orders use of a local missal revised against the Roman standard. The intervening books and actual local reception are open."
     }
   ],
   "sources": [
@@ -174,6 +174,76 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "A footnote in a nineteenth-century bibliography, not the mandate itself. Its reference 'N° 181' does not fit item 181 of the same list (a Processionale of 1813 on p. 32), so the date and wording of the mandate are not confirmed. It names only 'the old Noyon liturgy' and does not say whether that includes Beauvais books then in use at Noyon."
+    },
+    {
+      "id": "western-originals-batch3:tarazona-canon-1500",
+      "title": "Missale mixtum Tirasonense (Pamplona, 1500), Bizkaia INC-35, checked text of the Canon",
+      "url": "https://hdl.handle.net/20.500.11938/69046",
+      "kind": "primary-book",
+      "inspection": "The checked project transcription of the Canon, PDF pp. 350–354, lines 1–29 of the Latin text. The text has SHA-256 2a3214add1ade6afb9b061e8d1da5c251edf057a0e4a5f9a8d89acf073c7b664.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The earlier reading was used for the comparison. No fresh image check of INC-35 or collation of another copy."
+    },
+    {
+      "id": "western-originals-batch3:tarazona-coci-1529",
+      "title": "Missale Tirasonense (Zaragoza, Georgius Coci, 1529), Universidad de Zaragoza AN-7-1-6",
+      "url": "https://zaguan.unizar.es/record/749",
+      "kind": "primary-book",
+      "inspection": "Zaguán 749 and its DjVu, openings counted from 1. Calendar and preparation on 1, 3 and 10, offering on 208, prefaces on 219 and 222, Canon and Communion on 224–227, colophon on 379.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The catalogue reports the title missing. Upper and lower parts of different leaves in the Canon are lost. Opening 225 repeats the spread of 224. Text visible through a tear is excluded from that leaf."
+    },
+    {
+      "id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+      "title": "J.-F. Bergier, Études liturgiques (1861), Paris, Beauvais and Nancy",
+      "url": "https://archive.org/details/tudesliturgique00abbgoog",
+      "kind": "scholarship",
+      "inspection": "Paris, pp. 295–296, Sibour and the commission. Beauvais, pp. 325–328, especially the mandate on pp. 326–327 and circular on pp. 327–328. Nancy, chapter XXXIX § I, pp. 354–356.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A near-contemporary account favouring the Roman reform. The episcopal acts themselves and parish records were not read here. Bergier dates the reform of Toul in general to 1748. The title and mandate of the missal inspected here are dated 1750."
+    },
+    {
+      "id": "western-originals-batch3:duran-huesca",
+      "title": "Antonio Durán Gudiol, Juan de Aragón y de Navarra, obispo de Huesca, Cuadernos de Historia Jerónimo Zurita 49–50",
+      "url": "https://ifc.dpz.es/recursos/publicaciones/09/31/2duran.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 41–42, PDF 11–12, on the missals and subsequent breviaries.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The description follows P. Huesca. The later contracts cited there concern breviaries. No missal sheets were directly compared."
+    },
+    {
+      "id": "western-originals-batch3:liege-1499-canon",
+      "title": "Missale Leodiense, Paris 1499, BSB 2 Inc.c.a.3785",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00075725",
+      "kind": "primary-book",
+      "inspection": "Fresh image checks at BSB canvases 19 and 362, November and the Canon from Quam oblationem to Unde et memores.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The damaged copy does not establish what the missing a1 held."
+    },
+    {
+      "id": "western-originals-batch3:liege-1502-speyer",
+      "title": "Missale Leodiensis ecclesiae, Speyer 1502, BSB Rar. 2162 a, VD16 M 5586",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00014674",
+      "kind": "primary-book",
+      "inspection": "BSB bsb00014674 manifest and canvases 3, 30, 490–493 and 746. The numbers are the digital images.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Selected calendar and Canon passages only. No comparison of all gatherings or inference from the calendar alone about the sanctoral."
+    },
+    {
+      "id": "western-originals-batch3:besancon-1589-original",
+      "title": "Missale Bisuntinum, Besançon 1589, Lyon Rés. 20393",
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC",
+      "kind": "primary-book",
+      "inspection": "Title PP11, episcopal letter PP13–PP15, separate privilege summary PP15 and May propers on pp. 259–260.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The bishop does not identify the particular older printings being withdrawn. The letter concerns this new Besançon book."
     }
   ],
   "stages": [
@@ -223,7 +293,7 @@
           "claim": "Original staff notation is present in the end of Præfationes cum cantu and in the Canon ending/Pater. Image 292’s right-column Advent preface is unnotated; the two columns retain different functions."
         }
       ],
-      "limitations": "The mandate describes changes from earlier practice, but no exact earlier book has been compared. No change of the text, no direct source and no complete text are therefore claimed, and it is not known whether the copy is complete. The year of publication and the mandate of 19 April are two different events. A later bibliography of Noyon (1877) records that a mandate of Bishop Gignoux replaced 'the old Noyon liturgy' by the Roman liturgy from Pentecost 1857. It does not say which books that liturgy used or whether the Beauvais missal of 1756 was affected. No date has been found when the Beauvais missal itself was replaced.",
+      "limitations": "The mandate describes changes from earlier practice, but no exact earlier book has been compared. No change of the text, no direct source and no complete text are therefore claimed, and it is not known whether the copy is complete. The year of publication and the mandate of 19 April are two different events. Bergier’s account of the return to Rome names the Beauvais missal but does not identify the last edition in use.",
       "reception": "The mandate directs all churches, chapters, colleges, monasteries and orders of his diocese, and all priests who are bound by law or custom to celebrate or recite the Beauvais Office, to use this missal henceforth. The printed institutional list and qualified priest clause remain distinct. This records the stated command and its recipients, without establishing universal religious-order jurisdiction, uniform actual uptake or a first effective-use date."
     },
     {
@@ -339,6 +409,11 @@
           "source_id": "western-originals-batch3:liege-uliege-1499",
           "locus": "XV.B200 PDF 6–8 (a1r title, a1v tabula, a ii calendar) and PDF 540 colophon",
           "claim": "Other copies of the same edition preserve leaf a1 as a title leaf with a printed description of the book, followed by a movable-feast table, and confirm the 24 November 1499 Higman colophon."
+        },
+        {
+          "source_id": "western-originals-batch3:liege-1499-canon",
+          "locus": "Canvases 19 and 362",
+          "claim": "Columbanus is commemorated on 21 November. The priest shows the Body of the Lord to the people and later raises the chalice."
         }
       ],
       "limitations": "Because the copy is damaged, it is not said that the text or the Canon is complete. The year 1499 is that of the printing, not of an approval or of local use. The opening words and the colophon do not show a revision of the text or which book it comes from. The record of the BSB copy reports leaf a1 missing. The ULiège copies XV.B200 and XV.A46 have a title leaf and a table of movable feasts there; this is evidence only for those copies.",
@@ -394,7 +469,7 @@
       "end_year": 1500,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "A copy of the Tarazona missal of 1500 that has lost leaves; its instruction for use, the opening words of the Masses of the seasons, the preparation for Mass and the colophon on the printing and who ordered it were read.",
+      "scope": "A copy of the Tarazona missal of 1500 that has lost leaves; its instruction for use, the opening words of the Masses of the seasons, the preparation for Mass and the colophon on the printing and who ordered it were read. The checked text of its Canon allows a comparison with the Zaragoza printing.",
       "components": [
         "ordinary",
         "propers",
@@ -417,9 +492,14 @@
           "source_id": "western-originals-batch3:tarazona-source",
           "locus": "Modern holding-library copy-description card, PDF p. 1",
           "claim": "The library reports two missing leaves of the first gathering, the whole gathering signed Z, leaf C-6 and one leaf of gathering D in the third numbering; this is the library's report on the copy, which was not checked again."
+        },
+        {
+          "source_id": "western-originals-batch3:tarazona-canon-1500",
+          "locus": "Checked Canon, lines 1–29",
+          "claim": "The names, headings and directions from Te igitur to Per quem can be compared with those in the later book."
         }
       ],
-      "limitations": "Only the six images named were read. No complete Ordinary or Canon, transcription, exact earlier book, separate form of the text or real revision is established. The printing of 1529 and its copies are separate and were not compared.",
+      "limitations": "Six images were read for the description and the checked transcription of the Canon for the comparison with 1529. No complete Ordinary or proof that the second book was copied from this one.",
       "reception": "The opening words and the instruction say that the book is for the use of Tarazona, and the colophon names those who ordered it there. This does not prove that all the churches of the diocese received or obeyed it.",
       "text_binding": "native-book:tarazona-1500-canon-missae"
     },
@@ -449,6 +529,11 @@
           "source_id": "western-originals-batch3:huesca-source",
           "locus": "Lambert section VII, printed p. 42 heading and pp. 42–43 reported colophon and copy description; retained article PDF pp. 20–21",
           "claim": "Lambert's report identifies the local book of 1488 and describes what was replaced, the petition kept on Holy Saturday and the damaged end. The reported date, 1 June 1488, is that of the printing, not of a bishop's act or of its adoption."
+        },
+        {
+          "source_id": "western-originals-batch3:duran-huesca",
+          "locus": "p. 41",
+          "claim": "Following P. Huesca, Durán attributes the 1488 printing to Juan de Hurús at Zaragoza. This report does not settle Lambert’s account of reused sheets."
         }
       ],
       "limitations": "The entry records only a printed book that a scholar describes. Its own wording, its full text, whether it is complete, whether it is a separate form of the text, a revision or its source are not established. Whether a supplement was added is not known; this does not mean that there was none.",
@@ -479,6 +564,11 @@
           "source_id": "western-originals-batch3:huesca-jaca-1504-ustc",
           "locus": "USTC edition 347646, title, imprint, copies and references",
           "claim": "A 1504 Zaragoza printing for the use of the churches of Huesca and Jaca is catalogued with two Barbastro copies."
+        },
+        {
+          "source_id": "western-originals-batch3:duran-huesca",
+          "locus": "pp. 41–42",
+          "claim": "Durán calls Coci’s Zaragoza printing of 1504 a second edition. His following account of 1505 and the 1515–1516 contract concerns the breviary."
         }
       ],
       "limitations": "Not confirmed, because it is known only from catalogues: no image, mandate or colophon was read. The date is therefore that of the catalogue, and the use of Huesca and Jaca is taken from the title recorded there. The parts listed are those that a complete missal would have; they were not seen. No relation to the book of 1488 or to the books of Zaragoza is claimed.",
@@ -526,65 +616,755 @@
       ],
       "limitations": "The first three images have no ordinary printed title leaf. The forty images at hand, and the library's report that the last blank leaf is missing, do not prove that the copy is otherwise complete. The full text, a comparison with an earlier book, a separate form of the text, a real change and its source are not established.",
       "reception": "The printer's notice says that a bishop's mandate stood behind the custom of Besançon. It gives no separate dated act and no evidence that any cathedral, monastery or parish received or used the book."
+    },
+    {
+      "id": "western-originals-batch3:tarazona-1529",
+      "tradition_id": "historic-tarazona-use",
+      "label": "Tarazona missal printed by Georgius Coci",
+      "date_label": "1529, date in the colophon",
+      "start_year": 1529,
+      "end_year": 1529,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The use and imprint, selected directions in the Canon and the prayers at Communion.",
+      "components": [
+        "calendar",
+        "ordinary",
+        "anaphoras",
+        "rubrics",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Zaragoza AN-7-1-6, Zaguán 749",
+      "summary": "The Canon names the bishop and king. After the words over the bread it directs the priest to raise the host and put it down at once. At Communion he says two prayers before the threefold Domine non sum dignus. Separate formulas accompany receiving the Body and Blood.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tarazona-coci-1529",
+          "locus": "DjVu opening 3, April, and 379, final f. XLIIIIr, colophon",
+          "claim": "The calendar notes the dedication of the church of Tarazona. The colophon identifies Tarazona, Zaragoza, Georgius Coci and 1529."
+        },
+        {
+          "source_id": "western-originals-batch3:tarazona-coci-1529",
+          "locus": "Openings 219, 222 and 224–226, especially ff. CCIv–CCIIv",
+          "claim": "There are sung prefaces. The surviving part of Te igitur names the bishop and king. The direction after the words over the bread prescribes raising the host."
+        },
+        {
+          "source_id": "western-originals-batch3:tarazona-coci-1529",
+          "locus": "Opening 227, ff. CCIIIv–CCIIIIr",
+          "claim": "Domine sancte pater and Domine Iesu Christe fili Dei vivi precede Domine non sum dignus, said three times with a beating of the breast. There are separate formulas for receiving the Body and Blood. Quod ore sumpsimus and Corpus tuum follow. Placeat precedes the kiss of the altar and blessing. A separate prayer is given for communicating others."
+        }
+      ],
+      "limitations": "The copy lacks the title and parts of the Canon. Only the indicated passages were checked.",
+      "reception": "The church is identified in the book. A separate decree and the date of use in individual churches are unknown."
+    },
+    {
+      "id": "western-originals-batch3:beauvais-roman-1857",
+      "tradition_id": "beauvais-diocesan-missal",
+      "label": "Beauvais orders Roman use with its own Proper",
+      "date_label": "Pentecost 1857 under the mandate of 8 December 1856",
+      "start_year": 1857,
+      "end_year": 1857,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The diocesan rule for Beauvais, including local customs and the choice of chant.",
+      "components": [
+        "propers",
+        "chant",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Gignoux’s mandate and circular as described by Bergier",
+      "summary": "Bishop Gignoux ordered the Roman liturgy with the approved Proper throughout the diocese. Two Easter processions and the sung Genealogy at Christmas could be kept. A later circular chose Reims chant.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 325–326",
+          "claim": "Gignoux had spoken at the synod in 1852. His mandate of 8 December 1856 addressed the existence of nine rites and discussed the remaking of the Beauvais breviary and missal in the second half of the eighteenth century."
+        },
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 326–327",
+          "claim": "The Roman liturgy with the approved Proper alone was to be obligatory throughout the diocese from Pentecost 1857. Among the customs retained were the Easter processions of the Resurrection and of the Fonts and the singing of the Genealogy at Christmas."
+        },
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 327–328",
+          "claim": "A circular of 2 February 1857 selected Reims chant. Bergier reports favourable reception even in rural parishes."
+        }
+      ],
+      "limitations": "Bergier does not specify the last local edition in each church. Neither the original mandate nor the Roman altar book used at Beauvais was checked.",
+      "reception": "The date is the one appointed in the mandate. The report on the reception of the chant cannot date compliance in every parish."
+    },
+    {
+      "id": "western-originals-batch3:nancy-toul-1780",
+      "tradition_id": "historic-toul-use",
+      "label": "Nancy recovers the liturgy of Toul",
+      "date_label": "1780, according to Bergier",
+      "start_year": 1780,
+      "end_year": 1780,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The use reported for Nancy after the erection of its see.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bergier, Études liturgiques, chapter XXXIX § I",
+      "summary": "Bergier says Nancy was obliged to take Roman use in 1777 and was given back the use of Toul in 1780.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 354–355, chapter XXXIX § I",
+          "claim": "Bergier says Nancy had to take Roman use in 1777 and recovered the use of Toul in 1780. Menjaud’s mandate of 8 February 1857 adopts Roman use in principle."
+        }
+      ],
+      "limitations": "Bergier does not identify a particular printing. The date 1748 which he gives for Bégon’s reform is distinct from the 1750 title and mandate of the missal.",
+      "reception": "This is a report of restoration at Nancy. The date of receipt of the missal of 1750 is unknown."
+    },
+    {
+      "id": "western-originals-batch3:nancy-roman-1861",
+      "tradition_id": "historic-toul-use",
+      "label": "Darboy sets the date for Roman use at Nancy",
+      "date_label": "1 January 1861",
+      "start_year": 1861,
+      "end_year": 1861,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The decision in principle, the projected timetable and the date required throughout the diocese.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bergier on the decisions of Menjaud and Darboy",
+      "summary": "Menjaud declared for Roman use on 8 February 1857. A Proper went to Rome in November 1858. Before Menjaud could fix his proposed dates for the seminary, cathedral and other churches, he was transferred. Darboy required Roman use in the whole diocese from 1 January 1861.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 354–355, chapter XXXIX § I",
+          "claim": "Bergier says Nancy had to take Roman use in 1777 and recovered the use of Toul in 1780. Menjaud’s mandate of 8 February 1857 adopts Roman use in principle."
+        },
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "p. 356, first paragraph",
+          "claim": "The Proper was sent to Rome in November 1858. Menjaud’s proposed dates were overtaken by his transfer. Darboy prescribed Roman use throughout his diocese from 1 January 1861."
+        }
+      ],
+      "limitations": "Only the report on the acts was read. The contents of the Proper and the editions replaced remain to be checked.",
+      "reception": "The required date does not show the first or last Mass celebrated from each book."
+    },
+    {
+      "id": "western-originals-batch3:liege-1502",
+      "tradition_id": "historic-liege-use",
+      "label": "The Liège missal printed at Speyer",
+      "date_label": "September 1502, printed colophon",
+      "start_year": 1502,
+      "end_year": 1502,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The imprint, the November calendar and the directions at consecration.",
+      "components": [
+        "calendar",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "BSB Rar. 2162 a, VD16 M 5586",
+      "summary": "Columbanus is commemorated on 21 November. The priest shows the Body of the Lord to the people, raises the chalice after the words over it and stretches out his arms in the form of a cross once he has set down the chalice.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:liege-1502-speyer",
+          "locus": "Canvases 3 and 746",
+          "claim": "The title identifies the Liège book and the colophon names the diocese, Speyer, September and 1502."
+        },
+        {
+          "source_id": "western-originals-batch3:liege-1502-speyer",
+          "locus": "Canvas 30, XI Kalendas Decembris",
+          "claim": "Columbanus is commemorated on 21 November. No Presentation entry appears in that line."
+        },
+        {
+          "source_id": "western-originals-batch3:liege-1502-speyer",
+          "locus": "Canvases 490–493",
+          "claim": "The book specifies the priest’s posture and successive actions over the bread and cup."
+        }
+      ],
+      "limitations": "The calendar line cannot establish whether the book has a votive Mass of the Presentation.",
+      "reception": "This is a book for Liège. No decree or actual date of adoption was found."
+    },
+    {
+      "id": "western-originals-batch3:besancon-1589",
+      "tradition_id": "historic-besancon-use",
+      "label": "Besançon revises its own missal against the Roman book",
+      "date_label": "1589 printing and mandate dated 1 August 1589",
+      "start_year": 1589,
+      "end_year": 1589,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The standard for the revision, command to replace previous missals and one local group of prayers.",
+      "components": [
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Bisuntinum, Lyon Rés. 20393",
+      "summary": "Ferdinand de Rye orders the new Besançon book, revised against the Roman missal with allowances for local custom. The Mass for Philip and James includes prayers for Sigismund and his companions.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:besancon-1589-original",
+          "locus": "Title PP11 and letter PP13–PP14",
+          "claim": "Ferdinand de Rye reports work with the assent of the cathedral chapter. The missal was brought as close as practical to the revised Roman book while allowing for diocesan customs and local saints."
+        },
+        {
+          "source_id": "western-originals-batch3:besancon-1589-original",
+          "locus": "PP14–PP15, directive and dateline",
+          "claim": "Priests, deacons and subdeacons of the diocese are to set aside the other missals and use the newly printed one. The letter is dated at the Kalends of August 1589. The printing privilege follows separately."
+        },
+        {
+          "source_id": "western-originals-batch3:besancon-1589-original",
+          "locus": "pp. 259–260, first feast under May",
+          "claim": "The Mass of Philip and James also supplies a collect, a second secret and a further prayer after Communion for King Sigismund and his companions."
+        }
+      ],
+      "limitations": "The 1589 letter supplies no independent date for the act behind the printing of 1485. No intermediate edition has been collated.",
+      "reception": "The order names priests, deacons and subdeacons of his diocese. The day when each church changed books is unknown."
     }
   ],
-  "transitions": [],
+  "transitions": [
+    {
+      "id": "western-originals-batch3:tarazona-1500-1529",
+      "from_stage": "western-originals-batch3:tarazona-1500",
+      "to_stage": "western-originals-batch3:tarazona-1529",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The two Tarazona missals give different directions for the hands, the host and the chalice within the Canon.",
+      "components": [
+        "anaphoras",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The bishop and king are both named.",
+          "after": "The bishop and king are both visible at the end of the damaged petition.",
+          "locus_before": "INC-35, Canon, checked text, lines 1–2",
+          "locus_after": "AN-7-1-6, opening 224, f. CCIv, surviving end of Te igitur",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 1–2",
+              "claim": "The bishop and king are both named."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 224, f. CCIv, surviving end of Te igitur",
+              "claim": "The bishop and king are both visible at the end of the damaged petition."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The heading is Oratio pro vivis.",
+          "after": "It reads Commemoratio pro vivis.",
+          "locus_before": "INC-35, Canon, checked text, lines 2–3",
+          "locus_after": "AN-7-1-6, opening 224, f. CCIv, just above Memento",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 2–3",
+              "claim": "The heading is Oratio pro vivis."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 224, f. CCIv, just above Memento",
+              "claim": "It reads Commemoratio pro vivis."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Only the heading Oratio intervenes between Hanc igitur and Quam oblationem.",
+          "after": "After Oratio the priest is told to put his hands over the chalice.",
+          "locus_before": "INC-35, Canon, checked text, lines 7–9",
+          "locus_after": "AN-7-1-6, opening 224, f. CCIIr, top",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 7–9",
+              "claim": "Only the heading Oratio intervenes between Hanc igitur and Quam oblationem."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 224, f. CCIIr, top",
+              "claim": "After Oratio the priest is told to put his hands over the chalice."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest takes the host in his hands before Qui pridie. The words over the bread are Hoc est enim corpus meum.",
+          "after": "The same cue to take the host and the same words over the bread appear.",
+          "locus_before": "INC-35, Canon, checked text, lines 10–12",
+          "locus_after": "AN-7-1-6, opening 224, f. CCIIr, Qui pridie",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 10–12",
+              "claim": "The priest takes the host in his hands before Qui pridie. The words over the bread are Hoc est enim corpus meum."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 224, f. CCIIr, Qui pridie",
+              "claim": "The same cue to take the host and the same words over the bread appear."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The direction here is to put the host down and lift the chalice.",
+          "after": "The priest raises the host, immediately puts it down, then takes the chalice as he says Accipiens.",
+          "locus_before": "INC-35, Canon, checked text, lines 12–14",
+          "locus_after": "AN-7-1-6, opening 224, f. CCIIr, between Hoc est and Simili modo",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 12–14",
+              "claim": "The direction here is to put the host down and lift the chalice."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 224, f. CCIIr, between Hoc est and Simili modo",
+              "claim": "The priest raises the host, immediately puts it down, then takes the chalice as he says Accipiens."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest bows before Supplices. He beats his breast and speaks a little louder at Nobis quoque.",
+          "after": "Both directions recur at the same points.",
+          "locus_before": "INC-35, Canon, checked text, lines 20–21 and 24–25",
+          "locus_after": "AN-7-1-6, opening 226, f. CCIIv, before Supplices and Nobis quoque",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 20–21 and 24–25",
+              "claim": "The priest bows before Supplices. He beats his breast and speaks a little louder at Nobis quoque."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 226, f. CCIIv, before Supplices and Nobis quoque",
+              "claim": "Both directions recur at the same points."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Amen is not said here.",
+          "after": "The direction says that Amen is not answered.",
+          "locus_before": "INC-35, Canon, checked text, lines 25–27",
+          "locus_after": "AN-7-1-6, opening 226, f. CCIIv, end of Nobis quoque",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 25–27",
+              "claim": "Amen is not said here."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 226, f. CCIIv, end of Nobis quoque",
+              "claim": "The direction says that Amen is not answered."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The direction about Amen leads straight into Per quem. The priest removes the corporal from the chalice after benedicis.",
+          "after": "A direction to put the hands over the chalice now precedes Per quem. The corporal still comes off after benedicis.",
+          "locus_before": "INC-35, Canon, checked text, lines 26–29",
+          "locus_after": "AN-7-1-6, opening 226, f. CCIIv, before Per quem and after benedicis",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tarazona-canon-1500",
+              "locus": "INC-35, Canon, checked text, lines 26–29",
+              "claim": "The direction about Amen leads straight into Per quem. The priest removes the corporal from the chalice after benedicis."
+            },
+            {
+              "source_id": "western-originals-batch3:tarazona-coci-1529",
+              "locus": "AN-7-1-6, opening 226, f. CCIIv, before Per quem and after benedicis",
+              "claim": "A direction to put the hands over the chalice now precedes Per quem. The corporal still comes off after benedicis."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tarazona-canon-1500",
+          "locus": "Checked Canon, lines 1–29",
+          "claim": "The earlier directions and headings survive in the checked text."
+        },
+        {
+          "source_id": "western-originals-batch3:tarazona-coci-1529",
+          "locus": "Openings 224 and 226, ff. CCIv–CCIIv",
+          "claim": "The later directions are legible across several damaged leaves."
+        }
+      ],
+      "limitations": "This compares printed directions with the help of a transcription. Spellings are normalized. The earlier cue to lift the chalice is before its consecration. It does not establish a display of the consecrated chalice. Neither the date of introduction of these actions nor direct descent is established.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:beauvais-1756-1857",
+      "from_stage": "western-originals-batch3:beauvais1756",
+      "to_stage": "western-originals-batch3:beauvais-roman-1857",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The order of 1756 names the institutions and priests bound to the Beauvais book. The later order prescribes Roman use across the diocese.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The mandate requires the Beauvais missal for the institutions it lists and priests bound to the Beauvais Office.",
+          "after": "The Roman liturgy with the approved diocesan Proper alone is permitted throughout the diocese from Pentecost 1857.",
+          "locus_before": "Mandate of 19 April 1756, Lyon SJ L 013/12, image 14",
+          "locus_after": "Bergier, pp. 326–327, mandate of 8 December 1856",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:beauvais1756-original",
+              "locus": "Mandate of 19 April 1756, Lyon SJ L 013/12, image 14",
+              "claim": "The mandate requires the Beauvais missal for the institutions it lists and priests bound to the Beauvais Office."
+            },
+            {
+              "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+              "locus": "Bergier, pp. 326–327, mandate of 8 December 1856",
+              "claim": "The Roman liturgy with the approved diocesan Proper alone is permitted throughout the diocese from Pentecost 1857."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 325–326",
+          "claim": "Gignoux had spoken at the synod in 1852. His mandate of 8 December 1856 addressed the existence of nine rites and discussed the remaking of the Beauvais breviary and missal in the second half of the eighteenth century."
+        },
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 326–327",
+          "claim": "The Roman liturgy with the approved Proper alone was to be obligatory throughout the diocese from Pentecost 1857. Among the customs retained were the Easter processions of the Resurrection and of the Fonts and the singing of the Genealogy at Christmas."
+        },
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 327–328",
+          "claim": "A circular of 2 February 1857 selected Reims chant. Bergier reports favourable reception even in rural parishes."
+        }
+      ],
+      "limitations": "The later order is known through Bergier. It applies to the diocese as a whole. The report does not establish the last use of any one printing.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:toul-nancy-1780-1861",
+      "from_stage": "western-originals-batch3:nancy-toul-1780",
+      "to_stage": "western-originals-batch3:nancy-roman-1861",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "Bergier distinguishes the recovery of the Toul liturgy at Nancy from the later diocesan return to Rome.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Nancy was given back the liturgy of Toul in 1780.",
+          "after": "After Menjaud’s decision in principle, Darboy prescribed Roman use throughout Nancy from 1 January 1861.",
+          "locus_before": "Bergier, pp. 354–355",
+          "locus_after": "Bergier, p. 356",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+              "locus": "Bergier, pp. 354–355",
+              "claim": "Nancy was given back the liturgy of Toul in 1780."
+            },
+            {
+              "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+              "locus": "Bergier, p. 356",
+              "claim": "After Menjaud’s decision in principle, Darboy prescribed Roman use throughout Nancy from 1 January 1861."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "pp. 354–355, chapter XXXIX § I",
+          "claim": "Bergier says Nancy had to take Roman use in 1777 and recovered the use of Toul in 1780. Menjaud’s mandate of 8 February 1857 adopts Roman use in principle."
+        },
+        {
+          "source_id": "western-originals-batch3:bergier-1861-beauvais-nancy",
+          "locus": "p. 356, first paragraph",
+          "claim": "The Proper was sent to Rome in November 1858. Menjaud’s proposed dates were overtaken by his transfer. Darboy prescribed Roman use throughout his diocese from 1 January 1861."
+        }
+      ],
+      "limitations": "The dates concern the use in Nancy. They do not identify particular printings or a uniform change in every church.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:liege-1499-1502",
+      "from_stage": "western-originals-batch3:liege-1499",
+      "to_stage": "western-originals-batch3:liege-1502",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The two printings agree on a commemoration and the gestures at the consecration.",
+      "components": [
+        "calendar",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The calendar commemorates Abbot Columbanus on 21 November.",
+          "after": "The same commemoration stands on 21 November, without a Presentation entry there.",
+          "locus_before": "1499 BSB canvas 19",
+          "locus_after": "1502 BSB canvas 30",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:liege-1499-canon",
+              "locus": "1499 BSB canvas 19",
+              "claim": "The calendar commemorates Abbot Columbanus on 21 November."
+            },
+            {
+              "source_id": "western-originals-batch3:liege-1502-speyer",
+              "locus": "1502 BSB canvas 30",
+              "claim": "The same commemoration stands on 21 November, without a Presentation entry there."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest straightens at Quam oblationem and cleans his fingers before taking the host.",
+          "after": "The directions to straighten and to clean the fingers before taking the host recur.",
+          "locus_before": "1499 BSB canvas 362",
+          "locus_after": "1502 BSB canvas 490–491",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:liege-1499-canon",
+              "locus": "1499 BSB canvas 362",
+              "claim": "The priest straightens at Quam oblationem and cleans his fingers before taking the host."
+            },
+            {
+              "source_id": "western-originals-batch3:liege-1502-speyer",
+              "locus": "1502 BSB canvas 490–491",
+              "claim": "The directions to straighten and to clean the fingers before taking the host recur."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "After the words over the bread the priest raises the Body of the Lord and shows it to the people.",
+          "after": "The priest again raises the Body and shows it to the people. The direction runs across the page break.",
+          "locus_before": "1499 BSB canvas 362",
+          "locus_after": "1502 BSB canvas 491–492",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:liege-1499-canon",
+              "locus": "1499 BSB canvas 362",
+              "claim": "After the words over the bread the priest raises the Body of the Lord and shows it to the people."
+            },
+            {
+              "source_id": "western-originals-batch3:liege-1502-speyer",
+              "locus": "1502 BSB canvas 491–492",
+              "claim": "The priest again raises the Body and shows it to the people. The direction runs across the page break."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The direction to raise the chalice comes after the words over it and before Hæc quotiescumque.",
+          "after": "The direction to raise the chalice remains at that point. Neither direction here specifies showing it to the people.",
+          "locus_before": "1499 BSB canvas 362",
+          "locus_after": "1502 BSB canvas 492",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:liege-1499-canon",
+              "locus": "1499 BSB canvas 362",
+              "claim": "The direction to raise the chalice comes after the words over it and before Hæc quotiescumque."
+            },
+            {
+              "source_id": "western-originals-batch3:liege-1502-speyer",
+              "locus": "1502 BSB canvas 492",
+              "claim": "The direction to raise the chalice remains at that point. Neither direction here specifies showing it to the people."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Having set down the chalice, the priest stretches out his arms in the form of a cross.",
+          "after": "The same direction immediately precedes Unde et memores.",
+          "locus_before": "1499 BSB canvas 362",
+          "locus_after": "1502 BSB canvas 492–493",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:liege-1499-canon",
+              "locus": "1499 BSB canvas 362",
+              "claim": "Having set down the chalice, the priest stretches out his arms in the form of a cross."
+            },
+            {
+              "source_id": "western-originals-batch3:liege-1502-speyer",
+              "locus": "1502 BSB canvas 492–493",
+              "claim": "The same direction immediately precedes Unde et memores."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:liege-1499-canon",
+          "locus": "Canvases 19 and 362",
+          "claim": "The calendar and the directions survive here."
+        },
+        {
+          "source_id": "western-originals-batch3:liege-1502-speyer",
+          "locus": "Canvases 30 and 490–493",
+          "claim": "The later printing retains those particulars."
+        }
+      ],
+      "limitations": "The entries and actions were compared, without claiming identity of every word, direct dependence or actual performance.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:besancon-1485-1589",
+      "from_stage": "western-originals-batch3:besancon-1485",
+      "to_stage": "western-originals-batch3:besancon-1589",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Two notices describe the authority for successive local missals and the standard for the later revision.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The printed notice says that the book follows Besançon custom by episcopal mandate.",
+          "after": "Ferdinand orders use of a new local missal revised against the Roman book as far as the customs of his diocese allow.",
+          "locus_before": "Besançon INC.98, image 267",
+          "locus_after": "Lyon Rés. 20393, PP11 and PP13–PP15",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:besancon-source",
+              "locus": "Besançon INC.98, image 267",
+              "claim": "The printed notice says that the book follows Besançon custom by episcopal mandate."
+            },
+            {
+              "source_id": "western-originals-batch3:besancon-1589-original",
+              "locus": "Lyon Rés. 20393, PP11 and PP13–PP15",
+              "claim": "Ferdinand orders use of a new local missal revised against the Roman book as far as the customs of his diocese allow."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:besancon-1589-original",
+          "locus": "Title PP11 and letter PP13–PP14",
+          "claim": "Ferdinand de Rye reports work with the assent of the cathedral chapter. The missal was brought as close as practical to the revised Roman book while allowing for diocesan customs and local saints."
+        },
+        {
+          "source_id": "western-originals-batch3:besancon-1589-original",
+          "locus": "PP14–PP15, directive and dateline",
+          "claim": "Priests, deacons and subdeacons of the diocese are to set aside the other missals and use the newly printed one. The letter is dated at the Kalends of August 1589. The printing privilege follows separately."
+        },
+        {
+          "source_id": "western-originals-batch3:besancon-1589-original",
+          "locus": "pp. 259–260, first feast under May",
+          "claim": "The Mass of Philip and James also supplies a collect, a second secret and a further prayer after Communion for King Sigismund and his companions."
+        }
+      ],
+      "limitations": "The 1589 directive concerns previous missals collectively and does not name the printing of 1485.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    }
+  ],
   "gaps": [
     {
       "id": "western-originals-batch3:beauvais-predecessor-reception",
       "tradition_id": "beauvais-diocesan-missal",
       "period": "before and after 1756",
-      "missing": "A comparison of the book of 1756 with the one before it. The BnF catalogue has a Missale Bellovacense ad formam Tridentini of 1625, issued under Bishop Augustin Potier (Beauvais, Godefroy Valet; BnF B-781, not digitized). By the bishop's name it is probably the earlier missal of Potier that the mandate names; the catalogue does not say so, and this is not confirmed. It also has printings of 1514 Morin, 1520 Vostre and 1538 Du Pré/Lefèvre. A manuscript of the cathedral of c. 1285–1290 (Beinecke MS 748.5, its leaves dispersed) may also help. None of these was read. All the divisions of the book, its chant, how far it was used and what replaced it later are still open. The Bibliographie noyonnaise (1877) p. 31 n. 1 says that a mandate of Bishop Gignoux replaced the old Noyon liturgy by the Roman from Pentecost 1857. The mandate itself, whether it covered the whole diocese of Beauvais, and whether and when the Beauvais books of 1756 were also replaced are not confirmed.",
-      "next_source": "BnF B-781 (1625) title and mandate leaves; BnF 1514 Morin record cb36817356x; usuarium 6953/6954; Fagin Davis, Florilegium 33 (2016) on the Beauvais Missal; cathedral and parish inventories. Gignoux's 1857 mandate (diocesan archives, BnF mandement collections, Ami de la religion 1857); date of the Beauvais adoption of the Roman Missal.",
-      "consequence": "The publication of 1756 and its mandate are documented. What changed in substance, whether the book was really adopted and which book it comes from are still open."
+      "missing": "A comparison of the book of 1756 with the one before it. The BnF catalogue has a Missale Bellovacense ad formam Tridentini of 1625, issued under Bishop Augustin Potier (Beauvais, Godefroy Valet; BnF B-781, not digitized). By the bishop's name it is probably the earlier missal of Potier that the mandate names; the catalogue does not say so, and this is not confirmed. It also has printings of 1514 Morin, 1520 Vostre and 1538 Du Pré/Lefèvre. A manuscript of the cathedral of c. 1285–1290 (Beinecke MS 748.5, its leaves dispersed) may also help. None of these was read. The complete text and chant, uptake in individual churches and the last Beauvais printing used there are still open. Bergier gives the diocese-wide rule for Pentecost 1857. The original mandate has yet to be checked.",
+      "next_source": "BnF B-781 (1625) title and mandate leaves; BnF 1514 Morin record cb36817356x; usuarium 6953/6954; Fagin Davis, Florilegium 33 (2016) on the Beauvais Missal; cathedral and parish inventories. Gignoux’s mandate of 8 December 1856, his circular of 2 February 1857 and parish inventories around Pentecost 1857.",
+      "consequence": "The legal scope and effective date are reported for the whole diocese. The earlier book, particular copies displaced and dates of local compliance remain to be found."
     },
     {
       "id": "western-originals-batch3:toul-text-and-reception",
       "tradition_id": "historic-toul-use",
       "period": "Before and after 1750",
-      "missing": "The exact text of the book before; all its parts and the state of the copy; the complete text and an independent comparison; to whom exactly the mandate was addressed; and whether it was carried out.",
-      "next_source": "Compare earlier Toul missals with the book of 1750 and its complete letter; read the lists of books of the cathedral and the parishes, the records of visitations and evidence that the book was put into use. In the BnF catalogue (21 October 2026, not digitized): Toul missals of 1493 Le Rouge, 1516 Vostre, 1551 Daulnois with Bishop Toussaint's elucidation, 1630 under Nicolas-François de Lorraine; Toul printings of the Missale Romanum of 1638 and 1718; the propers of Nancy-Toul of 1838 and 1860 revised by the Congregation of Rites.",
-      "consequence": "The printing of 1750 and its mandate show that the book existed. A real revision, its adoption everywhere, how long it was used and which book it comes from are still open."
+      "missing": "The exact text of the book before; all its parts and the state of the copy; the complete text and an independent comparison; to whom exactly the mandate was addressed; and whether it was carried out. The restoration of Toul use at Nancy in 1780 is reported without the edition.",
+      "next_source": "Compare earlier Toul missals with the book of 1750 and its complete letter; read the lists of books of the cathedral and the parishes, the records of visitations and evidence that the book was put into use. In the BnF catalogue (21 October 2026, not digitized): Toul missals of 1493 Le Rouge, 1516 Vostre, 1551 Daulnois with Bishop Toussaint's elucidation, 1630 under Nicolas-François de Lorraine; Toul printings of the Missale Romanum of 1638 and 1718; the propers of Nancy-Toul of 1838 and 1860 revised by the Congregation of Rites. Check the 1780 act and the Nancy mandate of 8 February 1857 against Darboy’s later direction for 1 January 1861.",
+      "consequence": "There is later evidence for the use at Nancy, without proof of the receipt of a particular printing or of the earlier book used at Toul."
     },
     {
       "id": "western-originals-batch3:tournai-text-and-reception",
       "tradition_id": "historic-tournai-use",
       "period": "Before and after 1498",
       "missing": "A check of all the gatherings against other copies, the complete text, a comparison with the book before or after, the acts that ordered it and its actual local use.",
-      "next_source": "Compare Ghent BHSL.RES.1379 with other copies and with earlier and later Tournai books; read the records of the local chapter or diocese and any acts that ordered the book. The BnF records printings of 1509 Du Rieu (ed. Charles du Hautbois) and 1540 Antwerp Hillenius, which are the books that USUARIUM lists as 7573 and 7575. The Ghent catalogue could not be reached on 21 October 2026.",
+      "next_source": "Compare Ghent BHSL.RES.1379 with other copies and with earlier and later Tournai books; read the records of the local chapter or diocese and any acts that ordered the book. The BnF records printings of 1509 Du Rieu (ed. Charles du Hautbois) and 1540 Antwerp Hillenius, which are the books that USUARIUM lists as 7573 and 7575. The Ghent catalogue could not be reached on 21 October 2026. For 1509 check BnF VELINS-785 and Austin GZZ 264.025 C2861M 1509. For 1527 check USTC 437374. For 1540 compare BnF VELINS-236 and Prague 65 C 001101. These are the leads in USUARIUM 7573–7575.",
       "consequence": "A dated printing for the use of Tournai can be shown, but no reform, no complete book and no unbroken time of use."
     },
     {
       "id": "western-originals-batch3:liege-text-and-reception",
       "tradition_id": "historic-liege-use",
       "period": "Before and after 1499",
-      "missing": "What stood on leaf a1 of the BSB copy, which its catalogue reports missing (other copies at ULiège have a title leaf and a table of movable feasts there); the complete text and extent of the edition of 1499; a comparison of 1499 with the editions of 1500–1527 and both issues of 1540; whether the Masses added in 1540 were new; who ordered the book and how it was received.",
-      "next_source": "Cockx-Indestege, van Thienen and Gustin, Le Missale leodiense imprimé par Jean de Westphalie (1997); the BnF copies of Liège 1509/1513/1540 (March)/1552; a comparison of the feasts of the saints in ULiège 2268.1/2440 and 2268.1/14241; the records of the chapter and diocese of Liège.",
+      "missing": "The missing a1 of the BSB copy, the full extent of the 1499 printing and its comparison with 1500–1527 and both issues of 1540 beyond the November entry and selected 1502 consecration rubrics. The ULiège copies of 1499 have a title leaf and table of movable feasts. The novelty of the Masses added in 1540, who ordered the missals and how they were received remain open.",
+      "next_source": "Cockx-Indestege, van Thienen and Gustin, Le Missale leodiense imprimé par Jean de Westphalie (1997); the BnF copies of Liège 1509/1513/1540 (March)/1552; a comparison of the feasts of the saints in ULiège 2268.1/2440 and 2268.1/14241; the records of the chapter and diocese of Liège. Extend the comparison with Speyer 1502, VD16 M 5586, from the November calendar and consecration to the entire book, including the appended Masses of 1540.",
       "consequence": "The damaged copy of 1499 shows that the book was printed; it does not restore the lost text or give the complete Liège text."
     },
     {
       "id": "western-originals-batch3:tarazona-text-and-reception",
       "tradition_id": "historic-tarazona-use",
       "period": "Before and after 1500",
-      "missing": "What the copy has lost, checked against another copy; the complete text and a comparison; its relation to earlier and later books; separate evidence of an approval; and its actual use.",
-      "next_source": "Compare another copy of 1500 with Bizkaia INC-35, compare the Masses, and compare the printing of 1529, which is identified separately; read the records of the diocese or chapter on the receipt or use of the book. The printing by Coci of 1529 is online as Zaguán record 749 (Universidad de Zaragoza AN-7-1-6; the file is large and was not opened). CCPB001012028-9 is another undated copy at Palacio Larrinaga, Zaragoza.",
-      "consequence": "It is shown that the book was printed, with its date, who ordered it and the local use. It is not said that the copy is complete, that its text is really different or which book it comes from."
+      "missing": "The losses in INC-35 checked against another copy, a comparison beyond the selected passages of the Canon, earlier books, an independent approval and actual use. The damaged Zaragoza copy leaves gaps even in the Canon.",
+      "next_source": "Check a second copy of 1500 and another of Coci’s printing against Zaguán 749, especially ff. CCI–CCIII. Identify the undated Zaragoza copy CCPB001012028-9 and check the records of the chapter.",
+      "consequence": "There are differences in the printed directions in 1500 and 1529. Neither the source of those differences nor actual local practice is established."
     },
     {
       "id": "western-originals-batch3:huesca-text-and-reception",
       "tradition_id": "historic-huesca-use",
       "period": "Before and after 1488; 1504",
       "missing": "Public images of the book of 1488 and the extent of the copy (no digital copy was found in GW, CCPB, Europeana, Memòria Digital de Catalunya, Zaguán or on the web; CCPB000111205-8 records one Spanish copy in the chapter archive of the Seo de Zaragoza, and GW adds the copy of the Hispanic Society); its calendar, the bishop's letter, the colophon and the end; the complete text, a separate approval and its reception. The petition for the archbishop in Holy Saturday that Lambert quotes stands word for word in Zaragoza 1485 (BC Res. 700-Fol., printed f. CIXr col. 2 l. 3), one leaf before the place that Lambert gives for Huesca. How the sheets are related, and the leaf numbers, are therefore not confirmed. The printing for Huesca and Jaca of 1504 (Zaragoza, Coci; USTC 347646, two copies at Barbastro cathedral, not digitized) now has an entry marked as not confirmed; its title page, colophon, any mandate and its relation to the book of 1488 have not been read. Searches on 22 October 2026 (USTC, USUARIUM, Biblioteca Virtual de Aragón, the web) found no digital copy of either book.",
-      "next_source": "Hispanic Society or Seo de Zaragoza copy images of 1488; Barbastro cathedral library copies 1-10 and 305-22 of the 1504 missal (title, colophon, calendar); Norton 1978 no. 610 and Martín Abad 2001 no. 1054 descriptions; a complete Zaragoza 1485 copy with foliation for sheet comparison.",
-      "consequence": "That a book was published in 1488 is known only through a scholar. The book itself was not seen, and how the sheets are related, a complete text or its source are not proved."
+      "next_source": "Hispanic Society or Seo de Zaragoza copy images of 1488; Barbastro cathedral library copies 1-10 and 305-22 of the 1504 missal (title, colophon, calendar); Norton 1978 no. 610 and Martín Abad 2001 no. 1054 descriptions; a complete Zaragoza 1485 copy with foliation for sheet comparison. Check the copies seen by P. Huesca, cited in Durán Gudiol, pp. 41–42. Separate his attribution to Juan de Hurús from Lambert’s account of reused sheets.",
+      "consequence": "The earlier books of Huesca are known here from historical accounts and catalogue descriptions. How the sheets were related, the full texts and actual local use remain open."
     },
     {
       "id": "western-originals-batch3:besancon-text-and-reception",
       "tradition_id": "historic-besancon-use",
       "period": "Before and after 1485",
       "missing": "A complete public facsimile and the extent of the copy; the separate document that ordered the book, and its date; all its parts and its text, compared independently; exactly how it is related to earlier and later books; and whether it was used locally.",
-      "next_source": "Look for a complete copy that may lawfully be reused, or another copy; compare the Masses of 1485 with earlier and later Besançon books; read the records of the archdiocese and chapter on who ordered and received the book. Vesoul BM γ 130 (Besançon missal, Kerver for Jean de Turgis, 7 July 1508) is reported to be fully digitized at BVMM/Biblissima, which could not be reached on 21 October 2026. The BnF records 1497 Du Pré, 1551 Boisseneau and Grammont's Missale Bisuntinum de novo recognitum of 1694.",
-      "consequence": "The original 1485 publication and printed commissioning claim can be shown without inventing a dated approval, complete book, substantive revision or use interval."
+      "next_source": "Look for a complete copy that may lawfully be reused, or another copy; compare the Masses of 1485 with earlier and later Besançon books; read the records of the archdiocese and chapter on who ordered and received the book. Vesoul BM γ 130 (Besançon missal, Kerver for Jean de Turgis, 7 July 1508) is reported to be fully digitized at BVMM/Biblissima, which could not be reached on 21 October 2026. The BnF records 1497 Du Pré, 1551 Boisseneau and Grammont's Missale Bisuntinum de novo recognitum of 1694. Compare the office of Sigismund and his companions in the 1589 printing, pp. 259–260, and seek intervening acts before the letter of 1 August 1589.",
+      "consequence": "The order of 1589 is explicit. It does not establish the date of the separate mandate behind the 1485 printing, or when any particular church stopped using that printing."
     }
   ]
 }

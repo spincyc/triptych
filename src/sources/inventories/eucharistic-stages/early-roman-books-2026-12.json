@@ -172,6 +172,36 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "An encyclopedia article. The letters that it cites were not opened."
+    },
+    {
+      "id": "early-roman-books-2026-12:verona-facsimile-bl",
+      "title": "British Library, MS Facsimile 581/1, Sacramentarium Leonianum",
+      "url": "https://searcharchives.bl.uk/catalog/040-003195176",
+      "kind": "institutional-catalogue",
+      "inspection": "Title and scope of the 1960 facsimile with introduction by F. Sauer.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A reference to the surviving book, without an image check or recovery of its lost opening."
+    },
+    {
+      "id": "early-roman-books-2026-12:deshusses-review-1984",
+      "title": "Spicilegium Friburgense, Notitiae 20 (1984), review of Deshusses",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-20-%281984%29/Notitiae-211-1984.pdf",
+      "kind": "scholarship",
+      "inspection": "PDF 95–96, printed pp. 169–170, Le Sacramentaire Grégorien.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A contemporary description of the edition. The volumes and their apparatus have not been read."
+    },
+    {
+      "id": "early-roman-books-2026-12:sedda-anthony-2019",
+      "title": "Filippo Sedda, Antonius liturgicus (2019), comparison of the Masses of St Anthony",
+      "url": "https://www.centrostudiantoniani.it/sites/default/files/riviste/pdfs/2019.3.rivista.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 299–300, 315–318 (PDF 11–12, 27–30), three forms and the hands in Assisi 607.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The grouping is Sedda’s. The manuscripts have not been independently collated and the date of Haymo’s associated form is distinct from a reported presentation in 1243."
     }
   ],
   "stages": [
@@ -231,6 +261,11 @@
           "source_id": "early-roman-books-2026-12:verona-book",
           "locus": "pp. viii, xvi–xvii and 1–171",
           "claim": "Edition and introduction."
+        },
+        {
+          "source_id": "early-roman-books-2026-12:verona-facsimile-bl",
+          "locus": "MS Facsimile 581/1, scope and content",
+          "claim": "The library identifies this as the facsimile of Verona LXXXV, formerly 80."
         }
       ],
       "limitations": "The date is that of the copy. The prayers are older, and their age differs.",
@@ -417,6 +452,11 @@
           "source_id": "early-roman-books-2026-12:popes-book-edition",
           "locus": "pp. 145–146, 151–225, 233–247 and 255–301",
           "claim": "The foreword and the supplement."
+        },
+        {
+          "source_id": "early-roman-books-2026-12:deshusses-review-1984",
+          "locus": "p. 169",
+          "claim": "The review assigns the work of correcting the Hadrianum and adding the supplement to Benedict of Aniane around 810–815, as an attribution."
         }
       ],
       "limitations": "The supplement is older than these copies: scholars now date it to about 810–815.",
@@ -452,6 +492,11 @@
           "source_id": "italian-local-round2:benevento33-pm20",
           "locus": "Paléographie musicale XX, introduction pp. 12*, 17*–18*",
           "claim": "Benevento VI.33 is a notated plenary Missal with a Romano-Frankish order. Its Preface and Canon stand at the Easter Vigil. The prayer after the Lord’s Prayer adds Bartholomew."
+        },
+        {
+          "source_id": "early-roman-books-2026-12:sedda-anthony-2019",
+          "locus": "pp. 299–300, table, and 317–318",
+          "claim": "For Anthony the Naples VI.G.38 and Rome Corsiniana 41.D.27 form opens with Os iusti. The Assisi and Haymo groups both have In medio ecclesiae. The Epistle differs across all three groups."
         }
       ],
       "limitations": "Ebner describes the general development. The editors of Benevento VI.33 date this example to the early eleventh century from its script and notation.",
@@ -3513,7 +3558,7 @@
       "tradition_id": "early-roman-books-2026-12:roman-book",
       "period": "1100–1474",
       "missing": "The series of handwritten court and Franciscan Missals on either side of the two hands in Assisi 607.",
-      "next_source": "Follow Sedda 2019, pp. 315–318, from the Mass for Anthony in the first hand to the correction on f. 58v. Compare the books named by Van Dijk and Ebner.",
+      "next_source": "Check the full comparison of Anthony in Sedda, pp. 299–300 and 315–318, against Naples VI.G.38, Rome Corsiniana 41.D.27, Assisi 607, the associated breviary Casanatense 250, Mazarine 426 and Vatican San Pietro E 9. Follow the remaining Masses through the list in Ebner.",
       "consequence": "The Assisi book shows a change of prayers and rubrics after 1244. It cannot date each difference between the Lateran and 1474."
     },
     {
@@ -3521,7 +3566,7 @@
       "tradition_id": "early-western-gregorian",
       "period": "about 750–850",
       "missing": "The modern editions by Jean Deshusses (the pope’s book, the supplement and Alcuin’s Masses).",
-      "next_source": "Le sacramentaire grégorien, vols. 1–3 (Fribourg, 1971–1982).",
+      "next_source": "Deshusses, Spicilegium Friburgense 16 (1971, second edition 1979), the sacramentary with variants from 35 early manuscripts and the Aniane supplement. Compare vol. 24 (1979) for votive and festal Masses, prefaces and blessings, then vol. 28 (1982) for further texts. See the review in Notitiae 20, p. 169.",
       "consequence": "The counts rest on the edition of 1915 and are lower limits."
     },
     {

@@ -254,6 +254,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The brief entries establish the object and date of each notice. The texts of the decrees, books and calendar are outside these pages."
+    },
+    {
+      "id": "western-orders-2026-12:premon-1981-notitiae",
+      "title": "Notitiae 18 (1982), p. 25, Premonstratensian proper",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-18-%281982%29/Notitiae-186-1982.pdf",
+      "kind": "primary-act",
+      "inspection": "Read the image of p. 25, section II. The entry is distinct from particular calendars in section III.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "This is the official summary. It does not contain the prayers or the original decree."
     }
   ],
   "stages": [
@@ -704,7 +714,8 @@
       "status": "documented",
       "scope": "The Premonstratensian calendar listed after the Council.",
       "components": [
-        "calendar"
+        "calendar",
+        "propers"
       ],
       "witness_ids": [],
       "witness_label": "Notitiae 13 (1977), pp. 454–455, CD 48/77",
@@ -1039,6 +1050,33 @@
       ],
       "limitations": "The bull ends the order. It says nothing of the missal, so the end of the use is an inference. The women's houses were not studied.",
       "reception": "Terminated corporate male Humiliati liturgical practice in Lombardy and across northern Italy."
+    },
+    {
+      "id": "western-orders-2026-12:premon-1981-latin",
+      "tradition_id": "premonstratensian",
+      "label": "Confirmation of the Latin Premonstratensian proper",
+      "date_label": "19 December 1981",
+      "start_year": 1981,
+      "end_year": 1981,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Latin proper for Mass and the Liturgy of the Hours.",
+      "components": [
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Notitiae 18 (1982), p. 25, CD 953/77",
+      "summary": "The Congregation confirms the Latin proper for the Masses and Hours of the Premonstratensians.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-orders-2026-12:premon-1981-notitiae",
+          "locus": "p. 25, II, Ordo Praemonstratensis",
+          "claim": "The entry of 19 December 1981, protocol CD 953/77, explicitly confirms the Latin text of the proper for Masses and the Liturgy of the Hours."
+        }
+      ],
+      "limitations": "A confirmation of proper texts does not date the adoption of the complete Roman Missal or identify the first printing.",
+      "reception": "The summary gives no date of use in individual abbeys."
     }
   ],
   "transitions": [
@@ -2762,6 +2800,56 @@
       "limitations": "The prayers of 1756 have not been compared with those of the proper of 1976, after the Council.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "western-orders-2026-12:premon-1977-to-1981",
+      "from_stage": "western-orders-2026-12:premon-1965-1977-postconciliar",
+      "to_stage": "western-orders-2026-12:premon-1981-latin",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The two notices distinguish the calendar from the Latin texts for Mass and the Hours.",
+      "components": [
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The entry of 19 July 1977 concerns the Premonstratensian calendar.",
+          "after": "On 19 December 1981 the Congregation confirms the Latin texts of the proper for Masses and the Hours.",
+          "locus_before": "Notitiae 13 (1977), pp. 454–455, III",
+          "locus_after": "Notitiae 18 (1982), p. 25, II",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-notitiae-propers-1977",
+              "locus": "Notitiae 13 (1977), pp. 454–455, III",
+              "claim": "The entry of 19 July 1977 concerns the Premonstratensian calendar."
+            },
+            {
+              "source_id": "western-orders-2026-12:premon-1981-notitiae",
+              "locus": "Notitiae 18 (1982), p. 25, II",
+              "claim": "On 19 December 1981 the Congregation confirms the Latin texts of the proper for Masses and the Hours."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-orders-2026-12:src-notitiae-propers-1977",
+          "locus": "Notitiae 13 (1977), pp. 454–455, III",
+          "claim": "The entry of 19 July 1977 concerns the Premonstratensian calendar."
+        },
+        {
+          "source_id": "western-orders-2026-12:premon-1981-notitiae",
+          "locus": "Notitiae 18 (1982), p. 25, II",
+          "claim": "On 19 December 1981 the Congregation confirms the Latin texts of the proper for Masses and the Hours."
+        }
+      ],
+      "limitations": "These separate approvals do not date a change of missal or identify which prayers changed.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -2786,8 +2874,8 @@
       "tradition_id": "premonstratensian",
       "period": "1965–1980",
       "missing": "The General Chapter acts of 1968–1970 on adoption of the reformed Roman Missal and the printed postconciliar Premonstratensian Proprium Missarum.",
-      "next_source": "Acta Ordinis Praemonstratensis for 1968–1970, Analecta Praemonstratensia for 1968–1978 and the first printed proper after the Council.",
-      "consequence": "Notitiae 1 (1965), p. 330 and 2 (1966), p. 75 concern permission to omit Prime for the Premonstratensians and Paulines respectively. Neither dates a change to Mass. Notitiae 13 (1977), pp. 454–455 places CD 48/77 under particular calendars."
+      "next_source": "Acta Ordinis Praemonstratensis for 1968–1970, Analecta Praemonstratensia for 1968–1978 and the first printed proper after the Council. Trace the printed Latin proper from CD 953/77, confirmed on 19 December 1981 (Notitiae 18, p. 25).",
+      "consequence": "Notitiae 1 (1965), p. 330 and 2 (1966), p. 75 concern permission to omit Prime for the Premonstratensians and Paulines respectively. Neither dates a change to Mass. Notitiae 13 (1977), pp. 454–455 places CD 48/77 under particular calendars. The 1981 entry confirms the Latin proper for Mass and the Hours, without dating the adoption of a full missal."
     },
     {
       "id": "western-orders-2026-12:gap-monasticum-1615-1634-1962",

@@ -513,6 +513,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "This is local guidance and reports some earlier practice without giving dates."
+    },
+    {
+      "id": "spain-portugal-2026-12:perez-sanchez-2024",
+      "title": "Manuel Pérez Sánchez, El azul en la liturgia hispana. Los ternos de la Purísima, in Las artes suntuarias al servicio del culto divino (2024)",
+      "url": "https://romatrepress.uniroma3.it/wp-content/uploads/2024/06/lart-deco.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 80–83, especially nn. 58, 65–66 and 68. The Seville chapter, surviving vestments and the general Spanish concession.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A study of vestments with references to the acts. The Roman registers have not been checked."
+    },
+    {
+      "id": "spain-portugal-2026-12:notitiae-1965-permissions",
+      "title": "Consilium, Summarium decretorum quibus deliberationes Coetuum Episcoporum confirmantur, Notitiae 1 (1965)",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-01-%281965%29/Notitiae-001-004-1965.pdf",
+      "kind": "primary-act",
+      "inspection": "Page images at pp. 9, 22, 29, 38–40 and 49–53 (PDF 10, 23, 30, 39–41 and 50–54). Model decree and entries for Spain, Portugal, Korea, Japan, the Philippines, Taiwan, Hong Kong, Macao and Vietnam.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The Consilium summarizes the decisions. In entries with several protocols the summary need not assign each provision to a single date. Publication, permission and local use are distinct."
+    },
+    {
+      "id": "spain-portugal-2026-12:quod-expensis-cabra",
+      "title": "Benedict XIV, Quod expensis, including Cum nobis, reproduced in Geronymo Joseph de Cabra, Disertación crítico teológico moral y canónica, Córdoba, pp. 89–112",
+      "url": "https://idus.us.es/server/api/core/bitstreams/b75713e1-dff2-414b-8a9b-0faf2a38221b/content",
+      "kind": "primary-act",
+      "inspection": "Title, discussion on pp. 7–8 and reprinted Latin act on pp. 89–92, 95, 102, 106 and 111–112.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A separately printed copy of the act in an argument about stipends. The earlier oral confirmations are reported by Benedict XIV. No earlier independent record of those confirmations has been checked."
     }
   ],
   "stages": [
@@ -1681,24 +1711,29 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Benedict XV, Incruentum altaris, on the older custom",
-      "summary": "In the old kingdom of Aragon parish clergy said two Masses, religious three.",
+      "witness_label": "Benedict XIV, Quod expensis, with Cum nobis, and Benedict XV, Incruentum altaris",
+      "summary": "The 1748 decree describes existing practice in Aragon, Valencia, Catalonia and Mallorca. Secular priests could celebrate two Masses on All Souls’ Day and religious priests three.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "spain-portugal-2026-12:incruentum",
           "locus": "the first part, on the history",
           "claim": "The custom in the kingdom of Aragon."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:quod-expensis-cabra",
+          "locus": "pp. 90–92 and 102",
+          "claim": "The decree names the territories and numbers of Masses. It reports earlier oral confirmations and points to the Congregation of the Council file of 2 May 1722, printed in Thesaurus resolutionum II, p. 169 ff."
         }
       ],
-      "limitations": "How old the custom is, and where it began, was not found. Accounts that name the Dominicans of Valencia were not confirmed.",
+      "limitations": "Benedict XIV reports earlier oral confirmations under Paul III and Julius III. He gives no date of origin or first church.",
       "reception": "Later popes say that it had grown up over a long time."
     },
     {
       "id": "spain-portugal-2026-12:three-masses-1748",
       "tradition_id": "spain-portugal-2026-12:spain",
       "label": "Three Masses for all priests in Spain and Portugal",
-      "date_label": "26 August 1748",
+      "date_label": "21 and 26 August 1748",
       "start_year": 1748,
       "end_year": 1748,
       "date_kind": "approval",
@@ -1708,8 +1743,8 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Benedict XIV, Quod expensis, as told in Incruentum altaris",
-      "summary": "Every priest in the lands of both kings may say three Masses on All Souls’ Day.",
+      "witness_label": "Benedict XIV, Cum nobis and Quod expensis in Cabra’s edition",
+      "summary": "Benedict XIV grants three Masses on All Souls’ Day to priests staying in the two kings’ dominions. The new Masses are for all the faithful departed. For secular priests in Aragon this applies to the third Mass, elsewhere to the second and third.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1721,9 +1756,14 @@
           "source_id": "spain-portugal-2026-12:antonana-1957",
           "locus": "scan leaves 300–301",
           "claim": "The same letter."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:quod-expensis-cabra",
+          "locus": "pp. 89–90, 95, 106 and 111–112",
+          "claim": "Cum nobis, signed on 21 August, gives the faculty, defines its territorial limits and specifies which Masses are for all the departed. Quod expensis confirms it on 26 August."
         }
       ],
-      "limitations": "The letter of 1748 itself was not opened.",
+      "limitations": "The decree specifies the newly granted Masses. It does not date the original practice in Aragon.",
       "reception": "The two kings had asked for it."
     },
     {
@@ -1757,9 +1797,9 @@
       "id": "spain-portugal-2026-12:blue-1819",
       "tradition_id": "residual-western-round3:seville",
       "label": "Blue allowed at Seville",
-      "date_label": "1817 or 1819; 1879",
+      "date_label": "1817 or 1819, 1879 and 1884",
       "start_year": 1817,
-      "end_year": 1883,
+      "end_year": 1884,
       "date_kind": "approval",
       "status": "documented",
       "scope": "Blue allowed at Seville",
@@ -1767,8 +1807,8 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Guichot (1935) and ACI Prensa (2025)",
-      "summary": "Pius VII allowed blue in the cathedral. In 1879 this was widened to the archdiocese, a few years later to others.",
+      "witness_label": "Guichot (1935), Pérez Sánchez (2024) and ACI Prensa (2025)",
+      "summary": "Pérez Sánchez dates the grant of sky blue to the Seville chapter to 28 November 1819 for the Immaculate Conception, its octave and Masses of the confraternity. Guichot reports an extension in 1879 to the archdiocese. Pérez Sánchez dates the concession to all churches in Spain to 12 February 1884.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1780,10 +1820,20 @@
           "source_id": "spain-portugal-2026-12:aci-2025",
           "locus": "the part on the history",
           "claim": "The same steps, with 1817 as the first year."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:perez-sanchez-2024",
+          "locus": "pp. 80–82, nn. 58, 65–66",
+          "claim": "Dates the brief for the chapter and describes the feast, octave and confraternity Masses. Traces the use of blue sets at Seville and Madrid."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:perez-sanchez-2024",
+          "locus": "p. 83, n. 68",
+          "claim": "Reports the decree of the Congregation of Rites of 12 February 1884 for all churches of Spain."
         }
       ],
-      "limitations": "The two accounts differ on the first year. Neither prints the decree.",
-      "reception": "An answer of Rome of 1839 to priests at Turin calls blue an abuse."
+      "limitations": "ACI gives 1817. Two studies give 1819. The original brief, the extension and the later decree remain to be read.",
+      "reception": "Pérez Sánchez documents blue vestments in Seville by 1835 and an announcement of a blue set for a novena in Madrid in 1850."
     },
     {
       "id": "spain-portugal-2026-12:rome-1896",
@@ -2232,6 +2282,239 @@
       ],
       "limitations": "The Roman date records permission. The local documents do not date the first exercise of the option throughout the country.",
       "reception": "An explanatory note in Barcelona reports that some communities had already adopted the practice."
+    },
+    {
+      "id": "spain-portugal-2026-12:toledo-1478",
+      "tradition_id": "residual-western-round3:toledo-roman",
+      "label": "A missal for Archbishop Carrillo",
+      "date_label": "1478",
+      "start_year": 1478,
+      "end_year": 1478,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "A dated manuscript of the Roman use of Toledo.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Toledo Cathedral, Res. 2, reported by Janini",
+      "summary": "Janini identifies a missal copied for Archbishop Carrillo in 1478. The wording of its opening title recurs in the colophon of the 1499 book.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "hispano-mozarabic-janini-1984",
+          "locus": "pp. 333–334, n. 3",
+          "claim": "Identifies Res. 2, the recipient, the date and the title. Note 2 separately refers to Res. 1 for the placing of the order of Mass."
+        }
+      ],
+      "limitations": "The shared title does not identify a printer’s exemplar.",
+      "reception": "Copying for the archbishop is reported. Actual use is unknown."
+    },
+    {
+      "id": "spain-portugal-2026-12:toledo-1499",
+      "tradition_id": "residual-western-round3:toledo-roman",
+      "label": "The Roman order printed at Toledo",
+      "date_label": "1499",
+      "start_year": 1499,
+      "end_year": 1499,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Preparation, entrance and offering in the Roman Missal of Toledo.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale mixtum for Toledo, 1499, in Janini’s comparison",
+      "summary": "After vesting, the priest says Pater peccavi. The entrance includes the Hail Mary, Psalm 42 and Confiteor. Separate prayers accompany the host and the cup. Two private prayers follow the washing of hands.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "hispano-mozarabic-janini-1984",
+          "locus": "pp. 333–334",
+          "claim": "Names Ortiz as editor of the second edition at Cisneros’s request. Gives Venice, probably 1483, for the first."
+        },
+        {
+          "source_id": "hispano-mozarabic-janini-1984",
+          "locus": "pp. 340–343, Appendix I, nos. 1–12, 38–39 and 46–50",
+          "claim": "Gives the opening sequence and the prayers Acceptabilis sit and Offerimus tibi. After Lavabo come Si tantum and Deus qui non mortem."
+        },
+        {
+          "source_id": "hispanic-gallican:janini-votive-1984",
+          "locus": "p. 100, n. 4",
+          "claim": "Explains how the Roman Toledo book uses Officium for the introit."
+        }
+      ],
+      "limitations": "The account follows an edited list of incipits. It leaves intervening books and the full comparison with 1551 open.",
+      "reception": "Janini compares these items with the following year’s Mozarabic order."
+    },
+    {
+      "id": "spain-portugal-2026-12:castilian-1964",
+      "tradition_id": "spain-portugal-2026-12:spain",
+      "label": "Spanish in the Mass",
+      "date_label": "4 November and 3 December 1964 and 8 March 1965",
+      "start_year": 1964,
+      "end_year": 1965,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Spain. Protocols 1464/64, 3109/64 and 1028/65.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Consilium, Notitiae 1 (1965)",
+      "summary": "The summary applies the model list to Spain. It names the bishops’ Ordinary, hand missals and a text with readings and intervening chants for Sundays and feasts.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 9, Decretum typicum, 1 a–h",
+          "claim": "For sung and said Masses with the people the model lists readings, common prayer, chants, dialogues, the Lord’s Prayer with introduction and embolism, Communion formulas, collect, prayer over the gifts, postcommunion and prayer over the people."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 22, Hispania I–IV",
+          "claim": "Names all three protocols and lists books and texts for Mass. The Mass provision refers to the model decree."
+        }
+      ],
+      "limitations": "The summary gives the scope of permission. The full approved texts and individual signed acts have not been collated.",
+      "reception": "The entry does not establish the first celebration in any parish."
+    },
+    {
+      "id": "spain-portugal-2026-12:portuguese-1964",
+      "tradition_id": "spain-portugal-2026-12:portugal",
+      "label": "Portuguese in the Mass",
+      "date_label": "21 November and 31 December 1964",
+      "start_year": 1964,
+      "end_year": 1964,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Portugal. Protocols 3047/64 and 3463/64.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Consilium, Notitiae 1 (1965)",
+      "summary": "The bishops’ version supplies the Ordinary. Four hand missals are listed for interim use for the Proper, including the daily Roman Missal of Singeverga.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 9, Decretum typicum, 1 a–h",
+          "claim": "For sung and said Masses with the people the model lists readings, common prayer, chants, dialogues, the Lord’s Prayer with introduction and embolism, Communion formulas, collect, prayer over the gifts, postcommunion and prayer over the people."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 29, Lusitania I–IV",
+          "claim": "Applies the model list to Portuguese. The entry names four interim sources for the Proper."
+        }
+      ],
+      "limitations": "The summary gives the scope of permission. The full approved texts and individual signed acts have not been collated.",
+      "reception": "The entry does not establish the first celebration in any parish."
+    },
+    {
+      "id": "spain-portugal-2026-12:catalan-1964",
+      "tradition_id": "spain-portugal-2026-12:spain",
+      "label": "Catalan at Tarragona",
+      "date_label": "3 December 1964",
+      "start_year": 1964,
+      "end_year": 1964,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Tarragona. Protocol 3117/64.",
+      "components": [
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Consilium, Notitiae 1 (1965)",
+      "summary": "Catalan is admitted within the limits set for Spanish. The confirmation covers texts in hand missals already in use among the faithful.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 9, Decretum typicum, 1 a–h",
+          "claim": "For sung and said Masses with the people the model lists readings, common prayer, chants, dialogues, the Lord’s Prayer with introduction and embolism, Communion formulas, collect, prayer over the gifts, postcommunion and prayer over the people."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 22, Hispania V.3",
+          "claim": "Names Catalan, the limits for Spanish and the hand missals already in use."
+        }
+      ],
+      "limitations": "The summary gives the scope of permission. The full approved texts and individual signed acts have not been collated.",
+      "reception": "The entry does not establish the first celebration in any parish."
+    },
+    {
+      "id": "spain-portugal-2026-12:basque-1964",
+      "tradition_id": "spain-portugal-2026-12:spain",
+      "label": "Basque at San Sebastián",
+      "date_label": "22 December 1964 and 8 March 1965",
+      "start_year": 1964,
+      "end_year": 1965,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "San Sebastián. Protocols 3439/64 and 585/65.",
+      "components": [
+        "lectionary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Consilium, Notitiae 1 (1965)",
+      "summary": "The permissions extend the limits set for Spanish to Basque and confirm readings from 1 January through Holy Week.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 9, Decretum typicum, 1 a–h",
+          "claim": "For sung and said Masses with the people the model lists readings, common prayer, chants, dialogues, the Lord’s Prayer with introduction and embolism, Communion formulas, collect, prayer over the gifts, postcommunion and prayer over the people."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 22, Hispania V.2",
+          "claim": "Dates both decisions and specifies the end of the confirmed series of readings."
+        }
+      ],
+      "limitations": "The summary gives the scope of permission. The full approved texts and individual signed acts have not been collated.",
+      "reception": "The entry does not establish the first celebration in any parish."
+    },
+    {
+      "id": "spain-portugal-2026-12:biscayan-1965",
+      "tradition_id": "spain-portugal-2026-12:spain",
+      "label": "The Ordinary in Biscayan",
+      "date_label": "8 March 1965",
+      "start_year": 1965,
+      "end_year": 1965,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "Bilbao. Protocol 826/65.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Consilium, Notitiae 1 (1965)",
+      "summary": "The use of Biscayan Basque for the Ordinary of Mass is approved and the text is confirmed.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 9, Decretum typicum, 1 a–h",
+          "claim": "For sung and said Masses with the people the model lists readings, common prayer, chants, dialogues, the Lord’s Prayer with introduction and embolism, Communion formulas, collect, prayer over the gifts, postcommunion and prayer over the people."
+        },
+        {
+          "source_id": "spain-portugal-2026-12:notitiae-1965-permissions",
+          "locus": "p. 22, Hispania V.1, Flaviobrigensis",
+          "claim": "Specifies vizcaino and limits this particular entry to the Ordinary."
+        }
+      ],
+      "limitations": "The summary gives the scope of permission. The full approved texts and individual signed acts have not been collated.",
+      "reception": "The entry does not establish the first celebration in any parish."
     }
   ],
   "transitions": [
@@ -5490,33 +5773,33 @@
       "id": "spain-portugal-2026-12:gap-toledo-before-1551",
       "tradition_id": "residual-western-round3:toledo-roman",
       "period": "1370–1550",
-      "missing": "The Toledo Missals before 1551, among them the print of 1499.",
-      "next_source": "J. M. Sierra López, El Misal toledano de 1499 (Toledo, 2005).",
-      "consequence": "What the book of 1551 added cannot be said."
+      "missing": "Direct examination of the Toledo missals before 1551, including Res. 1, Res. 2 and the 1499 print, and comparison with 1551.",
+      "next_source": "Toledo Cathedral Res. 1 and Res. 2 and the print of 1499. Start with the fifty items in Janini 1984, pp. 340–343, then compare J. M. Sierra López, El Misal toledano de 1499 (2005).",
+      "consequence": "The order of 1499 is partly available through Janini. The full extent of change by 1551 is still unknown."
     },
     {
       "id": "spain-portugal-2026-12:gap-all-souls-origin",
       "tradition_id": "spain-portugal-2026-12:spain",
       "period": "before 1748",
-      "missing": "The first witness of two or three Masses on All Souls’ Day in Aragon.",
-      "next_source": "The letter Quod expensis of 26 August 1748; books of the Dominicans of Valencia.",
-      "consequence": "The beginning of the custom is left open."
+      "missing": "The first datable independent witness for multiple All Souls’ Masses in Aragon, before the oral confirmations reported by Benedict XIV.",
+      "next_source": "Follow the file of 2 May 1722 cited in Quod expensis, Thesaurus resolutionum II, p. 169 ff. Look for records of oral confirmations under Paul III and Julius III and compare the Dominican records at Valencia.",
+      "consequence": "The 1748 decree identifies the territories and the different numbers of Masses. It reports earlier confirmations but leaves the first witness open."
     },
     {
       "id": "spain-portugal-2026-12:gap-blue-decree",
       "tradition_id": "residual-western-round3:seville",
-      "period": "1817–1883",
-      "missing": "The papal grants for blue vestments.",
-      "next_source": "M. Pérez Sánchez, El azul en la liturgia hispana (2024); the archive of Seville Cathedral.",
-      "consequence": "The first year stays open between 1817 and 1819."
+      "period": "1817–1884",
+      "missing": "The original brief allowing blue at Seville and the instruments extending the privilege.",
+      "next_source": "Seville chapter records around 28 November 1819 and 1879, then the decree register of the Congregation of Rites for 12 February 1884.",
+      "consequence": "The dates for the cathedral and the extension to Spain rest on reports. The competing date of 1817 still lacks a check against the first grant."
     },
     {
       "id": "spain-portugal-2026-12:gap-vernacular",
       "tradition_id": "spain-portugal-2026-12:spain",
       "period": "1964–1977",
-      "missing": "The first Mass texts in Spanish, Catalan, Basque, Galician and Portuguese and the acts that approved them.",
-      "next_source": "The bulletins of the bishops’ conferences; Notitiae 1965–1978.",
-      "consequence": "Only Mallorca is told for these years."
+      "missing": "The earliest confirmed texts themselves in Spanish, Catalan, Basque, Galician and Portuguese, the particular confirmation for Galician and the first use in individual dioceses.",
+      "next_source": "Compare the hand missals and episcopal texts named in Notitiae 1 (1965), pp. 22 and 29, with the files for Tarragona 3117/64, San Sebastián 3439/64 and 585/65 and Bilbao 826/65. Check later Galician decrees separately.",
+      "consequence": "The Consilium gives dates and the scope of early approvals in four languages. This does not date every first celebration or attest the exact wording in each book."
     },
     {
       "id": "spain-portugal-2026-12:gap-lisbon-books",

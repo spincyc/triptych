@@ -1,0 +1,2085 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "questions-france-2026-12-27",
+  "title": "French diocesan books and the Paris postcommunion",
+  "lane": "france",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/france-2026-12.json",
+  "coverage_rows": [
+    "paris",
+    "rouen",
+    "french-northern-uses",
+    "french-other-uses",
+    "langres",
+    "uzes",
+    "french-agde",
+    "french-albi",
+    "french-pamiers",
+    "french-dax",
+    "french-auch",
+    "french-monastic-house-prints",
+    "french-angers",
+    "french-autun",
+    "french-troyes",
+    "french-nantes",
+    "french-perigueux",
+    "french-vienne",
+    "french-cahors",
+    "french-elne",
+    "french-beziers",
+    "french-condom",
+    "french-lavaur",
+    "french-macon",
+    "french-saint-papoul",
+    "french-sisteron",
+    "french-valence-saint-ruf",
+    "french-bayeux",
+    "french-evreux",
+    "french-le-puy-en-velay",
+    "french-auxerre",
+    "french-lucon",
+    "french-soissons",
+    "french-arras",
+    "french-carcassonne",
+    "french-lodeve",
+    "french-couserans",
+    "french-lescar",
+    "french-nimes",
+    "french-saint-pol-de-leon",
+    "french-tarbes",
+    "french-rennes",
+    "french-amiens",
+    "french-mende",
+    "french-sees",
+    "french-bazas",
+    "french-meaux",
+    "french-therouanne",
+    "french-avranches",
+    "french-chalons-en-champagne",
+    "french-noyon",
+    "french-frejus",
+    "french-lombez",
+    "french-rieux",
+    "french-saintes",
+    "french-tarentaise",
+    "french-toulouse",
+    "french-tours",
+    "french-verdun",
+    "french-lisieux",
+    "french-montauban",
+    "french-vannes",
+    "french-bayonne",
+    "french-comminges",
+    "french-bordeaux",
+    "french-chalon-sur-saone",
+    "french-grenoble",
+    "french-mirepoix",
+    "french-saint-omer",
+    "french-sarlat-la-caneda",
+    "french-tulle"
+  ],
+  "baseline": "3d5e1262d7",
+  "assessment": {
+    "open": 8,
+    "narrowed": 76
+  },
+  "scope": "Every question in the listed dossiers at the baseline receives one assessment. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "The Mass in the dioceses of France, from the printed Missals of the fifteenth century to the return to the Roman Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/france-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "france-2026-12:gap-after-councils",
+          "period": "1583 to about 1680",
+          "status": "open",
+          "finding": "The Bordeaux title advertises fourteen added Masses before the council. A later diocesan title in 1620 cannot establish whether the council’s correction was implemented.",
+          "checked": [
+            "france-2026-12:bordeaux-1583",
+            "french-dioceses-a-batch4:bordeaux-1543-index",
+            "https://usuarium.elte.hu/book/6981/view"
+          ],
+          "next": "Compare the 1543 and 1620 Ordinary at the same points, then inspect the intervening diocesan prohibitions."
+        },
+        {
+          "gap": "france-2026-12:gap-1709-1736-books",
+          "period": "1709 to 1738",
+          "status": "narrowed",
+          "finding": "Fontaine distinguishes a Meaux mandate of 29 May 1709 and a Troyes mandate of 16 September 1735 from the Troyes imprint of 1736. The 1738 corrections require separate leaves or a later state of that impression.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy nos. 6, 12",
+            "french-dioceses-b-batch4:bergier-1860 pp. 114–115"
+          ],
+          "next": "The copies at the seminary library of Saint-Sulpice, Paris, and at the abbey of Solesmes, both named by Fontaine; the Troyes record in Usuarium, number 7589. Check Meaux Bohatta 587 at Saint-Sulpice and Solesmes. In the Troyes copies identify cancel leaves and additions after 15 October 1738."
+        },
+        {
+          "gap": "france-2026-12:gap-last-diocese",
+          "period": "1862 to 1875",
+          "status": "open",
+          "finding": "The comparison of reported dates at Reims and Le Puy shows why first permission, the date set in a mandate and actual change of books have to be tested separately. Bergier’s 1861 account cannot witness the changes of 1874–1875.",
+          "checked": [
+            "france-2026-12:besancon-1874",
+            "france-2026-12:orleans-1875",
+            "french-dioceses-b-batch4:bergier-1860 pp. 116, 345–346"
+          ],
+          "next": "Check the printed Advent 1875 Ordo against the archbishop’s act and a cathedral or parish record for the same season."
+        },
+        {
+          "gap": "france-2026-12:gap-today",
+          "period": "1970 to today",
+          "status": "narrowed",
+          "finding": "The Alsace guide identifies the diocesan Proper as the source for Mass prayers and reading references. Nantes 2G 13 is a missal of 1967. The later volume 2G 16 is the Hours.",
+          "checked": [
+            "france-2026-12:alsace-preparation p. 1, P.D.",
+            "french-dioceses-b-batch4:nantes-2g p. 1, 2G 13–16"
+          ],
+          "next": "The printed supplements of Paris, Marseille, Nantes, Saint-Dié, Nancy and Strasbourg after 1970, and their decrees of approval. Request the Strasbourg Propre for Odile and Arbogast separately from the diocesan lectionary. Compare Nantes 2G 13–14 with the revised supplement."
+        },
+        {
+          "gap": "france-2026-12:gap-low-countries",
+          "period": "1570 to 1801",
+          "status": "open",
+          "finding": "The original Liège books through 1540 precede the council. Publication of the Roman Missal at Liège in 1574 does not identify the cathedrals following it after Mons. The 1618 evidence concerns priestly training.",
+          "checked": [
+            "western-originals-batch3:liege-1502",
+            "western-originals-batch3:liege-1540",
+            "low-countries-2026-12:liege-1574",
+            "low-countries-2026-12:mons-1586",
+            "low-countries-2026-12:liege-1618"
+          ],
+          "next": "Compare the 1618 prescription with service records of individual cathedral chapters, distinguishing Liège from the province assembled at Mons."
+        }
+      ]
+    },
+    {
+      "use": "French dioceses A (batch 4): bounded original-book states and dated Roman-rite changes",
+      "inventory": "src/sources/inventories/eucharistic-stages/french-dioceses-a-batch4.json",
+      "dispositions": [
+        {
+          "gap": "french-dioceses-a-batch4:evreux-sequence",
+          "period": "before 1740 and after 1740",
+          "status": "narrowed",
+          "finding": "The 1527 catalogue record points to a Paris copy before the 1630 revision. The 1630 entry describes a revision but supplies no page evidence for either invitation.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7126/view",
+            "https://usuarium.elte.hu/book/7128/view",
+            "french-dioceses-a-batch4:fontaine-1980-normandy"
+          ],
+          "next": "Compare Sainte-Geneviève OE XV 477, images n18–21, n191, n194, n256–259 with the 1630 original and Lyon SJ LB 030/80 at the same feasts and in the Ordinary. Check Évreux copies of 1828/1830 and diocesan orders and synodal records for 1858. Bergier, p. 335, gives the date of the first order as 27 December 1857 and distinguishes the later postponement. Check Sainte-Geneviève FOL BB 134 INV 143 RES alongside Amiet 370 B."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lodeve-sequence",
+          "period": "before 1776 and after 1776",
+          "status": "narrowed",
+          "finding": "USUARIUM explicitly treats the 1511 print as lost. Its cited report of 1857 places the Lodève book in the same period as Agde. That observation is insufficient to date it precisely or equate it with the sole older copy mentioned by Fumel.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7906/view"
+          ],
+          "next": "Original of the 1511 edition (Amiet 540 B); Paris missal of 1738 to compare with the adapted proper; Montpellier diocesan records after 1801. Trace Abbé Vinas’s note, Congrès archéologique de France 24 (1857), p. 81, and any description of his copy."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:le-puy-sequence",
+          "period": "1511–1858 and subsequent reception",
+          "status": "narrowed",
+          "finding": "The mandate printed in 1858 sets the first Sunday of Advent 1858. Bergier describes a mandate of 1 August 1859 with an Advent 1859 deadline. Neither account can simply be discarded.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 345–346",
+            "french-dioceses-a-batch4:le-puy-officia-1858 PDF 11"
+          ],
+          "next": "Gallica B-771 (1783), Arsenal 4-T-889 (1511), the 1847 original and parish or chapter records for Advent 1858. Fontaine, no. 57, pp. 149–150, gives a lead for the Paris printing of 1783 and a mandate dated 1 March. Verify it against the original. Locate the mandate of 1 August 1859, the diocesan Ordos for both Advent seasons and evidence of any postponement."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:autun-sequence",
+          "period": "1505–1856 and after 1858",
+          "status": "narrowed",
+          "finding": "The 1555 book is also indexed as Sacrorum codex. The record points to a digitization of B-145 but states that the file is unavailable online. The 1505 and 1518 records supply separate USTC keys.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7131/view",
+            "https://usuarium.elte.hu/book/7132/view",
+            "https://usuarium.elte.hu/book/7133/view",
+            "https://usuarium.elte.hu/book/7134/view"
+          ],
+          "next": "Gallica B-27908 (1518) and B-145 (1555); BnF B-765 (1845); Pellechet, Notes sur les livres liturgiques des diocèses d'Autun, Chalon et Mâcon (1883, Google Books O0JDAAAAYAAJ); diocesan Ordos of 1856–1858. Use NUMM-8708544 for the 1555 book and compare USTC 182647 and 183855 for 1505 and 1518."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:chalon-sequence",
+          "period": "before 1765 and after 1765",
+          "status": "narrowed",
+          "finding": "The history cited by Bergier names Chalon printings of 1487 and 1500, adoption of the books of Pius V around 1600 and a new diocesan liturgy in 1765. It does not date the competing printing to 1767.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 337–338"
+          ],
+          "next": "USUARIUM 6992 holding and a second 1765/1767 copy; Pellechet 1883 (Google Books O0JDAAAAYAAJ) for Chalon editions; Missale Cabilonense of about 1500 (Google record jQxdQwAACAAJ, no view). Check the Autun mandate quoted by Bergier and the chapter records under Cyrus de Thiard."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:couserans-sequence",
+          "period": "before 1753 and after 1753",
+          "status": "narrowed",
+          "finding": "Fontaine describes the 1753 book as Paris use until 1801. The inspected letter explicitly permits private Roman Masses, a qualification to the general description.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 29"
+          ],
+          "next": "Toulouse-region holdings of earlier Couserans books; Pamiers/Toulouse diocesan records after 1801. Check Solesmes Bohatta 303 and distinguish a diocesan norm from individual permission."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:albi-sequence",
+          "period": "before 1763 and after 1766",
+          "status": "narrowed",
+          "finding": "The decision in principle came on 25 April 1854. The mandate of 4 November 1856 set Easter Day 1857 after approval and printing of the Proper.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 323–324",
+            "french-dioceses-b-batch4:bergier-1860 pp. 324–325"
+          ],
+          "next": "A copy of 1764, to compare its imprint and letter; a copy of 1846; Officia propria dioecesis Albiensis 1875/1892 (Google Books jSA4AAAAYAAJ, n5s9AAAAYAAJ) for the change to the Roman liturgy. Locate the original mandates of 1854 and 1856 and the Reims chant books used locally."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lucon-sequence",
+          "period": "1766–1890",
+          "status": "narrowed",
+          "finding": "The general deadline was 3 June 1855 at the latest. Bergier describes the combination of Mass and Vespers chant with prayers and readings in the local books.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 270–271"
+          ],
+          "next": "Gallica B-1718 (1766) and B-140 (1828); Officia propria ad usum ecclesiae Lucionensis 1888/1891 (Google Books rOstAAAAYAAJ, yaQ9AAAAYAAJ); diocesan Ordos (1899 Ordo states use according to the Roman Missal, Google Books 6J0QAAAAYAAJ). Find the instrument fixing 3 June 1855 and the two seasonal volumes of the chant books."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:elne-sequence",
+          "period": "1506–1847",
+          "status": "narrowed",
+          "finding": "The exception Bergier reports for older priests in the former Alet territory concerned the Breviary. They too had to use the Roman Missal. The separate date for the new Proper was 1 January 1849.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 115–116",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k3172236 (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k3172236 (1506 Missale Elnense; the site refused automated access); Perpignan municipal library holdings; diocesan Ordos 1848–1850. Check the indexed positions in USUARIUM 3043 (Mass ordinary 363, Canon of the Mass 375) and USUARIUM 7139 (Mass ordinary 434, Canon of the Mass 458) against the original. Look for separate approvals of the Elne and Perpignan Proper under Gregory XVI and Pius IX."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:angers-sequence",
+          "period": "1504–1858",
+          "status": "narrowed",
+          "finding": "Bergier identifies Angebault’s act of 2 November 1858. City and diocese had different deadlines. The approval of the Proper in June 1857 is earlier than either.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 341",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k325685z (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k325685z (1717), BSG FOL Z 428 INV 313 RES or Poitiers A 1617 (1737), BnF B-0770 (1839), the 1857 Angers Mass proper and episcopal mandates of 1857–1858. Locate the full act of 2 November 1858 and compare city and rural Ordos."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bayonne-sequence",
+          "period": "1544–1753; 1753–1858 at the originals; after 1858",
+          "status": "narrowed",
+          "finding": "Bergier’s account agrees with the mandate on the date of compulsory use. He names the Reims chant and local saints Leo, Galactorius and Gratus in the account of the Proper.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 333"
+          ],
+          "next": "Mazarine 1162 B and catalogue.bnf.fr records of the 1753 and 1836 Missale Baionense; the 1858 Bayonne Ordo and proper. The no-view Google records IRSXQwAACAAJ and U37xmAEACAAJ (catalogued as d'Arbou's Missale Baionense dated 1826 and its 1836 reissue, not the 1753 edition). Compare the indult of 5 January 1857 with the three local saints named by Bergier, p. 333."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:agde-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Montpellier MS 28, 174 leaves, supplies a medieval witness for one church. The catalogue identifies both the sacramentary and the Gospel material and reports use to the end of the fifteenth century.",
+          "checked": [
+            "french-dioceses-a-batch4:agde-ms28-source MS 28, Contenu and Documents de substitution",
+            "https://memonum-mediatheques.montpellier3m.fr/ark:/12148/btv1b105568177",
+            "french-dioceses-a-batch4:fontaine-1980-normandy same issue, Jounel pp. 91–96"
+          ],
+          "next": "Gallica copy of BnF B-152 (1766); BM Besançon ARCH.M.II.2 (1765); the 1765 breviary's mandate at its image. Check the full digitization btv1b105568177 through Montpellier or Gallica, then the separate Agde dates in Jounel and the catalogues."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:amiens-sequence",
+          "period": "1487–1614 and 1752–1853",
+          "status": "narrowed",
+          "finding": "The diocesan date 1853 hides three deadlines, for Amiens itself, deanery seats and the remaining churches. The circular also retained local chant for the time being.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 216–220",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k110637z (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k110637z (1487) and BnF B-227 (1752); Amiens acts of 1850–1853 and the approved Amiens proper. Compare the circular of 28 April 1853 with the synodal address of 27 June and the 1858 synod."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:arras-sequence",
+          "period": "1491–1853",
+          "status": "narrowed",
+          "finding": "The bishop’s reported permission for more than one Roman chant book limits the generalization from cathedral practice. Bergier also distinguishes approval of the Proper in 1853 from the earlier restoration.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 202–203"
+          ],
+          "next": "BnF B-1487 (1517), the ordinance of 1810, Parisis, Mandements et Circulaires I, pp. 28–29 and 181, parish records for Easter 1852 and the altar proper corresponding to the Offices approved in 1853. Compare Parisis’s circular of 28 October and the rescript approving the Proper on 13 September 1853."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:auch-sequence",
+          "period": "1491–1753 and 1753–1857",
+          "status": "narrowed",
+          "finding": "The date 16 November 1857 is contested. Bergier assigns that decision to the choice of chant at Auch and explicitly lacks an effective date. Dubarat assigns it to the restoration itself.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 328–333"
+          ],
+          "next": "Gallica copies of BnF B-124 (1753) and B-125 (1836); Proprium officiorum provinciae Auxitanae 1891 (Google 75Jzg0YB9R4C), opening pages; Salinis's mandate of 16 November 1857. Compare Kunc’s printed report and the decision of 16 November 1857 with the 1859 synodal statutes before dating adoption."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:auxerre-sequence",
+          "period": "1487–1738 and after 1738",
+          "status": "narrowed",
+          "finding": "The rule following the first Sunday’s Postcommunion differs. In the Prévost copy PDF 23–26 are handwritten and type resumes at the prayer over the offerings. Bergier, pp. 206–207, also describes the later joint Proper of Sens and Auxerre.",
+          "checked": [
+            "french-dioceses-a-batch4:auxerre-bsg-incunable-archive-batch5 PDF 22, both columns, to PDF 23",
+            "french-dioceses-a-batch4:auxerre-bsg-incunable-archive-batch5 PDF 23, upper right, Postcommunion and Feria quarta",
+            "french-dioceses-a-batch4:auxerre-bsg-prevost-archive-batch5 PDF 23–26, handwritten portion through the Offertory",
+            "french-dioceses-a-batch4:auxerre-bsg-prevost-archive-batch5 PDF 27, left column, after the Postcommunion",
+            "french-dioceses-b-batch4:bergier-1860 pp. 206–207"
+          ],
+          "next": "BM Auxerre originals; a copy of the 1738 Missale Autissiodorense; GW/ISTC description of the incunable. Seek an intact Prévost copy to collate the four handwritten pages and check the 1851 joint Proper for the feast of Pilgrim."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:avranches-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "The B-1786 witness and a later Avranches library record are local comparators before the mixed use reported by Fontaine. Neither names churches retaining Roman practice.",
+          "checked": [
+            "https://usuarium.elte.hu/book/6867/view",
+            "https://usuarium.elte.hu/book/6870/view",
+            "french-dioceses-a-batch4:fontaine-1980-normandy"
+          ],
+          "next": "Check E.-A. Pigeon, Les anciens livres liturgiques dans les diocèses de Coutances et d’Avranches, p. 19, cited by Fontaine at no. 10. Seek Le Blanc’s orders and parish inventories alongside BnF B-1786 (1505) and the Avranches copy of 1596. Check BnF B-1786 and the 1596 Avranches copy for ownership or later additions."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bayeux-sequence",
+          "period": "1501–1862",
+          "status": "narrowed",
+          "finding": "A Roman response of 11 March 1837 specifies the solemn votive Mass allowed for the patron of a parish. The cathedral retains a separate obligation. Bergier still describes the approval of the Proper as conjectural on p. 363, unlike the retrospective account of 1907.",
+          "checked": [
+            "french-dioceses-a-batch4:src-baiocen-1837 p. 272, no. 2761, right column",
+            "french-dioceses-b-batch4:bergier-1860 p. 363",
+            "french-dioceses-a-batch4:bayeux-1862-roman",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k329760s (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Check Gallica bpt6k329760s (1501), BnF B-50038 (1642), Mazarine 2° 1162 C (1743), the 1783 and 1790 copies reported by Fontaine at Saint-Sulpice and the CNPL in Paris respectively, and the Bayeux Proper of 1860. Check the Proper for local directions on patronal Masses against no. 2761."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bazas-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "The entry for 1503 describes a paper surrogate from microfilm. It indexes the preparation, Ordinary, Prefaces and Canon at 209, 210, 214 and 230. The record for 1774 points also to the diocesan library at Reims.",
+          "checked": [
+            "https://usuarium.elte.hu/book/201/view",
+            "https://usuarium.elte.hu/book/7627/view",
+            "https://usuarium.elte.hu/book/7628/view",
+            "french-dioceses-a-batch4:fontaine-1980-normandy p. 99, Parma catalogue note"
+          ],
+          "next": "The digital copy of the Missale Vasatense of 1773/1774 that the national catalogue CCFr mentions (the search page of the Bordeaux library site Séléné gave an error); BL c.107.f (1503). Check the indexed positions in USUARIUM 201 (Mass ordinary 208 (94r), Mass ordinary 210 (95r), Canon of the Mass 230 (102r), Mass ordinary 234 (103r), colophon 383 (24v)) against the original. Check BL C.107.f.15 and the Bordeaux film Mic. 27 against the surrogate. Compare the Reims copy and the Parma catalogue, no. 1459."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:beziers-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "The 1535 reference identifies a Rome shelfmark. Its colophon index begins with a claim that this use had not previously been printed. This needs the full colophon before drawing any conclusion about earlier books.",
+          "checked": [
+            "https://usuarium.elte.hu/book/5811/view"
+          ],
+          "next": "Originals of the 1535 missal; Béziers synodal acts. Check the indexed positions in USUARIUM 5811 (Mass ordinary 326, Canon of the Mass 354, colophon 584) against the original. Check BNC Roma 69.4.E.35, USTC 124635, particularly the words following antehac typis non commissum."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:bordeaux-sequence",
+          "period": "1543–1905",
+          "status": "narrowed",
+          "finding": "T 539 Rés. at Bordeaux has a specific title claim of fourteen added Masses. The catalogue separately lists a 1620 Missale Burdigalense at Narbonne. A diocesan title alone does not establish survival of a pre-conciliar use.",
+          "checked": [
+            "french-dioceses-a-batch4:bordeaux-1543-index USUARIUM 5812, positions 7 and 22–27",
+            "https://usuarium.elte.hu/book/6981/view"
+          ],
+          "next": "Originals of the 1543 missal; acts of the Bordeaux provincial council of 1582/1583; Bordeaux Ordos. Check the indexed positions in USUARIUM 5812 (Mass ordinary 23, Canon of the Mass 238, Mass ordinary 462) against the original. Use the Selene reader, BordeauxS_B330636101_T539_Res, positions 22–23 and 127–129. Compare BM Narbonne, USUARIUM 6981."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:cahors-sequence",
+          "period": "before 1760 and 1760–1854",
+          "status": "narrowed",
+          "finding": "Bergier’s mandate of 8 December 1854 and deadline of 2 February 1855 differ from the later survey’s 2 December 1854. The chronicle also lists particular Masses of the diocesan Proper.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 268–270"
+          ],
+          "next": "Gallica copy of BnF B-119 (1760); Bardou's mandates (L'épiscopat français p. 160 cites 128 pieces). Check the competing December dates against the original mandate and compare the Mechelen Gradual and its Cahors supplement."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:carcassonne-sequence",
+          "period": "before 1842 and 1842–1854",
+          "status": "narrowed",
+          "finding": "Bergier distinguishes an order for the Roman Office in the seminary in 1851 from the 1854 mandate with separate cathedral and diocesan deadlines.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 267"
+          ],
+          "next": "BM Besançon 5431 or Arch.G.II.58 (1749); Gallica copy of BnF B-155 (1845); the mandate of 29 June 1842. Compare Bonnechose’s mandate of 5 January 1854 with cathedral and parish records for Advent and January."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:chalons-sequence",
+          "period": "1599–1854",
+          "status": "narrowed",
+          "finding": "The report dates the mandate and identifies the chant book and day of obligation. Voluntary use by some priests preceded that day.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 233",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k3297785 (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k3297785 (1748) and BnF B-219 (1599); Proprium Ecclesiae Catalaunensis (1854). Locate the 8 December 1852 mandate, the Lenten mandate of 1851 and the Ordo that permitted earlier use."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:comminges-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "The two dated entries identify distinct access points. The record for 1773 gives London and Rodez. That for 1774 points to Toulouse microfilm. Only a title and colophon comparison can decide whether they represent different editions.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7068/view",
+            "https://usuarium.elte.hu/book/7069/view"
+          ],
+          "next": "Originals of the 1773/1774 Missale Convenarum. Compare BL Legg 301 and Rodez MAG T 1 184 against Toulouse Mf. 1661, including the signature sequence."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:condom-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Fontaine’s note on p. 99 identifies the Parma liturgical collection catalogue, no. 1425, for the 1764 book. USUARIUM 7056 supplies a title and date but no location for comparison.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7056/view",
+            "french-dioceses-a-batch4:fontaine-1980-normandy p. 99, Parma catalogue note"
+          ],
+          "next": "Original of the 1764 Missale Condomiense; Bordeaux-province sources. Trace the copy described in La Biblioteca Liturgica dei Duchi di Parma (1934), no. 1425."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:dax-sequence",
+          "period": "whole recorded sequence",
+          "status": "open",
+          "finding": "The 1779 title is indexed as Aquense under Dax, with Arch.G.II.11. The bibliographic listing alone cannot identify the previous Roman books.",
+          "checked": [
+            "https://usuarium.elte.hu/book/6907/view",
+            "https://fr.scribd.com/document/252818225/La-Maison-Dieu-n-141-1980 Jounel p. 93"
+          ],
+          "next": "Compare Jounel’s list on p. 93 with the Besançon record and read the mandate before assigning a reform date."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:frejus-sequence",
+          "period": "before 1782 and 1782–1855",
+          "status": "narrowed",
+          "finding": "Bergier locates the mandate within Wicart’s episcopate on 8 September 1851. A rule for specified priests applied on 1 January 1852, and all parishes were to use the Roman Missal by 6 June.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 203–204",
+            "french-dioceses-b-batch4:bergier-1860 p. 204",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k3252604 (HTTP 403 on 27 December 2026, no page reading)",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k1501849p (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k3252604 and bpt6k1501849p; Wicart's mandates. Compare the diocesan Proper expected on 1 December 1851 with the 1852 Ordo."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:grenoble-sequence",
+          "period": "1497–1869",
+          "status": "narrowed",
+          "finding": "Fontaine describes the third edition of the Vienne missal as printed in Grenoble for three dioceses. Bruillard’s mandate of 15 August 1839 precedes the mandate reproduced from the older edition.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 78",
+            "https://gallica.bnf.fr/ark:/12148/btv1b52515961q (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica btv1b52515961q; Ginoulhiac's 1869 mandate and the Grenoble proper. Compare Solesmes, Bohatta 1635, with the 1784 Vienne printing."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lavaur-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "A distinct bilingual parish witness for Sundays and feasts is catalogued for 1790. The relationship to the 1758 altar book remains open.",
+          "checked": [
+            "french-dioceses-a-batch4:toulouse-midi-corpus p. 17, Res C 034, PPN 071358870"
+          ],
+          "next": "BM Besançon ARCH.G.II.79 (1758 Missale Vaurense). Compare Tolosana PPN 071358870 with the 1758 Missale Vaurense."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lescar-sequence",
+          "period": "1496–1801",
+          "status": "narrowed",
+          "finding": "The catalogue declares the 1496 print lost. The cited Palau item depends on Dubarat and Gallia Christiana. These reports cannot be counted as three independent sightings.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7909/view"
+          ],
+          "next": "Bordenave, Estat des églises cathédrales et collégiales, p. 150 ff.; Archives des Pyrénées-Atlantiques G series cited by Dubarat; Spanish libraries for the 1496 Pamplona edition. Check Palau IX, p. 409, item 173043, against the Peruzzi entry in Gallia Christiana. Trace the attribution to Brocar separately."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lisieux-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Vélins 809 provides an earlier comparator. The catalogue identifies B-1467 as digitized but unavailable online and gives a separate Rouen location for 1752.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7226/view",
+            "https://usuarium.elte.hu/book/7227/view",
+            "https://usuarium.elte.hu/book/7228/view",
+            "french-dioceses-a-batch4:fontaine-1980-normandy",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k857697c (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Compare Gallica bpt6k857697c (1504), the 1547 book identified by Fontaine as Bohatta 533 and the 1752 Missale Lexoviense (Bohatta 534, Paris CNPL copy reported by Fontaine), including the mandate, with Soissons 1745. Use NUMM-8708943 for the 1547 printing and Rouen GSg-122 for 1752."
+        },
+        {
+          "gap": "french-dioceses-a-batch4:lombez-sequence",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Fontaine reports a Toulouse imprint of 1778 at Solesmes, a mandate of 10 December 1772 and Mass titles taken from Toulouse 1773. The catalogue year 1773 needs a separate comparison.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 51, pp. 146–147"
+          ],
+          "next": "The digital copy of the Missale Lumbariense of 1773 that the national catalogue CCFr mentions. Read the Solesmes copy under 1778 and check whether the two records refer to distinct impressions."
+        }
+      ]
+    },
+    {
+      "use": "French diocesan missals, batch 4 (lane B): original-book and scholarly-described book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/french-dioceses-b-batch4.json",
+      "dispositions": [
+        {
+          "gap": "french-dioceses-b-batch4:toulouse-sequence-gap",
+          "period": "1490 to 1774",
+          "status": "narrowed",
+          "finding": "Fontaine describes the Toulouse missal with the date 1773 and points to Rome, Saint-Louis-des-Français, and Solesmes. A printing under that date could help distinguish inherited features in the 1774 copy. The Toulouse corpus lists two copies at the 1773 date, Resp PfXVIII-8 and Res 1338, with PPN 07558042X.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 44",
+            "french-dioceses-a-batch4:toulouse-midi-corpus p. 5"
+          ],
+          "next": "Check the 1501 and 1524 copies at Toulouse, Res. B XVI 277 and B.XVI.36/164, for the first week of Advent. Compare the rest of Advent and the separate preface sections in the early printings. Check a second copy for f. IIII and date the handwriting in this one. Compare both with the text of the 29 November 1772 mandate and a complete first week of Advent. Verify both colophons and the opening for the first week of Advent."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:toulouse-19th-century",
+          "period": "1774 to the adoption of the Roman Missal",
+          "status": "narrowed",
+          "finding": "Bergier, pp. 356–359, dates the first mandate to 14 September 1860 and distinguishes the proposed start on 1 January 1861 from the Lenten mandate prescribing Easter Day. The commission kept local chant.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 356–358",
+            "french-dioceses-b-batch4:bergier-1860 pp. 358–359"
+          ],
+          "next": "Compare the item filed under Desprez in Metz Ma 84, catalogue pp. 190–191, with the mandate of 14 September 1860 and the Lenten mandate of 1861. Check BnF B-934 and BL L.18.b.3 for the 1832 book."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:soissons-before-1745",
+          "period": "1516 to 1745",
+          "status": "narrowed",
+          "finding": "The separate entries for 1516 and 1531 supply USTC identifiers but no post-Trent book or text of either predecessor.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7549/view",
+            "https://usuarium.elte.hu/book/7550/view"
+          ],
+          "next": "Gallica/BnF copies of the 1516 and 1531 missals when reachable; Soissons synodal statutes and later-sixteenth-century diocesan editions. Check USTC 183670 and 185176 for surviving locations, provenance and any later inserts."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:soissons-after-1745",
+          "period": "1745 to 1852",
+          "status": "narrowed",
+          "finding": "The order reported by Bergier attaches Trinity 1852 to the Missal and Advent to the Ritual. The account of a postponement for lack of the Proper still needs reconciliation with that report. The edition dispute continued in October.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 207–209"
+          ],
+          "next": "Diocesan archives of Soissons, Fonds D. Check series E for the two acts, D for the directories, G for the liturgical books and F for visitations. Compare the Proper reported approved on 18 July 1851 with the printing available in Advent 1852. Seek the declaration of 16 October 1852 concerning Leroux and Jouby, and the Haniq response on 29 October."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:vienne-later-sequence",
+          "period": "1519/1520 to the nineteenth century",
+          "status": "narrowed",
+          "finding": "Fontaine lists a Grenoble reprint of the 1784 provincial missal under 1822 in the Vatican Library, reproducing the mandate of 18 August 1782. His no. 78 describes the 1840 edition for three dioceses.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 64",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k857944f (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k857944f (1520) and other copies when reachable; originals of the 1784, 1822 and 1840 provincial missals and their mandates. Use the date in the alphabetical index to check the damaged imprint entry and compare with the reported 1820 date."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:nantes-gaps",
+          "period": "1482 to 1858",
+          "status": "narrowed",
+          "finding": "The diocesan finding aid identifies 2G 5 as the rubrics of 1837. Fontaine no. 76 directs the search for the actual missal to Solesmes.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 76, p. 162",
+            "french-dioceses-b-batch4:nantes-2g p. 1"
+          ],
+          "next": "BnF Rés. B.1814, BM Nantes 1276/1277, the 1837 Merson missal and its mandate, and Archives diocésaines de Nantes 1E/06/0084, 0087 and 0088. Collate 2G 5 with Bohatta 665 and its 20 February 1837 mandate."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:rennes-gaps",
+          "period": "c. 1485 to 1848",
+          "status": "narrowed",
+          "finding": "Fontaine describes the 1831 book at Solesmes as reprinting the mandate of 1786. His account of diocesan adoption in 1831 must be read alongside evidence of continued Roman use.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 73"
+          ],
+          "next": "BnF Vélins 201, Arsenal 2742, the Grand Séminaire 1588 copy, the 1786 Lambert missal and mandate, the Ordo for 1843 and the original mandate of 24 February 1848. Check Bohatta 826 against Lambert’s earlier printing, the Ordo of 1843 and rural parish copies."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:vannes-gaps",
+          "period": "1530 to 1850",
+          "status": "narrowed",
+          "finding": "USUARIUM 860 and 5824 point to the same BnF B-28973 and USTC 111651. They index the Ordinary at 240 but the Canon at 249 and 248 respectively. A difference of index position is not evidence of a second printing.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7631/view",
+            "https://usuarium.elte.hu/book/860/view",
+            "https://usuarium.elte.hu/book/5824/view",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k313781z (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Auray 1530, Gallica bpt6k313781z (1535), USUARIUM 860 positions 11, 240 and 249, La Borderie in the Semaine religieuse of 3 February 1887, the circular of 15 December 1847, the Proper returned in January 1848 and cathedral registers for 1849. Compare the cue for inclination in 860 with Te igitur in 5824 against the same image sequence."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saint-pol-de-leon-gaps",
+          "period": "1526 to 1852",
+          "status": "narrowed",
+          "finding": "The Quimper entry identifies a copy under XVI 4 MIS and points separately to Paris B-27804. Its contents locate the Holy Thursday formulary at 129, the Gloria at 265 and the Canon at 276.",
+          "checked": [
+            "https://usuarium.elte.hu/book/6499/view"
+          ],
+          "next": "BnF Rés. B.27804 and contemporary Paris books, Léon synodal statutes, the Quimper circular of 2 December 1844, parish inventories and the supplement required in article 406. Collate those positions with the Paris copy and the two Paris editions of 1490 and 1497."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:sees-gaps",
+          "period": "1488 to 1864",
+          "status": "narrowed",
+          "finding": "Bergier, p. 363, reports an approved Proper in 1857 and assumes the return complete while admitting he knows of no final mandate. Hommey’s date of 15 May 1864 concerns the general obligation. The Roman response of 1872 concerns the dedication day alone.",
+          "checked": [
+            "french-dioceses-b-batch4:src-sagien-1872 p. 24, no. 3275, question I and answers",
+            "french-dioceses-b-batch4:bergier-1860 p. 363",
+            "french-dioceses-b-batch4:hommey-1900-sees",
+            "french-dioceses-b-batch4:sees-1500-bsg PDF 4–12, 380 and library copy note"
+          ],
+          "next": "Originals of the 1742 and 1841 missals and their mandates; the 1608 and 1676 decrees; Rousselet's 1864 ordinance. Compare the report in L’Univers of 29 June 1857 with the approved Proper and the later ordinance."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:therouanne-gaps",
+          "period": "1491 to 1559",
+          "status": "narrowed",
+          "finding": "The digital record combines Göttingen and Texas leaves. A colophon on one cannot date the other without checking their signatures. The original PDF required authorization.",
+          "checked": [
+            "french-dioceses-b-batch4:morinensis-87 USUARIUM 87, Amiet 649 C, Remark and Contents"
+          ],
+          "next": "Saint-Omer and Brussels copies of the 1516/1518/1523 editions; reconcile USUARIUM 87 (1491) against the Arras 1491 missal. Check the indexed positions in USUARIUM 87 (Mass ordinary 21, Mass ordinary 289 (135r), Canon of the Mass 299) against the original. Request the collation of Göttingen H.E.Rit. I, 7420 before supplementing it. Compare Palm Sunday with Clichtoveus and the Texas copy."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saint-omer-gaps",
+          "period": "1559 to 1801",
+          "status": "open",
+          "finding": "The catalogue supplies the Audomarense title under Amiet 98 and 1785. It provides no text from which to determine whether the cathedral inherited the earlier Thérouanne order.",
+          "checked": [
+            "https://usuarium.elte.hu/book/6919/view"
+          ],
+          "next": "Distinguish any edition described in the 1886 retrospective from the Amiet 98 title."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:troyes-gaps",
+          "period": "1492 to 1847",
+          "status": "narrowed",
+          "finding": "Bergier gives a day for approval of the Proper, 8 December 1846, and separately dates Deblay’s mandate to 14 June 1847. The two years can refer to different acts. The statement in the 1868 decree still needs checking against the original record of adoption.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 114–115",
+            "france-2026-12:troyes-1847"
+          ],
+          "next": "Originals of the 1580, 1736 and 1830 books; the 14 June 1847 mandement; the 1868 Proprium Missarum approval. Look for the approval of 8 December 1846 and a cathedral Ordo for June 1847."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:macon-gaps",
+          "period": "c.1494 to 1856",
+          "status": "narrowed",
+          "finding": "The later Autun account in Bergier mentions a Roman use in 1612 with a Proper added about 1670. It does not date a specific Roman Missal or explain the earlier order reported for 1601.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 337–338"
+          ],
+          "next": "An original of the c.1494 and 1532 missals; Dinet's 1601 acts and the Mâcon Officia propria; Autun mandements of 1856. Locate the Proper attributed to Colbert about 1670 and compare the earlier diocesan orders."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:verdun-gaps",
+          "period": "1481 to 1862",
+          "status": "narrowed",
+          "finding": "Fontaine lists the Stenay edition at the C.N.P.L. with a mandate dated 1 August 1829. He compares both this edition and the 1779 book to Paris 1738.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 68, p. 157"
+          ],
+          "next": "Originals of the 1554/1557, 1699, 1779 and 1829 missals; Rossat's 1862 mandate. Compare Bohatta 1643 and 1644, especially the mandates of 1 October 1779 and 1 August 1829."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:meaux-gaps",
+          "period": "1492 to 1858",
+          "status": "narrowed",
+          "finding": "Bergier confirms the Advent 1858 deadline and describes the chant commission’s choice. The historical notice on p. 340 compares the edition of 1556 with that of 1492.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 338–341",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k991401w (HTTP 403 on 27 December 2026, no page reading)",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k56983347 (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k991401w (1518) and bpt6k56983347 (1709) when reachable; the 22 August 1858 mandate; the 1856 Proper. Compare Allou with the historical notice in the mandate printed in part by Bergier."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:noyon-gaps",
+          "period": "1506 to 1857",
+          "status": "narrowed",
+          "finding": "The two records point to BnF Vélins 171 and B-50064. The latter is a further route to the 1770 printing, independent of the inaccessible 1506 scan.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7327/view",
+            "https://usuarium.elte.hu/book/7328/view",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k1501962w (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k1501962w (1506) when reachable; BL or Amiens copies of the 1631 and 1770 missals (title leaf, Broglie's mandate); Gignoux's 1857 mandate. Compare BnF B-50064 with the British Library and Amiens entries."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:sisteron-gaps",
+          "period": "before 1785 and after",
+          "status": "narrowed",
+          "finding": "The catalogue identifies a further Sisteron copy at the Thomas Fisher Rare Book Library in Toronto. There is no mandate text in the record.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7546/view"
+          ],
+          "next": "An original of the 1785 missal and its mandate; Bicaïs, Provençaux élevés à l'épiscopat (Bibl. Méjanes Ms. 641). Check Toronto, OCLC 461359357, for an intact mandate and compare the title and first Advent Mass."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:montauban-gaps",
+          "period": "1773 to 1848",
+          "status": "narrowed",
+          "finding": "Bergier reports optional use outside the cathedral in 1847 and the hope of a general return by 1850. His example of early use is Vespers of St Peter. It does not date the last local Mass. Fontaine reports a book dated 1830 without a mandate, reprinting the 1773 missal, and separately notes the 1827 printing listed by Bohatta.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 116",
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 71, p. 159"
+          ],
+          "next": "Originals of the 1773/1774 and 1827/1830 books and their mandates; Doney's 16 July 1847 mandement. Compare the general permission with the Mass rubric in the Ordos of 1847–1850. Compare Bohatta 648 against Solesmes. Check no. 45 on the 1773 book and its 29 September mandate."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:rieux-gaps",
+          "period": "Before 1776 to the suppression of the see",
+          "status": "narrowed",
+          "finding": "The 1776 book contains a separate eight-page Proper. The Sacred Heart, two feasts of the patron Cizius and three prayers for the church of Rieux can be located independently of the Paris letter.",
+          "checked": [
+            "french-dioceses-b-batch4:rieux-1776-tolosana PDF 60–61, 68–69, transition from common prayers to the Proper and then the Temporal",
+            "french-dioceses-b-batch4:rieux-1776-tolosana Proper pp. 1 and 4, PDF 61 and 64",
+            "french-dioceses-b-batch4:rieux-1776-tolosana Proper pp. 1, 3–4, PDF 61, 63–64",
+            "french-dioceses-b-batch4:rieux-1776-tolosana Proper pp. 3–4, PDF 63–64",
+            "french-dioceses-b-batch4:rieux-1776-tolosana Proper pp. 4–5, PDF 64–65, 19 June",
+            "french-dioceses-b-batch4:rieux-1776-tolosana Proper pp. 5–7, PDF 65–67, 16 August",
+            "french-dioceses-b-batch4:rieux-1776-tolosana Proper p. 8, PDF 68, Pro Ecclesia Rivensi",
+            "sources-of-1970:paris-1777-original pp. 272–274",
+            "french-dioceses-a-batch4:toulouse-midi-corpus p. 5, Res 1340"
+          ],
+          "next": "Look for pre-1776 parish inventories, diocesan acts under Lastic and records of the transfer of parishes at suppression. Compare the local prayers against the next successor book."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:nimes-gaps",
+          "period": "1511 to 1855",
+          "status": "narrowed",
+          "finding": "Fontaine lists the 1831 Missale Nemausense at the Vatican and Solesmes, with a mandate of 15 August. Claims of reform in 1826 or 1827 may concern earlier stages.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 72, pp. 159–160"
+          ],
+          "next": "BM Nîmes and Aix copies of the 1511 missal; an original of the nineteenth-century Missale Nemausense (BL D-3366.i.1) and its mandate; Cart's mandement of 18 May 1855. Collate Bohatta 674 and the 1835 synodal rule with the reports for 1826 and 1827."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:mende-gaps",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Fontaine identifies a Dijon 1825 copy at the C.N.P.L. He describes its text as repeating the missal of 1766 together with its mandate, despite the claim to be a new edition.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 66, pp. 156–157"
+          ],
+          "next": "Originals of the 1764/1766 and 1840/1841 missals and their mandates (Arch. dép. Lozère 4-Z-198 for 1825 is reported digitised on CCFr); Foulquier's mandement of 16 July 1859. Check the indexed positions in USUARIUM 749 (Mass ordinary 334, Canon of the Mass 356, colophon 618) against the original. Check the C.N.P.L. copy of 1825 for an unchanged mandate and compare the Masses themselves."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:perigueux-gaps",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Fontaine identifies a Paris imprint of 1782 with the mandate of 1 May 1781. The date of the letter need not date the edition.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 54"
+          ],
+          "next": "An original of the 1782 missal and the 1781 letters (BnF B-134; Bourges, Reims copies); Dujarric-Descombes on Jean Garant (1893); Georges's mandements of 1844 and 1847. Compare Solesmes Bohatta 780 with the Bourges copy."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tours-gaps",
+          "period": "1485 to 1859",
+          "status": "narrowed",
+          "finding": "Fontaine gives a Paris imprint of 1784 and Conzié’s mandate of 1 December 1783. He identifies a copy at Solesmes.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 59, pp. 150–151"
+          ],
+          "next": "The BSG c.1492 copy (archive.org, if digitised) and the 1784 missal with its mandate; Guibert's mandement of 15 February 1859. Compare its mandate with that issued for Rennes in 1786, described in no. 62."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tarbes-gaps",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Rechecked the chronology in Bergier and separated the chapter vote, mandate and Easter 1850 date. The reported date of adoption does not decide which missal was printed or used in 1836. Fontaine says the book for Tarbes retains the title Missale Auscitanum and the mandate of the Auch missal of 1753. He identifies the 1836 book at Solesmes.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 178",
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 75, pp. 161–162"
+          ],
+          "next": "An original of the 1836 missal and its mandate; Laurence's mandement of 2 February 1849 and the 1847 ordinance. Check the episcopal account of exterior worship until 1833 against the seminary’s records and the printed Ordos. Check the Auch title under Bohatta 123 as well as the Tarbes catalogue record. Compare Double’s title leaf and Montillet’s mandate."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tulle-gaps",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "In the Tulle book Fontaine reports the Paris mandate before the local one and a Supplementum Calendarii at the end.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 49, pp. 145–146"
+          ],
+          "next": "An original of the 1777 missal and its mandate; the 1853 synodal statutes and Berteaud's restoration act. Look for the terminal calendar supplement and compare both opening letters in the Solesmes copy, Bohatta 1603."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:pamiers-gaps",
+          "period": "1590 to 1862",
+          "status": "narrowed",
+          "finding": "Fontaine reports that the C.N.P.L. copy of 1782 lacks the first twelve pages and pp. 343–344. It cannot settle the date of the mandate.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 56"
+          ],
+          "next": "An original of the 1845 missal and its mandate (BnF B-773, BL); Bishop Bélaval's restoration act. Use a second copy of Bohatta 75 for the missing opening and the two missing pages."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:mirepoix-gaps",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "Fontaine gives a Paris imprint, 1753, under Champflour and Bohatta 608. The extracted entry supplies no reliable day for the mandate.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 32",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k325514v (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k325514v when reachable; the 1753 mandate. Use Bohatta 608 to check the identity of the inaccessible scan."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saint-papoul-gaps",
+          "period": "Before 1773 to the suppression of the see",
+          "status": "narrowed",
+          "finding": "Fontaine’s entry gives 8 July 1774, whereas the inspected Saint-Papoul letter is dated 15 August 1773. A second document or a different issue needs checking.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 47"
+          ],
+          "next": "The 1772 Breviarium Sanpapulense; Carcassonne diocesan acts of 1842. Compare the entire preliminaries at Solesmes with Tolosana 060318996, distinguishing the mandate from other acts."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:sarlat-gaps",
+          "period": "whole recorded sequence",
+          "status": "narrowed",
+          "finding": "The B-137 entry and Fontaine’s reference to the Parma catalogue, no. 1456, both concern a 1777 Sarlat missal. Neither supplies a mandate reading.",
+          "checked": [
+            "https://usuarium.elte.hu/book/5803/view",
+            "french-dioceses-a-batch4:fontaine-1980-normandy p. 99, Parma catalogue note",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k325684k (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica bpt6k325684k when reachable; the 1777 mandate. Compare BnF B-137 with the 1934 Parma catalogue entry 1456 and trace the latter copy."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:tarentaise-gaps",
+          "period": "Fifteenth century to 1801",
+          "status": "open",
+          "finding": "The date about 1486 is explicitly qualified in the entry for B-1484. It cannot replace an imprint reading or settle the separate Lyon date.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7552/view"
+          ],
+          "next": "Verify the colophon and any inferred printer attribution against Amiet 1524 B."
+        },
+        {
+          "gap": "french-dioceses-b-batch4:saintes-gaps",
+          "period": "1491 to the suppression of the see",
+          "status": "narrowed",
+          "finding": "The dedicated Cambridge entry identifies Inc.2.D.1.21[2547] as Amiet 1662 under Xanctonense. The entry has no prayer readings or independent evidence for the undated Paris-type copy.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7657/view"
+          ],
+          "next": "Cambridge UL and BL copies of the 1491 and undated editions; Weale and Misset, Analecta liturgica, pp. 236–247 (proses of the 1491 print); Saintes diocesan histories. Search the Cambridge catalogue under Xanctonense as well as Santonense. Check those readings independently against IA.41362."
+        }
+      ]
+    },
+    {
+      "use": "French local-use missal book states: Paris, Rouen, Langres, Uzès and selected diocesan prints",
+      "inventory": "src/sources/inventories/eucharistic-stages/french-local-round2.json",
+      "dispositions": [
+        {
+          "gap": "french-local-round2-paris:sequence-gap",
+          "period": "1481 through the identified 1738 edition and later reception",
+          "status": "narrowed",
+          "finding": "Reg. lat. 317, f. 148r–v has both prayers separately on Holy Thursday. Pal. lat. 493, ff. 83v–84r has the first parallel at Easter Wednesday, with factus ipse as in Paris. Both manuscripts read praemium. Paris reads pretium and joins the petitions by 1738. Dupré (March 1489, new style 1490), Gering and Rembolt (1497) and Harlay (1685) instead give Refecti in this place. The copy of 1481 already has Refecti and the distinction at the dismissal. Fontaine no. 5 identifies a Solesmes copy under 1706 with a 1705 mandate. The 1777 postcommunion retains both petitions and source marks.",
+          "checked": [
+            "french-local-round2:paris-oe54 OE XV 54 RES, PDF 159, f. lxvii",
+            "french-local-round2:paris-oe597 OE XV 597 RES, PDF 153, f. lxvi",
+            "french-local-round2:paris-oe162 OE XV 162 RES, PDF 163–164, f. lxvi",
+            "french-local-round2:paris-oe162 OE XV 162 RES, PDF 160, f. lxiv verso",
+            "french-local-round2:paris-1685-missal p. 202",
+            "french-local-round2:paris-1738-missal p. 200",
+            "french-local-round2:reg317-holy-thursday Reg. lat. 317, f. 148r, Post secreta",
+            "french-local-round2:reg317-holy-thursday Reg. lat. 317, f. 148v, Post communionem",
+            "french-local-round2:pal493-easter-wednesday Pal. lat. 493, ff. 83v–84r, Missa paschalis IIII feria, Collectio nunc",
+            "french-local-round2:bannister-gothicum-211-214 p. 64, nos. 211 and 214",
+            "french-local-round2:paris1738-ward Ward, pp. 633–634, notes 67–69",
+            "french-local-round2-paris:source f. lxix recto, PDF 155, right column, after the Magnificat",
+            "french-local-round2-paris:source f. lxix recto–verso, PDF 155–156, across the page turn",
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 5, p. 106",
+            "french-local-round2:paris-gw24597 GW M24597, heading and reproductions",
+            "french-local-round2:paris-gw24606 GW M24606, heading and reproductions",
+            "sources-of-1970:paris-1777-original pp. 159–161"
+          ],
+          "next": "Find the M.P. clause in other Masses of 1685 or 1705, check the Holy Thursday formulary under Noailles and identify the earliest Paris combination. Compare the 1685 printing of Mabillon, De liturgia Gallicana. For the early books check Baurmeister (1996/99, pp. 350–403), the Arsenal copies linked by GW M24597 and OE XV 685 RES. Include the Solesmes 1706 imprint, Bohatta 746, when checking 1705."
+        },
+        {
+          "gap": "french-local-round2-rouen:sequence-gap",
+          "period": "1495 through the catalogue-identified 1728 printing and later reception",
+          "status": "narrowed",
+          "finding": "Bergier dates Bonnechose’s mandate and gives two deadlines for the Office in 1861. Neither supplies a date for first use of the 1728 Missal. The connection between the early printing and the later descriptions still needs direct comparison.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 361–362",
+            "french-local-round2:rouen-le-havre-1728"
+          ],
+          "next": "Compare Lyon 20390 with Arsenal FOL-T-728 and FOL-T-729 and Le Havre PHM 4° 345. Check the mandate, the rubric before Supplices, Good Friday Communion and the Masses for the third Sunday after Easter against Sainte-Geneviève OEXV 664 and the 1516 book cited by Moléon. Numelyo still showed a maintenance notice on 26 December 2026. For the end of the use check Bonnechose’s order of 22 February 1861 for a separate provision on Mass."
+        },
+        {
+          "gap": "french-local-round2-langres:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "Parisis’s account in the Arras narrative identifies the Langres restoration in 1839. It does not supply the text of an intervening missal.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 202"
+          ],
+          "next": "BnF B-27888 (Gallica refused access on 21 October 2026); the Langres print of about 1491 by Du Pré (GW M24481; BL IB.39833, Chaumont, Morgan), to compare as the earlier edition. In B-27888, read the title and the places of the added feasts, and compare the preparation, the prayers of the Mass and the sequences. Trace Parisis’s earlier Langres circulars and the 1839 Ordo."
+        },
+        {
+          "gap": "french-local-round2-uzes:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "GW M24821 points to two copies or fragments, London and Nîmes. It attributes the commission to Maugras from the arms and acrostic. The linked London reader did not return an image.",
+          "checked": [
+            "https://www.gesamtkatalogderwiegendrucke.de/docs/M24821.htm",
+            "https://access.bl.uk/item/viewer/ark:/81055/vdc_100110318523.0x000001"
+          ],
+          "next": "BL IB.41819 digitisation (listed by GW M24821) for the colophon, arms and acrostic; Nîmes archives copy; Legg’s edited Ordo. Later Uzès books and their exact differences in the rite should also be read. Use the London item identifier vdc_100110318523.0x000001 or the Nîmes Archives copy to check the ending directly."
+        },
+        {
+          "gap": "french-local-round2-bourges:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "A named report dates practice at the cathedral, seminary and some other churches to 1 January 1851. The account explicitly leaves the mandate unknown.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 180"
+          ],
+          "next": "BM Bourges Bya 20158 res; earlier Bourges prints of 1493 (Paris, Higman; GW M24282, Bourges BM) and 1500 (Lyon, Maillet; GW M24281), to compare as earlier editions, prayer by prayer and rubric by rubric. Compare L’Univers, 3 February 1851 with Cardinal Dupont’s acts and the decree of the council of Clermont."
+        },
+        {
+          "gap": "french-local-round2-cambrai:sequence-gap",
+          "period": "1496–1507 and later",
+          "status": "narrowed",
+          "finding": "The catalogue supplies USTC 201282 for the early printing and a large-format Arsenal shelfmark for 1542. The later comparator cannot by itself date the parchment insert.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7004/view",
+            "https://usuarium.elte.hu/book/7005/view",
+            "https://usuarium.elte.hu/book/7006/view"
+          ],
+          "next": "Compare the insert with other Cambrai manuscripts and another copy of the 1495/96 impression. Check the six additions in a large missal contemporary with Lyon SJ Inc. 317. Compare the six additions against Arsenal FOL-T-685 and the 1527 edition, keeping the Liège parchment separate."
+        },
+        {
+          "gap": "french-local-round2-chartres:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "Fontaine connects the Chartres book with the 1777 revision of Paris and gives a mandate of 9 September 1782. He lists a copy at Solesmes.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 55, pp. 148–149",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k15017730 (HTTP 403 on 27 December 2026, no page reading)",
+            "https://gallica.bnf.fr/ark:/12148/bpt6k857660p (HTTP 403 on 27 December 2026, no page reading)"
+          ],
+          "next": "Gallica copies of the 1482 Chartres print (GW M24310, bpt6k15017730) and the 1490 Arsenal copy (bpt6k857660p) (Gallica refused access to both on 21 October 2026); Chartres manuscripts. Compare the Canon, Mass order, calendar and Holy Week sections with identified Chartres manuscripts. Compare Bohatta 252 at Solesmes with Paris 1777, especially the Sacred Heart formularies."
+        },
+        {
+          "gap": "french-local-round2-laon:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "Fontaine reports proper Wednesday and Friday lessons and Mass headings taken from Poitiers 1767. The notice gives the mandate date found in the Laon images.",
+          "checked": [
+            "french-dioceses-a-batch4:fontaine-1980-normandy no. 43"
+          ],
+          "next": "Examine the Arsenal copy FOL-T-689 of the 1491 printing and a 1702 copy. Compare Maundy Thursday, votive Masses and weekday readings against the 1773 book and church inventories. Compare the list of Mass headings with Poitiers 1767 and check Wednesdays and Fridays against the older Laon book."
+        },
+        {
+          "gap": "french-local-round2-reims:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "Bergier distinguishes the order of 15 June 1848, its postponement by letter on 30 November 1850 and the return at Trinity 1851. The diocesan supplement kept proper Masses including Remigius and Nicasius. Fontaine lists a mandate of 22 September 1770 and copies at Saint-Sulpice, Solesmes and the C.N.P.L.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 p. 116",
+            "french-dioceses-b-batch4:bergier-1860 pp. 116–117",
+            "french-dioceses-b-batch4:bergier-1860 pp. 179–180",
+            "french-dioceses-a-batch4:fontaine-1980-normandy Fontaine, no. 41"
+          ],
+          "next": "The 1491 Du Pré Reims print (GW M24673; Angers BU and Reims BM) as the edition before that of 1505; BnF B-27774, when Gallica can be reached. Read the directions in the BnF print and compare it with later editions. Check Gousset’s circular of 1 May 1852 and the supplement bound with the Paris printing of the Roman Missal. Check the 1770 printing under Bohatta 837 against the earlier Reims books."
+        },
+        {
+          "gap": "french-local-round2-sens:sequence-gap",
+          "period": "Before and after this witnessed printing",
+          "status": "narrowed",
+          "finding": "The deadline in Jolly’s mandate and the earlier approval of the joint Proper are now distinct. Bergier also identifies the Preface of the Dead and the two ranks of Stephen.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 204–207"
+          ],
+          "next": "Inspect a copy with the Canon and Dedication preface, compare earlier Sens printings, and seek a complete surviving book. Check the Proper approved on 17 April 1851 and the mandate of 1 November for the place of the earlier Sens prayers."
+        },
+        {
+          "gap": "french-local-round2-saint-ruf:sequence-gap",
+          "period": "Before and after 1508",
+          "status": "open",
+          "finding": "Chevalier’s printed subscription identifies an edition. It cannot settle the dates of the manuscript ordinaries or demonstrate the later adoption of Roman books. Searches for the 1508 printing did not supply both exemplars.",
+          "checked": [
+            "french-local-round2:saint-ruf-1508",
+            "Saint-Ruf, Valence and Mazarine, 1508 missal and Chevalier’s subscription"
+          ],
+          "next": "Seek a chapter act explicitly referring to the Missal and compare the subscription in each copy."
+        },
+        {
+          "gap": "french-local-round2-saint-victor:sequence-gap",
+          "period": "Before and after 1529",
+          "status": "narrowed",
+          "finding": "BnF Latin 14448, f. 105, directly attests the notated invitation to the Lord’s Prayer. The IRHT manifest supplies this one exposure. BP16 dates the print and identifies an additional incomplete London copy.",
+          "checked": [
+            "french-local-round2:victor-bp16 BP16, date, physical description and copies",
+            "french-local-round2:victor-14448 BnF Latin 14448, f. 105, right column of IRHT image 2688762"
+          ],
+          "next": "Mazarine 2° 1169 B (1529); BnF lat. 14448 and 14452 (Victorine manuscript missals cited by Gautier and Analecta hymnica). Check whether D-3365.d.4 preserves this portion of the Ordinary and the title or colophon. Compare the music with Latin 14448."
+        },
+        {
+          "gap": "french-local-round2:monastic-house-prints-remaining",
+          "period": "1508 to 1556",
+          "status": "open",
+          "finding": "The Chezal-Benoît sequence survives in an edited account. This does not establish the state of replaced leaves in the two copies, a complete order of Mass or an abbatial mandate.",
+          "checked": [
+            "french-local-round2:chezal-benoit-1513",
+            "Tours Rés. 7565 and BnF Vélins 819, existing copy and replacement-leaf notes"
+          ],
+          "next": "Check the Christmas sequence against the signatures of both copies before comparing the six books as a group."
+        },
+        {
+          "gap": "french-local-round2:paris-primary-mandements",
+          "period": "1585–1873",
+          "status": "narrowed",
+          "finding": "Sibour’s act of 1 May 1856 concerned adoption in principle. Bergier reports a separate ordinance on 10 June and explicitly says the resolution had yet to be carried out.",
+          "checked": [
+            "french-dioceses-b-batch4:bergier-1860 pp. 294–296, 299"
+          ],
+          "next": "The editions of 1585 and 1666 at the Bibliothèque nationale de France, the Semaine religieuse de Paris and the archbishops’ mandates of 1856 and 1873. Read the 10 June ordinance and the reports of the three committees separately from the 1873 Breviary order."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "The catalogue supplies the Audomarense title under Amiet 98 and 1785. It provides no text from which to determine whether the cathedral inherited the earlier Thérouanne order.",
+    "Chevalier’s printed subscription identifies an edition. It cannot settle the dates of the manuscript ordinaries or demonstrate the later adoption of Roman books. Searches for the 1508 printing did not supply both exemplars."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/france-2026-12.json": "5027a0193373f7d6f17af30287773735585ab16d7ecd2001bce669396ac3bbdb",
+    "src/sources/inventories/eucharistic-stages/french-dioceses-a-batch4.json": "8f6dadd80cf9008e0539dd92e1463591409f4940a1f9574a3aeaeeb021f953df",
+    "src/sources/inventories/eucharistic-stages/french-dioceses-b-batch4.json": "23061d753dd1940e0e066e39911c552a3d36180fc8984dee6469f9ae0e889ad5",
+    "src/sources/inventories/eucharistic-stages/french-local-round2.json": "6de57aa2b7cf67ae718d3ee07236448fac7a11a88d182a4df5f3137e4b7a99b0"
+  },
+  "versions": [
+    {
+      "id": "france-2026-12:today",
+      "label": "The dioceses of France today",
+      "date_label": "after 1970",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Jounel’s overview"
+    },
+    {
+      "id": "french-dioceses-a-batch4:elne-1848-roman",
+      "label": "Roman Missal imposed in the diocese of Elne from 1 January 1848",
+      "date_label": "Mandate of 1 November 1847, effective from 'the next 1 January' (1 January 1848)",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Mandate printed in Officia propria ad usum dioecesis Elnensis, Perpignan 1847 (Google Books Hc4-AAAAYAAJ)"
+    },
+    {
+      "id": "french-dioceses-a-batch4:amiens-1853-roman",
+      "label": "Roman liturgy extended to the diocese of Amiens (reported 1853)",
+      "date_label": "Cathedral chapter adopts the Roman Breviary 1 December 1850; Roman liturgy extended to the whole diocese in 1853 (as reported)",
+      "date_kind": "effective",
+      "status": "provisional",
+      "witness_label": "No exact edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:arras-1851-roman",
+      "label": "The return to the Roman Missal at Arras",
+      "date_label": "Christmas 1851 at the cathedral, by Easter 1852 throughout the diocese",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Guillemant’s account of Parisis and the Roman books"
+    },
+    {
+      "id": "french-dioceses-a-batch4:auch-1857-roman",
+      "label": "Roman rite restored at Auch (reported 16 November 1857)",
+      "date_label": "Roman rite restored by Archbishop de Salinis on 16 November 1857 (Dubarat); 1857 in Jouve's list",
+      "date_kind": "approval",
+      "status": "provisional",
+      "witness_label": "No exact edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:auxerre-incunable",
+      "label": "Incunable Auxerre missal (Sainte-Geneviève copy)",
+      "date_label": "No year in this copy (its printed closing words give none); the catalogues disagree: 1487 (library: Paris, Jean Du Pré) and 1490 (USUARIUM 6927)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ad usum Autissiodorensem, Bibliothèque Sainte-Geneviève FOL BB 140 INV 148 RES (USUARIUM 6927; catalogue dates 1487 and 1490)"
+    },
+    {
+      "id": "french-dioceses-a-batch4:auxerre-prevost",
+      "label": "Auxerre missal printed by Nicolas Prévost (Sainte-Geneviève copy)",
+      "date_label": "Undated colophon; library catalogue date 1532",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale insignis ecclesie Autissiodorensis, Bibliothèque Sainte-Geneviève 4 BB 141 (2) INV 355 RES (catalogue date 1532)"
+    },
+    {
+      "id": "french-dioceses-a-batch4:cahors-1854-roman",
+      "label": "Roman liturgy restored at Cahors (reported 2 December 1854)",
+      "date_label": "Roman liturgy restored 2 December 1854 (as reported)",
+      "date_kind": "approval",
+      "status": "provisional",
+      "witness_label": "No exact edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:carcassonne-1854-roman",
+      "label": "Roman liturgy restored at Carcassonne (reported 1854)",
+      "date_label": "Advent 1854 at the cathedral, 1 January 1855 elsewhere",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "No exact edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:chalons-1854-roman",
+      "label": "Roman liturgy with an approved diocesan Proper at Châlons-sur-Marne (reported 1854)",
+      "date_label": "Proper approved by Rome and inaugurated in 1854 (as reported)",
+      "date_kind": "effective",
+      "status": "provisional",
+      "witness_label": "No exact edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:frejus-roman-1845-1855",
+      "label": "Roman rite re-established at Fréjus under Bishop Wicart (reported, 1845–1855)",
+      "date_label": "Under Bishop Wicart (1845–1855); no year given",
+      "date_kind": "approval",
+      "status": "provisional",
+      "witness_label": "No exact edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:bayonne-1858-roman",
+      "label": "Roman Missal prescribed at Bayonne from 1 January 1858",
+      "date_label": "Mandate of 6 December 1857, effective 1 January 1858; Missal grace period to Easter 1858 (as reproduced by Dubarat)",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "No exact Roman Missal edition identified"
+    },
+    {
+      "id": "french-dioceses-a-batch4:le-puy-1858",
+      "label": "Le Puy requires the Roman Missal with a diocesan supplement",
+      "date_label": "First Sunday of Advent 1858, as ordered on 27 February",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Officia propria dioecesis Aniciensis, winter and spring parts, 1858"
+    },
+    {
+      "id": "french-dioceses-a-batch4:bayeux-patrons-1837",
+      "label": "The Sunday for a parish patron at Bayeux",
+      "date_label": "11 March 1837, response to the bishop",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Sacred Congregation of Rites, Baiocen., 11 March 1837, Decreta authentica II, no. 2761 (4802), p. 272"
+    },
+    {
+      "id": "french-dioceses-a-batch4:le-puy-1859-report",
+      "label": "A second deadline reported at Le Puy",
+      "date_label": "First Sunday of Advent 1859, as reported by Bergier",
+      "date_kind": "effective",
+      "status": "provisional",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 345–346"
+    },
+    {
+      "id": "french-dioceses-a-batch4:chalon-pius-v",
+      "label": "Roman books at Chalon around 1600",
+      "date_label": "About 1600, as reported in a nineteenth-century mandate",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 337–338"
+    },
+    {
+      "id": "french-dioceses-a-batch4:albi-policy-1854",
+      "label": "Albi decides to return to the Roman books",
+      "date_label": "25 April 1854, decision in principle",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 323–324"
+    },
+    {
+      "id": "french-dioceses-a-batch4:albi-easter-1857",
+      "label": "Easter deadline at Albi",
+      "date_label": "Easter 1857, by the mandate of 4 November 1856",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 324–325"
+    },
+    {
+      "id": "french-dioceses-a-batch4:lucon-trinity-1855",
+      "label": "Luçon sets a deadline for Roman use",
+      "date_label": "By 3 June 1855",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 270–271"
+    },
+    {
+      "id": "french-dioceses-a-batch4:angers-restoration-1858",
+      "label": "Different deadlines in Angers and the rest of the diocese",
+      "date_label": "Advent 1858 in the city, Easter 1859 elsewhere at the latest",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 341"
+    },
+    {
+      "id": "french-dioceses-a-batch4:cahors-proper-1855",
+      "label": "The Proper and chant for Cahors",
+      "date_label": "2 February 1855, deadline reported by Bergier",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 268–270"
+    },
+    {
+      "id": "french-dioceses-a-batch4:frejus-rubrics-1852",
+      "label": "A January rule for certain priests at Fréjus",
+      "date_label": "1 January 1852",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 203–204"
+    },
+    {
+      "id": "french-dioceses-a-batch4:frejus-trinity-1852",
+      "label": "The last date for the Fréjus books",
+      "date_label": "6 June 1852, Trinity Sunday",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 204"
+    },
+    {
+      "id": "french-dioceses-a-batch4:lombez-1778",
+      "label": "The other date for Lombez",
+      "date_label": "1778, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 51, pp. 146–147"
+    },
+    {
+      "id": "french-dioceses-a-batch4:grenoble-vienne-1840",
+      "label": "The provincial book for Grenoble, Valence and Viviers",
+      "date_label": "1840, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 78"
+    },
+    {
+      "id": "french-dioceses-a-batch4:agde-ms28",
+      "label": "A sacramentary and Gospel book for Nésignan-l’Évêque",
+      "date_label": "Fourteenth century, catalogue dating",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Montpellier, MS 28, Missale Agathense, Catalogue collectif de France"
+    },
+    {
+      "id": "french-dioceses-a-batch4:bordeaux-1543",
+      "label": "Bordeaux before the provincial council",
+      "date_label": "1543, catalogue date",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "USUARIUM 5812, Bordeaux, T 539 Rés."
+    },
+    {
+      "id": "french-dioceses-a-batch4:lavaur-parish-1790",
+      "label": "A bilingual parish book for Lavaur",
+      "date_label": "1790, Toulouse, Pijon",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Université de Toulouse, Corpus Liturgie en Midi toulousain"
+    },
+    {
+      "id": "french-dioceses-b-batch4:rieux-paris-books",
+      "label": "1776 Rieux missal: the Paris missal issued for Rieux (Bishop de Lastic)",
+      "date_label": "Title-page imprint 1776 (read on the original); adoption reported in the Nouvelles ecclésiastiques of 6 March 1778 as made 'some time ago'",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Rivense, Paris 1776 (Toulouse university copy, Tolosana PPN164509542; catalogue no. 7439)"
+    },
+    {
+      "id": "french-dioceses-b-batch4:soissons-1852",
+      "label": "Soissons postpones the change until Advent",
+      "date_label": "13 April 1852, effective first Sunday of Advent 1852",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Postponement and subsequent authorization reported by Octave Poix"
+    },
+    {
+      "id": "french-dioceses-b-batch4:toulouse-sept-1860",
+      "label": "Desprez sets a date for Toulouse",
+      "date_label": "14 September 1860, mandate reported by Bergier",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 356–358"
+    },
+    {
+      "id": "french-dioceses-b-batch4:toulouse-easter-1861",
+      "label": "Toulouse postpones the restoration to Easter",
+      "date_label": "Easter Day 1861, revised deadline",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 358–359"
+    },
+    {
+      "id": "french-dioceses-b-batch4:sees-dedication-1872",
+      "label": "Dedication anniversaries at Sées",
+      "date_label": "31 August 1872, response to Rousselet",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Sacred Congregation of Rites, Sagien., 31 August 1872, Decreta authentica III, no. 3275 (5516), p. 24"
+    },
+    {
+      "id": "french-dioceses-b-batch4:macon-roman-report",
+      "label": "A retrospective date for Roman use at Mâcon",
+      "date_label": "1612, according to a nineteenth-century account",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 337–338"
+    },
+    {
+      "id": "french-dioceses-b-batch4:meaux-roman-1858",
+      "label": "Meaux prescribes the Roman liturgy",
+      "date_label": "First Sunday of Advent 1858",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 338–341"
+    },
+    {
+      "id": "french-dioceses-b-batch4:troyes-proper-1846",
+      "label": "The Proper of Troyes",
+      "date_label": "8 December 1846, approval reported by Bergier",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 114–115"
+    },
+    {
+      "id": "french-dioceses-b-batch4:montauban-circular-1847",
+      "label": "The option to follow the cathedral at Montauban",
+      "date_label": "1847, circular and cathedral practice",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 116"
+    },
+    {
+      "id": "french-dioceses-b-batch4:tarbes-easter-1850",
+      "label": "Easter at Tarbes",
+      "date_label": "Easter Day 1850",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 178"
+    },
+    {
+      "id": "french-dioceses-b-batch4:nantes-1837",
+      "label": "The Solesmes missal and the Nantes rubrics",
+      "date_label": "1837, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 76, p. 162"
+    },
+    {
+      "id": "french-dioceses-b-batch4:vienne-1822",
+      "label": "The provincial reprint at the Vatican",
+      "date_label": "1822, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 64"
+    },
+    {
+      "id": "french-dioceses-b-batch4:rennes-1831",
+      "label": "The Rennes edition and the older cathedral mandate",
+      "date_label": "1831, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 73"
+    },
+    {
+      "id": "french-dioceses-b-batch4:verdun-1829",
+      "label": "The Stenay missal and the earlier Verdun edition",
+      "date_label": "1829, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 68, p. 157"
+    },
+    {
+      "id": "french-dioceses-b-batch4:montauban-1830",
+      "label": "The Montauban copy at Solesmes",
+      "date_label": "1830, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 71, p. 159"
+    },
+    {
+      "id": "french-dioceses-b-batch4:mende-1825",
+      "label": "The Mende missal printed at Dijon",
+      "date_label": "1825, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 66, pp. 156–157"
+    },
+    {
+      "id": "french-dioceses-b-batch4:perigueux-1782",
+      "label": "The Périgueux copy at Solesmes",
+      "date_label": "1782, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 54"
+    },
+    {
+      "id": "french-dioceses-b-batch4:tours-1784",
+      "label": "The Tours missal at Solesmes",
+      "date_label": "1784, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 59, pp. 150–151"
+    },
+    {
+      "id": "french-dioceses-b-batch4:tarbes-auch-1836",
+      "label": "A missal for Tarbes under the title of Auch",
+      "date_label": "1836, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 75, pp. 161–162"
+    },
+    {
+      "id": "french-dioceses-b-batch4:therouanne-1491-catalogue",
+      "label": "The composite record for a Thérouanne missal",
+      "date_label": "1491 according to USUARIUM",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "USUARIUM 87, Missale ad usum Morinensis ecclesiae"
+    },
+    {
+      "id": "french-local-round2-paris:book",
+      "label": "1481 Paris Missale Parisiense",
+      "date_label": "Publication dated 22 September 1481 by colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1481 Paris Missale Parisiense"
+    },
+    {
+      "id": "french-local-round2:paris1738",
+      "label": "The Paris Missal of Archbishop Vintimille, 1738",
+      "date_label": "1738 (pastoral letter 11 March 1738)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Parisiense, 1738, BnF B-178; Usuarium book 7371"
+    },
+    {
+      "id": "french-local-round2:saint-victor-1529",
+      "label": "1529 Saint-Victor missal (Paris, Nicolas Prévost)",
+      "date_label": "1529 as cited by Legg; 15 September 1529 by Weale–Bohatta (title leaf not seen)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale canonicorum regularium O.S.A. secundum ritum insignis ecclesie Sancti Victoris ad muros Parisienses, Paris, Prévost, 1529"
+    },
+    {
+      "id": "french-local-round2:paris-1685-harlay",
+      "label": "The Paris Missal of Archbishop Harlay, 1685",
+      "date_label": "1685 (pastoral letter 13 November 1684)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Parisiense, Archbishop François de Harlay de Champvallon, 1685"
+    },
+    {
+      "id": "french-local-round2:paris-1856-1873-roman-return",
+      "label": "Two decisions about the Roman liturgy in Paris",
+      "date_label": "1856 (Archbishop Sibour); 1 November 1873 (Cardinal Guibert)",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Mandements of Abp. M.-D.-A. Sibour (May 1856) and Cardinal J.-H. Guibert (1 November 1873)"
+    },
+    {
+      "id": "french-local-round2:rouen-public-office-1861",
+      "label": "Rouen sets different dates for private and public worship",
+      "date_label": "22 February 1861, mandate as reported by Bergier",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 361–362"
+    },
+    {
+      "id": "french-local-round2:paris-1490",
+      "label": "Holy Thursday in the Paris Missal of 1490",
+      "date_label": "11 March 1490, new style",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Paris, Dupré, Sainte-Geneviève OE XV 54 and 597 RES"
+    },
+    {
+      "id": "french-local-round2:paris-1497",
+      "label": "Holy Thursday in the Paris Missal of 1497",
+      "date_label": "24 December 1497",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Paris, Gering and Rembolt, Sainte-Geneviève OE XV 162 RES"
+    },
+    {
+      "id": "french-local-round2:reims-1848-order",
+      "label": "Gousset sets the date for Reims",
+      "date_label": "15 June 1848",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 116"
+    },
+    {
+      "id": "french-local-round2:reims-1851-trinity",
+      "label": "Reims defers the change to Trinity Sunday",
+      "date_label": "Trinity Sunday 1851",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 116–117"
+    },
+    {
+      "id": "french-local-round2:bourges-new-year-1851",
+      "label": "Roman use in the cathedral and seminary at Bourges",
+      "date_label": "1 January 1851",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 180"
+    },
+    {
+      "id": "french-local-round2:langres-1839",
+      "label": "The return to Roman use at Langres",
+      "date_label": "1839, Parisis’s retrospective account",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, p. 202"
+    },
+    {
+      "id": "french-local-round2:sens-trinity-1852",
+      "label": "The Roman books at Sens and Auxerre",
+      "date_label": "Trinity Sunday 1852",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, 1861, pp. 204–207"
+    },
+    {
+      "id": "french-local-round2:paris-noailles-1706",
+      "label": "Noailles and the Solesmes copy",
+      "date_label": "1706 imprint reported with a mandate of 4 November 1705",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 5, p. 106"
+    },
+    {
+      "id": "french-local-round2:chartres-1782",
+      "label": "The Paris edition adapted at Chartres",
+      "date_label": "1782, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 55, pp. 148–149"
+    },
+    {
+      "id": "french-local-round2:reims-1770",
+      "label": "The Reims issue of 1770",
+      "date_label": "1770, reported edition",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Gaston Fontaine, La Maison-Dieu 141 (1980), no. 41"
+    },
+    {
+      "id": "french-local-round2:victor-pater",
+      "label": "The invitation to the Lord’s Prayer at Saint-Victor",
+      "date_label": "Fifteenth century, ARCA dating",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Missale ad usum monasterii sancti Victoris Parisiensis, BnF Latin 14448, f. 105"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "french-dioceses-a-batch4:albi-1854-to-1857",
+      "from_stage": "french-dioceses-a-batch4:albi-policy-1854",
+      "to_stage": "french-dioceses-a-batch4:albi-easter-1857",
+      "change_count": 1
+    },
+    {
+      "transition": "french-dioceses-a-batch4:auxerre-advent-close",
+      "from_stage": "french-dioceses-a-batch4:auxerre-incunable",
+      "to_stage": "french-dioceses-a-batch4:auxerre-prevost",
+      "change_count": 1
+    },
+    {
+      "transition": "french-dioceses-b-batch4:toulouse-january-easter",
+      "from_stage": "french-dioceses-b-batch4:toulouse-sept-1860",
+      "to_stage": "french-dioceses-b-batch4:toulouse-easter-1861",
+      "change_count": 1
+    },
+    {
+      "transition": "french-dioceses-b-batch4:rieux-1776-paris-1777",
+      "from_stage": "french-dioceses-b-batch4:rieux-paris-books",
+      "to_stage": "sources-of-1970:paris-1777-missal",
+      "change_count": 3
+    },
+    {
+      "transition": "french-local-round2:paris-1738-to-1856-1873",
+      "from_stage": "french-local-round2:paris1738",
+      "to_stage": "french-local-round2:paris-1856-1873-roman-return",
+      "change_count": 0
+    },
+    {
+      "transition": "french-local-round2:paris-1490-1497",
+      "from_stage": "french-local-round2:paris-1490",
+      "to_stage": "french-local-round2:paris-1497",
+      "change_count": 1
+    },
+    {
+      "transition": "french-local-round2:paris-1497-1685",
+      "from_stage": "french-local-round2:paris-1497",
+      "to_stage": "french-local-round2:paris-1685-harlay",
+      "change_count": 1
+    },
+    {
+      "transition": "french-local-round2:gothicum-paris-1738",
+      "from_stage": "early-western-round2-missale-gothicum",
+      "to_stage": "french-local-round2:paris1738",
+      "change_count": 2
+    },
+    {
+      "transition": "french-local-round2:gallicanum-paris-1738",
+      "from_stage": "early-western-round2-gallicanum-later",
+      "to_stage": "french-local-round2:paris1738",
+      "change_count": 1
+    },
+    {
+      "transition": "french-local-round2:reims-1848-1851",
+      "from_stage": "french-local-round2:reims-1848-order",
+      "to_stage": "french-local-round2:reims-1851-trinity",
+      "change_count": 1
+    },
+    {
+      "transition": "french-local-round2:paris-1481-1490",
+      "from_stage": "french-local-round2-paris:book",
+      "to_stage": "french-local-round2:paris-1490",
+      "change_count": 1
+    }
+  ],
+  "independent_review": "The second readings of Paris and Rieux checked the two manuscript parallels, the printed source marks, the 1777 conclusion and the separate pagination of the Rieux Proper. Reims explicitly includes the Missal. The Rouen deadlines concern the Office. The report for Sens singles out the Breviary and gives no separate first date for the Mass.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/decretaauthentic02cath/decretaauthentic02cath.pdf",
+      "sha256": "188b8b5125c6ffa39705816f6061875e68f27aa9a00e7db7f3d6a3a27051efa9",
+      "locus": "p. 272 no. 2761"
+    },
+    {
+      "url": "https://archive.org/download/decretaauthentic03cath/decretaauthentic03cath_bw.pdf",
+      "sha256": "0b259735c41c47261e1f9f2c575a97bbec4773a23de3d69d8de40ba5c52a12df",
+      "locus": "pp. 24 and 66, nos. 3275, 3385–3386"
+    },
+    {
+      "url": "https://archive.org/download/OEXV54/OEXV54_text.pdf",
+      "sha256": "a738dbe84fb23af3d8caeefbc54c0d7eeefc6e895982c0616457b068d2925ad1",
+      "locus": "PDF 159–160, f. lxvii and following rubrics. PDF 520 dates the printing to the vigil of St Gregory in March 1489. The library gives 11 March 1490 in modern reckoning."
+    },
+    {
+      "url": "https://archive.org/metadata/OEXV54",
+      "sha256": "4d0caa34e388ca3c0ec0660883ad62b039fc723996b5a1a7fb60359b6d632a62",
+      "locus": "Bibliothèque Sainte-Geneviève, identification and copy notes for OEXV54"
+    },
+    {
+      "url": "https://archive.org/download/OEXV597/OEXV597_text.pdf",
+      "sha256": "e3d67539328ec8cbe9d8f9c9623224a7856adee237f55bc8214529e4d207c5e9",
+      "locus": "PDF 153, f. lxvi, opening rubrics, Introit, Collect and Epistle. The library identifies this as a second copy of the Dupré edition."
+    },
+    {
+      "url": "https://archive.org/metadata/OEXV597",
+      "sha256": "98b3c5cbe13418db3c89e17e013255c2882da9d27f96c282c7bf7d9fad14a2a7",
+      "locus": "Bibliothèque Sainte-Geneviève, identification and copy notes for OEXV597"
+    },
+    {
+      "url": "https://archive.org/download/OEXV162/OEXV162_text.pdf",
+      "sha256": "fb2662e9deb6e646fd2cb0ba4c1a3b547df2728354891162b1b33c3cf93537d4",
+      "locus": "PDF 160 and 162–164, ff. lxiv verso to lxvi verso, selected Holy Thursday rubrics and prayers. PDF 608, colophon of 24 December 1497."
+    },
+    {
+      "url": "https://archive.org/metadata/OEXV162",
+      "sha256": "0e7356ea0f6154d41e928e66b9105d19eba9302d640cd65d476e1ae44de98516",
+      "locus": "Bibliothèque Sainte-Geneviève, identification and copy notes for OEXV162"
+    },
+    {
+      "url": "https://archive.org/download/OEXV486/OEXV486_text.pdf",
+      "sha256": "9bc5cb6100ad7640bf10a1e30cc60227fbeaffdfd69b019b8d568891626762ee",
+      "locus": "Calendar opening, PDF 4–12, and colophon at PDF 380."
+    },
+    {
+      "url": "https://archive.org/metadata/OEXV486",
+      "sha256": "2c44d12ca95ed8086fab48c2d94b6b1934def078277040875f0f2b7be836e089",
+      "locus": "Bibliothèque Sainte-Geneviève, identification and copy notes for OEXV486"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.317/Reg.lat.317_0301_fa_0148r.jp2/full/1400,/0/default.jpg",
+      "sha256": "046b72e96464f10077d9e8ed4bfa4b0d9c1a192c9aaf3cba452db05639c875e1",
+      "locus": "Holy Thursday. Compared the Post secreta on 148r and Post communionem on 148v (images 301–302) with the edition and the Paris prayer."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.317/Reg.lat.317_0302_fa_0148v.jp2/full/1400,/0/default.jpg",
+      "sha256": "aba45cf112cdbcdbdfe7029794b9e05a1552f6abd35c62b651033d99c6827b1b",
+      "locus": "Holy Thursday. Compared the Post secreta on 148r and Post communionem on 148v (images 301–302) with the edition and the Paris prayer."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/bav_pal_lat_493/Pal.lat.493.f.083v.jp2/full/1140,/0/default.jpg",
+      "sha256": "855e59364b6e8fe939e00f9195971aab6da6481d999a4fec38a0db0bedcc49b9",
+      "locus": "Easter Wednesday. Read the heading on 83v and the Collectio nunc on 84r (images 175–176)."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/bav_pal_lat_493/Pal.lat.493.f.084r.jp2/full/1140,/0/default.jpg",
+      "sha256": "677c6efa107cfbce81fb7f16bd2bdcaece30660d3287dab5eff1f71275519f28",
+      "locus": "Easter Wednesday. Read the heading on 83v and the Collectio nunc on 84r (images 175–176)."
+    },
+    {
+      "url": "https://archive.org/download/missalegothicumg0052cath/missalegothicumg0052cath.pdf",
+      "sha256": "65f79a63a2de6767eb63a67a26843fb89a538b90b7604f0ce539107d02c8f7f4",
+      "locus": "PDF 172, printed p. 64, nos. 211–214, folio marks and notes."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA200",
+      "sha256": "26db234b4300b9d317b8814d75133386f5aa01caf795ee7eceb4eae76bb7e095",
+      "locus": "Holy Thursday, p. 200, Postcommunio, right column. Text and two source marks."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2000/notitiae-44-%282008%29/Notitiae-507-508-2008.pdf",
+      "sha256": "37bb438f464126366df9e97ce1a0e61240d33198816482bf0e8f8b2ba90a60fa",
+      "locus": "Anthony Ward, Notitiae 44 (2008), pp. 633–634, nn. 67–69, PDF 60–61."
+    },
+    {
+      "url": "https://archive.org/download/OEXV228/OEXV228_text.pdf",
+      "sha256": "619ed4e7e2659fc54a5068f3cb39030c07f4c94e027c79081cb750d39b9cf547",
+      "locus": "Holy Thursday, f. lxix, PDF 155–156. End of Mass and opening of the procession."
+    },
+    {
+      "url": "https://fr.scribd.com/document/252818225/La-Maison-Dieu-n-141-1980",
+      "sha256": "a5ced130f3de12e295bdcea928ad152eafaa8914fc270b00a29888c77eae24ce",
+      "locus": "Jounel, pp. 91–96, and Fontaine, pp. 97–166, selected catalogue entries identified by number, including the alphabetical index. Public text layer with broken columns."
+    },
+    {
+      "url": "https://diocese44.fr/wp-content/uploads/2019/06/2G_livres-nantais.pdf",
+      "sha256": "1f842c76c9e14b5fa5e2aa97b0086b1f4405e4e9c0d8437c4d5248558fd65696",
+      "locus": "p. 1, 2G 5–16, and 2G 26."
+    },
+    {
+      "url": "https://www.liturgie-catholique.alsace/wp-content/uploads/2021/04/Le-calendrier-diocesain-et-les-livres-liturgiques-a-preparer.pdf",
+      "sha256": "2cbfbe29eef62486dab9155aa6c61fc4a6ab8ae72ca05a1c78e44230dacb88a4",
+      "locus": "p. 1, list of calendar abbreviations, P.D."
+    },
+    {
+      "url": "https://archive.org/download/FOLBB140INV148RES/FOL_BB140INV148RES.pdf",
+      "sha256": "fb02e1117e51c038074b3e20a93fae792b365c6b9022525b46f87e87eedd3c76",
+      "locus": "PDF 21–23, first Sunday of Advent and the start of Wednesday"
+    },
+    {
+      "url": "https://archive.org/metadata/FOLBB140INV148RES",
+      "sha256": "0555948e3a06ef9229bba726fde00148c18498993ef56fc103235c18db463311",
+      "locus": "Bibliothèque Sainte-Geneviève, identification and copy notes for FOLBB140INV148RES"
+    },
+    {
+      "url": "https://archive.org/download/4BB141_2_INV355RES/BSG_4BB141_2_INV355RES.pdf",
+      "sha256": "81b53801f30aa0096dedf2fdcd4f32f401ca7bc72438b430de2eb76efa696e09",
+      "locus": "PDF 21–27, blessing of water, first Sunday of Advent and subsequent weekday directions"
+    },
+    {
+      "url": "https://archive.org/metadata/4BB141_2_INV355RES",
+      "sha256": "9250c6da59f4d22ee16c0a14d66c262a72fe48c61345e7b67cad2b26446dc651",
+      "locus": "Bibliothèque Sainte-Geneviève, identification and copy notes for 4BB141_2_INV355RES"
+    },
+    {
+      "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3AD01030053",
+      "sha256": "5edd8993a26194d922d398caca49a1189083f0f11158663c23337b968cfc3fdf",
+      "locus": "CGM no. 28, date, 174 vellum leaves, local use and digital substitutes."
+    },
+    {
+      "url": "https://bp16.bnf.fr/ark%3A/12148/cb41879066j/",
+      "sha256": "f6ce5683f905199584277646f2546bdeeefbedc29b41f066c18baba98fff5931",
+      "locus": "Imprint and holdings, 15 September 1529, Mazarine 2° 1169 B and incomplete London D-3365.d.4."
+    },
+    {
+      "url": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vvxuxh18ylrk/full/full/0/default.jpg",
+      "sha256": "faaae263d25f4d8782bc9f7f76f1eb4e445ebe79ae35707bef8216e7c83495ef",
+      "locus": "BnF Latin 14448, f. 105, IRHT partial reproduction."
+    },
+    {
+      "url": "https://api.irht.cnrs.fr/ark:/63955/fz8d0zjgw8aq/manifest.json",
+      "sha256": "22953bbb1c10afc5dd6bb205aad2368f6181778df1a078861c89ac0bb8b3672d",
+      "locus": "ARCA partial reproduction of Latin 14448, canvas f. 105."
+    },
+    {
+      "url": "https://arca.irht.cnrs.fr/ark%3A/63955/md11kh04ht0s",
+      "sha256": "fc4431443a52ddad2221478c1aca084526ed05fc7bd912d645c4bb07557edcd7",
+      "locus": "ARCA date and contents, then the single IRHT image of f. 105, canvas 2688762. Read the end of the doxology and invitation to the Lord’s Prayer."
+    },
+    {
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/docs/M24597.htm",
+      "sha256": "9cf251fcd426c4dc0994a087dd7f65e276189924d6d0f3cb5656856b79258683",
+      "locus": "Date, printers and links to reproductions at Sainte-Geneviève."
+    },
+    {
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/docs/M24606.htm",
+      "sha256": "58388bb26c0d656332b09a8cb5c396e39267c73f3663e739661f00183e7f314c",
+      "locus": "Date, printers and links to reproductions at Sainte-Geneviève."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5812/view",
+      "sha256": "915d950ca7559d932b3aca41ec170dfe6cdc950baf46f16f929e013e037d2b8b",
+      "locus": "Title and content positions 7, 22–23, 27, 109, 127–129 and 223."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/87/view",
+      "sha256": "9a6cd4e7566fb68fd96ef4a1388c240f13f8956eecc7f2a5df44751ba811ec5f",
+      "locus": "Copy, date, remark on supplementation and the contents table at 23, 164 and 299."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/Corpus_liturgie_en_Midi_toulousain.pdf",
+      "sha256": "e893219c3a489c95c4e8e3176c29b69f8e93e6bbb79da433527cc4d99a8c3f22",
+      "locus": "Scope and catalogue, pp. 2, 5 and 17. Check the separate sections for missals and parish books."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "d04e83a0045ea0d301303de101d834c990c161cf17c4be1f7683f63b9398169c",
+      "locus": "Rieux, PDF 11, embedded JPEG from image object 44 at PDF byte 41687975. Opening and title."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "f9a356fefe039839231e896c6338d9273a746e06c75c24c6fed1eef8e2230bf3",
+      "locus": "Rieux, PDF 17, embedded JPEG from image object 69 at PDF byte 64809273. Opening and title."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "e56ac82b519404bf5f7372174e4ae38ecbdbda756e2b83da8ffd8a7002129e1e",
+      "locus": "Rieux, PDF 60, embedded JPEG from image object 245 at PDF byte 245275003. Boundaries of the Proper."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "c81987c2a01b4d3b253eb41bd1abafea60ab6892059e6d211cb9bbc82b0de149",
+      "locus": "Rieux, PDF 61, embedded JPEG from image object 249 at PDF byte 249566741. Proprium Ecclesiae et Dioecesis Rivensis, p. 1."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "b95a02ee615df7b9af613bcea97607f581eb162c99c18d65c945ef0f531c76f3",
+      "locus": "Rieux, PDF 62, embedded JPEG from image object 254 at PDF byte 253478652. Proprium Ecclesiae et Dioecesis Rivensis, p. 2."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "b0249b62ed2542fba800538e1e8dd4e7245928f7ca1d4e65a832473aa4be0291",
+      "locus": "Rieux, PDF 63, embedded JPEG from image object 258 at PDF byte 257529144. Proprium Ecclesiae et Dioecesis Rivensis, p. 3."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "d2f7c670b23373b255850e54fa710329f372bfbda1b241f750920e157ff162e0",
+      "locus": "Rieux, PDF 64, embedded JPEG from image object 262 at PDF byte 261492548. Proprium Ecclesiae et Dioecesis Rivensis, p. 4."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "e5ca7f6151dfc3b4a610ddf382ab01a418d3f427e0963d1d2897a77e76f77101",
+      "locus": "Rieux, PDF 65, embedded JPEG from image object 266 at PDF byte 265541249. Proprium Ecclesiae et Dioecesis Rivensis, p. 5."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "263f1780869dae72aa3209aad4f654d7be1e108a4068691e3917181de7882ddf",
+      "locus": "Rieux, PDF 66, embedded JPEG from image object 270 at PDF byte 269486129. Proprium Ecclesiae et Dioecesis Rivensis, p. 6."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "709fae43a004fddb919d4a7fb0349b9c54daa54acd8df5a622391eccd1cca627",
+      "locus": "Rieux, PDF 67, embedded JPEG from image object 274 at PDF byte 273476262. Proprium Ecclesiae et Dioecesis Rivensis, p. 7."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "2d82eb06463f5a02b14c41ed38fdc6f25773b1342287e3e04613d438d90a0366",
+      "locus": "Rieux, PDF 68, embedded JPEG from image object 278 at PDF byte 277429162. Proprium Ecclesiae et Dioecesis Rivensis, p. 8."
+    },
+    {
+      "url": "https://documents.univ-toulouse.fr/numerisation/PPN164509542/Multipages/150NDG/PPN164509542.pdf",
+      "sha256": "18b1b90b5208ce84c91172975af7755af0e11fe9cda9a8263b686fa5a8ffc4f6",
+      "locus": "Rieux, PDF 69, embedded JPEG from image object 282 at PDF byte 281496077. Boundaries of the Proper."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7126/view",
+      "sha256": "f593ed29b8a2a65f07da1830d1436fc9ea9112e6816c2dcb3658bf550ed63baa",
+      "locus": "USUARIUM 7126, evreux, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7128/view",
+      "sha256": "b0c050f226164eb489a7e564302d9dc46337a487214734bffc4a91c2a73a247c",
+      "locus": "USUARIUM 7128, evreux, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7906/view",
+      "sha256": "340798eb195bc79571a86324a41034882c989f482c5afcfe12eee1d27096d094",
+      "locus": "USUARIUM 7906, lodeve, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7131/view",
+      "sha256": "1f5fb15dbbdbcb286fa553ddbdafad158948011ab3d4d42cb1caf52c5bcb1c8e",
+      "locus": "USUARIUM 7131, autun, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7132/view",
+      "sha256": "cc9d20375ef558979bc760b6255075461e722b7b731559d04e8cbd1a0b452f92",
+      "locus": "USUARIUM 7132, autun, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7133/view",
+      "sha256": "a055e11048a4db47057165295e3de01776a5fbfbe5799b8f100176b953a3004e",
+      "locus": "USUARIUM 7133, autun, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7134/view",
+      "sha256": "41f02ba99c8f0c684ca12c7890881a43356066e1465a6d7517bd8c39db77a42c",
+      "locus": "USUARIUM 7134, autun, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6867/view",
+      "sha256": "0c5e52551ecb5524695e592973750ea0210c3bce3760244255a79466f1c804b1",
+      "locus": "USUARIUM 6867, avranches, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6870/view",
+      "sha256": "2f43a3d5ac3586a165a81a92c9c969ce5bdb77f9a3afee10be46c8cabfff622a",
+      "locus": "USUARIUM 6870, avranches, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/201/view",
+      "sha256": "bbc37177f5d560456ad01ad6492735d5783ffa83e9eee168bc5ac279c7a201b1",
+      "locus": "USUARIUM 201, bazas, bibliographic record and selected content positions."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7627/view",
+      "sha256": "88ecb36b8a19df6e9ead06d9fe3344740299e03e3923492de0ddfb09b9514209",
+      "locus": "USUARIUM 7627, bazas, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7628/view",
+      "sha256": "60ff153326615097d91df86149a48d62521fbb7fd24bcf801b775f2a7622c07c",
+      "locus": "USUARIUM 7628, bazas, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5811/view",
+      "sha256": "2d96d8ba791c6ecbf908eeee2326657c42ceae9ce4a8a441ad9044d2c0118212",
+      "locus": "USUARIUM 5811, beziers, bibliographic record and selected content positions."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7068/view",
+      "sha256": "7571b14425faf6cd3b6e1e5085b7b7834df3e63e103cf0bf78626680f15f5d0f",
+      "locus": "USUARIUM 7068, comminges, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7069/view",
+      "sha256": "28c68f5e359562f7b001d0411ead32155c90819d926783a188d4364cfe8c1687",
+      "locus": "USUARIUM 7069, comminges, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7056/view",
+      "sha256": "50500aaa61336958b89235e4c72a4646d9b04ff787e6ec4c47680e33bee1d0d4",
+      "locus": "USUARIUM 7056, condom, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6907/view",
+      "sha256": "6b1a7de3a52566a136e91298ffc013c52858aee9191b3c8410af61a6f1865112",
+      "locus": "USUARIUM 6907, dax, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7909/view",
+      "sha256": "ccc45ba096a15b8469c1784db28b62f8d881cc211d3ee33f27113980a4993a05",
+      "locus": "USUARIUM 7909, lescar, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7226/view",
+      "sha256": "80a6bbd4f41d2e1b07ab4c6bc22a7f1c247740a6b1f6afe8d5373cd1c3a50270",
+      "locus": "USUARIUM 7226, lisieux, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7227/view",
+      "sha256": "237a873995251f174072b67c38c0d42fd41ef2962e2410d5986b094ab8e39a7c",
+      "locus": "USUARIUM 7227, lisieux, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7228/view",
+      "sha256": "2a8750bbabf236c8d11cd8696fbce7685f950df59e169fff154ef818dc35eee3",
+      "locus": "USUARIUM 7228, lisieux, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7549/view",
+      "sha256": "2a5386e2270869dbdf16f4f4944d703a554792458b8e3d4f6d878ada20665713",
+      "locus": "USUARIUM 7549, soissons, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7550/view",
+      "sha256": "a1abd7a40170a07182689aa05aae5752d139858da822a46f6f41808ffec30175",
+      "locus": "USUARIUM 7550, soissons, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7631/view",
+      "sha256": "783c6c9f827083e438e30a93304114fda7519e11c3507d99d585aa30418d49f0",
+      "locus": "USUARIUM 7631, vannes, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/860/view",
+      "sha256": "07ed3ce3c8811d5489f6532c96f5487f4c6a9a484491c9554196ff1ac9d0d865",
+      "locus": "USUARIUM 860, vannes, bibliographic record and selected content positions."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5824/view",
+      "sha256": "5894e30f33279ba949bce15da3c03b69080833e863ddf4f6659373ae3c0b867b",
+      "locus": "USUARIUM 5824, vannes, bibliographic record and selected content positions."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6499/view",
+      "sha256": "61f8dbb76d200c6dbb611864784fb2ff85ed16d404f2e20fed27c6122ae64e5f",
+      "locus": "USUARIUM 6499, saint-pol-de-leon, bibliographic record and selected content positions."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6919/view",
+      "sha256": "14f50998b5995c5e2218e4be6391bb64ffba5fbc4d45d4520f21c997f9576238",
+      "locus": "USUARIUM 6919, saint-omer, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7327/view",
+      "sha256": "77e288de62a09a43a7b7ba508ffc124d35825cd28cace9cce0b61bb85c4663a7",
+      "locus": "USUARIUM 7327, noyon, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7328/view",
+      "sha256": "07976021b5284a307b8015b6c07bbcf0f886984d53d61b6dcb47a7db84165c66",
+      "locus": "USUARIUM 7328, noyon, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7546/view",
+      "sha256": "3e7a1366be2e66fc6b234e982d3fcb958a62385b153c86b93ecd95f036145161",
+      "locus": "USUARIUM 7546, sisteron, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5803/view",
+      "sha256": "e53ef719a7f26e56173ccd2485a07895e150f589f14c56b8939102f6d9fd94c6",
+      "locus": "USUARIUM 5803, sarlat, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7552/view",
+      "sha256": "fd7d5add427fe45c7130e0e6e800f2ee5b883a1deaff3381c85570a673a32092",
+      "locus": "USUARIUM 7552, tarentaise, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7004/view",
+      "sha256": "d31adaf44e5cae57aa238b29d669a7ba88aa03e5eb94c638fa694bf7edeb11d1",
+      "locus": "USUARIUM 7004, cambrai, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7005/view",
+      "sha256": "d4b5818d28895de1068b11c47d5506d153a3bb69dc0afe5f2fef553273d50f8d",
+      "locus": "USUARIUM 7005, cambrai, bibliographic record."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7006/view",
+      "sha256": "3ea233e82023cfa60b8a8294c32809cb6f3d42cabd9ea4dfd30d87555e45da49",
+      "locus": "USUARIUM 7006, cambrai, bibliographic record."
+    },
+    {
+      "url": "https://archive.org/download/tudesliturgique00abbgoog/tudesliturgique00abbgoog.pdf",
+      "sha256": "5835c2adf13f06f7c83f500632834a7755c77f9a49b1c63e0bc83e6fe2886c01",
+      "locus": "Printed page numbers. checked selected passages of pp. 114–117, 176–180, 202–209, 216–220, 233, 267–272, 294–296, 299, 323–325, 328–333, 337–346, 354–363 on episcopal acts, the Proper and local use."
+    }
+  ]
+}

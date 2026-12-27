@@ -143,6 +143,26 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Catalogue descriptions; these records do not say why Sánchez gives the date 1540. The CCPB catalogue and the BNE's digital library refused automated access on 22 October 2026, so no copy of the edition of 1522 was compared."
+    },
+    {
+      "id": "iberian-historic-batch4:bernado-2006",
+      "title": "Màrius Bernadó, Las ediciones zaragozanas del Intonario de Pedro Ferrer, contexto y nota bibliográfica (2006)",
+      "url": "https://repositori.udl.cat/server/api/core/bitstreams/f64fe9c4-9990-4433-8729-e6caf55b6686/content",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 30–34 and 81 and 83, PDF 9–13, 60 and 62. Hernando’s chronicle, table 1, nn. 26, 29 and 33 and both illustrated missal titles.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The two reproduced title pages were checked. Dates, colophon wording and the comparison of musical supplements depend on Bernadó’s account. The physical composition of BUZ H-1-152 remains unresolved."
+    },
+    {
+      "id": "iberian-historic-batch4:valencia-incunables-2018",
+      "title": "María Luz Mandingorra Llavata and José Vicente Boscá Codina, Los incunables de la Catedral de Valencia, Mirabilia / MedTrans 7 (2018)",
+      "url": "https://roderic.uv.es/bitstreams/5206b31b-7c7c-4c26-983e-fd1313efad5f/download",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 156 and 158–159 (PDF 19 and 21–22), nn. 122–123, 146–148. Inventories and surviving copies.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The authors distinguish surviving incunabula from inventory items without enough identifying information. These are library witnesses."
     }
   ],
   "stages": [
@@ -413,6 +433,90 @@
       ],
       "limitations": "The years 1535–1536 show doubt about the date of one printing, between the contract and the year that Altés and Amiet give; they are not a time of use. The copy whose title page is reproduced is not named. Whether the issues in folio and in quarto have different texts is not known. The contract and Altés say that the texts were corrected but name no Mass that changed, so no change from 1509 is shown.",
       "reception": "Commissioned by the bishop for delivery at Lleida; distribution to particular churches is not established."
+    },
+    {
+      "id": "iberian-historic-batch4:zaragoza-1540",
+      "tradition_id": "historic-zaragoza-use",
+      "label": "The missal commissioned by Hernando de Aragón",
+      "date_label": "3 August 1540",
+      "start_year": 1540,
+      "end_year": 1540,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The dated Zaragoza printing, independently of BUZ H-1-152.",
+      "components": [
+        "chant",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Cesaraugustanum, colophon and title reproduced by Bernadó in text and image",
+      "summary": "The archbishop’s account says a corrected missal was in print by January 1541. Bernadó quotes its colophon dated 3 August 1540 and identifies the final instructions for chanting the lessons at signatures M1a–M3a.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "iberian-historic-batch4:bernado-2006",
+          "locus": "pp. 31–34, nn. 26, 29 and 33, and fig. 2, p. 81",
+          "claim": "The title reads Missale Cesaraugustanum. The colophon names the Coci workshop. Bernadó assigns production to Bernuz, quotes the date and identifies the tonary."
+        }
+      ],
+      "limitations": "This colophon cannot settle the date of the copy with a colophon reading 1522.",
+      "reception": "The archbishop records the printing. Parish adoption is unverified."
+    },
+    {
+      "id": "iberian-historic-batch4:zaragoza-1552",
+      "tradition_id": "historic-zaragoza-use",
+      "label": "The revised Zaragoza missal",
+      "date_label": "13 August 1552",
+      "start_year": 1552,
+      "end_year": 1552,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The second missal in Hernando de Aragón’s printing programme.",
+      "components": [
+        "chant",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Missale Cesaraugustanum, Pedro Bernuz, as studied by Bernadó",
+      "summary": "The archbishop describes revision of text, prefaces, music, accents and commons in keeping with the breviary. Bernadó finds much of the notated repertory shared with 1540 and identifies the Cantus per diversos tonus at F4a–F5b.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "iberian-historic-batch4:bernado-2006",
+          "locus": "pp. 31–34, n. 29 and table 1, and fig. 4, p. 83",
+          "claim": "The title identifies the use. The chronicle describes corrections. The quoted colophon credits the archbishop’s scrutiny and names Bernuz. The table dates the edition."
+        }
+      ],
+      "limitations": "The statement of revision is general. Particular changes to individual prayers and melodies have not been established.",
+      "reception": "The record attests publication, leaving the extent of use open."
+    },
+    {
+      "id": "iberian-historic-batch4:valencia-1492-copies",
+      "tradition_id": "historic-valencia-use",
+      "label": "Two surviving Valencia Cathedral copies",
+      "date_label": "1492 Venice printing",
+      "start_year": 1492,
+      "end_year": 1492,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Surviving witnesses of the cathedral’s use.",
+      "components": [
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Johann Hamman for Andrea Cavaci, Valencia Cathedral, incunables 47 and 48",
+      "summary": "The cathedral has a vellum copy and a paper copy of the Venetian Missal for Valencia. The authors report both complete. The old Venetian missal lacking its first leaf in the inventory cannot safely be identified with either.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "iberian-historic-batch4:valencia-incunables-2018",
+          "locus": "pp. 156 and 158–159, nn. 123, 146–147",
+          "claim": "Identifies the 1492 printing, the two copies, their material and the incomplete Venetian item in ACV 684/1-H, f. 10v."
+        }
+      ],
+      "limitations": "Their state is reported by the authors. No original leaves have been collated here.",
+      "reception": "The chapter inventories do not establish celebration from either surviving copy."
     }
   ],
   "transitions": [
@@ -532,16 +636,16 @@
       "id": "iberian-historic-batch4:zaragoza-sequence",
       "tradition_id": "historic-zaragoza-use",
       "period": "1485–1598",
-      "missing": "The Zaragoza book of 1485 (GW M24301; BC Res. 700-Fol. lacks the calendar, title, colophon and the first and last gatherings) cannot give a dated starting point. BUZ H-1-152 has a colophon of 1522, but its leaves agree with the edition of 276 leaves catalogued as of 1540 (USTC 336798, Sánchez 224), not with the edition of 1522 with CCX leaves (USTC 348443, Sánchez 109), so its date is not resolved. The printings of 1531, 1540, 1552 by Bernuz (Zaguán 3148, an incomplete file) and 1598, the adoption of the Roman book and actual use have not been studied. Only the list of holy days was compared.",
-      "next_source": "Another 1485 copy (Ripoll, Teruel or Zaragoza cathedral) with title and colophon; a copy of the CCX-leaf 1522 edition (BNE R/6096 or Biblioteca de Catalunya Res. 173-4) and of the 1540 edition (BNE R/31834), compared with the colophon and make-up of H-1-152, to settle the 1522/1540 question; Zaguán 3148 (1552); the archdiocese's adoption of the Roman Missal.",
-      "consequence": "Two dated books and one change in the calendar. No unbroken series and no date for the adoption of the Roman book is given."
+      "missing": "Secure dating of the 1485 witness and BUZ H-1-152, verification of the possible 1531 issue and the 1598 book, individual changes to the texts in 1540 and 1552 and the date of Roman adoption.",
+      "next_source": "Check BUZ H-1-152 for the tonary signed M1a–M3a. Compare the CCX-leaf 1522 copy at BNE R/6096 with BNE R/31834 and the 1540 colophon cited by Bernadó, p. 34 n. 33. For 1552 compare F4a–F5b at Zaragoza and the British Library.",
+      "consequence": "The separate editions of 1540 and 1552 are dated. No new date is assigned to the copy with conflicting evidence."
     },
     {
       "id": "iberian-historic-batch4:valencia-sequence",
       "tradition_id": "historic-valencia-use",
       "period": "1492–post-Tridentine",
       "missing": "Original leaves of the Venice printing of 1492 (GW M24827), episcopal authority for 1509 and 1528, later printings, adoption of the Roman book and a comparison beyond the January calendar.",
-      "next_source": "BNE bdh 0000098925 or Valencia BH Inc. 015 copy of 1492; Esteve Forriol, Bibliofilia Antigua 1 (1992) 91–117; Valencian synodal and chapter records.",
+      "next_source": "Compare Valencia Cathedral incunables 47 and 48 (vellum and paper) with BNE 0000098925 and Valencia BH Inc. 015. Check episcopal acts for 1509, 1528 and the Roman adoption.",
       "consequence": "USUARIUM 62 supplies incipits and rubrics for the 1492 Ordinary, including the offering and the Canon. The original leaves still need to be compared with the later books."
     },
     {

@@ -28,8 +28,8 @@
       "title": "Ratti and Magistretti, Missale ambrosianum duplex (1913)",
       "url": "https://archive.org/details/missaleambrosian0000antm",
       "kind": "critical-edition",
-      "inspection": "Page images read: pp. 216–223 (Holy Thursday), 233–248 (Order of Mass and Canon of 1751 and 1902 side by side), 413–419 (Ceriani’s text of the oldest manuscripts, with notes on the printings) and 453–455 (approval of 1901 and edict of 1902), and the list of editions. The two columns on pp. 233–248 were compared word by word.",
-      "checked_on": "2026-12-23",
+      "inspection": "Page images read: pp. 216–223 (Holy Thursday), 233–248 (Order of Mass and Canon of 1751 and 1902 side by side), 413–419 (Ceriani’s text of the oldest manuscripts, with notes on the printings) and 453–455 (approval of 1901 and edict of 1902), and the list of editions. The two columns on pp. 233–248 were compared word by word. Also checked pp. 9–18 on the page, comparing selected passages from the first two Sundays of Advent with the apparatus. The headings on p. 9 identify the columns as 1751 and 1902.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The rest of the book was not read. It gives the missals of 1751 and 1902 at second hand. Ceriani fills gaps in the manuscript of Biasca from other manuscripts and says where. The year 1913 is not the date of a revision."
     },
@@ -292,6 +292,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "No equation with BL Legg 137 or Rome Y g 5 from catalogue metadata alone. The title names the house of issue. These pages do not independently establish the press operator. The February sequence supplies evidence at one date only."
+    },
+    {
+      "id": "ambrosian-bnf-1594",
+      "title": "Bibliothèque nationale de France, FRBNF39758652, Milan missal of 1594",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb39758652p",
+      "kind": "institutional-catalogue",
+      "inspection": "Imprint, publication details and contents in the catalogue record, including the proper of saints beginning at f. 180.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Catalogue attribution only. Neither a photographed title nor a final register of the copy described was available here."
+    },
+    {
+      "id": "ambrosian-nogara-1902",
+      "title": "Istituto Lombardo, CUB0458152, Missale Ambrosianum, editio typica (1902)",
+      "url": "https://opac.istitutolombardo.it/bid/CUB0458152",
+      "kind": "institutional-catalogue",
+      "inspection": "Record CUB0458152 and location of the copy from Bartolomeo Nogara’s library.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The catalogue identifies a copy and describes the binding. It has no images of the prayers."
+    },
+    {
+      "id": "ambrosian-biffi-1977",
+      "title": "Inos Biffi, La riforma del Messale Ambrosiano. Metodo e risultati, Notitiae 13 (1977), pp. 12–28",
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-13-(1977)/Notitiae-126-1977.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 12–28 (PDF 17–33) checked as images. See especially pp. 17–20 on the sources, p. 21 n. 15 on Advent and pp. 23–26 on adaptation and reuse.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A report on the method followed for the reformed missal. It does not identify the route taken by every prayer or print the approved Latin Eucharistic prayers."
     }
   ],
   "stages": [
@@ -376,6 +406,11 @@
           "source_id": "ambrosian-visconti-1594-book",
           "locus": "ff. 106r–v, 112r and 115r–116r",
           "claim": "The Order includes the psalm at the entrance, the shorter list of local saints in the Canon and separate directions for the dead at the dismissal."
+        },
+        {
+          "source_id": "ambrosian-bnf-1594",
+          "locus": "Publication and contents, FRBNF39758652",
+          "claim": "The catalogue gives “Typis Vincetii Sabbii” and places the propers of saints at f. 180 and the Commons at f. 275. The copy with the title of Pacifico da Ponte cannot be identified from this record alone."
         }
       ],
       "limitations": "The decree dates the instruction. The book gives a year of publication, so the two deadlines cannot safely be expressed as fixed calendar dates. Sabbio is a catalogue attribution. The Mass of Veronica is absent at the date examined. Its removal cannot yet be assigned to a particular decree or explained by a stated motive.",
@@ -493,7 +528,9 @@
         "propers",
         "ordinary",
         "anaphoras",
-        "rubrics"
+        "rubrics",
+        "lectionary",
+        "chant"
       ],
       "witness_ids": [
         "western:ambrosian-1751-1902"
@@ -511,6 +548,11 @@
           "source_id": "ambrosian-calloni",
           "locus": "p. 142",
           "claim": "Explains the paired critical edition."
+        },
+        {
+          "source_id": "ambrosian-duplex-1913",
+          "locus": "pp. 9–18, 1751 column",
+          "claim": "The parallel edition gives the propers of the first two Sundays of Advent."
         }
       ],
       "limitations": "Not a transcription; the title page of 1751 and the approval of the liturgy were not read.",
@@ -530,7 +572,9 @@
         "propers",
         "ordinary",
         "anaphoras",
-        "rubrics"
+        "rubrics",
+        "lectionary",
+        "chant"
       ],
       "witness_ids": [
         "western:ambrosian-1751-1902"
@@ -554,9 +598,19 @@
           "source_id": "ambrosian-duplex-1913",
           "locus": "Pp. 233-248 of the edition of 1913, right column",
           "claim": "The Order of Mass with the prefaces and the Canon was transcribed in 114 sections, as the edition of 1913 prints it, and compared with a second reading of the page images. The rest of the book is not covered."
+        },
+        {
+          "source_id": "ambrosian-duplex-1913",
+          "locus": "pp. 9–18, 1902 column",
+          "claim": "The parallel edition gives the propers of the first two Sundays of Advent."
+        },
+        {
+          "source_id": "ambrosian-nogara-1902",
+          "locus": "CUB0458152, publication and location",
+          "claim": "Milan, Typis Jacobi Agnelli, 1902. The Istituto Lombardo holds NOGARA 2248, inventory 000738865."
         }
       ],
-      "limitations": "The book itself was not read. The Order of Mass, the Canon and Holy Thursday were compared with 1751 in the edition of 1913; the rest was not. Rome approved the book on 21 December 1901 after a meeting on 10 December; Cardinal Ferrari’s edict is dated Epiphany 1902 and allows older approved copies to be used until further notice. That this book comes next before that of 1974 in time does not show that it was its source.",
+      "limitations": "The book itself was not read. The Order of Mass, the Canon Holy Thursday and selections from the first two Sundays of Advent were compared with 1751 in the edition of 1913; other propers remain to be checked. Rome approved the book on 21 December 1901 after a meeting on 10 December; Cardinal Ferrari’s edict is dated Epiphany 1902 and allows older approved copies to be used until further notice. That this book comes next before that of 1974 in time does not show that it was its source.",
       "reception": "Historical Latin Ambrosian use of the Milanese Church; no claim of universal Roman reception or continuous unchanged use."
     },
     {
@@ -683,6 +737,11 @@
           "source_id": "ambrosian-notitiae-1976-1978",
           "locus": "Notitiae 12 (1976) p. 432",
           "claim": "Use of the new Ambrosian Missal granted for certain Lugano parishes, 23 November 1976."
+        },
+        {
+          "source_id": "ambrosian-biffi-1977",
+          "locus": "pp. 12, 17–21 and 23–26",
+          "claim": "Biffi dates work on the reform from 1970. The editors compared the previous Ambrosian book with the Roman missal of Paul VI. They adapted Roman texts for the additional prayer at the close of the liturgy of the word and sometimes turned a petition in a preface into a prayer."
         }
       ],
       "limitations": "The decree was read as reprinted in 1981. The day it names is a rule; it does not prove that all followed it. It does not say which Latin volume, if any, was printed in 1976. The Italian book of 1976 is a translation and is not covered yet.",
@@ -1234,13 +1293,185 @@
       "from_stage": "ambrosian-1751",
       "to_stage": "ambrosian-1902",
       "kind": "revision",
-      "status": "provisional",
-      "evidence_level": "scholarly-description",
-      "summary": "Older readings were sought through the comparison of manuscripts. For the Order of Mass, the Canon and Holy Thursday the changes are known and stand in a transition of their own (ambrosian-italy-2026-12:1751-to-1902-order). For the rest of the book they are not yet known.",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "On the first two Sundays of Advent the typical edition revises prayers, chants and readings. The 1913 parallel edition also shows a fuller weekday rubric.",
       "components": [
-        "propers"
+        "propers",
+        "lectionary",
+        "rubrics",
+        "chant"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The prayer asks for cleansing at his coming, “in ejus Adventu”.",
+          "after": "It names the Son again, “in adventu Filii tui”.",
+          "locus_before": "Advent I, prayer over the people, p. 9, lines 14–19, 1751 column",
+          "locus_after": "Advent I, prayer over the people, p. 9, lines 14–19, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent I, prayer over the people, p. 9, lines 14–19",
+              "claim": "On the first Sunday of Advent the prayer over the people now says “at the coming of your Son” in place of “at his coming”."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "The examples of the two in the field and the two grinding lead straight to the call to watch.",
+          "after": "Before the call to watch, the Gospel adds two in bed, one taken and one left.",
+          "locus_before": "Advent I, end of Matthew 24, pp. 12–13, 1751 column",
+          "locus_after": "Advent I, end of Matthew 24, pp. 12–13, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent I, end of Matthew 24, pp. 12–13",
+              "claim": "The first Advent Gospel adds the example of two in bed before the call to watch."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The prayer uses “ii” and ends in the abbreviated “Qui vivis etc.”",
+          "after": "It uses “hi” and gives the ending “Qui cum Patre, etc.”",
+          "locus_before": "Advent I, prayer over the corporal, p. 13, lines 9–13 and notes 11–12, 1751 column",
+          "locus_after": "Advent I, prayer over the corporal, p. 13, lines 9–13 and notes 11–12, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent I, prayer over the corporal, p. 13, lines 9–13 and notes 11–12",
+              "claim": "On the first Sunday of Advent the prayer over the corporal gives a different cue for the conclusion, naming the Father."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "After the plea to regard the sacrifices with favour comes “& devotioni nostrae proficiant”.",
+          "after": "The plea continues with “ut et devotioni nostrae proficiant”.",
+          "locus_before": "Advent I, prayer over the offering, p. 13, lines 19–23 and note 21, 1751 column",
+          "locus_after": "Advent I, prayer over the offering, p. 13, lines 19–23 and note 21, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent I, prayer over the offering, p. 13, lines 19–23 and note 21",
+              "claim": "The first Sunday’s prayer over the offering adds “ut” to link the plea for favour with its intended fruit."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The rubric directs use of the preceding Sunday Mass on Advent weekdays without a saints’ Mass. It refers to the ferial rite and the general rubrics.",
+          "after": "It specifies the weekday verse after the Epistle and omission of the Gloria, first reading, psalmellus and Creed.",
+          "locus_before": "Advent I, weekdays following the Sunday Mass, p. 14, lines 8–14, 1751 column",
+          "locus_after": "Advent I, weekdays following the Sunday Mass, p. 14, lines 8–14, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent I, weekdays following the Sunday Mass, p. 14, lines 8–14",
+              "claim": "For Advent weekdays the book spells out the verse after the Epistle and four omissions. The longer rubric alone cannot date a change in practice."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The chant includes “ad laetandum in laetitia gentis tuae” between the goodness of the elect and praise with the inheritance.",
+          "after": "The words about rejoicing in the gladness of the people drop out.",
+          "locus_before": "Advent II, ingressa, p. 14, lines 16–22, 1751 column",
+          "locus_after": "Advent II, ingressa, p. 14, lines 16–22, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, ingressa, p. 14, lines 16–22",
+              "claim": "The entrance chant of the second Sunday omits the phrase about rejoicing with God’s people."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "The heading attributes the reading to Baruch and names chapter 5.",
+          "after": "The heading names Jeremiah and gives Baruch 4 and 5 in parentheses. The readings both begin with a call to Jerusalem.",
+          "locus_before": "Advent II, first reading, pp. 14–15 and notes to line 30 on p. 14, 1751 column",
+          "locus_after": "Advent II, first reading, pp. 14–15 and notes to line 30 on p. 14, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, first reading, pp. 14–15 and notes to line 30 on p. 14",
+              "claim": "The second Sunday’s first reading is headed Jeremiah with a reference to Baruch 4–5. The older heading names Baruch 5."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The line calls for peoples and kings, “reges”, to serve the Lord.",
+          "after": "The antiphon reads “regna”, kingdoms, in place of kings.",
+          "locus_before": "Advent II, antiphon after the Gospel, p. 17, lines 40–44 and note 43, 1751 column",
+          "locus_after": "Advent II, antiphon after the Gospel, p. 17, lines 40–44 and note 43, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, antiphon after the Gospel, p. 17, lines 40–44 and note 43",
+              "claim": "The antiphon after the second Sunday’s Gospel calls on kingdoms in place of kings."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The chant says that God has remembered the cry of the needy, “clamorem inopum”.",
+          "after": "The chant speaks of the prayers of the poor, “orationes pauperum”.",
+          "locus_before": "Advent II, offertory chant, pp. 17–18 and note 2 on p. 18, 1751 column",
+          "locus_after": "Advent II, offertory chant, pp. 17–18 and note 2 on p. 18, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, offertory chant, pp. 17–18 and note 2 on p. 18",
+              "claim": "The second Sunday’s offertory chant changes “the cry of the needy” to “the prayers of the poor”."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The prayer opens “Concede nobis, quaesumus, omnipotens Deus”.",
+          "after": "The opening drops “quaesumus”.",
+          "locus_before": "Advent II, prayer over the offering, p. 18, lines 4–10 and note 5, 1751 column",
+          "locus_after": "Advent II, prayer over the offering, p. 18, lines 4–10 and note 5, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, prayer over the offering, p. 18, lines 4–10 and note 5",
+              "claim": "The second Sunday’s prayer over the offering omits the opening “we beseech you”."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The chant begins “Veniet fortior me”.",
+          "after": "The chant adds “post me” after “fortior me”.",
+          "locus_before": "Advent II, Transitorium, p. 18, lines 26–28 and note 26, 1751 column",
+          "locus_after": "Advent II, Transitorium, p. 18, lines 26–28 and note 26, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, Transitorium, p. 18, lines 26–28 and note 26",
+              "claim": "The second Sunday’s Communion chant adds “after me” to the promise of one stronger."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The opening after Communion has “Prosint nobis, Domine, quaesumus”.",
+          "after": "“Prosint nobis, Domine” now leads directly into “frequentata mysteria”.",
+          "locus_before": "Advent II, prayer after Communion, p. 18, lines 29–33 and note 30, 1751 column",
+          "locus_after": "Advent II, prayer after Communion, p. 18, lines 29–33 and note 30, 1902 column",
+          "evidence": [
+            {
+              "source_id": "ambrosian-duplex-1913",
+              "locus": "Advent II, prayer after Communion, p. 18, lines 29–33 and note 30",
+              "claim": "The second Sunday’s prayer after Communion also omits “we beseech you”."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "ambrosian-calloni",
@@ -1251,9 +1482,14 @@
           "source_id": "ambrosian-bnf-duplex",
           "locus": "title",
           "claim": "Identifies the Masses of the seasons that are compared."
+        },
+        {
+          "source_id": "ambrosian-duplex-1913",
+          "locus": "pp. 9–18, headings on p. 9",
+          "claim": "The columns compare the 1751 and 1902 editions for the first two Sundays of Advent."
         }
       ],
-      "limitations": "This entry stands for the parts of the book that have not been compared. The permission of 1877 is not a complete text, and the edition of 1913 is not a reform.",
+      "limitations": "Selected passages in a later parallel edition. The original printings and the rest of the temporal cycle remain to be checked. The apparatus reports older readings without proving which copy an editor used. The Order of Mass, Canon and Holy Thursday are compared separately.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -2114,16 +2350,16 @@
       "id": "ambrosian-gap-duplex",
       "tradition_id": "ambrosian-milan",
       "period": "1751–1902",
-      "missing": "The rest of the edition of 1913, and the missals of 1751 and 1902 themselves. The pages for the Order of Mass, the Canon and Holy Thursday have been read and compared.",
-      "next_source": "The other pages of the edition of 1913 at https://archive.org/details/missaleambrosian0000antm; the missal of 1751 in Madrid, Biblioteca Nacional, 3/49617; any copy of the missal of 1902.",
-      "consequence": "For the Order of Mass, the Canon and Holy Thursday it is known what changed between 1751 and 1902. For the Masses of the rest of the year it is not. No separate entry is made for 1913."
+      "missing": "The remaining temporal propers in the parallel edition of 1913 and the original missals of 1751 and 1902. Selected passages from Advent I–II now join the Order of Mass, Canon and Holy Thursday.",
+      "next_source": "The other pages of the edition of 1913 at https://archive.org/details/missaleambrosian0000antm; the missal of 1751 in Madrid, Biblioteca Nacional, 3/49617; Milan, Istituto Lombardo, NOGARA 2248, inventory 000738865.",
+      "consequence": "The sampled prayers, readings, chants and rubrics can be distinguished in the parallel edition. The remainder of the year still needs comparison. The 1913 publication marks no new recension."
     },
     {
       "id": "ambrosian-gap-1594",
       "tradition_id": "ambrosian-milan",
       "period": "1475–1751",
       "missing": "The full differences among the editions of 1594, 1609, 1640, 1712 and 1751 and the sources of the changes attributed to the Roman Missal of Pius V. The title of this 1594 copy names Pacifico da Ponte. A separate imprint or press record for Vincenzo Sabbio is still needed.",
-      "next_source": "Compare original copies BL Legg 137 and Rome, Biblioteca Alessandrina Y g 5, against D_crbn8sgpgC, especially the final register and preliminary leaves. Check each restored preface mentioned in 1609.",
+      "next_source": "Compare original copies BL Legg 137 and Rome, Biblioteca Alessandrina Y g 5, against D_crbn8sgpgC, especially the final register and preliminary leaves. Check each restored preface mentioned in 1609. The BnF record FRBNF39758652 gives a Sabbio imprint. Check that copy’s title and colophon against the title naming Pacifico da Ponte. For a dated reading, compare the attribution of the lesson on Advent II with the apparatus of the parallel missal of 1913, p. 14, note 29.",
       "consequence": "The February proper and the selected prayers can be dated to individual books. The first year of omission of Veronica and a complete collation remain open."
     },
     {
@@ -2131,7 +2367,7 @@
       "tradition_id": "ambrosian-milan",
       "period": "1902–1981",
       "missing": "The supplements to the rubrics between 1902 and 1954, the approved copy of 1974, the confirmed copies of the prayers of 1975 and the changes after 1976 that Martini's note of 1981 promulgates without listing them. The 1954 book, the 1981 front matter (Colombo 1976 decree with 14 November 1976 obligation, Martini 1981 note, 1974 confirmation) and the 1981 Prex V and VI have now been read. In Notitiae 1976–1981, searched on 22 October 2026, the only Latin Missal confirmation found is that of 7 February 1978 (Prot. CD 1946/77) for the Latin proper texts of certain saints' Masses, which does not name them.",
-      "next_source": "Any Latin Missal of 1976, or parts of one, printed separately; Ward 1996 n. 5; a comparison of Prex V–VI of 1981 with any published text of 1975. Notitiae 1976–1981 was searched on 22 October 2026 in its text and machine-read text (one confirmation of Latin propers of 1978 was found, without names); the issues known only as machine-read text could still be read again on the page.",
+      "next_source": "Any Latin Missal of 1976, or parts of one, printed separately; Ward 1996 n. 5; a comparison of Prex V–VI of 1981 with any published text of 1975. Notitiae 1976–1981 was searched on 22 October 2026 in its text and machine-read text (one confirmation of Latin propers of 1978 was found, without names); the issues known only as machine-read text could still be read again on the page. Biffi’s report, Notitiae 13 (1977), pp. 12–28, points on p. 17 n. 10 to Ambrosius 52 (1976), pp. 81–141. Check those articles for the texts available at promulgation.",
       "consequence": "Approval (1974), prescription (1976) and publication (1981) are now separate dated events; individual alterations are still not dated to one of them."
     },
     {
@@ -2147,7 +2383,7 @@
       "tradition_id": "ambrosian-milan",
       "period": "All sampled transitions",
       "missing": "Images of the 1902 typical edition itself at the places cited by Ward. The Order in a conforming printing and the later certificate do not supply those pages in the original. The 1594 copy and its 4 February entry are now directly checked.",
-      "next_source": "The typical edition of 1902, pp. 330 and 401–402, to compare with the certified reprint of 1954.",
+      "next_source": "The typical edition of 1902 in Milan, Istituto Lombardo, NOGARA 2248, inventory 000738865, pp. 330 and 401–402, to compare with the certified reprint of 1954.",
       "consequence": "The texts have been compared only at certain places. No transcription and no liturgical text is reprinted here."
     },
     {
@@ -2155,7 +2391,7 @@
       "tradition_id": "ambrosian-milan",
       "period": "Postconciliar reform, attested in the 1981 Latin book",
       "missing": "From which book to which, and by what way, the texts that Ward describes were borrowed. The comparison itself has now been made on page images. The preface of the Passion of John of 1981, MA 384/6, agrees with the Roman preface of 1970 (p. 605) apart from 'hic et ubique', 'perhibere' for 'exhibere' and its own conclusion. The super populum of the Common of Martyrs of 1981, MA 483/2, has 'in fragilitate' and 'ad testimonium' in common with the Roman preface of martyrs (1970 p. 430), against 'in infirmitate' in the preface of Sebastian of 1954. The Roman edition of 1975 was not checked.",
-      "next_source": "Missale Romanum 1975 at the same prefaces; Ward 1996 nn. 71–73; reform working papers (e.g. Biffi, Notitiae 13 (1977) 12–33) for how the preface was adopted.",
+      "next_source": "Compare the Roman missal of 1975 and Ward 1996 nn. 71–73 with the drafts for the Passion of John and the Common of Martyrs. Biffi, Notitiae 13 (1977), pp. 17–20 and 23–26, describes use of Roman material and recasting prefaces as prayers in general. He does not establish the source of these particular texts.",
       "consequence": "The words shared with the Roman text of 1970 have now been seen on the page. No borrowing is stated, because shared words alone do not show by what way they came."
     },
     {

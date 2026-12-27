@@ -96,10 +96,10 @@
       "title": "Missale ad usum sacri et canonici Ordinis Praemonstratensis (Paris: Sebastien Cramoisy, 1622), BSB Res/2 Liturg. 235 m (bsb10869683)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb10869683",
       "kind": "primary-book",
-      "inspection": "BSB IIIF images viewed 2026-10-22: engraved title canvas 7 at 1600 px (SHA-256 c8beb166…), abbot's privilege canvas 9 (SHA-256 6552fc12…) and royal privilege canvas 11; Canon canvases 316–321 at 500 px and printed p. 269, canvas 321, at 1600 px (SHA-256 d2ed87e9…). Title: by authority of Abbot Pierre Gosset and the General Chapter, newly corrected and emended, M.DC.XXII. P. 269: the priest takes the paten between index and middle finger and says Libera nos; he signs himself with the paten from forehead to breast at da propitius pacem; no kiss of the paten and no later forehead signing at ab omni perturbatione securi.",
-      "checked_on": "2026-10-22",
+      "inspection": "BSB IIIF images viewed 2026-10-22: engraved title canvas 7 at 1600 px (SHA-256 c8beb166…), abbot's privilege canvas 9 (SHA-256 6552fc12…) and royal privilege canvas 11; Canon canvases 316–321 at 500 px and printed p. 269, canvas 321, at 1600 px (SHA-256 d2ed87e9…). Title: by authority of Abbot Pierre Gosset and the General Chapter, newly corrected and emended, M.DC.XXII. P. 269: the priest takes the paten between index and middle finger and says Libera nos; he signs himself with the paten from forehead to breast at da propitius pacem; no kiss of the paten and no later forehead signing at ab omni perturbatione securi. Read the Requiem formularies on pp. lxxx–lxxxvi (images 544–550).",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Only the title, the privileges and the prayer after the Lord's Prayer (the embolism) were read. The Ordinary, the readings of the Requiem and the sequences that King describes were not compared."
+      "limitations": "Part of the daily Gospel on image 549 is handwritten. The sequence tables have yet to be compared."
     },
     {
       "id": "canonical-orders:windesheim-pal479-catalogue",
@@ -170,6 +170,26 @@
       "checked_on": "2026-10-22",
       "status": "inspected",
       "limitations": "Published summaries and a bibliography note, not the books. The modern Windesheim-Victorine Congregation's institutional continuity with the medieval Windesheim chapter is not established here."
+    },
+    {
+      "id": "canonical-orders:windesheim-frankenthal-precautions",
+      "title": "Vatican, Pal. lat. 479, Ordinarius of Frankenthal",
+      "url": "https://digi.vatlib.it/view/MSS_Pal.lat.479",
+      "kind": "primary-book",
+      "inspection": "Read the heading and opening on f. 68r and checked ff. 68v and 72r.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Selected directions from the ordinal. The older missal fragments bound with it are separate."
+    },
+    {
+      "id": "canonical-orders:windesheim-print-tm735",
+      "title": "Les Enluminures, TM 735, Windesheim Ordinarius, Deventer, April 1521",
+      "url": "https://www.textmanuscripts.com/medieval/illustrated-ordinarius-divini-officii-60978",
+      "kind": "scholarship",
+      "inspection": "Read the description of the print and the account of its provenance and annotations.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A dealer’s description of a particular copy. The full text of the print is not reproduced."
     }
   ],
   "stages": [
@@ -361,7 +381,7 @@
         "western:premon-1622"
       ],
       "witness_label": "Revised 1622 Premonstratensian missal",
-      "summary": "Adopts the Pian Ordinary and drops the weekday cycle of Requiem lessons.",
+      "summary": "The 1622 book prints the changed direction for the paten and arranges the readings for the dead by occasion in place of a weekday cycle.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -373,9 +393,14 @@
           "source_id": "canonical-orders:premon1622-primary",
           "locus": "Title canvas 7; printed p. 269, canvas 321",
           "claim": "The title dates the edition 1622 and names the abbot's and General Chapter's authority for its correction; the embolism rubric has the priest take the paten between index and middle finger and sign himself with it from forehead to breast at da propitius pacem, without a kiss of the paten."
+        },
+        {
+          "source_id": "canonical-orders:premon1622-primary",
+          "locus": "Missae pro defunctis, pp. lxxx–lxxxvi, BSB 544–550",
+          "claim": "All Souls has 1 Corinthians 15, Dies irae and John 5. Death or burial has 1 Thessalonians 4 and John 11 and refers back for the sequence. For the third, seventh and thirtieth days the prayers change. The anniversary has 2 Maccabees 12 and John 6. The daily Mass has Revelation 14 and a different passage of John 6, partly handwritten in this copy."
         }
       ],
-      "limitations": "Publication and the order of the chapter are two things. The title, the Order of Mass and the rubric after the Our Father were read in the original; the readings of the Requiem and the choice of sequences rest on King.",
+      "limitations": "The printed Requiem entries support King’s account of the arrangement. The account of the selection of sequences still depends on King. The chapter instructions themselves remain to be checked.",
       "reception": "That a book was published or survives does not establish that all houses received it."
     },
     {
@@ -459,9 +484,14 @@
           "source_id": "canonical-orders:windesheim-pal479-catalogue",
           "locus": "Faszikel II; Inhalt 1r–64v, 68r–72r",
           "claim": "Catalogue identifies actual Eucharistic ceremonial and the revised approximate date."
+        },
+        {
+          "source_id": "canonical-orders:windesheim-frankenthal-precautions",
+          "locus": "ff. 68r–v and 72r, De remediis contra pericula and following chapter",
+          "claim": "The chapter begins by requiring reverence and care. It distinguishes spills of the consecrated wine according to the surface affected and gives instructions for purification. Another chapter begins on f. 72r."
         }
       ],
-      "limitations": "Catalogue evidence only. Its older missal-fragment flyleaves belong to a separate 12th-century fascicle, not the Windesheim reform. The approximate year is only a display coordinate.",
+      "limitations": "The precautions were sampled in the manuscript. Its older missal-fragment flyleaves belong to a separate twelfth-century fascicle.",
       "reception": "The rule for the calendar quoted from 25v concerns Utrecht and houses in its diocese; it does not show a rank for all dioceses."
     },
     {
@@ -489,6 +519,11 @@
           "source_id": "canonical-orders:windesheim-pal479-catalogue",
           "locus": "Inhalt 1r–64v, comparison to 1521 print",
           "claim": "Catalogue identifies these book-content differences."
+        },
+        {
+          "source_id": "canonical-orders:windesheim-print-tm735",
+          "locus": "TM 735, Description and Provenance, first two flyleaves",
+          "claim": "The description connects this copy to Eberhardsklausen near Trier and distinguishes handwritten calendars and other additions from the printed order."
         }
       ],
       "limitations": "The differences in the added pages do not show that the text of the Mass was revised. No full scan of the book of 1521 is at hand.",
@@ -941,9 +976,9 @@
       "id": "canonical-orders:premon-original-comparison",
       "tradition_id": "premonstratensian",
       "period": "1578–1739",
-      "missing": "The missal of 1663, the ordinal of 1739 and the acts of the chapter (1618, 1660) have not been compared. The readings of the Requiem and the tables of sequences of 1622 have not yet been compared with King's account. The title, the Order of Mass and one rubric of the BSB missal of 1622 have been read: the older paten rubrics stand in the BSB copies catalogued as 1530 and 1578, and the changed form is in print by 1622.",
-      "next_source": "The missal of 1663 and the ordinal of 1739 (searches of the BSB for 'missale praemonstratense' and 'praemonstratensis' on 22 October 2026 found no digital copy; the BSB Liber ordinarius [not after 1483], bsb00039896, is a medieval book for comparison); the tables of sequences and the Ordinary of 1622 in bsb10869683; the title leaf of bsb10164241.",
-      "consequence": "Only the text of 1578 has been read in the original for the change of the paten. The change rests on a scholar's description, and when it was first carried out is not known."
+      "missing": "The 1663 missal, the 1739 ordinal, the chapter acts of 1618 and 1660 and the complete list of sequences of 1622.",
+      "next_source": "Compare King, pp. 176–177, with the sequence repertory throughout bsb10869683. Locate the later missal and ordinal and the relevant chapter acts.",
+      "consequence": "The books themselves attest the changed paten rubric by 1622 and the arrangement of Requiem readings by occasion. The date of implementation in particular houses remains open."
     },
     {
       "id": "canonical-orders:gilbertine-originals",
@@ -966,7 +1001,7 @@
       "tradition_id": "windesheim",
       "period": "medieval–modern",
       "missing": "Other congregations of Canons Regular, and full comparisons of the Mass books of Windesheim. Notitiae dates books from after the Council for two further bodies of Canons Regular: the Confederation's Latin propers for Mass and Office (confirmed 20 June 1974; Missae Propriae printed Rome 1974), and the calendar (18 June 1974) and Latin Proprium Missarum (14 June 1976) of the Congregation of Windesheim-Saint-Victor. The books themselves have not been read, and it is not said that they continue medieval ones.",
-      "next_source": "The Pal. lat. 479 facsimile and Deventer 1521 printing; keep the local Frankenthal missal fragment separate. The Rome 1974 Missae Propriae of the Confederation and the 1976 Windesheim-Victorine Proprium Missarum (title and approval leaves).",
+      "next_source": "The Pal. lat. 479 facsimile and Deventer 1521 printing; keep the local Frankenthal missal fragment separate. The Rome 1974 Missae Propriae of the Confederation and the 1976 Windesheim-Victorine Proprium Missarum (title and approval leaves). Compare the remedies on Pal. lat. 479, ff. 68r–72r with a copy of the 1521 text. TM 735 describes a copy with Eberhardsklausen additions.",
       "consequence": "Windesheim is one congregation, not a general Augustinian rite. Breviaries are not counted among the Mass books."
     },
     {

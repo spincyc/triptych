@@ -1,0 +1,2760 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "questions-orders-lyon-2026-12-27",
+  "title": "Religious orders, Central European books and Lyon",
+  "lane": "orders-lyon",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/bursfelde.json",
+  "coverage_rows": [
+    "roman-curial",
+    "carmelite",
+    "carthusian",
+    "cistercian",
+    "dominican",
+    "premonstratensian",
+    "cluny",
+    "monastic-other-orders",
+    "regular-canonical-uses",
+    "orders-other",
+    "gilbertines-paulines",
+    "teutonic",
+    "augustinian-hermits",
+    "mercedarians",
+    "santiago-military",
+    "servites",
+    "hospitaller-order-of-malta",
+    "ocso",
+    "trinitarian-order",
+    "central-amiet-additional-german-uses"
+  ],
+  "baseline": "3d5e1262d7",
+  "assessment": {
+    "open": 36,
+    "narrowed": 23
+  },
+  "scope": "Every question in the listed dossiers at the baseline receives one assessment. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Bursfelde Benedictine missal: bounded 1498 and 1518 book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/bursfelde.json",
+      "dispositions": [
+        {
+          "gap": "bursfelde:authority-and-reception-gap",
+          "period": "1497–1498 and later house reception",
+          "status": "open",
+          "finding": "Embach identifies an overpainted mark and a Kesselstatt mark of 1804 in Trier 96:79. The separate 1498 chapter discussion of work by Trithemius in the MGH document concerns the Liber de triplici regione claustralium.",
+          "checked": [
+            "bursfelde:trier-inkunabeln",
+            "https://www.mgh-bibliothek.de/dokumente/b/b007682%2B0002.pdf p. 31",
+            "Fragmentarium F-4ncw, binding fragments. The date of the host does not date use of the missal."
+          ],
+          "next": "A missal-specific authorization or identifiable contemporary house entry. Examine f. 2a in Trier and later chapter recesses."
+        },
+        {
+          "gap": "bursfelde:textual-relation-gap",
+          "period": "1481–1534",
+          "status": "narrowed",
+          "finding": "Located the November 1534 printing at BnF VELINS-248 and Karlsruhe. Compared the three offerings and the two later Canons through the beginning of Communion.",
+          "checked": [
+            "bursfelde:bsb-1481-book",
+            "bursfelde:bp16-1534",
+            "bursfelde:trier-inkunabeln",
+            "bursfelde:1498-1518-succession"
+          ],
+          "next": "The prefaces, remaining calendar months and propers, the relation of the two reported Speyer printings and the text of the missal catalogued for November 1534."
+        }
+      ]
+    },
+    {
+      "use": "Canonical and other religious-order Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/canonical-orders.json",
+      "dispositions": [
+        {
+          "gap": "canonical-orders:premon-original-comparison",
+          "period": "1578–1739",
+          "status": "narrowed",
+          "finding": "The Requiem lessons are arranged by occasion, with separate provision for an anniversary and for daily use. This agrees with King. A handwritten passage affects the daily Gospel.",
+          "checked": [
+            "canonical-orders:premon1622-primary",
+            "bsb10869683, 544–550",
+            "canonical-orders:king1955-canonical, pp. 176–177, existing evidence"
+          ],
+          "next": "The 1663 missal, the 1739 ordinal, the chapter acts of 1618 and 1660 and the complete list of sequences of 1622."
+        },
+        {
+          "gap": "canonical-orders:gilbertine-originals",
+          "period": "Late twelfth to thirteenth century",
+          "status": "open",
+          "finding": "Searching for Lincoln 115 and St John’s 239 led back to indexed records. A separate investigation of Gilbertine observance uses Douce 136 for chapter records. It cannot establish the hands or reception of either missal.",
+          "checked": [
+            "Lincoln Cathedral MS 115",
+            "Cambridge St John’s MS 239",
+            "Stephenson 2011 p. 15 nn. 46–47",
+            "Existing editions canonical-orders:gilbertine-woolley1 and canonical-orders:gilbertine-woolley2"
+          ],
+          "next": "Facsimiles of both Mass books and contemporary evidence of their use outside the recorded houses."
+        },
+        {
+          "gap": "canonical-orders:pauline-original-revisions",
+          "period": "Circa 1490–1537 and later Roman reception",
+          "status": "open",
+          "finding": "The Budapest index distinguishes the 1514 order at image 124, Canon at 141 and colophon at 327. The index did not provide a verifiable reading of the original or an act of adoption.",
+          "checked": [
+            "Usuarium 472",
+            "Budapest RMK III 0196",
+            "Existing canonical-orders:pauline-rozen2023"
+          ],
+          "next": "Read Budapest 124–145 and 327 against the circa 1490 copy and 1537 printing, then locate an instrument specifically naming Mass."
+        },
+        {
+          "gap": "canonical-orders:regular-canonical-diversity",
+          "period": "medieval–modern",
+          "status": "narrowed",
+          "finding": "Read the opening of the precautions in the ordinal itself and located a separate 1521 copy with evidence of Eberhardsklausen ownership.",
+          "checked": [
+            "canonical-orders:windesheim-frankenthal-precautions",
+            "canonical-orders:windesheim-print-tm735"
+          ],
+          "next": "Other congregations of Canons Regular, and full comparisons of the Mass books of Windesheim. Notitiae dates books from after the Council for two further bodies of Canons Regular: the Confederation's Latin propers for Mass and Office (confirmed 20 June 1974; Missae Propriae printed Rome 1974), and the calendar (18 June 1974) and Latin Proprium Missarum (14 June 1976) of the Congregation of Windesheim-Saint-Victor. The books themselves have not been read, and it is not said that they continue medieval ones."
+        },
+        {
+          "gap": "canonical-orders:teutonic-medieval-modern-bridge",
+          "period": "1244–1903",
+          "status": "open",
+          "finding": "The order’s retrospective expressly attaches the Maastricht year 1624 to the Office. Its account of subsequent Roman books does not supply an enactment dated 1624 for Mass.",
+          "checked": [
+            "canonical-orders:teutonic-official",
+            "Existing edition Strehlke nos. 471 and 536"
+          ],
+          "next": "Recover both papal originals and an act explicitly replacing the order’s altar book."
+        }
+      ]
+    },
+    {
+      "use": "German and Polish dioceses, Benedictines and other orders: how their Mass books moved to the Roman Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-orders-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "central-orders-2026-12:trier-gap",
+          "period": "1345–1888",
+          "status": "narrowed",
+          "finding": "Read the two seasonal Masses directly. The 1498 Easter sequence reference differs from the text of 1608. The 1547 access route did not supply an image of the intervening reading.",
+          "checked": [
+            "central-orders-2026-12:trier-1498-book",
+            "central-orders-2026-12:trier-1608-book",
+            "Usuarium 37, Koblenz AB Rara 140"
+          ],
+          "next": "The 1547 missal, the rest of the proper Masses in 1498 and 1608 beyond Advent I and Easter Day, the booklet of 1706 and the order of 1888."
+        },
+        {
+          "gap": "central-orders-2026-12:cologne-gap",
+          "period": "1494–1857",
+          "status": "open",
+          "finding": "The digital text headed Missale Coloniense identifies itself as an editorial reconstruction from a 1525 source and other liturgical books. It cannot supply a single reading for 1520 or the later revisions.",
+          "checked": [
+            "Bund für Liturgie und Gregorianik, Ordo et Canon Missae, title",
+            "Cologne diocesan digital collection search",
+            "Berlin PPN687682185"
+          ],
+          "next": "Check the dated copies of 1520, 1625, 1626 and 1756 and the two supplement booklets individually."
+        },
+        {
+          "gap": "central-orders-2026-12:constance-gap",
+          "period": "before 1603",
+          "status": "narrowed",
+          "finding": "Vienna supplies the eight leaves missing from the Munich scan, including the full offertory and Canon, the forms at Communion and the Placeat after the blessing. The bound Canon in Zürich Ra 23 uses a different first-person singular prayer for receiving. It cannot restore damaged lines in Vienna.",
+          "checked": [
+            "central-orders-2026-12:constance-1505-vienna",
+            "central-orders-2026-12:constance-1603-book",
+            "Zürich Ra 23, DOI 10.3931/e-rara-59066, canvases 317–331"
+          ],
+          "next": "The end of Corpus tuum and what follows the heading of John’s Gospel in the 1505 missal."
+        },
+        {
+          "gap": "central-orders-2026-12:passau-gap",
+          "period": "after 1491",
+          "status": "open",
+          "finding": "Searches for Würzburg 1613 and the four sees with the 1885 periodical reference did not yield an original adoption instrument. Rechecking the existing Passau book establishes earlier printing only.",
+          "checked": [
+            "Existing central-orders-2026-12:passau-1491-book",
+            "Tübinger Theologische Quartalschrift 1885, p. 469 ff. (search target)",
+            "Trierer Theologische Zeitschrift 2019/2, search lead, file unavailable"
+          ],
+          "next": "Dated episcopal orders or mandatory opening letters naming the Roman Missal for each see."
+        }
+      ]
+    },
+    {
+      "use": "Cistercian corrected missals: 1487, 1606 and 1657 witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/cistercian.json",
+      "dispositions": [
+        {
+          "gap": "cistercian-1606-1657-pre1606",
+          "period": "Before 1606",
+          "status": "open",
+          "finding": "Images 220–224 of 1487 span prefatory material and the Canon opening. They do not date individual revisions. Searches for Canivez and the chapter acts located no signed instrument for 1601 or 1605.",
+          "checked": [
+            "bsb00044164 images 220–224",
+            "Existing cistercian-1606-1657-1487-1606-comparison"
+          ],
+          "next": "Complete the seasonal and Ordinary collation against 1606 and obtain the two chapter acts."
+        },
+        {
+          "gap": "cistercian-1606-1657-wide-revision",
+          "period": "1606–1657",
+          "status": "open",
+          "finding": "The FIDES 1657 DjVu retrieved in this pass is an 813-byte index. It cannot serve as the page images for comparing saints, graduals or readings.",
+          "checked": [
+            "FIDES 3755 DjVu index",
+            "Existing cistercian-1606-1657-revision",
+            "bsb10496382 images 15–26 (comparison target)"
+          ],
+          "next": "Use the actual constituent leaves from 1657 and the complete seasonal and calendar cycles of 1606."
+        },
+        {
+          "gap": "cistercian-1606-1657-reception",
+          "period": "1651–later seventeenth century",
+          "status": "open",
+          "finding": "The Mariawald account gives a much later use and describes editions from 1657. It provides no dated house entry or correction order for the first reception of Vaussin’s book.",
+          "checked": [
+            "Mariawalder Meßbuch, introductory history",
+            "Existing cistercian-1606-1657-1657-book"
+          ],
+          "next": "Match surviving house inventories, dated corrections or receipts to the chapter orders after 1651."
+        },
+        {
+          "gap": "cistercian-1606-1657-post-canon-source-damage",
+          "period": "1657 printing, wider post-Canon continuation",
+          "status": "open",
+          "finding": "The FIDES master index supplies no additional unmasked text. Searching separately for 1657 Cramoisy copies did not recover matching unobscured type after the Pater.",
+          "checked": [
+            "FIDES 3755",
+            "Existing cistercian-1606-1657-1657-book, damaged passages"
+          ],
+          "next": "Obtain images of the repaired area in another exemplar of the identical setting and collate each missing line."
+        }
+      ]
+    },
+    {
+      "use": "OCSO Latin proper: branch-specific confirmations and the shared 1983 book",
+      "inventory": "src/sources/inventories/eucharistic-stages/ocso-next.json",
+      "dispositions": [
+        {
+          "gap": "ocso-early-distinct-branch-reception-gap",
+          "period": "1892–1971",
+          "status": "open",
+          "finding": "The digital Mariawald introduction identifies Westmalle 1951 with permission of Matthaeus Quatember. The retrospective and modern house calendar cannot date reception of the Latin issue before 1971.",
+          "checked": [
+            "Mariawalder Meßbuch, Ordo 1963, introduction dated June 2014",
+            "B3Kat BV008771237",
+            "Existing ocso-next:ordo-particularities-1971"
+          ],
+          "next": "Inspect Westmalle’s title and approval alongside earlier OCSO printings and pre-1971 house records."
+        },
+        {
+          "gap": "ocso-original-books-and-instruments-gap",
+          "period": "1971–1983",
+          "status": "open",
+          "finding": "The Latin Praenotanda again read 525/70. The current Missal introduction uses 1983 without identifying a separate instrument. Neither text resolves the conflicting references in the existing notices.",
+          "checked": [
+            "OCSO Praenotanda PDF 8",
+            "OCSO Liturgy, Missal",
+            "Existing ocso-next:notitiae1971-1972"
+          ],
+          "next": "Compare signed decrees and title or approval pages of both 1983 volumes. Resolve 525/70 versus 525/71 and the 1972 calendar dates."
+        },
+        {
+          "gap": "ocso-web-lectionary-and-later-use-gap",
+          "period": "1983–present",
+          "status": "open",
+          "finding": "The order’s website describes suggested memorial readings. Mariawald’s calendar still lists 15 September 2018 although the index says celebrations in the older rite ceased that day. A calendar entry alone cannot establish performance or the lectionary used.",
+          "checked": [
+            "OCSO Liturgy, Lectionary",
+            "Mariawald Direktorium and September 2018, entries for 14 and 15 September"
+          ],
+          "next": "Identify the edition behind the linked references, collate with 1969 and 1983 materials, and verify dated house use independently."
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Carthusians, Cistercians, Premonstratensians, Dominicans and Carmelites, and of Lyon",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-lyon:gap-carthusian-first-books",
+          "period": "1084–1222",
+          "status": "open",
+          "finding": "Huglo locates Parkminster A 33 and compares chant with Grenoble 124. His discussion distinguishes a gradual and a tonary. It cannot alone establish the complete early prayers of the three uses.",
+          "checked": [
+            "Huglo pp. 352–355, Parkminster A 33, Grenoble 124",
+            "Existing orders-lyon:nce-carthusian"
+          ],
+          "next": "Obtain the sacramentary or missal texts corresponding to the early chant witnesses and contemporary Lyon and Grenoble books."
+        },
+        {
+          "gap": "orders-lyon:gap-carthusian-1981",
+          "period": "1981–2021",
+          "status": "open",
+          "finding": "The accessible 2021 book bears that year. A search of its machine text for 1981 did not authenticate a decree. The separately posted account of the 1981 Order omits material and the direct page requested interactive verification.",
+          "checked": [
+            "orders-lyon:cartusian-2021",
+            "https://zpasjidoliturgii.pl/ordo-missae-missale-cartusiense-1981/"
+          ],
+          "next": "Obtain the Latin 1981 volume and the Roman authorization documents for both issues."
+        },
+        {
+          "gap": "orders-lyon:gap-cistercian-early-forms",
+          "period": "1119–1191",
+          "status": "open",
+          "finding": "Jamroziak reports Waddell’s early date for a lost version near the first confirmation of the Carta Caritatis. This is not evidence assigning individual Mass rubrics to that lost version.",
+          "checked": [
+            "Jamroziak, PDF 10",
+            "Existing orders-lyon:nomasticon-1664"
+          ],
+          "next": "Compare individually identified recensions in the editions of the Ecclesiastica officia before assigning particular rules."
+        },
+        {
+          "gap": "orders-lyon:gap-dominican-before-1256",
+          "period": "1216–1256",
+          "status": "narrowed",
+          "finding": "A further early witness and a collect variant are identifiable from Gleeson, who also distinguishes later Paris additions.",
+          "checked": [
+            "orders-lyon:gleeson-1972",
+            "BnF Latin 8884, description pp. 99–101"
+          ],
+          "next": "The Order of Mass before Humbert, and the act by which the cup came to be shown."
+        },
+        {
+          "gap": "orders-lyon:gap-premonstratensian-ordinary",
+          "period": "1130–1530",
+          "status": "open",
+          "finding": "The additional Munich witness catalogued as 1483 is an ordinal, late relative to the form sought. The 1578 Paris missal and the early print already cited cannot establish the earliest manuscript text.",
+          "checked": [
+            "Usuarium 3525, Clm 28323",
+            "Existing orders-lyon:ordinarius-premon",
+            "Usuarium 458"
+          ],
+          "next": "Collate Lefèvre’s apparatus and the earliest named manuscripts against the circa 1485 printing."
+        },
+        {
+          "gap": "orders-lyon:gap-carmelite-sibert-1587",
+          "period": "1259–1587",
+          "status": "open",
+          "finding": "The recovered 1910 record establishes the 380-page Picard edition but offers no page viewer. The existing 1574 and 1621 missals bracket the 1587 question without dating the individual changes.",
+          "checked": [
+            "Sibertus de Beka, Bibliothèque liturgique 13, 1910",
+            "Existing orders-lyon:missal-carm-1574 and orders-lyon:missal-carm-1621"
+          ],
+          "next": "Read Sibert and Dublin B.3.8, then the original 1504 and 1587 Mass sections."
+        },
+        {
+          "gap": "orders-lyon:gap-lyon-missals",
+          "period": "814–1904",
+          "status": "narrowed",
+          "finding": "Lyon retains the opening versicles and the joint offering of bread and wine. Changes include the absolution, the prayer at the chalice, the response about the sacrifice and the Agnus Dei for the dead.",
+          "checked": [
+            "orders-lyon:lyon-1737-ordo",
+            "orders-lyon:lyon-1866-ordo"
+          ],
+          "next": "The earlier manuscript orders, the Lyon missals of 1487, 1620 and 1904 and the remaining portions of 1737 and 1866, especially the prefaces and the rubrics outside the Ordinary."
+        },
+        {
+          "gap": "orders-lyon:gap-lyon-after-2021",
+          "period": "2021–2026",
+          "status": "open",
+          "finding": "The supplementary Saint-Just article dates to 2017. The church’s later dated bulletins in the dossier report celebrations, without stating the terms of any authorization.",
+          "checked": [
+            "https://collegialesaintjust.fr/la-liturgie-lyonnaise/",
+            "orders-lyon:communicantes-141",
+            "orders-lyon:communicantes-185"
+          ],
+          "next": "A diocesan or Roman instrument after July 2021 naming the Lyon use and its precise scope."
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Benedictines and Cluny, the Gilbertines, the friars, the Jesuits, the canons and the knightly orders",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-two-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-two-2026-12:gap-bursfelde-1498",
+          "period": "1481–1518",
+          "status": "narrowed",
+          "finding": "The intervening leaves of 1498 yield the full offering and Canon. The prayer of mixing follows the Agnus in 1498 and 1518.",
+          "checked": [
+            "bursfelde:1498-1518-succession",
+            "bsb00030079, 309–310 and 331–340",
+            "bsb10197473, 295 and 319–327"
+          ],
+          "next": "The Bursfelde Ordinarius quoted by Martène and the detailed comparison of prefaces and chant in the 1498 Ordinary."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-gilbertine-date",
+          "period": "1189–1300",
+          "status": "open",
+          "finding": "Stephenson identifies the unique Douce 136 source and points to 1501 and 1509 chapter records at ff. 106r and 110r. These later entries do not establish the age of the earlier rules.",
+          "checked": [
+            "Stephenson 2011, p. 15 notes 46–47",
+            "Existing orders-two-2026-12:gilbertine-institutes-book"
+          ],
+          "next": "Separate the chapter entries and the hands of the Institutes in the manuscript or a critical apparatus."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-franciscan-books",
+          "period": "1223–1500",
+          "status": "narrowed",
+          "finding": "The chapter texts give a fallback day for Mary’s Mass and call for a weekly Mass of Francis.",
+          "checked": [
+            "orders-two-2026-12:franciscan-chapter-texts",
+            "orders-two-2026-12:ehrle-1892 (existing report)"
+          ],
+          "next": "Franciscan missals before and after 1260 and the remaining legislation between 1292 and 1500 beyond the weekly Mass provisions of 1292 and 1299."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-osa-german-prayers",
+          "period": "after 1491",
+          "status": "open",
+          "finding": "The dated Constance offertory provides a further German comparison, including Veni invisibilis. Regional prayer parallels do not identify the scribe or date the added leaf.",
+          "checked": [
+            "bsb00032995 image 218",
+            "Constance 1505, Vienna PR132-IA3",
+            "Existing orders-two-2026-12:osa-1491-pages"
+          ],
+          "next": "Compare handwriting, paper and provenance of the inserted leaf with dated local records."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-minims",
+          "period": "1500–1756",
+          "status": "open",
+          "finding": "The three Marian entries in the 1756 Minim proper refer expressly to the Roman Gradual. A chant-book direction does not answer which missal the Minims took up or when.",
+          "checked": [
+            "residual-orders-round3:min1756-pages p. xlviii",
+            "orders-two-2026-12:minim-friars-rule IV"
+          ],
+          "next": "A dated chapter direction or ceremonial identifying the altar missal, distinct from the references to Office, calendar and Gradual."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-teutonic-canon",
+          "period": "1244–1499",
+          "status": "open",
+          "finding": "The images examined around the break did not yield a continuous replacement Canon. This is a local survey only, not a finding about other copies.",
+          "checked": [
+            "bsb00032846 images 309–334",
+            "Existing orders-two-2026-12:teutonic-1499-pages"
+          ],
+          "next": "Find the absent or displaced sequence in another GW M24184 exemplar and compare to an earlier manuscript."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-knights-dates",
+          "period": "1128–1300",
+          "status": "open",
+          "finding": "Pereira Martínez attributes the seventy-two-article Latin form to Troyes. This broad date does not establish the layer of each clause or supply the independent Santiago text.",
+          "checked": [
+            "Pereira Martínez pp. 1–2",
+            "Existing orders-two-2026-12:temple-rule-book and orders-two-2026-12:santiago-1598-book"
+          ],
+          "next": "Check the apparatus of the Latin rule clause by clause, and the 1175 Santiago original or a critical edition."
+        },
+        {
+          "gap": "orders-two-2026-12:gap-humiliati-mass",
+          "period": "1249–1571",
+          "status": "open",
+          "finding": "The Milan record points to the opening at 181, prefaces at 183 and Canon at 201. It supplies section incipits, insufficient to reconstruct the Ordinary.",
+          "checked": [
+            "Usuarium 8571, Braidense AB. XIV. 10",
+            "Existing orders-two-2026-12:tiraboschi-1768-book"
+          ],
+          "next": "Read Milan images 180–207 alongside the older rule book."
+        }
+      ]
+    },
+    {
+      "use": "Other Western religious orders: bounded missal and proper witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/other-orders-round2.json",
+      "dispositions": [
+        {
+          "gap": "other-orders:osa-gap",
+          "period": "Fourteenth century–2006",
+          "status": "narrowed",
+          "finding": "The manuscript and printed directions have been compared at the institution narrative and Communion. Inspected December and November Mass prayers in 1926 and distinguished later Latin and Spanish approvals.",
+          "checked": [
+            "other-orders:osa-pal500-images",
+            "other-orders:osa1496",
+            "other-orders:osa1926",
+            "western-uses-orders-2026-11:src-osa-2007-acta"
+          ],
+          "next": "The complete comparison of both Canons of Pal. lat. 500 and the printed books, the 1674, 1715 and 1965 propers, the rest of 1926 and the texts printed after the confirmations of 1975 and 2006."
+        },
+        {
+          "gap": "other-orders:merced-gap",
+          "period": "1507–1976",
+          "status": "narrowed",
+          "finding": "The Madrid booklet is bibliographically distinct from the 1641 attachment. The Madrid record has no images. The 1507 entry explains the unsuccessful earlier printing contract.",
+          "checked": [
+            "other-orders:merced-madrid-1617",
+            "https://usuarium.elte.hu/book/8574/view",
+            "https://usuarium.elte.hu/book/8573/view"
+          ],
+          "next": "Original 1507/1560 books, 1617 and 1641 proper booklets, and 1694 printing need separation and text comparison."
+        },
+        {
+          "gap": "other-orders:servite-gap",
+          "period": "Medieval manuscript–1998",
+          "status": "narrowed",
+          "finding": "Read the Canon sequence through Placeat and checked the additional hand on f. 321v. The Masses of saints and the modern propers still require a separate comparison.",
+          "checked": [
+            "other-orders:servite505-images",
+            "Pal. lat. 505, ff. 161r–165v and 321v"
+          ],
+          "next": "The remaining seasonal, votive and saints’ Masses of Pal. lat. 505 and their comparison with the printed propers of 1745, 1972 and 1998."
+        },
+        {
+          "gap": "other-orders:trinitarian-gap",
+          "period": "Thirteenth century–1975",
+          "status": "narrowed",
+          "finding": "The BP16 entry supplies a contract date, quantity sought and two alternative witnesses, with losses specified for the Mazarine copy. It does not compare the texts.",
+          "checked": [
+            "other-orders:trinitarian-contract-1529",
+            "Provins XVI a 8, Troyes TH.1808"
+          ],
+          "next": "The leaves with the Mass in BnF Latin 1022 and the layers of later use; the Provins print of 1529 beyond the seven openings that were read, with any dated colophon; and the order's own book of the Latin proper confirmed in 1975."
+        },
+        {
+          "gap": "other-orders:hosp-gap",
+          "period": "Medieval local books–2005",
+          "status": "narrowed",
+          "finding": "The Lyon title confirms 1553. The priest raises both gifts together, kisses the paten during Libera nos and says Placeat before the blessing. A Marian prayer after the opening of John is optional.",
+          "checked": [
+            "other-orders:hosp1553-lyon",
+            "https://usuarium.elte.hu/book/9950/view"
+          ],
+          "next": "Other Hospitaller manuscripts and copies, including BnF B-320, the remaining leaves of 1553, the 1987 proper and the 2005 second edition and their use in individual houses."
+        }
+      ]
+    },
+    {
+      "use": "Cluniac, Humiliati, Minim, Discalced Carmelite and Santiago Mass-book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/residual-orders-round3.json",
+      "dispositions": [
+        {
+          "gap": "residual-orders-round3:cluny-gap",
+          "period": "Medieval period–1733 and later",
+          "status": "open",
+          "finding": "The Münster bibliography identifies the Sevestre 1717 and Simon 1733 books. Both 1717 links point to bpt6k5698353k. Gallica did not yield the opening pages or an original chapter act.",
+          "checked": [
+            "Münster, 1701–1790, years 1717 and 1733",
+            "Gallica bpt6k5698353k",
+            "Google Books 0DqrlXB7ImcC (1733 reference)"
+          ],
+          "next": "Read the actual chapter record and compare the two earlier 1493 copies and dated evidence of use."
+        },
+        {
+          "gap": "residual-orders-round3:hum-gap",
+          "period": "1400–1504 and later",
+          "status": "open",
+          "finding": "The Venegono description attributes the ownership statement to a librarian’s hand and gives Manus Online ID 0000171682. The print index directs to image 398 for the colophon. Neither record authenticates the original handwriting.",
+          "checked": [
+            "Usuarium 746, Venegono FV. B. VII. 45",
+            "Usuarium 8571, Milan AB. XIV. 10"
+          ],
+          "next": "Check the added ownership note and manuscript 204–220, then inspect the printed title, ordinary and colophon including 398."
+        },
+        {
+          "gap": "residual-orders-round3:minim-gap",
+          "period": "1569–1976 and later",
+          "status": "narrowed",
+          "finding": "The Marian directions name the Roman Gradual. The book allows a choice of chants at the elevation in Masses for the dead.",
+          "checked": [
+            "residual-orders-round3:min1756-pages",
+            "pp. v–lxv, selected chants and rubrics, and *2, *12, *28 and *36"
+          ],
+          "next": "The Mass contents of the Manuale of 1569, the remaining chants of 1756, the printed proper of 1976 in Latin and Italian, local reception and later additions of saints."
+        },
+        {
+          "gap": "residual-orders-round3:ocd-gap",
+          "period": "Seventeenth century–2025 and regional translations",
+          "status": "narrowed",
+          "finding": "Read the Transverberation and 15 October in four editions. In August the commemoration prayers for Joseph Calasanz go from full texts to cues to no cues. The 2025 book has a different date and prayers. The October entrance of the older books survives in the alternative form on p. 85.",
+          "checked": [
+            "residual-orders-round3:ocd1925 27 August, pp. 46–48 and 15 October, pp. 55–56",
+            "residual-orders-round3:ocd1950 27 August, pp. 154–157 and 15 October, pp. 194–195, 198–199 (PDF 155–158, 195–196, 199–200)",
+            "residual-orders-round3:ocd1959 27 August, pp. 106–109 and 15 October, pp. 148–149, 152–153 (PDF 108–111, 150–151, 154–155)",
+            "residual-orders-round3:ocd2025 26 August, p. 52 and 15 October, pp. 59–60. See also pp. 82, 85–86"
+          ],
+          "next": "Inspect both Masses in 1973 and intervening decrees to date the changes. Complete the early books, other Masses, local grades and approved translations."
+        },
+        {
+          "gap": "residual-orders-round3:santiago-gap",
+          "period": "Thirteenth century–post-1560",
+          "status": "narrowed",
+          "finding": "MSS/931 is described in detail by Ana Ruiz. Its conflicting dates need resolution. The image link did not deliver the BNE leaves.",
+          "checked": [
+            "residual-orders-round3:santiago-mss931",
+            "Janini and Serrano, p. 64 (reference in the record)"
+          ],
+          "next": "Read the book of Gospels BNE MSS/08958 and the records of a missal in MS 931; find copies or full imprints of the first and second printed editions; read the leaves of the Colombina book of 1560 and the document that ordered the correction; and document its use after the Council of Trent."
+        }
+      ]
+    },
+    {
+      "use": "Western Religious Order Liturgical Rites — Promulgations, Editions, Revisions, and Transitions Expansion (2026-12-08)",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "western-orders-2026-12:gap-dominican-1596-primary",
+          "period": "1553–1603",
+          "status": "open",
+          "finding": "Found the Dominican library’s 1921 Theissling Ordinarium. The downloaded object is the 750-byte indirect index. No 1596 leaf fixing the placement of Suscepimus was recovered.",
+          "checked": [
+            "bc.dominikanie.pl item 286",
+            "B3Kat Castrucci and Sessa search",
+            "Existing western-orders-2026-12:dominican-1596-castrucci"
+          ],
+          "next": "Read Castrucci’s Mass for the Purification, the 1921 images and 1923 text and ASOP 39 pp. 250–251."
+        },
+        {
+          "gap": "western-orders-2026-12:gap-cistercian-1618-1951",
+          "period": "1545–1965",
+          "status": "open",
+          "finding": "The Mariawald online text names Westmalle 1951 but postdates that printing. A search on Alexander VII located a study on observances, not the individual confirmation requested. The existing 1871 source concerns the legality of Vaussin’s books.",
+          "checked": [
+            "Mariawalder Meßbuch, June 2014 introduction",
+            "Existing western-orders-2026-12:pius-ix-acta-5-1871 and src-cistercian-1951-study"
+          ],
+          "next": "Obtain the exact 1545 and 1584 or 1618 volumes, the relevant papal instrument and the original Westmalle printing."
+        },
+        {
+          "gap": "western-orders-2026-12:gap-premon-pauline-notitiae-pdfs",
+          "period": "1965–1980",
+          "status": "narrowed",
+          "finding": "The 1981 Latin proper confirmation has been located separately from the 1977 calendar entry. The 1965 entry concerns Prime.",
+          "checked": [
+            "western-orders-2026-12:premon-1981-notitiae",
+            "western-orders-2026-12:src-notitiae-propers-1977 (existing evidence)"
+          ],
+          "next": "The General Chapter acts of 1968–1970 on adoption of the reformed Roman Missal and the printed postconciliar Premonstratensian Proprium Missarum."
+        },
+        {
+          "gap": "western-orders-2026-12:gap-monasticum-1615-1634-1962",
+          "period": "1615–1962",
+          "status": "open",
+          "finding": "Searches for the papal monastic editions also returned a Diurnale and the Roman 1962 missal. Neither is the required Benedictine altar edition. The nearby Cassinese and 1765 material is chronologically distinct.",
+          "checked": [
+            "Zürich Diurnale Monasticum (search result)",
+            "Existing western-orders-2026-12:src-monasticum-paulv-ia",
+            "Existing central-orders-2026-12:monastic-1765"
+          ],
+          "next": "Locate original Roman 1615, Urban VIII revision and complete twentieth-century monastic altar editions."
+        }
+      ]
+    },
+    {
+      "use": "Western Diocesan Uses (Iberian, French, German) and Religious-Order Liturgical Depth",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json",
+      "dispositions": [
+        {
+          "gap": "western-uses-orders-2026-11:gap-lubeck-reconciliation",
+          "period": "1486–1531 and the later use at the cathedral",
+          "status": "open",
+          "finding": "The Copenhagen and Lübeck records identify separate copies assigned to 1486. The circa 1505 record lists USTC 741258 and separately points to 676212. That juxtaposition cannot establish identity.",
+          "checked": [
+            "Usuarium 41, 4813 and 7238",
+            "Copenhagen Inc. Haun. 2772",
+            "Lübeck I.-K. 877"
+          ],
+          "next": "Compare signatures and colophons against both USTC records and check the chapter agreements and civic order."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-merseburg-scan",
+          "period": "Direct inspection of 1502 UB Leipzig III/243 (Melchior Lotter) and Reformation cessation",
+          "status": "narrowed",
+          "finding": "The Halle copy and the exact folios of a votive Mass are identified. The resolver returned the current DOI. The holding library requested an interactive check.",
+          "checked": [
+            "western-uses-orders-2026-11:lang-holy-face",
+            "western-uses-orders-2026-11:merseburg-halle",
+            "https://nbn-resolving.de/urn:nbn:de:gbv:3:1-497681"
+          ],
+          "next": "The opening mandate of the Merseburg missal of 1502 (Ex quo missalium diversitas...) and its Masses, read on images; and how its use ended in the Saxon Reformation of the mid-16th century."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-benedictine-congregations",
+          "period": "Pre-1481 monastic manuscripts, Cassinese 1580 body collation, Maurist/Solesmes/Beuron congregational missals, and post-Vatican II Benedictine propers",
+          "status": "narrowed",
+          "finding": "The 1580 Cassinese images establish readings of Holy Saturday, Easter and the Ordinary. The 1481 German book names the king where 1580 goes from bishop to the faithful. No dependence is implied.",
+          "checked": [
+            "western-uses-orders-2026-11:cassinese-1580-naples",
+            "bursfelde:bsb-1481-book",
+            "Lillit CNCE 005228"
+          ],
+          "next": "A comparison of the missal of 1481 and the Cassinese one of 1580 with the Roman Missal of 1570; a complete Missale Romano-Monasticum of the 20th century (only an extract of 27 pages of rubrics, of 1937, is at hand); and the proper missals of the Benedictine Confederation after 1969."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-dominican-intermediate",
+          "period": "1482 Scotus direct inspection, 1604–1933 intermediate editions, and 1969 CD 98/69 primary decree",
+          "status": "narrowed",
+          "finding": "Located the sequence of Ordinary, prefaces and Canon in the Florence copy. A different copy has Frankfurt Dominican inscriptions and a handwritten Sebastian Mass in the auction description.",
+          "checked": [
+            "western-uses-orders-2026-11:dominican-1482-florence",
+            "https://www.christies.com/lot/lot-2031552"
+          ],
+          "next": "A scan of Octavianus Scotus 1482 (ISTC im00636000), important editions of the 17th–19th centuries (e.g., 1644, 1748, 1855, 1923), and the text of CD 98/69 (2 June 1969) itself."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-carmelite-modern",
+          "period": "1490 Brescia scan, 1621–1935 editions, 1935 vs 1937 resolution, and post-1969 O.Carm. reception act",
+          "status": "open",
+          "finding": "The Brescia entry points to prefaces at 217 and Canon at 226. The Gallica manifest did not supply a readable image. Searching separately for 1935 did not yield its title leaf.",
+          "checked": [
+            "Usuarium 409",
+            "BnF Vélins 262, bpt6k5578012t",
+            "Existing western-uses-orders-2026-11:src-oc-1974-carmelus"
+          ],
+          "next": "Read the Brescia images, intervening editions and Roman imprint, then the proper’s actual confirmation."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-carthusian-1517-1883-1981",
+          "period": "1517 Lyon, 1713 Correria, 1883 Montreuil, and 1981 Latin Missale Cartusiense primary inspections",
+          "status": "open",
+          "finding": "The reported 1981 transcription omits parts of the book. Neither that lead nor the later 2021 copy supplies the 1517 and 1883 readings or original revision authority.",
+          "checked": [
+            "https://zpasjidoliturgii.pl/ordo-missae-missale-cartusiense-1981/",
+            "Existing western-uses-orders-2026-11:src-carthusian-official",
+            "2021 missal title"
+          ],
+          "next": "Secure title, governing rubrics and prayer sections from each of the three dated editions."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-premon-1890-1900-postvatican2",
+          "period": "1890/1900 Westmalle primary scans, 1936 exact delta, and post-Vatican II Norbertine proper",
+          "status": "narrowed",
+          "finding": "The 1981 Latin proper confirmation has been located separately from the 1977 calendar entry. The early Westmalle chant and text changes remain unverified.",
+          "checked": [
+            "western-orders-2026-12:premon-1981-notitiae",
+            "western-orders-2026-12:src-notitiae-propers-1977 (existing evidence)"
+          ],
+          "next": "The Westmalle printings of 1890 and 1900, to check the changes of text and chant that the preface of 1936 reports; and the adoption of the Roman Missal by the Premonstratensians after 1969, with their proper volumes."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-osa-texts",
+          "period": "1491/1496 vs Pal. lat. 500 collation, 1965 OSA original act, and 2006 full Latin proper text",
+          "status": "narrowed",
+          "finding": "Separated printed from PDF numbering, the Recollect Latin confirmation from the three-order Spanish decree and their later directive. Added direct comparisons of the Canon and Communion.",
+          "checked": [
+            "western-uses-orders-2026-11:osa-pal500-to-early-print",
+            "western-uses-orders-2026-11:src-osa-1965",
+            "western-uses-orders-2026-11:src-osa-2007-acta"
+          ],
+          "next": "A complete collation of the manuscript and printed books, the original 1965 approval for OSA, the separate Latin confirmations for OSA and OAD in 2006 and the full Latin text of the common proper."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-servite-1998-text",
+          "period": "15th–19th-century printed Servite propers and 1998 editio typica altera primary volumes",
+          "status": "open",
+          "finding": "Searches for the Servite titles returned a user-posted Italian proper without reliable edition control. The existing order bibliography identifies volumes but does not supply the complete Latin texts.",
+          "checked": [
+            "Existing western-uses-orders-2026-11:src-servite-baroffio and src-servite-order-biblio",
+            "Libri Liturgici OSM 1–2 bis (search)",
+            "Pal. lat. 505 ff. 161–165 as earlier comparator"
+          ],
+          "next": "Verify title and actual prayers and readings in both 1998 volumes against early modern propers."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:gap-curial-franciscan-prints",
+          "period": "Assisi MS 607 direct folio images, 1280–1474 urban-curial manuscripts, and 1474 vs 1482 Scotus collation",
+          "status": "open",
+          "finding": "Reopened Sedda. The article distinguishes the full Assisi prayers from the incipits of Casanatense 250. It remains an edited description. The 1482 Florence Scotus volume recovered in this pass is Dominican.",
+          "checked": [
+            "Sedda pp. 299–300, 315",
+            "Usuarium 448 (different book)",
+            "Assisi Biblioteca Comunale 607"
+          ],
+          "next": "Inspect ff. 58v and 79 directly, curial manuscripts and the correct 1482 Rotingo edition against 1474."
+        },
+        {
+          "gap": "western-uses-orders-2026-11:lubeck-1486-primary-inspection",
+          "period": "1486–1531",
+          "status": "open",
+          "finding": "The Copenhagen index locates the Ordinary at 212 and Hanc igitur at 218. The Lübeck resolver did not furnish images. Sehling V p. 525 explicitly marks a Lübeck variant within Hamburg, so it cannot replace the Balhorn original.",
+          "checked": [
+            "Usuarium 41 and 4813",
+            "Sehling V p. 525 n. 1",
+            "urn:nbn:de:gbv:48-1-101419"
+          ],
+          "next": "Inspect Brandis 212–226 and the Balhorn section Van der Missen in VD16 L 3159 itself."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "The Budapest index distinguishes the 1514 order at image 124, Canon at 141 and colophon at 327. The index did not provide a verifiable reading of the original or an act of adoption.",
+    "Searches for Würzburg 1613 and the four sees with the 1885 periodical reference did not yield an original adoption instrument. Rechecking the existing Passau book establishes earlier printing only.",
+    "Images 220–224 of 1487 span prefatory material and the Canon opening. They do not date individual revisions. Searches for Canivez and the chapter acts located no signed instrument for 1601 or 1605.",
+    "The FIDES 1657 DjVu retrieved in this pass is an 813-byte index. It cannot serve as the page images for comparing saints, graduals or readings.",
+    "The FIDES master index supplies no additional unmasked text. Searching separately for 1657 Cramoisy copies did not recover matching unobscured type after the Pater.",
+    "The order’s website describes suggested memorial readings. Mariawald’s calendar still lists 15 September 2018 although the index says celebrations in the older rite ceased that day. A calendar entry alone cannot establish performance or the lectionary used.",
+    "The accessible 2021 book bears that year. A search of its machine text for 1981 did not authenticate a decree. The separately posted account of the 1981 Order omits material and the direct page requested interactive verification.",
+    "The additional Munich witness catalogued as 1483 is an ordinal, late relative to the form sought. The 1578 Paris missal and the early print already cited cannot establish the earliest manuscript text.",
+    "The Venegono description attributes the ownership statement to a librarian’s hand and gives Manus Online ID 0000171682. The print index directs to image 398 for the colophon. Neither record authenticates the original handwriting.",
+    "Found the Dominican library’s 1921 Theissling Ordinarium. The downloaded object is the 750-byte indirect index. No 1596 leaf fixing the placement of Suscepimus was recovered.",
+    "The Mariawald online text names Westmalle 1951 but postdates that printing. A search on Alexander VII located a study on observances, not the individual confirmation requested. The existing 1871 source concerns the legality of Vaussin’s books.",
+    "Searches for the papal monastic editions also returned a Diurnale and the Roman 1962 missal. Neither is the required Benedictine altar edition. The nearby Cassinese and 1765 material is chronologically distinct.",
+    "Searches for the Servite titles returned a user-posted Italian proper without reliable edition control. The existing order bibliography identifies volumes but does not supply the complete Latin texts.",
+    "The Copenhagen index locates the Ordinary at 212 and Hanc igitur at 218. The Lübeck resolver did not furnish images. Sehling V p. 525 explicitly marks a Lübeck variant within Hamburg, so it cannot replace the Balhorn original."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/bursfelde.json": "9673b376bc3482b391e92f75c4e7412d6b3525579f9bb82b1403cfbb0a88648f",
+    "src/sources/inventories/eucharistic-stages/canonical-orders.json": "33cde1912943cc036e5a432b974234176f68f365dfbf876aea742474c973567d",
+    "src/sources/inventories/eucharistic-stages/central-orders-2026-12.json": "1aee58daaac8f57bca4ce1a427a83d78df08e00012a320e987f8e0c66350cea0",
+    "src/sources/inventories/eucharistic-stages/cistercian.json": "221699c4dcb0fc81941c2fa9c72e90e87d447df0cbb6fd3cfa1d4feb2700afe4",
+    "src/sources/inventories/eucharistic-stages/ocso-next.json": "4e0bfbfb143c9f48810bebe9cd2e48bf48382aab92a824a7f25fd89713208378",
+    "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json": "a866e98631176b43140db74781df9614f70a22e394d5c90dd6b6538faf29cbb3",
+    "src/sources/inventories/eucharistic-stages/orders-two-2026-12.json": "3fd9594fc432175997c6195aeee00e673c9bd4dd2cee254bc0c5b91d9b54573c",
+    "src/sources/inventories/eucharistic-stages/other-orders-round2.json": "31e153e80db229d4b6fa169ccfe827bd8a6fb8355887513f1c2ac5c3870fadfc",
+    "src/sources/inventories/eucharistic-stages/residual-orders-round3.json": "9c1cda1ff2f6e24116ba9ea395474bf4caf284c293668159e9bec8f9c92b858d",
+    "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json": "8070d0f8f93d8d8aceb5a6e3bc0f6c5d65f754bdde0cd35e34610a0a91fec6b4",
+    "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json": "919db8855a88c8e3aad6139c795651aad0fb017d93cb83ced65e47404f16f874"
+  },
+  "versions": [
+    {
+      "id": "bursfelde:1498",
+      "label": "1498 Bursfelde observance missal",
+      "date_label": "30 July 1498, Speyer",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ordinis sancti Benedicti, Speyer, Peter Drach, 1498; BSB 2 Inc.c.a. 3665 s"
+    },
+    {
+      "id": "bursfelde:1518",
+      "label": "1518 Hagenau re-emended Bursfelde missal",
+      "date_label": "January 1518 (colophon); recognitor's letter dated 1518",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ... Ordinis sancti Benedicti reformatorum nigrorum monachorum Bursfeldensium, Hagenau, Thomas Anshelm, 1518; BSB Res/2 Liturg. 451 q"
+    },
+    {
+      "id": "canonical-orders:premon-1622",
+      "label": "Revised 1622 Premonstratensian missal",
+      "date_label": "1622",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Revised 1622 Premonstratensian missal"
+    },
+    {
+      "id": "canonical-orders:windesheim-pal479",
+      "label": "Frankenthal Windesheim Liber ordinarius, Pal. lat. 479, fascicle II",
+      "date_label": "c. 1500(?)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Frankenthal Windesheim Liber ordinarius, Pal. lat. 479, fascicle II"
+    },
+    {
+      "id": "canonical-orders:windesheim-1521",
+      "label": "Ordinarius divini officii, Deventer 1521",
+      "date_label": "1521",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ordinarius divini officii, Deventer 1521"
+    },
+    {
+      "id": "central-orders-2026-12:trier-1498",
+      "label": "The first printed Missal of Trier",
+      "date_label": "1 June 1498 (catalogue date)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Cathedral Library, Cologne, Inc.d.151"
+    },
+    {
+      "id": "central-orders-2026-12:trier-1608",
+      "label": "Archbishop Lothar von Metternich’s Missal",
+      "date_label": "1608; reprinted without change in 1610",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Copy in the Rhineland-Palatinate digital library"
+    },
+    {
+      "id": "central-orders-2026-12:muenster-1520",
+      "label": "The Münster Missal of 1520",
+      "date_label": "1520",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "ULB Münster, VD16 ZV 25950, urn:nbn:de:hbz:6:1-311469"
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505",
+      "label": "The Constance Missal printed at Augsburg",
+      "date_label": "8 October 1505, with a letter of 8 May 1504",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Bavarian State Library, MDZ bsb00017927, and Austrian National Library, Google Books jh9JAAAAcAAJ"
+    },
+    {
+      "id": "central-orders-2026-12:constance-1603",
+      "label": "The Constance Missal in Roman form",
+      "date_label": "preface 13 November 1602, printed 1603",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Bavarian State Library, MDZ bsb10869678"
+    },
+    {
+      "id": "orders-lyon:dominican-friars-1245",
+      "label": "The work of the four friars",
+      "date_label": "1245–1248",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Acts of the general chapters of 1244 to 1248, quoted in the Order’s collection of bulls"
+    },
+    {
+      "id": "orders-two-2026-12:minim-rule-1506",
+      "label": "The fourth rule for Minim friars",
+      "date_label": "28 July 1506",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Vita e regola dei frati, chapter IV"
+    },
+    {
+      "id": "orders-two-2026-12:ofm-1292-1299",
+      "label": "The Franciscan chapters of Paris and Lyon",
+      "date_label": "1292 and 1299",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Latin chapter extracts, Paris and Lyon"
+    },
+    {
+      "id": "other-orders:osa-early-print",
+      "label": "OSA observance missal printed at Nuremberg, 1491",
+      "date_label": "1491 printed colophon (M.CCCC. lxxxxi, under Pope Innocent VIII); a red 1496 is added in the BSB copy",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB 2 Inc.c.a. 2591, Missale Ordinis Fratrum Eremitarum Sancti Augustini de observantia"
+    },
+    {
+      "id": "other-orders:osa-pal500-base",
+      "label": "Pal. lat. 500: early fourteenth-century Augustinian Hermit missal core",
+      "date_label": "First half of the fourteenth century (catalogue); colophon at 183vb reads 1314, on St Ulrich's day, but stands in later-added gatherings",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Pal. lat. 500, base hand"
+    },
+    {
+      "id": "other-orders:osa-pal500-canon-insert",
+      "label": "Pal. lat. 500: inserted Canon gathering, about 1400",
+      "date_label": "About 1400, catalogue script date for ff. 85ra–88rb",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Pal. lat. 500, layer attributed to about 1400"
+    },
+    {
+      "id": "other-orders:osa-pal500-1466",
+      "label": "Pal. lat. 500: Mass of the Fourteen Holy Helpers added in 1466",
+      "date_label": "1466, year written in the addition's own rubric at 184r",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Pal. lat. 500, layer attributed to 1466"
+    },
+    {
+      "id": "other-orders:osa-1926-proper",
+      "label": "1926 OSA Mass and Office proper",
+      "date_label": "1926 printing; 5 August concordance certificate",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Proprium missarum et Officiorum Ordinis Eremitarum Sancti Augustini, 1926"
+    },
+    {
+      "id": "other-orders:servite-medieval",
+      "label": "Medieval Roman-Curia missal for Servite friars",
+      "date_label": "Second half of the fourteenth century, manuscript catalogue estimate",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Pal. lat. 505"
+    },
+    {
+      "id": "other-orders:trinitarian-1529",
+      "label": "Printed Trinitarian missal of 1529",
+      "date_label": "3 September 1529 according to BP16",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ad usum fratrum Ordinis Sanctae Trinitatis de Redemptione Captivorum"
+    },
+    {
+      "id": "other-orders:hosp-1553",
+      "label": "Hospitaller missal, Lyon 1553",
+      "date_label": "1553 corrected BnF catalogue year",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BnF B-320, Lyon heirs of Jacques Giunta, 1553"
+    },
+    {
+      "id": "other-orders:merced-1617-proper",
+      "label": "Mercedarian feast Masses printed at Madrid",
+      "date_label": "1617",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Real Academia de la Historia, 9/3657(1)"
+    },
+    {
+      "id": "residual-orders-round3:minim-1756",
+      "label": "1756 Minim saints' Mass proper",
+      "date_label": "1756 catalogue publication year",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missae propriae SS. Ordinis Minimorum, 1756"
+    },
+    {
+      "id": "residual-orders-round3:ocd-1925",
+      "label": "1925 OCD Mass proper",
+      "date_label": "1925 printing; earlier front-matter acts separately dated",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Proprium Missarum OCD, Mechlin 1925"
+    },
+    {
+      "id": "residual-orders-round3:ocd-1950",
+      "label": "1950 OCD Mass and Office proper",
+      "date_label": "1950 printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Proprium Missarum et Officiorum OCD, Desclée 1950"
+    },
+    {
+      "id": "residual-orders-round3:ocd-1959",
+      "label": "1959 OCD Mass and Office proper",
+      "date_label": "1959 printing; 28 August 1958 order approval",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Proprium Missarum et Officiorum OCD, 1959"
+    },
+    {
+      "id": "residual-orders-round3:ocd-2025",
+      "label": "2025 OCD Latin proper, second typical edition",
+      "date_label": "16 July 2025 recognition; 15 August promulgation; 30 November obligatory use",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Proprium Missarum OCD, Missale and Lectionarium, editio typica altera"
+    },
+    {
+      "id": "residual-orders-round3:santiago-1560",
+      "label": "1560 Santiago military-order missal",
+      "date_label": "1560 catalogue publication year",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Ordinis Militiae Sancti Iacobi de Spata, USUARIUM 8572"
+    },
+    {
+      "id": "western-orders-2026-12:premon-1965-1977-postconciliar",
+      "label": "The particular calendar of the Premonstratensians",
+      "date_label": "19 July 1977",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Notitiae 13 (1977), pp. 454–455, CD 48/77"
+    },
+    {
+      "id": "western-orders-2026-12:premon-1981-latin",
+      "label": "Confirmation of the Latin Premonstratensian proper",
+      "date_label": "19 December 1981",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Notitiae 18 (1982), p. 25, CD 953/77"
+    },
+    {
+      "id": "western-uses-orders-2026-11:merseburg-1502",
+      "label": "1502 Missale Merseburgense print",
+      "date_label": "1502 (year of publication in the catalogue)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Merseburgense (1502; Amiet 591, UB Leipzig III/243)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:dominican-1482-scotus",
+      "label": "1482 Venice Dominican incunable missal (Octavianus Scotus)",
+      "date_label": "24 December 1482 (or 1481: the colophon can be read either way)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale secundum ordinem Fratrum Praedicatorum (Venice: Octavianus Scotus, 24 December 1482)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:benedictine-1481-usuarium469",
+      "label": "Printed Missale Benedictinum of 1481 (Usuarium 469)",
+      "date_label": "31 July 1481, near Bamberg",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Benedictinum (1481; Usuarium 469)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:benedictine-cassinese-1580",
+      "label": "1580 Venice Cassinese Congregation Monastic Missal",
+      "date_label": "1580 (verified title-page year)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale monasticum Congregationis Casinensis alias Sanctae Iustinae (Venice, 1580)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:osa-1965-proper",
+      "label": "1965 pre-conciliar OSA Proprium Officiorum et Missarum",
+      "date_label": "Attested by 17 July 1965 OAD rescript",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "OSA Proprium Officiorum et Missarum (attested 17 July 1965)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:osa-2006-shared-proper",
+      "label": "2006 shared Augustinian Latin Proprium Missarum (OSA/OAR/OAD)",
+      "date_label": "17 February 2006 (OAR confirmation; separate decrees for OSA & OAD)",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Shared Augustinian Latin Proprium Missarum (confirmed 17 February 2006)"
+    },
+    {
+      "id": "western-uses-orders-2026-11:osa-1976-spanish",
+      "label": "The earlier Spanish Augustinian missal",
+      "date_label": "Rome, 1976",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Presentation of the new missal, 24 April 2007"
+    },
+    {
+      "id": "western-uses-orders-2026-11:osa-2007-spanish",
+      "label": "A joint direction for the Spanish Mass proper",
+      "date_label": "24 April 2007",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Robert F. Prevost, Javier Guerra Ayala and Luigi Pingelli, Presentación del nuevo misal"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "bursfelde:1498-1518-succession",
+      "from_stage": "bursfelde:1498",
+      "to_stage": "bursfelde:1518",
+      "change_count": 5
+    },
+    {
+      "transition": "central-orders-2026-12:trier-1498-to-1608",
+      "from_stage": "central-orders-2026-12:trier-1498",
+      "to_stage": "central-orders-2026-12:trier-1608",
+      "change_count": 11
+    },
+    {
+      "transition": "central-orders-2026-12:muenster-1520-to-1632",
+      "from_stage": "central-orders-2026-12:muenster-1520",
+      "to_stage": "german-regional:muenster-1632",
+      "change_count": 14
+    },
+    {
+      "transition": "central-orders-2026-12:muenster-1632-to-1784",
+      "from_stage": "german-regional:muenster-1632",
+      "to_stage": "german-regional:muenster-1784-supplement",
+      "change_count": 13
+    },
+    {
+      "transition": "central-orders-2026-12:benedictine-1481-1580-order",
+      "from_stage": "western-uses-orders-2026-11:benedictine-1481-usuarium469",
+      "to_stage": "western-uses-orders-2026-11:benedictine-cassinese-1580",
+      "change_count": 6
+    },
+    {
+      "transition": "central-orders-2026-12:constance-1505-1603",
+      "from_stage": "central-orders-2026-12:constance-1505",
+      "to_stage": "central-orders-2026-12:constance-1603",
+      "change_count": 13
+    },
+    {
+      "transition": "orders-lyon:lyon-1737-to-1866",
+      "from_stage": "regional-variants:lyon-1737-rochebonne",
+      "to_stage": "regional-variants:lyon1866",
+      "change_count": 12
+    },
+    {
+      "transition": "orders-two-2026-12:ofm-1269-to-1299",
+      "from_stage": "orders-two-2026-12:chapters-1263-1269",
+      "to_stage": "orders-two-2026-12:ofm-1292-1299",
+      "change_count": 2
+    },
+    {
+      "transition": "residual-orders-round3:ocd-1925-to-1950-teresa",
+      "from_stage": "residual-orders-round3:ocd-1925",
+      "to_stage": "residual-orders-round3:ocd-1950",
+      "change_count": 4
+    },
+    {
+      "transition": "residual-orders-round3:ocd-1950-to-1959-teresa",
+      "from_stage": "residual-orders-round3:ocd-1950",
+      "to_stage": "residual-orders-round3:ocd-1959",
+      "change_count": 4
+    },
+    {
+      "transition": "residual-orders-round3:ocd-1959-to-2025-teresa",
+      "from_stage": "residual-orders-round3:ocd-1959",
+      "to_stage": "residual-orders-round3:ocd-2025",
+      "change_count": 12
+    },
+    {
+      "transition": "residual-orders-round3:minim-1506-to-1756",
+      "from_stage": "orders-two-2026-12:minim-rule-1506",
+      "to_stage": "residual-orders-round3:minim-1756",
+      "change_count": 1
+    },
+    {
+      "transition": "western-orders-2026-12:premon-1977-to-1981",
+      "from_stage": "western-orders-2026-12:premon-1965-1977-postconciliar",
+      "to_stage": "western-orders-2026-12:premon-1981-latin",
+      "change_count": 1
+    },
+    {
+      "transition": "western-uses-orders-2026-11:benedictine-1481-to-1580",
+      "from_stage": "western-uses-orders-2026-11:benedictine-1481-usuarium469",
+      "to_stage": "western-uses-orders-2026-11:benedictine-cassinese-1580",
+      "change_count": 0
+    },
+    {
+      "transition": "western-uses-orders-2026-11:osa-pal500-to-early-print",
+      "from_stage": "other-orders:osa-pal500-base",
+      "to_stage": "other-orders:osa-early-print",
+      "change_count": 2
+    },
+    {
+      "transition": "western-uses-orders-2026-11:osa-1965-to-2006",
+      "from_stage": "western-uses-orders-2026-11:osa-1965-proper",
+      "to_stage": "western-uses-orders-2026-11:osa-2006-shared-proper",
+      "change_count": 1
+    },
+    {
+      "transition": "western-uses-orders-2026-11:osa-1976-to-2007-spanish",
+      "from_stage": "western-uses-orders-2026-11:osa-1976-spanish",
+      "to_stage": "western-uses-orders-2026-11:osa-2007-spanish",
+      "change_count": 1
+    }
+  ],
+  "independent_review": "A second reading distinguished the raised hands at Constance from language already present in 1505. The Lyon books both direct three repetitions of Domine non sum dignus. The instruction about continuing quietly is explicit in the earlier book. The 1902 decree cannot date the first use of the named blessings.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/carmelite/propmis6x9.pdf",
+      "sha256": "017486a69e807d6046df3b693ca3f6b8a6b53784cfe7c492120c66e5a9db7188",
+      "locus": "27 August, pp. 46–48 and 15 October, pp. 55–56. St Teresa of Jesus, Mass prayers and directions."
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/carmelite/Proprium_Carmelitarum.pdf",
+      "sha256": "f264da50d579ce943f3b9c1bfccd8fddea844feb39c65f8aebeeddba253588e2",
+      "locus": "27 August, pp. 154–157 and 15 October, pp. 194–195, 198–199 (PDF 155–158, 195–196, 199–200). St Teresa of Jesus, Mass prayers and directions."
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/carmelite/discalced-carmelite-1959-proprium.pdf",
+      "sha256": "d0b066f590a95edaec63b2218a1905385dbecebc1721dd6b0867d88137b8f1d3",
+      "locus": "27 August, pp. 106–109 and 15 October, pp. 148–149, 152–153 (PDF 108–111, 150–151, 154–155). St Teresa of Jesus, Mass prayers and directions."
+    },
+    {
+      "url": "https://www.carmelitaniscalzi.com/wp-content/uploads/2026/04/1.-Proprium-Missarum-OCD-Missale-Latino.pdf",
+      "sha256": "82d4277a50c74f0b1d1eb6c26368338e54dbae1ce0a28a8a44a5295d86c0f34a",
+      "locus": "26 August, p. 52 and 15 October, pp. 59–60. See also pp. 82, 85–86. St Teresa of Jesus, Mass prayers and directions."
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ",
+      "sha256": "03aec492060867518ba511d010c554a84dad3c52851680bade86a74bacb7a08e",
+      "locus": "Bibliographic information for the Ratdolt book, original from the Austrian National Library."
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PP5",
+      "sha256": "9800ab7ea8a0a3b2fca5cdc41950363dab766cb14f9d3a120d4ad90e36cf6f14",
+      "locus": "Letter of Hugh of Landenberg, 8 May 1504"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=RA1-PT1",
+      "sha256": "c6becb7c6e60272069e2275a8d90d089abc6a3ec2807aabff1472fd7542d307a",
+      "locus": "Colophon, Ratdolt, Augsburg, viij Ydus Octobris 1505"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR133",
+      "sha256": "3ed7ba9831df95b14dac59e3af475faf63aa229c51c8e703abd995ff8189dd19",
+      "locus": "f. CXXXIIIr, Vigil of St Andrew"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PP30",
+      "sha256": "8357df859a3b6969ed794dd0102ff5a601e7199870191a25f79271f5e1b89c6e",
+      "locus": "Blessing of wine, reference to John at the end of the Canon"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA1",
+      "sha256": "33319032bb371102fe3e3a90c60d5cee64de48c1acd1bcd00be88452745be87e",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Gloria, Creed and offering"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA2",
+      "sha256": "e87f7d33dc52789136087da920db8683591fe4875f7a84c218540eea58f42690",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Gloria, Creed and offering"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA3",
+      "sha256": "c9e56db66d03a2d3b1d76a89410778d868718893b940fa6271c57732c8b88b18",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Gloria, Creed and offering"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA4",
+      "sha256": "1b460af8fd96b969be9fe6799a8e2383268feb93c4112b543dede7a3328c643c",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Prefaces and Canon inserts"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA5",
+      "sha256": "f96fe19e429cc84f351697d14fc0c44fd82f959025258ea24dff061255107a5c",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Prefaces and Canon inserts"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA6",
+      "sha256": "9e40311a10d670b9c20fccb32a64dd3289f0d66e4ab6d3f042ac60dc035aab85",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Prefaces and Canon inserts"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA7",
+      "sha256": "9ba91523a143d3ddde933d9b7fbe8ba48696fb5012c874eb805d71881dd520a3",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Crucifixion"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA8",
+      "sha256": "32881369e3e12e5c8bbaa2091b95c13da669b8b0e437418103ec2af0761705cb",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Canon"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA9",
+      "sha256": "821ebb411a74414a36c4fe72c25b200a6a9ca6a16d443dc50297c762ac753fde",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Canon"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA10",
+      "sha256": "6ae32e09ecf95b31fc548a3ae481d49f30d0a7b03d0728be77b54771faf35900",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Canon"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA11",
+      "sha256": "6b5bd2464ef8b70484544fe34d40d3efe693031792c89c0a17c10f411720d53e",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Canon"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA12",
+      "sha256": "2480de5e2fa498b3f9f229eed80cca4971eee966710b463b4252712ac191fc39",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. Canon"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA13",
+      "sha256": "d3300ad548d8352f9719b0ba79c25a15679e8a90b86eb89fb825d9dd78244517",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. From the Lord’s Prayer to John"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA14",
+      "sha256": "a6f5f3e6ce52915844b5b5879e5a6558687802cedc20cfa076cf4dfd65f58ed7",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. From the Lord’s Prayer to John"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA15",
+      "sha256": "d388444d3d0f9434f6a140295511be627ffea348755700b37ec769e36d320810",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. From the Lord’s Prayer to John"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA16",
+      "sha256": "f01c5f37dbcc822830649c983a9acc202721d81031a6e041a9f34ae92373c283",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. From the Lord’s Prayer to John"
+    },
+    {
+      "url": "https://books.google.com/books?id=jh9JAAAAcAAJ&pg=PR132-IA17",
+      "sha256": "caa38479153ae3d2d08e820f39a3afcfc6a0d7a89b40f5040007ac828a1ed487",
+      "locus": "CXXXIIv and the unnumbered gathering before CXXXIII. From the Lord’s Prayer to John"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00275/full/1080,/0/default.jpg",
+      "sha256": "d300e51626a5016af97106fec206203d4347b45c57712cb060f7c95953939530",
+      "locus": "BSB bsb10869678, image 275, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00276/full/1080,/0/default.jpg",
+      "sha256": "3e16539e6273da736f67a15535804b88321eb0dd7d6b298dbce88df71d8a86db",
+      "locus": "BSB bsb10869678, image 276, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00277/full/1080,/0/default.jpg",
+      "sha256": "42139f64fd3982b01454169c8b873c511c84e29a10e7ea43ec2c80b895b809a5",
+      "locus": "BSB bsb10869678, image 277, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00278/full/1080,/0/default.jpg",
+      "sha256": "af3da03b5df8711aee93255a9ec1ddd3c6f0b03409986a95c5fc62a0c94c8402",
+      "locus": "BSB bsb10869678, image 278, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00313/full/1080,/0/default.jpg",
+      "sha256": "155dc8914bbff3da90151a215410e572e33db9e88faf6ff7ee0135413da50734",
+      "locus": "BSB bsb10869678, image 313, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00315/full/1080,/0/default.jpg",
+      "sha256": "52419acd9b821603df5039afd885fce52c998c1b72bb29bf120bd3c75e6cad6d",
+      "locus": "BSB bsb10869678, image 315, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00316/full/1080,/0/default.jpg",
+      "sha256": "0e3ec80191083b1d49616ceba206d231a5757c6fbe148c3eaf64fb195503377c",
+      "locus": "BSB bsb10869678, image 316, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00320/full/1080,/0/default.jpg",
+      "sha256": "34e83ff998db576b5d8ce5fe45598ac2031d278f2d094dec5e403b9ee2f8290b",
+      "locus": "BSB bsb10869678, image 320, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00321/full/1080,/0/default.jpg",
+      "sha256": "8052fd6ce08938f55925bfa107a942b9b654f169a8927bdcf5d2ae91ce63153e",
+      "locus": "BSB bsb10869678, image 321, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00322/full/1080,/0/default.jpg",
+      "sha256": "d74957941e2457eb0d2b4b1ead732e819ad2139713a3f8240cb57a83e2e6253b",
+      "locus": "BSB bsb10869678, image 322, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00324/full/1080,/0/default.jpg",
+      "sha256": "399302c996a3372bb50119dc976228c0ec0f70668b58fee7c3ae220c17546240",
+      "locus": "BSB bsb10869678, image 324, 1603, Gloria to Secret, Canon or Communion and close as identified in the comparison."
+    },
+    {
+      "url": "https://www.e-rara.ch/zuz/content/titleinfo/15855402",
+      "sha256": "8dcd7a5f655683027c60558cfd391e3e51646a1da7fb2bf3945b0aef0f438c1d",
+      "locus": "Catalogue, Zürich, Ra 23, dated 29 May 1485."
+    },
+    {
+      "url": "https://www.e-rara.ch/i3f/v20/15855402/manifest",
+      "sha256": "61ab1bdb785d110367e8de896260f6ecf1ddb11a963acd9785e41e830ae543ea",
+      "locus": "IIIF locator for the Zürich copy."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855720",
+      "sha256": "3b03460b609c6593818eee22cfe8d5d505c2ec6265afed2365e374945c66a312",
+      "locus": "Ra 23, image 317, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855721",
+      "sha256": "a0bc06bb13a2889ffca03529afb3a961cfb6c53c28024de188f6c66401eb7d80",
+      "locus": "Ra 23, image 318, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855722",
+      "sha256": "8c8b27bebf4d4ffbdd77dea9f8f76606b01b5822cf66708ea545a704a4ab7f89",
+      "locus": "Ra 23, image 319, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855723",
+      "sha256": "659b1065c7a4487f0dedfa8f1f4a1a4f8ebb6f55cfb4dddb1d7a242e425ec097",
+      "locus": "Ra 23, image 320, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855724",
+      "sha256": "f662016dd8dc084c6c7f67fb056483cf27f0be699ccd8201eba1044eec4d7af9",
+      "locus": "Ra 23, image 321, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855725",
+      "sha256": "e7993d18431a9b37c95b0b86a98a6ec12c75b3c0c3330e55e6025a7d07c5ed33",
+      "locus": "Ra 23, image 322, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855726",
+      "sha256": "8585988e4148d9e81ce3abef1212ca32f612263519e33d642a7fef833dbc3596",
+      "locus": "Ra 23, image 323, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855727",
+      "sha256": "fc4d8ba2977269194ef0d3875755634ef6cf5de274fed9124c372fd448082e0c",
+      "locus": "Ra 23, image 324, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855728",
+      "sha256": "6263decf3c02b89899aa972d524c106dc1e7142954e0e6ccb4efd0311538919a",
+      "locus": "Ra 23, image 325, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855729",
+      "sha256": "2e68c903216e3d8d64f86bd271a439c4639948ffe2097842aaaad033dda288c4",
+      "locus": "Ra 23, image 326, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855730",
+      "sha256": "65136ef54f48ecf3198e0609f8e64532c3e214f2a3e6d383929097d771e89327",
+      "locus": "Ra 23, image 327, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855731",
+      "sha256": "f357d1a82b3e0116a2160f61fb16c0368b0b95e918d0e982498ddd092a513a4d",
+      "locus": "Ra 23, image 328, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855732",
+      "sha256": "bb021a55345907434906de313032474b84d8fa764585b1cbf38a58210e4e4c7c",
+      "locus": "Ra 23, image 329, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855733",
+      "sha256": "35e46b4d132844fe4c399174aacc1e4adf301d1e70cccd3327e423b9e204c7a0",
+      "locus": "Ra 23, image 330, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/15855734",
+      "sha256": "0ab744cfc45e0048f2f95045b217b8d79960e84de0f302ae451ad40087cf3b04",
+      "locus": "Ra 23, image 331, bound Canon through Communion or start of saints. Control copy only."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=PP9",
+      "sha256": "9a4a6e6c9801aea2e0ef33cc27ddfbad62202c853bb90a5afa203c4bfef2b94d",
+      "locus": "Lyon missal, title or introductory letter."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=PP11",
+      "sha256": "4a8af6d3db8ebaebb17bd010b6573435395f2ae006c38df83ce44345fb04c870",
+      "locus": "Lyon missal, title or introductory letter."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=PP12",
+      "sha256": "f9e1d28b3355a1750977e6b35f1b142e27e6275753bc1dc2c823405b18c19eba",
+      "locus": "Lyon missal, title or introductory letter."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=PP13",
+      "sha256": "46f4b800801268478157fda260126bf4538ad504b036b374584e8557782305a0",
+      "locus": "Lyon missal, title or introductory letter."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=PP14",
+      "sha256": "b64716ca3660f4fa7af8127e9eb5d0503c24011d62ce6a183d151717c9c929b2",
+      "locus": "Lyon missal, title or introductory letter."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PP5",
+      "sha256": "166eaa570fe56afcb4adaf9914cd36ca349a3a4267b34396ba29d95bbe45fba1",
+      "locus": "Lyon missal, title or introductory letter."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA226",
+      "sha256": "70cf53ecf971bed32a5b50653a5cfc71a1d6cddb979e3b0ccc259ae5e4fb30eb",
+      "locus": "Lyon 1737, p. 226, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA227",
+      "sha256": "b5e8a81f516c94a5dc9623eaf8413bbba4e1edaf200b0cb360c2a7cd79be454f",
+      "locus": "Lyon 1737, p. 227, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA231",
+      "sha256": "38b2c65034e48403347a7cf5274dc30021cbf2d5b77331352911e7681ce6803e",
+      "locus": "Lyon 1737, p. 231, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA232",
+      "sha256": "84578eb9bf7f3f7f78c4c35bb3851498899935546b949d690363dcc8c7e07760",
+      "locus": "Lyon 1737, p. 232, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA233",
+      "sha256": "b7fae82df313d681a7f9c3dc0107102585aa058dd68867891617552d3fa4f9c7",
+      "locus": "Lyon 1737, p. 233, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA265",
+      "sha256": "a127d2b31cec84b0c5355084da221ac5804401610b07ea1e9887f1b6c73b5e36",
+      "locus": "Lyon 1737, p. 265, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA266",
+      "sha256": "b74d155597b96fcefd50916f83d1be848b198e6914320da2c9889f5f99df286a",
+      "locus": "Lyon 1737, p. 266, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA267",
+      "sha256": "2b759584641e898ff8a9fe2eb72b7ab34e4d80bd4a211718e135cb133667c590",
+      "locus": "Lyon 1737, p. 267, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA276",
+      "sha256": "3b254c5b70e1b0e685933c7c6db2ace57da96063d18204cdf068e18de2e95154",
+      "locus": "Lyon 1737, p. 276, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA278",
+      "sha256": "2210f10c623d5c81acaa29e9801e9702323a4b03171456cf335cfe5e7ff406d3",
+      "locus": "Lyon 1737, p. 278, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA279",
+      "sha256": "b9164307adc7e25a06535461207c6a00d25cbd62ec6b0c95da39a8a29ae4ea01",
+      "locus": "Lyon 1737, p. 279, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA280",
+      "sha256": "ca2b973b6c14e18f26744286e69e7627555e5ede827f77c1de837135e7864e3c",
+      "locus": "Lyon 1737, p. 280, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA281",
+      "sha256": "7e40d97481a8e4e5aa81a9024beceb34223f0583715e8158f63286379232543a",
+      "locus": "Lyon 1737, p. 281, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA282",
+      "sha256": "67e6b8bcadde90636c16cadbc320eb7ea1bcfc9a4330219db287f715230503d3",
+      "locus": "Lyon 1737, p. 282, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA283",
+      "sha256": "e36ea9204802e6e55c72c7a0c54bff6c1abca456059858914cd41f45887bd0fb",
+      "locus": "Lyon 1737, p. 283, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA284",
+      "sha256": "92de83898218954006b71e609fdf7aa8de1d5fc59e81cce68405351523e6e570",
+      "locus": "Lyon 1737, p. 284, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA209",
+      "sha256": "08d1809d0ed6a3c7fdc0a9d75d670f5263d34be0b877b4d675c3890256e4cdb0",
+      "locus": "Lyon 1866, p. 209, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA210",
+      "sha256": "0841a6644b15df6bbb0e8132a54013987192429b6af98ac55fa2ffe3ed0c75fb",
+      "locus": "Lyon 1866, p. 210, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA211",
+      "sha256": "8cdfc875b39bd5f33e97215aa2b24d1d5765abf3f6ca02b023eaa66d4f96d1d6",
+      "locus": "Lyon 1866, p. 211, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA212",
+      "sha256": "cc263ceecb52fbeeb3203781489444c6b60e01b825226953988e29661a54c03a",
+      "locus": "Lyon 1866, p. 212, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA213",
+      "sha256": "b25bade3a19a4a4468684b0f75e03926657ed80576898cefa6cbed9ac4f1d6e9",
+      "locus": "Lyon 1866, p. 213, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA214",
+      "sha256": "c32fccbd5fdb073b298786f96c324c51df806b7b1f3086cf8d45b7f1e06351c3",
+      "locus": "Lyon 1866, p. 214, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA247",
+      "sha256": "a9e1b7237a24f226ca4a3734ca13ad46dba74b7d72c2c73c850a4cd5e26bfd25",
+      "locus": "Lyon 1866, p. 247, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA248",
+      "sha256": "568d6d6948078270139586f40279b71a0bf2767e56db246767dad5b986669b0c",
+      "locus": "Lyon 1866, p. 248, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA255",
+      "sha256": "b44420f0fb698c9761033b7b3e270832d8ae74a26a425f24d32a6946b5f6af24",
+      "locus": "Lyon 1866, p. 255, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA256",
+      "sha256": "0f7b3c1541362c5bd4a110b44773733c55ae200027aea00c44895499839fc908",
+      "locus": "Lyon 1866, p. 256, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA257",
+      "sha256": "72d70103389663943b18af77a26cc3a15ef9435924db2f9ba554c4ec9843a70f",
+      "locus": "Lyon 1866, p. 257, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA258",
+      "sha256": "65aa5b753c6c00a9e081610c426095a7e12f0a72cc2f890b21ad896fdfb115f7",
+      "locus": "Lyon 1866, p. 258, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA259",
+      "sha256": "a11a6b30703c841134b6f38bcc3f24e22413920432058359cec48cdff42917ce",
+      "locus": "Lyon 1866, p. 259, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA260",
+      "sha256": "9374415bb4b0f3caca52f3c981b602f802dfca90eefb8b1b5c6ee0c51b56372f",
+      "locus": "Lyon 1866, p. 260, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA261",
+      "sha256": "7a1bd88774d2af007dff69ed16820d152b78a1fdfdc7dc776479d4151cd1ded3",
+      "locus": "Lyon 1866, p. 261, Ordinary or Canon."
+    },
+    {
+      "url": "https://collegialesaintjust.fr/la-liturgie-lyonnaise/",
+      "sha256": "d7ecbb793f1cd963639b195eb5825ea2086770c58f01140b9fc83c28bd53d2ac",
+      "locus": "Saint-Just, La liturgie lyonnaise, historical essay dated 2017."
+    },
+    {
+      "url": "https://bp16.bnf.fr/ark%3A/12148/cb41880637n/",
+      "sha256": "1a2eb2fb8504745add45be8ea421a8e789770ea8fd2b60314dbdd5775ec54181",
+      "locus": "BnF, BP16_107624, address, date, bibliography and holding copies."
+    },
+    {
+      "url": "https://www.bps-trier.de/download/Inkunabeln_der_Trierer_Dombibliothek.pdf",
+      "sha256": "da2c13df54b595dcf317b4a2f6525e276e334dbe0a98d78237ffe6ceb8d252a4",
+      "locus": "Embach, nos. 109 and 110, printed pp. 136–138, PDF pp. 133–135. Distinguish the ownership marks in no. 108."
+    },
+    {
+      "url": "https://www.mgh-bibliothek.de/dokumente/b/b007682%2B0002.pdf",
+      "sha256": "63c218054fd0578b027f6637e8f6d722846072f255c2b4a6a6679fec419504a4",
+      "locus": "Discussion of Trithemius and the chapter commission for the Liber de triplici regione claustralium, printed p. 31."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00309/full/1080,/0/default.jpg",
+      "sha256": "c1eca8b7fe418674bf3faba0677fd30e4347ab9857dd294bc67f118540414b78",
+      "locus": "BSB bsb00030079, image 309, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00310/full/1080,/0/default.jpg",
+      "sha256": "0d4461ab5df6bbc2de2fa9602803d36d3772d2c4bd76c62ffef7a7a1433e5fa2",
+      "locus": "BSB bsb00030079, image 310, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00331/full/1080,/0/default.jpg",
+      "sha256": "44eb0e1386f3ec6452b14325ab68370efc1db3aa5c83917974832a95b467aa56",
+      "locus": "BSB bsb00030079, image 331, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00332/full/1080,/0/default.jpg",
+      "sha256": "ddec4f1029e4a5b4a3fccade17c9396ff455545b6b2a62b9ce6689df418f20d2",
+      "locus": "BSB bsb00030079, image 332, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00333/full/1080,/0/default.jpg",
+      "sha256": "6158125eae512baba92cbf1e345518ba94fd47556af64eee75ae5f4a69d8376d",
+      "locus": "BSB bsb00030079, image 333, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00334/full/1080,/0/default.jpg",
+      "sha256": "8dc0bc0e65129753bf2fe457751c3e9ee7a53611eddf7de41775154fa108d8b7",
+      "locus": "BSB bsb00030079, image 334, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00335/full/1080,/0/default.jpg",
+      "sha256": "826b4d91b174dd49145f7521a7e8d454703fc2c00c96f5d30334f92a9e29a5b7",
+      "locus": "BSB bsb00030079, image 335, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00336/full/1080,/0/default.jpg",
+      "sha256": "7e89b30cf01c2d2c737ca87acf16e5defb4a2a6c0bafb6caf2c648cf818d1263",
+      "locus": "BSB bsb00030079, image 336, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00337/full/1080,/0/default.jpg",
+      "sha256": "bbd17c5803c0600622632caa1492f0b19893e0efb0579f8024922b4adf12c939",
+      "locus": "BSB bsb00030079, image 337, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00338/full/1080,/0/default.jpg",
+      "sha256": "07ee5fa77a40f5728955f9780a7903f6c84fcd22efb182694cd316384e789f47",
+      "locus": "BSB bsb00030079, image 338, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00339/full/1080,/0/default.jpg",
+      "sha256": "ce9d49ccf1088e82255e2a46f42b286a8e88459d4fd5f53d5565e1310f5c4660",
+      "locus": "BSB bsb00030079, image 339, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030079_00340/full/1080,/0/default.jpg",
+      "sha256": "e3272b61de3fd2e4ef4bb9eacdfa343278194db15375cc390e468db03170dc99",
+      "locus": "BSB bsb00030079, image 340, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00295/full/1080,/0/default.jpg",
+      "sha256": "9dca488093c99b2a25de3773d922a430784802fc3bd3bf52c4e19f605f14fa71",
+      "locus": "BSB bsb10197473, image 295, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00319/full/1080,/0/default.jpg",
+      "sha256": "08a182dafcbaed7004b4189b489258c0b650165ad788621e750633eaf6327bca",
+      "locus": "BSB bsb10197473, image 319, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00320/full/1080,/0/default.jpg",
+      "sha256": "b14128046ba6be7137cc81ec1e8fe85f1096421e26ff3cc0e8351d127ae9b906",
+      "locus": "BSB bsb10197473, image 320, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00321/full/1080,/0/default.jpg",
+      "sha256": "99a38d92b8efc4bc6a6fa62e7be4927a92b4ee07a6a6162bbfb323df5254314e",
+      "locus": "BSB bsb10197473, image 321, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00322/full/1080,/0/default.jpg",
+      "sha256": "00cb165bdb38f57bee12a7b75426b386d4bf7b68ff160cd9f19f783f0c8491f6",
+      "locus": "BSB bsb10197473, image 322, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00323/full/1080,/0/default.jpg",
+      "sha256": "2b90351886d07d80bc70706e991d6e97f8900a6d571b4dd037607b6b607e7081",
+      "locus": "BSB bsb10197473, image 323, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00324/full/1080,/0/default.jpg",
+      "sha256": "aac0f7804c893c0d5e8043ebc28dd857bf7d225125dcd988cb28f44827a81960",
+      "locus": "BSB bsb10197473, image 324, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00325/full/1080,/0/default.jpg",
+      "sha256": "82c6d1ea936088cb0b74ea182f1c566fcfb705527e10e9c4a78ea68fa5247be6",
+      "locus": "BSB bsb10197473, image 325, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00326/full/1080,/0/default.jpg",
+      "sha256": "74306142ac371430af9228194fdb8a4995f6889d541bd166a70586108fa26261",
+      "locus": "BSB bsb10197473, image 326, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10197473_00327/full/1080,/0/default.jpg",
+      "sha256": "82f0e4746e3b8e025c41b8a3d5685b5af95a30e466eec925b7c9cc4a3802d617",
+      "locus": "BSB bsb10197473, image 327, Offering or Canon through the commingling."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030076_00264/full/1080,/0/default.jpg",
+      "sha256": "5864ead9380d3248535438cc435e39356c8381ad670145e9ca48f8a3145bf17f",
+      "locus": "BSB bsb00030076, image 264, Offerings through the prayer for the priest."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00544/full/1080,/0/default.jpg",
+      "sha256": "75021989012f8c5ccb711f3cb914b642ddf0bac3efd2bd19f0ada540b64ab74a",
+      "locus": "BSB bsb10869683, image 544, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00545/full/1080,/0/default.jpg",
+      "sha256": "7e9116e76ffbcdce8d4681eea0d536a1d8e9639650bd5bf4531163009de1815b",
+      "locus": "BSB bsb10869683, image 545, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00546/full/1080,/0/default.jpg",
+      "sha256": "325a7a976329db3566498f536119888a2ff244260ebe48408fb2baadcd72eb3e",
+      "locus": "BSB bsb10869683, image 546, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00547/full/1080,/0/default.jpg",
+      "sha256": "7d80e59230acde146b41282122b5bbe8d4ddc052543d2111a062829101f9d5a8",
+      "locus": "BSB bsb10869683, image 547, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00548/full/1080,/0/default.jpg",
+      "sha256": "787c0fb3176d00e4d4a48996f6b12386f32b722cb7da4c89d612b9b19c6074b6",
+      "locus": "BSB bsb10869683, image 548, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00549/full/1080,/0/default.jpg",
+      "sha256": "3675c03f90b9bf68245cf9452450f4119868b46abbf0a6392db04e84d269bd78",
+      "locus": "BSB bsb10869683, image 549, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869683_00550/full/1080,/0/default.jpg",
+      "sha256": "44fb2040013f36298185d7bec77cefd5d6c441df050442d2798b04190cedb61d",
+      "locus": "BSB bsb10869683, image 550, Missae pro defunctis, pp. lxxx–lxxxvi."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR5",
+      "sha256": "2cd4fc3182971bb36df01b245f75bf777a925cc96d1e235716cff0ef61d55249",
+      "locus": "Minim chants of 1756, Roman numeral p. 5."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR8",
+      "sha256": "8c2ece1076438f40d978f01fd40fe3cf898f85df97394dc83fb60e9e6c9e6539",
+      "locus": "Minim chants of 1756, Roman numeral p. 8."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR9",
+      "sha256": "a384be8e91f478593b0bdb332f396a5b91b8c4244f3133c719f74781605d48c9",
+      "locus": "Minim chants of 1756, Roman numeral p. 9."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR14",
+      "sha256": "905b413c464347abfaffe57b5e7ac0aca44531f2ac433d4f8b2b30380bfba655",
+      "locus": "Minim chants of 1756, Roman numeral p. 14."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR20",
+      "sha256": "beb968e57eee3c2bd8bb2bf3a32bff64572265bfcfb15f4bd03ad1b4febdc179",
+      "locus": "Minim chants of 1756, Roman numeral p. 20."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR26",
+      "sha256": "463b03142f53d1a5a27a0a71974d1ead7105b0031f6e603fed5ade074067c721",
+      "locus": "Minim chants of 1756, Roman numeral p. 26."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR30",
+      "sha256": "63998f512658a7b0a8bba1e35ae4b819175696bec4392261c368ec861a34846f",
+      "locus": "Minim chants of 1756, Roman numeral p. 30."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR34",
+      "sha256": "841b79101ee750cde5ea729b77d8657304a43bf882a2424b2c13948c6d73cb69",
+      "locus": "Minim chants of 1756, Roman numeral p. 34."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR41",
+      "sha256": "7a230bd25d1bc5511ed259749f7dbaba10599c6b714973969c32de152d2bdd3f",
+      "locus": "Minim chants of 1756, Roman numeral p. 41."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR48",
+      "sha256": "c0fcead5ff0c794cc02d0139285a7afef09ee9e399606a84f37bb993899c875a",
+      "locus": "Minim chants of 1756, Roman numeral p. 48."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR49",
+      "sha256": "ea0eac39502708a80e96d39c3d37f9ba3ab74bac8bc87f3a5156d3cbd2e99b82",
+      "locus": "Minim chants of 1756, Roman numeral p. 49."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR53",
+      "sha256": "9a4852652e0ac48104d42073ba33d1a9ad016f9c2630094d827c355f44fb9d85",
+      "locus": "Minim chants of 1756, Roman numeral p. 53."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR58",
+      "sha256": "f76709cdf4bb209a2c66c34f9fcdc317d9f2584702f5e6b57b16991e75cee7cf",
+      "locus": "Minim chants of 1756, Roman numeral p. 58."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR61",
+      "sha256": "b46c7362230dfc36c4b55214c845fb07c024b317a62de1f71025d9ff1b41d191",
+      "locus": "Minim chants of 1756, Roman numeral p. 61."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR62",
+      "sha256": "4ca909fb8e786220060bb9e8300ed0d7d156ed813bb827c0e6e744808dec7dd8",
+      "locus": "Minim chants of 1756, Roman numeral p. 62."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR63",
+      "sha256": "d6995c29d6d254319488ef898566256e021138a79d47901c3f0a99c9fcb7f9fb",
+      "locus": "Minim chants of 1756, Roman numeral p. 63."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR64",
+      "sha256": "118de4363a3a5f8681ee3cdaf4a858a1154d7d4b590d628156fa5486ecb4960a",
+      "locus": "Minim chants of 1756, Roman numeral p. 64."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PR65",
+      "sha256": "ebee64f4abbac9512e6ed6f4d0a98058b383cb57fb74927d22bae985650f9c62",
+      "locus": "Minim chants of 1756, Roman numeral p. 65."
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PA2",
+      "sha256": "2fb7503cbab18e72712da98c78a925961fbc3fa90edde0d862b2beb24e1d35cb",
+      "locus": "Minim settings, starred p. 2"
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PA12",
+      "sha256": "934ad4a188455a4d493a249c94c05b75321585de217b82c2845e1762eee14b52",
+      "locus": "Minim settings, starred p. 12"
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PA28",
+      "sha256": "c9e0084da17b49b8ed2452cab12c2c6973495c1a143c01738396988616c7ad04",
+      "locus": "Minim settings, starred p. 28"
+    },
+    {
+      "url": "https://books.google.com/books?id=mCzcRyDjD6kC&pg=PA36",
+      "sha256": "f344a9b309f11934ff7000a660656d0cdd381e537b63cbf56f2a7277383c55d9",
+      "locus": "Minim settings, starred p. 36"
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Pal.lat.500/manifest.json",
+      "sha256": "3a7a350ae54551ece40748a77204ef0e09068bbad0112b8f01a114b5cdab97fe",
+      "locus": "Pal. lat. 500, canvas numbers and foliation, including a duplicated f. 91v reference."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0175_fa_0085r.jp2/full/1280,/0/default.jpg",
+      "sha256": "73ca7be21ee7874ca11d8d6bbb056514f436008c10d7300126059d11431948bd",
+      "locus": "Pal. lat. 500, f. 85r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0176_fa_0085v.jp2/full/1280,/0/default.jpg",
+      "sha256": "a691faae680fe9c3ad13e4e1d5ab60b01f3de5797788848bd1a650eccb6907cd",
+      "locus": "Pal. lat. 500, f. 85v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0177_fa_0086r.jp2/full/1280,/0/default.jpg",
+      "sha256": "a9439c2b11b677db3f815616369bca92d07515a881d99b32f20d4fd823a51bc0",
+      "locus": "Pal. lat. 500, f. 86r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0178_fa_0086v.jp2/full/1280,/0/default.jpg",
+      "sha256": "2179eef074dd678621ea53f6db057f641e31635bb64a04f10a3be94ee8cba00a",
+      "locus": "Pal. lat. 500, f. 86v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0179_fa_0087r.jp2/full/1280,/0/default.jpg",
+      "sha256": "145bf3f16351b200f879a8425f429bceac5e6cf292fc0e4f15d9e5be88630124",
+      "locus": "Pal. lat. 500, f. 87r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0180_fa_0087v.jp2/full/1280,/0/default.jpg",
+      "sha256": "08a5436dfd62fcdc4367b75ca3f6ba25a7681f5a0ae4c61be12f78a362173c64",
+      "locus": "Pal. lat. 500, f. 87v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0181_fa_0088r.jp2/full/1280,/0/default.jpg",
+      "sha256": "76dd644ae1eb15b4fa25c548f25298b83133da0ccbcee78cbf033df4a93a9d7e",
+      "locus": "Pal. lat. 500, f. 88r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0182_fa_0088v.jp2/full/1280,/0/default.jpg",
+      "sha256": "e5e4359395555881a8b846acecaad4145207bf53a95064ad94200a0656af5c3d",
+      "locus": "Pal. lat. 500, f. 88v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0199_fa_0096v.jp2/full/1280,/0/default.jpg",
+      "sha256": "01f3f73becf3f472b45de39b8f45982f49cb7fa3836d9399864a03d09f2068dc",
+      "locus": "Pal. lat. 500, f. 96v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0200_fa_0097r.jp2/full/1280,/0/default.jpg",
+      "sha256": "914e5c7cee860dfc44c404b03a9975730da2864c4a809758dca8e786e47f2532",
+      "locus": "Pal. lat. 500, f. 97r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0201_fa_0097v.jp2/full/1280,/0/default.jpg",
+      "sha256": "3ce8a5a4c9add12f37ae8dd04bb9cc8164526e27aa77e6535ecade8f6e7692b0",
+      "locus": "Pal. lat. 500, f. 97v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0202_fa_0098r.jp2/full/1280,/0/default.jpg",
+      "sha256": "5633e5bc570e88f65bca73214e7b561db20838d88b48e0cfae5134f25e9a96e3",
+      "locus": "Pal. lat. 500, f. 98r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0203_fa_0098v.jp2/full/1280,/0/default.jpg",
+      "sha256": "295b5f3f25c13a79a789df9fc4123ca92bb886fbc3fc42af340938fdcbdac136",
+      "locus": "Pal. lat. 500, f. 98v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0204_fa_0099r.jp2/full/1280,/0/default.jpg",
+      "sha256": "bb3a1515afdb11adb88bb194bd7aeb0f970dde09484a21d08f25f9faf064b021",
+      "locus": "Pal. lat. 500, f. 99r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0374_fa_0184r.jp2/full/1280,/0/default.jpg",
+      "sha256": "a8b36254fca712cb55f2bd4ebe1410c451c410c856aaaae8a253ba7870073976",
+      "locus": "Pal. lat. 500, f. 184r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0375_fa_0184v.jp2/full/1280,/0/default.jpg",
+      "sha256": "bd2cc6337d6f0e27a94e7086ea12fa7e906839c01eadfd127387528e826dfa53",
+      "locus": "Pal. lat. 500, f. 184v, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.500/Pal.lat.500_0376_fa_0185r.jp2/full/1280,/0/default.jpg",
+      "sha256": "8e36da71f5ef1ae9bb9049f57c51cb0030e6da4005d89443d36603138944cb80",
+      "locus": "Pal. lat. 500, f. 185r, selected prayers, directions and boundaries."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032995_00254/full/1080,/0/default.jpg",
+      "sha256": "23dd6daabb7d5c277456f50416c05b74e7b6bebff33128270fa938553876476a",
+      "locus": "BSB bsb00032995, image 254, 1491 Augustinian missal, printed Canon and Communion directions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032995_00257/full/1080,/0/default.jpg",
+      "sha256": "5484c2acbe01efd490cba56a2a008f1f2cd137ae3f7a9a1c928134ea7c72f6a7",
+      "locus": "BSB bsb00032995, image 257, 1491 Augustinian missal, printed Canon and Communion directions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032995_00258/full/1080,/0/default.jpg",
+      "sha256": "b6ccdba3c57b5e6ef2354c56ff52bb5c174c9343a41651ed15ecacc54938624b",
+      "locus": "BSB bsb00032995, image 258, 1491 Augustinian missal, printed Canon and Communion directions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032995_00264/full/1080,/0/default.jpg",
+      "sha256": "4710b6529f28026b8db1e2a71fd67a4ecac0b230a59194eb6594e4f800626291",
+      "locus": "BSB bsb00032995, image 264, 1491 Augustinian missal, printed Canon and Communion directions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032995_00265/full/1080,/0/default.jpg",
+      "sha256": "27d3ce238ebe17eb4ccaaebe28eb2f0087497060ea8e4b7f6a3a5bb9fcb7da80",
+      "locus": "BSB bsb00032995, image 265, 1491 Augustinian missal, printed Canon and Communion directions."
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/augustinian/OSA_Proper_complete_1926.pdf",
+      "sha256": "f8bdd445de7520577552b97bd3f1ef1e38f8346c2f78597a240a7889d214fdb6",
+      "locus": "1926 OSA proper, pp. (6), (9) and (192), 16 December and 16 November, selected Mass prayers."
+    },
+    {
+      "url": "https://oadnet.org/wp-content/uploads/2021/04/Analecta-Ordinis-1965-vol-2.pdf",
+      "sha256": "512dc670f0e92ea12a2cd61b1fef60694c0182bdd90313b780ea26d3a578bbfb",
+      "locus": "Analecta OAD, 1965, vol. 2, pp. 19 and 28–29, PDF pp. 18 and 27–28. Distinguish the 1966 evening-prayer directive."
+    },
+    {
+      "url": "https://agustinosrecoletos.com/wp-content/uploads/2016/09/FICHERO9159.pdf",
+      "sha256": "0d1877c063b10952bd806939e666657d354ae8e5dc0b9ed6cff459fca1cbe7e9",
+      "locus": "Acta OAR XLIII n. 104, pp. 2–3 and 19–20 (PDF 4–5 and 21–22), Latin confirmation, Spanish confirmation and three priors general’s presentation."
+    },
+    {
+      "url": "https://digital.dombibliothek-koeln.de/i3f/v20/68310/manifest",
+      "sha256": "631d3346ebc8ef4e479246aafeccf8a4691938c236911e1d44ae9126b5de2859",
+      "locus": "Trier, manifest and canvas labels for Advent I and Easter."
+    },
+    {
+      "url": "https://digital.dombibliothek-koeln.de/download/webcache/1000/68340",
+      "sha256": "3ab2592de82eefa16fdc15837bdfa4705b6374fae0af70285dfc0d7199051b18",
+      "locus": "tr1498, canvas 39, Advent I or Easter Day."
+    },
+    {
+      "url": "https://digital.dombibliothek-koeln.de/download/webcache/1000/68341",
+      "sha256": "37b76eef4244397db5c3e371da53ffb276694416c40a426d92ce5786ba9c6e6b",
+      "locus": "tr1498, canvas 40, Advent I or Easter Day."
+    },
+    {
+      "url": "https://digital.dombibliothek-koeln.de/download/webcache/1000/68342",
+      "sha256": "2ba4ccc63b8ad59f2e08e9d8c5ffa7e5a6debf8d852bd76c5fac5999fe61939c",
+      "locus": "tr1498, canvas 41, Advent I or Easter Day."
+    },
+    {
+      "url": "https://digital.dombibliothek-koeln.de/download/webcache/1000/68602",
+      "sha256": "9fcc6d178a9adaa4a15c2b01021ef505fbaeeda3091c876e935286af5200e770",
+      "locus": "tr1498, canvas 301, Advent I or Easter Day."
+    },
+    {
+      "url": "https://digital.dombibliothek-koeln.de/download/webcache/1000/68603",
+      "sha256": "4b0ee7c0b92de17ff5ff82dc57e6c55bcd00014dfde8a49c268a90befaeb6caf",
+      "locus": "tr1498, canvas 302, Advent I or Easter Day."
+    },
+    {
+      "url": "https://www.dilibri.de/i3f/v20/300557/manifest",
+      "sha256": "564f3a250ce2db7ed6196f50fc577bb1dfd7dc53b8d54e584542d9a69371ab39",
+      "locus": "Trier, manifest and canvas labels for Advent I and Easter."
+    },
+    {
+      "url": "https://www.dilibri.de/download/webcache/1000/300641",
+      "sha256": "fdd52e1ad6073360ccb4fda080405cab3a2e92664b42f2282c11aadc34344bb5",
+      "locus": "tr1608, canvas 67, Advent I or Easter Day."
+    },
+    {
+      "url": "https://www.dilibri.de/download/webcache/1000/300642",
+      "sha256": "380b32bc2478d6907c819d0732de5544a6f6a0aee2238b27e70a61fcdc989317",
+      "locus": "tr1608, canvas 68, Advent I or Easter Day."
+    },
+    {
+      "url": "https://www.dilibri.de/download/webcache/1000/300643",
+      "sha256": "0165f89ee1c18f74c474b54f1d2dd45fcb9cca964df44e17d008eb6d3dd00846",
+      "locus": "tr1608, canvas 69, Advent I or Easter Day."
+    },
+    {
+      "url": "https://www.dilibri.de/download/webcache/1000/300644",
+      "sha256": "ce2656eaa5cf136c2e71da0010e60a43ac05e2ce850f82cc601248fcb43cafd5",
+      "locus": "tr1608, canvas 70, Advent I or Easter Day."
+    },
+    {
+      "url": "https://www.dilibri.de/download/webcache/1000/300985",
+      "sha256": "3c72746a2ae944afd508f48fe3c232ba0d78611e72ef64acd85d51f3533f3199",
+      "locus": "tr1608, canvas 335, Advent I or Easter Day."
+    },
+    {
+      "url": "https://www.dilibri.de/download/webcache/1000/300987",
+      "sha256": "e7c967ba4e3f94ccd6b1a2970df00247b6e86531a500fc2b2cccde28b9f2db1e",
+      "locus": "tr1608, canvas 336, Advent I or Easter Day."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/37/view",
+      "sha256": "ec6161e14714877851dab53abb28a8415251bd250aeae45a7df26612b94b71b7",
+      "locus": "Usuarium 37, Koblenz AB Rara 140, access link."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP5",
+      "sha256": "aab33e835d83a9bd21d26829c402da73bc8b06915a736f61fff9245d1760db21",
+      "locus": "Hospitaller missal, 1553, Google Books PP5, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP44",
+      "sha256": "d1042065003b8792d011f10858cbe77290a15554ab5253404b7f8575c9a9441a",
+      "locus": "Hospitaller missal, 1553, Google Books PP44, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP45",
+      "sha256": "57e096aff044c387f5f0bbfc46347007a17e73864cbbe8211176501fed3ad768",
+      "locus": "Hospitaller missal, 1553, Google Books PP45, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP334",
+      "sha256": "92aca0d34d12a7b011efe9ceae26bf0d5e637dbe40f2ceaa4ca5a1f8dc2e9a1e",
+      "locus": "Hospitaller missal, 1553, Google Books PP334, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP335",
+      "sha256": "fc2f458945d0e09db99e57fea0c6b0176d4863ee90bfc867fd1ca091fe50f9a6",
+      "locus": "Hospitaller missal, 1553, Google Books PP335, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP355",
+      "sha256": "b324f88dddcdb21b7db789b834e988c06d4377a15a1030bc25173018d66d0878",
+      "locus": "Hospitaller missal, 1553, Google Books PP355, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP356",
+      "sha256": "0134a93f7234f997e2447f222fc935f5f86bbe95f9c9df1c21a9945cfe63c5eb",
+      "locus": "Hospitaller missal, 1553, Google Books PP356, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP357",
+      "sha256": "cd8d80c8dc9c2c45f64d34b98046dd313330393d35c1a80189f447667a8807e3",
+      "locus": "Hospitaller missal, 1553, Google Books PP357, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP358",
+      "sha256": "0f2fbd4f16cf9cc7489b11f930456e9fe6c269870d5263471fc95b8da7f8e417",
+      "locus": "Hospitaller missal, 1553, Google Books PP358, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP361",
+      "sha256": "dc4e9b9c66895b854aa1992838b8e68e6664e06484c4efcca6adf508f8d93387",
+      "locus": "Hospitaller missal, 1553, Google Books PP361, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP362",
+      "sha256": "ac2c13cfc8787f52f5eb805e192c2d949576ef6734817462b49d957574ce19f8",
+      "locus": "Hospitaller missal, 1553, Google Books PP362, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP363",
+      "sha256": "6310bb994a2cba064111cb6deaea72b722e58105284bc8cfe7982795500c9708",
+      "locus": "Hospitaller missal, 1553, Google Books PP363, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://books.google.com/books?id=VoKaTSVGB80C&pg=PP364",
+      "sha256": "4a48dbe7dd93ea660f86796051c5e7844632b0ba35ba3a41ec4398f384d1e300",
+      "locus": "Hospitaller missal, 1553, Google Books PP364, printed title, directions, Ordinary or Canon."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/9950/view",
+      "sha256": "4fa75ac73d55610fe30951d88e221d577a9c74e36a485df03fefb18cebd23fc8",
+      "locus": "Usuarium 9950, BM Lyon 29597, title, Ordinary, Canon and scan link."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-18-%281982%29/Notitiae-186-1982.pdf",
+      "sha256": "9447707bf1f78d0724ad97bc2f6872d3fba265e5f96274a8db015132f958a950",
+      "locus": "Printed p. 25 (PDF 30), section II, Ordo Praemonstratensis."
+    },
+    {
+      "url": "https://pims.ca/wp-content/uploads/2021/02/MS79-165.pdf",
+      "sha256": "664a8ffa671003d4597e53e6a890a8003d94a516db23bb89850d825da0e4583f",
+      "locus": "Mediaeval Studies 79, pp. 170 n. 19, 189–190, 196, 198–202, descriptions explicitly naming Merseburg."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/30/view",
+      "sha256": "6c7dc05048ff5f8468ab16725cb685ddcd2f7221a54299c8a3dc76dbba1c8827",
+      "locus": "Usuarium 30, title, imprint, holding library and URN."
+    },
+    {
+      "url": "https://nbn-resolving.de/urn:nbn:de:gbv:3:1-497681",
+      "sha256": "63220e86f1e4748fafdf2784271e714c0b18e82ca9a41711493cfea92ddeae8e",
+      "locus": "DNB resolver for urn:nbn:de:gbv:3:1-497681."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.479/Pal.lat.479_0143_fa_0068r.jp2/full/1300,/0/default.jpg",
+      "sha256": "be0cd5ab73b219299481c230af2120611a179fd52ffbc18098dea2f60ce9d1e7",
+      "locus": "Pal. lat. 479, canvas 143, precautions during the Canon and heading of the following chapter."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.479/Pal.lat.479_0144_fa_0068v.jp2/full/1300,/0/default.jpg",
+      "sha256": "388c5c2cc1a15b551f516912d215037c34a997bbead0c686a8d6aa93f8affe4a",
+      "locus": "Pal. lat. 479, canvas 144, precautions during the Canon and heading of the following chapter."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.479/Pal.lat.479_0151_fa_0072r.jp2/full/1300,/0/default.jpg",
+      "sha256": "f926de9ee20b35bef492a1d8fe62674278138e644bb8c33d82e53d38ca99fc4f",
+      "locus": "Pal. lat. 479, canvas 151, precautions during the Canon and heading of the following chapter."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Pal.lat.479/manifest.json",
+      "sha256": "6fd8bb19df563175e936e1d8356aaec7d5944d25b9cedb3304470e4451ed1b7a",
+      "locus": "Pal. lat. 479, canvas to folio mapping."
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_479.html",
+      "sha256": "91b9fdb57db2de0e4747a4a4e62077828bfe15da626c0e104763667cf84963ff",
+      "locus": "Heidelberg entry, fascicle distinctions and contents 68r–72r."
+    },
+    {
+      "url": "https://www.textmanuscripts.com/medieval/illustrated-ordinarius-divini-officii-60978",
+      "sha256": "af3e4ced2c4980ce8c14991f186e853cbb7f4c3fea36803ddbbd93d4cffb8661",
+      "locus": "TM 735, description of Deventer printing and Eberhardsklausen additions."
+    },
+    {
+      "url": "https://heyjoe.fbk.eu/index.php/afp/article/download/12066/12067",
+      "sha256": "be7946dad4a7a0dbe966f6d4b26a223ef0c50a6ff00d39377eba4397bc4e2ae0",
+      "locus": "Printed pp. 93, 99–101 (PDF 15, 21–23), Paris Latin 8884."
+    },
+    {
+      "url": "https://www.musmed.fr/CMN/statofm1.htm",
+      "sha256": "f3cf8bc871bf312a9d0899b093358601becf1f12c99c0047b7de739f3b4f8d7d",
+      "locus": "Paris 1292 §2 and Lyon 1299 §2, reproducing Van Dijk I, pp. 447, 449."
+    },
+    {
+      "url": "https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/en/consulta/registro.do?control=BDCM20211876331",
+      "sha256": "b0d7f2c54f5f40469aad3bd71d17f939e85a91590d51263d187b36dbdeea6c19",
+      "locus": "Title, publication, extent, signatures, location and shelfmark."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/8574/view",
+      "sha256": "9c776f8bf163baa2594090500f735cded02dab1fc0dc0760ef905b6e22cab575",
+      "locus": "Usuarium 8574, incomplete 1560 copy and later booklet."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/8573/view",
+      "sha256": "fabbab98c32f1e8b1a8c5fbc2e135113b4fc47531f4a11e169565f41b48a74e5",
+      "locus": "Usuarium 8573, publication and contract remarks."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Pal.lat.505/manifest.json",
+      "sha256": "44fbbedd6c5f5856810b61f03fcea8ef9e10b9e34a0f58bc090e7711c0120384",
+      "locus": "Pal. lat. 505, manuscript foliation and canvas identifiers."
+    },
+    {
+      "url": "https://digi.ub.uni-heidelberg.de/de/bpd/beschreibungen/bav_pal_lat_505.html",
+      "sha256": "ba0083d3716a8d7303861ffb8276d491b5ffcec66a3f1654f7125955e12ef38e",
+      "locus": "Heidelberg, description, Canon and additions."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0327_fa_0161r.jp2/full/1110,/0/default.jpg",
+      "sha256": "4992b04937ac399ee67ef0b67e3e1ff536981d894b5438f9fef51a2485aacbc2",
+      "locus": "Pal. lat. 505, canvas 327, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0328_fa_0161v.jp2/full/1110,/0/default.jpg",
+      "sha256": "620223b953e6b98423ee36bb6d70504b513405343530fe113b45e60e26307f2b",
+      "locus": "Pal. lat. 505, canvas 328, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0329_fa_0162r.jp2/full/1110,/0/default.jpg",
+      "sha256": "1c66ea1055219bef9a74823d65d005194eccdc494cef10e52ee1879e59092bba",
+      "locus": "Pal. lat. 505, canvas 329, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0330_fa_0162v.jp2/full/1110,/0/default.jpg",
+      "sha256": "848ceba83a3950ceaa14dece85a8166d11cfb441246cff0837d793f334828d42",
+      "locus": "Pal. lat. 505, canvas 330, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0331_fa_0163r.jp2/full/1110,/0/default.jpg",
+      "sha256": "44cea300b0a1e4b254088e7b57c08ae2c7c21209a9f08eb968ec5a6969e6aaf6",
+      "locus": "Pal. lat. 505, canvas 331, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0332_fa_0163v.jp2/full/1110,/0/default.jpg",
+      "sha256": "a2894a01f631414954027520ad54d28612451ab0ddd0e1d20a4b574dd9ddb6f4",
+      "locus": "Pal. lat. 505, canvas 332, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0333_fa_0164r.jp2/full/1110,/0/default.jpg",
+      "sha256": "ef7f18f94b57976e1914f71772bf97e6d1afb259975bdd6daebdce0c6431e30e",
+      "locus": "Pal. lat. 505, canvas 333, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0334_fa_0164v.jp2/full/1110,/0/default.jpg",
+      "sha256": "c952e4e81796de0b55659179a9ec415b056254a351ded2a130026631817f9962",
+      "locus": "Pal. lat. 505, canvas 334, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0335_fa_0165r.jp2/full/1110,/0/default.jpg",
+      "sha256": "93b6cf6b6407c42afa27e5bf0fafa96f277b7d5fe06489ae26af37b2e34f6bc8",
+      "locus": "Pal. lat. 505, canvas 335, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0336_fa_0165v.jp2/full/1110,/0/default.jpg",
+      "sha256": "c556254c0ce5ff07bf1905fffc361da72c2ca4d3e9ba4eda3098144a69fb05f3",
+      "locus": "Pal. lat. 505, canvas 336, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.505/Pal.lat.505_0648_fa_0321v.jp2/full/1110,/0/default.jpg",
+      "sha256": "854112ac89ec742a359902ea3d137d089ff7f9d10b1cbee284a08c82cb5b4036",
+      "locus": "Pal. lat. 505, canvas 648, Canon through Placeat or addition on f. 321v."
+    },
+    {
+      "url": "https://bp16.bnf.fr/ark%3A/12148/cb41879076v/",
+      "sha256": "2509828821b88dcea10363faf803cf34bfecee34f84eb758bac4cf17c28e168a",
+      "locus": "Imprint, printing contract reference and three copies."
+    },
+    {
+      "url": "https://musicahispanica.eu/source/20262",
+      "sha256": "04e17de0edfc1f1cf1ec9e363d1000b49f6897914fe8194eb3ca989f1e7fc654",
+      "locus": "Madrid Mss/931, contents, dates and links."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/448/view",
+      "sha256": "dc1c9840daea2cfcb92fb1ad8aa6738d43c0c4370905de0ada05f47187e23cfd",
+      "locus": "Scotus 1482, Florence Magl. A.7.10, Ordinary and Canon locator."
+    },
+    {
+      "url": "https://www.christies.com/lot/lot-2031552",
+      "sha256": "c37e40876c0cb22f55407ce9af3fa560d4d8878a1699d36c12b9a4e361bea1f1",
+      "locus": "Christie’s, provenance of the 1482 Scotus copy from Frankfurt."
+    },
+    {
+      "url": "https://fragmentarium.ms/overview/F-4ncw",
+      "sha256": "e0e8f1376bd7f2ba39b4af0b9a75380d354b90bd4e35a604d50fef6f88a524e7",
+      "locus": "Fragmentarium F-4ncw, Odense, Herlufsholm 147.1, covers. The host book dates to 1583."
+    },
+    {
+      "url": "https://pure.coventry.ac.uk/ws/portalfiles/portal/41274266/Stephenson2011.pdf",
+      "sha256": "4d9ba2457b627b42f7f50edc91160413a096b8251c249377bc820a7d51319448",
+      "locus": "Stephenson (2011), printed p. 15, notes 46–47 (PDF 17) and discussion on PDF p. 55."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/472/view",
+      "sha256": "d0b1bd9a22b483ca8e1fb7d6892e2d3b871d137a56d30f11e72de33df09dba62",
+      "locus": "Usuarium 472, Budapest RMK III 0196, Mass, Canon and colophon indices."
+    },
+    {
+      "url": "https://deutscher-orden.com/liturgie/",
+      "sha256": "1931428e9cb7da0f8db5172cf9d234a5a8ed90a84b94bc8f45702c4254509f14",
+      "locus": "Deutscher Orden, Entwicklung der Liturgie, passage on Maastricht 1624, 1770 and subsequent proper."
+    },
+    {
+      "url": "https://kreuzgang.org/pdf/ordo-missae-coloniensis.pdf",
+      "sha256": "bf7c3b98a9c538c9a20975f2a643758c267aa710e0c778dfae089487e3bee350",
+      "locus": "Title, 2001 Bonn edition of the Ordo et Canon based on 1525 and other books."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00220/full/1080,/0/default.jpg",
+      "sha256": "d88b54d20a86a2516f9eb3ab69dec77a478b4e02e2bf6e49cffe70baab3bf015",
+      "locus": "BSB bsb00044164, image 220, Cistercian 1487, prefatory and Canon material including the transition to Te igitur."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00221/full/1080,/0/default.jpg",
+      "sha256": "17bf2bd45de874bea53ec240ee2b1395edbe6afb5ca15cd2a6eafcc127fcad22",
+      "locus": "BSB bsb00044164, image 221, Cistercian 1487, prefatory and Canon material including the transition to Te igitur."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00222/full/1080,/0/default.jpg",
+      "sha256": "1ff5713e083a177daee4c46baa5f31ff84cb82d314f029f0aeaa27e08675635d",
+      "locus": "BSB bsb00044164, image 222, Cistercian 1487, prefatory and Canon material including the transition to Te igitur."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00223/full/1080,/0/default.jpg",
+      "sha256": "2f1852ab4a32a3ead236a54597105acc33891ab57a27eeb36bd118edee6595a7",
+      "locus": "BSB bsb00044164, image 223, Cistercian 1487, prefatory and Canon material including the transition to Te igitur."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00224/full/1080,/0/default.jpg",
+      "sha256": "5a9eb471e7138e795564bedc2633f84093e73bf1173880271edbf05e9020dcba",
+      "locus": "BSB bsb00044164, image 224, Cistercian 1487, prefatory and Canon material including the transition to Te igitur."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657.djvu",
+      "sha256": "08cff0130a6891a46a4c9a247be3f5392424da24d5f76548c43c5b5627db779f",
+      "locus": "FIDES 3755, 813-byte indirect DjVu index. No new page images established from this file."
+    },
+    {
+      "url": "https://www.mariawalder-messbuch.de/mwmwb/",
+      "sha256": "2bcb438e6790dcebb255a8a2d1cdfb3e6bb2390d5212473fd722d5fce07500d7",
+      "locus": "Mariawalder Meßbuch, June 2014, opening on Westmalle 1951 and explanation of the online edition."
+    },
+    {
+      "url": "https://www.mariawalder-messbuch.de/mwmwb/direktorium/index.html",
+      "sha256": "5ce06a4326d6e767feee58ef11a7ecf081b040bcea213cbd1fdf215dc58e8fe6",
+      "locus": "Mariawald Direktorium, statement on Masses from 15 September 2018."
+    },
+    {
+      "url": "https://www.mariawalder-messbuch.de/mwmwb/direktorium/OrdoSept2018.html",
+      "sha256": "4aa22988b4ac16f47f6d22a626ef23e871e7e6df5e9626defb6d24165b6d3683",
+      "locus": "September 2018 local calendar, 14 and 15 September."
+    },
+    {
+      "url": "https://www.mariawalder-messbuch.de/impress.html",
+      "sha256": "12d83faf8987fcbf0efc3d127ead6da68836a31a1178a7734467f475d70a2d46",
+      "locus": "Impressum, identification of digital presentation."
+    },
+    {
+      "url": "https://www.ocso.org/uploads/resources/liturgy/ordo/Praenotanda-LA.pdf",
+      "sha256": "bfede3555513c6113eb8c0d1d719cd58088e92114b7b51911acfa20172d01cc6",
+      "locus": "OCSO Praenotanda, PDF p. 8, Roman reply of June 1971."
+    },
+    {
+      "url": "https://www.ocso.org/resources/liturgy/",
+      "sha256": "3a211c87d9bd9f0b03c7f763d1f5f5a6d761e68a26ffa6d9dd3e0fdb04524d61",
+      "locus": "OCSO Resources, Liturgy, Missal and Lectionary descriptions."
+    },
+    {
+      "url": "https://www.musmed.fr/AdMMAe/Huglo_Tonaires_06.pdf",
+      "sha256": "e395d851afc81ce1da2a4f81bc47d0d64a4cb1f76461c302903feb9ffeee932a",
+      "locus": "Huglo, Les Tonaires, pp. 352–355, Parkminster and Grenoble."
+    },
+    {
+      "url": "https://cartusialover.wordpress.com/wp-content/uploads/2023/04/missale-cartusiense-2021-1.pdf",
+      "sha256": "ade6d1c2940dd9a693f5b7f6022ae38742ddf4589b1ee6b4b2b56291cd7fe56a",
+      "locus": "2021 missal, PDF title and preliminary section through moveable feasts p. 35. Searched machine text for 1981."
+    },
+    {
+      "url": "https://eprints.whiterose.ac.uk/147040/3/2%20Jamroziak%20Cistercian%20Customaries.pdf",
+      "sha256": "8e0b459b0a952a4b80e85865ee4f4cce2b218959f4b77f4b6a90bd6ca9636da9",
+      "locus": "Emilia Jamroziak, The Cistercian Customaries, PDF p. 10, discussion of Waddell’s reconstruction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/3525/view",
+      "sha256": "2270d2f73c70ee8596a730e8762a6abad49b4d71dd2708e0a2c24504610c5d92",
+      "locus": "Usuarium 3525, Liber ordinarius ordinis Praemonstratensis, Munich Clm 28323."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/458/view",
+      "sha256": "96e8e299254b4c077ea854caf6eeafea33219d891b5a21a15b1e55a197c9dd36",
+      "locus": "Usuarium 458, date, printer and Munich shelfmark."
+    },
+    {
+      "url": "https://books.google.com/books/about/Ordinaire_de_l_ordre_de_Notre_Dame_du_Mo.html?id=7d1e0gEACAAJ",
+      "sha256": "7dffb395a5fd31f69dbd031399a3272d28ece683cefff4a3c41e11cf5a09ec94",
+      "locus": "Sibertus de Beka, Ordinaire, Picard 1910, bibliographic entry, no available e-book."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032995_00218/full/1080,/0/default.jpg",
+      "sha256": "b0d8f8cb7744cbf6ba055b4e7c6f950e4a8f9fdd73752b6a14001929fd3d3335",
+      "locus": "BSB bsb00032995, image 218, Added offering directions in the Munich copy, comparison target."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00309/full/1080,/0/default.jpg",
+      "sha256": "e845e6cc830a4f74d50409d11d6987bb60b91e3e7cd38b2e1cec4ffbd24c63db",
+      "locus": "BSB bsb00032846, image 309, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00310/full/1080,/0/default.jpg",
+      "sha256": "2b5688e943044b5c54119909fb41bb13d570437bc74e11f62e3b41b7e5e81af8",
+      "locus": "BSB bsb00032846, image 310, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00311/full/1080,/0/default.jpg",
+      "sha256": "39135cd4e129d423f6b98a8028e39ce18a6622b235e9ab79ea2df50d5fc9e771",
+      "locus": "BSB bsb00032846, image 311, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00312/full/1080,/0/default.jpg",
+      "sha256": "3051212e4cce5651fd06bc2d221dde56635173008a25b97dcced10360df05837",
+      "locus": "BSB bsb00032846, image 312, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00313/full/1080,/0/default.jpg",
+      "sha256": "c2503f45ee445b7e796f72c14a968bea65300e542fcd25a465b3f9cc25491b72",
+      "locus": "BSB bsb00032846, image 313, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00314/full/1080,/0/default.jpg",
+      "sha256": "1cc552383a97731575e8efec47b984b3bb4b384ee4b15e0b51a646832e31eab3",
+      "locus": "BSB bsb00032846, image 314, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00315/full/1080,/0/default.jpg",
+      "sha256": "d9b6a2408ae7596101706dd3db5dc45dc00e73b6d7b6c7c1c1e5615118e6644d",
+      "locus": "BSB bsb00032846, image 315, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00316/full/1080,/0/default.jpg",
+      "sha256": "5747ecd7561f12c6f6cd3596b9810926152ef7fa5c1c325f9d09d9ad6517f9fc",
+      "locus": "BSB bsb00032846, image 316, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00317/full/1080,/0/default.jpg",
+      "sha256": "febcc687c75040ab4d7b1bdeb29e29b07038a2ec62e68b81a8237af16c482ff6",
+      "locus": "BSB bsb00032846, image 317, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00318/full/1080,/0/default.jpg",
+      "sha256": "672271024f0f7d938ad5a2dbe54565787f9694a849dd41de1cc25ac870139c58",
+      "locus": "BSB bsb00032846, image 318, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00319/full/1080,/0/default.jpg",
+      "sha256": "b672d343946d10a81257fce37f99584a06bd251bb77cea73ac8df015668ddacd",
+      "locus": "BSB bsb00032846, image 319, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00320/full/1080,/0/default.jpg",
+      "sha256": "785f333055bef551fd8d33548f0ca317c0862043568654603b1a16b2c82f23b6",
+      "locus": "BSB bsb00032846, image 320, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00321/full/1080,/0/default.jpg",
+      "sha256": "821daf96e7d3165e20f1732ebb288c2017c88e0bc913aefa7ba64f3bc3562e6a",
+      "locus": "BSB bsb00032846, image 321, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00322/full/1080,/0/default.jpg",
+      "sha256": "1d632d9af409121ca7af83d8276ff1ec73b42018c2230bd612fa786c76beb18a",
+      "locus": "BSB bsb00032846, image 322, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00323/full/1080,/0/default.jpg",
+      "sha256": "635f438708e1e9762f72c9cf5187d8b47496f023db87ba0a24bad22326e43240",
+      "locus": "BSB bsb00032846, image 323, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00324/full/1080,/0/default.jpg",
+      "sha256": "aecdeab187c98e8bff2a709af89ecb496516451cebda55960caacbea1bfd0358",
+      "locus": "BSB bsb00032846, image 324, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00325/full/1080,/0/default.jpg",
+      "sha256": "46bedd630117b9b40f5b6b7a4adfeb35abf5a8c8f9a74f5b4ff983c855ce6ea4",
+      "locus": "BSB bsb00032846, image 325, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00326/full/1080,/0/default.jpg",
+      "sha256": "b460714c64ac7a699572cd58ee4f34ccb431a2ff4fe52c9b388513ddd06b053f",
+      "locus": "BSB bsb00032846, image 326, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00327/full/1080,/0/default.jpg",
+      "sha256": "3959f386d9716e2114876885627e2458c3cf397bb748f8d6864e33f680ccd8fe",
+      "locus": "BSB bsb00032846, image 327, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00328/full/1080,/0/default.jpg",
+      "sha256": "9cd227a4ac587495c736809a607b3c37257d7a54a79d83beb3d73d1a5491cf02",
+      "locus": "BSB bsb00032846, image 328, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00329/full/1080,/0/default.jpg",
+      "sha256": "d49d680d0ec39d8ba7728aa3cbe60af0075ec705a17177ba571d7878411fb213",
+      "locus": "BSB bsb00032846, image 329, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00330/full/1080,/0/default.jpg",
+      "sha256": "5f48c46ae327087c6e2c72862c8717d14903b9ae9f5499e21a3db55b28204823",
+      "locus": "BSB bsb00032846, image 330, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00331/full/1080,/0/default.jpg",
+      "sha256": "0426e164635b427a301066cb69ff15d9364c664884568a01fa5d6b11f1afa907",
+      "locus": "BSB bsb00032846, image 331, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00332/full/1080,/0/default.jpg",
+      "sha256": "dc43f9e29ca4942c11ead56feae27f3ef96032dc5f1c017d5bb2d8b868f02c94",
+      "locus": "BSB bsb00032846, image 332, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00333/full/1080,/0/default.jpg",
+      "sha256": "11d17764f6c96bd97c424c34718b8f8618a9c16fb3373129686e243bc9da3236",
+      "locus": "BSB bsb00032846, image 333, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00032846_00334/full/1080,/0/default.jpg",
+      "sha256": "27e9458fc8e62a05aee7445f1330ad43f631dfd1269b633ab05b648940d2d8af",
+      "locus": "BSB bsb00032846, image 334, Visual survey of the leaves near the gap for displaced Canon material."
+    },
+    {
+      "url": "https://www.gliu.org/wp-content/uploads/2015/03/La-Regla-primitiva-de-la-Orden-del-Temple.pdf",
+      "sha256": "8f7855acdce0a706d4bf08eed433e8cdee0cb123607bf32891f3c8fd4255f746",
+      "locus": "Pereira Martínez, La Regla Primitiva de la Orden del Temple, pp. 1–2, distinction of versions."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/8571/view",
+      "sha256": "232aaca2313a85476aaeac1bf49a8d71ebac6e84c0f50d59f75be86ba63d1905",
+      "locus": "Usuarium 8571, indexed sections 180–207 and 398."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/746/view",
+      "sha256": "2fcc59c1692552320ab4f7dc6da6b4d477aa05d24e1fafd8c36b0e343b4567d0",
+      "locus": "Usuarium 746, manuscript attribution, remarks and images 204 and 220."
+    },
+    {
+      "url": "https://www.uni-muenster.de/Fruehmittelalter/fr/Projekte/Cluny/BiblClun/bc1700.shtml",
+      "sha256": "74b13bdef7be98d7f2fb4e0877a700144003060e45414ccdad37e6659da5928f",
+      "locus": "Münster Bibliotheca Cluniacensis novissima, entries for 1717 and 1733."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/dlibra/doccontent?id=286",
+      "sha256": "2687df4538e7cde60c44d907e18fe2967b382e4e403b81500fafdc3991ea1492",
+      "locus": "Polish Dominican library item 286, Theissling, 1921."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/Ordinarium_Theissling_1921.djvu",
+      "sha256": "7da82399f24e7db0a2ff78661d56706ae150f973b0acbb877aba2de258bea909",
+      "locus": "750-byte indirect file for Theissling, index only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/41/view",
+      "sha256": "6fe7871dc94f522da4079d74838093ed5ee77044e6579cb5796a1acc41e78e2a",
+      "locus": "Usuarium 41, Brandis and Copenhagen record, Ordinary and Canon index."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7238/view",
+      "sha256": "67537a099f5d9b2ca91c7f54a03f385828fa61aba36cad039a489ce26adba335",
+      "locus": "Usuarium 7238, catalogue fields and separate USTC remark."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/4813/view",
+      "sha256": "8390d9494d67abec57cea479be9a32208123a9a3fb54875c7cfa505d4592213a",
+      "locus": "Usuarium 4813, Lübeck I.-K. 877 and online URN."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/409/view",
+      "sha256": "67707ed6d4b950f354d8a3a26dec1d35c447763dabeea0650fb09c9a7c18e60d",
+      "locus": "Usuarium 409, BnF Vélins 262, prefaces and Canon locator."
+    },
+    {
+      "url": "https://www.centrostudiantoniani.it/sites/default/files/riviste/pdfs/2019.3.rivista.pdf",
+      "sha256": "0157e651bf7fca68e5307c3128f8efde9198ca8b3f7971daf926eeb51e3719c9",
+      "locus": "Sedda, pp. 299–300 and 315, Assisi MS 607, scheme and codex description."
+    },
+    {
+      "url": "https://digi.hadw-bw.de/view/eko5/0541",
+      "sha256": "f4cc96bae767d3af92d210134d7d32d82f21ac0a63fd9fea37360966dafed498",
+      "locus": "Sehling V, p. 525, Hamburg order with Lübeck variant at note 1."
+    },
+    {
+      "url": "https://lillit.share-family.org/lillit/resource?dcnr=1&uri=85563&v=l",
+      "sha256": "c4a89ef2732b8dc7b4a06c47e96a55f7117a415187584b1d52bc2e506b855901",
+      "locus": "Lillit, CNCE 005228, Venice 1580, digitized Naples copy link."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA97",
+      "sha256": "2a6c14e3f9ab6293bedb296003e9dd08cd1a19f24c55bf02b760774cc6919f9e",
+      "locus": "Naples copy, Venice 1580, f. 97r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA98",
+      "sha256": "5bfda2b0141c60d15ccb7150e0c18f8179fd6611befbe5f97912a40fec8f6d70",
+      "locus": "Naples copy, Venice 1580, f. 98r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA99",
+      "sha256": "2e42c8c0617096d6bb8876ab207daa6ec5be99803188bdf543a983f5bcec2304",
+      "locus": "Naples copy, Venice 1580, f. 99r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA100",
+      "sha256": "364e11ddf5161552958e2f74ea6f617cb4d078cf85ea8df99e084293f14f9a4c",
+      "locus": "Naples copy, Venice 1580, f. 100r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA109",
+      "sha256": "2c1ff69a8bb37b353cae68be7fa798f53f575b2cc28bac8c96d4d118540bffa4",
+      "locus": "Naples copy, Venice 1580, f. 109r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA112",
+      "sha256": "84f0f9941c7765540dad49152928d20cf521c510157735291b86e1bb81dacfa9",
+      "locus": "Naples copy, Venice 1580, f. 112r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://books.google.com/books?id=mMB31zxR8McC&pg=PA113",
+      "sha256": "3bc337c5e280988254158a1c911f7ce512bfa9b6d8393f163b5e1b1f5285444a",
+      "locus": "Naples copy, Venice 1580, f. 113r, selected rubrics and prayers."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030076_00287/full/1080,/0/default.jpg",
+      "sha256": "f5acdf41ebd00da9f83c2a340d62448b93b28ebfb4407fbd8d65adb6a08e9f50",
+      "locus": "BSB bsb00030076, image 287, Te igitur through the start of Communicantes."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00030076_00288/full/1080,/0/default.jpg",
+      "sha256": "8e6df5c7cb3b0060a915baf373e59d91d5b3d58417414a8acd754c90ab4095d8",
+      "locus": "BSB bsb00030076, image 288, Te igitur through the start of Communicantes."
+    }
+  ]
+}

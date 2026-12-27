@@ -420,6 +420,66 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The list concerns the holdings from one museum. It cannot settle whether the library has a separate Chrysostom book dated 1691."
+    },
+    {
+      "id": "byzantine-stages:pochaiv1755-nibu",
+      "title": "National Historical Library of Ukraine, Служебник, Pochaiv, 1755, 2 С49, ID 2473",
+      "url": "https://omeka.nibu.kyiv.ua/s/nibu/item/2473",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the catalogue entry and its link to the digitized volume.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The entry gives 180 leaves. It does not establish that all passages of the book survive in this copy."
+    },
+    {
+      "id": "byzantine-stages:pochaiv1755-book",
+      "title": "Служебник, Pochaiv, 1755, National Historical Library of Ukraine, 2 С49",
+      "url": "https://omeka.nibu.kyiv.ua/files/original/8404669d055352aeff2376503346850f72709749.pdf",
+      "kind": "primary-book",
+      "inspection": "Checked the dedication, printed pp. 21–22 and 25–27, the end of the contents and all six pages of the read Liturgy through the dated colophon.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The images move directly from printed p. 22 to p. 25. The words of institution in the main order cannot be compared from that sequence. The separate order provides cues."
+    },
+    {
+      "id": "byzantine-stages:parenti-initial-blessing",
+      "title": "Stefano Parenti, The Initial Blessing of the Byzantine Divine Liturgy, Ex Fonte 2 (2023), pp. 181–209",
+      "url": "https://www.dimarcomezzojuso.it/download.php?as=-TheInitialBlessingoftheByzantineDivineLiturgyin%3AExFonte%E2%80%93JournalofEcumenicalStudiesinLiturgy2%282023%29181%E2%80%93209.pdf&file=pubs%2F1975%2Flibro.pdf",
+      "kind": "scholarship",
+      "inspection": "Read the distinction between Brightman’s editorial supplement and the manuscript and the two forms of the blessing in the Sinai fragment.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A collation reported by Parenti. The incipits alone leave the original wording open."
+    },
+    {
+      "id": "byzantine-stages:sinai-mg22-pinakes",
+      "title": "Pinakes, Sinai NE gr. ΜΓ 022, Diktyon 61060",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/61060/",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the shelfmark and reference to Radle’s study.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Catalogue description and bibliography only."
+    },
+    {
+      "id": "byzantine-stages:barberini443-pinakes",
+      "title": "Pinakes, Barb. gr. 443, Diktyon 64986",
+      "url": "https://pinakes.irht.cnrs.fr/notices/cote/64986/",
+      "kind": "institutional-catalogue",
+      "inspection": "The catalogue assigns the manuscript to the thirteenth century and links to the Vatican reproduction.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The catalogue does not list the prayers of Chrysostom."
+    },
+    {
+      "id": "byzantine-stages:barberini443-images",
+      "title": "Biblioteca Apostolica Vaticana, Barb.gr.443, Greek euchologion",
+      "url": "https://digi.vatlib.it/view/MSS_Barb.gr.443",
+      "kind": "primary-book",
+      "inspection": "Read the heading and the opening blessing on ff. 1r and 5r and the anaphora from the hymn of victory through the commemoration of the city on ff. 10r–12r.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Folio numbers follow the Vatican viewer. The omission of an answer from the written order does not tell us what the people actually sang."
     }
   ],
   "stages": [
@@ -461,6 +521,11 @@
           "source_id": "byzantine-stages:brightman-barberini",
           "locus": "P. ci, p. 308 no. 1 and pp. 309, 312–317, 319, 321–323, 327–333, 335–337, 341–342",
           "claim": "The edition identifies the manuscript under its older shelfmark and prints the two liturgies in parallel. The blessing on p. 337 extends beyond the words on f. 34v."
+        },
+        {
+          "source_id": "byzantine-stages:parenti-initial-blessing",
+          "locus": "p. 185, §3",
+          "claim": "Parenti identifies the blessing in square brackets in Brightman as a supplement from a commentary on the Presanctified. It cannot stand for a reading of Barberini gr. 336."
         }
       ],
       "limitations": "The date belongs to this copy. The linked text follows Brightman’s edition of the anaphora. On f. 34v the scribe goes from the name of Jesus Christ to the deacon’s next cue. The ending of the blessing and the reply on Brightman p. 337 cannot be read back into that space.",
@@ -1364,10 +1429,136 @@
           "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
           "locus": "Ff. 158r–159r and 161r–162r (0347–0349, 0353–0355)",
           "claim": "The king and queen precede the archbishop. The city follows on the verso. The Communion prayer names the Body and Blood, and the invitation to the people precedes the thanksgiving."
+        },
+        {
+          "source_id": "byzantine-stages:parenti-initial-blessing",
+          "locus": "pp. 187–188, §4",
+          "claim": "Parenti includes Ottoboni gr. 344 (1177) and St Petersburg gr. 226 among the witnesses to the opening with ὑπάρχει."
         }
       ],
       "limitations": "The Creed cue cannot answer whether a procession clause was sung. The prayer of Basil at the front of the volume is a separate witness.",
       "reception": "This book attests the Greek order at Otranto in Norman Italy. The selections do not establish how far the rubrics were followed in practice."
+    },
+    {
+      "id": "byzantine-stages:pochaiv1755",
+      "tradition_id": "byzantine-ruthenian",
+      "label": "Pochaiv Sluzhebnik with a separate order for the read Liturgy",
+      "date_label": "1755",
+      "start_year": 1755,
+      "end_year": 1755,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Selected passages in Chrysostom and the order for the read Liturgy appended to the contents.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Pochaiv 1755, National Historical Library of Ukraine 2 С49",
+      "summary": "The Creed includes the Son in the procession of the Spirit. The short answer at the thanksgiving, the case of the nouns in the memorial and the prayer to send the Spirit agree with the earlier Pochaiv text. A separate order gives the priest directions for the read Liturgy.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:pochaiv1755-nibu",
+          "locus": "Item 2473, imprint and shelfmark",
+          "claim": "The library identifies Pochaiv, 1755, 180 leaves, 2 С49."
+        },
+        {
+          "source_id": "byzantine-stages:pochaiv1755-book",
+          "locus": "PDF 2–4, 362 and 368",
+          "claim": "A handwritten identification and the dedication precede the prayers. A concluding doxology follows the contents. The printing dates stand below the ornament at the end of the read Liturgy."
+        },
+        {
+          "source_id": "byzantine-stages:pochaiv1755-book",
+          "locus": "PDF 29–31, printed pp. 21–22 and 25",
+          "claim": "The Creed has the Filioque. The choir replies “Достойно и право есть”. The memorial names the cross and tomb in the genitive. The prayer for the Spirit has “посли” and the blessing includes “я” after “Преложивъ”."
+        },
+        {
+          "source_id": "byzantine-stages:pochaiv1755-book",
+          "locus": "PDF 365–366, read Liturgy",
+          "claim": "The priest bows at the Incarnation in the Creed, lifts hands and eyes at the invitation to lift up hearts and bows his head at the thanksgiving. The directions give separate cues for the bread and cup, then the memorial and blessings over each and both."
+        }
+      ],
+      "limitations": "The two missing printed page numbers in the main order preclude comparison of the institution formulas there. Cues in the read Liturgy are a separate witness.",
+      "reception": "The printed order attests provision for a read Liturgy. It gives no dates of parish use."
+    },
+    {
+      "id": "byzantine-stages:sinai-mg22",
+      "tradition_id": "byzantine-greek-manuscript-witnesses",
+      "label": "Opening blessings in the Sinai Euchologion",
+      "date_label": "Late ninth or early tenth century",
+      "start_year": 875,
+      "end_year": 925,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The beginnings of Chrysostom and the Presanctified in a fragmentary book for priestly celebration.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Sinai NE gr. ΜΓ 22, Diktyon 61060",
+      "summary": "A deacon introduces the priest’s blessing of the Kingdom. The opening of Chrysostom includes the verb ὑπάρχει. The opening of the Presanctified leaves it out.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:sinai-mg22-pinakes",
+          "locus": "Diktyon 61060, bibliography",
+          "claim": "The entry identifies the fragment and Radle’s edition."
+        },
+        {
+          "source_id": "byzantine-stages:parenti-initial-blessing",
+          "locus": "pp. 186–187, §§3–4, n. 20",
+          "claim": "The fragment gives only the opening words in both orders. The two forms coexist in the same witness."
+        }
+      ],
+      "limitations": "Parenti distinguishes priestly from patriarchal celebration. The different openings need not represent successive stages of the same usage.",
+      "reception": "Evidence for the contents of one manuscript. Its later use by particular communities has not been established."
+    },
+    {
+      "id": "byzantine-stages:barberini443",
+      "tradition_id": "byzantine-greek-manuscript-witnesses",
+      "label": "Chrysostom in the Barberini euchologion of the thirteenth century",
+      "date_label": "Thirteenth century",
+      "start_year": 1201,
+      "end_year": 1300,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The opening blessing, the anaphora and the intercessions of the Greek Liturgy of Chrysostom.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vatican Library, Barb.gr.443, ff. 1r, 5r, 10r–12r",
+      "summary": "The blessing of the Kingdom includes ὑπάρχει. The scribe passes over the people’s answers at the Sanctus, the institution and the offering. Three Amens appear in the invocation of the Spirit. The petition for the bishops precedes the prayer for the rulers.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:barberini443-pinakes",
+          "locus": "Contenu, unit 0",
+          "claim": "Dates the manuscript to the thirteenth century."
+        },
+        {
+          "source_id": "byzantine-stages:parenti-initial-blessing",
+          "locus": "pp. 187–188, §4",
+          "claim": "Parenti includes this book among witnesses to the blessing with ὑπάρχει."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "Ff. 1r and 5r, images 0004 and 0008",
+          "claim": "The heading identifies the liturgy of John Chrysostom. The Kingdom blessing has the verb before the noun."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "Ff. 10r–12r, images 0013–0015",
+          "claim": "The two sayings of institution have no written Amen. The separate petitions for the bread and cup and the single formula about change by the Spirit each have an Amen. The petition for the bishops precedes that for the rulers."
+        }
+      ],
+      "limitations": "Only selected prayers have been read. This is a different manuscript from Barb.gr.336.",
+      "reception": "The book gives no date of adoption for these readings."
     }
   ],
   "transitions": [
@@ -3241,6 +3432,266 @@
       "limitations": "The comparison concerns what the two scribes wrote in the Chrysostom sections. It does not establish direct descent or when the prayers first came into use.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-stages:univ-1733-to-pochaiv-1755",
+      "from_stage": "byzantine-stages:univ1733",
+      "to_stage": "byzantine-stages:pochaiv1755",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Both books give six pages of directions for the read Liturgy. In the Pochaiv book the closing notice of printing comes after the directions.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "In the Univ missal the colophon precedes three unnumbered leaves directing the read Liturgy from after preparation through dismissal.",
+          "after": "At Pochaiv the six pages follow the contents. The printer’s concluding notice appears below the last ornament of the order.",
+          "locus_before": "Images 640–646, colophon and appendix",
+          "locus_after": "PDF 362–368, end of contents, read Liturgy and colophon",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:nbuv-univ1733",
+              "locus": "Images 640–646, colophon and appendix",
+              "claim": "In the Univ missal the colophon precedes three unnumbered leaves directing the read Liturgy from after preparation through dismissal."
+            },
+            {
+              "source_id": "byzantine-stages:pochaiv1755-book",
+              "locus": "PDF 362–368, end of contents, read Liturgy and colophon",
+              "claim": "At Pochaiv the six pages follow the contents. The printer’s concluding notice appears below the last ornament of the order."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:nbuv-univ1733",
+          "locus": "Images 640–646, colophon and appendix",
+          "claim": "In the Univ missal the colophon precedes three unnumbered leaves directing the read Liturgy from after preparation through dismissal."
+        },
+        {
+          "source_id": "byzantine-stages:pochaiv1755-book",
+          "locus": "PDF 362–368, end of contents, read Liturgy and colophon",
+          "claim": "At Pochaiv the six pages follow the contents. The printer’s concluding notice appears below the last ornament of the order."
+        }
+      ],
+      "limitations": "The comparison concerns the placement and extent of the appendix. Shared headings and instructions cannot identify the immediate exemplar.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-stages:barberini-to-sinai-mg22",
+      "from_stage": "byzantine-stages:barberini",
+      "to_stage": "byzantine-stages:sinai-mg22",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "scholarly-description",
+      "summary": "The blessing supplied editorially in Brightman’s Barberini text is attested in the Sinai fragment.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The bracketed opening blessing in Brightman comes from a separate commentary.",
+          "after": "The Sinai text includes the opening blessing after the deacon’s invitation.",
+          "locus_before": "p. 185, §3",
+          "locus_after": "pp. 186–187, §§3–4, n. 20",
+          "evidence": [
+            {
+              "source_id": "byzantine-stages:parenti-initial-blessing",
+              "locus": "p. 185, §3",
+              "claim": "Parenti identifies the blessing in square brackets in Brightman as a supplement from a commentary on the Presanctified. It cannot stand for a reading of Barberini gr. 336."
+            },
+            {
+              "source_id": "byzantine-stages:parenti-initial-blessing",
+              "locus": "pp. 186–187, §§3–4, n. 20",
+              "claim": "The fragment gives only the opening words in both orders. The two forms coexist in the same witness."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:parenti-initial-blessing",
+          "locus": "p. 185, §3",
+          "claim": "Parenti identifies the blessing in square brackets in Brightman as a supplement from a commentary on the Presanctified. It cannot stand for a reading of Barberini gr. 336."
+        },
+        {
+          "source_id": "byzantine-stages:parenti-initial-blessing",
+          "locus": "pp. 186–187, §§3–4, n. 20",
+          "claim": "The fragment gives only the opening words in both orders. The two forms coexist in the same witness."
+        }
+      ],
+      "limitations": "The dated comparison concerns written evidence. It cannot establish when the blessing first entered practice.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
+    },
+    {
+      "id": "byzantine-stages:otranto-to-barberini443",
+      "from_stage": "byzantine-stages:otranto-chrysostom-1177",
+      "to_stage": "byzantine-stages:barberini443",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The two scribes record different replies in the anaphora. Both write three Amens in the invocation of the Spirit. Otranto writes the general petition for the bishops twice, Barberini once.",
+      "components": [
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The people’s reply begins with the threefold Holy after the cue for the hymn of victory.",
+          "after": "The scribe passes from the cue for the hymn directly to the prayer beginning “With these blessed powers”.",
+          "locus_before": "Ff. 155r–v, images 0339–0340",
+          "locus_after": "F. 10r, image 0013, first five lines",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ff. 155r–v, images 0339–0340",
+              "claim": "The people’s reply begins with the threefold Holy after the cue for the hymn of victory."
+            },
+            {
+              "source_id": "byzantine-stages:barberini443-images",
+              "locus": "F. 10r, image 0013, first five lines",
+              "claim": "The scribe passes from the cue for the hymn directly to the prayer beginning “With these blessed powers”."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "An Amen follows each saying over the gifts.",
+          "after": "The words over the bread lead straight to the introduction of the cup. The words over the cup lead to the memorial. Neither answer is written.",
+          "locus_before": "F. 156r, image 0341",
+          "locus_after": "Ff. 10r–v, images 0013–0014",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "F. 156r, image 0341",
+              "claim": "An Amen follows each saying over the gifts."
+            },
+            {
+              "source_id": "byzantine-stages:barberini443-images",
+              "locus": "Ff. 10r–v, images 0013–0014",
+              "claim": "The words over the bread lead straight to the introduction of the cup. The words over the cup lead to the memorial. Neither answer is written."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After the offering the people praise, bless and thank God and pray to him before the priest resumes.",
+          "after": "The priest’s further offering follows the offering acclamation without a written reply.",
+          "locus_before": "F. 156v, image 0342, upper half",
+          "locus_after": "F. 10v, image 0014, lower half",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "F. 156v, image 0342, upper half",
+              "claim": "After the offering the people praise, bless and thank God and pray to him before the priest resumes."
+            },
+            {
+              "source_id": "byzantine-stages:barberini443-images",
+              "locus": "F. 10v, image 0014, lower half",
+              "claim": "The priest’s further offering follows the offering acclamation without a written reply."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "An Amen follows the petition for the bread, another the petition for the cup and a third the request for change by the Spirit.",
+          "after": "The three Amens stand in the same places.",
+          "locus_before": "Ff. 156v–157r, images 0342 and 0345",
+          "locus_after": "F. 11r, image 0014, first seven lines",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ff. 156v–157r, images 0342 and 0345",
+              "claim": "An Amen follows the petition for the bread, another the petition for the cup and a third the request for change by the Spirit."
+            },
+            {
+              "source_id": "byzantine-stages:barberini443-images",
+              "locus": "F. 11r, image 0014, first seven lines",
+              "claim": "The three Amens stand in the same places."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The petition for the bishops appears before the prayer for the rulers and again after the archbishop, before the city.",
+          "after": "The petition for the bishops precedes the prayer for the rulers. A cue for the living diptychs intervenes between the archbishop and the city, with no second general petition written.",
+          "locus_before": "Ff. 157v–158v, images 0346–0348",
+          "locus_after": "Ff. 11v–12r, image 0015",
+          "evidence": [
+            {
+              "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+              "locus": "Ff. 157v–158v, images 0346–0348",
+              "claim": "The petition for the bishops appears before the prayer for the rulers and again after the archbishop, before the city."
+            },
+            {
+              "source_id": "byzantine-stages:barberini443-images",
+              "locus": "Ff. 11v–12r, image 0015",
+              "claim": "The petition for the bishops precedes the prayer for the rulers. A cue for the living diptychs intervenes between the archbishop and the city, with no second general petition written."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 155r–v, images 0339–0340",
+          "claim": "The people’s reply begins with the threefold Holy after the cue for the hymn of victory."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "F. 10r, image 0013, first five lines",
+          "claim": "The scribe passes from the cue for the hymn directly to the prayer beginning “With these blessed powers”."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "F. 156r, image 0341",
+          "claim": "An Amen follows each saying over the gifts."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "Ff. 10r–v, images 0013–0014",
+          "claim": "The words over the bread lead straight to the introduction of the cup. The words over the cup lead to the memorial. Neither answer is written."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "F. 156v, image 0342, upper half",
+          "claim": "After the offering the people praise, bless and thank God and pray to him before the priest resumes."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "F. 10v, image 0014, lower half",
+          "claim": "The priest’s further offering follows the offering acclamation without a written reply."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 156v–157r, images 0342 and 0345",
+          "claim": "An Amen follows the petition for the bread, another the petition for the cup and a third the request for change by the Spirit."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "F. 11r, image 0014, first seven lines",
+          "claim": "The three Amens stand in the same places."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otranto-euchologion-1177",
+          "locus": "Ff. 157v–158v, images 0346–0348",
+          "claim": "The petition for the bishops appears before the prayer for the rulers and again after the archbishop, before the city."
+        },
+        {
+          "source_id": "byzantine-stages:barberini443-images",
+          "locus": "Ff. 11v–12r, image 0015",
+          "claim": "The petition for the bishops precedes the prayer for the rulers. A cue for the living diptychs intervenes between the archbishop and the city, with no second general petition written."
+        }
+      ],
+      "limitations": "These are differences between written orders. They do not establish dependence, reform or silence during celebration.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -3248,9 +3699,9 @@
       "id": "byzantine-stages:greek-medieval",
       "tradition_id": "byzantine-greek-manuscript-witnesses",
       "period": "eighth century to early print",
-      "missing": "The sequence of Greek witnesses between Barberini, the Otranto book of 1177 and the earliest printed liturgies.",
-      "next_source": "Earlier southern Italian and Constantinopolitan euchologia, later dated manuscripts and early Greek editions. Check the prayer at the preparation and the positions of the invocations and replies.",
-      "consequence": "The Otranto book dates particular readings centuries before the Roman editions. Their path into print remains open."
+      "missing": "The sequence of Greek witnesses between Barberini gr. 336, Sinai ΜΓ 22, Otranto in 1177, Barberini gr. 443 in the thirteenth century and the earliest printed liturgies.",
+      "next_source": "Collate the preparations, invitations and replies in Radle’s edition of Sinai ΜΓ 22, St Petersburg gr. 226 and Grottaferrata Γ.β. IV with Otranto and the earliest Greek printings. Compare the opening with Vatican gr. 2258 (1580), f. 22v.",
+      "consequence": "The Otranto and later Barberini books write the same three Amens in the invocation. They differ in the replies they record earlier in the anaphora. How either form reached print remains open."
     },
     {
       "id": "byzantine-stages:greek-original",
@@ -3273,15 +3724,15 @@
       "tradition_id": "byzantine-ruthenian",
       "period": "1733–1905",
       "missing": "The ordinary Univ Sluzhebniks of 1740/1747 and the supplements of 1738/1745; the books of Lviv 1759/1780/1866 and Przemyśl 1840, read at the places that Raes describes; a comparison of the rules for the read Liturgy in the appendix of 1733, Pochaiv 1744, Supraśl 1758 and the Lviv extracts; and the printing of 1905 itself.",
-      "next_source": "For Univ consult NBUV Кир. 5645п, 5646п and 1268 and Zabolotna’s study at https://conference.nbuv.gov.ua/report/view/id/2038. For Przemyśl compare the full 1840 Liturgikon with the separate Chrysostom text in byzantine-collations-2026-12:przemysl-1840. Find other copies of Lviv 1866 and 1905. Images 317–408 of sluzebnik_1866 are pages 49–140 of Lviv 1929, with 1866 resuming on image 410. The copy labelled 1905 is a Canadian reprint.",
-      "consequence": "The selected anaphora readings already compared show a change at Pochaiv between 1734 and 1778 and at Lviv between 1842 and 1899. They do not settle the order of the read Liturgy or identify the complete Przemyśl book."
+      "next_source": "For Univ consult NBUV Кир. 5645п, 5646п and 1268 and Zabolotna’s study at https://conference.nbuv.gov.ua/report/view/id/2038. For Przemyśl compare the full 1840 Liturgikon with the separate Chrysostom text in byzantine-collations-2026-12:przemysl-1840. Find other copies of Lviv 1866 and 1905. Images 317–408 of sluzebnik_1866 are pages 49–140 of Lviv 1929, with 1866 resuming on image 410. The copy labelled 1905 is a Canadian reprint. Check another copy of Pochaiv 1755 for printed pp. 23–24. Compare the order on images 363–368 of 2 С49 with Pochaiv 1744 and Supraśl 1758.",
+      "consequence": "The memorial, invocation and short reply remain in their older form in Pochaiv 1755. The six pages of directions end with the colophon. Neither their placement nor the wording of these prayers establishes a line of descent or identifies the complete Przemyśl edition."
     },
     {
       "id": "byzantine-stages:ruth-original-acts",
       "tradition_id": "byzantine-ruthenian",
       "period": "1905–1944",
       "missing": "The 1905 printing, original title leaves of the 1940 and 1942 books, the signed circulars of 1941 and a comparison of the 1944 and 1953 editions of the Ordo.",
-      "next_source": "Check the signed originals against the Italian circulars in Raes, OCP 8 (1942), pp. 136–143 and an original 1942 copy against the 1952 photolithographic reissue, colophon p. 678. Obtain the 133-page Ordo described in Museum Bollandianum record 123110 and an actual copy of the 1953 edition.",
+      "next_source": "Check the signed originals against the Italian circulars in Raes, OCP 8 (1942), pp. 136–143 and an original 1942 copy against the 1952 photolithographic reissue, colophon p. 678. Obtain the 133-page Ordo described in Museum Bollandianum record 123110 and an actual copy of the 1953 edition. Compare the 1941 circular with Prešov GBA, Prezidiálne spisy, inventory 77, signature 38, 1942, leaf 16, cited by Glevaňák on p. 120 n. 63.",
       "consequence": "The Great Entrance and epiclesis have been read in Lviv 1929, pp. 77 and 88 (images 83 and 94), and compared with the smaller 1930 book in byzantine-collations-2026-12:lviv-1929-to-1930-small-liturgikon. The comparison of the two editions of the Ordo remains open."
     },
     {
@@ -3297,8 +3748,8 @@
       "tradition_id": "byzantine-ruthenian",
       "period": "1941 onward",
       "missing": "Exact reception and original-language copy identity for jurisdictions beyond the documented Lviv seminary testimony and UGCC norm.",
-      "next_source": "Slipyj's Latin letter of 12 April 1942 shows local use and objections. Decree 4 of the UGCC of 2006 shows that the Ordo of 1953 binds. The notices of approval for Slovak (1997/2004) and Macedonian (2009) name the services translated but not the exact books they were translated from. Searches of official and local sources for Albanian and Bulgarian found no confirmed act adopting the common book. The Lviv Mikron Leitourgikon of 1930 (images 2–4) has the blessing of the bishops of nine jurisdictions in Galicia, Croatia, Transcarpathia, Slovakia, the United States and Canada after their meeting at Rome in October 1929. This approves one common Chrysostom text but does not prove that parishes used it.",
-      "consequence": "Reception is shown only for the place or law that the evidence names. That Churches share a rite or language does not show that each of them used the same edition."
+      "next_source": "Check Prešov GBA inventory 77, signature 38, leaves 14–16, and compare surviving parish copies against Hopko’s appeal. Identify actual copies used in other jurisdictions separately.",
+      "consequence": "The evidence distinguishes a directive from compliance at Prešov. Neither the date of reception elsewhere nor the exemplar of each vernacular text can be inferred."
     }
   ]
 }

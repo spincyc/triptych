@@ -313,6 +313,46 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The manuscript additions in the margins and between lines are excluded from this comparison. The imprint identifies the edition without requiring an intact title page."
+    },
+    {
+      "id": "italian-local-round2:benevento-advisory-panel",
+      "title": "Spoliation Advisory Panel, Report concerning a claim in respect of a 12th century manuscript now in the possession of the British Library (2005)",
+      "url": "https://assets.publishing.service.gov.uk/media/5a7f9043e5274a2e8ab4cefb/Report_of_the_Spoliation_Advisory_Panel_concerning_a_claim_in_respect_of_a_12th_century_Manuscript_now_in_the_possession_of_the_British_Library.pdf",
+      "kind": "official-retrospective",
+      "inspection": "Read the identification of the missal and the account of the 1952 announcement and the Solesmes microfilm.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The report offers different dates for the production of the book. Its description of the manuscript does not supply its prayers."
+    },
+    {
+      "id": "italian-local-round2:trebbi-aquileia",
+      "title": "Giuseppe Trebbi, Il concilio provinciale aquileiese del 1596 e la liturgia slava nell’Istria, Acta Histriae 8",
+      "url": "https://www.archiviodiocesano.it/wp-content/uploads/sites/20/Trebbi_Concilio_provinciale_1596.pdf",
+      "kind": "scholarship",
+      "inspection": "Read the account of the publication of the acts and the discussion of the initiative for changing the rite.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The report of a letter on Clement VIII’s behalf predates the council. It leaves the wording of the later papal acts open."
+    },
+    {
+      "id": "italian-local-round2:como-synods",
+      "title": "Brevi note storiche sui Sinodi della diocesi di Como, San Fedele, Como",
+      "url": "https://www.parrocchiasanfedelecomo.it/home/wp-content/uploads/2018/11/Breve-storia-dei-sinodi-di-Como.pdf",
+      "kind": "scholarship",
+      "inspection": "Read the account of the delay requested at Udine and the later appeal in Como.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A historical summary. The actual appeal and the Roman response still require inspection."
+    },
+    {
+      "id": "italian-local-round2:dondi-messina",
+      "title": "Cristina Francesca Dondi, The Liturgy of the Holy Sepulchre of Jerusalem, King’s College London dissertation (2000)",
+      "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2930621/340388_vol1.pdf",
+      "kind": "scholarship",
+      "inspection": "Read the lists of witnesses and the comparative table of Alleluia verses for Sundays after the octave of Pentecost.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The Messina editions appear together. The table leaves the distribution of the final variant between individual copies uncertain."
     }
   ],
   "stages": [
@@ -718,16 +758,26 @@
         "western:italian-benevento-vi29"
       ],
       "witness_label": "Benevento VI.29 = former BL Egerton 3511",
-      "summary": "Government custody account and catalogue resolve two shelfmarks to one manuscript.",
+      "summary": "The panel identifies Egerton 3511 as Benevento VI.29. It attributes the copying to Santa Sophia in Benevento for the Benedictine nuns of St Peter Intra Muros.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "italian-local-round2:benevento29",
           "locus": "announcement paragraphs identifying century, missal genre and two shelfmarks",
           "claim": "The report identifies the same twelfth-century manuscript under VI.29 and Egerton 3511."
+        },
+        {
+          "source_id": "italian-local-round2:benevento-advisory-panel",
+          "locus": "pp. 1–2, §§1 and 5",
+          "claim": "The report places the copying in the early twelfth century and identifies a missal and calendar of 290 folios with some musical notation."
+        },
+        {
+          "source_id": "italian-local-round2:benevento-advisory-panel",
+          "locus": "p. 14, §§53–54",
+          "claim": "The 1952 announcement dated the missal to the late twelfth century. The comparison with the Solesmes microfilm established the identity of the book."
         }
       ],
-      "limitations": "Provenance and Beneventan script do not establish historical liturgical use or old-rite identity.",
+      "limitations": "Provenance and Beneventan script do not establish historical liturgical use or old-rite identity. The two datings differ within the twelfth century.",
       "reception": "It is established that the chapter kept it. That it was used there in the Middle Ages is not proved."
     },
     {
@@ -741,13 +791,14 @@
       "status": "documented",
       "scope": "One copy of a local Missal, whose opening words, beginning of the calendar and colophon were read. The rest was not compared.",
       "components": [
-        "propers"
+        "propers",
+        "chant"
       ],
       "witness_ids": [
         "western:italian-messina-1480"
       ],
       "witness_label": "Missale Messanense, John Rylands Library 18620",
-      "summary": "Usuarium identifies an exact Manchester holding with a Messina title and 1480 date.",
+      "summary": "Usuarium identifies an exact Manchester holding with a Messina title and 1480 date. Dondi reports the Alleluia series for this edition together with three other Messina missals.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -759,6 +810,11 @@
           "source_id": "italian-local-round2:messina1480-rylands",
           "locus": "IIIF canvas 23 incipit; canvas 501 colophon (LUNA page indices 22 and 500)",
           "claim": "Order of the Missal according to the custom of the Gallici, printed at Messina by Heinrich Alding, 31 May 1480."
+        },
+        {
+          "source_id": "italian-local-round2:dondi-messina",
+          "locus": "pp. 18–19, 143–146, Messina1–4",
+          "claim": "Dondi groups the Messina books of 1480, 1499, 1527 and 1538. The series after the octave of Pentecost opens with Verba mea, Domine Deus meus and Deus iudex. Her final entries give the alternatives Qui sanat and Qui posuit, then Qui posuit."
         }
       ],
       "limitations": "The opening words name the custom of the Gallici, not Messina; the place of printing comes from the colophon. Gallicorum is a word of the title and does not mean the ancient Gallican rite. There is no evidence of the first use.",
@@ -779,19 +835,25 @@
         "propers",
         "ordinary",
         "anaphoras",
-        "rubrics"
+        "rubrics",
+        "chant"
       ],
       "witness_ids": [
         "western:italian-messina-1499"
       ],
       "witness_label": "Missale Messanense, Catania Agatina Inc.1",
-      "summary": "A 1499 Venetian print for Messina is identified with an indexed Mass-book structure.",
+      "summary": "A 1499 Venetian print for Messina is identified with an indexed Mass-book structure. Dondi reports the Alleluia series for this edition together with three other Messina missals.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "italian-local-round2:messina1499",
           "locus": "original title; contents fols.1r,97r,100r,169r,235r",
           "claim": "The title identifies the local book and says that the Masses of the saints and the common were corrected."
+        },
+        {
+          "source_id": "italian-local-round2:dondi-messina",
+          "locus": "pp. 18–19, 143–146, Messina1–4",
+          "claim": "Dondi groups the Messina books of 1480, 1499, 1527 and 1538. The series after the octave of Pentecost opens with Verba mea, Domine Deus meus and Deus iudex. Her final entries give the alternatives Qui sanat and Qui posuit, then Qui posuit."
         }
       ],
       "limitations": "Advertising does not verify a predecessor or exact changed reading.",
@@ -808,19 +870,25 @@
       "status": "documented",
       "scope": "Identifies the edition of the local Missal. Its text was not compared.",
       "components": [
-        "propers"
+        "propers",
+        "chant"
       ],
       "witness_ids": [
         "western:italian-messina-1538"
       ],
       "witness_label": "Missale Gallicanum et Messanensis Ecclesie, BN Napoli S.Q.21.D21",
-      "summary": "Usuarium identifies the 1538 print and a Naples copy, with a second copy at Acireale.",
+      "summary": "Usuarium identifies the 1538 print and a Naples copy, with a second copy at Acireale. Dondi reports the Alleluia series for this edition together with three other Messina missals.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "italian-local-round2:messina1538",
           "locus": "original title, age, Naples shelfmark and Acireale copy remark",
           "claim": "A specific 1538 Messina Missal edition is catalogued."
+        },
+        {
+          "source_id": "italian-local-round2:dondi-messina",
+          "locus": "pp. 18–19, 143–146, Messina1–4",
+          "claim": "Dondi groups the Messina books of 1480, 1499, 1527 and 1538. The series after the octave of Pentecost opens with Verba mea, Domine Deus meus and Deus iudex. Her final entries give the alternatives Qui sanat and Qui posuit, then Qui posuit."
         }
       ],
       "limitations": "Two copies do not show two different texts. The book was not compared with that of 1499, and no act that ordered it was read.",
@@ -883,10 +951,20 @@
           "source_id": "italian-local-round2:aquileia-catholic-enc-1907",
           "locus": "Aquileian Rite (termination of the rite)",
           "claim": "Gives Trieste 1586, Udine 1596 and Como 1597 for the change to the Roman rite, and says that St Mark's in Venice kept some local customs until 1807."
+        },
+        {
+          "source_id": "italian-local-round2:trebbi-aquileia",
+          "locus": "pp. 192, 194",
+          "claim": "Trebbi attributes the initiative to an exhortation from Cinzio Aldobrandini on behalf of Clement VIII. The bishop of Como sought a delay. The council’s acts appeared in 1598 after Roman approval."
+        },
+        {
+          "source_id": "italian-local-round2:como-synods",
+          "locus": "p. 4, III Sinodo diocesano (1598)",
+          "claim": "A diocesan history describes Settimio Ciceri’s opposition at the Como synod in September 1598, the unsuccessful appeal to Rome and subsequent publication of the Roman Ritual."
         }
       ],
       "limitations": "The decree confirms a change it describes as already made, so 1596 is not proven to be the year the Aquileian missal went out of use. Como in 1597 and St Mark’s until 19 October 1807 rest on two modern accounts; Le Brun gives 1598 for Como.",
-      "reception": "The Roman books took the place of the local ones across the province. St Mark's in Venice kept some local customs until 1807."
+      "reception": "The Roman books took the place of the local ones across the province. St Mark's in Venice kept some local customs until 1807. The account of the September 1598 synod reports an appeal at Como. It leaves the day of the change of Missal uncertain."
     }
   ],
   "transitions": [
@@ -1173,7 +1251,7 @@
       "tradition_id": "italian-local-round2:benevento",
       "period": "eleventh–twelfth centuries",
       "missing": "The text and dating of VI.29, full collation of VI.33, dates of its marginal directions and which communities followed them.",
-      "next_source": "Compare VI.29, formerly Egerton 3511, with the Holy Week and Sunday readings in VI.33. Re-examine ff. 68v and 72v of VI.33 for the hands responsible for the faded rubrics.",
+      "next_source": "Check which folios survive in the Solesmes microfilm cited in §54. Compare the Vigil and Sunday texts of VI.29 with VI.33. Check the dating of VI.29 against the two estimates and the later hands in VI.33 at ff. 68v and 72v.",
       "consequence": "The later instruction concerning three Vigil chants is evidence about one book. It does not establish when a region changed its practice."
     },
     {
@@ -1181,7 +1259,7 @@
       "tradition_id": "italian-local-round2:messina",
       "period": "1480–1568",
       "missing": "Original pages for 1499 and 1538 and the text of 1480 (its opening words and colophon have now been read); originals and reform claims of the USTC-identified 1510 Giunta noviter reformatum (819816), 1527 (820193), 1534 novissime reformatum (820216), 1538 (820236) and 1568 Missale Gallicanum ad consuetudinem Ecclesiarum Sicularum (819994); approval and reception.",
-      "next_source": "Read Agatina Inc. 1 (1499), Napoli S.Q.21.D21 (1538) and copies of the USTC-listed editions; compare the calendar and Ordinary of 1480.",
+      "next_source": "Read the 1480 copy at Manchester, Inc. 1 at Catania (1499), the Venice 1527 printing and Naples S.Q.21.D21 (1538) for the alternatives at the end of Dondi’s series. Check the other USTC printings for their calendars, Ordinary, reform claims and approvals.",
       "consequence": "No print sequence, correction event, or ancient Gallican ancestry is established."
     },
     {
@@ -1189,8 +1267,8 @@
       "tradition_id": "italian-local-round2:aquileia",
       "period": "1596–1598 (Udine Provincial Council & Como enforcement)",
       "missing": "Clement VIII's papal confirmation of the council and his brief for Como (1597-1598).",
-      "next_source": "Registers and Bullarium of Clement VIII for 1597-1598.",
-      "consequence": "The council's own words are now read; the papal side of the change is not."
+      "next_source": "Follow Trebbi’s reference on p. 194 to the correspondence with Cinzio Aldobrandini. Check the Roman registers for approval before publication in 1598, the separate brief for Como and the response to the September 1598 appeal.",
+      "consequence": "An exhortation before the council and an appeal after it are reported. The precise dates and terms of the Roman orders remain to be established."
     }
   ]
 }

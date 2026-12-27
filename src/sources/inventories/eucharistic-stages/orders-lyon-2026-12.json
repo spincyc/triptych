@@ -324,6 +324,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "A schedule. The page can change as new notices appear."
+    },
+    {
+      "id": "orders-lyon:lyon-1737-ordo",
+      "title": "Missale Lugdunense, Lyon, 1737, Ordinarium Missae and Canon",
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA226",
+      "kind": "primary-book",
+      "inspection": "Read the title, introductory letter and selected prayers on pp. 226–227, 231–232, 265–267, 276 and 278–284. The Ordinary begins on p. 226 and the Canon on p. 265.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The page numbers refer to the series that contains the Ordinary. No full comparison of the prefaces or chant."
+    },
+    {
+      "id": "orders-lyon:lyon-1866-ordo",
+      "title": "Missale Romano-Lugdunense, Paris and Lyon, 1866, Ordo Missae and Canon",
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA209",
+      "kind": "primary-book",
+      "inspection": "Read the title, Ordo Missae, Ritus Lugdunensis, pp. 209–213, and selected pages of the Canon, pp. 247–248 and 255–261.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The differences concern these printed orders. A direction elsewhere in the book may supplement the one in the Ordinary."
+    },
+    {
+      "id": "orders-lyon:gleeson-1972",
+      "title": "Philip Gleeson, Dominican liturgical manuscripts from before 1254, Archivum Fratrum Praedicatorum 42 (1972)",
+      "url": "https://heyjoe.fbk.eu/index.php/afp/article/download/12066/12067",
+      "kind": "scholarship",
+      "inspection": "Read the description of Paris, BnF Latin 8884, its later adaptation to Paris, dating tests and foliation.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "This is Gleeson’s dating argument. The manuscript and the chapter act he cites were not inspected here."
     }
   ],
   "stages": [
@@ -734,6 +764,11 @@
           "source_id": "orders-lyon:bonniwell",
           "locus": "pp. 48–82",
           "claim": "Sets out three theories on what came before."
+        },
+        {
+          "source_id": "orders-lyon:gleeson-1972",
+          "locus": "pp. 99–101, Paris, BnF Latin 8884",
+          "claim": "Gleeson assigns this witness to the period before Humbert. He distinguishes additions for Paris and locates the Ordinary and proper prefaces at ff. 126vb–133rb. In Dominic’s collect the original reading refers to merits and examples in place of the merits and teachings prescribed in 1244."
         }
       ],
       "limitations": "No book of the four friars is identified here. Whether the Order had one common use before them is disputed.",
@@ -4803,6 +4838,276 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "orders-lyon:lyon-1737-to-1866",
+      "from_stage": "regional-variants:lyon-1737-rochebonne",
+      "to_stage": "regional-variants:lyon1866",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Lyon retains the opening versicles and the joint offering of bread and wine. Changes include the absolution, the prayer at the chalice, the response about the sacrifice and the Agnus Dei for the dead.",
+      "components": [
+        "ordinary",
+        "anaphoras"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The priest asks mercy for the ministers and says Indulgentiam for the sins of all, himself included.",
+          "after": "The priest invokes the power of the Cross and the intercession of Mary and all the saints. He asks mercy for all and absolution for the ministers through confession, contrition, penance, satisfaction and amendment of life.",
+          "locus_before": "p. 226, after the ministers’ confession",
+          "locus_after": "p. 209, after the ministers’ confession",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 226, after the ministers’ confession",
+              "claim": "The priest asks mercy for the ministers and says Indulgentiam for the sins of all, himself included."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 209, after the ministers’ confession",
+              "claim": "The priest invokes the power of the Cross and the intercession of Mary and all the saints. He asks mercy for all and absolution for the ministers through confession, contrition, penance, satisfaction and amendment of life."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Aufer a nobis asks to enter the holy of holies with pure minds. At the altar the priest asks pardon by the merits of the saints whose relics are there.",
+          "after": "Conscientias nostras asks the Lord to cleanse consciences so that Christ may find a dwelling ready. At the altar the priest asks mercy for himself and the people and prays that their voices may join the angels’ in praise.",
+          "locus_before": "p. 227, on going up to the altar",
+          "locus_after": "p. 210, on going up to the altar",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 227, on going up to the altar",
+              "claim": "Aufer a nobis asks to enter the holy of holies with pure minds. At the altar the priest asks pardon by the merits of the saints whose relics are there."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 210, on going up to the altar",
+              "claim": "Conscientias nostras asks the Lord to cleanse consciences so that Christ may find a dwelling ready. At the altar the priest asks mercy for himself and the people and prays that their voices may join the angels’ in praise."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "When clergy or people make an offering, each giver kisses the instrument of peace. If bread is presented for blessing, the priest asks Christ to bless it for the health of body and soul. Quid retribuam follows.",
+          "after": "Here the priest goes straight from reading the offertory to uncovering the chalice and saying Quid retribuam.",
+          "locus_before": "p. 231, after the offertory verse",
+          "locus_after": "p. 212, after the offertory verse",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 231, after the offertory verse",
+              "claim": "When clergy or people make an offering, each giver kisses the instrument of peace. If bread is presented for blessing, the priest asks Christ to bless it for the health of body and soul. Quid retribuam follows."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 212, after the offertory verse",
+              "claim": "Here the priest goes straight from reading the offertory to uncovering the chalice and saying Quid retribuam."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Pouring wine and water into the chalice, the priest recalls the blood and water from Christ’s side for the redemption of the world and the forgiveness of sins.",
+          "after": "The priest speaks of blood as he pours wine and of water as he mixes it in. After mentioning the world’s redemption he names the mystery of the Trinity and John the Evangelist as eyewitness.",
+          "locus_before": "p. 231, De latere",
+          "locus_after": "p. 212, De latere",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 231, De latere",
+              "claim": "Pouring wine and water into the chalice, the priest recalls the blood and water from Christ’s side for the redemption of the world and the forgiveness of sins."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 212, De latere",
+              "claim": "The priest speaks of blood as he pours wine and of water as he mixes it in. After mentioning the world’s redemption he names the mystery of the Trinity and John the Evangelist as eyewitness."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the joint offering the priest asks the Sanctifier to bless this sacrifice. Directions for solemn Mass and incense follow.",
+          "after": "The prayer of humility concludes through Christ. Directions for incense follow without Veni sanctificator here. Veni Sancte Spiritus still follows the washing of hands.",
+          "locus_before": "pp. 231–232, after In spiritu humilitatis",
+          "locus_after": "pp. 212–213, after In spiritu humilitatis",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "pp. 231–232, after In spiritu humilitatis",
+              "claim": "After the joint offering the priest asks the Sanctifier to bless this sacrifice. Directions for solemn Mass and incense follow."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "pp. 212–213, after In spiritu humilitatis",
+              "claim": "The prayer of humility concludes through Christ. Directions for incense follow without Veni sanctificator here. Veni Sancte Spiritus still follows the washing of hands."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Ministers and bystanders ask the Lord to accept the sacrifice from the priest’s hands for the glory of God’s name and the good of themselves and the Church.",
+          "after": "A minister asks acceptance from the priest’s mouth and hands for the Church, the salvation of all Christians and the relief of all the faithful departed.",
+          "locus_before": "p. 232, response to Orate pro me",
+          "locus_after": "p. 213, response to Orate pro me",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 232, response to Orate pro me",
+              "claim": "Ministers and bystanders ask the Lord to accept the sacrifice from the priest’s hands for the glory of God’s name and the good of themselves and the Church."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 213, response to Orate pro me",
+              "claim": "A minister asks acceptance from the priest’s mouth and hands for the Church, the salvation of all Christians and the relief of all the faithful departed."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "After pope and bishop the priest names the king.",
+          "after": "After pope and bishop he names the emperor.",
+          "locus_before": "p. 266, Te igitur",
+          "locus_after": "p. 247, Te igitur",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 266, Te igitur",
+              "claim": "After pope and bishop the priest names the king."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 247, Te igitur",
+              "claim": "After pope and bishop he names the emperor."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The third petition asks for everlasting rest and a place of pardon with the saints in glory.",
+          "after": "The third petition ends at everlasting rest.",
+          "locus_before": "p. 278, Agnus Dei for the dead",
+          "locus_after": "p. 256, Agnus Dei for the dead",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 278, Agnus Dei for the dead",
+              "claim": "The third petition asks for everlasting rest and a place of pardon with the saints in glory."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 256, Agnus Dei for the dead",
+              "claim": "The third petition ends at everlasting rest."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "A note exempts the primatial church from the blessing at major Masses. The priest recites John’s prologue on leaving the altar. Other churches have directions for the return to the sacristy.",
+          "after": "The priest blesses once even at solemn Mass and goes to the Gospel side. A separate direction omits the blessing at Masses for the dead and specifies John after Placeat and the altar kiss.",
+          "locus_before": "p. 283, after Placeat",
+          "locus_after": "pp. 260–261, after Placeat",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 283, after Placeat",
+              "claim": "A note exempts the primatial church from the blessing at major Masses. The priest recites John’s prologue on leaving the altar. Other churches have directions for the return to the sacristy."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "pp. 260–261, after Placeat",
+              "claim": "The priest blesses once even at solemn Mass and goes to the Gospel side. A separate direction omits the blessing at Masses for the dead and specifies John after Placeat and the altar kiss."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks Christ to look past his sins to the faith of the Church and to give her peace and unity.",
+          "after": "The prayer adds “et scelera” to the priest’s sins and asks Christ also to protect the Church, inserting “custodire” between “pacificare” and “coadunare”.",
+          "locus_before": "p. 279, Domine Jesu Christe, qui dixisti Apostolis tuis",
+          "locus_after": "p. 257, Domine Jesu Christe, qui dixisti Apostolis tuis",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 279, Domine Jesu Christe, qui dixisti Apostolis tuis",
+              "claim": "The priest asks Christ to look past his sins to the faith of the Church and to give her peace and unity."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 257, Domine Jesu Christe, qui dixisti Apostolis tuis",
+              "claim": "The prayer adds “et scelera” to the priest’s sins and asks Christ also to protect the Church, inserting “custodire” between “pacificare” and “coadunare”."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest asks for deliverance through Christ’s Body and Blood with the words “libera me, per hoc sacro-sanctum Corpus”.",
+          "after": "The priest inserts “quaeso” after “libera me” and says “per hoc sacrum Corpus”. The petition still names both Body and Blood.",
+          "locus_before": "p. 280, Domine Jesu Christe Fili Dei vivi",
+          "locus_after": "p. 258, Domine Jesu Christe, Fili Dei vivi",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 280, Domine Jesu Christe Fili Dei vivi",
+              "claim": "The priest asks for deliverance through Christ’s Body and Blood with the words “libera me, per hoc sacro-sanctum Corpus”."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 258, Domine Jesu Christe, Fili Dei vivi",
+              "claim": "The priest inserts “quaeso” after “libera me” and says “per hoc sacrum Corpus”. The petition still names both Body and Blood."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest begins Domine non sum dignus three times in a slightly raised voice. After “dignus” the rubric tells him to continue quietly.",
+          "after": "The priest says the prayer three times in a slightly raised voice, devoutly and humbly. The printed text has no direction after “dignus” to continue quietly.",
+          "locus_before": "p. 281, Domine non sum dignus, before reception",
+          "locus_after": "p. 259, Domine non sum dignus, before reception",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "p. 281, Domine non sum dignus, before reception",
+              "claim": "The priest begins Domine non sum dignus three times in a slightly raised voice. After “dignus” the rubric tells him to continue quietly."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "p. 259, Domine non sum dignus, before reception",
+              "claim": "The priest says the prayer three times in a slightly raised voice, devoutly and humbly. The printed text has no direction after “dignus” to continue quietly."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "orders-lyon:lyon-1737-ordo",
+          "locus": "p. 226, after the ministers’ confession",
+          "claim": "The priest asks mercy for the ministers and says Indulgentiam for the sins of all, himself included."
+        },
+        {
+          "source_id": "orders-lyon:lyon-1866-ordo",
+          "locus": "p. 209, after the ministers’ confession",
+          "claim": "The priest invokes the power of the Cross and the intercession of Mary and all the saints. He asks mercy for all and absolution for the ministers through confession, contrition, penance, satisfaction and amendment of life."
+        },
+        {
+          "source_id": "orders-lyon:lyon-1737-ordo",
+          "locus": "pp. 231–232, 276 and 278–283",
+          "claim": "The priest offers paten and chalice together. The book gives music for Libera nos and tells him to say it aloud. He holds the particle over the chalice during Agnus Dei. The mixing prayer follows, then the peace, prayers before Communion, reception, purification, dismissal and Placeat."
+        },
+        {
+          "source_id": "orders-lyon:lyon-1866-ordo",
+          "locus": "pp. 212–213, 255–261",
+          "claim": "The rubric now explicitly allows singing Libera nos at solemn Mass. The joint offering, Agnus before the mixing prayer, prayers before Communion and joint formula naming both Body and Blood survive. Placeat still follows the dismissal."
+        }
+      ],
+      "limitations": "This compares two books more than a century apart. The changes could have entered any time between them. The books do not establish how the cathedral or other churches carried out the directions.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -4835,7 +5140,7 @@
       "tradition_id": "dominican",
       "period": "1216–1256",
       "missing": "The Order of Mass before Humbert, and the act by which the cup came to be shown.",
-      "next_source": "Missals from before 1256 that the study of 2014 names, among them one at the Getty Museum (Ludwig V 5) and Vatican, lat. 10773; the acts of the chapters of 1551 to 1600.",
+      "next_source": "Missals from before 1256 that the study of 2014 names, among them one at the Getty Museum (Ludwig V 5) and Vatican, lat. 10773; the acts of the chapters of 1551 to 1600. Gleeson identifies a further witness at Paris, BnF Latin 8884, ff. 126vb–133rb, with general rubrics at ff. 292rb–293vb.",
       "consequence": "What Humbert changed in the Mass itself cannot be shown."
     },
     {
@@ -4858,9 +5163,9 @@
       "id": "orders-lyon:gap-lyon-missals",
       "tradition_id": "lyon-romano-lugdunense",
       "period": "814–1904",
-      "missing": "The Order of Mass in the Lyon Missals of 1487, 1620, 1737, 1866 and 1904, and in manuscripts before 1487.",
-      "next_source": "Copies at Lyon, which did not answer on 23 December 2026; the studies of Buenner (1934), King (1957) and Amiet (1998).",
-      "consequence": "What is said of the old Mass of Lyon rests on a book of 1859 and on a visitor of about 1700."
+      "missing": "The earlier manuscript orders, the Lyon missals of 1487, 1620 and 1904 and the remaining portions of 1737 and 1866, especially the prefaces and the rubrics outside the Ordinary.",
+      "next_source": "Collate the newly read pages with the Lyon copies and with the missal of 1771 to date the intervening changes.",
+      "consequence": "The two printed orders show particular differences from the confession through the last Gospel. They leave the date and local application of individual changes open."
     },
     {
       "id": "orders-lyon:gap-lyon-after-2021",

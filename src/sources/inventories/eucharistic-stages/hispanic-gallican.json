@@ -296,6 +296,36 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "Warren dates the book to 1150–1250; the college dates it to about 1120–1130."
+    },
+    {
+      "id": "hispanic-gallican:janini-votive-1984",
+      "title": "José Janini, Las misas votivas del Liber Ordinum publicadas por Ortiz, Anales Valentinos 10 (1984), 99–111",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9655094.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed pp. 99–100 and 107 (PDF 2–3 and 10). Manuscript sigla, the structure of the 1500 missal and the Missa votiva omnimoda.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Janini uses Lesley in PL 85 for the printed line. His manuscript readings and attributions have not been checked against the originals."
+    },
+    {
+      "id": "hispanic-gallican:stowe-imaging-2023",
+      "title": "Cindy Connelly Ryan and Meghan Hill, Of Inks and Skins, and the Stories They Tell, Library of Congress, 13 November 2023",
+      "url": "https://blogs.loc.gov/preservation/2023/11/of-inks-and-skins-and-the-stories-they-tell/",
+      "kind": "scholarship",
+      "inspection": "Inks and Skins project, passage on manuscript preparation and figure showing the Stowe Missal under ultraviolet and infrared light.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The figure shows physical evidence of scraping and ruling. It supplies no recovered text of the earlier Mass."
+    },
+    {
+      "id": "hispanic-gallican:lemaitre-2009",
+      "title": "Jean-Loup Lemaitre, review of Philippe Bernard, Epistolae, Revue d’histoire de l’Église de France 95, no. 234 (2009), pp. 98–99",
+      "url": "https://www.persee.fr/doc/rhef_0048-7988_2009_num_95_234_4436_t9_0098_0000_1",
+      "kind": "scholarship",
+      "inspection": "Persée public excerpt of the review, beginning on p. 98, particularly the description of Autun S 184 and the summary of the first chapter.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The report concerns the surviving copy. The full review, Bernard’s edition and the manuscript have not been collated."
     }
   ],
   "stages": [
@@ -770,7 +800,7 @@
       ],
       "witness_ids": [],
       "witness_label": "The manuscripts used by Marius Férotin, above all Toledo 35.3–35.7 and the books from Silos",
-      "summary": "A Mass usually has nine prayers of its own. The names, the peace, the breaking of the bread, the Creed, the Our Father and a blessing in three parts follow in a fixed order.",
+      "summary": "A Mass usually has nine prayers of its own. The names, the peace, the breaking of the bread, the Creed, the Our Father and a blessing in three parts follow in a fixed order. In one votive Mass the manuscripts differ over the words for those travelling in the prayer for peace.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -782,6 +812,11 @@
           "source_id": "hispanic-gallican:ferotin-1912",
           "locus": "Introduction, p. XIV",
           "claim": "Dates the copies from the eighth to the end of the eleventh century."
+        },
+        {
+          "source_id": "hispanic-gallican:janini-votive-1984",
+          "locus": "pp. 99 and 107, Missa votiva omnimoda, P II, M f. 136v, S 205 and Férotin 233",
+          "claim": "In the prayer for peace Janini finds itineribus constitutos in Silos 3 and reports it absent in Silos 4 and Emilianense 56. He also points to Bobbio 417."
         }
       ],
       "limitations": "The copies are later than most of the prayers. Férotin dates the chief book, Toledo 35.3, to the ninth century; later scholars date it to about 1075–1200, so the end of the range is set wide.",
@@ -1208,7 +1243,7 @@
         "ordinary"
       ],
       "witness_ids": [],
-      "witness_label": "Two letters in a manuscript from Autun",
+      "witness_label": "Two letters in Autun, Bibliothèque municipale, S 184",
       "summary": "The first letter goes through the Mass from the entrance to Communion and gives a meaning to each part. The second speaks of chants, Lent, baptism and vestments.",
       "text_coverage": "not-transcribed",
       "evidence": [
@@ -1226,6 +1261,11 @@
           "source_id": "hispanic-gallican:frontczak-2023",
           "locus": "p. 229",
           "claim": "Reports dates from the seventh to the ninth century and holds the eighth to be probable, before the Roman order came in."
+        },
+        {
+          "source_id": "hispanic-gallican:lemaitre-2009",
+          "locus": "pp. 98–99, public excerpt on the manuscript and the first chapter",
+          "claim": "Lemaitre reports that the two letters were copied in the middle of the ninth century in a book for teaching priests. Its place of origin is unknown."
         }
       ],
       "limitations": "The author and the date are disputed. The older view gave them to Bishop Germanus of Paris in the sixth century. They may describe one church and not all Gaul.",
@@ -1385,6 +1425,11 @@
           "source_id": "hispanic-gallican:nooij-2021",
           "locus": "pp. 122–124",
           "claim": "Dates the book most likely to the first half of the ninth century, by about 850 at the latest."
+        },
+        {
+          "source_id": "hispanic-gallican:stowe-imaging-2023",
+          "locus": "Stowe Missal ultraviolet and infrared figure and caption",
+          "claim": "The project illustrates scraping and ruling on Stowe leaves. The figure gives no first-hand reading beneath Móel Caích’s changes."
         }
       ],
       "limitations": "What he rubbed out is mostly unknown. How long after the first scribe he worked is not known; the end of the range is set wide.",
@@ -4800,8 +4845,8 @@
       "tradition_id": "hispanic-gallican:spain",
       "period": "about 1052",
       "missing": "Férotin’s edition of the Liber Ordinum (1904), with the fullest old order of Mass, could not be opened. The scan that carries its name holds another book.",
-      "next_source": "A library copy, or the edition by José Janini (1991).",
-      "consequence": "The order of Mass is given here from Férotin’s own summary of 1912."
+      "next_source": "HathiTrust volume uc1.31158004355375, Férotin (1904), or Janini’s edition of the pontifical. Check the order in full and the votive Mass at Férotin 233.",
+      "consequence": "Férotin’s 1912 summary still supplies the order. Janini’s published collation adds a variant at the peace in a single votive Mass."
     },
     {
       "id": "hispanic-gallican:gap-burgos-1080",
@@ -4824,7 +4869,7 @@
       "tradition_id": "hispanic-gallican:gaul",
       "period": "550–900",
       "missing": "The author and the date of the two letters under the name of Germanus.",
-      "next_source": "The edition by Philippe Bernard (2007).",
+      "next_source": "Compare Autun, Bibliothèque municipale, S 184 with Bernard (2007), pp. 49–216 on authorship, language and sources. Distinguish the reported date of the copy from that of composition.",
       "consequence": "The fullest description of the old Mass cannot be tied to one place or time."
     },
     {
@@ -4840,8 +4885,8 @@
       "tradition_id": "hispanic-gallican:ireland",
       "period": "800–850",
       "missing": "What the first scribe of the Stowe Missal had written where the second one rubbed it out.",
-      "next_source": "Pictures of the pages in special light.",
-      "consequence": "It cannot be said whether the older text was closer to Rome or to Gaul."
+      "next_source": "Locate the complete Inks and Skins multispectral datasets for Royal Irish Academy D ii 3 and compare individual overwritten lines with the printed apparatus.",
+      "consequence": "Ultraviolet and infrared imaging is documented for this manuscript. The published samples do not identify text under Móel Caích’s corrections."
     }
   ]
 }

@@ -160,8 +160,8 @@
       "title": "P. Pallath, Syro-Malankara Catholic Church: Important Documents (1925–2019) (2023)",
       "url": "https://archive.org/details/syro-malankara-catholic-church",
       "kind": "scholarship",
-      "inspection": "Read in the text layer of the scan (OCR, not checked on the page image): pp. 28, 227–228, 251–252, 256 and 265.",
-      "checked_on": "2026-12-23",
+      "inspection": "Page images checked for pp. 227–228, 251–252, 256 and 259–262, especially documents 33 and 48–50. Earlier readings on pp. 28 and 265 remain from OCR.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "Documents in English, many of them translated by the editor. The originals were not seen. The live records have the same book under west-syriac-stages-pallath2023-documents."
     },
@@ -214,6 +214,36 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The author uses symbolic names for bishop and deacons, reports competing interpretations and describes differences of practice. The Syriac text and manuscript variants were not collated."
+    },
+    {
+      "id": "oriental-depth-2026-12:mikhail-lamp",
+      "title": "Arsenius Mikhail, The Coptic Liturgy and Its Medieval Symbolic Tradition",
+      "url": "https://ojs.mtak.hu/index.php/etj/article/download/21536/17799/86724",
+      "kind": "scholarship",
+      "inspection": "Printed p. 309, notes 6 and 8, in the PDF text. Bibliographic information on the Lamp and the later order of Gabriel V.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Manuscript dating is the author’s. The study does not edit the Arabic passages in question."
+    },
+    {
+      "id": "oriental-depth-2026-12:severus-bibliography",
+      "title": "Latin Patriarchal Seminary, Arabic bibliography of Severus ibn al-Muqaffaʿ",
+      "url": "https://slpj.org/%D8%B3%D8%A7%D9%88%D9%8A%D8%B1%D9%88%D8%B3-%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D9%82%D9%81%D8%B9/",
+      "kind": "scholarship",
+      "inspection": "List of editions, entries 8 and 16 in Arabic.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Bibliographic notice and reservation about attribution. Neither edited text was inspected here."
+    },
+    {
+      "id": "oriental-depth-2026-12:maxton2024",
+      "title": "Rosemary Charlotte Maxton, Becoming Catholic in Ottoman Mardin (c. 1662–1783), Oxford doctoral thesis (2024)",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3Aec1510bf-dcee-4624-af84-11454c15e696/files/dr781wg727",
+      "kind": "scholarship",
+      "inspection": "pp. 155 n. 243, 179 n. 126 and 186 nn. 196–198, on Chaldean books and copies held in the same collection.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Manuscript references in a historical study. No Mass rubrics were verified in the manuscripts themselves."
     }
   ],
   "stages": [
@@ -245,6 +275,11 @@
           "source_id": "alexandrian-stages-coptic-basil1990-article",
           "locus": "Table that sets the text of Severus beside the text of today, with note 12",
           "claim": "The article dates Severus to the 10th century and compares the two texts."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:severus-bibliography",
+          "locus": "Bibliography, entries 8 and 16",
+          "claim": "The bibliography distinguishes the Order of the Priesthood, whose attribution Assfalg questioned, from Questions on the Eucharist edited by Samir Khalil."
         }
       ],
       "limitations": "Severus was read only as quoted by others. That each work is by this bishop was not checked.",
@@ -381,6 +416,11 @@
           "source_id": "oriental-depth-2026-12:ibn-kabar1950",
           "locus": "part I, p. 4 (PDF image 26), chapters 16–18",
           "claim": "The list places the order of the liturgies in chapter 17, after daily and nightly prayers and before the Great Fast and Holy Week."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:mikhail-lamp",
+          "locus": "p. 309, note 6",
+          "claim": "Mikhail identifies Paris, BnF arabe 203, dated 1363–1369, as the earliest surviving manuscript. He points to Villecourt’s French translation of chapter 17."
         }
       ],
       "limitations": "The order of the liturgies is chapter 17 in the Arabic list. The details of the readings and additional cups are still known here through Renaudot.",
@@ -641,6 +681,11 @@
           "source_id": "oriental-depth-2026-12:badger1852",
           "locus": "pp. 241–243",
           "claim": "The six points of comparison."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:maxton2024",
+          "locus": "p. 179 n. 126",
+          "claim": "Earlier Chaldean ritual books include CCM 112 (1702–1707), CCM 206 (1706) and CCM 323 (1750–1800). Their dates alone cannot establish the practices described by Badger."
         }
       ],
       "limitations": "One foreign witness, who disliked the Latin customs. When each custom came in is not told.",
@@ -3168,7 +3213,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "What Rome decided before the two bishops were received.",
+      "summary": "Rome retains the Antiochene books subject to review. Benziger directs the bishops to submit them to Kalacherry and specifies when to insert “and the Son”.",
       "components": [
         "ordinary"
       ],
@@ -3178,26 +3223,51 @@
           "before": "The Creed without “and the Son”, at Mass and at home.",
           "after": "The words in the Liturgy; popular prayers as before.",
           "locus_before": "Pallath, p. 228",
-          "locus_after": "Pallath, pp. 252 and 256",
+          "locus_after": "Pallath, pp. 251–252, 256 and 262, no. 3",
           "evidence": [
             {
               "source_id": "oriental-depth-2026-12:pallath2023",
               "locus": "pp. 252 and 256",
               "claim": "Point 5 of the decision."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:pallath2023",
+              "locus": "Document 33, p. 228, I(b)",
+              "claim": "Mar Ivanios says that the Creed lacks the Filioque and explains its use in everyday prayer."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:pallath2023",
+              "locus": "Document 50, pp. 261–262, no. 3",
+              "claim": "Benziger requires the addition where missing in the liturgical Creed. It need not be inserted in ordinary prayers."
             }
           ]
         },
         {
           "component": "ordinary",
-          "before": "The books of the Church of Mar Ivanios.",
-          "after": "The books are kept, but examined. The decision calls them the books that come from the Propaganda, Rome’s mission office.",
-          "locus_before": "not compared",
-          "locus_after": "Pallath, p. 251",
+          "before": "Mar Ivanios asks to keep the service books and accepts correction where faith, morals or ecclesiastical decorum require it.",
+          "after": "The books are retained subject to examination by two bishops. On 20 September Benziger asks that the books be sent to Kalacherry.",
+          "locus_before": "Pallath, document 33, pp. 227–228, I(a)",
+          "locus_after": "Pallath, p. 251, point 4, and documents 48 and 50, pp. 259–262",
           "evidence": [
             {
               "source_id": "oriental-depth-2026-12:pallath2023",
               "locus": "p. 251",
               "claim": "Point 4 of the decision."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:pallath2023",
+              "locus": "Document 33, pp. 227–228, I(a)",
+              "claim": "The letter of 17 September 1929 accepts corrections and mentions the practice of saying some prayers in Malayalam."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:pallath2023",
+              "locus": "Document 48, pp. 259–260, 23 August 1930",
+              "claim": "Belgeri informs Kalacherry of the charge to review the missal, ritual and pontifical with the bishop of Quilon."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:pallath2023",
+              "locus": "Document 50, pp. 261–262, no. 1, Quilon, 20 September 1930",
+              "claim": "Benziger asks Mar Ivanios and Mar Theophilos to submit the books to Kalacherry, on whom he will chiefly rely."
             }
           ]
         }
@@ -3207,6 +3277,16 @@
           "source_id": "oriental-depth-2026-12:pallath2023",
           "locus": "pp. 251–252 and 256",
           "claim": "The decision of the cardinals, approved by Pius XI on 5 July 1930."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:pallath2023",
+          "locus": "Document 48, pp. 259–260, 23 August 1930",
+          "claim": "Belgeri informs Kalacherry of the charge to review the missal, ritual and pontifical with the bishop of Quilon."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:pallath2023",
+          "locus": "Document 50, pp. 261–262, no. 1, Quilon, 20 September 1930",
+          "claim": "Benziger asks Mar Ivanios and Mar Theophilos to submit the books to Kalacherry, on whom he will chiefly rely."
         }
       ],
       "limitations": "The decision tells what was to be done. What the examination of the books found is not told in the pages read.",
@@ -3262,7 +3342,7 @@
       "tradition_id": "coptic-bohairic-manuscripts",
       "period": "1301–1427",
       "missing": "The Arabic passages of Ibn Kabar on the languages of the readings and the filling of additional cups.",
-      "next_source": "Chapter 17 of Ibn Kabar’s Lamp of Darkness in an Arabic edition or a manuscript, identified in the 1950 first part, p. 4.",
+      "next_source": "Locate chapter 17 in Paris, BnF arabe 203, dated 1363–1369 by Mikhail, p. 309 n. 6. Check the Arabic wording against the French translation by Villecourt, Le Muséon 37 (1924), pp. 201–280.",
       "consequence": "The order of St Basil attributed to Gabriel V has been checked in Arabic. The corresponding details for Ibn Kabar still rest on Renaudot’s Latin account."
     },
     {
@@ -3270,7 +3350,7 @@
       "tradition_id": "coptic-bohairic-manuscripts",
       "period": "901–1000",
       "missing": "The Arabic text of the works of Severus of Ashmunein on the Mass.",
-      "next_source": "A printed edition or a manuscript of the works that Renaudot and the article quote.",
+      "next_source": "Identify the quoted passages in Samir Khalil’s edition of Questions on the Eucharist, Ṣadīq al-kāhin 16 (1976), and Julius Assfalg’s Arabic and German edition of the Order of the Priesthood (Cairo, 1955). Assfalg questioned the attribution of the latter.",
       "consequence": "The rows rest on quotations by others."
     },
     {
@@ -3278,7 +3358,7 @@
       "tradition_id": "chaldean-catholic",
       "period": "1767–1850",
       "missing": "When the hosts without yeast, the lifting up of the host and Mass for every priest came in among the Catholic Chaldeans.",
-      "next_source": "The directions of the Missal of 1767, letters of missionaries, and the acts of 1853.",
+      "next_source": "Check whether CCM 112 (especially Joseph II’s autograph, ff. 108r and 131r), CCM 206, 323, 201 and 202 contain directions for Mass. Compare the bread, elevation and daily celebration in the 1767 Missal, missionary letters and the acts of 1853.",
       "consequence": "The rows of 1850 tell what was seen, not when it began."
     },
     {
@@ -3294,16 +3374,16 @@
       "tradition_id": "west-syriac-ancestral",
       "period": "1171–1922",
       "missing": "How the words “We break the heavenly bread” lived on between Dionysius bar Salibi and the Missal of 1922.",
-      "next_source": "Syriac manuscripts of the Mass from the 13th century on, and the notes of Patriarch Rahmani.",
-      "consequence": "The story jumps from the 12th century to 1922."
+      "next_source": "Compare the fraction in manuscripts of James and the Twelve Apostles from the thirteenth century onward with Rome 1843, p. 29, and Rahmani 1922, pp. 14, 81 and 134.",
+      "consequence": "Under the fraction heading Rome 1843, p. 29, prints a prayer about the suffering of the Word. Rahmani describes his different formula in 1922 as a restoration. Neither passage shows continuous use of the older words."
     },
     {
       "id": "oriental-depth-2026-12:gap-malankara-books-examined",
       "tradition_id": "syro-malankara-catholic",
       "period": "1930–1934",
       "missing": "What the two bishops found and changed when they examined the service books.",
-      "next_source": "The report of the bishops Kalacherry and Benziger; documents of 1930–1934 in the collection of Pallath that were not read here.",
-      "consequence": "The row tells only the order to examine the books."
+      "next_source": "Trace replies to Belgeri, 23 August 1930 (2041/30, Vatican Apostolic Archives, Arch. Nunz. Ind., Ser. I, fasc. 87A), and Benziger, 20 September 1930 (Trivandrum, AMAET-BP-BKC-1, 30). Check Kalacherry’s papers and corrected copies through 1934.",
+      "consequence": "The order and the request to submit the books are documented. The bishops’ statement on the validity of orders does not report examination of the books."
     }
   ]
 }

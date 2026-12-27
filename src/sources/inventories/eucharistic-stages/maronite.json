@@ -201,7 +201,7 @@
       "inspection": "The digitized volume was checked for the Maronite legislation. Its title and contents identify volume I.",
       "checked_on": "2026-12-26",
       "status": "lead",
-      "limitations": "This link supplies volume I. For the acts and papal brief in Latin see the separate entry for Mansi 38."
+      "limitations": "This older link leads to volume I. Volume II is registered separately under its 1876 title and the correct Google Books identifier."
     },
     {
       "id": "maronite-irht-bnf-syr71",
@@ -282,6 +282,56 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The selected canons and the brief establish prescriptions. They do not identify the editorial papers of the 1762–1763 printing."
+    },
+    {
+      "id": "maronite-lacensis1876-v2",
+      "title": "Collectio Lacensis, tomus secundus, Freiburg, Herder, 1876, Constitutiones et canones S. Synodi Montis Libani",
+      "url": "https://books.google.com/books?id=MPznP8jhS_wC&pg=PP7",
+      "kind": "primary-act",
+      "inspection": "Title and cols. 184–225 of the Latin acts, part II, chapters XII–XIII, on page images of MPznP8jhS_wC. Compared selected passages against Mansi 38.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A printed collection of acts, distinct from the 1762–1763 editorial dossier. The corresponding passages have been compared for content, without an apparatus of spelling variants."
+    },
+    {
+      "id": "maronite-rabbath-missions",
+      "title": "Antoine Rabbath, Documents inédits pour servir à l’histoire du christianisme en Orient, I, Missions auprès des Maronites",
+      "url": "https://books.google.com/books?id=4Jotaz5Bj24C&pg=PA140",
+      "kind": "primary-act",
+      "inspection": "Google Books 4Jotaz5Bj24C, first fascicle title and printed pp. 140–151 in full. Also pp. 152–155, 160–161 of the following synodal text.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Published transcription of Italian instructions and Latin canons. Their scope does not extend to unprinted correspondence or oral instructions. The editorial heading on p. 152 gives 15–17 August. The Vatican acts dated 16 August are registered separately."
+    },
+    {
+      "id": "maronite-dib-etude",
+      "title": "Pierre Dib, Étude sur la liturgie maronite (Paris, Lethielleux)",
+      "url": "https://books.google.com/books?id=P0k8AQAAMAAJ&pg=PA38",
+      "kind": "scholarship",
+      "inspection": "Title and pp. 37–40, especially p. 38 n. 1 and pp. 38–39 on the Qozhaya and Beirut editions.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "An earlier account than Dib’s 1928 survey. The author had not yet located the third Roman printing. His assignment of a model to the Qozhaya editions needs checking against their readings."
+    },
+    {
+      "id": "maronite-titles-1",
+      "title": "Missale Chaldaicum iuxta ritum Ecclesiae nationis Maronitarum, Roman title leaves, Google Books Cce4Y67JiygC",
+      "url": "https://books.google.com/books?id=Cce4Y67JiygC&pg=PP7",
+      "kind": "primary-book",
+      "inspection": "Images PP7, PP9–11, two title pages and dedication.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Dating the title leaves does not assign a printing. The BnF record for 1608 describes re-use of both earlier dates. No variant readings assigned."
+    },
+    {
+      "id": "maronite-titles-2",
+      "title": "Missale Chaldaicum iuxta ritum Ecclesiae nationis Maronitarum, Roman title leaves, Google Books 3mEtUnQviyMC",
+      "url": "https://books.google.com/books?id=3mEtUnQviyMC&pg=PP7",
+      "kind": "primary-book",
+      "inspection": "Images PP7, PP9–11, two title pages and dedication.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Dating the title leaves does not assign a printing. The BnF record for 1608 describes re-use of both earlier dates. No variant readings assigned."
     }
   ],
   "stages": [
@@ -356,6 +406,16 @@
           "source_id": "maronite-beggiani1998",
           "locus": "pp 18–19",
           "claim": "Identifies Sixtus first and the inclusion of Sharar."
+        },
+        {
+          "source_id": "maronite-titles-1",
+          "locus": "PP7, PP9–11",
+          "claim": "The Latin title gives 1594. The dedication to Clement VIII precedes the Syriac title with the Roman imprint dated 1592."
+        },
+        {
+          "source_id": "maronite-titles-2",
+          "locus": "PP7, PP9–11",
+          "claim": "The Latin title gives 1594. The dedication to Clement VIII precedes the Syriac title with the Roman imprint dated 1592."
         }
       ],
       "limitations": "The liturgical text was not transcribed or compared. That the titles have two dates does not show two versions of the text one after the other.",
@@ -434,6 +494,11 @@
           "source_id": "maronite-2005-arabic-book",
           "locus": "Presentation, printed p. 33",
           "claim": "Official retrospective: the second printing of 1716 also had fourteen, dropping three of the first printing and adding John Maron, Roman Church and a different Chrysostom text, and turned Sharar into the Mass of the signing of the chalice."
+        },
+        {
+          "source_id": "maronite-dib-etude",
+          "locus": "pp. 37–38",
+          "claim": "Dib says the editors retained the altered consecration and did not restore the epiclesis. He lists a movable-feast table for 1716–1800, ceremonies for concelebration and a solemn patriarchal Mass, and Arabic facing the Syriac for prayers the priest says aloud."
         }
       ],
       "limitations": "No page images of 1716 were seen. The list comes from scholars (Gemayel's full table, Kaufhold's description of an incomplete copy, Feulner) and two later official accounts. In Gemayel's description, thirteen or fourteen depends on whether the order for signing the chalice is counted; Dib and Feulner do not say how they count. Gemayel quotes the preface as putting the anaphora of the Roman Church after Xystus; the full printed order is not settled here. That anaphora should not be described simply as an unchanged translation of the Roman Canon.",
@@ -491,6 +556,11 @@
           "source_id": "maronite-gemayel1970",
           "locus": "pp. 52-57",
           "claim": "Third edition 1763 (a copy in the Oriental Library, Beirut): preface says the 1716 book was exhausted and the Antonine procurator Fr Thomas reprinted it at the order's expense; five anaphoras omitted (Matthew the Shepherd, Dionysius, Eustathius, John Chrysostom, Cyril); closing note dates completion to 2 April 1763; Assemani's approbation of 10 April 1763; not sealed by the patriarch; Gospels placed in the Mass and year beginning with Consecration Sunday."
+        },
+        {
+          "source_id": "maronite-dib-etude",
+          "locus": "p. 38 n. 1 and p. 39",
+          "claim": "Dib cites competing dates from Assemani and Cheikho and says he had found no copy of the third Roman edition. In this account he reaches an eighth edition in 1908. The note gives no inventory of anaphoras."
         }
       ],
       "limitations": "The copy that was read has eight anaphoras and the item for Good Friday. Gemayel counts five left out, which gives the same total. But he names Eustathius among them, while the ONB copy has a heading for Eustathius (image 116, looked at twice) and none for James. Either one account is wrong or the copies differ; this is not resolved. A count of nine would fit if the item for Good Friday is included, but Dib and Beggiani do not say so. The approval says that the book agrees with that of 1716; this is a formula about doctrine, not evidence that the list of anaphoras was the same. The order of the readings and calendar rests on Gemayel and was not checked on the ONB images. The text was not transcribed; only one copy was read, and differences between copies were not checked.",
@@ -521,9 +591,14 @@
           "source_id": "maronite-gemayel1970",
           "locus": "pp. 57-58",
           "claim": "Fourth to seventh editions (1816, 1838, 1855, 1872) from the Qozhaya press copy the third edition's texts with simple linguistic corrections and a changed movable-feast table, append daily Gospel selections after Farhat, change the start of the year, keep the older front calendar alongside Farhat's saints, and name the patriarch (1838 colophon quoted)."
+        },
+        {
+          "source_id": "maronite-dib-etude",
+          "locus": "p. 38",
+          "claim": "Dib assigns the 1816, 1838, 1855 and 1872 printings to the 1716 model with corrected rubrics and added Gospels. He distinguishes Ordo in the title of 1855 from Liber in the others. He did not have the later Roman book for comparison."
         }
       ],
-      "limitations": "No Qozhaya copy was seen. The change is known from Gemayel. He groups the four printings as the fourth edition and later, and does not say in which of them the appendix of Gospels first appears. The printings of 1838, 1855 and 1872 are not given entries of their own. Gemayel says clearly that the year begins in January from the fourth edition on. The appendix of Gospels, and the replacement of the Roman approvals, he ascribes to the Qozhaya group; the latter is shown only from 1838.",
+      "limitations": "No Qozhaya copy was seen. The change is known from Gemayel. He groups the four printings as the fourth edition and later, and does not say in which of them the appendix of Gospels first appears. The printings of 1838, 1855 and 1872 are not given entries of their own. Gemayel says clearly that the year begins in January from the fourth edition on. The appendix of Gospels, and the replacement of the Roman approvals, he ascribes to the Qozhaya group; the latter is shown only from 1838. Dib’s earlier attribution to 1716 predates his access to a copy of the intervening Roman edition. The proposed exemplar needs a direct comparison.",
       "reception": "Printed by the Lebanese monks with the patriarch's permission according to the quoted 1838 colophon; not sealed by the patriarch (Gemayel p. 65). Local use is not established."
     },
     {
@@ -547,7 +622,7 @@
         "eastern:mar-dibs-1908"
       ],
       "witness_label": "Yusuf al-Dibs, Beirut missal 1888; Ketābā de-qurbānā, al-Maṭbaʿa al-Mārūnīya 1908, second printing.",
-      "summary": "Roman Church replaces Peter at the head of the anaphora sequence; the 1908 printing has the same eight anaphoras as 1762 in a new order. Dibs's preface, as quoted by Gemayel, also reports Arabic translation of the rubrics and added directions taken from Latin books, a revised Arabic rendering of the audible prayers and readings, preparation and thanksgiving prayers, and an annual calendar for 1889-2000.",
+      "summary": "Roman Church replaces Peter at the head of the anaphora sequence; the 1908 printing has the same eight anaphoras as 1762 in a new order. Dibs's preface, as quoted by Gemayel, also reports Arabic translation of the rubrics and added directions taken from Latin books, a revised Arabic rendering of the audible prayers and readings, preparation and thanksgiving prayers, and an annual calendar for 1889-2000. Dib specifies where the expanded Arabic rubrics appear, in the common order, Roman anaphora and Good Friday Presanctified.",
       "text_coverage": "partial",
       "evidence": [
         {
@@ -569,10 +644,15 @@
           "source_id": "maronite-gemayel1970",
           "locus": "pp. 59-61",
           "claim": "Eighth edition, Maronite Press Beirut 1888, by Archbishop Joseph Dibs after consulting Patriarch Paul Mas'ad; quotes the preface: Roman anaphora placed first with the common prayers, rubrics translated from Syriac into Arabic, directions from Latin books added, Gospel/Epistle translations revised, Augustinian preparation and thanksgiving prayers, calendar 1889-2000; ninth edition 1908 identical except for added celebration directions (Manara)."
+        },
+        {
+          "source_id": "maronite-dib-etude",
+          "locus": "pp. 38–39",
+          "claim": "Dib limits the expanded Arabic translation of rubrics to the common order, the Roman anaphora and the Presanctified on Good Friday. He traces the explanation of the last to an Aleppo manuscript of 1737, describes replacement of the prayers before and after Mass and singles out a new explanation of rubrics in 1908."
         }
       ],
       "limitations": "The book of 1888 was not seen. Its contents are known from Dibs's preface, as quoted by Gemayel, and from Beggiani. Gemayel says that the printing of 1908 agrees with 1888 in all but the added directions, so the order of the anaphoras of 1908 may be that of 1888; but he does not list their order. That Xystus, Mark and John moved is seen only by comparing the books of 1762 and 1908. The year 1888 is that of publication, not of how long it was used. Gemayel (p. 61) judges that this edition changed nothing of substance: it corrected wording, put the Roman anaphora first and multiplied directions in the Latin manner. Dibs says in his preface that he left out some prayers and blessings and shortened others. The monthly calendar was only translated into Arabic; its feasts did not change. The parts listed as added record what the preface describes, not a reform.",
-      "reception": "Dibs reports consulting the patriarch; Gemayel notes that no edition bears the patriarch's seal. The 1908 printing carries on the Dibs edition; it is not proved to be a separate reform.",
+      "reception": "Dibs reports consulting the patriarch; Gemayel notes that no edition bears the patriarch's seal. The 1908 printing carries on the Dibs edition; it is not proved to be a separate reform. Dib reports that manuscript missals continued in use in Aleppo (Étude, p. 39).",
       "text_binding": "native-book:maronite-1908-anaphora"
     },
     {
@@ -916,7 +996,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Synodus provincialis anno 1736 in Monte Libano celebrata (Louaizeh, 30 Sept-2 Oct 1736); Benedict XIV Singularis Romanorum (1 Sept 1741)",
-      "summary": "The synod of 1736 ordered a review of the words of institution for printing. The priest must genuflect immediately after those words and still say the invocation of the Holy Spirit. The patriarch is to approve a missal containing only approved anaphoras and assigning days for their use. Benedict XIV confirmed the synod on 1 September 1741.",
+      "summary": "The synod of 1736 ordered a review of the words of institution for printing. The priest must genuflect immediately after those words and still say the invocation of the Holy Spirit. The patriarch is to approve a missal containing only approved anaphoras and assigning days for their use. Benedict XIV confirmed the synod on 1 September 1741. The same legislation retains Syriac, regulates the Arabic readings and specifies how the faithful are to receive Communion.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -943,6 +1023,36 @@
           "source_id": "maronite-mansi38-acts",
           "locus": "Excerpta, I, Breve confirmationis, Singularis Romanorum, cols. 341–346 (PDF 184–186), especially §§9–12",
           "claim": "Benedict XIV confirms the synod, decrees and canons while reserving previous papal and conciliar legislation and the authority of Propaganda. The closing date is 1 September 1741."
+        },
+        {
+          "source_id": "maronite-lacensis1876-v2",
+          "locus": "Part II, ch. XII, cols. 187–188, 191–195",
+          "claim": "The bread must be made of wheat and water. The synod directs use of grape wine mixed with a little water. It distinguishes the Greek addition of hot water before Communion and bars its introduction here."
+        },
+        {
+          "source_id": "maronite-lacensis1876-v2",
+          "locus": "Ch. XII §§8–9, cols. 196–197, parallel to Mansi 38, cols. 104–106",
+          "claim": "The collection also requires review of the formulas over bread and wine, clear pronunciation, immediate genuflection and retention of the invocation of the Spirit."
+        },
+        {
+          "source_id": "maronite-lacensis1876-v2",
+          "locus": "Ch. XII §§21–22, cols. 206–208",
+          "claim": "The synod orders Communion under the form of bread alone for lay people. It distinguishes assisting priests and deacons, and permits small round hosts for the people where they can be introduced conveniently."
+        },
+        {
+          "source_id": "maronite-lacensis1876-v2",
+          "locus": "Ch. XIII §§5–7, cols. 213–214, parallel to Mansi 38, col. 118",
+          "claim": "Approved anaphoras must have assigned days. Copies require a signature and seal. The synod also orders uniform observance of ceremonies in solemn and private Masses."
+        },
+        {
+          "source_id": "maronite-lacensis1876-v2",
+          "locus": "Ch. XIII §11, cols. 215–216",
+          "claim": "Syriac remains the language of Mass. The synod allows Arabic in specified places, including the Epistle and Gospel after Syriac, under conditions of prior review. It forbids the practice of interpreting the Syriac at sight without a written translation."
+        },
+        {
+          "source_id": "maronite-lacensis1876-v2",
+          "locus": "Ch. XIII §§17–18, cols. 221–223, parallel to Mansi 38, cols. 125–126",
+          "claim": "The text distinguishes more than one priest using an altar from one priest celebrating twice. It directs the Presanctified on Good Friday. Concelebrants say the whole liturgy and pronounce the words of consecration together."
         }
       ],
       "limitations": "The Latin text establishes the review and authentication rules. The papers connecting them with a particular later edition have yet to be found.",
@@ -1034,6 +1144,72 @@
       ],
       "limitations": "A translation of 2005, not a new recension.",
       "reception": "English-speaking eparchies; the latest Maronite Eucharistic book that was found (December 2026)."
+    },
+    {
+      "id": "maronite-mission1578",
+      "tradition_id": "maronite-antiochene",
+      "label": "Carafa directs the first mission to inspect Maronite books",
+      "date_label": "3 March 1578",
+      "start_year": 1578,
+      "end_year": 1578,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Instructions for Tommaso Raggio and Giovanni Battista Eliano.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Cardinal Carafa, Istruzione for the Maronite mission, Rome",
+      "summary": "The envoys are to examine the books for the essential parts and administration of the sacraments and to observe the rites in use. They must gather particulars of abuses. A specific instruction concerns translating the preparation of chrism from the Pontifical.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "maronite-rabbath-missions",
+          "locus": "pp. 140–144, particularly §§3, 8–9, 13, 20 and 23",
+          "claim": "Carafa sets out the inspection and the reporting duty, names a rite for translation and tells the envoys to take the Council of Trent with them."
+        }
+      ],
+      "limitations": "No explicit direction for the Trisagion or the words over the bread and chalice appears in these 23 articles.",
+      "reception": "Instructions to the two envoys before the mission."
+    },
+    {
+      "id": "maronite-mission1580",
+      "tradition_id": "maronite-antiochene",
+      "label": "Instructions to Eliano and Bruno before the synod",
+      "date_label": "April and 7 May 1580",
+      "start_year": 1580,
+      "end_year": 1580,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Three distinct documents, the two instructions for the mission of 1580 and the subsequent synodal canons.",
+      "components": [
+        "rubrics",
+        "ordinary",
+        "anaphoras"
+      ],
+      "witness_ids": [],
+      "witness_label": "Mercurian and Carafa, instructions for Giovanni Battista Eliano and Giovanni Bruno",
+      "summary": "Mercurian orders consultation on disputed matters and a joint report. Carafa orders the envoys to prepare the synod, examine the books and seek correction or destruction according to the gravity of errors. He renews the earlier instructions. The particular rules on the Trisagion and the Eucharist occur in the synodal canons.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "maronite-rabbath-missions",
+          "locus": "pp. 145–147, April instruction, §§1–13, especially 8–9 and 12",
+          "claim": "Mercurian requires Eliano to confer with Bruno, both to report together and local teachers to be instructed in the sacraments."
+        },
+        {
+          "source_id": "maronite-rabbath-missions",
+          "locus": "pp. 148–151, 7 May instruction, §§1–19, especially 4–7, 10–11, 14 and 17",
+          "claim": "Carafa orders preparation of the synod, book inspection and correction, distribution of books and chalices, and observance of the first instructions. He refers to the Pontifical for the pallium."
+        },
+        {
+          "source_id": "maronite-rabbath-missions",
+          "locus": "pp. 152–153, 155 and 160–161, synod I.1, I.5 and V.1–3",
+          "claim": "The canons prescribe the Creed on Sundays and greater solemnities, prohibit the addition about crucifixion in the Trisagion, specify wheat bread and grape wine with a little water and give the consecration formulas. They end the custom of Communion for infants without the use of reason."
+        }
+      ],
+      "limitations": "Neither printed instruction of 1580 sets out the Trisagion change or a formula of consecration. The documented sequence does not identify who composed the canons.",
+      "reception": "The synodal text documents specific prescriptions. Their implementation in local books is a separate question."
     }
   ],
   "transitions": [
@@ -1834,7 +2010,7 @@
       "tradition_id": "maronite-antiochene",
       "period": "1608",
       "missing": "Physical copy identification for alpha/beta readings and original folio/page locators.",
-      "next_source": "BnF RES M-B-3, notice cb36826514h; the opening pages of Google Books Cce4Y67JiygC and 3mEtUnQviyMC (Google refused automated access on 22 October 2026; the Internet Archive has no copy); Jabbour pp 76–78 and the copies he examined.",
+      "next_source": "Check BnF RES M-B-3, notice cb36826514h, against Google Books Cce4Y67JiygC and 3mEtUnQviyMC beyond the shared titles (PP7, PP11). Locate Du Perron’s bilingual preface and test the individual readings listed by Jabbour, pp. 76–78.",
       "consequence": "Do not classify every 1608 reprint as one uniform revision."
     },
     {
@@ -1843,14 +2019,14 @@
       "period": "1716",
       "missing": "A copy or images of the book of 1716. Gemayel now describes the full list (thirteen anaphoras and the order for the chalice, with the three replacements). The printed order, the text of the Roman Church, the order for Good Friday and the rubric for the ablution, which was moved, have not been seen in the book itself.",
       "next_source": "Münster UB Ms. orient. 6 (an incomplete copy of 1716); Braidense GERLI.0740 (SBN MILE040858); the Google Books record -SIptwAACAAJ (no preview); Gemayel 1970 pp. 40–50 for the preface of 1716 and the differences in the ordinary (pp. 46–48 not read); Kaufhold, Oriens Christianus 72 (1988) pp. 108f in full.",
-      "consequence": "The 1716 side of the 1716-to-1762 reduction stays scholarly. The 1762 approbation's statement that the book agrees with 1716 is an approval formula and must not be read as identical contents."
+      "consequence": "Dib identifies added Arabic parallel prayers. Kaufhold’s Münster description preserves only p. 181 of the printed Twelve Apostles and separately lists eight manuscript leaves with a divergent text. The latter cannot fill pp. 169–180."
     },
     {
       "id": "maronite-1763-count",
       "tradition_id": "maronite-antiochene",
       "period": "1762–1763",
       "missing": "Why Dib and Beggiani count nine; whether Gemayel's Beirut copy lacks Eustathius and has James (so that the copies differ) or his list is wrong, against the ONB copy; the year in the note on image 4, which was read with some doubt; other copies.",
-      "next_source": "A second copy (Oriental Library, Beirut, used by Gemayel; NEST Beirut rare books; Biblioteca Nacional Brazil); Dib, Étude sur la liturgie maronite (Paris 1919) p. 38 n. 1 and how he counts (no copy found on the Internet Archive; Google Books P0k8AQAAMAAJ refused automated access).",
+      "next_source": "Compare Gemayel’s Oriental Library copy in Beirut with the Vienna book. Check NEST Beirut and Biblioteca Nacional Brazil. Dib’s Étude p. 38 n. 1 reports no copy in hand. Locate the evidence behind the later inventory in Dib 1928.",
       "consequence": "Publish the ONB copy's contents (eight anaphoras plus the Good Friday item) and record Gemayel's conflicting name without choosing; completion of printing is dated 2 Nisan by the copy and 2 April 1763 by Gemayel."
     },
     {
@@ -1859,7 +2035,7 @@
       "period": "1816–1908",
       "missing": "Copies of the Qozhaya 1816, 1838, 1855 and 1872 printings and of Dibs 1888; the page extent of the Qozhaya Gospel appendix and of the 1888 additions; transcription of the Bonn 1908 preface and readings part.",
       "next_source": "Qozhaya printings (the 1855 book in trade listings and a 2018 Sotheby's lot); Dibs 1888 (Beirut, Maronite Press); Bonn 1908 PDF 11-240 (readings) and the Garshuni preface PDF 439-437 for comparison with Dibs's 1888 preface as quoted by Gemayel pp. 59-61.",
-      "consequence": "The Qozhaya books have one entry here (from 1816), on Gemayel's description; the later Qozhaya printings have none of their own. The printing of 1908 put the directions for celebration from the Manara in place of the old explanation (Gemayel pp. 61–62). Whether this makes it a separate form of the rubrics is open; here it stays with the edition of Dibs, although the shortened rubrics of 1959 are counted in a new entry. The books themselves are needed before anything can be said of the wording."
+      "consequence": "Dib distinguishes the 1855 title and specifies three sections with expanded Arabic rubrics in 1888. His account of the Qozhaya exemplar needs testing against the 1762/63 printing."
     },
     {
       "id": "maronite-script1959",
@@ -1897,17 +2073,9 @@
       "id": "maronite-1736-part2-collation-gap",
       "tradition_id": "maronite-antiochene",
       "period": "1736-1763",
-      "missing": "The remaining clauses of the Eucharist and Mass chapters, the parallel text of Collectio Lacensis II, and evidence that the editors of 1762–1763 acted on the 1736 instructions.",
-      "next_source": "Compare Mansi 38, part II, chapters XII and XIII, especially cols. 104–106, 118 and 125–126, with the Eastern volume of Collectio Lacensis and the Propaganda Fide editorial records of 1762–1763.",
+      "missing": "The full clause-by-clause comparison of the two printed collections outside the parallel passages on the institution, approval and celebration, and evidence of what the editors of 1762–1763 did in response to the legislation.",
+      "next_source": "Compare the remaining clauses in Mansi 38 with Collectio Lacensis II (1876), cols. 184–225. Check the Propaganda Fide editorial records for their treatment of the institution, invocations and approval of anaphoras in 1762–1763.",
       "consequence": "The synod explicitly requires review of the consecration formulas and prescribes how a missal is to be approved. Neither provision identifies a later edition."
-    },
-    {
-      "id": "maronite-gap-1580-synod",
-      "tradition_id": "maronite-antiochene",
-      "period": "1578-1580",
-      "missing": "The instructions to Eliano and his companions before the synod, including any directions on the Trisagion or the Eucharist.",
-      "next_source": "Compare Mercurian’s instruction of April 1580 and Carafa’s of 7 May in Rabbath, Documents inédits I, pp. 145–147 and 148–151, identified by Beggiani p. 79 nn. 74 and 76. Check the instructions for the earlier mission of 1578 separately.",
-      "consequence": "The Latin acts at eastern-councils-2026-12:mar-qannoubin-1580 now establish the Trisagion and Eucharist rules. Which of these the envoys brought as prior instructions remains uncertain."
     }
   ]
 }

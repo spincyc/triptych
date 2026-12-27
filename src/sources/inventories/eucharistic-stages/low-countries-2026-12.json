@@ -186,10 +186,10 @@
       "title": "Missale Traiectense, 1514, The Hague, Koninklijke Bibliotheek",
       "url": "https://archive.org/details/ned-kbn-all-00003037-001",
       "kind": "primary-book",
-      "inspection": "The Order of Mass was read on page images: 280–282 and 313–325.",
-      "checked_on": "2026-12-23",
+      "inspection": "The Order of Mass was read on page images: 280–282 and 313–325. Internet Archive text PDF pp. 281, 283, 314–317, Gloria, offertory, and Canon. These are one-based PDF pages. Checked 2026-12-27.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "One copy. The Masses of the year were not read. It was not compared with the edition of 1495."
+      "limitations": "Only selected passages of the Order of Mass were compared with Delft. The Masses of the year have yet to be compared."
     },
     {
       "id": "low-countries-2026-12:liege-books-chapter",
@@ -310,6 +310,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "PP numbers identify the images offered by Google Books. The placement of prayers in the volume differs from the order in which the priest was to say them. No complete transcription or examination of the gatherings."
+    },
+    {
+      "id": "low-countries-2026-12:acta-rovenii-1616",
+      "title": "Philippus Rovenius, Acta Rovenii, Oldenzaal, chapters 1–18, Dutch translation with an introduction by Guus Goorhuis",
+      "url": "https://www.plechelmusbasiliek.nl/pdf/ACTA_ROVENII_02_Hfdst_1-18_vertaling.pdf",
+      "kind": "critical-edition",
+      "inspection": "PDF pp. 1, 15, 21–22 and 26. The introduction identifies Het Utrechts Archief, Collectie Rijsenburg 17, nos. 130–132.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The Dutch text is read here. The underlying editorial tradition uses the work dated 1616 and a later copy with additions. The date of each direction needs confirmation against the original."
     }
   ],
   "stages": [
@@ -748,7 +758,9 @@
       "status": "documented",
       "scope": "The Order of Mass of the diocese of Utrecht.",
       "components": [
-        "ordinary"
+        "ordinary",
+        "anaphoras",
+        "rubrics"
       ],
       "witness_ids": [],
       "witness_label": "The Hague, Koninklijke Bibliotheek, read on page images",
@@ -779,9 +791,19 @@
           "source_id": "low-countries-2026-12:utrecht-1514-book",
           "locus": "image 325",
           "claim": "Prints the prayers, the grant of three popes named there and the note for lay people."
+        },
+        {
+          "source_id": "low-countries-2026-12:utrecht-1514-book",
+          "locus": "PDF pp. 281 and 283",
+          "claim": "The Marian additions are in red. At the offertory the priest asks the brothers and sisters to pray for him as a sinner."
+        },
+        {
+          "source_id": "low-countries-2026-12:utrecht-1514-book",
+          "locus": "PDF pp. 314–317",
+          "claim": "Te igitur names pope, bishop and king. The priest extends his hands at Hanc igitur, shows the Host to the people and extends his arms like a cross at Unde et memores."
         }
       ],
-      "limitations": "Not compared with the Missal of 1495. The guide is about four hundred years older.",
+      "limitations": "Selected passages were compared with the Delft printing. The earlier guide used for the other comparison is about four centuries older.",
       "reception": "How long the book was used is not known."
     },
     {
@@ -1924,6 +1946,39 @@
       ],
       "limitations": "These are the directions and prayers in a single printing. The later synod of 1600 prescribes Roman ceremonies but does not date the end of each local practice.",
       "reception": "No celebration at a particular church is established."
+    },
+    {
+      "id": "low-countries-2026-12:oldenzaal-1616",
+      "tradition_id": "low-countries-2026-12:low-countries",
+      "label": "The Roman Missal at St Plechelmus, Oldenzaal",
+      "date_label": "1616 account, with later transmission",
+      "start_year": 1616,
+      "end_year": 1616,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The parish priest and collegiate church of Oldenzaal.",
+      "components": [
+        "rubrics",
+        "ordinary"
+      ],
+      "witness_ids": [],
+      "witness_label": "Acta Rovenii, chapters 1–18, in Dutch",
+      "summary": "The priest’s equipment included a Roman Missal. The chapter directions point to its ceremonial rules and specifically to its rubrics on Holy Thursday.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:acta-rovenii-1616",
+          "locus": "PDF p. 15",
+          "claim": "The parish priest’s own equipment includes two chalices and a Roman Missal."
+        },
+        {
+          "source_id": "low-countries-2026-12:acta-rovenii-1616",
+          "locus": "PDF pp. 21–22 and 26",
+          "claim": "The direction on ceremonies invokes the Roman Missal. The Holy Thursday directions point to it again after the stripping of the altars."
+        }
+      ],
+      "limitations": "The year belongs to the account. A later copy includes additions. Individual passages still require comparison with manuscript 130.",
+      "reception": "Oldenzaal supplies a local case. It gives no general deadline for Utrecht."
     }
   ],
   "transitions": [
@@ -3185,7 +3240,7 @@
           "claim": "Prints the prayers, the grant of three popes named there and the note for lay people."
         }
       ],
-      "limitations": "Not compared with the Missal of 1495. The guide is about four hundred years older.",
+      "limitations": "The guide predates the printed Missal by about four centuries. The comparison with Delft is recorded separately.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5702,6 +5757,95 @@
       "historical_parentage": "established",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "low-countries-2026-12:utrecht-delft-to-1514",
+      "from_stage": "central-europe-round3:stage-utrecht-1495",
+      "to_stage": "low-countries-2026-12:utrecht-1514",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The Utrecht print of 1514 specifies the position of the hands at Hanc igitur and tells the priest to show the Host to the people.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "At Hanc igitur the rubric directs a bow at the altar.",
+          "after": "At Hanc igitur the priest bows at the altar and extends his hands over the sacrament.",
+          "locus_before": "BAV Prop. Fide III.125 canvas 268",
+          "locus_after": "Internet Archive PDF p. 315",
+          "evidence": [
+            {
+              "source_id": "central-europe-round3:source-bav-utrecht1495",
+              "locus": "BAV Prop. Fide III.125 canvas 268",
+              "claim": "At Hanc igitur the rubric directs a bow at the altar."
+            },
+            {
+              "source_id": "low-countries-2026-12:utrecht-1514-book",
+              "locus": "Internet Archive PDF p. 315",
+              "claim": "At Hanc igitur the priest bows at the altar and extends his hands over the sacrament."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "After the words over the bread the rubric directs the priest to elevate the body of the Lord.",
+          "after": "The rubric adds that he shows it to the people with great reverence and then takes the chalice.",
+          "locus_before": "BAV Prop. Fide III.125 canvas 269",
+          "locus_after": "Internet Archive PDF p. 316",
+          "evidence": [
+            {
+              "source_id": "central-europe-round3:source-bav-utrecht1495",
+              "locus": "BAV Prop. Fide III.125 canvas 269",
+              "claim": "After the words over the bread the rubric directs the priest to elevate the body of the Lord."
+            },
+            {
+              "source_id": "low-countries-2026-12:utrecht-1514-book",
+              "locus": "Internet Archive PDF p. 316",
+              "claim": "The rubric adds that he shows it to the people with great reverence and then takes the chalice."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "central-europe-round3:source-bav-utrecht1495",
+          "locus": "BAV Prop. Fide III.125 canvas 268",
+          "claim": "At Hanc igitur the rubric directs a bow at the altar."
+        },
+        {
+          "source_id": "low-countries-2026-12:utrecht-1514-book",
+          "locus": "Internet Archive PDF p. 315",
+          "claim": "At Hanc igitur the priest bows at the altar and extends his hands over the sacrament."
+        },
+        {
+          "source_id": "central-europe-round3:source-bav-utrecht1495",
+          "locus": "BAV Prop. Fide III.125 canvas 269",
+          "claim": "After the words over the bread the rubric directs the priest to elevate the body of the Lord."
+        },
+        {
+          "source_id": "low-countries-2026-12:utrecht-1514-book",
+          "locus": "Internet Archive PDF p. 316",
+          "claim": "The rubric adds that he shows it to the people with great reverence and then takes the chalice."
+        },
+        {
+          "source_id": "central-europe-round3:source-bav-utrecht1495",
+          "locus": "Canvases 252, 254 and 270",
+          "claim": "Marian additions to Gloria, the address to brothers and sisters and the arms in the form of a cross appear in this print."
+        },
+        {
+          "source_id": "low-countries-2026-12:utrecht-1514-book",
+          "locus": "PDF pp. 281, 283 and 317",
+          "claim": "These features recur in 1514."
+        }
+      ],
+      "limitations": "Comparison of printed directions. The greater detail does not establish a date when the gestures began.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -5717,9 +5861,9 @@
       "id": "low-countries-2026-12:gap-utrecht-roman-adoption",
       "tradition_id": "central-europe-round3:utrecht",
       "period": "1570–1853",
-      "missing": "When the clergy of Utrecht took the Roman Missal.",
-      "next_source": "The papers of the vicars apostolic for the Dutch mission.",
-      "consequence": "The page has the Missal of 1514 and then nothing for Utrecht."
+      "missing": "When did clergy in Utrecht itself receive a binding order to use the Roman Missal, and which churches can document the change?",
+      "next_source": "Verify the passages in Het Utrechts Archief, Collectie Rijsenburg 17, no. 130 against no. 131 and AAU vols. 3–5. Check the mission directives and inventories for the city of Utrecht separately.",
+      "consequence": "Oldenzaal’s chapter account associates a Roman Missal with the parish priest and its rules with ceremonies. It cannot date the change at Utrecht itself."
     },
     {
       "id": "low-countries-2026-12:gap-chur-1589",

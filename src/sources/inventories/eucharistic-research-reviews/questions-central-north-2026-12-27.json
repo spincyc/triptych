@@ -1,0 +1,1861 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "questions-central-north-2026-12-27",
+  "title": "Central and northern European dioceses",
+  "lane": "central-north",
+  "side": "eastern and western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+  "coverage_rows": [
+    "hungarian",
+    "nidaros",
+    "mainz",
+    "prague",
+    "zagreb",
+    "salzburg-gurk-seckau",
+    "swiss-uses",
+    "olomouc",
+    "augsburg-bamberg-bremen-eichstatt",
+    "cologne",
+    "german-diocesan-uses",
+    "danish-uses",
+    "british-other-uses",
+    "hungarian-other-uses",
+    "adriatic-other-uses",
+    "scandinavian-other-uses",
+    "polish-uses",
+    "utrecht-riga",
+    "iceland-mass-witnesses",
+    "norwegian-local-reception",
+    "turku",
+    "central-amiet-additional-german-uses"
+  ],
+  "baseline": "3d5e1262d7",
+  "assessment": {
+    "open": 34,
+    "narrowed": 24
+  },
+  "scope": "Every question in the listed dossiers at the baseline receives one assessment. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "The Latin Mass in Poland, Bohemia and Moravia",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "central-europe-2026-12:gap-wroclaw-roman",
+          "period": "1519 to 1738",
+          "status": "open",
+          "finding": "The search for a Breslau chapter act of 1592 did not identify its text. Rechecking the dated lead against the Wrocław prints leaves a retrospective report and two books far apart in time.",
+          "checked": [
+            "central-orders-2026-12:wroclaw-1592",
+            "central-europe-2026-12:wroclaw-1505-book",
+            "central-europe-2026-12:wroclaw-1738-book"
+          ],
+          "next": "Check the 1592 synod and Wrocław chapter minutes against Hoeynck, p. 292 n. 5, cited under central-orders-2026-12:wroclaw-1592."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-rorate-1628",
+          "period": "1628",
+          "status": "open",
+          "finding": "Sadowski p. 87 associates Piotrków 1628 with Urban VIII. Page 88 n. 9 still reproduces the juxtaposition of 1628 with Paul V. The article transmits the conflict but does not recover the original petition.",
+          "checked": [
+            "https://bibliotekanauki.pl/articles/2036979.pdf",
+            "central-europe-2026-12:decreta-1898-ii",
+            "central-europe-2026-12:lutsk-synod-1589-act"
+          ],
+          "next": "Compare Decreta authentica II (Rome, 1898), no. 2417, question 5, with Pohl’s Rubricae I (Vilnius, 1821), p. 237 and the original petition of the Polish Carmelites. Check provincial acts from the time of Paul V and Piotrków in 1628."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-lithuania-old",
+          "period": "1387 to 1980",
+          "status": "narrowed",
+          "finding": "The Samogitian survey records parish holdings and a requirement for lists of Swedish and Polish saints. Varniai had a missal with those lists, but its proper prayers remain unidentified.",
+          "checked": [
+            "central-europe-2026-12:kamuntaviciene-2005",
+            "central-europe-2026-12:rowell-2016"
+          ],
+          "next": "Compare the entries for Varniai, Rietavas, Joniškis and Salantai in the visitation of 1675–1677 with surviving copies. Check Vilnius cathedral and parish inventories separately."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-prague-roman",
+          "period": "1605 to 1699",
+          "status": "open",
+          "finding": "The Prague title confirms an archbishop’s mandate to issue this book in 1690. Neither the title nor the synod of 1605 dates an order making the Roman Missal compulsory or resolves the fate of the announced revision.",
+          "checked": [
+            "central-europe-2026-12:prague-synod-1605",
+            "central-europe-2026-12:romano-bohemicum-1735-book",
+            "northern-central-regional:prague-1690-title-image",
+            "northern-central-regional:prague-1690-title-second"
+          ],
+          "next": "Prague archiepiscopal and chapter records after Berka’s synod, especially later mandates for printing or acquiring missals. Compare the book of rites of 1699."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-olomouc-roman",
+          "period": "1505 to 1712",
+          "status": "open",
+          "finding": "The museum copy AZ 86 documents the local edition and a later binding. The search for a synodal enactment in 1591 did not establish the terms of the alleged change of books.",
+          "checked": [
+            "central-europe-round3:stefancova-olomouc",
+            "central-orders-2026-12:olomouc-1591"
+          ],
+          "next": "Check the 1591 Olomouc synodal and chapter records against Hoeynck, p. 292 n. 5, cited under central-orders-2026-12:olomouc-1591."
+        },
+        {
+          "gap": "central-europe-2026-12:gap-slovak-first",
+          "period": "1965 to 1976",
+          "status": "open",
+          "finding": "The Slovak search returned a register of Mass formularies and the web order of Mass. Neither identifies a copy sent out with the Banská Bystrica circulars.",
+          "checked": [
+            "central-europe-2026-12:sk-juhaniak",
+            "central-europe-2026-12:sk-commission-missal",
+            "https://misxl.kbs.sk/obsah/sekcia/i/uvodne-obrady"
+          ],
+          "next": "Banská Bystrica circulars 11/1965 and 7/1966 and the approved texts distributed with the circulars. Check the title leaves and permissions of surviving altar copies."
+        }
+      ]
+    },
+    {
+      "use": "Named Mainz, Olomouc, German, Hungarian, Adriatic, Utrecht and Riga book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-europe-round3.json",
+      "dispositions": [
+        {
+          "gap": "central-europe-round3:gap-mainz-series",
+          "period": "eleventh–eighteenth centuries",
+          "status": "narrowed",
+          "finding": "The first half of July shows both additions and omissions between 1482 and the Prüss print. Calendar entries alone do not identify corresponding changes to the Mass formularies.",
+          "checked": [
+            "central-europe-round3:source-mdz-mainz1482",
+            "central-europe-round3:source-mdz-mainz-c1503"
+          ],
+          "next": "Read the Frankfurt manuscript and Mainz prints of 1486–1497. Complete February–March and the remainder of July–December against the Prüss edition and check later editions."
+        },
+        {
+          "gap": "central-europe-round3:gap-olomouc-series",
+          "period": "thirteenth–eighteenth centuries",
+          "status": "narrowed",
+          "finding": "The museum description separates the printed prefaces of 1499 from manuscript signs in the readings and a binding of 1529. The two Munich leaves are a separate witness.",
+          "checked": [
+            "central-europe-round3:stefancova-olomouc",
+            "central-europe-round3:source-mdz-olomouc1499"
+          ],
+          "next": "Compare Czech Museum of Music AZ 86, especially ff. CLXIIIr–CLXXXVIv and CCCVv, with Olomouc III 47.805, Prague 43.B.28 and the BSB fragment at ff. CCLXVIII and CCLXXIII. Read the colophon date directly."
+        },
+        {
+          "gap": "central-europe-round3:gap-german-prints",
+          "period": "1489–1555",
+          "status": "open",
+          "finding": "Samples at the backs of both 1510 books concern accidents at Mass. The 1555 explicit again mentions additions. These leaves do not inventory the new formularies or locate the office for the dead.",
+          "checked": [
+            "MDZ bsb00030055, 626 and 631",
+            "bsb00043368, 520 and 524",
+            "bsb00030057, 512 and 516",
+            "bsb00017896, 484 and 488",
+            "bsb00004910, 507 and 511",
+            "bsb00084486, 1002 and 1006"
+          ],
+          "next": "Work backwards from the cautelae to the last votive Masses in each edition. Check the requiem and burial offices separately. Seek the missing Ratdolt leaves CIX–CXIV in another copy."
+        },
+        {
+          "gap": "central-europe-round3:gap-bamberg-prints",
+          "period": "1490–1507",
+          "status": "narrowed",
+          "finding": "The 1490 and 1499 books agree in the sequence of collects and Matthew 21 on the first Sunday of Advent. The calendar differences do not show that this Sunday changed.",
+          "checked": [
+            "central-europe-round3:source-mdz-bamberg1490",
+            "central-europe-round3:source-mdz-bamberg1499"
+          ],
+          "next": "Read the 1507 calendar and first Sunday of Advent against MDZ bsb00079544 canvases 21–22 and bsb00030069 canvases 19–20. Continue with the Ordinary and Canon."
+        },
+        {
+          "gap": "central-europe-round3:gap-bremen-manuscripts",
+          "period": "fifteenth–sixteenth centuries",
+          "status": "open",
+          "finding": "The two Copenhagen manuscript records identify different shelfmarks, each placed in the fifteenth century. The retrieved cards supply no matched manuscript images for comparison with 1511.",
+          "checked": [
+            "https://usuarium.elte.hu/book/6975/view",
+            "https://usuarium.elte.hu/book/6976/view",
+            "https://usuarium.elte.hu/book/106/view"
+          ],
+          "next": "Usuarium Bremen origin 40, manuscripts 6975–76 and print 106."
+        },
+        {
+          "gap": "central-europe-round3:gap-eichstatt-print-series",
+          "period": "1486–1556",
+          "status": "narrowed",
+          "finding": "The calendar comparison of 1494 and 1517 now covers all twelve months. Wilhelm’s letter is evidence for the request to priests. Their compliance and the date each new feast entered remain unknown.",
+          "checked": [
+            "central-europe-round3:source-mdz-eichstatt1494",
+            "central-europe-round3:source-mdz-eichstatt1517"
+          ],
+          "next": "Compare MDZ bsb00032906 canvases 6–12 and the postcommunions with 1486 and 1517, and seek a complete 1486 and the 1556 printing."
+        },
+        {
+          "gap": "central-europe-round3:gap-pecs-series",
+          "period": "fifteenth century",
+          "status": "narrowed",
+          "finding": "The photographed leaf and 1487 print agree in the closing words of the blessing and the sequence of prayers. The leaf has a different ending on one word of Da quesumus. Its church of use remains uncertain.",
+          "checked": [
+            "central-europe-round3:pecs-purification-leaf",
+            "central-europe-round3:pecs-hab-1487",
+            "https://usuarium.elte.hu/book/4657/view"
+          ],
+          "next": "Compare Wolfenbüttel H:S 456.2° Helmst. ff. 183r–184v and lot 102708 with the Pannonhalma 1499 copy indexed by Usuarium 4657. Verify shelfmarks and provenance of the other pieces."
+        },
+        {
+          "gap": "central-europe-round3:gap-eger-context",
+          "period": "1394–1563",
+          "status": "open",
+          "finding": "The Eger ordinal search brought back Usuarium 854 and an editorial comparison with Esztergom. A related ordinal cannot supply the missing codicological proof for U2 VI.5 or the complete directions of the 1563 preface book.",
+          "checked": [
+            "central-europe-round3:source-eger-1394",
+            "central-europe-round3:source-eger-1509",
+            "https://usuarium.elte.hu/book/854/view",
+            "https://real.mtak.hu/32543/1/Ordinarius_Strigoniensis_1496_1520_u.pdf, introduction p. XXIII"
+          ],
+          "next": "Original Eger U2 VI.5, Ordinarius 1509 Ossolineum XVI.Qu.1922, Földváry’s introduction."
+        },
+        {
+          "gap": "central-europe-round3:gap-split-layers",
+          "period": "ninth–fourteenth centuries",
+          "status": "open",
+          "finding": "The IRHT 622520 record led to a temporary outage instead of images. The distinction between inserted leaves and the rest of 624 D in the studies cannot determine where the principal text was copied.",
+          "checked": [
+            "https://liturgicum.irht.cnrs.fr/manuscrit/622520",
+            "central-europe-round3:volarevic-2019-split-sacramentary",
+            "central-europe-round3:source-split-zadar-study"
+          ],
+          "next": "Split Chapter Archive 624 D, ff. 217 and 220 and the main body; the studies of Marović and Volarević."
+        },
+        {
+          "gap": "central-europe-round3:gap-zadar-context",
+          "period": "thirteenth–fifteenth centuries",
+          "status": "narrowed",
+          "finding": "The opening Sunday at f. 1r–v uses Luke 21. Neither the pericope nor the October and November entries establish local performance at Zadar.",
+          "checked": [
+            "central-europe-round3:source-bav-reglat2049"
+          ],
+          "next": "Check BAV Reg. lat. 2049, especially marginal additions on canvas 7, the other calendar pages and the gradual. Compare the evangelistary and the Benedictine and gradual fragments separately."
+        },
+        {
+          "gap": "central-europe-round3:gap-utrecht-series",
+          "period": "fifteenth–sixteenth centuries",
+          "status": "narrowed",
+          "finding": "The colophon on canvas 530 gives the printer, place and day but no year. The 1514 Missal gives fuller instructions for Hanc igitur and the elevation than the Delft print.",
+          "checked": [
+            "central-europe-round3:source-bav-utrecht1495",
+            "low-countries-2026-12:utrecht-1514-book"
+          ],
+          "next": "Check the dating evidence in GW M24789. Compare BAV Prop. Fide III.125 canvases 252–254 and 266–270 with the earlier books, then collate the propers against 1514."
+        },
+        {
+          "gap": "central-europe-round3:gap-riga-dating",
+          "period": "fourteenth–fifteenth centuries",
+          "status": "open",
+          "finding": "The Latvian manuscript survey link returned HTML instead of its PDF. A recording of the Riga repertory is not a reading of the ownership and marginal notes.",
+          "checked": [
+            "https://dspace.lu.lv/server/api/core/bitstreams/be8153a5-b195-466c-bf1b-1d2329b89378/content",
+            "central-europe-round3:source-riga-ms",
+            "Rīgas Missale, Akad. Rīga Ms. 1 (R 2665)"
+          ],
+          "next": "Akad. Rīga Ms. 1 (R 2665) original folios; Usuarium book 560; institutional exhibition dating."
+        },
+        {
+          "gap": "central-europe-round3:split-post12c-and-clmae334",
+          "period": "1200–1570",
+          "status": "open",
+          "finding": "Kuhar locates a distinct Glagolitic fragment in the Split chapter archive, dated by Štefanić to the early thirteenth century. It gives December saints and Matthew 25:1–13 on 1v. Storage in Split does not prove liturgical use there.",
+          "checked": [
+            "https://hrcak.srce.hr/en/file/191573",
+            "central-europe-round3:source-dalmatian334"
+          ],
+          "next": "Read V. Štefanić, Splitski odlomak glagoljskoga misala starije redakcije, Slovo 6–8 (1957), against f. 1v and the archive provenance. Check separately for Latin chapter books."
+        }
+      ]
+    },
+    {
+      "use": "Salzburg and Münster books and German-speaking diocesan Mass propers",
+      "inventory": "src/sources/inventories/eucharistic-stages/german-regional.json",
+      "dispositions": [
+        {
+          "gap": "german-regional:salzburg-collation",
+          "period": "1498–1642",
+          "status": "narrowed",
+          "finding": "The February and March differences between 1498 and 1605 are absent at the corresponding dates in the Vienna print of 1506. The first printing to introduce each difference is unknown.",
+          "checked": [
+            "german-regional:salzburg-1498-mdz",
+            "german-regional:salzburg-1506-mdz",
+            "german-regional:salzburg-1605-mdz"
+          ],
+          "next": "Check the Salzburg books of 1507 and 1510 for 9 and 25 February and 19 and 26 March. Compare the local Masses in 1498, 1506, 1605 and 1642 alongside the acts."
+        },
+        {
+          "gap": "german-regional:muenster-collation",
+          "period": "1632–1784",
+          "status": "narrowed",
+          "finding": "Ferdinand’s letter is dated 26 April 1631. The title page gives 1632. The 1784 Breviary revision prompted a supplement with exact directions for using that Missal. The date when each church began to follow them is still unknown.",
+          "checked": [
+            "german-regional:muenster-1520-ulb",
+            "german-regional:ferdinand-1631",
+            "german-regional:muenster-1632-ulb",
+            "german-regional:muenster-supplement-ulb",
+            "german-regional:muenster-archive"
+          ],
+          "next": "Compare DS 1915, pp. 603–630, with the separate ULB supplement, especially its final order on the ruler in the Canon. Look for dated amendments on p. 271 of other copies, parish purchases and visitation reports."
+        },
+        {
+          "gap": "german-regional:modern-propers",
+          "period": "1971–2023",
+          "status": "open",
+          "finding": "Linz reports that an Austrian supplement with diocesan celebrations will follow. A prospective notice does not identify printed copies for the twenty-three dioceses of the July decree.",
+          "checked": [
+            "https://www.dioezese-linz.at/dl/otlkJmoJlNmJqx4KJKJKJNmLn/Linzer_Dioezesanblatt_1975_08_01_pdf",
+            "german-regional:notitiae-1975-697",
+            "german-regional:speyer-lectionary"
+          ],
+          "next": "Oberhirtliches Verordnungsblatt Speyer 1971–1975 and the equivalent diocesan gazettes (Amtsblatt) for the other twenty-two dioceses, 1975–1976, for the promulgation and first printed propers; first edition Eigenfeiern Speyer; second expanded 2023 Missal; Deutsches Liturgisches Institut holdings of 'Eigenfeiern' booklets."
+        },
+        {
+          "gap": "german-regional:swiss-propers",
+          "period": "1976 onward",
+          "status": "open",
+          "finding": "The Eigenfeiern search for 1976 returned broader material on canonization and German Mass norms. Review of the Swiss and Roman evidence still leaves the approvals of the separate volumes unverified.",
+          "checked": [
+            "german-regional:stgallen",
+            "german-regional:notitiae-1973-2069-calendars",
+            "german-regional:notitiae-1975-697"
+          ],
+          "next": "Original 1976 Eigenmessen and Eigenlesungen volumes and approval pages for Basel, Chur, St Gallen, Sion and Lausanne–Geneva–Fribourg; later diocesan directories and book editions."
+        },
+        {
+          "gap": "german-regional:cologne-propers",
+          "period": "1975–2026",
+          "status": "narrowed",
+          "finding": "The directory provides a later list with local ranks. It cannot show which entries belonged to the 1975 or 2002 edition.",
+          "checked": [
+            "german-regional:cologne-directory-2027",
+            "german-regional:notitiae-2003-cologne"
+          ],
+          "next": "Compare the 1975 Eigenfeiern, the original Proprium of 2002 and Prot. 2282/99/L with the list in the 2027 directory, beginning with p. VII and the entries for Bonn and Neuss."
+        }
+      ]
+    },
+    {
+      "use": "The Mass in the dioceses of Germany, Austria, Switzerland and the Low Countries",
+      "inventory": "src/sources/inventories/eucharistic-stages/germany-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "germany-2026-12:gap-lay-cup-end",
+          "period": "1564–1584",
+          "status": "narrowed",
+          "finding": "The Graz instructions regulate both forms. The reported Bavarian ban of 1571 and rebuke of Gurk in 1584 do not supply a general Austrian end date. The reported public announcements at Passau and Vienna came later.",
+          "checked": [
+            "germany-2026-12:malaspina-1581",
+            "north-danube-2026-12:fazekas-olah-2003",
+            "germany-2026-12:hartzheim-7"
+          ],
+          "next": "Read the Venetian dispatch cited by the editors of no. 104, n. 4, and Theiner, Annales III, p. 532. Check the underlying promulgations at Passau on 3 October 1600 and Vienna on 4 August 1607."
+        },
+        {
+          "gap": "germany-2026-12:gap-adoption-other-dioceses",
+          "period": "1570–1650",
+          "status": "open",
+          "finding": "Search results for the episcopal orders led to a modern Bamberg directory and historical material on Freising. No implementing text emerged for the named sees. A local rule in the Acta Rovenii is a separate line of evidence.",
+          "checked": [
+            "germany-2026-12:hoeynck-book",
+            "germany-2026-12:hartzheim-7",
+            "https://www.plechelmusbasiliek.nl/pdf/ACTA_ROVENII_02_Hfdst_1-18_vertaling.pdf",
+            "https://downloads.eo-bamberg.de/2/138/3/29693968583049153309.pdf"
+          ],
+          "next": "The first Roman Missals and Propers printed for these dioceses, and the diocesan synods after 1570."
+        },
+        {
+          "gap": "germany-2026-12:gap-low-countries-books",
+          "period": "1450–1853",
+          "status": "narrowed",
+          "finding": "The Cologne and Delft Canons include the king in Te igitur. Their directions at Hanc igitur differ. The Utrecht Missal of 1514 adds directions for the hands and elevation.",
+          "checked": [
+            "germany-2026-12:cologne-1494-canon-book",
+            "central-europe-round3:source-bav-utrecht1495",
+            "low-countries-2026-12:utrecht-1514-book"
+          ],
+          "next": "Compare the preparatory prayers, the prayers at Communion and the ends of the two Orders. Check Catholic mission statutes and clergy inventories in the Republic."
+        }
+      ]
+    },
+    {
+      "use": "Hungarian Greek Catholic revised Liturgikon and Chrysostom replacement extract, with scoped approval and reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/hungarian-reception.json",
+      "dispositions": [
+        {
+          "gap": "hungarian-reception:early-local-reception",
+          "period": "Before 1920",
+          "status": "open",
+          "finding": "The catalogue reports a transfer from Nyírderzs to the college in 2010. This dates accession, leaving liturgical use and the identity of Kriva unresolved.",
+          "checked": [
+            "https://real.mtak.hu/123139/1/terdik_katalogustetelek.pdf",
+            "hungarian-reception:opac1949",
+            "M–920, Ant 10467"
+          ],
+          "next": "The leaves 102–109 of M–920 (Ant 10467) with the owner's marks, and dated lists of the books of the parish of Nyírderzs; the colophon at the end of Eger Uu.III.8; item 4 in the catalogue of Földvári–Ojtozi 1992 and the estate list of 1775. The separate copy on Google is Czech Slovanská knihovna A 003340 (SLK000577538); its title and its last leaves are missing. It cannot supply the leaves of M–920 with the owner's marks or stand for dated use at Nyírderzs. At Szent Atanáz read Ant30125 (note on the gift of 1856), Ant30146 (Hungarian additions) and Ant30101 (references to Hungarian pages), and find out which Hungarian book is cited. Another incomplete public copy, catalogued as the Lviv edition of 1646 (Ukrainian Catholic University digital library item 156, from Mshanets, leaves 14–297 and two without numbers; images 3, 563, 566, 568 and 570 were seen on 22 October 2026), has no title, no colophon and no sign that it was in Hungary, and is less complete than the Czech copy A 003340. No dated evidence from Nyírderzs was found."
+        },
+        {
+          "gap": "hungarian-reception:originals-and-approval",
+          "period": "1920–1949",
+          "status": "open",
+          "finding": "Searching for the 1949 number alongside the liturgikon did not recover the circular or title verso. Review of the two catalogue leads distinguishes copies but does not settle the conflicting number.",
+          "checked": [
+            "hungarian-reception:ivancso2007",
+            "hungarian-reception:ivancso2008",
+            "hungarian-reception:opac1920",
+            "hungarian-reception:opac1949"
+          ],
+          "next": "The book of 1920 with its permission and the Emlékezetül of pp. 309–310; both formats of 1949 with the title and permission; the circulars 1021/1921, 1195/1921 and 2351/1949; and Ivancsó Dokumentáció I (2006), pp. 44–54. The college's catalogue lists, under bibNY56K501/recnum448, Ant10911/M-1638, Ant10792/M-1637 (pp.273–311 missing) and Ant101011/M-1891; and under bibNY56K11755/recnum10613, D442, DT399, DT484 and C12647. The notes and typed additions in these copies have not been read. The official list of the diocesan archive GMFL (https://hd.gorogkatolikus.hu/leveltar/fond_es_allagjegyzek.pdf, 2025-, p.1) has circulars under I–1–h, 4.886 metres of shelf; Arca https://arca.melte.hu/index.php/korlevelek-12 gives HU GMFL I.01.h. The circulars 1021/1921, 1195/1921 and 2351/1949 themselves are still needed. Box 28 of the parish of Nyíregyháza (circulars 1903–1989) and box 15 of Penészlek (1913–1967) are described only as a whole; whether each issue is there is not confirmed."
+        },
+        {
+          "gap": "hungarian-reception:later-operative-sequence",
+          "period": "After 1949",
+          "status": "open",
+          "finding": "Dobos identifies instruction 819 of circular 1954/XIII and the collected edition of the directives. His account of codification is not a copy of the provision.",
+          "checked": [
+            "https://real.mtak.hu/123104/1/dobos_katalogus_2.pdf",
+            "hungarian-reception:ivancso2008"
+          ],
+          "next": "Read Ivancsó István, A magyar görögkatolikusság körlevélben közölt liturgikus rendelkezéseinek forrásgyűjteménye (1998), pp. 185–207, alongside 1954/XIII. Check the later editions against dated parish copies."
+        }
+      ]
+    },
+    {
+      "use": "The Mass in the Low Countries, Basel, Chur, Lausanne and Geneva",
+      "inventory": "src/sources/inventories/eucharistic-stages/low-countries-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "low-countries-2026-12:gap-liege-roman-adoption",
+          "period": "1570–1618",
+          "status": "open",
+          "finding": "The catalogue identifies the Paris Liège missal of September 1513 and describes its Canon. That copy predates the Roman reform and supplies no date of withdrawal.",
+          "checked": [
+            "https://orbi.uliege.be/bitstream/2268/104459/1/Qu%C3%A9bec.pdf",
+            "low-countries-2026-12:liege-1540-book",
+            "low-countries-2026-12:liege-books-chapter"
+          ],
+          "next": "The synods and visits of the nuncios after 1570; the edition of the acts of Liège; the Missal of 1552."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-utrecht-roman-adoption",
+          "period": "1570–1853",
+          "status": "narrowed",
+          "finding": "Oldenzaal’s chapter account associates a Roman Missal with the parish priest and its rules with ceremonies. It cannot date the change at Utrecht itself.",
+          "checked": [
+            "low-countries-2026-12:acta-rovenii-1616",
+            "low-countries-2026-12:utrecht-1514-book"
+          ],
+          "next": "Verify the passages in Het Utrechts Archief, Collectie Rijsenburg 17, no. 130 against no. 131 and AAU vols. 3–5. Check the mission directives and inventories for the city of Utrecht separately."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-chur-1589",
+          "period": "1497–1598",
+          "status": "open",
+          "finding": "Search under the Chur origin located the Usuarium list again. The earlier edition can be read, but the 1589 reprint and Raschèr’s order have not been verified from those pages.",
+          "checked": [
+            "low-countries-2026-12:chur-1497-book",
+            "low-countries-2026-12:chur-archive",
+            "https://usuarium.elte.hu/origin/25/view"
+          ],
+          "next": "Compare BAC 281.02 with BAC 281.01, beginning with the bishop’s letter, preparation, Canon and Communion. Seek Raschèr’s order separately."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-chur-reception",
+          "period": "1605–1661",
+          "status": "open",
+          "finding": "The new synod search returned the archive plan for records to 1819. Review of that archival lead and Mayer leaves the statute and the dated parish reports in separate series without page images here.",
+          "checked": [
+            "low-countries-2026-12:chur-archive",
+            "low-countries-2026-12:mayer-chur",
+            "https://www.archiv-bistum-chur.ch/index_htm_files/Aktenplan%201%20bis%201819.pdf"
+          ],
+          "next": "Read BAC 722.02.01 alongside the seventeenth-century visitation records for Unter der Landquart (BAC 786.02) and Walgau (BAC 787.02). Check dated instructions, parish inventories and reports of use separately."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-lausanne-geneva-books",
+          "period": "1493–1854",
+          "status": "open",
+          "finding": "The 1493 Lausanne book is Bern Aq 17057. The direct e-Helvetica call returned the application shell without the book leaves, so no text from it can be assigned to later Lausanne use.",
+          "checked": [
+            "https://usuarium.elte.hu/book/17/view",
+            "https://www.e-helvetica.nb.admin.ch/directAccess?callnumber=nbdig-12933",
+            "low-countries-2026-12:schmitt-1859"
+          ],
+          "next": "Open the Swiss National Library item nbdig-12933 (Aq 17057). Compare its Canon with 1505 and 1522 and seek later inventories separately at Fribourg, Lausanne and Geneva."
+        },
+        {
+          "gap": "low-countries-2026-12:gap-corpus-christi-latin",
+          "period": "1246–1264",
+          "status": "open",
+          "finding": "The search for the letters to Eva returned historical compilations. The attempted PDF retrieval from Bizkaia returned HTML. The existing account and Transiturus do not stand for all four letters or the first Liège formulary.",
+          "checked": [
+            "https://liburutegibiltegi.bizkaia.eus/bitstream/handle/20.500.11938/78935/b11140732.pdf",
+            "low-countries-2026-12:juliana-1873",
+            "low-countries-2026-12:transiturus-bull"
+          ],
+          "next": "Chapeaville’s collection of the acts of Liège; the Acta Sanctorum for April; the edition of the oldest services of the feast."
+        }
+      ]
+    },
+    {
+      "use": "The Latin Mass in the North, round the Baltic, in Hungary, Croatia and Slovenia",
+      "inventory": "src/sources/inventories/eucharistic-stages/north-danube-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "north-danube-2026-12:gap-roskilde-schleswig",
+          "period": "before 1536",
+          "status": "narrowed",
+          "finding": "The Copenhagen scan gives direct evidence on PDF pp. 48–49 for prefaces, special forms in the Canon and the Gloria. A second scan route for the 1522 Roskilde Canon returned an empty metadata object. The Odense pieces are too small for a corresponding comparison. The Schleswig 1486 scan is located at the Internet Archive, but the download reached only 87,293,704 of 548,904,960 bytes before timeout.",
+          "checked": [
+            "northwest-round2:source-schleswig1486",
+            "northwest-round2:source-roskilde1522",
+            "northwest-round2:source-skara",
+            "northwest-round2:source-linkoping",
+            "https://archive.org/metadata/den-kbd-pil-130018162254-001",
+            "https://fragmentarium.ms/metadata/iiif/F-lcqd/manifest.json",
+            "northwest-round2:source-kb-roskilde-fragments",
+            "https://archive.org/metadata/den-kbd-pil-130018163447-001",
+            "https://usuarium.elte.hu/book/46/view"
+          ],
+          "next": "Start with Copenhagen LN 178a 2° copy 1, PDF pp. 48–49, then Schleswig Hielmst. 41 2° and Roskilde Hielmst. 525 4°. Compare the Aarhus pieces separately."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-nordic-1965",
+          "period": "1600 to 1969",
+          "status": "narrowed",
+          "finding": "Gran’s letter sets a date and names a publisher for Norway. It distinguishes dialogue Mass from a private low Mass and the sung service. Actual first use remains open.",
+          "checked": [
+            "north-danube-2026-12:gran-oslo-1966",
+            "north-danube-2026-12:notitiae-1965-summary"
+          ],
+          "next": "Compare St Olav no. 4 of 19 February 1966 with Oslo parish reports for 27 February. Identify the printed St Olav edition, then check implementation in the other Nordic jurisdictions."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-latvia",
+          "period": "after 1428",
+          "status": "narrowed",
+          "finding": "The translator dates completion of the Estonian translation to 1990 and describes a printed altar book and people’s booklet. That retrospective report does not provide the first celebration date.",
+          "checked": [
+            "north-danube-2026-12:ounapuu-2024",
+            "north-danube-2026-12:lv-aug-2025",
+            "north-danube-2026-12:ee-dec-2026"
+          ],
+          "next": "Find the altar book and Ordo Missae printed in Finland in 1990 and the imprimatur attributed to Paul Verschuren. Check pre-1987 Latvian material separately and contemporary parish notices in both countries."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-hungary-1564-1604",
+          "period": "1564 to 1604",
+          "status": "narrowed",
+          "finding": "Fazekas dates local publication to 3 October 1564 and identifies an extension at Mannersdorf. These are decisions about the cup rather than a count of those who received it.",
+          "checked": [
+            "north-danube-2026-12:fazekas-olah-2003",
+            "north-danube-2026-12:peterffy-1742"
+          ],
+          "next": "Trace the dispute about Mannersdorf in Tomek II, pp. 328–329 and 512–513 and Galla, p. 18, cited by Fazekas p. 151 n. 35. Check visitation and Jesuit reports against the conditions of 1564."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-hungary-1967-1970",
+          "period": "1968 to 1971",
+          "status": "open",
+          "finding": "The retrieved review discusses the general instructions and editions of the Roman Missal. It cannot date the arrival or first use of a Hungarian insert at a named church.",
+          "checked": [
+            "https://tar.liturgia.hu/Praeconia/Praec2009_1-2.pdf",
+            "north-danube-2026-12:verbenyi-1996",
+            "north-danube-2026-12:pakozdi-2013"
+          ],
+          "next": "The national circular of 29 November 1970 and Esztergom 1971/I/521 alongside parish registers of incoming books and dated accounts of celebrations."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-croatia-1965",
+          "period": "1965 to 1970",
+          "status": "open",
+          "finding": "The Đakovo diocesan URL for Slavko Platz’s reminiscences returned HTTP 403. The published authorizations and existing reports do not establish the first celebrations in all the dioceses.",
+          "checked": [
+            "https://djos.hr/wp-content/uploads/2022/01/slavko-platz-II-vatikanski-koncil.pdf",
+            "north-danube-2026-12:pazin-2021",
+            "north-danube-2026-12:notitiae-1965-summary"
+          ],
+          "next": "Službene vijesti and diocesan circulars on the introduction of Misni priručnik za nedjelje i blagdane and Kanon mise, then contemporary parish reports."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-zagreb-1687",
+          "period": "1687 to 1689",
+          "status": "open",
+          "finding": "The article search yielded no 1689 clause. The protocol 208 finding aid lists 1687 and 1707 inventories on p. 195. Those entries do not transcribe an agreement.",
+          "checked": [
+            "https://hrcak.srce.hr/file/175693",
+            "northern-central-regional:zagreb-visitation-208",
+            "north-danube-2026-12:zagreb-statutes-1334"
+          ],
+          "next": "Check the minutes and agreements of the Zagreb chapter in 1687–1689 alongside the inventories in protocol 208 nos. 2 and 3."
+        }
+      ]
+    },
+    {
+      "use": "Bounded northern and central European Latin missal book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/northern-central-regional.json",
+      "dispositions": [
+        {
+          "gap": "northern-central-regional:nidaros-reception",
+          "period": "before and after 1519",
+          "status": "open",
+          "finding": "The institutional account explains a national goal of uniformity. It treats both breviary and missal and gives no sufficient basis to date a parish’s first celebration from the 1519 missal.",
+          "checked": [
+            "https://www.nb.no/dokumentarv-i-nasjonalbiblioteket/breviarium-nidrosiense-og-missale-nidrosiense/",
+            "northern-central-regional:nidaros-edition",
+            "northern-central-regional:nidaros-icelandic-uib"
+          ],
+          "next": "Original 1519 print images and local inventories from Norway, Iceland and the Faroes; pre-1519 Nidaros ordo and missal fragments."
+        },
+        {
+          "gap": "northern-central-regional:turku-copies",
+          "period": "1488 and local reception",
+          "status": "open",
+          "finding": "Search gave two Doria handles and the Finna entry. The Doria requests failed here. Neither the search listings nor the earlier inspection identify the source of the substitute Canon leaves.",
+          "checked": [
+            "https://www.finna.fi/Record/fikka.3942448",
+            "https://www.doria.fi/handle/10024/67149",
+            "https://www.doria.fi/handle/10024/117334",
+            "northern-central-regional:turku-doria-pdf"
+          ],
+          "next": "Identification of the facsimile leaves' source copy; the Copenhagen parchment copy and paper copies listed by the National Library for the Bitz preface; remaining months at pp. 8–11 and 13–17 of the Doria composite."
+        },
+        {
+          "gap": "northern-central-regional:zagreb-acts",
+          "period": "1511 through later Roman-local coexistence",
+          "status": "open",
+          "finding": "Rechecking the Zagreb origin list and protocol 208 locates the 1788 dispute and dated inventories, but neither provides the earlier synodal enactment or the parish history of the missal.",
+          "checked": [
+            "https://usuarium.elte.hu/origin/359/view",
+            "northern-central-regional:zagreb-visitation-208",
+            "northern-central-regional:zagreb-usuarium-origin359"
+          ],
+          "next": "OSZK RMK III 0176 original book; Zagreb synod act; local directories and cathedral records."
+        },
+        {
+          "gap": "northern-central-regional:prague-original",
+          "period": "1690–1845 Roman-Bohemian editions",
+          "status": "narrowed",
+          "finding": "Two title images confirm the mandate and the Prague 1690 imprint. They do not prove the date at which the Roman Missal became obligatory.",
+          "checked": [
+            "northern-central-regional:prague-1690-title-image",
+            "northern-central-regional:prague-1690-title-second",
+            "central-europe-2026-12:romano-bohemicum-1735-book"
+          ],
+          "next": "Compare Google Books 9EJdAAAAcAAJ and yCuQHV0SHikC with the 1735 book, starting with saints long honoured in Bohemia. Seek the separate permissions and locate the 1845 exemplar cited by Pazour."
+        },
+        {
+          "gap": "northern-central-regional:halberstadt-collation",
+          "period": "c. 1498–1511",
+          "status": "narrowed",
+          "finding": "The earlier Munich book ends with Marian sequences on canvas 567 and gives no date there. The normal grouping of the collects and the exceptions to the dismissal rule agree with 1511.",
+          "checked": [
+            "northern-central-regional:halberstadt-1498-mdz",
+            "northern-central-regional:halberstadt-1511-mdz"
+          ],
+          "next": "Compare the first Sunday of Advent and the Canon in bsb00032887 and bsb00017961. Check a second GW M24400 copy for a dated explicit."
+        },
+        {
+          "gap": "northern-central-regional:zagreb-1788-primary-decree",
+          "period": "1788",
+          "status": "narrowed",
+          "finding": "The decision is dated 5 October 1788. Dobrica gives its title and reports an order to introduce the Roman rite. The canons objected, so this date cannot serve as the last celebration of the old rite.",
+          "checked": [
+            "northern-central-regional:zagreb-visitation-208",
+            "northern-central-regional:dobrica-2025",
+            "northern-central-regional:ledic-2022",
+            "V. Mikšić, Der Josephinismus in der Diözese Zagreb, pp. 223–224, ch. 10.6 and nn. 928–933, web text https://www.academia.edu/74949483/Der_Josephinismus_in_der_Di%C3%B6zese_Zagreb"
+          ],
+          "next": "Zagreb archdiocesan archive, cathedral visitation, protocol 208, no. 82. Compare the draft at no. 98, the September choral regulation at no. 112 and the objections at no. 90."
+        }
+      ]
+    },
+    {
+      "use": "British local, Danish, Icelandic, Schleswig and Norwegian Mass-book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/northwest-round2.json",
+      "dispositions": [
+        {
+          "gap": "northwest-round2:british-local-gaps",
+          "period": "Medieval Britain and Ireland beyond the recorded local books",
+          "status": "open",
+          "finding": "The Trinity register distinguishes Kilcormac from the York book. This does not identify use of London Add. 24198 at a particular Dublin altar or establish the layers of the other British local candidates.",
+          "checked": [
+            "https://www.tcd.ie/library/research-collections/projects/medieval/manuscripts.php",
+            "northwest-round2:source-dublin",
+            "northwest-round2:source-aberdeen-eeles",
+            "northwest-round2:source-canterbury"
+          ],
+          "next": "Read the leaves of the manuscripts and the catalogues of the libraries that hold them, for each book listed here, and then compare the same parts of the Mass, above all calendars with later notes and Ordinaries."
+        },
+        {
+          "gap": "northwest-round2:irish-layer-gap",
+          "period": "TCD MS 82 manuscript layers",
+          "status": "open",
+          "finding": "Abbott separates the dated 1458 missal and sixteen leaves of antiphonal material. The Trinity DOI led to a verification screen, so the colophon and boundaries have not been read directly.",
+          "checked": [
+            "https://archive.org/download/catalogueofmanus00trinuoft/catalogueofmanus00trinuoft_djvu.txt",
+            "northwest-round2:source-tcd",
+            "https://usuarium.elte.hu/book/7801/view",
+            "https://www.tcd.ie/library/research-collections/projects/medieval/manuscripts.php",
+            "https://doi.org/10.48495/wd376611s"
+          ],
+          "next": "TCD MS 82 digital object and codicological description, especially ff. 1r–154v and 156r–171v."
+        },
+        {
+          "gap": "northwest-round2:danish-print-gap",
+          "period": "1483–1522 Danish printed witnesses",
+          "status": "narrowed",
+          "finding": "Aarhus shows a lesson and gradual on one leaf and notated petitions on the other. The two Odense pieces in F-lcqd preserve portions of lines and leave the full order uncertain.",
+          "checked": [
+            "northwest-round2:aarhus-angel-photo",
+            "northwest-round2:aarhus-aufer-photo",
+            "northwest-round2:odense-1501-images",
+            "northwest-round2:source-odense1483",
+            "https://usuarium.elte.hu/book/47/view"
+          ],
+          "next": "Compare the reconstructed faces photographed by Aarhus Cathedral with their reverses. Seek parallels for Aufer a nobis followed by invocations. Check Schleswig Abt. 400.6 Nr. 88, Copenhagen LN 179, Usuarium 47 and 870 and the GW M2439810 copies."
+        },
+        {
+          "gap": "northwest-round2:roskilde1484-gap",
+          "period": "Circa 1484 Roskilde print",
+          "status": "narrowed",
+          "finding": "The Copenhagen pieces include multiple Lenten and later Gospel readings. The widow and Lazarus passages occupy successive PDF pages 8 and 9. The page order does not assign every piece to an original gathering.",
+          "checked": [
+            "northwest-round2:source-kb-roskilde-fragments",
+            "northwest-round2:source-gw-roskilde"
+          ],
+          "next": "Compare the identified Copenhagen PDF pages of LN 178a 2° copy 1 with fragments listed under GW M2439810. In particular match pp. 8–11 and 24–27 against the separate Swedish and Norwegian holdings."
+        },
+        {
+          "gap": "northwest-round2:iceland-extra-gap",
+          "period": "Fourteenth–sixteenth century Icelandic Mass witnesses",
+          "status": "open",
+          "finding": "The account distinguishes the two commemorations and describes the saint’s sung hours. It cannot identify the specific Mass proper of either feast across Scardense and the fragment groups.",
+          "checked": [
+            "https://www.lhi.is/en/thraedir/thraedir-tolublad-9/thorlakstidir-og-tonlistarlif-midalda-a-islandi/",
+            "northwest-round2:source-scardense",
+            "northwest-round2:source-iceland-repertoire"
+          ],
+          "next": "AM Acc. 7 Hs 1–2 images, AM 241a II fol., AM 98 II 8°, and the Icelandic fragment repertoire with physical leaf concordance."
+        },
+        {
+          "gap": "northwest-round2:norway-reception-gap",
+          "period": "Twelfth-century production to sixteenth-century reuse",
+          "status": "open",
+          "finding": "The saved Bergen page displays navigation to the Nordland missal and separate reconstructed books. It does not identify the original place of use of UBB MS 1550.5.",
+          "checked": [
+            "https://fragment.uib.no/no/?id=25716&k=4639",
+            "northwest-round2:source-nordfjord",
+            "https://fragment.uib.no/no/?id=27075&k=4639"
+          ],
+          "next": "UBB MS 1550.5 image and Gjerløw 1970 pp. 102–104, 111; University of Bergen virtual missal fragment described at https://fragment.uib.no/no/?id=25716&k=4639."
+        },
+        {
+          "gap": "northwest-round2:swedish-sequence-gap",
+          "period": "Twelfth–sixteenth-century Swedish Mass-book witnesses",
+          "status": "open",
+          "finding": "Review of the three Usuarium book cards identifies Lund, Strängnäs and Uppsala separately. The IA route for the Copenhagen Lund copy returned empty metadata. Text and performance cannot be inferred from those records.",
+          "checked": [
+            "https://usuarium.elte.hu/book/45/view",
+            "https://usuarium.elte.hu/book/104/view",
+            "https://usuarium.elte.hu/book/652/view",
+            "https://archive.org/metadata/den-kbd-pil-130018152682-001"
+          ],
+          "next": "Inspect the existing western candidates for c.1484 Uppsala, 1493 Arosiense gradual, UUB C 415 and other Linköping layers, and original print leaves for Usuarium 45, 104 and 652."
+        },
+        {
+          "gap": "northwest-round2:nordic-direct-text-collation",
+          "period": "1483–1537",
+          "status": "narrowed",
+          "finding": "The Odense photographs preserve parts of lines. Several Roskilde readings are identifiable, but they cannot establish the ancestry of a later Canon or supply a matched set of leaves.",
+          "checked": [
+            "northwest-round2:odense-1501-images",
+            "northwest-round2:source-kb-roskilde-fragments",
+            "https://usuarium.elte.hu/book/433/view",
+            "https://usuarium.elte.hu/book/870/view",
+            "https://archive.org/advancedsearch.php?q=title%3A%28Roskildensis%20OR%20Roschildensis%20OR%20Roskildense%20OR%20Roschildense%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=50&output=json"
+          ],
+          "next": "Match Schleswig Abt. 400.6 Nr. 88 with RARA Musik L 46 and check the Stockholm and Uppsala holdings in GW M2439810. Seek overlaps in the Masses accompanying the 1522 Roskilde Canon."
+        }
+      ]
+    },
+    {
+      "use": "Historic Polish Latin Diocesan Uses (Wrocław, Kraków, Gniezno, Poznań, Płock, Warmia)",
+      "inventory": "src/sources/inventories/eucharistic-stages/polish-historic-uses.json",
+      "dispositions": [
+        {
+          "gap": "polish-historic-uses:piotrkow-primary-acts-and-collation",
+          "period": "1577–1607",
+          "status": "open",
+          "finding": "This source discusses the Piotrków ritual of 1631 and later prescriptions for the ritual. It does not replace the missal clauses of 1577 and 1607. No new matched Warmia leaves were verified.",
+          "checked": [
+            "https://theo-logos.pl/server/api/core/bitstreams/024dc300-fc4c-430b-910d-99c78dae77c2/content",
+            "polish-historic-uses:warmia-nowak2012",
+            "polish-historic-uses:polish-reception"
+          ],
+          "next": "Polona / Jagiellonian Digital Library scans of Statuta Synodi Provincialis Petricoviensis (1577, 1607) and Missale Varmiense (1587)."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "The search for a Breslau chapter act of 1592 did not identify its text. Rechecking the dated lead against the Wrocław prints leaves a retrospective report and two books far apart in time.",
+    "The museum copy AZ 86 documents the local edition and a later binding. The search for a synodal enactment in 1591 did not establish the terms of the alleged change of books.",
+    "The Slovak search returned a register of Mass formularies and the web order of Mass. Neither identifies a copy sent out with the Banská Bystrica circulars.",
+    "The Eger ordinal search brought back Usuarium 854 and an editorial comparison with Esztergom. A related ordinal cannot supply the missing codicological proof for U2 VI.5 or the complete directions of the 1563 preface book.",
+    "The Eigenfeiern search for 1976 returned broader material on canonization and German Mass norms. Review of the Swiss and Roman evidence still leaves the approvals of the separate volumes unverified.",
+    "Search results for the episcopal orders led to a modern Bamberg directory and historical material on Freising. No implementing text emerged for the named sees. A local rule in the Acta Rovenii is a separate line of evidence.",
+    "The catalogue reports a transfer from Nyírderzs to the college in 2010. This dates accession, leaving liturgical use and the identity of Kriva unresolved.",
+    "Searching for the 1949 number alongside the liturgikon did not recover the circular or title verso. Review of the two catalogue leads distinguishes copies but does not settle the conflicting number.",
+    "The catalogue identifies the Paris Liège missal of September 1513 and describes its Canon. That copy predates the Roman reform and supplies no date of withdrawal.",
+    "Search under the Chur origin located the Usuarium list again. The earlier edition can be read, but the 1589 reprint and Raschèr’s order have not been verified from those pages.",
+    "The new synod search returned the archive plan for records to 1819. Review of that archival lead and Mayer leaves the statute and the dated parish reports in separate series without page images here.",
+    "The search for the letters to Eva returned historical compilations. The attempted PDF retrieval from Bizkaia returned HTML. The existing account and Transiturus do not stand for all four letters or the first Liège formulary.",
+    "The article search yielded no 1689 clause. The protocol 208 finding aid lists 1687 and 1707 inventories on p. 195. Those entries do not transcribe an agreement.",
+    "Search gave two Doria handles and the Finna entry. The Doria requests failed here. Neither the search listings nor the earlier inspection identify the source of the substitute Canon leaves."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json": "d871af42582ac93d9b58cd637c29da4ae614d3d32d342fce18f2c28eb6827594",
+    "src/sources/inventories/eucharistic-stages/central-europe-round3.json": "3368b1b869b47faafff00ed7d66ee160c56f33b16c79c33875687b159cc4536b",
+    "src/sources/inventories/eucharistic-stages/german-regional.json": "6ae008390451a68ac05167aea883fae80b93c39867b02d2446080e02971ac894",
+    "src/sources/inventories/eucharistic-stages/germany-2026-12.json": "7a7212f5bf87ebb6b7e4cff8eb0eb996e2cf53ea10cfbeea49edb45a9a43f691",
+    "src/sources/inventories/eucharistic-stages/hungarian-reception.json": "c4e3c933811d8670e23b44b938948c2c9f68e3d488173c433906b239ebde6faf",
+    "src/sources/inventories/eucharistic-stages/low-countries-2026-12.json": "5953a2a11130e78e4cf37fc3771b30661a54971902ee6989b2be137463d88b90",
+    "src/sources/inventories/eucharistic-stages/north-danube-2026-12.json": "63977fb65a2f8de7685a05a1ebcb39b0bc2a62a9fc5987cfc694fbc8409e2f90",
+    "src/sources/inventories/eucharistic-stages/northern-central-regional.json": "c2486ff3399195fdb19deec96475d7abe8ad880695aaf8e71bfc498a9ebf1368",
+    "src/sources/inventories/eucharistic-stages/northwest-round2.json": "5c867ee05df7491875ceabc59370055630a8e7c804d8daa5cc28c120c6451388",
+    "src/sources/inventories/eucharistic-stages/polish-historic-uses.json": "bdc22d145167af302b177410602a490a4f58843eaf98b0f47def4a610a8f94ee"
+  },
+  "versions": [
+    {
+      "id": "central-europe-2026-12:varniai-1675-1677",
+      "label": "Missals and lists of saints in Samogitia",
+      "date_label": "1675–1677",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Kamuntavičienė on the inventories of 1675–1677"
+    },
+    {
+      "id": "central-europe-round3:stage-mainz-1482",
+      "label": "1482 Missale Moguntinum, BSB Rar. 0957",
+      "date_label": "1482 publication date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1482 Missale Moguntinum, BSB Rar. 0957"
+    },
+    {
+      "id": "central-europe-round3:stage-olomouc-1499-fragment",
+      "label": "The 1499 Missale Olomucense",
+      "date_label": "1499 publication date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1499 Missale Olomucense surviving fragment"
+    },
+    {
+      "id": "central-europe-round3:stage-bamberg-1490",
+      "label": "1490 Liber missalis Bambergensis",
+      "date_label": "1490 publication date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1490 Liber missalis Bambergensis"
+    },
+    {
+      "id": "central-europe-round3:stage-bamberg-1499",
+      "label": "1499 Liber missalis secundum ordinem ecclesie Babenbergensis",
+      "date_label": "29 May 1499 colophon date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1499 Liber missalis secundum ordinem ecclesie Babenbergensis"
+    },
+    {
+      "id": "central-europe-round3:stage-eichstatt-1486",
+      "label": "1486 Missale Eystetense",
+      "date_label": "1486 publication date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1486 Missale Eystetense"
+    },
+    {
+      "id": "central-europe-round3:stage-eichstatt-1494",
+      "label": "1494 Missale Eystettense, Reyser",
+      "date_label": "12 July 1494 colophon date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1494 Missale Eystettense, Reyser"
+    },
+    {
+      "id": "central-europe-round3:stage-pecs-1487",
+      "label": "1487 Missale Quinqueecclesiense, Wolfenbüttel copy",
+      "date_label": "1487 publication date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1487 Missale Quinqueecclesiense, Wolfenbüttel copy"
+    },
+    {
+      "id": "central-europe-round3:stage-zadar-ofm-ms",
+      "label": "BAV Reg. lat. 2049, Zadar OFM gradual-missal",
+      "date_label": "1250–1300 (manuscript)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "BAV Reg. lat. 2049, Zadar OFM gradual-missal"
+    },
+    {
+      "id": "central-europe-round3:stage-utrecht-1495",
+      "label": "The Delft Missal for Utrecht",
+      "date_label": "14 August [1495]",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "1495 Missale secundum ordinarium Traiectensem"
+    },
+    {
+      "id": "central-europe-round3:pecs-candlemas-leaf",
+      "label": "A manuscript leaf for the Purification",
+      "date_label": "c. 1430",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Two photographs, especially IMG_4740"
+    },
+    {
+      "id": "german-regional:salzburg-1605",
+      "label": "Missale Salisburgense, Roman basis with Salzburg feasts",
+      "date_label": "1605 printed and distributed",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Archive of the Archdiocese of Salzburg copy pictured by DomQuartier"
+    },
+    {
+      "id": "german-regional:muenster-1631-letter",
+      "label": "Ferdinand’s instructions for the Münster Missal",
+      "date_label": "26 April 1631",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Letter printed on A3r–A4r of the 1632 Münster Missal"
+    },
+    {
+      "id": "german-regional:muenster-1632",
+      "label": "Missale sanctae Monasteriensis ecclesiae",
+      "date_label": "1632 printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "ULB Münster 51 FOL 13-1_2, Antwerp 1632"
+    },
+    {
+      "id": "german-regional:muenster-1784-supplement",
+      "label": "Supplementum Missalis Monasteriensis for the 1632 Missal",
+      "date_label": "1784 in the ULB catalogue, following the Breviary revision of that year",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "ULB Münster, Supplementum Missalis Monasteriensis, printed pp. 603–630"
+    },
+    {
+      "id": "german-regional:cologne-2002-propers",
+      "label": "Eigenfeiern des Erzbistums Köln",
+      "date_label": "2002 publication as listed in the 2026 Directorium; Roman confirmation of the Latin and German Proprium Missarum 11 November 2002 (Prot. 2282/99/L)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "2002 Cologne proper Missal and Lectionary named in Directorium 2026"
+    },
+    {
+      "id": "germany-2026-12:lay-cup-1568",
+      "label": "Pius V to Bishop Urban of Passau",
+      "date_label": "26 May 1568",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "A letter printed in Concilia Germaniae, vol. VII"
+    },
+    {
+      "id": "germany-2026-12:grazer-cup-1581",
+      "label": "Conditions for giving the cup in the Graz instructions",
+      "date_label": "Before 15 July 1581",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Instructions attributed to Malaspina, Grazer Nuntiatur no. 104"
+    },
+    {
+      "id": "low-countries-2026-12:utrecht-1514",
+      "label": "The Missal of the diocese of Utrecht, 1514",
+      "date_label": "1514",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "The Hague, Koninklijke Bibliotheek, read on page images"
+    },
+    {
+      "id": "low-countries-2026-12:oldenzaal-1616",
+      "label": "The Roman Missal at St Plechelmus, Oldenzaal",
+      "date_label": "1616 account, with later transmission",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Acta Rovenii, chapters 1–18, in Dutch"
+    },
+    {
+      "id": "north-danube-2026-12:cup-1564",
+      "label": "Rome allows the cup",
+      "date_label": "16 April 1564",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Letter of Pope Pius IV to the archbishop of Esztergom, with the advice of the emperor"
+    },
+    {
+      "id": "north-danube-2026-12:norway-1966",
+      "label": "Oslo announces a new Norwegian text for dialogue Mass",
+      "date_label": "27 February 1966",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Gran’s letter in a later transcription"
+    },
+    {
+      "id": "north-danube-2026-12:estonian-1990",
+      "label": "An Estonian altar book and a booklet for the congregation",
+      "date_label": "1990",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Rein Õunapuu’s account of the first translation"
+    },
+    {
+      "id": "northern-central-regional:prague1690",
+      "label": "1690 Roman-Bohemian missal",
+      "date_label": "1690 Prague printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Romano-Bohemicum, archiepiscopal seminary print, 1690"
+    },
+    {
+      "id": "northern-central-regional:halberstadt-c1498",
+      "label": "Missale Halberstatense with Archbishop Ernst's mandate",
+      "date_label": "ca. 1498 printing (BSB/GW attribution; mandate undated)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB 2 Inc.s.a. 879 f (MDZ bsb00032887; USUARIUM 5818; Google Books xhKLX-OS2c0C)"
+    },
+    {
+      "id": "northern-central-regional:halberstadt-1511",
+      "label": "Missale celeberrimi Halberstattensis episcopatus",
+      "date_label": "1511 printing (closing address dated 1511)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB 2 Liturg. 223 (MDZ bsb00017961 / bsb10942166; VD16 M 5577)"
+    },
+    {
+      "id": "northern-central-regional:zagreb-1788-vrhovac",
+      "label": "Vrhovac orders the Roman rite at Zagreb cathedral",
+      "date_label": "5 October 1788, decision recorded in the visitation inventory",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Decision of the bishop and chapter, Zagreb cathedral visitation, protocol 208, no. 82"
+    },
+    {
+      "id": "northwest-round2:odense1501",
+      "label": "Fragmentary 1501 Missale Ottoniense Novum",
+      "date_label": "1501 print attribution",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Fragmentarium F-lcqd, Odense RARA Musik L 46"
+    },
+    {
+      "id": "northwest-round2:roskilde1484",
+      "label": "Circa 1484 Roskilde missal print",
+      "date_label": "Circa 1484 Mainz printing attribution",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "GW M2439810 / ISTC im00717700, Peter Schöffer incunable"
+    },
+    {
+      "id": "northwest-round2:aarhus-leaves",
+      "label": "Two Aarhus Cathedral Mass-book leaves",
+      "date_label": "1350–1400 estimated manuscript-leaf date",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Aarhus Cathedral leaves found reused in the pulpit"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "central-europe-round3:trans-bamberg-1490-1499",
+      "from_stage": "central-europe-round3:stage-bamberg-1490",
+      "to_stage": "central-europe-round3:stage-bamberg-1499",
+      "change_count": 3
+    },
+    {
+      "transition": "central-europe-round3:trans-eichstatt-1486-1494",
+      "from_stage": "central-europe-round3:stage-eichstatt-1486",
+      "to_stage": "central-europe-round3:stage-eichstatt-1494",
+      "change_count": 4
+    },
+    {
+      "transition": "central-europe-round3:trans-eichstatt-1494-1517",
+      "from_stage": "central-europe-round3:stage-eichstatt-1494",
+      "to_stage": "central-europe-round3:stage-eichstatt-1517",
+      "change_count": 8
+    },
+    {
+      "transition": "central-europe-round3:trans-mainz-1482-c1503",
+      "from_stage": "central-europe-round3:stage-mainz-1482",
+      "to_stage": "central-europe-round3:stage-mainz-c1503",
+      "change_count": 5
+    },
+    {
+      "transition": "central-europe-round3:pecs-candlemas-to-1487",
+      "from_stage": "central-europe-round3:pecs-candlemas-leaf",
+      "to_stage": "central-europe-round3:stage-pecs-1487",
+      "change_count": 1
+    },
+    {
+      "transition": "german-regional:salzburg-1498-1605-calendar",
+      "from_stage": "german-regional:salzburg-1498",
+      "to_stage": "german-regional:salzburg-1605",
+      "change_count": 10
+    },
+    {
+      "transition": "germany-2026-12:lay-cup-1564-to-lay-cup-1568",
+      "from_stage": "germany-2026-12:lay-cup-1564",
+      "to_stage": "germany-2026-12:lay-cup-1568",
+      "change_count": 1
+    },
+    {
+      "transition": "germany-2026-12:cologne-1494-to-utrecht-delft",
+      "from_stage": "central-orders-2026-12:cologne-1494",
+      "to_stage": "central-europe-round3:stage-utrecht-1495",
+      "change_count": 1
+    },
+    {
+      "transition": "low-countries-2026-12:micrologus-ordo-to-utrecht-1514",
+      "from_stage": "western-collations-2026-12:micrologus-ordo",
+      "to_stage": "low-countries-2026-12:utrecht-1514",
+      "change_count": 5
+    },
+    {
+      "transition": "low-countries-2026-12:utrecht-delft-to-1514",
+      "from_stage": "central-europe-round3:stage-utrecht-1495",
+      "to_stage": "low-countries-2026-12:utrecht-1514",
+      "change_count": 2
+    },
+    {
+      "transition": "north-danube-2026-12:norway-1964-to-1966",
+      "from_stage": "north-danube-2026-12:norway-1964",
+      "to_stage": "north-danube-2026-12:norway-1966",
+      "change_count": 1
+    },
+    {
+      "transition": "northern-central-regional:zagreb-1511-to-1788",
+      "from_stage": "northern-central-regional:zagreb1511",
+      "to_stage": "northern-central-regional:zagreb-1788-vrhovac",
+      "change_count": 0
+    }
+  ],
+  "independent_review": "The Münster, Cologne, Utrecht and Salzburg evidence received a second reading. The Münster wording specifies hands apart. The Norwegian notice checked independently dates from 1966. It cannot supply the text of the earlier notice.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://hrcak.srce.hr/file/145655",
+      "sha256": "bee444d79695f040df86b977e3963801a7c4789666523550cc719cd4b569b683",
+      "locus": "Metod Hrg and Josip Kolanović, Kanonske vizitacije Zagrebačke (nad)biskupije V, pp. 195–197, especially protocol 208 nos. 82, 90, 98, 112 and 113."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/494636",
+      "sha256": "59d33a45eb0ba1096e10dce751f03241bd08cc9d7beab4267e7cdee3d6da75fd",
+      "locus": "Ladislav Dobrica, Portal 16 (2025), p. 193, right column and note 30. Reported date, description, title and opposition."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/398437",
+      "sha256": "ba03e9589da1c04bef309082001a4d7c4b11271e85fd6792ed31793b9a1b4235",
+      "locus": "Stipe Ledić, CCP 89 (2022), p. 81 note 45, reported date and object of the decree."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/5624822.pdf",
+      "sha256": "4beaaa50cfcadd934dc0bff192f9f38db7403feee26c37a5f758d085e8c207f6",
+      "locus": "Münster 1520, title page, PDF 2."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/5624824.pdf",
+      "sha256": "89d3a88318b5a64a1387ffd577e26b426feec4134964887159646cee4fe885ef",
+      "locus": "Münster 1520, Praeparationes missae, PDF 2–4, especially Confessio and end of Mass."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/5894250.pdf",
+      "sha256": "6629ac4dc6185fa6118e837fed450b8d25bd38ac6a6e354cf8f094659e150298",
+      "locus": "Münster 1520, first Sunday of Advent, f. Ir–v (PDF 2–3)."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/5894550.pdf",
+      "sha256": "a35fb4e28199df3993d057b93faf1733154bbfb22ca9a1a3ca393f4bd9d41acc",
+      "locus": "Münster 1520, vigil of Andrew, f. XXXVIIr–v (PDF 2–3), commemoration of four martyrs."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/5897933.pdf",
+      "sha256": "df54e108c19afed4f0784ec8ea9f1d085f4fc3aa644ac397416f5a7c24fdcf86",
+      "locus": "Münster 1520, ordinary and canon, ff. CXXXVIIr–CXXXVIIIr, CLIIIr–CLV r and CLVIIIr–CLXr (PDF 2–4, 34–38, 44–48)."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/hd/download/webcache/1000/4830961",
+      "sha256": "47a2a944904e5f7d7845bef3614b567ba3fccafce741bf6a0ae2f7aa2aca1640",
+      "locus": "Antwerp 1632, engraved title and imprint, ULB 4830961."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/hd/download/webcache/1000/4830964",
+      "sha256": "e26ce1d9be9813ffe156247085e9e0ccfbf657612e2908e44c18698cede36b79",
+      "locus": "Ferdinand to the clergy of Münster, A3r, ULB 4830964."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/hd/download/webcache/1000/4830965",
+      "sha256": "45b963b2f524b48c552f3b659fe6ca7df8aa47ff905cc7346a9dfde85f861c18",
+      "locus": "Instructions for printing and reasons, A3v, ULB 4830965."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/hd/download/webcache/1000/4830966",
+      "sha256": "913aecbc3c4ec6af6817336881b8513b824acca265e627683e8f3dd4caa6dc2e",
+      "locus": "Adapted rubrics, exhortation and date 26 April 1631, A4r, ULB 4830966."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831020.pdf",
+      "sha256": "fc7ad0b22e710a9588c6d669f66d877dbb4271e6a406e027818cefcd134ee0ac",
+      "locus": "Münster 1632, pp. 1–2, 16 (PDF 3–4, 18), Advent collects."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831070.pdf",
+      "sha256": "10364dd45344e7f2ec9b6108556575545b3f10218440dc6c69c5c05682b7b14c",
+      "locus": "Münster 1632, pp. 214–215, 218, 220 (PDF 168–169, 172, 174), opening prayers, Gloria and offertory."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831293.pdf",
+      "sha256": "b351df164da447d8a735cde5335cf438e1cc954a2d91b684fed79e8b53964294",
+      "locus": "Münster 1632, pp. 271–275, 279–283 (PDF 3–7, 11–15), Canon, Communion and conclusion."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831310.pdf",
+      "sha256": "9366b430157c7a40138615e6446616515fbc28466feb790517e228536a6b22e0",
+      "locus": "Münster 1632, pp. 293 and 299–305 (PDF 9 and 15–21), Easter Sundays."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831348.pdf",
+      "sha256": "a08e6c0ef588701c03a229fcde69009083884bab606a4d5db9fafdd75f79f63c",
+      "locus": "Münster 1632, pp. 337–338 (PDF 17–18), Trinity Sunday."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831415.pdf",
+      "sha256": "78d1f99a5d61ac7e399bda1e879d949eb01205a6a4d7962c956978222035c098",
+      "locus": "Münster 1632, pp. 387–388 and 390–391 (PDF 2–3, 5–6), Andrew vigil, opening December Masses."
+    },
+    {
+      "url": "https://sammlungen.ulb.uni-muenster.de/download/pdf/4831776.pdf",
+      "sha256": "c36f53822447c6f066f156e76aba50620f61d659575c0be03c2af7aa43eb0c9b",
+      "locus": "Münster, Supplementum, pp. 603–607, 616, 621, 624, 630 (PDF 2–6, 15, 20, 23, 29), temporal rules, saints, change to Canon and imprint."
+    },
+    {
+      "url": "https://bibliotekanauki.pl/articles/2036979.pdf",
+      "sha256": "dbf3dd65a8a9c7dd2ff881c7712ac08d3627c62ead4e290bbad3f516fdc58e58",
+      "locus": "Marcin Sadowski, Roczniki Teologiczne 64, 13 (2017), pp. 87–88, especially n. 9."
+    },
+    {
+      "url": "https://etalpykla.lituanistika.lt/object/LT-LDB-0001%3AJ.04~2005~1367152008246/J.04~2005~1367152008246.pdf",
+      "sha256": "b5d8b682e570becb51f04636f1792e8a9e5922737a69dac49db41118f06f55eb",
+      "locus": "PDF 6–7, printed pp. 312–313, on parish missals and the cathedral collection at Varniai."
+    },
+    {
+      "url": "https://publikace.nm.cz/file/1eb1c2f7f57d18ae72dd4960aaa12025/24748/Musicalia_2009-127-130.pdf",
+      "sha256": "1cb946082f621ea5d967bb90b9c0130930f020c0f07f0e7035751325832c374a",
+      "locus": "pp. 128–130, especially p. 128 on the prefaces and p. 130 nn. 5–7 on AZ 86, the colophon and other copies."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032958_00015/full/850,/0/default.jpg",
+      "sha256": "e340283d9d8e8ff1bc06a950e45e40f6d9674af60715a56e57465a5e28398f70",
+      "locus": "Canvas 15, first half of July. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00002033_00015/full/850,/0/default.jpg",
+      "sha256": "2b4300461fb81d8854c3e6b2d30464479dbf1e048733322a83a424c8bf5bc7d2",
+      "locus": "Canvas 15, first half of July. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00005/full/850,/0/default.jpg",
+      "sha256": "c46d41ed93b82d050a4042be9aed296756150756ca05ec911f15f640a32d6762",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 5."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00006/full/850,/0/default.jpg",
+      "sha256": "dac2bdbedcc8c22b69aa3ae64aea5fa4103aacc8b0e2e1e1cd1c7a208ab05691",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 6."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00015/full/850,/0/default.jpg",
+      "sha256": "0473bac63616bcef07cb6aa2e76a31d98cc24f7232547d17aa0f56a5701e514a",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00016/full/850,/0/default.jpg",
+      "sha256": "039acc7205c4f2c22ae9ac8ecc0fbbdc21c215c9a65e5024b6dd5c1c36b93add",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 16."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00017/full/850,/0/default.jpg",
+      "sha256": "991db5a58b259cc0adcd9b4bd1ef2fa5725f562b3d9ba3f8b9e423e3f731c0eb",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 17."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00018/full/850,/0/default.jpg",
+      "sha256": "f3bdc381c69db7acf72f1d327b33e8ed356246ca15bb8bd16bc482dae96a6187",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 18."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00019/full/850,/0/default.jpg",
+      "sha256": "fc255c1b284af9ae6782c2f9b41043d461212940e67140c9c0a53bbe0d2bec27",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 19."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032906_00020/full/850,/0/default.jpg",
+      "sha256": "00229abd0b45000fbee04bf96103820d606a7843225d3f725a8791a1b88f0d08",
+      "locus": "Canvases 5–6, Wilhelm’s letter and start of cautelae. Canvases 15–20, January–June. Image 20."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013027_00005/full/850,/0/default.jpg",
+      "sha256": "c0547cf18581f524591fda0cb6484a38606e154ebfb71eb1e0f7b0d59d270e56",
+      "locus": "Canvases 5–10, January–June. Image 5."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013027_00006/full/850,/0/default.jpg",
+      "sha256": "f4dec334c282aca9a191a9c12204699dfaf8a9746e65d460430b8ddef15ce77e",
+      "locus": "Canvases 5–10, January–June. Image 6."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013027_00007/full/850,/0/default.jpg",
+      "sha256": "909bd36ae75faa58587d3cb65bd39ce43d155200bdd0f61cdd2deccf39e1874f",
+      "locus": "Canvases 5–10, January–June. Image 7."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013027_00008/full/850,/0/default.jpg",
+      "sha256": "a2a3cdb02b330ec740f0451b8d66483b13a85a6aa2029015f923f316bb272fb5",
+      "locus": "Canvases 5–10, January–June. Image 8."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013027_00009/full/850,/0/default.jpg",
+      "sha256": "20a53d29667c6ad4c042d8ecc9c58566e326de76662c7dafa150c7be5e85682a",
+      "locus": "Canvases 5–10, January–June. Image 9."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00013027_00010/full/850,/0/default.jpg",
+      "sha256": "7a0711ef28f11daaac5e298b0c47e1364fe2974aac40631f5eb81c4c9861a2b7",
+      "locus": "Canvases 5–10, January–June. Image 10."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00079544_00021/full/850,/0/default.jpg",
+      "sha256": "63e1d2c90699cce0174e8b7370555e2fc4f79a931128ab8439d7edf717f6f560",
+      "locus": "Canvases 21–22, first Sunday of Advent. Image 21."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00079544_00022/full/850,/0/default.jpg",
+      "sha256": "ef9bd9c63448e70d3a4d469be46665f6806b3a6b2ae16cff3b9b7fc9ae455488",
+      "locus": "Canvases 21–22, first Sunday of Advent. Image 22."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030069_00019/full/850,/0/default.jpg",
+      "sha256": "79d17c75f61e55f535b5b1e47e8d011b20c4054cc96843e67783130479a6fc0f",
+      "locus": "Canvases 19–20, first Sunday of Advent. Image 19."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030069_00020/full/850,/0/default.jpg",
+      "sha256": "6e215c042a9dae0afc78d84d208cd1ecc799c9b29718dd1e63e25fac985431a5",
+      "locus": "Canvases 19–20, first Sunday of Advent. Image 20."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.2049/Reg.lat.2049_0005_fa_0001r.jp2/full/850,/0/default.jpg",
+      "sha256": "d00992f953da3d59456a87d0f6f3195e6d4704fd4f84b764cb597c88604086e8",
+      "locus": "Canvases 5 and 7, January and March. Canvases 17–18, first Sunday of Advent, opening and Gospel. Image 5."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.2049/Reg.lat.2049_0007_fa_0002r.jp2/full/850,/0/default.jpg",
+      "sha256": "8997bffb488a82775cd355772c8d4947d141c063161ff8ba3483736fe4762bb6",
+      "locus": "Canvases 5 and 7, January and March. Canvases 17–18, first Sunday of Advent, opening and Gospel. Image 7."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.2049/Reg.lat.2049_0017_fa_0007r.jp2/full/850,/0/default.jpg",
+      "sha256": "62b676885a130b05a8c6c4d68f5184122c7878927bf985e8501289c097c78649",
+      "locus": "Canvases 5 and 7, January and March. Canvases 17–18, first Sunday of Advent, opening and Gospel. Image 17."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Reg.lat.2049/Reg.lat.2049_0018_fa_0007v.jp2/full/850,/0/default.jpg",
+      "sha256": "0e76c57fefa5fd23730b9a6a31b62dd4c6fefa10e2a3c416930f36faae25359a",
+      "locus": "Canvases 5 and 7, January and March. Canvases 17–18, first Sunday of Advent, opening and Gospel. Image 18."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032901_00010/full/850,/0/default.jpg",
+      "sha256": "94718c0b9e74713b201b76906cd5749ba3da16e4dd5cbd37a88009a80366c34d",
+      "locus": "Canvases 10 and 11, end of the bishop’s letter and beginning of the cautelae. Image 10."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032901_00011/full/850,/0/default.jpg",
+      "sha256": "38d60d1a6b1e8c139048d6bd0efbbcfe76aed6bb2d55450b1d04b2398ae25090",
+      "locus": "Canvases 10 and 11, end of the bishop’s letter and beginning of the cautelae. Image 11."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0252_fa_0124r.jp2/full/850,/0/default.jpg",
+      "sha256": "ed2287b1d39697b81cf18c307c27fce0d1ebfd02b9fe2298468c94c84630a118",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 252."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0254_fa_0125r.jp2/full/850,/0/default.jpg",
+      "sha256": "e93f2fbab319f13ac10da3c9bc7b3713cba837c899568225c9a0b4b642d4ce26",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 254."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0266_fa_0131r.jp2/full/850,/0/default.jpg",
+      "sha256": "77f1e5bb9c3dc9d3e8027c16417139101b01c9402b24c4f55eba27290e6bb64c",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 266."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0268_fa_0132r.jp2/full/850,/0/default.jpg",
+      "sha256": "cbf6e0f6386a6042b5555af9c79a01217a7f8dcbf6759441cd748f06a51a020f",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 268."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0269_fa_0132v.jp2/full/850,/0/default.jpg",
+      "sha256": "159016cabca0eb8b4f1740677bbfdceec29dd6ffd8796173ad1df957381a8d05",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 269."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0270_fa_0133r.jp2/full/850,/0/default.jpg",
+      "sha256": "ea9c31a142bcc1147001e86be03b4fe1ec4c3f0423c303ae328fa66649fb9503",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 270."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/Prop.Fide.III.125/Prop.Fide.III.125_0530_fa_0263r.jp2/full/850,/0/default.jpg",
+      "sha256": "8f7a8d9f5d2da458d65e667aedabab6a28a47ac27b927c811107389347c93b04",
+      "locus": "Canvases 252 and 254, Gloria and offertory. Canvases 266, 268–270, Canon. Canvas 530, colophon. Image 530."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032044_00364/full/850,/0/default.jpg",
+      "sha256": "f6f0fd0e65024b766df700ec1337df8bce318870d2a3829cd5f02be21144dc0d",
+      "locus": "Canvases 364, 366, 368–369 compared with the Utrecht Canon. Image 364."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032044_00366/full/850,/0/default.jpg",
+      "sha256": "769f8df8e187a750514eaca69e18e47c27c2a1b34f7e5121983b5ed4826f5e10",
+      "locus": "Canvases 364, 366, 368–369 compared with the Utrecht Canon. Image 366."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032044_00368/full/850,/0/default.jpg",
+      "sha256": "79527ae1102bcbc04c8bbb4b7e594730961be8a6b224e3aabbd0dda7203269af",
+      "locus": "Canvases 364, 366, 368–369 compared with the Utrecht Canon. Image 368."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032044_00369/full/850,/0/default.jpg",
+      "sha256": "3b5e28ab6e8d87e4e2d1979fb3a1a2856c6895776a15f67a58ba005af1f22dc2",
+      "locus": "Canvases 364, 366, 368–369 compared with the Utrecht Canon. Image 369."
+    },
+    {
+      "url": "https://archive.org/download/ned-kbn-all-00003037-001/ned-kbn-all-00003037-001_text.pdf",
+      "sha256": "0cc20a534617a6e7aac0f39d43cfe7cbeacae118783adf2b18c8e0841da06d2b",
+      "locus": "Internet Archive text PDF pp. 281, 283, 314–317, Gloria, offertory, and Canon. These are one-based PDF pages."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00626/full/850,/0/default.jpg",
+      "sha256": "b4a1b7006f4e70dadb47cf8db0ef074ca0f31bb707da0e2a834b6b6a9da48151",
+      "locus": "Augsburg, survey of the end matter of bsb00030055 image 626."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030055_00631/full/850,/0/default.jpg",
+      "sha256": "8ff6ce43ea5a1f977f94882085a395fe809ce85767904fea1fdc354d2d7840cd",
+      "locus": "Augsburg, survey of the end matter of bsb00030055 image 631."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043368_00520/full/850,/0/default.jpg",
+      "sha256": "051f768e79dbf11704b486ebd599c9a97d05632bc3f17939229af17068b42c05",
+      "locus": "Augsburg, survey of the end matter of bsb00043368 image 520."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043368_00524/full/850,/0/default.jpg",
+      "sha256": "c5788afa56511453a7fd58973a8bba9661a8805c4ece62b8cdb9b9ae9b585726",
+      "locus": "Augsburg, survey of the end matter of bsb00043368 image 524."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030057_00512/full/850,/0/default.jpg",
+      "sha256": "c14696267397413f7477477aed758cafe7918a545e50a02741af8bc81d77548b",
+      "locus": "Augsburg, survey of the end matter of bsb00030057 image 512."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030057_00516/full/850,/0/default.jpg",
+      "sha256": "644fd4cb6b6702a2504d49b80d3ff019d6e7e2deba338f719633f31869b59871",
+      "locus": "Augsburg, survey of the end matter of bsb00030057 image 516."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00484/full/850,/0/default.jpg",
+      "sha256": "75b26476d1aaef0dcea3bc7523b24fda1eb83f233130376af892f494fd7a1df3",
+      "locus": "Augsburg, survey of the end matter of bsb00017896 image 484."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017896_00488/full/850,/0/default.jpg",
+      "sha256": "29c0309204b2408b563f5568d33a934278eea7c621345e308bc40bbe4b6ea2f4",
+      "locus": "Augsburg, survey of the end matter of bsb00017896 image 488."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00507/full/850,/0/default.jpg",
+      "sha256": "00de627dde4957eb9e2cf1e7d8bce00b011bc66d16f3f7b4a18f093dc93ae2cd",
+      "locus": "Augsburg, survey of the end matter of bsb00004910 image 507."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00004910_00511/full/850,/0/default.jpg",
+      "sha256": "fa44ca2540d5f71325d3777d568362214b9d2c209b27637627e36cc46a522e0c",
+      "locus": "Augsburg, survey of the end matter of bsb00004910 image 511."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_01002/full/850,/0/default.jpg",
+      "sha256": "22b817908935b1fef0a790b16dbf60e0b1109c07d830bf3e9b2d9c79c3138309",
+      "locus": "Augsburg, survey of the end matter of bsb00084486 image 1002."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00084486_01006/full/850,/0/default.jpg",
+      "sha256": "d21eed5e9aefea7da31a6428a5a838fedc9acfd89a8e301f25e03d82192f5b53",
+      "locus": "Augsburg, survey of the end matter of bsb00084486 image 1006."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6975/view",
+      "sha256": "bf4d2587181c110b9ac464b0dcf11fc08b15d02a008e6b5088746ef6e2d1b375",
+      "locus": "Book 6975, age and shelfmark GKS 188 folio"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6976/view",
+      "sha256": "d1aaf4cab5812f3a060dc444366781c36ff45809c1e7b2b1e210e1fce7f8e584",
+      "locus": "Book 6976, age and shelfmark Thott 147 folio"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/106/view",
+      "sha256": "e2b1bb6a877fddd6407f118bb658a1114f6d44839c32040099b239df3ea24cf3",
+      "locus": "Book 106, Bremen print metadata"
+    },
+    {
+      "url": "https://hrcak.srce.hr/en/file/191573",
+      "sha256": "49ba64a55dd776f96776377b1a8968d2c78c85234c664902c4c587d1c88e8aba",
+      "locus": "K. Kuhar, Diacovensia 2014, p. 373, Splitski odlomak misala and nn. 46–49."
+    },
+    {
+      "url": "https://www.dioezese-linz.at/dl/otlkJmoJlNmJqx4KJKJKJNmLn/Linzer_Dioezesanblatt_1975_08_01_pdf",
+      "sha256": "b2fbaca17bb6b6d71b3b796bb3e4dd240f377debf5a451de6a0d5998538101f5",
+      "locus": "Linzer Diözesanblatt 1975, printed pp. 98–99, PDF 2, notice on the Austrian supplement."
+    },
+    {
+      "url": "https://real.mtak.hu/123139/1/terdik_katalogustetelek.pdf",
+      "sha256": "77b94928a7288f5da52b005ec62fe97cd80750876d55093931c50b8f5c9366d2",
+      "locus": "Terdik, catalogue II.16, Liturgikon, PDF p. 7."
+    },
+    {
+      "url": "https://real.mtak.hu/123104/1/dobos_katalogus_2.pdf",
+      "sha256": "9a57306493693644e3d7fc949b2321f7d1f231995532cb4c39beb6a3bcc02fb8",
+      "locus": "András Dobos, A magyar nyelvű liturgia emlékei, p. 391 n. 39."
+    },
+    {
+      "url": "https://orbi.uliege.be/bitstream/2268/104459/1/Qu%C3%A9bec.pdf",
+      "sha256": "52f683f6269cad88951eb9a073fb8887384799bceebf0f2b90a74f51685b2b73",
+      "locus": "University of Liège, Québec catalogue, PDF 5, entry F3 in French and English."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/17/view",
+      "sha256": "3354759203ebfc503f2f784f7ad8c72d0467da7ccb53132a790e47e0d594c61f",
+      "locus": "Usuarium 17, shelfmark, date and online link."
+    },
+    {
+      "url": "https://tar.liturgia.hu/Praeconia/Praec2009_1-2.pdf",
+      "sha256": "b313853c3516daed92ba08cd827f3bf0502ca87ae9ceedfa84f0a11bbe501a0b",
+      "locus": "Praeconia 2009, text search for Misekönyv and 1970, including A Missale Romanum Általános Rendelkezéseinek változásai."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/175693",
+      "sha256": "c65ce827482439cffc90a4c7b49648561b1b83cc7ee3b76b0eec262123175fc0",
+      "locus": "CCP 50 (2002), pp. 51–74, text search for 1689."
+    },
+    {
+      "url": "https://www.nb.no/dokumentarv-i-nasjonalbiblioteket/breviarium-nidrosiense-og-missale-nidrosiense/",
+      "sha256": "13a600fd94ed6a9be66bc8e06c6184867a6e24ecafdaa7c5bcbc7a889432142a",
+      "locus": "Breviarium Nidrosiense og Missale Nidrosiense, opening account of Valkendorf and the two editions."
+    },
+    {
+      "url": "https://www.tcd.ie/library/research-collections/projects/medieval/manuscripts.php",
+      "sha256": "5a858622af0dcdc71effb628cc9f99a85f99ef280e26df10bc8a3a9789e14f8e",
+      "locus": "Trinity College Dublin manuscript list, consecutive descriptions of MSS 82 and 83."
+    },
+    {
+      "url": "https://archive.org/download/catalogueofmanus00trinuoft/catalogueofmanus00trinuoft_djvu.txt",
+      "sha256": "2e92187bfbf2d96c82f109ea5e4566baad718a48ba3be2141b0e93ce36b504ed",
+      "locus": "Abbott, Catalogue of the Manuscripts in the Library of Trinity College, Dublin, entry 82, OCR."
+    },
+    {
+      "url": "https://www.lhi.is/en/thraedir/thraedir-tolublad-9/thorlakstidir-og-tonlistarlif-midalda-a-islandi/",
+      "sha256": "05ee0fd58915cd119fdff8d31bdc0c08a09a294dcf5cc47837af480de6207c31",
+      "locus": "Iceland University of the Arts, The Middle Ages and the musical life of Iceland, discussion of Þorlákstíðir and the two feasts."
+    },
+    {
+      "url": "https://fragment.uib.no/no/?id=25716&k=4639",
+      "sha256": "d59bbfe484f7f32a066bad2d9d506da7877bb94a3e4e8ce901cb6a695e4b2e22",
+      "locus": "University of Bergen, Virtuelle handskrift listing, Nordlandsmissalet."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/45/view",
+      "sha256": "2ec4068a814b9b4b147e04012c39cd3e140d9ea343a5cd15a7df91828bb82a6f",
+      "locus": "Lund, Usuarium 45, imprint and links"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/104/view",
+      "sha256": "0a1beedc1f4f3e2faeb4da242b70b6321a404fa36f04c29ac03527acfd5830c8",
+      "locus": "Strängnäs, Usuarium 104, identity"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/652/view",
+      "sha256": "de6004aaf48ab128ddc1548e035acf5192574bfce0c379c0c0cff6237ced0c5c",
+      "locus": "Uppsala, Usuarium 652, identity"
+    },
+    {
+      "url": "https://theo-logos.pl/server/api/core/bitstreams/024dc300-fc4c-430b-910d-99c78dae77c2/content",
+      "sha256": "469d36e44f0a2b6bb53078868ad6c7dd382a536db44eff7034e97e0d50b597bc",
+      "locus": "Polish study, text search for Piotrków, especially PDF 33–39 and 51–52."
+    },
+    {
+      "url": "https://kozpontiantikvarium.hu/sites/default/files/2024-11/IMG_4737%20m%C3%A1solat.jpg",
+      "sha256": "72048d3bc08e94c5f45d440019916e4415e71cf12f9478a15021e7b10c0d6753",
+      "locus": "Damaged face with red text and decorated initials."
+    },
+    {
+      "url": "https://kozpontiantikvarium.hu/sites/default/files/2024-11/IMG_4740%20m%C3%A1solat.jpg",
+      "sha256": "d6f267ee2d613080cb30d1f64505d1d0ccd21f3c07a28a29fe1548288636c6a4",
+      "locus": "Legible face, end of blessing, antiphons and accompanying prayers."
+    },
+    {
+      "url": "https://kozpontiantikvarium.hu/hu/product/fragmentum-quinqueecclesiense-pecsi-misszale-fragmentum",
+      "sha256": "e7770c5f3025a2d97c40a22a7eaf47e2247abaafff0406b131b3eb9c64d8a1a6",
+      "locus": "Description of lot 102708 and both photographs, especially IMG_4740, both columns."
+    },
+    {
+      "url": "https://diglib.hab.de/drucke/s-456-2f-helmst/00407.jpg",
+      "sha256": "e1aae7aa12cd50689c071cdab2e5b242f46e2b9e069363439d8d6d247ea006df",
+      "locus": "HAB H:S 456.2° Helmst., image 407, Candlemas."
+    },
+    {
+      "url": "https://diglib.hab.de/drucke/s-456-2f-helmst/00409.jpg",
+      "sha256": "b6cea1879b36a0d6fc097c42c9aff13254aa6277dc90be55ae5fff17890e28d5",
+      "locus": "HAB H:S 456.2° Helmst., image 409, Candlemas."
+    },
+    {
+      "url": "https://diglib.hab.de/drucke/s-456-2f-helmst/00410.jpg",
+      "sha256": "d22a9ab6fcb4aea4ae6d76dcfb5a792e2bb32c6b2e23800248b462a13248e3b3",
+      "locus": "HAB H:S 456.2° Helmst., image 410, Candlemas."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00014/full/850,/0/default.jpg",
+      "sha256": "f355a5954cf86889a51c29c0a4af0a5bf8a6560251f32c279c2da95a6bc9a0f7",
+      "locus": "Canvases 14–15, February and March. Image 14."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00015/full/850,/0/default.jpg",
+      "sha256": "7e8f177d94562b33628019c01f169c6bed51027a527d872579c82bcaf5d8f135",
+      "locus": "Canvases 14–15, February and March. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00006/full/850,/0/default.jpg",
+      "sha256": "fe375705ef5adb54be2bb6d316a9af6de4b172b728b492f90132de2fc1ee4c02",
+      "locus": "Canvases 6–7, February and March. Image 6."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00007/full/850,/0/default.jpg",
+      "sha256": "3367707a967f4d0bbab5585e949e99eac85d723f9de1a2591f02bfb59d2865ac",
+      "locus": "Canvases 6–7, February and March. Image 7."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00047/full/850,/0/default.jpg",
+      "sha256": "3ad246cb54e30bab9b37204e5a54e9fdc683b8e87e4439a6b292613f3f3e2a28",
+      "locus": "Canvases 47–48, February and March. Image 47."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00048/full/850,/0/default.jpg",
+      "sha256": "86928d344b4c3510f4f568dbf9b6c9fa2fc38f80196d3a69c4ce90acfa8d0dbb",
+      "locus": "Canvases 47–48, February and March. Image 48."
+    },
+    {
+      "url": "https://www.erzbistum-koeln.de/export/sites/ebkportal/seelsorge_und_glaube/gottesdienst_liturgie/.content/.galleries/downloads/DIRECTORIUM_Einleitung.pdf",
+      "sha256": "8027cc5423365dc8ca34b5aaa2e42556de722318b181d9c3d1ea15c6be01ef12",
+      "locus": "Title, pp. III and VII, Die Eigenfeiern der Erzdiözese Köln, January–May entries."
+    },
+    {
+      "url": "https://books.google.com/books/content?id=9EJdAAAAcAAJ&printsec=frontcover&img=1&zoom=2",
+      "sha256": "14313384b2ace30ebacf9157ecdfc9cae98e66c747c805d1ab8179ef0d0a40aa",
+      "locus": "Printed title and imprint, digitized volume 9EJdAAAAcAAJ."
+    },
+    {
+      "url": "https://books.google.com/books/content?id=yCuQHV0SHikC&printsec=frontcover&img=1&zoom=2",
+      "sha256": "6c164b72bf29c7843163be5076b2177c364fb88387bdd54d209f8ce5bf1bd995",
+      "locus": "Title page, volume yCuQHV0SHikC, including the black and red statement of scope and the imprint."
+    },
+    {
+      "url": "https://tti.abtk.hu/images/kiadvanyok/folyoiratok/tsz/tsz2003-1-2/139-153_Fazekas.pdf",
+      "sha256": "18e4e8bfedda1f34591308764ca09932e88b2ae5d6342761d993e0877cf77cdc",
+      "locus": "Printed pp. 150–151, particularly p. 151 n. 35 on publication at Nagyszombat, Passau and Vienna, and on Mannersdorf."
+    },
+    {
+      "url": "https://grazer-nuntiatur.acdh.oeaw.ac.at/L1_00104.html",
+      "sha256": "70923c413dde0d49d1af3f3f0045623d9e2859f6af7f88cd1742dee26f8994ac",
+      "locus": "Heading, Nunz. Germ. 100, ff. 266r–268r, paragraphs Primo igitur and Ut eligant, editorial nn. 3–4."
+    },
+    {
+      "url": "https://www.plechelmusbasiliek.nl/pdf/ACTA_ROVENII_02_Hfdst_1-18_vertaling.pdf",
+      "sha256": "42f24efddd354784bba9e8ec4019473d526f53449daec83484d2a14a1a05008f",
+      "locus": "PDF pp. 1, 15, 21–22 and 26. The introduction identifies Het Utrechts Archief, Collectie Rijsenburg 17, nos. 130–132."
+    },
+    {
+      "url": "https://aomoi.net/blogg/2011/04/om-innforingen-av-messen-delvis-pa-norsk-i-februar-1966/",
+      "sha256": "19cc9fec2846a540896ab603041ea205b19789ce41420929e4f45e5a83f4eca1",
+      "locus": "Opening, Den stille Messe, Dialogmessen, Forbønnene, Høymessen and signature. The editor cites St Olav no. 4, 19 February 1966."
+    },
+    {
+      "url": "https://www.meiekirik.net/index.php/art/2676-avalik-kiri-uue-eestikeelse-rooma-katoliku-missa-tolke-kuesimuses",
+      "sha256": "b7d8d88e515cc08833c499b7d90007eb5a6f0a138636104535b489faad338c8a",
+      "locus": "First-person paragraphs beginning Mina sain and See esimene eestikeelne missatõlge, before the move to the new translation."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00028/full/850,/0/default.jpg",
+      "sha256": "f5b578709e6b58950d3b2745cfc243923f48570fed925f07e176e909d8ccf42b",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 28."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00029/full/850,/0/default.jpg",
+      "sha256": "036008ff8fc8cdd095c1505cd48fdf4f8b94dcb29572488d64d858c60cd98c0a",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 29."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00030/full/850,/0/default.jpg",
+      "sha256": "9db0133fcdc64633c483300044fde11a3d4561e9234fbd63aa1142cbba37cfff",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 30."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00565/full/850,/0/default.jpg",
+      "sha256": "b4fb0237a3998eee4ceaf20387bd6b5d376639e14347e7644e9687ebae20bd06",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 565."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00566/full/850,/0/default.jpg",
+      "sha256": "63a97dd161d7d8e2e64848d4d066a25fcd988b7e1a6982cfc23bcf538f1a5c60",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 566."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00567/full/850,/0/default.jpg",
+      "sha256": "0127bc7e95a9e69b34a4f869e86ead90c07454dc1a27f6dd34acac0318a7794f",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 567."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00568/full/850,/0/default.jpg",
+      "sha256": "5a744ffd4f1415dac8232ca48d0bee3d635afdf513012fe90cfe00f81393ed66",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 568."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00569/full/850,/0/default.jpg",
+      "sha256": "68b9fe1120a6a1ad489c2c48e89b877d3f3629db409fb3fcc62b897954a4cbc3",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 569."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00570/full/850,/0/default.jpg",
+      "sha256": "62023fc54f0faf07385a898652bafcb5bd1b3f246a45df175ada3895477f9ee0",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 570."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00571/full/850,/0/default.jpg",
+      "sha256": "818bdd9bea18e42710b8b756926520501c16c2b1ca44462274732b8a8535c308",
+      "locus": "Canvases 28–30, rules for collects, Alleluia, Creed, Preface and dismissal. End matter 565–571 surveyed, Marian sequences on 567. Image 571."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00034/full/850,/0/default.jpg",
+      "sha256": "88520d2a1d83686767778c46118df1349a66c7d60e79eb21ad3740adfd26deb0",
+      "locus": "Canvases 34–36, Gloria through dismissal, compared with the earlier print. Image 34."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00035/full/850,/0/default.jpg",
+      "sha256": "068f39275b147a517727b9b5b0c9e7dddcc0c3adcb727ae2ea44160f3feda540",
+      "locus": "Canvases 34–36, Gloria through dismissal, compared with the earlier print. Image 35."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00036/full/850,/0/default.jpg",
+      "sha256": "3e5db4b172321270a62f6bd100e306dd83b4113f468cc61a9b91df74fb8b8565",
+      "locus": "Canvases 34–36, Gloria through dismissal, compared with the earlier print. Image 36."
+    },
+    {
+      "url": "https://aarhusdomkirke.dk/dom-kunstvaerker-en-600-aarig-hilsen-fra-domkirken/",
+      "sha256": "4a40bbb9d042de763d96f9ac94a28270cea03ef4f4c5a703b1221397e9d56804",
+      "locus": "Aarhus Cathedral article and links to the two photographs."
+    },
+    {
+      "url": "https://aarhusdomkirke.dk/wordpress/wp-content/uploads/Haandskrift_1.jpg",
+      "sha256": "0f91010b6de9aff747b327499fc7a021a03e4930560089162ea181f42034d2f0",
+      "locus": "Reassembled leaf pictured by Aarhus Cathedral. The complete face in the photograph was examined."
+    },
+    {
+      "url": "https://aarhusdomkirke.dk/wordpress/wp-content/uploads/Haandskrift_noder.jpg",
+      "sha256": "364ed686d10f1c1676e2312e31e6350aa3cd62cbf83597ad45882b1a9d9fdcbf",
+      "locus": "Reassembled leaf pictured by Aarhus Cathedral. The complete face in the photograph was examined."
+    },
+    {
+      "url": "https://fragmentarium.ms/loris/F-lcqd/Rara_musik_L_46_2_R_134_001.jp2/full/960,/0/default.jpg",
+      "sha256": "6fb2e5554ec3f3462dcbb7c2feb02997c1c091691eccab34f86e6b09eff6307a",
+      "locus": "Fragmentarium F-lcqd canvas 1, face of a narrow binding fragment."
+    },
+    {
+      "url": "https://fragmentarium.ms/loris/F-lcqd/Rara_musik_L_46_2_R_134_002.jp2/full/960,/0/default.jpg",
+      "sha256": "de1aa278c26f74a9f4d1eca1ff5021f844c6a002a24cb53fa1ac9cb87e137a17",
+      "locus": "Fragmentarium F-lcqd canvas 2, face of a narrow binding fragment."
+    },
+    {
+      "url": "https://fragmentarium.ms/loris/F-lcqd/Rara_musik_L_46_10_R_125_001.jp2/full/960,/0/default.jpg",
+      "sha256": "4944ec4959848ca6c76ff375c8332de984886b815e9fbadfd30086426c74512a",
+      "locus": "Fragmentarium F-lcqd canvas 3, face of a narrow binding fragment."
+    },
+    {
+      "url": "https://fragmentarium.ms/loris/F-lcqd/Rara_musik_L_46_10_R_125_002.jp2/full/960,/0/default.jpg",
+      "sha256": "6d0acfab31e19a9c06082dc1081704fcbf6131ecf653bf01f6480e59cff55b52",
+      "locus": "Fragmentarium F-lcqd canvas 4, face of a narrow binding fragment."
+    },
+    {
+      "url": "https://fragmentarium.ms/metadata/iiif/F-lcqd/manifest.json",
+      "sha256": "f9bfb5cdd3c3c43204394bfe0d708416d085a87e67277e7498ba9f1b5dcc4ffd",
+      "locus": "Manifest, canvases 1–4 from F-lcqd only. The following comparative material has other identifiers."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018162076-001/den-kbd-pil-130018162076-001_text.pdf",
+      "sha256": "8aef8fa5fda2feb70d0f8d1068b9b795c59206bbb518776762c3aff831ae1f81",
+      "locus": "Item metadata (74 images; Mainz, Peter Schöffer, 1484) read and all 74 images thumbnailed on 2026-10-22; image 8 viewed at full size: a two-column printed missal leaf with the Lenten ferial Mass whose lesson is the widow of Sarepta (3 Kings 17), gradual Bonum est confidere and Gospel of Lazarus (John 11), i.e. the Friday after the fourth Sunday of Lent. About twenty images carry printed leaves; the rest are blank mounts. One-based PDF pp. 8–11, 16–19, 24–27, 32–35, 40–41, 46–49, 54–55, 60–63 and 68–71, selected readings and rubrics. Checked 2026-12-27."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/433/view",
+      "sha256": "4a3b1d67aa1a5abb590bff9305c9df9abb3857f56af543f73727de90d253ad5a",
+      "locus": "Usuarium book 433, shelfmark, fragment and contents"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/870/view",
+      "sha256": "315fb85f0c57a39e79e1e781f1b14f78b4175335ad293888b065d0534ab8af8f",
+      "locus": "Usuarium book 870, title and shelfmark"
+    },
+    {
+      "url": "https://play.google.com/store/books/details/MISSALE_ROMANO_BOHEMICUM_Conformatum_JUXTA_DECRETU?id=yCuQHV0SHikC",
+      "sha256": "a855bf483b61e09cd226e2f98adf8ec2b89e64da30dc81ff7c1c0b862d51ee35",
+      "locus": "Google Play title listing of yCuQHV0SHikC, 1690, compared with title images."
+    },
+    {
+      "url": "https://archive.org/metadata/den-kbd-pil-130018163447-001",
+      "sha256": "8710f99ced45d371a087be3241091e2e09a4621f3a5838eba3062a3fc43764c2",
+      "locus": "IA metadata, title and file list of den-kbd-pil-130018163447-001. Full PDF incomplete after timeout."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/46/view",
+      "sha256": "4da1709e0721a6563ab967243d5958095dca77b822b5006cfc755096bbe50062",
+      "locus": "Usuarium 46, bibliographic record and online ID of the same Schleswig book."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/47/view",
+      "sha256": "dd82329ece00f0ffe9e354337b790974acf9a238988336affcd93fbcdf14ca0d",
+      "locus": "Usuarium 47, Viborg shelfmark and microfiche reference BA 135."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28Roskildensis%20OR%20Roschildensis%20OR%20Roskildense%20OR%20Roschildense%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=50&output=json",
+      "sha256": "da8ee571aa0ea862c90010b112797b22967f70a9c040559f33ad9c1ca48b62f0",
+      "locus": "IA advanced title query on Roskildensis, Roschildensis, Roskildense or Roschildense. Thirteen hits, no 1522 Canon in the returned list."
+    }
+  ]
+}

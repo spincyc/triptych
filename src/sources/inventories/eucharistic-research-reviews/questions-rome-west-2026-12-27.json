@@ -1,0 +1,1433 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "questions-rome-west-2026-12-27",
+  "title": "Rome, early Western books and sources of the 1970 prayers",
+  "lane": "rome-west",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/early-roman-books-2026-12.json",
+  "coverage_rows": [
+    "roman-ancient",
+    "gallican-insular",
+    "roman-curial",
+    "roman-modern",
+    "paris",
+    "iberian-index-gap",
+    "slavonic-roman",
+    "italian-ravenna",
+    "french-beauvais",
+    "french-besancon",
+    "french-toul",
+    "historic-tarazona-use",
+    "historic-huesca-use",
+    "amiet-unassigned-eucharistic-witnesses",
+    "tournai",
+    "liege"
+  ],
+  "baseline": "3d5e1262d7",
+  "assessment": {
+    "open": 17,
+    "narrowed": 33
+  },
+  "scope": "Every question in the listed dossiers at the baseline receives one assessment. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "How the Roman Mass book came to be, from the Verona collection to the first printed Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/early-roman-books-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "early-roman-books-2026-12:gap-lent-and-spring-verona",
+          "period": "before 600",
+          "status": "open",
+          "finding": "The 1960 facsimile recorded as BL MS Facsimile 581/1 reproduces the known Verona codex. It supplies no independent witness to the lost beginning in this description.",
+          "checked": [
+            "early-roman-books-2026-12:verona-facsimile-bl",
+            "early-roman-books-2026-12:verona-book, existing evidence"
+          ],
+          "next": "Identify a separate witness to January through April and test its attribution to this collection."
+        },
+        {
+          "gap": "early-roman-books-2026-12:gap-roman-books-1100-1474",
+          "period": "1100–1474",
+          "status": "narrowed",
+          "finding": "The same collect sits beside three readings in Sedda’s comparison. The manuscripts divide between Proverbs 3, Malachi 2 and Wisdom 7. The evidence for individual books is not uniform.",
+          "checked": [
+            "early-roman-books-2026-12:sedda-anthony-2019 pp. 299–300, 315–318"
+          ],
+          "next": "Check the six witnesses directly, distinguish the breviary and trace other feasts beyond this one."
+        },
+        {
+          "gap": "early-roman-books-2026-12:gap-deshusses",
+          "period": "about 750–850",
+          "status": "narrowed",
+          "finding": "The contemporary review distinguishes the manuscript apparatus and supplement in volume I from the votive and festal material in volume II and the complementary texts of III.",
+          "checked": [
+            "early-roman-books-2026-12:deshusses-review-1984 pp. 169–170"
+          ],
+          "next": "Check the readings and attributions in all three volumes themselves."
+        },
+        {
+          "gap": "early-roman-books-2026-12:gap-full-missals",
+          "period": "900–1200",
+          "status": "open",
+          "finding": "A search of the public USUARIUM Ambrosiana list did not locate L 77 under that string. The portal at ambrosiana.comperio.it supplied no usable image set. The identification and arrangement still rest on Ebner.",
+          "checked": [
+            "https://usuarium.elte.hu/library/11/view",
+            "https://ambrosiana.comperio.it/opac/advancedsearch",
+            "Ebner, existing description of plenary missals"
+          ],
+          "next": "Establish the exact Ambrosiana shelfmark and compare reading, chant and Canon locations with Benevento VI.33."
+        }
+      ]
+    },
+    {
+      "use": "Selected ancient Roman, Roman-Frankish, Gallican and insular manuscript book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
+      "dispositions": [
+        {
+          "gap": "early-western-round2-gap-roman-libelli",
+          "period": "Before and after the Verona copy",
+          "status": "narrowed",
+          "finding": "Located a named library copy of the complete-book facsimile as a route to images. Its catalogue is insufficient to assign hands or date individual libelli.",
+          "checked": [
+            "early-roman-books-2026-12:verona-facsimile-bl",
+            "ELMSS 866, existing description"
+          ],
+          "next": "Obtain the facsimile leaves and compare hands and ruling across proposed boundaries."
+        },
+        {
+          "gap": "early-western-round2-gap-gelasian",
+          "period": "Old Gelasian copy and textual strata",
+          "status": "narrowed",
+          "finding": "De Gaiffier explicitly puts the Paris supplementary texts after the Vatican explicit. His dating of the Breviarium does not resolve the dating of corrections in the Canon.",
+          "checked": [
+            "early-western-round2-de-gaiffier-1963 pp. 92, 94",
+            "Reg. lat. 316, existing reading of the Canon"
+          ],
+          "next": "Compare the two sets of leaves and distinguish the corrections from the original hands."
+        },
+        {
+          "gap": "early-western-round2-gap-frankish-gelasian",
+          "period": "Late eighth- and ninth-century Frankish Gelasian books",
+          "status": "narrowed",
+          "finding": "Scherrer pinpoints the votive series in 350. De Gaiffier identifies a parallel text outside Mass in Rheinau 30. Direct access to the St Gall image server failed.",
+          "checked": [
+            "early-western-round2-scherrer-csg350 p. 123",
+            "early-western-round2-de-gaiffier-1963 p. 94",
+            "https://www.e-codices.ch/metadata/iiif/csg-0350/manifest.json",
+            "Gellone and Angoulême image problems in the existing record"
+          ],
+          "next": "Check additions on the manuscripts and compare the votive prayers across copies."
+        },
+        {
+          "gap": "early-western-round2-gap-gregorian",
+          "period": "Pre-Hadrianic, Hadrianum and supplemented Gregorian transmission",
+          "status": "narrowed",
+          "finding": "Another published date is 811–812. A Hamburg catalogue search indicated a different folio and ordinal for Hildoard but its endpoint could not be verified directly. These need an image check.",
+          "checked": [
+            "early-roman-books-2026-12:deshusses-review-1984 p. 169",
+            "https://coenotur.fruehmittelalterprojekte.uni-hamburg.de/static/pdfs/cambrai_bm_164_desc.pdf TLS certificate failure"
+          ],
+          "next": "Read the Cambrai subscription directly and compare Trento, Padua and Verona at the disputed units."
+        },
+        {
+          "gap": "early-western-round2-gap-gallicanum",
+          "period": "Eighth-century parts and their later binding",
+          "status": "narrowed",
+          "finding": "The Heidelberg description dates the former Roman binding to 1681–1689, records the subsequent disbinding and distinguishes foliation from reading order. The surviving second part begins in its reconstruction on f. 36r.",
+          "checked": [
+            "early-western-round2-heidelberg-pal493 pp. 1–7"
+          ],
+          "next": "Check first assembly, amount of loss and textual relationship against the gatherings and Mohlberg."
+        },
+        {
+          "gap": "early-western-round2-gap-bobbio",
+          "period": "Eighth-century core and additions",
+          "status": "open",
+          "finding": "The NASSCAL bibliography points back to the HBS 53 facsimile of Paris Latin 13246. It does not provide a second dating of the proposed hand or secure the faded blessings.",
+          "checked": [
+            "https://www.nasscal.com/manuscripta-apocryphorum/paris-bibliotheque-nationale-de-france-lat-13246/",
+            "HBS 53 listed there",
+            "Prior reading of BnF lat. 13246 in early-western-round2-bobbio"
+          ],
+          "next": "Compare the cursive script on the opening, closing and royal leaves, including the difficult last verso."
+        },
+        {
+          "gap": "early-western-round2-gap-stowe",
+          "period": "Stowe core and later Móel-Cáich work",
+          "status": "open",
+          "finding": "MIrA 105 names the scribe and dates the book around 792 within 780–820. Its history and notes give no separate date for the intervention or leaf-by-leaf allocation.",
+          "checked": [
+            "https://www.mira.ie/manuscript/105 history and notes",
+            "Existing ISOS evidence on D II 3"
+          ],
+          "next": "Identify each revision in the facsimile and obtain a date independent of the main hand."
+        }
+      ]
+    },
+    {
+      "use": "Ravenna-attributed Mass-book fragments: bounded attestations and unresolved local reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/ravenna-fragments.json",
+      "dispositions": [
+        {
+          "gap": "ravenna-fragments:local-reception",
+          "period": "late antique and early medieval",
+          "status": "narrowed",
+          "finding": "The same repertory treats Ravenna as uncertain for Stockholm and Montecassino, but asserts it for the Stuttgart pieces. Its Wrocław identifier differs from the library’s. No independent local evidence follows.",
+          "checked": [
+            "ravenna-fragments:sodi-suski-2022 pp. 57 and 65",
+            "ravenna-fragments:wroclaw, existing record"
+          ],
+          "next": "Find independent production or use evidence and reconcile identifiers."
+        },
+        {
+          "gap": "ravenna-fragments:canon-extent",
+          "period": "seventh to tenth centuries",
+          "status": "narrowed",
+          "finding": "The repertory pinpoints the places in the edition. It gives inconsistent totals and folio ranges for Montecassino and an earlier date for the Stuttgart binding fragment than the holding library.",
+          "checked": [
+            "ravenna-fragments:sodi-suski-2022 pp. 57, 65",
+            "Existing WLB July 2026 record"
+          ],
+          "next": "Read the actual editions against the leaves and count the Eucharistic text independently."
+        },
+        {
+          "gap": "ravenna-fragments:archive011",
+          "period": "1454 and later",
+          "status": "open",
+          "finding": "The indexed Ravenna library and calendar searches returned a separate calendar identified as Morgan M.355. The IRHT manuscript index returned a service interruption. Neither identifies the 186-leaf 011 as a local missal.",
+          "checked": [
+            "https://liturgicum.irht.cnrs.fr/fr/manuscrits/index?lettre=R",
+            "Morgan MS M.355 search result",
+            "Ravenna archive 011, prior description"
+          ],
+          "next": "Obtain the archive’s own catalogue notice and images for 011 and test its relation to the Ursiana report."
+        },
+        {
+          "gap": "ravenna-fragments:roll-and-context",
+          "period": "late antique to medieval",
+          "status": "narrowed",
+          "finding": "Ward explains how his count of 42 relates to the fragmentary first item and his joining of 40 and 41. This modern edition cannot establish original use at Mass.",
+          "checked": [
+            "ravenna-fragments:ward-rotulus-1989 pp. 351–352",
+            "ravenna-fragments:ceriani1884, existing reading"
+          ],
+          "next": "Compare original numbering and function against Benz and Olivar and seek independent Ravenna evidence."
+        }
+      ]
+    },
+    {
+      "use": "The Mass at Rome before the friars’ missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/roman-origins.json",
+      "dispositions": [
+        {
+          "gap": "roman-origins:gap-language",
+          "period": "350–390",
+          "status": "narrowed",
+          "finding": "Ward distinguishes earlier adoption of Latin for church business from the probable later change in the Eucharistic Prayer. His dating allows overlap and supplies no act.",
+          "checked": [
+            "roman-origins:ward-vernacular-2011 p. 549 and note 3"
+          ],
+          "next": "Locate contemporary evidence of a formal direction or dated usage at Rome."
+        },
+        {
+          "gap": "roman-origins:gap-gelasius-mass",
+          "period": "440–600",
+          "status": "open",
+          "finding": "The search for the 538 enclosure returned a papal register and later reconstructions. Direct access to the Colby register PDF was refused. No independent text of the enclosure was located.",
+          "checked": [
+            "roman-origins:vigilius-pl84",
+            "https://web.colby.edu/canonlaw/files/2025/04/Jaffe-Regesta-vol.-1.pdf HTTP 403"
+          ],
+          "next": "Distinguish the transmitted letter from its missing enclosure and check Botte against independently dated quotations."
+        },
+        {
+          "gap": "roman-origins:gap-other-ordines",
+          "period": "750–1100",
+          "status": "narrowed",
+          "finding": "The corrected numbering prevents treating supplements II and III as the corresponding Mabillon orders or counting copies of print as medieval witnesses.",
+          "checked": [
+            "western-collations-2026-12:andrieu-order-numbers pp. 3–6",
+            "Existing comparison of Mabillon II § 10 and III §§ 15–16"
+          ],
+          "next": "Check the independent recensions and exact variants for each action."
+        },
+        {
+          "gap": "roman-origins:gap-court-order",
+          "period": "1198–1243",
+          "status": "narrowed",
+          "finding": "The pre-1198 commentary now gives three named points for comparison. The later Franciscan manuscript catalogue link at Victoria returned HTML rather than the advertised PDF.",
+          "checked": [
+            "roman-origins:innocent-deusto II.19–22 and V.16",
+            "https://www.uvic.ca/library/assets/docs/ms-lat-7_full.pdf"
+          ],
+          "next": "Obtain Van Dijk’s editions and compare each independent ordinal."
+        },
+        {
+          "gap": "roman-origins:gap-chalice-elevation",
+          "period": "1200–1400",
+          "status": "open",
+          "finding": "The Liège direction after the words over the cup specifies raising it. The preceding direction about the host explicitly names the people. The cup clause cannot establish public display for adoration.",
+          "checked": [
+            "western-originals-batch3:liege-1499-canon canvas 362",
+            "western-originals-batch3:liege-1502-speyer canvases 491–493",
+            "Ordo XIV ch. 71, earlier evidence"
+          ],
+          "next": "Compare the manuscript strata and locate a dated direction explicitly requiring display of the consecrated chalice."
+        }
+      ]
+    },
+    {
+      "use": "Roman missal states: bounded book and component revisions",
+      "inventory": "src/sources/inventories/eucharistic-stages/roman.json",
+      "dispositions": [
+        {
+          "gap": "roman-stages-curial-descent",
+          "period": "1243–1570",
+          "status": "narrowed",
+          "finding": "Sedda identifies the changed readings at Anthony and distinguishes the principal hand on the added leaf from the marginal hand. This yields a test for later redactions.",
+          "checked": [
+            "early-roman-books-2026-12:sedda-anthony-2019 pp. 299–300, 317–318"
+          ],
+          "next": "Trace the named loci through later printed books with an independent date for each layer."
+        },
+        {
+          "gap": "roman-stages-pre-pian-delta",
+          "period": "1502–1570",
+          "status": "open",
+          "finding": "The comparison search returned histories of the reform. Review of the existing Burchard material confirms that the full ceremonial comparison exceeds the four sampled chapters. A different Varisco printing cannot stand for all the directions in 1570.",
+          "checked": [
+            "roman-stages-source-legg pp. 249–250",
+            "roman-stages-source-1570-rome",
+            "BSB bsb10164323 earlier image checks"
+          ],
+          "next": "Align all remaining ceremonial instructions with the Rome original."
+        },
+        {
+          "gap": "roman-stages-urbanian-to-pian-reform",
+          "period": "1634–1920",
+          "status": "open",
+          "finding": "The targeted search for a second 1635 Vatican setting returned holdings inventories without facing title and colophon images. A review of the existing first setting and later correction evidence cannot resolve the defective copy.",
+          "checked": [
+            "roman-stages-source-1635-vatican",
+            "Google Books XNC4a07qPqQC",
+            "UB defective first gathering in prior record"
+          ],
+          "next": "Obtain both settings and collate 1604 outside the Ordinary and Canon, through the 1920 Vatican printing."
+        },
+        {
+          "gap": "roman-stages-holyweek-components",
+          "period": "1951–1962",
+          "status": "open",
+          "finding": "The renewed 1956 search found a catalogue work record and later library lists. A work-level entry does not identify the original setting and the AAS decrees do not stand for all booklet pages.",
+          "checked": [
+            "https://openlibrary.org/works/OL350312W/Ordo_Hebdomadae_Sanctae_instauratus",
+            "roman-stages-source-aas-1951",
+            "roman-stages-source-aas-1952"
+          ],
+          "next": "Verify title and colophon of the Vatican 1956 book and compare the 1951–1955 booklets and complete missals."
+        },
+        {
+          "gap": "roman-stages-1969-private-communion",
+          "period": "1969–1970",
+          "status": "narrowed",
+          "finding": "The 1969 General Instruction already makes the two prayers alternatives with the people (§ 114), at concelebration (§ 196) and without the people (§ 227). In the last case Fontaine’s reference for Perceptio is wrong. Section 116 gives both short reception formulas. The 1970 first printing retains the choice and formulas. Its full prayers were read in both Orders. The 1969 extract lacks those pages.",
+          "checked": [
+            "roman-stages-source-1969-institutio §§ 7, 56, 112–117, 196, 227",
+            "roman-stages-source-1970-first-printing §§ 56 f, 112–117, 196, 227 and pp. 474–475, 484–486",
+            "roman-stages-source-1969-fontaine pp. 309 and 317",
+            "roman-stages-source-1971-corrections pp. 41–42",
+            "roman-stages-source-1962 p. 319",
+            "roman-stages-source-1967-variationes pp. 205–209",
+            "roman-stages-source-notitiae-1970-variationes pp. 177–178, 181, 184–185"
+          ],
+          "next": "Read the complete Ordo Missae, editio typica, Rome 1969, at Trier, Deutsches Liturgisches Institut, Lesesaal EDB 103, accession 1969/484. Check the decree and extent, then compare the full prayers after the commingling in both Orders with the 1970 first printing, p. 474, nos. 132–134, and pp. 484–485, nos. 26–28."
+        },
+        {
+          "gap": "roman-stages-transitional-books",
+          "period": "1965–1969",
+          "status": "open",
+          "finding": "A separate title record for the 1965 concelebration rites surfaced. The 1968 search returned the Vatican announcement. Neither is a full image source for the printed rites or notation.",
+          "checked": [
+            "https://books.google.com/books/about/Ritus_servandus_in_concelebratione_missa.html?id=9nHMAQAACAAJ",
+            "Notitiae 1968 no. 40, previous reading"
+          ],
+          "next": "Compare the 104-page and 54-page originals to their journal counterparts and extend the 1965–1967 collation."
+        },
+        {
+          "gap": "roman-stages-later-books",
+          "period": "1971–2008",
+          "status": "open",
+          "finding": "The search returned a 1971 publication notice and later vernacular altar books. They do not establish the complete Latin settings of the three reprints.",
+          "checked": [
+            "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-07-%281971%29/Notitiae-067-1971.pdf",
+            "roman-stages-source-1971-corrections",
+            "roman-stages-source-2008-decree"
+          ],
+          "next": "Inspect the full 1971, 1975 and 2008 Latin copies and check omissions as well as listed corrections."
+        },
+        {
+          "gap": "roman-stages-gap-2020-saints",
+          "period": "2020 saints and subsequent supplementary texts",
+          "status": "narrowed",
+          "finding": "Pietras reports non-issuance as of his study in 2023. This establishes a dated report without deciding later publication.",
+          "checked": [
+            "roman-stages-source-pietras-2023 pp. 241–244",
+            "Earlier Cum sanctissima record"
+          ],
+          "next": "Find any subsequent official approval and a copy of the Supplementum."
+        }
+      ]
+    },
+    {
+      "use": "The Paris Missals and the sources of the Roman Missal of 1970",
+      "inventory": "src/sources/inventories/eucharistic-stages/sources-of-1970.json",
+      "dispositions": [
+        {
+          "gap": "sources-of-1970:paris-1685-inside",
+          "period": "1685–1716",
+          "status": "narrowed",
+          "finding": "The 1685 prayer after Communion ends with sentiamus effectum. By 1716 the petition instead turns to sharing Christ’s glory. The 1738 and 1777 Latin altar books confirm the latter reading. USUARIUM 7370 is a separate 1706 book of sequences, not the sought 1705 altar text.",
+          "checked": [
+            "sources-of-1970:paris-1685-calendar-sunday p. 380",
+            "sources-of-1970:missel-1716 p. 222 as previously read",
+            "sources-of-1970:paris-1738-calendar-sundays p. 410",
+            "sources-of-1970:paris-1777-original p. 288",
+            "sources-of-1970:paris-1685-cci p. 583",
+            "USUARIUM 5714, 7370, Gallica bpt6k9692522p HTTP 403"
+          ],
+          "next": "Check 1705 for the first occurrence and complete the rest of the comparison."
+        },
+        {
+          "gap": "sources-of-1970:paris-1777",
+          "period": "1762–1791",
+          "status": "narrowed",
+          "finding": "The Paris printing of 1777 reprints the 1738 mandate but inserts a conditional Sacred Heart Mass including a Marian commemoration before the third Sunday after Pentecost. The readings, sequence and prayers were checked against 1738.",
+          "checked": [
+            "sources-of-1970:paris-1738-calendar-sundays pp. 395–397 and 410",
+            "sources-of-1970:paris-1777-original title, preliminary pp. 7–8, 14–15 and temporal pp. 271–275, 288"
+          ],
+          "next": "Check 1762, 1766 and the remainder of the 1777 printing against earlier and later books."
+        },
+        {
+          "gap": "sources-of-1970:paris-calendar-1738",
+          "period": "1738",
+          "status": "narrowed",
+          "finding": "The two calendars show moves of Basil, Polycarp, Joseph, Mary of Egypt and Agoard and companions, changed rank for Norbert, and blank former dates in May.",
+          "checked": [
+            "sources-of-1970:paris-1685-calendar-sunday PP15 and PP17–20",
+            "sources-of-1970:paris-1738-calendar-sundays RA1-PP2 and RA1-PP4–7"
+          ],
+          "next": "Check the rest of the year and intermediate editions, follow apparent omissions through the propers."
+        },
+        {
+          "gap": "sources-of-1970:paris-last-missal",
+          "period": "1856–1874",
+          "status": "narrowed",
+          "finding": "Bergier dates the mandate adopting Roman liturgy in principle and the commission separately, to 1 May and 10 June 1856. Neither is a last-use date.",
+          "checked": [
+            "western-originals-batch3:bergier-1861-beauvais-nancy pp. 295–296",
+            "sources-of-1970:paris-return-to-rome, earlier account"
+          ],
+          "next": "Check the acts and local registers for the last use of the Missal."
+        },
+        {
+          "gap": "sources-of-1970:missal-1970-not-in-the-list",
+          "period": "1970",
+          "status": "narrowed",
+          "finding": "Read related passages in all four categories omitted by Dumas. Wedding formularies repeat or adapt earlier material also found in Verona XXXI. The petition for rain agrees with 1962 and has a Verona parallel. The earthquake collect combines earlier collect and secret clauses. The Masses for the dead show distinct changes to the petitions for deceased parents.",
+          "checked": [
+            "Checked the title and decree (PDF 1 and 7), four solemnities (pp. 374–381, PDF 367–374), Commons (pp. 693, [708]–709 and 714, PDF 676, 691–692 and 697), nuptial Masses A–C (pp. 741–753, PDF 723–735), special needs (pp. 818–819, PDF 800–801) and prayers for the dead (pp. 867, 872 and 880–882, PDF 847, 852 and 860–862) on the images.",
+            "PDF 834, 841, 883–885, 917–918 and 932–936, specific passages in the changes.",
+            "Title, forms XXXI and XXXII and notes on the nuptial prayers and rain, pp. 140–142, 211–212 (PDF 7, 164–166 and 235–236)."
+          ],
+          "next": "Check Feltoe’s Gelasian and Gregorian parallels on pp. 211–212 against the manuscripts, especially the speakers in the wedding Hanc igitur. Compare the nuptial prayers with the 1969 Ordo celebrandi Matrimonium. Continue through the remaining sacramental Masses, Commons, special needs and Masses for the dead."
+        }
+      ]
+    },
+    {
+      "use": "Western gaps and corrections found in the December 2026 cold review",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-collations-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "western-collations-2026-12:crosier-gap",
+          "period": "1248 onward",
+          "status": "narrowed",
+          "finding": "The study distinguishes two acts in 1248. Approval of constitutions under the rule of Augustine cannot establish every detail of Dominican Mass practice.",
+          "checked": [
+            "western-collations-2026-12:van-de-pasch-1952 pp. 7–8",
+            "western-collations-2026-12:bonniwell p. 164, existing reading"
+          ],
+          "next": "Inspect the acts and a missal attributable to the Crosiers."
+        },
+        {
+          "gap": "western-collations-2026-12:bangor-gap",
+          "period": "to 1549",
+          "status": "open",
+          "finding": "The DIAMM Bangor witness is expressly a pontifical. Its location and episcopal contents cannot by themselves identify the use of a missal.",
+          "checked": [
+            "https://www.diamm.ac.uk/sources/3785/",
+            "Maskell 1882, prior assessment"
+          ],
+          "next": "Locate Mass text with an internal Bangor use indication."
+        },
+        {
+          "gap": "western-collations-2026-12:lincoln-gap",
+          "period": "to 1549",
+          "status": "open",
+          "finding": "The Lincoln fragment search returned studies of manuscript fragments and a York missal. Neither the named use in 1549 nor a connection with the diocese authenticates a complete Lincoln use.",
+          "checked": [
+            "1549 Prayer Book preface, existing record",
+            "Maskell and Wordsworth fragment leads",
+            "York missal search result"
+          ],
+          "next": "Check the Lincoln fragments for diagnostic texts beside an independently localized witness."
+        },
+        {
+          "gap": "western-collations-2026-12:ordines-romani-gap",
+          "period": "700-1100",
+          "status": "narrowed",
+          "finding": "Andrieu’s list supplies a concordance and separates the copied printed edition of VI from the manuscript list for V. The Rhenish texts themselves need to be checked.",
+          "checked": [
+            "western-collations-2026-12:andrieu-order-numbers pp. 4–6",
+            "Existing comparison in western-collations-2026-12:ordo-romanus-i"
+          ],
+          "next": "Read the prayers and variants in the separate Rhenish witnesses."
+        },
+        {
+          "gap": "western-collations-2026-12:lateran-gap",
+          "period": "11th-13th century",
+          "status": "open",
+          "finding": "The search for the codex described by Ebner returned later scholarship rather than a secure present shelfmark. The existing Azevedo comparison has editorial gaps that cannot be filled from Bernhard’s independent ordinal.",
+          "checked": [
+            "western-collations-2026-12:lateran-azevedo pp. 108–116",
+            "western-collations-2026-12:lateran-bernhard pp. 57–58"
+          ],
+          "next": "Relocate the exemplar and verify the pre-Canon and Communion texts independently."
+        },
+        {
+          "gap": "western-collations-2026-12:innocent-iii-gap",
+          "period": "before 1216",
+          "status": "narrowed",
+          "finding": "The commentary identifies the distribution of Kyrie, Gloria, the posture for the collect, the change of voice at Nobis quoque and the Amen. It cannot establish the entire independent court order.",
+          "checked": [
+            "roman-origins:innocent-deusto PDF 18–19, 53–55, 136",
+            "roman-origins:gesta-pl214, existing dating"
+          ],
+          "next": "Locate the independent curial text and date its redaction."
+        },
+        {
+          "gap": "western-collations-2026-12:roman-1481-1561-gap",
+          "period": "1474-1570",
+          "status": "open",
+          "finding": "The explicit Quignon search returned the reformed breviary in the BnF bibliography. That title is insufficient to assign the structure to a particular missal.",
+          "checked": [
+            "https://bp16.bnf.fr/ark%3A/12148/cb41881071d/",
+            "western-collations-2026-12:hbs-1474-collation p. vii",
+            "western-collations-2026-12:roman-1492-bsb, existing comparison"
+          ],
+          "next": "Identify each missal in Lippe’s note and read its Order against Milan."
+        },
+        {
+          "gap": "western-collations-2026-12:beneventan-gap",
+          "period": "10th-11th century",
+          "status": "open",
+          "finding": "The search for VI.38 and VI.40 identifies two graduals and local Mass propers. A description of chants alone does not isolate the older prayer text from Roman material.",
+          "checked": [
+            "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/beneventan-chant",
+            "Paléographie musicale XIV and XXI, prior leads"
+          ],
+          "next": "Read the respective propers and rubrics against a Roman comparator before assigning the layer."
+        },
+        {
+          "gap": "western-collations-2026-12:glagolitic-manuscripts-gap",
+          "period": "14th century to 1483",
+          "status": "narrowed",
+          "finding": "The full 455-image facsimile is accessible. Vela confirms the date 1402, scribe and patron. The closing leaf is located but the Glagolitic prayers still need collation.",
+          "checked": [
+            "western-collations-2026-12:vela-berlin-2025 p. 975",
+            "western-collations-2026-12:berlin-ham444 f. 218r and adjacent closing images"
+          ],
+          "next": "Read manuscript and print at the same prayers and independently date the witnesses."
+        },
+        {
+          "gap": "western-collations-2026-12:krakow-1484-second-reader",
+          "period": "1484-1532",
+          "status": "narrowed",
+          "finding": "The exhibition caption distinguishes the Haller printings of 1509 and 1515–1516. Its illustration does not establish changed prayers.",
+          "checked": [
+            "https://artsandculture.google.com/asset/early-16th-century-hand-painted-cracow-missal/EwEQjcBMf0DqfA?hl=en",
+            "https://www.ustc.ac.uk/editions/240477 search metadata"
+          ],
+          "next": "Read the Ordinaries of both copies against the joint print, then recover the remaining editions."
+        }
+      ]
+    },
+    {
+      "use": "Western local missals: bounded original-book and scholarly-described witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-originals-batch3.json",
+      "dispositions": [
+        {
+          "gap": "western-originals-batch3:beauvais-predecessor-reception",
+          "period": "before and after 1756",
+          "status": "narrowed",
+          "finding": "Bergier reports Gignoux’s mandate of 8 December 1856 for Roman use with the approved Proper across Beauvais from Pentecost 1857. The February 1857 circular deals with chant. He mentions the Beauvais missal without specifying the edition displaced.",
+          "checked": [
+            "western-originals-batch3:bergier-1861-beauvais-nancy pp. 325–328",
+            "western-originals-batch3:beauvais1756-original, image 14, existing description"
+          ],
+          "next": "Obtain the acts and BnF B-781. Compare the older book and identify copies actually displaced at individual churches."
+        },
+        {
+          "gap": "western-originals-batch3:toul-text-and-reception",
+          "period": "Before and after 1750",
+          "status": "narrowed",
+          "finding": "Bergier reports restoration of the Toul liturgy at Nancy in 1780 and a requirement for Roman use from 1 January 1861. He distinguishes Menjaud’s proposed schedule from Darboy’s decision. No specific edition is identified.",
+          "checked": [
+            "western-originals-batch3:bergier-1861-beauvais-nancy pp. 354–356",
+            "france-2026-12:toul-1750-to-nancy, existing scope"
+          ],
+          "next": "Find the acts, earlier Toul missal and parish records linking the 1750 printing to actual use."
+        },
+        {
+          "gap": "western-originals-batch3:tournai-text-and-reception",
+          "period": "Before and after 1498",
+          "status": "narrowed",
+          "finding": "The Tournai catalogue adds holdings for 1509 and 1540 in Austin and Prague and a distinct 1527 entry. This identifies other copies for comparison but gives no authority or use evidence.",
+          "checked": [
+            "https://usuarium.elte.hu/book/7573/view",
+            "https://usuarium.elte.hu/book/7574/view",
+            "https://usuarium.elte.hu/book/7575/view"
+          ],
+          "next": "Read and collate the copies against Ghent BHSL.RES.1379 and seek chapter records."
+        },
+        {
+          "gap": "western-originals-batch3:liege-text-and-reception",
+          "period": "Before and after 1499",
+          "status": "narrowed",
+          "finding": "The Speyer 1502 imprint and calendar were checked. Both books explicitly direct display of the host to the people. Both direct elevation of the chalice after consecration without repeating the same audience clause.",
+          "checked": [
+            "western-originals-batch3:liege-1499-canon canvases 19 and 362",
+            "western-originals-batch3:liege-1502-speyer canvases 3, 30, 490–493, 746"
+          ],
+          "next": "Recover a1, compare the remaining editions including the added forms of 1540 and locate the acts of reception."
+        },
+        {
+          "gap": "western-originals-batch3:tarazona-text-and-reception",
+          "period": "Before and after 1500",
+          "status": "narrowed",
+          "finding": "Coci’s colophon confirms 1529. The 1529 book at f. CCIIr specifies raising and immediately setting down the host, then taking the cup at Accipiens. The checked text of 1500 directs putting down the host and lifting the cup. Other headings and gestures compared.",
+          "checked": [
+            "Zaguán 749, AN-7-1-6, openings 1, 3, 10, 208, 219, 222, 224–227, 379",
+            "western-originals-batch3:tarazona-canon-1500 checked text, lines 1–29, no new access at the handle"
+          ],
+          "next": "Recover missing places in other copies. Compare the rest and look for approval and use in chapter records."
+        },
+        {
+          "gap": "western-originals-batch3:huesca-text-and-reception",
+          "period": "Before and after 1488; 1504",
+          "status": "narrowed",
+          "finding": "A second historical account assigns the two printings to Juan de Hurús and Coci. The later contract is for a breviary. The report does not identify the printing history of each sheet.",
+          "checked": [
+            "western-originals-batch3:duran-huesca pp. 41–42",
+            "western-originals-batch3:huesca-source, earlier reading"
+          ],
+          "next": "Read both originals and compare the respective Holy Saturday leaves, calendar and final gatherings."
+        },
+        {
+          "gap": "western-originals-batch3:besancon-text-and-reception",
+          "period": "Before and after 1485",
+          "status": "narrowed",
+          "finding": "The later book explicitly orders replacement of older missals by a locally adapted revision in 1589. Three prayers for Sigismund and companions appear with Philip and James. The 1485 printing is not specifically named.",
+          "checked": [
+            "western-originals-batch3:besancon-1589-original PP11 and PP13–15, pp. 259–260",
+            "western-originals-batch3:besancon-source, earlier reading of image 267"
+          ],
+          "next": "Trace the named local prayers in 1485 and later books. Recover the earlier separate order and evidence of implementation."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "A search of the public USUARIUM Ambrosiana list did not locate L 77 under that string. The portal at ambrosiana.comperio.it supplied no usable image set. The identification and arrangement still rest on Ebner.",
+    "The indexed Ravenna library and calendar searches returned a separate calendar identified as Morgan M.355. The IRHT manuscript index returned a service interruption. Neither identifies the 186-leaf 011 as a local missal.",
+    "The search for the 538 enclosure returned a papal register and later reconstructions. Direct access to the Colby register PDF was refused. No independent text of the enclosure was located.",
+    "The comparison search returned histories of the reform. Review of the existing Burchard material confirms that the full ceremonial comparison exceeds the four sampled chapters. A different Varisco printing cannot stand for all the directions in 1570.",
+    "The targeted search for a second 1635 Vatican setting returned holdings inventories without facing title and colophon images. A review of the existing first setting and later correction evidence cannot resolve the defective copy.",
+    "The renewed 1956 search found a catalogue work record and later library lists. A work-level entry does not identify the original setting and the AAS decrees do not stand for all booklet pages.",
+    "A separate title record for the 1965 concelebration rites surfaced. The 1968 search returned the Vatican announcement. Neither is a full image source for the printed rites or notation.",
+    "The search returned a 1971 publication notice and later vernacular altar books. They do not establish the complete Latin settings of the three reprints.",
+    "The Lincoln fragment search returned studies of manuscript fragments and a York missal. Neither the named use in 1549 nor a connection with the diocese authenticates a complete Lincoln use.",
+    "The search for the codex described by Ebner returned later scholarship rather than a secure present shelfmark. The existing Azevedo comparison has editorial gaps that cannot be filled from Bernhard’s independent ordinal.",
+    "The explicit Quignon search returned the reformed breviary in the BnF bibliography. That title is insufficient to assign the structure to a particular missal.",
+    "The search for VI.38 and VI.40 identifies two graduals and local Mass propers. A description of chants alone does not isolate the older prayer text from Roman material."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/early-roman-books-2026-12.json": "4f99fd395cde3a563ba590c42a693a4a7295508b25477ecf71c336bb6684166f",
+    "src/sources/inventories/eucharistic-stages/early-western-round2.json": "2c2a410373f77d90fad718865011a24ce0ab6caa006300a569cbac8d3601059b",
+    "src/sources/inventories/eucharistic-stages/ravenna-fragments.json": "87eb8b94b927b9bfd68166becbf04173a13b2f08ff95b6c0b2621e80ea8e17d9",
+    "src/sources/inventories/eucharistic-stages/roman-origins.json": "91e712f0a43ab6da7f9c0f189cadfaa1daebfa49efa63456bfab765326ac7bfa",
+    "src/sources/inventories/eucharistic-stages/roman.json": "6e05d777d687faf01f0962940a570440a2160ad151cdd7112b79f6fb412d0a9f",
+    "src/sources/inventories/eucharistic-stages/sources-of-1970.json": "8fd1ed2f722f26c849caf3c174bfe27580f43f88194aaa40406e85cc1394af66",
+    "src/sources/inventories/eucharistic-stages/western-collations-2026-12.json": "3d5d37d9d83f8bd0b514d7ed0d1721e2034cb0e8cde453635d33701542267477",
+    "src/sources/inventories/eucharistic-stages/western-originals-batch3.json": "65129e2e81cbf75238739f96df5bf4112e1c2cea7e777a6214a158466a9c67d5"
+  },
+  "versions": [
+    {
+      "id": "early-roman-books-2026-12:verona",
+      "label": "What the Verona collection holds",
+      "date_label": "copied 551–600",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Verona, Biblioteca Capitolare, 85 (80), in Feltoe’s edition"
+    },
+    {
+      "id": "early-roman-books-2026-12:supplement",
+      "label": "What the Frankish supplement holds",
+      "date_label": "copied 830–870",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican, Ottob. lat. 313 and Reg. lat. 337, in Wilson’s edition"
+    },
+    {
+      "id": "early-roman-books-2026-12:full-missals",
+      "label": "How the prayers, readings and songs came together",
+      "date_label": "tenth and eleventh centuries",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Manuscripts seen by Adalbert Ebner, above all in Italy"
+    },
+    {
+      "id": "early-western-round2-old-gelasian",
+      "label": "Old Gelasian manuscript in two present holdings",
+      "date_label": "manuscript copied in the early to middle eighth century (BAV record 'Sec. VIII in.'; ELMSS VIII med., 726–775)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Reg. lat. 316 with Paris BnF lat. 7193 ff. 41–56"
+    },
+    {
+      "id": "early-western-round2-stgall348",
+      "label": "St Gall 348 (Remedius) Gelasian sacramentary",
+      "date_label": "manuscript copied at the turn of the eighth and ninth centuries (ELMSS 796–824; e-codices 'around 800')",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "St. Gallen, Stiftsbibliothek, Cod. Sang. 348"
+    },
+    {
+      "id": "early-western-round2-cambrai",
+      "label": "Cambrai Hadrianum sacramentary copy",
+      "date_label": "811–813 (Bishop Hildoard's f. 203r colophon, 21st episcopal year: 811–812 or 812–813 depending on 790/791 accession reckoning)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Cambrai Bibliothèque municipale MS 164 (159)"
+    },
+    {
+      "id": "early-western-round2-gallicanum-early",
+      "label": "Earlier Gallicanum Vetus sacramentary part",
+      "date_label": "ff. 1–18 copied in the first half of the eighth century (701–750)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Pal. lat. 493 ff. 1–18, ELMSS 104 / CLA 1.92"
+    },
+    {
+      "id": "early-western-round2-gallicanum-later",
+      "label": "Later Gallicanum Vetus sacramentary part",
+      "date_label": "ff. 19–99 copied in the second half of the eighth century (751–800)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vatican Pal. lat. 493 ff. 19–99, ELMSS 105 / CLA 1.93"
+    },
+    {
+      "id": "early-western-round2-rheinau30",
+      "label": "Rheinau Gelasian sacramentary (Zürich ZB Rh. 30)",
+      "date_label": "780–820 (ELMSS, not checked again); Delisle: 8th century",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Zürich, Zentralbibliothek, MS Rh. 30 (ELMSS 1290)"
+    },
+    {
+      "id": "ravenna-fragments:stockholm-wroclaw",
+      "label": "Stockholm-Wroclaw Gelasian Mass-prayer fragments",
+      "date_label": "700-750 catalogue-dating envelope: Swedish 700-725 versus shared-codex 701-750",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Stockholm A135a and Wroclaw Akc.1955/3: one Gelasian sacramentary's fragments"
+    },
+    {
+      "id": "ravenna-fragments:stuttgart-100a",
+      "label": "Stuttgart 100A sacramentary undertext",
+      "date_label": "Seventh-century copying 601-700; catalogue range, not date of later overwrite",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Stuttgart Cod.fragm.100A: sacramentary lower text beneath penitential canons"
+    },
+    {
+      "id": "ravenna-fragments:montecassino-271-lower2",
+      "label": "Montecassino 271 early sacramentary lower layer",
+      "date_label": "680-720 lower-text copying, catalogue's VII–VIII interpretation",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Montecassino 271 [palimpsest old 2]: early Gregorian sacramentary and reading fragments"
+    },
+    {
+      "id": "roman-origins:victorinus-360",
+      "label": "Marius Victorinus quotes a prayer of the offering",
+      "date_label": "about 360",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Marius Victorinus, Against Arius I.30 and II.8"
+    },
+    {
+      "id": "roman-origins:innocent3-mass",
+      "label": "Innocent III, On the Holy Mystery of the Altar",
+      "date_label": "before 8 January 1198",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Innocent III, On the Holy Mystery of the Altar"
+    },
+    {
+      "id": "roman-stages-haymo",
+      "label": "Haymo-associated missal ordinal",
+      "date_label": "1243 presentation reported",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Ordo Missalis associated with Haymo; critical editions cited by O’Carroll"
+    },
+    {
+      "id": "roman-stages-1969-1970",
+      "label": "Reformed Order and first complete typical missal",
+      "date_label": "1970 complete typical missal; 1969 Order and reform separately dated",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ordo Missae 1969 and Missale Romanum editio typica 1970; complementary publications in one reform state"
+    },
+    {
+      "id": "roman-stages-2020-saints",
+      "label": "Optional newer saints under the rules of 1962",
+      "date_label": "19 March 2020 effective; decree 22 February",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Cum sanctissima and its protected-feast annex"
+    },
+    {
+      "id": "roman-stages-1969-ordo",
+      "label": "The Order of Mass and its first General Instruction",
+      "date_label": "Constitution of 3 April and decree of 6 April 1969, in force from 30 November",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Paul VI, Missale Romanum (3 April 1969); SCR Decree promulgating Ordo Missae editio typica (6 April 1969, Notitiae 5:147)"
+    },
+    {
+      "id": "sources-of-1970:paris-1716-missel",
+      "label": "A Latin and French Missal of Paris",
+      "date_label": "1716 (third edition)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missel de Paris, latin-françois, Paris: Muguet, 1716"
+    },
+    {
+      "id": "sources-of-1970:paris-1777-missal",
+      "label": "Paris missal with a Mass of the Sacred Heart",
+      "date_label": "1777 printing with the mandate of 11 March 1738",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Parisiense, Paris, 1777"
+    },
+    {
+      "id": "western-collations-2026-12:ordo-romanus-i",
+      "label": "Ordo Romanus I: the papal stational Mass",
+      "date_label": "687-790 (contested)",
+      "date_kind": "reconstruction",
+      "status": "documented",
+      "witness_label": "Ordo Romanus primus, known only from Frankish copies"
+    },
+    {
+      "id": "western-collations-2026-12:glagolitic-before-print",
+      "label": "Glagolitic Missals before the first printing",
+      "date_label": "1368–1456, three manuscripts",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Vienna Cod. Slav. 8, Hrvoje’s Missal in Istanbul and the first Vrbnik Missal"
+    },
+    {
+      "id": "western-originals-batch3:beauvais1756",
+      "label": "1756 Beauvais diocesan missal",
+      "date_label": "1756 printing; episcopal mandate dated 19 April 1756",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Bellovacense, Fratres Desaint 1756, Lyon SJ L 013/12"
+    },
+    {
+      "id": "western-originals-batch3:liege-1499",
+      "label": "1499 Liège missal",
+      "date_label": "24 November 1499 printing completion, original colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Leodiense (Paris,1499), BSB 2 Inc.c.a.3785 / bsb 00075725"
+    },
+    {
+      "id": "western-originals-batch3:tarazona-1500",
+      "label": "1500 Tarazona missal",
+      "date_label": "13 February 1500 printing completion, original colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale mixtum secundum usum ecclesie et diocesis Tirasonensis (Pamplona,Brocar,1500), Bizkaia INC-35"
+    },
+    {
+      "id": "western-originals-batch3:huesca-1488",
+      "label": "1488 Huesca missal described by Lambert",
+      "date_label": "1 June 1488 (printing, according to Lambert; the book was not seen)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Lambert, Notes sur divers incunables d’Aragon (1910), section VII on the 1488 Missale Oscense"
+    },
+    {
+      "id": "western-originals-batch3:huesca-jaca-1504",
+      "label": "1504 missal for the churches of Huesca and Jaca, Zaragoza (Coci)",
+      "date_label": "1504 (year in the catalogue; the title and colophon were not read)",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Copies recorded at Barbastro cathedral (USTC 347646); no digitisation located"
+    },
+    {
+      "id": "western-originals-batch3:tarazona-1529",
+      "label": "Tarazona missal printed by Georgius Coci",
+      "date_label": "1529, date in the colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Zaragoza AN-7-1-6, Zaguán 749"
+    },
+    {
+      "id": "western-originals-batch3:beauvais-roman-1857",
+      "label": "Beauvais orders Roman use with its own Proper",
+      "date_label": "Pentecost 1857 under the mandate of 8 December 1856",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Gignoux’s mandate and circular as described by Bergier"
+    },
+    {
+      "id": "western-originals-batch3:nancy-toul-1780",
+      "label": "Nancy recovers the liturgy of Toul",
+      "date_label": "1780, according to Bergier",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Bergier, Études liturgiques, chapter XXXIX § I"
+    },
+    {
+      "id": "western-originals-batch3:nancy-roman-1861",
+      "label": "Darboy sets the date for Roman use at Nancy",
+      "date_label": "1 January 1861",
+      "date_kind": "effective",
+      "status": "documented",
+      "witness_label": "Bergier on the decisions of Menjaud and Darboy"
+    },
+    {
+      "id": "western-originals-batch3:liege-1502",
+      "label": "The Liège missal printed at Speyer",
+      "date_label": "September 1502, printed colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB Rar. 2162 a, VD16 M 5586"
+    },
+    {
+      "id": "western-originals-batch3:besancon-1589",
+      "label": "Besançon revises its own missal against the Roman book",
+      "date_label": "1589 printing and mandate dated 1 August 1589",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Bisuntinum, Lyon Rés. 20393"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "roman-stages-1967-to-1969-communion",
+      "from_stage": "roman-stages-1967-variationes",
+      "to_stage": "roman-stages-1969-ordo",
+      "change_count": 1
+    },
+    {
+      "transition": "roman-stages-1969-ordo-to-1970",
+      "from_stage": "roman-stages-1969-ordo",
+      "to_stage": "roman-stages-1969-1970",
+      "change_count": 13
+    },
+    {
+      "transition": "sources-of-1970:paris-1666-to-1685-in-detail",
+      "from_stage": "french-local-round2:paris-1666-perefixe",
+      "to_stage": "french-local-round2:paris-1685-harlay",
+      "change_count": 6
+    },
+    {
+      "transition": "sources-of-1970:paris-1685-to-1716",
+      "from_stage": "french-local-round2:paris-1685-harlay",
+      "to_stage": "sources-of-1970:paris-1716-missel",
+      "change_count": 1
+    },
+    {
+      "transition": "sources-of-1970:paris-return-to-rome",
+      "from_stage": "sources-of-1970:paris-books-spread",
+      "to_stage": "french-local-round2:paris-1856-1873-roman-return",
+      "change_count": 1
+    },
+    {
+      "transition": "sources-of-1970:where-the-prayers-of-1970-come-from",
+      "from_stage": "roman-stages-1962-june",
+      "to_stage": "roman-stages-1969-1970",
+      "change_count": 38
+    },
+    {
+      "transition": "sources-of-1970:paris-calendar-1685-1738",
+      "from_stage": "french-local-round2:paris-1685-harlay",
+      "to_stage": "french-local-round2:paris1738",
+      "change_count": 7
+    },
+    {
+      "transition": "sources-of-1970:paris-1738-to-1777",
+      "from_stage": "french-local-round2:paris1738",
+      "to_stage": "sources-of-1970:paris-1777-missal",
+      "change_count": 9
+    },
+    {
+      "transition": "western-originals-batch3:tarazona-1500-1529",
+      "from_stage": "western-originals-batch3:tarazona-1500",
+      "to_stage": "western-originals-batch3:tarazona-1529",
+      "change_count": 8
+    },
+    {
+      "transition": "western-originals-batch3:beauvais-1756-1857",
+      "from_stage": "western-originals-batch3:beauvais1756",
+      "to_stage": "western-originals-batch3:beauvais-roman-1857",
+      "change_count": 1
+    },
+    {
+      "transition": "western-originals-batch3:toul-nancy-1780-1861",
+      "from_stage": "western-originals-batch3:nancy-toul-1780",
+      "to_stage": "western-originals-batch3:nancy-roman-1861",
+      "change_count": 1
+    },
+    {
+      "transition": "western-originals-batch3:liege-1499-1502",
+      "from_stage": "western-originals-batch3:liege-1499",
+      "to_stage": "western-originals-batch3:liege-1502",
+      "change_count": 5
+    },
+    {
+      "transition": "western-originals-batch3:besancon-1485-1589",
+      "from_stage": "western-originals-batch3:besancon-1485",
+      "to_stage": "western-originals-batch3:besancon-1589",
+      "change_count": 1
+    }
+  ],
+  "independent_review": "The 1969 General Instruction and 1970 book were read separately. The former gives the choice of two prayers but does not print both in full in the available extract. The wedding, rain, earthquake and funeral prayers were checked in the scanned books. The printed nuptial blessing allows a choice of paragraphs.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://zaguan.unizar.es/record/749",
+      "sha256": "b5e6610d0685b801a546c3d1bf871d0a458510a7f12b0d5bac76cbccd72d78d8",
+      "locus": "Zaguán 749, catalogue description including missing title and imprint from colophon."
+    },
+    {
+      "url": "https://zaguan.unizar.es/record/749/files/AN_7_1_6.djvu",
+      "sha256": "ccbc2e15efe2706c9a8bd696bfa7c71e297a2d7c0d817b0fbd069c9d880b2ef5",
+      "locus": "AN-7-1-6. One-based openings 1, 3, 10, 208, 219, 222, 224–227 and 379. Main comparison at ff. CCIv–CCIIv. F. CCII is torn. Openings 224–225 show the same spread."
+    },
+    {
+      "url": "https://archive.org/details/tudesliturgique00abbgoog",
+      "sha256": "5835c2adf13f06f7c83f500632834a7755c77f9a49b1c63e0bc83e6fe2886c01",
+      "locus": "PDF 306–307, 336–339 and 365–367. Printed pp. 295–296, 325–328 and 354–356, reporting the Paris, Beauvais and Nancy mandates. Scanned title of this part bears 1861."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=PP7",
+      "sha256": "91a28f4c4fbb0e84e0be6c65e7c3601091dd0d9a9a712d14e92a4f6e57a5aa76",
+      "locus": "Paris 1685 image PP7. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=PP15",
+      "sha256": "8d55487a42983ce6b7647e4289e898edf2ee3071c41bd13d190892acb2348e5d",
+      "locus": "Paris 1685 image PP15. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=PP17",
+      "sha256": "16f350183e142f807a25710338ee4854df8f15462cab1dcf5524d9d6af195dde",
+      "locus": "Paris 1685 image PP17. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=PP18",
+      "sha256": "1efb83bb557d049ab90a680b0139daba8674baa8cedc1c77f2e8dbf5a64b250f",
+      "locus": "Paris 1685 image PP18. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=PP19",
+      "sha256": "1cf3e766940f1ad1e3c679ce697ee3fb5443b2f69c80ea8c3a68d9e755776db6",
+      "locus": "Paris 1685 image PP19. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=PP20",
+      "sha256": "4bc242c538e18b0dff8a6d91b2c2f8c60c87fc3b51c76023117608997e5f5d6a",
+      "locus": "Paris 1685 image PP20. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=oBhkAAAAcAAJ&pg=RA1-PA380",
+      "sha256": "1d990f6f332dbe2331172b574432f63eb1a1c2fe170fa4e89b517546770677f3",
+      "locus": "Paris 1685 image RA1-PA380. Eighth Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA1-PP2",
+      "sha256": "bed7e8d9b3deb0d1b4a44acc5e22410828d37b7afc5e3623a8f89fdd131ee080",
+      "locus": "Paris 1738 image RA1-PP2. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA1-PP4",
+      "sha256": "85d8c01baeeeb7d16f3ac851af01ea1e386466ba89968ae2357602a045bcb376",
+      "locus": "Paris 1738 image RA1-PP4. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA1-PP5",
+      "sha256": "ad57d8269dc95f099464f9df9302f97e23709a362991a1e560ea693c99a5e7fd",
+      "locus": "Paris 1738 image RA1-PP5. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA1-PP6",
+      "sha256": "7c8b32c16365d3f5543e4ce5a3b512874a775c04b6c2d681d291eceb6c6dc537",
+      "locus": "Paris 1738 image RA1-PP6. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA1-PP7",
+      "sha256": "4a11cf1b3eea8edbd65539aa8155fca8115fc6a364ff49ceb65841801d1eb3d3",
+      "locus": "Paris 1738 image RA1-PP7. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA395",
+      "sha256": "74017637fe830052b740d209f3612526c6ad46113916154023eab4702bd2c993",
+      "locus": "Paris 1738 image RA2-PA395. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA396",
+      "sha256": "086c6a342d1cab683d4835f00d36b56b99786b5975b4765bd1201f5e83e41acc",
+      "locus": "Paris 1738 image RA2-PA396. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA397",
+      "sha256": "61f7c36277d184da3dc2f0712bd49a4602a478d1bc53b0a444395d191bc0a720",
+      "locus": "Paris 1738 image RA2-PA397. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA410",
+      "sha256": "b78cf1a647e76226b2136b1eb6051dbb58324b86831450c39e635935576bdbe1",
+      "locus": "Paris 1738 image RA2-PA410. Eighth Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=PA1",
+      "sha256": "36ba5c0550128d806784323152b884f75a33228fe4b93c335972fd4c2bdeac15",
+      "locus": "Paris 1777 image PA1. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=PA7",
+      "sha256": "6e21d9f90a275962cf905f12cfac1a46f4259eaa4e7eb8d910f75a161b111ffd",
+      "locus": "Paris 1777 image PA7. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=PA8",
+      "sha256": "a9f84a34c73c14a10069a40da460e85b3f8286b8abc45b6d1bdb2a5b2270ea5a",
+      "locus": "Paris 1777 image PA8. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=PA14",
+      "sha256": "6f7c4aaeaf584327da1ec0bbb0fa73c85018bbf0c4705e3b11a749c9c98e64a7",
+      "locus": "Paris 1777 image PA14. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=PA15",
+      "sha256": "f1e24b472b939d8502c74460cce4c95698b9231a81934e8ad679b80135ed60c4",
+      "locus": "Paris 1777 image PA15. Calendar, title or mandate."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA271",
+      "sha256": "b4a046858aacbe5f443207b437ac78ed0d274104ec801101da443564750b763d",
+      "locus": "Paris 1777 image RA1-PA271. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA272",
+      "sha256": "5e0f9105909f3449c3e2a3e0b52d12a69d80995cc286ac173368f0b5389c26a3",
+      "locus": "Paris 1777 image RA1-PA272. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA273",
+      "sha256": "35b0506736ee81cf387d6ae7f3fc9aae0d2a2fb0d37b12ad8a153a066cf59659",
+      "locus": "Paris 1777 image RA1-PA273. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA274",
+      "sha256": "0e347dfb4662802f87fb2278f54e38116802f642f95648223068cf238155bee8",
+      "locus": "Paris 1777 image RA1-PA274. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA275",
+      "sha256": "fbfe0f0ab95f1d1d28d90475796d630b533dcdc3ee398208923035bce3f108bc",
+      "locus": "Paris 1777 image RA1-PA275. End of Corpus Christi octave or Third Sunday after Pentecost."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA288",
+      "sha256": "1cd5356dc8aa6836024fead02f507f540a26a85aebbb7f8a1d03eae7571a5ad1",
+      "locus": "Paris 1777 image RA1-PA288. Eighth Sunday after Pentecost."
+    },
+    {
+      "url": "https://www.centreculturelirlandais.com/content/files/Bibliotheque_Liste_decors_Gravures_en.pdf",
+      "sha256": "31b9be510e6873a11dc4d8bc0790e1eb83ac0038bff9ada04f1f603e84a68f78",
+      "locus": "PDF 583 of 599, D 195, a separate 1687 office in a 1685 copy."
+    },
+    {
+      "url": "https://searcharchives.bl.uk/catalog/040-003195176",
+      "sha256": "30e18deaaf20b83991cc501fbc8fc9cd44561a6df7e23dcf2b4f87cec0c2c974",
+      "locus": "Title and scope of the 1960 facsimile with introduction by F. Sauer."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-20-%281984%29/Notitiae-211-1984.pdf",
+      "sha256": "8d7e51a149f31d11ffeefa0db45af483f9d747765ae6bbd980d800dcb9e38cdf",
+      "locus": "PDF 95–96, printed pp. 169–170, Le Sacramentaire Grégorien."
+    },
+    {
+      "url": "https://www.mgh-bibliothek.de/dokumente/b/boll03048.pdf",
+      "sha256": "756377d64f880a78cff07b31701f289b6f660fb02d895f58f52c5a35c77f5cf4",
+      "locus": "PDF 5 and 7, printed pp. 92 and 94, manuscript descriptions 1 and 5."
+    },
+    {
+      "url": "https://www.stiftsbezirk.ch/userdata/Stiftsbibliothek/Benutzung/Recherche/scherrer-katalog-handschriften-st.-gallen-durchsuchbar.pdf",
+      "sha256": "3fdee701e97a83ba0e3b90546cc2088490279eaf02062572868b40bb9705e9d8",
+      "locus": "Printed p. 123 (PDF 139), entry 350, following the description of 348."
+    },
+    {
+      "url": "https://www.ub.uni-heidelberg.de/digi-pdf-katalogisate/sammlung51/werk/pdf/bav_pal_lat_493.pdf",
+      "sha256": "262971962982fb6db1b297353edcf66aca94cdb7a3999bd10c90ab21c7a01254",
+      "locus": "PDF pp. 1–3, 4–7 and 8, binding, gathering structure, text order and divisions."
+    },
+    {
+      "url": "https://www.centrostudiantoniani.it/sites/default/files/riviste/pdfs/2019.3.rivista.pdf",
+      "sha256": "0157e651bf7fca68e5307c3128f8efde9198ca8b3f7971daf926eeb51e3719c9",
+      "locus": "Printed pp. 299–300, 315–318 (PDF 11–12, 27–30), three forms and the hands in Assisi 607."
+    },
+    {
+      "url": "https://www.pontificiaacademialatinitatis.org/wp-content/uploads/rivista-latinitas/interno_Latinitas_1_2022.pdf",
+      "sha256": "ea05800193a44bdd4cbe5285450b9a1ebb864f4b7436c1d0ba4634cfd36bbecf",
+      "locus": "Title on p. 45 and descriptions on pp. 57 and 65 of Montecassino, Stockholm with Wrocław, and Stuttgart."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1980/notitiae-25-%281989%29/Notitiae-273-1989.pdf",
+      "sha256": "f5c59bcbb3868cc74e039ee1cafcefea9f2ccb361c561fa3044e9f337281a920",
+      "locus": "PDF 43–44, printed pp. 351–352, introduction and editorial method."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/2010/notitiae-47-%282011%29/Notitiae-541-542-2011.pdf",
+      "sha256": "ca01d9412474d205fbe089782dd5c53b6a3112ae1ba6fde6b9bf7b4a6c088d53",
+      "locus": "Printed p. 549 and note 3, PDF 103."
+    },
+    {
+      "url": "https://jbc.bj.uj.edu.pl/Content/977494/NDIGOC102427_2023_024.pdf",
+      "sha256": "c94635f1344958d2398e9cfdfeb156ef53ed75737d1856483195d66d2495cced",
+      "locus": "Article title on p. 235, discussion on pp. 241–242 and conclusion on p. 244, DOI 10.31648/ft.9475."
+    },
+    {
+      "url": "https://ifc.dpz.es/recursos/publicaciones/09/31/2duran.pdf",
+      "sha256": "fab129029aac04b743ced71cb2abddef70ed9244b9a0f9baab5b09d58781a207",
+      "locus": "Printed pp. 41–42, PDF 11–12, on the missals and subsequent breviaries."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075725_00019/full/990,/0/default.jpg",
+      "sha256": "67be2bb679b3d82dafe3c80bb6f8cfdc579ebb01c11323d6120e1f6f3eafb124",
+      "locus": "BSB bsb00075725 canvas 19, November"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00075725_00362/full/1000,/0/default.jpg",
+      "sha256": "ffc4ac60179c53a2160960012a0707a5c40e03e0f9d5e145abffb709bcdb15cb",
+      "locus": "BSB bsb00075725 canvas 362, Quam oblationem to Unde et memores"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00003/full/965,/0/default.jpg",
+      "sha256": "71cf9703b3296bb3ab71a28c7827c4b9a21a2eb6a3a568a230e47c38ed9b7603",
+      "locus": "BSB bsb00014674 canvas 3, Title"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00030/full/690,/0/default.jpg",
+      "sha256": "21617b37c001eb6701cd37cbd581e682c07003270dbe584f711eb39e66e55b60",
+      "locus": "BSB bsb00014674 canvas 30, November"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00490/full/965,/0/default.jpg",
+      "sha256": "94f103d6a57f20e90e483d53403f97b15d1ac8dd381f7755dd462818c14f487b",
+      "locus": "BSB bsb00014674 canvas 490, Hanc igitur and Quam oblationem"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00491/full/910,/0/default.jpg",
+      "sha256": "4af8f652a6f10e2b4cfdd7f2743124b1ecb0f4f87bc71def1f78814b2a1846fd",
+      "locus": "BSB bsb00014674 canvas 491, Qui pridie"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00492/full/910,/0/default.jpg",
+      "sha256": "ce82d5b7a43668d36a34e0ebb735fedb598a98dbb70431da6e75cfa25795c8ac",
+      "locus": "BSB bsb00014674 canvas 492, Simili modo"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00493/full/910,/0/default.jpg",
+      "sha256": "1d2b0227348c4ef25cd57c534b6a65429f2065a12e95249e0e0755ec366a3cd0",
+      "locus": "BSB bsb00014674 canvas 493, Unde et memores"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00014674_00746/full/910,/0/default.jpg",
+      "sha256": "262e726f3f67e689a380a512d7461d7371010243b997073e31645655cea49228",
+      "locus": "BSB bsb00014674 canvas 746, Colophon"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00014674/manifest",
+      "sha256": "1c3dbd87d42d277537961dd14c7f4a048996b316a30e7907d9cce2b03f9d2aa8",
+      "locus": "Title, place, date and canvas enumeration of VD16 M 5586."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7573/view",
+      "sha256": "57b4ed76bfb829394ea266ed58ee384ab78bf994e04286222a2166b1d31a3609",
+      "locus": "Tournai. Original title, date and catalogue references, including additional holdings if stated."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7574/view",
+      "sha256": "f1c743363e7e953b9f11116696fbfd4f1dec90deb0ef698954af4ea0f3cca95f",
+      "locus": "Tournai. Original title, date and catalogue references, including additional holdings if stated."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7575/view",
+      "sha256": "ea2ead8003cf07513bde134084b648adaf5fcfaf22af0b53e0dcfee0f81e5f96",
+      "locus": "Tournai. Original title, date and catalogue references, including additional holdings if stated."
+    },
+    {
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC&pg=PP11",
+      "sha256": "4e76943ccb4e4e4fdb14530e9f9c20e4c3c67d6da77246804ba86721dc4a3186",
+      "locus": "Besançon 1589, image PP11, title or mandate"
+    },
+    {
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC&pg=PP13",
+      "sha256": "9ccef5abfd49bcac7f1a3c5ea82ec999c87dec996b2a347ea238c5f7c194a2b1",
+      "locus": "Besançon 1589, image PP13, title or mandate"
+    },
+    {
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC&pg=PP14",
+      "sha256": "4196bc6292ed1426f496a862ac65bf3e7ccec66b65f65909d82edc3d2de80da1",
+      "locus": "Besançon 1589, image PP14, title or mandate"
+    },
+    {
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC&pg=PP15",
+      "sha256": "61274c51dde0ccfc7684149a5a75a1102dbd9cd5355ab8855d9877e93d9c221e",
+      "locus": "Besançon 1589, image PP15, title or mandate"
+    },
+    {
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC&pg=PA259",
+      "sha256": "6113c3e3e19a18449f071a6123c7faf782c071f403e485698a1080e614076377",
+      "locus": "Besançon 1589, image PA259, Philip and James with Sigismund and companions"
+    },
+    {
+      "url": "https://books.google.com/books?id=g3aUce4BxWYC&pg=PA260",
+      "sha256": "99876de8c1de7f398f8175cddd76a6dd5d7963ce9a5e927478776c00d65b8fc1",
+      "locus": "Besançon 1589, image PA260, Philip and James with Sigismund and companions"
+    },
+    {
+      "url": "https://loyola.biblioteca.deusto.es/server/api/core/bitstreams/56e8751b-9190-4f8e-8a54-a677bc799a92/content",
+      "sha256": "4dbbb048169c87c8f10fb525a8200aec67bfd51dc913859eb04cd394efadf693",
+      "locus": "Deusto scan, PDF openings 18–19, 53–55 and 136, prologue, book II chapters 19–22 and book V chapter 16."
+    },
+    {
+      "url": "https://www.persee.fr/doc/bcrh_0001-415x_1952_num_117_1_1524?pageId=T2_7",
+      "sha256": "a9b87976c91d4f23555861ff56fc9313b4d389b6a7d648f396905a98597e0844",
+      "locus": "Persée pp. 7–8, discussion of the papal letters and approval by the bishop of Liège."
+    },
+    {
+      "url": "https://www.persee.fr/doc/bcrh_0001-415x_1952_num_117_1_1524?pageId=T2_8",
+      "sha256": "5a0b94b215da50b836878d72426e00fb702da89619500d8dd7060e182196e161",
+      "locus": "Van de Pasch, p. 8, letter of the bishop of Liège, 31 December 1248."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/496379",
+      "sha256": "d84dcfa677edea1b77cb53ed2d273ee5121e425e4abc9d4058f813c73f91450a",
+      "locus": "PDF p. 11, printed p. 975, § 2.4, Berlin Ms. Ham. 444."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/DE-1_Ms._ham._444.pdf",
+      "sha256": "debd32714ed30acf9658ad1351ba36089fdaca809a8b4bd6ea3e98105cb5ecde",
+      "locus": "PDF of 455 images, sampled openings and closing leaves including image 445, f. 218r."
+    },
+    {
+      "url": "https://caeremonialeromanum.com/wp-content/uploads/2025/03/Andrieu_Ordines_Romani_vol_1.pdf",
+      "sha256": "71c76159275149abb568628382ae8e2aed5a7cf2a12e93cbcd049bb28a1b4c7c",
+      "locus": "Printed pp. 3–6, PDF 24–27, list of orders I–VII."
+    },
+    {
+      "url": "https://artsandculture.google.com/asset/early-16th-century-hand-painted-cracow-missal/EwEQjcBMf0DqfA?hl=en",
+      "sha256": "b677d6e691ecec97934a215220c3833bf0d1076a5f15c1c6ab36a841bc023e69",
+      "locus": "Ossolineum exhibition caption, identification and printing history of the illustrated Cracow missal."
+    },
+    {
+      "url": "https://www.piauniosanctipauliapostoli.com/wp-content/uploads/2024/06/InstitutioGeneralis-1969.pdf",
+      "sha256": "8208a8cb4db42fd8865dbc1c939c57527fe76f052591ceae282e9ad921cb4210",
+      "locus": "Checked the title and imprint (PDF 1) and the original description of Mass in § 7 (PDF 4) against Notitiae 6, pp. 177–178. Read the images of §§ 56, 80 c, 109, 112–117, 120, 124–126, 196, 209–211, 225–227, 229, 234–235 and 238 (pp. 27–28, 34, 37–39, 48, 51–54, PDF 16–17, 23, 26–28, 36, 38–41). A privately hosted extract. It goes straight from the title to the General Instruction, skips printed pp. 47 and 49 and ends at p. 76, § 341. The decree and the separate Orders with and without the people are absent. The source copy and the full extent of the volume remain unidentified."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-pauli-pp-vi-1970-concilii-vaticno-ii/Missale%20Romanum%20Pauli%20PP%20VI%201970%20Concilii%20Vaticno%20II.pdf",
+      "sha256": "7680979121176c0e78b383ee9601afb43addc2543f2957c56cdb1634a106b5ba",
+      "locus": "Read images of the title and decree (PDF 1 and 7), General Instruction §§ 7, 56, 80, 109, 112–117, 120, 125, 196, 227, 229, 234–235 and 238 (PDF 26, 38, 45, 48–50, 59, 63–65) and the Orders with and without the people (pp. 473–476 and 483–486, PDF 463–466 and 472–475). Checked pp. 483, [515] and 543 (PDF 472, 502 and 529) against the list of changes in the first reprint."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-047-1969.pdf",
+      "sha256": "1a9dcd05bf253851159749a93ed9edced50485f9365bda3be15ec11c78b3798d",
+      "locus": "Notitiae 5 (1969), pp. 309, 317 (PDF 95 and 103). Rechecked both preparatory prayers and the anomalous reference for Perceptio."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-06-(1970)/Notitiae-054-1970.pdf",
+      "sha256": "cbe8c78d4b044b23222092f5ab6be35dcde7175713e8b1f216971c42f0e4cce2",
+      "locus": "Notitiae 6 (1970), pp. 177–178, 181, 184–185 (PDF 35–36 and 39–41). The scan skips pp. 182–183. Direct comparison of the two books establishes §§ 80 c and 117 independently of the journal."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-09-%281973%29/Notitiae-079-1973.pdf",
+      "sha256": "7b75c79fb2a5a93f1c7f6d2a56e60291aca067d8760934d73b2f53bd609dc505",
+      "locus": "Notitiae 9 (1973), pp. 41–42 (PDF 46–47), list for first reprint above Aliae. Verified against 1970, pp. 483, [515] and 543."
+    },
+    {
+      "url": "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-03-%281967%29/Notitiae-030-1967.pdf",
+      "sha256": "520a704efb4fbd7e3bf80e25918f59cc413cf195541bba1b41ce796ac1e1e6cd",
+      "locus": "Notitiae 3 (1967), pp. 204–209 (PDF 42–47), especially revised §§ 51–53, pp. 205, 207, 209."
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf",
+      "sha256": "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a",
+      "locus": "1962, p. 319 (PDF 400), rechecked the two preparatory prayers and endings, nos. 1123–1124."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-pauli-pp-vi-1970-concilii-vaticno-ii/Missale%20Romanum%20Pauli%20PP%20VI%201970%20Concilii%20Vaticno%20II.pdf",
+      "sha256": "7680979121176c0e78b383ee9601afb43addc2543f2957c56cdb1634a106b5ba",
+      "locus": "Checked the title and decree (PDF 1 and 7), four solemnities (pp. 374–381, PDF 367–374), Commons (pp. 693, [708]–709 and 714, PDF 676, 691–692 and 697), nuptial Masses A–C (pp. 741–753, PDF 723–735), special needs (pp. 818–819, PDF 800–801) and prayers for the dead (pp. 867, 872 and 880–882, PDF 847, 852 and 860–862) on the images."
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf",
+      "sha256": "648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a",
+      "locus": "PDF 834, 841, 883–885, 917–918 and 932–936, specific passages in the changes."
+    },
+    {
+      "url": "https://archive.org/download/SacramentariumLeonianum1896/SacramentariumLeonianum1896.pdf",
+      "sha256": "67288508175c8c90e7125e6d44b186e7f63388d4d90320c3690b59ab18351724",
+      "locus": "Title, forms XXXI and XXXII and notes on the nuptial prayers and rain, pp. 140–142, 211–212 (PDF 7, 164–166 and 235–236)."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA159",
+      "sha256": "7069797fceafe281db316cb7fbeb70400b61586433ee0a48860f78688ae1d21e",
+      "locus": "Paris, 1777, Holy Thursday, p. 159. Vespers and postcommunion on pp. 159–161."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA160",
+      "sha256": "f5bec8b9f1bb7bef42cbf8b73d19d88ee318f7302a8c58ecad36bf13e1d97b76",
+      "locus": "Paris, 1777, Holy Thursday, p. 160. Vespers and postcommunion on pp. 159–161."
+    },
+    {
+      "url": "https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA161",
+      "sha256": "3be6971cfca2e40b77f2d833a83e6d94112c1edc18bd313f962b76571632d034",
+      "locus": "Paris, 1777, Holy Thursday, p. 161. Vespers and postcommunion on pp. 159–161."
+    }
+  ]
+}

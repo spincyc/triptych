@@ -463,6 +463,16 @@
       "checked_on": "2026-12-26",
       "status": "inspected",
       "limitations": "The acts preserve the Carmelites’ attribution to a provincial synod. They do not include the provincial act itself."
+    },
+    {
+      "id": "central-europe-2026-12:kamuntaviciene-2005",
+      "title": "Vaida Kamuntavičienė, Žemaičių vyskupijos parapijų bibliotekos 1675–1677 m. (2005)",
+      "url": "https://etalpykla.lituanistika.lt/object/LT-LDB-0001%3AJ.04~2005~1367152008246/J.04~2005~1367152008246.pdf",
+      "kind": "scholarship",
+      "inspection": "PDF 6–7, printed pp. 312–313, on parish missals and the cathedral collection at Varniai.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The study reports the inventory findings and the required lists. Individual surviving books and their Mass texts have yet to be identified."
     }
   ],
   "stages": [
@@ -2827,6 +2837,39 @@
       ],
       "limitations": "These diocesan directions do not establish the terms of any later provincial decree.",
       "reception": "The reference to the boys’ customary Polish song identifies a practice already known to the synod."
+    },
+    {
+      "id": "central-europe-2026-12:varniai-1675-1677",
+      "tradition_id": "central-europe-2026-12:lithuania",
+      "label": "Missals and lists of saints in Samogitia",
+      "date_label": "1675–1677",
+      "start_year": 1675,
+      "end_year": 1677,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The parishes surveyed in Samogitia and the cathedral of Varniai.",
+      "components": [
+        "calendar",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Kamuntavičienė on the inventories of 1675–1677",
+      "summary": "Every surveyed parish held a missal. The visitors wanted each missal to include lists of the saints of Sweden and Poland. The cathedral had a copy with both lists.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:kamuntaviciene-2005",
+          "locus": "p. 312",
+          "claim": "The study counts five missals at Rietavas and four each at Joniškis and Salantai. It distinguishes the small books for Masses of the dead and reports the requirement for the saints’ lists."
+        },
+        {
+          "source_id": "central-europe-2026-12:kamuntaviciene-2005",
+          "locus": "p. 313, Varnių katedros biblioteka",
+          "claim": "Varniai held ten missals and one small book for funeral Masses. Canon Joakimas Skirmuntas supplied a red-bound missal with the lists. A black missal given by Stanislovas Kiška bore the date 1614."
+        }
+      ],
+      "limitations": "The date on the black book may have another meaning besides the year of printing. The saints’ lists do not identify the prayers.",
+      "reception": "Inventories establish holdings and a stated requirement. They leave open which books the clergy used on particular days."
     }
   ],
   "transitions": [
@@ -6384,9 +6427,9 @@
       "id": "central-europe-2026-12:gap-lithuania-old",
       "tradition_id": "central-europe-2026-12:lithuania",
       "period": "1387 to 1980",
-      "missing": "Which missals, calendars and proper prayers did the cathedral and parishes of Vilnius and the churches of Samogitia use before the books in Lithuanian?",
-      "next_source": "Compare surviving missals and inventories with the foundations at Trakai, Vilnius and Grodno, the visitation of Varniai and the Brzostowski synod, part III, chapter V.",
-      "consequence": "Records from 1522 to 1744 identify particular Masses, singers and hours. They do not supply the full local formularies or the dates when individual churches changed books."
+      "missing": "Which editions did the churches use in Vilnius and Samogitia, and which feasts and prayers did the lists at Varniai carry?",
+      "next_source": "Compare the entries for Varniai, Rietavas, Joniškis and Salantai in the visitation of 1675–1677 with surviving copies. Check Vilnius cathedral and parish inventories separately.",
+      "consequence": "The Samogitian survey records parish holdings and a requirement for lists of Swedish and Polish saints. Varniai had a missal with those lists, but its proper prayers remain unidentified."
     },
     {
       "id": "central-europe-2026-12:gap-prague-roman",
