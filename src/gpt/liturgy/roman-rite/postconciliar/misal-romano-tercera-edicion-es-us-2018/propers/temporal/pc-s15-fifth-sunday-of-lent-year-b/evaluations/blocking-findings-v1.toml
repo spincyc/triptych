@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "ec3072df4b913207"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "ec3072df4b913207"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:25, dos primeras frases"
+problem = "«La carta dice algo sorprendente» anuncia la sorpresa y demora con un segundo «dice» la afirmación de Hb 5, 8. El asombro nace de que el Hijo mismo haya tenido que aprender."
+required_result = "Se pueden reunir ambas frases en «Antes de hablar de nuestra obediencia, la carta dice que el Hijo de Dios aprendió a obedecer». También se puede conservar la pausa con «Ya hemos oído a quiénes salva Jesús. Un poco antes, la carta nos decía que él mismo aprendió a obedecer»."
 
 [[advisories]]
 stage = "research-review"

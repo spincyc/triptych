@@ -93,3 +93,55 @@ Se comprobaron el manifiesto de esta edición, la correspondencia de
 estructura y los tres cambios en la conversión de prueba. Quedan
 pendientes una nueva revisión independiente y la inspección web.
 No se exportó un PDF.
+
+## Homilía en español · derive-homily-0000
+
+Para la asamblea parroquial hispana de adultos en los Estados Unidos,
+14 de marzo de 2027, año B, n.º 35. Se contaron 1425 palabras en el
+texto hablado, sin título ni nota final, por separación de palabras y
+por series de letras. La conversión a texto llano dio el mismo total.
+A 130–140 palabras por minuto se estiman entre 10 min 11 s y 10 min 58 s.
+Se hizo una lectura seguida para comprobar la claridad al oído y la
+cadencia de las frases. No hubo ensayo oral ni medición humana.
+
+Se sigue la interpretación de la obediencia del Hijo. En Jn 12, 26-27
+quien acaba de prometer su compañía al servidor le confía enseguida su
+miedo. El que pidió valor y todavía tiembla podría pensar que Dios no
+lo escuchó. El paso de las lágrimas del Hijo a su obediencia en Hb 5,
+7-9 permite entender cómo puede obedecer aun con miedo. En la escena
+propuesta, el encargado de la cuadrilla puede trasladar el riesgo de
+negarse a cometer una injusticia al joven que anota las horas. La
+invitación a dar él mismo la cara ante el jefe nace de la advertencia de
+santo Tomás a quienes mandan. El ejemplo y el final eucarístico se
+compararon con las homilías en español de los domingos I a IV de
+Cuaresma. Se evitó repetir sus casos o invitaciones.
+
+Se comprobó la página en español de la conferencia estadounidense para
+el año B, Jr 31, 31-34, Sal 50 (51), 3-4. 12-13. 14-15, Hb 5, 7-9,
+aclamación de Jn 12, 26 y Jn 12, 20-33. Se cotejaron el contexto
+sacerdotal de Hb 5, 1-6 y las diferencias con Torres Amat en Jn 12,
+20. 27. 32. Al hablar del grano se explica el fruto, sin adjudicar a la
+proclamación en español la soledad del grano en latín. La colecta sigue
+el matiz del ánimo que figura en el boletín de Charlotte del 3 de abril
+de 2022, p. 6 del archivo. Se verificaron la colecta y la oración sobre
+las ofrendas en el Misal latino de 2002, p. 255, y la oración después
+de la Comunión en la p. 256. Se mantienen las limitaciones del cotejo
+con los libros impresos consignadas en el estudio.
+
+Se leyeron el tratado LII de san Agustín en la versión de José Anoz
+Gutiérrez, especialmente los nn. 1-3, y los pasajes de santo Tomás en
+latín sobre Hb 5, lecciones 1 y 2, Jn 12, lección 5, y Jr 31, lección
+10. La relación entre la oración de Cristo y la salvación de quienes
+le obedecen se presenta en la voz del predicador. No se atribuye a
+Crisóstomo la inferencia entre Hb 5, 7 y 9. La nota identifica a los
+autores, la explicación de los textos y el ejemplo pastoral por separado.
+
+Se generó la entrada de la homilía y se validaron los componentes,
+la procedencia y el esquema de las tres ediciones. En el control de
+contenido se identificaron 114 vinculaciones, 53 fuentes de uso
+restringido y ninguna reproducción de esas fuentes. Se unificó el
+título español del Misal latino en la nota y la bibliografía, y se
+volvió a comprobar el uso de las seis referencias. Los controles
+de español pasaron. Se comprobó la conversión aislada de la nota con
+Pandoc. Faltan la revisión independiente y la inspección web.
+No se exportó un PDF.
