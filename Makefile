@@ -218,6 +218,11 @@ POSTCONCILIAR_ALTAR_SERVER_GUIDES_DOCUMENTS := $(filter \
 	liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/%,$(DOCUMENTS))
 POSTCONCILIAR_ALTAR_SERVER_GUIDES_METADATA_VERIFICATIONS := $(addprefix \
 	$(BUILD_ROOT)/.metadata/,$(addsuffix .verify,$(POSTCONCILIAR_ALTAR_SERVER_GUIDES_DOCUMENTS)))
+POSTCONCILIAR_ES_ALTAR_SERVER_GUIDES_ROOT := $(SOURCE_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides
+POSTCONCILIAR_ES_ALTAR_SERVER_GUIDES_SHARED := $(filter $(POSTCONCILIAR_ES_ALTAR_SERVER_GUIDES_ROOT)/shared/%,$(RENDER_SOURCES)) \
+	$(filter $(POSTCONCILIAR_ALTAR_SERVER_GUIDES_ROOT)/shared/artwork/graphite/%.png,$(PROVIDER_FILES))
+POSTCONCILIAR_ES_ALTAR_SERVER_GUIDES_BUILD_PDFS := $(filter \
+	$(BUILD_ROOT)/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/%,$(BUILD_PDFS))
 # 1962 proper full-text editions: each imports its study edition's sections and
 # format from the sibling leaf at the same id without the -full-text suffix.
 ROMAN_1962_FULL_TEXT_DOCUMENTS := $(filter %-full-text,\
@@ -1710,6 +1715,8 @@ $(POSTCONCILIAR_ES_SANCTUARY_DICTIONARY_BUILD_PDFS): \
 	$(POSTCONCILIAR_ES_SANCTUARY_DICTIONARY_SHARED)
 $(POSTCONCILIAR_ALTAR_SERVER_GUIDES_BUILD_PDFS): \
 	$(POSTCONCILIAR_ALTAR_SERVER_GUIDES_SHARED)
+$(POSTCONCILIAR_ES_ALTAR_SERVER_GUIDES_BUILD_PDFS): \
+	$(POSTCONCILIAR_ES_ALTAR_SERVER_GUIDES_SHARED)
 # A 1962 proper is published as a study edition at the bare leaf id and a
 # full-text edition at the same id with a -full-text suffix. The full-text leaf
 # owns only its own main.tex, format.tex, generation metadata and appointed-text

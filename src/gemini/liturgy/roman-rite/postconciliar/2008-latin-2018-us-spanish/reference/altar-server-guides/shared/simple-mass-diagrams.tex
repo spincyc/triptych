@@ -1,0 +1,466 @@
+% Láminas monocromas de grafito de la Misa sencilla posconciliar (latín de
+% 2008 / español de 2018 para los Estados Unidos): escenas en vista frontal
+% fija desde la nave, estudios de mobiliario, vasos, lienzos, libros y
+% utensilios, y planos cenitales del presbiterio con altar exento y esquemas
+% de entrega en TikZ puro con indicadores direccionales en cada ministro.
+% Todos los diagramas en TikZ se dibujan a escala canónica 1:1 dentro de
+% \resizebox para escalar proporcionalmente en el cuadernillo infantil y en
+% el manual del instructor.
+
+\newcommand{\SMSceneHeight}{\ifTrainerManualGuide 3.95cm\else 4.85cm\fi}
+\newcommand{\SMPairHeight}{\ifTrainerManualGuide 3.15cm\else 3.85cm\fi}
+\newcommand{\SMStudyHeight}{\ifTrainerManualGuide 3.15cm\else 3.90cm\fi}
+\newcommand{\SMDiagramWidth}{\ifTrainerManualGuide 0.98\linewidth\else 0.86\linewidth\fi}
+
+\newcommand{\SMKeyNum}[1]{%
+  \mbox{\setlength{\fboxsep}{0.9pt}%
+    \colorbox{black}{\textcolor{white}{\sffamily\bfseries\fontsize{6.6}{7.4}\selectfont\vphantom{0}\kern1.3pt#1\kern1.3pt}}}%
+}
+
+\tikzset{
+  sm pin/.style={draw=black, fill=black, text=white, rounded corners=1.2pt,
+    inner xsep=2.4pt, inner ysep=1.0pt, font=\sffamily\bfseries\fontsize{6.8}{7.4}\selectfont},
+  sm caption/.style={anchor=north, text width=0.96\linewidth, align=center,
+    font=\sffamily\fontsize{7.4}{9.4}\selectfont, inner sep=1pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+  sm plan wall/.style={draw=black, line width=1.05pt},
+  sm plan line/.style={draw=black!75, line width=0.55pt},
+  sm plan faint/.style={draw=black!35, line width=0.45pt},
+  sm plan route/.style={draw=black, line width=0.95pt, -{Stealth[length=2.2mm]}},
+  sm plan dash/.style={draw=black!80, line width=0.8pt, densely dashed, -{Stealth[length=2.0mm]}},
+  sm cue pill/.style={draw=black, fill=white, rounded corners=1.2pt, line width=0.55pt,
+    inner xsep=2.2pt, inner ysep=0.9pt, font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont},
+  sm note/.style={fill=white, inner xsep=2pt, inner ysep=0.8pt,
+    font=\sffamily\fontsize{6.0}{6.8}\selectfont,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}},
+}
+
+% --- FICHAS ARQUITECTÓNICAS DIRECCIONALES DE MINISTROS (VISTA FIJA DESDE LA NAVE) ---
+% Ángulos: 90=ARRIBA (Altar/Sagrario), 270=ABAJO (Nave/Asamblea), 180=IZQUIERDA (Ambón), 0=DERECHA (Sede/Credencia)
+\newcommand{\SMClergy}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.41) -- (#4+27:0.23) -- (#4-27:0.23) -- cycle;
+    \fill[white] (0,0) circle[radius=0.24];
+    \draw[black, line width=0.95pt] (0,0) circle[radius=0.24];
+    \draw[black, line width=0.42pt] (0,0) circle[radius=0.185];
+    \node[inner sep=0pt, font=\sffamily\bfseries\fontsize{6.2}{6.6}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SMServer}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \fill[black] (#4:0.41) -- (#4+26:0.22) -- (#4-26:0.22) -- cycle;
+    \fill[black] (0,0) circle[radius=0.23];
+    \node[inner sep=0pt, text=white, font=\sffamily\bfseries\fontsize{5.6}{6.0}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+\newcommand{\SMGhost}[5]{%
+  \begin{scope}[shift={(#2,#3)}]
+    \draw[black!65, fill=white, line width=0.55pt] (#4:0.35) -- (#4+25:0.19) -- (#4-25:0.19) -- cycle;
+    \draw[black!65, fill=white, densely dashed, line width=0.65pt] (0,0) circle[radius=0.20];
+    \node[inner sep=0pt, text=black!75, font=\sffamily\fontsize{5.2}{5.6}\selectfont] (#1) at (0,0) {#5};
+  \end{scope}%
+}
+
+% --- 1. LÁMINAS DE GRAFITO MONOCROMO EN VISTA FIJA Y ESTUDIOS DE OBJETOS ---
+
+\newcommand{\SMSceneSanctuary}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMSceneHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-01-sanctuary-elevation.png}};
+    \node[sm pin] at ($(art.south west)!0.13!(art.south east)+(0,1.2mm)$) {1};
+    \node[sm pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {2};
+    \node[sm pin] at ($(art.north west)!0.50!(art.north east)+(0,-1.8mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.76!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.91!(art.south east)+(0,1.2mm)$) {5};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Ambón\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Altar exento\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Nicho del sagrario y lámpara\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Sede\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{5}~Credencia};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMScenePostures}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMPairHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-02-postures-gestures.png}};
+    \node[sm pin] at ($(art.south west)!0.11!(art.south east)+(0,1.0mm)$) {1};
+    \node[sm pin] at ($(art.south west)!0.30!(art.south east)+(0,1.0mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.0mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.71!(art.south east)+(0,1.0mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.90!(art.south east)+(0,1.0mm)$) {5};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~De pie\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Inclinación de cabeza (275a)\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Inclinación profunda (275b)\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Genuflexión (274)\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{5}~De rodillas};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneChairBook}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-04-chair-book-service.png}};
+    \node[sm pin] at ($(art.south west)!0.33!(art.south east)+(0,1.2mm)$) {1};
+    \node[sm pin] at ($(art.south west)!0.72!(art.south east)+(0,1.2mm)$) {2};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Sacerdote en la sede presidencial\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~\textbf{M1}: Misal firme a la altura del pecho};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneElevation}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMSceneHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-08-eucharistic-elevation.png}};
+    \node[sm pin] at ($(art.south west)!0.23!(art.south east)+(0,1.2mm)$) {1};
+    \node[sm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.78!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~\textbf{M2}: De rodillas erguido\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~El sacerdote eleva la Hostia\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~\textbf{M1}: Campanilla (costumbre local, IGMR 150)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneAltarAmboChair}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-13-altar-ambo-chair.png}};
+    \node[sm pin] at ($(art.north west)!0.25!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.75!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.25!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.75!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Altar exento\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Ambón\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Sede presidencial\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Sagrario y lámpara del Santísimo};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneVessels}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-14-sacred-vessels.png}};
+    \node[sm pin] at ($(art.north west)!0.18!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.50!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.north west)!0.82!(art.north east)+(0,-1.8mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.18!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.50!(art.south east)+(0,1.2mm)$) {5};
+    \node[sm pin] at ($(art.south west)!0.82!(art.south east)+(0,1.2mm)$) {6};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Cáliz\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Patena\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Copón\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Jarra de vino\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{5}~Cáliz de Comunión\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{6}~Portaviático};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneLinens}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-15-white-linens.png}};
+    \node[sm pin] at ($(art.north west)!0.26!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.78!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.20!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.52!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {5};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Corporal\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Purificador\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Palia\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Manutergio\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{5}~Mantel del altar};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneBooks}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-16-liturgical-books.png}};
+    \node[sm pin] at ($(art.north west)!0.28!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.80!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.28!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.76!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~\emph{Misal Romano} en su atril\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~\emph{Leccionario}\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~\emph{Evangeliario}\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Libro de la sede (si se usa)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMSceneServiceGear}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-17-service-cruets-bells.png}};
+    \node[sm pin] at ($(art.north west)!0.18!(art.north east)+(0,-1.8mm)$) {1};
+    \node[sm pin] at ($(art.north west)!0.52!(art.north east)+(0,-1.8mm)$) {2};
+    \node[sm pin] at ($(art.north west)!0.86!(art.north east)+(0,-1.8mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.26!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm pin] at ($(art.south west)!0.66!(art.south east)+(0,1.2mm)$) {5};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Vinajeras de vino y agua\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Jarro y jofaina del lavabo\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Cruz procesional\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Campanilla\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{5}~Hisopo y caldereta (en aspersión)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+\newcommand{\SMScenePreparedCorporal}{%
+  \begin{center}
+  \begin{tikzpicture}
+    \node[inner sep=0pt] (art) {\includegraphics[height=\SMStudyHeight]{liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/pc-20-prepared-corporal.png}};
+    \node[sm pin] at ($(art.south west)!0.17!(art.south east)+(0,1.2mm)$) {1};
+    \node[sm pin] at ($(art.south west)!0.48!(art.south east)+(0,1.2mm)$) {2};
+    \node[sm pin] at ($(art.south west)!0.66!(art.south east)+(0,1.2mm)$) {3};
+    \node[sm pin] at ($(art.south west)!0.84!(art.south east)+(0,1.2mm)$) {4};
+    \node[sm caption] at ($(art.south)+(0,-1.8mm)$) {%
+      \SMKeyNum{1}~Purificador y corporal desplegado\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{2}~Cáliz y patena\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{3}~Copón con velo\nobreak\enspace\textperiodcentered\enspace
+      \SMKeyNum{4}~Cálices de Comunión (cuando se usan)};
+  \end{tikzpicture}
+  \end{center}
+}
+
+% --- 2. ESQUEMAS DIRECCIONALES DE SERVICIO Y PROCESIÓN EN VISTA FIJA (TIKZ PURO) ---
+
+\newcommand{\SMSceneGifts}{%
+  \SMScenePreparedCorporal
+}
+
+\newcommand{\SMSceneLavabo}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sm plan faint] (-0.15,-0.25) rectangle (10.55,3.75);
+    \node[font=\sffamily\bfseries\fontsize{5.8}{6.4}\selectfont, text=black!75] at (5.20,3.52) {VISTA DE ESQUINA DEL ALTAR (DESDE LA NAVE \textperiodcentered\ LADO CREDENCIA \textperiodcentered\ JOFAINA EN MANO)};
+    \draw[sm plan wall, fill=black!3] (0.20,1.45) rectangle (2.65,2.78);
+    \node[font=\sffamily\bfseries\fontsize{6.2}{7.0}\selectfont, align=center] at (1.425,2.115) {ALTAR EXENTO\\[-1pt](LADO CREDENCIA)};
+    \SMClergy{p}{3.15}{2.12}{0}{P}
+    \SMServer{s2}{4.65}{2.52}{180}{M2}
+    \SMServer{s1}{4.65}{1.65}{180}{M1}
+    \draw[sm plan route] (4.30,2.42) -- (3.55,2.22);
+    \draw[sm plan dash] (4.30,1.76) -- (3.55,2.00);
+    \draw[sm plan line, fill=white, rounded corners=1.5pt] (5.35,0.48) rectangle (10.30,3.22);
+    \node[anchor=north west, text width=4.60cm, font=\sffamily\fontsize{6.1}{7.5}\selectfont,
+      execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}] at (5.46,3.12) {%
+      \textbf{Lavabo posconciliar (dos monaguillos):}\\[2.2pt]
+      \SMKeyNum{1}\ Ambos inclinan juntos la cabeza ante P.\\[1.8pt]
+      \SMKeyNum{2}\ \textbf{M2:} sostiene la \textbf{jofaina en la izq.}\ y vierte agua del \textbf{jarro con la der.}\\[1.8pt]
+      \SMKeyNum{3}\ \textbf{M1:} ofrece el \textbf{manutergio desplegado} sobre ambas manos.\\[1.8pt]
+      \SMKeyNum{4}\ Ambos inclinan la cabeza y vuelven a la credencia.};
+    \node[sm note] at (5.20,0.12) {P gira hacia la credencia en la esquina del altar\nobreak\enspace\textperiodcentered\enspace M2 y M1 miran de frente a P};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMSceneCommunionPaten}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sm plan faint] (-0.15,-0.25) rectangle (10.55,3.25);
+    \node[font=\sffamily\bfseries\fontsize{5.8}{6.4}\selectfont, text=black!75] at (5.20,3.02) {ALINEACIÓN DE LA BANDEJA DE COMUNIÓN (VISTA DESDE LA NAVE + RS 93)};
+    \draw[sm plan wall] (0.25,1.38) -- (4.30,1.38);
+    \node[font=\sffamily\bfseries\fontsize{5.4}{6.0}\selectfont, fill=white, inner xsep=3pt] at (2.28,1.38) {FILA DE COMUNIÓN};
+    \SMClergy{p}{1.75}{2.12}{270}{P}
+    \SMServer{s1}{2.75}{2.12}{270}{M1}
+    \draw[black!80, densely dashed, line width=0.8pt] (1.75,0.62) circle[radius=0.20];
+    \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont] at (1.75,0.62) {C};
+    \draw[sm plan route] (1.75,0.86) -- (1.75,1.22);
+    \node[sm note, font=\sffamily\fontsize{5.6}{6.4}\selectfont] at (2.28,0.12) {P y M1 hacia los fieles (ABAJO) \textperiodcentered\ M1 mira la Hostia};
+    \draw[sm plan line, fill=white, rounded corners=1.5pt] (4.70,0.38) rectangle (10.30,2.78);
+    \node[anchor=north west, text width=5.20cm, font=\sffamily\fontsize{6.0}{7.4}\selectfont,
+      execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000\relax}] at (4.82,2.68) {%
+      \textbf{Reglas de la bandeja de Comunión (RS 93):}\\[2.2pt]
+      \SMKeyNum{1}\ \textbf{M1} sostiene el mango firme con \textbf{una mano}, la bandeja \textbf{plana y horizontal} (sin inclinarla).\\[1.8pt]
+      \SMKeyNum{2}\ La mueve con suavidad bajo la barbilla o las manos abiertas del comulgante sin tocarlo.\\[1.8pt]
+      \SMKeyNum{3}\ La lleva horizontal al corporal del altar al terminar para que el sacerdote la purifique.};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMSceneRecessional}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \draw[sm plan faint] (-0.15,-0.18) rectangle (9.85,2.50);
+    \node[font=\sffamily\bfseries\fontsize{5.8}{6.4}\selectfont, text=black!75] at (4.85,2.28) {ORDEN DE PROCESIÓN EN MISA SENCILLA (ENTRADA $\rightarrow$ ALTAR \textperiodcentered\ SALIDA $\rightarrow$ NAVE)};
+    \draw[sm plan route] (0.45,1.25) -- (9.25,1.25);
+    \node[sm cue pill] at (8.35,1.76) {SENTIDO DE MARCHA};
+    \SMClergy{p}{1.95}{1.25}{0}{P}
+    \SMServer{s2}{4.45}{1.25}{0}{M2}
+    \SMServer{s1}{6.95}{1.25}{0}{M1}
+    \node[sm note] at (1.95,0.62) {Sacerdote al centro (último)};
+    \node[sm note] at (4.45,0.62) {M2 manos juntas};
+    \node[sm note] at (6.95,0.62) {M1 Cruz (Cristo al frente)};
+    \node[font=\sffamily\fontsize{5.5}{6.2}\selectfont, text=black!75] at (4.85,0.12) {Todos caminan al centro en fila mirando al frente (si sirven ciriales opcionales, dos ciriales flanquean a M1)};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMSceneGospelAmbo}{%
+  \SMPlanWordGospel
+}
+
+% --- 3. PLANOS CENITALES DEL PRESBITERIO CON ALTAR EXENTO EN VISTA FIJA (8 DIAGRAMAS) ---
+\newcommand{\SMFloorPlanBase}{%
+  \draw[sm plan faint] (-0.15,-0.25) rectangle (9.25,4.25);
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.2}\selectfont, text=black!70] at (4.55,4.04) {VISTA FIJA DESDE LA NAVE HACIA EL PRESBITERIO};
+  \draw[sm plan line, fill=white] (3.55,3.48) rectangle (5.55,3.82);
+  \node[font=\sffamily\bfseries\fontsize{5.5}{6.1}\selectfont] at (4.55,3.65) {SAGRARIO};
+  \draw[sm plan wall, fill=black!3] (2.65,1.92) rectangle (6.45,2.64);
+  \node[font=\sffamily\bfseries\fontsize{6.3}{7.1}\selectfont] at (4.55,2.20) {ALTAR EXENTO};
+  \draw[black, fill=white, line width=0.55pt] (2.92,2.50) circle[radius=0.068];
+  \fill[black] (2.92,2.50) circle[radius=0.022];
+  \draw[black, fill=white, line width=0.55pt] (6.18,2.50) circle[radius=0.068];
+  \fill[black] (6.18,2.50) circle[radius=0.022];
+  \draw[sm plan line, fill=black!4] (0.35,1.80) rectangle (1.42,2.52);
+  \node[font=\sffamily\bfseries\fontsize{5.8}{6.6}\selectfont] at (0.885,2.16) {AMBÓN};
+  \draw[sm plan line, fill=black!4] (7.25,3.02) rectangle (8.35,3.60);
+  \node[font=\sffamily\bfseries\fontsize{5.6}{6.4}\selectfont] at (7.80,3.31) {SEDE};
+  \draw[sm plan line, fill=black!4] (7.95,1.20) rectangle (9.00,1.96);
+  \node[font=\sffamily\bfseries\fontsize{5.5}{6.2}\selectfont] at (8.475,1.58) {CRED.};
+  \draw[sm plan wall] (0.15,0.70) -- (3.10,0.70);
+  \draw[sm plan wall] (6.00,0.70) -- (8.95,0.70);
+  \node[font=\sffamily\bfseries\fontsize{5.2}{5.8}\selectfont, text=black!75, fill=white, inner xsep=2pt] at (4.55,0.70) {GRADAS DEL PRESBITERIO};
+  \node[font=\sffamily\fontsize{4.8}{5.4}\selectfont, text=black!75] at (4.55,-0.04) {Flecha = mirada\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{P} = sacerdote (presbítero)\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}Punteado = inicio\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}Sólido = ruta\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{I} = incl.\ profunda\nobreak\hspace{2.5pt}\textperiodcentered\hspace{2.5pt}\textbf{G} = genuflexión};
+}
+
+\newcommand{\SMPlanCredenceCheck}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMServer{s1}{7.28}{1.82}{0}{M1}
+    \SMServer{s2}{7.28}{1.24}{0}{M2}
+    \node[sm note] at (4.55,0.34) {Revisen vasos en credencia (der.), Misal en credencia (o sede) y cruz en su base};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanEntrance}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMGhost{s1g}{4.55}{0.26}{90}{M1}
+    \SMClergy{p}{4.55}{1.24}{90}{P}
+    \SMServer{s2}{3.45}{1.24}{90}{M2}
+    \SMServer{s1}{5.65}{1.24}{90}{M1}
+    \draw[sm plan dash, rounded corners=3pt] (4.55,1.68) -- (4.55,1.80) -- (6.85,1.80) -- (6.85,2.98) -- (7.30,2.98);
+    \node[sm cue pill] at (1.70,1.24) {I / G ANTE GRADAS};
+    \node[sm note] at (7.30,0.34) {M1 Cruz: solo incl.\ de cabeza};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanChairBook}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{7.80}{2.74}{235}{P}
+    \SMServer{s1}{6.88}{2.14}{55}{M1}
+    \SMServer{s2}{7.15}{1.14}{215}{M2}
+    \node[sm note, align=center] at (3.25,1.32) {P mira a la asamblea en la Sede\\M1 se sitúa frente a P con el Misal};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanWordGospel}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{0.885}{2.84}{285}{P}
+    \SMServer{s1}{7.15}{2.24}{180}{M1}
+    \SMServer{s2}{7.15}{1.52}{180}{M2}
+    \draw[sm plan dash, rounded corners=4pt] (7.22,3.24) -- (2.05,3.24) -- (2.05,2.84) -- (1.22,2.84);
+    \node[sm note, align=center] at (3.25,1.30) {P proclama en el Ambón (izq.) hacia el pueblo\\M1 y M2 miran hacia el Ambón};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanChairAndGifts}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{4.55}{2.98}{270}{P}
+    \SMGhost{s1g}{7.66}{1.82}{180}{M1}
+    \SMServer{s1f}{6.90}{2.46}{180}{M1}
+    \SMGhost{s2g}{7.66}{1.06}{180}{M2}
+    \SMServer{s2f}{6.90}{1.68}{180}{M2}
+    \draw[sm plan route] (7.48,1.97) -- (7.10,2.29);
+    \draw[sm plan dash] (7.48,1.21) -- (7.10,1.52);
+    \node[sm cue pill] at (2.85,1.26) {INCLINACIÓN PROFUNDA (I) AL CRUZAR};
+    \node[sm note] at (4.55,0.32) {P tras el Altar hacia el pueblo \textperiodcentered\ M1 y M2 sirven por el lado de la credencia};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanEucharisticPrayer}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{4.55}{2.98}{270}{P}
+    \SMServer{s2}{2.85}{1.24}{90}{M2}
+    \SMServer{s1}{6.25}{1.24}{90}{M1}
+    \node[sm cue pill, inner xsep=1.5pt, font=\sffamily\bfseries\fontsize{5.2}{5.8}\selectfont] at (7.22,1.24) {CAMPANILLA};
+    \node[sm note] at (4.55,0.32) {P ora tras el Altar hacia el pueblo \textperiodcentered\ M1 y M2 de rodillas erguidos mirando al Altar};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanCommunionClear}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{4.55}{2.98}{270}{P}
+    \SMServer{s2}{6.92}{2.28}{180}{M2}
+    \SMServer{s1}{5.55}{1.42}{90}{M1}
+    \draw[sm plan route] (7.90,1.88) -- (7.20,2.22);
+    \draw[sm plan dash] (7.20,2.04) -- (7.90,1.70);
+    \draw[sm plan route] (5.84,1.42) -- (7.88,1.42);
+    \node[sm cue pill] at (2.45,1.38) {SOLO P PURIFICA (ALTAR O CRED.)};
+    \node[sm note] at (4.55,0.34) {M2: agua al altar y retira vasos purificados \textperiodcentered\ M1: retira el \emph{Misal Romano} a Cred.};
+  \end{tikzpicture}}
+  \end{center}
+}
+
+\newcommand{\SMPlanCommunionExit}{%
+  \begin{center}
+  \resizebox{\SMDiagramWidth}{!}{%
+  \begin{tikzpicture}
+    \SMFloorPlanBase
+    \SMClergy{p}{4.55}{1.54}{270}{P}
+    \SMServer{s1}{5.55}{1.40}{270}{M1}
+    \SMServer{s2}{3.55}{1.40}{270}{M2}
+    \draw[sm plan route] (4.55,1.06) -- (4.55,0.16);
+    \node[font=\sffamily\bfseries\fontsize{5.2}{5.8}\selectfont, text=black!75, fill=white, inner xsep=2pt, inner ysep=1.2pt] at (4.55,0.70) {GRADAS DEL PRESBITERIO};
+    \node[sm cue pill] at (1.70,1.40) {I / G ARRIBA PRIMERO};
+    \node[sm note] at (7.00,0.34) {Giro ABAJO a la Nave (guía M1 Cruz)};
+  \end{tikzpicture}}
+  \end{center}
+}

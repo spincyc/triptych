@@ -1,0 +1,35 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-audit"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/source-audit.md"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/edition-manifest.md"
+
+[[structure]]
+role = "flash-card-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/flash-card-manifest.md"
+
+[[structure]]
+role = "responses"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/cue-reference.tex"
+
+[[structure]]
+role = "ceremonial-route"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/simple-mass-ceremony.tex"
+
+[[structure]]
+role = "ceremonial-diagrams"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/simple-mass-diagrams.tex"
+
+[document]
+type = "server-postconciliar-booklet-v1"
+
+[document.main]
+pdftitle = 'Servir en la Misa sencilla: Cuadernillo infantil'
+pdfsubject = 'Cuadernillo ilustrado paso a paso de posturas, gestos y servicio para el primer y segundo monaguillo en una Misa parroquial sencilla del Rito Romano posconciliar (latín de 2008 / español de 2018 para los Estados Unidos)'
+edition-locale = "2008-latin-2018-us-spanish"

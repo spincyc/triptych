@@ -197,6 +197,9 @@ SERVER_TRAINING_OWNER = "owner.liturgy.roman-rite.1962.altar-server-guides"
 POSTCONCILIAR_SERVER_TRAINING_OWNER = (
     "owner.liturgy.roman-rite.postconciliar.2008-latin-2011-us-english.altar-server-guides"
 )
+POSTCONCILIAR_ES_SERVER_TRAINING_OWNER = (
+    "owner.liturgy.roman-rite.postconciliar.2008-latin-2018-us-spanish.altar-server-guides"
+)
 SANCTUARY_DICTIONARY_OWNER = (
     "owner.liturgy.roman-rite.1962.roman-sanctuary-dictionary"
 )
@@ -306,6 +309,15 @@ PROVIDER_NONPUBLICATION_OWNERS = (
             "liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/reference/altar-server-guides/shared",
         ],
         "kind": "server-training-source-owner",
+    },
+    {
+        "id": POSTCONCILIAR_ES_SERVER_TRAINING_OWNER,
+        "roots": [
+            "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research",
+            "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared",
+        ],
+        "kind": "server-training-source-owner",
+        "providers": {"gemini"},
     },
     {
         "id": SANCTUARY_DICTIONARY_OWNER,
@@ -600,6 +612,21 @@ def _document_shape(document: str, provider: str = DEFAULT_PROVIDER) -> tuple[st
     ):
         edges.append(
             {"id": POSTCONCILIAR_SERVER_TRAINING_OWNER, "relationship": "source-owner"}
+        )
+    if document.startswith(
+        "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/"
+    ):
+        edges.append(
+            {
+                "id": POSTCONCILIAR_ES_SERVER_TRAINING_OWNER,
+                "relationship": "source-owner",
+            }
+        )
+        edges.append(
+            {
+                "id": POSTCONCILIAR_SERVER_TRAINING_OWNER,
+                "relationship": "render-import",
+            }
         )
     if document.startswith(
         "liturgy/roman-rite/1962/reference/roman-sanctuary-dictionary/"
