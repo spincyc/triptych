@@ -127,6 +127,22 @@ the chronology accepted continuous numbering only with Hebrew psalm
 numbers. It can now keep Sal 114,9 and Sal 115,10.15-19 as printed.
 Twenty-six focused tests passed, including both uses of 115:10.
 
+The English 1962 Lent II homily and U.S. Lent II synthesis passed
+independent review. The English 1962 Lent III study passed on the
+second reading. A later review reopened the Lent IV research over
+the references for Jerusalem and the different senses of persecution
+in Jerome and Thomas. The U.S. English Palm Sunday sources passed
+review. The new Spanish Psalm selections left the older entries
+intact but require fresh checks wherever the entire index was used.
+
+The [commentary notes](workflows/reviews/gpt-lent-to-palm-2027/commentaries.md)
+locate five selections from Rabanus on Exodus and compare the Latin
+and English on Cyrus. The chronology now keeps the date of the
+fugitive’s arrival in Ezechiel 33 with that event. The two later
+promises in chapters 36 and 37 have no datelines. All 29 tests for
+the difficult chronology cases passed. The four U.S. studies that
+use the promises require new projections and independent review.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
