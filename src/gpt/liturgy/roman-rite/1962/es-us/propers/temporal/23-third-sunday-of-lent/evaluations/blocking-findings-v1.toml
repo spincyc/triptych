@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "047d629e28c0351b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-BEDA-480C"
@@ -104,3 +116,11 @@ severity = "advisory"
 location = "sections/30-stronger.tex:73, en relación con las líneas 17 y 82"
 problem = "«El hombre que retuvo el dinero de otro puede haber dejado de hacerlo» sugiere que ya lo devolvió, aunque en la frase siguiente el perjudicado sigue esperando. La distinción entre interrumpir una injusticia y reparar el daño se entiende al final, pero el ejemplo deja en duda qué cambió."
 required_result = "Precisar qué conducta cesó y qué deuda quedó pendiente. Por ejemplo, «El hombre que disponía del dinero ajeno como si fuera suyo ya no lo gasta. Sus vecinos pueden elogiar su honradez mientras el dueño sigue esperando que le devuelva lo que le debe»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-AMBROSIO-FUENTE"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:52"
+problem = "«Los que rechazaron el bautismo» explicita una intención que el estudio extenso deja abierta. Ambrosio habla de la negación de Cristo en VII, 91 y, en VII, 95, contrapone la apariencia exterior a la falta del lavado en la fuente bautismal. El sentido de la comparación se conserva, pero el segundo pasaje permite expresarlo con mayor precisión."
+required_result = "Conservar la atribución a Ambrosio y la referencia al perdón en el signo de Jonás. Las dos primeras frases pueden decir «En el hombre al que vuelve el espíritu inmundo, Ambrosio ve al pueblo de Israel, del que el espíritu había salido cuando recibió la Ley. A su juicio, quienes se contentaron con una limpieza exterior no habían acudido a la fuente del bautismo»."
