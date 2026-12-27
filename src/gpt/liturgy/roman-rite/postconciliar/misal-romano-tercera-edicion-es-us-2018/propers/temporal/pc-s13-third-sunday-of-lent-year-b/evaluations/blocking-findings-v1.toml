@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0e0ccfc9973a3339"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-REFERENTE-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:13"
+problem = "Al oír «de quienes le pedían milagros», el oyente puede entender que se los pedían personalmente a Pablo. En 1 Cor 1, 22 se habla de quienes exigen señales sin precisar a quién se las exigen. La frase siguiente vuelve a Jesús sin nombrarlo, de modo que cuesta un instante identificar al «hombre con tanto poder». El final del párrafo aclara de quién se trata."
+required_result = "Suprimir el pronombre y nombrar a Jesús al volver a él. Por ejemplo, «En la segunda lectura san Pablo les habla a los corintios de quienes pedían milagros. Con el poder que tenía Jesús, se podía esperar que impidiera que lo mataran»."
 
 [[advisories]]
 stage = "synthesis-review"
