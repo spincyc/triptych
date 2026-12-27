@@ -8,7 +8,7 @@ Se recorrieron el curso en casa y las referencias cruzadas desde el manuscrito. 
 - Al llegar por primera vez el martes de Pasión, se puede ir a Daniel, a la homilía que explica por qué se escondió Jesús y al salmo 30. Al volver el jueves después de faltar un día se va a la puerta de la casa de Simón y al salmo 129. El comentario no supone que se haya leído el miércoles.
 - Para el viernes 19 de marzo de 2027, la indicación sobre las fiestas lleva al pasaje de José que acoge a María, a san Agustín sobre los deberes de los hijos y al cántico de Simeón. La explicación del calendario aclara qué conmemoración se omite y por qué la abstinencia actual tiene ese año una excepción. El jueves 25 conserva la Cena, aunque en un calendario civil aparezca la Anunciación.
 - En la segunda semana se siguieron los ramos hasta la procesión, la Cena a la luz de la reunión de los corintios y la oración del Viernes Santo sin Misa. El ruego por los verdugos pertenece al relato de Lucas del miércoles. El sábado se encuentra tanto el salmo para esperar junto al sepulcro como la lectura para quien se quedó en casa la noche de Pascua.
-- Se añadieron en la Vigilia dos vínculos con el principio del libro. La bendición del agua recuerda el costado de donde salió con la sangre. La primera colecta de Pascua retoma la petición por el cuerpo y el alma de la familia de Dios. Se explicó la numeración de los salmos 42 y 115 en la edición de Torres Amat.
+- Se añadieron en la Vigilia dos vínculos con el principio del libro. La bendición del agua recuerda el costado de donde salió con la sangre. La primera colecta de Pascua retoma la petición por el cuerpo y el alma de la familia de Dios. Se explicó la numeración de los salmos 42 y 115 según los archivos de versículos de Torres Amat.
 
 Se comprobaron diecisiete entradas para la oración en casa, ochenta y tres referencias interiores con cuarenta y dos destinos distintos, veintiocho citas registradas, seis textos latinos y trece pasajes de Torres Amat. La lectura independiente que sigue precedió a la inspección del lector generado.
 
@@ -43,3 +43,32 @@ Cotejé los 28 pasajes destacados con sus fuentes y comprobé de nuevo su corres
 Contrasté la disciplina de 1917 y 1955 con la ley vigente y la [solemnidad de san José en 2027](https://bible.usccb.org/bible/readings/031927.cfm). En la segunda lectura pude consultar también la explicación de los obispos sobre el [ayuno y la abstinencia](https://www.usccb.org/es/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence). La edad se expresa con la precisión de la [norma estadounidense](https://www.usccb.org/beliefs-and-teachings/what-we-believe/canon-law/complementary-norms/canons-1252-and-1253-observance-of-fast-and-abstinence). Las excepciones por enfermedad, embarazo o lactancia coinciden con la [hoja pastoral](https://www.usccb.org/resources/Fasting-Lent-Info.pdf).
 
 Tras la segunda lectura se precisó el sujeto de Jn 18, 1-3. El relato atribuye el cruce del torrente a Jesús y sus discípulos. No especifica el camino que siguieron quienes iban a prenderlo.
+
+## El salmo del cáliz. Revisión independiente del 27 de diciembre de 2026
+
+Seguí desde el Lunes Santo y de nuevo desde el Jueves Santo la remisión a
+«Al dar gracias por la Eucaristía» (`90-daily-prayer.tex`, líneas 31 y 37).
+Desde la invitación a dar gracias en casa (`20-at-home.tex`, línea 49)
+llegué a la misma oración. La explicación de las dos numeraciones
+(`92-prayers.tex`, línea 63) me permitió localizar por separado la pregunta
+del salmista, el cáliz y el sacrificio de alabanza.
+
+En el tomo III de Torres Amat (Barcelona, Montaner y Simón, 1884, ejemplar
+de Sevilla, AI158, hojas 0063 y 0064), la columna 84 termina el salmo 114
+en el v. 9 y abre el 115 en el v. 10. La columna 85 contiene los vv. 11–19.
+Los seis versículos de la oración ocupan allí los vv. 12–17. En la
+transcripción de Emendatio corresponden a los vv. 3–8 de ese mismo salmo
+(`21-salmos.tsv`, líneas 1987–1992). Comparé por separado los seis textos
+con las líneas 142–152 de `92-prayers.tex`. Coinciden palabra por palabra,
+con sus tildes y signos. El número hebreo 116 queda entre paréntesis.
+La hoja 0030, columna 30, confirma también los cinco versículos del salmo 42.
+
+La indicación para la oración en casa, el título, la referencia en
+`99-references.tex`, línea 6, y la ficha `ta-caliz` concuerdan. Se conserva
+la distinción entre la Biblia de estudio de dominio público, la
+transcripción de Emendatio con dedicación CC0 y los libros para el culto.
+Se validaron los 57 vínculos con las fuentes. No encontré reparos de
+exactitud, atribución, voz ni facilidad de uso en los cambios revisados.
+La comprobación se limitó a estas correcciones y sus remisiones en el
+manuscrito. No incluyó una nueva lectura integral ni la presentación en
+pantalla o en papel.
