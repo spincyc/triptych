@@ -185,6 +185,21 @@ no restricted sources. The subsequent review of Spanish 1962 Palm Sunday
 distinguished the mockers in Augustine’s first exposition of Psalm 21
 from the man they mock. The revised sources await a second reading.
 
+The twentieth research set passed at `df2b70442a`. All twenty studies
+have been drafted. The later editorial reviews reopened the research
+on Palm Sunday in both 1962 sets. The Latin antiphon at 838 requires
+its own copy of the notice printed with the blessing at 827. The English
+study must also put each of the three notices next to its text, including
+the prayer at 843. The [adopted record](workflows/reviews/missal-reader-resume-2026-11-12/pius-secret/finite-latin-authority-v6.json)
+includes the antiphon.
+
+Seventeen studies have passed their latest independent reviews. The
+other three are U.S. Spanish Lent IV and the two reopened Palm Sunday
+sets. The first three English homilies reviewed were for both Masses
+on Lent II and the 1962 Mass on Lent III. All three passed. Record the
+notes on repeated phrasing and the order of the voices in the 1962
+homilies when archiving the reviews.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
