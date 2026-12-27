@@ -22,7 +22,7 @@ Greeting, response and *Oremus*. Rubric 7 specifies *hos palmarum ramos*, *hos o
 
 Benedic, quaesumus, Domine, hos palmarum (seu olivarum aut aliarum arborum) ramos: et praesta; ut, quod populus tuus in tui venerationem hodierno die corporaliter agit, hoc spiritualiter summa devotione perficiat, de hoste victoriam reportando et opus misericordiae summopere diligendo. Per Christum Dominum nostrum.
 
-For 827 and 838 retain this notice with any public use. Qualified United States editorial assessment of this exact adaptation under publication policy section 1 priority 6; moderate confidence. The source record preserves the opposing originality argument. This is not holder permission or an unqualified public-domain claim. Triptych owns only its editorial carrier.
+Qualified United States editorial assessment of this exact adaptation under publication policy section 1 priority 6; moderate confidence. The source record preserves the opposing originality argument. This is not holder permission or an unqualified public-domain claim. Triptych owns only its editorial carrier.
 
 P 134 and L 395 have *hodierna die*, only palms or olives in this prayer and a longer conclusion family. L 395, older parallel only, sign omitted. Bless, we beseech Thee, O Lord, these branches, whether olive or palm, and grant that what Thy people this day doeth in the flesh in Thy honor it may do in spirit with uttermost devotion, winning the victory over the enemy, and loving with all its heart the exercise of mercy. Through our Lord. R. Amen.
 
@@ -100,7 +100,9 @@ Repeat the opening couplet at the start and after each of the five stanzas. M ru
 
 Omnes collaudant nomen tuum, et dicunt: « Benedictus qui venit in nomine Domini: Hosanna in excelsis ».
 
-Notice under 827. Cf. Mt 21:9. PL 78, 763B has *dicent* where M reads *dicunt*. Retain the exact carrier. The chant calls all to praise the name. No matching historical English for the entire refrain verified.
+Qualified United States editorial assessment of this exact adaptation under publication policy section 1 priority 6; moderate confidence. The source record preserves the opposing originality argument. This is not holder permission or an unqualified public-domain claim. Triptych owns only its editorial carrier.
+
+Cf. Mt 21:9. PL 78, 763B has *dicent* where M reads *dicunt*. Retain the exact carrier. The chant calls all to praise the name. No matching historical English for the entire refrain verified.
 
 M *Lauda, Ierusalem* omits both outer Alleluias. V 147:1–9 restarts the numbering. D and Hebrew 147:12–20. M reads *Quod firmavit*, *medulla tritici*, *coram frigore eius aquae rigescunt* and *statuta et praecepta*. Compare the older D response to cold. After v. 20 add the doxology and repeat 838.
 

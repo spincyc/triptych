@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 0
+stage = "research-review"
+iteration = 3
 disposition = "PASS"
-standing = 0
+standing = 4
 accepted_count = 0
-advisory_count = 3
+advisory_count = 5
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
@@ -80,6 +80,54 @@ standing = 0
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "c09f4ccd48ec78ec"
+workflow = "proper-study"
+workflow_version = 26
+standing = 4
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "propers/verified.md:99–103, no. 838. See also lines 23–25, 131–133 and research/scope.md:19."
+problem = "The collation reproduces the complete qualified adaptation 0749a65a at line 101. The next paragraph says only “Notice under 827.” The words of the notice are at line 25, beside a different text. The provenance inventory includes public Git among the surfaces for this text, and guidance/liturgical-text-publication-policy.md:69–75 requires the notice beside the words on each applicable surface."
+required_result = "Place the full public_notice for 0749a65a immediately beside the Latin at no. 838, replacing the pointer. Keep the notices already beside nos. 827 and 843, and make the scope instructions require local placement for both adaptations."
+repair_target = "research"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "blocking"
+location = "research/scope.md:19, sentence identifying finite-latin-authority-v2.json as the repository control for 827 and 838."
+problem = "The October v2 record includes the blessing but has no entry for the later 838 adaptation 0749a65a. The authority pinned by scripts/_proper_finite_latin_20261029.py:15–17 is workflows/reviews/missal-reader-resume-2026-11-12/pius-secret/finite-latin-authority-v6.json. Its digest matches the pin, and both bodies and their public notices are present at lines 1437–1475 and 1488–1522."
+required_result = "Identify the current pinned authority and the two exact entries for nos. 827 and 838 in the research record. Keep the separate Holy See basis for no. 843."
+repair_target = "research"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "blocking"
+location = "sections/10-appointed-text.tex:46–51 (827) and 331–334 (838). See sections/90-apparatus.tex:35–38."
+problem = "The two Latin quotations match 800c4d2c and 0749a65a. The study prints their shared qualification only in the terminal appendix. A reader opening either passage encounters the full adapted wording without the local notice required by guidance/liturgical-text-publication-policy.md:69–75."
+required_result = "Print the exact moderate-confidence public_notice from the pinned finite Latin record beside each Latin quotation, before the following commentary or historical English. Preserve both texts unchanged. The appendix can refer to the local notices."
+repair_target = "study"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "blocking"
+location = "sections/10-appointed-text.tex:411–419 (843). See sections/90-apparatus.tex:40."
+problem = "The closing prayer matches 45e33842. The Mass begins immediately after the quotation, leaving the qualified-public-domain notice solely in the appendix. This text has its own required Latin notice under guidance/liturgical-text-publication-policy.md:69–75 and src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml:169–172."
+required_result = "Place the exact medium-low confidence notice from [admission.notices].latin beside no. 843 before the Mass heading. Preserve the prayer unchanged and align any remaining appendix reference."
+repair_target = "study"
 
 [[advisories]]
 stage = "study-review"
@@ -104,3 +152,19 @@ severity = "advisory"
 location = "sections/40-prayer.tex:294–298"
 problem = "The citation of Matthew 26:38 at the Last Gospel can suggest that everyone at Mass without the blessing has heard the request to keep watch. At the second or third Low Mass where no. 851 is used, the garden prayer heard at Communion is Matthew 26:42. The commentary at lines 347–351 already makes this distinction clear."
 required_result = "Anchor the close in a prayer heard in either form, keeping the request to stay as its Gospel context. For example, ‘At Communion we have heard him pray to his Father about the cup. Matthew tells us that only moments before, he asked his friends to stay awake with him.’ Cite no. 854 and Matthew 26:38–42 alongside no. 856."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:368–375, closing footnote."
+problem = "The closing comparison concerns what Jesus told two disciples to fetch. The note correctly cites Missal no. 856, but the additional reference to Matthew 21:9 points to the crowd’s acclamation. The instruction and its execution occur in verses 1–7."
+required_result = "Cite Matthew 21:1–7 in that note alongside the present Matthew 26:38–42 and Missal references."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-006"
+severity = "advisory"
+location = "sections/concise/01-inventory.tex:13 and sections/concise/04-themes.tex:50–51."
+problem = "The optional song and its subject are clear, but the generic description in both places loses the hymn expressly named in procession rubric 20 on Missal p. 135. The expansive study identifies it at sections/10-appointed-text.tex:383."
+required_result = "Identify the named option once, for instance “The people may sing Christus vincit, acclaiming Christ as victor, or another song in honor of Christ the King.”"
