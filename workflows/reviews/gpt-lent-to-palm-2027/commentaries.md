@@ -146,3 +146,19 @@ Rabanus describes an ascent from the confession of sins to works of
 virtue. The [English derivative](../../../src/sources/works/rabanus-maurus/commentaria-in-libros-paralipomenon/editions/2026-triptych-claude-english/passages/2par-36-23-2.toml)
 reads “confusion” here. Its source note records the difference and
 preserves the text of that edition.
+
+## Where Leo’s paragraphs begin and end
+
+The [Sabbatismus edition](https://www.sabbatismus.com/san-leon-magno/sermones/)
+places the description of Christ’s face and garments at the beginning
+of [Sermon 51, §3](../../../src/sources/works/leo-the-great/sermones/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-b065e794/source.txt#L248).
+In Feltoe’s English it closes [§2](../../../src/sources/works/leo-the-great/sermones/editions/feltoe-npnf2-12-1895-ccel/passages/51.2.toml).
+The sentence announcing further instruction for the apostles likewise
+opens the Spanish §4 and closes the English §3. The comparison thus
+marks partial correspondence for §§2–4. Both translations begin §5
+with Peter’s response to what he saw.
+
+The December bilingual EPUB yielded all 512 previously retained
+Spanish paragraphs in their original order. The eight for this sermon
+occupy lines 246–253. The [translation credit and license](../../../THIRD_PARTY.md)
+apply to the Spanish text reproduced there.
