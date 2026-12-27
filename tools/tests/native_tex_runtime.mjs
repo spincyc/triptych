@@ -570,9 +570,9 @@ test('a runtime manifest uses its exact content pin as the HTTP cache key across
   assert.equal(requests.length, before + 1, 'a completed PDF hit verifies only the current source bundle');
 });
 
-test('legacy and no-decompressor runtimes request each distinct original package once', async () => {
+test('legacy runtimes without packs request each distinct original package once', async () => {
   for (const noDecompression of [false, true]) {
-    const f = fixture({ noDecompression, runtime: (runtime, pin) => packages(runtime, pin, noDecompression) });
+    const f = fixture({ noDecompression, runtime: (runtime, pin) => packages(runtime, pin, false) });
     await f.generate(f.options);
     assert.equal(f.fetches.length, 8);
     assert.equal(f.fetches.filter(url => url.endsWith('/first.sty')).length, 1);
@@ -940,11 +940,16 @@ test('optional compressed engine transports preserve the exact WASM, ICU and for
   assert.deepEqual(pdftex.transfers.find(transfer => transfer.cmd === 'loadformat').sizes, [encode('test.fmt').length]);
 });
 
-test('optional transport can use original bytes without decompression but never after transport corruption', async () => {
-  const fallback = fixture({ noDecompression: true, runtime: (runtime, pin) => addTransport(runtime.engines.pdflatex.wasm, pin) });
-  await fallback.generate(fallback.options);
-  assert.ok(fallback.fetches.some(url => url.endsWith('/test.wasm')));
-  assert.ok(!fallback.fetches.some(url => url.endsWith('.transport.bin')));
+test('compressed packages and engines require gzip before requesting any runtime payload', async () => {
+  for (const runtime of [packages, (runtime, pin) => addTransport(runtime.engines.pdflatex.wasm, pin)]) {
+    const f = fixture({ noDecompression: true, runtime });
+    await assert.rejects(f.generate(f.options), /cannot unpack.*gzip/);
+    assert.equal(f.fetches.length, 2, 'only the bundle and runtime manifests');
+    assert.equal(f.workers.length, 0);
+  }
+});
+
+test('corrupt engine transports never fall back to raw bytes', async () => {
   for (const mode of ['compressed', 'expanded', 'hash']) {
     const f = fixture({ runtime: (runtime, pin) => addTransport(runtime.engines.pdflatex.wasm, pin,
       mode === 'expanded' ? 'too many expanded bytes' : mode === 'hash' ? 'bad.bytes' : 'test.wasm') });

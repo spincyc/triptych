@@ -11,7 +11,6 @@ import base64
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from contextvars import copy_context
-import gzip
 import hashlib
 import json
 import multiprocessing
@@ -23,6 +22,8 @@ import stat
 import subprocess
 import sys
 import tempfile
+
+from _gzip_packs import gzip_bytes
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -174,7 +175,8 @@ def render_identity(bundle: dict) -> str:
     return _sha(canonical(value))
 
 
-def _externalize(bundle: dict, assets: dict[str, bytes], *, shared_text=()) -> dict:
+def _externalize(bundle: dict, assets: dict[str, bytes], *, shared_text=(),
+                 pack_cache: dict[tuple[str, ...], bytes] | None = None) -> dict:
     """Share exact artwork and repeated text; keep their canonical virtual paths."""
     files = []
     groups = defaultdict(list)
@@ -196,10 +198,16 @@ def _externalize(bundle: dict, assets: dict[str, bytes], *, shared_text=()) -> d
         files.append({"path": row["path"], "encoding": "url", "href": "../assets/" + name,
                       "bytes": row["bytes"], "sha256": row["sha256"]})
         if shared:
-            groups[str(PurePosixPath(row["path"]).parent)].append((row, payload))
+            # Common templates travel together across editions. A pack per tiny
+            # subdirectory repeats its descriptor and costs a request each time.
+            path = PurePosixPath(row["path"])
+            group = "src/common" if path.is_relative_to("src/common") else str(path.parent)
+            groups[group].append((row, payload))
     result = {key: value for key, value in bundle.items() if key != "content_sha256"}
     result["files"] = files
     packs, packed = [], set()
+    if pack_cache is None:
+        pack_cache = {}
     for directory in sorted(groups):
         rows = sorted(groups[directory], key=lambda pair: pair[0]["path"])
         # Fixed canonical-path groups avoid reshuffling later packs when a
@@ -216,9 +224,12 @@ def _externalize(bundle: dict, assets: dict[str, bytes], *, shared_text=()) -> d
                 offset += len(payload)
             if not members or offset > _SOURCE_PACK_BYTES:
                 continue
-            compressed = bytearray(gzip.compress(b"".join(chunks), compresslevel=9, mtime=0))
-            compressed[9] = 255  # Portable gzip OS marker, independent of the host.
-            payload = bytes(compressed)
+            # Each member's bytes were verified above. Reuse only an identical
+            # ordered sequence within this catalog, including across aliases.
+            key = tuple(member["sha256"] for member in members)
+            if key not in pack_cache:
+                pack_cache[key] = gzip_bytes(b"".join(chunks))
+            payload = pack_cache[key]
             if len(payload) >= offset:
                 continue
             digest = _sha(payload)
@@ -691,10 +702,11 @@ def package_catalog(prepared: dict, assets: dict, revision: str) -> dict:
                           if row["encoding"] == "utf8" and row["bytes"] > 0
                           and PurePosixPath(row["path"]).suffix.lower() in _TEXT_SUFFIXES)
     shared_text = {digest for digest, count in occurrences.items() if count > 1}
+    pack_cache = {}
     for identity in sorted(prepared):
         original = prepared.pop(identity)
         source_paths.update(row["path"] for row in original["source_inputs"])
-        bundle = _externalize(original, assets, shared_text=shared_text)
+        bundle = _externalize(original, assets, shared_text=shared_text, pack_cache=pack_cache)
         payload = canonical(bundle) + b"\n"
         route = SOURCE_ROUTE + "/" + bundle["content_sha256"] + ".json"
         _need(route not in assets, "duplicate native source bundle transport")

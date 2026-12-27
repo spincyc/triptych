@@ -15,6 +15,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _document_schema as schema
+from _gzip_packs import gzip_bytes
 import _native_print_bundles as bundles
 import _print_document as printing
 
@@ -443,6 +444,7 @@ class SharedNativeSourceTests(unittest.TestCase):
             self.assertEqual(payload[4:8], b"\0" * 4)
             self.assertEqual(payload[9], 255)
             expanded = gzip.decompress(payload)
+            self.assertEqual(payload, gzip_bytes(expanded))
             self.assertEqual(len(expanded), pack["expanded_bytes"])
             for member in pack["files"]:
                 self.assertEqual(expanded[member["offset"]:member["offset"] + member["bytes"]], expected[member["sha256"]])
@@ -456,6 +458,27 @@ class SharedNativeSourceTests(unittest.TestCase):
         run = subprocess.run(["node", str(ROOT / "tools/tests/native_source_transport.mjs"), "--fixture", str(fixture)],
                              cwd=ROOT, capture_output=True, text=True, timeout=30)
         self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+
+    def test_common_styles_share_bounded_packs_across_directories_and_editions(self):
+        original = self.prepare()
+        styles = [bundles._file(f"src/common/types/{i:02}/style.tex", f"% style {i}\n".encode() * 50)
+                  for i in range(33)]
+        main = bundles._file(original["entrypoint"], b"% provider text\n" * 100)
+        prepared = {}
+        for identity in (self.identity, self.identity + "-other"):
+            bundle = dict(original, output_id=identity, files=[*styles, main])
+            bundle["render_sha256"] = bundles.render_identity(bundle)
+            prepared[identity] = bundle
+        with patch.object(bundles, "gzip_bytes", wraps=gzip_bytes) as encode:
+            catalog = bundles.package_catalog(prepared, {}, self.revision)
+        self.assertEqual(encode.call_count, 3)
+        for descriptor in catalog["bundles"].values():
+            bundle = json.loads(catalog["assets"][descriptor["route"]])
+            packs = bundle["sourcePacks"]
+            self.assertEqual([len(pack["files"]) for pack in packs], [32, 1, 1])
+            self.assertEqual([row["sha256"] for pack in packs for row in pack["files"]],
+                             [row["sha256"] for row in [*styles, main]])
+            self.assertEqual(bundle["render_sha256"], bundles.render_identity(bundle))
 
     def test_pack_metadata_refuses_substitution_duplicate_gaps_and_oversize(self):
         _, original, _ = self.shared()

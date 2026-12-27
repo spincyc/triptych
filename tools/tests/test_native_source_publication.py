@@ -40,9 +40,23 @@ class NativeSourcePublicationTests(unittest.TestCase):
                    'assets': assets, 'source_paths': ['src/gpt/work/main.tex']}
         return self.publisher.build(documents=self.source.documents, source_catalog=catalog)
 
-    def test_exact_source_packs_and_raw_fallback_objects_are_published(self):
+    def test_packed_sources_are_served_once_and_unpacked_sources_keep_raw_bytes(self):
         result = self.build()
+        packed = {}
+        for pack in self.bundle['sourcePacks']:
+            route = 'native-tex/' + pack['href'][3:]
+            expanded = gzip.decompress(result['assets'][route]['body'])
+            for member in pack['files']:
+                start = member['offset']
+                raw = 'native-tex/assets/' + member['sha256'] + '.bin'
+                packed[raw] = expanded[start:start + member['bytes']]
+        self.assertTrue(packed)
+        self.assertTrue(any('/assets/' in route and route not in packed for route in self.assets))
         for route, body in self.assets.items():
+            if route in packed:
+                self.assertEqual(packed[route], body)
+                self.assertNotIn(route, result['assets'])
+                continue
             self.assertEqual(result['assets'][route]['body'], body)
             self.assertEqual(result['assets'][route]['kind'], 'source-pack' if '/source-packs/' in route else 'source-text')
         self.assertFalse(any(route.endswith('.pdf') for route in result['assets']))

@@ -15,6 +15,7 @@ from unittest import mock
 from . import test_public_alpha_source_first as fixtures
 
 sys.path.insert(0, str(fixtures.fixtures.REPOSITORY_ROOT / "scripts"))
+from _gzip_packs import gzip_bytes
 from _native_tex_publication import (
     INPUT_PATHS, NativeTeXPublicationError, RUNTIME_ROUTE, build_catalog,
 )
@@ -126,6 +127,7 @@ class NativeTeXPublicationTest(unittest.TestCase):
             self.assertEqual(transport, {"url": "native-tex/transports/" + digest(body) + ".bin",
                                         "sha256": digest(body), "bytes": len(body), "compression": "gzip"})
             self.assertEqual(gzip.decompress(body), payload)
+            self.assertEqual(body, gzip_bytes(payload))
             self.assertEqual(digest(gzip.decompress(body)), pin["sha256"])
 
     def test_engine_transports_are_deterministic_and_deduplicate_aliases(self):
@@ -224,6 +226,7 @@ class NativeTeXPublicationTest(unittest.TestCase):
             self.assertEqual(body[4:8], b"\0" * 4)
             self.assertEqual(body[9], 255)
             expanded = gzip.decompress(body)
+            self.assertEqual(body, gzip_bytes(expanded))
             self.assertEqual(len(expanded), pack["expanded_bytes"])
             cursor = 0
             for member in pack["files"]:
@@ -277,6 +280,20 @@ class NativeTeXPublicationTest(unittest.TestCase):
                                  if route.startswith("native-tex/packs/")}
         self.assertEqual(packs(first), packs(second))
         self.assertEqual(packs(second), packs(self.build()))
+
+    def test_eager_packages_group_by_format_and_size_with_stable_alias_order(self):
+        self.add_tex_file(b"aaa", "large.sty")
+        self.add_tex_file(b"b", "small.sty")
+        self.add_tex_file(b"cccc", "alias.sty")
+        self.add_tex_file(b"cccc", "metric.tfm")
+        self.runtime["texFiles"][-1]["format"] = 3
+        for _ in range(2):
+            catalog = self.build()
+            published = json.loads(catalog["assets"][RUNTIME_ROUTE]["body"])
+            self.assertEqual(published["texFiles"], self.runtime["texFiles"])
+            pack, = published["texPacks"]
+            self.assertEqual(gzip.decompress(catalog["assets"][pack["url"]]["body"]), b"ccccbaaa")
+            self.runtime["texFiles"].reverse()
 
     def test_packs_bound_expansion_and_keep_an_oversized_file_alone(self):
         for index, payload in enumerate((b"a" * 5, b"b" * 5, b"c" * 9)):

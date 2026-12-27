@@ -51,6 +51,10 @@ comparisons and the twenty-two U.S. reading and selection pages as
 restricted witnesses. The full response sizes and digests were checked
 before recording metadata. The studies retain their own collation duties.
 
+The [native TeX comparison](workflows/reviews/gpt-lent-to-palm-2027/compression.md)
+reduced the compressed sample by 6,403,281 bytes with the same 955
+render identities. Whole-site totals await the final reader build.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

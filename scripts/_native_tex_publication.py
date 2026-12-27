@@ -120,9 +120,8 @@ def _runtime_records(value, found=None):
 
 def _gzip_runtime_payloads(group: list, runtime_assets: dict) -> tuple[dict, list, int]:
     files, expanded_bytes = [], 0
-    buffer = io.BytesIO()
-    # GzipFile fixes both the timestamp and the platform-dependent header.
-    with gzip.GzipFile(fileobj=buffer, filename="", mode="wb", mtime=0, compresslevel=9) as packed:
+    # The pinned encoder takes one bounded package group or engine at a time.
+    with io.BytesIO() as buffer:
         for (sha256, byte_count), route in group:
             path = Path(runtime_assets[route]["path"])
             _need(path.is_file() and not path.is_symlink(),
@@ -133,14 +132,12 @@ def _gzip_runtime_payloads(group: list, runtime_assets: dict) -> tuple[dict, lis
                     received += len(chunk)
                     _need(received <= byte_count, "native runtime payload changed while packing: " + route)
                     digest.update(chunk)
-                    packed.write(chunk)
+                    buffer.write(chunk)
             _need(received == byte_count and digest.hexdigest() == sha256,
                   "native runtime payload changed while packing: " + route)
             files.append({"sha256": sha256, "bytes": byte_count, "offset": expanded_bytes})
             expanded_bytes += byte_count
-    raw = bytearray(buffer.getvalue())
-    raw[9] = 255
-    asset = _asset(bytes(raw), kind="runtime")
+        asset = _asset(gzip_bytes(buffer.getvalue()), kind="runtime")
     return asset, files, expanded_bytes
 
 
@@ -149,10 +146,11 @@ def _pack_tex_files(tex_files: list, runtime_assets: dict) -> tuple[list, dict]:
     _need(isinstance(tex_files, list) and len(tex_files) <= 50000,
           "invalid native TeX package inventory")
     payloads = {}
+    pack_order = {}
     deferred = {}
     font_groups = {}
     for row in tex_files:
-        _need(isinstance(row, dict), "invalid native TeX package record")
+        _need(isinstance(row, dict) and type(row.get("format")) is int, "invalid native TeX package record")
         route = _route(row.get("url"))
         asset = runtime_assets.get(route)
         _need(asset is not None and asset.get("kind") == "runtime" and "path" in asset
@@ -161,6 +159,10 @@ def _pack_tex_files(tex_files: list, runtime_assets: dict) -> tuple[list, dict]:
               "native TeX package is not an exact admitted runtime payload: " + route)
         key = row["sha256"], row["bytes"]
         payloads[key] = min(route, payloads.get(key, route))
+        # Keep related metrics and styles within gzip's 32 KiB window. Aliases
+        # can have different lookup formats, so choose the lowest consistently.
+        order = row["format"], row["bytes"], row["sha256"]
+        pack_order[key] = min(order, pack_order.get(key, order))
         # This changes transport scheduling only. The browser mounts every
         # lookup and must restart with verified bytes if it probes an omitted
         # font; these suffixes are never an admission or dependency allowlist.
@@ -181,13 +183,13 @@ def _pack_tex_files(tex_files: list, runtime_assets: dict) -> tuple[list, dict]:
             font_groups[key] = min(group, font_groups.get(key, group))
 
     groups, current, size = [], [], 0
-    for identity, route in sorted(payloads.items()):
+    for identity in sorted(payloads, key=pack_order.__getitem__):
         if deferred[identity]:
             continue
         if current and size + identity[1] > _TEX_PACK_BYTES:
             groups.append((current, False))
             current, size = [], 0
-        current.append((identity, route))
+        current.append((identity, payloads[identity]))
         size += identity[1]
     if current:
         groups.append((current, False))
@@ -225,7 +227,7 @@ def _pack_tex_files(tex_files: list, runtime_assets: dict) -> tuple[list, dict]:
 
 
 def _engine_transports(engines: dict, runtime_assets: dict) -> tuple[dict, dict]:
-    """Compress large raw engines while retaining their original identity and fallback."""
+    """Compress large raw engines while retaining their original byte identities."""
     _need(isinstance(engines, dict), "invalid native TeX engine inventory")
     result, assets, prepared = {}, {}, {}
     for engine, resources in engines.items():

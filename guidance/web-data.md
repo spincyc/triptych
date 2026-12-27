@@ -1339,17 +1339,22 @@ TeX run compiles web-edition figures inside the pinned TeX image
 
 Native source-bundle version 1 also permits repeated UTF-8 sections and styles
 to use content-addressed raw objects. Unique text remains inline. Optional
-`sourcePacks` group shared files by canonical parent directory and path, with
-at most 32 members and 8 MiB expanded bytes per gzip pack. Raw objects remain
-available for fallback. The publisher and browser verify compressed and
-expanded identities and complete declared membership; mounting restores the
+`sourcePacks` group shared files in canonical path order, with at most 32
+members and 8 MiB expanded bytes per gzip pack. Files under `src/common/`
+travel together across subdirectories so that a print request can fetch the
+shared styles in a few packs. Other files group by parent directory. The
+publisher checks the raw objects and publishes a raw copy only when an
+edition needs it outside a pack. The publisher and browser verify compressed
+and expanded identities and complete declared membership. Mounting restores the
 original paths and bytes. These objects are generated source transport, not
 another editable source or a PDF collection. Render identity is owned by
 [document schemas](document-schemas.md#native-print-sources), independently of
 this transport packaging.
 
 The browser runtime initially loads common TeX infrastructure and defers pinned
-font groups until native access requires their bodies. The complete filesystem
+font groups until native access requires their bodies. The initial packages
+are packed in order of lookup format, size and hash so gzip can reuse adjacent
+data. Each alias keeps its own lookup. The complete filesystem
 namespace and exact file metadata remain available during discovery. Any access
 to an omitted font body makes the whole attempt provisional, even if the engine
 produces output: fetch and verify the required group, then restart with fresh
@@ -1490,9 +1495,10 @@ products (`build/browser-data` / `.scratch/browser-data`) and the published
 FNV-1a-32 UTF-8 bucket hashing) to keep the GitHub Pages artifact well within
 static-hosting limits:
 
-- The writer for browser data and native TeX source bundles requires the
-  `deflate` package pinned in `requirements-public-alpha.txt` because published
-  hashes cover the compressed bytes. Readers continue to use standard gzip.
+- Browser data, native TeX source bundles and packs, and the compressed TeX
+  runtime transports use the same encoder. The writer requires the `deflate`
+  package pinned in `requirements-public-alpha.txt` because published hashes
+  cover the compressed bytes. Readers continue to use standard gzip.
 - **Browser baseline:** Clients must support native
   `DecompressionStream('gzip')` (Chrome 80+, Firefox 113+, Safari 16.4+, Node
   18+); no JS gunzip polyfill or uncompressed `native-tex` fallback ships.

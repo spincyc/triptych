@@ -151,7 +151,12 @@ state = "in_progress"
   id = "compression"
   criterion = "Reduce compressed site size without weakening the delivery checks. Record comparable measurements."
   status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-lent-to-palm-2027/compression.md",
+    "scripts/_native_print_bundles.py",
+    "scripts/_native_tex_publication.py",
+  ]
 
   [[deliverables.requirements]]
   id = "scrutinies"
