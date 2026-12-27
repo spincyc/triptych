@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2026-12-26-ecatholic2000-1859.3kings-8-notes-d9db0c4d"
+edition_id = "edition.george-leo-haydock.douay-rheims-with-haydock-commentary.2026-12-26-ecatholic2000-1859"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The English commentary compiled by George Leo Haydock (d. 1849) was in print by 1859. Its US copyright term has expired. Only historical notes are included. Site layout, navigation, modern apparatus and the expanded edition’s editorial additions are excluded."
+rights_jurisdiction = "United States"
+provenance = "3 Kings 8. Selected commentary from the registered chapter. The passage records identify the lines of the HTML and the locations used for comparison."
+derived_from = "artifact.george-leo-haydock.douay-rheims-with-haydock-commentary.2026-12-26-ecatholic2000-1859.3kings-8-html-eca8e67e"
+transformation = "Read complete notes in the paragraphs beginning at the indicated Ver. labels, retaining their continuation paragraphs. Join a sentence divided by a new verse label on one line. Decode UTF-8 and entities, strip markup, collapse whitespace and retain punctuation and initials. Write each unit with a final LF."
+retrieved = "2026-12-27"
+sha256 = "d9db0c4d4ce217cf31995d0d3519c04414d5fa8c4856731dd59a32d1e39216f5"
+byte_size = 7572
+indexable = true
+path = "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2026-12-26-ecatholic2000-1859/artifacts/3kings-8-notes-d9db0c4d/source.txt"
+encoding = "utf-8"
