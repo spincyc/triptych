@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "a58fac11da71afe8"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 1
+stage = "study-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -69,6 +69,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a58fac11da71afe8"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-001"
@@ -76,3 +88,19 @@ severity = "advisory"
 location = "research/interpretations.md:138-139"
 problem = "La primera frase sobre Mc 15, 2 deja implícito de qué versión procede el eco de las palabras de Pilato. Se verifica en Torres Amat (tomo IV, col. 75), a quien se identifica en la frase siguiente. En las dos formas de la Pasión de la USCCB (línea 710) Jesús responde con una afirmación directa."
 required_result = "Si se desarrolla este detalle en el estudio, atribuir desde el principio el eco de las palabras de Pilato a Torres Amat, distinguir su añadido en cursiva y aclarar que en ambas formas proclamadas la respuesta es directa."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-BURLA-001"
+severity = "advisory"
+location = "sections/50-comparison.tex:3-9"
+problem = "«La burla que sigue» señala bien el cambio de escena, pero al oír «los mismos» todavía se puede pensar en los transeúntes, el único grupo nombrado en el párrafo. Beda comenta aquí las palabras de los sumos sacerdotes con los escribas en Mc 15, 31. El estudio ya distingue los grupos y la variante del v. 31 en sections/20-treatment.tex:221-223 y atribuye bien el argumento en sections/30-crown.tex:229-246."
+required_result = "Nombrar a los sumos sacerdotes al pasar de una burla a otra. Una formulación posible sería «Los transeúntes le piden a Jesús que baje de la cruz. Beda se fija en lo que dicen después los sumos sacerdotes. Al dudar de que Jesús pueda salvarse, ellos mismos reconocen que ha salvado a otros»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-INVOCACION-001"
+severity = "advisory"
+location = "sections/40-voice.tex:149-157"
+problem = "«En la lengua de Jesús y después en la de sus lectores» deja sin identificar las dos palabras que dan pie a la interpretación de Beda. Al lector de Torres Amat, que ve la misma palabra española dos veces, le falta ese paso para entender por qué Beda oye en la súplica a dos pueblos."
+required_result = "Hacer audible la diferencia que explica Beda en el libro IV sobre Mc 14, 36. Por ejemplo, «Beda encuentra en Mc 14, 36 dos palabras que significan lo mismo. Al oír Abba reconoce la voz de Israel y al oír pater, la de los pueblos de habla griega y latina». Se puede conservar el contraste con la nota cuarta de Torres Amat y con la única invocación en la proclamación del día."
