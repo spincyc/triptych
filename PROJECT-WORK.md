@@ -226,6 +226,15 @@ for changes. Study and companion components now agree in their ordering
 between languages. All sixty Sunday manuscripts are drafted. The Spanish
 U.S. homily for Palm Sunday is the final manuscript awaiting review.
 
+All sixty Sunday manuscripts now have independent approvals. The
+Passiontide and U.S. Lent handbooks passed inspection in Chromium
+at 320, 390 and 1280 pixels. The [print report](workflows/reviews/gpt-lent-to-palm-2027/print.md)
+records individual inspection of 189 pages in the twelve winter
+handbooks and 27 in the Passiontide pair. It identifies missing
+directions on paper and page breaks to revisit. Both Epiphany Vigil
+syntheses preserve the dates and Durand’s qualification but need
+a different page break before they could pass as print editions.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

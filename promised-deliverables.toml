@@ -129,14 +129,26 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "pten"
   criterion = "Research, write, independently review and inspect the 1962 Passiontide handbook with its daily course in English."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/seasons/passiontide/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/passiontide/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/seasons/passiontide/web-edition.toml",
+    "workflows/reviews/gpt-lent-to-palm-2027/print.md",
+  ]
 
   [[deliverables.requirements]]
   id = "ptes"
   criterion = "Research, write, independently review and inspect the 1962 Passiontide handbook with its daily course in U.S. Spanish."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/passiontide/research/source-audit.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/passiontide/research/cold-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/seasons/passiontide/web-edition.toml",
+    "workflows/reviews/gpt-lent-to-palm-2027/print.md",
+  ]
 
   [[deliverables.requirements]]
   id = "deployment"
@@ -197,8 +209,11 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "print"
   criterion = "Begin independent print inspection of the twelve winter handbook editions and record the extent and findings."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-lent-to-palm-2027/print.md",
+  ]
 
   [[deliverables.requirements]]
   id = "integration"
