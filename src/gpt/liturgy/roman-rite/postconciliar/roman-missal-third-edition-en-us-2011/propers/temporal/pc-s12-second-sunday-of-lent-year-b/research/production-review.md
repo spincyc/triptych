@@ -69,3 +69,45 @@ conversion from synthesis.tex passed. Author probe Markdown SHA-256
 `1fb908fd710638a46eab62995d894a6d6b10a72307da46ad0301ad38a4954b47`.
 No print export or independent review of the concise study at this
 stage. Whole-family validation awaits the homily.
+
+## Homily · 27 December 2026 · derive-homily 0
+
+For the adult parish assembly, PC-S12-B, 21 February 2027. The spoken
+component alone contains 1,341 words by whitespace count, an estimated
+10 minutes 44 seconds at 125 words per minute. I read the text silently
+for sense and cadence. No audible rehearsal or timed delivery took place.
+
+The homily follows “Why the disciples must come down.” Mark 8:31–35
+and 9:2–10 show a change in Peter. When Jesus first predicts his death
+and resurrection Peter tries to correct him. On the descent he keeps
+the silence Jesus requires even while the three question what rising
+means. This comparison is the homily's inference. The desire to stay
+with Christ can be good even when we cannot stay. The Prayer over the
+People asks for that desire and for the grace to reach the glory seen
+in Christ. His gift extends to the disciples' own bodies.
+
+I compared the U.S. readings for the day, especially Romans 8:31b–34
+and Psalm 116:16–19, with the study and checked the context in Challoner,
+Mark 8:31–35, 9:1 and Romans 8:22–25, 29. I reread Bede on Mark 8:39
+and 9:1–8 (Douay numbers), Thomas, Summa III, q. 45, a. 1, body,
+and Augustine on Psalm 116 §§11–14 in Coxe’s abridgment of the Oxford translation. I checked
+the offering prayer, Preface, thanksgiving after Communion and Prayer
+over the People against the 2002 Latin Mass, pp. 218–219. The study's
+limits on the current altar books and Lectionary still apply.
+
+The invitation develops the study's visit of relief. A late arrival
+can cost the caregiver the very Gospel she came to hear. I clarified
+the two Mass times and the change of speaker between Mark and Paul.
+The recent Epiphany, Baptism and Lent I homilies include care for the
+sick or protection of an absent friend. The response here is keeping
+the promised hours when enthusiasm has gone. It grows from the
+psalmist's thanksgiving, Augustine's explanation of the gift he brings
+and Peter's obedience after the vision.
+
+The document type generated homily.tex alone. The current assembly,
+homily components, generation metadata, run provenance, content preflight
+(53 bindings and six used references) and content schema for all three
+outputs passed. The isolated Markdown conversion from homily.tex passed.
+Author probe SHA-256
+`5b2dd041a8a17eb4deeb6e672b03d0690284430bb659c6aaeb760ecf95c45dec`.
+No independent homily review, site inspection or print export at this stage.
