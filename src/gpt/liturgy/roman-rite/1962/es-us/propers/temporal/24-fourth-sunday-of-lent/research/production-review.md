@@ -96,3 +96,77 @@ El cotejo se limitó a los pasajes afectados. La validación del conjunto
 se detuvo por faltar la síntesis, que se redactará después de la
 revisión independiente del estudio. Quedan pendientes esa revisión y
 la de la edición web. No se hizo prueba de imprenta.
+
+## derive-synthesis-0000 · 27 de diciembre de 2026
+
+La síntesis en español compara las dos interpretaciones del estudio
+extenso. La expulsión de Ismael permite distinguir la bendición y la
+herencia. Al explicar los doce cestos se comparan la memoria de los
+discípulos en Crisóstomo y la enseñanza que, según Agustín, ellos
+transmiten. En la retirada de Jesús se distinguen la voluntad del Rey
+y el tiempo en que manifestará su reino. La comparación de las dos
+multitudes en la Comunión y las aplicaciones a la vida fraterna son
+propuestas del estudio.
+
+El recuento dio **3 371 palabras de exposición**, 742 en los temas y
+2 629 en el comentario. Se contaron secuencias de letras en los párrafos,
+sin títulos, marcas, notas al pie, citas en bloque, tablas ni apéndices.
+Las cinco citas en bloque coinciden con las del estudio extenso. Se
+cotejaron Gn 21, 9 y la nota 2 en Torres Amat, I, col. 29, las frases
+latinas de Tomás sobre Gálatas y Juan y las de Agustín en los tratados
+24 y 25. También se consultaron las imágenes del Misal de 1962,
+pp. 104-106 y 286. El cotejo fue selectivo.
+
+En la síntesis se atendieron tres observaciones sin alterar el estudio
+ni su investigación. En Belarmino, II, p. 393, el hebreo admite tres
+interpretaciones y el neutro griego y latino solo dos (STU-004).
+Agustín deduce el descenso de Jesús al comentar su regreso al monte,
+tratado 25, 1 (STU-005). En la homilía XLII de Crisóstomo sobre Juan,
+el espectador aplaude y paga. La pregunta sobre la gratitud de quien
+recibe el pan es aplicación nuestra (RES-CRISOSTOMO-001).
+
+Se validaron la selección de la síntesis en el manifiesto, la estructura
+de sus seis componentes, la correspondencia con las claves de la otra
+edición lingüística, la procedencia, los archivos generados y la
+declaración web. Pasaron los controles de español, referencias, citas,
+cobertura y cronología. Se comprobaron 73 vínculos, entre ellos 21 de
+uso restringido, y nueve entradas bibliográficas. La conversión de
+prueba de la síntesis produjo un archivo Markdown con la huella SHA-256
+`79bdc37f09df8e0103de02cc6eb77fca9ab676cf3092e6da04d6c36a8d21cd8b`.
+
+La validación conjunta se detuvo al faltar la homilía. Quedan pendientes
+la revisión independiente de la síntesis y la inspección de la edición
+web. No se generó un PDF ni se comprobó la paginación física.
+
+## derive-synthesis-0001 · 27 de diciembre de 2026
+
+Se revisaron tres pasajes del comentario de la síntesis.
+
+- **SYN-001.** En los dos peces Agustín reconoce al sacerdote y al rey
+  que recibían la unción. Ambos prefiguran a Cristo. Se cotejó el
+  tratado 24, 5 sobre Juan en latín (PL 35, Sophia Scriptura, línea 398)
+  y en la versión de Miguel Fuertes Lanero y José Anoz Gutiérrez.
+- **SYN-002.** Se distinguió lo que comparten los habitantes de Jerusalén
+  de la explicación de Agustín sobre la permanencia de Dios. Belarmino
+  reserva el sentido literal de *in idipsum* a *simul, vel conjunctim*
+  (Vivès, II, p. 344, columna izquierda). Se cotejaron también los
+  apartados 4 a 6 del comentario de Agustín al Sal 121 (122) en la
+  versión de Balbino Martín Pérez.
+- **SYN-003.** La comparación se limita a *suave* en el Sal 134 (135), 3
+  de la Vulgata Clementina y *suavis* en el Ofertorio. La preferencia
+  de Belarmino por el acto de cantar consta en la p. 393, columna
+  derecha. Su comparación del hebreo con el griego excedía lo expuesto
+  en el estudio. Se cotejaron las imágenes de ambas páginas de Vivès,
+  los dos salmos en la Clementina y las pp. 105 y 106 del Misal de 1962.
+
+Con el mismo método se contaron **3 364 palabras de exposición**, 742
+en los temas y 2 622 en el comentario. Las cinco citas en bloque siguen
+coincidiendo con las del estudio. Se comprobaron los seis componentes de
+la síntesis, la selección de la edición, la correspondencia de sus claves,
+la procedencia y los archivos generados. Pasaron las comprobaciones de
+contenido, incluidos el español, las nueve referencias, las 73 vinculaciones
+a fuentes y la cronología. La conversión de prueba conservó las tres
+correcciones y sus notas. La huella SHA-256 del archivo Markdown fue
+`fb5235dd7ba11abec3604e8c4680c0c1e1bd6df330730094714ed6e619a983d2`.
+El cotejo fue selectivo. Quedan pendientes la nueva revisión independiente
+y la inspección de la edición web. No se generó ningún PDF.
