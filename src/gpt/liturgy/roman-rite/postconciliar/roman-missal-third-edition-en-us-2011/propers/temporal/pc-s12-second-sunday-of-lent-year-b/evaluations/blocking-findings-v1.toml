@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 1
+stage = "study-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,39 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c6286bdee089138e"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "sections/20-treatment.tex:9, on the two kinds of fear"
+problem = "Bellarmine does give the comparison of servants, but O’Sullivan on Psalm 26:8–9 expressly credits Augustine with the distinction between servile and holy fear. The transition from the preceding paragraph can make this sound like Bellarmine’s independent discovery."
+required_result = "Identify the debt through the source actually cited. For example, “Bellarmine credits Augustine with a way to tell these two fears apart. What does the servant want his master to do?” Keep the contrast that follows and the reference to Bellarmine."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "sections/30-gift.tex:35, on the purpose of the oath"
+problem = "“The oath is for the sake of those who doubt him” loses the corrective force of Augustine’s conclusion in City of God XVI.32. He calls the oath both confirmation of the promise and a rebuke to unbelief."
+required_result = "Retain both parts of Augustine’s thought, for example, “For Augustine the oath confirms what God has promised and rebukes those who will not believe him.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-003"
+severity = "advisory"
+location = "sections/40-listening.tex:63, final sentence"
+problem = "The warning about concealing an injury arrives without a case or question about concealment. It interrupts the comparison between two commands with precise limits just before the discussion of public testimony."
+required_result = "Keep the boundary explicit through the particular event and time Jesus specifies. For example, “Jesus tells the three to keep silent about what they saw on the mountain until he has risen.” End the paragraph there."
