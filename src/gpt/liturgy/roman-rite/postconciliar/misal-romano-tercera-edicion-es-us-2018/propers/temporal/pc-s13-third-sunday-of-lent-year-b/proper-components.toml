@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-inicio.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-orden.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "texts"
+path = "sections/10-textos.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/source-bindings.toml"]
+
+[[components]]
+key = "treatment"
+path = "sections/20-comentario.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml"]
+
+[[components]]
+key = "sign"
+path = "sections/30-signo.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "trust"
+path = "sections/40-confianza.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparacion.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-fuentes.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/scope.md"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/synthesis-01-inventory.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/synthesis-02-overview.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/synthesis-04-themes.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/synthesis-05-commentary.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/synthesis-90-fuentes.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homily-10-spoken.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homily-90-notes.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "sign"
+title = "El Hijo ofrece como señal su propio cuerpo"
+authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Jerome", "Robert Bellarmine"]
+carrying_authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["sign"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "trust"
+title = "La fe de quienes aún esperan que Jesús se les confíe"
+authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Jerome", "Robert Bellarmine", "Rabanus Maurus"]
+carrying_authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["trust"]
+element_keys = ["entrance-eyes", "entrance-spirit", "ritual-spirit", "ritual-thirst", "collect", "ritual-collect", "exodus-long", "exodus-short", "rock", "law", "peter", "today", "voice", "crucified", "peace", "world", "saviour", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "samaritan", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "birds", "spring", "ritual-spring", "after-communion", "ritual-after", "people"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
