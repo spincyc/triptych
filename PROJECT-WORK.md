@@ -90,6 +90,14 @@ at Mass. It starts the second distribution psalm with the sung text.
 Seventy-three chronology tests passed. The earlier Septuagesima Gradual
 keeps its own selection from Psalm 9.
 
+The [commentary review](workflows/reviews/gpt-lent-to-palm-2027/commentaries.md)
+identifies both prohibitions on coveting in Exodus 20:17, the translation
+of Augustine on the Spirit and the Letter, and the limits of the English
+Schuster witness. The Spanish studies also have the dated page images
+for the Psalm numbering and for the readings from John and Romans.
+The 1962 English Lent II research passed independent review on its
+second examination. The other Sunday records remain in progress.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
