@@ -70,6 +70,13 @@ Latin Lectionary also identified an alternative at the second Scrutiny
 and a difference in the last stanza of the Spanish psalm on Lent III.
 Reconcile the two U.S. Lent handbooks with these witnesses.
 
+A comparison of the [1962 texts](workflows/reviews/gpt-lent-to-palm-2027/missal-1962.md)
+corrected the printed locations of two Palm Sunday chants. The dated
+U.S. initiation witnesses and diocesan aids are registered separately.
+The chronology now handles the restarted verse numbering in the
+Clementine Psalms 115 and 147 when collation warrants it. Twenty-five
+appointment tests passed, including the separate refrain at Psalm 116:9.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
