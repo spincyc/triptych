@@ -61,6 +61,19 @@ stand separately in the index. No independent attribution to Isidore
 was attempted. This link concerns the Exodus option at the second
 Scrutiny. Only the long Gospel includes the saying in verse 39.
 
+The five lines retained from the three complete chapters of Rabanus
+come from five places in [the facsimile, pp. 28–33](https://www.documentacatholicaomnia.eu/02m/0788-0856,_Rabanus_Maurus,_Commentariorum_In_Exodum_Libri_Quatuor,_MLT.pdf#page=28).
+The index records the scope of the full chapters. The following table
+identifies what the stored selection actually shows.
+
+| Line in the Latin selection | PL 108 | Exodus | Subject |
+| --- | --- | --- | --- |
+| 44 | 64 D | 14:12 | The argument against going back into servitude |
+| 45 | 65 C | 14:21 | The wind, with Psalm 47:8 |
+| 46 | 66 C–D | 14:29 | Separate tracks through the sea, with Psalm 67:28 |
+| 47 | 67 C | 15:1 | The opening of the song |
+| 48 | 74 A–B | 15:16 | The price of servitude, just before the planting in v. 17 |
+
 ## The cry of the crowd on Palm Sunday
 
 In [Tractate LI.2](../../../src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/leipzig-2014-migne-pl35/artifacts/complete-latin-tei-48f4c147/source.xml#L17470-L17475),
