@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,31 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "1fdbc82b052351d6"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "study-review"
+id = "STU-008"
+severity = "advisory"
+location = "sections/30-edificar.tex, línea 9. San Rabano Mauro, Comentario a los Paralipómenos, IV, PL 109, 537 D-538 B."
+problem = "La pregunta sobre cómo puede Dios estar en Jerusalén y acompañar a cada viajero da paso enseguida a otra sobre el penitente. Queda implícita la respuesta de Rabano, que deduce de las palabras de Ciro lo que el rey creía acerca de la presencia de Dios."
+required_result = "Explicitar la respuesta antes de hablar del penitente. «Para Rabano, las palabras de Ciro muestran que el rey reconoce que Dios está presente en todas partes. Por eso puede habitar en Jerusalén y acompañar desde Babilonia a cada uno de los que suben»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-009"
+severity = "advisory"
+location = "sections/40-luz.tex, línea 65. Jn 9, 16 en ambas formas del Evangelio."
+problem = "«Su propio juicio sobre el sábado» puede sugerir que los mismos fariseos que acusaron a Jesús cambiaron de parecer. La línea 61 aclara el argumento de quienes preguntan por el signo, pero el versículo distingue a dos grupos sin afirmar que alguno se retractara."
+required_result = "Conservar la distinción al explicar qué se oye en la forma breve. «Todavía se oye a unos fariseos acusar a Jesús de quebrantar el descanso del sábado. Otros se preguntan cómo podría un pecador hacer semejante milagro»."

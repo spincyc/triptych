@@ -1,0 +1,187 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-inicio.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "study-map"
+path = "sections/01-orden.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "texts"
+path = "sections/10-textos.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "treatment"
+path = "sections/20-comentario.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "rebuilding"
+path = "sections/30-edificar.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "light"
+path = "sections/40-luz.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparacion.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "apparatus"
+path = "sections/90-fuentes.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-inventory"
+path = "sections/sintesis-01-orden.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+path = "sections/sintesis-02-sentidos.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/sintesis-04-temas.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-commentary"
+path = "sections/sintesis-05-comentario.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/sintesis-90-fuentes.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = []
+
+[[components]]
+key = "spoken"
+path = "sections/homilia-10-homilia.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+depends_on = []
+references = []
+
+[[components]]
+key = "homily-notes"
+path = "sections/homilia-90-notas.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = []
+
+[[lanes]]
+key = "rebuilding"
+title = "El Señor da vida a quienes van a edificar su casa"
+authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Rabanus Maurus", "Bede", "Robert Bellarmine", "Jerome", "Gregory of Nyssa"]
+carrying_authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["rebuilding"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+
+[[lanes]]
+key = "light"
+title = "El pecador que se acerca a la luz"
+authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas", "Rabanus Maurus", "Bede", "Robert Bellarmine"]
+carrying_authors = ["Augustine of Hippo", "John Chrysostom", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+component_keys = ["light"]
+element_keys = ["entrance", "ritual-entrance", "collect", "ritual-collect", "cyrus", "david", "scrutiny-exodus", "exile", "remember", "shepherd", "trust", "grace", "awaken", "world", "light", "gospel", "gospel-long", "gospel-short", "silence", "intercessions", "exorcism", "dismissal", "offerings", "ritual-offerings", "lent-i", "lent-ii", "born-blind", "memento", "hanc-igitur", "remembrance-ii", "remembrance-iii", "city", "belief", "ritual-belief", "after-communion", "ritual-after", "people"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
