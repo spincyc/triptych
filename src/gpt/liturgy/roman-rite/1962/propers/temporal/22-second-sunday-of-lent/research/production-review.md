@@ -123,3 +123,57 @@ metadata, component and synthesis preflight checks passed. I checked
 the revised scope, citations and colophon in the author conversion
 (SHA-256 `5aaecbbf8900680baa10a02f3e2095c35c88c0c1c9d621db7e000f3e28b75c07`).
 Family validation still awaits the homily. No print export was made.
+
+## Homily, author submission 0
+
+“The Three Shelters Peter Offered” is for an adult parish assembly on
+February 21, 2027. The 1,358 words of the spoken component, counting
+contractions and possessives once, take about 10 minutes 52 seconds
+at 125 words per minute. This is an estimate from a silent reading for
+sense and cadence. There was no audible rehearsal or timed delivery.
+
+I read both studies and compared the two [interpretations](interpretations.md).
+The first shows how the sight of Christ's body in glory can encourage
+Peter to follow him. The second asks whom the petitioner might injure.
+The decisive detail is the Father's command in Matthew 17:5 while Peter
+is still offering shelters. The Son whom Peter wanted to protect has
+already told him of his death and resurrection. On the descent he sets
+the Resurrection as the end of the silence (17:9). The command to hear
+him extends to the instructions Paul gave by his authority
+(1 Thessalonians 4:2). Someone asking for protection in the Collect may
+need courage to correct the harm he has done to someone praying beside
+him. The illustration of a double charge and the corrected bill applies
+the studies' example of restitution. It follows Thomas on fraud,
+retaining Chrysostom's alternative. Neither commentator supplies
+that illustration.
+
+I compared the [collation](../propers/verified.md) and the Vatican
+Missal images, pp. 79–80, heading and nos. 532–534, 536 and 540.
+The Douay–Rheims passages were Psalm 24 (25):17–18, Matthew 13:43,
+16:13–25 and 17:1–9 and 1 Thessalonians 3:6–13, 4:1–7 and 5:23–24.
+Both short quotations follow Matthew 17, verses 4 and 7. I checked
+Chrysostom on Matthew LVI, §§4–5 and on First Thessalonians V,
+verses 3–7, Leo LI, §§I–III, V and VII–VIII, and Thomas on First
+Thessalonians 4, lecture 1, verse 6 in Latin. The Dominican English
+of the Third Part, question 45, article 2 and article 4, reply 4,
+and question 79, articles 1–2 supports the treatment of glory,
+human weakness and Eucharistic charity.
+
+In the silent reading test I made the two explanations of Peter's
+offer explicit and clarified the risk he took at the arrest. The invitation
+to return the overpayment differs from the help with giving alms,
+patience in conversation and letter to a sick friend in the preceding
+three homilies. The last paragraph returns to the disciples' inability
+to bear the sight and the hope of sharing Christ's glory with the
+brother we have wronged.
+
+Document refresh wrote only the homily entrypoint. Both studies'
+entrypoints, authored sections, generated pages and component manifest
+kept their previous hashes. The three outputs passed the content
+schema check. Generation metadata, homily components and homily
+content preflight passed, including all five references. The selected
+author conversion to Markdown (SHA-256
+`5e19c42b9eae671fe6ae12b5cc2506a6295b2444a435e1c9238da6197829a859`)
+retained the spoken text in order, the separate note and references,
+the revision and the rights notice. No independent homily review,
+site build or print inspection is claimed here.

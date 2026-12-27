@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1a89b7e467e30160"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 2
@@ -92,6 +104,22 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:146–147"
+problem = "The last sentence repeats the ‘you can hope’ close about being together in heaven used in the preceding three homilies (Sexagesima 138–139, Quinquagesima 139–141 and Lent I 156–158). This Sunday earns the hope through the sight of Christ’s face and the wronged brother, but the familiar cadence obscures the particular promise of Matthew 13:43 recalled at lines 76–82."
+required_result = "Let the final sentence recall what the just will look like. Either ‘Christ can bring you both into his glory, where the face of the brother you wronged will shine like the sun’ or ‘You may one day see your brother beside you, his face shining like the sun, as Jesus promised the just’ would keep this Sunday’s grounds for hope audible."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/90-apparatus.tex:10–17"
+problem = "‘The homily follows St. Thomas on this point’ immediately follows the cost of returning money. In his lecture on 1 Thessalonians 4:6, Thomas identifies greed and distinguishes force from deceit. The cost to a man’s reputation is the application, as the speech and the rest of this note make clear."
+required_result = "Give ‘this point’ an explicit referent, for example ‘The homily follows St. Thomas in reading 1 Thessalonians 4:6 as a warning against greed. St. John Chrysostom understands the wrong as adultery.’ Keep the sentence identifying the application."
 
 [[advisories]]
 stage = "study-review"
