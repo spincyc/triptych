@@ -12,6 +12,15 @@ when an artifact manifest records an affirmative distribution basis. Those
 bytes keep their own status and are not offered under Triptych's CC BY 4.0
 license merely because they are committed beside project-created metadata.
 
+Paul Turner, [*Second Sunday of Lent: One Example of Use of Bible in
+Celebration of Liturgy*](https://doi.org/10.3390/rel16060777),
+*Religions* 16 (2025), article 777, © 2025 Paul Turner,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The plain text includes sections 2–15 and note 1. Triptych removed
+the layout and running heads and omitted the paragraph quoting the
+*Graduale Simplex* in section 2. The extract retains its credit and
+license notice.
+
 The Catena includes selections from Augustine’s *Quaestiones in
 Heptateuchum*, edited by Joseph Zycha in CSEL 28.2 (1895). For Books I–IV and VI–VII,
 Triptych retains the Leipzig TEI and extracts the numbered questions, removing
@@ -395,7 +404,11 @@ For Cyril of Alexandria’s sermons 39–46 on Luke, Triptych converted
 [Roger Pearse’s transcription](https://www.tertullian.org/fathers/cyril_on_luke_04_sermons_39_46.htm)
 of R. Payne Smith’s 1859 English translation to plain text. The file retains
 Pearse’s modernization, his account of the omissions and his public-domain
-dedication.
+dedication. The second extract covers
+[sermons 124–134](https://www.tertullian.org/fathers/cyril_on_luke_12_sermons_124_134.htm),
+pp. 573–623. The plain text preserves the headings, notes and Pearse’s
+2008 public-domain dedication. Sermon 130 supplies the commentary on
+the entry into Jerusalem.
 
 Triptych checked the Mount Melleray translation of Bernard’s sermons
 on Psalm 90, *Qui habitat*, against the [Dublin volume of 1921](https://archive.org/download/stbernardssermon0001prie_y4z3/stbernardssermon0001prie_y4z3.pdf),
