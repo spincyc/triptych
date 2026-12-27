@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c09f4ccd48ec78ec"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:114–116"
+problem = "The words “with which to offer it” place a sound application inside the priest’s petition. The Secret at no. 853 asks that the gift obtain the grace of devotion for us and leaves its exercise open."
+required_result = "Let the petition end at devotion, for example “In the Secret today the priest will ask that the gift he offers at the altar may obtain for us the grace of devotion.” The next paragraph already explains how we can offer ourselves with Christ."
 
 [[advisories]]
 stage = "synthesis-review"

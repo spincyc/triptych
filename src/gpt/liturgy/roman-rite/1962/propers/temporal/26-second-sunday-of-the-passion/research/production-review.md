@@ -169,3 +169,62 @@ note, all 39 footnotes and the rights colophon. SHA-256
 `75b93a1687b07c9826c9d911c8a449cbdfe417f100a2111c5a4d7727e97e27b9`.
 Independent review of the revision remains open. Validation of all
 three editions awaits the homily. No site or print proof was built.
+
+## English homily, author submission 0
+
+“The Companion Jesus Sought” addresses an adult parish assembly.
+The 1,391 words of the spoken component, counting contractions as
+single words, give 11 minutes 8 seconds at 125 words per minute,
+rounded to the nearest second. I checked the flow by reading the
+text silently in order for a single hearing, distinguishing the
+two requests to the disciples and the two prayers to the Father.
+There was no audible rehearsal or timed human delivery.
+
+The homily follows the second interpretation in both studies.
+The vinegar of Matthew 27:48 identifies the sufferer in the
+Offertory. The decisive words of Psalm 68 (69):21 are “grieve
+together with me.” A friend may grieve sincerely over a death
+he dreads for himself and still miss the sorrow Christ feels
+for his persecutors. Augustine, Expositions LXIX §23, makes that
+distinction and cites Luke 23:34 (notes 2974 and 2979). The
+quotation from Psalm 68 follows Challoner through “none” with
+a final stop. I checked the wording in his verse file.
+
+Chrysostom, Matthew LXXXIII, on 26:36–42, distinguishes fear
+of death from disobedience. The homily applies Thomas's first
+explanation of the cup in Matthew XXVI, lecture 5, on verse 42,
+to the three disciples. It follows Schuster II, p. 182, on the
+communicant offering himself with Christ. I read these passages
+and compared the sources with the finished text.
+
+In Matthew 26:38 Jesus asks his friends for company. In verse 42
+he speaks to his Father. Turning the second prayer into advice
+to a sick woman could prevent us from finding out what she is
+asking of us. The hospital visit and the supper at home illustrate
+the study's example of a sufferer concerned for another person.
+Their connection to the Postcommunion is the homily's application.
+I compared the openings and invitations for Sundays 21–25. Here
+the visitor learns why a wife keeps asking about her husband's
+supper and can tell her how much he ate.
+
+I checked the Vatican Missal images on pp. XXXIII, [130] and
+135–141. General Rubrics of the Roman Missal 474–475 locate
+the homily before the Creed. Palm Sunday Mass rubrics 10–12
+give the Passion from Matthew 26:36 through 27:60, the conditional
+Gospel of 27:45–52 at the priest's second or third Low Mass
+and the Creed. Peter's promise precedes the Passion. The shorter
+Gospel includes the sponge and omits the disciples in the garden
+and the women at the cross. Neither appointment changes no. 854,
+which uses the second prayer. The homily assumes no particular
+celebration of the blessing of branches.
+
+The three editions passed the content schema check. The generated
+entrypoint, homily components, provenance, generation metadata,
+web eligibility and homily content checks passed, including all
+73 bindings, ten restricted sources and six references. Independent
+review remains open. No print proof or site build was made.
+
+The isolated Markdown conversion preserved the entire speech after
+normalizing spaces and apostrophes. The note and references follow
+the spoken text. Markdown SHA-256
+`20bc9274a2de8c52a285d15f1bd5ee93ff0a44f3ada96883c7dc7e1511b124e4`.
