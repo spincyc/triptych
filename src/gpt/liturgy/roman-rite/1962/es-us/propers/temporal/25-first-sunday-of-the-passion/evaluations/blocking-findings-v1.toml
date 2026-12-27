@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "e5ff89fea7db00e0"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "e5ff89fea7db00e0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-001"
@@ -96,3 +108,11 @@ severity = "advisory"
 location = "research/scope.md:361 y research/interpretations.md:149-153"
 problem = "La referencia a [87607] identifica la página correcta, pero deja implícito que el comentario al cáliz procede de los apuntes de Reginaldo de Piperno. El capítulo 11 también se conserva en otra redacción, la reportatio vulgata."
 required_result = "Identificar en la referencia a 1 Cor 11, 25 la transmisión consultada, por ejemplo «Santo Tomás de Aquino, Super I ad Corinthios 11, [87607], según los apuntes de Reginaldo de Piperno»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:18"
+problem = "Al oír «dos ladrones» después de la escena de los presos, cuesta saber a quién designan «el primer ladrón» y «el otro delincuente». San Agustín, al comentar el Sal 128 (129), 8, compara por separado a los dos presos y a los dos ladrones. El párrafo siguiente aclara que se puede soportar el pecado ajeno sin consentir en él."
+required_result = "Conservar las dos primeras oraciones y distinguir los dos ejemplos al cerrar el párrafo. Una posibilidad sería «Aunque los une la cadena, los separa la distancia que hay entre el delito de uno y la inocencia del otro. En cambio, un ladrón en España y otro en África están cerca el uno del otro porque ambos consienten en robar»."
