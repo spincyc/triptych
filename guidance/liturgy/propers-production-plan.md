@@ -814,6 +814,35 @@ nothing else.
 - Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b`.
 - Authorized 2026-12-16: provider `claude`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc`.
 
+The maintainer's decision of 27 December 2026 opens twenty GPT studies
+for local preparation. For each of the five Sundays from 21 February
+through 21 March 2027 the two Missals have separate studies, concise
+comparisons and homilies in English and U.S. Spanish. The U.S. studies
+follow Year B, including the permitted Year A readings and the conditions
+for the three Scrutinies. The conditional Ritual Masses retain their own
+source owner. This decision adds no separate Ritual Mass publication.
+
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b`.
+- Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
