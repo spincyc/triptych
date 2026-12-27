@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6297285331d7df01"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 2
@@ -92,6 +104,22 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/90-apparatus.tex:8–11, compared with sections/homily/10-body.tex:1–18"
+problem = "The note says the homily begins with the freed man's voice. The first voice is the woman's. The homily goes back to the man in the second paragraph."
+required_result = "Describe the actual opening, for example, “The homily begins with the woman who spoke up for Jesus, recalls the man he had freed and follows the second interpretation on sharing Mary's blessing.”"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-body.tex:153–157"
+problem = "This is the fifth consecutive closing paragraph in the English 1962 series to use “you can hope” for company in heaven (no. 19 line 139, no. 20 lines 140–141, no. 21 lines 156–158 and no. 22 lines 146–147). Here the loaf and the undivided inheritance earn the conclusion, but the familiar sentence weakens its effect."
+required_result = "Let the loaf and Augustine's reading of the Communion psalm supply the last words. For example, after the sentence on the heavenly Jerusalem, “No one in our Father's house will have to wait to see whether there's enough bread to go around. We'll have all eternity to praise him together.”"
 
 [[advisories]]
 stage = "study-review"

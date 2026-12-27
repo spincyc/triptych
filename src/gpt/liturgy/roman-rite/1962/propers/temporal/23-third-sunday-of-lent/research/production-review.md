@@ -129,3 +129,51 @@ Its SHA-256 was
 `935e703734d8898f4381d4fc2253dfb45bb779b4ef8ea8429bd337a75b5031a5`.
 Full family validation awaits the homily. No print proof, independent
 synthesis review or web acceptance is claimed.
+
+## English homily, submission 0
+
+*A Share in Mary's Joy* addresses an adult parish assembly. Its
+1,422 spoken words, counting contractions once and excluding the
+title and note, take an estimated 11 minutes 23 seconds at 125
+words a minute. I read the text through silently for one hearing.
+I shortened the turn from the meal bought with wages to the Secret
+and made the final hope explicit. No audible rehearsal or timed
+human delivery took place.
+
+I read both studies and compared the invitations for Quinquagesima,
+Lent I and Lent II. They concern speaking for someone else, writing
+to a sick friend and returning an overcharge. Here the invitation
+is to bring enough supper for a mother to eat with her children.
+In Luke 11:27–28 the one mother who nursed Jesus gives way in the
+conversation to all who hear and keep the word, including Mary
+herself (Luke 1:45 and 8:19–21). In Bede, *Commentary on Luke* IV,
+cols. 479–480, the word can be nourished by good works in a
+neighbor's heart. The hungry neighbor may learn from the gift
+that he too is one of the children Paul calls dear. That is the
+second interpretation in the study. The introduction uses the
+first on the guard and the voice the devil lost control of
+(Luke 11:14–18, 21–22 and Bede IV, cols. 477–478).
+
+I checked the Missal images, pp. 91–92, nos. 606, 609, 611 and 612,
+the biblical passages in the Douay–Rheims, Challoner, and Bede's
+Latin. The former thief's wages apply Ephesians 4:28 and 4:32–5:2
+to a possible meal. At Ephesians 5:5 Chrysostom identifies Mammon
+with covetousness (*Homilies on Ephesians* XVIII, Copeland, opening
+and lines 12874–12901). Schuster, II, pp. 95–96, speaks of Mary's
+giving Christ his humanity and the Word's nourishing her spiritually.
+The homily draws its comparison with nursing from Luke and Bede.
+I checked Augustine's *Expositions on the Psalms* LXXXIV, §§7–8,
+on the two birds, feeding the hungry and the undivided home against
+Psalm 83 (84):3–5. The prayer for bodies and minds in the Secret
+and the works of mercy at Communion belong together here by the
+homily's own application.
+
+Only the homily entrypoint was generated anew. Component validation,
+generation metadata, the three-output content schema and homily
+preflight passed, including all 40 bindings and five references.
+The selected homily conversion preserved the entire spoken text
+after normalizing spaces and apostrophes. The note, five references,
+revision and rights notice follow it. The Markdown SHA-256 was
+`5b42f0fecb8f80497db45818e5c630e0c55cc1b9e2b2a84cf9354ee403682063`.
+No independent homily review, rendered inspection or print proof
+is claimed.
