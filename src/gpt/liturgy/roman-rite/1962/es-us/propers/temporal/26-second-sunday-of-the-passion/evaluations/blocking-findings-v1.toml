@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "e2d5b1863f91430c"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-COM-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:76, en relación con la línea 70 y sections/concise/01-inventory.tex:26"
+problem = "El inventario explica bien que el Evangelio más breve solo cabe en una segunda o tercera Misa rezada. Al referirse a esa Misa en particular, «la Iglesia canta al comulgar» puede hacer esperar que se cante allí la antífona. El Misal indica que el celebrante la lee en voz alta (p. 140, rúbrica 11, rúbricas generales 511 i y Ritus servandus XI, 1). La mención del canto en la línea 70 es general y la relación con la oración del huerto se entiende en ambas formas."
+required_result = "Precisar la acción en la línea 76, por ejemplo «Aun cuando el Evangelio empezó con las tinieblas del Calvario, en la antífona de la Comunión oímos la oración que Jesús hizo mientras dormían sus amigos». Si se unifica también la línea 70, puede decirse «Al explicar la segunda petición, la de la antífona de la Comunión, se pregunta de quién ha de pasar el cáliz»."
