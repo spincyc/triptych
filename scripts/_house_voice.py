@@ -84,6 +84,8 @@ from __future__ import annotations
 
 import re
 
+import _qualified_public_domain as qualified
+
 # --- Cutting the text down to what a reader actually reads -----------------
 
 # What stands where *content* was cut out, as against markup. It is not
@@ -712,6 +714,18 @@ def house_voice(source: str, language: str | None = None
     `unscreened` names a region, a file part of which no rule was run over.
     """
     marked = exempt(source, language)[0]
+    # The adopted Holy See notices require this possessive verbatim beside
+    # the Latin or its translation. Protect it only within a complete notice.
+    # Retain punctuation, offsets and all other prose, including quotations.
+    possessive = "this project's"
+    if possessive in marked:
+        try:
+            notices = qualified.notices()
+        except qualified.AdmissionError:
+            notices = ()
+        for notice in notices:
+            marked = marked.replace(notice, notice.replace(
+                possessive, GAP * len(possessive)))
     words = prose(marked)
     found: list[tuple[int, str, str]] = []
     for label, rule, subject in RULES:

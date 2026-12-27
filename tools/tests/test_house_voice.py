@@ -26,11 +26,13 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from _house_voice import exempt, house_voice, prose, unscreened  # noqa: E402
+import _qualified_public_domain as qualified  # noqa: E402
 
 SPECIMEN = ("src/claude/liturgy/roman-rite/1962/propers/temporal"
             "/54-fourteenth-after-pentecost")
@@ -375,6 +377,32 @@ class TheSelfNarrationOfOneStudyIsRefused(unittest.TestCase):
                       "a claim is disclaimed instead of left unmade"):
             with self.subTest(label=label):
                 self.assertIn(label, saw)
+
+
+class VerbatimNotices(unittest.TestCase):
+    def test_no_exemption_if_the_adopted_record_is_unreadable(self):
+        notice = qualified.notice("latin")
+        with patch.object(qualified, "notices",
+                          side_effect=qualified.AdmissionError("unavailable")):
+            self.assertTrue(house_voice(notice))
+
+    def test_adopted_notices_beside_the_text(self):
+        for kind in qualified.NOTICE_KINDS:
+            with self.subTest(kind=kind):
+                notice = qualified.notice(kind)
+                source = "\\begin{quote}\n" + notice + "\n\\end{quote}"
+                self.assertEqual(house_voice(source), [])
+                self.assertEqual(house_voice(source, "es-US"), [])
+                self.assertEqual(unscreened(source), [])
+
+    def test_no_exemption_for_edited_notices_or_surrounding_prose(self):
+        claim = "This project's reading of the prayer differs."
+        for notice in qualified.notices():
+            with self.subTest(notice=notice[:70]):
+                self.assertTrue(house_voice(notice[:-2] + "x."))
+                self.assertTrue(house_voice(notice.split("this project's")[0] + claim))
+                source = "\n".join([claim, notice, notice, claim])
+                self.assertEqual([line for line, _, _ in house_voice(source)], [1, 4])
 
 
 class RelativeClausesAreNotSubjects(unittest.TestCase):
