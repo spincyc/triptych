@@ -169,6 +169,22 @@ and III studies, which depend on the whole file. The [First Scrutiny
 record](src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md#L111)
 now distinguishes both addresses in each form of the exorcism.
 
+All ten U.S. research sets have passed independent review. The English
+and Spanish lists agree in their order of appointments for each Sunday.
+The second Scrutiny distinguishes the gift of faith from the testimony
+asked of the elect. The third looks ahead to union with Christ in
+Communion. The reported dates of Nabuzardan’s arrival now appear in
+both U.S. Lent IV records. The Spanish studies retain the [limits of
+the evidence](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md)
+for the printed Missal and Lectionary.
+
+At the first comparison across all twenty research submissions, all
+4,420 file digests and 697 distinct commentary links matched the
+review copies. The 101 bindings marked for translation wording included
+no restricted sources. The subsequent review of Spanish 1962 Palm Sunday
+distinguished the mockers in Augustine’s first exposition of Psalm 21
+from the man they mock. The revised sources await a second reading.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
