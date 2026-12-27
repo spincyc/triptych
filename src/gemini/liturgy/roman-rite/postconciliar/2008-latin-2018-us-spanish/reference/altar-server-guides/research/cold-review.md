@@ -3,14 +3,16 @@
 - **Documentos auditados:**
   - **Documento #15** — *Servir en la Misa sencilla: Cuadernillo infantil* (`01-simple-mass`) y archivos compartidos y de investigación de la familia ancla
   - **Documento #16** — *Servir en la Misa sencilla: Manual del instructor* (`01-simple-mass-trainer-manual`), su columna lateral de formación y su emparejamiento 26 a 26 páginas en `shared/simple-mass-ceremony.tex` y `shared/simple-mass-book-format.tex`
+  - **Documento #17** — *Tarjetas didácticas de la Misa sencilla* (`01-simple-mass-flash-cards`), su imposición dúplex de 8 tarjetas por hoja (`format.tex`, `sections/cue-cards.tex`), sus `8` vínculos catalogados (`56` artículos IGMR latín / `57` loci IGMR español) y los manifiestos de familia correspondientes
 - **Ruta propietaria:** `src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/`
 - **Edición-región:** `2008-latin-2018-us-spanish` (*Missale Romanum* 2002/2008; *Misal Romano, tercera edición* para los Estados Unidos 2018, Prot. n. 170/14; *Instrucción General del Misal Romano* [IGMR] en español de la USCCB 2019, enmendada en 2021; *Codex Iuris Canonici* de 1983, enmendado por *Magnum principium*, 2017)
 - **Fecha de auditoría y remediación:** `2026-12-27`
-- **Alcance auditado:** Sendos pares de revisiones frías ciegas independientes sobre `01-simple-mass/` y `01-simple-mass-trainer-manual/` (`publication.toml`, `main.tex`, `web-edition.toml`, `generation-metadata.tex`, `research/guide-map.md`, `research/source-bindings.toml`), los archivos TeX compartidos (`shared/server-guide-format.tex`, `shared/simple-mass-book-format.tex`, `shared/pictograms.tex`, `shared/simple-mass-diagrams.tex`, `shared/cue-reference.tex`, `shared/simple-mass-ceremony.tex`), los registros de investigación de la familia (`research/*.md`), los registros de publicación en `release/publications/gemini/.../{01-simple-mass,01-simple-mass-trainer-manual}.json` y la fila del catálogo en `es/library/novus-ordo-liturgy.md` (línea 37).
+- **Alcance auditado:** Tres pares de revisiones frías ciegas independientes sobre `01-simple-mass/`, `01-simple-mass-trainer-manual/` y `01-simple-mass-flash-cards/` (`publication.toml`, `main.tex`, `format.tex`, `sections/cue-cards.tex`, `web-edition.toml`, `generation-metadata.tex`, `research/guide-map.md`, `research/source-bindings.toml`), los archivos TeX compartidos (`shared/server-guide-format.tex`, `shared/simple-mass-book-format.tex`, `shared/pictograms.tex`, `shared/simple-mass-diagrams.tex`, `shared/cue-reference.tex`, `shared/simple-mass-ceremony.tex`), los registros de investigación de la familia (`research/*.md`), los registros de publicación en `release/publications/gemini/.../{01-simple-mass,01-simple-mass-trainer-manual,01-simple-mass-flash-cards}.json` y la fila del catálogo en `es/library/novus-ordo-liturgy.md` (línea 37, cerrando los tres enlaces en español de la Misa sencilla).
 - **Veredictos iniciales:**
   - Documento #15 (`01-simple-mass`): `BLOQUEADO HASTA REMEDIACIÓN` (13 hallazgos bloqueantes y 14 recomendaciones entre ambas revisiones)
   - Documento #16 (`01-simple-mass-trainer-manual`): `BLOQUEADO HASTA REMEDIACIÓN` (12 hallazgos bloqueantes y 11 recomendaciones entre ambas revisiones; 23 hallazgos en total)
-- **Veredicto tras remediación en fuentes (Doc. #15 y Doc. #16):** `REMEDIADOS EN FUENTES; PENDIENTE DE INSPECCIÓN VISUAL EN PASADA PDF CONSOLIDADA`
+  - Documento #17 (`01-simple-mass-flash-cards`): `BLOQUEADO HASTA REMEDIACIÓN` (12 hallazgos bloqueantes y 13 recomendaciones entre ambas revisiones; 25 hallazgos en total)
+- **Veredicto tras remediación en fuentes (Docs. #15, #16 y #17):** `REMEDIADOS EN FUENTES; PENDIENTE DE INSPECCIÓN VISUAL EN PASADA PDF CONSOLIDADA`
 
 ---
 
@@ -245,10 +247,126 @@ Entre ambas revisiones se identificaron y atendieron **23 hallazgos en total** (
 
 ---
 
-## Validaciones ejecutadas y verificaciones diferidas a la pasada consolidada (Doc. #15 y Doc. #16)
+## Parte III — Documento #17 (`01-simple-mass-flash-cards`: Tarjetas didácticas de la Misa sencilla)
 
-- **Validaciones ejecutadas y aprobadas en disco para `01-simple-mass` (Doc. #15) y `01-simple-mass-trainer-manual` (Doc. #16):**
+### 1. Resumen ejecutivo y alcance verificado (Doc. #17)
+
+El Documento #17 (*Tarjetas didácticas de la Misa sencilla*, `01-simple-mass-flash-cards`) —cuaderno dúplex de 24 tarjetas (`01`–`24`) en 6 páginas físicas de 8 tarjetas por hoja sin márgenes (`3,95 × 2,45` pulgadas, tipografía fija de `11,5 pt` en anverso y `10,8 pt` en reverso, reversos espejados horizontalmente por fila)— se sometió a **dos revisiones frías ciegas independientes**:
+
+1. **Revisión ciega 1 (Derecho litúrgico, vínculos de fuentes, contrato dúplex y derechos):** detectó **7 hallazgos bloqueantes (`FC-B1`–`FC-B7`)** y **8 recomendaciones (`FC-A1`–`FC-A8`)**.
+2. **Revisión ciega 2 (Calidad editorial `es-US`, pedagogía 8–10 años y LaTeX/TikZ):** detectó **5 hallazgos bloqueantes (`FC-EB1`–`FC-EB5`)** y **5 recomendaciones (`FC-EA1`–`FC-EA5`)**.
+
+Entre ambas revisiones se identificaron y atendieron **25 hallazgos en total** (12 bloqueantes y 13 recomendaciones).
+
+#### Aspectos verificados conformes desde el inicio (Doc. #17)
+
+- **Límite de derechos de textos litúrgicos y cero mediación inglesa:** cero citas literales del *Misal Romano* (2018), del *Leccionario* mexicano, de la IGMR en español de la USCCB (2019), de textos ingleses de ICEL (2010/2011) ni de materia latina nueva posterior a 1929; cero Cummiskey 1861. Tampoco imprime diálogos latinos literales ni citas del canon 838, lo que justifica la omisión deliberada de los tres testigos latinos anteriores a 1931 y de `canon-838` en `01-simple-mass-flash-cards/research/source-bindings.toml`.
+- **Geometría dúplex exacta y ausencia de portada o hoja terminal adicional:** las 24 tarjetas (`01`–`24`) ocupan exactamente 6 páginas físicas (3 hojas dúplex) con anversos en páginas impares (`1, 3, 5`), reversos espejados por fila (`2|1`, `4|3`, `6|5`, `8|7`) en páginas pares (`2, 4, 6`), siete distintivos canónicos de etapa en mayúsculas coincidentes letra por letra con `research/flash-card-manifest.md` y composición española sin división silábica (`\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000`) más alcance aislado `\tikzset{x=1cm, y=1cm, remember picture=false, overlay=false}` en los reversos.
+- **Procedencia heredada, autorización y cierre del catálogo de Misa sencilla:** `generation-metadata.tex` hereda válidamente la procedencia desde `01-simple-mass-trainer-manual`; `web-edition.toml` declara `eligibility = "ineligible"`, `basis = "duplex-cards"` y `blocking_constructs = ["overlay-picture", "zero-margin-geometry", "tikzpicture"]`; `release/publications/gemini/.../01-simple-mass-flash-cards.json` consta en estado `alpha` y `es/library/novus-ordo-liturgy.md` (l. 37) cierra los tres enlaces en español de la Misa sencilla.
+
+---
+
+### 2. Revisión ciega 1 — Derecho litúrgico, vínculos de fuentes, contrato dúplex y derechos (Doc. #17)
+
+#### 2.1 Hallazgos bloqueantes (`FC-B1`–`FC-B7`)
+
+- **`FC-B1` — Cadenas `context` desactualizadas en `01-simple-mass-flash-cards/research/source-bindings.toml`:** Ambas entradas de la IGMR declaraban en `context` `67` artículos, enumeraban 18 artículos fantasma ausentes del arreglo `loci` y omitían 7 artículos presentes en las tarjetas.
+  - **Resolución:** Sincronizados ambos arreglos `loci` (retirado `"166"` bajo `FC-A2`, añadido `"161"` bajo `FC-A3` = exactamente `56` artículos latinos / `57` loci españoles) y reescritas íntegramente ambas cadenas `context` con la enumeración exacta de los 56 artículos (`nn. 43, 50–62, 73, 76–77, 82–83, 89–90, 118, 122, 124–125, 127, 131–134, 137, 139, 142, 145–148, 150–151, 154–155, 160–161, 163, 165, 167–169, 188–190, 192–193, 274–275, 279`) y `los mismos 56 artículos normativos`, sin artículos fantasma.
+- **`FC-B2` — Recuento desactualizado `67/68` en `research/production-manifest.md` (y estado pendiente en los manifiestos de familia):** El manifiesto de producción arrastraba el recuento erróneo `67` / `68` para Doc. #17 y tanto `scope.md` como `edition-manifest.md` y `production-manifest.md` mantenían pendientes las compuertas y la revisión fría ciega.
+  - **Resolución:** Corregido el recuento a **`56` artículos IGMR 2002 latín y `57` loci IGMR 2019 USCCB español** y actualizados `research/production-manifest.md`, `research/scope.md` y `research/edition-manifest.md` con las compuertas locales aprobadas (`0` errores), `01-simple-mass-flash-cards.json` (`alpha`), el cierre de los tres enlaces en `es/library/novus-ordo-liturgy.md` (l. 37) y las revisiones frías ciegas remediadas, manteniendo la compilación PDF y las compuertas finales diferidas a la pasada consolidada.
+- **`FC-B3` — Omisión de Doc. #17 en `research/source-audit.md`:** La auditoría de fuentes de la familia solo cubría Docs. #15 y #16, sin reconciliar los `8` vínculos catalogados ni añadir fila de verificación para las tarjetas didácticas.
+  - **Resolución:** Actualizados el encabezado y §1 de `research/source-audit.md`, añadida la subsección §2.1 reconciliando los `8` vínculos catalogados de Doc. #17 (`56` artículos IGMR latín / `57` loci IGMR español, incluidos `147` y `161`, excluido `166`, y omisión deliberada de los 3 testigos latinos pre-1931 y de `canon-838`) y añadida la fila dedicada de verificación para `Tarjetas didácticas de la Misa sencilla (Doc. #17)` en §3 (incluyendo *Redemptionis Sacramentum* nn. 93 y 119 y cero texto literal protegido).
+- **`FC-B4` — Cuatro afirmaciones desactualizadas o contradictorias en `research/presentation-research.md` §6:** La sección marcaba aún `01-simple-mass-flash-cards` como «previstas», declaraba medidas de `4.00 × 2.40 in` y cuerpo único de `11.5pt`, omitía la composición sin división silábica y el aislamiento `\tikzset`, y agrupaba los mazos dúplex bajo `basis = "pagination-dependent"` y `blocking_constructs = ["tikzpicture"]`.
+  - **Resolución:** Actualizada §6 de `research/presentation-research.md` para marcar `01-simple-mass-flash-cards` como `activa — Doc. #17`, registrar `3,95 × 2,45` pulgadas (`3.95 × 2.45 in`), tipografía `11,5 pt` en anverso (`11.5pt/13.5pt`) y `10,8 pt` en reverso (`10.8pt/12.8pt`), `100 %`, composición sin división silábica (`\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000`), alcance aislado `\tikzset{x=1cm, y=1cm, remember picture=false, overlay=false}`, y separar limpiamente `basis = "pagination-dependent"` (`["tikzpicture"]`) para cuadernillos frente a `basis = "duplex-cards"` (`["overlay-picture", "zero-margin-geometry", "tikzpicture"]`) para mazos de tarjetas dúplex.
+- **`FC-B5` — Error rubrical en Tarjeta 16 Anverso («comienza la Plegaria Eucarística» tras el *Sanctus*):** La redacción sugería que la Plegaria Eucarística comienza después del *Sanctus*, cuando el Prefacio y el *Sanctus* forman parte integrante de la Plegaria Eucarística (IGMR 78–79, 147–149).
+  - **Resolución:** Corregido a «continúa la Plegaria Eucarística» en `01-simple-mass-flash-cards/sections/cue-cards.tex`.
+- **`FC-B6` — Omisión de la inclinación profunda al altar cuando el sagrario está fuera del presbiterio y desfase temporal en Tarjeta 24:** El reverso de la Tarjeta 24 omitía la alternativa de inclinación profunda al altar cuando el sagrario no está en el presbiterio y presentaba un desfase cronológico con el anverso (el sacerdote besa el altar después de la Despedida, no antes de la Bendición).
+  - **Resolución:** Corregida la cronología anverso/reverso y añadida explícitamente la inclinación profunda al altar cuando el sagrario está fuera del presbiterio en `01-simple-mass-flash-cards/sections/cue-cards.tex` (junto con `FC-EB1`).
+- **`FC-B7` — Asignación errónea de IDs de señal en `research/flash-card-manifest.md`:** La tabla asignaba `PC14` a `SM-F15 / 15` (que cubre tanto *Orate, fratres* / Oración sobre las ofrendas como el Diálogo del Prefacio y el *Sanctus*, `PC14–PC15`) y `PC15` a `SM-F16 / 16` (que corresponde a arrodillarse tras el *Sanctus* para la Plegaria Eucarística, `PC16`).
+  - **Resolución:** Corregidas en `research/flash-card-manifest.md` las filas `SM-F15 / 15` (`PC14` → `PC14–PC15`) y `SM-F16 / 16` (`PC15` → `PC16`), conservando intactas todas las filas `SM-F01 / 01`–`SM-F24 / 24`, distintivos de etapa y rangos `PC-Q01--PC-Q18`, `SP-A01--SP-A12` y `SD-A01--SD-A12`.
+
+#### 2.2 Hallazgos de mejora (`FC-A1`–`FC-A8`)
+
+- **`FC-A1`:** Explicitada la participación activa de los monaguillos en el canto o recitación del *Sanctus* en la Tarjeta 15 (`01-simple-mass-flash-cards/sections/cue-cards.tex`).
+- **`FC-A2`:** Excluido `IGMR 166` (anuncios breves) de la Tarjeta 24 y retirado `"166"` de ambos arreglos `loci` de `01-simple-mass-flash-cards/research/source-bindings.toml` (documentado en `research/source-audit.md`).
+- **`FC-A3`:** Añadido `IGMR 161` (recepción de la Sagrada Comunión) en la Tarjeta 20 y en ambos arreglos `loci` de `01-simple-mass-flash-cards/research/source-bindings.toml`, manteniendo el recuento exacto de `56` artículos latinos / `57` loci españoles (reconciliado en `research/source-audit.md` y `research/edition-manifest.md`).
+- **`FC-A4`:** Afinada la indicación de golpearse el pecho en la Tarjeta 05 sin restringirla artificialmente a un único golpe y añadida la cita del *Ordo Missae* (`01-simple-mass-flash-cards/sections/cue-cards.tex`).
+- **`FC-A5`:** Incorporada en la Tarjeta 19 la precisión de recibir el signo de la paz del sacerdote si este lo ofrece (`IGMR 154`) (`01-simple-mass-flash-cards/sections/cue-cards.tex`).
+- **`FC-A6`:** Aplicado pulido rubrical fino en las Tarjetas 01, 02, 06 y 12 (`01-simple-mass-flash-cards/sections/cue-cards.tex`).
+- **`FC-A7`:** Documentados en `01-simple-mass-flash-cards/research/guide-map.md` (línea 8) los `8` controles catalogados, los `56` artículos de la IGMR latina de 2002 / `57` loci de la IGMR estadounidense de 2019 y la omisión deliberada tanto de los 3 testigos latinos anteriores a 1931 como del `canon 838`.
+- **`FC-A8`:** Alineados `role = "card-faces"` y `flash-card-manifest` en `01-simple-mass-flash-cards/publication.toml`, dejando la prueba automatizada específica `es-US` en `tools/tests/` programada para el paso consolidado #35 (`01-simple-mass-flash-cards/publication.toml`, `research/production-manifest.md`).
+
+---
+
+### 3. Revisión ciega 2 — Calidad editorial `es-US`, pedagogía 8–10 años y LaTeX/TikZ (Doc. #17)
+
+#### 3.1 Hallazgos bloqueantes (`FC-EB1`–`FC-EB5`)
+
+- **`FC-EB1` — Contradicción temporal anverso/reverso y omisión de inclinación profunda en Tarjeta 24:** El anverso anunciaba que ya habían concluido la Bendición final y la Despedida mientras el reverso mandaba persignarse en la Bendición y responder a la Despedida, omitiendo además la inclinación profunda al altar cuando el sagrario está fuera del presbiterio.
+  - **Resolución:** Resuelto junto con `FC-B6` en `01-simple-mass-flash-cards/sections/cue-cards.tex`.
+- **`FC-EB2` — Preposición `a` omitida y omisión de la Oración sobre las ofrendas y del *Sanctus* en Tarjeta 15:** El reverso decía «respondan con la asamblea la invitación a orar» (faltando la preposición `a`) y omitía la participación en la Oración sobre las ofrendas y en el *Sanctus*.
+  - **Resolución:** Restituida la preposición `a` e incorporadas la Oración sobre las ofrendas y la participación en el *Sanctus* en `01-simple-mass-flash-cards/sections/cue-cards.tex` (coordinado con `FC-A1`).
+- **`FC-EB3` — Omisión del *Leccionario* y sintaxis forzada «aprobado de la parroquia» en `\SimpleMassFinalNotice`:** El aviso inferior de la página 6 omitía el *Leccionario* mexicano en la cláusula de reserva de textos y empleaba la construcción poco idiomática «aprobado de la parroquia».
+  - **Resolución:** Corregido el aviso `\SimpleMassFinalNotice` en `01-simple-mass-flash-cards/format.tex` para incluir explícitamente el *Leccionario* y redactar en español estadounidense natural (junto con «no oficiales» bajo `FC-EA3`).
+- **`FC-EB4` — Uso de `\PictoDeacon` / «CLERO» en Tarjeta 22 contradiciendo la clave visual de la p. 2 de la Misa sencilla:** La Tarjeta 22 empleaba el pictograma `\PictoDeacon` («CLERO O ACÓLITO») en un mazo de Misa sencilla sin diácono, chocando con el significado fijado en la clave de pictogramas de la página 2.
+  - **Resolución:** Sustituido por `\PictoBadge{\PictoHandoff}{NO PURIFICAR}` en `01-simple-mass-flash-cards/sections/cue-cards.tex`.
+- **`FC-EB5` — Contradicciones en `research/presentation-research.md` §6:** Divergencias en estado de la hoja, dimensiones de tarjeta, cuerpos tipográficos de anverso y reverso, control de división silábica, aislamiento `\tikzset` y clasificación de elegibilidad web `duplex-cards`.
+  - **Resolución:** Resuelto junto con `FC-B4` en `research/presentation-research.md`.
+
+#### 3.2 Hallazgos de mejora (`FC-EA1`–`FC-EA5`)
+
+- **`FC-EA1`:** Aplicado pulido idiomático natural en español `es-US` pensado para niños de 8 a 10 años en las Tarjetas 03, 05, 07, 11, 19 y 21 (`01-simple-mass-flash-cards/sections/cue-cards.tex`).
+- **`FC-EA2`:** Refinada la correspondencia entre señal del anverso y acción del reverso en las Tarjetas 01, 02, 04, 12, 13, 14, 18, 22 y 23 (`01-simple-mass-flash-cards/sections/cue-cards.tex`).
+- **`FC-EA3`:** Elevada la posición de `\SimpleMassFinalNotice` a `y=0.22in` para mayor margen de impresión en impresoras domésticas y añadida la precisión «no oficiales» en `01-simple-mass-flash-cards/format.tex` (verificación visual diferida a la pasada PDF consolidada).
+- **`FC-EA4`:** Sincronizados los IDs de señal `PC14–PC15` (`SM-F15`) y `PC16` (`SM-F16`) en `research/flash-card-manifest.md` (junto con `FC-B7`).
+- **`FC-EA5`:** Sincronizados `01-simple-mass-flash-cards/publication.toml` y `01-simple-mass-flash-cards/research/source-bindings.toml` (sin artículos fantasma ni desfase `67`/`56`, junto con `FC-B1`, `FC-A2`, `FC-A3` y `FC-A8`).
+
+---
+
+## Registro de disposición — Documento #17
+
+### Hallazgos bloqueantes (`FC-B1`–`FC-B7` y `FC-EB1`–`FC-EB5`)
+
+| Clave | Hallazgo | Resolución aplicada | Archivos actualizados | Estado |
+| --- | --- | --- | --- | --- |
+| **`FC-B1`** | Cadenas `context` desactualizadas en `source-bindings.toml` (`67` artículos, 18 fantasma y 7 omitidos). | Sincronizados ambos arreglos `loci` (`56` artículos latinos / `57` loci españoles, retirado `"166"` y añadido `"161"`) y reescritas ambas cadenas `context` con los 56 artículos exactos y cero artículos fantasma. | `01-simple-mass-flash-cards/research/source-bindings.toml` | Resuelto |
+| **`FC-B2`** | Recuento desactualizado `67/68` en `production-manifest.md` y estado pendiente de compuertas/revisión fría en los manifiestos de familia. | Corregido a `56` artículos IGMR 2002 latín / `57` loci IGMR 2019 USCCB español y sincronizados los manifiestos de familia con las compuertas locales aprobadas, el registro `alpha`, la fila cerrada en `es/library/novus-ordo-liturgy.md` (l. 37) y `cold-review.md`. | `research/production-manifest.md`, `research/scope.md`, `research/edition-manifest.md` | Resuelto |
+| **`FC-B3`** | Omisión de Doc. #17 en `research/source-audit.md`. | Actualizados encabezado y §1, añadida subsección §2.1 reconciliando los `8` vínculos (`56`/`57` loci IGMR, incluidos `147` y `161`, excluido `166`, sin testigos pre-1931 ni `canon-838`) y añadida la fila de verificación de Doc. #17 en §3. | `research/source-audit.md` | Resuelto |
+| **`FC-B4`** | Cuatro afirmaciones desactualizadas o contradictorias en `research/presentation-research.md` §6 (estado, dimensiones, cuerpo tipográfico y elegibilidad web). | Actualizada §6 con estado `activa — Doc. #17`, tamaño `3,95 × 2,45` pulgadas (`3.95 × 2.45 in`), `11,5 pt` anverso / `10,8 pt` reverso, `100 %`, sin división silábica, `\tikzset` aislado y separación `pagination-dependent` frente a `duplex-cards`. | `research/presentation-research.md` | Resuelto |
+| **`FC-B5`** | Error rubrical en Tarjeta 16 Anverso («comienza la Plegaria Eucarística» tras el *Sanctus*, IGMR 78–79, 147–149). | Corregido a «continúa la Plegaria Eucarística». | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-B6`** | Omisión de inclinación profunda al altar cuando el sagrario está fuera del presbiterio y desfase temporal en Tarjeta 24. | Corregida la secuencia anverso/reverso y añadida la inclinación profunda al altar cuando el sagrario está fuera del presbiterio. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-B7`** | Asignación errónea de IDs de señal en `flash-card-manifest.md` (`SM-F15` `PC14` y `SM-F16` `PC15`). | Corregido `SM-F15 / 15` → `PC14–PC15` y `SM-F16 / 16` → `PC16` manteniendo intactas todas las demás filas. | `research/flash-card-manifest.md` | Resuelto |
+| **`FC-EB1`** | Contradicción temporal anverso/reverso y omisión de inclinación profunda en Tarjeta 24. | Resuelto junto con `FC-B6`. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-EB2`** | Preposición `a` omitida y omisión de la Oración sobre las ofrendas y del *Sanctus* en Tarjeta 15. | Restituida la preposición `a` e incorporadas la Oración sobre las ofrendas y la participación en el *Sanctus*. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-EB3`** | Omisión del *Leccionario* y sintaxis forzada «aprobado de la parroquia» en `\SimpleMassFinalNotice`. | Incorporado el *Leccionario* y redactado en español estadounidense natural en `\SimpleMassFinalNotice`. | `01-simple-mass-flash-cards/format.tex` | Resuelto |
+| **`FC-EB4`** | Uso de `\PictoDeacon` / «CLERO» en Tarjeta 22 contradiciendo la clave visual de p. 2 de la Misa sencilla. | Reemplazado por `\PictoBadge{\PictoHandoff}{NO PURIFICAR}`. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-EB5`** | Contradicciones en `research/presentation-research.md` §6. | Resuelto junto con `FC-B4`. | `research/presentation-research.md` | Resuelto |
+
+### Hallazgos de mejora (`FC-A1`–`FC-A8` y `FC-EA1`–`FC-EA5`)
+
+| Clave | Hallazgo | Resolución aplicada | Archivos actualizados | Estado |
+| --- | --- | --- | --- | --- |
+| **`FC-A1`** | Explicitar la participación en el *Sanctus* en Tarjeta 15. | Añadida la participación de los monaguillos en el *Sanctus*. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-A2`** | Excluir `IGMR 166` (anuncios breves) en Tarjeta 24 y `source-bindings.toml`. | Retirado `IGMR 166` de Tarjeta 24 y de ambos arreglos `loci` de `source-bindings.toml`. | `01-simple-mass-flash-cards/sections/cue-cards.tex`, `01-simple-mass-flash-cards/research/source-bindings.toml`, `research/source-audit.md` | Resuelto |
+| **`FC-A3`** | Añadir `IGMR 161` en Tarjeta 20 y `source-bindings.toml`. | Incorporado `IGMR 161` en Tarjeta 20 y en ambos arreglos `loci` (`56` artículos latinos / `57` loci españoles). | `01-simple-mass-flash-cards/sections/cue-cards.tex`, `01-simple-mass-flash-cards/research/source-bindings.toml`, `research/source-audit.md`, `research/edition-manifest.md` | Resuelto |
+| **`FC-A4`** | Golpearse el pecho sin limitar a uno y citar *Ordo Missae* en Tarjeta 05. | Ajustada la indicación del golpe de pecho y añadida la referencia al *Ordo Missae*. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-A5`** | Signo de paz con el sacerdote si este lo ofrece en Tarjeta 19 (`IGMR 154`). | Añadida la precisión conforme a `IGMR 154`. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-A6`** | Pulido rubrical en Tarjetas 01, 02, 06 y 12. | Aplicado el pulido rubrical en las cuatro tarjetas. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-A7`** | Documentar el recuento `56`/`57` y la omisión deliberada de `canon 838` y los 3 testigos latinos pre-1931 en `guide-map.md`. | Actualizada la línea 8 de `guide-map.md` con `8` vínculos, `56` artículos IGMR 2002 / `57` loci IGMR 2019 y omisión explícita de ambos grupos. | `01-simple-mass-flash-cards/research/guide-map.md` | Resuelto |
+| **`FC-A8`** | Alinear `role = "card-faces"` y `flash-card-manifest` en `publication.toml` y cubrir Doc. #17 en pruebas automatizadas `es-US`. | Actualizado `publication.toml`; prueba automatizada específica `es-US` programada para el paso consolidado #35. | `01-simple-mass-flash-cards/publication.toml`, `research/production-manifest.md` | Resuelto en fuentes; prueba `es-US` diferida al paso #35 |
+| **`FC-EA1`** | Pulido idiomático `es-US` infantil (8–10 años) en Tarjetas 03, 05, 07, 11, 19 y 21. | Aplicado el pulido idiomático en las seis tarjetas. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-EA2`** | Alineación anverso/reverso en Tarjetas 01, 02, 04, 12, 13, 14, 18, 22 y 23. | Ajustada la correspondencia entre señal y acción en las nueve tarjetas. | `01-simple-mass-flash-cards/sections/cue-cards.tex` | Resuelto |
+| **`FC-EA3`** | Elevar `\SimpleMassFinalNotice` a `y=0.22in` y añadir «no oficiales» en `format.tex`. | Aplicados ambos ajustes en `format.tex`; comprobación visual diferida a la pasada consolidada. | `01-simple-mass-flash-cards/format.tex` | Resuelto y diferido para inspección visual en paso consolidado |
+| **`FC-EA4`** | Sincronización de `PC14–PC15` / `PC16` en `flash-card-manifest.md`. | Resuelto junto con `FC-B7`. | `research/flash-card-manifest.md` | Resuelto |
+| **`FC-EA5`** | Sincronización de `publication.toml` y `source-bindings.toml`. | Resuelto junto con `FC-B1`, `FC-A2`, `FC-A3` y `FC-A8`. | `01-simple-mass-flash-cards/publication.toml`, `01-simple-mass-flash-cards/research/source-bindings.toml` | Resuelto |
+
+---
+
+## Validaciones ejecutadas y verificaciones diferidas a la pasada consolidada (Docs. #15, #16 y #17)
+
+- **Validaciones ejecutadas y aprobadas en disco para `01-simple-mass` (Doc. #15), `01-simple-mass-trainer-manual` (Doc. #16) y `01-simple-mass-flash-cards` (Doc. #17):**
   - `tools/source-library validate --bindings` sobre `01-simple-mass/research/source-bindings.toml` y `01-simple-mass-trainer-manual/research/source-bindings.toml` — **`12/12` vínculos válidos** tras la remediación del Doc. #16 (`111` artículos IGMR 2002 latín, `112` loci IGMR 2019 USCCB español incluyendo `"online-edition-notice"`, vínculo n.º 12 `canon-838` del *Codex Iuris Canonici* de 1983 y controles de edición, derechos y testigos latinos anteriores a 1931).
-  - `tools/check-web-edition --provider gemini --document` sobre ambas hojas — `ineligible` (`basis = "pagination-dependent"`, `blocking_constructs = ["tikzpicture"]`).
-  - `tools/tpt document-types refresh` / `render`, `tools/document-schema check --phase content --run-gates` (`0` errores en ambas hojas), `tools/tpt check-generation-metadata`, `tools/tests/test_source_inventory.py`, `tools/tests/test_gemini_altar_server_guides.py` y `make check-site-languages` (`69/69`).
-- **Verificaciones programadas para la pasada final consolidada única:** compilación PDF nativa de las siete hojas hermanas en español, rasterización e inspección visual página por página con `pdftoppm` (incluyendo la comprobación de cajas verticales y ausencia de desbordes en las páginas densas de `01-simple-mass` —pp. 2, 3, 4, 5, 15 y 26 bajo `SM-EA5`— y de la columna lateral densa de `01-simple-mass-trainer-manual` —pp. 8, 11, 14, 16, 25 y 26 bajo `TM-A7`—, así como la comprobación visual de los pines en español sobre las láminas compartidas), verificación de paridad física 26 a 26 entre `01-simple-mass` y `01-simple-mass-trainer-manual`, y las compuertas finales de sitio, inventario y despliegue.
+  - `tools/source-library validate --bindings` sobre `01-simple-mass-flash-cards/research/source-bindings.toml` — **`8/8` vínculos válidos** tras la remediación del Doc. #17 (`56` artículos IGMR 2002 latín, `57` loci IGMR 2019 USCCB español incluyendo `"online-edition-notice"`, con `147` y `161` incluidos, `166` excluido y omisión deliberada de los 3 testigos latinos anteriores a 1931 y de `canon-838`).
+  - `tools/check-web-edition --provider gemini --document` — `ineligible` (`basis = "pagination-dependent"`, `blocking_constructs = ["tikzpicture"]`) en Docs. #15–#16; `ineligible` (`basis = "duplex-cards"`, `blocking_constructs = ["overlay-picture", "zero-margin-geometry", "tikzpicture"]`) en Doc. #17.
+  - `tools/tpt document-types refresh` / `render`, `tools/document-schema check --phase content --run-gates` (`0` errores en los tres documentos), `tools/tpt check-generation-metadata` (procedencia propia válida en Docs. #15–#16 y heredada válida en Doc. #17), `tools/tests/test_source_inventory.py`, `tools/tests/test_gemini_altar_server_guides.py` (con prueba automatizada específica `es-US` para Doc. #17 programada en el paso consolidado #35) y `make check-site-languages` (`69/69`).
+- **Verificaciones programadas para la pasada final consolidada única:** compilación PDF nativa de las siete hojas hermanas en español, rasterización e inspección visual página por página con `pdftoppm` (incluyendo la comprobación de las 6 páginas dúplex de 8 por hoja, reversos espejados por fila y elevación de `\SimpleMassFinalNotice` en `y=0.22in` en `01-simple-mass-flash-cards`, la comprobación de cajas verticales y ausencia de desbordes en las páginas densas de `01-simple-mass` —pp. 2, 3, 4, 5, 15 y 26 bajo `SM-EA5`— y de la columna lateral densa de `01-simple-mass-trainer-manual` —pp. 8, 11, 14, 16, 25 y 26 bajo `TM-A7`—, así como la comprobación visual de los pines en español sobre las láminas compartidas), verificación de paridad física 26 a 26 entre `01-simple-mass` y `01-simple-mass-trainer-manual`, y las compuertas finales de sitio, inventario y despliegue.

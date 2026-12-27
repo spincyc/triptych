@@ -4,7 +4,7 @@ Todos los cuadernos de tarjetas de esta familia se imprimen en papel tamaño Car
 
 ## 1. Tarjetas didácticas de la Misa sencilla (`01-simple-mass-flash-cards`)
 
-- **Formato:** 8 tarjetas por hoja en tamaño Carta vertical sin márgenes (`4,00 × 2,40` pulgadas por tarjeta), tipografía fija de `11,5 pt`, `6` páginas físicas (3 hojas dúplex = 24 tarjetas en orden continuo de la Misa `01`–`24` sobre señales, posturas y acciones en el presbiterio, con aviso compacto de procedencia y derechos al pie de la página 6).
+- **Formato:** 8 tarjetas por hoja en tamaño Carta vertical sin márgenes (`3,95 × 2,45` pulgadas por tarjeta), tipografía fija de `11,5 pt` en anverso y `10,8 pt` en reverso, `6` páginas físicas (3 hojas dúplex = 24 tarjetas en orden continuo de la Misa `01`–`24` sobre señales, posturas y acciones en el presbiterio, con aviso compacto de procedencia y derechos al pie de la página 6).
 - **Distintivos canónicos de parte (Columna 2):** Las 24 tarjetas agrupan el recorrido de `shared/simple-mass-ceremony.tex` en siete distintivos uniformes en mayúsculas: `` `ENTRADA` ``, `` `RITOS INICIALES` ``, `` `PALABRA` ``, `` `OFRENDAS` ``, `` `EUCARISTÍA` ``, `` `COMUNIÓN` `` y `` `DESPEDIDA` ``. Cada distintivo debe coincidir letra por letra con el argumento de etapa de `\SimpleMassFrontCard` y `\SimpleMassBackCard` en `01-simple-mass-flash-cards/sections/cue-cards.tex`. La tarjeta `SM-F23 / 23` cubre la transición final del Rito de la Comunión (Oración después de la Comunión en la sede, `PC19`) hacia los Ritos de conclusión (`SM-F24 / 24`, `PC20`).
 
 | ID de tarjeta | Parte | ID de señal | Hoja y posición dúplex |
@@ -23,8 +23,8 @@ Todos los cuadernos de tarjetas de esta familia se imprimen en papel tamaño Car
 | SM-F12 / 12 | `OFRENDAS` | PC11 | Hoja 2 Anverso (Fila 2 Derecha) / Reverso (Fila 2 Izquierda) |
 | SM-F13 / 13 | `OFRENDAS` | PC11 | Hoja 2 Anverso (Fila 3 Izquierda) / Reverso (Fila 3 Derecha) |
 | SM-F14 / 14 | `OFRENDAS` | PC13 | Hoja 2 Anverso (Fila 3 Derecha) / Reverso (Fila 3 Izquierda) |
-| SM-F15 / 15 | `EUCARISTÍA` | PC14 | Hoja 2 Anverso (Fila 4 Izquierda) / Reverso (Fila 4 Derecha) |
-| SM-F16 / 16 | `EUCARISTÍA` | PC15 | Hoja 2 Anverso (Fila 4 Derecha) / Reverso (Fila 4 Izquierda) |
+| SM-F15 / 15 | `EUCARISTÍA` | PC14–PC15 | Hoja 2 Anverso (Fila 4 Izquierda) / Reverso (Fila 4 Derecha) |
+| SM-F16 / 16 | `EUCARISTÍA` | PC16 | Hoja 2 Anverso (Fila 4 Derecha) / Reverso (Fila 4 Izquierda) |
 | SM-F17 / 17 | `EUCARISTÍA` | PC16 | Hoja 3 Anverso (Fila 1 Izquierda) / Reverso (Fila 1 Derecha) |
 | SM-F18 / 18 | `EUCARISTÍA` | PC16 | Hoja 3 Anverso (Fila 1 Derecha) / Reverso (Fila 1 Izquierda) |
 | SM-F19 / 19 | `COMUNIÓN` | PC17 | Hoja 3 Anverso (Fila 2 Izquierda) / Reverso (Fila 2 Derecha) |

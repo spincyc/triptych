@@ -1,0 +1,48 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "scope"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/scope.md"
+
+[[structure]]
+role = "source-audit"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/source-audit.md"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/edition-manifest.md"
+
+[[structure]]
+role = "ceremonial-inventory"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/ceremonial-inventory.md"
+
+[[structure]]
+role = "pronunciation-audit"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/pronunciation-audit.md"
+
+[[structure]]
+role = "artwork-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/artwork-manifest.md"
+
+[[structure]]
+role = "flash-card-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/flash-card-manifest.md"
+
+[[structure]]
+role = "responses"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/cue-reference.tex"
+
+[[structure]]
+role = "card-faces"
+source = "sections/cue-cards.tex"
+
+[document]
+type = "server-postconciliar-flash-cards-v1"
+
+[document.main]
+pdftitle = 'Tarjetas didácticas de la Misa sencilla'
+pdfsubject = 'Tarjetas didácticas dúplex de ocho por hoja sin márgenes sobre señales, posturas, gestos y servicio del presbiterio para monaguillos de la Misa sencilla del Rito Romano posconciliar (latín de 2008 / español de 2018 para los Estados Unidos)'
+edition-locale = "2008-latin-2018-us-spanish"
+sheets = ['sections/cue-cards']

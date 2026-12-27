@@ -1,0 +1,9 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/01-simple-mass-flash-cards"
+
+eligibility = "ineligible"
+basis = "duplex-cards"
+blocking_constructs = ["overlay-picture", "zero-margin-geometry", "tikzpicture"]
+rationale = "Este cuaderno de tarjetas didácticas utiliza posicionamiento TikZ absoluto de ocho tarjetas por hoja sin márgenes y reversos espejados por fila para impresión a doble cara volteando por el borde largo; la geometría de corte dúplex no puede sobrevivir al reflujo HTML."
+reviewed = "2026-12-27"

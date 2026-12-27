@@ -1,0 +1,42 @@
+% Rejilla exacta de 8 tarjetas por hoja en papel tamaño Carta vertical sin
+% márgenes para las Tarjetas didácticas de la Misa sencilla (Rito Romano
+% posconciliar, latín de 2008 / español EE. UU. de 2018).
+% Tamaño de tarjeta: 3.95in x 2.45in; x en {0.25, 4.30}; y en {8.28, 5.76, 3.24, 0.72}.
+% Tipografía fija de 11.5pt / 13.5pt en anversos y 10.8pt / 12.8pt en reversos;
+% cero textos protegidos del Misal Romano (2018), del Leccionario mexicano o de ICEL.
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% 5 argumentos: x (pulg.), y (pulg.), número de tarjeta (01..24), parte, señal
+\newcommand{\SimpleMassFrontCard}[5]{%
+  \draw[line width=0.55pt, draw=black] (#1,#2) rectangle ++(3.95,2.45);
+  \fill[black] (#1,#2+2.06) rectangle ++(3.95,0.39);
+  \node[anchor=west, text=white, font=\sffamily\bfseries\fontsize{7.6}{8.4}\selectfont]
+    at (#1+0.12,#2+2.255) {#3 \textperiodcentered\ SEÑAL / MISA SENCILLA / #4};
+  \node[anchor=north west, text width=3.65in, align=left, inner sep=0pt]
+    at (#1+0.15,#2+1.92) {%
+      {\fontsize{11.5}{13.5}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #5\par}};
+}
+
+% 5 argumentos: x (pulg.), y (pulg.), número de tarjeta (01..24), parte, pictograma + acción inmediata
+\newcommand{\SimpleMassBackCard}[5]{%
+  \draw[line width=0.55pt, draw=black] (#1,#2) rectangle ++(3.95,2.45);
+  \draw[line width=0.55pt, draw=black] (#1,#2+2.06) -- ++(3.95,0);
+  \node[anchor=west, text=black, font=\sffamily\bfseries\fontsize{7.6}{8.4}\selectfont]
+    at (#1+0.12,#2+2.255) {#3 \textperiodcentered\ ACCIÓN / MISA SENCILLA / #4};
+  \node[anchor=north west, text width=3.65in, align=left, inner sep=0pt]
+    at (#1+0.15,#2+1.92) {%
+      \tikzset{x=1cm, y=1cm, remember picture=false, overlay=false}%
+      {\fontsize{10.8}{12.8}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #5\par}};
+}
+
+\newcommand{\SimpleMassFinalNotice}{%
+  \node[anchor=south, text width=7.9in, align=center, inner sep=0pt]
+    at (4.25,0.22) {%
+      {\fontsize{6.6}{7.8}\selectfont\hyphenpenalty=10000\exhyphenpenalty=10000
+      \TriptychRevisedLabel~\AIDocumentRevisionTimestampValue\quad\textperiodcentered\quad
+      Tarjetas formativas no oficiales para monaguillos (latín de 2008 / español EE.\,UU.\ de 2018; IGMR = \emph{Instrucción General del Misal Romano}; RS = \emph{Redemptionis Sacramentum}); CC BY 4.0. Las respuestas habladas en español pertenecen al \emph{Misal Romano} (2018), al \emph{Leccionario} o a la hoja parroquial aprobada. La guía de impresión y las notas de seguridad constan en \emph{Servir en la Misa sencilla: Manual del instructor}. Véanse \texttt{LICENSE} y \texttt{THIRD\_PARTY.md}.\par}%
+    };
+}
