@@ -43,6 +43,13 @@ class SharedTableTests(unittest.TestCase):
             loci = [v for row in rows if row.group.relation == "narrated-event"
                     for p in row.passages if p.element_key == key for v in p.loci]
             self.assertEqual(set(loci), set(found.element(key).loci))
+        captions = {p.loci: row.context_label for row in rows if row.context_label for p in row.passages}
+        self.assertIn("hears", captions["John.12.12",])
+        self.assertIn("lion", captions["Ps.21.20", "Ps.21.22"])
+        after = [row.context_label for row in rows if row.group.relation == "narrated-event"
+                 and any(p.loci == ("Matt.27.53",) for p in row.passages)]
+        self.assertEqual(len(after), 1)
+        self.assertIn("After Jesus rises", after[0])
         self.assertEqual(found.element("gospel-vel").loci, tuple(f"Matt.27.{i}" for i in range(45, 53)))
 
     def test_separate_settings_for_the_verses_of_the_lent_iii_gradual(self):

@@ -1636,10 +1636,11 @@ computed exactly as in v1; the generated header names the presentation.
 Fourth Sunday of Advent, Year B (2026-12-07) found the generated page printing
 what no author wrote and no reader should read. v4 fixes it; v3 keeps it,
 because the leaves published under v3 must regenerate byte for byte. v4 is
-v3's rows in reader form: row keys, grouping, order, the record, the detailed
-annotations and every sealed macro argument (raw labels, profiles, sources)
-are computed exactly as in v3; only visible wording changes, and the
-generated header and table comment name the presentation. The Claude Fourth
+based on v3. Its original corrections were to the visible wording. The
+subsequent provisions for v4 captions and for overlapping forms below
+also govern grouping. Both versions retain the record, detailed
+annotations, raw labels, profiles and sources. The generated header and
+table comment name the presentation. The Claude Fourth
 Sunday of Advent, Year B is its first leaf.
 
 1. **A whole-word book name takes no period.** 2 Samuel declared with
@@ -1709,6 +1710,24 @@ Sunday of Advent.
    the page module); an apostrophe in or after a word ("David's") and a URL
    are printed as written. The record keeps its ASCII, because its
    fingerprint is bound wherever the passage is cited.
+
+**Overlapping Gospel forms (27 December 2026).** In v4 a shorter Gospel
+or Passion that falls wholly within the longer one may share its rows
+where the answers agree. Check the appointment status, reasons, dates,
+alternatives, episodes and background for each locus. A shared reference
+appears once under the two names when both take exactly those verses.
+Where the two extents differ the reader sees both. The audit retains each
+appointment and its own verses. An interruption in a dated episode still
+makes a row of its own. Matthew 27:53, for instance, looks ahead to the
+appearance of the saints after the Resurrection.
+
+In the 1962 Palm Sunday inventory keep the seven processional antiphons
+in printed order across the hymn. Count those without a chapter and verse.
+At the distribution, the sung text of Psalm 46 starts at verse 2. The
+Gospel of the blessing, the Passion and the Gospel allowed at a second
+or third Low Mass have separate entries. State the conditions from
+nos. 851 and 856 in the guide. The reuse of the blessing Gospel at the
+end of Mass without the blessing calls for no new Scripture search.
 
 `ReaderFormV4Tests` in `tools/tests/test_proper_chronology_page.py` renders
 every current leaf as v4 and refuses any of that vocabulary, and any
@@ -1798,6 +1817,9 @@ orientation table; existing dossiers retain their original interface.
   1–9. The reader keeps the printed appointment. Only the chronology
   query uses the restarted numbers. Give the response at 116:9 its own
   citation without this field. The ordinary concordance still applies.
+  Where a refrain crosses the division or needs a separate address,
+  distinguishing it as an element in the instance and inputs keeps the
+  printed verse and its function visible beside the stanzas.
 - Citation encoding belongs to `tools/citations`; the adapter calls that parser
   rather than inventing another. Each citation declares `vulgate`, or `hebrew`
   for a closed Psalm range converted through the canonical chronology
