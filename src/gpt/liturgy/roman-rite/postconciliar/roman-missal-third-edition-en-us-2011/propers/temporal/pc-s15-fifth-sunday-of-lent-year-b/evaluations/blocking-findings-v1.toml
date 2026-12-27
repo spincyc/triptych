@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "4e6e8b7aed71795b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-EXORCISM-CALL"
@@ -96,3 +108,11 @@ severity = "advisory"
 location = "sections/20-treatment.tex:27–30, on Thomas Aquinas, Commentary on the Psalms 42, no. 1 [87219]"
 problem = "The phrase “the cause for which a man suffers” can suggest that Thomas is explaining why each man incurred a penalty. He illustrates the difference in their cases by how they bear a common adversity, contrasting patience and impatience. The preceding account of merciful judgment is sound, and neither interpretation depends on the narrower wording."
 required_result = "Make Thomas’s example explicit. For instance, “Two people may face the same hardship. God can distinguish the patience of one from the impatience of the other.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-PS42-ADVERSITY"
+severity = "advisory"
+location = "sections/synthesis-04-themes.tex:20–22"
+problem = "“The same penalty” can suggest that both men have been sentenced. Thomas on Psalm 42, no. 1, describes adversity shared by good and wicked people and distinguishes their responses to it. The commentary at lines 6–10 makes the broader meaning clear."
+required_result = "Use “even when both suffer the same misfortune” or illustrate Thomas's distinction with the patience of one sufferer and the impatience of another."

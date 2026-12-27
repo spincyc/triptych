@@ -85,3 +85,79 @@ Markdown SHA-256
 `a3bb051db000d192ade53bc0c5ebaa6ef517ba3897895df62dcbc27956070749`.
 The source limits above still apply. This conversion supplies no print
 or independent web review.
+
+## Concise study · 27 December 2026 · derive-synthesis 0
+
+The two thematic pages and interleaved commentary contain 687 and
+3,223 words respectively, 3,910 total, counted by whitespace without
+headings, footnotes or standalone layout commands. The opening tables,
+generated chronology and terminal apparatus are excluded. The existing
+six synthesis components place the 36 appointments in order, with the
+Year B and Year A Sunday choices distinct from the Third Scrutiny.
+
+In the author's reading test at John 12:26–27, the disciple can follow
+the Master while afraid. The visitors can gain more than the audience
+they sought, a share in his life. In John 11:39–44 Martha hesitates
+before the stone is moved, while others must help her brother after
+he is alive. The comparison with the godparent is the study's. In Hebrews 5
+Chrysostom sees the Son interceding for believers. Thomas allows
+deliverance by resurrection.
+Augustine's three explanations of John 12:32 and the disagreement of
+Irenaeus and Jerome about Ezekiel's promise remain distinct.
+
+I compared the analysis with the English study and its research,
+including direct checks of Augustine's words in Tractates LI–LII and
+Chrysostom's Homilies on Hebrews VIII and on John LXVI. I checked the
+Latin of Thomas on Psalm 42, no. 1 [87219]. His example concerns the
+patience and impatience of people suffering the same adversity. In the
+Owensboro account of no. 175, pp. 5–7, A recalls a sign of life and
+B the command at the tomb. The limits on the printed books and the
+unresolved use of the Sunday Prayer over the People at the Ritual
+Mass remain as in the study. No accepted study or research text changed.
+
+The generated sources, synthesis selection, 13 nonempty source roles,
+literal imports, reader hygiene, components, metadata, run provenance
+and synthesis content checks passed. These included 59 bindings,
+38 restricted sources, 41 chronology rows and 10 reference entries.
+The complete publication check stops at the future homily.tex.
+The isolated synthesis conversion produced Markdown SHA-256
+`646d720181859c449e5777c6cd22eaf96525ec4b22daee130b111aafdd4ebf69`.
+Independent review follows. No site build, print export, physical-page
+verification or reader acceptance is claimed.
+
+## Concise study · 27 December 2026 · derive-synthesis 1
+
+The revised themes contain 686 words and the commentary 3,220,
+for 3,906 by the same count. The independent review returned two
+blocking findings and one advisory.
+
+- SYN-001. I checked Lent 1 in the Latin Missal of 2002, p. 196.
+  The inventory gives all four choices before the procession and
+  lists the Collect of the Mass separately. The themes distinguish
+  asking for pardon before the walk from asking for help to love
+  at the altar.
+- SYN-002. In Thomas on Psalm 42, no. 1 [87219], the example of
+  patience goes beyond what the expansive study discusses. I removed
+  it. The two explanations remain. A merciful judge knows the
+  singer's weakness. God can also distinguish causes where the
+  penalties are alike.
+- SYN-003. I checked Augustine on Psalm XLIII, 2, and Hebrews 5:7
+  in Challoner and the bishops' Year B readings for 14 March. The
+  commentary identifies God as judge. The letter mentions the cry
+  and tears without specifying where the Son prayed.
+
+On rereading John 12:26–27 in the comparison, the disciple can follow
+even in fear, while the visitors who asked to see Jesus can share his
+life. Both answers are still clear at the promise to the servant.
+The accepted study and research inputs remained unchanged.
+
+The selected synthesis passed the checks of generated files, 13 source
+roles, imports, six components, 36 appointments, reader language,
+metadata, provenance, web declaration and content. The checks covered
+59 bindings, 38 restricted sources, 41 chronology rows and 10 references.
+The isolated Markdown conversion preserved the revised passages and
+the reference to Thomas. SHA-256
+`061b419aa591d4931e19fd354b8ad196a5d3bc57389ea3b6fef9e504db3e32c0`.
+The complete publication check still awaits homily.tex. The printed
+source limits and the question about the ritual blessing remain as
+above. No site build or print inspection took place.
