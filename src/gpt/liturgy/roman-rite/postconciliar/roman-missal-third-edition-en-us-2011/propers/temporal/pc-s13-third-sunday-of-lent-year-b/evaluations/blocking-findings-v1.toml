@@ -49,9 +49,21 @@ provider = "gpt"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "d6100a5bd1df3d59"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:1–3"
+problem = "The opening says some Corinthians claimed Paul for their side, then almost immediately says some claimed to belong to Paul. The listener hears the nature of the quarrel twice before hearing Paul’s question."
+required_result = "Let the second paragraph explain the factions once. The first could read “When a quarrel broke out among the Christians in Corinth, Saint Paul wrote to ask them to stop.”"
 
 [[advisories]]
 stage = "study-review"

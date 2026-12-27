@@ -173,3 +173,56 @@ notes 37 and 47. Its Markdown SHA-256 was
 `18961228faaf10fe0753d34afca134762f6ff2cc811a08ce68dabecc9e3fd025`.
 The full source check still awaits homily.tex. The study's evidence
 limits remain. These author checks include no site or print build.
+
+## Homily · derive-homily 0 · 27 December 2026
+
+*The price of a dove* follows the first interpretation, *The sign Jesus
+gives in his own body*, for an adult parish assembly on 28 February
+2027. It assumes the Year B readings, no. 29, with either length of
+Exodus 20. It does not apply to Sunday with no. 28 or to the First
+Scrutiny. The advisory on Psalm 95 in Year A does not affect this
+homily.
+
+In John 2:14–22 Jesus addresses the sellers of doves about his Father's
+house. When challenged he promises to raise his own body. Thomas on
+John II.3, verse 19, distinguishes permission and prediction from a
+command to kill. Chrysostom, First Corinthians IV.5, explains how
+preaching the death of Christ persuades hearers who wanted a miracle.
+Thomas on First Corinthians I.3, verse 24, finds the power of the cross
+in the forgiveness of sins. I checked these passages against the two
+Latin commentaries and the Schaff edition, vol. 12, lines 1708–1759.
+
+The decisive detail for the listener is whom Jesus tells to remove the
+birds. Augustine, John X.6 (Gibb, vol. 7, lines 5427–5465), pictures
+rival sellers claiming the free gift of the Spirit and collecting
+honor. With 1 Corinthians 1:10–13 beside 1:22–25 the preacher can ask
+what allegiance he expects to collect. The study's application to alms
+becomes a family quarrel. The person who expects to have to forgive
+a brother discovers that he owes him an apology. Exodus 20:2 and 17
+and the Collect and Prayer over the Offerings bear on the hidden
+desire to make the gift a debt. Communion and the prayers that follow
+give reason to expect a change in what the giver wants for his brother.
+I compared the four prayers in the Latin Missal of 2002, pp. 227 and
+229, and the readings on the bishops' Year B page. The study's limits
+on direct comparison with printed U.S. books and the complete emended
+Latin volume remain.
+
+In the silent reading test I followed the change from the quarrel in
+Corinth to the family example. The brother speaks before he is reminded
+of the rent. The last sentence leaves him room to explain his judgment.
+I compared the invitations in the first two U.S. English Sundays of
+Lent, to speak up for a neighbor and keep a promise of help. Here the
+invitation is to ask pardon for demanding loyalty. The spoken file has
+1,390 words by whitespace count, an estimated 11 minutes 7 seconds
+at 125 words per minute. I checked the estimate and citations against
+the finished speech, including all three quotations against Challoner
+(1 Corinthians 1:13 and John 2:19). No audible or timed human rehearsal
+is claimed.
+
+The type generated homily.tex. Assembly, content schema for the three
+outputs, homily components, metadata, provenance, web declaration and
+homily preflight passed, including 132 bindings, 46 restricted sources
+and six references. The isolated Markdown conversion preserved the
+entire speech after normalizing apostrophes. Author probe SHA-256
+`d9505f081616508f596cb5544f155fd6c787cf2c609f16f66a2317b68ff33622`.
+Independent review remains separate. No site or print build was made.
