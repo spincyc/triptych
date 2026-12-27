@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "346f44981d8d4b52"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:49, compared with the English Year B Lent II homily line 47 and Lent III homily line 51"
+problem = "The appeal starts with “If you've” for a third Sunday running and repeats last Sunday’s “go back to” cadence. The action is distinct and well earned here because the people who laughed also need to hear the correction."
+required_result = "Let the people who heard the joke determine the wording of the appeal. For example, “Tell the people who laughed with you what you got wrong about her.” Keep the following protection of the singer’s privacy."
 
 [[advisories]]
 stage = "research-review"

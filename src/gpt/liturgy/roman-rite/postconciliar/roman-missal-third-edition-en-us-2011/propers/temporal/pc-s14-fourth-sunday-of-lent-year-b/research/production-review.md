@@ -144,3 +144,53 @@ conversion retained the revised passages and has SHA-256
 `17952d2c8d2ef43b03c7b4e793f996aa2c40e993d318a157f7b633e422f3ab2c`.
 The full publication check still awaits homily.tex. The revision
 awaits independent review. No site or print build was performed.
+
+## English homily · 27 December 2026 · derive-homily 0
+
+For an adult parish assembly in the United States on 7 March 2027.
+The homily uses the Year B Sunday readings at no. 32, without the
+Year A substitution or the Second Scrutiny. The 1,408 spoken words
+by whitespace count yield an estimated 11 minutes 16 seconds at 125
+words per minute. This was a silent reading for sense and cadence,
+without audible rehearsal or timed human delivery.
+
+The argument follows *Whose deeds can bear the light?* with the return,
+the serpent and the city at Communion from *Who can build after the
+house has burned?* A listener might assign the prophet and the man
+who laughed to opposite sides of John 3:19–21. Augustine asks why a
+sinner could have done anything good before coming to Christ. The
+people who looked up in Numbers 21:4–9 had already been bitten.
+John says that some loved the darkness. Of two people guilty of the
+same mockery, one can still delight in it while the other confesses
+it. The second person's confession already shows God's work. Compare
+the order of gift and works in Ephesians 2:4–10.
+
+I compared the invitation and ending with the English homilies for
+the preceding two Sundays. In this imagined choir a private apology
+can leave the others still thinking ill of the woman they laughed at.
+The director can correct that impression without identifying the
+singer who needs the downstairs room. In the reading test the last
+sentence explains the second joy, her freedom to speak again.
+
+I checked the bishops' dated Year B text, including 2 Chronicles
+36:14–16, 19–23 and Psalm 137 (136):1–6, and Challoner at 2 Paralipomenon
+36:16 and Numbers 21:4–9. The Latin Missal of 2002, pp. 240 and 242,
+gives the Prayer over the Offerings, the Communion antiphon with
+John 3 and the Prayer after Communion. The earlier limits on the
+printed books still apply. I compared Augustine, *Tractates on John*
+XII.10–11, 13, including Gibb's sentence on confession, and *Expositions*
+on Psalm 122 (121), section 4, with the speech. The unfinished city
+belongs to Augustine's text of the psalm. The comparison of the
+venomless serpent with the sinless death of Christ follows Chrysostom,
+*Homilies on John* XXVII.2. The application of the prayers to the
+conduct of the choir director is the homily's own.
+
+The generated files were current. Content schema for all three outputs,
+components, metadata, provenance and homily preflight passed, including
+181 bindings, 50 restricted sources and five used references. The
+isolated pandoc conversion with Markdown 3.11.4 preserved the 30 spoken
+paragraphs exactly apart from typographic apostrophes. Its Markdown
+SHA-256 is
+`cfe939fd42456cf17c3b01a05f1ecd809c03d4390de1ccffe865ab2531d68da5`.
+Independent homily review and reader inspection remain separate.
+No site build or print export was performed.
