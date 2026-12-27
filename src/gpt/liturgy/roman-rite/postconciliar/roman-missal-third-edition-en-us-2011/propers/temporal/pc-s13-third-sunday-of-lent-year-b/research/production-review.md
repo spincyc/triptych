@@ -102,3 +102,74 @@ passed with 132 bindings, 46 restricted sources, 46 chronology rows and
 Markdown 3.11.4 produced all 39 targets. Author probe Markdown SHA-256
 `734ff34abe9ae9166f4b33e3cb14acf960715b9c2da21114665b78c281c71daf`.
 This records author checks only. No print export was made.
+
+## Concise study · derive-synthesis 0 · 27 December 2026
+
+The themes contain 714 words and the commentary 3,297, totaling 4,011
+by whitespace count after removing section headings, notes, markers
+and page breaks. This excludes both opening tables, the generated
+chronology, the two appendices and references. The existing component
+declarations cover all 39 appointments. The opening distinguishes the
+usual no. 29, the permission for the whole of no. 28 with Sunday
+prayers, and the First Scrutiny under no. 745 with its own prayers.
+
+In the author reading test, the sign in John 2:19 requires Jesus to
+permit his death and raise his own body. What the believers await at
+2:23–25 becomes intelligible when Augustine recalls that Israel crossed
+the sea before eating manna. Chrysostom expects that those drawn by the
+signs alone will fall away. I checked the arguments in Thomas on John
+II.3, Augustine XI.2–4 and Chrysostom XXIII.2–3 and XXIV.1. At the well
+the woman can already prefer Jesus to Jacob while hoping to avoid a
+trip for water (Chrysostom XXXII.1). Augustine XV.31 explains what
+drink Jesus seeks. The comparison of his gift with what a godparent
+can do for a friend is an application.
+
+For the study advisory on the psalm I checked the dated U.S. Year A
+response page at Psalm 95:6, the Challoner stanza and Augustine's
+exposition of Psalm 94, paragraph 8, in the Oxford abridgment.
+Augustine draws confidence from calling God our Maker. The invitation
+to kneel in the Lectionary differs from the mourning and weeping in
+Augustine and Challoner. The accepted study is unchanged.
+
+The generated files were current. Selection of synthesis.tex gave
+13 nonempty structure records and 14 files in the literal source
+closure with no unresolved inputs. Component content, metadata,
+provenance, web declaration and synthesis preflight passed, including
+132 bindings, 46 restricted sources, 46 chronology rows and nine
+references. The isolated conversion of this edition gave Markdown
+SHA-256
+`03b6abb1194dcd62f94c336dff3b09ae76a23a6b1a868532a1c2b5f5c916f164`.
+The full source schema check stopped at the still unwritten homily.tex.
+The edition and ritual evidence limits of the study remain. This is
+author verification only, without a site or print build.
+
+## Concise study · derive-synthesis 1 · 27 December 2026
+
+* SYN-001. The second stanza of the dated U.S. Year A psalm invites
+  both bowing and kneeling. The study describes bowing. The concise
+  comparison now follows it, then distinguishes the invitation to weep
+  in Challoner. I compared Psalm 95:6 in no. 28 with Douay Psalm 94:6
+  and Augustine on Psalm 94, paragraph 8, in the Oxford abridgment.
+  The words “our Maker” give the sinner confidence to confess because
+  God can restore what he made.
+* SYN-002. The psalmist describes his own brief rest at the altars.
+  The comparison with those who dwell in God's house forever follows
+  Bellarmine on Psalm 83, explanation 4 in O'Sullivan and 5 in the
+  Latin, Vivès II, pp. 57b–58a.
+
+In the reading test the promise in John 2:19 concerns what Jesus can
+do for his own body. John 2:23–25 raises a different question about
+what he withholds from those who believe. Chrysostom sees hearers
+unready for further teaching. Augustine sees believers still awaiting
+Baptism and Communion. The two revisions leave the count at 714 words
+of themes and 3,297 of commentary, 4,011 in all by the same method.
+
+The generated files were current. The synthesis selection resolved
+13 nonempty roles, 14 source files and all 39 appointments. Component,
+metadata, provenance, web declaration and content checks passed with
+132 bindings, 46 restricted sources, 46 chronology rows and nine
+references. The isolated conversion preserved both paragraphs and
+notes 37 and 47. Its Markdown SHA-256 was
+`18961228faaf10fe0753d34afca134762f6ff2cc811a08ce68dabecc9e3fd025`.
+The full source check still awaits homily.tex. The study's evidence
+limits remain. These author checks include no site or print build.
