@@ -1,0 +1,698 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent"
+numbering = "vulgate"
+
+[[sources]]
+id = "vatican-oculi"
+binding_index = 1
+binding_sha256 = "2e2bb6c9ae3a040ad82974f84c36dec27c6c4d3232d78d823bd9b1f873f65d00"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Missale Romanum (1962), RG 11b, 13–15, 74a, 91, 106–111, 115, 128 and RGMR as detailed in context.md, Calendarium XLVI, nos. 1, 8, 346, 604–613, 1075"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The calendar, rubrics and Latin control the occurrence, appointments, boundaries and expansions."
+
+[[sources]]
+id = "pustet-oculi"
+binding_index = 2
+binding_sha256 = "ecfb8f09abf6f562100cb645bef9cfd64da68557b7fb5bfbf0d08eee9607a84f"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Missale Romanum (1862), Dominica III in Quadragesima, In Quadragesima and common endings, pp. 1–2, 87–88, 247–248"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Earlier Latin for comparison of inherited wording. Its additional prayers do not determine the 1962 celebration."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 3
+binding_sha256 = "aa60b99fa1dd2cf2e28a0d074f369bd480bd6edf8f9623dfe4183b325a368b30"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Ratisbon 1862 optical text, lines 23241–23251 and 23418–23430"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Locates the Sunday and the next weekday for the page comparison."
+
+[[sources]]
+id = "ordo-february"
+binding_index = 4
+binding_sha256 = "1f479f0e445fa3f1bc76c2bcdc81256ae3e67eb4d8aa95d5fd0ea0df7ba0e296"
+source_id = "artifact.icrsp-france.ordo.2026-12-27-web.html-6bba9864"
+source_fingerprint = "sha256:d20aa0befde3eec9b56a3d3c119a46c7c2fdc6c27b3f01c1da4e94f3ef18385f"
+locus = "ICRSP France, Ordo, 10, 14, 21 and 28 February 2027, HTML lines 665–678, 810–823, 1050–1063, 1287–1314 and 1333–1335"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The dates confirm the sequence of Lenten Sundays. The prayer for the pope is a provincial direction."
+
+[[sources]]
+id = "lasance-prayers"
+binding_index = 5
+binding_sha256 = "b814f40c46f94de7604c78a99c2d452913a72873f9ced1dde96e5f37cb78a403"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "Lasance and Walsh, revised 1945, later printing, pp. 103, 294–295, 297–298, 704, 772, 802–803, 819"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Prayer forms, endings, Ordinary and Preface. The English of the Secret at p. 704 differs from the Sunday rendering on p. 297."
+
+[[sources]]
+id = "lasance-chants"
+binding_index = 6
+binding_sha256 = "263be12a95389aafe730de4a1cf7f0e405a4455c90af60c9686bbffc504078c2"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.ia-google-facsimile-pdf-4573991d"
+source_fingerprint = "sha256:a6c093b75da0aa9a8adce26538737b8fe71f626c0ed93ad2262c3bf1773febbf"
+locus = "Lasance and Walsh, 1946 printing, Third Sunday of Lent, pp. 294–298"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "English forms of the five chants used to distinguish the biblical texts from their liturgical adaptations."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 7
+binding_sha256 = "029b5d1a0b050c1933d459b57fd907c34a97f7463e36893dd8af22d22fb8bffa"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Douay–Rheims–Challoner, Ps.9.1-39, Ps.18.1-15, Ps.24.1-22, Ps.83.1-13, Ps.122.1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Full psalms for the chant passages, speakers and endings."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 8
+binding_sha256 = "6c0876706a3913c755af97ab4bf56e43221138c65b145697a7bdb4e180e1fc81"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Douay–Rheims–Challoner, Luke.1.1-4, Luke.1.45, Luke.8.19-21, Luke.9.49-51, Luke.10.38-42, Luke.11.1-54, Luke.12.1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Gospel text, surrounding narrative and comparisons on faith, kinship and gathering."
+
+[[sources]]
+id = "douay-ephesians"
+binding_index = 9
+binding_sha256 = "74d19a2f2f5ad412ec98c42c4f15c2423a1b1011c91f0d831c7054a51421348f"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-56-ephesians-10c79be0"
+source_fingerprint = "sha256:faac3fc52bb177cb8aeb9f5f56ceb440558a3cd57823293335446f8ae7c4dbf6"
+locus = "Douay–Rheims–Challoner, Eph.1.1, Eph.4.1-32, Eph.5.1-33, Eph.6.1-24"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Epistle and context, including forgiveness in 4:32 and the exhortation after the cut."
+
+[[sources]]
+id = "douay-david"
+binding_index = 10
+binding_sha256 = "5fb246db0a3562c861d08eb22b17b6524e19da51dab3fa6f588999ae0be89964"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-10-2-kings-43e91e43"
+source_fingerprint = "sha256:061272147044e3f69c09a97f95c580308b2ef47bfbb3f353a01b1cbbb345e106"
+locus = "Douay–Rheims–Challoner, 2Kings.5.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Hebron and Jerusalem in the account of David’s reign."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 11
+binding_sha256 = "529acd3ca479141fb2b2200f870eb2ff4c68d168225d71dfa1c9950cdecee417"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Douay–Rheims–Challoner, Matt.12.22-45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Parallel account including blindness, the Spirit and the vacant house."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 12
+binding_sha256 = "d8e0c84d77d4c8b409df48684445efc187fe3240a37f80e9bd85cf34ee7874dd"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Clementine Vulgate, Ps.9.1, Ps.9.4, Ps.9.20, Ps.18.1, Ps.18.9-12, Ps.24.1-2, Ps.24.15-16, Ps.83.1, Ps.83.4-5, Ps.122.1-4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Psalm titles and the Latin wording behind the selected chant clauses."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 13
+binding_sha256 = "99b0a4ba81d99a1c0e8cb1a14f83e6c92c2dad1cce9cd95c9d81ca68ffcb55ab"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Clementine Vulgate, Luke.11.14-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Latin comparison for the Gospel opening and the final blessing."
+
+[[sources]]
+id = "clementine-ephesians"
+binding_index = 14
+binding_sha256 = "d776cf2ef87e74d1d865de3359cb7176769bb574b9bce6905a77c694df2a98e4"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-56-ephesians-d9b55031"
+source_fingerprint = "sha256:4d2596708ce220f89b008d96cdf3fc6367d6f4698b2abe567517bac4f836648b"
+locus = "Clementine Vulgate, Eph.5.1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Latin comparison including the conjunction omitted in the liturgical opening."
+
+[[sources]]
+id = "augustine-ps-9"
+binding_index = 15
+binding_sha256 = "5b23fe8794d7578762b05c8b589311f254e6942597a977e17e20db8763c69918"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm IX §§4–5, 19"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The tempter, the old man and judgment. The last stored unit includes §18 with §19."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-9-coxe-4", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-9-coxe-5", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.9.18-19"]
+
+[[sources]]
+id = "augustine-ps-18"
+binding_index = 15
+binding_sha256 = "5b23fe8794d7578762b05c8b589311f254e6942597a977e17e20db8763c69918"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XIX §§9–12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The joy of freely keeping the law and the reward in the keeping."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-18-coxe-9", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-18-coxe-10", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-18-coxe-11", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-18-coxe-12"]
+
+[[sources]]
+id = "augustine-ps-24"
+binding_index = 15
+binding_sha256 = "5b23fe8794d7578762b05c8b589311f254e6942597a977e17e20db8763c69918"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XXV §§1–2, 15–16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Christ speaks for the Church, whose lowliness Augustine finds in the solitary singer."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.24.1-2", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-24-coxe-15", "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-24-coxe-16"]
+
+[[sources]]
+id = "augustine-ps-83"
+binding_index = 15
+binding_sha256 = "5b23fe8794d7578762b05c8b589311f254e6942597a977e17e20db8763c69918"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm LXXXIV §§7–8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Heart and flesh, the lasting house and the nest for works of mercy."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.83.7", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.83.8"]
+
+[[sources]]
+id = "augustine-ps-122"
+binding_index = 15
+binding_sha256 = "5b23fe8794d7578762b05c8b589311f254e6942597a977e17e20db8763c69918"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm CXXIII §§3–5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine identifies the handmaid with the Church. The Spouse’s blood is her pledge as she waits for him (§4, lines 60608–60637)."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-122-coxe-3", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-122-coxe-4", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-122-coxe-5"]
+
+[[sources]]
+id = "bellarmine-ps-9"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 9, explanation 3 and 19"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The defeat of the devil’s followers and the limits of mortal power."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-9-explanation-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-9-explanation-19"]
+
+[[sources]]
+id = "bellarmine-ps-18"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 18, explanation 8–11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The effects of keeping the law and the servant’s experience."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-18-explanation-8", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-18-explanation-9", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-18-explanation-10", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-18-explanation-11"]
+
+[[sources]]
+id = "bellarmine-ps-24"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 24, explanation 1 and 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Trust and the silent request for a look in return. The opening passage also contains nn. 2–3. See the corrected n. 15 separately."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-verses-1-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-explanation-16"]
+
+[[sources]]
+id = "bellarmine-ps-83"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 83, explanation 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The lasting house in contrast with the temporary nest. The corrected n. 3 has its own entry."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-83-explanation-4"]
+
+[[sources]]
+id = "bellarmine-ps-122"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 122, explanation 1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Waiting for mercy from the hand that chastens."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-122-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-122-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-122-explanation-3"]
+
+[[sources]]
+id = "bellarmine-ps-24-uncorrected"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 24, explanation 15, historical text line 873"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The electronic paragraph differs from the transcription corrected against Duffy. The separately bound correction supplies the admitted wording."
+missing_criteria = ["agreement-with-printed-reading"]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 15, last_chapter = 24, last_verse = 15 }]
+
+[[sources]]
+id = "bellarmine-ps-83-uncorrected"
+binding_index = 16
+binding_sha256 = "e8cdb115b06eb48106f6a0f816b715197c9a40e60e3ff6b99c0d5494686c27a8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "O’Sullivan, Psalm 83, explanation 3, historical text line 2967"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The electronic paragraph differs from the transcription corrected against Duffy. The separately bound correction supplies the admitted wording."
+missing_criteria = ["agreement-with-printed-reading"]
+scripture_extents = [{ token = "Ps", first_chapter = 83, first_verse = 4, last_chapter = 83, last_verse = 4 }]
+
+[[sources]]
+id = "ambrose-migne"
+binding_index = 17
+binding_sha256 = "5dc7ef61d60a9b2e8294db7a0f05f77e07bed36304d93fcd9b93867ab0b21898"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-liber-vii-latin-text"
+source_fingerprint = "sha256:b0209464b01acc2fc6244b26ff078951d5ca3862bc74b73e61b96a6f16d44781"
+locus = "Expositio VII.91–97, Migne web transcription lines 25–28"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The readings notrorum and Da regno ei need comparison with the printing before transcription. The separate Schenkl edition cannot silently supply Migne’s words."
+missing_criteria = ["printed-reading-at-vii-92-and-95"]
+scripture_extents = [{ token = "Luke", first_chapter = 11, first_verse = 15, last_chapter = 11, last_verse = 22 }, { token = "Luke", first_chapter = 11, first_verse = 24, last_chapter = 11, last_verse = 26 }, { token = "Luke", first_chapter = 11, first_verse = 29, last_chapter = 11, last_verse = 32 }]
+
+[[sources]]
+id = "bede-luke"
+binding_index = 18
+binding_sha256 = "3694bf3a989cc37f975674a409d551e848273041ab363ef6486cb6955f9e0a5b"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.2026-12-16-latin-wikisource.latin-html-52293023"
+source_fingerprint = "sha256:15a761f849a4cd0e0cf240481e858fe2cd594bdecfd3d00ddabe94fc1aa3f9db"
+locus = "In Lucam IV on Luke 11:14–28, cols. 475–480, HTML lines 1065–1087"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The restricted Latin delivery cannot supply public text. Ryder transmits only selections. A checked independent text must preserve the two readings of the sons and the distinction between the swept house and the mother’s blessing."
+missing_criteria = ["redistributable-latin-text", "verified-transcription"]
+scripture_extents = [{ token = "Luke", first_chapter = 11, first_verse = 14, last_chapter = 11, last_verse = 28 }]
+
+[[sources]]
+id = "chrysostom-ephesians"
+binding_index = 19
+binding_sha256 = "02209d2c3b96cbd48528321b4ab4d21b0bdb75d9744010c619feb2ce227425cc"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
+source_fingerprint = "sha256:374d296602c0a52e4c252ad0e7704b9c9952d06f6b66b891bb391c8509c390db"
+locus = "NPNF I.13, Ephesians XVII and XVIII, lines 12398–12485, 12517–12533, 12715–12785, 12874–12901"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The English homilies cover forgiveness, speech and the fruit of light. In XVIII, lines 12874–12901, Chrysostom calls doing Mammon’s will worship in deeds."
+passage_ids = ["passage.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.homily-17", "passage.john-chrysostom.homilies-on-ephesians.english-npnf13-ccel-web-2026-09-05.homily-18"]
+
+[[sources]]
+id = "aquinas-ephesians"
+binding_index = 20
+binding_sha256 = "51b3a5590d43e6eeef6e5c286d3664536d28864dba01ab98cc7505456725b3fa"
+source_id = "artifact.thomas-aquinas.super-ephesios.latin-corpusthomisticum-web-2026-09-05.cep-html-9dad10c5"
+source_fingerprint = "sha256:97fe12c0b39140a2edb0de033855c5fc1fff9d44bc81620b1eaef0b1200cb5dc"
+locus = "Super Eph. 5, lect. 1–4, §§87816–87819, HTML lines 207, 210, 213 and 216"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "In §87818 Thomas distinguishes intention to worship from idolatry per accidens and invokes Rom 8:17 to explain inheritance. The restricted electronic edition includes modern editorial work. Its fourth lecture continues through the rebuke of works of darkness in verse 11. The Dessain collection’s optical text alone cannot control an excerpt."
+missing_criteria = ["redistributable-verified-text", "lecture-collation"]
+scripture_extents = [{ token = "Eph", first_chapter = 5, first_verse = 1, last_chapter = 5, last_verse = 11 }]
+
+[[sources]]
+id = "aquinas-duty-latin"
+binding_index = 21
+binding_sha256 = "987dd8b0f9dca7f04978d07f4c67e8ff29980e88662082326afba6b1c58d1f80"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+locus = "Summa theologiae II-II q. 147 a. 1 ad 2, Latin line 27"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This reply argues from right reason and the duties of life. It expounds no biblical verse. The Latin reads caritati where the electronic English reads “chastity”."
+
+[[sources]]
+id = "aquinas-fasting-latin"
+binding_index = 21
+binding_sha256 = "987dd8b0f9dca7f04978d07f4c67e8ff29980e88662082326afba6b1c58d1f80"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.sth3146-text-bcabbb79"
+source_fingerprint = "sha256:6813ca5e51ca97c26ea7b04bd17ef4d17e1174c6f5bfeccdf50909d11ccde789"
+locus = "Summa theologiae II-II q. 147 a. 1, sed contra, body and ad 1, Latin lines 24–26"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The appeal to Paul and the exposition of Isaias concern fasting. Their connection to the Lenten Preface is editorial."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-sed-contra", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-corpus", "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-virtues-2026-12-03.ii-ii-147-1-reply-1"]
+
+[[sources]]
+id = "schuster-benziger-ocr"
+binding_index = 22
+binding_sha256 = "7bc03f3da8c318ca7549aaaaee949c21209cf072d2681102dffdb6025292a89d"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+locus = "The Sacramentary II, Benziger text, lines 6838–7005, Sunday section within pp. 95–98"
+relationship = "liturgical-commentary"
+disposition = "rejected"
+reason = "A locator with broken words, including the Communion. The running head also covers the preceding Saturday. It cannot control a reusable quotation."
+missing_criteria = ["accurate-transcription"]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 15, last_chapter = 24, last_verse = 16 }, { token = "Eph", first_chapter = 5, first_verse = 1, last_chapter = 5, last_verse = 9 }, { token = "Ps", first_chapter = 9, first_verse = 20, last_chapter = 9, last_verse = 20 }, { token = "Ps", first_chapter = 9, first_verse = 4, last_chapter = 9, last_verse = 4 }, { token = "Ps", first_chapter = 122, first_verse = 1, last_chapter = 122, last_verse = 2 }, { token = "Luke", first_chapter = 11, first_verse = 21, last_chapter = 11, last_verse = 22 }, { token = "Luke", first_chapter = 11, first_verse = 27, last_chapter = 11, last_verse = 28 }, { token = "Ps", first_chapter = 18, first_verse = 9, last_chapter = 18, last_verse = 9 }, { token = "Ps", first_chapter = 18, first_verse = 11, last_chapter = 18, last_verse = 11 }, { token = "Ps", first_chapter = 83, first_verse = 4, last_chapter = 83, last_verse = 5 }]
+
+[[sources]]
+id = "schuster-introit"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Introit, p. 96"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The singer in the snare is identified with Lawrence. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Ps", first_chapter = 24, first_verse = 15, last_chapter = 24, last_verse = 16 }]
+
+[[sources]]
+id = "schuster-epistle"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Epistle, p. 96"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Truth directs the will in goodness and justice. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Eph", first_chapter = 5, first_verse = 1, last_chapter = 5, last_verse = 9 }]
+
+[[sources]]
+id = "schuster-gradual"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Gradual, pp. 96–97"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The retreat of the enemy matches Psalm 9 despite the printed attribution to Psalm VIII. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Ps", first_chapter = 9, first_verse = 20, last_chapter = 9, last_verse = 20 }, { token = "Ps", first_chapter = 9, first_verse = 4, last_chapter = 9, last_verse = 4 }]
+
+[[sources]]
+id = "schuster-tract"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Tract, p. 97"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The servants watch for the slightest signal. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Ps", first_chapter = 122, first_verse = 1, last_chapter = 122, last_verse = 2 }]
+
+[[sources]]
+id = "schuster-gospel"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Gospel, pp. 95–97"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The conquest of the stronghold and the woman’s praise of the mother are distinct applications. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Luke", first_chapter = 11, first_verse = 21, last_chapter = 11, last_verse = 22 }, { token = "Luke", first_chapter = 11, first_verse = 27, last_chapter = 11, last_verse = 28 }]
+
+[[sources]]
+id = "schuster-offertory"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Offertory, p. 97"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The law rejoices the heart and tastes sweet to the will moved freely by grace. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Ps", first_chapter = 18, first_verse = 9, last_chapter = 18, last_verse = 9 }, { token = "Ps", first_chapter = 18, first_verse = 11, last_chapter = 18, last_verse = 11 }]
+
+[[sources]]
+id = "schuster-communion"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "The Sacramentary II, London, Third Sunday in Lent, Communion, p. 97"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The house becomes a place of Eucharistic worship and praise. The page lacks a verified transcription. The title page (PDF 9) identifies Levelis-Marke’s translation from Italian, but the work lists English among its original languages. The printing does not date composition."
+missing_criteria = ["verified-transcription", "translation-voice", "composition-date-basis"]
+scripture_extents = [{ token = "Ps", first_chapter = 83, first_verse = 4, last_chapter = 83, last_verse = 5 }]
+
+[[sources]]
+id = "schuster-prayers"
+binding_index = 23
+binding_sha256 = "a75cdcd7e899bca6f673d3f3f7bda2b4a2b208c79a2f61a1ed3ea42e0a1ffeac"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-burns-oates-washbourne-volume-2-english.ia-volume-2-pdf-c17c9a9e"
+source_fingerprint = "sha256:91ceb4b79ca4ad1c0e9f9dad0087c95332ea35c744d803b9487119a078b765e2"
+locus = "London II, Third Sunday in Lent, pp. 95–98, station, Collect, Secret and Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The station and prayers concern the received Mass. The Secret is a cross-reference. This section gives no separate explanation of the Preface."
+
+[[sources]]
+id = "commission-luke"
+binding_index = 24
+binding_sha256 = "1392996d34df031aa1e553df289057536f5f076d99f1f06fa42cd324bd87cfdc"
+source_id = "artifact.holy-see.acta-apostolicae-sedis.volume-4-1912.internet-archive-vatican-ocr-pdf-e071e825"
+source_fingerprint = "sha256:46757a7e52dba390f8e3054e0da5c2896688d183110222ffb1102f4dcf687721"
+locus = "Biblical Commission, AAS IV (1912), p. 464, replies VI–VII"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Dating judgments concerning Luke and Acts."
+
+[[sources]]
+id = "nabre-psalms"
+binding_index = 25
+binding_sha256 = "b87e39c7f2b86029acecd0914d08085f97fb955dcd50884a052731ec94413667"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-26-usccb-web.psalms-introduction-0940c05d"
+source_fingerprint = "sha256:ee0711679d41516ab4a66bf24ddba50fb3cf65dd7a519b0ee48363efc33ffb7e"
+locus = "Psalms introduction, paragraph on superscriptions, HTML line 916"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The broad composition limit and uncertainty of dating an individual psalm."
+
+[[sources]]
+id = "ce-03315a"
+binding_index = 26
+binding_sha256 = "7821c92d9db3313b06fd2898538fa756fdd08ccb3bb99e837651ec02ce63a9e3"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2-article-text"
+source_fingerprint = "sha256:3254b80370b68a4603c9cb337e17cd9c051ebbe56f5de893a18193d614dafc83"
+locus = "Catholic Encyclopedia, Captivities of the Israelites, article 03315a, lines 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Cyrus’s edict and the return from exile."
+
+[[sources]]
+id = "ce-03731a"
+binding_index = 27
+binding_sha256 = "fdd396c45a13616eae433354c810dcbf0d11ab4e03d8046e0da575dacffa1d15"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Catholic Encyclopedia, Biblical Chronology, article 03731a, lines 179"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Chronology after the destruction of Jerusalem."
+
+[[sources]]
+id = "ce-04642b"
+binding_index = 28
+binding_sha256 = "d80b52742ebaba6b5abc36ac5df01dbbb95e6fac52d443b24122bd105669ea7c"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "Catholic Encyclopedia, King David, article 04642b, lines 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Alternative dates for David’s reign."
+
+[[sources]]
+id = "ce-05485a"
+binding_index = 29
+binding_sha256 = "91afd218c97605dc163371595d72ad81cac058f00ad6a345b51c83190e97aee3"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+locus = "Catholic Encyclopedia, Epistle to the Ephesians, article 05485a, lines 59, 63–69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Recipients, circulation and rival settings of composition."
+
+[[sources]]
+id = "ce-08179b"
+binding_index = 30
+binding_sha256 = "5fec89f9b5c484c08489cbaa771e063a835e12e0bb3d239d04556e40c7c8222b"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"
+source_fingerprint = "sha256:f4d698ee3bc68e9257a7106cb2a663c8b5a4d2c78d05e3b3ad9cc535e938c5c8"
+locus = "Catholic Encyclopedia, Isaias, article 08179b, lines 9, 11, 25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Chronological bounds of the prophet’s ministry."
+
+[[sources]]
+id = "ce-09420a"
+binding_index = 31
+binding_sha256 = "f39eadb9c67e09d0a787b8db7b000455e1555a945c4124d001df7ed21a6159e0"
+source_id = "artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09420a-9b79d2a9-article-text"
+source_fingerprint = "sha256:6aecb06a7fe8ccae8001ed3a565a1583c995a60d3220799da7846da43a1c2282"
+locus = "Catholic Encyclopedia, Gospel of Saint Luke, article 09420a, lines 28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Achaia as a proposed place of composition."
+
+[[sources]]
+id = "ce-11567b"
+binding_index = 32
+binding_sha256 = "04faa09ed3b29c1807118f1e2bd6ac9d86cb925a7c12c889917fb05cabeb37eb"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "Catholic Encyclopedia, St. Paul, article 11567b, lines 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Roman imprisonment in Prat’s chronology."
+
+[[sources]]
+id = "ce-12533a"
+binding_index = 33
+binding_sha256 = "ba8e310b72a615edc16a094de8d07acd2b9cd1f9fd7c054b34dd6d928d396fd3"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+locus = "Catholic Encyclopedia, Psalms, article 12533a, lines 176"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The collection associated with the sons of Core."
+
+[[sources]]
+id = "ce-14530a"
+binding_index = 34
+binding_sha256 = "6a758f89fa4f0b7b5b5f674ee728b1afd7bf7adeba5481fbf3cc7c7343cdff86"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "Catholic Encyclopedia, The New Testament, article 14530a, lines 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Durand’s approximate date for Luke."
+
+[[sources]]
+id = "ambrose-schenkl"
+binding_index = 35
+binding_sha256 = "c96c80de1a0c8140d4d3166d2627e7da6f35efa3a007a05a6622bafd4ad0e384"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+locus = "Schenkl, CSEL 32.4, Expositio VII.91–97, lines 595–601"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The two units treat the undivided kingdom, the Spirit, relapse and Jonas. The English follows the Schenkl divisions."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.7-91", "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.7-95"]
+
+[[sources]]
+id = "ambrose-english"
+binding_index = 36
+binding_sha256 = "b6d2f151abd5b8d9abd34cb48b0720cc4606dfa284ebdfa00bbc5018b3182677"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.complete-normalized-238cea36"
+source_fingerprint = "sha256:95a4d10d83a729ce8e15d1e27ac13c6281242f43856fb343261e03fe047443c0"
+locus = "Sophia Scriptura, English by Claude, Expositio VII.91–97, lines 595–601"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The corresponding English units cover VII.91–94 and 95–97. This is a translation comparison only."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.7-91", "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.7-95"]
+
+[[sources]]
+id = "aquinas-duty-english"
+binding_index = 37
+binding_sha256 = "26767479fb375010b69bcf002694f61c15a68779d7470d2ce0c647db0be8367f"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+locus = "Summa theologiae II-II q. 147 a. 1 ad 2, English lines 58351–58371"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This reply argues from right reason and the duties of life. It expounds no biblical verse. The Latin reads caritati where the electronic English reads “chastity”."
+
+[[sources]]
+id = "aquinas-fasting-english"
+binding_index = 37
+binding_sha256 = "26767479fb375010b69bcf002694f61c15a68779d7470d2ce0c647db0be8367f"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+locus = "Summa theologiae II-II q. 147 a. 1, sed contra, body and ad 1, Dominican English lines 58314–58349"
+relationship = "analogue"
+disposition = "admitted"
+reason = "The appeal to Paul and the exposition of Isaias concern fasting. Their connection to the Lenten Preface is editorial."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.ii-ii-147-1-sed-contra", "passage.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.ii-ii-147-1-corpus", "passage.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.ii-ii-147-1-reply-1"]
+
+[[sources]]
+id = "bellarmine-ps-24-corrected"
+binding_index = 38
+binding_sha256 = "3942468fe73e2c4d81905af3abe2f5dbefc3d69b1ec5771040c0db3b9a1f481e"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.checked-psalms-87737858"
+source_fingerprint = "sha256:914151570a2b0e81e25ebd91abfb7b47d2b680747565cdd04ca521f084d736dd"
+locus = "O’Sullivan, Psalm 24, explanation 15, line 28"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Bellarmine cites the handmaid in Ps 122:2 to explain a silent prayer for rescue in Ps 24:15. The connection between the Introit and Tract belongs to the study."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-24-explanation-15"]
+
+[[sources]]
+id = "bellarmine-ps-83-corrected"
+binding_index = 39
+binding_sha256 = "c45e07c019642186ad6be0e664b36ffcb78c1c4779a1412de20495ec5f471853"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.checked-psalms-b84ba19d"
+source_fingerprint = "sha256:0cc5039ea2ec3964ae863cb520e4bd3c95e7bb725349f075e79b2c30a037e4c0"
+locus = "O’Sullivan, Psalm 83, explanation 3, line 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The corrected paragraph compares present shelter at the altar with the heavenly home."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-83-explanation-3"]
+
+[[sources]]
+id = "oxford-catena-luke"
+binding_index = 40
+binding_sha256 = "32116f0ed4ab816b5e423636f74135416b17ad9e3baea25869effa5362df9203"
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.text-fd4db8a0"
+source_fingerprint = "sha256:1308f6707520e79d51cd596043761392464dfe9c136720f097618c7b4d349ae1"
+locus = "Ryder, Catena aurea on Luke, Part II, pp. 400–409, Bede and Ambrose selections within lines 2465–2530"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The five registered English chain passages are inspected only. Their selected attributions and wording need verification against the Oxford printing before this handoff can count them as verified."
+missing_criteria = ["verified-passage-state", "oxford-print-collation"]
+scripture_extents = [{ token = "Luke", first_chapter = 11, first_verse = 14, last_chapter = 11, last_verse = 28 }]
