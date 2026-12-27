@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "c0a295272e3b9c00"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c0a295272e3b9c00"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:117–121"
+problem = "“He'll need someone to keep him at it” suggests that fear always requires continued supervision. Aquinas on Galatians 4, lecture 8, distinguishes an external motive from acting freely out of love. Fear of losing food could be enough to silence the friend even if nobody pressed him."
+required_result = "Omit that sentence and go directly from the man's fear of loss to his wish to do good of his own accord. Update the count and estimate if the wording changes."
 
 [[advisories]]
 stage = "study-review"

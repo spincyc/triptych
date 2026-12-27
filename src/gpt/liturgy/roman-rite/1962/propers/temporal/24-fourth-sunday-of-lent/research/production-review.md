@@ -168,3 +168,61 @@ I checked the eleven appointments, four senses, generated table,
 comparison passages and 36 notes. The family schema check stopped
 at the unwritten homily. This submission includes no print proof,
 physical pagination check or independent reader review.
+
+## Homily, author submission 0 · 27 December 2026
+
+*The Honor Jesus Refused* addresses an adult parish assembly on
+7 March 2027. I read both studies. The homily follows the second
+interpretation of *The Children of Jerusalem and the King Who
+Withdrew* on Christ gathering the people who will share his kingdom.
+It draws on the first for the freedom of Jerusalem's children.
+*Who Inherits the Kingdom?* brings these readings together and,
+like the full study, sets the crowd's will beside the Offertory.
+
+The decisive detail is that Jesus withdraws alone from the men he
+has just fed when they mean to seize him and make him king. A listener
+who identifies with the disciples looking for food to give people
+may come to recognize a temptation to enjoy the very power over them
+that Jesus refused. Galatians 5:13 explains how free people can serve
+one another. The two friends illustrate what that freedom could cost
+the giver and what recovering it might sound like at Communion.
+Their situation is hypothetical. The single response is to admit
+having made help depend on agreement and to assure the friend of
+continued help. I compared the preceding two English homilies. This
+one closes by addressing the friend who needed food and can speak
+freely again.
+
+I checked the 1962 Vatican Missal, pp. 104–106, heading and station,
+Epistle 679, Gospel 682, Offertory 683, Secret 684 and Communion 685.
+I compared the Challoner Douay–Rheims text, Gutenberg 1581, Genesis
+21:1–7, Deuteronomy 18:15, Psalms 121 (122):3–4 and 134 (135):3, 6,
+John 6:1–15, 24–26, 52–60 and Galatians 1:2, 3:16–18, 26–29,
+4:22–31 and 5:13. The one direct quotation is John 6:10.
+John 6:15 reports the attempted seizure. Thomas infers the wish
+for a king who will keep feeding them. Jesus speaks of the later
+search for him in 6:26. The speech marks both returns to the
+chapter beyond the appointed Gospel and the move past the Epistle.
+
+I checked Chrysostom, *Homilies on John* XLII, §§2–3 (NPNF I.14),
+on seating the people and collecting the fragments, and Augustine,
+*Tractates on John* XXV, §§2–3 (NPNF I.7), on the kingdom and the
+redemption of the two disciples. I checked Thomas in the Latin
+*Corpus Thomisticum*, on John 6, lecture 2, verses 14–15, for the
+prophet, motive, force, timing and example of Christ, and on
+Galatians 4, lecture 8, for fear and love. His *Summa theologiae*
+III, q. 79, a. 1, body (English Dominicans, Gutenberg 19950),
+relates the effect of Communion to the Passion and bodily food.
+
+In a silent rehearsal I clarified the references to Andrew, the
+evangelist and Abraham's sons, then checked the transitions and
+delivery note against the finished speech. I counted 1,489 words
+in the body alone, about 11 minutes 55 seconds at 125 words a minute.
+This is an estimate. There was no timed or audible human delivery.
+The generated entrypoint places only the speech in properhomily.
+Document currency, content schema for all three outputs, components,
+metadata and homily content checks passed. They include 61 bindings,
+12 restricted sources excluded from reproduction and five references
+used. The author conversion to Markdown had SHA-256
+`9d34904fda5d0882108b0dc973bbc4f084b826bcd68be60bd973d19676939a75`.
+All spoken words matched after normalizing whitespace and apostrophes.
+Print proof and independent review remain separate.
