@@ -48,3 +48,52 @@ del archivo Markdown es
 `cad9b0b318506c0899411f14f068817a74d56f92b167b83724329955ea28e4c9`.
 No se preparó prueba impresa. Quedan pendientes las revisiones
 independientes del estudio y de sus ediciones.
+
+## Síntesis en español · derive-synthesis-0000
+
+Se contaron 3639 palabras de desarrollo y comentario, 735 en «Los
+propios de la Misa. Temas y desarrollo» y 2904 en «El Rey que pide
+auxilio». Se excluyeron los títulos, los números, las órdenes de
+composición y las cuatro citas en bloque con sus atribuciones. Las
+dos citas de san Beda y las dos de santo Tomás concuerdan palabra por
+palabra con las del estudio. Se cotejaron la invocación de Mc 14, 36
+y los interlocutores de Mc 15, 29-32 en el comentario de Beda, en
+Torres Amat y en el texto de la proclamación.
+
+Pasaron las 17 comprobaciones de contenido de la síntesis, las de
+procedencia y generación y la validación del manifiesto para esta
+edición. Se comprobó la conversión a Markdown. La huella SHA-256 fue
+`ab2b2c2686354592ffae0e3d74024f93b6bb0584dbffa19f1fd76abe565fe97a`.
+No se hizo prueba impresa. Quedan pendientes la revisión independiente
+y la validación conjunta de las tres ediciones una vez preparada la guía.
+
+## Síntesis en español · derive-synthesis-0001
+
+La revisión independiente pidió precisar la entrada sencilla y la
+explicación de san Agustín. En el Misal latino de 2002, n. 18,
+pp. 172–173 del archivo, los niños reciben a Jesús en Jerusalén.
+Se distinguió esa escena de la llegada a Betania y la salida de
+la multitud en Jn 12, 1. 12-13 (Torres Amat, IV, cols. 151–152).
+
+Se cotejó la *Exposición del salmo 46*, 3–5, en la versión de Lanero
+y Aguiarte y el §5 en latín. Se distinguió a los conciudadanos de
+los apóstoles de las naciones que los honran. Se conservó la duda
+sobre quién habla y la propuesta de reconocer en la petición de
+auxilio el cumplimiento del salmo. La acogida en la parroquia es
+una aplicación del estudio.
+
+Se atendieron también las dos observaciones sobre el aplauso y la
+aclamación de Sal 46 (47), 2 (Torres Amat, III, col. 33) y sobre
+la explicación preferida en la nota cuarta de Mc 14, 36 (IV, col. 73).
+Se precisó que la invocación única en este versículo corresponde a
+la forma larga en la página española de los obispos para el 21 de marzo.
+
+Con el mismo criterio del primer recuento se obtuvieron 760 palabras
+en los temas y 2924 en el comentario, 3684 en total. Pasaron las 17
+comprobaciones de contenido, las de componentes y procedencia y la
+selección de la síntesis en el manifiesto. Se comprobaron las cuatro
+enmiendas en la conversión de prueba a Markdown, con huella SHA-256
+`72ec5c545a5d926b03816193fd83b2048621523899b37d3c8b35b61b0c082ac3`.
+La validación conjunta indicó que todavía falta la homilía. Queda
+pendiente la revisión independiente de las enmiendas. No se preparó
+una prueba impresa.
