@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,39 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c09f4ccd48ec78ec"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "sections/10-appointed-text.tex:53"
+problem = "The repeated ‘three times’ can sound as if it governs the branches in the people’s hands as well. The 1962 Missal, p. [130], rubrics 4 and 8–9, attaches the count to the branches on the table and gives separate directions for branches already held."
+required_result = "Tie each count to the table. For example, ‘The priest sprinkles any branches on the table three times, then sprinkles those the people hold. He incenses the branches on the table three times, then those in the people’s hands.’"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "sections/20-commentary.tex:158–169"
+problem = "The illustration of a fortified but hungry city conveys Bellarmine’s distinction between security and abundance. Going straight to Jerusalem’s bolts and wheat leaves out why he recalls the fallen gates and starving children of Lamentations 2 in his explanation of Psalm 147:13."
+required_result = "Give the conclusion of Bellarmine’s argument before returning to the chant. For example, ‘Jerusalem’s gates have fallen, and her children have gone hungry. Bellarmine finds both promises fulfilled in the heavenly city, where no one can lose the good he enjoys.’"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-003"
+severity = "advisory"
+location = "sections/40-prayer.tex:294–298"
+problem = "The citation of Matthew 26:38 at the Last Gospel can suggest that everyone at Mass without the blessing has heard the request to keep watch. At the second or third Low Mass where no. 851 is used, the garden prayer heard at Communion is Matthew 26:42. The commentary at lines 347–351 already makes this distinction clear."
+required_result = "Anchor the close in a prayer heard in either form, keeping the request to stay as its Gospel context. For example, ‘At Communion we have heard him pray to his Father about the cup. Matthew tells us that only moments before, he asked his friends to stay awake with him.’ Cite no. 854 and Matthew 26:38–42 alongside no. 856."
