@@ -554,7 +554,7 @@ The Latin extracts from [volume I](https://canadienfrancais.org/wp-content/uploa
 and [volume II](https://canadienfrancais.org/wp-content/uploads/editions/pdf/CorneliusALapide-CommentariaInScripturamSacram-T23-RobertiBellarminiExplanatioInPsalmos-canadienfrancais.org.pdf)
 (pp. 7–8, 21–22, 34–35, 56–58, 122–126, 128–129, 145–146, 151, 168–169, 209,
 220–221, 227, 234–236, 259, 268, 280–283, 311–312, 317, 324–325, 342–347,
-353, 368–369, 371–373, 393–394, 404–406, 409, 441, 463, 465–466 and 470)
+353, 368–369, 371–374, 393–394, 404–406, 409, 441, 463, 465–466 and 470)
 reproduce the historical commentary, checked against the page images.
 Augustin Crampon supplied the accompanying translation from the
 Hebrew and its notes. The nineteenth-century imprint
