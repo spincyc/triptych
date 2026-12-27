@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "0e0ccfc9973a3339"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-SAL94-HOY"
+severity = "advisory"
+location = "sections/synthesis-05-commentary.tex:66-69"
+problem = "La pregunta sobre «ese hoy» sigue a la mención del salmo que cantamos. La palabra aparece en el Sal 94 (95), 8 de Torres Amat y en el comentario de Belarmino, pero falta tanto en el estribillo como en las estrofas del salmo del ciclo A que publica la USCCB en español para el 28 de febrero de 2027. Quien consulte esa página puede perder el hilo de la pregunta."
+required_result = "Se podría precisar de dónde viene la palabra. «En la Biblia de Torres Amat, el salmista nos urge a escuchar al Señor hoy. ¿Cuánto dura ese hoy?» También cabría enlazar la pregunta con la cita que sigue. «Al comentar el Sal 94 (95), 8, san Roberto Belarmino se detiene en una palabra del salmista. ¿Cuánto dura ese hoy?»"
