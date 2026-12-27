@@ -212,7 +212,7 @@
       "inspection": "The introduction (pp. XXV–XXVI) and p. 32 were read.",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "The older dossier cites the same edition from another copy."
+      "limitations": "The earlier Gilbertine entry cites the same edition from another copy."
     },
     {
       "id": "orders-two-2026-12:francis-opuscula-book",
@@ -469,8 +469,8 @@
       "title": "J. Wickham Legg, Tracts on the Mass, Henry Bradshaw Society 27 (London, 1904): the Dominican Order of Mass",
       "url": "https://archive.org/details/tractsonmass00leggrich",
       "kind": "critical-edition",
-      "inspection": "Pages 73–86, above all p. 77, were read. Read in the scan’s text layer, which has reading errors.",
-      "checked_on": "2026-12-23",
+      "inspection": "Pages 73–78 (including the Gloria rubric on p. 75 and the offering prayer on p. 78) were read on page images.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The Dominican text is from the British Library’s Additional MS 23935."
     },
@@ -5727,7 +5727,7 @@
       "kind": "reception",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The printed Teutonic Missal is not simply the Dominican one: it has a second offering prayer and a Gloria with words about Mary.",
+      "summary": "The printed Teutonic Missal differs from the Dominican Order of Mass at the offering, where it prints two prayers instead of one.",
       "components": [
         "ordinary"
       ],
@@ -5736,37 +5736,18 @@
           "component": "ordinary",
           "before": "The Dominican priest offers bread and cup with one prayer, “Receive, holy Trinity”.",
           "after": "The Teutonic Missal has two prayers. The first is “Come, unseen sanctifier”.",
-          "locus_before": "Legg, p. 77",
-          "locus_after": "Missal of about 1499, leaf CXXXV, scan image 304",
+          "locus_before": "Legg, p. 78",
+          "locus_after": "Missal of about 1499, fol. CXXXV (BSB bsb00032846, image 304)",
           "evidence": [
             {
               "source_id": "orders-two-2026-12:legg-tracts-dominican",
-              "locus": "p. 77",
+              "locus": "p. 78",
               "claim": "Gives the Dominican offering prayer."
             },
             {
               "source_id": "orders-two-2026-12:teutonic-1499-pages",
-              "locus": "leaves CXXXIV–CXXXV, scan images 303–304",
+              "locus": "fols. CXXXIV–CXXXV (BSB bsb00032846, images 303–304)",
               "claim": "Prints the two prayers."
-            }
-          ]
-        },
-        {
-          "component": "ordinary",
-          "before": "Whether the Dominican book has these words was not looked up.",
-          "after": "For Masses of Mary the Gloria has added words.",
-          "locus_before": "Legg, pp. 73–86",
-          "locus_after": "Missal of about 1499, leaf CXXXIV, scan image 303",
-          "evidence": [
-            {
-              "source_id": "orders-two-2026-12:legg-tracts-dominican",
-              "locus": "pp. 73–86",
-              "claim": "Gives the Dominican Order of Mass."
-            },
-            {
-              "source_id": "orders-two-2026-12:teutonic-1499-pages",
-              "locus": "leaf CXXXIV, scan image 303",
-              "claim": "Prints the added words."
             }
           ]
         }
@@ -5774,23 +5755,13 @@
       "evidence": [
         {
           "source_id": "orders-two-2026-12:legg-tracts-dominican",
-          "locus": "p. 77",
+          "locus": "p. 78",
           "claim": "Gives the Dominican offering prayer."
         },
         {
           "source_id": "orders-two-2026-12:teutonic-1499-pages",
-          "locus": "leaves CXXXIV–CXXXV, scan images 303–304",
+          "locus": "fols. CXXXIV–CXXXV (BSB bsb00032846, images 303–304)",
           "claim": "Prints the two prayers."
-        },
-        {
-          "source_id": "orders-two-2026-12:legg-tracts-dominican",
-          "locus": "pp. 73–86",
-          "claim": "Gives the Dominican Order of Mass."
-        },
-        {
-          "source_id": "orders-two-2026-12:teutonic-1499-pages",
-          "locus": "leaf CXXXIV, scan image 303",
-          "claim": "Prints the added words."
         },
         {
           "source_id": "orders-two-2026-12:teutonic-1499-pages",
@@ -5803,7 +5774,7 @@
           "claim": "The daily Preface and the Sanctus with Benedictus precede the break in foliation. The sequence resumes with the Common of Saints, at the vigil of an apostle."
         }
       ],
-      "limitations": "The Dominican comparison concerns the offering. Proper prayers within the Teutonic Canon survive on fol. CXXXVI. The gap after that leaf prevents a continuous comparison through Communion in this sequence.",
+      "limitations": "The Dominican comparison concerns the offering on Legg, p. 78. On p. 75 Legg’s Dominican rubric tract prints only the incipit “Gloria in excelsis” with ceremonial directions, not the full text or any Marian tropes; accordingly the Marian-troped Gloria on fol. CXXXIV of the ~1499 Teutonic Missal is noted on that Teutonic stage rather than claimed as a collated Dominican-versus-Teutonic difference. Proper prayers within the Teutonic Canon survive on fol. CXXXVI, and the gap after that leaf prevents a continuous comparison through Communion in this sequence.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -6675,7 +6646,7 @@
       "tradition_id": "osa-hermits-round2",
       "period": "after 1491",
       "missing": "Who wrote the leaf with other offering prayers into the Munich copy of the Missal of 1491, and when.",
-      "next_source": "The Munich copy, scan image 218; Missals of the south German dioceses.",
+      "next_source": "The Munich copy of the 1491 Augustinian Missal (at the vernacular prayers); Missals of the south German dioceses.",
       "consequence": "The leaf has “I offer to God a sacrifice of praise” and other prayers known from German dioceses. It is not shown as a row because it has no date."
     },
     {

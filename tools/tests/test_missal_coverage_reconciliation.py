@@ -374,7 +374,8 @@ class ReconciliationTests(unittest.TestCase):
             "dossier_id": "fixture-stages", "title": "Constructed dossier",
             "traditions": [{"id": "fixture-tradition", "label": "Constructed tradition"}],
             "stages": [{"id": key, "tradition_id": tradition, "witness_ids": witnesses, "status": status,
-                        "text_coverage": "not-transcribed"} for key, tradition, witnesses, status in stages]}))
+                        "text_coverage": "not-transcribed"} for key, tradition, witnesses, status in stages],
+            "gaps": []}))
 
     def test_refresh_makes_a_stale_audit_pass_and_then_changes_nothing(self):
         self.chronology(1870, 1890)
@@ -428,6 +429,55 @@ class ReconciliationTests(unittest.TestCase):
         with mock.patch("sys.stderr", io.StringIO()), self.assertRaises(SystemExit) as refused:
             REPORT.main(["--root", str(self.root), "--checked-on", "2026-12-23"])
         self.assertEqual(2, refused.exception.code)
+
+    def test_dangling_gap_ids_are_rejected_and_declared_gap_ids_pass(self):
+        self.write(REPORT.stages_owner.DIRECTORY + "/fixture.json", json.dumps({
+            "schema_version": 1,
+            "record_type": "eucharistic-book-stages",
+            "dossier_id": "fixture-stages",
+            "title": "Constructed dossier",
+            "traditions": [{
+                "id": "fixture-tradition", "label": "Constructed tradition",
+                "family": "eastern", "scope": "Fixture scope", "coverage_note": "Fixture note",
+            }],
+            "sources": [{
+                "id": "fixture-stages:source-1", "title": "Constructed source",
+                "url": "https://example.org/fixture-source", "kind": "primary-book",
+                "inspection": "Inspected fixture", "checked_on": "2026-01-01",
+                "status": "inspected", "limitations": "Constructed test fixture.",
+            }],
+            "stages": [{
+                "id": "fixture-stages:by-witness", "tradition_id": "fixture-tradition",
+                "label": "Constructed stage", "date_label": "1900",
+                "start_year": 1900, "end_year": 1900, "date_kind": "publication",
+                "status": "documented", "scope": "Fixture scope",
+                "components": ["ordinary"], "witness_ids": [],
+                "witness_label": "Fixture witness", "summary": "Constructed stage.",
+                "text_coverage": "not-transcribed",
+                "evidence": [{"source_id": "fixture-stages:source-1", "locus": "p. 1", "claim": "Fixture claim."}],
+                "limitations": "Constructed fixture.", "reception": "Constructed reception.",
+            }],
+            "transitions": [],
+            "gaps": [{
+                "id": "fixture-stages:known-gap", "tradition_id": "fixture-tradition",
+                "period": "1900", "missing": "Missing witness.",
+                "next_source": "Check archive.", "consequence": "Unresolved.",
+            }],
+        }))
+        row = self.coverage["eastern_church_coverage"][0]
+        row["canonical_tradition_ids"] = ["fixture-tradition"]
+        row["dossier_coverage"]["gap_ids"] = ["fixture-stages:known-gap"]
+        self.write_coverage()
+        self.refreshed()
+        self.assertEqual([], REPORT.run(self.root)["findings"])
+        self.coverage["eastern_church_coverage"][0]["dossier_coverage"]["gap_ids"].append("fixture-stages:dangling-gap")
+        self.write_coverage()
+        payload = REPORT.run(self.root)
+        self.assertEqual({"unknown-gap"}, self.codes(payload))
+        finding = payload["findings"][0]
+        self.assertEqual("invalid", finding["kind"])
+        self.assertEqual("fixture-stages:dangling-gap", finding["reference"])
+        self.assertTrue(finding["location"].endswith(".dossier_coverage.gap_ids"))
 
 
 if __name__ == "__main__":

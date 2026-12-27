@@ -109,7 +109,7 @@ from _browser_data import (
 )
 from _eucharistic_texts import AdapterError
 from _act_history_preview import PreviewError
-from _gzip_packs import bucket_name, bucket_width, write_gzip_json
+from _gzip_packs import bucket_name, bucket_width, read_json_or_gz, write_gzip_json
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "src/sources/inventories/roman-holy-week-acts-v1.toml"
@@ -4846,10 +4846,6 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
         with eucharistic_texts.replay_library(ROOT):
             catalogue = eucharistic_history.catalogue(routing, ROOT, act_loader=load, compressed=True)
             eucharistic_history.write_catalogue(catalogue, root / "catalogue.json.gz")
-            eucharistic_history.write_stage_history(
-                eucharistic_history.stage_history_projection(catalogue),
-                root / "stage-history.json.gz",
-            )
             for declaration in catalogue["native_texts"]:
                 payload = eucharistic_history.native_text(declaration["adapter_id"], ROOT)
                 if payload["binding_sha256"] != declaration["binding_sha256"]:
@@ -4868,13 +4864,18 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
                 )
             if catalogue["comparisons"]:
                 eucharistic_history.verify_comparison_batch(ROOT, catalogue, adapter_cache)
+            # Run before writing stage-history and edition-cross-references so both inherit
+            # the reader-facing comparison titles added to catalogue.json.gz.
+            if (ROOT / mass_parts.INVENTORY).is_file():
+                mass_parts.write_products(root, ROOT)
+                catalogue = read_json_or_gz(root / "catalogue.json.gz")
+            eucharistic_history.write_stage_history(
+                eucharistic_history.stage_history_projection(catalogue),
+                root / "stage-history.json.gz",
+            )
             eucharistic_history.write_edition_cross_references(
                 catalogue, root / "edition-cross-references.json", ROOT
             )
-            # Last, because it joins the catalogue, the native texts and the comparisons
-            # just written, and adds to each comparison the words that differ.
-            if (ROOT / mass_parts.INVENTORY).is_file():
-                mass_parts.write_products(root, ROOT)
             write_manifest(root)
     with _open_directory_path(root, create=False) as (root_fd, safe_root):
         files = structure_files(root_fd, safe_root)

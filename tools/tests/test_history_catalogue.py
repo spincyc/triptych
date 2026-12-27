@@ -561,19 +561,26 @@ class TimelineControllerTests(unittest.TestCase):
         disjoint = stage_geometry(history, tradition="fixture-line", width=6000, compact=True, start=1200, end=1500)
         self.assertEqual([0, 0], [edge["arcTrack"] for edge in disjoint["edges"]])
 
-    def test_same_row_tracks_refuse_to_silently_exceed_the_shared_clearance_band(self):
+    def test_same_row_tracks_expand_reserved_headroom_for_four_or_more_arcs(self):
         history = stage_fixture()
         history["stages"] = history["stages"][:2]
         history["stages"][0].update(start_year=1200, end_year=1200)
         history["stages"][1].update(start_year=1300, end_year=1300)
         transition = history["transitions"][0]
         history["transitions"] = [dict(transition, id="track-" + str(i)) for i in range(3)]
-        self.assertEqual([0, 1, 2], [edge["arcTrack"] for edge in stage_geometry(
-            history, tradition="fixture-line", compact=True, start=1200, end=1300)["edges"]])
+        three = stage_geometry(history, tradition="fixture-line", compact=True, start=1200, end=1300)
+        self.assertEqual([0, 1, 2], [edge["arcTrack"] for edge in three["edges"]])
+        self.assertTrue(all(node["rowHeadroom"] == 80 for node in three["lanes"][0]["nodes"]))
         history["transitions"].append(dict(transition, id="track-3"))
-        with self.assertRaises(subprocess.CalledProcessError) as refusal:
-            stage_geometry(history, tradition="fixture-line", compact=True, start=1200, end=1300)
-        self.assertIn("exceed the reserved row band", refusal.exception.stderr)
+        four = stage_geometry(history, tradition="fixture-line", compact=True, start=1200, end=1300)
+        self.assertEqual([0, 1, 2, 3], [edge["arcTrack"] for edge in four["edges"]])
+        lane = four["lanes"][0]
+        for node in lane["nodes"]:
+            self.assertGreater(node["rowHeadroom"], 80)
+            self.assertEqual(node["rowBandTop"], node["y"] - node["rowHeadroom"])
+        for edge in four["edges"]:
+            self.assertGreaterEqual(edge["arcBounds"]["top"], edge["fromPoint"]["y"] - lane["nodes"][0]["rowHeadroom"])
+            self.assertGreater(edge["arcBounds"]["top"], lane["top"])
 
     def test_native_text_is_lazy_literal_ordered_and_bounded_in_chart_and_list(self):
         history,fragments=native_reading_fixture()
@@ -1143,12 +1150,17 @@ class TimelineControllerTests(unittest.TestCase):
                 "parallel-line": {"rite_family": "byzantine", "region": "rome-italy"},
             },
         }
+        data["comparisons"] = [
+            {"id": "example-comp", "title": "First and Second: Canon", "projection_path": "comparisons/example-comp.json",
+             "apparatus_caveat": "Fixture caveat.", "left": {"text_set": "a", "unit_ids": ["u1"]},
+             "right": {"text_set": "b", "unit_ids": ["u2"]}}
+        ]
         data["cross_references"] = {
             "by_record_id": {
                 "example": {
                     "stages": [{"id": "second", "tradition_id": "fixture-line", "tradition_label": "Constructed principal recension",
                                 "label": "Book state second", "date_label": "1210–1230", "text_coverage": "partial"}],
-                    "comparisons": [],
+                    "comparisons": [{"id": "example-comp", "title": "First and Second: Canon"}],
                 }
             },
             "by_stage_id": {
@@ -1171,6 +1183,9 @@ class TimelineControllerTests(unittest.TestCase):
         got_cat = CatalogueControllerTests().drive(data, hash="#record=example")
         self.assertIn("Elsewhere in this Missal Timeline", got_cat["catalogue-detail"]["text"])
         self.assertTrue(any("view=timeline" in link["href"] and "stage=second" in link["href"]
+                            for link in got_cat["catalogue-detail"]["links"]))
+        self.assertTrue(any("view=catalogue" in link["href"] and "#compare=example-comp" in link["href"]
+                            and "First and Second: Canon" in link["text"]
                             for link in got_cat["catalogue-detail"]["links"]))
 
 

@@ -101,23 +101,58 @@ class Inventory(unittest.TestCase):
                 self.assertFalse(self.rows(f'part = "creed"\nstate = "removed"\n{record}')[0]["found"]["established"])
 
     def test_one_before_and_after_describes_one_part(self):
-        self.refused("describes one part", 'part = "canon"\nstate = "reworded"\ntransition = "t1"',
-                     'part = "creed"\nstate = "reworded"\ntransition = "t1"')
+        self.refused("describes one part", 'part = "canon"\nstate = "reworded"\nsays = "Canon changes."\ntransition = "t1"',
+                     'part = "creed"\nstate = "reworded"\nsays = "Creed changes."\ntransition = "t1"')
         # A record that speaks of several parts is quoted for each, without its before and after.
-        rows = self.rows('part = "canon"\nstate = "reworded"\ntransition = "t1"\nnames = "New words."',
-                         'part = "creed"\nstate = "added"\ntransition = "t1"\nnames = "The Creed is said."')
+        rows = self.rows('part = "canon"\nstate = "reworded"\nsays = "Canon changes."\ntransition = "t1"\nnames = "New words."',
+                         'part = "creed"\nstate = "added"\nsays = "The Creed is added."\ntransition = "t1"\nnames = "The Creed is said."')
         self.assertTrue(all("before" not in row["found"] and "after" not in row["found"] for row in rows))
-        self.refused("does not say", 'part = "creed"\nstate = "added"\ntransition = "t1"\nnames = "The Creed is sung."')
+        self.refused("does not say", 'part = "creed"\nstate = "added"\nsays = "The Creed is sung."\ntransition = "t1"\nnames = "The Creed is sung."')
 
     def test_the_state_agrees_with_the_departure(self):
-        row = 'part = "canon"\nact = "slice/act"\nunits = ["prayer"]\nstate = '
+        row = 'part = "canon"\nact = "slice/act"\nunits = ["prayer"]\nsays = "The prayer changes."\nstate = '
         self.rows(row + '"removed"')
         self.refused("the record says 'absent'", row + '"added"')
         # One prayer both moved and reworded may be shown as either, and as nothing else.
         self.records.departures["slice/act"] += [{"act": "act", "kind": kind, "unit": "both"} for kind in ("reslotted", "replaced")]
-        row = 'part = "canon"\nact = "slice/act"\nunits = ["both"]\nstate = '
+        row = 'part = "canon"\nact = "slice/act"\nunits = ["both"]\nsays = "The prayer moves and changes."\nstate = '
         self.assertEqual(len(self.rows(row + '"reworded"')[0]["found"]["items"]), 2)
         self.refused("replaced/reslotted", row + '"removed"')
+
+    def test_established_non_text_row_requires_says_in_strict_mode(self):
+        for record in ('transition = "t1"', 'act = "slice/act"\nunits = ["prayer"]'):
+            with self.subTest(record=record):
+                self.refused("plain sentence", f'part = "canon"\nstate = "removed"\n{record}')
+                # Build mode (`strict=False`) stays soft, while `problems()` reports it.
+                self.assertEqual(len(self.rows(f'part = "canon"\nstate = "removed"\n{record}', strict=False)), 1)
+                self.assertEqual(len(parts.problems(parts.load(self.path), self.records)), 1)
+        # Compared-text rows and unestablished rows do not require an authored `says`.
+        self.rows('part = "canon"\nstate = "unchanged"\ntext = "book-1604"')
+        self.rows('part = "creed"\nstate = "removed"\ntransition = "t2"')
+
+    def test_spare_non_text_event_is_refused_without_shelves(self):
+        self.records.stages = {
+            "s1": {"id": "s1", "tradition_id": "kyiv", "status": "documented", "start_year": 1500, "end_year": 1500,
+                   "date_label": "1500", "label": "A book", "summary": "S.", "components": ["canon"], "witness_ids": []},
+            "s2": {"id": "s2", "tradition_id": "kyiv", "status": "documented", "start_year": 1550, "end_year": 1550,
+                   "date_label": "1550", "label": "Later book", "summary": "S.", "components": ["canon"], "witness_ids": []},
+        }
+        self.records.gaps = []
+        base = (
+            'schema_version = 1\nrecord_type = "mass-parts"\ndefault_use = "test"\n'
+            '[[states]]\nid = "reworded"\nlabel = "Reworded"\n'
+            '[[uses]]\nid = "test"\ntitle = "Test"\ntraditions = ["kyiv"]\n'
+            '[[uses.parts]]\nid = "canon"\nname = "Canon"\n'
+            '[[changes]]\nuse = "test"\npart = "canon"\nstate = "reworded"\nsays = "Changed."\ntransition = "t1"\n'
+        )
+        spare_stage = base + '\n[[events]]\nuse = "test"\nid = "orphan-event"\ntitle = "Unused"\nstages = ["s1"]\n'
+        self.path.write_text(parts.pinned(spare_stage, self.records), encoding="utf-8")
+        with self.assertRaisesRegex(parts.MassPartsError, "hold no change.*orphan-event"):
+            parts.project(parts.load(self.path), self.records)
+        # An event naming compared `texts` may wait for `shelves_` during `check`.
+        text_event = base + '\n[[events]]\nuse = "test"\nid = "text-only"\ntitle = "Read book"\ntexts = ["test/1500"]\n'
+        self.path.write_text(parts.pinned(text_event, self.records), encoding="utf-8")
+        self.assertTrue(parts.project(parts.load(self.path), self.records)["uses"])
 
     def test_an_act_is_told_whole(self):
         """A difference the act lists and no row shows is a gap the page must name."""
@@ -304,12 +339,39 @@ class Page(unittest.TestCase):
                          ["80 years with no change recorded", "", ""])
         self.assertEqual(self.ask("Array.from(model.strays(['a', 'b', 'c', 'd'], [['a', 'c', 'd', 'b'], ['a', 'b', 'c', 'd']]))"), ["b"])
 
+    def test_mass_js_kind_and_basis_cover_backend_contracts(self):
+        import _eucharistic_history as history
+        maps = self.ask("{kind: Object.keys(model.KIND), basis: Object.keys(model.BASIS)}")
+        self.assertTrue(set(history.RELATIONSHIP_KINDS).issubset(set(maps["kind"])),
+                        f"mass.js KIND missing: {set(history.RELATIONSHIP_KINDS) - set(maps['kind'])}")
+        expected_basis = set(parts.LEVELS.values()) | {"act", "unread-act", "books"}
+        self.assertTrue(expected_basis.issubset(set(maps["basis"])),
+                        f"mass.js BASIS missing: {expected_basis - set(maps['basis'])}")
+        labels = self.ask("[model.kindOf({kind: 'edition-succession', certainty: 'sourced'}), "
+                          "model.kindOf({kind: 'edition-succession', certainty: 'disputed'}), "
+                          "model.kindOf({kind: 'unseen-future-kind', certainty: 'sourced'})]")
+        self.assertEqual(labels[0], "Later edition of the same book")
+        self.assertTrue(labels[1].startswith("Perhaps:"))
+        self.assertEqual(labels[2], "Unseen future kind")
+
+    def test_multi_change_tooltip_is_capped(self):
+        many = [{"says": f"Change sentence number {i} describes a liturgical detail in the missal."} for i in range(18)]
+        tip = self.ask(f"model.tipText('Collect', {json.dumps(many)})")
+        self.assertLessEqual(len(tip), 320)
+        self.assertIn("(+16 more — open to read)", tip)
+        self.assertTrue(tip.startswith("Collect. "))
+
 
 class Dates(unittest.TestCase):
     def test_a_short_date_keeps_the_doubt_of_the_record(self):
         for start, end, said, short in (
                 (1604, None, "1604", "1604"), (1762, 1763, "1762-1763", "1762–1763"), (None, None, "undated", "Date not known"),
-                (1101, 1200, "twelfth century", "12th century"), (780, 800, "about 780-800", "about 780–800"),
+                (1, 100, "first century", "1st century"), (101, 200, "second century", "2nd century"),
+                (201, 300, "third century", "3rd century"), (1101, 1200, "twelfth century", "12th century"),
+                (1701, 1800, "eighteenth century, from about 1729", "18th century"),
+                (2001, 2100, "twenty-first century", "21st century"),
+                (1901, 2100, "twentieth and twenty-first centuries", "20th–21st century"),
+                (780, 800, "about 780-800", "about 780–800"),
                 (1244, 1300, "after 1244", "after 1244")):
             with self.subTest(said=said):
                 self.assertEqual(parts._years({"start_year": start, "end_year": end, "date_label": said}), short)

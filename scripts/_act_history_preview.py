@@ -22,6 +22,8 @@ from urllib.parse import quote, urlsplit, urlunsplit
 
 # The page's words (`M.partsLine` in history.js) for an act of Church government.
 CHURCH_EVENT = "Church government: no change to the Mass recorded"
+A2_HEIGHT = 594 * 1600 / 420
+STAGE_PAGE_OVERHEAD = 175 + 35 + 175  # chart top margin + detail divider gap + legend/footer
 
 
 class PreviewError(ValueError):
@@ -228,9 +230,12 @@ def render_preview(*, plate_path: Path, spine: dict, out_dir: Path,
         if dense:
             stage_requests = _stage_requests(history, dense)
             geometry = browser_geometry(spine, browser_source, catalogue, stage_requests)
-        page_requests = _stage_page_requests(history, geometry["chronology"], stage_requests)
-        if page_requests != stage_requests:
-            geometry = browser_geometry(spine, browser_source, catalogue, page_requests)
+        for _ in range(2):
+            page_requests = _stage_page_requests(history, geometry["chronology"], stage_requests)
+            if page_requests == stage_requests:
+                break
+            stage_requests = page_requests
+            geometry = browser_geometry(spine, browser_source, catalogue, stage_requests)
     position = {n["id"]: n for n in geometry["nodes"]}
     actual = {(e["from"], e["to"]) for e in geometry["edges"]}
     if (set(position) != set(stations) or len(position) != len(geometry["nodes"])
@@ -961,20 +966,51 @@ def _stage_requests(history, dense_traditions=None):
     return requests or [{"width": 1600, "includeProvisional": True, "compact": True}]
 
 
-def _stage_outgoing_references(history, stage_id, member_ids, stage_sheets):
-    """Expose recorded onward connections even when their arrow is on another sheet."""
+def _stage_index(history):
+    """Precompute stage keys, lookups, and outgoing transitions once per pass."""
     keys = _stage_keys(history)
+    stages = {row["id"]: row for row in history.get("stages", [])}
+    outgoing = {}
+    for row in history.get("transitions", []):
+        outgoing.setdefault(row["from_stage"], []).append(row)
+    return {"keys": keys, "stages": stages, "outgoing": outgoing}
+
+
+def _stage_row_top(members):
+    return min(node.get("rowBandTop", node["y"] - 80) for node in members)
+
+
+def _stage_continuation_lines(members, edges, stages, keys, stage_sheets=None):
+    member_ids = {node["id"] for node in members}
+    continued = []
+    for edge in edges:
+        owner = edge["to"] if stages[edge["to"]].get("start_year") is not None else edge["from"]
+        if owner not in member_ids:
+            continue
+        for endpoint in (edge["from"], edge["to"]):
+            if endpoint not in member_ids:
+                label = "H999" if stage_sheets is None else "/".join(stage_sheets.get(endpoint, ["undated register"]))
+                continued.append(f"{edge['key']}: {keys['stages'][endpoint]} on {label}")
+    return textwrap.wrap("Off-sheet endpoints — " + "; ".join(continued), 180) if continued else []
+
+
+def _stage_outgoing_references(history, stage_id, member_ids, stage_sheets, *, _index=None):
+    """Expose recorded onward connections even when their arrow is on another sheet."""
+    keys = _index["keys"] if _index is not None else _stage_keys(history)
+    transitions = _index["outgoing"].get(stage_id, ()) if _index is not None else (
+        row for row in history.get("transitions", []) if row["from_stage"] == stage_id
+    )
     return [f"Outgoing: {keys['transitions'][row['id']]} → {keys['stages'][row['to_stage']]} on "
             + "/".join(stage_sheets.get(row["to_stage"], ["undated register"]))
             + f" · {row['kind'].replace('-', ' ')} · {row['evidence_level'].replace('-', ' ')} · {row['status']}."
-            for row in history.get("transitions", [])
-            if row["from_stage"] == stage_id and row["to_stage"] not in member_ids]
+            for row in transitions
+            if row["to_stage"] not in member_ids]
 
 
-def _stage_detail_blocks(history, members, edges, stage_sheets=None):
+def _stage_detail_blocks(history, members, edges, stage_sheets=None, *, _index=None):
     """Same-page source-derived explanations, independent of chart geometry."""
-    keys = _stage_keys(history)
-    stages = {row["id"]: row for row in history.get("stages", [])}
+    index = _index if _index is not None else _stage_index(history)
+    keys, stages = index["keys"], index["stages"]
     member_ids = {node["id"] for node in members}
     blocks = []
 
@@ -993,7 +1029,7 @@ def _stage_detail_blocks(history, members, edges, stage_sheets=None):
         block(row["id"], node["key"] + " · " + (CHURCH_EVENT if row.get("components") == ["governance"]
                                                else ", ".join(row.get("components", []))),
               ["Scope: " + row["scope"], "State evidence: " + refs(row.get("evidence", []))]
-              + _stage_outgoing_references(history, row["id"], member_ids, stage_sheets or {}), "stage-scope")
+              + _stage_outgoing_references(history, row["id"], member_ids, stage_sheets or {}, _index=index), "stage-scope")
     for edge in edges:
         owner = edge["to"] if stages[edge["to"]].get("start_year") is not None else edge["from"]
         if owner not in member_ids:
@@ -1020,8 +1056,8 @@ def _stage_detail_blocks(history, members, edges, stage_sheets=None):
 
 def _stage_map_pages(history, models, slice_id):
     """Paginate shared label rows; neither dates nor transition paths are rerouted."""
-    keys = _stage_keys(history)
-    stages = {row["id"]: row for row in history.get("stages", [])}
+    stage_index = _stage_index(history)
+    keys, stages = stage_index["keys"], stage_index["stages"]
     traditions = {row["id"]: row for row in history.get("traditions", [])}
     placements, stage_sheets, pages = [], {}, []
     for model in models:
@@ -1029,7 +1065,7 @@ def _stage_map_pages(history, models, slice_id):
         rows = []
         for y in sorted({node["y"] for node in nodes}):
             members = [node for node in nodes if node["y"] == y]
-            rows.append({"top": y - 80, "bottom": max(node["y"] + 20 + node["cardHeight"] for node in members),
+            rows.append({"top": _stage_row_top(members), "bottom": max(node["y"] + 20 + node["cardHeight"] for node in members),
                          "nodes": members})
         bands = []
         for row in rows:
@@ -1049,23 +1085,14 @@ def _stage_map_pages(history, models, slice_id):
         window = (tuple(lane["id"] for lane in model["lanes"]), model["start"], model["end"])
         windows.setdefault(window, []).append(place)
     for window in windows.values():
-        for index, place in enumerate(window, 1):
-            place.update(part=index, parts=len(window))
+        for index_no, place in enumerate(window, 1):
+            place.update(part=index_no, parts=len(window))
     for place in placements:
         model, members, key = place["model"], place["nodes"], place["key"]
         member_ids = {node["id"] for node in members}
-        continued = []
-        for edge in model["edges"]:
-            owner = edge["to"] if stages[edge["to"]].get("start_year") is not None else edge["from"]
-            if owner not in member_ids:
-                continue
-            for endpoint in (edge["from"], edge["to"]):
-                if endpoint not in member_ids:
-                    continued.append(f"{edge['key']}: {keys['stages'][endpoint]} on "
-                                     + "/".join(stage_sheets.get(endpoint, ["undated register"])))
-        continuation_lines = textwrap.wrap("Off-sheet endpoints — " + "; ".join(continued), 180) if continued else []
+        continuation_lines = _stage_continuation_lines(members, model["edges"], stages, keys, stage_sheets)
         extra_footer = max(0, len(continuation_lines) - 1) * 18
-        detail_blocks = _stage_detail_blocks(history, members, model["edges"], stage_sheets)
+        detail_blocks = _stage_detail_blocks(history, members, model["edges"], stage_sheets, _index=stage_index)
         chart_height = max(300, place["bottom"] - place["top"])
         detail_top = 175 + chart_height + 35
         required_height = detail_top + sum(block["height"] for block in detail_blocks) + 175 + extra_footer
@@ -1171,8 +1198,9 @@ def _stage_map_pages(history, models, slice_id):
         for port in port_groups:
             chart.append(port)
         for label, transition_key in edge_key_labels:
-            element(chart, "rect", x=label["x"] - 43, y=label["y"] - 13,
-                    width=46, height=16, fill="white")
+            key_w = max(46, len(transition_key) * 9 + 6)
+            element(chart, "rect", x=label["x"] - key_w + 3, y=label["y"] - 13,
+                    width=key_w, height=16, fill="white")
             text(chart, label["x"], label["y"], transition_key, 12, "bold", "end")
         for node in members:
             stage = node["stage"]
@@ -1215,8 +1243,8 @@ def _stage_map_pages(history, models, slice_id):
                 y += leading
             y += 15
         legend_y = height - 115
-        for index, line in enumerate(continuation_lines):
-            text(page, 42, legend_y - 42 - extra_footer + index * 18, line, 13, "bold")
+        for line_no, line in enumerate(continuation_lines):
+            text(page, 42, legend_y - 42 - extra_footer + line_no * 18, line, 13, "bold")
         element(page, "line", x1=42, y1=legend_y - 20, x2=1558, y2=legend_y - 20, stroke="#9ca6af")
         bounds_key = ("Date bounds = uncertainty; dot = interval midpoint, not duration of use"
                       if any(node["xStart"] != node["xEnd"] for node in members) else
@@ -1278,24 +1306,58 @@ def _stage_map_pages(history, models, slice_id):
     return index_pages + pages, stage_sheets
 
 
+def _stage_panel_required_height(history, members, edges, *, _index, splitting=False):
+    if not members:
+        return STAGE_PAGE_OVERHEAD + 300
+    ys = sorted({node["y"] for node in members})
+    top = _stage_row_top([node for node in members if node["y"] == ys[0]])
+    bottom = max(node["y"] + 20 + node["cardHeight"] for node in members)
+    # Splitting a panel can turn in-sheet edges into off-sheet ports (+45px clearance per row).
+    port_margin = 45 * len(ys) if splitting else 0
+    chart_height = max(300, bottom - top + port_margin)
+    details = _stage_detail_blocks(history, members, edges, _index=_index)
+    continuation_lines = _stage_continuation_lines(members, edges, _index["stages"], _index["keys"])
+    extra_footer = max(0, len(continuation_lines) - 1) * 18
+    return STAGE_PAGE_OVERHEAD + chart_height + sum(block["height"] for block in details) + extra_footer
+
+
 def _stage_page_requests(history, models, requests):
     """Ask the shared model to retain true-year ports on paginated panels."""
+    index = _stage_index(history)
+    budget = A2_HEIGHT - 24
     result = []
     for model, request in zip(models, requests):
         nodes = [node for lane in model["lanes"] for node in lane["nodes"]]
-        bands = []
+        if not nodes:
+            result.append(request)
+            continue
+        if _stage_panel_required_height(history, nodes, model["edges"], _index=index, splitting=False) <= budget:
+            result.append(request)
+            continue
+        chunks = []
         for y in sorted({node["y"] for node in nodes}):
-            members = [node for node in nodes if node["y"] == y]
-            bottom = max(node["y"] + 20 + node["cardHeight"] for node in members)
-            candidate = (bands[-1]["nodes"] if bands else []) + members
-            details = _stage_detail_blocks(history, candidate, model["edges"])
-            combined_height = max(300, bottom - (bands[-1]["top"] if bands else y - 80)) + sum(block["height"] for block in details)
-            if not bands or combined_height > 1835:
-                bands.append({"top": y - 80, "ids": [], "nodes": []})
-            bands[-1]["ids"].extend(node["id"] for node in members)
-            bands[-1]["nodes"].extend(members)
+            members = sorted((node for node in nodes if node["y"] == y), key=lambda node: (node["x"], node["id"]))
+            if len(members) == 1 or _stage_panel_required_height(history, members, model["edges"], _index=index, splitting=True) <= budget:
+                chunks.append(members)
+                continue
+            current = []
+            for node in members:
+                candidate = current + [node]
+                if current and _stage_panel_required_height(history, candidate, model["edges"], _index=index, splitting=True) > budget:
+                    chunks.append(current)
+                    current = [node]
+                else:
+                    current = candidate
+            if current:
+                chunks.append(current)
+        bands = []
+        for chunk in chunks:
+            if bands and _stage_panel_required_height(history, bands[-1] + chunk, model["edges"], _index=index, splitting=True) <= budget:
+                bands[-1].extend(chunk)
+            else:
+                bands.append(list(chunk))
         if len(bands) > 1:
-            result.extend({**request, "stageIds": band["ids"]} for band in bands)
+            result.extend({**request, "stageIds": [node["id"] for node in band]} for band in bands)
         else:
             result.append(request)
     return result

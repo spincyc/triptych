@@ -1,6 +1,6 @@
 # Catholic Liturgical Rites & Eucharistic Books: Deep-Research Master Plan & Cross-Reconciliation Program
 
-**Status:** Active Master Research Plan (baseline audited `2026-12-03` against canonical `src/sources/inventories/` and `src/sources/works/`)
+**Status:** Active Master Research Plan (baseline audited `2026-12-03`; reconciled after December 2026 deep research and cold-review remediation on `2026-12-27`)
 **Scope:** All six Catholic liturgical traditions (Latin, Byzantine, Alexandrian, West Syriac, East Syriac, Armenian), all 23 Eastern *sui iuris* Churches plus the Latin Church (Roman, non-Roman, regional uses, religious orders, and missionary/personal adaptations), from Patristic foundations (100–600) through contemporary postconciliar and synodal revisions (1962–2026).
 **Governing Authorities:** [`guidance/editorial.md`](../guidance/editorial.md), [`guidance/sources.md`](../guidance/sources.md), [`guidance/time-machine.md`](../guidance/time-machine.md), [`guidance/act-histories.md`](../guidance/act-histories.md), [`guidance/missals.md`](../guidance/missals.md), [`guidance/liturgical-text-publication-policy.md`](../guidance/liturgical-text-publication-policy.md), and [`docs/acta-missalis-publication.md`](acta-missalis-publication.md).
 **Prior Checkpoints:** [`workflows/reviews/missal-batch5-2026-10-22/REPORT.md`](../workflows/reviews/missal-batch5-2026-10-22/REPORT.md) and [`workflows/reviews/missal-cold-review-2026-11-25/REPORT.md`](../workflows/reviews/missal-cold-review-2026-11-25/REPORT.md).
@@ -15,9 +15,25 @@ The baseline figures below come from an audit executed on `2026-12-03` across Tr
 
 ---
 
+## Cold-review reconciliation on 27 December 2026
+
+Following the six deep-research passes of 26–27 December 2026 recorded chronologically below, a cold-review remediation pass audited and reconciled the stage dossiers, catalogues, source-hashed comparisons, act ledgers, cross-tradition relationships, Mass-part index, stage coverage crosswalk, and monograph. Live canonical counts as of **27 December 2026** stand at:
+
+- **Stage dossiers and taxonomy:** **70** dossiers mapping **376** traditions (**2,028** book stages: `1,927` documented, `101` provisional, `65` text-bound; **1,694** transitions: `1,649` documented, `45` provisional, `138` `text-collated`, with `27` transitions linking `145` distinct comparison IDs; **518** declared research gaps; **2,279** dossier sources). Eight traditions remain at zero stages (including five French dioceses: Bazas, Béziers, Comminges, Condom, and Sarlat).
+- **Catalogues, texts, and comparisons:** **1,538** Western candidates (`1,481` sources, `151` coverage rows), **458** Eastern records (`453` sources, `23` church coverage rows), and **133** legacy act-history witnesses (**2,129** core entries; **2,450** projected); **71** timeline-indexed native `text_versions` (`la` 47, `syr` 10, `grc` 4, `cu` 4, `hy` 3, `ar` 1, `cop` 1, `gez` 1) across **74** files (`2,402` units, including 3 companion book-divided Byzantine Greek files); **293** source-hashed witness comparisons; **8** verified edition-parentage receipts.
+- **Acts, relationships, connections, and Mass parts:** **219** unique Latin acts (`84` Missal parts / `130` departures; `39` Holy Week parts / `44` departures) and **235** Eastern acts across `25` lines; **307** typed cross-tradition relationships across **229** entities (`303` sources); **64** cross-rite chains, **32** parallels, and **2** families in [`eucharistic-connections-v1.json`](../src/sources/inventories/eucharistic-connections-v1.json); and **3,390** change entries (`168` `set_aside`, `1,227` declared events) across **66** uses, **100** stories, **17** themes, **24** churches, and **107** connections in [`mass-parts-v1.toml`](../src/sources/inventories/mass-parts-v1.toml).
+
+Principal corrections applied during the 27 December 2026 cold-review remediation:
+
+- **Dossier and chronological integrity:** Merged six duplicate or split stages (Tournai 1498, Lviv 2024, and five February 2026 Hanoi Tết formularies consolidated into one 2026 attestation stage), reversed the backward `1670–1675 → 1548` Ge'ez transition to `1548 → 1670–1675`, tightened overly wide date spans, removed an uncollated Dominican–Teutonic Gloria claim, split an uncollated edition-scope entry out of `text-collated` Mozarabic `1500 → 1755`, and downgraded uncollated or secondary-only transitions to `primary-description` or `scholarly-description`.
+- **Comparisons, catalogues, and acts:** Merged and removed three duplicate `placeat-*` comparisons (`296 → 293`), tightened four Burchard 1502 comparison unit spans, corrected Sharfeh 1905 printed pagination (`pp. 15–21, 28–31`, matching `PDF + printed = 445`), synchronized `chald-1767`, `arm-1823`, and French/Western/Eastern witness records, harmonized the 1969 *Institutio Generalis* vs. unread printed 1969 *Ordo Missae* notes across `latin-missal-acts-v1.toml` and `mass-text-evolution-v1.toml`, and attributed Milan's shortened Canon saint list to Visconti's 1594 Missal rather than 1609.
+- **Relationships, connections, Mass parts, and coverage:** Added **20** primary-collation cross-tradition relationships (`287 → 307`) and **4** cross-rite chains (`60 → 64`), removed **109** empty events and re-pinned/reclassified continuity-only rows in `mass-parts-v1.toml` (`3,428 → 3,390` changes, `130 → 168` `set_aside`), and refreshed [`eucharistic-stage-coverage-v1.json`](../src/sources/inventories/eucharistic-stage-coverage-v1.json) (`0` dangling gap/stage IDs).
+
+---
+
 ## Further comparisons of individual Masses and prayers on 27 December 2026
 
-At `b36e827792` the [70 dossiers](../src/sources/inventories/eucharistic-stages) had 521 unresolved questions. This review returned to **63** of them. It answered **3**, narrowed **52** and left **8** without a further answer. **518 questions remain**, including 458 carried forward from the preceding review. The count measures the recorded questions. It cannot measure the share of all surviving Masses and prayers represented here.
+After the earlier 27 December 2026 question review, the [70 dossiers](../src/sources/inventories/eucharistic-stages) had 521 unresolved questions. This review returned to **63** of them. It answered **3**, narrowed **52** and left **8** without a further answer. **518 questions remain**, including 458 carried forward from the preceding review. The count measures the recorded questions. It cannot measure the share of all surviving Masses and prayers represented here.
 
 The links below lead to the evidence for each assessment. Each report identifies the dossier, question, sources checked and finding. Closed questions retain their previous wording in the report. For a partial answer the current dossier specifies what still needs to be established. The reports give 567 file citations with 558 distinct SHA-256 digests. Direct web readings without a downloaded file have no digest. A hash identifies the bytes checked. The page or folio and the stated limits determine what they support.
 
@@ -42,9 +58,9 @@ The links below lead to the evidence for each assessment. Each report identifies
 
 ### What changed in the prayer histories
 
-The [coverage register](../src/sources/inventories/eucharistic-stage-coverage-v1.json) now records 2,034 stages and 1,694 transitions. The dossiers gained 68 source records, 38 stages and 29 transitions. Of the 38 stages, 16 date an attestation, 12 a publication and 10 an approval. The 1975 Parma booklet, the permission reported for La Grange in 1973 and the request for an extension in 1978 remain provisional. The other 35 are documented within the limits of their sources.
+At the close of this review, the [coverage register](../src/sources/inventories/eucharistic-stage-coverage-v1.json) recorded 2,034 stages and 1,694 transitions (subsequently reconciled to 2,028 stages and 1,694 transitions above). The dossiers gained 68 source records, 38 stages and 29 transitions. Of the 38 stages, 16 date an attestation, 12 a publication and 10 an approval. The 1975 Parma booklet, the permission reported for La Grange in 1973 and the request for an extension in 1978 remain provisional. The other 35 are documented within the limits of their sources.
 
-Across new and existing transitions, **291 additional comparisons** describe individual prayers, readings, chants and rubrics. Of these, 247 now have entries in the [Mass timeline](../src/sources/inventories/mass-parts-v1.toml), bringing the total to 3,428. The other 44 record agreements at specific passages. Their evidence and reasons for withholding a whole-text comparison remain available under the same transition and change number.
+Across new and existing transitions, **291 additional comparisons** described individual prayers, readings, chants and rubrics. Of these, 247 received entries in the [Mass timeline](../src/sources/inventories/mass-parts-v1.toml), bringing the total at that checkpoint to 3,428 (subsequently reconciled to 3,390 changes and 168 `set_aside` entries above). The other 44 recorded agreements at specific passages. Their evidence and reasons for withholding a whole-text comparison remain available under the same transition and change number.
 
 - **A Roman wedding prayer.** *Exaudi nos* comes under a heading for a further prayer after Communion in [Reg. lat. 316, ff. 207r–v](https://digi.vatlib.it/view/MSS_Reg.lat.316). A shorter address introduces the same request at the opening of the wedding section in [Reg. lat. 337, f. 117v](https://digi.vatlib.it/iiifimage/MSS_Reg.lat.337/Reg.lat.337_0244_fa_0117v.jp2/full/900,/0/default.jpg). The [seven comparisons](../src/sources/inventories/eucharistic-stages/early-western-round2.json) track the functions of these prayers without assuming that one manuscript was copied from the other.
 - **Two Armenian colophons.** The [Urts colophon](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00577/full/full/0/default.jpg) and [Metsop colophon](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00236/full/full/0/default.jpg) give Armenian years 876 and 881. Kalemkiar catalogued the books as 1427 and 1432. Their binding order reverses the chronology. The [Armenian comparisons](../src/sources/inventories/eucharistic-stages/armenian.json) follow the confession through both orders, including its different position and list of saints.
@@ -63,7 +79,7 @@ The [Ethiopian dossier](../src/sources/inventories/eucharistic-stages/alexandria
 
 ## Review of the outstanding questions on 27 December 2026
 
-The [70 dossiers](../src/sources/inventories/eucharistic-stages) contained 524 questions at `3d5e1262d7`. We answered **3**, narrowed **275** and left **246** open without a partial answer. **521 remain unresolved**. These counts describe the questions already recorded. They cannot tell us how many prayers, lost books or local uses have yet to be identified.
+After the 26 December 2026 French diocesan review, the [70 dossiers](../src/sources/inventories/eucharistic-stages) contained 524 questions. That review answered **3**, narrowed **275** and left **246** open without a partial answer, leaving **521 unresolved** at that checkpoint (further reduced to 518 in the second 27 December 2026 pass above). These counts describe the questions already recorded. They cannot tell us how many prayers, lost books or local uses have yet to be identified.
 
 Each review below pairs a question identifier with the sources checked, a finding and, where work remains, the next source to seek. Look up that identifier in the named dossier for the current question. Closed questions retain the original wording in the review. The nine reviews record 1,120 file checks covering 1,099 distinct SHA-256 digests. The same book can support several findings. Some online readings, including the Hanoi pages, have a URL and passage reference only.
 
@@ -88,7 +104,7 @@ Each review below pairs a question identifier with the sources checked, a findin
 
 ### Following particular prayers
 
-The [Mass parts inventory](../src/sources/inventories/mass-parts-v1.toml) now has 3,181 entries across 66 uses. The dossiers add 219 inspected source records, 134 stages (111 documented and 23 provisional) and 45 transitions. Of 265 new comparisons within transitions, 257 have a place in the Mass and eight remain under `set_aside`. For instance, a shared name in a prayer cannot establish that the entire text stayed the same. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) now draws on 1,996 stages and 1,665 transitions.
+At that checkpoint, the [Mass parts inventory](../src/sources/inventories/mass-parts-v1.toml) reached 3,181 entries across 66 uses. The dossiers added 219 inspected source records, 134 stages (111 documented and 23 provisional) and 45 transitions. Of 265 new comparisons within transitions, 257 were placed in the Mass and eight remained under `set_aside`. For instance, a shared name in a prayer cannot establish that the entire text stayed the same. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) then drew on 1,996 stages and 1,665 transitions.
 
 **Paris, Holy Thursday.** [Reg. lat. 317, f. 148r–v](https://digi.vatlib.it/view/MSS_Reg.lat.317/0301) has the two parallels in separate prayers. [Pal. lat. 493, ff. 83v–84r](https://digi.vatlib.it/view/bav_pal_lat_493/0175) places the first on Easter Wednesday. Both have *praemium* (reward). [Paris 1738, p. 200](https://books.google.com/books?id=1x691dN8TrYC&pg=RA2-PA200) joins the petitions and reads *pretium* (price). [Paris 1777, pp. 160–161](https://books.google.com/books?id=POQyIHsOBbcC&pg=RA1-PA160) retains both source marks and writes one more word of the conclusion. The Paris editors credit the second petition to their own missal. The older parallel leaves the immediate source and the date of combination open.
 
@@ -105,13 +121,13 @@ The [Mass parts inventory](../src/sources/inventories/mass-parts-v1.toml) now ha
 | [Baghdad 2014, p. 25](https://archive.org/download/chaldeancatholicholymasstextwitharabicandsyriac/Chaldean-catholic-holy-mass-text-with-arabic-and-syriac.pdf#page=25) and [the 2020 Sunday and feast order, PDF p. 32](https://files.ecatholic.com/32718/documents/2022/8/03%20Arabic%20Mass%20-%202020%20-%20St%20Peters.pdf?t=1659997972000#page=32) | The Arabic petition changes the verb for the Spirit resting on the offering. Both ask the Spirit to bless and sanctify it. | How do the Syriac texts and the other orders compare? |
 | [Syro-Malabar committee proposal of 1993, nos. 43–59](https://kerala-digital-archive.sgp1.digitaloceanspaces.com/original/f7b64bb69da5eacec2e0af6aba78622e4d8e9f98.pdf#page=33) | The longer thanksgiving includes repeated responses. The proposal places the invocation before the account of the Last Supper and gives an Amen after the words over the bread and another after the cup. | Which of these readings occur in the 1989 Malayalam book, and which proposals were adopted? |
 
-Even the date of a single book may be contested. [Brightman, pp. xcviii–xcix](https://archive.org/details/b29353233) gives 1427 for Munich Cod.armen. 6. [Schmitt-Garibian, PDF p. 4](https://arar.sci.am/Content/266257/The_Armenian_Holdings_of_the_Bavarian_State_Library.pdf#page=4) gives 1432. The [Armenian dossier](../src/sources/inventories/eucharistic-stages/armenian.json) keeps both reports pending inspection of the colophon and liturgy leaves.
+Even the date of a single book was contested at that checkpoint. [Brightman, pp. xcviii–xcix](https://archive.org/details/b29353233) gives 1427 for Munich Cod.armen. 6. [Schmitt-Garibian, PDF p. 4](https://arar.sci.am/Content/266257/The_Armenian_Holdings_of_the_Bavarian_State_Library.pdf#page=4) gives 1432. The [Armenian dossier](../src/sources/inventories/eucharistic-stages/armenian.json) initially kept both reports pending inspection of the colophon and liturgy leaves *(subsequently resolved in the second 27 December 2026 review above, where inspection of the Urts and Metsop colophons established both dates — Armenian years 876 = 1427 and 881 = 1432 — bound in reverse chronological order)*.
 
 ---
 
 ## Prayer and Mass history reviewed on 26 December 2026
 
-The two latest reviews closed **11 questions** and narrowed **46 others**. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) still lists **524 open questions**, including the 46. The [French findings](#french-missals-and-local-observance) bring the total to 1,862 stages, 1,620 transitions and 2,924 prayer and rubric entries across 66 uses.
+The two 26 December 2026 reviews closed **11 questions** and narrowed **46 others**. At that checkpoint the [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) listed **524 open questions**, including the 46. The [French findings](#french-missals-and-local-observance) brought the totals to 1,862 stages, 1,620 transitions and 2,924 prayer and rubric entries across 66 uses *(subsequently superseded by the 27 December 2026 reviews and cold-review reconciliation above)*.
 
 Start with the [stage dossiers](../src/sources/inventories/eucharistic-stages) to see what each book, decree or account establishes. To follow one prayer, look up its [Mass part](../src/sources/inventories/mass-parts-v1.toml) and use the transition identifier and zero-based change number to find both passages. When a [text comparison](../src/sources/inventories/catholic-eucharistic-history-v1.toml) is available, it identifies the exact units that can be read side by side. The reviews below give the source searches, inspections and remaining gaps.
 
@@ -128,18 +144,18 @@ In Rome 1570 the opening *Ritus* gives the sequence missing from the shorter Ord
 | [Milan 1474 and Rome 1502](../src/sources/inventories/eucharistic-research-reviews/prayers-roman-1474-1502-2026-12-26.json) | The [Munich copy, f. xxvi verso](https://www.digitale-sammlungen.de/en/view/bsb10164323?page=58) passes from Bartholomew to Simon. All 27 other comparable *Communicantes* lists in the registered Latin texts include Matthew between them. | Do other copies of the same printing and the Venice 1501 text agree with Munich? |
 | [Chur](../src/sources/inventories/eucharistic-research-reviews/prayers-chur-1497-1879-2026-12-26.json) | The 1605 instruction and the reported spread of Roman books in 1633–1643 answer different questions. | Which readings in the 1497 Missal persist in the 1589 book? What does the 1598 order require? |
 | [New Spain](../src/sources/inventories/eucharistic-research-reviews/prayers-mexico-1561-1585-2026-12-26.json) | [Mexico 1561, f. 141r](https://archive.org/details/missaleromanumor00cath/page/n260/mode/1up) gives a special blessing after *Requiescant* for the dead. The provincial norm of 1585 is later evidence. | Which earlier printings share that blessing and the same sequence? |
-| [Roman reforms](../src/sources/inventories/eucharistic-research-reviews/prayers-roman-1962-1970-2026-12-26.json) | The April 1964 Communion decree moves *Amen* from priest to communicant. The later instruction specifies how to show and give the host. | What precise choice of private prayers do the first 1969 and 1970 printings give the priest? |
+| [Roman reforms](../src/sources/inventories/eucharistic-research-reviews/prayers-roman-1962-1970-2026-12-26.json) | The April 1964 Communion decree moves *Amen* from priest to communicant. The later instruction specifies how to show and give the host. | What precise choice of private prayers do the first 1969 and 1970 printings give the priest? *(Narrowed on 27 December 2026 above from the 1969 General Instruction §§ 114–116, 196, 227; the printed 1969 Order of Mass itself remains unread.)* |
 | [Coptic Basil](../src/sources/inventories/eucharistic-research-reviews/prayers-coptic-basil-1288-1736-2026-12-26.json) | Vat.copt.17, image 0030, cues the Creed. Tuki II.85–87 prints it in full. The manuscript cue cannot establish the wording of the procession clause. | Which other witness supplied the full text? What survives of the Catholic Cairo edition dated 1897 or 1898? |
 | [Greek Chrysostom](../src/sources/inventories/eucharistic-research-reviews/prayers-greek-chrysostom-barberini-1873-2026-12-26.json) | Barberini f. 34v abbreviates the praise and includes a blessing. The 1738 and 1754 books change the typography of the institution narrative while keeping both choral responses. | Which dated medieval books document the intermediate wording? |
 | [Armenian Badarak](../src/sources/inventories/eucharistic-research-reviews/prayers-armenian-1642-1858-2026-12-26.json) | Rome 1677 directs a reading from John after dismissal. Venice 1823 prints John 1:1–14 and 21:15–19 before dismissal. | When did the second passage and the change of position first appear together? |
 | [West Syriac ministers](../src/sources/inventories/eucharistic-research-reviews/prayers-west-syriac-1881-1926-2026-12-26.json) | Sharfeh 1905 already has both long and short Syriac series. Beirut 1926 cannot date the first shortening. | Do Mosul 1868 or the earlier Beirut editions already give the alternatives? |
 | [Chaldean Addai and Mari](../src/sources/inventories/eucharistic-research-reviews/prayers-chaldean-1767-2020-2026-12-26.json) | The intercession in Mosul 1901 p. 35 adds “in his life-giving Gospel” at the point corresponding to Rome 1767 p. 285, PDF 333. | What does the 1936 book actually print, and what do its title and colophon say about production? |
 
-The comparisons above added 19 transitions and 290 individual change records on balance between `8b877f5662` and `a380c76d37`. At the second point the 70 dossiers listed 554 open questions.
+The comparisons above added 19 transitions and 290 individual change records on balance during the opening 26 December 2026 prayer-comparison pass. At the close of that pass the 70 dossiers listed 554 open questions.
 
 ### What the review of those 554 questions established
 
-At `6ff183ece4` the [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) listed **535 remaining questions**. The review closed 19, narrowed 92 and left 443 open without a substantive resolution. The 92 still count among the 535. A question can concern one word, an entire sequence of editions or several centuries of use. The numbers cannot measure the share of history recovered.
+At the close of the 554-question review on 26 December 2026, the [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) listed **535 remaining questions**. The review closed 19, narrowed 92 and left 443 open without a substantive resolution. The 92 still counted among the 535. A question can concern one word, an entire sequence of editions or several centuries of use. The numbers cannot measure the share of history recovered.
 
 Each linked review below preserves the original question identifiers, including those since retired. Search for an identifier under `uses` to find its disposition. Follow `inventory` to the dossier for sources, exact locations and, for a remaining question, the next source to inspect. The acquisition records distinguish page images, editions, catalogue indexes and searches. Two routes to the same damaged copy are one witness.
 
@@ -165,7 +181,7 @@ Across 48 revised dossiers, the review added 107 source records, including 28 pr
 
 ### Further findings from the books and accounts
 
-The next review resolved **11 of the 535 questions** and supplied more precise evidence for **28 others**. The [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) lists **524 open questions**, including those 28. The table covers only the questions advanced in this pass. The subsequent French review below takes up 18 of the other 496. Each linked review preserves the period and wording of the original questions alongside the findings. For questions still open it also records what remains to be established.
+The next review resolved **11 of the 535 questions** and supplied more precise evidence for **28 others**. At that checkpoint the [coverage inventory](../src/sources/inventories/eucharistic-stage-coverage-v1.json) listed **524 open questions**, including those 28. The table covers only the questions advanced in this pass. The subsequent French review below took up 18 of the other 496. Each linked review preserves the period and wording of the original questions alongside the findings. For questions still open it also records what remains to be established.
 
 | Evidence and review | Closed | Narrowed | What the witness establishes | What remains uncertain |
 |---|---:|---:|---|---|
@@ -299,25 +315,26 @@ After every research or extraction wave, all new and modified records must pass 
 
 All numbers below were computed programmatically on `2026-12-03` across the live canonical tree (incorporating Batch 5, the `2026-11-25` multi-rite expansion, and the `2026-12-03` Wave-2 native-text/parentage additions).
 
-### 2.0 State on 2026-12-24
+### 2.0 State on 2026-12-27 (Progression from 2026-12-03 and 2026-12-24)
 
-The tables from 2.1 on are the audit of 2026-12-03 and are kept as it was taken. These are the counts after the research of December 2026
-([report](../workflows/reviews/missal-preeminence-2026-12-23/REPORT.md)):
+The detailed tables from 2.1 onward preserve the baseline audit of `2026-12-03` as it was taken. The summary table below tracks progression through the `2026-12-24` checkpoint ([report](../workflows/reviews/missal-preeminence-2026-12-23/REPORT.md)) to the live post-remediation state on **`2026-12-27`**:
 
-| What is counted | 2026-12-03 | 2026-12-24 |
-| --- | ---: | ---: |
-| Stage dossiers | 42 | 70 |
-| Traditions in the taxonomy | 278 | 370 |
-| Book stages | 569 | 1,736 (79 provisional) |
-| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) |
-| Transitions with texts compared | 38 | 68 |
-| Declared gaps | 318 | 551 |
-| Relationships between rites | 92 | 287 |
-| Latin acts | 59 | 219 |
-| Eastern acts | not counted | 235 |
-| Checked texts in the timeline | 47 | 71 |
-| Sentences that say what changed | 0 | 2,467 on 66 pages |
-| Stories across rites | 0 | 100 |
+| What is counted | 2026-12-03 | 2026-12-24 | **2026-12-27** |
+| --- | ---: | ---: | ---: |
+| Stage dossiers | 42 | 70 | **70** |
+| Traditions in the taxonomy | 278 | 370 | **376** |
+| Book stages | 569 | 1,736 (79 provisional) | **2,028 (101 provisional; 65 text-bound)** |
+| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) | **1,694 (573 revisions, 718 later witnesses, 372 receptions, 31 branches)** |
+| Transitions with texts compared (`text-collated`) | 38 | 68 | **138** (`27` transitions linking `145` comparison IDs) |
+| Declared gaps | 318 | 551 | **518** |
+| Relationships between rites | 92 | 287 (225 entities) | **307 (229 entities; 303 sources)** |
+| Source-hashed witness comparisons | 61 | 218 | **293** |
+| Cross-rite connection chains / parallels | 0 | 60 / 32 | **64 / 32** (`2` families) |
+| Latin acts | 59 | 219 | **219** (`216` Missal, `13` Holy Week, `10` shared) |
+| Eastern acts | not counted | 235 | **235** (`25` lines) |
+| Checked texts in the timeline (`text_versions` / files) | 47 | 71 / 74 | **71 / 74** (`2,402` units; `la` 47, `syr` 10, `grc` 4 [7 files], `cu` 4, `hy` 3, `ar` 1, `cop` 1, `gez` 1) |
+| Mass-part change entries (`mass-parts-v1.toml`) | 0 | 2,467 on 66 pages | **3,390 on 66 uses** (`168` `set_aside`, `1,227` declared events) |
+| Stories across rites | 0 | 100 | **100** (`17` themes, `24` churches, `107` connections) |
 
 ### 2.1 Corpus Baseline Totals
 

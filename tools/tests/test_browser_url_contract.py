@@ -1280,6 +1280,16 @@ class CrossInstrumentLinkTest(unittest.TestCase):
     self.assertEqual(arriving_cat, {"record": "western:roman-1570"})
     self.assertLessEqual(set(arriving_cat), set(HISTORY_VIEW_HASH_KEYS["catalogue"]))
 
+    comparison_url = probe(
+      probe="assigned", file="sources/sources.js",
+      anchor="comparisonLink.href =",
+      bindings={"comp": {"id": "bremen-1511-to-roman-1570-canon-missae"}},
+    )["value"]
+    self.assertTrue(comparison_url.startswith("../history/?view=catalogue#"), comparison_url)
+    arriving_comp = probe(probe="core", hash="#" + comparison_url.split("#", 1)[1])["read"]
+    self.assertEqual(arriving_comp, {"compare": "bremen-1511-to-roman-1570-canon-missae"})
+    self.assertLessEqual(set(arriving_comp), set(HISTORY_VIEW_HASH_KEYS["catalogue"]))
+
   def test_liturgy_study_links_typed_source_records_to_the_source_library(self):
     sources_read = set(hash_keys_read_by("sources/sources.js"))
     sources_written = set(probe(probe="writtenKeys", file="sources/sources.js")["literal"][0])

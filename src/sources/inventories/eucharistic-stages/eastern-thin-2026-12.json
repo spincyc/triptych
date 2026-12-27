@@ -1727,61 +1727,56 @@
     },
     {
       "id": "eastern-thin-2026-12:geez-orthodox-to-1548",
-      "from_stage": "alexandrian-stages-geez1670-bl-or545",
-      "to_stage": "alexandrian-stages-geez1548",
-      "kind": "recension-branch",
+      "from_stage": "alexandrian-stages-geez1548",
+      "to_stage": "alexandrian-stages-geez1670-bl-or545",
+      "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The Roman print retains Severus in the absolution and has Athanasius where Or. 545 has Dioscorus. In the Creed, compared with Or. 546, it names the Son as well as the Father in the procession of the Spirit.",
+      "summary": "Compared with the 1548 Roman printing, the 1670–1675 Ethiopian Orthodox manuscript British Library Or. 545 retains Severus in the absolution and names Dioscorus where the Roman print has Athanasius. In the Creed—missing from Or. 545 and supplied by the companion Ethiopian Orthodox manuscript British Library Or. 546—the Spirit proceeds from the Father alone, whereas the 1548 print names both Father and Son.",
       "components": [
         "ordinary"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "Or. 545 lacks the Creed leaf. In Or. 546 the Spirit proceeds from the Father. The next clause names Father and Son in worship.",
-          "after": "The procession clause names both Father and Son before the clause about worship.",
-          "locus_before": "Bezold, Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
-          "locus_after": "Rome 1548, f. 163v, foot of left column and head of right (image 358)",
+          "before": "In the 1548 Roman printing, the procession clause of the Creed names both Father and Son before the clause about worship.",
+          "after": "The 1670–1675 Ethiopian Orthodox manuscript British Library Or. 545 lacks the Creed leaf. In the companion Ethiopian Orthodox manuscript British Library Or. 546 (used by Bezold to supply the lacuna), the Spirit proceeds from the Father alone, and the next clause names Father and Son in worship.",
+          "locus_before": "Rome 1548, f. 163v, foot of left column and head of right (image 358)",
+          "locus_after": "Bezold, Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a (Ethiopian Orthodox manuscript British Library Or. 546 supplying the leaf missing from Or. 545)",
           "evidence": [
-            {
-              "source_id": "oriental-depth-2026-12:bezold1884",
-              "locus": "Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
-              "claim": "The leaf with the Creed is missing in A (Or. 545). The edition draws here on B (Or. 546). The text on p. 393 gives procession from the Father and worship with Father and Son."
-            },
             {
               "source_id": "alexandrian-stages-bsb1548",
               "locus": "f. 163v, foot of left column and head of right (image 358)",
               "claim": "The procession clause names the Father and the Son (እምአብ ወወልድ) before the separate clause about worship with the Father and the Son."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:bezold1884",
+              "locus": "Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
+              "claim": "The leaf with the Creed is missing in Ethiopian Orthodox manuscript British Library Or. 545 (siglum A). Bezold’s edition draws here on the companion Ethiopian Orthodox manuscript British Library Or. 546 (siglum B), where p. 393 gives procession from the Father and worship with Father and Son."
             }
           ]
         },
         {
           "component": "ordinary",
-          "before": "The absolution in Bezold’s edition of Or. 545 names Severus, Dioscorus and John Chrysostom in succession.",
-          "after": "The Roman print names Severus, Athanasius and John Chrysostom in succession. As in Or. 545, Cyril, Gregory and Basil follow, then the three councils.",
-          "locus_before": "Bezold, p. 368, from the absolution of the ministers to the three councils (PDF p. 428)",
-          "locus_after": "Rome 1548, ff. 160v–161r, end of right column to start of left (images 352–353)",
+          "before": "The 1548 Roman printing names Severus, Athanasius and John Chrysostom in succession in the absolution, followed by Cyril, Gregory, Basil and the three councils.",
+          "after": "The 1670–1675 Ethiopian Orthodox manuscript British Library Or. 545 (in Bezold’s edition) names Severus, Dioscorus and John Chrysostom in succession, followed likewise by Cyril, Gregory, Basil and the three councils.",
+          "locus_before": "Rome 1548, ff. 160v–161r, end of right column to start of left (images 352–353)",
+          "locus_after": "Bezold, p. 368, from the absolution of the ministers to the three councils (PDF p. 428, Ethiopian Orthodox manuscript British Library Or. 545)",
           "evidence": [
-            {
-              "source_id": "oriental-depth-2026-12:bezold1884",
-              "locus": "p. 368, from the absolution of the ministers to the three councils (PDF p. 428)",
-              "claim": "Severus, Dioscorus, John Chrysostom, Cyril, Gregory and Basil follow Mark. The councils follow Basil directly."
-            },
             {
               "source_id": "alexandrian-stages-bsb1548",
               "locus": "ff. 160v–161r, end of right column to start of left (images 352–353)",
               "claim": "After Mark come Severus, Athanasius, John Chrysostom, Cyril, Gregory and Basil, then Nicaea, Constantinople and Ephesus."
+            },
+            {
+              "source_id": "oriental-depth-2026-12:bezold1884",
+              "locus": "p. 368, from the absolution of the ministers to the three councils (PDF p. 428)",
+              "claim": "In British Library Or. 545, Severus, Dioscorus, John Chrysostom, Cyril, Gregory and Basil follow Mark. The councils follow Basil directly."
             }
           ]
         }
       ],
       "evidence": [
-        {
-          "source_id": "oriental-depth-2026-12:bezold1884",
-          "locus": "Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
-          "claim": "The leaf with the Creed is missing in A (Or. 545). The edition draws here on B (Or. 546). The text on p. 393 gives procession from the Father and worship with Father and Son."
-        },
         {
           "source_id": "alexandrian-stages-bsb1548",
           "locus": "f. 163v, foot of left column and head of right (image 358)",
@@ -1789,16 +1784,21 @@
         },
         {
           "source_id": "oriental-depth-2026-12:bezold1884",
-          "locus": "p. 368, from the absolution of the ministers to the three councils (PDF p. 428)",
-          "claim": "Severus, Dioscorus, John Chrysostom, Cyril, Gregory and Basil follow Mark. The councils follow Basil directly."
+          "locus": "Opening note, PDF p. 409, and pp. 392 n. a, 393, 394 n. a",
+          "claim": "The leaf with the Creed is missing in Ethiopian Orthodox manuscript British Library Or. 545 (siglum A). Bezold’s edition draws here on the companion Ethiopian Orthodox manuscript British Library Or. 546 (siglum B), where p. 393 gives procession from the Father and worship with Father and Son."
         },
         {
           "source_id": "alexandrian-stages-bsb1548",
           "locus": "ff. 160v–161r, end of right column to start of left (images 352–353)",
           "claim": "After Mark come Severus, Athanasius, John Chrysostom, Cyril, Gregory and Basil, then Nicaea, Constantinople and Ephesus."
+        },
+        {
+          "source_id": "oriental-depth-2026-12:bezold1884",
+          "locus": "p. 368, from the absolution of the ministers to the three councils (PDF p. 428)",
+          "claim": "In British Library Or. 545, Severus, Dioscorus, John Chrysostom, Cyril, Gregory and Basil follow Mark. The councils follow Basil directly."
         }
       ],
-      "limitations": "This comparison starts from later Orthodox witnesses. Bezold supplies the missing Creed from Or. 546. The two lists of fathers belong to a single prayer. They cannot show what the Roman editors had before them or establish that they removed a whole group of names.",
+      "limitations": "The Ethiopian Orthodox manuscript British Library Or. 545 (1670–1675) is more than a century later than the 1548 Roman printing and physically lacks the Creed leaf, which Bezold supplies from the companion Ethiopian Orthodox manuscript British Library Or. 546. The two lists of fathers belong to a single prayer and cannot show what exemplar stood before the Roman printers or establish that they removed a whole group of names.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -4028,7 +4028,7 @@
       "period": "1970–2023",
       "missing": "A Roman act approving the Belarusian translation and the relationship between Minsk 2004 and the reported London book of 2005.",
       "next_source": "The Francis Skaryna library at London and the notices of the Congregation for the Eastern Churches. In the library’s draft archive index consult Nadson, especially 24P and 28P.",
-      "consequence": "The newspaper reports Roman approval. The Minsk book gives a general ecclesiastical blessing on PDF p. 3 without identifying the authority."
+      "consequence": "The newspaper reports Roman approval. The Minsk book gives a general ecclesiastical blessing on the preliminary verso without identifying the authority."
     }
   ]
 }

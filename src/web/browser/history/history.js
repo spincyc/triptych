@@ -474,10 +474,40 @@
               coverageLines:coverageLines,changeLines:changeLines,fullScopeLines:fullScopeLines,fullChangeLines:fullChangeLines,incoming:incoming,
               cardWidth:cardWidth,cardHeight:cardHeight,leading:leading};
           });
-        const offsets=[]; let cursor=top+50;
-        rows.forEach(function (r) { cursor+=r.portClearance; offsets.push(cursor); cursor+=r.height; });
+        // Pre-calculate same-row arc headroom so 4+ overlapping arcs expand the shared
+        // row band cleanly without colliding with prior cards or clipping in print.
+        const rowArcDepth = new Map();
+        const localSet = new Set(nodes.map(function (n) { return n.id; }));
+        const nodeRow = new Map(nodes.map(function (n) { return [n.id, n.row]; }));
+        const nodeX = new Map(nodes.map(function (n) { return [n.id, n.x]; }));
+        const rowSpans = new Map();
+        transitions.forEach(function (t) {
+          if (!options.includeProvisional && t.status !== 'documented') return;
+          if (!localSet.has(t.from_stage) || !localSet.has(t.to_stage)) return;
+          const r1 = nodeRow.get(t.from_stage), r2 = nodeRow.get(t.to_stage);
+          if (r1 !== r2) return;
+          const spans = rowSpans.get(r1) || [];
+          const span = { left: Math.min(nodeX.get(t.from_stage), nodeX.get(t.to_stage)), right: Math.max(nodeX.get(t.from_stage), nodeX.get(t.to_stage)) };
+          let trk = spans.findIndex(function (list) { return list.every(function (s) { return span.right < s.left || span.left > s.right; }); });
+          if (trk < 0) { trk = spans.length; spans.push([]); }
+          spans[trk].push(span);
+          rowSpans.set(r1, spans);
+          rowArcDepth.set(r1, Math.max(rowArcDepth.get(r1) || 0, spans.length));
+        });
+        const offsets=[], headrooms=[]; let cursor=top+50;
+        rows.forEach(function (r, idx) {
+          const depth = rowArcDepth.get(idx) || 0;
+          const headroom = Math.max(80, 32 + Math.max(0, depth - 1) * 24);
+          const clearance = headroom > 80 ? Math.max(r.portClearance, headroom - 44) : r.portClearance;
+          cursor += clearance;
+          offsets.push(cursor);
+          headrooms.push(headroom);
+          cursor += r.height;
+        });
         nodes.forEach(function (node) {
-          node.y=offsets[node.row]; node.labelY=node.y+30; nodeById.set(node.id,node);
+          node.y=offsets[node.row]; node.labelY=node.y+30;
+          node.rowHeadroom=headrooms[node.row]; node.rowBandTop=node.y-node.rowHeadroom;
+          nodeById.set(node.id,node);
         });
         const height = Math.max(120,cursor-top+15);
         const lane = {id:tradition.id,label:tradition.label,tradition:tradition,index:(history.traditions || []).indexOf(tradition),
@@ -545,9 +575,9 @@
           right:Math.max(from.x,to.x,keyLabel.x+3)+4,
           top:Math.min(from.y*.25+lift*.75-4,keyLabel.y-16),bottom:from.y+4
         } : null;
-        // Three overlapping arcs fit the existing eighty-unit row band. Deeper
-        // stacks need shared browser/print extent work; never silently clip them.
-        if (arcBounds && arcBounds.top<from.y-80)
+        // Every same-row arc must stay inside its row's reserved headroom band.
+        const reservedBand = fromNode && fromNode.rowHeadroom ? fromNode.rowHeadroom : 80;
+        if (arcBounds && arcBounds.top<from.y-reservedBand)
           throw Error('Chronology same-row arc tracks exceed the reserved row band: '+transitionKeys.get(transition.id));
         edges.push({id:transition.id,key:transitionKeys.get(transition.id),transition:transition,
           from:transition.from_stage,to:transition.to_stage,fromKey:stageKeys.get(transition.from_stage),toKey:stageKeys.get(transition.to_stage),
@@ -2766,7 +2796,9 @@
       });
       (xref.comparisons || []).forEach(function (comp) {
         const item = T.el('li', null);
-        item.appendChild(T.el('span', null, 'Witness comparison: ' + comp.title + ' (available in bounded comparisons above)'));
+        const link = T.el('a', null, 'Witness comparison: ' + comp.title);
+        link.href = historyURL('catalogue', null, '#compare=' + encodeURIComponent(comp.id));
+        item.appendChild(link);
         list.appendChild(item);
       });
       box.appendChild(list);
@@ -3852,12 +3884,18 @@
       filterHost.hidden = false;
       if (activeFacet || searchInput.value) applyCompFilter();
     }
-    const asked = comparisonLink.choice.compare, held = entries.find(function (entry) { return entry.row.id === asked; });
-    if (held) {
-      held.item.hidden = false;
-      held.fold.open = true;
-      return held.fold;
-    }
+    const openComparison = function (id) {
+      if (!id) return null;
+      const found = entries.find(function (entry) { return entry.row.id === id; });
+      if (!found) return null;
+      found.item.hidden = false;
+      found.fold.open = true;
+      if (typeof found.fold.scrollIntoView === 'function') found.fold.scrollIntoView({ block: 'start' });
+      return found.fold;
+    };
+    comparisonLink.open = openComparison;
+    const asked = comparisonLink.choice.compare, held = openComparison(asked);
+    if (held) return held;
     if (asked) list.insertBefore(T.el('p', 'error', 'This link names a comparison that is not here: ' + asked), list.firstChild);
     return null;
   }
@@ -3995,7 +4033,13 @@
       }
       document.getElementById('catalogue-filter').addEventListener('submit', filter);
       family.addEventListener('change', filter);
-      T.onHashChange(function (params) { render(params, false); });
+      T.onHashChange(function (params) {
+        comparisonLink.read(params);
+        render(params, false);
+        if (comparisonLink.choice.compare && typeof comparisonLink.open === 'function') {
+          comparisonLink.open(comparisonLink.choice.compare);
+        }
+      });
       render(T.readHash(), false);
       if (linked) linked.scrollIntoView({ block: 'start' });
     } catch (error) {
@@ -4256,7 +4300,7 @@
 
       const ERAS = [
         {label:'All eras',short:'All eras',start:null,end:null},
-        {label:'Patristic (300–900)',short:'Patristic',start:300,end:900},
+        {label:'Patristic (50–900)',short:'Patristic',start:50,end:900},
         {label:'Medieval (900–1470)',short:'Medieval',start:900,end:1470},
         {label:'Print & Trent (1470–1650)',short:'Print & Trent',start:1470,end:1650},
         {label:'Baroque & Missions (1650–1900)',short:'Baroque',start:1650,end:1900},
@@ -5213,7 +5257,7 @@
       function drawEraBands(drawing, m) {
         if (m.start === null || m.end === null || m.end <= m.start) return;
         const bands = [
-          {name:'Patristic',s:200,e:900,fill:'#f5f2eb'},
+          {name:'Patristic',s:50,e:900,fill:'#f5f2eb'},
           {name:'Medieval',s:900,e:1470,fill:'#faf7f0'},
           {name:'Print & Trent',s:1470,e:1650,fill:'#f2f6f3'},
           {name:'Baroque & Missions',s:1650,e:1900,fill:'#f7f4ee'},
@@ -5256,29 +5300,32 @@
         m.lanes.forEach(function (lane) {
           lane.nodes.forEach(function (node) {
             const left = node.x + 110 > m.width;
+            const keyRoom = Math.max(144, 106 + Math.ceil(node.key.length * 7.5 + 8));
             room.take(node.labelX - 8, node.labelY - 18, node.cardWidth + 16, node.cardHeight + 4);
-            room.take(left ? node.x - 136 : node.x - 8, node.y - 22, 144, 30);
+            room.take(left ? node.x - (keyRoom - 8) : node.x - 8, node.y - 22, keyRoom, 30);
           });
         });
         m.edges.forEach(function (edge) { // a transition's own label stays on its own line
-          const at = edge.keyLabel, places = [{ x: at.x - 21, y: at.y - 13 }];
+          const pillW = Math.max(38, Math.ceil(edge.key.length * 7.5 + 10));
+          const halfW = pillW / 2 + 2;
+          const at = edge.keyLabel, places = [{ x: at.x - halfW, y: at.y - 13 }];
           const line = svg('path', { d: edge.path });
           if (typeof line.getPointAtLength === 'function') {
             const total = line.getTotalLength();
             for (let step = 0; step <= 22; step += 1) {
               [1, -1].forEach(function (side) {
                 const p = line.getPointAtLength(total * (0.5 + side * step * 0.022));
-                places.push({ x: p.x - 21, y: p.y - 10 });
+                places.push({ x: p.x - halfW, y: p.y - 10 });
               });
             }
           }
           for (let far = 1; far <= 9; far += 1) {
             for (let turn = 0; turn < 12; turn += 1) {
-              places.push({ x: at.x - 21 + Math.cos(turn * Math.PI / 6) * far * 22, y: at.y - 13 + Math.sin(turn * Math.PI / 6) * far * 18 });
+              places.push({ x: at.x - halfW + Math.cos(turn * Math.PI / 6) * far * 22, y: at.y - 13 + Math.sin(turn * Math.PI / 6) * far * 18 });
             }
           }
-          const spot = room.find(places, 42, 20) || places[0];
-          edge.keyLabel = { x: spot.x + 21, y: spot.y + 13 };
+          const spot = room.find(places, pillW + 4, 20) || places[0];
+          edge.keyLabel = { x: spot.x + halfW, y: spot.y + 13 };
         });
         const outside = new Set();
         const drawing=svg('svg',{viewBox:'0 0 '+m.width+' '+m.height,width:m.width,height:m.height,'class':'stage-timeline',role:'group','aria-label':'Book states on a proportional year axis'});
@@ -5353,8 +5400,9 @@
           keyLink.id='timeline-chart-transition-'+edge.id;
           if (current.transition===edge.id) keyLink.setAttribute('aria-current','true');
           keyLink.addEventListener('click',function (event) { event.preventDefault(); select('transition',edge.id); });
+          const pillW = Math.max(38, Math.ceil(edge.key.length * 7.5 + 10));
           keyLink.appendChild(svg('rect',{
-            x:edge.keyLabel.x-19,y:edge.keyLabel.y-11,width:38,height:16,rx:8,
+            x:edge.keyLabel.x - pillW / 2,y:edge.keyLabel.y-11,width:pillW,height:16,rx:8,
             fill:edge.crossLane ? '#e7f4ec' : '#fffdf8',stroke:edge.crossLane ? '#2c7a51' : '#cbc2b4','stroke-width':1
           }));
           const key=svg('text',{
@@ -5447,7 +5495,8 @@
             link.appendChild(key);
 
             // Micro-badges (TEXT / DIFF)
-            let badgeCursor = keyLeft ? node.x - 54 : node.x + 52;
+            const keySpan = Math.max(38, Math.ceil(node.key.length * 7.5 + 8));
+            let badgeCursor = keyLeft ? node.x - (16 + keySpan) : node.x + (14 + keySpan);
             if (hasText) {
               const bx = keyLeft ? badgeCursor - 36 : badgeCursor;
               link.appendChild(svg('rect',{x:bx,y:node.y-20,width:37,height:15,rx:3,fill:'#e3f3ea',stroke:'#96c7ac','stroke-width':0.9}));
@@ -5603,7 +5652,8 @@
           link.addEventListener('mouseleave', function () { setHot(false); });
           keyLink.addEventListener('mouseenter', function () { setHot(true); });
           keyLink.addEventListener('mouseleave', function () { setHot(false); });
-          keyLink.appendChild(svg('rect',{x:edge.keyLabel.x-18,y:edge.keyLabel.y-10,width:36,height:16,rx:8,fill:'#fffdf8',stroke:'#2c7a51','stroke-width':0.9}));
+          const pillW = Math.max(38, Math.ceil(edge.key.length * 7.5 + 10));
+          keyLink.appendChild(svg('rect',{x:edge.keyLabel.x - pillW / 2,y:edge.keyLabel.y-10,width:pillW,height:16,rx:8,fill:'#fffdf8',stroke:'#2c7a51','stroke-width':0.9}));
           const kText = svg('text',{x:edge.keyLabel.x,y:edge.keyLabel.y+2,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#1d5739','data-transition-key':edge.id,'class':'svg-tabular'});
           kText.textContent = edge.key;
           keyLink.appendChild(kText);

@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-26.
+Last reconciled: 2026-12-27.
 
 ## Winter handbooks, guide corrections and maintenance
 
@@ -12771,7 +12771,14 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
-**Cold review, rebuilt page and research, 23 and 24 December 2026: local commits only.**
+**Deep research, primary collations and cold-review remediation, 26 and 27 December 2026: local feature branch.**
+Six research commits on `feature/missal-timeline` (rebased onto the `origin/main` baseline that absorbed the 23–24 December work) plus a full cold-review remediation pass across dossiers, catalogues, comparisons, acts, relationships, connections, Mass parts, coverage crosswalk, and documentation brought the canonical all-rite inventories to their reconciled `2026-12-27` state:
+
+- **Stage dossiers and taxonomy.** 70 dossiers map **376** traditions (up from 370, adding Vietnam Tết, Korea festivals, Japan vernacular, Oceania missions, Baltic vernacular, and Nordic vernacular), **2,028** book stages (**1,927** documented, **101** provisional, **65** text-bound), **1,694** transitions (**1,649** documented, **45** provisional; **138** `text-collated`; **27** transitions linking **145** distinct comparison IDs), **518** declared gaps (36 closed across 47 new review JSONs), and **2,279** dossier sources. Only 8 traditions remain at zero stages (including 5 French dioceses; 9 formerly unstaged French uses and the Albanian Byzantine tradition now carry staged records).
+- **Catalogues, texts, relationships, and Mass parts.** **1,538** Western candidates (`1,481` sources, `151` routes), **458** Eastern records (`453` sources, `23` church rows), and **133** legacy witnesses (**2,129** core / **2,450** projected); **71** timeline-indexed native `text_versions` (`47` `la`, `10` `syr`, `4` `grc`, `4` `cu`, `3` `hy`, `1` `ar`, `1` `cop`, `1` `gez`) across **74** files (**2,402** units) and **293** source-hashed witness comparisons (`3` duplicate `placeat-*` comparisons merged and removed); **307** typed cross-tradition relationships across **229** entities (`303` sources); **64** cross-rite chains, **32** parallels, and **2** families in `eucharistic-connections-v1.json`; **219** unique Latin acts and **235** Eastern acts; and **3,390** Mass-part change entries (`168` `set_aside`, `1,227` declared events) across **66** uses, **100** stories, **17** themes, **24** churches, and **107** connections in `mass-parts-v1.toml`.
+- **Cold-review remediation and documentation sync.** Merged six duplicate/split stages (Tournai 1498, Lviv 2024, and five Hanoi Tết formularies into one stage), reversed the backward `1670–1675 → 1548` Ge'ez transition, harmonized 1969 *Institutio Generalis* vs. unread printed *Ordo Missae* notes and Ambrosian 1594 Canon attribution, refreshed `eucharistic-stage-coverage-v1.json` (`0` dangling stage/gap IDs), synchronized `docs/catholic-rites-history.md` and `docs/catholic-rites-deep-research-plan.md` (removing pre-rebase SHAs and stale counts), and replaced two removed `src/web/data/` evidence paths in `promised-deliverables.toml`.
+
+**Cold review, rebuilt page and research, 23 and 24 December 2026 (merged to `main`).**
 The maintainer asked for a rebase on `main`, a cold review of the whole timeline,
 deep research across every rite in communion with Rome, and Git diffs that show how
 the Mass changed; later the same day, for lighter jobs and for no tests, builds or
@@ -12792,9 +12799,10 @@ findings, the checks, the open points and the decisions left to the maintainer.
 - **Independent checks.** Seven checks by AI models that had not written the
   sentences, and one comparison of `docs/catholic-rites-history.md` with the
   records; every finding was corrected or reworded. No person has read them.
-- **Not pushed.** `origin/feature/missal-timeline` holds 36 older commits that this
-  line replaces, so an ordinary push is refused. Five offline evidence packs (0030
-  to 0034) lie only in the workspace and must be uploaded before it is removed.
+- **Offline packs.** Five offline evidence packs (0030 to 0034) from that round
+  remained local to the workspace pending upload; the 23–24 December commits have
+  since been integrated onto `origin/main`, and local `feature/missal-timeline`
+  carries the 26–27 December continuation above.
 
 The full project remains **in progress**: whole-book texts, the declared gaps and the
 withheld words of 1955 to 1969 stay open.

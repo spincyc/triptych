@@ -6683,7 +6683,7 @@ state = "in_progress"
   id = "execution-through-completion"
   criterion = "The continuation executes the underlying historical, text, generated-history and reader requirements; completed implementation and source work are integrated and verified, and any genuinely unavailable external input is documented separately from runnable unfinished work. The clean-agent handoff requested on 2026-10-20 is a transfer checkpoint and does not satisfy the underlying completion requirements."
   status = "open"
-  evidence = ["PROJECT-WORK.md", "src/sources/inventories/missal-timeline-handoff-2026-10-20.md", "workflows/reviews/missal-batch3-2026-10-20/REPORT.md", "workflows/reviews/missal-batch4-2026-10-21/REPORT.md", "workflows/reviews/missal-batch5-2026-10-22/REPORT.md", "workflows/reviews/missal-cold-review-2026-11-25/REPORT.md", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/missal-timeline-handoff-2026-10-20.md", "workflows/reviews/missal-batch3-2026-10-20/REPORT.md", "workflows/reviews/missal-batch4-2026-10-21/REPORT.md", "workflows/reviews/missal-batch5-2026-10-22/REPORT.md", "workflows/reviews/missal-cold-review-2026-11-25/REPORT.md", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md", "docs/catholic-rites-history.md", "docs/catholic-rites-deep-research-plan.md", "src/sources/inventories/mass-parts-v1.toml", "src/sources/inventories/eucharistic-connections-v1.json"]
 
   [[deliverables.requirements]]
   id = "clean-agent-handoff-2026-10-20"
@@ -6708,7 +6708,7 @@ state = "in_progress"
   id = "source-aware-catalogue-tooling"
   criterion = "The existing history browser consumes a deterministic source-aware catalogue with separate acquisition, transcription and collation statuses, explicit dating uncertainty, and links to accepted stations; discovery records cannot silently create historical acts or ancestry."
   status = "pass"
-  evidence = ["scripts/_eucharistic_history.py", "src/web/data/structure/act-history/catalogue.json.gz", "src/web/browser/history/history.js", "tools/tests/test_eucharistic_history.py", "tools/tests/test_history_catalogue.py"]
+  evidence = ["scripts/_eucharistic_history.py", "make/browser-data.mk", "guidance/web-data.md", "src/sources/inventories/catholic-eucharistic-history-v1.toml", "src/web/browser/history/history.js", "tools/tests/test_eucharistic_history.py", "tools/tests/test_history_catalogue.py"]
 
   [[deliverables.requirements]]
   id = "bounded-source-acquisitions"
@@ -6744,25 +6744,25 @@ state = "in_progress"
   id = "typed-sharing-evidence"
   criterion = "Reviewed research relationships distinguish borrowing, reception, shared text, common ancestry and edition succession, preserve exact endpoints and source limitations, keep unidentified donor traditions undated, and grant neither Git ancestry nor text inheritance."
   status = "pass"
-  evidence = ["src/sources/inventories/eucharistic-book-relationships-v1.toml", "scripts/_eucharistic_history.py", "tools/tests/test_eucharistic_history.py", "PROJECT-WORK.md"]
+  evidence = ["src/sources/inventories/eucharistic-book-relationships-v1.toml", "src/sources/inventories/eucharistic-connections-v1.json", "scripts/_eucharistic_history.py", "tools/tests/test_eucharistic_history.py", "PROJECT-WORK.md"]
 
   [[deliverables.requirements]]
   id = "expanded-latin-greek-comparisons"
   criterion = "Independently page-checked Latin and Greek selections support explicit, source-hashed comparisons at exact edition endpoints; same-prayer witnesses and parallel liturgical functions remain distinct, with variants and apparatus visible and no inferred borrowing direction."
   status = "pass"
-  evidence = ["src/sources/inventories/catholic-eucharistic-history-v1.toml", "src/sources/works/frank-edward-brightman/liturgies-eastern-and-western", "src/sources/works/catholic-church/stowe-missal/editions/1915-warner-vol-2/passages", "scripts/_eucharistic_texts.py", "tools/tests/test_eucharistic_texts.py", "src/web/data/structure/act-history/comparisons"]
+  evidence = ["src/sources/inventories/catholic-eucharistic-history-v1.toml", "src/sources/works/frank-edward-brightman/liturgies-eastern-and-western", "src/sources/works/catholic-church/stowe-missal/editions/1915-warner-vol-2/passages", "scripts/_eucharistic_history.py", "scripts/_eucharistic_texts.py", "make/browser-data.mk", "guidance/web-data.md", "tools/tests/test_eucharistic_texts.py"]
 
   [[deliverables.requirements]]
   id = "historical-catalogue"
   criterion = "A reviewed, source-cited inventory covers the agreed historical boundary and every Catholic rite and materially distinct recension or edition, with explicit distinctness criteria, dating uncertainty, witness identities, and documented parentage; unresolved coverage is enumerated without a false completeness claim."
   status = "open"
-  evidence = ["PROJECT-WORK.md", "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml", "src/sources/inventories/western-eucharistic-books-timeline-v1.toml", "workflows/reviews/missal-batch3-2026-10-20/source.json", "workflows/reviews/missal-batch4-2026-10-21/REPORT.md", "workflows/reviews/missal-batch5-2026-10-22/REPORT.md", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml", "src/sources/inventories/western-eucharistic-books-timeline-v1.toml", "docs/catholic-rites-history.md", "docs/catholic-rites-deep-research-plan.md", "workflows/reviews/missal-batch3-2026-10-20/source.json", "workflows/reviews/missal-batch4-2026-10-21/REPORT.md", "workflows/reviews/missal-batch5-2026-10-22/REPORT.md", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
 
   [[deliverables.requirements]]
   id = "full-research-acquisition-cold-review-2026-10-19"
   criterion = "A full research and acquisition pass covers every existing Church and use plus discovered omissions; independent cold reviews reconcile expected versions against the canonical inventories, every known applicable version or unresolved bibliographic lead retains an explicit label even without an acquired source, and complete accessible repertoires, whole-source acquisition receipts, rights, exact external gaps and limits to historical completeness are durably recorded and checked."
   status = "open"
-  evidence = ["PROJECT-WORK.md", "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml", "src/sources/inventories/western-eucharistic-books-timeline-v1.toml", "src/sources/inventories/eucharistic-research-reviews", "workflows/reviews/missal-batch3-2026-10-20/source.json", "workflows/reviews/missal-batch4-2026-10-21/REPORT.md", "workflows/reviews/missal-batch5-2026-10-22/REPORT.md", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml", "src/sources/inventories/western-eucharistic-books-timeline-v1.toml", "src/sources/inventories/eucharistic-research-reviews", "docs/catholic-rites-deep-research-plan.md", "workflows/reviews/missal-batch3-2026-10-20/source.json", "workflows/reviews/missal-batch4-2026-10-21/REPORT.md", "workflows/reviews/missal-batch5-2026-10-22/REPORT.md", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
 
   [[deliverables.requirements]]
   id = "evidenced-book-stages"
@@ -6798,7 +6798,7 @@ state = "in_progress"
   id = "map"
   criterion = "The interactive subway map and printable counterpart derive from the same catalogue and text history, distinguish coexistence from reception and evidence gaps from absent texts, expose source and text comparisons, and pass functional and visual review."
   status = "open"
-  evidence = ["PROJECT-WORK.md", "workflows/reviews/missal-batch3-2026-10-20/browser.json", "workflows/reviews/missal-batch3-2026-10-20/print.json", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
+  evidence = ["PROJECT-WORK.md", "src/sources/inventories/mass-parts-v1.toml", "src/sources/inventories/eucharistic-connections-v1.json", "docs/catholic-rites-history.md", "workflows/reviews/missal-batch3-2026-10-20/browser.json", "workflows/reviews/missal-batch3-2026-10-20/print.json", "workflows/reviews/missal-preeminence-2026-12-23/REPORT.md"]
 
 [[deliverables]]
 id = "gpt-1962-christ-the-king-2026-10-19"

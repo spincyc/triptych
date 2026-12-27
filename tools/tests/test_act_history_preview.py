@@ -538,6 +538,55 @@ class ActHistoryPreviewTests(unittest.TestCase):
         self.assertFalse(uncertain["clippedEnd"])
         self.assertLess(windows[0]["end"], windows[1]["start"])
 
+    def test_four_overlapping_same_row_arcs_render_without_clipping(self):
+        history = stage_fixture()
+        history["stages"] = history["stages"][:2]
+        history["stages"][0].update(start_year=1685, end_year=1685, date_label="1685")
+        history["stages"][1].update(start_year=1738, end_year=1738, date_label="1738")
+        base = history["transitions"][0]
+        history["transitions"] = [dict(base, id=f"change-{i}") for i in range(4)]
+        reqs = preview._stage_requests(history)
+        geometry = preview.browser_geometry(self.spine, BROWSER, {"stage_history": history}, reqs)
+        model = geometry["chronology"][0]
+        nodes = [node for lane in model["lanes"] for node in lane["nodes"]]
+        self.assertTrue(all(node["rowHeadroom"] > 80 for node in nodes))
+        row_top = preview._stage_row_top(nodes)
+        for edge in model["edges"]:
+            self.assertGreaterEqual(edge["arcBounds"]["top"], row_top)
+        pages, _ = preview._stage_map_pages(history, geometry["chronology"], "fixture")
+        drawn = [node.get("data-transition") for page in pages for node in page.iter() if node.get("data-transition")]
+        self.assertEqual(set(drawn), {f"change-{i}" for i in range(4)})
+
+    def test_tall_single_row_panel_splits_across_a2_pages_without_loss(self):
+        history = stage_fixture()
+        history["stages"] = [
+            dict(history["stages"][0], id=f"tall-{i}", label=f"Tall stage {i}",
+                 start_year=1500 + i * 100, end_year=1500 + i * 100, date_label=str(1500 + i * 100),
+                 scope="Detailed scope text. " * 25)
+            for i in range(3)
+        ]
+        base = history["transitions"][0]
+        history["transitions"] = [
+            dict(base, id=f"tall-edge-{i}-{j}", from_stage=f"tall-{i}", to_stage=f"tall-{i + 1}",
+                 summary="Detailed summary. " * 15,
+                 changes=[dict(base["changes"][0], before="Before text. " * 25, after="After text. " * 25)])
+            for i in range(2) for j in range(3)
+        ]
+        reqs = preview._stage_requests(history)
+        geometry = preview.browser_geometry(self.spine, BROWSER, {"stage_history": history}, reqs)
+        page_reqs = preview._stage_page_requests(history, geometry["chronology"], reqs)
+        self.assertGreater(len(page_reqs), 1)
+        geometry = preview.browser_geometry(self.spine, BROWSER, {"stage_history": history}, page_reqs)
+        pages, _ = preview._stage_map_pages(history, geometry["chronology"], "fixture")
+        visible = [node.get("data-stage") for page in pages for node in page.iter() if node.get("data-stage")]
+        self.assertEqual(set(visible), {"tall-0", "tall-1", "tall-2"})
+        self.assertEqual(len(visible), 3)
+        drawn = [node.get("data-transition") for page in pages for node in page.iter() if node.get("data-transition")]
+        self.assertEqual(len(drawn), 6)
+        for page in pages:
+            if page.findall('.//s:g[@data-stage]', NS):
+                self.assertIn(page.get("height"), ("297mm", "594mm"))
+
 
 if __name__ == "__main__":
     unittest.main()

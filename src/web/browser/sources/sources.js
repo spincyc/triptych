@@ -636,7 +636,7 @@
       (entry.comparisons || []).forEach(function (comp) {
         const item = T.el('li', null);
         const comparisonLink = T.el('a', null, 'Witness comparison: ' + comp.title);
-        comparisonLink.href = '../history/?view=catalogue';
+        comparisonLink.href = '../history/?view=catalogue#compare=' + encodeURIComponent(comp.id);
         item.appendChild(comparisonLink);
         list.appendChild(item);
       });

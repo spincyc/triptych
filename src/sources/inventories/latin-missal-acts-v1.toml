@@ -261,9 +261,11 @@ open_items = """
 - QUO PRIMUM IS NO LONGER A ROOT IN THIS SLICE. It descends from the Council of
   Trent's own decree committing the missal to the Pope, on the bull's own words.
   Its former root basis is kept and printed as superseded rather than deleted.
-- THE ORDER OF MASS OF 6 APRIL 1969 WAS NOT READ. What it changed is recorded at
-  the Missal of 1970, where it was read. Once the booklet is read, the 1970
-  decree should descend from it and those rows should move to it.
+- ONLY A SCANNED EXTRACT OF THE 1969 GENERAL INSTRUCTION (§§ 114–116, 196, 227)
+  HAS BEEN READ; THE PRINTED TEXT OF THE 6 APRIL 1969 ORDER OF MASS ITSELF
+  REMAINS UNREAD. Readings attributed to 1969 below were checked in the 1970
+  typical edition and assigned to 1969 from contemporary accounts or
+  provisionally pending direct collation of the printed 1969 Order text.
 - THE 1965 ORDER OF MASS WAS NOT READ AS A WHOLE. Its row claims only that it put
   the changes of 1964 into one book.
 - TWO WORDS CAME IN BETWEEN 1635 AND 1862 BY NO KNOWN ACT: “Deus” in the Lavabo
@@ -693,7 +695,7 @@ date_note = "The decree of 1970 in the same book cites this constitution as “d
 in_force = "from 30 November 1969, the First Sunday of Advent, by the constitution's own words: Quae Constitutione hac Nostra praescripsimus vigere incipient a die XXX proximi mensis Novembris hoc anno, id est a Dominica I Adventus."
 effect = "Promulgates the restored Missal and fixes the words of consecration for every Eucharistic Prayer. In the Roman Canon, a clause of St Paul is added over the bread, “Mysterium fidei” is taken out of the words over the chalice, and the closing command changes."
 effect_established = true
-effect_note = "Only what the constitution itself orders is recorded here. It approves the rest of the new Missal in general terms; those changes were read in the book of 1970 and are recorded at the decree that declared that book typical. The Order of Mass of 6 April 1969 was not read, so what it already changed is not told apart from what the book of 1970 changed."
+effect_note = "Only what the constitution itself orders is recorded here. It approves the rest of the new Missal in general terms; the subsequent Order of Mass changes are recorded under the 6 April 1969 decree and the 1970 typical edition. A scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread, so exact 1969 wording outside the inspected General Instruction paragraphs has not yet been collated directly against the 1970 Missal."
 
 [[acts]]
 id = "celebrationis-eucharisticae-1970"
@@ -723,7 +725,7 @@ dateline = "Ex ædibus Sacræ Congregationis pro Cultu Divino, die 26 martii ann
 signatories = "Benno Card. Gut, Praefectus; A. Bugnini, a Secretis"
 effect = "The whole Missal appears, with the Order of Mass of 1969 in it. The prayer Quod ore sumpsimus, left out in 1969, is said again at the cleansing of the chalice."
 effect_established = true
-effect_note = "Notitiae 6 (1970), pp. 192-193, lists what this book changed in the Order of 1969: the words that announce the Gospel; leave to sing parts of the Eucharistic Prayer at every Mass; how long two insertions of Easter last; that the priest turns to the people at Pax Domini; and Quod ore sumpsimus. Only the last is a prayer followed here. The decree is also printed in the typical edition of 2002, with the same words."
+effect_note = "Notitiae 6 (1970), pp. 192-193, lists amendments made in this book to the Order of 1969: the words that announce the Gospel; leave to sing parts of the Eucharistic Prayer at every Mass; how long two insertions of Easter last; that the priest turns to the people at Pax Domini; and Quod ore sumpsimus (the only prayer followed here). Those listed amendments do not establish that every unlisted reading of the unread 1969 Order of Mass was identical to 1970. The decree is also printed in the typical edition of 2002, with the same words."
 
 [[acts]]
 id = "reimpressio-emendata-1971"
@@ -4237,19 +4239,19 @@ basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica f
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.veni-sanctificator"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `veni sanctificator` returns zero [verified]. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `veni sanctificator` returns zero [verified]. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.suscipe-sancta-trinitas"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `suscipe sancta trinitas` returns zero [verified]. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `suscipe sancta trinitas` returns zero [verified]. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.conclusio.placeat-tibi"
-basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `placeat tibi sancta trinitas` returns zero [verified]. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "An accent-normalised whole-file search of 1970-missale-romanum-typica for `placeat tibi sancta trinitas` returns zero [verified]. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 
 [[departures]]
@@ -4269,7 +4271,7 @@ kind = "replaced"
 unit = "ordo.praeparatio.confiteor"
 incipit = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
-basis = "1970 typical edition, p. 385, n. 3. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 385, n. 3. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 text = ""
 note = "Priest and people now say it once, together. Our Lady is still named, and the other saints only together with the angels. Sins of omission are added."
 
@@ -4845,43 +4847,43 @@ basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.per-intercessionem"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “per intercessionem beati michaelis” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “per intercessionem beati michaelis” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.incensum-istud"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “incensum istud” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “incensum istud” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.dirigatur-domine"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “dirigatur domine oratio” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “dirigatur domine oratio” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.offertorium.accendat-in-nobis"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “accendat in nobis” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “accendat in nobis” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.pax-tecum"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “pax tecum” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “pax tecum” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.panem-caelestem"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “panem caelestem accipiam” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “panem caelestem accipiam” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.corpus-tuum"
-basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “corpus tuum domine quod sumpsi” finds nothing. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition: not in the Order of Mass, pp. 385-391 and 447-476; a search of the whole text layer for “corpus tuum domine quod sumpsi” finds nothing. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -4899,14 +4901,14 @@ basis = "It falls with Psalm 25: 1970 typical edition, p. 391. Dated to 1969: No
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.quid-retribuam"
-basis = "1970 typical edition, p. 474: the priest drinks from the chalice without this prayer. The words occur in the book only once, in another place (PDF p. 803). Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 474: the priest drinks from the chalice without this prayer. The words occur in the book only once, in another place (PDF p. 803). Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.praeparatio.kyrie"
 text = "Kýrie, eléison. ℟ Kýrie, eléison. ℣ Christe, eléison. ℟ Christe, eléison. ℣ Kýrie, eléison. ℟ Kýrie, eléison."
-basis = "1970 typical edition, p. 386. Each invocation is said twice, once by the priest and once by the people, in place of nine in all. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 386. Each invocation is said twice, once by the priest and once by the people, in place of nine in all. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -4916,7 +4918,7 @@ incipit = ""
 text = ""
 withheld = "a text of the 1970 typical edition, which this project may read and may not publish"
 note = "It stays as the priest's prayer after the confession, but he now prays for “us” and not for “you”."
-basis = "1970 typical edition, p. 386. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 386. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -4924,7 +4926,7 @@ kind = "replaced"
 unit = "ordo.evangelium.munda-cor-meum"
 incipit = "Munda cor meum ac lábia mea, omnípotens Deus"
 text = "Munda cor meum ac lábia mea, omnípotens Deus, ut sanctum evangélium tuum digne váleam nuntiáre."
-basis = "1970 typical edition, p. 388, n. 11. The clause about Isaiah and the burning coal, and the ending, are left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 388, n. 11. The clause about Isaiah and the burning coal, and the ending, are left out. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -4942,7 +4944,7 @@ kind = "replaced"
 unit = "ordo.offertorium.suscipiat-dominus"
 incipit = "Suscípiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam nóminis sui"
 text = "Suscípiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam nóminis sui, ad utilitátem quoque nostram, totiúsque Ecclésiæ suæ sanctæ."
-basis = "1970 typical edition, p. 391, n. 25. The people answer, so “vel meis” and the priest's Amen are gone. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 391, n. 25. The people answer, so “vel meis” and the priest's Amen are gone. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -4950,7 +4952,7 @@ kind = "replaced"
 unit = "ordo.praefatio.dialogus"
 incipit = "Dóminus vobíscum"
 text = "Dóminus vobíscum. ℟ Et cum spíritu tuo. ℣ Sursum corda. ℟ Habémus ad Dóminum. ℣ Grátias agámus Dómino Deo nostro. ℟ Dignum et iustum est."
-basis = "1970 typical edition, p. 392, n. 27. It opens with Dominus vobiscum. The end of the Secret, “Per omnia saecula saeculorum”, no longer comes just before it. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 392, n. 27. It opens with Dominus vobiscum. The end of the Secret, “Per omnia saecula saeculorum”, no longer comes just before it. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -4986,7 +4988,7 @@ kind = "replaced"
 unit = "ordo.canon.rubrica-memento-defunctorum"
 incipit = "Iungit manus"
 text = "Iungit manus."
-basis = "1970 typical edition, p. 454, n. 97. The bow of the head is no longer printed here. The words left are those of 1604. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 454, n. 97. The bow of the head is no longer printed here. The words left are those of 1604. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -5000,14 +5002,14 @@ act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.praeceptis-salutaribus"
 text = "Præcéptis salutáribus móniti, et divína institutióne formáti, audémus dícere:"
-basis = "1970 typical edition, p. 472, n. 125. Oremus is left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 472, n. 125. Oremus is left out. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.communio.pater-noster"
 text = "Pater noster, qui es in cælis: Sanctificétur nomen tuum: Advéniat regnum tuum: Fiat volúntas tua, sicut in cælo, et in terra. Panem nostrum quotidiánum da nobis hódie: Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem. Sed líbera nos a malo."
-basis = "1970 typical edition, p. 472, n. 125. Priest and people say the whole prayer together, and there is no Amen. The words do not change. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 472, n. 125. Priest and people say the whole prayer together, and there is no Amen. The words do not change. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -5057,7 +5059,7 @@ kind = "replaced"
 unit = "ordo.communio.pax-domini"
 incipit = "Pax Dómini sit semper vobíscum"
 text = "Pax Dómini sit semper vobíscum. ℟ Et cum spíritu tuo."
-basis = "1970 typical edition, p. 473, n. 128. The three crosses over the chalice are gone. The words do not change. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 473, n. 128. The three crosses over the chalice are gone. The words do not change. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -5078,7 +5080,7 @@ kind = "replaced"
 unit = "ordo.communio.haec-commixtio"
 incipit = "Hæc commíxtio Córporis et Sánguinis Dómini nostri Iesu Christi"
 text = "Hæc commíxtio Córporis et Sánguinis Dómini nostri Iesu Christi fiat accipiéntibus nobis in vitam ætérnam."
-basis = "1970 typical edition, p. 473, n. 130. “Et consecratio” and Amen are left out. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 473, n. 130. “Et consecratio” and Amen are left out. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -5133,13 +5135,13 @@ act = "ordo-missae-typica-1969"
 kind = "replaced"
 unit = "ordo.conclusio.dimissio"
 text = "Ite, missa est."
-basis = "1970 typical edition, p. 476, nn. 143 and 145. Ite, missa est is the only dismissal; it is left out when another service follows at once. Every word that stays is in the older Missals, from which the text is given. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 476, nn. 143 and 145. Ite, missa est is the only dismissal; it is left out when another service follows at once. Every word that stays is in the older Missals, from which the text is given. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.conclusio.rubrica-dimissio"
-basis = "1970 typical edition, p. 476, nn. 143-145. With one form only, no choice is left to rule. Dated to 1969: the official list of what the Missal of 1970 changed in the Order of 1969 (Notitiae 6 (1970), pp. 192-193) does not name it."
+basis = "1970 typical edition, p. 476, nn. 143-145. With one form only, no choice is left to rule. Checked in the 1970 typical edition and assigned to the 1969 Order of Mass provisionally: a scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread. Notitiae 6 (1970), pp. 192-193 does not list an amendment here, but that list does not establish that every unlisted reading was identical in 1969 and 1970; direct collation of the printed 1969 Order text is still needed."
 
 [[departures]]
 act = "ordo-missae-typica-1969"
@@ -5197,7 +5199,7 @@ basis = "1970 typical edition, pp. 390-391, n. 21: a new blessing over the wine 
 act = "ordo-missae-typica-1969"
 kind = "absent"
 unit = "ordo.communio.quod-ore-sumpsimus"
-basis = "Notitiae 6 (1970), p. 193, n. 138 (109), prints this prayer, and the direction to say it, in the italics that mark what the Missal of 1970 added to the Order of 1969. So the Order of 1969 did not have it. The booklet of 1969 itself was not read."
+basis = "Notitiae 6 (1970), p. 193, n. 138 (109), prints this prayer, and the direction to say it, in the italics that mark what the Missal of 1970 added to the Order of 1969 (confirmed by Notitiae 6, p. 162, which calls it an insertion). A scanned extract of the 1969 General Instruction (§§ 114–116, 196, 227) has been read, while the printed text of the 1969 Order of Mass itself remains unread."
 
 [[departures]]
 act = "celebrationis-eucharisticae-1970"

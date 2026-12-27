@@ -190,7 +190,7 @@
       "inspection": "The title and abstract were found in the university's repository; thesis download returned an anti-bot HTML page, not a PDF. Re-tried 2026-10-21 15:51 UTC: the handle page and the bitstream route repositorio.ucp.pt/bitstreams/19d2210e-bb76-4098-8372-a267621f492e/download (found through web search) both returned an Anubis proof-of-work bot-check page (HTTP 200, text/html, 7,504 bytes), also through a second fetcher; the challenge was not solved, because access controls are not circumvented for this work.",
       "checked_on": "2026-10-21",
       "status": "lead",
-      "limitations": "This record covers the earlier catalogue search. See latin-uses:braga-pinheiro for the subsequent examination of the thesis and its comparative tables."
+      "limitations": "This record covers the earlier catalogue search. See the separate Pinheiro (2019) comparative-tables entry for the subsequent examination of the thesis and its comparative tables."
     },
     {
       "id": "latin-uses:carthusian-palecki",
@@ -730,7 +730,7 @@
       "inspection": "Title, p. 245 column headings, pp. 247–250, 260, 263–266 and 274–280, especially the outside columns in appendices E and F.",
       "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The synoptic tables give selected texts and abbreviate others. The 1558 readings here come from the left column. The right column can be checked against the 1924 missal. The repository records 2019."
+      "limitations": "The synoptic tables give selected texts and abbreviate others. The 1558 readings here come from the left column. The right column can be checked against the 1924 missal. The university catalogue dates the thesis to 2019."
     },
     {
       "id": "latin-uses:cathedral-libraries-ii",
@@ -1246,9 +1246,9 @@
       "id": "latin-uses:braga-1924-supplemented",
       "tradition_id": "braga",
       "label": "Braga 1924 altar copy with bound supplements to 1961",
-      "date_label": "After 21 November 1961 (latest dated supplement leaf) and before the copy's digitization (Internet Archive item added 1 February 2026); 1924 body",
+      "date_label": "Bound supplements through 21 November 1961 (1924 body)",
       "start_year": 1961,
-      "end_year": 2026,
+      "end_year": 1961,
       "date_kind": "attestation",
       "status": "documented",
       "scope": "One altar copy with later supplements, a shorter prayer for Portugal and repeated images of some pages.",
@@ -1259,7 +1259,7 @@
       "witness_ids": [
         "western:braga-1924-supplemented-altar-copy"
       ],
-      "witness_label": "Missale Bracarense 1924 working copy with supplements, Internet Archive missale-bracarense-1924 (PDF SHA-256 2be6474d…0841)",
+      "witness_label": "Missale Bracarense 1924 altar copy with bound supplements (Internet Archive missale-bracarense-1924)",
       "summary": "Twenty-one inserts supply later Masses for this Braga altar book: the 1929 Sacred Heart Mass Cogitationes with its own preface, Christ the King (Turin 1927), the Assumption Mass Signum magnum (Braga 16 December 1950), the Common of Supreme Pontiffs (1942), the votive Mass of Christ the Eternal High Priest (1935/1936) and saints from Teresa of the Child Jesus (1925/1928) to Gregory Barbarigo and Anthony Mary Claret as third-class feasts (Braga 21 November 1961). A further slip supplies the shortened prayer for Portugal under a decree of 1957.",
       "text_coverage": "not-transcribed",
       "evidence": [
@@ -1304,7 +1304,7 @@
           "claim": "The original sequence has 92 preliminary images, an ornament, 828 pages of the first pagination, 188 of the second and six index images. PDF 534–573 repeat 494–533 exactly in reduced renders. PDF 1106–1107 photograph the insert at 1084–1085 again. The 53 images of supplements include separate leaves for Mary Queen and Pius X at 1201–1202 and 1203–1204."
         }
       ],
-      "limitations": "This is one copy that grew by additions, not a new edition. The supplements were approved separately and bound into a book of 1924, and the order of the scan is that of the binding and of the person who scanned it. The pages of the book itself still print the Masses of 1924 that were replaced. The copy does not show when any church took up each supplement, and a leaf missing here may still have been issued. Several small numerals remain indistinct, especially at PDF 723 and 875. The dated slip for Portugal reports the decree without reproducing it.",
+      "limitations": "This is one copy that grew by additions, not a new edition. The supplements were approved separately and bound into a book of 1924, and the order of the scan is that of the binding and of the person who scanned it. The pages of the book itself still print the Masses of 1924 that were replaced. The copy does not show when any church took up each supplement, and a leaf missing here may still have been issued. Several small numerals remain indistinct, especially on two inserted leaves bearing approval dates. The dated slip for Portugal reports the decree without reproducing it.",
       "reception": "The inserts carry their own approbations: Sacred Congregation of Rites concordats, Turin archdiocesan concordats or imprimaturs, and Braga archiepiscopal imprimaturs. Not every leaf carries Braga approval: the Christ the King leaf has only a Turin concordat and imprimatur (7 April 1927) with a Marietti imprint, and the final page of the 1929 Sacred Heart leaf has only the Rites concordat. Binding into this Braga altar copy shows they were supplied for use with it; actual use in a named church is not established."
     },
     {
@@ -2852,7 +2852,7 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Et famulos, PDF 1144 of the supplemented copy",
+      "witness_label": "Et famulos slip bound between pp. [132] and [133] of the 1924 Braga altar copy",
       "summary": "The prayer names the pope, bishop, president of the republic and ministers. It is said with the first oration under a single conclusion at all Masses except those for the dead.",
       "text_coverage": "not-transcribed",
       "evidence": [
@@ -5302,8 +5302,8 @@
       "id": "latin-uses:braga-layer-map",
       "tradition_id": "braga",
       "period": "1924 edition and post-1924 inserted supplements",
-      "missing": "Verification of the remaining blurred approval numerals in the inserted leaves, especially PDF 723 and 875.",
-      "next_source": "Fresh high-resolution photographs of the approval lines on PDF 723 and 875 and the corresponding Braga registers.",
+      "missing": "Verification of the remaining blurred approval numerals in the inserted leaves, especially on the two indistinct inserted approval leaves.",
+      "next_source": "Fresh high-resolution photographs of the approval lines on the indistinct inserted approval leaves and the corresponding Braga registers.",
       "consequence": "The second survey accounted for all images and found an additional 1957 slip. Dates that remain indistinct cannot yet be used to sequence every supplement."
     },
     {

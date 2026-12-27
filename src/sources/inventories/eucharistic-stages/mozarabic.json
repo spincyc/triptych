@@ -1006,15 +1006,14 @@
   ],
   "transitions": [
     {
-      "id": "hispano-mozarabic-1500-to-1755",
+      "id": "hispano-mozarabic-1500-to-1755-edition-scope",
       "from_stage": "hispano-mozarabic-1500",
       "to_stage": "hispano-mozarabic-1755",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "text-collated",
-      "summary": "Lesley publishes the missal of 1500 again with an introduction, notes and appendices. In the votive Mass for many needs the two editions differ even at the opening of the prayer after the names.",
+      "evidence_level": "primary-description",
+      "summary": "Lesley republishes the 1500 missal with a preface, explanatory notes and a separate Appendix prima containing a Mass of St Pelagius kept apart from the liturgical body.",
       "components": [
-        "rubrics",
         "propers"
       ],
       "changes": [
@@ -1036,7 +1035,37 @@
               "claim": "Describes 1755 as re-edition plus preface and explanatory notes."
             }
           ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "hispano-mozarabic-1755-book",
+          "locus": "Title; colophon after p 471; p 621",
+          "claim": "The book identifies its relation to the earlier print and visibly distinguishes apparatus/appendix from liturgical body."
         },
+        {
+          "source_id": "hispano-mozarabic-1988",
+          "locus": "p 679 § 19",
+          "claim": "Describes 1755 as re-edition plus preface and explanatory notes."
+        }
+      ],
+      "limitations": "This entry documents the 1755 edition’s stated relationship to the 1500 printing and its separate apparatus and appendix from the 1755 front/back matter and the 1988 preface; direct passage-level collation of the two prints stands in the separate text-collated comparison.",
+      "comparison_ids": [],
+      "historical_parentage": "established"
+    },
+    {
+      "id": "hispano-mozarabic-1500-to-1755",
+      "from_stage": "hispano-mozarabic-1500",
+      "to_stage": "hispano-mozarabic-1755",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Direct collation of the 1500 Toledo print and Lesley’s 1755 Rome re-edition in Advent I and the first votive Mass shows textual continuity alongside small variants, including the opening of the prayer after the names.",
+      "components": [
+        "rubrics",
+        "propers"
+      ],
+      "changes": [
         {
           "component": "propers",
           "before": "Matthew 7 begins Petite and ends with the door opened to whoever knocks.",

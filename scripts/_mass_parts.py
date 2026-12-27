@@ -245,6 +245,8 @@ def check_rows(data: Mapping[str, object], records: Records, *, strict: bool = T
             raise MassPartsError(f"{where}: `unchanged` needs a compared text on both sides")
         if not found["established"] and row.get("says"):
             raise MassPartsError(f"{where}: its record is not established, so no sentence may state it")
+        if strict and found["established"] and "text" not in row and not str(row.get("says") or "").strip():
+            raise MassPartsError(f"{where}: its record is established, so a plain sentence (`says`) is required")
         for kinds in found.get("kinds", ()):  # a prayer both moved and reworded may be shown as either
             if "unrecorded" not in kinds and not any(row["state"] in DEPARTURES[kind] for kind in kinds):
                 raise MassPartsError(f"{where}: the record says {'/'.join(sorted(kinds))!r}, the row says {row['state']!r}")
@@ -682,14 +684,20 @@ def _event_key(row: Mapping[str, object], found: Mapping[str, object], declared:
             "acts": [found["act"]]}
 
 
-ORDINALS = {word: f"{number}th" for number, word in enumerate(
-    "fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth".split(), 4)}
+ORDINALS = {
+    "first": "1st", "second": "2nd", "third": "3rd",
+    **{word: f"{number}th" for number, word in enumerate(
+        "fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth "
+        "sixteenth seventeenth eighteenth nineteenth twentieth".split(), 4)},
+    "twenty-first": "21st",
+}
+_ORDINAL_TOKEN = r"(?:twenty-first|[\w]+)"
 
 
 def _years(stage: Mapping[str, object]) -> str:
     """A short date for the margin, from the record's years and its own words."""
     start, end, said = stage["start_year"], stage["end_year"], stage["date_label"]
-    century = re.match(r"([\w]+)(?:(?:[-–]| and )(\w+))?[ -]centur(?:y|ies)", said)
+    century = re.match(rf"({_ORDINAL_TOKEN})(?:(?:[-–]| and )({_ORDINAL_TOKEN}))?[ -]centur(?:y|ies)", said, re.I)
     if start is None:
         return "Date not known"
     if century and (end is None or end - start > 20):
@@ -806,8 +814,8 @@ def project(data: Mapping[str, object], records: Records, *, evolution=None, sta
         opened = use.get("open")
         if opened and shelves_ is not None and opened not in {f"{one['id']}.{cell['part']}" for one in ranked for cell in one["changes"]}:
             raise MassPartsError(f"{use['id']}: `open` names no change: {opened!r}")
-        spare = {row["id"] for row in declared} - set(events)
-        if spare and shelves_ is not None:
+        spare = {row["id"] for row in declared if shelves_ is not None or not row.get("texts")} - set(events)
+        if spare:
             raise MassPartsError(f"{use['id']}: these events hold no change: {sorted(spare)}")
     out_uses = in_groups(data, out_uses)
     return {
@@ -1426,8 +1434,36 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
     for row in catalogue.get("comparisons", []):  # the list names its comparisons as the page does
         if not row.get("title") and row["id"] in titled:
             row["title"] = titled[row["id"]]
+    by_comp_title = {
+        row["id"]: row.get("title") or row.get("label") or row["id"]
+        for row in catalogue.get("comparisons", [])
+    }
+    for entry in (catalogue.get("cross_references") or {}).get("by_record_id", {}).values():
+        for comp in entry.get("comparisons", []):
+            if comp.get("id") in by_comp_title and (not comp.get("title") or comp["title"] == comp["id"]):
+                comp["title"] = by_comp_title[comp["id"]]
     held = next(path for path in (built / "catalogue.json.gz", built / "catalogue.json") if path.is_file())
     _write(built / "catalogue.json", catalogue, held.suffix == ".gz")
+    for name in ("stage-history.json.gz", "stage-history.json"):
+        stage_path = built / name
+        if stage_path.is_file():
+            stage_doc = read_json_or_gz(stage_path)
+            for row in stage_doc.get("comparisons", []):
+                if not row.get("title") and row["id"] in titled:
+                    row["title"] = titled[row["id"]]
+            _write(built / "stage-history.json", stage_doc, stage_path.suffix == ".gz")
+            break
+    xref_path = built / "edition-cross-references.json"
+    if xref_path.is_file():
+        xref_doc = json.loads(xref_path.read_text(encoding="utf-8"))
+        for edition in (xref_doc.get("editions") or {}).values():
+            for comp in edition.get("comparisons", []):
+                if comp.get("id") in by_comp_title and (not comp.get("title") or comp["title"] == comp["id"]):
+                    comp["title"] = by_comp_title[comp["id"]]
+        xref_path.write_text(
+            json.dumps(xref_doc, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n",
+            encoding="utf-8",
+        )
     unused = set(directions.lines) - directions.used
     if unused:
         raise MassPartsError(f"directions name a book or prayer that was not read: {sorted(unused)[0]}")

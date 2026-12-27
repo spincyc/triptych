@@ -4532,111 +4532,6 @@
       "text_inheritance": false
     },
     {
-      "id": "france-2026-12:toulouse-1490-to-1774",
-      "from_stage": "french-dioceses-b-batch4:toulouse-1490",
-      "to_stage": "french-dioceses-b-batch4:toulouse-1774",
-      "kind": "witness-succession",
-      "status": "documented",
-      "evidence_level": "primary-description",
-      "summary": "The Toulouse missal of 1774 assigns three weekday Gospels throughout the year and adds headings that tell the purpose of each Mass.",
-      "components": [
-        "lectionary",
-        "propers"
-      ],
-      "changes": [
-        {
-          "component": "lectionary",
-          "before": "The early copy supplies five weekday Gospels in the first week of Advent. The letter describes an older schedule that varied with the season.",
-          "after": "The 1774 book assigns Gospels to Monday, Wednesday and Friday throughout the year. On a feast the priest may use the displaced Gospel in place of John at the end of Mass.",
-          "locus_before": "Rosalis canvases 23–29, ff. Iv–IIIIv",
-          "locus_after": "Letter, p. 6 and Proper, pp. 3–5",
-          "evidence": [
-            {
-              "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
-              "locus": "Rosalis canvases 23–29, ff. Iv–IIIIv",
-              "claim": "Monday through Friday each have Isaiah and a Gospel. After Friday’s Gospel the Saturday rubric refers to the Marian Mass beginning Rorate celi. These passages fall on a handwritten leaf of uncertain date."
-            },
-            {
-              "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
-              "locus": "Letter of 29 October 1772, printed p. 6, His majorum vestigiis",
-              "claim": "In the old Toulouse book each weekday of Advent except Saturday had its own Gospel. In other seasons there were three in some weeks and at least two in others. The new plan provides at least three in every week."
-            },
-            {
-              "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
-              "locus": "RA2-PA3–RA2-PA5, pp. 3–5, through the heading for the Second Sunday",
-              "claim": "Monday, Wednesday and Friday have paired readings. Page 3 allows a displaced weekday Gospel to take the place of John at the end of Mass."
-            }
-          ]
-        },
-        {
-          "component": "propers",
-          "before": "The opening of the First Sunday of Advent names the day without a separate marginal theme.",
-          "after": "A heading in the margin beside the First Sunday of Advent tells the reader to await Christ’s final coming.",
-          "locus_before": "Rosalis canvas 22, f. Ir, left margin beside the First Sunday of Advent",
-          "locus_after": "RA2-PA1, p. 1, left margin beside Dominica prima Adventus",
-          "evidence": [
-            {
-              "source_id": "france-2026-12:fontaine-1980",
-              "locus": "pp. 142–143",
-              "claim": "Gives the letter and says that the titles come from Reims."
-            },
-            {
-              "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
-              "locus": "Rosalis canvas 22, f. Ir, left margin beside the First Sunday of Advent",
-              "claim": "The opening names the day and the office. There is no separate printed theme beside the heading."
-            },
-            {
-              "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
-              "locus": "RA2-PA1, p. 1, left margin beside Dominica prima Adventus",
-              "claim": "The marginal heading Christi ultimus adventus expectandus directs attention to awaiting Christ’s final coming."
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "france-2026-12:fontaine-1980",
-          "locus": "pp. 141–142",
-          "claim": "Gives the letter."
-        },
-        {
-          "source_id": "france-2026-12:fontaine-1980",
-          "locus": "pp. 142–143",
-          "claim": "Gives the letter and says that the titles come from Reims."
-        },
-        {
-          "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
-          "locus": "Rosalis canvases 23–29, ff. Iv–IIIIv",
-          "claim": "Monday through Friday each have Isaiah and a Gospel. After Friday’s Gospel the Saturday rubric refers to the Marian Mass beginning Rorate celi. These passages fall on a handwritten leaf of uncertain date."
-        },
-        {
-          "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
-          "locus": "Letter of 29 October 1772, printed p. 6, His majorum vestigiis",
-          "claim": "In the old Toulouse book each weekday of Advent except Saturday had its own Gospel. In other seasons there were three in some weeks and at least two in others. The new plan provides at least three in every week."
-        },
-        {
-          "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
-          "locus": "RA2-PA3–RA2-PA5, pp. 3–5, through the heading for the Second Sunday",
-          "claim": "Monday, Wednesday and Friday have paired readings. Page 3 allows a displaced weekday Gospel to take the place of John at the end of Mass."
-        },
-        {
-          "source_id": "french-dioceses-b-batch4:toulouse-1490-rosalis",
-          "locus": "Rosalis canvas 22, f. Ir, left margin beside the First Sunday of Advent",
-          "claim": "The opening names the day and the office. There is no separate printed theme beside the heading."
-        },
-        {
-          "source_id": "french-dioceses-b-batch4:toulouse-1774-google",
-          "locus": "RA2-PA1, p. 1, left margin beside Dominica prima Adventus",
-          "claim": "The marginal heading Christi ultimus adventus expectandus directs attention to awaiting Christ’s final coming."
-        }
-      ],
-      "limitations": "The 1772 letter describes an older book without identifying a particular copy or edition. The observations from the first week of Advent cannot establish the schedule for the entire year in 1490. The printed headings were compared at the first Sunday. The link to Reims rests on Fontaine’s account.",
-      "comparison_ids": [],
-      "historical_parentage": "unestablished",
-      "git_ancestry": false,
-      "text_inheritance": false
-    },
-    {
       "id": "france-2026-12:toulouse-to-saint-papoul",
       "from_stage": "french-dioceses-b-batch4:toulouse-1774",
       "to_stage": "french-dioceses-b-batch4:saint-papoul-1774",
@@ -6484,8 +6379,8 @@
       "tradition_id": "france-2026-12:dioceses",
       "period": "1570 to 1801",
       "missing": "Which cathedral churches actually adopted the Roman Missal, the dates of local implementation and the corrected local books that remained in use. The evidence for a breviary is insufficient to date a change of missal.",
-      "next_source": "Cathedral chapter acts and visitation records following the council of Mons. Compare surviving Liège and Arras missals with the directions in low-countries-2026-12.",
-      "consequence": "The Low Countries dossier distinguishes printing at Liège in 1574, formation of priests at Arras in 1584, a choice tied to each cathedral at Mons in 1586, Roman ceremonies at Tournai in 1600 and divergent practice at Liège in 1618. No common date of reception follows."
+      "next_source": "Cathedral chapter acts and visitation records following the council of Mons. Compare surviving Liège and Arras missals with the documented Low Countries reception acts.",
+      "consequence": "The Low Countries records distinguish printing at Liège in 1574, formation of priests at Arras in 1584, a choice tied to each cathedral at Mons in 1586, Roman ceremonies at Tournai in 1600 and divergent practice at Liège in 1618. No common date of reception follows."
     }
   ]
 }

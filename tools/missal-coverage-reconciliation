@@ -242,7 +242,8 @@ class Audit:
                                    "canonical_edition_links": sum(bool(row.get("source_library_edition_id")) for row in candidates[family].values())}
             self.research[family] = {"empty_candidate_rows": sorted(key for key, row in inventories[family].items() if not row.get("candidate_ids")),
                                      "candidates_without_canonical_edition": sorted(key for key, row in candidates[family].items() if not row.get("source_library_edition_id"))}
-        dossiers, stages, traditions, stage_owners, tradition_owners = {}, {}, {}, {}, {}
+        dossiers, stages, traditions, gaps = {}, {}, {}, {}
+        stage_owners, tradition_owners, gap_owners = {}, {}, {}
         for path in sorted((self.root / stages_owner.DIRECTORY).glob("*.json")):
             relative = path.relative_to(self.root).as_posix()
             data = self.read(relative)
@@ -252,7 +253,8 @@ class Audit:
             if identifier in dossiers:
                 self.finding("invalid", "duplicate-dossier", relative, f"Duplicate dossier_id: {identifier}")
             dossiers[identifier] = data
-            for key, target, owners in (("stages", stages, stage_owners), ("traditions", traditions, tradition_owners)):
+            for key, target, owners in (("stages", stages, stage_owners), ("traditions", traditions, tradition_owners),
+                                        ("gaps", gaps, gap_owners)):
                 indexed = self.index(data.get(key, []), relative + ":" + key)
                 for row_id in indexed:
                     if row_id in target:
@@ -274,7 +276,7 @@ class Audit:
                                         "stage_status_counts": dict(Counter(r.get("status") for r in stages.values())),
                                         "text_coverage_counts": dict(Counter(r.get("text_coverage") for r in stages.values()))}
         self.research["declared_stage_gaps"] = sorted(row["id"] for d in dossiers.values() for row in d.get("gaps", []))
-        self.coverage(coverage, routing, inventories, sources, candidates, dossiers, stages, traditions, stage_owners, tradition_owners)
+        self.coverage(coverage, routing, inventories, sources, candidates, dossiers, stages, traditions, gaps, stage_owners, tradition_owners)
         for relative, stamp in sorted(self.inputs.items()):
             try:
                 self.equal(stamp, history.fingerprint(self.root, self.root / relative), relative, "input-changed-during-audit")
@@ -287,7 +289,7 @@ class Audit:
                 "owner_checks": {"source_library": "complete graph; publication binding fingerprints excluded",
                                  "act_history": "catalogue and stage evidence; no text exported"}}
 
-    def coverage(self, data, routing, inventories, sources, candidates, dossiers, stages, traditions, stage_owners, tradition_owners):
+    def coverage(self, data, routing, inventories, sources, candidates, dossiers, stages, traditions, gaps, stage_owners, tradition_owners):
         stamps = self.index(data.get("inputs", []), COVERAGE + ":inputs", "path")
         required = {history.DEFAULT_SOURCE, *(spec[0] for spec in INVENTORIES.values()),
                     *(row["path"] for row in routing.get("act_slices", [])),
@@ -369,6 +371,7 @@ class Audit:
                 detail = row.get("dossier_coverage", {})
                 statuses[detail.get("status", "unspecified")] += 1
                 self.refs(detail.get("dossier_ids", []), dossiers, location + ".dossier_coverage.dossier_ids", "dossier")
+                self.refs(detail.get("gap_ids", []), gaps, location + ".dossier_coverage.gap_ids", "gap")
                 selected = detail.get("stage_ids", []) + detail.get("provisional_stage_ids", [])
                 self.refs(selected, stages, location + ".dossier_coverage", "stage")
                 for stage_id in selected:

@@ -340,6 +340,16 @@
       "limitations": "Mercer gives no leaf numbers for the changes he ascribes to the 1548 editors. The absolution can be compared with the later manuscript Mercer 3. Its list cannot reconstruct the model of 1548."
     },
     {
+      "id": "alexandrian-stages-mercer3-facsimile",
+      "title": "Photographic facsimile of Ge’ez liturgical manuscript Mercer 3 (copied 1914), printed in Samuel A. B. Mercer, The Ethiopic Liturgy (Milwaukee and London, 1915), pp. 392–442",
+      "url": "https://archive.org/details/ethiopicliturgyi00mercuoft/page/414/mode/2up",
+      "kind": "primary-book",
+      "inspection": "Photographic facsimile of Mercer 3 in Mercer (1915), pp. 392–394, 414 (PDF p. 432, right column, lines 1–10: absolution of the ministers) and 441–442 read on page images rendered from the archive.org PDF (SHA-256 aaee45cf…2bae), cross-checked with Mercer’s English translation on p. 316.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Reproduces the 1914 Ethiopian Orthodox manuscript Mercer 3 as photographic plates appended to Mercer’s 1915 study. Its readings are centuries later than Rome 1548 and cannot reconstruct the 1548 printer’s exemplar."
+    },
+    {
       "id": "alexandrian-stages-strasbourg254-dclp",
       "title": "Digital Corpus of Literary Papyri (Papyri.info), DCLP 64606 / TM 64606: P. Strasb. inv. Gr. 254 (Strasbourg Papyrus)",
       "url": "https://papyri.info/dclp/64606",
@@ -1011,7 +1021,7 @@
           "claim": "Bausi distinguishes the Ge’ez printing of 1548 from the Latin version of 1549. He reports a curtailed invocation and the addition of “and the Son” in the Latin, suggesting Pietro Paolo Gualtieri’s involvement."
         },
         {
-          "source_id": "oriental-depth-2026-12:mercer1915",
+          "source_id": "alexandrian-stages-mercer3-facsimile",
           "locus": "Facsimile p. 414, right column, lines 1–10 (PDF p. 432), and translation p. 316, lines 9–17",
           "claim": "The absolution names Severus, Dioscorus, John Chrysostom, Cyril, Gregory, Basil and Epiphanius before the three councils."
         }
@@ -1939,7 +1949,9 @@
         "anaphoras",
         "rubrics"
       ],
-      "witness_ids": [],
+      "witness_ids": [
+        "eastern:geez-1549-rome-latin-rendering"
+      ],
       "witness_label": "Missa qua Ethiopes communiter utuntur (Rome, Antonio Blado, April 1549)",
       "summary": "The Latin book prints short passages in Ge’ez, including the words over bread and cup. It gives the people a Creed in the singular. Both this book and the Ge’ez of 1548 name the Father and the Son in the procession of the Spirit. The Latin invocation calls the gifts the body and blood where the Ge’ez asks that they be made so.",
       "text_coverage": "not-transcribed",
@@ -2390,7 +2402,7 @@
       "to_stage": "alexandrian-stages-geez2025",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "primary-description",
+      "evidence_level": "scholarly-description",
       "summary": "The 2024 signed editorial note explicitly replaces the 1945 edition and reports integrated musical notation; the 2025 official report calls these annotations a first inclusion.",
       "components": [
         "chant",
@@ -3243,7 +3255,7 @@
               "claim": "After Mark come Severus, Athanasius, John Chrysostom, Cyril, Gregory and Basil, then Nicaea, Constantinople and Ephesus."
             },
             {
-              "source_id": "oriental-depth-2026-12:mercer1915",
+              "source_id": "alexandrian-stages-mercer3-facsimile",
               "locus": "Facsimile p. 414, right column, lines 1–10 (PDF p. 432), and translation p. 316, lines 9–17",
               "claim": "The absolution names Severus, Dioscorus, John Chrysostom, Cyril, Gregory, Basil and Epiphanius before the three councils."
             }
@@ -3257,12 +3269,12 @@
           "claim": "After Mark come Severus, Athanasius, John Chrysostom, Cyril, Gregory and Basil, then Nicaea, Constantinople and Ephesus."
         },
         {
-          "source_id": "oriental-depth-2026-12:mercer1915",
+          "source_id": "alexandrian-stages-mercer3-facsimile",
           "locus": "Facsimile p. 414, right column, lines 1–10 (PDF p. 432), and translation p. 316, lines 9–17",
           "claim": "The absolution names Severus, Dioscorus, John Chrysostom, Cyril, Gregory, Basil and Epiphanius before the three councils."
         }
       ],
-      "limitations": "Mercer 3 is centuries later. The two readings limit what can be said about omissions in 1548. They cannot establish what stood in the printer’s exemplar or explain the differences.",
+      "limitations": "The 1914 Ethiopian Orthodox manuscript Mercer 3 is centuries later than the 1548 Roman printing. The two readings limit what can be said about omissions in 1548. They cannot establish what stood in the printer’s exemplar or explain the differences.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -3530,8 +3542,8 @@
       "id": "alexandrian-stages-gap-geez1890-1913",
       "tradition_id": "geez-catholic",
       "period": "1890 to the Asmara printing of 1914/15",
-      "missing": "The title, index, approval and prayers of Keren 1890, and how much was revised, as the approval of 1913 claims. The Asmara book (approved 1913, imprint 1914/15) was read. The prayer that the Keren study samples is the anamnesis and petition for the Spirit of the anaphora of the Apostles; the wording in the Asmara printing was checked on PDF p. 45.",
-      "next_source": "A complete scan of Keren 1890, lawfully available (Bonn 3222909 mentions Keren 1890 in the title field but identifies the copy as the second edition at Asmara). Compare 1890 with the Asmara PDF pp. 44–45 and the openings of the sections, and check the column for 1890 in the study against the book. On 22 October 2026 a search of all 49 titles of the Ethiopian section of ULB Bonn (public IIIF collection 17268) found the Asmara book but no Keren printing of 1890; archive.org had none.",
+      "missing": "The title, index, approval and prayers of Keren 1890, and how much was revised, as the approval of 1913 claims. The Asmara book (approved 1913, imprint 1914/15) was read. The prayer that the Keren study samples is the anamnesis and petition for the Spirit of the anaphora of the Apostles; the wording in the Asmara printing was checked directly in the Asmara printing.",
+      "next_source": "A complete scan of Keren 1890, lawfully available (Bonn 3222909 mentions Keren 1890 in the title field but identifies the copy as the second edition at Asmara). Compare 1890 with the corresponding Asmara pages and the openings of the sections, and check the column for 1890 in the study against the book. On 22 October 2026 a search of all 49 titles of the Ethiopian section of ULB Bonn (ULB Bonn Ethiopian collection 17268) found the Asmara book but no Keren printing of 1890; archive.org had none.",
       "consequence": "The approval of 1913 and one prayer are documented from the book itself. The book of 1890 is still known only from later studies, so the two are shown only as one after the other."
     },
     {

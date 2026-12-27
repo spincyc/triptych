@@ -41,13 +41,15 @@ window.MassPages = (function () {
     'unread-act': 'We have not read the act itself. This comes from what others report of it.',
     described: 'Taken from what the act or the book says about itself. We have not compared every word.',
     scholar: 'Taken from a scholar’s description. We have not compared the books ourselves.',
+    catalogue: 'Known from a catalogue or book list only. We have not read the book itself.',
     books: 'Taken from our record of what each book has.'
   };
   const KIND = {
     borrowing: { label: 'Adopted from another book', joins: 'passed into', perhaps: 'may have passed into', arrow: true },
     reception: { label: 'Received from another book', joins: 'was received into', perhaps: 'may have been received into', arrow: true },
     'shared-text': { label: 'Same wording', joins: 'has the same words as', perhaps: 'may share words with' },
-    'common-ancestry': { label: 'A common source', joins: 'shares a source with', perhaps: 'may share a source with' }
+    'common-ancestry': { label: 'A common source', joins: 'shares a source with', perhaps: 'may share a source with' },
+    'edition-succession': { label: 'Later edition of the same book', joins: 'was succeeded by', perhaps: 'may have been succeeded by', arrow: true }
   };
   const CERTAINTY = {
     sourced: 'Shown by the sources',
@@ -358,6 +360,22 @@ window.MassPages = (function () {
     return E('p', { class: 'mass-notice', role: 'status' }, 'That link names something we do not have. Showing ' + showing + '.');
   }
 
+  const told = function (change) {
+    return change.says || (change.state === 'base' ? 'We have read this book’s own words here.' : change.reported ? 'Reported; not confirmed.' : 'See the record.');
+  };
+  function tipText(name, held) {
+    const items = (held || []).map(told);
+    const shown = items.slice(0, 2);
+    const extra = items.length - shown.length;
+    const tail = extra > 0 ? ' (+' + extra + ' more — open to read)' : '';
+    let body = shown.join(' ');
+    const budget = Math.max(80, 320 - String(name).length - 2 - tail.length);
+    if (body.length > budget) {
+      body = body.slice(0, budget - 1).replace(/\s+\S*$/, '') + '…';
+    }
+    return name + '. ' + body + tail;
+  }
+
   let tip = null;
   function hideTip() { if (tip) tip.remove(); tip = null; }
   function showTip(node, text) {
@@ -441,13 +459,18 @@ window.MassPages = (function () {
 
   /* ---------------------------------------------------------- connections */
 
+  function kindEntry(kind) {
+    if (KIND[kind]) return KIND[kind];
+    const words = upper(String(kind || 'related').replace(/-/g, ' '));
+    return { label: words, joins: 'is linked to', perhaps: 'may be linked to' };
+  }
   /** A disputed link must not read as a settled one, even in its smallest label. */
   function kindOf(link) {
-    const sure = link.certainty === 'sourced' || link.certainty === 'attributed';
-    return sure ? KIND[link.kind].label : 'Perhaps: ' + lower(KIND[link.kind].label);
+    const entry = kindEntry(link.kind), sure = link.certainty === 'sourced' || link.certainty === 'attributed';
+    return sure ? entry.label : 'Perhaps: ' + lower(entry.label);
   }
   function ends(link) {
-    const kind = KIND[link.kind], sure = link.certainty === 'sourced' || link.certainty === 'attributed';
+    const kind = kindEntry(link.kind), sure = link.certainty === 'sourced' || link.certainty === 'attributed';
     const name = function (end) {
       const at = (end.at || [])[0];
       return at ? E('a', { href: address('time', { use: at[0], at: at[1] }) }, end.label) : E('b', {}, end.label);
@@ -617,7 +640,7 @@ window.MassPages = (function () {
             cell.append(E('button', {
               type: 'button', class: states.length > 2 ? 'is-many' : null, 'aria-pressed': String(on), tabindex: on ? 0 : -1, 'data-k': event.id + '.' + one.id,
               'aria-label': event.when + ', ' + one.name + '. ' + say, onclick: function () { pick(event.id + '.' + one.id); },
-              onmouseenter: function (moved) { showTip(moved.currentTarget, one.name + '. ' + held.map(told).join(' ')); }, onmouseleave: hideTip, onblur: hideTip
+              onmouseenter: function (moved) { showTip(moved.currentTarget, tipText(one.name, held)); }, onmouseleave: hideTip, onblur: hideTip
             }, states.map(mark)));
             return cell;
           }));
@@ -625,7 +648,7 @@ window.MassPages = (function () {
         if (event === opened && inline) body.append(E('tr', { class: 'mass-inline' }, E('td', { colspan: use.parts.length + 2 }, E('div', { class: 'mass-card' }, inline))));
       });
       quiet(null);
-      const made = E('table', { class: 'mass-grid', style: '--when:' + (longest * .52 + .6).toFixed(1) + 'rem' },
+      const made = E('table', { class: 'mass-grid', style: '--when:' + (longest * .52 + .6).toFixed(1) + 'rem;--parts:' + use.parts.length },
         E('caption', { class: 'visually-hidden' }, 'Changes to each part of ' + use.called + ', by date. The arrow keys move between marks; Enter opens one.'),
         E('colgroup', {}, E('col', { class: 'when' }), E('col', { class: 'what' }), use.parts.map(function () { return E('col'); })), head, body);
       if (!body.querySelector('td > button[tabindex="0"]')) { const one = body.querySelector('td > button'); if (one) one.tabIndex = 0; }
@@ -637,9 +660,6 @@ window.MassPages = (function () {
     const churchLine = function (event) {
       return [mark('church'), E('a', { href: record('timeline', '', '#stage=' + encodeURIComponent(event.stage)), title: event.about || null }, event.title),
         E('span', { class: width === 'phone' ? 'mass-quiet' : 'visually-hidden' }, ' ' + CHURCH + '.')];
-    };
-    const told = function (change) {
-      return change.says || (change.state === 'base' ? 'We have read this book’s own words here.' : change.reported ? 'Reported; not confirmed.' : 'See the record.');
     };
 
     function list(use, rows, life, part, chosen, pick, move) {
@@ -1391,5 +1411,5 @@ window.MassPages = (function () {
   }
 
   return { wanted: wanted, start: start, address: address,
-    model: { shortWhen: shortWhen, ordinal: ordinal, themeOf: themeOf, gapBefore: gapBefore, years: years, merged: merged, cells: cells, pairOf: pairOf, strays: strays, hashOf: hashOf } };
+    model: { shortWhen: shortWhen, ordinal: ordinal, themeOf: themeOf, gapBefore: gapBefore, years: years, merged: merged, cells: cells, pairOf: pairOf, strays: strays, hashOf: hashOf, kindOf: kindOf, tipText: tipText, BASIS: BASIS, KIND: KIND } };
 }());

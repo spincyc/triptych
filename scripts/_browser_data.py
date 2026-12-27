@@ -44,6 +44,15 @@ _REVIEW_RECORDS = (
     "src/sources/inventories/source-family-migration-v1.toml",
 )
 
+# Historical research reviews and stage-coverage audits are validated by
+# source-library (which act-history, propers, and sources load), but are never
+# read by tools/mass-ordinary.
+_ORDINARY_EXCLUDES = (
+    *_REVIEW_RECORDS,
+    "src/sources/inventories/eucharistic-research-reviews",
+    "src/sources/inventories/eucharistic-stage-coverage-v1.json",
+)
+
 _EVALUATION_ARCHIVES = (
     "src/gpt/**/evaluations",
     "src/claude/**/evaluations",
@@ -383,7 +392,7 @@ FAMILIES: tuple[dict[str, Any], ...] = (
         "structure/ordinary",
         ["tools/mass-ordinary", "structure", "--root", "{root}/src/sources"],
         ("src/sources/calendars", "src/sources/inventories", *_ORDINARY_WORKS),
-        excludes=_REVIEW_RECORDS,
+        excludes=_ORDINARY_EXCLUDES,
         delivery="browser-data",
     ),
     _family(
