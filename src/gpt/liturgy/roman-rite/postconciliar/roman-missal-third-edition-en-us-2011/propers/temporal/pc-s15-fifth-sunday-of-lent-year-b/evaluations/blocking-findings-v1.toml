@@ -49,17 +49,29 @@ provider = "gpt"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
 stage = "research-review"
 iteration = 2
 disposition = "PASS"
+run_id = "4e6e8b7aed71795b"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
@@ -76,3 +88,11 @@ severity = "advisory"
 location = "research/interpretations.md:117"
 problem = "In the Gathering column, ‘A invokes the Lord who called his friend’ can make the command at the tomb sound distinctive to A. In the Owensboro Third Scrutiny witness, no. 175, pp. 5–7, A presents the raising as a sign of life and B explicitly recalls Christ’s command to Lazarus."
 required_result = "Distinguish the two appeals when drafting. A asks that the elect bear witness to the new life signified by Lazarus’s raising. B recalls Christ’s command at the tomb and prays for those approaching the font and banquet."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-005"
+severity = "advisory"
+location = "sections/20-treatment.tex:27–30, on Thomas Aquinas, Commentary on the Psalms 42, no. 1 [87219]"
+problem = "The phrase “the cause for which a man suffers” can suggest that Thomas is explaining why each man incurred a penalty. He illustrates the difference in their cases by how they bear a common adversity, contrasting patience and impatience. The preceding account of merciful judgment is sound, and neither interpretation depends on the narrower wording."
+required_result = "Make Thomas’s example explicit. For instance, “Two people may face the same hardship. God can distinguish the patience of one from the impatience of the other.”"
