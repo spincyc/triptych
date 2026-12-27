@@ -128,3 +128,43 @@ I checked the eleven targets in order, the revised arguments, both
 sets of four senses and the count of 75 notes. This submission
 covers the study alone. It includes no print proof or independent
 web inspection.
+
+## Concise study, author submission 0 · 27 December 2026
+
+*Who Inherits the Kingdom?* has 3,563 substantive words by the
+expansive study's counting convention. The four senses have 96,
+the themes 787 and the commentary 2,680. The inventory, chronology,
+headings, labels, notes and apparatus are excluded.
+
+I compared the six questions with both interpretations in the
+expansive study. At the baskets Augustine considers what the
+teachers can explain to others, Chrysostom what the teachers
+themselves need to learn. At Communion the children of the city
+are still being built into it. Their purpose in ascending contrasts
+with the crowd's attempt to confer royal power. These comparisons
+and the applications to envy and dependence belong to the study.
+
+I rechecked Chrysostom on Galatians 4 and John 6, Augustine on the
+loaves and the kingship of Christ, and his discussion of the builder
+and the pilgrims in Psalm 121 (122). I compared Thomas on Galatians
+4, lectures 8–9, with Jerome on the boys at play and checked Thomas
+on John 6, lecture 2, on fasting and on the Eucharist. The printed
+Introit in Lasance and Walsh, 1946, p. 326, supplies the English
+opening word. I compared the Latin Postcommunion in the collation
+with Schuster II, p. 116, in the printed volume. The prayer asks
+for sincerity and faith. Schuster draws the further inference about
+frequent Communion. The remaining text and source limits of the
+expansive study apply.
+
+The synthesis entrypoint resolved as an authored output with seven
+required source roles present, unique and nonempty. All six
+components occur in order. Document refresh and currency, component
+validation, metadata, web eligibility and synthesis content checks
+passed, including 61 bindings, 12 restricted sources, nine references,
+seven scriptural elements, 21 chronology assertions and 18 rows.
+The author conversion to Markdown had SHA-256
+`ca8eb255ab7490d699517c0452dedc8fe646bc6faeee3e60edbaec56f4fa4f94`.
+I checked the eleven appointments, four senses, generated table,
+comparison passages and 36 notes. The family schema check stopped
+at the unwritten homily. This submission includes no print proof,
+physical pagination check or independent reader review.

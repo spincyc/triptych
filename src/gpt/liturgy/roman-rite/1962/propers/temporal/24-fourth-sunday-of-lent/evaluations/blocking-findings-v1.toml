@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "c0a295272e3b9c00"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c0a295272e3b9c00"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "study-review"
 id = "STU-POSTCOMMUNION-001"
@@ -88,3 +100,19 @@ severity = "advisory"
 location = "sections/20-commentary.tex:346–352"
 problem = "The phrase “In the prayer itself” blurs the distinction drawn in the preceding paragraph. In no. 686, quibus incessanter explemur tells us what constantly fills us. Schuster (The Sacramentary, II, p. 116) draws the further inference that frequent reception itself helps confer the dispositions we ask for."
 required_result = "Keep the last inference with Schuster. One possible closing sentence is “Schuster sees in frequent Communion itself a way God gives us the reverence and faith we ask for here.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:127–135, 233–239"
+problem = "“In the Gospel we meet men who want to put a king under an obligation to feed them” can sound as though John states that motive. John 6:15 describes their attempt to seize Jesus and make him king. Thomas infers the desire for a ruler who will feed them. The note cites him and the later paragraph explains the inference clearly, but the initial sentence goes further than the Gospel alone."
+required_result = "Attribute the motive where it first appears, for example “Thomas thinks the men who wanted to make Jesus king hoped he would keep feeding them.” Retain the later explanation of why the attempted seizure disregards his will and timing."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex:6–8, 27–32 and sections/concise/04-themes.tex:88–91"
+problem = "The Missal references omit the most direct support for two accurate statements. General Rubrics of the Roman Missal 432 mentions violet and the Office's omission of the Te Deum. The rubric after no. 346 explicitly covers the whole period, including a Sunday in rose. No. 684 prints the Secret, while rubrics 480–481 explain its quiet recitation and audible ending."
+required_result = "Add the 1962 Missal, p. 50, rubric following no. 346, and General Rubrics of the Roman Missal, nos. 480–481, to the existing Missal reference."
