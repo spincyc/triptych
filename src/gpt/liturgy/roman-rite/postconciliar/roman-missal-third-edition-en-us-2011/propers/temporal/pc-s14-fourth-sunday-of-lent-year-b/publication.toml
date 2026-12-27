@@ -1,0 +1,42 @@
+evidence_inputs = [
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md",
+  "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s14-fourth-sunday-of-lent/propers/verified.md",
+]
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+title = 'Fourth Sunday of Lent'
+source-line = 'Roman Missal, Third Edition --- United States, Year B'
+running-head = 'Fourth Sunday of Lent, Year B'
+
+[document.main]
+pdftitle = 'Fourth Sunday of Lent, Year B. Jerusalem in ruins and the works of God'
+pdfsubject = 'Study of the United States Mass for 7 March 2027'
+subtitle = 'Jerusalem in ruins and the works of God'
+occasion-line = '7 March 2027'
+front = 'none'
+body = [
+  { component = 'opening' },
+  { component = 'study-map' },
+  { component = 'texts' },
+  { component = 'treatment' },
+  { component = 'rebuilding' },
+  { component = 'light' },
+  { component = 'comparison' },
+]
+apparatus = [{ component = 'apparatus' }]

@@ -49,17 +49,29 @@ provider = "gpt"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
 workflow_version = 26
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
 stage = "research-review"
 iteration = 2
 disposition = "PASS"
+run_id = "346f44981d8d4b52"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
@@ -76,3 +88,11 @@ severity = "advisory"
 location = "research/interpretations.md, lines 284–285, second interpretation, Gifts and thanksgiving"
 problem = "The proposal says Lent II asks how attachment to passing goods distorts judgment. Preface II of Lent (Missale Romanum 2002, no. 40) gives thanks for a season of purification and freedom from disordered attachments. The question about judgment is the study’s application. Lines 130–131 already give a sound account of the Preface."
 required_result = "Keep the speaker clear when drafting. For example, write ‘In the second Preface of Lent we thank God for a season in which we can attend to passing things and hold fast to eternal goods.’ Then ask ‘When has my attachment to something passing clouded my judgment of another person?’"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-006"
+severity = "advisory"
+location = "sections/20-treatment.tex line 45, sections/30-rebuilding.tex lines 55 and 67, sections/40-light.tex line 47"
+problem = "The notes alternate between Latin and English Psalm numbers for Augustine. The same passage on the snare appears as Psalm 24 in the treatment and Psalm 25 in the first interpretation. The shepherd notes cite Psalm 22. The cited English Expositions in Nicene and Post-Nicene Fathers I.8 print those passages under XXV and XXIII, respectively, and give the Latin equivalents in notes 633 and 615. Both numbers are defensible, but a reader following an unqualified 22 to that edition’s heading finds the Crucifixion."
+required_result = "Use paired numbers for Augustine, for example ‘Psalm 25 (24), sections 15–16’ for the snare and ‘Psalm 23 (22), sections 1–6’ for the shepherd, retaining sections 2–6 where appropriate. Keep Bellarmine’s own numbering."
