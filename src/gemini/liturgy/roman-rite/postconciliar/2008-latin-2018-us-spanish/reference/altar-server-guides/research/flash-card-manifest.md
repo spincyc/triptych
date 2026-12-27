@@ -34,12 +34,22 @@ Todos los cuadernos de tarjetas de esta familia se imprimen en papel tamaño Car
 | SM-F23 / 23 | `DESPEDIDA` | PC19 | Hoja 3 Anverso (Fila 4 Izquierda) / Reverso (Fila 4 Derecha) |
 | SM-F24 / 24 | `DESPEDIDA` | PC20 | Hoja 3 Anverso (Fila 4 Derecha) / Reverso (Fila 4 Izquierda) |
 
-## 2. Tarjetas de indicaciones de Misa parroquial cantada y Misa solemne con diácono (`02-sung-parish-mass-cue-cards`, `03-solemn-mass-with-deacon-cue-cards`)
+## 2. Tarjetas de indicaciones de Misa parroquial cantada (`02-sung-parish-mass-cue-cards`, **Activa — Doc. #19**) y Misa solemne con diácono (`03-solemn-mass-with-deacon-cue-cards`, prevista)
 
-- **Formato:** 6 tarjetas por hoja en tamaño Carta vertical (`flashgrid`), `10` páginas físicas por cuaderno (5 hojas dúplex = 30 tarjetas en total: 18 tarjetas compartidas de postura, gesto y señal ritual en las páginas 1–6 + 12 tarjetas específicas de acción y entregas por oficio en las páginas 7–10, con aviso compacto de procedencia y derechos bajo el último reverso en la página 10).
+- **Estado y formato:** `02-sung-parish-mass-cue-cards` (**Activa — Doc. #19**) está redactada, validada en compuertas locales y remediada tras sus revisiones frías ciegas (`research/cold-review.md`); `03-solemn-mass-with-deacon-cue-cards` permanece prevista en secuencia bajo el mismo contrato físico. Ambos cuadernos emplean 6 tarjetas por hoja en tamaño Carta vertical (`flashgrid` `2 × 3` centrada con desplazamiento horizontal de `0,00 mm`, márgenes de `0,75` pulgadas y altura fija de `2,92` pulgadas por tarjeta definida en `shared/server-guide-format.tex`, compuestas en español sin división silábica), en `10` páginas físicas por cuaderno (5 hojas dúplex = 30 tarjetas en total: 18 tarjetas compartidas de postura, gesto y señal ritual en las páginas 1–6 + 12 tarjetas específicas de acción y entregas por oficio en las páginas 7–10, con el aviso ampliado de derechos, exclusión de textos protegidos y marca de revisión derivada `\CardCompanionRightsNotice` bajo el último reverso en la página 10).
 
 | Rango de tarjetas | Mazo | Cantidad | Páginas físicas | Archivo canónico propietario |
 | --- | --- | --- | --- | --- |
 | PC-Q01--PC-Q18 | Mazo 1 compartido de señales, posturas y gestos posconciliares | 18 | Páginas 1–6 (Hojas 1–3) | `shared/cue-reference.tex` |
-| SP-A01--SP-A12 | Mazo 2 de acciones por oficio y rama de incienso (Misa parroquial cantada) | 12 | Páginas 7–10 (Hojas 4–5) | `shared/sung-parish-action-cards.tex` |
-| SD-A01--SD-A12 | Mazo 2 de acciones por oficio y coordinación con el diácono (Misa solemne con diácono) | 12 | Páginas 7–10 (Hojas 4–5) | `shared/solemn-deacon-action-cards.tex` |
+| SP-A01--SP-A12 | Mazo 2 de acciones por oficio y rama de incienso (Misa parroquial cantada — **Activa, Doc. #19**) | 12 | Páginas 7–10 (Hojas 4–5) | `shared/sung-parish-action-cards.tex` |
+| SD-A01--SD-A12 | Mazo 2 de acciones por oficio y coordinación con el diácono (Misa solemne con diácono — prevista) | 12 | Páginas 7–10 (Hojas 4–5) | `shared/solemn-deacon-action-cards.tex` |
+
+### Emparejamiento dúplex hoja por hoja — `02-sung-parish-mass-cue-cards` (Doc. #19, 10 páginas físicas)
+
+| Hoja y mazo | Páginas físicas | Anverso (página impar, `2 × 3`) | Reverso espejado por fila (página par, `2 × 3`) |
+| --- | --- | --- | --- |
+| Hoja 1 (Mazo 1) | Páginas 1–2 | F1 `PC-Q01` \| `PC-Q02`; F2 `PC-Q03` \| `PC-Q04`; F3 `PC-Q05` \| `PC-Q06` | F1 `PC-Q02` \| `PC-Q01`; F2 `PC-Q04` \| `PC-Q03`; F3 `PC-Q06` \| `PC-Q05` |
+| Hoja 2 (Mazo 1) | Páginas 3–4 | F1 `PC-Q07` \| `PC-Q08`; F2 `PC-Q09` \| `PC-Q10`; F3 `PC-Q11` \| `PC-Q12` | F1 `PC-Q08` \| `PC-Q07`; F2 `PC-Q10` \| `PC-Q09`; F3 `PC-Q12` \| `PC-Q11` |
+| Hoja 3 (Mazo 1) | Páginas 5–6 | F1 `PC-Q13` \| `PC-Q14`; F2 `PC-Q15` \| `PC-Q16`; F3 `PC-Q17` \| `PC-Q18` | F1 `PC-Q14` \| `PC-Q13`; F2 `PC-Q16` \| `PC-Q15`; F3 `PC-Q18` \| `PC-Q17` |
+| Hoja 4 (Mazo 2) | Páginas 7–8 | F1 `SP-A01` \| `SP-A02`; F2 `SP-A03` \| `SP-A04`; F3 `SP-A05` \| `SP-A06` | F1 `SP-A02` \| `SP-A01`; F2 `SP-A04` \| `SP-A03`; F3 `SP-A06` \| `SP-A05` |
+| Hoja 5 (Mazo 2) | Páginas 9–10 | F1 `SP-A07` \| `SP-A08`; F2 `SP-A09` \| `SP-A10`; F3 `SP-A11` \| `SP-A12` | F1 `SP-A08` \| `SP-A07`; F2 `SP-A10` \| `SP-A09`; F3 `SP-A12` \| `SP-A11` (+ `\CardCompanionRightsNotice` al pie de p. 10) |

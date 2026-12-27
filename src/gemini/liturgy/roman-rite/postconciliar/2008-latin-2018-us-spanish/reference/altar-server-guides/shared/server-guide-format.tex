@@ -180,16 +180,31 @@
 % --- Cierre de cuadernos de tarjetas y rejilla dúplex de seis por hoja ---
 \newcommand{\CardCompanionEndHook}{}
 \newcommand{\CardCompanionRightsNotice}{%
+  \ifTriptychRightsNoticeRendered\else
+  \global\TriptychRightsNoticeRenderedtrue
+  \global\AIDocumentRevisionRenderedtrue
+  \par
+  \enlargethispage{0.58in}%
+  \thispagestyle{empty}%
+  \vspace{0.22em}%
   \begingroup
+  \setlength{\parskip}{0pt}%
   \hbadness=10000
-  \renewcommand{\AIDisplayDocumentRevisionTimestamp}{%
-    \ifAIDocumentRevisionRendered\else
-      \noindent\hbox to \linewidth{\textbf{\TriptychRevisedLabel}
-        \AIDocumentRevisionTimestampValue\hfil}\par
-      \global\AIDocumentRevisionRenderedtrue
-    \fi}%
-  \TriptychRightsNotice
-  \par\endgroup}
+  \begin{minipage}{\linewidth}
+  \hrule height 0.35pt
+  \vspace{0.25em}%
+  \fontsize{6.3}{7.3}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+  \textbf{\TriptychRevisedLabel}~\AIDocumentRevisionTimestampValue\quad\textperiodcentered\quad
+  Tarjetas formativas no oficiales para monaguillos (latín de 2008 / español EE.\,UU.\ de 2018); \href{https://creativecommons.org/licenses/by/4.0/deed.es}{CC BY 4.0}.
+  Las respuestas habladas en español pertenecen al \emph{Misal Romano} (2018), al \emph{Leccionario} mexicano en uso en EE.\,UU.\ o a la hoja parroquial aprobada.
+  Clave: IGMR = \emph{Instrucción General del Misal Romano}; CE = \emph{Caeremoniale Episcoporum}; RS = \emph{Redemptionis Sacramentum}; P = sacerdote\ifSolemnDeaconMassGuide; D = diácono; H1--H4 = hachones\fi; MC = maestro de ceremonias; CR = crucífero; Ac1/Ac2 = acólitos/cirialeros; LB = librero; TU = turiferario; NV = navetero.
+  Impresión dúplex (100\,\%, borde largo) y notas de seguridad en \ifSolemnDeaconMassGuide\emph{Servir en la Misa solemne con diácono}\else\emph{Servir en la Misa parroquial cantada}\fi.
+  Véanse \texttt{LICENSE} y \texttt{THIRD\_PARTY.md}.%
+  \end{minipage}%
+  \endgroup
+  \par
+  \fi
+}
 
 \newcommand{\carddeckoddpage}{%
   \clearpage
@@ -203,7 +218,7 @@
   \thispagestyle{empty}%
   \setlength{\tabcolsep}{4pt}%
   \renewcommand{\arraystretch}{1.0}%
-  \noindent\begin{tabular}{@{}p{0.488\linewidth}p{0.488\linewidth}@{}}
+  \noindent\begin{tabular}{@{}p{\dimexpr0.5\linewidth-4pt\relax}p{\dimexpr0.5\linewidth-4pt\relax}@{}}
 }{%
   \end{tabular}\par
   \endgroup
@@ -222,7 +237,7 @@
     \vspace{2pt}\hrule height 0.4pt\vspace{6pt}
     {\sffamily\fontsize{7.8}{9}\selectfont #2}\par
     \vspace{9pt}
-    {\fontsize{10.8}{13.2}\selectfont\RaggedRight #3\par}
+    {\fontsize{10.8}{13.2}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #3\par}
     \vfill
     {\sffamily\fontsize{7.2}{8.4}\selectfont\itshape Digan en voz alta la postura, el gesto y la acción inmediata.}
   \end{tcolorbox}%
@@ -236,12 +251,12 @@
     {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Respuesta}\par
     \vspace{2pt}\hrule height 0.4pt\vspace{5pt}
     \noindent #2\par\vspace{4.5pt}
-    {\fontsize{9.6}{11.6}\selectfont\RaggedRight #3\par}
+    {\fontsize{9.6}{11.6}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #3\par}
     \vspace{4pt}
-    {\fontsize{8.5}{10.2}\selectfont\RaggedRight #4\par}
-    \vfill
+    {\fontsize{8.5}{10.2}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #4\par}
+    \vspace{4pt}\vfill
     \hrule height 0.3pt\vspace{2.5pt}
-    {\sffamily\fontsize{7.3}{8.5}\selectfont\RaggedRight #5\par}
+    {\sffamily\fontsize{7.3}{8.5}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #5\par}
   \end{tcolorbox}%
 }
 
@@ -251,7 +266,7 @@
     valign=top]
     {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Señal}\par
     \vspace{2pt}\hrule height 0.4pt\vspace{6pt}
-    {\fontsize{10.2}{12.4}\selectfont\RaggedRight #2\par}
+    {\fontsize{10.2}{12.4}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #2\par}
   \end{tcolorbox}%
 }
 
@@ -262,10 +277,10 @@
     {\sffamily\bfseries\fontsize{8}{9}\selectfont #1 \textperiodcentered\ \PCCardFormBadge \hfill Respuesta}\par
     \vspace{2pt}\hrule height 0.4pt\vspace{4pt}
     {\sffamily\bfseries\fontsize{8.2}{9.4}\selectfont #2}\par\vspace{3.5pt}
-    {\fontsize{9.3}{11.2}\selectfont\RaggedRight #3\par}
+    {\fontsize{9.3}{11.2}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #3\par}
     \vfill
     \hrule height 0.3pt\vspace{2.5pt}
-    {\sffamily\fontsize{7.3}{8.5}\selectfont\RaggedRight #4\par}
+    {\sffamily\fontsize{7.3}{8.5}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 #4\par}
   \end{tcolorbox}%
 }
 
