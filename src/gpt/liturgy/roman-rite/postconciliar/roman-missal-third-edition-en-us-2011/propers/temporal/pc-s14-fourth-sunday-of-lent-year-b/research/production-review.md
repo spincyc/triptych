@@ -79,3 +79,68 @@ Its Markdown SHA-256 is
 `14b891e8e40b141ee4882d14ffb4c34af7114d6cd41ea2c55467de96cac0bfeb`.
 The revision awaits independent study review. This conversion supplies
 no web acceptance or print review.
+
+## Concise study · 27 December 2026 · derive-synthesis 0
+
+The themes and commentary contain 3,794 words by whitespace count,
+excluding headings, markers, page commands and footnotes. The opening
+tables, generated chronology and terminal apparatus are outside that
+count. The existing synthesis components and presentation roles cover
+all 37 appointments. The Sunday Year A option retains the Sunday
+prayers. The separate Second Scrutiny permits Exodus at no. 746.
+The limits of the evidence in the full study still apply.
+
+For the author's reading test I compared the arguments at John 3:21
+and 9:31 without relying on the headings. Confession can be a first
+good work because light has already reached the sinner. The work of
+justice can still lie ahead of him. Chrysostom shows why the man's
+claim about sinners has force with his examiners. Augustine's example
+of the tax collector shows why taking it as a rule of prayer would
+leave out someone God heard. Thomas distinguishes the sign attesting
+Christ himself from one confirming true teaching.
+
+I checked Augustine's words on confession in Gibb, XII.13, and the
+Psalm headings and passages in the English Expositions, including
+XXIII and XXV. Augustine's citations pair both numbers. Bellarmine
+retains his own. I checked the Latin of Preface II, no. 40, and
+separated its thanksgiving for purification from the personal question
+about loss. I compared the intercessions and exorcisms with the
+Owensboro aid, keeping the two addresses in each exorcism distinct.
+
+The generated files were current. The synthesis manifest selection,
+13 nonempty roles, source closure, reader hygiene, components, metadata,
+run provenance and synthesis preflight passed. The checks covered
+181 bindings, 50 restricted sources, 51 generated rows and eight
+references. The complete publication schema check awaits homily.tex.
+The isolated conversion of synthesis.tex produced Markdown with SHA-256
+`ff132127fd63237459f6c7c6ce68f9fa4eb3f468d1f48807529a9c9c0622201f`.
+Independent review is pending. No site build, reader acceptance, print
+export or physical-page check is claimed.
+
+## Concise study · 27 December 2026 · derive-synthesis 1
+
+I checked the U.S. bishops' Year B readings for 7 March against the
+study, including the response and fourth stanza of Psalm 137 (136)
+and John 3:14–15, 19–21. The revised themes distinguish the pledge
+of silence from the image of the tongue stuck to the palate. The
+commentary now gives Jesus' comparison to Nicodemus before asking
+how someone lifted up to die can give life to believers.
+
+I read Numbers 21:4–9 and compared Augustine, *Tractates on John*
+XII.10–13, with Chrysostom, *Homilies on John* XXVII. The likeness
+without venom helps Chrysostom explain a death free of sin. Augustine
+asks who needed the remedy in the first place. In the Latin of Thomas,
+*Commentary on John* 3, lecture 3, making a good work known to others
+for God's honor is one possibility. The explanation of John 3:21 now
+leaves the audience open. Read without headings, the admission that
+I wronged a neighbor shows what God has already done in me. I may
+still need his help to undo the harm I caused.
+
+The same count gives 3,829 substantive words. The generated files
+were current. The synthesis selection, 13 roles, source ownership,
+coverage of all 37 appointments, reader hygiene, components, metadata,
+provenance and synthesis preflight passed. The isolated Markdown
+conversion retained the revised passages and has SHA-256
+`17952d2c8d2ef43b03c7b4e793f996aa2c40e993d318a157f7b633e422f3ab2c`.
+The full publication check still awaits homily.tex. The revision
+awaits independent review. No site or print build was performed.
