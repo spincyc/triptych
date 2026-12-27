@@ -51,3 +51,121 @@ The final author conversion used Pandoc 3.11 and Python Markdown
 74 footnotes. The Last Gospel links to the text at the blessing.
 SHA-256
 `6fd80f97879b62e8754036d954f7fc7756fbdbed5f6e29f0a8b603681c93e048`.
+
+## English concise study, author submission 0
+
+The inventory and both interpretations cover all 32 entries. Six
+questions bring the king and the prayer into the same discussion.
+One test of the comparison is whether the reader can explain the
+difference between the two unanswered prayers of Psalm 21 without
+the headings. Augustine's speaker wants to keep or recover earthly
+goods. Bellarmine's Christ already desires the world's salvation.
+The fear of suffering alone cannot tell us which desire is at work.
+
+I checked the attributions against the study and the passages used
+in the comparison. The account of the blessing gives no count of
+sprinklings. The procession includes Bellarmine's reasons why
+Jerusalem needs both security and plenty. At Communion the shared
+words come from Matthew 26:42. The sorrow of verse 38 belongs to the
+surrounding narrative. The discussion refers to the three qualified
+Latin texts without reproducing them.
+
+The substantive count is 3,874 words. The two parts of Themes and
+Movement contribute 434 and 392, and the detailed commentary 3,048.
+I excluded the inventory and overview, chronology, headings, labels,
+notes, numbers and apparatus. Internal apostrophes and hyphens count
+within a word.
+
+The publication loader selected synthesis.tex. I verified the order
+and source ownership of the six components and their references. The
+refresh, component, content, generation metadata and web eligibility
+checks passed for this submission. Preflight covered 71 bindings,
+10 restricted sources, 114 chronology assertions, 48 orientation rows
+and eight references. The whole-family schema check still requires
+the homily. Independent review is pending. No site or print proof
+was built.
+
+The isolated Markdown conversion has 39 footnotes. Its SHA-256 is
+`688615adda522ece6fa932e4fd87ff84d48749dc9ee8725515d13f55710fb8f9`.
+
+## English expansive study, author submission 1
+
+I checked nos. 827, 838 and 843 on pp. [130], 134 and 135 of the 1962
+Missal and against the three registered Latin texts. Each quotation
+agrees with its source after joining the lines. The notices now follow
+the respective quotations. The appendix points to them. The moderate
+confidence notice is identical at 827 and 838. The distinct notice
+at 843 retains the medium-low confidence qualification. The limits
+on publication of the other texts remain unchanged.
+
+On p. [130] rubrics 4, 8 and 9 specify three sprinklings and three
+incensations of the branches on the table. The branches already
+in hand have separate directions. On pp. 140–141 the shorter Gospel
+at 851 omits the garden. The prayer at Communion, no. 854, remains
+in either case. I distinguished Matthew 26:38 from the words of
+verse 42 in the discussion of the Last Gospel.
+
+I reread Bellarmine on Psalm 147, explanations 12–14 in O’Sullivan.
+His citation of Lamentations in explanation 13 shows what happened
+to the gates and the children of the earthly city. He finds
+lasting security and the enjoyment of God in the heavenly city.
+
+The revised study has 8,188 substantive words by the same count as
+the first submission. The commentary has 3,152 and the interpretation
+of the prayer has 2,669. The other three counts are unchanged.
+The publication loader found all seven required source roles for
+the study. I rechecked 176 English verse excerpts, all 73 bindings,
+the restrictions on ten sources and all twelve references.
+
+The isolated conversion with Pandoc 3.11 and Python Markdown 3.11.4
+kept the 32 anchors in order, the 74 footnotes and all three notices
+beside their texts. The apostrophe in the notice at 843 becomes
+typographic. Markdown SHA-256
+`43071a107fb099522fd8556c897bc948a09b1cc6eccf4a2e06d56d6cfa08d200`.
+
+The first prose check rejected the required wording at 843. After
+the checker recognized the complete notice, the research content
+and component checks passed with the notice unchanged. The refresh,
+provenance, generation metadata and web eligibility checks passed.
+The whole-family schema check awaits the homily. Independent review
+of this revision remains open. No print proof was produced.
+
+## English concise study, author submission 1
+
+I checked the procession on p. 135 of the 1962 Missal. Rubric 20
+permits the hymn *Christus vincit* or another song in honor of Christ
+the King. The discussion now identifies the hymn. At no. 856 on p. 141
+the two disciples receive and carry out their errand in Matthew
+21:1–7. The closing note cites those verses alongside Matthew 26:38–42.
+I checked the distinction in Challoner. The request to watch is in
+verse 38 and the prayer at Communion comes from verse 42.
+
+Bellarmine's example of the hungry children comes from his citation
+of Lamentations in the explanation of Psalm 147:13. The city's gates
+have fallen. He finds the promise of lasting security and abundance
+fulfilled in heaven. The two interpretations still differ in what
+they ask of one who would serve. Paul commends a man who risked his
+life in service. Augustine asks whether the disciples grieved over
+the same thing that grieved Jesus.
+
+I verified the digest of the adopted v6 record named in the scope.
+The texts at 827 and 838 agree with its two Palm Sunday entries.
+The prayer at 843 agrees with the separate Holy See text. Both
+the collation and the expansive study have the full matching notices
+immediately after each quotation. The concise study discusses all
+three by reference and reproduces none of the three Latin texts.
+
+The revised study has 3,899 substantive words by the previous method,
+441 and 392 in the two parts of Themes and Movement and 3,066 in
+the commentary. The publication loader selected synthesis.tex.
+All six components, their source files and references, the coverage
+of 32 entries, the generated files, provenance, generation metadata,
+web eligibility and synthesis preflight passed. Preflight checked
+73 bindings, ten restricted sources, 114 chronology assertions,
+48 orientation rows and eight references.
+
+The isolated Markdown conversion retains the hymn, the corrected
+note, all 39 footnotes and the rights colophon. SHA-256
+`75b93a1687b07c9826c9d911c8a449cbdfe417f100a2111c5a4d7727e97e27b9`.
+Independent review of the revision remains open. Validation of all
+three editions awaits the homily. No site or print proof was built.
