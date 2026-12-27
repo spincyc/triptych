@@ -4,12 +4,12 @@ document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
-loci = ["Ps.22.1-6", "Ps.26.1", "Ps.26.7-9", "Ps.26.13-14", "Ps.30.2-6", "Ps.41.2-4", "Ps.42.3-4", "Ps.50.3-19", "Ps.90.1-16", "Ps.94.6-9", "Ps.129.1-8"]
+loci = ["Ps.22.1-6", "Ps.26.1", "Ps.26.7-9", "Ps.26.13-14", "Ps.30.2-6", "Ps.41.2-4", "Ps.42.3-4", "Ps.50.3-19", "Ps.90.1-16", "Ps.94.6-9", "Ps.115.1-10", "Ps.129.1-8", "Ps.147.1-9"]
 role = "direct-witness"
 states = ["cataloged", "inspected"]
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 claim_keys = ["oracion-biblica"]
-context = "Lectura doméstica. Copia del texto de cada versículo con su numeración tradicional."
+context = "Texto para la oración en casa y cotejo de las dos numeraciones de los salmos 115 y 147."
 
 [[bindings]]
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
@@ -365,3 +365,86 @@ loci = ["complete-text"]
 role = "context"
 states = ["cataloged"]
 context = "Fecha de entrada en vigor. La ficha identifica la edición. Véase la nota sobre el párrafo dispositivo y la copia web cotejada."
+
+[[bindings]]
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.initiation-rites-744-747"
+verified_on = "2026-12-27"
+loci = ["initiation-rites-744-747"]
+role = "direct-witness"
+states = ["cataloged", "inspected", "verified"]
+source_fingerprint = "sha256:b3a6a599fe0fc3ec10f9cc93c7688e2b73e6ff948009171c184b63a67b7971da"
+claim_keys = ["iniciacion"]
+context = "Elección y lecturas de los tres escrutinios, incluido Ex 13, 21-22."
+
+[[bindings]]
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.lent-iii-year-b-29"
+verified_on = "2026-12-27"
+loci = ["lent-iii-year-b-29"]
+role = "direct-witness"
+states = ["cataloged", "inspected", "verified"]
+source_fingerprint = "sha256:c1d1e9312b64fff43469be973ecfacdf6c2a87f33470dd237dd279dcbe293b17"
+claim_keys = ["salmo-18"]
+context = "La cuarta estrofa de la serie latina corresponde al v. 11."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-27-page-for-2027-02-28.lectionary-29-html-d2b59736"
+loci = ["Salmo 18"]
+role = "direct-witness"
+states = ["cataloged", "inspected"]
+source_fingerprint = "sha256:d58c30286ac52cbb6596015f722870096430dc64efcd3d7b327d0a9081514252"
+claim_keys = ["salmo-18"]
+context = "La última estrofa de la página en español corresponde al v. 15."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0063-09aaed97"
+loci = ["Ps.114.9", "Ps.115.10"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:520249303b4371b77c78027c5bdfe3aba02a370812ffbf718163d1aa3cfc8497"
+claim_keys = ["oracion-biblica"]
+context = "Cotejo de la numeración del impreso de Barcelona, tomo III, con la transcripción de Emendatio."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0064-ce8287a6"
+loci = ["Ps.115.11-19"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:43365e3fdd33854917d44bd462d168a24c22ea4155482f21ea01921d49a161ef"
+claim_keys = ["oracion-biblica"]
+context = "Cotejo de la numeración del impreso de Barcelona, tomo III, con la transcripción de Emendatio."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0073-d2ddfa7c"
+loci = ["Ps.147.12-14"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1ff184605a926a4696c967c461275f56943acff936b0cd0249b8f7006a71ea6b"
+claim_keys = ["oracion-biblica"]
+context = "Cotejo de la numeración del impreso de Barcelona, tomo III, con la transcripción de Emendatio."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0076-73f56fa8"
+loci = ["Ps.147.15-20"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c1f66220da809ec9b9bb7362f9ae2052aeb2bd3a84bb18e208a064a4bb26358c"
+claim_keys = ["oracion-biblica"]
+context = "Cotejo de la numeración del impreso de Barcelona, tomo III, con la transcripción de Emendatio."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+loci = ["PDF 142", "PDF 149–150", "PDF 157–158", "PDF 594–598"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+claim_keys = ["misal"]
+context = "Domingo IV, elección del prefacio y Misas del segundo y del tercer escrutinio. Se explica el sentido del texto latino de 2002."
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-27-page-for-2027-02-21.lectionary-26-html-f56154de"
+loci = ["HTML 682, Sal 115, 15"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:05039a975d66755f3f39ae7c490b841b3e752f64526b416bb3b7f56c0aa87292"
+claim_keys = ["salmo-115"]
+context = "Primera estrofa del salmo en la página episcopal del 21 de febrero de 2027, cotejada con Torres Amat."

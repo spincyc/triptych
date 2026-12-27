@@ -26,7 +26,7 @@ La autoridad del traslado se busca en las *Normas universales*, nn. 5, 56 y 59-6
 
    22 022226, 23 021824, 24 030925, 25 030126, 26 022127, 27 031322, 28 030324-YearA, 29 030324-YearB, 30 032325-YearC, 31 030616-fourth-sunday-lent-scrutinies, 32 031024-YearB, 33 033025-YearC, 34 032226, 35 031724-YearB, 36 040625-YearC, 37 040223, 38 040223, 219 030619, 220 021127, 221 030422, 222 022920, 224 030617, 225 031125, 226 030922, 227 030917, 228 030323, 229 030720, 230 030226, 231 030723, 232 031622, 233 031220, 234 031320, 235 030621, 237 030821, 238 032117, 239 031021, 240 031121, 241 030918, 242 030924, 244 030716, 245 040219, 246 040319, 247 033017, 248 031227, 249 032126, 251 032723, 252 032426, 253 032923, 254 032626, 255 040822, 256 040828, 257 033026, 258 032216, 259 041625, 260 041328-Chrism, 535 022225, 543 031922, 545 040527. En Ramos se compararon también 032518 y 040928.
 
-3. El n. 223 es una aclamación, no una feria. Los nn. 236, 243 y 250 son series para una feria de la semana correspondiente, no domingos suplementarios. En el n. 251 la posibilidad de Jn 8, 12-20 depende de la proclamación anterior de Jn 8, 1-11 en el ciclo C. No basta la letra del calendario. El n. 248 tiene en la web una inversión «19-10» para el salmo, corregida a 19-20 según el orden de la estrofa. En el n. 253 la referencia española de 032923 incluye Dn 3, 49-50, ausente en la referencia breve del calendario en inglés. El n. 545 español da Is 7, 10-14, con la señal que remite también a 8, 10. En 259 la indicación de 9a precisa el término del pasaje en Is 50. Para el salmo 115 la web combina la cifra tradicional del salmo y la numeración hebrea de los versos. Se explica el desplazamiento. En los salmos de estudio se conserva íntegramente la numeración de Torres Amat.
+3. El n. 223 es una aclamación, no una feria. Los nn. 236, 243 y 250 son series para una feria de la semana correspondiente, no domingos suplementarios. En el n. 251 la posibilidad de Jn 8, 12-20 depende de la proclamación anterior de Jn 8, 1-11 en el ciclo C. No basta la letra del calendario. El n. 248 tiene en la web una inversión «19-10» para el salmo, corregida a 19-20 según el orden de la estrofa. En el n. 253 la referencia española de 032923 incluye Dn 3, 49-50, ausente en la referencia breve del calendario en inglés. El n. 545 español da Is 7, 10-14, con la señal que remite también a 8, 10. En 259 la indicación de 9a precisa el término del pasaje en Is 50. Para el salmo 115 la numeración continua que lleva la página de las lecturas coincide con la impresión de Barcelona. Los salmos de estudio corresponden al texto de la transcripción de Emendatio.
 4. Se leyeron los [Estatutos nacionales para la iniciación cristiana de adultos](https://www.usccb.org/resources/estatutos-nacionales-para-la-iniciacion-cristiana-de-adultos), en particular las normas 3-6, 10-12 y 15. Para la celebración de la elección se consultó también la [explicación de la USCCB](https://www.usccb.org/beliefs-and-teachings/who-we-teach/christian-initiation-of-adults). Para escrutinios y entregas se consultó la [guía pastoral de la FDLC](https://www.catholichawaii.org/media/651723/lpa-lent-and-easter-2025-year-c-final3.pdf), pp. 35-40, referencias del ritual de Estados Unidos y del Leccionario, nn. 748-749. Se distinguieron el catecumenado y el acompañamiento de un cristiano bautizado. La reflexión sobre Marta se contrastó con el mensaje cuaresmal de 2011, n. 2, texto español de la Santa Sede.
 5. Para el Oficio se recorrieron 44 días desde el 18 de febrero hasta el 2 de abril de 2026. En lugar de los dos días de solemnidad se consultaron el 3 y el 9 de abril de 2025 para recuperar el jueves IV y el miércoles V. Los localizadores se forman por fecha, como en [Oficio en español, 18 de febrero](https://liturgiadelashoras.github.io/sync/2026/feb/18/oficio.htm) y [AELF, 18 de febrero](https://www.aelf.org/2026-02-18/romain/lectures). La primera serie sirve de índice del segundo texto y de su localización en español, con lectura bíblica bienal. La segunda permite cotejar la sucesión bíblica del curso de un año, especialmente desde la cuarta semana. El sábado III se indica Ex 40 por la distinta numeración. No se ha trasladado a Estados Unidos toda la selección francesa de segundas lecturas. En particular, el [domingo V](https://divineoffice.org/lent-w05-sun-or/) y el [martes V](https://divineoffice.org/lent-w05-tue-or/) los índices estadounidenses confirman a Atanasio y León como en la serie española. El lector sigue la edición aprobada que tenga. Ninguna página auxiliar autoriza una transcripción de las Horas.
 
@@ -43,3 +43,38 @@ La autoridad del traslado se busca en las *Normas universales*, nn. 5, 56 y 59-6
 El canon 920 enuncia el precepto universal. Como ejemplo de su aplicación se dan las [normas de Cuaresma de la arquidiócesis de Newark](https://rcan.org/archdiocese-of-newark-lenten-regulations-2026/), del 22 de febrero al 31 de mayo de 2026. En español se cotejó el último párrafo del [*Reglamento de Cuaresma 2026* de la Oficina del Vicario General](https://static1.squarespace.com/static/6036cf3d82ad6b0de4a106af/t/69b6e0723e8b96124b2fdec7/1773592694732/CBSH-%2BMonumental%2BFaith%2B-%2B030826.pdf#page=15), boletín de la catedral de Newark, 8 de marzo de 2026, p. 15 del PDF. Compárese con el [manual de la arquidiócesis castrense de Estados Unidos, §4.3.9.1, p. 17 (p. 23 del PDF)](https://files.milarch.org/clergy/ams-priest-manual.pdf#page=23). Cada lector debe consultar las indicaciones de su diócesis.
 
 Sobre las ediciones de las Horas véanse los boletines del Comité para el Culto Divino de la USCCB de [noviembre de 2024, p. 1 del PDF](https://www.usccb.org/resources/newsletter-2024-11.pdf) y [marzo de 2025, p. 10, segunda del PDF](https://www.usccb.org/resources/newsletter-2025-03.pdf#page=2). El primero permite las ediciones de otros países de habla española. El segundo identifica expresamente la adopción del curso bienal en México.
+
+## Cotejo del 27 de diciembre de 2026
+
+En la reproducción del [Ordo lectionum Missae de 1981](https://archive.org/download/OLM1981/Ordo%20lectionum%20Missae%20%28editio%20typica%20altera%2C%201981%29.pdf#page=401) comprobé la página 401 del PDF, nn. 744-747. Para la elección en el primer domingo se permite cualquiera de sus tres series. Los escrutinios remiten a los nn. 28, 31 y 34, incluidos los cantos. El n. 746 permite además Ex 13, 21-22 como primera lectura. Compárese la [nota de Evansville, p. 3](https://www.evdio.org/uploads/2/6/3/0/26308718/notes.2025.lent_and_holy_week.pdf#page=3). Queda pendiente el cotejo de la página correspondiente del Leccionario mexicano. No se atribuye a ese volumen ni la impresión del pasaje ni su redacción.
+
+En la p. 21 del mismo Ordo (PDF 75), el n. 29 señala para el salmo 18 los vv. 8, 9, 10 y 11. Leí las cuatro estrofas de la [página en español para el 28 de febrero de 2027](https://bible.usccb.org/es/bible/lecturas/022827-YearB.cfm). La petición final por las palabras y el corazón corresponde al v. 15. Es un dato sobre esta hoja que admite variaciones locales. No se reproduce la traducción.
+
+SHA-256 (OLM) ed4bc14e6c5f885be9cb220f4edbdd23c1db749b53c1489058d6e54cfaf7fd0d.
+SHA-256 (USCCB) d2b5973623e8c8367eee486de296f2ce009fd0d8afb6ce12840ec3b76b9a84f1.
+
+## Verificación de la numeración en el tomo III, 27 de diciembre de 2026
+
+En la edición de Barcelona, Montaner y Simón, 1884, el salmo 114 termina en el v. 9 y el 115 empieza en el 10. Véanse las columnas 84 y 85 del ejemplar de Sevilla (AI158, hojas 0063 y 0064). La transcripción de Emendatio cuenta del 1 al 10 en el salmo 115 (`21-salmos.tsv`, líneas 1985–1994). El versículo sobre la muerte de los santos lleva el número 15 en la col. 85 y el 6 en la línea 1990. La impresión presenta el salmo 147 con los números 12 a 20 (cols. 104–105, hojas 0073 y 0076). En las líneas 2492–2500 de la transcripción se cuenta de 1 a 9. Las dos notas de lectura distinguen el libro impreso de la transcripción.
+
+### Las oraciones de la Misa en que hay escrutinio
+
+En el *Missale Romanum* de 2002, las rúbricas de los domingos III,
+IV y V remiten al prefacio I o II de Cuaresma cuando se proclama otro
+Evangelio en lugar del de la samaritana, del ciego de nacimiento o de
+Lázaro (PDF 142, 149 y 157). Cotejé las Misas rituales I, 2, A–C,
+pp. 973–977 (PDF 594–598), con los domingos correspondientes.
+La entrada de la segunda Misa es el salmo 24 y la de la tercera
+remite al salmo 17. Las dos colectas hablan del nuevo nacimiento.
+Después de la comunión en la segunda Misa se pide la protección
+de la familia de Dios. En la tercera se ruega por quienes van a
+renacer. El n. 2, C termina en la página 598 del PDF. La explicación
+sigue el latín. No se atribuye una traducción al Misal de 2018.
+
+En la [página episcopal del 21 de febrero de 2027](https://bible.usccb.org/es/bible/lecturas/022127.cfm),
+línea 682 del HTML, la primera estrofa expresa lo dolorosa que es
+para Dios la muerte de sus amigos. En la col. 85 del tomo III de la
+Biblia de Torres Amat se habla del gran precio de esa muerte. El
+manual permite reconocer las dos lecturas del salmo y conserva la
+distinción entre los números del impreso y los de Emendatio. Hay
+51 vínculos con las fuentes en esta revisión.

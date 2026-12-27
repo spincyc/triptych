@@ -48,3 +48,95 @@ Volví al lunes de la tercera semana. En 50-pozo.tex, líneas 59–67, el lector
 El relato del pozo sigue ahora el orden de Jn 4, 27-31. Se distinguen la visita nocturna de Nicodemo y el pasaje proclamado. Se resolvieron los reparos sobre Marta y sus hermanos, san Lucas y el título de san José. Las cuatro citas de san Agustín llevan atribución y licencia. Las meditaciones recuperan el Jordán de Afraates y el presente de Jn 8, 58.
 
 En 90-libros.tex, líneas 9–13 y 35–39, se distinguen los cursos anual y bienal del Oficio, se fechan la entrada en vigor del Código y la enmienda estadounidense y se delimita el ejemplo de Newark al año 2026. La remisión al último párrafo del *Reglamento de Cuaresma 2026* coincide con el texto español cotejado y permite distinguir el plazo diocesano del tiempo litúrgico de Pascua. Quedan resueltos los reparos de la primera lectura.
+
+## Revisión independiente de las lecturas y los salmos, 27 de diciembre de 2026
+
+Leí los cambios de los domingos I a IV en su contexto, la orientación
+inicial y las notas sobre los libros y las fuentes. Seguí también la
+indicación para los tres escrutinios hasta el domingo V. Como prueba de
+uso, busqué en el ciclo B las lecturas de dos Misas del cuarto domingo,
+una con escrutinio y otra sin él. Pude distinguir los Evangelios y la
+primera lectura alternativa. Quedó una duda al seguir las oraciones.
+
+### Puntos por resolver
+
+- **Oraciones de los escrutinios. Certeza alta.** En `55-luz.tex`,
+  líneas 17, 19 y 35, después de explicar la opción de Ex 13, se pasa a la
+  entrada y a la colecta dominicales. En el mismo párrafo sobre los
+  elegidos de rodillas se pide luz para pensar y obrar. La oración
+  dominical después de la comunión pide luz para pensar lo que agrada a
+  Dios y amarlo sinceramente. La del segundo escrutinio pide que el Señor
+  levante, corrija, proteja y guíe a su familia. En `60-betania.tex`,
+  líneas 17 y 33–35, se plantea la misma dificultad. La petición de seguir
+  entre los miembros de Cristo pertenece al domingo V. En el tercer
+  escrutinio, el pueblo pide por quienes van a renacer. Conviene identificar
+  en cada pasaje la Misa cuyas oraciones se comentan. Se conserva en ambos
+  casos el prefacio del Evangelio correspondiente. Véanse el *Missale
+  Romanum* de 2002, domingos IV y V, y [Misas rituales, I, 2, B y C,
+  pp. 975–977](https://www.clerus.org/bibliaclerusonline/en/glv.htm),
+  y las hojas de Owensboro para el [segundo escrutinio, n. 164](https://owensborodiocese.org/wp-content/uploads/04-SECOND-SCRUTINY-SP.pdf)
+  y el [tercero, n. 171](https://owensborodiocese.org/wp-content/uploads/05-THIRD-SCRUTINY-SP.pdf).
+- **Alcance de la indicación sobre la Vulgata. Certeza alta.**
+  `90-libros.tex`, línea 11, extiende a la Clementina en general una
+  numeración que depende de la edición. La de eBible empieza en el v. 1
+  tanto el [salmo 115](https://ebible.org/latVUC/PSA115.htm) como el
+  [147](https://ebible.org/latVUC/PSA147.htm). La [Clementina de
+  Logos](https://biblia.com/books/vulgataclem/Ps115.11-14) empieza el
+  115 en el v. 10. Basta comparar el impreso de Torres Amat con Emendatio,
+  o precisar qué edición latina se consultó.
+- **Una ayuda para el lector de luto.** En `45-monte.tex`, línea 27, los
+  dos números son exactos. Al buscar «esa frase» en la [hoja del 21 de
+  febrero de 2027](https://bible.usccb.org/es/bible/lecturas/022127.cfm)
+  encontré el dolor que causa al Señor la muerte de sus amigos. Torres
+  Amat expresa cuánto vale a sus ojos la muerte de sus santos. Convendría
+  nombrar los dos matices para que el lector reconozca el mismo versículo.
+
+### Comprobaciones sin reparos
+
+- En `40-desierto.tex`, línea 15, la opción de cualquiera de los tres
+  ciclos queda circunscrita a la Misa con elección del domingo I. En
+  `55-luz.tex`, líneas 5–13 y 23, Ex 13, 21–22 sustituye la unción de
+  David en el segundo escrutinio. La nube y el fuego ayudan a escuchar el
+  relato del ciego. Comprobé el *Ordo lectionum Missae* de 1981, nn.
+  744–747, imagen 401, y la [nota de Evansville, p. 3](https://www.evdio.org/uploads/2/6/3/0/26308718/notes.2025.lent_and_holy_week.pdf#page=3).
+  Queda sin cotejar la página del Leccionario mexicano impreso.
+- En `50-pozo.tex`, líneas 9 y 13, cotejé el n. 29 del mismo *Ordo*,
+  p. 21, con la [hoja del 28 de febrero de 2027](https://bible.usccb.org/es/bible/lecturas/022827-YearB.cfm).
+  La cuarta estrofa latina remite al Sal 18, 11. El contenido de la
+  cuarta estrofa en español permite reconocer el v. 15, aunque la hoja
+  solo indica el salmo. La distinción respeta la posible variación
+  parroquial y no reproduce el texto litúrgico.
+- En el tomo III de Torres Amat (Barcelona, 1884, AI158, cols. 84–85 y
+  104–105) comprobé que el salmo 115 va del v. 10 al 19 y el 147 del
+  12 al 20. En Emendatio van del 1 al 10 y del 1 al 9, respectivamente.
+  La muerte de los santos aparece en el v. 15 del impreso y en el 6 de
+  la transcripción. El miércoles de la tercera semana, las estrofas del
+  Sal 147, 12–13. 15–16. 19–20 se encuentran en los vv. 1–2. 4–5. 8–9
+  de la transcripción. Las referencias del manual permiten hallarlas.
+
+Los cambios mantienen un español natural para la oración en familia.
+No advertí jerga de producción, justificaciones defensivas ni nuevas
+citas de textos protegidos. Se validaron los 49 vínculos con las fuentes
+de esta versión. Esta revisión se limita al manuscrito y a las fuentes
+indicadas. No incluyó otra lectura integral ni la presentación en pantalla
+o en papel.
+
+### Segunda comprobación de las correcciones, 27 de diciembre de 2026
+
+Quedaron resueltas las tres observaciones. Al volver a los domingos IV
+y V con y sin escrutinio, pude distinguir en cada Misa la antífona de
+entrada, la colecta y la oración después de la comunión. En el segundo
+escrutinio se pide por la familia de Dios y en el tercero por quienes van
+a renacer. La indicación sobre los prefacios de los domingos III a V
+atiende al Evangelio que se proclama. Cotejé `55-luz.tex`, líneas 17–21
+y 37, `60-betania.tex`, líneas 17–19 y 37–39, y `90-libros.tex`, línea 5,
+con el *Missale Romanum* de 2002, Misas rituales I, 2, A–C y propio del
+tiempo (PDF, pp. 142, 149–150, 157–158 y 594–598).
+
+En `45-monte.tex`, línea 27, se distinguen el dolor expresado en la
+[hoja episcopal del 21 de febrero de 2027](https://bible.usccb.org/es/bible/lecturas/022127.cfm)
+y el gran precio de la muerte de los santos en Torres Amat (t. III,
+col. 85, Sal 115, 15, v. 6 en Emendatio). La explicación de los salmos
+115 y 147 en `90-libros.tex`, línea 11, se ciñe a las dos versiones
+cotejadas. Los registros concuerdan con las fuentes y se validaron los
+51 vínculos. No encontré reparos pendientes en los pasajes revisados.
