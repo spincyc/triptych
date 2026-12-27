@@ -1,0 +1,95 @@
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b"
+calendar = "postconciliar"
+formula = "PC-S12-B"
+shared_owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+
+[[elements]]
+key = "entrance-face"
+name = "Entrance, first choice"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = [{ ref = "Cf. Psalm 27:8-9", citation = "Psalm 27:8-9", system = "hebrew", kind = "adaptation" }]
+
+[[elements]]
+key = "entrance-mercy"
+name = "Entrance, second choice (Missal cf. Ps 24:6, 2, 22), Douay"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = [{ ref = "Cf. Psalm 24:6,3a,22", citation = "Psalm 24:6,3a,22", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Collect is a composed prayer without a separately appointed biblical citation."
+
+[[elements]]
+key = "first-reading"
+name = "First reading"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Genesis 22:1-2,9a,10-13,15-18", citation = "Genesis 22:1-2,9a,10-13,15-18", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "psalm-response"
+name = "Responsorial Psalm, response"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 116:9", citation = "Psalm 116:9", system = "hebrew", kind = "response" }]
+
+[[elements]]
+key = "psalm-stanzas"
+name = "Responsorial Psalm, stanzas"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Psalm 116:10,15,16-17,18-19", citation = "Psalm 116:10,15,16-17,18-19", system = "hebrew", kind = "appointed", division = "clementine-restart" }]
+
+[[elements]]
+key = "second-reading"
+name = "Second reading"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Romans 8:31b-34", citation = "Romans 8:31b-34", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "acclamation"
+name = "Verse before the Gospel"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Cf. Matthew 17:5", citation = "Matthew 17:5", system = "vulgate", kind = "adaptation" }]
+
+[[elements]]
+key = "gospel"
+name = "Gospel (Douay numbering, U.S. Mark 9:2–10)"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md"
+citations = [{ ref = "Mark 9:1b-9", citation = "Mark 9:1b-9", system = "vulgate", kind = "appointed" }]
+
+[[elements]]
+key = "offerings"
+name = "Prayer over the Offerings"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Prayer over the Offerings is a composed prayer without a separately appointed biblical citation."
+
+[[elements]]
+key = "preface"
+name = "Preface of the Transfiguration"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Preface of the Transfiguration is a composed prayer without a separately appointed biblical citation."
+
+[[elements]]
+key = "communion"
+name = "Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = [{ ref = "Matthew 17:5", citation = "Matthew 17:5", system = "vulgate", kind = "identified-basis" }]
+
+[[elements]]
+key = "after-communion"
+name = "Prayer after Communion"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Prayer after Communion is a composed prayer without a separately appointed biblical citation."
+
+[[elements]]
+key = "prayer-over-people"
+name = "Prayer over the People"
+owner = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Prayer over the People is a composed prayer without a separately appointed biblical citation."
