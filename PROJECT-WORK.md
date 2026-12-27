@@ -113,6 +113,20 @@ as the individual queries. The seven focused tests passed. All three
 indexed versions of Bede on Mark 15 now resume with the chief priests
 and scribes at verse 31.
 
+All twenty first research submissions are in. The English 1962
+Lent III and IV research passed independent review. Both English
+Lent II studies passed, with editorial notes on the sources and
+wording. The 1962 synthesis passed after its copyright statement
+was confined to the excerpt in use. The U.S. English Palm Sunday
+source registration passed a fresh full-library check.
+
+The [Spanish collation](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md#looking-up-a-verse-in-torres-amat)
+distinguishes continuous printed verse numbers from two restarts in
+the digital files. An independent check of U.S. Lent II showed that
+the chronology accepted continuous numbering only with Hebrew psalm
+numbers. It can now keep Sal 114,9 and Sal 115,10.15-19 as printed.
+Twenty-six focused tests passed, including both uses of 115:10.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
