@@ -77,6 +77,19 @@ The chronology now handles the restarted verse numbering in the
 Clementine Psalms 115 and 147 when collation warrants it. Twenty-five
 appointment tests passed, including the separate refrain at Psalm 116:9.
 
+The English and Spanish Passiontide manuscripts each have seventeen
+entries for prayer at home. The independent reviewers checked the
+corrections, including the sequence of the Gospel readings and the
+placement of the Office lessons. The local records validate all 61
+English and 54 Spanish bindings. The two catalog links and local alpha
+records are in place. Rendered inspection remains open.
+
+The 1962 Palm Sunday projection now distinguishes the seven procession
+antiphons and retains both the usual Passion and the conditional Gospel
+at Mass. It starts the second distribution psalm with the sung text.
+Seventy-three chronology tests passed. The earlier Septuagesima Gradual
+keeps its own selection from Psalm 9.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

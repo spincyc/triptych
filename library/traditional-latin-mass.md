@@ -31,7 +31,7 @@ The 1962 Missal and Breviary are the books studied here. The Mass is also known 
 | **Time after Epiphany**<br>January 14 | [Time after Epiphany: The Servants Knew](../web/gpt/liturgy/roman-rite/1962/seasons/time-after-epiphany.html) | Planned | Planned | The Sunday Gospels before Septuagesima. |
 | **Septuagesima**<br>First Vespers of Septuagesima Sunday | [Septuagesima: The Last Hour](../web/gpt/liturgy/roman-rite/1962/seasons/septuagesima.html) | Planned | Planned | Three Sundays of preparation for Lent. |
 | **Lent**<br>Matins of Ash Wednesday | [Lent: The Bread We Share](../web/gpt/liturgy/roman-rite/1962/seasons/lent.html) | Planned | Planned | The fast and preparation for baptism. |
-| **Passiontide**<br>First Vespers of Passion Sunday | Planned | Planned | Planned | The Passion, Holy Week and the Sacred Triduum. |
+| **Passiontide**<br>First Vespers of Passion Sunday | [Passiontide: The Open Side](../web/gpt/liturgy/roman-rite/1962/seasons/passiontide.html) | Planned | Planned | The Passion, Holy Week and the Sacred Triduum. |
 | **Easter**<br>Mass of the Easter Vigil | Planned | Planned | Planned | Baptism, the octave and the appearances of the risen Christ. |
 | **Ascensiontide**<br>First Vespers of the Ascension | Planned | Planned | Planned | Christ’s return to the Father and the wait for Pentecost. |
 | **Octave of Pentecost**<br>Mass of the Vigil of Pentecost | Planned | Planned | Planned | The gift of the Holy Spirit and the Ember Days. |

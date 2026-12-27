@@ -31,7 +31,7 @@ Aquí se estudian el Misal y el Breviario de 1962. Esta Misa se conoce también 
 | **Tiempo después de Epifanía**<br>14 de enero | [Tiempo después de Epifanía. Lo sabían los sirvientes](../../web/gpt/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany.html) | Previsto | Previsto | Los Evangelios dominicales antes de Septuagésima. |
 | **Septuagésima**<br>I Vísperas del Domingo de Septuagésima | [Septuagésima. A última hora](../../web/gpt/liturgy/roman-rite/1962/es-us/seasons/septuagesima.html) | Previsto | Previsto | Tres domingos de preparación para la Cuaresma. |
 | **Cuaresma**<br>Maitines del Miércoles de Ceniza | [Cuaresma. El pan que compartimos](../../web/gpt/liturgy/roman-rite/1962/es-us/seasons/lent.html) | Previsto | Previsto | El ayuno y la preparación para el bautismo. |
-| **Tiempo de Pasión**<br>I Vísperas del Domingo de Pasión | Previsto | Previsto | Previsto | La Pasión, la Semana Santa y el Sagrado Triduo. |
+| **Tiempo de Pasión**<br>I Vísperas del Domingo de Pasión | [Tiempo de Pasión. Junto a la cruz de Jesús](../../web/gpt/liturgy/roman-rite/1962/es-us/seasons/passiontide.html) | Previsto | Previsto | La Pasión, la Semana Santa y el Sagrado Triduo. |
 | **Pascua**<br>Misa de la Vigilia Pascual | Previsto | Previsto | Previsto | El bautismo, la octava y las apariciones de Cristo resucitado. |
 | **Tiempo de la Ascensión**<br>I Vísperas de la Ascensión | Previsto | Previsto | Previsto | El regreso de Cristo al Padre y la espera de Pentecostés. |
 | **Octava de Pentecostés**<br>Misa de la Vigilia de Pentecostés | Previsto | Previsto | Previsto | El don del Espíritu Santo y las Témporas. |

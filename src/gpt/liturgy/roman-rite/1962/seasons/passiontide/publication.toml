@@ -1,0 +1,36 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Passiontide: The Open Side"
+pdfsubject = "Passiontide in the 1962 Roman Rite from First Vespers of Passion Sunday to the beginning of the Mass of the Easter Vigil, with readings and prayers for each day."
+pdfkeywords = "Passiontide, Passion Sunday, Palm Sunday, Holy Week, Sacred Triduum, Tenebrae, Good Friday, Easter Vigil, Roman Missal, Divine Office"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Passiontide"
+subtitle = "The Open Side"
+title-detail = '''A handbook for the 1962 Roman Rite'''
+body = [
+  "sections/05-at-the-door",
+  "sections/10-the-open-side",
+  "sections/15-the-great-week",
+  "sections/20-at-home",
+  "sections/25-the-hours",
+  "sections/30-passion-sunday",
+  "sections/35-the-first-week",
+  "sections/40-palm-sunday",
+  "sections/45-three-days",
+  "sections/50-the-supper",
+  "sections/55-the-cross",
+  "sections/60-the-vigil",
+]
+apparatus = [
+  "sections/90-daily-readings",
+  "sections/92-prayers",
+  { source = "sections/95-about", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]
