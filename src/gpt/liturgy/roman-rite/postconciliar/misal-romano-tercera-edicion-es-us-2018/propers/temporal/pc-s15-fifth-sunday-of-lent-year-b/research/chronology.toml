@@ -1,0 +1,5798 @@
+# Generated. Do not edit.
+#
+# What the Scripture chronology corpus answers about this proper's appointed
+# loci, written by `tools/tpt proper-chronology record` and held
+# against the corpus by `check-content-preflight`. Every chronology claim
+# here is the corpus's, carried so that the guide's prose can be regenerated
+# without re-researching the fact: `guidance/scripture-chronology.md` §14.
+#
+# `formulary` is `appointed` when the reviewed edition input appoints this identity a Mass
+# formulary, and `no-calendar-formulary` when it does not — a ritual Mass,
+# appointed by a rite rather than by a day, which the calendar sources here do
+# not encode. In that state the record lists no element, `formulary_reason`
+# says why, and no date may be supplied from anywhere else to fill the gap.
+#
+# `label` is the source's own words and the only value a manually authored
+# guide may display. `date` is the normalized form, for comparison and never
+# for a manual page. The sole permitted display exception is the deterministic
+# `tools/tpt proper-chronology annotations` projection: it may render its
+# concise `display_label` because the same generated contract retains the raw
+# `label` and claim `profile`. No manual consumer may mint or edit one. An
+# element's `claims` are the full audit union of assertions resolved at any of
+# its appointed loci; each claim's nested `reaches` records every locus, corpus
+# scope, and inheritance route by which it was returned. `publication_claims`
+# is the exact across-all-loci intersection that the generated one-cell
+# annotation may display. `status` and `reason` summarize the audit answer;
+# `publication_status` and `publication_reason` describe that safe
+# intersection. An element with no `status` cites no Scripture; one whose
+# publication status is
+# `undated-in-tradition` or `research-pending` has no date to print, and the
+# guide states that absence rather than filling it. `nonuniform` means its loci
+# have chronology but share no one assertion an element-wide Date cell could
+# truthfully print.
+
+
+schema = 2
+record_type = "proper-chronology"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b"
+calendar = "postconciliar"
+mass = "PC-S15-B"
+system = "vulgate"
+profile = "catholic-comprehensive-v1"
+formulary = "appointed"
+formulary_reason = ""
+generated_by = "tools/tpt proper-chronology record"
+appointment_notes = ["station: Reunión estacional y letanías. No se asigna un pasaje bíblico independiente para esta intervención.", "entrance: Cf. Psalm 42:1-2a; adaptation; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "scrutiny-entrance: Cf. Psalm 17:5-7; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "collect: Oración colecta dominical. No se asigna un pasaje bíblico independiente para esta intervención.", "scrutiny-collect: Oración colecta ritual. No se asigna un pasaje bíblico independiente para esta intervención.", "first-reading: Jeremiah 31:31-34; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "first-reading-a: Ezekiel 37:12-14; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "psalm: Psalm 50:3-4,12-13,14-15; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "response: Psalm 50:12a; response; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "psalm-a: Psalm 129:1-2,3-4ab,4c-6,7-8; appointed; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "response-a: Psalm 129:7; response; vulgate numbering; canonical verse queries, not appointed wording.", "second-reading: Hebrews 5:7-9; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "second-reading-a: Romans 8:8-11; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "acclamation: John 12:26ab; appointed; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "acclamation-a: Cf. John 11:25a,26a; adaptation; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "gospel: John 12:20-33; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "gospel-long: John 11:1-45; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "gospel-short: John 11:3-7,17,20-27,33b-45; appointed; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "invitation: Invitación a orar en silencio. No se asigna un pasaje bíblico independiente para esta intervención.", "intercessions: Intercesiones por los elegidos. No se asigna un pasaje bíblico independiente para esta intervención.", "exorcism: Exorcismo. No se asigna un pasaje bíblico independiente para esta intervención.", "dismissal: Despedida o permanencia de los elegidos. No se asigna un pasaje bíblico independiente para esta intervención.", "offerings: Oración sobre las ofrendas dominical. No se asigna un pasaje bíblico independiente para esta intervención.", "scrutiny-offerings: Oración sobre las ofrendas ritual. No se asigna un pasaje bíblico independiente para esta intervención.", "lent-i: Prefacio de Cuaresma I. No se asigna un pasaje bíblico independiente para esta intervención.", "lent-ii: Prefacio de Cuaresma II. No se asigna un pasaje bíblico independiente para esta intervención.", "lazarus-preface: Prefacio de Lázaro. No se asigna un pasaje bíblico independiente para esta intervención.", "canon: Canon romano, Memento y Hanc igitur. No se asigna un pasaje bíblico independiente para esta intervención.", "prayer-ii: Mención en la plegaria eucarística II. No se asigna un pasaje bíblico independiente para esta intervención.", "prayer-iii: Mención en la plegaria eucarística III. No se asigna un pasaje bíblico independiente para esta intervención.", "communion: John 12:24; identified-basis; vulgate numbering; canonical verse queries, not appointed wording.", "lazarus-communion: John 11:26a; identified-basis; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "scrutiny-communion: Cf. John 11:26a; adaptation; vulgate numbering; whole-verse query envelope, not subverse chronology or appointed wording.", "after-communion: Oración después de la Comunión dominical. No se asigna un pasaje bíblico independiente para esta intervención.", "scrutiny-after-communion: Oración después de la Comunión ritual. No se asigna un pasaje bíblico independiente para esta intervención.", "people: Oración sobre el pueblo. No se asigna un pasaje bíblico independiente para esta intervención."]
+
+[[appointment_dependencies]]
+path = "guidance/liturgy/postconciliar-propers-registry.md"
+sha256 = "8163e787adc040e2f94c53395c13aaf1e00d76621f838df6c20dc6a13cfc814f"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
+sha256 = "f97e7b50e3f7606ed9467bea63f42d75cefaa99b6d0aa367b4659cfd859136b5"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
+sha256 = "4a3e2835234d2135bd67f268b93a1eb39c4d0c569ab54863179b445996f3a455"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/instance/manifest.md"
+sha256 = "cd5adee4d1eee84b231686ca8ea1ca1740c99b4ffaade55388ead5209c728340"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/propers/verified.md"
+sha256 = "787371434d290f769e680caca1b04609a6259f81941a474878d9a5858cbb7906"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/research/chronology-inputs.toml"
+sha256 = "b3b66d4d46373e6217253971e00c3536fd2c075e7c2267f2c5cf07545ad866b1"
+
+[[appointment_dependencies]]
+path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s15-fifth-sunday-of-lent/propers/verified.md"
+sha256 = "cac7bd04bf82df449130ae2657d40b32f59ff066f72e09fcb828a5ac0689701e"
+
+[[elements]]
+key = "station"
+name = "Reunión estacional y letanías"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "entrance"
+name = "Antífona de entrada dominical"
+refs = ["Cf. Psalm 42:1-2a"]
+loci = ["Ps.42.1", "Ps.42.2"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.claims.reaches]]
+locus = "Ps.42.1"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims.reaches]]
+locus = "Ps.42.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Ps.42.1"
+inherited = true
+scope = "Ps.42"
+
+[[elements.claims.reaches]]
+locus = "Ps.42.2"
+inherited = true
+scope = "Ps.42"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalms-of-the-sons-of-korah"
+title = "The Psalms of the Sons of Korah"
+label = "between the days of Isaias and the return from exile"
+date = "between the days of Isaias and the return from exile"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.42.1"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.42.2"
+inherited = true
+scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87"
+
+[[elements.publication_claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.42.1"
+inherited = true
+scope = "Ps.42"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.42.2"
+inherited = true
+scope = "Ps.42"
+
+[[elements]]
+key = "scrutiny-entrance"
+name = "Antífona de entrada ritual"
+refs = ["Cf. Psalm 17:5-7"]
+loci = ["Ps.17.5", "Ps.17.6", "Ps.17.7"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "historical-setting"
+subject = "israel.monarchy.saul-reign"
+title = "The reign of Saul"
+label = "Saul was a child of one year when he began to reign, and he reigned two years over Israel"
+date = "he reigned two years over Israel"
+precision = "duration"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:1Kings.13.1"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.7 Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.7 Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.7 Ps.17"
+
+[[elements.claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-delivered-from-his-enemies"
+title = "David's deliverance from all his enemies and from the hand of Saul"
+label = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+date = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:2Kings.22.1", "bible:douay-rheims:Ps.17.1"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.17"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = false
+scope = "Ps.17.2 Ps.17.5-7"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = false
+scope = "Ps.17.2 Ps.17.5-7"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = false
+scope = "Ps.17.2 Ps.17.5-7"
+
+[[elements.claims]]
+relation = "utterance"
+subject = "israel.monarchy.david-delivered-from-his-enemies"
+title = "David's deliverance from all his enemies and from the hand of Saul"
+label = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+date = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:2Kings.22.1", "bible:douay-rheims:Ps.17.1"]
+
+[[elements.claims.reaches]]
+locus = "Ps.17.5"
+inherited = false
+scope = "Ps.17.2-51"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.6"
+inherited = false
+scope = "Ps.17.2-51"
+
+[[elements.claims.reaches]]
+locus = "Ps.17.7"
+inherited = false
+scope = "Ps.17.2-51"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "historical-setting"
+subject = "israel.monarchy.saul-reign"
+title = "The reign of Saul"
+label = "Saul was a child of one year when he began to reign, and he reigned two years over Israel"
+date = "he reigned two years over Israel"
+precision = "duration"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:1Kings.13.1"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.7 Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.7 Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.7 Ps.17"
+
+[[elements.publication_claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-delivered-from-his-enemies"
+title = "David's deliverance from all his enemies and from the hand of Saul"
+label = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+date = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:2Kings.22.1", "bible:douay-rheims:Ps.17.1"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = true
+scope = "Ps.17"
+
+[[elements.publication_claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = false
+scope = "Ps.17.2 Ps.17.5-7"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = false
+scope = "Ps.17.2 Ps.17.5-7"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = false
+scope = "Ps.17.2 Ps.17.5-7"
+
+[[elements.publication_claims]]
+relation = "utterance"
+subject = "israel.monarchy.david-delivered-from-his-enemies"
+title = "David's deliverance from all his enemies and from the hand of Saul"
+label = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+date = "in the day that the Lord delivered him out of the hand of all his enemies, and out of the hand of Saul"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:2Kings.22.1", "bible:douay-rheims:Ps.17.1"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.5"
+inherited = false
+scope = "Ps.17.2-51"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.6"
+inherited = false
+scope = "Ps.17.2-51"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.17.7"
+inherited = false
+scope = "Ps.17.2-51"
+
+[[elements]]
+key = "collect"
+name = "Oración colecta dominical"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "scrutiny-collect"
+name = "Oración colecta ritual"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura del año B"
+refs = ["Jeremiah 31:31-34"]
+loci = ["Jer.31.31", "Jer.31.32", "Jer.31.33", "Jer.31.34"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "composition.book-of-jeremias"
+title = "The received Book of Jeremias after enlargement"
+label = "the first transcript was enlarged by various insertions and additions"
+date = "after the first authentic recension"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08334a-dd4ae528"]
+
+[[elements.claims.reaches]]
+locus = "Jer.31.31"
+inherited = true
+scope = "Jer"
+
+[[elements.claims.reaches]]
+locus = "Jer.31.32"
+inherited = true
+scope = "Jer"
+
+[[elements.claims.reaches]]
+locus = "Jer.31.33"
+inherited = true
+scope = "Jer"
+
+[[elements.claims.reaches]]
+locus = "Jer.31.34"
+inherited = true
+scope = "Jer"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "composition.book-of-jeremias"
+title = "The received Book of Jeremias after enlargement"
+label = "the first transcript was enlarged by various insertions and additions"
+date = "after the first authentic recension"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08334a-dd4ae528"]
+
+[[elements.publication_claims.reaches]]
+locus = "Jer.31.31"
+inherited = true
+scope = "Jer"
+
+[[elements.publication_claims.reaches]]
+locus = "Jer.31.32"
+inherited = true
+scope = "Jer"
+
+[[elements.publication_claims.reaches]]
+locus = "Jer.31.33"
+inherited = true
+scope = "Jer"
+
+[[elements.publication_claims.reaches]]
+locus = "Jer.31.34"
+inherited = true
+scope = "Jer"
+
+[[elements]]
+key = "first-reading-a"
+name = "Primera lectura del año A"
+refs = ["Ezekiel 37:12-14"]
+loci = ["Ezech.37.12", "Ezech.37.13", "Ezech.37.14"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "A.M. 3405"
+date = "3405 A.M."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-excluded"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology"]
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "597 B.C."
+date = "597 B.C."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2"]
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "in the year 598 B.C."
+date = "598 B.C."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070"]
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "in the eighth year of his reign"
+date = "and the king of Babylon received him in the eighth year of his reign"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:4Kings.24.12", "bible:douay-rheims:4Kings.24.8"]
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims]]
+relation = "prophecy-given"
+subject = "israel.exile.ezechiel.ministry"
+title = "The prophetic ministry of Ezechiel among the exiles by the river Chobar"
+label = "he prophesied during at least twenty-two years"
+date = "From Ezek. xxix, 17 it appears that he prophesied during at least twenty-two years"
+precision = "duration"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070", "bible:douay-rheims:Ezech.1.2", "bible:douay-rheims:Ezech.29.17"]
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "A.M. 3405"
+date = "3405 A.M."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-excluded"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-70-captivities-usher-chronology"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "597 B.C."
+date = "597 B.C."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03315a-9cb437e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "in the year 598 B.C."
+date = "598 B.C."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims]]
+relation = "historical-setting"
+subject = "israel.exile.second-captivity"
+title = "The second captivity of Juda, under Jechonias"
+label = "in the eighth year of his reign"
+date = "and the king of Babylon received him in the eighth year of his reign"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:4Kings.24.12", "bible:douay-rheims:4Kings.24.8"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims]]
+relation = "prophecy-given"
+subject = "israel.exile.ezechiel.ministry"
+title = "The prophetic ministry of Ezechiel among the exiles by the river Chobar"
+label = "he prophesied during at least twenty-two years"
+date = "From Ezek. xxix, 17 it appears that he prophesied during at least twenty-two years"
+precision = "duration"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070", "bible:douay-rheims:Ezech.1.2", "bible:douay-rheims:Ezech.29.17"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.12"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.13"
+inherited = true
+scope = "Ezech"
+
+[[elements.publication_claims.reaches]]
+locus = "Ezech.37.14"
+inherited = true
+scope = "Ezech"
+
+[[elements]]
+key = "psalm"
+name = "Salmo responsorial del año B"
+refs = ["Psalm 50:3-4,12-13,14-15"]
+loci = ["Ps.50.3", "Ps.50.4", "Ps.50.12", "Ps.50.13", "Ps.50.14", "Ps.50.15"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = "Only assertions supported at every appointed locus are carried; locus-specific assertions were omitted (Ps.50.3=dated, Ps.50.4=dated, Ps.50.12=dated, Ps.50.13=dated, Ps.50.14=dated, Ps.50.15=dated)."
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.13"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.14"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.15"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.3"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.4"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-repentance"
+title = "David's sin with Bethsabee and his repentance under Nathan's rebuke"
+label = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+date = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Ps.50.1", "bible:douay-rheims:Ps.50.2", "bible:douay-rheims:2Kings.12.13"]
+
+[[elements.claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps.50"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.13"
+inherited = true
+scope = "Ps.50"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.14"
+inherited = true
+scope = "Ps.50"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.15"
+inherited = true
+scope = "Ps.50"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.3"
+inherited = true
+scope = "Ps.50"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.4"
+inherited = true
+scope = "Ps.50"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Ps.50.3"
+inherited = false
+scope = "Ps.50.3-5"
+
+[[elements.claims.reaches]]
+locus = "Ps.50.4"
+inherited = false
+scope = "Ps.50.3-5"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.13"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.14"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.15"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.3"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.4"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-repentance"
+title = "David's sin with Bethsabee and his repentance under Nathan's rebuke"
+label = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+date = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Ps.50.1", "bible:douay-rheims:Ps.50.2", "bible:douay-rheims:2Kings.12.13"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps.50"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.13"
+inherited = true
+scope = "Ps.50"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.14"
+inherited = true
+scope = "Ps.50"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.15"
+inherited = true
+scope = "Ps.50"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.3"
+inherited = true
+scope = "Ps.50"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.4"
+inherited = true
+scope = "Ps.50"
+
+[[elements]]
+key = "response"
+name = "Respuesta del año B"
+refs = ["Psalm 50:12a"]
+loci = ["Ps.50.12"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-repentance"
+title = "David's sin with Bethsabee and his repentance under Nathan's rebuke"
+label = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+date = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Ps.50.1", "bible:douay-rheims:Ps.50.2", "bible:douay-rheims:2Kings.12.13"]
+
+[[elements.claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps.50"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "superscription-setting"
+subject = "israel.monarchy.david-repentance"
+title = "David's sin with Bethsabee and his repentance under Nathan's rebuke"
+label = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+date = "When Nathan the prophet came to him, after he had sinned with Bethsabee"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Ps.50.1", "bible:douay-rheims:Ps.50.2", "bible:douay-rheims:2Kings.12.13"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.50.12"
+inherited = true
+scope = "Ps.50"
+
+[[elements]]
+key = "psalm-a"
+name = "Salmo responsorial del año A"
+refs = ["Psalm 129:1-2,3-4ab,4c-6,7-8"]
+loci = ["Ps.129.1", "Ps.129.2", "Ps.129.3", "Ps.129.4", "Ps.129.5", "Ps.129.6", "Ps.129.7", "Ps.129.8"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalm-129-possible-davidic-composition"
+title = "Possible Davidic composition of Psalm 129 after his sin"
+label = "David might compose it after his sin"
+date = "possibly after David's sin"
+precision = "boundary"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"]
+
+[[elements.claims.reaches]]
+locus = "Ps.129.1"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.2"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.3"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.4"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.5"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.6"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.7"
+inherited = true
+scope = "Ps.129"
+
+[[elements.claims.reaches]]
+locus = "Ps.129.8"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalm-129-possible-davidic-composition"
+title = "Possible Davidic composition of Psalm 129 after his sin"
+label = "David might compose it after his sin"
+date = "possibly after David's sin"
+precision = "boundary"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.1"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.2"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.3"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.4"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.5"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.6"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.7"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.8"
+inherited = true
+scope = "Ps.129"
+
+[[elements]]
+key = "response-a"
+name = "Respuesta del año A"
+refs = ["Psalm 129:7"]
+loci = ["Ps.129.7"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.psalm-129-possible-davidic-composition"
+title = "Possible Davidic composition of Psalm 129 after his sin"
+label = "David might compose it after his sin"
+date = "possibly after David's sin"
+precision = "boundary"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"]
+
+[[elements.claims.reaches]]
+locus = "Ps.129.7"
+inherited = true
+scope = "Ps.129"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.psalm-129-possible-davidic-composition"
+title = "Possible Davidic composition of Psalm 129 after his sin"
+label = "David might compose it after his sin"
+date = "possibly after David's sin"
+precision = "boundary"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.129.7"
+inherited = true
+scope = "Ps.129"
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura del año B"
+refs = ["Hebrews 5:7-9"]
+loci = ["Heb.5.7", "Heb.5.8", "Heb.5.9"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "anno Christi 60"
+date = "60 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "S. Paul being set at liberty, writes to the Hebrews."
+date = "62 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "the second half of the year 63 or the beginning of 64"
+date = "63 A.D. to 64 A.D."
+precision = "interval"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-hebrews"
+title = "The Epistle to the Hebrews"
+label = "about the year 63"
+date = "about 63 A.D."
+precision = "approximate-year"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.7"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.8"
+inherited = true
+scope = "Heb"
+
+[[elements.publication_claims.reaches]]
+locus = "Heb.5.9"
+inherited = true
+scope = "Heb"
+
+[[elements]]
+key = "second-reading-a"
+name = "Segunda lectura del año A"
+refs = ["Romans 8:8-11"]
+loci = ["Rom.8.8", "Rom.8.9", "Rom.8.10", "Rom.8.11"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "(Romans), 57"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the year fifty-seven or fifty-eight"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology", "bible:douay-rheims:Rom.15.25", "bible:douay-rheims:Rom.15.26"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "He also writes his epistle to the Romans."
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-chronological-index"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the Epistle to the Romans (58)"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the year fifty-seven or fifty-eight"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology", "bible:douay-rheims:Rom.15.25", "bible:douay-rheims:Rom.15.26"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "58"
+date = "about 58 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "(Romans), 57"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the year fifty-seven or fifty-eight"
+date = "57 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology", "bible:douay-rheims:Rom.15.25", "bible:douay-rheims:Rom.15.26"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "He also writes his epistle to the Romans."
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-chronological-index"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo", "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the Epistle to the Romans (58)"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "the year fifty-seven or fifty-eight"
+date = "58 A.D."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology", "bible:douay-rheims:Rom.15.25", "bible:douay-rheims:Rom.15.26"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-the-romans"
+title = "The Epistle to the Romans"
+label = "58"
+date = "about 58 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.10"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.11"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.8"
+inherited = true
+scope = "Rom"
+
+[[elements.publication_claims.reaches]]
+locus = "Rom.8.9"
+inherited = true
+scope = "Rom"
+
+[[elements]]
+key = "acclamation"
+name = "Aclamación antes del Evangelio del año B"
+refs = ["John 12:26ab"]
+loci = ["John.12.26"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "acclamation-a"
+name = "Aclamación antes del Evangelio del año A"
+refs = ["Cf. John 11:25a,26a"]
+loci = ["John.11.25", "John.11.26"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "gospel"
+name = "Evangelio del año B"
+refs = ["John 12:20-33"]
+loci = ["John.12.20", "John.12.21", "John.12.22", "John.12.23", "John.12.24", "John.12.25", "John.12.26", "John.12.27", "John.12.28", "John.12.29", "John.12.30", "John.12.31", "John.12.32", "John.12.33"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.12.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.29"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.30"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.31"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.32"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.33"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.12.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.29"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.30"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.31"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.32"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.33"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.12.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.29"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.30"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.31"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.32"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.12.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.29"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.30"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.31"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.32"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.29"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.30"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.31"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.32"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.29"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.30"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.31"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.32"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.33"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "gospel-long"
+name = "Evangelio del año A, forma larga"
+refs = ["John 11:1-45"]
+loci = ["John.11.1", "John.11.2", "John.11.3", "John.11.4", "John.11.5", "John.11.6", "John.11.7", "John.11.8", "John.11.9", "John.11.10", "John.11.11", "John.11.12", "John.11.13", "John.11.14", "John.11.15", "John.11.16", "John.11.17", "John.11.18", "John.11.19", "John.11.20", "John.11.21", "John.11.22", "John.11.23", "John.11.24", "John.11.25", "John.11.26", "John.11.27", "John.11.28", "John.11.29", "John.11.30", "John.11.31", "John.11.32", "John.11.33", "John.11.34", "John.11.35", "John.11.36", "John.11.37", "John.11.38", "John.11.39", "John.11.40", "John.11.41", "John.11.42", "John.11.43", "John.11.44", "John.11.45"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.1"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.10"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.11"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.12"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.13"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.14"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.15"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.16"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.18"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.19"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.2"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.29"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.30"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.31"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.32"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.8"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.9"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.1"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.10"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.11"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.12"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.13"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.14"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.15"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.16"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.18"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.19"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.2"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.29"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.30"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.31"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.32"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.8"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.9"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.11.1"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.10"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.11"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.12"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.13"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.14"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.15"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.16"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.18"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.19"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.2"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.28"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.29"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.30"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.31"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.32"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.8"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.9"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.1"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.10"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.11"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.12"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.13"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.14"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.15"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.16"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.18"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.19"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.2"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.29"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.30"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.31"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.32"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.9"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.1"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.10"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.11"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.12"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.13"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.14"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.15"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.16"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.18"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.19"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.2"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.29"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.30"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.31"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.32"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.9"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.1"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.10"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.11"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.12"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.13"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.14"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.15"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.16"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.18"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.19"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.2"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.28"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.29"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.30"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.31"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.32"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.8"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.9"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "gospel-short"
+name = "Evangelio del año A, forma breve"
+refs = ["John 11:3-7,17,20-27,33b-45"]
+loci = ["John.11.3", "John.11.4", "John.11.5", "John.11.6", "John.11.7", "John.11.17", "John.11.20", "John.11.21", "John.11.22", "John.11.23", "John.11.24", "John.11.25", "John.11.26", "John.11.27", "John.11.33", "John.11.34", "John.11.35", "John.11.36", "John.11.37", "John.11.38", "John.11.39", "John.11.40", "John.11.41", "John.11.42", "John.11.43", "John.11.44", "John.11.45"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.17"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.20"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.21"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.22"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.23"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.25"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.27"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.3"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.33"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.34"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.35"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.36"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.37"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.38"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.39"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.4"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.40"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.41"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.42"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.43"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.44"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.45"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.5"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.6"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.7"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "invitation"
+name = "Invitación a orar en silencio"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "intercessions"
+name = "Intercesiones por los elegidos"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "exorcism"
+name = "Exorcismo"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "dismissal"
+name = "Despedida o permanencia de los elegidos"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "offerings"
+name = "Oración sobre las ofrendas dominical"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "scrutiny-offerings"
+name = "Oración sobre las ofrendas ritual"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "lent-i"
+name = "Prefacio de Cuaresma I"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "lent-ii"
+name = "Prefacio de Cuaresma II"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "lazarus-preface"
+name = "Prefacio de Lázaro"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "canon"
+name = "Canon romano, Memento y Hanc igitur"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "prayer-ii"
+name = "Mención en la plegaria eucarística II"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "prayer-iii"
+name = "Mención en la plegaria eucarística III"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communion"
+name = "Antífona de la Comunión del grano de trigo"
+refs = ["John 12:24"]
+loci = ["John.12.24"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.12.24"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "lazarus-communion"
+name = "Antífona de la Comunión de Lázaro"
+refs = ["John 11:26a"]
+loci = ["John.11.26"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "scrutiny-communion"
+name = "Antífona de la Comunión ritual"
+refs = ["Cf. John 11:26a"]
+loci = ["John.11.26"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "from the year 90 to 100 (approximately)"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-john"
+title = "The Gospel of St John"
+label = "96 or one of the succeeding years"
+date = "96 A.D. to 100 A.D."
+precision = "interval"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements.publication_claims]]
+relation = "final-formation"
+subject = "critical.gospel-of-john.final-editing"
+title = "Final editing of John"
+label = "probably dates from between A.D. 90 and 100"
+date = "90 A.D. to 100 A.D."
+precision = "interval"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2"]
+
+[[elements.publication_claims.reaches]]
+locus = "John.11.26"
+inherited = true
+scope = "John"
+
+[[elements]]
+key = "after-communion"
+name = "Oración después de la Comunión dominical"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "scrutiny-after-communion"
+name = "Oración después de la Comunión ritual"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "people"
+name = "Oración sobre el pueblo"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
