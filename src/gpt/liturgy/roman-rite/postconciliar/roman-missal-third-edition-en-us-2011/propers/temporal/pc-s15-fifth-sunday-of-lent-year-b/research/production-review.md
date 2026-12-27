@@ -161,3 +161,46 @@ the reference to Thomas. SHA-256
 The complete publication check still awaits homily.tex. The printed
 source limits and the question about the ritual blessing remain as
 above. No site build or print inspection took place.
+
+## Homily · 27 December 2026 · derive-homily 0
+
+*The tears of Jesus* addresses an adult U.S. parish assembly on
+14 March 2027 using the Year B Sunday readings, Lectionary 35.
+The 30 paragraphs contain 1,367 words by whitespace count. At
+125 words per minute this comes to about 10 minutes 56 seconds.
+This was a silent reading for sense and oral clarity, without
+audio or a timed human delivery.
+
+The principal interpretation is *The Son who was heard and still
+suffered*. The visitors and the seed draw on *How one grain becomes
+a people*. In John 12:26–27 Jesus promises the servant a place with
+him and immediately speaks of his own distress. The listener who
+hoped a dying parent would show trust by sounding calm can recognize
+her faith in her frightened request for prayer. The comparison of
+the bedside and the funeral depends on Hebrews 5:7–9. The Father
+heard his Son even though he suffered. The prayer for believers,
+as Chrysostom understands it, includes the mother. The scenes and
+their application are the homily's. I compared the openings and
+invitations for the four preceding Sundays of Lent in this series.
+
+I checked the bishops' dated Year B selection, the sole quotation
+in Challoner at John 12:27 and the Sunday Collect and Prayer after
+Communion in the Latin Missal of 2002, pp. 255–256. On John 12 I
+checked Augustine, *Tractates* LI.9–11 and LII.1–3, and Chrysostom,
+*Homilies on John* LXVI on 12:20–24. Thomas on John 12, lecture 5,
+and Hebrews 5, lectures 1–2, distinguishes natural fear from consent
+and allows rescue through resurrection. Chrysostom on Hebrews VIII.3
+cites John 10:18 and takes the prayer to concern believers. The
+opening of Hebrews 5 explains the reference to priesthood.
+The existing limits on printed editions still apply. The homily
+uses neither the Scrutiny nor the exposition of the Entrance psalm.
+
+The three outputs passed content schema validation. The generated
+files, components, generation record, provenance, web declaration
+and homily preflight passed, with 59 bindings, 38 restricted sources
+and six used references. The isolated homily conversion preserved
+the complete spoken text with typographic apostrophes. Markdown
+SHA-256
+`f498d6eb83a46807dd05e9f016f5a2013157a6a611e162c30a89ec34a141ecac`.
+Independent review and reader inspection remain separate. No site
+build or print export took place.

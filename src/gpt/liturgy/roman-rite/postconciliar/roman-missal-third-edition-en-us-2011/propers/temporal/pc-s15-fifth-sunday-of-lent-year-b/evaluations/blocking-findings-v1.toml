@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "4e6e8b7aed71795b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex:3, final sentence"
+problem = "“Tell us what he suffered” suggests that Hebrews 5:8 describes the sufferings. It tells us what the Son learned through them. Line 39 gives the sense accurately, so the argument remains clear."
+required_result = "Keep the opening contrast without implying a description of the Passion. For example, “In the very next breath the letter speaks of his suffering.”"
 
 [[advisories]]
 stage = "research-review"
