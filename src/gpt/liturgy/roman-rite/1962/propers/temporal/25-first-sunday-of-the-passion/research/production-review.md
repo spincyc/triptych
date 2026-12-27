@@ -103,3 +103,40 @@ Only the name and the derived revision time changed in the conversion.
 The 8,088 substantive words and source limits stand. Family validation
 awaits the companions. Independent review remains open. No print edition
 was built.
+
+## Concise study, author submission 0
+
+The two sections of exposition have 3,569 words, 768 in the themes
+and 2,801 in the commentary. This uses the study's count, excluding
+the map, overview, generated chronology, headings, footnotes, numbers
+and apparatus. The six questions compare the interpretations at the
+points where they have different consequences. The man who corrects
+a lie about his accuser may still leave him hungry. The distinction
+between a just defense and self-justification concerns the lie.
+Chrysostom's argument about what Christ gave equally to all concerns
+the bread. The theft example is the study's illustration.
+
+I checked the credit to James Innes in the preface to volume VII of
+the first series of Nicene and Post-Nicene Fathers and compared
+Augustine on John XLII, 14–15 and XLIII, especially 9, 14–18, with
+the discussion of judgment and Abraham. The comparison at John 8:56
+distinguishes Chrysostom's proposal about the Cross from Augustine's
+open question and Thomas's two kinds of sight. I checked the lectures
+on John, Hebrews and First Corinthians against the Latin, the will
+and tabernacle passages against Chrysostom's Greek, and the last
+wishes and common bread against his homily XXVII, 5 in English.
+Schuster II, pp. 146–148 treats the Offertory's second psalm.
+The physician image comes from Augustine on the first.
+
+The manifest loaded for synthesis.tex with all seven required source
+roles present. The six synthesis components appear in order. Refresh,
+component validation, content preflight, provenance and web declaration
+passed. Preflight covered 50 bindings, including six restricted sources,
+22 orientation rows and seven references. The complete family schema
+check awaits homily.tex.
+
+The author conversion of the synthesis produced Markdown with SHA-256
+`1c2009eb1c354eb8d2881b219c2c977a652b540da9d2189231e9014fa32e144d`.
+I checked all eleven appointments, the four overview rows, the
+comparison, translator credit, 43 notes and the closing notice.
+Independent review remains open. No print edition was built.

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "fe46aaa70accbea0"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 2
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,31 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "fe46aaa70accbea0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/04-themes.tex:11–17"
+problem = "The sentence includes the server’s confession. The note stops at Order of Mass no. 1017, the priest’s confession. The direction for the servers to repeat it appears on p. 217 after no. 1018."
+required_result = "Extend the citation through the direction between nos. 1018 and 1019 on p. 217."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex:7–11"
+problem = "The Gloria is correctly omitted. The list of General Rubrics of the Roman Missal begins at no. 434a, omitting the rule for the Gloria at Masses in violet. The direction at the start of the Sunday on p. 118 concerns the shorter doxology."
+required_result = "Include no. 432b of the General Rubrics of the Roman Missal, p. XXXI, as the expansive study does."
