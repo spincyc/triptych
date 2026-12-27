@@ -1,16 +1,22 @@
 # Revisión fría ciega independiente y registro de disposición — Guías para monaguillos del Rito Romano posconciliar (es-US)
 
-- **Documento auditado:** Documento #15 — *Servir en la Misa sencilla: Cuadernillo infantil* (`01-simple-mass`) y archivos compartidos y de investigación de la familia ancla
+- **Documentos auditados:**
+  - **Documento #15** — *Servir en la Misa sencilla: Cuadernillo infantil* (`01-simple-mass`) y archivos compartidos y de investigación de la familia ancla
+  - **Documento #16** — *Servir en la Misa sencilla: Manual del instructor* (`01-simple-mass-trainer-manual`), su columna lateral de formación y su emparejamiento 26 a 26 páginas en `shared/simple-mass-ceremony.tex` y `shared/simple-mass-book-format.tex`
 - **Ruta propietaria:** `src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/`
-- **Edición-región:** `2008-latin-2018-us-spanish` (*Missale Romanum* 2002/2008; *Misal Romano, tercera edición* para los Estados Unidos 2018, Prot. n. 170/14; *Instrucción General del Misal Romano* [IGMR] en español de la USCCB 2019, enmendada en 2021)
+- **Edición-región:** `2008-latin-2018-us-spanish` (*Missale Romanum* 2002/2008; *Misal Romano, tercera edición* para los Estados Unidos 2018, Prot. n. 170/14; *Instrucción General del Misal Romano* [IGMR] en español de la USCCB 2019, enmendada en 2021; *Codex Iuris Canonici* de 1983, enmendado por *Magnum principium*, 2017)
 - **Fecha de auditoría y remediación:** `2026-12-27`
-- **Alcance auditado:** Dos revisiones frías ciegas independientes sobre `01-simple-mass/` (`publication.toml`, `main.tex`, `web-edition.toml`, `generation-metadata.tex`, `research/guide-map.md`, `research/source-bindings.toml`), los archivos TeX compartidos (`shared/server-guide-format.tex`, `shared/simple-mass-book-format.tex`, `shared/pictograms.tex`, `shared/simple-mass-diagrams.tex`, `shared/cue-reference.tex`, `shared/simple-mass-ceremony.tex`), los diez registros de investigación de la familia (`research/*.md`), el registro de publicación en `release/publications/gemini/.../01-simple-mass.json` y la fila del catálogo en `es/library/novus-ordo-liturgy.md` (línea 37).
-- **Veredicto inicial:** `BLOQUEADO HASTA REMEDIACIÓN` (13 hallazgos bloqueantes y 14 recomendaciones entre ambas revisiones)
-- **Veredicto tras remediación en fuentes:** `REMEDIADO EN FUENTES; PENDIENTE DE INSPECCIÓN VISUAL EN PASADA PDF CONSOLIDADA`
+- **Alcance auditado:** Sendos pares de revisiones frías ciegas independientes sobre `01-simple-mass/` y `01-simple-mass-trainer-manual/` (`publication.toml`, `main.tex`, `web-edition.toml`, `generation-metadata.tex`, `research/guide-map.md`, `research/source-bindings.toml`), los archivos TeX compartidos (`shared/server-guide-format.tex`, `shared/simple-mass-book-format.tex`, `shared/pictograms.tex`, `shared/simple-mass-diagrams.tex`, `shared/cue-reference.tex`, `shared/simple-mass-ceremony.tex`), los registros de investigación de la familia (`research/*.md`), los registros de publicación en `release/publications/gemini/.../{01-simple-mass,01-simple-mass-trainer-manual}.json` y la fila del catálogo en `es/library/novus-ordo-liturgy.md` (línea 37).
+- **Veredictos iniciales:**
+  - Documento #15 (`01-simple-mass`): `BLOQUEADO HASTA REMEDIACIÓN` (13 hallazgos bloqueantes y 14 recomendaciones entre ambas revisiones)
+  - Documento #16 (`01-simple-mass-trainer-manual`): `BLOQUEADO HASTA REMEDIACIÓN` (12 hallazgos bloqueantes y 11 recomendaciones entre ambas revisiones; 23 hallazgos en total)
+- **Veredicto tras remediación en fuentes (Doc. #15 y Doc. #16):** `REMEDIADOS EN FUENTES; PENDIENTE DE INSPECCIÓN VISUAL EN PASADA PDF CONSOLIDADA`
 
 ---
 
-## 1. Resumen ejecutivo y alcance verificado
+## Parte I — Documento #15 (`01-simple-mass`: Cuadernillo infantil)
+
+### 1. Resumen ejecutivo y alcance verificado (Doc. #15)
 
 El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la familia `altar-server-guides` (`2008-latin-2018-us-spanish`) se sometieron a **dos revisiones frías ciegas independientes**:
 
@@ -23,13 +29,13 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 - **Disciplina rubrical posconciliar de base:** separación clara entre dos grados únicos de inclinación (IGMR 275a–b), regla de genuflexión sencilla al sagrario solo al entrar y salir (IGMR 274), ausencia de *solita oscula*, altar exento como plano modelo (IGMR 299), campanilla como costumbre local (IGMR 150), bandeja de Comunión recomendada (*Redemptionis Sacramentum* 93) y prohibición estricta de purificación laica de vasos sagrados.
 - **Integridad de ilustraciones reutilizadas:** las 13 láminas PNG monocromas compartidas desde `2008-latin-2011-us-english/reference/altar-server-guides/shared/artwork/graphite/` existen sin duplicación binaria y coinciden en disco en tamaño y SHA-256 con `research/artwork-manifest.md`.
 - **Registro estadounidense (`es-US`):** redacción nativa en español para los Estados Unidos con empleo consistente de `ustedes` y sin formas peninsulares de segunda persona del plural.
-- **Límite explícito de esta fase:** todavía no se ha compilado ni inspeccionado visualmente ningún PDF de esta familia en español. La compilación PDF consolidada, la rasterización e inspección visual página por página con `pdftoppm`, la comprobación de cajas verticales y desbordes en las páginas más densas (pp. 2, 3, 4, 5, 15 y 26), la verificación de paridad física 26 a 26 con el futuro Manual del instructor y las compuertas finales de sitio, inventario y despliegue quedan programadas para la pasada final consolidada única.
+- **Límite explícito de esta fase:** todavía no se ha compilado ni inspeccionado visualmente ningún PDF de esta familia en español. La compilación PDF consolidada, la rasterización e inspección visual página por página con `pdftoppm`, la comprobación de cajas verticales y desbordes en las páginas más densas (pp. 2, 3, 4, 5, 15 y 26), la verificación de paridad física 26 a 26 con el Manual del instructor (`01-simple-mass-trainer-manual`, Doc. #16, ya activo en fuentes) y las compuertas finales de sitio, inventario y despliegue quedan programadas para la pasada final consolidada única.
 
 ---
 
-## 2. Revisión ciega 1 — Derecho litúrgico, fuentes primarias y derechos de autor
+### 2. Revisión ciega 1 — Derecho litúrgico, fuentes primarias y derechos de autor (Doc. #15)
 
-### 2.1 Hallazgos bloqueantes (`SM-B1`–`SM-B7`)
+#### 2.1 Hallazgos bloqueantes (`SM-B1`–`SM-B7`)
 
 - **`SM-B1` — Citas erróneas de `IGMR 191` y `IGMR 75` y omisión de `IGMR 142` en vinajeras y lavabo:** Varios bloques de Misa sencilla, el banco de señales y los inventarios citaban `IGMR 191` (que trata del acólito instituido al distribuir la Sagrada Comunión, no de vinajeras ni lavabo), omitían `IGMR 142` (vinajeras en la preparación del cáliz) e incluían impropiamente `IGMR 75` (incensación, ausente en la Misa sencilla) en la página 12.
   - **Resolución:** Sustituidas las citas por `IGMR 142, 190` para las vinajeras y `IGMR 76, 145, 189` para el lavabo; eliminada la referencia a `IGMR 75` en la página 12 y en los vínculos de `01-simple-mass`.
@@ -40,13 +46,13 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 - **`SM-B4` — Cuatro desajustes de citas litúrgicas en inventarios, señales y vínculos:** (1) Los literales de `IGMR 276a/b/c/d` estaban recorridos un paso en las tablas `SP-*` y `SD-*`; (2) faltaba `CE 93` (golpes sencillos al rodear el altar) junto a `CE 91–92`; (3) se citaba `IGMR 170` (omisión de los ritos de conclusión cuando sigue otra acción litúrgica) como rúbrica de salida ordinaria en lugar de `IGMR 169, 193`; y (4) había citas inexactas en `SD-020` (`206–207` en vez de `207`), `SD-024` (`IGMR 214` en vez de `IGMR 178, 277; CE 92, 149`) y `SD-049` (`CE 141, 170` en vez de `IGMR 175, 186, 188, 193`).
   - **Resolución:** Corregidos los cuatro grupos de citas en las fuentes TeX, inventarios, auditoría de fuentes y `01-simple-mass/research/source-bindings.toml` (retirado el locus `"170"`).
 - **`SM-B5` — Desfase entre los loci de la IGMR en `source-bindings.toml` y los artículos citados en el documento:** Faltaban en `01-simple-mass/research/source-bindings.toml` loci usados en el cuerpo y en la clave de iconos de la página 2 (`\RenderPCIconKey`), y sobraban los loci erróneos `"75"`, `"170"` y `"191"`.
-  - **Resolución:** En ambos vínculos de la IGMR (edición típica latina 2002 y edición en español de la USCCB 2019), retirados `"75"`, `"170"` y `"191"` y añadidos `"142"`, `"153"`, `"157"`, `"158"`, `"164"`, `"171"`–`"186"`, `"276"`, `"277"`, `"316"` y `"389"` (99 artículos en el vínculo latino; 100 loci en el español incluyendo `"online-edition-notice"`). Citados explícitamente en el cuerpo `77`, `79`, `153`, `157–158`, `164`, `309`, `310` y `314–316`, y reconciliado `research/source-audit.md` al 100 %.
+  - **Resolución:** En ambos vínculos de la IGMR (edición típica latina 2002 y edición en español de la USCCB 2019), retirados `"75"`, `"170"` y `"191"` y añadidos `"142"`, `"153"`, `"157"`, `"158"`, `"164"`, `"171"`–`"186"`, `"276"`, `"277"`, `"316"` y `"389"` (que en realidad sumaban 100 artículos en el vínculo latino y 101 loci en el español incluyendo `"online-edition-notice"`, y que tras la remediación del Doc. #16 bajo `TM-B1`, `TM-B2`, `TM-B3` y `TM-B5` quedaron ampliados y reconciliados en **12 vínculos catalogados**, con **111 artículos** en el vínculo latino y **112 loci** en el español más `canon-838` del *Codex Iuris Canonici* de 1983). Citados explícitamente en el cuerpo `77`, `79`, `153`, `157–158`, `164`, `309`, `310` y `314–316`, y reconciliado `research/source-audit.md` al 100 %.
 - **`SM-B6` — Contradicción factual en `research/production-manifest.md` respecto al estado real en disco:** El manifiesto marcaba como pendientes validadores, autorización y catálogo que ya habían corrido y quedado registrados en disco (`release/publications/gemini/.../01-simple-mass.json` con `status = "alpha"` y `authorization = "perpetual-public-repository-2026"`, más la fila de catálogo en `es/library/novus-ordo-liturgy.md`, línea 37).
   - **Resolución:** Actualizado `research/production-manifest.md` para reflejar con exactitud las compuertas ya ejecutadas y aprobadas, el registro `alpha` y la fila del catálogo en disco, la documentación de la revisión fría ciega en `research/cold-review.md`, y la separación neta de la compilación PDF, inspección visual con `pdftoppm`, paridad 26 a 26 y compuertas de sitio/inventario/despliegue programadas para la pasada final consolidada.
 - **`SM-B7` — Base normativa imprecisa para el `Libro de la sede` en `artwork-manifest.md` y falta de glosa en la página 8:** La nota sobre el pin 4 de `pc-16-liturgical-books.png` atribuía a `IGMR 118a` la autorización de ediciones extractadas de sede, y la página 8 carecía de aclaración para el instructor sobre esa lámina.
   - **Resolución:** Precisado que `IGMR 118a` prescribe colocar el *Misal* (y opcionalmente un libro de cantos) junto a la sede, mientras que cualquier volumen abreviado de extractos (como la edición inglesa *Excerpts from the Roman Missal*, Prot. n. 103/16) requiere aprobación episcopal y confirmación de la Sede Apostólica (c. 838 / `IGMR 389`); sin equivalente oficial estadounidense en español, el pin 4 queda rotulado `Libro de la sede (si se usa)` con nota explícita para instructores en la página 8.
 
-### 2.2 Hallazgos de mejora (`SM-A1`–`SM-A8`)
+#### 2.2 Hallazgos de mejora (`SM-A1`–`SM-A8`)
 
 - **`SM-A1`:** Añadido `IGMR 275b` junto a `IGMR 274` donde se indica la inclinación profunda al altar durante la Misa (`shared/simple-mass-ceremony.tex`, `research/ceremonial-inventory.md`).
 - **`SM-A2`:** Precisadas las citas de `IGMR` y `CE` dentro de la clave de pictogramas `\RenderPCIconKey` (`274, 275a`; `275b, 277`; `CE 92--93`) en `shared/pictograms.tex`.
@@ -59,9 +65,9 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 
 ---
 
-## 3. Revisión ciega 2 — Calidad editorial `es-US`, pedagogía, fonética latina y LaTeX/TikZ
+### 3. Revisión ciega 2 — Calidad editorial `es-US`, pedagogía, fonética latina y LaTeX/TikZ (Doc. #15)
 
-### 3.1 Hallazgos bloqueantes (`SM-EB1`–`SM-EB6`)
+#### 3.1 Hallazgos bloqueantes (`SM-EB1`–`SM-EB6`)
 
 - **`SM-EB1` — Contradicción rubrical en `IGMR 137` (*genuflexión* frente a *arrodillarse* en el Credo):** En `PC09`, `PC-Q07` y `research/response-inventory.md` se hablaba de «genuflexión» para la cláusula de la Encarnación en la Anunciación y Navidad, contradiciendo la página 10 (`arrodillarse sobre ambas rodillas`) y la prescripción de arrodillarse en `IGMR 137`.
   - **Resolución:** Unificado a `arrodillándose` / `todos se arrodillan` en `shared/cue-reference.tex` y `research/response-inventory.md`.
@@ -76,7 +82,7 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 - **`SM-EB6` — Cuatro desajustes pedagógicos y contractuales:** (1) La portada prometía indicaciones *ad orientem* ausentes en las páginas 2–25; (2) `\SMPlanCommunionClear` (p. 21) mostraba la fila de Comunión de la página 20 con `M2` mirando al pueblo en vez de la purificación y retirada de vasos; (3) la insignia `P = presbítero` aparecía sin glosa cercana para niños de 8 a 10 años; y (4) los títulos de los mazos de tarjetas divergían (`Tarjetas de estudio`/`repaso` frente a `Tarjetas didácticas`/`indicaciones`).
   - **Resolución:** Añadidas notas *ad orientem* en las páginas 11 y 15–16, redibujado `\SMPlanCommunionClear` para la purificación y retirada de vasos de la página 21, glosado `sacerdote (presbítero, P)` y unificados los títulos de los cuadernos en toda la familia (`Tarjetas didácticas de la Misa sencilla`, `Tarjetas de indicaciones de la Misa parroquial cantada`, `Tarjetas de indicaciones de la Misa solemne con diácono`).
 
-### 3.2 Hallazgos de mejora (`SM-EA1`–`SM-EA6`)
+#### 3.2 Hallazgos de mejora (`SM-EA1`–`SM-EA6`)
 
 - **`SM-EA1`:** Reescritos los 17 bloques individuales `M1`/`M2` de `shared/simple-mass-ceremony.tex` en tercera persona de indicativo descriptiva del oficio (en lugar de `usted` imperativo rígido para niños de 8 a 10 años), conservando `ustedes` para `AMBOS`/`\SMFinishBar` y `usted` de acompañamiento adulto en `\SMTrainerNote`; actualizada la descripción de voces en `research/presentation-research.md`.
 - **`SM-EA2`:** Añadido el pin 5 `Hisopo y caldereta (en aspersión)` a `pc-17-service-cruets-bells.png` y su aclaración en la página 14 (`shared/simple-mass-diagrams.tex`, `shared/simple-mass-ceremony.tex`, `research/artwork-manifest.md`).
@@ -87,7 +93,7 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 
 ---
 
-## Registro de disposición
+## Registro de disposición — Documento #15
 
 ### Hallazgos bloqueantes (`SM-B1`–`SM-B7` y `SM-EB1`–`SM-EB6`)
 
@@ -97,7 +103,7 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 | **`SM-B2`** | Cita errónea de `IGMR 193` (salida) para purificación de vasos sagrados y omisión de `IGMR 279`. | Sustituido por `IGMR 163, 192, 279` (y `183` con diácono); `IGMR 193` reservado exclusivamente a la salida. | `shared/simple-mass-ceremony.tex`, `shared/cue-reference.tex`, `research/response-inventory.md`, `research/ceremonial-inventory.md`, `research/edition-manifest.md`, `research/source-audit.md` | Resuelto |
 | **`SM-B3`** | Clasificación errónea de ponerse de pie en *Orate, fratres* como adaptación estadounidense. | Reclasificado como norma romana universal `IGMR 43, 77, 146` (eliminado `EE. UU.` en ese punto). | `shared/simple-mass-ceremony.tex`, `shared/cue-reference.tex`, `research/response-inventory.md`, `research/ceremonial-inventory.md` | Resuelto |
 | **`SM-B4`** | Cuatro desajustes de citas litúrgicas (`IGMR 276a–d`, omisión de `CE 93`, uso de `IGMR 170` en salida y citas en `SD-020`/`SD-024`/`SD-049`). | Corregidos los literales de `276`, añadido `CE 93`, sustituido `170` por `169, 193` y corregidos `SD-020` (`207`), `SD-024` (`IGMR 178, 277; CE 92, 149`) y `SD-049` (`IGMR 175, 186, 188, 193`). | `shared/simple-mass-ceremony.tex`, `shared/cue-reference.tex`, `research/response-inventory.md`, `research/ceremonial-inventory.md`, `research/source-audit.md`, `01-simple-mass/research/source-bindings.toml` | Resuelto |
-| **`SM-B5`** | Desfase entre los loci de la IGMR en `source-bindings.toml` y los artículos citados en cuerpo y en `\RenderPCIconKey`. | Retirados `75`, `170`, `191`; añadidos `142`, `153`, `157`, `158`, `164`, `171`–`186`, `276`, `277`, `316`, `389` (99 artículos latín / 100 loci español); citados en cuerpo `77`, `79`, `153`, `157–158`, `164`, `309`, `310`, `314–316` y reconciliado `source-audit.md`. | `01-simple-mass/research/source-bindings.toml`, `research/source-audit.md`, `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`SM-B5`** | Desfase entre los loci de la IGMR en `source-bindings.toml` y los artículos citados en cuerpo y en `\RenderPCIconKey`. | Retirados `75`, `170`, `191`; añadidos `142`, `153`, `157`, `158`, `164`, `171`–`186`, `276`, `277`, `316`, `389` (100 artículos latín / 101 loci español en el cierre del Doc. #15; posteriormente ampliados y reconciliados a **12 vínculos** con **111 artículos** latinos / **112 loci** españoles y `canon-838` en el cierre del Doc. #16 bajo `TM-B1`/`TM-B2`/`TM-B3`/`TM-B5`); citados en cuerpo `77`, `79`, `153`, `157–158`, `164`, `309`, `310`, `314–316` y reconciliado `source-audit.md`. | `01-simple-mass/research/source-bindings.toml`, `research/source-audit.md`, `shared/simple-mass-ceremony.tex` | Resuelto |
 | **`SM-B6`** | Contradicción factual en `production-manifest.md` respecto a validadores ejecutados, registro `alpha` y fila del catálogo en disco. | Actualizado con el estado exacto en disco (`01-simple-mass.json`, `es/library/novus-ordo-liturgy.md` l. 37, compuertas aprobadas y `cold-review.md`), diferenciando la pasada PDF/visual consolidada. | `research/production-manifest.md` | Resuelto |
 | **`SM-B7`** | Atribución imprecisa de `IGMR 118a` para ediciones extractadas de sede en `artwork-manifest.md` y falta de glosa en p. 8 para el pin 4 de `pc-16`. | Aclarado `IGMR 118a` (Misal y cantoral opcional) frente a c. 838 / `IGMR 389` para volúmenes extractados (como el inglés *Excerpts*, Prot. n. 103/16); rotulado el pin 4 como `Libro de la sede (si se usa)` con nota al instructor en p. 8. | `research/artwork-manifest.md`, `shared/simple-mass-diagrams.tex`, `shared/simple-mass-ceremony.tex` | Resuelto |
 | **`SM-EB1`** | Contradicción rubrical en `IGMR 137` (*genuflexión* frente a *arrodillarse* en la Encarnación en Anunciación y Navidad). | Unificado a `arrodillándose` / `todos se arrodillan` en `PC09`, `PC-Q07` y el inventario de señales. | `shared/cue-reference.tex`, `research/response-inventory.md` | Resuelto |
@@ -128,10 +134,121 @@ El Documento #15 (`01-simple-mass`) y la infraestructura compartida de la famili
 
 ---
 
-## 4. Validaciones ejecutadas y verificaciones diferidas a la pasada consolidada
+## Parte II — Documento #16 (`01-simple-mass-trainer-manual`: Manual del instructor)
 
-- **Validaciones ejecutadas y aprobadas en disco para `01-simple-mass`:**
-  - `tools/source-library validate --bindings .../01-simple-mass/research/source-bindings.toml` — `11` vínculos válidos (99 artículos IGMR 2002 latín / 100 loci IGMR 2019 USCCB español tras la remediación).
-  - `tools/check-web-edition --provider gemini --document .../01-simple-mass` — `1 ineligible` (`basis = "pagination-dependent"`, `blocking_constructs = ["tikzpicture"]`).
-  - `tools/tpt document-types refresh` / `render`, `tools/document-schema check --phase content --run-gates` (`0` errores), `tools/tpt check-generation-metadata`, `tools/tests/test_source_inventory.py`, `tools/tests/test_gemini_altar_server_guides.py` y `make check-site-languages` (`69/69`).
-- **Verificaciones programadas para la pasada final consolidada única:** compilación PDF nativa, rasterización e inspección visual página por página con `pdftoppm` (incluyendo la comprobación de cajas verticales y ausencia de desbordes en las páginas 2, 3, 4, 5, 15 y 26 bajo `SM-EA5` y la comprobación visual de los pines en español sobre las 13 láminas compartidas), verificación de paridad física 26 a 26 con el futuro Manual del instructor, y las compuertas finales de sitio, inventario y despliegue.
+### 1. Resumen ejecutivo y alcance verificado (Doc. #16)
+
+El Documento #16 (*Servir en la Misa sencilla: Manual del instructor*, `01-simple-mass-trainer-manual`) —compilado desde `shared/simple-mass-ceremony.tex` con `\TrainerManualGuidetrue` para bloquearse 26 a 26 páginas con el Cuadernillo infantil— se sometió a **dos revisiones frías ciegas independientes**:
+
+1. **Revisión ciega 1 (Derecho litúrgico del instructor, vínculos de fuentes y derechos):** detectó **7 hallazgos bloqueantes (`TM-B1`–`TM-B7`)** y **7 recomendaciones (`TM-A1`–`TM-A7`)**.
+2. **Revisión ciega 2 (Pedagogía del instructor, registro `es-US` y tipografía LaTeX):** detectó **5 hallazgos bloqueantes (`TM-EB1`–`TM-EB5`)** y **4 recomendaciones (`TM-EA1`–`TM-EA4`)**.
+
+Entre ambas revisiones se identificaron y atendieron **23 hallazgos en total** (12 bloqueantes y 11 recomendaciones).
+
+#### Aspectos verificados conformes desde el inicio (Doc. #16)
+
+- **Límite de derechos de textos litúrgicos y cero mediación inglesa:** cero citas literales del *Misal Romano* (2018), del *Leccionario* mexicano, de la IGMR en español de la USCCB (2019), de textos ingleses de ICEL (2010/2011) ni de materia latina nueva posterior a 1929; cero Cummiskey 1861.
+- **Arquitectura de paridad 26 a 26 y voz diferenciada:** el conmutador `\ifTrainerManualGuide` preserva exactamente las mismas 26 páginas numeradas con `\BeginSMPage` … `\EndSMPage`, distinguiendo el trato formativo de `usted` en la columna izquierda del instructor frente a `ustedes` en las acciones conjuntas (`AMBOS` / `\SMFinishBar`) y la tercera persona descriptiva del oficio en los bloques `M1`/`M2`.
+- **Autorización y elegibilidad web en disco:** `01-simple-mass-trainer-manual/web-edition.toml` declara correctamente `eligibility = "ineligible"` (`basis = "pagination-dependent"`, `blocking_constructs = ["tikzpicture"]`), `release/publications/gemini/.../01-simple-mass-trainer-manual.json` consta en estado `alpha` y `es/library/novus-ordo-liturgy.md` (l. 37) enlaza el Manual del instructor junto al Cuadernillo infantil.
+
+---
+
+### 2. Revisión ciega 1 — Derecho litúrgico del instructor, vínculos de fuentes y derechos (Doc. #16)
+
+#### 2.1 Hallazgos bloqueantes (`TM-B1`–`TM-B7`)
+
+- **`TM-B1` — Reclamaciones prematuras o desactualizadas sobre el estado de Doc. #16 y discrepancia de recuento de loci en manifiestos:** Varios manifiestos de la familia aún listaban el Manual del instructor como «previsto en secuencia» o «en curso/documentadas», omitían a Doc. #16 en `source-audit.md` y en las filas de verificación de `production-manifest.md`, conservaban menciones al «futuro Manual del instructor» en `cold-review.md` y arrastraban el desfase previo de recuento de loci (`99`/`100` frente a los `100`/`101` reales y los `111`/`112` resultantes tras completar las citas del instructor).
+  - **Resolución:** Sincronizados con exactitud los seis manifiestos de la familia (`research/scope.md`, `research/edition-manifest.md`, `research/source-audit.md`, `research/artwork-manifest.md`, `research/presentation-research.md`, `research/production-manifest.md`) y `research/cold-review.md` para reflejar el estado real de Doc. #15 y Doc. #16, los **12 vínculos catalogados** y los **111 artículos** de IGMR 2002 latín / **112 loci** de IGMR 2019 USCCB español.
+- **`TM-B2` — Diez artículos de IGMR citados en la columna del instructor ausentes en `source-bindings.toml`, rangos excesivamente amplios con artículos excluidos y 19 loci omitidos en p. 26 y `guide-map.md`:** La columna lateral citaba `IGMR 56–58, 60–61, 70–71, 121, 132–133` sin que figuraran en `source-bindings.toml`; al mismo tiempo, rangos demasiado anchos (`115–169`, `336–339`) importaban artículos excluidos (`116, 123, 144, 337–338`), y tanto la p. 26 como `01-simple-mass-trainer-manual/research/guide-map.md` omitían 19 loci efectivamente usados.
+  - **Resolución:** Incorporados los 10 artículos ausentes (junto con `n. 100` bajo `TM-B5`, alcanzando `111` artículos en latín y `112` loci en español) en ambos `source-bindings.toml`, sustituidos los rangos amplios por enumeraciones exactas sin artículos excluidos en la p. 26 de `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/guide-map.md`, `research/edition-manifest.md` y `research/source-audit.md`.
+- **`TM-B3` — Cita de `c. 838` del *Codex Iuris Canonici* (1983) en p. 8 sin vínculo en `source-bindings.toml` ni registro en `source-audit.md` / p. 26 (y omisión de `CE 92–93` en p. 26):** La nota del instructor en la página 8 sobre el *Libro de la sede* citaba el canon 838 sin respaldo en `source-bindings.toml` ni en `source-audit.md` ni en la lista de fuentes de la p. 26, donde además faltaba `CE 92–93`.
+  - **Resolución:** Añadido el vínculo n.º 12 `edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25` (`official-control`, `cataloged`, locus `canon-838`) en `01-simple-mass-trainer-manual/research/source-bindings.toml` y `01-simple-mass/research/source-bindings.toml`, registrada la fila 12 en `research/source-audit.md`, incorporado `c. 838` en `research/edition-manifest.md` y añadidas las referencias a `c. 838` y `CE 92–93` en la página 26 de `shared/simple-mass-ceremony.tex`.
+- **`TM-B4` — Mención sin respaldo de «verificación cualitativa de seis lecciones» en `guide-map.md`:** El mapa de la guía prometía una verificación cualitativa de seis lecciones que todavía no estaba implementada en el texto TeX del Manual del instructor.
+  - **Resolución:** Implementada la lista de verificación cualitativa real de seis lecciones en la página 25 de `shared/simple-mass-ceremony.tex` bajo `\ifTrainerManualGuide` (en coordinación con `TM-EB1`) y reconciliados `01-simple-mass-trainer-manual/research/guide-map.md` y `research/presentation-research.md`.
+- **`TM-B5` — Omisión de `IGMR 100` para ministros laicos en p. 1 e inclusión sin calificar de `IGMR 192` en el equipo infantil:** La página 1 omitía `IGMR 100` (que funda el servicio de los fieles laicos en ausencia de acólito instituido) e incluía `IGMR 192` (purificación de vasos reservada al acólito instituido) sin calificarlo expresamente como límite ministerial.
+  - **Resolución:** Añadido `IGMR 100` en la página 1, en ambos `source-bindings.toml`, en `research/edition-manifest.md`, en `research/source-audit.md` y en `01-simple-mass-trainer-manual/research/guide-map.md`, y calificado explícitamente `IGMR 192` como norma propia del acólito instituido que marca la prohibición de purificación laica.
+- **`TM-B6` — Calificación excedida del *Leccionario* mexicano como «aprobado en los Estados Unidos» en p. 8 y `scope.md`:** Se atribuía formalmente el calificativo «aprobado» en lugar de describir con precisión su condición vigente de uso en las diócesis estadounidenses.
+  - **Resolución:** Corregido a `*Leccionario* mexicano en uso en los Estados Unidos` en la página 8 de `shared/simple-mass-ceremony.tex` y en `research/scope.md`.
+- **`TM-B7` — Infiltración de la rúbrica abrogada de 1962 (*Suscipe deprecationem nostram*) en el *Gloria* bajo el rótulo `IGMR 275a`:** La indicación de inclinar la cabeza en *Suscipe deprecationem nostram* pertenece a las rúbricas de 1962 y no a `IGMR 275a`.
+  - **Resolución:** Eliminada por completo dicha rúbrica abrogada en `shared/simple-mass-ceremony.tex`, `shared/cue-reference.tex` y `research/response-inventory.md`.
+
+#### 2.2 Hallazgos de mejora (`TM-A1`–`TM-A7`)
+
+- **`TM-A1`:** Precisada la referencia sobre vestidura apropiada y digna de los monaguillos según la adaptación estadounidense de `IGMR 339` (`shared/simple-mass-ceremony.tex`).
+- **`TM-A2`:** Aclarado el traslado litúrgico de la solemnidad de la Anunciación del Señor (cuando el 25 de marzo coincide con la Semana Santa o la Octava de Pascua) en la nota sobre arrodillarse en el Credo (`shared/simple-mass-ceremony.tex`).
+- **`TM-A3`:** Incorporada la aclaración sobre la *Oración sobre el pueblo* en Cuaresma y el sostenimiento del Misal en la sede presidencial (`shared/simple-mass-ceremony.tex`).
+- **`TM-A4`:** Añadida la orientación para retirar el Misal en altares *ad orientem* en la página 21 (`shared/simple-mass-ceremony.tex`).
+- **`TM-A5`:** Precisada la expresión «En la Misa ordinaria» en la página 2 y citada expresamente `IGMR 43` en la página 5 (`shared/simple-mass-ceremony.tex`).
+- **`TM-A6`:** Uniformada la denominación «Nivel 3 · Monaguillo mayor / MC» en `01-simple-mass-trainer-manual/research/guide-map.md` y el rótulo «tarjetas didácticas» en el catálogo (`es/library/novus-ordo-liturgy.md`).
+- **`TM-A7`:** Registrada la lista de vigilancia de densidad vertical de la columna lateral en las páginas **8, 11, 14, 16, 25 y 26** para su comprobación visual en la pasada consolidada (`research/production-manifest.md`, `research/presentation-research.md`, `research/cold-review.md`).
+
+---
+
+### 3. Revisión ciega 2 — Pedagogía del instructor, registro `es-US` y tipografía LaTeX (Doc. #16)
+
+#### 3.1 Hallazgos bloqueantes (`TM-EB1`–`TM-EB5`)
+
+- **`TM-EB1` — Ausencia de la lista de verificación cualitativa de seis lecciones en la página 25:** La página 25 del Manual del instructor no mostraba la lista cualitativa de seis lecciones anunciada en la documentación de la hoja.
+  - **Resolución:** Implementada la lista de verificación cualitativa de seis lecciones en la página 25 bajo `\ifTrainerManualGuide` en `shared/simple-mass-ceremony.tex` y sincronizados `01-simple-mass-trainer-manual/research/guide-map.md` y `research/presentation-research.md`.
+- **`TM-EB2` — Divergencia de título y subtítulo de portada del instructor en p. 1 respecto a `publication.toml`:** El título y subtítulo impresos en la página 1 del Manual del instructor diferían de los metadatos declarados en `01-simple-mass-trainer-manual/publication.toml`.
+  - **Resolución:** Alineados exactamente el título y el subtítulo de la portada del instructor en `shared/simple-mass-ceremony.tex` con `01-simple-mass-trainer-manual/publication.toml`.
+- **`TM-EB3` — `\par` fuera del grupo tipográfico en 19 títulos de columna y división silábica inglesa (`\RaggedRight`) sobre español en la columna de `1.61in`:** Los 19 encabezados de la columna lateral dejaban `\par` fuera del grupo de cambio de cuerpo/interlineado, y `\RaggedRight` aplicaba guionado inglés sobre palabras en español en una columna muy estrecha (`1.61in`).
+  - **Resolución:** Incluido `\par` dentro del grupo tipográfico de los encabezados y sustituida la composición de la columna lateral por `\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000` sin división silábica en `shared/simple-mass-book-format.tex` (documentado en `research/presentation-research.md`).
+- **`TM-EB4` — Manifiestos de la familia desactualizados o prematuros sobre Doc. #16:** Los manifiestos de familia no reflejaban de manera coherente la activación, los 12 vínculos y la remediación de Doc. #16.
+  - **Resolución:** Sincronizados los seis manifiestos (`research/scope.md`, `research/edition-manifest.md`, `research/source-audit.md`, `research/artwork-manifest.md`, `research/presentation-research.md`, `research/production-manifest.md`) y `research/cold-review.md` en coordinación con `TM-B1`.
+- **`TM-EB5` — Contradicción de seguridad con `gradas` en p. 3 y cinco punteros espaciales erróneos (`abajo`) en la columna izquierda:** La página 3 mencionaba `gradas` de forma contradictoria con la seguridad de niños pequeños con velas/objetos, y cinco notas de la columna izquierda remitían «abajo» en lugar de señalar el contenido situado a la derecha en la misma página.
+  - **Resolución:** Reemplazado `gradas` por `banquitos o sillas` y corregidos los cinco punteros espaciales a `de la derecha` / `de esta página` en `shared/simple-mass-ceremony.tex`.
+
+#### 3.2 Hallazgos de mejora (`TM-EA1`–`TM-EA4`)
+
+- **`TM-EA1`:** Afinados los ajustes de reasignación para un solo monaguillo en las páginas 4, 12, 21 y 23 (`shared/simple-mass-ceremony.tex`).
+- **`TM-EA2`:** Añadidos lazos indivisibles (`Nivel~1`, `IGMR~`, `n.~93`, `100\,\%`), corregido el aviso `Underfull \hbox` en la página 26 y aplicada limpieza tipográfica en `shared/simple-mass-book-format.tex` (`shared/simple-mass-ceremony.tex`, `shared/simple-mass-book-format.tex`).
+- **`TM-EA3`:** Normalizado el nombre oficial en español de la USCCB sin el artículo «los» ante «Obispos» (`Conferencia de Obispos Católicos de los Estados Unidos`) y aplicado pulido idiomático `es-US` en las páginas 2, 8, 17 y `01-simple-mass-trainer-manual/research/guide-map.md`.
+- **`TM-EA4`:** Reconciliación íntegra de citas y vínculos entre la columna del instructor, la página 26, `guide-map.md`, `source-bindings.toml` y `source-audit.md` (resuelta junto con `TM-B2` y `TM-B3`).
+
+---
+
+## Registro de disposición — Documento #16
+
+### Hallazgos bloqueantes (`TM-B1`–`TM-B7` y `TM-EB1`–`TM-EB5`)
+
+| Clave | Hallazgo | Resolución aplicada | Archivos actualizados | Estado |
+| --- | --- | --- | --- | --- |
+| **`TM-B1`** | Reclamaciones prematuras/desactualizadas sobre el estado de Doc. #16 y discrepancia de recuento de loci en los manifiestos de familia. | Sincronizados todos los manifiestos y el registro de revisión fría para Doc. #15 y Doc. #16 con 12 vínculos catalogados (`111` artículos IGMR latín / `112` loci IGMR español + `canon-838`). | `research/scope.md`, `research/edition-manifest.md`, `research/production-manifest.md`, `research/artwork-manifest.md`, `research/presentation-research.md`, `research/source-audit.md`, `research/cold-review.md` | Resuelto |
+| **`TM-B2`** | 10 artículos de IGMR citados en la columna del instructor ausentes en `source-bindings.toml` (`56–58, 60–61, 70–71, 121, 132–133`), rangos amplios importando artículos excluidos (`116, 123, 144, 337–338`) y 19 loci omitidos en p. 26 y `guide-map.md`. | Añadidos los 10 artículos (más `n. 100` bajo `TM-B5` = `111`/`112` loci IGMR) y sustituidos los rangos amplios por enumeraciones exactas sin artículos excluidos. | `01-simple-mass-trainer-manual/research/source-bindings.toml`, `01-simple-mass/research/source-bindings.toml`, `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/guide-map.md`, `research/edition-manifest.md`, `research/source-audit.md` | Resuelto |
+| **`TM-B3`** | `c. 838` del *Codex Iuris Canonici* (1983) citado en p. 8 sin vínculo en `source-bindings.toml` ni registro en `source-audit.md`/p. 26 (y `CE 92–93` omitido en p. 26). | Añadido el vínculo n.º 12 (`edition.catholic-church.codex-iuris-canonici-1983.latin-vatican-web-codex-2026-07-25`, locus `canon-838`), registrada la fila 12 en `source-audit.md` y añadidas las referencias a `c. 838` y `CE 92–93` en p. 26. | `01-simple-mass-trainer-manual/research/source-bindings.toml`, `01-simple-mass/research/source-bindings.toml`, `shared/simple-mass-ceremony.tex`, `research/edition-manifest.md`, `research/source-audit.md` | Resuelto |
+| **`TM-B4`** | Mención sin respaldo de «verificación cualitativa de seis lecciones» en `guide-map.md`. | Implementada la lista de verificación cualitativa de seis lecciones en p. 25 bajo `\ifTrainerManualGuide` (con `TM-EB1`) y sincronizados `guide-map.md` y `presentation-research.md`. | `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/guide-map.md`, `research/presentation-research.md`, `research/scope.md` | Resuelto |
+| **`TM-B5`** | Omisión de `IGMR 100` para ministros laicos en p. 1 e inclusión sin calificar de `IGMR 192` (purificación del acólito instituido) en el equipo infantil. | Añadido `IGMR 100` para monaguillos laicos y calificado explícitamente `IGMR 192` como límite propio del acólito instituido que prohíbe la purificación laica. | `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/source-bindings.toml`, `01-simple-mass/research/source-bindings.toml`, `research/edition-manifest.md`, `research/source-audit.md`, `01-simple-mass-trainer-manual/research/guide-map.md` | Resuelto |
+| **`TM-B6`** | Calificación excedida del *Leccionario* mexicano como «aprobado en los Estados Unidos» en p. 8 y `scope.md`. | Sustituido por `*Leccionario* mexicano en uso en los Estados Unidos`. | `shared/simple-mass-ceremony.tex`, `research/scope.md` | Resuelto |
+| **`TM-B7`** | Infiltración de la rúbrica abrogada de 1962 (*Suscipe deprecationem nostram*) en el *Gloria* bajo el rótulo `IGMR 275a`. | Eliminada la referencia anacrónica de 1962 en toda la familia. | `shared/simple-mass-ceremony.tex`, `shared/cue-reference.tex`, `research/response-inventory.md` | Resuelto |
+| **`TM-EB1`** | Ausencia de la lista de verificación cualitativa de seis lecciones en la p. 25 del Manual del instructor. | Implementada la lista cualitativa de seis lecciones bajo `\ifTrainerManualGuide` en p. 25 y sincronizada la documentación de la hoja. | `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/guide-map.md`, `research/presentation-research.md` | Resuelto |
+| **`TM-EB2`** | Divergencia del título y subtítulo de portada del instructor en p. 1 respecto a `publication.toml`. | Alineados el título y subtítulo de la portada del instructor en p. 1 con `01-simple-mass-trainer-manual/publication.toml`. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-EB3`** | `\par` fuera del grupo tipográfico en 19 títulos de columna y división silábica inglesa (`\RaggedRight`) sobre español en la columna de `1.61in`. | Cerrado `\par` dentro del grupo tipográfico de los encabezados y sustituida la composición de la columna lateral por `\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000`. | `shared/simple-mass-book-format.tex`, `research/presentation-research.md` | Resuelto |
+| **`TM-EB4`** | Manifiestos de la familia desactualizados o prematuros sobre Doc. #16. | Sincronizados los seis manifiestos de familia y `cold-review.md` en coordinación con `TM-B1`. | `research/scope.md`, `research/edition-manifest.md`, `research/source-audit.md`, `research/artwork-manifest.md`, `research/presentation-research.md`, `research/production-manifest.md`, `research/cold-review.md` | Resuelto |
+| **`TM-EB5`** | Contradicción de seguridad con `gradas` en p. 3 y cinco punteros espaciales erróneos (`abajo`) en la columna izquierda. | Reemplazado `gradas` por `banquitos o sillas` y corregidos los cinco punteros espaciales a `de la derecha` / `de esta página`. | `shared/simple-mass-ceremony.tex` | Resuelto |
+
+### Hallazgos de mejora (`TM-A1`–`TM-A7` y `TM-EA1`–`TM-EA4`)
+
+| Clave | Hallazgo | Resolución aplicada | Archivos actualizados | Estado |
+| --- | --- | --- | --- | --- |
+| **`TM-A1`** | Precisión sobre la vestidura de los monaguillos según `IGMR 339` (EE. UU.). | Afinada la nota del instructor conforme a la adaptación estadounidense de `IGMR 339`. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-A2`** | Precisión sobre la fecha trasladada de la solemnidad de la Anunciación del Señor. | Aclarado el traslado cuando el 25 de marzo cae en Semana Santa o la Octava de Pascua. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-A3`** | Mención de la *Oración sobre el pueblo* en Cuaresma y precisión sobre el Misal en la sede. | Incorporadas ambas precisiones en la columna del instructor. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-A4`** | Retirada del Misal en altares *ad orientem* en la p. 21. | Añadida la indicación correspondiente en la p. 21. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-A5`** | Expresión «En la Misa ordinaria» en p. 2 y citación de `IGMR 43` en p. 5. | Aplicados ambos ajustes en el texto y las citas de la ceremonia. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-A6`** | Uniformación de «Nivel 3 · Monaguillo mayor / MC» y «tarjetas didácticas» en el catálogo. | Actualizados `guide-map.md` y la fila del catálogo en `es/library/novus-ordo-liturgy.md`. | `01-simple-mass-trainer-manual/research/guide-map.md`, `es/library/novus-ordo-liturgy.md` | Resuelto |
+| **`TM-A7`** | Vigilancia de densidad vertical en la columna lateral del Manual del instructor en pp. 8, 11, 14, 16, 25 y 26. | Registrada la lista de vigilancia de las seis páginas densas para su inspección visual con `pdftoppm` en la pasada consolidada. | `research/production-manifest.md`, `research/presentation-research.md`, `research/cold-review.md` | Registrado y diferido para inspección visual en paso consolidado |
+| **`TM-EA1`** | Ajustes de servicio para un solo monaguillo en pp. 4, 12, 21 y 23. | Refinadas las indicaciones para un solo monaguillo en las cuatro páginas. | `shared/simple-mass-ceremony.tex` | Resuelto |
+| **`TM-EA2`** | Lazos indivisibles (`Nivel~1`, `IGMR~`, `n.~93`, `100\,\%`), corrección de `Underfull \hbox` en p. 26 y limpieza en `simple-mass-book-format.tex`. | Aplicados los lazos indivisibles, corregido el `Underfull \hbox` en p. 26 y depurado el archivo de formato. | `shared/simple-mass-ceremony.tex`, `shared/simple-mass-book-format.tex` | Resuelto |
+| **`TM-EA3`** | Nombre oficial en español de la USCCB sin «los» ante «Obispos» y pulido idiomático `es-US` en pp. 2, 8, 17 y `guide-map.md`. | Corregido a `Conferencia de Obispos Católicos de los Estados Unidos` y pulida la prosa `es-US` en las páginas y mapa señalados. | `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/guide-map.md` | Resuelto |
+| **`TM-EA4`** | Reconciliación de citas y vínculos de fuentes entre la columna del instructor, p. 26, `guide-map.md`, `source-bindings.toml` y `source-audit.md`. | Reconciliado íntegramente junto con `TM-B2` y `TM-B3`. | `01-simple-mass-trainer-manual/research/source-bindings.toml`, `01-simple-mass/research/source-bindings.toml`, `shared/simple-mass-ceremony.tex`, `01-simple-mass-trainer-manual/research/guide-map.md`, `research/source-audit.md` | Resuelto |
+
+---
+
+## Validaciones ejecutadas y verificaciones diferidas a la pasada consolidada (Doc. #15 y Doc. #16)
+
+- **Validaciones ejecutadas y aprobadas en disco para `01-simple-mass` (Doc. #15) y `01-simple-mass-trainer-manual` (Doc. #16):**
+  - `tools/source-library validate --bindings` sobre `01-simple-mass/research/source-bindings.toml` y `01-simple-mass-trainer-manual/research/source-bindings.toml` — **`12/12` vínculos válidos** tras la remediación del Doc. #16 (`111` artículos IGMR 2002 latín, `112` loci IGMR 2019 USCCB español incluyendo `"online-edition-notice"`, vínculo n.º 12 `canon-838` del *Codex Iuris Canonici* de 1983 y controles de edición, derechos y testigos latinos anteriores a 1931).
+  - `tools/check-web-edition --provider gemini --document` sobre ambas hojas — `ineligible` (`basis = "pagination-dependent"`, `blocking_constructs = ["tikzpicture"]`).
+  - `tools/tpt document-types refresh` / `render`, `tools/document-schema check --phase content --run-gates` (`0` errores en ambas hojas), `tools/tpt check-generation-metadata`, `tools/tests/test_source_inventory.py`, `tools/tests/test_gemini_altar_server_guides.py` y `make check-site-languages` (`69/69`).
+- **Verificaciones programadas para la pasada final consolidada única:** compilación PDF nativa de las siete hojas hermanas en español, rasterización e inspección visual página por página con `pdftoppm` (incluyendo la comprobación de cajas verticales y ausencia de desbordes en las páginas densas de `01-simple-mass` —pp. 2, 3, 4, 5, 15 y 26 bajo `SM-EA5`— y de la columna lateral densa de `01-simple-mass-trainer-manual` —pp. 8, 11, 14, 16, 25 y 26 bajo `TM-A7`—, así como la comprobación visual de los pines en español sobre las láminas compartidas), verificación de paridad física 26 a 26 entre `01-simple-mass` y `01-simple-mass-trainer-manual`, y las compuertas finales de sitio, inventario y despliegue.
