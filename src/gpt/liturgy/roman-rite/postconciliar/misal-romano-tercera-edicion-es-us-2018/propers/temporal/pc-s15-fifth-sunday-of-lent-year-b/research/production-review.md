@@ -35,3 +35,61 @@ tres ediciones en conjunto requiere las entradas de la síntesis y de la
 homilía, aún pendientes. Se probó la conversión web con Pandoc y Markdown
 3.11.4 y se comprobaron 36 destinos únicos en HTML. Esta prueba no
 constituye revisión independiente. No se hizo una exportación impresa.
+
+## Síntesis en español · derive-synthesis-0000
+
+La exposición tiene 3821 palabras, 741 en los temas y 3080 en el
+comentario. Se contaron las series de letras del texto corrido,
+sin títulos, órdenes de composición, rótulos ni citas en bloque.
+Tampoco se cuentan los cuadros iniciales, la cronología ni el apéndice.
+
+Se compararon las dos explicaciones en Jn 12, 26-27 y en el encuentro
+con Marta. Incluso sin los títulos se distingue por qué se turba quien
+invita a seguirlo y por qué anuncia la muerte del grano cuando llegan
+los griegos. Al comentar Hb 5, 7-9 se distingue la explicación de
+Crisóstomo sobre los beneficiarios del ruego de la relación que
+proponemos con el fruto de la obediencia. Se cotejaron esos pasajes en
+el griego de la homilía VIII, 2. Se precisó en qué textos el grano queda
+solo y en cuáles queda infecundo. La explicación de la colecta respeta
+el matiz del boletín español. La comparación de los dos comienzos de la
+oración sobre las ofrendas se refiere al latín. Se mantienen los límites
+de las ediciones consignados en el estudio.
+
+La síntesis distingue las dos opciones del domingo y la sustitución
+ritual con sus oraciones y despedidas. Se comprobó la concordancia
+de las 36 claves y de los componentes con el otro idioma. Se generaron
+la entrada y la página cronológica. Pasaron la comprobación de vigencia
+de ambos archivos, la validación del manifiesto para la entrada de la
+síntesis, los controles de componentes y procedencia y los controles
+de contenido, incluidos los de español. Se verificaron las siete citas
+en bloque contra el estudio y se comprobó la conversión de la síntesis
+con el conversor web. La validación conjunta de las tres ediciones
+requiere todavía la homilía. Quedan pendientes la revisión independiente
+de la síntesis y la inspección de la edición web. No se exportó un PDF.
+
+## Síntesis en español · derive-synthesis-0001
+
+Tras la primera revisión independiente, la exposición suma 3835 palabras
+con el mismo criterio de recuento, 741 en los temas y 3094 en el
+comentario.
+
+Se cotejó la explicación de san Agustín en el n. 18 del comentario al
+Sal 50 (51), v. 15, en la versión de Lanero y Aguiarte Bendímez. El
+perdón de David da esperanza a los pecadores que se convierten. Se retiró
+la afirmación de que al perdonado le basta contar lo ocurrido. Se
+leyeron juntos los nn. 174 y 177 del Ritual estadounidense de 2024,
+pp. 136 y 143. La síntesis precisa cuándo deben incluirse en las
+intercesiones del escrutinio las intenciones por la Iglesia y por el
+mundo. Para el final de la antífona de la Comunión se comprobó que
+Jn 12, 24-25 en el Misal latino de 2002, p. 256, llega hasta el fruto
+del grano, al final del v. 24 en Torres Amat, col. 152.
+
+En el encuentro con los griegos se distingue por qué el grano debe
+morir para dar fruto en tantos pueblos. Al pasar de Jn 12, 26 al v. 27
+se entiende por qué el servidor puede seguir al Señor aun con miedo.
+Pasaron los controles de componentes, procedencia y contenido de la
+síntesis, incluidas las 114 vinculaciones y las siete citas en bloque.
+Se comprobaron el manifiesto de esta edición, la correspondencia de
+estructura y los tres cambios en la conversión de prueba. Quedan
+pendientes una nueva revisión independiente y la inspección web.
+No se exportó un PDF.
