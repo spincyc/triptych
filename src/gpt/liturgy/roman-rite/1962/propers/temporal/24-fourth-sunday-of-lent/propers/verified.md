@@ -78,7 +78,7 @@ the final freedom clause in 4:31.
 
 Lesson from the Epistle of blessed Paul the Apostle to the Galatians.
 
-Brethren: It is written that Abraham had two sons; the one by a bond-woman and the other by a free-woman.
+Brethren: It is written that Abraham had two sons; the one by a bond-woman, and the other by a free-woman.
 
 **D** Galatians 4:22–31
 

@@ -39,9 +39,12 @@ descriptions at their stated passages and within their chapters.
 - **Ps 121 (122).** The singular singer hears a plural invitation,
   pictures feet already in the courts, sees converging tribes and
   seats of judgment, and asks peace for neighbors and the Lord's house.
-  The shared setting of vv. 3–4 and 7 includes both pilgrimage and
-  prayer. The Communion sings the former, the Gradual versicle the latter.
-  Verse 1 has separate Introit and Gradual uses. The Vulgate gradual
+  The Communion (M 685, p. 106) sings of Jerusalem built as one city
+  and the tribes going up to praise the Lord (vv. 3–4). It omits
+  *testimonium Israel* and addresses the Lord directly at the end.
+  The Gradual versicle (M 680, p. 105) asks for peace in the city's
+  strength and abundance in its towers (v. 7). Both the Introit and
+  the Gradual begin their psalm text at v. 1. The Vulgate gradual
   canticle title names no author. Haydock p. 788, v. 1 reports David
   in other title traditions and distinguishes prophetic vision of
   Solomon's Temple or returning captives from possible composition by
@@ -140,7 +143,7 @@ edition, language, physical lines or pages for each.
 | --- | --- | --- |
 | Isaiah 66:10–11 (11), Introit 677 | Jerome, *Commentarii in Isaiam* XVIII ad loc., gives a second lemma marked LXX with the address and call to assemble. Apostolic mourners love both cities. The two Testaments feed the newly born. | Thomas, *Super Isaiam* 66 [85026], treats mourning as evidence of love, sucking as sharing joy or peace, milking as sharing glory. M stops before that last image. Jerome's second lemma still has mourning over her and her consolation. Neither source explains every liturgical alteration or proves descent. |
 | Ps 121:1 (15), Introit 677 and Gradual 680 | Augustine, CXXII §§2–3, reads the invitation from fellow pilgrims as longing for their heavenly fellow citizens. | Bellarmine ad v. 1 locates the joy in hearing of return. Schuster pp. 114–115 applies the psalm to the city and to the soul's release. No distinct second journey in the repetition. |
-| Galatians 4:22–31 (15), Epistle 679 | Chrysostom, *Galatians* IV on vv. 21–31, makes the birth by God's word the key to inheritance and baptized sonship. Persecution fits the type. His v. 31 ends with the freewoman. | Thomas, *Super Galatas* 4, lectures 8–9 [87772–73], on vv. 24–31, distinguishes the two cities, journey from proximity, birth through the pilgrim Church and the final inheritance. His conclusion names Christ's freedom, as M does. See the disagreements in the readings. |
+| Galatians 4:22–31 (15), Epistle 679 | Chrysostom, *Galatians* IV on vv. 21–31, makes the birth by God's word the key to inheritance and baptized sonship. Persecution fits the type. His v. 31 ends with the freewoman. Jerome, *Galatians* II on vv. 29–31, infers a possible quarrel over the birthright from Sarah's words about inheritance. | Thomas, *Super Galatas* 4, lectures 8–9 [87772–73], on vv. 24–31, distinguishes the two cities, journey from proximity, birth through the pilgrim Church and the final inheritance. His conclusion names Christ's freedom, as M does. See the disagreements in the readings. |
 | Ps 121:7 (15), Gradual 680 | Augustine, CXXII §§11–13, takes strength as the charity that kills the old self, and v. 8 specifies whose peace to seek. | Bellarmine ad vv. 6–7 insists on safety and actual supplies. Prayer for abundance above expresses affection for blessings already secure. No promise of individual affluence. |
 | Ps 124:1–2 (16), Tract 681 | Augustine, CXXV §§3–4, 6, sees displaced earthly inhabitants, hence looks to the city above. The teachers figured by hills depend on God. | Bellarmine ad vv. 1–2 compares the vulnerable hill barrier with God's lasting protection. Neither makes walls invincible. The versicle starts within v. 2. |
 | John 6:1–15 (16), Gospel 682 | Augustine, *Tractates* XXIV §§1–7 and XXV §§1–3, reads the sign as an act of the Word and distinguishes the eternal King from the manifestation of his reign. Chrysostom, *John* XLII §§2–3, tests how disciples and crowd respond to the same abundance. | Thomas, *Super Ioannem* 6, lecture 2 [87459], on vv. 14–15, reads real but incomplete faith and an attempt against the King's will and timing. Schuster pp. 115–116 emphasizes care for bodily need. XLIII §1 continues past M. No year or mountain name established. |
@@ -354,3 +357,32 @@ John 6. The restriction on each web witness remains. Schuster’s English
 and Italian volume numbers alone do not establish equivalent contents.
 See [source dispositions](source-dispositions.toml) for the exact
 witnesses, admitted excerpts and remaining checks.
+
+## Comparisons for Galatians 4:29 and John 6:14
+
+On 27 December 2026 I compared the Latin of Jerome's commentary on
+Galatians with Thomas's lecture and checked the speakers in Deuteronomy
+against Augustine and Thomas on John. The [interpretations](interpretations.md)
+distinguish their arguments. Jerome's Latin transcription has a damaged
+word in the later comparison involving circumcision. The earlier account
+of Ishmael's age at circumcision and the repeated reference to the
+birthright are legible. Use the argument without reproducing the text.
+
+- [artifact.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.complete-normalized-c8d89916](https://sophiascriptura.com/fathers/jerome-commentarii-galatas/read/) · 2026-12-09 · licensed · 321689 bytes · SHA-256 `c8d89916031b7b7448853cf6e08bb7cd35b39543c78cb7a73609cf9a7de74dd9`
+  Jerome, Commentary on Galatians II, on 4:29–31, PL 26:392b–393c. Sophia Scriptura Latin, line 70, CC BY-SA 4.0. Compared the argument with Thomas, Super Galatas 4, lecture 9.
+- [artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-05-deuteronomy-c99711de](https://www.gutenberg.org/ebooks/1581.txt.utf-8) · 2026-07-25 · public-domain · 149266 bytes · SHA-256 `c99711de6d1943aaad42d7304e05fb3d5ff770ae189c5eac6bea79c1f72628c8`
+  D. Douay–Rheims, Challoner, Gutenberg 1581. Deuteronomy 18:14–20, lines 507–513. Moses and the Lord as speakers in vv. 15 and 18.
+- [artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420](https://www.gutenberg.org/ebooks/1581.txt.utf-8) · 2026-07-25 · public-domain · 138702 bytes · SHA-256 `73f7a420c01d5c3f2712e8b47fd434acddfe12b8f6e6ad6ff1ed897d7e6bbcea`
+  D. Douay–Rheims, Challoner, Gutenberg 1581. Acts 7:32–40, lines 226–234. Stephen recalls the promise spoken by Moses in v. 37.
+
+At registration on 27 December 2026 I compared the whole of Jerome’s
+unit 2.4.29 with its linked English version. Both begin with Paul’s
+contrast at Galatians 4:29 and end with the liberty Christ gives in
+v. 31. The English keeps the uncertainty of *forsitan* and the reason
+to forgive a brother who may improve. It supplies a reading at the
+damaged word and later gives an elephant where the Latin file has
+*boves*. Neither detail supplies evidence for the interpretation.
+The Latin controls. The translation adds no independent testimony.
+
+- [artifact.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-claude.complete-normalized-b9ebba67](https://sophiascriptura.com/fathers/jerome-commentarii-galatas/read/) · 2026-12-09 · CC0 1.0 · 362792 bytes · SHA-256 `b9ebba6723e94a5821876ac40a8f603e942005805f3319ac50bd172d5ec2948d`
+  Sophia Scriptura, English machine translation by Claude (Anthropic), PL 26:392b–393c, line 88 of 162.

@@ -50,29 +50,67 @@ run_id = "c0a295272e3b9c00"
 workflow = "proper-study"
 workflow_version = 26
 stage = "research-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
-standing = 0
+standing = 2
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "c0a295272e3b9c00"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "c0a295272e3b9c00"
+workflow = "proper-study"
+workflow_version = 26
+standing = 2
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-CHR-001"
+severity = "blocking"
+location = "research/chronology-table.tex:10–11,13–14, research/chronology-annotations.tex:69–79, research/scope.md:35–43 and generated/scriptural-date-location.tex:29–37"
+problem = "The chronology record passes its corpus check, but proper-chronology annotations --check fails on the submitted table. Both stored descriptions combine the ascent of the tribes with a prayer for peace. The Gradual note refers readers back to the Communion note, whose supporting verses omit Psalm 121:7. The current corpus follows the actual passages in the Douay–Rheims and Missal nos. 680 and 685. Verses 3–4 describe the united city and the tribes going up, while verse 7 asks for peace and abundance. The dates are unchanged."
+required_result = "Regenerate the table, annotations and dependent location notes from the current corpus through the normal tooling. Verify the Communion against Psalm 121:3–4 and the Gradual versicle against 121:7, update the scope account of the two settings, and confirm that the record and annotations checks both pass."
+repair_target = "research"
+
+[[findings]]
+stage = "study-review"
+id = "STU-ATT-001"
+severity = "blocking"
+location = "sections/30-mother.tex:163–175, especially lines 165–166"
+problem = "“Thomas writes harshly of Jews as persecutors even in his own day” turns a conditional charge into an apparent report of contemporary persecution. In Super Galatas 4, lecture 9 [87773], Aquinas cites Acts for early persecution, then says “et facerent etiam nunc si possent” (they would do so even now if they could). The persecution he next describes in the present tense is the conduct of worldly men inside the Church. Losing that qualification changes the nature of a grave accusation."
+required_result = "Distinguish the account in Acts from Aquinas’s own conditional conjecture. For example, “Thomas recalls the persecution described in Acts and adds a harsh conjecture about what Jews of his day would do if they could.” Preserve the subsequent distinctions about Jewish and Gentile believers, judgment on Christians who cling to sin and slander within the Church."
+repair_target = "study"
+
 [[advisories]]
-stage = "research-review"
-id = "RES-EPISTLE-PUNCTUATION"
+stage = "study-review"
+id = "STU-TXT-001"
 severity = "advisory"
-location = "propers/verified.md:81, no. 679, L, p. 327"
-problem = "Lasance prints a comma after “bond-woman” in the opening of the Epistle. The transcription omits it without affecting the meaning."
-required_result = "Restore the comma so the excerpt reads “by a bond-woman, and the other by a free-woman.”"
+location = "propers/verified.md:81 and sections/10-appointed-text.tex:106–107"
+problem = "The verification transcript omits the comma after “bond-woman” in the opening of the Epistle. The Lasance and Walsh page image (L, p. 327) and the study both include it."
+required_result = "Restore the comma in the verification transcript, preserving the study’s accurate reading."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-PED-001"
+severity = "advisory"
+location = "sections/40-king.tex:83–91"
+problem = "The sentence about Judas says Chrysostom considers what carrying a basket would mean for him, then moves on without telling the reader what he concludes. In Homily XLII on John, §3, the evidence Judas carried in his own hands makes his later betrayal all the more culpable."
+required_result = "Give the inference in place of the allusion, for example, “For Chrysostom, the very basket Judas carried made his betrayal graver. He had held the evidence of the miracle in his hands.” Keep the distinction between Chrysostom’s allocation of the baskets and John’s account."

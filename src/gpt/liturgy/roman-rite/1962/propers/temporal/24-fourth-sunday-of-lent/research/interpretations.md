@@ -46,9 +46,13 @@ freedom to the same gift.
    an aged barren woman to conceive unaided. Keep this precision beside
    Chrysostom's much stronger language about the impotence of the flesh.
 4. *Persequebatur* presents a real difficulty. Genesis 21:9 in D
-   reports play. Thomas, lecture 9, infers deception by the older boy
-   or reports a suggestion of idolatrous play. Neither detail occurs
-   in that verse. Chrysostom ad vv. 29–30 asks a different question.
+   reports play. Jerome, *Galatians* II on 4:29–31, asks why innocent
+   play would provoke Sarah to speak of disinheritance. Perhaps Ishmael
+   claimed the rights of the firstborn in a quarrel. Thomas, lecture 9,
+   infers deception by the older boy or reports a suggestion that he
+   compelled Isaac to worship clay images under cover of play. On that
+   account he endangered Isaac's soul. Genesis does not describe the
+   game. Chrysostom ad vv. 29–30 asks a different question.
    If the free suffer at the hands of the enslaved, what is their
    freedom worth? Isaac's suffering is compatible with being heir.
    The reason introduced by *non enim heres erit* is decisive for him.
@@ -62,8 +66,16 @@ freedom to the same gift.
    exclusion at judgment even to Christians attached to sin. He
    includes both Jewish and Gentile believers in Paul's *nos* and
    sees persecution within the Church when people seeking advantage
-   slander others growing in holiness. His severe polemic elsewhere in
-   this lecture must remain his. Neither Genesis nor Paul's appeal to
+   slander others growing in holiness. He cites Acts for persecution
+   in the early Church. His charge about Jews of his own day is
+   conditional, a conjecture about what they would do if they could.
+   The present conduct he then describes is that of Christians.
+   Jerome too applies the warning to Christians. For him the spiritual
+   brother never persecutes the carnal brother. He forgives him because
+   he may yet grow. Thomas uses *persecutio* more broadly. He condemns
+   attempts to corrupt a person but calls pursuit for correction good,
+   extending it even to the destruction of the obstinate to protect
+   the flock. Neither Genesis nor Paul's appeal to
    believers to serve one another in love (5:13–15) licenses the hearer
    to expel a neighbor or condemn a people by ancestry.
 
@@ -129,8 +141,9 @@ the reward of public acclaim.
    fullness and care for what remains. Chrysostom §3 treats the
    thanksgiving as an example for meals and public assurance of
    agreement with the Father. The baskets make an illusion untenable
-   and put the evidence into the hands of future teachers. His
-   inference about a basket for Judas goes beyond the narrative.
+   and put the evidence into the hands of future teachers. For
+   Chrysostom, carrying a basket makes Judas's betrayal graver.
+   John does not say which disciple carried which basket.
    M has Jesus distribute to those seated. Do not supply an intervening
    group from the variant in the NPNF notes.
 3. The crowd rightly calls Jesus *vere Propheta* (v. 14).
@@ -138,8 +151,13 @@ the reward of public acclaim.
    growth of seed. The exceptional deed catches eyes grown used to the
    greater work. Beautiful letters call for a reader. The Word's deeds
    can be read too. A prophet truly speaks here, and he is himself
-   the Word who inspires prophets. Thomas, *Super Ioannem* 6, lecture 2,
-   reads the expected prophet of Deuteronomy 18 behind the acclamation.
+   the Word who inspires prophets. Augustine quotes the Lord speaking
+   to Moses (Deut 18:18). Christ is like Moses in the flesh and
+   surpasses him in majesty. Augustine refers to Acts for the
+   fulfillment in Christ. NPNF I.7, note 483, points to Acts 7:37.
+   Thomas, *Super Ioannem* 6, lecture 2, cites Moses speaking to the
+   people (Deut 18:15). The crowd's words *qui venturus est in mundum*
+   single out the prophet they expected among the many who had come.
    He sees progress toward faith that still falls short of recognizing
    the Lord of the prophets.
 4. Chrysostom §3 notices **when** the cry comes. Many healings had
