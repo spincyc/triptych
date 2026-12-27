@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 3
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
-standing = 3
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -71,55 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
-standing = 3
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-NOTICE-838"
-severity = "blocking"
-location = "propers/verified.md:79–85, research/scope.md:13"
-problem = "La línea 81 reproduce íntegra la adaptación 838 (0749a65a). «Conservar el aviso de 827» remite al aviso de las líneas 21–23, pero deja sin aviso esta reproducción. La política de publicación, apartado 1, líneas 69–75, exige que el aviso acompañe al texto en cada uso. La última indicación de scope.md solo nombra 827 y 843. Comprobé en sections/10-appointed-text.tex:22–27, 144–149 y 191–196 que los tres textos ya llevan los avisos correspondientes en el estudio."
-required_result = "Reemplazar la remisión por el aviso íntegro de la adaptación junto a 838, con el mismo texto de control que figura en la línea 23 para 827. Incluir expresamente 838 en la indicación final de scope.md sobre la conservación de avisos. Conservar el aviso distinto de 843 y los tres avisos del estudio."
-repair_target = "research"
-
-[[findings]]
-stage = "study-review"
-id = "STU-KING-INTROIT"
-severity = "blocking"
-location = "sections/30-king.tex:5–9, 49–59, en relación con research/interpretations.md:73"
-problem = "El argumento sobre la salvación del Rey no incorpora la súplica del Introito (844). La burla de la línea 57 pertenece al Tracto y el abandono sin compañía al Ofertorio. El comentario de 20-commentary.tex:49 y la segunda interpretación en 40-prayer.tex:15 y 29 sí usan el Introito. Según el apartado sobre el estudio extenso de propers-three-documents.md, cada interpretación debe mostrar qué aporta cada texto a su propio razonamiento."
-required_result = "Incorporar el ruego del Introito donde se examina qué significa que el Rey se salve. Por ejemplo, «En el Introito oímos a un hombre que pide a Dios que lo libre de las fauces del león. Podemos reconocer en esa voz al Rey a quien los que pasan le exigen que se salve a sí mismo». Explicar en ese contexto cómo responde la resurrección a la petición de auxilio. Remitir al Misal, 844, Sal 21 (22), 20. 22 y Mt 27, 39-43."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-DISTRIBUTION"
-severity = "blocking"
-location = "sections/20-commentary.tex:19 y sections/30-king.tex:35"
-problem = "El comentario sitúa «en la procesión» el final del Sal 46 (47) sobre el pueblo del Dios de Abraham. La primera interpretación también introduce con «En la procesión» los gestos de los niños de las dos antífonas de la distribución. En el Misal, pp. 131–133, la rúbrica 12 asigna 828–831 a la distribución. Después vienen el Evangelio 832 y la salida de la procesión en la rúbrica 16. El orden consignado en 10-appointed-text.tex:31–78 es correcto."
-required_result = "Distinguir los dos momentos. En el comentario, «Al distribuir los ramos se canta que se reúnen con el pueblo del Dios de Abraham». En la primera interpretación, «Al ponernos en marcha podemos recordar las dos antífonas de la distribución. Los niños salen al encuentro del Rey con sus ramos y le tienden sus vestidos». Conservar la distinción entre esos cantos y los que se escogen para la marcha."
-repair_target = "study"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-ELIAS"
-severity = "advisory"
-location = "sections/40-prayer.tex:33"
-problem = "«Los que están allí oyen el nombre de Elías y esperan a ver si viene» generaliza la reacción de algunos y hace difícil distinguir el grito de Jesús de la interpretación de los presentes. Mt 27, 46-49 distingue entre algunos, uno que corre y los demás. Las líneas 69 de 20-commentary.tex y 80 de 40-prayer.tex conservan mejor esa distinción."
-required_result = "Precisar lo que creen oír. Por ejemplo, «Algunos de los presentes creen que llama a Elías. Uno corre a darle vinagre y los demás esperan a ver si viene Elías»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-CALIZ"
-severity = "advisory"
-location = "sections/40-prayer.tex:67"
-problem = "Después de mencionar «otros dos modos» y de nombrar a san Jerónimo y san Hilario, «En la primera» puede hacer que el lector atribuya a san Jerónimo el razonamiento de santo Tomás sobre Cristo y sus miembros. El comentario a Mt 26, 42 distingue las tres explicaciones."
-required_result = "Nombrar de nuevo el sujeto de la primera explicación al retomarla. Por ejemplo, «Cuando santo Tomás habla de Cristo y de sus miembros, nos muestra cómo el Señor libra a los suyos de lo que los retendría en la muerte»."
