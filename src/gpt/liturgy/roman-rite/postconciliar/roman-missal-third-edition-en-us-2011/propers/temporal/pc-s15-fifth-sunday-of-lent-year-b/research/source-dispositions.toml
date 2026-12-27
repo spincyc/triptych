@@ -1,0 +1,941 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b"
+numbering = "vulgate"
+
+# English catalogue check, 27 December 2026. Within the registered
+# Thomas Aquinas works and editions, source-containment-v1, commentary
+# work aliases and translation absences, I searched these title forms
+# and followed the work IDs of the Latin witnesses below.
+#   In Jeremiam
+#   Postilla super Ieremiam
+#   Commentary on Jeremiah
+#   Lectura super Ioannem
+#   Commentary on the Gospel of John
+#   Super Hebraeos
+#   Commentary on the Epistle to the Hebrews
+#   Postilla super Psalmos
+#   Commentary on the Psalms
+#   Super Romanos
+#   Commentary on the Letter of Saint Paul to the Romans
+# These holdings identify no reusable English text for the twelve loci.
+# Larcher’s 2012 Romans is catalogued without the text of the lecture.
+# The record for John 20 does not establish coverage of John 11–12.
+# The Catena aurea is a different work. This check concerns the registered
+# holdings only. The readings of Thomas below rely on the Latin.
+
+[[sources]]
+id = "usccb-calendar-2027"
+binding_index = 1
+binding_sha256 = "919eed91150b35447f4c3ebf1c283e4cf5fa5f355e973e14b94226c3bdbfb8c5"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "U.S. calendar 2027 pp. 5, 20–21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sunday cycle, date, ranks and alternatives. Weekday reading of Lazarus excluded."
+
+[[sources]]
+id = "selector-34-35"
+binding_index = 2
+binding_sha256 = "120145959b7c9319dab07a63f45e80264b50dc7e16798c8e00c0fba7551933f5"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-27-page-for-2027-03-14.selector-34-35-html-d5fa96ba"
+source_fingerprint = "sha256:3d72809319bc0720e766e5189b1c6030910b7f642e554b4aa3564188a48edaf8"
+locus = "14 March 2027 selector, nos. 34–35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Scrutiny label directs to A without foreclosing Sunday use."
+
+[[sources]]
+id = "usccb-lectionary-35"
+binding_index = 3
+binding_sha256 = "2efb44483e29e406d6d4574600dd6e2e39e26dcec3e3bd29d269cb227963e98f"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-27-page-for-2027-03-14.lectionary-35-html-0caa1be1"
+source_fingerprint = "sha256:d630f15eaea2a3d3dc02a8982ec320b5a305dfc7f8e5e46e6a704ca0f820a0b6"
+locus = "no. 35, headings, all five units and notices"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "B pericopes, response, stanza divisions and adaptations."
+
+[[sources]]
+id = "usccb-lectionary-34"
+binding_index = 4
+binding_sha256 = "b3c7cfeca0559cb8b672be874ba1a5c6bb5a23501b18423144233f5b0652437f"
+source_id = "artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-27-page-for-2027-03-14.lectionary-34-html-f47a8d48"
+source_fingerprint = "sha256:95adb9e63d69574736bfbcc7f4999edba175dee6df21806dc24beaf44dbd22d4"
+locus = "no. 34, headings, all five units including shorter Gospel and notices"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A alternatives, cuts and ritual use."
+
+[[sources]]
+id = "olm-sunday-and-ritual"
+binding_index = 5
+binding_sha256 = "fb053414a3a6751e10429c0583031303c033d167a0575f9ef7f3f9a11bc4ec77"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "Praenotanda 97a, p. XLI (scan p. 41). OLM 34–35, p. 24 and 747 (scan pp. 78, 401)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sunday selection principles in the final two paragraphs of 97a, complete reading sets, Latin divisions and the Third Scrutiny rubric."
+
+[[sources]]
+id = "olm-initiation-747"
+binding_index = 6
+binding_sha256 = "bdee32f5c3413bda61b4ef4a34752421169b5e320115f7862f2ac804f12b6670"
+source_id = "passage.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.initiation-rites-744-747"
+source_fingerprint = "sha256:b3a6a599fe0fc3ec10f9cc93c7688e2b73e6ff948009171c184b63a67b7971da"
+locus = "Ordo lectionum Missae, nos. 746–747 in the unit 744–747"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Inspected 746–747. No additional option from the second rite."
+
+[[sources]]
+id = "olm-introduction"
+binding_index = 7
+binding_sha256 = "f102f42843f5088cd57bfc5c7d662b515dbd42f3dfc6200747cfc3cf8266943c"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.english-liturgy-office-web-2026-07-25.liturgy-office-pdf-d286cb13"
+source_fingerprint = "sha256:97dd78f86f5f8c638e2932a98fdccb9ca91bc6579333d69e8457efa945323ef8"
+locus = "General Introduction 97a, p. 21, 98, Weekdays, p. 22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Compared 97a with the Latin on the Gospels, salvation history and the choice of apostolic readings for Sundays. No. 98 concerns weekdays."
+
+[[sources]]
+id = "girm-order-and-chant"
+binding_index = 8
+binding_sha256 = "5611a67d0efb631284a371ffacb4c511d72f4b20f0aa27cc8c919d8f97c751ec"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-html-2026-12-27-2964fda5"
+source_fingerprint = "sha256:dfe42a7c0736fae33ce13d84b1f4290f10a352741e7f58e3f8160d9968dd4b56"
+locus = "General Instruction of the Roman Missal, nos. 48, 49, 50, 51, 52, 53, 54, 61, 62, 66, 67, 68, 69, 70, 71, 74, 87, 88"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Order and chant choices."
+
+[[sources]]
+id = "girm-selections"
+binding_index = 9
+binding_sha256 = "febe7bdd64781bb7d1c356048ede468c9ae6f0a4671d54f8cb12469e06a1bae7"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-html-2026-12-27-b499af0e"
+source_fingerprint = "sha256:c4590b7897ff9c496476efd79b3f3afb4d4cf0dcd2633be78a58d624ffd6e213"
+locus = "General Instruction of the Roman Missal, nos. 357, 360, 361, 362, 365"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Length of pericopes, selection and Eucharistic Prayer."
+
+[[sources]]
+id = "girm-ritual-mass"
+binding_index = 10
+binding_sha256 = "dd4355aea95720b1a277d0f239cc740f4d80e7c066495da2616400ba0596908a"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-html-2026-12-27-c64f6a67"
+source_fingerprint = "sha256:d01e2a387f0bf5ddbffae6247ab29b952ca74c86c9625ee6dcad4a2c928f6242"
+locus = "General Instruction of the Roman Missal, nos. 372"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "General restriction on ritual Masses and special books."
+
+[[sources]]
+id = "usccb-veiling"
+binding_index = 11
+binding_sha256 = "9fa2ca4a9357c41cc52ec46b1d0cd87802f5e9dc6ec93a2f71a91ffd48cb26e2"
+source_id = "artifact.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2010-08-09.2010-august-september-official-pdf.official-pdf-28989a71"
+source_fingerprint = "sha256:9b21c76ad45754ee1c97d6b34fdb6aa2b5e6d1a151a33fb60ce0c98ceb1c1cfe"
+locus = "Implementation date, Fifth Sunday veiling notice"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "U.S. edition and optional local custom."
+
+[[sources]]
+id = "usccb-collect-conclusion"
+binding_index = 12
+binding_sha256 = "6dc3e5c794b62a9511a70904c7f66eb403dc39e579535b1957fc504600f8cf81"
+source_id = "artifact.united-states-conference-of-catholic-bishops.divine-worship-newsletter-2021-02.2021-february-official-pdf.official-pdf-e06d7b65"
+source_fingerprint = "sha256:3692c09222387d1a03874abc1e9e3bb201e127b40bfceff460156905615cfe27"
+locus = "February 2021, decree and explanation on Collect conclusion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "One God correction, applied to the older comparison."
+
+[[sources]]
+id = "ocia-effective"
+binding_index = 13
+binding_sha256 = "7f2a90bfbdbb8b9b506d12d16b43ad0f42fa42f021f43b7301c70683dfc824a0"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pr10-8af74ba4"
+source_fingerprint = "sha256:83aefb09dc6d3c0c12492b1243a6b830e05c4247aa43bbd63d0f451e1eebae32"
+locus = "OCIA study edition p. x"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "U.S. effective date."
+
+[[sources]]
+id = "ocia-timing"
+binding_index = 14
+binding_sha256 = "7f2bd325931c624795bfa9f27c8a77067289d298d5e18b84ca20efbf36e13863"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa22-560104f5"
+source_fingerprint = "sha256:9f4214785fb8d17915c842f8824865f3f37758291b558592ce5df29dd3e04b0c"
+locus = "OCIA 27–30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Timing outside Lent."
+
+[[sources]]
+id = "ocia-dispensation"
+binding_index = 15
+binding_sha256 = "498f7d6da75c2a60f1f650d9d0865e4b0dad5d3d27fee31eefad5a5d2069b63d"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa24-f0a4dcc9"
+source_fingerprint = "sha256:46cc67aac05815e4bc55dccbb2387c86dc57b5039871a2d42951c96e7e2bd68c"
+locus = "OCIA 34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Competence to dispense."
+
+[[sources]]
+id = "ocia-adaptation"
+binding_index = 16
+binding_sha256 = "53f7b56fbc247cb31b88082645cd659bf7901fa958df6fa83ff2b39d83b3d01b"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa25-216d8cfb"
+source_fingerprint = "sha256:44db4f782efa6d5072dad0ac3a690c0491891fa240460f6129661a6c7dcfddd9"
+locus = "OCIA 35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Adaptable invitations and petitions."
+
+[[sources]]
+id = "ocia-purpose"
+binding_index = 17
+binding_sha256 = "18c7415a3797f8d52444eedbbf575cfc64077c76de0d227dc55922ccd80efb55"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa103-cdc583e3"
+source_fingerprint = "sha256:68d23945af068167bb70bc1f6ef9abb30331568b25182ac36781df11d7df1025"
+locus = "OCIA p. 103, Scrutinies"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Purpose and participants."
+
+[[sources]]
+id = "ocia-schedule"
+binding_index = 18
+binding_sha256 = "99d13294ee6bd99fc6ae007a7bf044bdf321d4bd1aabce0ac46e17554f8e2704"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa104-f8b99789"
+source_fingerprint = "sha256:e2aa0757f84bff8f20a21d982b0cf8de70457b51de925e7a2bbcff5eb3fa6610"
+locus = "OCIA p. 104, 145–146"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Scheduling, readings and rites."
+
+[[sources]]
+id = "ocia-third-rite"
+binding_index = 19
+binding_sha256 = "02bf570532856a88d07c69ef66d555968f5563224bdd383a4cd425760f72252d"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa135-1468c297"
+source_fingerprint = "sha256:4f6a4e942110576e37b3650907c274646aeec9b671db9c90a6449ed88d1936e9"
+locus = "OCIA 171–173"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Third Scrutiny, Gospel, homily and silent prayer."
+
+[[sources]]
+id = "ocia-after-dismissal"
+binding_index = 20
+binding_sha256 = "94dd5d0fef3062435e460b2c1e2ed5be969d10ee8158956e926bfb151028a2f2"
+source_id = "artifact.catholic-church.ordo-initiationis-christianae-adultorum.2024-us-en-ltp-study.preview-pa143-04c8c7a3"
+source_fingerprint = "sha256:4ba75bc33eb6cc90a48f59e8ed33c9504aaa277bedd4861a487bbf2f2b501e81"
+locus = "OCIA p. 143, 177"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Order after dismissal, omissions and commemoration."
+
+[[sources]]
+id = "missale-romanum-lent-and-ritual"
+binding_index = 21
+binding_sha256 = "2094bcf329ebf4cb745fd1d402d80064f275f813a9cb3fb6ce3eea631bd3effb"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Latin 2002 typesetting, PDF pp. 70, 122, 156–159, 308, 316–317, 390, 594–598, 787–788"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Rank and Lent nn. 1–4. Lent V with the required Prayer over the People on p. 158 and the optional weekday use on p. 159. Creed, Prefaces, Reconciliation and sample petitions. Ritual Masses I.2 opens on PDF p. 594 with permission for violet on Sundays III–V. A gives the commemorations on pp. 595–596. C on pp. 597–598 refers to A and cites Ps 17:5, 7 at the Entrance."
+
+[[sources]]
+id = "notitiae-emendations"
+binding_index = 22
+binding_sha256 = "ac50bbe6c7a795bfd71718477f3b5a61b5e4b352a46b6d2e6460ecdaf731b480"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Notitiae 44 (2008) pp. 370, 375"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Emendations checked against Lent and Ritual Mass entries."
+
+[[sources]]
+id = "bibliaclerus-procession"
+binding_index = 23
+binding_sha256 = "a217ae41ae6b9cc8c64cbbf0e3a07824963dccda9ca5477fb2df8cfab5498e44"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-glb-146b4963"
+source_fingerprint = "sha256:ee0e501f3dfdad908d3a8fecb09a77d7268fc76d07e05e8fa2fe2b585ed461ba"
+locus = "Tempus Quadragesimae, p. 196, nn. 1–4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Stational procession, celebration of the word, weekday discretion for the Prayer over the People, flowers and instruments."
+
+[[sources]]
+id = "bibliaclerus-lent-v"
+binding_index = 24
+binding_sha256 = "7d3a3db2beb92198cecab453a1ec52e60317f5bffe301cd34b44d84d0f3e18ed"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-gld-3e0e3f14"
+source_fingerprint = "sha256:a2bd7e5cc562a779c99960f71aeaacdd1fe6ca1e388622c377ec80d9e02223ac"
+locus = "Dominica V in Quadragesima, pp. 255–257, and Feria secunda, pp. 258–259"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sunday prayers, Gospel conditions and antiphons. Compare the unqualified Sunday heading on p. 257 with Monday’s ad libitum on p. 259."
+
+[[sources]]
+id = "bibliaclerus-scrutinies"
+binding_index = 25
+binding_sha256 = "6ccec47aa6d24d46400bd0a4d1bb7d49339e72be870b58033a3d7f59d86252ee"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.bibliaclerus-glv-96f448d4"
+source_fingerprint = "sha256:5f70f18b6c973487038a0202a7737f8bc7885874dad474332d09af738a51dbe2"
+locus = "Ritual Masses I.2, opening rubric p. 973, A pp. 973–975, C pp. 976–977"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Permission for violet on Sundays III–V and the order of Gospels. C refers back to A on p. 974 for the commemorations. The digital text splits the Entrance citation on p. 976."
+
+[[sources]]
+id = "icel-antiphonary"
+binding_index = 26
+binding_sha256 = "561b797243a177a6a0e463915814127a115a06fe091d1eb080109cfe5cd69560"
+source_id = "artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf"
+source_fingerprint = "sha256:3a0fc506c0d80243812d8c3fb34c5702b522cfe41a7cd70d4ab88948f44a4df5"
+locus = "ICEL Antiphonary, pp. iv–v, 29, 178–179 (PDF pp. 6–7, 37, 186–187)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Foreword on psalms for composers and Vulgate numbering. Sunday Entrance and Communion options on p. 29. For the Third Scrutiny, p. 178 gives the Entrance, Cf. Ps 17:5–7, and p. 179 the Communion, Cf. Jn 11:26."
+
+[[sources]]
+id = "owensboro-third-scrutiny"
+binding_index = 27
+binding_sha256 = "8d2d1cb0a1987a58abc1bdd4d168418ee466558cf475a69ac285bce5080be6db"
+source_id = "artifact.diocese-of-owensboro.scrutinies.2026-12-27-en.05-third-1ecc00bc"
+source_fingerprint = "sha256:50c8ff8ecce5a493dd1515ce6fdef5ce7246f9f66d8f82b369d214da82ca727f"
+locus = "Third Scrutiny 171–177, pp. 1–8, especially 174 A and B on pp. 2–5 and 176 C on p. 8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The diocesan script supplies the order and alternatives for comparison with the ritual book. The petition in 174 B on p. 4 concerns future Communion. The script offers no biblical commentary or permission to reproduce its text."
+
+[[sources]]
+id = "fdlc-collect"
+binding_index = 28
+binding_sha256 = "d2ee89fc4404e00b9d4762061cd0144414e97aac96225b9ecb49d132f9c935fb"
+source_id = "artifact.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2012-2013-collects.collect-mystogogy-lent"
+source_fingerprint = "sha256:6de0bd80a722f4a04af619846ddf5d3251bbc529a74c6fdda6a1298c91716dcc"
+locus = "Fifth Sunday, PDF p. 6, prayer"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "English Collect comparison subject to 2021 conclusion."
+
+[[sources]]
+id = "fdlc-prayer-after-communion"
+binding_index = 29
+binding_sha256 = "1a766d049b1a7b82ea2b3920ba803b56de760c93bec399046ad9a15edb338367"
+source_id = "artifact.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2014-prayers-after-communion.pac-mystogogy-lent-b14d2dab"
+source_fingerprint = "sha256:00d49a2359da3a7422c221fd2e100bba2119ca819217b7f644b6671072f8c49e"
+locus = "Fifth Sunday, PDF p. 6, prayer"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "English Prayer after Communion comparison."
+
+[[sources]]
+id = "publisher-lectionary-iv"
+binding_index = 30
+binding_sha256 = "535e196c3a5d997122e6e0933491124fcf8486be75ecc5e72b42bb6e9db52416"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.2002-us-english-volume-4-catholic-book-publishing.publisher-sample-8a9c6d21"
+source_fingerprint = "sha256:acf426513bc08315d1943e37821b716a27e66f343276a3400ea311687ee2fa3e"
+locus = "U.S. vol. IV contents p. 6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Third Scrutiny locator only."
+
+[[sources]]
+id = "publisher-missal-contents"
+binding_index = 31
+binding_sha256 = "d83d1547994cfd278b9a273cdfc3df7d9603f9ff4212eb5623b11b676b31f8b3"
+source_id = "artifact.catholic-church.missale-romanum.2011-english-us-catholic-book-publishing.publisher-sample-pdf-ab44fd0a"
+source_fingerprint = "sha256:920b1fd8e63ab18c116b9db718af6a7bf6d7030a47328c5058f55873c4c9f697"
+locus = "U.S. Missal, General Index, pp. 5*–7* (PDF pp. 2–4)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Page 5* locates Lent V at p. 116. Page 6* locates the Scrutinies and the first rite at p. 969. Page 7* locates the Third Scrutiny at p. 972. The sample supplies index entries only."
+
+[[sources]]
+id = "cmaa-lent-v"
+binding_index = 32
+binding_sha256 = "d451597d5394a661427642678a6bb4ccc0616f345e6fce24e2ec0353c1cdfc08"
+source_id = "artifact.church-music-association-of-america.propers-of-the-mass-for-the-church-year.cmaa-pdf-2026-12-27.table-1d5f6da6"
+source_fingerprint = "sha256:e7f1d5ad7702499bc9ee0cdda8bed03ddb4fbaa0bc4302ee59050cc8f74dfd45"
+locus = "Church year table p. 2 Lent V"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Textual chant index only."
+
+[[sources]]
+id = "fdlc-navigating-lent"
+binding_index = 33
+binding_sha256 = "a1c4be0635715e86c8cc08fa602f0f09a02c9f512fe33c0582eee9819ea9795d"
+source_id = "artifact.federation-of-diocesan-liturgical-commissions.navigating-the-roman-missal-third-edition.english-2012.pdf-ecd418a2"
+source_fingerprint = "sha256:f08ad71f276831d31bc11c0b85294268628eb37a9161b511731e32e4d8fa57e1"
+locus = "Navigating Lent, pp. 10–11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sunday Preface choices and prayer over the people."
+
+[[sources]]
+id = "augustine-psalm-17"
+binding_index = 34
+binding_sha256 = "2ccf08ba22d20949950fac55529e06f8e5c38009745a1ce8e17ed0f638c2b647"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XVIII §§1–7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Psalm title and the pains of death in the anonymous Oxford translation concern the voice of Christ and his body."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.17.1-4",
+  "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.17.5-7",
+]
+
+[[sources]]
+id = "augustine-psalm-42"
+binding_index = 34
+binding_sha256 = "2ccf08ba22d20949950fac55529e06f8e5c38009745a1ce8e17ed0f638c2b647"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm XLIII §§1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine distinguishes the cause of the just while they still suffer with the unjust. The passages preserve Coxe’s abridged Oxford English."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-1",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-2",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-3",
+]
+
+[[sources]]
+id = "augustine-psalm-50"
+binding_index = 34
+binding_sha256 = "2ccf08ba22d20949950fac55529e06f8e5c38009745a1ce8e17ed0f638c2b647"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm LI §§6, 15–18"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine reads the petitions for mercy and renewal together with the confession and the promise to teach. The passages preserve Coxe’s abridged Oxford English."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50-coxe-6",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50.15",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50.16",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50-coxe-17",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-50-coxe-18",
+]
+
+[[sources]]
+id = "augustine-psalm-129"
+binding_index = 34
+binding_sha256 = "2ccf08ba22d20949950fac55529e06f8e5c38009745a1ce8e17ed0f638c2b647"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "NPNF I.8, Psalm CXXX §§1–3, 7–8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Augustine explains the cry from the depths and relates the morning watch to the Resurrection. The passages preserve Coxe’s abridged Oxford English."
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-129.1-3",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-129-coxe-7",
+  "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-129-coxe-8",
+]
+
+[[sources]]
+id = "bellarmine-psalm-129"
+binding_index = 35
+binding_sha256 = "74f27271738a9ab40cec522d89a679f530594276892e9f3848ad2f59f37ce0b8"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.historical-text-357551e1"
+source_fingerprint = "sha256:85b019a495120f1320c91743bdd127eef0ccb54126e0247bcb0298f9fb7c3344"
+locus = "Psalm 129, Explanation, verses 1–8, lines 4685–4695"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The O’Sullivan abridgment explains the need for mercy and perseverance in hope."
+passage_ids = [
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-1-2",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-3",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-4-5",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-6",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-7",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-129-explanation-8",
+]
+
+[[sources]]
+id = "augustine-spirit-letter"
+binding_index = 36
+binding_sha256 = "203d014564b55296b5ffbe77cdada91d3e6ef3257f792c662a28efd42afe5f6a"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+locus = "NPNF I.5, On the Spirit and the Letter 35–36, 39"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Holmes’s translation preserves the comparison with Paul and the question about teaching after the new covenant."
+passage_ids = [
+  "passage.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.35",
+  "passage.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.36",
+  "passage.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.39",
+]
+
+[[sources]]
+id = "augustine-john-49"
+binding_index = 37
+binding_sha256 = "4e9b01401c9ce9497d1a0b875526e04e0987267e7c27350d159ecae578598d23"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "NPNF I.7, Tractate 49 §§15, 19, 20, 24, 25"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Innes’s complete numbered paragraphs. Martha’s faith, the groaning of Jesus, the call to come out and the response of the witnesses."
+passage_ids = [
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.49.15",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.49.19",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.49.20",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.49.24",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.49.25",
+]
+
+[[sources]]
+id = "augustine-john-51"
+binding_index = 37
+binding_sha256 = "4e9b01401c9ce9497d1a0b875526e04e0987267e7c27350d159ecae578598d23"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "NPNF I.7, Tractate 51 §§9, 10, 11, 12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Innes’s complete numbered paragraphs. The grain, the risk of losing life and the reward of service."
+passage_ids = [
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.51.9",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.51.10",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.51.11",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.51.12",
+]
+
+[[sources]]
+id = "augustine-john-52"
+binding_index = 37
+binding_sha256 = "4e9b01401c9ce9497d1a0b875526e04e0987267e7c27350d159ecae578598d23"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+locus = "NPNF I.7, Tractate 52 §§1, 2, 3, 11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Innes’s complete numbered paragraphs. The troubled soul, the Father’s will and the scope of Christ’s attraction."
+passage_ids = [
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.52.1",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.52.2",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.52.3",
+  "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.52.11",
+]
+
+[[sources]]
+id = "chrysostom-hebrews-8"
+binding_index = 38
+binding_sha256 = "804ac75a53afc148d7b6a1ef7e3654a259bfd455e3186fee659e284dc7991ce7"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+locus = "NPNF I.14, Homily VIII §3, lines 38608–38685"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered homily includes the discussion of prayer, suffering and obedience. This study uses §3."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-8",
+]
+
+[[sources]]
+id = "chrysostom-john-64"
+binding_index = 38
+binding_sha256 = "804ac75a53afc148d7b6a1ef7e3654a259bfd455e3186fee659e284dc7991ce7"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+locus = "NPNF I.14, Homily 64 on John, §2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The thanksgiving at the tomb is spoken for the bystanders. Checked in the Oxford English as printed in NPNF."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.64.thanksgiving",
+]
+
+[[sources]]
+id = "chrysostom-john-66"
+binding_index = 38
+binding_sha256 = "804ac75a53afc148d7b6a1ef7e3654a259bfd455e3186fee659e284dc7991ce7"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+locus = "NPNF I.14, Homily 66 on John, §2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The visit of the Greeks prompts the comparison of the Passion with the seed. Checked in the Oxford English as printed in NPNF."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.66.greeks",
+]
+
+[[sources]]
+id = "irenaeus-heresies-5-15-1"
+binding_index = 39
+binding_sha256 = "759fbb6b351dd6c0f94b98bef5830528ec81750a67752d153be5e27d2a593453"
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+locus = "ANF I, Against Heresies V.15.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Irenaeus compares the promises in Isaias and Ezechiel, including the graves opened by the Creator."
+passage_ids = [
+  "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.5.15.1",
+]
+
+[[sources]]
+id = "jerome-ezechiel-37"
+binding_index = 40
+binding_sha256 = "6fa00677cde441a5a41017d35c8cd7b38e11f6487f96fb2512de507d806759c7"
+source_id = "passage.jerome.commentarii-in-hiezechielem.2026-sophia-scriptura-pl25-latin.11-37-1"
+source_fingerprint = "sha256:65f031f07029fdb7003b77b02305f0bf4c45f558d5683681bd03c93a6b1ec1e1"
+locus = "In Hiezechielem XI, unit 11.37.1, PL 25, 361c–366c"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin unit addresses the whole vision and the promise to Israel. The study uses the Latin alone."
+passage_ids = [
+  "passage.jerome.commentarii-in-hiezechielem.2026-sophia-scriptura-pl25-latin.11-37-1",
+]
+
+[[sources]]
+id = "chrysostom-romans-13"
+binding_index = 41
+binding_sha256 = "3ba154a810371f93ff9cdace1d820c28bfb222bba266a5df236e74777805d6d8"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+locus = "NPNF I.11, Homily XIII on Romans, lemmata 8–11 of chapter 8 and the return to verse 10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The explanations and the exhortation distinguish the body from a carnal life and resurrection from the gift of life."
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.13.rom-8.8",
+  "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.13.rom-8.9",
+  "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.13.rom-8.10",
+  "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.13.rom-8.11",
+  "passage.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.13.rom-8.10-11",
+]
+
+[[sources]]
+id = "aquinas-jeremias-31-10"
+binding_index = 42
+binding_sha256 = "1191fe2f79817ce26ef849954ae54d5f59e1549be3ba1ce60bb70df89b2bcea7"
+source_id = "artifact.thomas-aquinas.in-jeremiam-prophetam-expositio.latin-corpusthomisticum-web-2026-11-20.cph-html-3728512c"
+source_fingerprint = "sha256:492c992e2eab5dcc3eb5335273b091b35ddaff90d183b98ba916eb180ca6fe7f"
+locus = "In Jeremiam 31 lect. 10 [85194]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The 1863 printing and this digital revision have distinct rights."
+scripture_extents = [{ token = "Jer", first_chapter = 31, first_verse = 27, last_chapter = 31, last_verse = 34 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-john-11-4"
+binding_index = 43
+binding_sha256 = "a0579d09380264bf6a7a3359adbc1b72085566b28eb99ec7408f802bf95ddf11"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-27-corpus-thomisticum.chapters-7-11-dcc9a13a"
+source_fingerprint = "sha256:7b5b6f9f1453131e99da7e9b398ba8542e9acf2826f42d82f0cfd9ac3ee6e53b"
+locus = "Super Ioannem 11 lect. 4 [87492]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The reportatio is identified in Latin. No English text for John 11 was cleared in the registered holdings."
+scripture_extents = [{ token = "John", first_chapter = 11, first_verse = 17, last_chapter = 11, last_verse = 27 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-john-11-6"
+binding_index = 43
+binding_sha256 = "a0579d09380264bf6a7a3359adbc1b72085566b28eb99ec7408f802bf95ddf11"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-27-corpus-thomisticum.chapters-7-11-dcc9a13a"
+source_fingerprint = "sha256:7b5b6f9f1453131e99da7e9b398ba8542e9acf2826f42d82f0cfd9ac3ee6e53b"
+locus = "Super Ioannem 11 lect. 6 [87494]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The reportatio is identified in Latin. No English text for John 11 was cleared in the registered holdings."
+scripture_extents = [{ token = "John", first_chapter = 11, first_verse = 38, last_chapter = 11, last_verse = 44 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-john-12-4"
+binding_index = 44
+binding_sha256 = "218486968e6980dfbcd4399751dd05f07034cb361767164f939f3c15382ec7d6"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-27-corpus-thomisticum.chapter-12-db7f1020"
+source_fingerprint = "sha256:68d86496e943a869654c6afe12a9b1b507e1c7a5b33057fc2e41ea7e0bdad0e7"
+locus = "Super Ioannem 12 lect. 4 [87500]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The digital presentation of the Turin text has no recorded grant for these lectures."
+scripture_extents = [{ token = "John", first_chapter = 12, first_verse = 20, last_chapter = 12, last_verse = 26 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-john-12-5"
+binding_index = 44
+binding_sha256 = "218486968e6980dfbcd4399751dd05f07034cb361767164f939f3c15382ec7d6"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-27-corpus-thomisticum.chapter-12-db7f1020"
+source_fingerprint = "sha256:68d86496e943a869654c6afe12a9b1b507e1c7a5b33057fc2e41ea7e0bdad0e7"
+locus = "Super Ioannem 12 lect. 5 [87501]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The digital presentation of the Turin text has no recorded grant for these lectures."
+scripture_extents = [{ token = "John", first_chapter = 12, first_verse = 27, last_chapter = 12, last_verse = 33 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-hebrews-5-1"
+binding_index = 45
+binding_sha256 = "b15a258b09d5c77b48cb7eee08ef20dd911011ff77bef55c57ca600480ceb45d"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+source_fingerprint = "sha256:b1bd5a42f87636c8c6d2097672a51b4db07b9c458a452cd83143eb61b57f4dc8"
+locus = "Super Hebraeos 5 lect. 1 [87944]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The Turin text in this digital edition has no recorded redistribution grant."
+scripture_extents = [{ token = "Heb", first_chapter = 5, first_verse = 1, last_chapter = 5, last_verse = 7 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-hebrews-5-2"
+binding_index = 45
+binding_sha256 = "b15a258b09d5c77b48cb7eee08ef20dd911011ff77bef55c57ca600480ceb45d"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+source_fingerprint = "sha256:b1bd5a42f87636c8c6d2097672a51b4db07b9c458a452cd83143eb61b57f4dc8"
+locus = "Super Hebraeos 5 lect. 2 [87945]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The Turin text in this digital edition has no recorded redistribution grant."
+scripture_extents = [{ token = "Heb", first_chapter = 5, first_verse = 8, last_chapter = 5, last_verse = 14 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-psalm-17-3"
+binding_index = 46
+binding_sha256 = "1876b44a463df61e02f415e148978562eea0eedce7c2ed170c2da2a9b10dfd52"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps11-html-27fad154"
+source_fingerprint = "sha256:7039efd6b727f31a16c2b95921ac73e492c206a9d0be47021f88380671be29f9"
+locus = "Super Psalmos 17 n. 3 [86907]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The rights to the electronic reportatio remain unresolved."
+scripture_extents = [{ token = "Ps", first_chapter = 17, first_verse = 5, last_chapter = 17, last_verse = 5 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-psalm-17-4"
+binding_index = 46
+binding_sha256 = "1876b44a463df61e02f415e148978562eea0eedce7c2ed170c2da2a9b10dfd52"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps11-html-27fad154"
+source_fingerprint = "sha256:7039efd6b727f31a16c2b95921ac73e492c206a9d0be47021f88380671be29f9"
+locus = "Super Psalmos 17 n. 4 [86908]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The rights to the electronic reportatio remain unresolved."
+scripture_extents = [{ token = "Ps", first_chapter = 17, first_verse = 6, last_chapter = 17, last_verse = 7 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-psalm-42-1"
+binding_index = 47
+binding_sha256 = "94ff4a2249ead89c9e32917f48647d48b4be14ed7b2ec9634b5d14df4b500d5e"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps41-html-7879ef13"
+source_fingerprint = "sha256:66f744004772a893ddc99e1fee0448e40bd7be7facf17846018a6edfdd0269e5"
+locus = "Super Psalmos 42 n. 1 [87219]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The rights to the electronic reportatio remain unresolved."
+scripture_extents = [{ token = "Ps", first_chapter = 42, first_verse = 1, last_chapter = 42, last_verse = 2 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-psalm-50-6"
+binding_index = 47
+binding_sha256 = "94ff4a2249ead89c9e32917f48647d48b4be14ed7b2ec9634b5d14df4b500d5e"
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps41-html-7879ef13"
+source_fingerprint = "sha256:66f744004772a893ddc99e1fee0448e40bd7be7facf17846018a6edfdd0269e5"
+locus = "Super Psalmos 50 n. 6 [87287]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The rights to the electronic reportatio remain unresolved."
+scripture_extents = [{ token = "Ps", first_chapter = 50, first_verse = 11, last_chapter = 50, last_verse = 14 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "aquinas-romans-8-2"
+binding_index = 48
+binding_sha256 = "d76291f0fe3b49a214371d7aec6b042f61ac9b3bee728c88a59efa15d5b3d67c"
+source_id = "artifact.thomas-aquinas.super-romanos.2026-12-03-corpus-thomisticum.chapters-5-11-1e03c508"
+source_fingerprint = "sha256:b1f6cdbe42669cf9c67fce994f23f8adf7043ae13032845cac96b53266e4beda"
+locus = "Super Romanos 8 lect. 2 [86200]"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Corpus Thomisticum Latin response is restricted to consultation. The Larcher edition in the English catalogue has no acquired text for this lecture."
+scripture_extents = [{ token = "Rom", first_chapter = 8, first_verse = 7, last_chapter = 8, last_verse = 13 }]
+missing_criteria = [
+  "redistribution basis for this digital text",
+  "checked transcription from a retained controller",
+]
+
+[[sources]]
+id = "challoner-psalms"
+binding_index = 49
+binding_sha256 = "044d28792af569160d753423881329de56175596795c103f8554732ce0106ac3"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.17.1-51, Ps.42.1-6, Ps.50.1-21, Ps.129.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner study text and context."
+
+[[sources]]
+id = "challoner-jeremias"
+binding_index = 50
+binding_sha256 = "a5f50057dad654dbaaaa75b45530569e4bae6fcb66e904168da6fc06a790ef28"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-28-jeremias-85cef8bb"
+source_fingerprint = "sha256:aa0acf8fc81c44623550f83716eee76a3204969b5ad52d80d9304596862d1d07"
+locus = "Jer.31.1-40"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner study text and context."
+
+[[sources]]
+id = "challoner-ezechiel"
+binding_index = 51
+binding_sha256 = "b9628ff3d052857265eed16e2ae32b1ce147a40e45624c6ed866cf4f20d378fc"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-31-ezechiel-ebd50fae"
+source_fingerprint = "sha256:bf636e7dc7d87b38d2c2a63c40d54e608eab2141e569a934008f295e2059fed2"
+locus = "Ezech.1.1-3, Ezech.29.17, Ezech.33.21-23, Ezech.37.1-28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner study text and context. The ministry dates and the report from Jerusalem are distinct from the undated vision of the bones."
+
+[[sources]]
+id = "challoner-john"
+binding_index = 52
+binding_sha256 = "0d5a0dc2fdc7a1335688256014525a58d8c4e6dc58d88d05a0ff4e99fa377b7a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-50-john-27b8f3ed"
+source_fingerprint = "sha256:4498ea55e49e3577649969ed0bcf456423b8aec2f9edda55586c37190dfe77a4"
+locus = "John.11.1-56, John.12.1-50"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner study text and context."
+
+[[sources]]
+id = "challoner-romans"
+binding_index = 53
+binding_sha256 = "3f887e8e6a134d3ef89ccb394a8ffaa7af930e7e44416cbe75fe7edc2d127326"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Rom.1.7, Rom.8.1-39"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner study text and context."
+
+[[sources]]
+id = "challoner-hebrews"
+binding_index = 54
+binding_sha256 = "450c22f3753117c6741fbe8292b37e76c044cb12ae5a5445cfd6dcfc37698520"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-65-hebrews-78520956"
+source_fingerprint = "sha256:0c686e9320485622fa117ab272c9fdd8858abc5e2473747a5b8ee6557bd89d3b"
+locus = "Heb.5.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner study text and context."
+
+[[sources]]
+id = "clementine-psalm-titles"
+binding_index = 55
+binding_sha256 = "b45b9f7fcd0b6cb732a2483e8815e4901e10c23a8f991f1a65a3069452ebbe51"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.17.1, Ps.42.1, Ps.50.1-21, Ps.129.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine titles and numbering. The petitions in Ps 50:12–14 and the call to hope and its grounds in Ps 129:6–8 locate Augustine’s comments in the stanzas and responses."
+
+[[sources]]
+id = "sophia-augustine-john-sample"
+binding_index = 56
+binding_sha256 = "8bf46e3d57729de67cffc964643c70b0a4929985bbb1af1566fef758aca92b8c"
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.complete-normalized-51f21d5d"
+source_fingerprint = "sha256:bf0e90d8afcbc63e039728ed71c1fd7f4e800d5f106e7bff8b55f85cff24a801"
+locus = "Sophia Scriptura, Augustine on John, opening unit 1.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Opening sample for suitability only. Machine-generated English excluded. No exegetical reliance."
+
+[[sources]]
+id = "sophia-chrysostom-hebrews-sample"
+binding_index = 57
+binding_sha256 = "7f3328a82e865068fabadc21e7ffbf7ad6c78af7d9d37b83ae564c57d59310a5"
+source_id = "artifact.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.complete-published-english-7304c1d9"
+source_fingerprint = "sha256:dc98c6bd8ec193f4dcdba2d9a14c1d8ca3ecbe68c492ef9ac8badf4776ceb263"
+locus = "Sophia Scriptura, Chrysostom on Hebrews, opening unit 1.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Opening sample for suitability only. Machine-generated English excluded. No exegetical reliance."
+
+[[sources]]
+id = "sophia-chrysostom-romans-sample"
+binding_index = 58
+binding_sha256 = "0c9344d8d15d46ce25afdf1142ee0668a686e3c2348a82e653a5dc206c76e079"
+source_id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-claude.complete-normalized-fc688cdb"
+source_fingerprint = "sha256:b3efadd4874b98de7aa2c1dbb43547f62699832d716ff810585859fac2a4d7e6"
+locus = "Sophia Scriptura, Chrysostom on Romans, opening unit 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Opening sample for suitability only. Machine-generated English excluded. No exegetical reliance."
+
+[[sources]]
+id = "sophia-chrysostom-john-sample"
+binding_index = 59
+binding_sha256 = "fb13e68a21f3a71498ec9bbb31f2aed5b727fb7a4c97deef1cf04c235528fdf8"
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-claude.complete-normalized-662f6e64"
+source_fingerprint = "sha256:254b4894c412bc0b04b1d00da0080373aaa29c43e070c0b9b46446f48db66bc3"
+locus = "Sophia Scriptura, Chrysostom on John, opening unit 1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Opening sample for suitability only. Machine-generated English excluded. No exegetical reliance."
