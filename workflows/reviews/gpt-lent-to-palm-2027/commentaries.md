@@ -112,3 +112,24 @@ agreed with the [page list](../../../THIRD_PARTY.md). The explanatory
 numbers do not always coincide with the verse numbers. An example is
 Psalm 122, where the fourth lemma on p. 347 of volume II belongs at
 Clementine verse 3.
+
+## The decree of Cyrus and its interpretation
+
+In Book IV of Rabanus’s commentary on Chronicles, the biblical text on
+Sedecias continues across [PL 109, cols. 532D–533A](https://www.documentacatholicaomnia.eu/02m/0788-0856,_Rabanus_Maurus,_Commentaria_In_Libros_II_Paralipomenon,_MLT.pdf#page=127)
+to the vessels carried away to Babylon in 2 Chronicles 36:18. The next
+sentence begins the exposition with a question about Sedecias. The
+range of Rabanus’s quotation and the range of the Sunday lesson differ.
+
+The [same printing at 537C–538D](https://www.documentacatholicaomnia.eu/02m/0788-0856,_Rabanus_Maurus,_Commentaria_In_Libros_II_Paralipomenon,_MLT.pdf#page=130)
+explicitly names both 2 Chronicles 36 and Ezra 1 when Cyrus
+acknowledges who gave him the kingdoms of the earth. The invitation
+to go up continues in the longer wording of Ezra 1:3. The neighbors
+come into the decree in Ezra 1:4. The three units now carry the
+corresponding Ezra references in both languages.
+
+At 538B the print and transcription agree on *de confessione peccatorum*.
+Rabanus describes an ascent from the confession of sins to works of
+virtue. The [English derivative](../../../src/sources/works/rabanus-maurus/commentaria-in-libros-paralipomenon/editions/2026-triptych-claude-english/passages/2par-36-23-2.toml)
+reads “confusion” here. Its source note records the difference and
+preserves the text of that edition.
