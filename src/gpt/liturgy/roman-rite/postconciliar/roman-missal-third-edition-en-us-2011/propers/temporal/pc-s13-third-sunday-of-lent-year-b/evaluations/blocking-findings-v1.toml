@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 3
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
-standing = 5
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
@@ -71,65 +71,20 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-standing = 5
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "research/review-dependencies.toml:15,17 and src/sources/chronology/{bindings,events}.yaml, israel.exile.burning-of-the-temple"
-problem = "Two of 428 files differ from the prior research dispatch's REVIEW_INPUTS. The SHA-256 prefixes for bindings.yaml changed from b913f054 to a4f45f90 and for events.yaml from 4b51442a to b2a5f316. The record now distinguishes the seventh and tenth days given for Nabuzardan’s arrival. All 19 files in the study dispatch match, but both complete chronology files are expressly bound research evidence."
-required_result = "Retain both dependencies, check the Lent III projection against the current sources and obtain fresh independent research review with the current file hashes even if the projected rows are unchanged."
-repair_target = "research"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "research/interpretations.md:157–158,330–331, compared with Diocese of Owensboro, First Scrutiny, no. 154 A–B, pp. 5–7"
-problem = "The notes combine the addresses in A and describe its healing petition as applying where self-knowledge fails. The first prayer asks God to free the elect from deception and help them recognize sin. In the address to Christ they have opened their hearts and disclosed their wounds. In B adoption is what the elect desire through the sacraments."
-required_result = "Correct both accounts of no. 154. Distinguish the appeal to God for recognition of sin from the appeal to Christ for healing after disclosure. Record the elect’s desire for adoption in B, the request for deliverance and the appeal to Christ for conversion and a faith expressed in charity. Identify any further inference about self-knowledge as the interpreter’s own."
-repair_target = "research"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/10-texts.tex:228, sections/30-sign.tex:69 and sections/40-trust.tex:83"
-problem = "The account of trust says that the wounds remain hidden even from the person in need. The elect’s act of disclosing them to Christ in no. 154 A is central to this very question of trust. The account of the sign assigns both petitions to Christ, and all three descriptions turn the elect’s desire for adoption in B into a direct petition for adoption."
-required_result = "Use the corrected account of no. 154 in the locator and both interpretations. For A, one can say, “The celebrant asks God to help the elect recognize their sins. They open their hearts to Christ and show him their wounds. The celebrant asks him to heal them.” For B, “The elect long to become God’s children through the sacraments. The celebrant asks the Father to free them from sin and Christ to convert their hearts.” Explain how this bears on the gift and on trust."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/30-sign.tex:67 and sections/40-trust.tex:77, compared with sections/10-texts.tex:33–42, Missale Romanum (2002), pp. 227, 973 and ICEL Antiphonary, First Scrutiny"
-problem = "The study gives the impression that the entrance antiphon invites the poor to buy without money. Buying appears in the wider Isaiah verse, while the appointed invitation is to drink. The other interpretation says the Sunday Collect asks for help in fasting, prayer and almsgiving. The Collect recalls these remedies and asks God in mercy to raise up those weighed down by sin."
-required_result = "Separate what the liturgy says from the fuller biblical verse and from possible applications. For example, “The antiphon invites those who have no money to drink. Isaiah goes on to invite them to buy without paying.” For the Collect, “We have named fasting, prayer and almsgiving as remedies. We ask God to lift us up when our sins weigh us down.”"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-005"
-severity = "blocking"
-location = "sections/30-sign.tex:63,69–73 and sections/40-trust.tex:77,83–89, compared with sections/20-treatment.tex:35–41"
-problem = "Both readings close by retracing the Sunday prayers and then the Scrutiny from the intercessions through the dismissals and each Eucharistic Prayer in almost the same order. The account of the rite is already available. The distinctive insights about dependence on Christ and the godparent’s continuing witness arrive after lists that leave the reader to infer how the prayers lead to those conclusions."
-required_result = "Develop the contribution of each choice where the argument needs it. Keep directions and the sequence in the earlier treatment. For example, bring the offering into the first argument with “Even before we begin to prepare, we need the mercy the priest asks for at the altar. A godparent who brings a friend to the font depends on Christ for living water as much as that friend does.” In the second, “The woman could tell her neighbors where to find Jesus. How will a godparent show a friend how to live after meeting him? In Eucharistic Prayer III the priest asks God to help the godparent teach by example as well as by word.” Retain the differences among the rites and the other prayers without repeating the inventory."
-repair_target = "study"
-
 [[advisories]]
 stage = "study-review"
-id = "STU-006"
+id = "STU-001"
 severity = "advisory"
-location = "sections/20-treatment.tex:15 and sections/40-trust.tex:25–29"
-problem = "Calling Exodus 20:17 “the last command” suggests a single prohibition just before the study explains why Augustine and Thomas distinguish two."
-required_result = "Refer to the verse while leaving the count open. For example, “In the last verse God forbids even the desires that can lead us to wrong a neighbor.”"
+location = "sections/40-trust.tex:55, with sections/10-texts.tex:144–149"
+problem = "“The title itself” can sound like the heading of Psalm 94. Augustine in Expositions on the Psalms 94.8 draws confidence from calling God our Maker. His invitation to weep is visible in the printed Challoner stanza, though a listener hears a call to kneel at Psalm 95:6 in the Year A Lectionary."
+required_result = "Name the words that give Augustine confidence and make the difference in wording audible. For example, “Where we hear a call to kneel at Mass, Augustine and the Douay Bible speak of weeping. Augustine finds courage to confess in the words ‘our Maker.’ The one who made us can restore his own work.”"

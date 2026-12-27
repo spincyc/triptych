@@ -1,0 +1,104 @@
+# Third Sunday of Lent, Year B · U.S. English
+
+## Expansive study · author-study 0 · 27 December 2026
+
+PC-S13-B, 28 February 2027. The opening, treatment, two interpretations
+and comparison contain 7,969 words by whitespace count after removing
+headings, environment lines, sense labels and footnotes. The map,
+biblical passages and prayer descriptions, chronology and terminal
+apparatus are excluded. Both interpretations discuss the Sunday with
+no. 29, the permission to use all of no. 28 with Sunday prayers, and
+the First Scrutiny with no. 745, its own prayers and the required
+readings and chants of no. 28. Neither assumes a parish choice.
+
+I checked the biblical selections against the registered Challoner
+chapters and the boundaries of the two dated U.S. sets. The response
+from John 6 falls at Challoner 6:69 and the end of the Romans selection
+at 5:9a. The Communion antiphons with John 4 cite different verse
+limits for the same words. The rights-limited study gives Scripture
+for comparison and identifies prayers without translating them.
+
+In the author reading test I traced the first interpretation through
+Chrysostom on the demand for a sign in John XXIII and Thomas on the
+imperative in John II, lecture 3. The second proceeds from the two
+assertions in John 2:23–25 to Augustine's comparison with Nicodemus
+and the catechumens, preserving Chrysostom's warning about temporary
+belief. The treatment of coercion in Augustine X.9 is an editorial
+judgment. The example of receiving alms without incurring a debt of
+allegiance is an application. The first interpretation of water at
+the well depends on the distinction between the drink requested and
+the gift promised. The second follows the woman's growing understanding
+and the townspeople's own hearing. The passages about the jar, the
+five husbands and the disciples' food concern the longer Gospel only.
+
+The Missal and ritual evidence retains the limits in the Sunday and
+Scrutiny records. Direct comparison with complete current U.S. altar
+pages, the 2008 Latin printing, printed U.S. Lectionary entries and
+Graduals remains open. The Owensboro aid supplies the intervening
+Scrutiny options for comparison. No transfer of the Sunday Prayer over
+the People to the ritual celebration is asserted.
+
+The document type generated the entrypoint and chronology appendix.
+The selected main.tex manifest loaded with thirteen nonempty source
+roles. Research components, generation metadata, provenance, web
+declaration and content preflight passed, including 131 bindings, 45
+restricted sources, 46 chronology rows and twelve references. The
+isolated conversion with pandoc and Python Markdown 3.11.4 produced
+all 39 appointed targets. Author probe Markdown SHA-256
+`847d6c938cf02889a71fdec5b4a2188de7955fed2a7036a116db09470b0c1727`.
+The full publication check awaits synthesis.tex and homily.tex.
+The chronology remains current for this Mass. A change in the shared
+events record since research review requires renewed review of that
+dependency. No independent study or web review or print export is
+claimed here.
+
+## Expansive study · author-study 1 · 27 December 2026
+
+The same five components now contain 8,735 words by the method above.
+The Sunday with either set of readings and the First Scrutiny remain
+distinct. The revised account of the rite follows the 2024 U.S. study
+edition, pp. 107 and 115, and the Owensboro aid, pp. 1–9. Its p. 4
+omits a separate B heading at no. 153. The two forms at no. 154 are
+explicit. The limits on the English and Latin editions recorded above
+still apply.
+
+* STU-003. At no. 154 A the distinction between seeing a fault and
+  showing Christ a wound matters to both interpretations. His power to
+  heal rests on the victory of his resurrection. The elect already trust
+  him with what their friends may never know. In B they desire adoption.
+  The petitions seek deliverance from the Father and conversion from
+  Christ. I compared the locator and both interpretations with pp. 5–7.
+* STU-004. The invitation to drink in the First Scrutiny antiphon
+  differs from buying without money in Isaiah 55:1. The Sunday Collect
+  recalls the remedies and asks for mercy to lift the sinner. I checked
+  the two passages in the 2002 Latin Missal, pp. 227 and 973, the
+  English Antiphonary, p. 178, and the 2013 reprint of the Collect.
+* STU-005. The order of the rite stays in the account of the Mass.
+  The sign at the Temple bears on Christ's power to heal. The godparent
+  who brings someone to the font needs the same living water. The
+  second interpretation asks how a friend who has introduced someone
+  to Christ can continue to teach by example. The two applications
+  of forgiveness concern the price one exacts for help and the example
+  one sets after a quarrel.
+* STU-006. The account of Exodus 20:17 now leaves the enumeration of
+  the commandments open until the discussion of Augustine and Thomas.
+
+In the author reading test I compared Augustine on the order of sea
+and manna and on the servants who are to become sons (John XI.3–4)
+with Chrysostom's account of short-lived enthusiasm (John XXIV.1).
+For the encounter at the well I checked Chrysostom's comparison of
+the two gifts (XXXII.1), Augustine on the food and drink of Christ and
+the two days (XV.31, 33), and Thomas on the cleansing and satisfying
+effects of water (Isaiah 55:1). These are explanations of Scripture.
+The applications to the priest's prayers and the life of a godparent
+are the study's own.
+
+The document type was current. The manifest loaded for main.tex with
+13 nonempty roles. The whole-publication source check stopped at the
+future synthesis.tex. Both companions remain for their own stages.
+The component, web declaration, provenance and research content checks
+passed with 132 bindings, 46 restricted sources, 46 chronology rows and
+12 references. The isolated web conversion with pandoc 3.11 and Python
+Markdown 3.11.4 produced all 39 targets. Author probe Markdown SHA-256
+`734ff34abe9ae9166f4b33e3cb14acf960715b9c2da21114665b78c281c71daf`.
+This records author checks only. No print export was made.
