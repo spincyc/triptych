@@ -140,3 +140,65 @@ The author conversion of the synthesis produced Markdown with SHA-256
 I checked all eleven appointments, the four overview rows, the
 comparison, translator credit, 43 notes and the closing notice.
 Independent review remains open. No print edition was built.
+
+## Homily, author submission 0
+
+*A Sinner Asks for Judgment* addresses an adult parish assembly on
+March 14, 2027. I read both studies. The homily follows “The Father
+judges the cause of his Son” and the comparison of a just defense
+and self-justification in *The Accused and His Heirs*. It also uses
+the second interpretation's account of the cleansing of conscience.
+
+The decisive words are “and distinguish my cause” in Psalm 42 (43):1.
+Augustine brings them to John 8:50 to explain how the Father judges.
+Jesus both denies the charge and leaves the temple when stones are
+raised. A man wrongly accused can defend himself patiently. When he
+lies about his accuser, the Father can distinguish the two wrongs.
+He can still ask to be cleared of theft while admitting the lie.
+The innocent priest of Hebrews 9:11–14 offers himself for the guilty
+and cleanses them for service. The Secret asks for freedom from our
+own sins. The invitation is to correct the lie before those who heard
+it even while the original accusation stands. The missing watch is
+a hypothetical instance of the studies' theft example. Healing the
+pleasure of hearing a brother blamed is the homily's application of
+wholehearted praise in the Offertory.
+
+I checked the 1962 Vatican Missal images at pp. 118–119, the opening
+direction and nos. 753, 755–762, and the Order of Mass, pp. 216–217,
+nos. 1013–1023, including the servers' direction after no. 1018.
+The Challoner Douay–Rheims passages checked were Psalms 42 (43):1,
+110 (111):1, 128 (129):1–4 and 142 (143):9–10, John 5:22, 28–29,
+8:46–59 and 17:5, Hebrews 9:1–7, 11–15, 24–26 and 1 Corinthians
+11:24–25. The five short quotations follow Challoner at Psalm 42:1,
+John 8:58 and Hebrews 9:14, with sentence punctuation. The quotation
+about distinguishing the cause gives the biblical English.
+
+I checked Augustine's argument, the distinction between deaths and
+the withdrawal from danger in *Tractates on John* XLIII, §§1–4,
+8–11, 15–18 (James Innes, NPNF I.7), and the physician and the
+publican in *Expositions on the Psalms* CXI, §§1–2 and CXXIX, §7
+(Oxford translation condensed by A. Cleveland Coxe, NPNF I.8).
+Bellarmine on Psalms 110:1 and 142:9–11 in O'Sullivan's abridgment
+supplies the whole heart and the danger of misjudging one's duty.
+I compared the account of charity and dead works with Thomas's
+Latin *Commentary on Hebrews*, chapter 9, lecture 3, on verses
+13–14, in the *Corpus Thomisticum*.
+
+In a silent rehearsal I clarified which judgment the psalmist
+seeks and which death Christ promises to spare us. I compared the
+opening, application and ending with the preceding four English
+homilies. I checked the source and delivery note against the final
+body. Its 1,445 words, counting contractions once, give an estimated
+11 minutes 34 seconds at 125 words per minute. There was no audible
+rehearsal or timed human delivery.
+
+Only the speech falls within the generated homily environment.
+Refresh, component and homily preflight checks, generation metadata,
+provenance and the three-output content schema passed. Preflight
+covered 50 bindings, six restricted sources and five used references.
+The author conversion from the homily entrypoint produced Markdown
+with SHA-256
+`6983761948a3dd20d9bfc9e8886c69041bf37844330e8c1b1808de629993c224`.
+All spoken words matched after normalizing whitespace and apostrophes.
+Independent review and rendered inspection remain separate. No print
+edition was built.

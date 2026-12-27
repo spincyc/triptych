@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "fe46aaa70accbea0"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "fe46aaa70accbea0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:104–111"
+problem = "Augustine is named three times within the brief explanation of the neck. The repeated introductions interrupt the contrast between the proud man's raised head and the publican's lowered eyes."
+required_result = "Keep the first attribution and let the gestures follow each other directly. For example, “In that raised neck he sees a man holding his head high when someone takes him to task.” Then “He asks which of us hasn't lowered his eyes like the publican and begged God for mercy.”"
 
 [[advisories]]
 stage = "synthesis-review"
