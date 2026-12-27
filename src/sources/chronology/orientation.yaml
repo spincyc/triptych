@@ -492,7 +492,20 @@ contexts:
     basis: >-
       The destination of the invitation becomes explicit in the next verse.
       The tribes go up there to praise the Lord. No single pilgrimage is dated.
+  - scope: {book: Ps, chapter: 121, first: 3, last: 4}
+    whole_passage: true
+    exact_passage: true
+    since_presentation: orientation-v4
+    label: The tribes go up to Jerusalem, a city built as one
+    sources: [bible:douay-rheims:Ps.121.3, bible:douay-rheims:Ps.121.4]
+    basis: The image of the closely joined city leads to the ascent of the tribes to praise the Lord.
+  - scope: {book: Ps, chapter: 121, first: 7, last: 7}
+    since_presentation: orientation-v4
+    label: A prayer for peace and abundance in Jerusalem
+    sources: [bible:douay-rheims:Ps.121.7]
+    basis: This petition for the city can stand alone in the Gradual. The ascent of the tribes comes earlier.
   - scope: {book: Ps, chapter: 121, first: 2, last: 9}
+    whole_passage: true
     since_presentation: orientation-v4
     label: The tribes go up to Jerusalem and the pilgrim prays for the city’s peace
     sources:
@@ -936,12 +949,30 @@ contexts:
     dated_occasion: true
     sources: [bible:douay-rheims:1Kings.16.1, bible:douay-rheims:1Kings.16.4, bible:douay-rheims:1Kings.16.7, bible:douay-rheims:1Kings.16.13]
     basis: Samuel arrives at Bethlehem to choose among the sons of Isai. God sees the heart and directs him to anoint David.
-  - scope: [{book: 2Par, chapter: 36, first: 14, last: 16}, {book: 2Par, chapter: 36, first: 19, last: 21}]
+  - scope: {book: 2Par, chapter: 36, first: 14, last: 16}
     since_presentation: orientation-v4
-    label: After Judah rejects the prophets, Jerusalem falls and the survivors go to Babylon
+    label: The priests and people profane the temple and mock the Lord’s messengers
     dated_occasion: true
-    sources: [bible:douay-rheims:2Par.36.14, bible:douay-rheims:2Par.36.16, bible:douay-rheims:2Par.36.19, bible:douay-rheims:2Par.36.20, bible:douay-rheims:2Par.36.21]
-    basis: Mockery of the messengers precedes the destruction of the sanctuary and deportation to Babylon. The land rests.
+    sources: [bible:douay-rheims:2Par.36.14, bible:douay-rheims:2Par.36.15, bible:douay-rheims:2Par.36.16]
+    basis: The Lord sends repeated warnings out of mercy for his people and his dwelling. His prophets meet with derision.
+  - scope: {book: 2Par, chapter: 36, first: 19, last: 19}
+    since_presentation: orientation-v4
+    label: The enemy burns the temple and tears down the wall of Jerusalem
+    dated_occasion: true
+    sources: [bible:douay-rheims:2Par.36.19]
+    basis: The burning of the house of God and the destruction of the city wall precede the account of the survivors.
+  - scope: {book: 2Par, chapter: 36, first: 20, last: 20}
+    since_presentation: orientation-v4
+    label: The survivors serve the king and his sons in Babylon
+    dated_occasion: true
+    sources: [bible:douay-rheims:2Par.36.20]
+    basis: Those who escape the sword are taken into captivity until the rise of Persian rule.
+  - scope: {book: 2Par, chapter: 36, first: 21, last: 21}
+    since_presentation: orientation-v4
+    label: The land keeps its sabbaths in fulfillment of the Lord’s word through Jeremiah
+    dated_occasion: true
+    sources: [bible:douay-rheims:2Par.36.21]
+    basis: The chronicler describes the desolation as a sabbath rest for the land until the seventy years are complete.
   - scope: {book: 2Par, chapter: 36, first: 22, last: 23}
     since_presentation: orientation-v4
     label: Cyrus invites the exiles to return and rebuild the temple in Jerusalem
@@ -2863,6 +2894,29 @@ calendar_estimates:
       frames the revolt and flight. The earlier marker at 14:29 concerns
       Joab. The attribution of the unsigned dates to Ussher follows the
       corpus comparison with the note on Psalm 70.
+  - subject: israel.monarchy.saul-reign
+    relation: narrated-event
+    profile: catholic-traditional-v1
+    date:
+      precision: boundary
+      boundary:
+        direction: no-later-than
+        endpoint: {year: 1055, era: bc}
+        statement: no later than David's accession
+      label: "By David's accession, c. 1055 B.C."
+    qualification: "usual chronology in Corbett, length of Saul’s reign uncertain"
+    inputs: [israel.monarchy.saul-reign, israel.monarchy.david-traditional-era]
+    sources:
+      - bible:douay-rheims:1Kings.13.1
+      - passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology
+      - artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text
+    basis: >-
+      Corbett places Saul’s death before David’s accession at Hebron.
+      His usual chronology puts that accession in 1055 B.C. He also
+      reports proposals thirty to fifty years later. The difficult
+      regnal formula in 1 Kings 13:1 gives no secure total for Saul’s
+      reign. The limit concerns the reign, leaving the year of
+      Samuel’s anointing of David at Bethlehem unresolved.
   - subject: israel.monarchy.saul-reign
     relation: historical-setting
     profile: catholic-traditional-v1

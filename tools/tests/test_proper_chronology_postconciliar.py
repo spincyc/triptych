@@ -171,6 +171,50 @@ class PostconciliarChronologyTests(unittest.TestCase):
         self.write(self.input, self.input_text())
         self.assertIn("Ps.71.1", self.dossier().element("responsorial-psalm").loci)
 
+    def test_chronicles_captions_follow_the_separate_events_of_the_exile(self):
+        self.rows[2][2][:] = [("2 Chronicles 36:14-16,19-23", "vulgate", "appointed")]
+        self.write(self.input, self.input_text())
+        rows = chronology.orientation_rows(self.dossier(), chronology.ORIENTATION_V4)
+        captions = {p.loci: row.context_label for row in rows if row.context_label
+                    for p in row.passages if p.element_key == "first-reading"}
+        self.assertIn("messengers", captions[("2Par.36.14", "2Par.36.15", "2Par.36.16")])
+        self.assertIn("burns", captions[("2Par.36.19",)])
+        self.assertIn("Babylon", captions[("2Par.36.20",)])
+        self.assertIn("sabbaths", captions[("2Par.36.21",)])
+        self.assertIn("Cyrus", captions[("2Par.36.22", "2Par.36.23")])
+
+    def test_davids_anointing_has_a_limit_not_a_regnal_duration(self):
+        self.rows[2][2][:] = [("1 Samuel 16:1b,6-7,10-13a", "vulgate", "appointed")]
+        self.write(self.input, self.input_text())
+        rows = chronology.orientation_rows(self.dossier(), chronology.ORIENTATION_V4)
+        event, = [row for row in rows if row.group.relation == "narrated-event"
+                  and any(p.element_key == "first-reading" for p in row.passages)]
+        self.assertEqual(event.group.claims[0].subject, "israel.monarchy.saul-reign")
+        date = chronology.orientation_date(event, compact=True)
+        self.assertIn("By David's accession", date)
+        self.assertIn("1055", date)
+        self.assertIn("Corbett", date)
+        self.assertIn("uncertain", date)
+        self.assertNotIn("two years", date)
+
+    def test_psalm_121_distinguishes_the_ascent_from_the_prayer_for_peace(self):
+        for index, citation in ((0, "Psalm 121:2-9"), (3, "Psalm 121:1,7"), (8, "Psalm 121:3-4")):
+            self.rows[index][2][:] = [(citation, "vulgate", "appointed")]
+        self.write(self.input, self.input_text())
+        rows = chronology.orientation_rows(self.dossier(), chronology.ORIENTATION_V4)
+        captions = {p.loci: row.context_label for row in rows if row.context_label
+                    for p in row.passages if p.loci[0].startswith("Ps.121.")}
+        communion = captions[("Ps.121.3", "Ps.121.4")]
+        self.assertIn("tribes", communion)
+        self.assertIn("city built as one", communion)
+        self.assertNotIn("peace", communion)
+        self.assertIn("invitation", captions[("Ps.121.1",)])
+        self.assertIn("peace", captions[("Ps.121.7",)])
+        self.assertNotIn("tribes", captions[("Ps.121.7",)])
+        longer = captions[tuple(f"Ps.121.{verse}" for verse in range(2, 10))]
+        self.assertIn("tribes", longer)
+        self.assertIn("peace", longer)
+
     def test_clementine_restart_preserves_printed_verses_and_separate_response(self):
         for system, ref, chapter, verses in (
             ("hebrew", "Psalm 116:10,15,16-17,18-19", 115, (1, 6, 7, 8, 9, 10)),
