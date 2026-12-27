@@ -200,6 +200,15 @@ on Lent II and the 1962 Mass on Lent III. All three passed. Record the
 notes on repeated phrasing and the order of the voices in the 1962
 homilies when archiving the reviews.
 
+All twenty studies passed independent review, including the three
+outstanding in the last report. Both Palm Sunday studies and their
+source records carry the full notices next to 827, 838 and 843.
+The checks of all 4,423 files and 697 commentary links found no
+change since the latest research reviews. The twenty authors’ trial
+conversions agree with the automatic checks apart from revision
+timestamps. These trials precede the separate inspection of each
+published form. Both U.S. Lent III syntheses have changes pending.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
