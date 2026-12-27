@@ -6677,36 +6677,56 @@ events:
 
   - id: israel.exile.burning-of-the-temple
     title: The burning of the Temple and of Jerusalem
+    orientation_title: Nabuzardan’s arrival before the burning
     parent: israel.exile.third-captivity
+    note: >-
+      Both accounts date Nabuzardan’s arrival and describe the fire in the
+      following verse. Neither dates the fire separately. The account of
+      the burning in 2 Paralipomenon 36:19 gives no day.
     dates:
       - profile: catholic-traditional-v1
-        disposition: preferred
+        disposition: disputed
         basis_class: scripture
         basis: >-
-          The Douay-Rheims text of 4 Kings (2 Kings) 25:8-9 dates the burning to
-          the day: "In the fifth month, the seventh day of the month, the same
-          is the nineteenth year of the king of Babylon, came Nabuzardan ... And
-          he burnt the house of the Lord, and the king's house, and the houses
-          of Jerusalem."
+          In 4 Kings 25:8 Nabuzardan comes to Jerusalem on the seventh day
+          of the fifth month in the nineteenth year of the king of Babylon.
+          Verse 9 tells of the burning of the Temple and the houses.
         sources:
           - bible:douay-rheims:4Kings.25.8
           - bible:douay-rheims:4Kings.25.9
-        note: >-
-          Jeremias 52:12 in the same Bible gives the tenth day of the fifth
-          month, not the seventh; the divergence is in the text and is
-          preserved. The regnal year here is Nabuchodonosor's, not Sedecias's,
-          which is why it is counted from his first year and not from the siege
-          the burning ends.
+        orientation_label: "Nabuchodonosor’s 19th year, fifth month, day 7 (4 Kings 25:8)"
         date:
           precision: relative
           relative:
             of: israel.exile.nabuchodonosor-accession
             statement: >-
-              in the fifth month, the seventh day of the month, the nineteenth
-              year of the king of Babylon
+              Nabuzardan arrived on the seventh day of the fifth month in
+              the nineteenth year of the king of Babylon
           label: >-
-            In the fifth month, the seventh day of the month, the same is the
-            nineteenth year of the king of Babylon
+            Nabuzardan arrived on the seventh day of the fifth month in
+            the nineteenth year of the king of Babylon (4 Kings 25:8)
+      - profile: catholic-traditional-v1
+        disposition: disputed
+        basis_class: scripture
+        basis: >-
+          Jeremias 52:12 names the tenth day of the fifth month for the
+          arrival of the same commander. The verse explicitly names
+          Nabuchodonosor as the king in his nineteenth year. The account
+          of the burning follows in verse 13.
+        sources:
+          - bible:douay-rheims:Jer.52.12
+          - bible:douay-rheims:Jer.52.13
+        orientation_label: "Nabuchodonosor’s 19th year, fifth month, day 10 (Jer. 52:12)"
+        date:
+          precision: relative
+          relative:
+            of: israel.exile.nabuchodonosor-accession
+            statement: >-
+              Nabuzardan arrived on the tenth day of the fifth month in
+              the nineteenth year of Nabuchodonosor
+          label: >-
+            Nabuzardan arrived on the tenth day of the fifth month in
+            the nineteenth year of Nabuchodonosor (Jer. 52:12)
 
   - id: israel.exile.deportations-of-nabuchodonosor
     title: Nabuchodonosor's deportations, counted by his regnal years

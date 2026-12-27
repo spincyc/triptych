@@ -3061,6 +3061,23 @@ class TrackedHardCaseTests(unittest.TestCase):
             {claim.date.anchor for claim in call.claims},
         )
 
+    def test_the_two_dates_for_nabuzardans_arrival_stay_disputed(self) -> None:
+        burning = "israel.exile.burning-of-the-temple"
+        for locus in ("4Kings.25.8", "4Kings.25.9", "Jer.52.12", "Jer.52.13", "2Par.36.19"):
+            with self.subTest(locus=locus):
+                claims = [item.claim for item in self.ask(locus).assertions
+                          if item.subject == burning and item.relation == "narrated-event"]
+                self.assertEqual(len(claims), 2)
+                self.assertEqual({claim.disposition for claim in claims}, {"disputed"})
+                self.assertEqual({claim.date.anchor for claim in claims},
+                                 {"israel.exile.nabuchodonosor-accession"})
+                self.assertEqual(len({claim.orientation_label for claim in claims}), 2)
+                self.assertEqual(
+                    {frozenset(claim.sources) for claim in claims},
+                    {frozenset(("bible:douay-rheims:4Kings.25.8", "bible:douay-rheims:4Kings.25.9")),
+                     frozenset(("bible:douay-rheims:Jer.52.12", "bible:douay-rheims:Jer.52.13"))},
+                )
+
     def test_ezechiel_dates_the_messengers_arrival_only(self) -> None:
         arrival = "israel.exile.ezechiel.news-of-the-fall-of-jerusalem"
         for locus in ("Ezech.33.21", "Ezech.33.22"):

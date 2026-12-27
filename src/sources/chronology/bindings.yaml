@@ -2105,11 +2105,16 @@ bindings:
       - {book: Jer, chapter: 52, first: 12, last: 14}
       - {book: 2Par, chapter: 36, first: 19, last: 19}
     note: >-
-      4 Kings 25:8 puts it on the seventh day of the fifth month and Jeremias
-      52:12 on the tenth, both in the nineteenth year of Nabuchodonosor. The
-      day is a disagreement between two scriptural witnesses to one event, and
-      it is kept, not harmonised.
-    sources: [bible:douay-rheims:4Kings.25.8, bible:douay-rheims:Jer.52.12]
+      Kings and Jeremias disagree on the day Nabuzardan arrived in
+      Jerusalem. Both describe the burning immediately afterward. The
+      parallel account in Chronicles names the destruction without
+      supplying a day that would settle the disagreement.
+    sources:
+      - bible:douay-rheims:4Kings.25.8
+      - bible:douay-rheims:4Kings.25.9
+      - bible:douay-rheims:Jer.52.12
+      - bible:douay-rheims:Jer.52.13
+      - bible:douay-rheims:2Par.36.19
   - relation: narrated-event
     event: israel.exile.deportations-of-nabuchodonosor
     scope:
