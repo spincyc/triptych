@@ -141,7 +141,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "deployment"
   criterion = "Verify the preceding push at 352ee86a4a and the affected production readers and catalogs."
-  status = "blocked"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "workflows/reviews/gpt-lent-to-palm-2027/deployment.md",

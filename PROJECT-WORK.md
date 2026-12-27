@@ -37,8 +37,10 @@ checks until after editorial work. No new publication is requested.
 
 The [first Pages attempt](workflows/reviews/gpt-lent-to-palm-2027/deployment.md)
 for the winter publications failed during checkout of print partition 5.
-Production still served the previous revision at 08:19 UTC. Verification
-of the new production routes awaits a successful deployment.
+Production still served the previous revision at 08:19 UTC. The
+authorized retry passed. At 14:33 UTC the production manifest identified
+`352ee86a4a`, and all 63 reader responses and four catalogs matched
+the published checksums.
 
 The [Apocalypse review](workflows/reviews/gpt-lent-to-palm-2027/apocalypse.md)
 records Durand’s qualification and the two overlapping dates. The shared
@@ -218,6 +220,11 @@ agree with both the print and transcription under their respective
 numbers. The [collation](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md#looking-up-a-verse-in-torres-amat)
 records the two exceptions to the numbering described in the Psalms
 file. All three books await inspection of their new web conversions.
+
+The twenty syntheses passed independent review after thirteen requests
+for changes. Study and companion components now agree in their ordering
+between languages. All sixty Sunday manuscripts are drafted. The Spanish
+U.S. homily for Palm Sunday is the final manuscript awaiting review.
 
 ## Winter handbooks, guide corrections and maintenance
 
