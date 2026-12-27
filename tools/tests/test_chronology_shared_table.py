@@ -28,6 +28,31 @@ class SharedTableTests(unittest.TestCase):
         cls.found = chronology.dossier(BASE + "f02-all-saints", provider="gpt")
         cls.projection = chronology.annotations(cls.found)
 
+    def test_palm_sunday_procession_and_conditional_gospel(self):
+        found = chronology.dossier(BASE + "26-second-sunday-of-the-passion", provider="gpt")
+        keys = [element.key for element in found.elements]
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertEqual([key for key in keys if key.startswith("procession-antiphon")],
+                         [f"procession-antiphon-{i}" for i in range(1, 8)])
+        psalm = found.element("second-antiphon-at-the-distribution-of-palms")
+        self.assertEqual([v for v in psalm.loci if v.startswith("Ps.")],
+                         [f"Ps.46.{i}" for i in range(2, 11)])
+        self.assertIn("Ps.147.9", found.element("procession-antiphon-5").loci)
+        rows = chronology.orientation_rows(found, chronology.ORIENTATION_V4)
+        for key in ("gospel-of-the-blessing-of-palms", "passion-according-to-matthew", "gospel-vel"):
+            loci = [v for row in rows if row.group.relation == "narrated-event"
+                    for p in row.passages if p.element_key == key for v in p.loci]
+            self.assertEqual(set(loci), set(found.element(key).loci))
+        self.assertEqual(found.element("gospel-vel").loci, tuple(f"Matt.27.{i}" for i in range(45, 53)))
+
+    def test_separate_settings_for_the_verses_of_the_lent_iii_gradual(self):
+        found = chronology.dossier(BASE + "23-third-sunday-of-lent", provider="gpt")
+        rows = chronology.orientation_rows(found, chronology.ORIENTATION_V4)
+        settings = {p.loci: row.context_label for row in rows if row.group.relation == "historical-setting"
+                    for p in row.passages if p.element_key == "gradual"}
+        self.assertIn("retreat", settings["Ps.9.4",])
+        self.assertIn("rise", settings["Ps.9.20",])
+
     def test_same_appointments_and_evidence_have_identical_provider_tables(self):
         for name in ("f01-christ-the-king", "f02-all-saints"):
             projections = [chronology.annotations(chronology.dossier(BASE + name, provider=provider))

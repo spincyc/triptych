@@ -167,8 +167,10 @@ ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 NATIVITY_FORMS = ("night", "dawn", "day")
 NATIVITY_GOSPELS = frozenset(f"{form}-gospel" for form in NATIVITY_FORMS)
 GOSPEL_FORM_PAIRS = (("gospel-long", "gospel-short"), ("vigil-gospel-long", "vigil-gospel-short"),
-                     ("day-gospel-long", "day-gospel-short"), ("passion-long", "passion-short"))
-GOSPEL_PERICOPE_KEYS = (frozenset({"gospel", "entrance-mark", "entrance-john"}) | NATIVITY_GOSPELS
+                     ("day-gospel-long", "day-gospel-short"), ("passion-long", "passion-short"),
+                     ("passion-according-to-matthew", "gospel-vel"))
+GOSPEL_PERICOPE_KEYS = (frozenset({"gospel", "entrance-mark", "entrance-john",
+                                   "gospel-of-the-blessing-of-palms"}) | NATIVITY_GOSPELS
                         | frozenset(key for pair in GOSPEL_FORM_PAIRS for key in pair))
 NON_PERICOPE_GOSPEL_KEYS = frozenset({"gospel-acclamation"})
 
@@ -709,10 +711,17 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
     if nativity and (len(form_ids) != len(forms) or tuple(form_ids.values()) != NATIVITY_FORMS):
         raise ChronologyWiringError(f"mass {key}: expected night, dawn and day in order")
     out = []
+    procession_number = 0
     for label, proper, _provenance in entries:
         name = str(proper.get("name") or "")
         form_id = form_ids.get(label)
         slot = element_key(name)
+        if key == "palm-sunday" and slot == "procession-antiphon":
+            # The Missal numbers these across the intervening hymn (833–841).
+            # Keep even the antiphons without a citation in that numbering.
+            procession_number += 1
+            slot = f"{slot}-{procession_number}"
+            name = f"{name} {procession_number}"
         if nativity and not form_id:
             raise ChronologyWiringError(f"mass {key}: unknown form {label!r}")
         if form_id:
@@ -727,6 +736,11 @@ def appointed(document: str, root: Path = ROOT) -> list[tuple]:
                 continue
             refs.append(str(entry.get("ref") or ""))
             queries = _loci_of(entry, where)
+            # The calendar names the whole psalm. The Missal (831, pp. 131–132)
+            # begins with Omnes gentes, not the inscription to the sons of Core.
+            if (key == "palm-sunday" and slot == "second-antiphon-at-the-distribution-of-palms"
+                    and refs[-1] == "Psalm 46" and queries == [f"Ps.46.{i}" for i in range(1, 11)]):
+                queries = queries[1:]
             # Ecce advenit (1962, nos. 251 and 286) numbers the opening
             # petition as verse 1. The corpus counts the inscription alone
             # as 1 and includes both petitions in the envelope of verse 2.
