@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-5.f-248v-latin-87fb4e5b"
+edition_id = "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-5"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The publication term of the Latin printed in Venice in 1703 has expired in the United States. The transcription contains only this historical text. The modern Gloss-e edition and BSB page images are excluded."
+provenance = "Transcribed directly from the marginal postil in Pezzana, vol. V, f. 248v. München, Bayerische Staatsbibliothek, 2 P.lat. 769-5/6, bsb10634915. IIIF manifest https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634915/manifest (SHA-256 97894ce6ad19da581c2cbbbdd7f4bc73672c34065d6b9bbf60cacba7e5cbad74)."
+retrieved = "2026-12-27"
+sha256 = "87fb4e5b2bf07857f0116ece8e21111a39a5845cbd8a352b4d9828fa68cbed39"
+byte_size = 610
+path = "src/sources/works/hugh-of-saint-cher/postilla-in-totam-bibliam/editions/1703-venice-pezzana-5/artifacts/f-248v-latin-87fb4e5b/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-5.bsb-00508-2a710543"
+transformation = "One complete selected lemma and explanation per UTF-8 line in print order. Omit the marginal key and preserve the closing lemma bracket. Resolve long s, normalize spacing and punctuation spacing, join divided words and remove type changes. The keys are given in the individual passage locators. Place successive paragraphs of a single keyed comment on one line. Omit catchwords, heads, marginal variants and cross-references outside the commentary. Resolve continuation signs at page and column breaks."
+notes = "Selected marginal notes only. Biblical columns and intervening matter are omitted."
