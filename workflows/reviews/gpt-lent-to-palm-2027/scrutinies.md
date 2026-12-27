@@ -59,6 +59,16 @@ gives pastoral criteria for choosing a longer or shorter reading.
 | 35 | Sal 50, 3-4. 12-13. 14-15, R 12a. Same grouping and verse as OLM and English. |
 | 34 | Sal 129, 1-2. 3-4ab. 4c-6. 7-8, R 7. OLM agrees with this stanza division. Spanish labels the verse Jn 11, 25. 26. OLM and English give 11:25a, 26. |
 
+**Lent IV, Year B, no. 32.** The heading for 2 Chr 36 has the same
+cut in both languages. The English text moves directly from the end of
+v. 16 to the burning of the temple in v. 19. The
+[Spanish text](https://bible.usccb.org/es/bible/lecturas/030727-YearB.cfm)
+begins its second paragraph with the arrival of the Chaldean king,
+corresponding to the opening of v. 17. The rest of v. 17 and v. 18 are
+absent. Keep the heading and identify the connecting clause when
+describing what the congregation hears. The difference belongs to the
+Sunday reading in Year B.
+
 **Second Scrutiny alone.** OLM 746 expressly allows Ex 13:21–22 in
 place of 1 Sm 16. It specifies no replacement psalm or Gospel verse.
 The Sunday pages for 31 give Samuel. [Evansville, p. 3](https://www.evdio.org/uploads/2/6/3/0/26308718/notes.2025.lent_and_holy_week.pdf#page=3)
