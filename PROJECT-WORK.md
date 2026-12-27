@@ -7,6 +7,34 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-27.
 
+## Lent II through Palm Sunday, 2027
+
+<!-- promised-deliverable: gpt-lent-to-palm-2027 -->
+
+On 27 December the maintainer requested the next six items in English
+and U.S. Spanish for GPT. Each Sunday has a study, a synthesis and a
+homily in both languages under each Missal.
+
+| Order | Opening in 2027 | Missal of 1962 | U.S. Year B |
+| --- | --- | --- | --- |
+| 1 | February 21 | 22, Lent II | PC-S12-B |
+| 2 | February 28 | 23, Lent III | PC-S13-B |
+| 3 | March 7 | 24, Lent IV | PC-S14-B |
+| 4 | March 13 at First Vespers | Passiontide handbooks through the Easter Vigil | |
+| 5 | March 14 | 25, Passion Sunday | PC-S15-B |
+| 6 | March 21 | 26, Palm Sunday | PC-S16-B |
+
+The 62 readers require research, independent review and local inspection.
+Include the Year A readings and Scrutinies on Sundays III through V and
+the entrance and Passion alternatives on Palm Sunday. Check the Spanish
+witnesses and distinguish the available texts from those still needed.
+The accompanying work covers the previous deployment at `352ee86a4a`,
+compressed site size, the qualification on the date of Revelation and
+initial independent print inspection of the twelve winter handbooks.
+
+Work is open on the assigned branch. Reserve the site build and deployment
+checks until after editorial work. No new publication is requested.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
