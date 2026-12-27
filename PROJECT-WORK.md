@@ -209,6 +209,16 @@ conversions agree with the automatic checks apart from revision
 timestamps. These trials precede the separate inspection of each
 published form. Both U.S. Lent III syntheses have changes pending.
 
+The U.S. Lent handbooks distinguish the Sunday entrance from that
+of the Second Scrutiny and follow the readings and prayers of each
+Mass. The independent readers checked the repairs. The English book
+has 38 source bindings and the Spanish book has 51. The six verses
+of the prayer over the cup in the Spanish Passiontide handbook
+agree with both the print and transcription under their respective
+numbers. The [collation](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md#looking-up-a-verse-in-torres-amat)
+records the two exceptions to the numbering described in the Psalms
+file. All three books await inspection of their new web conversions.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

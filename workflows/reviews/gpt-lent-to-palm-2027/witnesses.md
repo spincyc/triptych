@@ -62,7 +62,7 @@ IV, both dated 1884. The registry identifier uses the first year's date.
   25. The Spanish psalm response expresses trust, closer to v. 10 than
   the walking of v. 9 in its label. The 1884 printing of volume III continues
   Sal 115 at 10, giving 10.15.16-17.18-19 (vol. III, cols. 84–85,
-  AI158 images 63–64). The Emendatio files and the Clementine restart
+  AI158 images 63–64). Emendatio and the eBible Clementine (latVUC) restart
   at 1, giving 1.6.7-8.9-10. The response locus remains 114,9. The Pedro Damián link after the Gospel supplies no
   alternative to this Sunday.
 - **III.** The brief Decalogue omits the images prohibition and the
@@ -107,7 +107,7 @@ digital verse files. The [Passiontide prayer](../../../src/gpt/liturgy/roman-rit
 includes that line in the passage on the cup. Its printed reference is
 Sal 115,12-17, corresponding to 3-8 in the transcription.
 
-| Vol. III, Barcelona, 1884 | AI158 images | Printed verses | Emendatio and Clementine |
+| Vol. III, Barcelona, 1884 | AI158 images | Printed verses | Emendatio and eBible latVUC |
 | --- | --- | --- | --- |
 | Sal 42, col. 30 | 30 | 1–5 | 1–5 |
 | Sal 115, cols. 84–85 | 63, 64 | 10–19 | 1–10 |
@@ -116,6 +116,25 @@ Sal 115,12-17, corresponding to 3-8 in the transcription.
 The last row records the two ends of the psalm. These image numbers
 follow the scan, including intervening leaves. The handbook bindings
 record the individual files used for comparison.
+
+The numbers in the [edition note](../../../src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/edition.toml#L10)
+describe the digital verse files. The [Psalms transcription
+record](../../../src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-21-salmos-cf02dd5e/artifact.toml#L19)
+overstates the agreement with the printed numbering. At these two
+divisions use the page images for print references and the digital
+numbers for text retrieval. The two sequences preserve the same words
+in the six verses checked for the Passiontide prayer. The label
+“Clementine” alone cannot resolve a reference. See the eBible edition
+of [Psalm 115](https://ebible.org/latVUC/PSA115.htm) and
+[Psalm 147](https://ebible.org/latVUC/PSA147.htm).
+
+All ten Spanish research reviews in this set include the two records
+in their evidence. This correction concerns the description of the
+verse files. The transcribed verse keys and the page images are intact.
+A search with `tools/tpt source-library impact` for the Psalms
+transcription on 27 December returned 136 uses in 135 distinct
+paths across three providers. An amendment of the shared records
+needs a separate review of those dependents.
 
 ## The U.S. initiation ritual
 
