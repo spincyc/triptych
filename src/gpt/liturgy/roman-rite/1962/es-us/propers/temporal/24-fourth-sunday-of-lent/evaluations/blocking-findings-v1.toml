@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "e25d6bf25b38cfb4"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "e25d6bf25b38cfb4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-homilia.tex, líneas 15 y 19"
+problem = "«Han recibido el alivio» recoge el momento de la aclamación, pero deja casi inaudible el reproche de Crisóstomo al apetito que influye en su juicio (homilía XLII sobre Jn 6, 14-15). La compasión por quien necesita pan en la línea 19 es legítima y la línea 21 ya explica el intento de imponerse a Jesús."
+required_result = "Para que se distingan mejor las dos voces, en la línea 15 se podría decir «Crisóstomo les reprocha que solo después de comer hasta saciarse aclamen como Profeta a quien ya habían visto curar a los enfermos». En la línea 19 se podría precisar qué deseo comprende el predicador con «Si alguna vez han tenido ustedes que pedirle al Señor el pan de mañana sin saber de dónde va a venir, comprenderán cuánto deseaba aquella gente tener asegurado el sustento»."
 
 [[advisories]]
 stage = "research-review"

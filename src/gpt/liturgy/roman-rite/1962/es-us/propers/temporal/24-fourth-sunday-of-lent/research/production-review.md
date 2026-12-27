@@ -170,3 +170,42 @@ correcciones y sus notas. La huella SHA-256 del archivo Markdown fue
 `fb5235dd7ba11abec3604e8c4680c0c1e1bd6df330730094714ed6e619a983d2`.
 El cotejo fue selectivo. Quedan pendientes la nueva revisión independiente
 y la inspección de la edición web. No se generó ningún PDF.
+
+## derive-homily-0000 · 27 de diciembre de 2026
+
+«El primero en dar gracias» se dirige a una asamblea parroquial de adultos
+hispanos en los Estados Unidos. Desarrolla la segunda interpretación del
+estudio, «Jesús se retira para dar él mismo el reino». En Jn 6, 11. 14-15,
+quien reparte el pan da gracias y quienes lo reciben quieren hacerlo rey
+por la fuerza. San Agustín explica de quién y cuándo recibirán el reino.
+San Juan Crisóstomo describe la servidumbre de quien busca honores.
+Gál 4, 4-7. 22-31 y 5, 13 permiten preguntar con qué libertad servimos
+al hermano. El cambio en la acogida del vecino y el regreso a su puerta
+son una aplicación imaginaria de la homilía. Al final, la alabanza de
+las tribus en la Comunión da voz al agradecimiento de quien lleva el pan.
+
+Se cotejaron el Misal de 1962 (pp. 104-106, núms. 678-680, 682 y 685-686,
+y p. 286, n.º 1075), la transcripción de Torres Amat (Gn 17, 16-19,
+Sal 121 [122], 3-4. 7, Jn 6, 1-15. 22-27. 35. 51-58 y los pasajes de
+Gálatas indicados arriba) y algunas páginas impresas, incluida la col. 139
+del tomo IV para «para que no se pierdan» (Jn 6, 12). Se leyeron en español
+la homilía XLII (XLI) de Crisóstomo sobre Juan y el tratado 25 de Agustín,
+en particular los apartados 1-3. Se dejó abierta la ubicación precisa de
+la comida. La pregunta por la gratitud que esperamos al prestar un servicio
+pertenece a la aplicación parroquial. Se omitieron el episodio del teatro
+y la discusión lingüística sobre el Ofertorio.
+
+Se contaron **1 441 palabras habladas** en el cuerpo de la homilía, sin
+título, nota ni referencias. A 135 palabras por minuto corresponden unos
+**10 minutos y 40 segundos**. La nota coincide con el texto definitivo.
+Se revisaron el tratamiento de ustedes, las transiciones entre la lectura
+del día y los versículos posteriores de Juan, y el desenlace del ejemplo.
+La duración se calculó a partir del texto, sin cronometrar la predicación.
+
+Pasaron los controles de componentes, metadatos, procedencia, edición web,
+contenido y esquema. La conversión de prueba a Markdown conservó todos
+los párrafos hablados, la nota y las cuatro referencias. La huella SHA-256
+de esa prueba, con la marca de tiempo de las fuentes sin confirmar, fue
+`93b0c2a739d1eab46464ad7472bc8b0c0233e52d6f82ba8e322b231da754f5cd`.
+Quedan pendientes la revisión independiente y la inspección de la edición
+web. No se generó ningún PDF.
