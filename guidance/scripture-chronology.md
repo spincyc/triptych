@@ -1515,6 +1515,11 @@ ordinary description. It applies when its scope covers all the verses the
 element takes from that book, or from that single psalm in the Psalter.
 Thus Isaiah's refrain of rejoicing can carry its own caption, while the
 longer reading from Isaiah retains the description of its full appointment.
+When a description depends on the full extent, add `exact_passage: true`
+to the whole-passage record. It then requires every verse of that scope
+in the appointment. For example, the caption for the full procession
+psalm at Palm Sunday includes the ascent in Psalm 46:6. An antiphon
+taking only 46:2 keeps its own description.
 Two whole-passage descriptions may also nest strictly. The narrowest one
 covering the appointment takes precedence, regardless of file order.
 For instance, the Holy Name Alleluia takes Psalm 144:21 alone. The Fourth

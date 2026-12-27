@@ -167,8 +167,8 @@ ORIENTATION_TABLE_RECORD = "research/chronology-table.tex"
 NATIVITY_FORMS = ("night", "dawn", "day")
 NATIVITY_GOSPELS = frozenset(f"{form}-gospel" for form in NATIVITY_FORMS)
 GOSPEL_FORM_PAIRS = (("gospel-long", "gospel-short"), ("vigil-gospel-long", "vigil-gospel-short"),
-                     ("day-gospel-long", "day-gospel-short"))
-GOSPEL_PERICOPE_KEYS = (frozenset({"gospel"}) | NATIVITY_GOSPELS
+                     ("day-gospel-long", "day-gospel-short"), ("passion-long", "passion-short"))
+GOSPEL_PERICOPE_KEYS = (frozenset({"gospel", "entrance-mark", "entrance-john"}) | NATIVITY_GOSPELS
                         | frozenset(key for pair in GOSPEL_FORM_PAIRS for key in pair))
 NON_PERICOPE_GOSPEL_KEYS = frozenset({"gospel-acclamation"})
 
@@ -1750,6 +1750,11 @@ def _orientation_contexts_by_locus(found: Dossier, presentation: str | None = No
                 # description of the entire appointment to any fallbacks
                 # collected for just some of its verses.
                 if len(covered) == len(members):
+                    # A description of a complete processional psalm can
+                    # mention verses absent from a shorter Sunday antiphon.
+                    if item.exact_passage and len(set(covered)) != sum(
+                            span.last - span.first + 1 for span in item.scope):
+                        continue
                     for locus in covered:
                         contexts[element.key, locus] = item
                     break

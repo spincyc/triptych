@@ -150,6 +150,12 @@ class SharedTableTests(unittest.TestCase):
         self.assertEqual({r.passages[0].element_key for r in events}, {"gospel-long", "gospel-short"})
         self.assertEqual(len({r.context_label for r in events}), 1)
 
+    def test_palm_gospels_and_passion_forms_retain_their_own_events(self):
+        for key in ("entrance-mark", "entrance-john", "passion-long", "passion-short"):
+            self.assertTrue(chronology._gospel_pericope(key, chronology.ORIENTATION_V4))
+        self.assertFalse(chronology._gospel_pericope("simple-entrance", chronology.ORIENTATION_V4))
+        self.assertIn(("passion-long", "passion-short"), chronology.GOSPEL_FORM_PAIRS)
+
     def test_nested_gospel_forms_share_only_their_common_answers(self):
         document = ("liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/"
                     "propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b")
@@ -365,6 +371,29 @@ class SharedTableTests(unittest.TestCase):
                 rows = chronology.orientation_rows(found, chronology.ORIENTATION_V3)
                 captions = [(row.context_label, row.context_sources) for row in rows if row.context_label]
                 self.assertEqual(captions, [(expected.label, expected.sources)])
+
+    def test_complete_psalm_caption_leaves_a_shorter_antiphon_alone(self):
+        gospel = self.found.element("gospel")
+        psalm = corpus.Span("vulgate", "Ps", 46, 2, 10)
+        caption = corpus.OrientationContext(
+            (psalm,), "The ascent", ("source",), "The whole psalm", whole_passage=True,
+            exact_passage=True)
+        whole = tuple(f"Ps.46.{n}" for n in range(2, 11))
+        for loci, expected in [(whole, True), (whole[:1], False),
+                               (whole[:4] + whole[5:], False), (whole[::-1], True)]:
+            with self.subTest(loci=loci):
+                found = self.found._replace(elements=(gospel._replace(loci=loci),),
+                                            orientation_contexts=(caption,))
+                contexts, _ = chronology._orientation_contexts_by_locus(found)
+                self.assertEqual(len(contexts), len(loci) if expected else 0)
+
+    def test_exact_caption_requires_an_explicit_whole_passage(self):
+        for whole, exact in [(True, "yes"), (False, True)]:
+            row = dict(scope=dict(book="Ps", chapter=46, first=2, last=10), label="Test",
+                       basis="Test", sources=["test"], exact_passage=exact, whole_passage=whole)
+            with mock.patch.object(corpus, "_document", return_value={"contexts": [row]}):
+                with self.assertRaisesRegex(corpus.ChronologyError, "exact_passage"):
+                    corpus._load_orientation_contexts(corpus.CORPUS_ROOT, corpus._canon_books())
 
     def test_prologue_verse_cannot_split_the_joined_acclamation(self):
         gospel = self.found.element("gospel")

@@ -1491,6 +1491,7 @@ class OrientationContext(NamedTuple):
     whole_passage: bool = False
     dated_occasion: bool = False
     since_presentation: str = "orientation-v3"
+    exact_passage: bool = False
 
     def evidence(self) -> tuple:
         return self.scope, self.label, self.sources, self.basis
@@ -2029,7 +2030,7 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         if not isinstance(raw, dict):
             raise ChronologyError(f"{where}: expected a mapping")
         _keys(raw, {"scope", "label", "sources", "basis", "whole_passage", "dated_occasion",
-                    "since_presentation"}, where)
+                    "since_presentation", "exact_passage"}, where)
         since = raw.get("since_presentation", "orientation-v3")
         if since not in ("orientation-v3", "orientation-v4"):
             raise ChronologyError(f"{where}: expected orientation-v3 or orientation-v4 for since_presentation")
@@ -2039,12 +2040,15 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
         whole_passage = raw.get("whole_passage", False)
         if not isinstance(whole_passage, bool):
             raise ChronologyError(f"{where}: whole_passage must be a boolean")
+        exact = raw.get("exact_passage", False)
+        if not isinstance(exact, bool) or (exact and not whole_passage):
+            raise ChronologyError(f"{where}: exact_passage must be a boolean and requires whole_passage")
         context = OrientationContext(
             _scope(raw.get("scope"), where, books),
             _text(raw, "label", where, required=True),
             _sources(raw, where, required=True),
             _text(raw, "basis", where, required=True),
-            whole_passage, dated_occasion, since)
+            whole_passage, dated_occasion, since, exact)
         if len(context.label) > 100 or re.search(r"[0-9]|[\\{}]", context.label):
             raise ChronologyError(f"{where}: label must be concise plain prose without dates")
         verses = set()
