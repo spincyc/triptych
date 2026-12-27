@@ -82,3 +82,33 @@ both translations in the index now point to 15:25–27 and 31–32.
 The selection gives no separate exposition of the intervening verses.
 In particular, the passersby's challenge in verse 30 belongs to
 different speakers.
+
+## Spanish readings of two passages in Augustine
+
+The [Spanish exposition of Psalm 24](https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_026_testo.htm)
+contains the beginning of §22. I checked the
+10,812-byte HTML response against the [registered digest](../../../src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-12-spanish-bac-augustinus-it/artifacts/esposizione-salmo-026-82576268/artifact.toml)
+(`82576268`). The closing HTML tags are present. The last sentence
+breaks off before its final contrast, preserved in [the English
+rendering](../../../src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/passages/psalm-24-coxe-22.toml). The note in the catalog
+describes a whole exposition. Limit reliance on §22 to the portion
+actually preserved, as the [U.S. Lent II research](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/scope.md)
+does. A correction to the older description will require rechecking
+the bindings that use that record.
+
+In [Tractate LI.2 on John](https://www.augustinus.it/spagnolo/commento_vsg/omelia_051_testo.htm)
+compare the Spanish description of the suppliant's cry with the Latin
+and English readings above. The Spanish rendering helps distinguish
+Augustine's point from the translator's objection in the English note.
+
+## Bellarmine and the witnesses to his psalms
+
+The twenty psalms for which this series adds Latin passages are 17,
+21, 42, 46, 68, 72, 105, 110, 114, 115, 118, 121, 122, 124, 128,
+129, 134, 136, 142 and 147. The 73 additions include both arguments
+and expositions. A check of the printed pages for the 170 registered
+[passages in the 1874 edition](../../../src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages)
+agreed with the [page list](../../../THIRD_PARTY.md). The explanatory
+numbers do not always coincide with the verse numbers. An example is
+Psalm 122, where the fourth lemma on p. 347 of volume II belongs at
+Clementine verse 3.
