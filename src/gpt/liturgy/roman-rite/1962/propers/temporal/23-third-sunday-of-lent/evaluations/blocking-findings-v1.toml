@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "6297285331d7df01"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "study-review"
 id = "STU-007"
@@ -88,3 +100,11 @@ severity = "advisory"
 location = "sections/40-keepers.tex:47–50"
 problem = "The phrase about a mother who fed her child and was herself nourished makes the parallel sound like Schuster’s. The woman in Luke 11:27 speaks of nursing, and Bede develops that detail. Schuster, The Sacramentary II, pp. 95–96, pairs Mary’s giving the Son his humanity with her own spiritual nourishment by the Word. His discussion on p. 97 does not specify nursing."
 required_result = "Keep the image of nursing with Luke and Bede and state Schuster’s own comparison directly. For example, “Schuster recalls that Mary gave the Son his human flesh and was herself nourished by the word of God.”"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:240–250, especially line 242"
+problem = "The gloss of Mammon as “the wealth he loves” can obscure Chrysostom’s own identification of Mammon with covetousness in Homily XVIII on Ephesians (Copeland, lines 12874–12891). He pictures a man enslaved to a passion. The comparison with Thomas on the miser’s intention remains clear."
+required_result = "Let the reader hear Chrysostom’s identification in the objection, for example, “The miser protests that he has never bowed to Mammon. For Chrysostom, the master he obeys is his own greed.” Keep Thomas’s explanation of trust in wealth distinct."

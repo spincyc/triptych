@@ -90,3 +90,42 @@ Markdown SHA-256 is
 `a0ae4aa61717fe6d73334e57c7d196d02077ea46a5cfdbf7a6142fbe4f7ce19c`.
 Independent review of this revision and web acceptance remain pending.
 No print edition was produced.
+
+## Concise English study, submission 0
+
+The second examination of the expansive study passed with one
+advisory on Schuster. In *Free to Speak*, nursing belongs to the
+woman's words in Luke 11:27 and to Bede's argument in book IV,
+cols. 479–480. I checked the London printing of Schuster, II,
+pp. 95–98. On pp. 95–96 he speaks of Mary giving the Son his
+humanity and receiving spiritual nourishment from the Word.
+
+The two thematic pages contain 736 words and the six questions of
+the commentary 2,980, totaling 3,716. The four opening summaries
+add 89. The count excludes headings, numbers, notes, the map,
+chronology and apparatus. Words with internal hyphens or apostrophes
+count once.
+
+I compared the study and the [interpretations](interpretations.md)
+with the appointed texts. I verified the 34 research file digests
+and checked the passages on Luke in Bede and Ambrose, the arguments
+about forgiveness, greed and light in Chrysostom and Thomas, the
+Latin reply about fasting and charity, and the psalm explanations
+in Augustine and Bellarmine. The calendar and text collations remain
+those of the expansive study. At the last prayer, even without the
+two titles, the swept house explains the danger to someone already
+freed, while the mother's blessing raises the question of what
+becomes of the word in the heart of a neighbor left hungry.
+
+All seven source roles resolved to nonempty records for the selected
+synthesis. Document refresh, generation metadata, component validation
+and content preflight passed, including 40 bindings, nine references
+and 18 chronology rows. The expansive entrypoint and sections, its
+generated appendix and the component manifest retained their digests.
+
+The author conversion to Markdown preserved the eleven appointments,
+four senses, order of headings, 39 notes, revision and rights notice.
+Its SHA-256 was
+`935e703734d8898f4381d4fc2253dfb45bb779b4ef8ea8429bd337a75b5031a5`.
+Full family validation awaits the homily. No print proof, independent
+synthesis review or web acceptance is claimed.
