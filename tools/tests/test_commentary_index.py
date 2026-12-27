@@ -842,6 +842,23 @@ def lead(entry: dict, author: str, title: str) -> dict:
     return found[0]
 
 
+class PassageFileTests(unittest.TestCase):
+    def test_discovery_includes_each_passage_in_file_order(self) -> None:
+        import json
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "passages.json"
+            path.write_text(json.dumps(["John 3:16", {"passage": "John 9:1-7"}]), encoding="utf-8")
+            result = json.loads(discover(
+                "--passage", "John 3:14", "--passage-file", str(path), "--json"
+            ))
+        self.assertEqual(
+            [entry["passage"] for entry in result["discoveries"]],
+            ["John 3:14", "John 3:16", "John 9:1-9:7"],
+        )
+
+
 class HeldFragmentTests(unittest.TestCase):
     """A held fragment answers at the verse; the harvest stays on the chapter.
 

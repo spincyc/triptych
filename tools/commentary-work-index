@@ -1902,6 +1902,7 @@ def run_discover(args: argparse.Namespace, citations) -> dict[str, object]:
     if scope.errors:
         raise ValueError("; ".join(scope.errors))
     fragments = HeldFragments(holdings)
+    queries = []
     for passage in passages:
         try:
             records = _parse_passage_value(citations, passage)
@@ -1909,10 +1910,12 @@ def run_discover(args: argparse.Namespace, citations) -> dict[str, object]:
             raise ValueError(f"invalid passage {passage!r}: {error}") from error
         if not records:
             raise ValueError(f"invalid passage {passage!r}: no parseable passage")
-        record = records[0]
+        queries.extend(records)
+
+    for record in queries:
         # Name the passage by its citation, not by the machine record a
         # --passage-file may have carried in.
-        named = _coerce_str(record.get("cited_ref") or record.get("ref")) or repr(passage)
+        named = _coerce_str(record.get("cited_ref") or record.get("ref")) or repr(record)
 
         # The index says which numbering its keys are in and a psalm reference
         # does not say which one it is written in. Vulgate 50 is Hebrew 51, so
@@ -2301,7 +2304,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     discover.add_argument("--passage", action="append", default=[], help="Passage input")
     discover.add_argument(
-        "--passage-file", type=Path, help="YAML/JSON passage spec to load"
+        "--passage-file", type=Path, help="YAML/JSON passage or list of passages, read after --passage arguments"
     )
     discover.add_argument(
         "--discovery",
