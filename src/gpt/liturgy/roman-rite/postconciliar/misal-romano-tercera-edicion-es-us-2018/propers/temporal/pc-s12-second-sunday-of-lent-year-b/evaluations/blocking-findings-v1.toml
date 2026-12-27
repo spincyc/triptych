@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
+stage = "study-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -69,6 +69,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "30fc2257f40b0fbd"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-ES-LECTURA-001"
@@ -76,3 +88,27 @@ severity = "advisory"
 location = "research/interpretations.md:181"
 problem = "«Decisiva para la segunda lectura» designa aquí la interpretación sobre la escucha, pero en la Misa la segunda lectura es Rm 8, 31b-34. La ambigüedad aparece una sola vez en la comparación interna."
 required_result = "Al desarrollar el argumento, nombrar la interpretación o explicar qué se pierde. Por ejemplo, «La segunda interpretación depende de la corrección que recibe Pedro» o «Sin las tres tiendas, ¿cómo se entendería lo que el Padre corrige en la propuesta de Pedro?»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-ES-JURAMENTO"
+severity = "advisory"
+location = "sections/30-don.tex:37"
+problem = "«Tiene en cuenta la debilidad» deja implícita la fuerza de la segunda explicación que da Agustín al final de La ciudad de Dios XVI, 32. El juramento confirma la promesa y reprende nuestra incredulidad."
+required_result = "Expresar ambos motivos con la misma sencillez. «Según Agustín, al confirmar con juramento su promesa, Dios también nos reprende por haber dudado de su palabra»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-ES-SILENCIO"
+severity = "advisory"
+location = "sections/40-escucha.tex:75"
+problem = "Aunque se acaba de explicar que los discípulos deberán esperar hasta la Pascua, «ha puesto término a su silencio» puede sonar a que ya se les ha permitido hablar."
+required_result = "Conservar la pregunta de los discípulos y dejar claro que siguen guardando silencio ante los demás. «Por ahora guardan el secreto y se preguntan entre ellos qué significa resucitar de entre los muertos»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-ES-ASPERSION"
+severity = "advisory"
+location = "sections/90-fuentes.tex:11"
+problem = "«La posible adición de sal bendita» deja sin precisar cuándo se contempla esa opción según el apéndice II, n.º 3 del Misal latino."
+required_result = "Nombrar la condición de la rúbrica. «Para la Cuaresma, el apéndice II del Misal latino ofrece dos bendiciones del agua. Si lo aconsejan las circunstancias del lugar o la costumbre del pueblo, el sacerdote puede bendecir sal y añadirla al agua»."
