@@ -55,6 +55,14 @@ The [native TeX comparison](workflows/reviews/gpt-lent-to-palm-2027/compression.
 reduced the compressed sample by 6,403,281 bytes with the same 955
 render identities. Whole-site totals await the final reader build.
 
+Both U.S. editions now distinguish the Year A Sunday option from the
+[three Scrutinies](workflows/reviews/gpt-lent-to-palm-2027/scrutinies.md).
+The two Ritual Mass records give the proper prayers, readings and options.
+The [Spanish collation](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md)
+identifies the authorized excerpts and the pages still needed from printed
+books. All eleven dated Spanish responses agreed with the acquisition
+records.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

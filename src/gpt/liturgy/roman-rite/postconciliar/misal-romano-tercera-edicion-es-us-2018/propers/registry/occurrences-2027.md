@@ -31,6 +31,14 @@ Ordinario en la semana VII. Se omite la VI. Rigen el calendario general
 y el propio de los Estados Unidos. Quedan por determinar las celebraciones
 particulares de cada diócesis, instituto, parroquia o iglesia.
 
+El 27 de diciembre de 2026 se cotejaron los cinco domingos siguientes
+con el [calendario nacional](https://www.usccb.org/resources/2027cal.pdf#page=20),
+pp. 18-21 y 54. En los domingos III, IV y V las dos referencias llevan a
+las series B y A, respectivamente. Las lecturas del ciclo A pueden elegirse
+en el ciclo B y son obligatorias cuando se celebra el escrutinio correspondiente.
+Los [formularios rituales](formula-dispositions.md#escrutinios) tienen su
+propio registro. La fecha por sí sola no indica que se celebre un escrutinio.
+
 | Clave | Identidad | Fecha | N.º USCCB | Celebración | Precedencia (NUALC, n. 59) | Registro |
 | --- | --- | --- | ---: | --- | --- | --- |
 | `PC-S07-ABC` | `pc-s07-mary-holy-mother-of-god-abc` | 2027-01-01 | [18](https://bible.usccb.org/es/bible/lecturas/010127.cfm) | Santa María, Madre de Dios, solemnidad, blanco | I.3. Día octavo de la Natividad del Señor | [Celebración](../temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md) |
@@ -42,3 +50,8 @@ particulares de cada diócesis, instituto, parroquia o iglesia.
 | `PC-S30-B` | `pc-s30-fourth-sunday-in-ordinary-time-year-b` | 2027-01-31 | [71](https://bible.usccb.org/es/bible/lecturas/013127.cfm) | IV Domingo del Tiempo Ordinario, verde | II.6. Prevalece sobre la memoria de san Juan Bosco (III.10) | [Celebración](../temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/instance/manifest.md) |
 | `PC-S31-B` | `pc-s31-fifth-sunday-in-ordinary-time-year-b` | 2027-02-07 | [74](https://bible.usccb.org/es/bible/lecturas/020727.cfm) | V Domingo del Tiempo Ordinario, verde | II.6. Sin coincidencia en el propio nacional | [Celebración](../temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/instance/manifest.md) |
 | `PC-S11-B` | `pc-s11-first-sunday-of-lent-year-b` | 2027-02-14 | [23](https://bible.usccb.org/es/bible/lecturas/021427.cfm) | I Domingo de Cuaresma, morado | I.2. Prevalece sobre la memoria de los santos Cirilo y Metodio (III.10) | [Celebración](../temporal/pc-s11-first-sunday-of-lent-year-b/instance/manifest.md) |
+| `PC-S12-B` | `pc-s12-second-sunday-of-lent-year-b` | 2027-02-21 | [26](https://bible.usccb.org/es/bible/lecturas/022127.cfm) | II Domingo de Cuaresma, morado | I.2 | [Celebración](../temporal/pc-s12-second-sunday-of-lent-year-b/instance/manifest.md) |
+| `PC-S13-B` | `pc-s13-third-sunday-of-lent-year-b` | 2027-02-28 | [29](https://bible.usccb.org/es/bible/lecturas/022827-YearB.cfm) o [28](https://bible.usccb.org/es/bible/lecturas/022827-yearA.cfm) | III Domingo de Cuaresma, morado | I.2 | [Celebración](../temporal/pc-s13-third-sunday-of-lent-year-b/instance/manifest.md) |
+| `PC-S14-B` | `pc-s14-fourth-sunday-of-lent-year-b` | 2027-03-07 | [32](https://bible.usccb.org/es/bible/lecturas/030727-YearB.cfm) o [31](https://bible.usccb.org/es/bible/lecturas/030727-YearA.cfm) | IV Domingo de Cuaresma, morado o rosado | I.2 | [Celebración](../temporal/pc-s14-fourth-sunday-of-lent-year-b/instance/manifest.md) |
+| `PC-S15-B` | `pc-s15-fifth-sunday-of-lent-year-b` | 2027-03-14 | [35](https://bible.usccb.org/es/bible/lecturas/031427-YearB.cfm) o [34](https://bible.usccb.org/es/bible/lecturas/031427-YearA.cfm) | V Domingo de Cuaresma, morado | I.2 | [Celebración](../temporal/pc-s15-fifth-sunday-of-lent-year-b/instance/manifest.md) |
+| `PC-S16-B` | `pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b` | 2027-03-21 | [37/38](https://bible.usccb.org/es/bible/lecturas/032127.cfm) | Domingo de Ramos de la Pasión del Señor, rojo | I.2 | [Celebración](../temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/instance/manifest.md) |

@@ -1763,9 +1763,15 @@ $(or $(patsubst $(1):%,$(SOURCE_ROOT)/$(dir $(patsubst %/,%,$(dir $(1))))%,\
 	$(filter $(1):%,$(FORMULARY_EDGES))),$(error Cannot resolve formulary owner for $(1)))
 endef
 # A Vigil may share the Day formulary's owner and carry a separate audit.
+# A Sunday that cites a conditional Ritual Mass also depends on the
+# same edition's ritual audit, as declared in its research record.
+define ritual_audits
+$(foreach audit,$(wildcard $(SOURCE_ROOT)/$(dir $(patsubst %/,%,$(dir $(1))))ritual/shared/formularies/*/propers/verified.md),\
+	$(if $(findstring $(audit),$(file <$(SOURCE_ROOT)/$(1)/research/review-dependencies.toml)),$(audit)))
+endef
 define formulary_inputs
 $(call formulary_owner,$(1)) $(if $(filter %-vigil,$(1)),\
-	$(wildcard $(dir $(call formulary_owner,$(1)))vigil.md))
+	$(wildcard $(dir $(call formulary_owner,$(1)))vigil.md)) $(call ritual_audits,$(1))
 endef
 define REGISTER_FORMULARY
 $(filter $(BUILD_ROOT)/$(1).pdf $(BUILD_ROOT)/$(1)-synthesis.pdf $(BUILD_ROOT)/$(1)-homily.pdf,$(BUILD_PDFS)): \

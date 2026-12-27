@@ -5,8 +5,8 @@ La edición de GPT sigue las claves, el orden y las variantes del
 Las [autorizaciones de diciembre de 2026](../../../../../../../../guidance/liturgy/propers-production-plan.md)
 abarcan los domingos de Adviento, las cuatro Misas de Navidad, la Sagrada
 Familia, Santa María, Madre de Dios, las Misas de la vigilia y del día de la
-Epifanía, el Bautismo del Señor, los domingos II a V del Tiempo Ordinario
-y el I Domingo de Cuaresma.
+Epifanía, el Bautismo del Señor, los domingos II a V del Tiempo Ordinario,
+los domingos I a V de Cuaresma y el Domingo de Ramos de la Pasión del Señor.
 Cada [formulario](formula-dispositions.md) tiene un solo titular para los
 tres ciclos. Las fechas y lecturas se registran por año civil en
 [2026](occurrences-2026.md) y [2027](occurrences-2027.md).

@@ -161,14 +161,23 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "scrutinies"
   criterion = "Collate the Year A options, Scrutinies and corresponding prayers for Sundays III through V in Year B."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-lent-to-palm-2027/scrutinies.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md",
+  ]
 
   [[deliverables.requirements]]
   id = "witnesses"
   criterion = "Seek and compare official U.S. Spanish liturgical witnesses, recording exact coverage, restrictions and gaps."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-lent-to-palm-2027/witnesses.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md",
+  ]
 
   [[deliverables.requirements]]
   id = "apocalypse"

@@ -15,6 +15,7 @@
 **Specific addition:** PC-S28-B, checked against the U.S. calendar and dated Lectionary readings on 2026-12-15.
 The four Masses of Christmas and the octave day were added on 16 December 2026.
 The Epiphany Vigil, the First Sunday of Lent and the Third through Fifth Sundays in Ordinary Time were added on 21 December 2026.
+The Second Sunday of Lent through Palm Sunday, Year B, were added on 27 December 2026.
 **Stable authority:** [Postconciliar Proper Registry](../../../../../../../../guidance/liturgy/postconciliar-propers-registry.md)
 
 This record adopts the stable parent IDs, formula keys, slug grammar, ordering, ownership rules, and counts without modification. A disposition applies only when stated below. Every unlisted baseline key remains `not evaluated`, not `not-present-in-edition`.
@@ -37,6 +38,11 @@ This record adopts the stable parent IDs, formula keys, slug grammar, ordering, 
 | `PC-S09` | `PC-S09-ABC-DAY` | `pc-s09-epiphany-of-the-lord-abc-day` | 20 | [Epiphany owner](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md) | Adopted. The Mass during the Day uses the same readings in all three cycles. The Vigil is a separate form. |
 | `PC-S10` | `PC-S10-B` | `pc-s10-baptism-of-the-lord-year-b` | 21 | [Baptism of the Lord owner](../temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md) | Adopted. Both the common and Year B readings precede Mark 1:7–11 on this Sunday. |
 | `PC-S11` | `PC-S11-B` | `pc-s11-first-sunday-of-lent-year-b` | 23 | [First Sunday of Lent owner](../temporal/shared/formularies/pc-s11-first-sunday-of-lent/propers/verified.md) | Adopted for Year B. The Rite of Election within this Mass is conditional. The separate Ritual Mass belongs to another occasion. |
+| `PC-S12` | `PC-S12-B` | `pc-s12-second-sunday-of-lent-year-b` | 26 | [Second Sunday of Lent](../temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md) | Adopted for Year B. The two entrance antiphons are alternatives. |
+| `PC-S13` | `PC-S13-B` | `pc-s13-third-sunday-of-lent-year-b` | 29 | [Third Sunday of Lent](../temporal/shared/formularies/pc-s13-third-sunday-of-lent/propers/verified.md) | Adopted for Year B. No. 28 may replace no. 29. |
+| `PC-S14` | `PC-S14-B` | `pc-s14-fourth-sunday-of-lent-year-b` | 32 | [Fourth Sunday of Lent](../temporal/shared/formularies/pc-s14-fourth-sunday-of-lent/propers/verified.md) | Adopted for Year B. No. 31 may replace no. 32. |
+| `PC-S15` | `PC-S15-B` | `pc-s15-fifth-sunday-of-lent-year-b` | 35 | [Fifth Sunday of Lent](../temporal/shared/formularies/pc-s15-fifth-sunday-of-lent/propers/verified.md) | Adopted for Year B. No. 34 may replace no. 35. |
+| `PC-S16` | `PC-S16-B` | `pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b` | 37/38 | [Palm Sunday of the Passion of the Lord](../temporal/shared/formularies/pc-s16-palm-sunday-of-the-passion-of-the-lord/propers/verified.md) | Adopted for Year B. No. 37 at the procession or solemn entrance, no. 38 at Mass. |
 | `PC-S26` | `PC-S26-A` | `pc-s26-most-holy-trinity-year-a` | 164 | [Most Holy Trinity owner](../temporal/shared/formularies/pc-s26-most-holy-trinity/propers/verified.md) | Published working guide; source-audited at the recorded layers; not profile-final. |
 | `PC-S27` | `PC-S27-A` | `pc-s27-most-holy-body-and-blood-of-christ-year-a` | 167 | [Body and Blood of Christ owner](../temporal/shared/formularies/pc-s27-most-holy-body-and-blood-of-christ/propers/verified.md) | Published working guide; source-audited at the recorded layers; not profile-final. |
 | `PC-S28` | `PC-S28-B` | `pc-s28-second-sunday-in-ordinary-time-year-b` | 65 | [Ordinary Time Week II owner](../temporal/shared/ordinary-time/weeks/02/propers/verified.md) | Adopted for Year B. One set of readings, with two Missal Communion antiphons available in every cycle. |
@@ -59,7 +65,7 @@ This record adopts the stable parent IDs, formula keys, slug grammar, ordering, 
 | `PC-S55` | `PC-S55-A` | `pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a` | 145 | [Ordinary Time Week XXIX owner](../temporal/shared/ordinary-time/weeks/29/propers/verified.md) | Adopted for the authorized three-document study; national-calendar occurrence and U.S. Lectionary inventory independently checked 2026-10-13. Shared Missal collation and edition limits belong to Week 29. Context resolution does not confer research or publication acceptance. |
 | `PC-S58` | `PC-S58-A` | `pc-s58-thirty-second-sunday-in-ordinary-time-year-a` | 154 | [Ordinary Time Week XXXII owner](../temporal/shared/ordinary-time/weeks/32/propers/verified.md) | Adopted for the authorized three-document study; national occurrence and all U.S. Lectionary branches independently checked 2026-11-05. Common Missal evidence and remaining edition collation belong to Week 32. Context resolution is not research or publication acceptance. |
 
-The stable registry contains 184 baseline Proper-of-Time targets. This edition record evaluates thirty-five of them and makes no disposition for the other 149. It adopts `PC-T01` Evening Mass of the Lord's Supper and `PC-T02` Celebration of the Lord's Passion as two additional, not-yet-evaluated targets. It adopts `PC-T03` Easter Vigil as an identity alias for the existing `PC-S17-A-VIGIL`, `PC-S17-B-VIGIL`, and `PC-S17-C-VIGIL` targets, not as a fourth target or owner. The celebration names are edition-identified; exact printed capitalization remains subject to direct altar-book collation. This record has not evaluated the three conditional Scrutiny targets, the six weekday fallback targets, or a complete General Calendar replacement matrix. Therefore neither the stable totals nor a collection-completeness claim may be assigned to this edition-locale.
+The stable registry contains 184 baseline Proper-of-Time targets. This edition record evaluates forty of them and makes no disposition for the other 144. It adopts `PC-T01` Evening Mass of the Lord's Supper and `PC-T02` Celebration of the Lord's Passion as two additional, not-yet-evaluated targets. It adopts `PC-T03` Easter Vigil as an identity alias for the existing `PC-S17-A-VIGIL`, `PC-S17-B-VIGIL`, and `PC-S17-C-VIGIL` targets, not as a fourth target or owner. The celebration names are edition-identified; exact printed capitalization remains subject to direct altar-book collation. The three [conditional Ritual Masses](#scrutinies) have their own record. The six weekday fallback targets and a complete General Calendar replacement matrix remain unevaluated. Therefore neither the stable totals nor a collection-completeness claim may be assigned to this edition-locale.
 
 ## Evaluated General Calendar replacement target
 
@@ -72,3 +78,16 @@ The stable registry contains 184 baseline Proper-of-Time targets. This edition r
 The U.S. All Souls reading structure has not been collated against a complete identified approved U.S. Lectionary edition. The official U.S. directions already noted in the stable registry disclose a broad selectable reading pool and do not authorize importing another territory's A/B/C arrangement. This record therefore adopts neither the three-key `ABC` expansion nor the nine-key A/B/C expansion.
 
 Status: **unresolved; fail closed**. Create no U.S. `PC-R08` leaf or slug, select no edition-specific `PC-R08` count, and claim neither the 16-target nor the 22-target replacement shape until direct edition collation supports one exact registered expansion or a registry revision defines a different exact shape. Do not derive a Cartesian key set from the selectable readings.
+
+## Scrutinies
+
+The [three Ritual Masses](../ritual/shared/formularies/celebration-of-the-scrutinies/propers/verified.md)
+are distinct from the Sunday formularies. The Year A readings may be used
+without celebrating a Scrutiny. At a Scrutiny that series applies in every
+cycle, subject to the options in the rite.
+
+| Conditional key | Scrutiny | Readings |
+| --- | --- | --- |
+| `PC-S13-ABC-FIRST-SCRUTINY` | First | 745 → 28 |
+| `PC-S14-ABC-SECOND-SCRUTINY` | Second | 746 → 31 |
+| `PC-S15-ABC-THIRD-SCRUTINY` | Third | 747 → 34 |
