@@ -1260,12 +1260,21 @@ that it is not part of the numbered sequence.
 The case a chapter-offset model cannot represent, occurring *within* the
 Vulgate tradition.
 
-**[verified]** 1 Thessalonians 4. The Douay ends at verse 17, the Clementine at
-18. Douay 4:17 (*Wherefore, comfort ye one another with these words*) is
-Clementine 4:18 (*Itaque consolamini invicem in verbis istis*), and the offset
-begins at 4:14. Two witnesses of the same Vulgate, differing by a merge. No
-published dataset covers it **[verified]** — `vul.json` has zero `1TH` rows and
-its `maxVerses` gives 18, i.e. the Clementine.
+**[verified]** 1 Thessalonians 4. The Douay ends at verse 17, the Clementine
+at 18. Douay 4:11 combines Clementine 4:11 and 4:12. The first full verse
+after the join is Clementine 4:13, which appears at Douay 4:12. Douay 4:17
+(*Wherefore, comfort ye one another with these words*) is Clementine 4:18
+(*Itaque consolamini invicem in verbis istis*). The study found no `1TH`
+rows in `vul.json`. Its `maxVerses` gives 18, the Clementine count.
+
+**Correction, 27 December 2026.** The earlier description placed the
+change at 4:14. The [Challoner](../src/sources/bibles/douay-rheims/projection.tsv#L2-L9)
+and [Torres Amat](../src/sources/bibles/torres-amat/projection.tsv#L2-L9)
+records both mark the two joined verses individually unrecorded and
+give the six exact correspondences from Clementine 4:13 through 4:18.
+The appointed reading for the Second Sunday of Lent in the 1962 Missal
+ends at 4:7. The distinction matters when citing a commentary that goes
+on to explain the rest of the chapter.
 
 **[verified]** Hosea 6 defeats verse granularity entirely. The Vulgate's 6:3
 carries *both* Masoretic 6:2 (*He will revive us after two days*) and Masoretic
