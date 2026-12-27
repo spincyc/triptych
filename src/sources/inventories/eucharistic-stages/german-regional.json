@@ -280,17 +280,17 @@
       "title": "Missale Salisburgense, Salzburg: Conrad Kürner 1605, Regensburg Staatliche Bibliothek 999/2Liturg.53 (MDZ bsb11057620)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb11057620",
       "kind": "primary-book",
-      "inspection": "Canvas 1 (title page), canvases 3–45 (front matter: Augustine testimonia, Roman general rubrics, Ritus servandus, De defectibus, preparation prayers) surveyed, and calendar canvases 46–57 with September (canvas 54) read in full, 2026-10-21. January calendar (canvas 46) read at full size 2026-10-22. Canvases 47–48, February and March. Checked 2026-12-27.",
+      "inspection": "Canvas 1 (title page), canvases 3–45 (front matter: Augustine testimonia, Roman general rubrics, Ritus servandus, De defectibus, preparation prayers) surveyed, and calendar canvases 46–57 with September (canvas 54) read in full, 2026-10-21. January calendar (canvas 46) read at full size 2026-10-22. Canvases 47–48, February and March. Checked 2026-12-27. Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Checked 2026-12-27.",
       "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "No mandate of the archbishop and no papal brief was found on images 1–56. The permission of 1596 was not seen. The Masses were not compared."
+      "limitations": "No mandate or papal brief was found in the opening matter. The Roman permission of 1596 was not seen. The Mass comparison covers the first Sunday of Advent."
     },
     {
       "id": "german-regional:salzburg-1498-mdz",
       "title": "Missale Salisburgense, Nuremberg: Georg Stuchs for Johann Rynman 1498, BSB 2 Inc.c.a. 3667 (MDZ bsb00032991)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00032991",
       "kind": "primary-book",
-      "inspection": "Canvas 11 (Ordo for holy water according to the notula of the metropolitan church of Salzburg) and calendar canvases 13–24 with September (canvas 21) read in full, 2026-10-21. January calendar (canvas 13) read at full size 2026-10-22. Canvases 14–15, February and March. Checked 2026-12-27.",
+      "inspection": "Canvas 11 (Ordo for holy water according to the notula of the metropolitan church of Salzburg) and calendar canvases 13–24 with September (canvas 21) read in full, 2026-10-21. January calendar (canvas 13) read at full size 2026-10-22. Canvases 14–15, February and March. Checked 2026-12-27. Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Checked 2026-12-27.",
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The colophon was not read again; the date 13 August 1498 comes from the records of MDZ and GW. The last leaves have notes written by hand in the sixteenth century."
@@ -320,10 +320,10 @@
       "title": "Missale Salisburgense, Vienna 1506, BSB Res/2 Liturg. 299 (MDZ bsb00022261)",
       "url": "https://www.digitale-sammlungen.de/en/view/bsb00022261",
       "kind": "primary-book",
-      "inspection": "Canvases 1–24 surveyed and the September calendar (canvas 13) read, 2026-10-21. Canvases 6–7, February and March. Checked 2026-12-27.",
+      "inspection": "Canvases 1–24 surveyed and the September calendar (canvas 13) read, 2026-10-21. Canvases 6–7, February and March. Checked 2026-12-27. Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Checked 2026-12-27.",
       "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Selected calendar months only. The body of the missal was not compared."
+      "limitations": "Selected dates and Masses. Printed foliation jumps from 256 to 261 in the scan. The calendar reference for Leopold on f. 257 cannot be followed in this sequence."
     },
     {
       "id": "german-regional:notitiae-1972-2069",
@@ -410,7 +410,9 @@
       "components": [
         "ordinary",
         "rubrics",
-        "calendar"
+        "calendar",
+        "propers",
+        "lectionary"
       ],
       "witness_ids": [
         "western:german-salzburg-1498-stuchs-bsb00032991"
@@ -423,6 +425,16 @@
           "source_id": "german-regional:salzburg-1498-mdz",
           "locus": "MDZ bsb00032991 canvas 11 and canvases 13–24",
           "claim": "The order according to the Salzburg use and the complete calendar were read."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Canvases 22–23",
+          "claim": "Neither Narcissus nor Leopold is printed on 29 October or 15 November."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Canvases 29–30",
+          "claim": "Advent I pairs Romans 13 and Matthew 21. The Marian prayers open Deus qui de beatae Mariae, Altari tuo and Adesto Domine."
         }
       ],
       "limitations": "The date comes from the catalogue. The text was not compared with the earlier Salzburg prints (1492 and others).",
@@ -442,7 +454,8 @@
         "ordinary",
         "propers",
         "rubrics",
-        "calendar"
+        "calendar",
+        "lectionary"
       ],
       "witness_ids": [
         "western:german-salzburg-1605"
@@ -460,9 +473,19 @@
           "source_id": "german-regional:salzburg-1605-mdz",
           "locus": "MDZ bsb11057620 canvas 1 (title), canvas 7 (Rubricae generales Missalis) and canvas 54 (September calendar)",
           "claim": "The title states the missal was restored according to the rite and custom of the Roman Church with approval of the Apostolic See and issued by authority of Archbishop Wolf Dietrich; the calendar uses Roman grading while keeping Salzburg feasts. The opening pages have the Roman general rubrics."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Canvases 55–56",
+          "claim": "Neither name occurs on those lines."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Canvases 65–67",
+          "claim": "Advent I pairs Romans 13 and Luke 21. The Marian prayers open Deus qui de beatae Mariae, In mentibus nostris and Gratiam tuam."
         }
       ],
-      "limitations": "The calendar sample covers January–March and September. The papal act of 1596, any accompanying mandate of 1605 and the prayers of this print remain to be checked.",
+      "limitations": "Entries in each month and the Mass of the first Sunday of Advent were compared. The papal act of 1596 and any accompanying mandate of 1605 remain to be checked.",
       "reception": "Reported publication and circulation in Salzburg, not a measured date of first or universal use."
     },
     {
@@ -1499,6 +1522,51 @@
       ],
       "limitations": "Only the calendar is covered, from a published summary. That Campitemplensis means Feldkirch and Sideropolitana Eisenstadt is the judgement of this page. No Austrian diocese appears in the decree of 1975 on proper Masses (Prot. 697/75), and no link with the Salzburg books of the Middle Ages or of 1605 is claimed.",
       "reception": "Approval only; first use is undated."
+    },
+    {
+      "id": "german-regional:salzburg-1506",
+      "tradition_id": "german-regional:salzburg",
+      "label": "The Salzburg Missal printed at Vienna",
+      "date_label": "1506",
+      "start_year": 1506,
+      "end_year": 1506,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The Mass book follows the rubric of the Salzburg church.",
+      "components": [
+        "calendar",
+        "propers",
+        "lectionary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Vienna, Missale Salisburgense, Munich Res/2 Liturg. 299",
+      "summary": "The Vienna print adds names in October and November. The entry for Narcissus leads to a Mass, including directions to use prayers from the common of one martyr who was a bishop.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvases 14–15",
+          "claim": "The calendar names Narcissus on 29 October and Leopold, margrave of Austria, on 15 November."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvases 477–478, f. 230r–v",
+          "claim": "The Mass for Narcissus, bishop and martyr, opens Gloria et honore. The collect begins Infirmitatem nostram. The rubric directs the reader to the common of one martyr and bishop for the prayers. The Communion begins Magna est gloria eius."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvases 549–551",
+          "claim": "The last recto before the gap is numbered 256. The next visible recto is 261. The calendar points to 257 for Leopold."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvases 27–28",
+          "claim": "The first Sunday of Advent has Matthew 21 and the Marian prayers beginning Deus qui de beatae Mariae, Altari tuo and Adesto Domine."
+        }
+      ],
+      "limitations": "Selected dates and Masses. Printed foliation jumps from 256 to 261 in the scan. The calendar reference for Leopold on f. 257 cannot be followed in this sequence.",
+      "reception": "The title of the opening section identifies the church. No local record of use was read."
     }
   ],
   "transitions": [
@@ -1509,7 +1577,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The January and September calendars of the 1605 Roman-restored Salzburg missal replace the local grading with Roman double and semidouble ranks, add Roman saints and drop several local saints, while keeping the Salzburg feasts of 24–26 September. In February and March the 1605 book also adds some names and drops others.",
+      "summary": "The January and September calendars of the 1605 Roman-restored Salzburg missal replace the local grading with Roman double and semidouble ranks, add Roman saints and drop several local saints, while keeping the Salzburg feasts of 24–26 September. In February and March the 1605 book also adds some names and drops others. The April–August and December entries compared also differ in 1605, including the dates of Erasmus and the rank of Florian.",
       "components": [
         "calendar"
       ],
@@ -1723,6 +1791,150 @@
               "claim": "26 March agrees with 1498 at this entry."
             }
           ]
+        },
+        {
+          "component": "calendar",
+          "before": "There is no entry on 2 April.",
+          "after": "Francis of Paola is a semidouble with Mary of Egypt commemorated.",
+          "locus_before": "Canvas 16, 2 April",
+          "locus_after": "Canvas 49, 2 April",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 16, 2 April",
+              "claim": "There is no entry on 2 April."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 49, 2 April",
+              "claim": "Francis of Paola is a semidouble with Mary of Egypt commemorated."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 8, 2 April",
+              "claim": "There is no entry on 2 April."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The calendar lists Florian and companions.",
+          "after": "Monica is entered, with a commemoration of Florian.",
+          "locus_before": "Canvas 17, 4 May",
+          "locus_after": "Canvas 50, 4 May",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 17, 4 May",
+              "claim": "The calendar lists Florian and companions."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 50, 4 May",
+              "claim": "Monica is entered, with a commemoration of Florian."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 9, 4 May",
+              "claim": "The calendar lists Florian and companions."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "Erasmus is on 3 June, the day after Marcellinus and Peter.",
+          "after": "The three names share the line for 2 June.",
+          "locus_before": "Canvas 18, 3 June",
+          "locus_after": "Canvas 51, 3 June",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 18, 3 June",
+              "claim": "Erasmus is on 3 June, the day after Marcellinus and Peter."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 51, 3 June",
+              "claim": "The three names share the line for 2 June."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 10, 3 June",
+              "claim": "Erasmus is on 3 June, the day after Marcellinus and Peter."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The calendar has the Division of the Apostles.",
+          "after": "The calendar has Anacletus.",
+          "locus_before": "Canvas 19, 15 July",
+          "locus_after": "Canvas 52, 15 July",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 19, 15 July",
+              "claim": "The calendar has the Division of the Apostles."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 52, 15 July",
+              "claim": "The calendar has Anacletus."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 11, 15 July",
+              "claim": "The calendar has the Division of the Apostles."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "Oswald, king and martyr, is listed.",
+          "after": "The dedication of St Mary of the Snows has a commemoration of Oswald.",
+          "locus_before": "Canvas 20, 5 August",
+          "locus_after": "Canvas 53, 5 August",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 20, 5 August",
+              "claim": "Oswald, king and martyr, is listed."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 53, 5 August",
+              "claim": "The dedication of St Mary of the Snows has a commemoration of Oswald."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 12, 5 August",
+              "claim": "Oswald, king and martyr, is listed."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The calendar marks the octave of Andrew.",
+          "after": "The calendar names Ambrose.",
+          "locus_before": "Canvas 24, 7 December",
+          "locus_after": "Canvas 57, 7 December",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 24, 7 December",
+              "claim": "The calendar marks the octave of Andrew."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 57, 7 December",
+              "claim": "The calendar names Ambrose."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 16, 7 December",
+              "claim": "The calendar marks the octave of Andrew."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1747,9 +1959,403 @@
           "claim": "The February and March pages retain Walburga and Castulus, without Apollonia or Joseph on the dates compared."
         }
       ],
-      "limitations": "January–March and September were compared. The September page of the Vienna print of 1506 agrees with 1498, so these differences are not yet in it. The prints of 1507 and 1510, the permission of 1596 and any books between were not compared, so it is not known when between 1506 and 1605 the September differences came in. The January page of 1506 was not compared, so the January differences can only be placed between 1498 and 1605. This does not show that other months or the Masses changed at the same time. A feast missing from one page of the calendar may still have had a Mass in the book.",
+      "limitations": "Selected entries were compared across all twelve months. The January page of 1506 was not compared. Differences can be dated only between the books examined. Absence from a calendar line need not mean absence of the Mass.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
+    },
+    {
+      "id": "german-regional:salzburg-1498-to-1506",
+      "from_stage": "german-regional:salzburg-1498",
+      "to_stage": "german-regional:salzburg-1506",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The 1506 print adds Narcissus and Leopold at dates blank in 1498.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The line for 29 October has no printed name.",
+          "after": "The calendar lists Narcissus the bishop, with a reference to f. 230.",
+          "locus_before": "Canvas 22",
+          "locus_after": "Canvas 14",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 22",
+              "claim": "The line for 29 October has no printed name."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 14",
+              "claim": "The calendar lists Narcissus the bishop, with a reference to f. 230."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The line for 15 November has no printed name.",
+          "after": "The calendar lists Leopold, margrave of Austria, with a reference to f. 257.",
+          "locus_before": "Canvas 23",
+          "locus_after": "Canvas 15",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Canvas 23",
+              "claim": "The line for 15 November has no printed name."
+            },
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 15",
+              "claim": "The calendar lists Leopold, margrave of Austria, with a reference to f. 257."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Canvas 22",
+          "claim": "The line for 29 October has no printed name."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvas 14",
+          "claim": "The calendar lists Narcissus the bishop, with a reference to f. 230."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Canvas 23",
+          "claim": "The line for 15 November has no printed name."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvas 15",
+          "claim": "The calendar lists Leopold, margrave of Austria, with a reference to f. 257."
+        }
+      ],
+      "limitations": "These dates do not establish whether the names entered in an intervening printing or first appeared in the Vienna edition.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "german-regional:salzburg-1506-to-1605",
+      "from_stage": "german-regional:salzburg-1506",
+      "to_stage": "german-regional:salzburg-1605",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Between 1506 and 1605 the calendar loses the names of Narcissus and Leopold at the dates compared. On the first Sunday of Advent the Gospel changes and two of the additional Marian prayers are replaced.",
+      "components": [
+        "calendar",
+        "propers",
+        "lectionary"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The calendar lists Narcissus the bishop, with a reference to f. 230.",
+          "after": "The line for 29 October has no printed name.",
+          "locus_before": "Canvas 14",
+          "locus_after": "Canvas 55",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 14",
+              "claim": "The calendar lists Narcissus the bishop, with a reference to f. 230."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 55",
+              "claim": "The line for 29 October has no printed name."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "The calendar lists Leopold, margrave of Austria, with a reference to f. 257.",
+          "after": "The line for 15 November has no printed name.",
+          "locus_before": "Canvas 15",
+          "locus_after": "Canvas 56",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Canvas 15",
+              "claim": "The calendar lists Leopold, margrave of Austria, with a reference to f. 257."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Canvas 56",
+              "claim": "The line for 15 November has no printed name."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The introit opens Ad te levavi and the collect Excita quaesumus Domine potentiam tuam et veni.",
+          "after": "The introit and collect retain those openings.",
+          "locus_before": "Advent I, canvas 27",
+          "locus_after": "Advent I, canvas 65",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Advent I, canvas 27",
+              "claim": "The introit opens Ad te levavi and the collect Excita quaesumus Domine potentiam tuam et veni."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Advent I, canvas 65",
+              "claim": "The introit and collect retain those openings."
+            },
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Advent I, canvas 29",
+              "claim": "The introit opens Ad te levavi and the collect Excita quaesumus Domine potentiam tuam et veni."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "Romans 13 and the Gospel of the entry into Jerusalem from Matthew 21 precede the Creed.",
+          "after": "Romans 13 remains. Luke 21 begins with signs in the sun, moon and stars and ends with the enduring words of Christ. The Creed follows.",
+          "locus_before": "Advent I, canvas 27",
+          "locus_after": "Advent I, canvases 66–67",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Advent I, canvas 27",
+              "claim": "Romans 13 and the Gospel of the entry into Jerusalem from Matthew 21 precede the Creed."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Advent I, canvases 66–67",
+              "claim": "Romans 13 remains. Luke 21 begins with signs in the sun, moon and stars and ends with the enduring words of Christ. The Creed follows."
+            },
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Advent I, canvas 29",
+              "claim": "Romans 13 and the Gospel of the entry into Jerusalem from Matthew 21 precede the Creed."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The Secret begins Haec sacra nos, the Communion Dominus dabit benignitatem and the postcommunion Suscipiamus Domine.",
+          "after": "The three texts begin as in the Vienna print.",
+          "locus_before": "Advent I, canvas 28",
+          "locus_after": "Advent I, canvas 67",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Advent I, canvas 28",
+              "claim": "The Secret begins Haec sacra nos, the Communion Dominus dabit benignitatem and the postcommunion Suscipiamus Domine."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Advent I, canvas 67",
+              "claim": "The three texts begin as in the Vienna print."
+            },
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Advent I, canvas 30",
+              "claim": "The Secret begins Haec sacra nos, the Communion Dominus dabit benignitatem and the postcommunion Suscipiamus Domine."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "Deus qui de beatae Mariae asks for her intercession after recalling the message of the angel.",
+          "after": "The supplementary collect of Mary retains the same opening and petition.",
+          "locus_before": "Advent I, canvas 28",
+          "locus_after": "Advent I, canvas 66",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Advent I, canvas 28",
+              "claim": "Deus qui de beatae Mariae asks for her intercession after recalling the message of the angel."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Advent I, canvas 66",
+              "claim": "The supplementary collect of Mary retains the same opening and petition."
+            },
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Advent I, canvas 30",
+              "claim": "Deus qui de beatae Mariae asks for her intercession after recalling the message of the angel."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The Secret Altari tuo links the offerings on the altar to the Holy Spirit who filled Mary’s womb.",
+          "after": "In mentibus nostris asks God to confirm true faith and speaks of Christ conceived of the Virgin as true God and man.",
+          "locus_before": "Advent I, canvas 28",
+          "locus_after": "Advent I, canvas 67",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Advent I, canvas 28",
+              "claim": "The Secret Altari tuo links the offerings on the altar to the Holy Spirit who filled Mary’s womb."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Advent I, canvas 67",
+              "claim": "In mentibus nostris asks God to confirm true faith and speaks of Christ conceived of the Virgin as true God and man."
+            },
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Advent I, canvas 30",
+              "claim": "The Secret Altari tuo links the offerings on the altar to the Holy Spirit who filled Mary’s womb."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "Adesto Domine asks for help through the intercession of the Virgin for those who have received the sacrament.",
+          "after": "Gratiam tuam asks to be brought through the Passion and Cross to the glory of the Resurrection.",
+          "locus_before": "Advent I, canvas 28",
+          "locus_after": "Advent I, canvas 67",
+          "evidence": [
+            {
+              "source_id": "german-regional:salzburg-1506-mdz",
+              "locus": "Advent I, canvas 28",
+              "claim": "Adesto Domine asks for help through the intercession of the Virgin for those who have received the sacrament."
+            },
+            {
+              "source_id": "german-regional:salzburg-1605-mdz",
+              "locus": "Advent I, canvas 67",
+              "claim": "Gratiam tuam asks to be brought through the Passion and Cross to the glory of the Resurrection."
+            },
+            {
+              "source_id": "german-regional:salzburg-1498-mdz",
+              "locus": "Advent I, canvas 30",
+              "claim": "Adesto Domine asks for help through the intercession of the Virgin for those who have received the sacrament."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvas 14",
+          "claim": "The calendar lists Narcissus the bishop, with a reference to f. 230."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Canvas 55",
+          "claim": "The line for 29 October has no printed name."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Canvas 15",
+          "claim": "The calendar lists Leopold, margrave of Austria, with a reference to f. 257."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Canvas 56",
+          "claim": "The line for 15 November has no printed name."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Advent I, canvas 27",
+          "claim": "The introit opens Ad te levavi and the collect Excita quaesumus Domine potentiam tuam et veni."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Advent I, canvas 65",
+          "claim": "The introit and collect retain those openings."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Advent I, canvas 29",
+          "claim": "The introit opens Ad te levavi and the collect Excita quaesumus Domine potentiam tuam et veni."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Advent I, canvas 27",
+          "claim": "Romans 13 and the Gospel of the entry into Jerusalem from Matthew 21 precede the Creed."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Advent I, canvases 66–67",
+          "claim": "Romans 13 remains. Luke 21 begins with signs in the sun, moon and stars and ends with the enduring words of Christ. The Creed follows."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Advent I, canvas 29",
+          "claim": "Romans 13 and the Gospel of the entry into Jerusalem from Matthew 21 precede the Creed."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Advent I, canvas 28",
+          "claim": "The Secret begins Haec sacra nos, the Communion Dominus dabit benignitatem and the postcommunion Suscipiamus Domine."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Advent I, canvas 67",
+          "claim": "The three texts begin as in the Vienna print."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Advent I, canvas 30",
+          "claim": "The Secret begins Haec sacra nos, the Communion Dominus dabit benignitatem and the postcommunion Suscipiamus Domine."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Advent I, canvas 28",
+          "claim": "Deus qui de beatae Mariae asks for her intercession after recalling the message of the angel."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Advent I, canvas 66",
+          "claim": "The supplementary collect of Mary retains the same opening and petition."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Advent I, canvas 30",
+          "claim": "Deus qui de beatae Mariae asks for her intercession after recalling the message of the angel."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Advent I, canvas 28",
+          "claim": "The Secret Altari tuo links the offerings on the altar to the Holy Spirit who filled Mary’s womb."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Advent I, canvas 67",
+          "claim": "In mentibus nostris asks God to confirm true faith and speaks of Christ conceived of the Virgin as true God and man."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Advent I, canvas 30",
+          "claim": "The Secret Altari tuo links the offerings on the altar to the Holy Spirit who filled Mary’s womb."
+        },
+        {
+          "source_id": "german-regional:salzburg-1506-mdz",
+          "locus": "Advent I, canvas 28",
+          "claim": "Adesto Domine asks for help through the intercession of the Virgin for those who have received the sacrament."
+        },
+        {
+          "source_id": "german-regional:salzburg-1605-mdz",
+          "locus": "Advent I, canvas 67",
+          "claim": "Gratiam tuam asks to be brought through the Passion and Cross to the glory of the Resurrection."
+        },
+        {
+          "source_id": "german-regional:salzburg-1498-mdz",
+          "locus": "Advent I, canvas 30",
+          "claim": "Adesto Domine asks for help through the intercession of the Virgin for those who have received the sacrament."
+        }
+      ],
+      "limitations": "The comparison concerns the books. It does not date an order for the change or the day when a church began to observe it.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -1757,9 +2363,9 @@
       "id": "german-regional:salzburg-collation",
       "tradition_id": "german-regional:salzburg",
       "period": "1498–1642",
-      "missing": "Check the permission of 1596, the mandate of 1605, the other months, the Mass formularies and the booklet of 1642. When did the calendar entries change?",
-      "next_source": "Check the Salzburg books of 1507 and 1510 for 9 and 25 February and 19 and 26 March. Compare the local Masses in 1498, 1506, 1605 and 1642 alongside the acts.",
-      "consequence": "The February and March differences between 1498 and 1605 are absent at the corresponding dates in the Vienna print of 1506. The first printing to introduce each difference is unknown."
+      "missing": "Which editions introduced the revised Advent prayers and calendars, and when were the Roman provisions put into effect? Check the permission of 1596, any mandate in 1605 and the 1642 booklet.",
+      "next_source": "Compare Advent I and the autumn feasts in the 1507 and 1510 books. Seek f. 257 of the Vienna print in a second copy and the archival acts of 1596 and 1605.",
+      "consequence": "The calendar survey reaches each month. The 1506 print names Narcissus and Leopold where 1498 and 1605 leave blank lines. Advent I still has Matthew 21 and the two older Marian prayers in 1506. The acts and the date of local implementation remain unknown."
     },
     {
       "id": "german-regional:muenster-collation",

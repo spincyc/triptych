@@ -431,7 +431,7 @@
       "inspection": "p. 4, description of the two parts of Cod.armen. 6.",
       "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The library account dates both parts to 1432. The dating of the liturgicon differs from Brightman’s and requires verification in its own colophon."
+      "limitations": "Schmitt-Garibian dates both parts to 1432. The separate colophons and Kalemkiar’s catalogue give 1427 for Urts and 1432 for Metsop."
     },
     {
       "id": "eastern-origins-2026-12:spinks-doval",
@@ -452,6 +452,26 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "A survey of contents and dates. The Mosul manuscript was not inspected."
+    },
+    {
+      "id": "eastern-origins-2026-12:godron1964",
+      "title": "Gérard Godron, Quelques travaux récents sur la liturgie en dialecte sahidique, BIFAO 62 (1964), pp. 5–13",
+      "url": "https://www.ifao.egnet.net/bifao/062/02/",
+      "kind": "scholarship",
+      "inspection": "pp. 5, 11–12 (PDF pp. 2, 8–9), review of Doresse and Lanne, especially the account of pp. 1–5 and 14–33.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Godron reports the competing dates and the grounds for each. The edition and its photographs have not been inspected."
+    },
+    {
+      "id": "eastern-origins-2026-12:atanassova2014",
+      "title": "Diliana Atanassova, The Primary Sources of Southern Egyptian Liturgy, in Rites and Rituals of the Christian East (2014)",
+      "url": "https://coptot.manuscriptroom.com/documents/16029/0/Atanassova%2C%2BThe%2BPrimary%2BSources/5f4fb257-fdbb-45a6-8fd2-04f281447742?version=1.0",
+      "kind": "scholarship",
+      "inspection": "p. 72 (PDF p. 30), Louvain, ms. Lefort copt. s. n., ff. 1–4, Anaphora Basilii, and bibliography p. 92.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The row cites Doresse and Lanne but gives no shelf number. Its notice of destruction in 1940 conflicts with the acquisition history in Godron and Raes. The row documents a proposed dating only."
     }
   ],
   "stages": [
@@ -1552,18 +1572,18 @@
       "id": "eastern-origins-2026-12:sahidic-basil",
       "tradition_id": "coptic-sahidic-manuscripts",
       "label": "The short Basil in Coptic",
-      "date_label": "7th century (a parchment; the date is reported with doubt)",
+      "date_label": "7th-century text proposed, surviving copy dated variously to the 7th or around the 9th century",
       "start_year": 601,
-      "end_year": 700,
+      "end_year": 900,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Four parchment leaves at Louvain, in the Coptic of Upper Egypt.",
+      "scope": "The second gathering of a Sahidic prayer book, sixteen pages on reused parchment at Louvain.",
       "components": [
         "anaphoras"
       ],
       "witness_ids": [],
       "witness_label": "The short Basil in Coptic",
-      "summary": "The oldest large piece of the prayer of Saint Basil. It is shorter than the Greek one. It does not ask in so many words that the bread become the body and the cup the blood of Christ. Of the saints it names only the Mother of God.",
+      "summary": "The surviving text runs from the end of the prayer after the Sanctus to the beginning of the prayer that expands on the Lord’s Prayer. This short form of Basil does not expressly ask that the bread become the body and the cup the blood of Christ. The only saint named is the Mother of God. The prayer for the living names Bishop Benjamin.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1580,9 +1600,24 @@
           "source_id": "alexandrian-stages-or6877-2025",
           "locus": "p. 295, note 55",
           "claim": "Mihálykó lists the fraction prayer in Louvain, Lefort copt. 28A under the seventh century and Middle Egypt."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:raes1960",
+          "locus": "p. 401",
+          "claim": "Describes the second gathering of eight leaves and traces its contents from the end of the post-Sanctus to the opening of the embolism."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:godron1964",
+          "locus": "pp. 11–12",
+          "claim": "Godron reports sixteen pages of reused parchment. The hand suggests about 800. The commemoration of Benjamin among the living points to a seventh-century text. Lefort allowed for a faithful later copy. Doresse also proposed a seventh-century copy by comparison with another fragment."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:atanassova2014",
+          "locus": "p. 72, Louvain, Anaphora Basilii",
+          "claim": "The table assigns the text to the seventh century and the manuscript to the ninth."
         }
       ],
-      "limitations": "Whether Basil wrote the short form, the long one, or both is disputed. Engberding and Capelle give him the long form; Raes doubts it (pp. 404–405).",
+      "limitations": "The interval covers competing estimates for the surviving copy. The name of Benjamin could have passed from an earlier exemplar into a later copy. Whether Basil wrote the short form, the long one, or both is disputed. Engberding and Capelle give him the long form. Raes doubts it (pp. 404–405).",
       "reception": "Not established. The source shows the custom or the text, not how many churches followed it."
     },
     {
@@ -1747,7 +1782,7 @@
       ],
       "witness_ids": [],
       "witness_label": "A new beginning and a last Gospel, after Latin models",
-      "summary": "After the Armenians of Cilicia met the crusaders, they put Latin prayers before and after their own Liturgy: the priest’s confession and the psalm on going up to the altar, and at the end the opening of the Gospel of John. This spread slowly.",
+      "summary": "After the Armenians of Cilicia met the crusaders, they put Latin prayers before and after their own Liturgy: the priest’s confession and the psalm on going up to the altar, and at the end the opening of the Gospel of John. This spread slowly. The Armenian order at Urts already has the confession in 1427. A separate Armenian version of the Roman Mass in the same book has a shorter list of saints. The Metsop order of 1432 places its confession next to the vesting prayers. Neither Armenian conclusion checked here gives the final Gospel.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1764,9 +1799,39 @@
           "source_id": "eastern-origins-2026-12:schmitt-munich",
           "locus": "p. 4, Cod.armen. 6",
           "claim": "Schmitt-Garibian distinguishes a breviary from Metsop’ and a liturgicon copied at Urts by Hovhannes and Zakharia. He dates both to 1432. The liturgicon includes a translation of the Roman Mass alongside Armenian formularies."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Urts, f. 282r, image 577, line 16, and Metsop, f. 112v, image 236, lines 3–5",
+          "claim": "The Urts colophon gives Armenian year 876 (1427) and the Metsop colophon year 881 (1432). The two parts are bound in reverse date order."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Urts, ff. 117r–118r and 121v, images 247–249 and 256",
+          "claim": "The vesting prayers include those for the girdle, stole and hands. The confession on f. 121v names Peter, Paul, Thaddeus, Bartholomew and Gregory the Illuminator and repeats the admission of sin three times."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Urts, Armenian version of the Roman Mass, ff. 248v and 249v–250r, images 510 and 512–513",
+          "claim": "This separate order has parallel petitions for the girdle, stole and hands. Its confession names Peter and Paul and repeats the admission of sin three times."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Metsop, ff. 45v–46r, images 100–101",
+          "claim": "Here the confession follows the vesting prayers. It appeals to the Mother of God and all the saints. The admission of sin again occurs three times."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Urts, ff. 173v–174r, images 360–361, and Metsop, ff. 77r–78v, images 163–166",
+          "claim": "Neither conclusion prints the prologue of John at the dismissal. In the Metsop book prayers for Communion intervene before the next heading."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:kalemkiar1892",
+          "locus": "pp. VII, 15, 19–20, no. 6",
+          "claim": "The catalogue distinguishes the dates of the two parts of the Munich volume."
         }
       ],
-      "limitations": "No source opened says when each prayer is first seen, or in which manuscript. The range is only that of the contact with the West and of the last books without the additions.",
+      "limitations": "The range describes the gradual spread of several distinct customs. The Munich witnesses establish the confession by 1427, without identifying its earliest occurrence or showing which text supplied the other. The dates follow the two colophons. The date of 1432 for both parts in Schmitt-Garibian conflicts with the Urts leaf.",
       "reception": "Not established. The source shows the custom or the text, not how many churches followed it."
     }
   ],
@@ -3750,18 +3815,23 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "The oldest large copy of Basil’s prayer in Coptic.",
+      "summary": "Two Egyptian prayers differ in their petitions over the gifts.",
       "components": [
         "anaphoras"
       ],
       "changes": [
         {
           "component": "anaphoras",
-          "before": "No copy of the prayer of Saint Basil in Coptic is known from before this time.",
+          "before": "The Greek prayer at Deir Balyzeh asks for the bread to become the body and the cup the blood of Christ before the words of Institution.",
           "after": "A short form of the prayer of Saint Basil is copied in Coptic. It does not ask in so many words that the bread become the body and the cup the blood of Christ.",
-          "locus_before": "Raes 1960, pp. 401–407",
+          "locus_before": "Lietzmann, pp. 13–14, 37–38 and 74–76",
           "locus_after": "Raes 1960, pp. 406–407",
           "evidence": [
+            {
+              "source_id": "alexandrian-stages-lietzmann1926",
+              "locus": "Lietzmann, pp. 13–14, 37–38 and 74–76",
+              "claim": "The Greek prayer at Deir Balyzeh asks for the bread to become the body and the cup the blood of Christ before the words of Institution."
+            },
             {
               "source_id": "eastern-origins-2026-12:raes1960",
               "locus": "pp. 401–407",
@@ -3771,11 +3841,26 @@
               "source_id": "eastern-origins-2026-12:muksuris1999",
               "locus": "p. 47",
               "claim": "Dates the parchment, with doubt, to the 7th century."
+            },
+            {
+              "source_id": "eastern-origins-2026-12:godron1964",
+              "locus": "pp. 11–12",
+              "claim": "Godron reports sixteen pages of reused parchment. The hand suggests about 800. The commemoration of Benjamin among the living points to a seventh-century text. Lefort allowed for a faithful later copy. Doresse also proposed a seventh-century copy by comparison with another fragment."
+            },
+            {
+              "source_id": "eastern-origins-2026-12:atanassova2014",
+              "locus": "p. 72, Louvain, Anaphora Basilii",
+              "claim": "The table assigns the text to the seventh century and the manuscript to the ninth."
             }
           ]
         }
       ],
       "evidence": [
+        {
+          "source_id": "alexandrian-stages-lietzmann1926",
+          "locus": "Lietzmann, pp. 13–14, 37–38 and 74–76",
+          "claim": "The Greek prayer at Deir Balyzeh asks for the bread to become the body and the cup the blood of Christ before the words of Institution."
+        },
         {
           "source_id": "eastern-origins-2026-12:raes1960",
           "locus": "pp. 401–407",
@@ -3785,6 +3870,16 @@
           "source_id": "eastern-origins-2026-12:muksuris1999",
           "locus": "p. 47",
           "claim": "Dates the parchment, with doubt, to the 7th century."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:godron1964",
+          "locus": "pp. 11–12",
+          "claim": "Godron reports sixteen pages of reused parchment. The hand suggests about 800. The commemoration of Benjamin among the living points to a seventh-century text. Lefort allowed for a faithful later copy. Doresse also proposed a seventh-century copy by comparison with another fragment."
+        },
+        {
+          "source_id": "eastern-origins-2026-12:atanassova2014",
+          "locus": "p. 72, Louvain, Anaphora Basilii",
+          "claim": "The table assigns the text to the seventh century and the manuscript to the ninth."
         }
       ],
       "limitations": "The date is reported with doubt. The two texts are different prayers.",
@@ -4196,9 +4291,24 @@
           "source_id": "armenian-eucharistic-stages:findikyan",
           "locus": "Divine Liturgy, paragraph on the contact with the Crusaders",
           "claim": "The prologue of John at the end, as among the Dominicans; not everywhere until long after."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Urts, ff. 117r–118r and 121v, images 247–249 and 256",
+          "claim": "The vesting prayers include those for the girdle, stole and hands. The confession on f. 121v names Peter, Paul, Thaddeus, Bartholomew and Gregory the Illuminator and repeats the admission of sin three times."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Metsop, ff. 45v–46r, images 100–101",
+          "claim": "Here the confession follows the vesting prayers. It appeals to the Mother of God and all the saints. The admission of sin again occurs three times."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:munich6",
+          "locus": "Urts, ff. 173v–174r, images 360–361, and Metsop, ff. 77r–78v, images 163–166",
+          "claim": "Neither conclusion prints the prologue of John at the dismissal. In the Metsop book prayers for Communion intervene before the next heading."
         }
       ],
-      "limitations": "No first manuscript is named in the sources opened. The Armenian Church chose these prayers itself, Findikyan says; they were not imposed.",
+      "limitations": "The historical explanation follows Findikyan. The Urts and Metsop witnesses attest the confession by the early fifteenth century without the final Gospel in the two conclusions checked. Neither provides a first date for the introduction of either practice.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     }
@@ -4263,10 +4373,10 @@
     {
       "id": "eastern-origins-2026-12:gap-basil-parchment",
       "tradition_id": "coptic-sahidic-manuscripts",
-      "period": "600–800",
-      "missing": "A firm date for the parchment of Basil at Louvain.",
-      "next_source": "J. Doresse and E. Lanne, Un témoin archaïque de la liturgie copte de S. Basile (1960). Identify the evidence for dating Lefort copt. 28A, which Mihálykó lists as seventh century in her study of Or. 6877, p. 295 n. 55.",
-      "consequence": "The 7th century is reported with doubt."
+      "period": "601–900",
+      "missing": "Does the living commemoration of Benjamin in Louvain, Lefort copt. 28A date the surviving hand or preserve the wording of an older exemplar?",
+      "next_source": "Compare the plates and description in Doresse and Lanne (1960), pp. 1–5, with the hand of their proposed parallel and the dating arguments in Quecke’s review (1961), pp. 496–498 and Budde, Basilios-Anaphora, pp. 95–96.",
+      "consequence": "The seventh century may date the prayer as copied from an earlier book. The handwriting has also been assigned to about 800."
     },
     {
       "id": "eastern-origins-2026-12:gap-coptic-preparation",
@@ -4280,9 +4390,9 @@
       "id": "eastern-origins-2026-12:gap-armenian-latin-first-books",
       "tradition_id": "armenian-eucharistic-stages:ancestral",
       "period": "1177–1650",
-      "missing": "The first dated manuscript of the Armenian confession at the start, of the last Gospel, and of the Latin prayers at the offertory.",
-      "next_source": "Resolve the competing dates of 1427 and 1432 for the Urts liturgicon in Munich Cod.armen. 6 from its colophon. Check each Armenian formulary separately from the translation of the Roman Mass. Compare Lyon (1314), Feulner (2001) and Catergian and Dashian (1897).",
-      "consequence": "The row gives a range of five centuries. No row is given for the offertory: nothing dated was found."
+      "missing": "The earliest Armenian confession before the entrance, now attested by 1427, and the first dated Armenian witnesses to the last Gospel and Latin offertory prayers.",
+      "next_source": "Check the Armenian orders before 1427 against the Urts confession on f. 121v. Compare the endings and offertory prayers with Lyon (1314), Feulner (2001) and Catergian and Dashian (1897).",
+      "consequence": "The Munich volume now gives two distinct dates for the confession. It cannot date the first use of the final Gospel or establish a direction of borrowing from the Roman Mass bound with the Urts order."
     },
     {
       "id": "eastern-origins-2026-12:gap-armenian-sources",

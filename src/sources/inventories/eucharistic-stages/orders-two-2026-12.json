@@ -673,6 +673,26 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The collection reproduces edited texts. It does not demonstrate observance in every friary."
+    },
+    {
+      "id": "orders-two-2026-12:minim-isnard-1632",
+      "title": "Stephanus Isnardus, Codicis minimi S. Ordinis Minimorum S. Francisci de Paula, pars altera, Lyon, Claude Cayne, 1632",
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA1",
+      "kind": "primary-book",
+      "inspection": "Title page, Missa pp. 32–35, Officium Fratrum defunctorum pp. 76–77, Officium Divinum p. 77 and Sacrista pp. 254–255. Read the page images including the chapter references in the margins.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Isnard gathers statutes, extracts of the rules and ceremonial directions. The compilation reports earlier chapters. The entries inspected give no date for adoption of the Roman Missal."
+    },
+    {
+      "id": "orders-two-2026-12:minim-rusconi-2012",
+      "title": "Roberto Rusconi, L’Inchiesta della Congregazione dell’Indice alla fine del secolo XVI e l’ordine dei Minimi di san Francesco di Paola, in Prima e dopo San Francesco di Paola, 2012",
+      "url": "https://www.comitato-diocesano-san-gennaro-guardia-donore-alla-cripta.it/_downloads/31842fec9161ea4f09d05aa39bde85d6",
+      "kind": "scholarship",
+      "inspection": "Read pp. 257, 260, 266 and 269, and the transcription on p. 284 of Paris, Archives nationales, LL 1563, ff. 1r–v. The chapter editions are identified on p. 260 nn. 13 and 15.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The manuscript index points to inventories of individual houses. Its headings cannot establish possession or liturgical use of a specific missal."
     }
   ],
   "stages": [
@@ -2120,6 +2140,88 @@
       ],
       "limitations": "The decisions regulate celebration without specifying a new prayer text or identifying an edition.",
       "reception": "The directions name every convent or house and qualify what is practicable."
+    },
+    {
+      "id": "orders-two-2026-12:minim-ember-1578",
+      "tradition_id": "minim-round3",
+      "label": "The Minims revoke a requirement for Ember Masses for the dead",
+      "date_label": "1578, as reported in 1632",
+      "start_year": 1578,
+      "end_year": 1578,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "The solemn Office with Masses at the four Ember seasons.",
+      "components": [
+        "calendar",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Isnard, Codex minimus, part II, Lyon, 1632",
+      "summary": "The Avignon chapter of 1578 revoked the rule requiring the solemn Office of the dead with Masses at each of the four Ember seasons.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "orders-two-2026-12:minim-isnard-1632",
+          "locus": "P. 77, Officium Fratrum defunctorum, c. 1. Aven. 15, marginal date 1578",
+          "claim": "Isnard records the repeal of the requirement to celebrate the solemn Office of the dead with Masses at the four Ember seasons."
+        },
+        {
+          "source_id": "orders-two-2026-12:minim-rusconi-2012",
+          "locus": "P. 260, first paragraph and note 13",
+          "claim": "Rusconi identifies the 1578 meeting as the general chapter of Avignon and dates the Copertino printing of its acts with two later chapters to 1585."
+        }
+      ],
+      "limitations": "The chapter is cited in a later collection of statutes. The entry concerns a recurring observance.",
+      "reception": "Isnard distinguishes this repeal from the duties that arise when a friar dies."
+    },
+    {
+      "id": "orders-two-2026-12:minim-isnard-1632-witness",
+      "tradition_id": "minim-round3",
+      "label": "Conventual Mass and Masses for deceased Minims",
+      "date_label": "1632, publication in Lyon",
+      "start_year": 1632,
+      "end_year": 1632,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The manner and time of celebrating Mass and the suffrages for deceased friars.",
+      "components": [
+        "rubrics",
+        "calendar",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Isnard, Codex minimus, part II, Lyon, 1632",
+      "summary": "The ordinary rule prescribes recitation without notes. The directions for the death of a friar under conventual obedience call for solemn singing of Mass in the other houses of his province. In Lent the weekday Mass follows None, while a feast Mass follows the seven psalms.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "orders-two-2026-12:minim-isnard-1632",
+          "locus": "P. 32, Missa, Regula Fratrum 13",
+          "claim": "The rule prescribes simple recitation without notes, with one to three ministers. On a specially solemn feast the conventual Mass may be of that feast with a commemoration of the calendar feast, or the reverse."
+        },
+        {
+          "source_id": "orders-two-2026-12:minim-isnard-1632",
+          "locus": "Pp. 33–34, Missa, Cær. 3 and Ibid. 5",
+          "claim": "Outside Lent the celebrant prepares during the seven psalms and goes to the altar when the litanies end. In Lent the ferial Mass follows None. A Mass of a feast in Lent follows the seven psalms."
+        },
+        {
+          "source_id": "orders-two-2026-12:minim-isnard-1632",
+          "locus": "Pp. 76–77, Officium Fratrum defunctorum, Cæteris",
+          "claim": "When another friar under conventual obedience dies, each local priest in his house celebrates Mass. The other houses of the province are to keep vigil with three lessons and sing Mass solemnly. Each priest also celebrates a Mass."
+        },
+        {
+          "source_id": "orders-two-2026-12:minim-isnard-1632",
+          "locus": "P. 77, Officium Fratrum defunctorum, c. 1. Aven. 15, marginal date 1578",
+          "claim": "Isnard records the repeal of the requirement to celebrate the solemn Office of the dead with Masses at the four Ember seasons."
+        },
+        {
+          "source_id": "orders-two-2026-12:minim-isnard-1632",
+          "locus": "P. 77, Officium Divinum, and pp. 254–255, Sacrista",
+          "claim": "The Roman rite is specified for the Divine Office, with a common approved calendar. The sacristan’s assistant prepares the altar, wine and water for the first Mass. Neither entry names the missal."
+        }
+      ],
+      "limitations": "The year dates the compilation. The individual statutes and ceremonial provisions have distinct histories. The reference to the Roman rite governs the Office.",
+      "reception": "Isnard prints a special direction for the dead alongside the ordinary rule. The entries do not establish how individual houses carried out either direction."
     }
   ],
   "transitions": [
@@ -6581,8 +6683,8 @@
       "tradition_id": "minim-round3",
       "period": "1500–1756",
       "missing": "When did the Minims adopt the Roman Missal for Mass?",
-      "next_source": "The order’s ceremonial and chapter acts naming the Roman Missal, or a dated missal from an early Minim house.",
-      "consequence": "The 1506 rule governs Communion and the manner of celebrating. Its Roman Office rubric and approved calendar do not identify a missal edition. In 1756 three Marian entries name the Roman Gradual. A reference to that chant book cannot date adoption of the altar book."
+      "next_source": "Check the chapter acts printed at Copertino in 1585 (CNCE 30621) and Venice in 1596 (CNCE 24183). The inventory submitted on 28 June 1600, Paris, Archives nationales, LL 1563, f. 1v, points to two Roman houses at ff. 5 and 65 and to Paola at f. 74. Check for altar books and evidence of their use.",
+      "consequence": "The rule of 1506 and the statutes printed in 1632 distinguish directions for Mass from the Roman rite of the Office. Neither the latter prescription nor the Roman Gradual named in 1756 identifies a date of adoption for the altar book."
     },
     {
       "id": "orders-two-2026-12:gap-teutonic-canon",

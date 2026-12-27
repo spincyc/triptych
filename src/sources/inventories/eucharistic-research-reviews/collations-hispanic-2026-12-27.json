@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-hispanic-2026-12-27",
+  "title": "Silos, Toledo and the printed Hispanic Mass, with a check on Broome",
+  "lane": "hispanic",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+  "coverage_rows": [
+    "modern-source-adaptations",
+    "hispano-mozarabic"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "narrowed": 5,
+    "closed": 1,
+    "open": 1
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Global geographic, missionary, and inculturated Eucharistic book states, transitions, and controls (Americas, Asia–Pacific, Africa)",
+      "inventory": "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json",
+      "dispositions": [
+        {
+          "gap": "global-mission-regional-2026-11:gap-broome-recognitio",
+          "period": "1973–2026",
+          "status": "narrowed",
+          "finding": "Pilcher traces a 1973 experimental permission to a specific Secretariat of State file and distinguishes the request for an extension in 1978. The bishops report the 2018 printing. The announcement of 7 May 2024 describes an intended submission to Rome. Neither a submission date nor a Roman response has been verified.",
+          "checked": [
+            "global-mission-regional-2026-11:broome-development-2024, Australian Episcopal Conference and note 4",
+            "global-mission-regional-2026-11:broome2024-acbc, pp. 1–2",
+            "global-mission-regional-2026-11:broome-2025-bungarun",
+            "global-mission-regional-2026-11:broome-2025-assembly"
+          ],
+          "next": "Secretariat of State no. 232.821 cited by Pilcher, Broome diocesan files, the 2018 Liturgy Brisbane printing and the correspondence with the Dicastery for Divine Worship after May 2024."
+        }
+      ]
+    },
+    {
+      "use": "The Latin Masses of Spain, Gaul and Ireland before the Roman books",
+      "inventory": "src/sources/inventories/eucharistic-stages/hispanic-gallican.json",
+      "dispositions": [
+        {
+          "gap": "hispanic-gallican:gap-spanish-words",
+          "period": "400–700",
+          "status": "narrowed",
+          "finding": "The prayer prefacing Julian’s treatise has a demonstrable parallel in Accedam at Mass, with different wording and no prayer for the prince in the liturgical text. The long Post nomina linked with Felix and Julian shares petitions with the Mass for the priest and his household. Neither parallel dates its adoption at Mass.",
+          "checked": [
+            "Férotin 1904, p. XXI, col. 230 n. 1 and cols. 331–334 with col. 332 n. 1",
+            "PL 96, n272, n382–383, cols. 537 and 757–760",
+            "Férotin 1904, cols. 299–302 and 331–334"
+          ],
+          "next": "Check the first leaf of the Verona prayer book and the oldest dated witnesses of the two prayers. Look for independent evidence of when the prayer opening Julian’s treatise entered the Mass."
+        },
+        {
+          "gap": "hispanic-gallican:gap-liber-ordinum",
+          "period": "about 1052",
+          "question": "Férotin’s edition of the Liber Ordinum (1904), with the fullest old order of Mass, could not be opened. The scan that carries its name holds another book.",
+          "status": "closed",
+          "finding": "Read the entire Ordo misse omnimode in the correct Paris edition of 1904, including the heading at col. 233 and the peace at col. 236. Silos B lacks the petition for travellers identified in Silos A by Janini. The apparatus and the three printed missals also show where the orders differ.",
+          "checked": [
+            "Férotin 1904, Google Books 2O81AQAAMAAJ, title PP11, pp. XVII–XVIII, XXIV, XXVII–XXIX, cols. 227–243, especially II at 229–243",
+            "Janini 1984, Las misas votivas, pp. 99 and 107",
+            "Toledo 1500, Inc.1 ff. CCCCXLI–CCCCXLIII, Rome 1755 pp. 441–443, Rome 1804 cols. 1073–1079"
+          ]
+        }
+      ]
+    },
+    {
+      "use": "Hispano-Mozarabic manuscript witnesses, printed transmission and modern critical reform",
+      "inventory": "src/sources/inventories/eucharistic-stages/mozarabic.json",
+      "dispositions": [
+        {
+          "gap": "hispano-mozarabic-gap-b-exemplars",
+          "period": "Manuscripts used in the 1500 compilation",
+          "status": "narrowed",
+          "finding": "Férotin prints the Toledo 35.6 Ascension institution text alongside Silos 4. The cup in the main text of the 1500 Advent order agrees with Toledo 35.6 against Silos 4 on the words for you and for many, but it opens differently. The prayer Adesto is distinct from both medieval forms.",
+          "checked": [
+            "Férotin 1904, cols. 237–238 and col. 238 n. 1",
+            "Toledo 1500, images 31–32, f. Vr–v including the separate lower formula"
+          ],
+          "next": "Check James in Toledo 1500 against Toledo 35.3 and London Add. 30844 using Janini pp. 339–340 and Férotin 1912 p. XXVI. Compare the Ascension manuscript leaf of Toledo 35.6 against Férotin 1904 col. 238 n. 1 and Advent I of the print at ff. Vr–v."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-1500-collation",
+          "period": "1500→1755",
+          "status": "narrowed",
+          "finding": "The original printing and the Florence copy have different wording in the Alia and after the names. Of the two, only 1500 begins this Post nomina with Accipe piissime. The Gospel, petition for travellers, fraction chant and dismissal agree in the details checked.",
+          "checked": [
+            "Biblioteca de Castilla-La Mancha Inc.1, images 903–908",
+            "Rome 1755, archive.org Florence copy, n558–560, pp. 441–443 including JP2 originals",
+            "Toledo 1500, f. IIIr–v and Rome 1755, p. 3"
+          ],
+          "next": "Check the 1500 signatures against the gatherings and compare the remaining votive Masses from f. CCCCXLIIIv and p. 443b. Check the opening of Post nomina against another 1755 copy and the errata."
+        },
+        {
+          "gap": "hispano-mozarabic-gap-1804-complete",
+          "period": "1755→1804",
+          "status": "narrowed",
+          "finding": "In the first votive Mass Accipe piissime returns after the names. The preface and prayer introducing the Our Father change words, while a dismissal is abbreviated in print.",
+          "checked": [
+            "Rome 1755 pp. 441–443, n558–560 including JPEG 2000 images",
+            "Rome 1804 cols. 1073–1079, BSB bsb10869679 canvases 631–634",
+            "Toledo 1500 f. CCCCXLIv, image 904",
+            "Rome 1755, p. 3 and Rome 1804, col. 7"
+          ],
+          "next": "Check the editors’ notes and errata for the readings at cols. 1075–1079. Continue with the Mass for the priest from col. 1080 against Lesley p. 443b and the following pages."
+        }
+      ]
+    },
+    {
+      "use": "The language of the Mass and its local forms",
+      "inventory": "src/sources/inventories/eucharistic-stages/languages-missions-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "languages-missions:gap-broome-rome",
+          "period": "2024–2026",
+          "status": "open",
+          "finding": "The episcopal release announces an intended submission. Three 2025 reports establish reception, including a celebration outside Broome, but supply no date of transmission or reply from Rome.",
+          "checked": [
+            "ACBC 7 May 2024 pp. 1–2",
+            "Pray Tell 25 November 2024, closing historical section",
+            "Walking Together 10 p. 2 and 12 Part 1 pp. 1–2 and Part 2 p. 1",
+            "Diocesan Bungarun report, paragraph 3"
+          ],
+          "next": "The conference’s outgoing correspondence after 7 May 2024 and the register of the Dicastery for Divine Worship."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Read the critical apparatus with the prayer text and check the variants in the first printed votive and Advent Masses."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/global-mission-regional-2026-11.json": "fcf5247ab4b80f706daed3d5d69cf6da43ca26281e14e540e7f26f8fcf530953",
+    "src/sources/inventories/eucharistic-stages/hispanic-gallican.json": "e31fe2eeb31ec0d156712abc975d30340a85a80708bf9d5c2b3c4718862fcaa8",
+    "src/sources/inventories/eucharistic-stages/mozarabic.json": "25d4e9628978e6261a6a7765cc67f3b991bab8ffcd235e2040f88911536951d9",
+    "src/sources/inventories/eucharistic-stages/languages-missions-2026-12.json": "a2c4761205b3f1c5636b31cf48bca512930a256cd6105384c73c39c254846b10"
+  },
+  "versions": [
+    {
+      "id": "global-mission-regional-2026-11:broome-2024",
+      "label": "Australian bishops approve the Mass of the Land of the Holy Spirit for Broome",
+      "date_label": "7 May 2024",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "ACBC Media Release (7 May 2024); Broome diocesan newsletter Walking Together vol. 13 (June 2026)"
+    },
+    {
+      "id": "global-mission-regional-2026-11:broome-2018-edition",
+      "label": "2018 Liturgy Brisbane Refined Edition of Missa Terra Spiritus Sancti",
+      "date_label": "2018 publication (Liturgy Brisbane)",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Missa Terra Spiritus Sancti (Liturgy Brisbane, 2018), reported by ACBC (2024)"
+    },
+    {
+      "id": "global-mission-regional-2026-11:broome-la-grange-1973",
+      "label": "A Roman trial permission for the La Grange Mass",
+      "date_label": "30 May 1973, as reported by Carmel Pilcher",
+      "date_kind": "approval",
+      "status": "provisional",
+      "witness_label": "Carmel Pilcher, Worship 99 (2025), citing Secretariat of State no. 232.821"
+    },
+    {
+      "id": "global-mission-regional-2026-11:broome-request-1978",
+      "label": "The bishops request a further five years of trial",
+      "date_label": "29 June 1978, as reported by Carmel Pilcher",
+      "date_kind": "attestation",
+      "status": "provisional",
+      "witness_label": "Carmel Pilcher, Worship 99 (2025)"
+    },
+    {
+      "id": "global-mission-regional-2026-11:broome-2025-council-witness",
+      "label": "The Kimberley Aboriginal Catholic Pastoral Council receives its commission",
+      "date_label": "Last weekend of March 2025",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Diocese of Broome, Walking Together 10 (April 2025)"
+    },
+    {
+      "id": "global-mission-regional-2026-11:broome-2025-bungarun-witness",
+      "label": "A water blessing at the Bungarun pilgrimage",
+      "date_label": "17 August 2025",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Diocese of Broome, A Day of Pilgrimage, Remembrance, and Grace at Bungarun (17 August 2025)"
+    },
+    {
+      "id": "global-mission-regional-2026-11:broome-2025-assembly-witness",
+      "label": "The Mass of the Land of the Holy Spirit closes the national assembly",
+      "date_label": "October 2025",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Diocese of Broome, Walking Together 12 (December 2025), Part 1"
+    },
+    {
+      "id": "hispanic-gallican:julian-690",
+      "label": "Julian of Toledo’s book of Masses",
+      "date_label": "between 680 and 690, when he was archbishop",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Life of Julian by Felix of Toledo"
+    },
+    {
+      "id": "hispanic-gallican:manuscripts",
+      "label": "The order of Mass in the old Spanish manuscripts",
+      "date_label": "copied from the eighth to the twelfth century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "The manuscripts used by Marius Férotin, above all Toledo 35.3–35.7 and the books from Silos"
+    },
+    {
+      "id": "hispano-mozarabic-1500",
+      "label": "Cisneros’s printed Toledan missal",
+      "date_label": "9 January 1500: printed-colophon date",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale mixtum secundum regulam beati Isidori dictum Mozarabes; Toledo 1500"
+    },
+    {
+      "id": "hispano-mozarabic-1755",
+      "label": "Lesley’s annotated republication",
+      "date_label": "1755: Rome imprint",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale mixtum, Alexander Lesley; Rome, Monaldini / typis Joannis Generosi Salomoni, 1755"
+    },
+    {
+      "id": "hispano-mozarabic-1804",
+      "label": "Lorenzana–Arévalo corrected missal",
+      "date_label": "1804: Rome imprint",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Gothicum secundum regulam beati Isidori hispalensis episcopi; Rome, Fulgonius 1804; BSB bsb 10869679"
+    },
+    {
+      "id": "hispano-mozarabic-a-silos-3-1039",
+      "label": "Silos MS 3: Tradition A Liber ordinum minor and misticus",
+      "date_label": "January 1039 (colophon date in misticus section)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Santo Domingo de Silos, Archivo del Monasterio, MS 3 (Férotin 1904 Codex A)"
+    },
+    {
+      "id": "hispano-mozarabic-a-silos-4-1052",
+      "label": "Silos MS 4: Tradition A Liber ordinum episcopal",
+      "date_label": "18 May 1052 (colophon date)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Santo Domingo de Silos, Archivo del Monasterio, MS 4 (Férotin 1904 Codex B)"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "global-mission-regional-2026-11:broome1973-to-2018",
+      "from_stage": "global-mission-regional-2026-11:broome-bidyadanga-1973",
+      "to_stage": "global-mission-regional-2026-11:broome-2018-edition",
+      "change_count": 1
+    },
+    {
+      "transition": "global-mission-regional-2026-11:broome2018-to-2024",
+      "from_stage": "global-mission-regional-2026-11:broome-2018-edition",
+      "to_stage": "global-mission-regional-2026-11:broome-2024",
+      "change_count": 0
+    },
+    {
+      "transition": "hispano-mozarabic-1500-to-1755",
+      "from_stage": "hispano-mozarabic-1500",
+      "to_stage": "hispano-mozarabic-1755",
+      "change_count": 10
+    },
+    {
+      "transition": "hispano-mozarabic-1755-to-1804",
+      "from_stage": "hispano-mozarabic-1755",
+      "to_stage": "hispano-mozarabic-1804",
+      "change_count": 10
+    },
+    {
+      "transition": "hispano-mozarabic-silos-votive-mass",
+      "from_stage": "hispano-mozarabic-a-silos-3-1039",
+      "to_stage": "hispano-mozarabic-a-silos-4-1052",
+      "change_count": 5
+    },
+    {
+      "transition": "hispano-mozarabic-silos-4-to-1500-omnimoda",
+      "from_stage": "hispano-mozarabic-a-silos-4-1052",
+      "to_stage": "hispano-mozarabic-1500",
+      "change_count": 21
+    },
+    {
+      "transition": "languages-missions:broome-1973-to-2024",
+      "from_stage": "global-mission-regional-2026-11:broome-bidyadanga-1973",
+      "to_stage": "global-mission-regional-2026-11:broome-2024",
+      "change_count": 1
+    }
+  ],
+  "independent_review": "The complete order in Férotin and the apparatus for the petition for travellers were checked a second time alongside Janini and the Toledo text. The words printed in the main column at the institution must be read with the direction in the margin.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP11",
+      "sha256": "3322673b4f72ea7c88a81a4be9ccbae7275b511f636cf63cb168f1e4d0ae0afa",
+      "locus": "Férotin 1904, title page, Paris, 1904. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP25",
+      "sha256": "9eb07e9a87faeee7cab5412ab765925b476065a8ae0dcc440f6c1a7d5a0c583b",
+      "locus": "Férotin 1904, p. XVII, base text. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP26",
+      "sha256": "80b1be3896173ce8410133702ab0b3af18b312322908f3311df13415de86b7f1",
+      "locus": "Férotin 1904, p. XVIII, Silos B colophon. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP29",
+      "sha256": "a1c6b5716cff23e763c1448d7044fcc64f81da8258fc205ceeaecebc5357c4f5",
+      "locus": "Férotin 1904, p. XXI, dating arguments. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP32",
+      "sha256": "5ee64d0c4ee56753c3169a7ef3be77718ffab7554013ccc728c84f63d62a0499",
+      "locus": "Férotin 1904, p. XXIV, B and Madrid M. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP35",
+      "sha256": "5a5f8bc79533906d8e8386535ea0f1d8635eae17bf34933cd75bca25c06f0bbc",
+      "locus": "Férotin 1904, p. XXVII, M and B, beginning of A. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP36",
+      "sha256": "b8a18ce854ade0f8383f0435f1ba280b5bee95eeb03635c33527ce76285f72cb",
+      "locus": "Férotin 1904, p. XXVIII, A colophon. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PP37",
+      "sha256": "a9dd88ef71046b0e2fc55f20777482a6255c02ee7a004db6337e0415117a45c5",
+      "locus": "Férotin 1904, p. XXIX, A f. 44. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA227",
+      "sha256": "e7d20ff982052edae107ab1164c8313b92b0888db6d220def32e73a679eb881a",
+      "locus": "Férotin 1904, cols. 227–228. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA229",
+      "sha256": "46d7fb742c99b2bea312dc99336544e172a2e8992ada87907eef78310ffc2487",
+      "locus": "Férotin 1904, cols. 229–230. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA231",
+      "sha256": "14341dcaf1ad506d108137a685e2ff5b355023b6980436f4eb44982de2a3bbe1",
+      "locus": "Férotin 1904, cols. 231–232. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA233",
+      "sha256": "64de3367326731855fd5337a3bd27e9d7268e842374ed88beaaae89f3e5186e8",
+      "locus": "Férotin 1904, cols. 233–234. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA235",
+      "sha256": "b05794d3a515d03b22e3022bca0d3d6999baf97ddb69faba1b4f5473d86da338",
+      "locus": "Férotin 1904, cols. 235–236. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA237",
+      "sha256": "c93e3cd3661a5448d02b0a3b2d721fc56ef887caa0797f16e1ded2a72c7bec1d",
+      "locus": "Férotin 1904, cols. 237–238. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA239",
+      "sha256": "6ad3a2520d0251b9c2396866cd802083c1506c4a1f899b3c69988ff9bb085826",
+      "locus": "Férotin 1904, cols. 239–240. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA241",
+      "sha256": "51a79def39589f6e87fbe0d1e89bd88feadaa659c564389977e8333cc627a9f3",
+      "locus": "Férotin 1904, cols. 241–242. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA243",
+      "sha256": "1c2af6cc2659050a34626c561baa9d8c89503c7d58324d3c9dc38e9c89e17010",
+      "locus": "Férotin 1904, cols. 243–244. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA331",
+      "sha256": "27cfe3d2acc4a711f367d639e5260f779eba30b71cfbe68890cc596a53e645fd",
+      "locus": "Férotin 1904, cols. 331–332. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA333",
+      "sha256": "c05d3fa66e4e575614f69b53e713c8d418a895978ecfcb6fdfe68ba3de5887f7",
+      "locus": "Férotin 1904, cols. 333–334. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://dialnet.unirioja.es/descarga/articulo/9655094.pdf",
+      "sha256": "73c145a50bb71a3b201a2ff13f04af0fe10f689710d8ae6395d80de680fdda4b",
+      "locus": "Janini, Las misas votivas, pp. 99 and 107 (PDF 2 and 10), sigla and no. 1."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617733&formato=jpg&registrardownload=0",
+      "sha256": "4fcf0065229666d8d0f025acf89dd0e524d306905167dad6f8688c22a11da8b5",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 903, f. CCCCXLIr, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617734&formato=jpg&registrardownload=0",
+      "sha256": "aeb323190e5c90ebc3eea815bb17442b36a73b3efbb9216f152fab1f1f7300ad",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 904, f. CCCCXLIv, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617735&formato=jpg&registrardownload=0",
+      "sha256": "4a1c01dde756ee85fbd7037658b923b00994af09cda8828f124fd2987f8e3287",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 905, f. CCCCXLIIr, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617736&formato=jpg&registrardownload=0",
+      "sha256": "5201b8812b40d95915361a86ce24a3a37b64fac178a750cae1ee17928972bd76",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 906, f. CCCCXLIIv, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617737&formato=jpg&registrardownload=0",
+      "sha256": "088d41ff07dd128d1038df933d2cb9538fa080da929dcda98504563d5197661e",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 907, f. CCCCXLIIIr, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100617738&formato=jpg&registrardownload=0",
+      "sha256": "4297daf462e5e8c8c117592b404ea951283c227a264429bb5d1bd190b148ff1e",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 908, f. CCCCXLIIIv, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/page/n558_w1000.jpg",
+      "sha256": "65ee8cfa547f7c096eb1b11415b2bce33749b30758f5514bc4f4b514b3b589f1",
+      "locus": "Rome 1755, Florence copy, n558, p. 441, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/bub_gb_hAJaQabODUYC_jp2.zip/bub_gb_hAJaQabODUYC_jp2%2Fbub_gb_hAJaQabODUYC_0558.jp2",
+      "sha256": "8a6a2eac489b712fe534d4b32860ca5e724dce9f7bf1c7433de49af3b88dae2f",
+      "locus": "Rome 1755, Florence copy, n558, p. 441, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/page/n559_w1000.jpg",
+      "sha256": "8a074002234dc6ae5ad6d78fb1fc417a8beb1dd247c6a91ed556abc3185a3057",
+      "locus": "Rome 1755, Florence copy, n559, p. 442, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/bub_gb_hAJaQabODUYC_jp2.zip/bub_gb_hAJaQabODUYC_jp2%2Fbub_gb_hAJaQabODUYC_0559.jp2",
+      "sha256": "4e6b134aebfbf5b5047454869102e9f67bfd899c5e679a9f42b7a72fff7c1ddc",
+      "locus": "Rome 1755, Florence copy, n559, p. 442, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/page/n560_w1000.jpg",
+      "sha256": "6a00661192f7f9fc4e3fdaa0cf99023062e4d57d34181d28e9c949c208baeb1b",
+      "locus": "Rome 1755, Florence copy, n560, p. 443, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/bub_gb_hAJaQabODUYC_jp2.zip/bub_gb_hAJaQabODUYC_jp2%2Fbub_gb_hAJaQabODUYC_0560.jp2",
+      "sha256": "20894f3550b8f58a426f1403cb9b19f879698fc434ed6ad264c91f06e0400cc2",
+      "locus": "Rome 1755, Florence copy, n560, p. 443, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10869679/manifest",
+      "sha256": "46c5a62dadff9b1ce05a61f4ced4688b6c40da350cc429b7d6b7d83d405ffc1d",
+      "locus": "BSB bsb10869679, IIIF manifest, 854 canvases. Image services for canvases 631–634."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869679_00631/full/1200,/0/default.jpg",
+      "sha256": "edc1b043b4e0cfc766e7c0b484c6f348a89892868bf0b064f7b17adb9b9af8ee",
+      "locus": "Rome 1804, BSB bsb10869679, canvas 631, cols. 1073–1074, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869679_00632/full/1200,/0/default.jpg",
+      "sha256": "90cc145ef68c0a5402a59e56083465244528e0b19ac8b46c2b62d4a461144682",
+      "locus": "Rome 1804, BSB bsb10869679, canvas 632, cols. 1075–1076, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869679_00633/full/1200,/0/default.jpg",
+      "sha256": "62ad53491d656082619a0ac43deaa8e4e25043aa471ec8ca31edad8bddc5b394",
+      "locus": "Rome 1804, BSB bsb10869679, canvas 633, cols. 1077–1078, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869679_00634/full/1200,/0/default.jpg",
+      "sha256": "07ed03e5c3d93a31c1260c095ab1590af853fba8e2a86f0f22997365ebae8cd2",
+      "locus": "Rome 1804, BSB bsb10869679, canvas 634, cols. 1079–1079, Missa votiva omnimoda."
+    },
+    {
+      "url": "https://archive.org/download/patrologiaecursu96mign/page/n272_w1200.jpg",
+      "sha256": "5d958d4faeb0c7fd0b1bd704d6165c3364139e37dec224c272139e75ee11c581",
+      "locus": "PL 96, 537, De comprobatione aetatis sextae, opening Oratio and address to Ervig."
+    },
+    {
+      "url": "https://archive.org/download/patrologiaecursu96mign/page/n382_w1200.jpg",
+      "sha256": "4ef38e334f80281e3a61c69e281e6dd45a7b743e8d898a06c6fcfabb7ac8d63f",
+      "locus": "PL 96, 757–758, Monitum on three prayers."
+    },
+    {
+      "url": "https://archive.org/download/patrologiaecursu96mign/page/n383_w1200.jpg",
+      "sha256": "e8848009c73e14b85c5e01f5a3c65718045397c5c972389460479daafaf7c2c8",
+      "locus": "PL 96, 759–760, Accedam after the washing of hands."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA299",
+      "sha256": "53b1a191155b17d9fda0cb36e289f5573c80c2f667bd4685a59b678306b86388",
+      "locus": "Férotin 1904, cols. 299–300, Mass XIII. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA301",
+      "sha256": "34dc62fd661a825a86b89fd498f7cf6fc5cc6c3aa1a1b660acf0e499376cea0a",
+      "locus": "Férotin 1904, cols. 301–302, Mass XIII. Image from this Google Books viewer page."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100616857&formato=jpg&registrardownload=0",
+      "sha256": "bcff97610df5c05f1d2b576269d890b64250e27facfd95112ee709332097aeef",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 27, f. IIIr b, Accedam."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100616858&formato=jpg&registrardownload=0",
+      "sha256": "0d9c4690ee4f5a5fa2a9cbeef1802d9ef3793168da641381ec28014103c82b1d",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 28, f. IIIv a, end of Accedam."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100616861&formato=jpg&registrardownload=0",
+      "sha256": "1011cb4eecade6b448a82014e3ac701fcaea70ede2571ca0c011ce52b3a1a9f2",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 31, f. Vr b, Post Sanctus to institution."
+    },
+    {
+      "url": "https://patrimoniodigital.castillalamancha.es/bidicam/es/catalogo_imagenes/imagen_id.do?idImagen=100616862&formato=jpg&registrardownload=0",
+      "sha256": "2459f2fe4d943c6cff7bceddd786eb4b17045a7f9dab880ada856ef77baf802d",
+      "locus": "Biblioteca de Castilla-La Mancha Inc.1, image 32, f. Vv a and foot of page, institution and second formula."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_hAJaQabODUYC/page/n121_w1000.jpg",
+      "sha256": "7afa65f37293f58000e8e351c90a14170db070572612b0eb4a1ca29c86e48bdd",
+      "locus": "Rome 1755, Florence copy n121, p. 3, Accedam and its rubric, lines 43–58."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869679_00026/full/1200,/0/default.jpg",
+      "sha256": "7bb4413cd334dc01b20da37233fd672b15a4dd6524ac4247884329e39051f650",
+      "locus": "Rome 1804, BSB canvas 26, col. 7, Accedam and its rubric."
+    },
+    {
+      "url": "https://s3.ap-southeast-2.amazonaws.com/acbcwebsite/Articles/Media%20Releases/2024-05-07%20Bishops%20approve%20Mass%20of%20the%20Land%20of%20the%20Holy%20Spirit.pdf",
+      "sha256": "f2972a98b7700b74a91284e4894699aa17d477d34d4a2575d6c2eb6176b9548d",
+      "locus": "PDF p. 1 records the vote for Broome and announces submission to Rome. Page 2 describes the 2018 publication, the presentation to the communities and the translation of the prayers into song."
+    },
+    {
+      "url": "https://www.praytellblog.com/index.php/2024/11/25/development-of-the-missa-terra-spiritus-sancti-mass-of-the-land-of-the-holy-spirit/",
+      "sha256": "5e8b03729a0c25b660323e36c1a1ae9988a38e961c4bc774d0482bce7bc4151f",
+      "locus": "Australian Episcopal Conference, note 4 and A Case for Inculturation Amongst Australian Aborigines. Pilcher distinguishes the La Grange permission, the Congress liturgy and a later request to extend the experiment."
+    },
+    {
+      "url": "https://broomediocese.org/wp-content/uploads/2025/04/2025-Walking-Together-10.pdf",
+      "sha256": "393db46823dc2ff084dfb2202610e9c94da45fa1a402c4c17c8ad4deed54fa55",
+      "locus": "PDF p. 2, Kimberley Aboriginal Catholic Pastoral Council, opening and final paragraphs"
+    },
+    {
+      "url": "https://cathnews.com/~documents/media-releases/media-releases-2025/250820-broome-diocese-a-day-of-pilgrimage-remembrance-and-grace-at-bungarun/?layout=file",
+      "sha256": "140ef2a160b494f72d2f2dee2f2837f9da6479fdf4f2c593e1e58f87ad4e52ca",
+      "locus": "Single page, heading and third paragraph, At the Bungarun Cemetery"
+    },
+    {
+      "url": "https://broomediocese.org/wp-content/uploads/2025/12/Walking-Together-12-_Part2.pdf",
+      "sha256": "3eb88960acca1ace6100f71e39d963ab1fa336ecd95b48b8041a1f3321494c3a",
+      "locus": "PDF p. 1, Bungarun, first four paragraphs"
+    },
+    {
+      "url": "https://broomediocese.org/wp-content/uploads/2025/12/Walking-Together-12-_Part1.pdf",
+      "sha256": "abb6b13c93fcd5d6da19fc96e2b03054459527820bc2a98be1db4c58df7e0c24",
+      "locus": "PDF pp. 1–2, NATSICC Assembly 2025, location, keynotes and closing Mass"
+    }
+  ]
+}

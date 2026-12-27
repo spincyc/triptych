@@ -646,6 +646,16 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The scan matches the registered 1970 facsimile. Selected passages only. Omitted pages in the scan make printed and digital page numbers diverge. The 1971 reprint was not read."
+    },
+    {
+      "id": "roman-stages-source-silveira-1970",
+      "title": "Arnaldo Vidigal Xavier da Silveira, Considerações sobre o Ordo Missae de Paulo VI (1970)",
+      "url": "https://missatridentina.com.br/Livros/Consideracoes%20sobre%20o%20Ordo%20Missae%20de%20Paulo%20VI.pdf",
+      "kind": "scholarship",
+      "inspection": "Title, p. XVII, pp. 83–84 esp. nn. 2 and 7, and p. 95 nn. 1–2 (PDF 1, 16, 102–103, 114). Checked the Latin edition cited and the author’s comparison of the private prayers.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A contemporary polemic reporting omissions in Portuguese. It supplies neither complete Latin texts nor separate readings for both Orders."
     }
   ],
   "stages": [
@@ -1267,7 +1277,8 @@
         "propers",
         "rubrics",
         "calendar",
-        "lectionary"
+        "lectionary",
+        "chant"
       ],
       "witness_ids": [],
       "witness_label": "The typical book of June 1962, known from its decree; its text is kept in the available Vatican facsimile, which includes a later change",
@@ -1497,7 +1508,8 @@
         "propers",
         "rubrics",
         "calendar",
-        "lectionary"
+        "lectionary",
+        "chant"
       ],
       "witness_ids": [],
       "witness_label": "Ordo Missae 1969 and Missale Romanum editio typica 1970; complementary publications in one reform state",
@@ -2352,6 +2364,11 @@
           "source_id": "roman-stages-source-1969-institutio",
           "locus": "General Instruction, p. 38, § 116",
           "claim": "At his own reception the priest uses the shorter title of Christ and asks for himself in place of his soul. Neither formula ends with Amen here."
+        },
+        {
+          "source_id": "roman-stages-source-silveira-1970",
+          "locus": "pp. XVII, 83–84 nn. 2 and 7, 95 nn. 1–2",
+          "claim": "Silveira cites the 1969 Latin edition. He reports the loss of the Trinitarian endings of both prayers and marks the omitted reference to the priest’s unworthiness in Perceptio."
         }
       ],
       "limitations": "The General Instruction gives the openings and the choice of prayers. The extract lacks their full texts in the Order of Mass and the decree found in the journal. The counts of 171 pages in Trier, 174 in the 1985 bibliography and 176 in the advertisement still need checking against a complete copy.",
@@ -4858,7 +4875,8 @@
       "summary": "Reforms Order, Eucharistic Prayer repertoire and reading arrangement.",
       "components": [
         "anaphoras",
-        "lectionary"
+        "lectionary",
+        "ordinary"
       ],
       "changes": [
         {
@@ -4888,6 +4906,54 @@
               "claim": "New multi-year scheme described."
             }
           ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the request never to be separated from Christ, the prayer continues with a Trinitarian ending and Amen.",
+          "after": "Both orders end this alternative with the request itself, without the Trinitarian ending or Amen.",
+          "locus_before": "p. 319, no. 1123",
+          "locus_after": "p. 474 no. 132 and pp. 484–485 no. 26",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-1962",
+              "locus": "p. 319, no. 1123",
+              "claim": "After the request never to be separated from Christ, the prayer continues with a Trinitarian ending and Amen."
+            },
+            {
+              "source_id": "roman-stages-source-1970-first-printing",
+              "locus": "p. 474 no. 132 and pp. 484–485 no. 26",
+              "claim": "Both orders end this alternative with the request itself, without the Trinitarian ending or Amen."
+            },
+            {
+              "source_id": "roman-stages-source-silveira-1970",
+              "locus": "pp. XVII, 83–84 nn. 2 and 7, 95 nn. 1–2",
+              "claim": "Silveira cites the 1969 Latin edition. He reports the loss of the Trinitarian endings of both prayers and marks the omitted reference to the priest’s unworthiness in Perceptio."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest speaks of receiving the Body and of his unworthiness. A Trinitarian ending and Amen follow the request for healing.",
+          "after": "Both orders name the Body and Blood. They omit the clause about unworthiness and end this alternative with the request for healing.",
+          "locus_before": "p. 319, no. 1124",
+          "locus_after": "p. 474 no. 132 and pp. 484–485 no. 26",
+          "evidence": [
+            {
+              "source_id": "roman-stages-source-1962",
+              "locus": "p. 319, no. 1124",
+              "claim": "The priest speaks of receiving the Body and of his unworthiness. A Trinitarian ending and Amen follow the request for healing."
+            },
+            {
+              "source_id": "roman-stages-source-1970-first-printing",
+              "locus": "p. 474 no. 132 and pp. 484–485 no. 26",
+              "claim": "Both orders name the Body and Blood. They omit the clause about unworthiness and end this alternative with the request for healing."
+            },
+            {
+              "source_id": "roman-stages-source-silveira-1970",
+              "locus": "pp. XVII, 83–84 nn. 2 and 7, 95 nn. 1–2",
+              "claim": "Silveira cites the 1969 Latin edition. He reports the loss of the Trinitarian endings of both prayers and marks the omitted reference to the priest’s unworthiness in Perceptio."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -4895,6 +4961,11 @@
           "source_id": "roman-stages-source-1969",
           "locus": "whole reform description",
           "claim": "Revised Latin book design promulgated."
+        },
+        {
+          "source_id": "roman-stages-source-silveira-1970",
+          "locus": "pp. XVII, 83–84 nn. 2 and 7, 95 nn. 1–2",
+          "claim": "Silveira cites the 1969 Latin edition. He reports the loss of the Trinitarian endings of both prayers and marks the omitted reference to the priest’s unworthiness in Perceptio."
         }
       ],
       "limitations": "Shows all the changes from 1962 to 1970 together; the second book did not follow the first directly. The Order of Mass and Holy Week of 1965, the Variationes of 1967 and the added Eucharistic Prayers of 1968 now have their own entries. They are not complete missals, and their texts were not all compared.",
@@ -7210,6 +7281,11 @@
           "source_id": "roman-stages-source-1970-first-printing",
           "locus": "Order with the people, pp. 474–475, nos. 133–138, and Order without the people, pp. 485–486, nos. 27–31",
           "claim": "Both orders give the short formulas for the priest’s Communion at the Host and chalice. Quod ore sumpsimus comes later at the purification."
+        },
+        {
+          "source_id": "roman-stages-source-silveira-1970",
+          "locus": "pp. XVII, 83–84 nn. 2 and 7, 95 nn. 1–2",
+          "claim": "Silveira cites the 1969 Latin edition. He reports the loss of the Trinitarian endings of both prayers and marks the omitted reference to the priest’s unworthiness in Perceptio."
         }
       ],
       "limitations": "The comparison covers selected paragraphs of the two General Instructions. The numbers for the Order of Mass form a separate series. The 1969 Order itself remains to be read for the full prayers. The prayer at purification is distinct from the rules on where and when to purify the vessels.",
@@ -7332,8 +7408,8 @@
       "id": "roman-stages-1969-private-communion",
       "tradition_id": "roman-stages-postconciliar",
       "period": "1969–1970",
-      "missing": "The complete wording and endings of the two private prayers in the 1969 Order itself. The General Instruction of 1969 already offers a choice in all three forms of Mass. It also gives both short formulas for the priest’s reception.",
-      "next_source": "Read the complete Ordo Missae, editio typica, Rome 1969, at Trier, Deutsches Liturgisches Institut, Lesesaal EDB 103, accession 1969/484. Check the decree and extent, then compare the full prayers after the commingling in both Orders with the 1970 first printing, p. 474, nos. 132–134, and pp. 484–485, nos. 26–28.",
+      "missing": "Complete Latin readings of the two private prayers in each Order of 1969. Silveira reports specific omissions in the 1969 edition. The General Instruction gives the alternatives and both short reception formulas.",
+      "next_source": "Read the complete Ordo Missae, editio typica, Rome 1969, at Trier, Deutsches Liturgisches Institut, Lesesaal EDB 103, accession 1969/484. Check the decree and extent, then compare the full prayers after the commingling in both Orders with the 1970 first printing, p. 474, nos. 132–134, and pp. 484–485, nos. 26–28. Check Silveira’s reports of the two shorter endings and the omission of the clause about unworthiness.",
       "consequence": "The General Instruction resolves the discrepancy in Fontaine. Section 196 concerns concelebration and § 227 gives the same alternatives at Mass without the people. The full forms in the 1970 Order cannot yet be dated word for word to 1969."
     },
     {

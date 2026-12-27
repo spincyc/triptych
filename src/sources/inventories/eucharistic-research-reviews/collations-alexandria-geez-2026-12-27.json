@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-alexandria-geez-2026-12-27",
+  "title": "Alexandria, the Louvain parchment and the Ethiopian Mass",
+  "lane": "alexandria-geez",
+  "side": "eastern and western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+  "coverage_rows": [
+    "coptic",
+    "ethiopian",
+    "eritrean",
+    "armenian"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "narrowed": 6,
+    "open": 1
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Coptic and Ge’ez: documented Catholic states and bounded transitions",
+      "inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+      "dispositions": [
+        {
+          "gap": "alexandrian-stages-gap-coptic1898",
+          "period": "1736–1898",
+          "status": "narrowed",
+          "finding": "Raes, col. 1311, explicitly includes some chants and the parts of deacon and people in the Catholic Cairo book of 1898, distinguishing an undated Roman server’s book.",
+          "checked": [
+            "alexandrian-stages-raes1951",
+            "https://azioneromana.com/scans/v07/0788.webp"
+          ],
+          "next": "Check those sections and the intercession against a physical copy of the Cairo edition."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez-ancient-reception",
+          "period": "Aksumite witness→Catholic printings",
+          "status": "narrowed",
+          "finding": "Direct comparison of Rome 1548 with the April 1549 Latin Mass. In the absolution both name Severus but the councils move. The Creed changes from plural to singular, retaining Father and Son in the procession. The formula over the bread lacks the noun bread in both languages in 1549. The Latin invocation identifies the gifts where the Ge’ez requests a change. Mercer 3, facsimile p. 414, has Dioscorus where the Roman print has Athanasius, and adds Epiphanius after Basil. Its Creed at p. 442 gives procession from the Father. These are late parallel readings only. Bezold p. 368 establishes Severus then Dioscorus in the text based on Or. 545, with no Epiphanius between Basil and the councils. The Creed on p. 393 is from Or. 546. This corrects the blanket statement in the corresponding Eastern comparison.",
+          "checked": [
+            "alexandrian-stages-bsb1548",
+            "alexandrian-stages-rome1549",
+            "alexandrian-stages-bausi2010",
+            "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00352/full/1900,/0/default.jpg",
+            "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP32",
+            "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP33",
+            "oriental-depth-2026-12:mercer1915",
+            "https://archive.org/details/ethiopicliturgyi00mercuoft",
+            "oriental-depth-2026-12:bezold1884",
+            "https://archive.org/details/greekliturgies00swai/page/392/mode/2up"
+          ],
+          "next": "Compare the lists of fathers and councils in dated Ethiopian manuscripts before 1548 and check UM-039, correspondence of the Roman editors and Catholic editorial papers."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez1945",
+          "period": "1913–1945 revision",
+          "status": "narrowed",
+          "finding": "The Ge’ez column at Keren, pp. 45–46, gives independent printed parallels for the request upon the gifts, change of person and cross marks in the study’s table for 1945. This later text cannot authenticate the entire 1945 reading. Tisserant reported the completed printing in 1952. Raes (1951) counts eighteen in Rome 1945, but Bausi enumerates seventeen. The signed Keren preamble § 3 gives 8 Ḫədar 1938 (17 November 1945 by the calendar check) beside 02-11-1945 Gregorian. Keep the year and report the conflict.",
+          "checked": [
+            "global-mission-regional-2026-11:keren-part-1",
+            "alexandrian-stages-keren2009",
+            "global-mission-regional-2026-11:keren2009-blin-history",
+            "http://www.eparchyofkeren.com/topics/Catholic%20Mass%20Book.pdf",
+            "alexandrian-stages-raes1951",
+            "alexandrian-stages-tisserant1952",
+            "alexandrian-stages-keren-preamble",
+            "https://ethiopiancalendar.info/calendar/1938",
+            "https://azioneromana.com/scans/v07/0788.webp",
+            "http://www.eparchyofkeren.com/liturgy/Blin-Geez%20Mass%20Preamble.pdf"
+          ],
+          "next": "Compare the original page of the Apostles and p. 7 of the Vatican missal, then check the approval and editorial papers."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez-1945-2025",
+          "period": "1945–2024 edition / 2025 presentation",
+          "status": "narrowed",
+          "finding": "Compared the Ge’ez text of Keren with Asmara. Parentheses in the Creed, wording of the remembrance and offering, invocation upon the gifts, separated blessing directions and repositioned deacon’s exchange. The invocation agrees at selected points with the column for 1945 in the Keren study. The three service files carry eighteen distinct runs of anaphora headings, counting the continuation at pp. 300–301 once. Gregory of Nyssa is named in Marian III p. 126 and again at p. 294, with different openings. Earlier steps include the May 1980 Blin booklet described on pp. 1–2 of the bishop’s 2009 report and § 4 of the preamble.",
+          "checked": [
+            "global-mission-regional-2026-11:keren-part-1",
+            "alexandrian-stages-asmara-scan",
+            "alexandrian-stages-keren2009",
+            "global-mission-regional-2026-11:keren2009-blin-history",
+            "http://www.eparchyofkeren.com/liturgy/Blin-Mass%20Part-1%20(Web).pdf",
+            "alexandrian-stages-keren-preamble",
+            "alexandrian-stages-blin2009",
+            "global-mission-regional-2026-11:keren-part-2",
+            "global-mission-regional-2026-11:keren-part-3"
+          ],
+          "next": "Check the Apostles in the Vatican missal of 1945 and the edition of 2024 from p. 82 against the Keren book, part 1, pp. 45–46. Seek instructions for the parenthesis on p. 39 and dated local notices of use. Compare the Lord from p. 98 and James of Sarug from p. 360 in the full 2024 book. Locate Fadega’s typed booklet of May 1980 and compare its Blin prayers with the later translation."
+        },
+        {
+          "gap": "alexandrian-stages-gap-geez1890-1913",
+          "period": "1890–1913 Catholic printings",
+          "status": "open",
+          "finding": "The 1913 approvals and the Asmara imprint of 1914/15 occupy different leaves. The prayer of the Apostles was checked at PDF 45 and against the later Keren parallel. That comparison gives no new evidence for the wording in Keren 1890.",
+          "checked": [
+            "alexandrian-stages-asmara-scan, approval leaves and PDF 44–45",
+            "global-mission-regional-2026-11:keren-part-1, pp. 45–46"
+          ],
+          "next": "A complete scan of Keren 1890, lawfully available (Bonn 3222909 mentions Keren 1890 in the title field but identifies the copy as the second edition at Asmara). Compare 1890 with the Asmara PDF pp. 44–45 and the openings of the sections, and check the column for 1890 in the study against the book. On 22 October 2026 a search of all 49 titles of the Ethiopian section of ULB Bonn (public IIIF collection 17268) found the Asmara book but no Keren printing of 1890; archive.org had none."
+        }
+      ]
+    },
+    {
+      "use": "How the Eastern Liturgies grew before the printed books",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-origins-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-origins-2026-12:gap-basil-parchment",
+          "period": "600–800",
+          "status": "narrowed",
+          "finding": "The living commemoration of Benjamin and the dating of the hand give separate indications. Godron reports both proposed dates and Lefort’s explanation. Atanassova distinguishes the text from a ninth-century copy, with a conflicting destruction note.",
+          "checked": [
+            "eastern-origins-2026-12:godron1964",
+            "eastern-origins-2026-12:atanassova2014",
+            "https://archive.org/download/ocp-62-1996-fasc.-i/OCP-26-%281960%29_djvu.txt"
+          ],
+          "next": "Compare the plates and description in Doresse and Lanne (1960), pp. 1–5, with the hand of their proposed parallel and the dating arguments in Quecke’s review (1961), pp. 496–498 and Budde, Basilios-Anaphora, pp. 95–96."
+        },
+        {
+          "gap": "eastern-origins-2026-12:gap-armenian-latin-first-books",
+          "period": "1177–1650",
+          "status": "narrowed",
+          "finding": "The parts of Munich Cod.armen. 6 have separate dates, 1427 Urts and 1432 Metsop. The Armenian confession occurs in both, with different names and placement. The separate Armenian translation of the Roman Mass also has the threefold admission of sin. Neither Armenian conclusion checked gives John’s prologue.",
+          "checked": [
+            "armenian-eucharistic-stages:kalemkiar1892",
+            "armenian-eucharistic-stages:munich6",
+            "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00577/full/full/0/default.jpg",
+            "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00236/full/full/0/default.jpg",
+            "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00256/full/780,/0/default.jpg",
+            "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00100/full/780,/0/default.jpg",
+            "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00512/full/780,/0/default.jpg",
+            "https://arar.sci.am/Content/263929/matenaget%206.pdf"
+          ],
+          "next": "Check the Armenian orders before 1427 against the Urts confession on f. 121v. Compare the endings and offertory prayers with Lyon (1314), Feulner (2001) and Catergian and Dashian (1897)."
+        }
+      ]
+    },
+    {
+      "use": "Copts, Ethiopians, Chaldeans, Syrians and Malankara: customs of the Mass",
+      "inventory": "src/sources/inventories/eucharistic-stages/oriental-depth-2026-12.json",
+      "dispositions": []
+    },
+    {
+      "use": "Eastern Churches with few records",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-thin-2026-12.json",
+      "dispositions": []
+    }
+  ],
+  "searches": [
+    "The 1913 approvals and the Asmara imprint of 1914/15 occupy different leaves. The prayer of the Apostles was checked at PDF 45 and against the later Keren parallel. That comparison gives no new evidence for the wording in Keren 1890.",
+    "Check the 1548 and 1549 books separately, then compare the later descriptions and the printed bilingual material for Keren."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/alexandrian.json": "08f266af9ad0416d0c6a54de27c11d803884f2abf0aa6e8f0cc23c3d66152f8b",
+    "src/sources/inventories/eucharistic-stages/eastern-origins-2026-12.json": "1dde7f9d3c8280f34bc9f1e9bc3fe60bad509dd9f7ef60e27d43c7d6c261e650",
+    "src/sources/inventories/eucharistic-stages/oriental-depth-2026-12.json": "8b58a3da4e052793eebc32cc8240be69028472623a5678a68e297abcc3e739f2",
+    "src/sources/inventories/eucharistic-stages/eastern-thin-2026-12.json": "e843ae02f19a048c381e5e64995fd0c10f9f34e5be542f9c25a85c1c7311eee1"
+  },
+  "versions": [
+    {
+      "id": "alexandrian-stages-coptic1898",
+      "label": "Catholic edition with intercession moved forward",
+      "date_label": "1898: publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Hūlāǧī’l-kanīsat al-iskandariyya / Euchologion of the Alexandrian Church, Cairo 1898"
+    },
+    {
+      "id": "alexandrian-stages-geez1548",
+      "label": "Ethiopian liturgy printed in Rome with the New Testament",
+      "date_label": "Rome, 1548 (title and printer’s colophon); afterword dated 1549",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Testamentum Novum … Missale cum benedictione incensi cerae et c. (Rome: Valerius and Ludovicus Doricus of Brescia, 1548; afterword 1549); Google copy jXZRAAAAcAAJ"
+    },
+    {
+      "id": "alexandrian-stages-geez1945",
+      "label": "Vatican printing of the Catholic Ge’ez missal",
+      "date_label": "1945, probably November. The preamble from Keren gives conflicting dates.",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale aethiopicum, Roman edition of 1945; the title page was not seen"
+    },
+    {
+      "id": "alexandrian-stages-geez1670-bl-or545",
+      "label": "British Library Or. 545 dated Mäṣḥafä Qəddase control",
+      "date_label": "1670–1675: manuscript",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "British Library Or. 545 (1670–1675), with later 1779–1796 control EAP286/1/1/385"
+    },
+    {
+      "id": "alexandrian-stages-geez1549",
+      "label": "The Latin translation of the Ethiopian Mass",
+      "date_label": "Rome, April 1549",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missa qua Ethiopes communiter utuntur (Rome, Antonio Blado, April 1549)"
+    },
+    {
+      "id": "alexandrian-stages-geez-blin-1980",
+      "label": "Kiflemariam Fadega’s Blin booklet",
+      "date_label": "May 1980, according to the bishop’s history",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "ቅዳሴ ብሊንድ, as named by Bishop Kidane Yebio"
+    },
+    {
+      "id": "eastern-origins-2026-12:sahidic-basil",
+      "label": "The short Basil in Coptic",
+      "date_label": "7th-century text proposed, surviving copy dated variously to the 7th or around the 9th century",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "The short Basil in Coptic"
+    },
+    {
+      "id": "eastern-origins-2026-12:latin-beginning-and-end",
+      "label": "A new beginning and a last Gospel, after Latin models",
+      "date_label": "from the 12th century on; not everywhere until after 1650",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "A new beginning and a last Gospel, after Latin models"
+    },
+    {
+      "id": "oriental-depth-2026-12:mercer3-1914",
+      "label": "A manuscript sent from Addis Ababa",
+      "date_label": "about 1914",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Manuscript “Mercer 3”, known from S. A. B. Mercer, The Ethiopic Liturgy, 1915"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "alexandrian-stages-geez1890-1913",
+      "from_stage": "alexandrian-stages-geez1890",
+      "to_stage": "alexandrian-stages-geez1913",
+      "change_count": 0
+    },
+    {
+      "transition": "alexandrian-stages-geez1913-1945",
+      "from_stage": "alexandrian-stages-geez1913",
+      "to_stage": "alexandrian-stages-geez1945",
+      "change_count": 2
+    },
+    {
+      "transition": "alexandrian-stages-geez1870-to-2024-bread",
+      "from_stage": "alexandrian-stages-geez1847-1870-dejacobis",
+      "to_stage": "alexandrian-stages-geez2025",
+      "change_count": 1
+    },
+    {
+      "transition": "alexandrian-stages-geez1548-1549-latin",
+      "from_stage": "alexandrian-stages-geez1548",
+      "to_stage": "alexandrian-stages-geez1549",
+      "change_count": 5
+    },
+    {
+      "transition": "alexandrian-stages-rome1548-mercer3-absolution",
+      "from_stage": "alexandrian-stages-geez1548",
+      "to_stage": "oriental-depth-2026-12:mercer3-1914",
+      "change_count": 1
+    },
+    {
+      "transition": "alexandrian-stages-asmara-keren-geez",
+      "from_stage": "alexandrian-stages-geez1913",
+      "to_stage": "global-mission-regional-2026-11:keren-blin-2008-2010",
+      "change_count": 5
+    },
+    {
+      "transition": "alexandrian-stages-geez-blin-booklet-to-bilingual",
+      "from_stage": "alexandrian-stages-geez-blin-1980",
+      "to_stage": "global-mission-regional-2026-11:keren-blin-2008-2010",
+      "change_count": 1
+    },
+    {
+      "transition": "eastern-origins-2026-12:alex-basil-in-coptic",
+      "from_stage": "alexandrian-stages-deir-balyzeh",
+      "to_stage": "eastern-origins-2026-12:sahidic-basil",
+      "change_count": 1
+    },
+    {
+      "transition": "eastern-origins-2026-12:arm-latin-frame",
+      "from_stage": "armenian-eucharistic-stages:lambronatsi-1177",
+      "to_stage": "eastern-origins-2026-12:latin-beginning-and-end",
+      "change_count": 2
+    },
+    {
+      "transition": "oriental-depth-2026-12:1670-to-1914",
+      "from_stage": "alexandrian-stages-geez1670-bl-or545",
+      "to_stage": "oriental-depth-2026-12:mercer3-1914",
+      "change_count": 3
+    },
+    {
+      "transition": "eastern-thin-2026-12:geez-orthodox-to-1548",
+      "from_stage": "alexandrian-stages-geez1670-bl-or545",
+      "to_stage": "alexandrian-stages-geez1548",
+      "change_count": 2
+    }
+  ],
+  "independent_review": "Independent readings of the Munich images and the Latin pages confirm that both Creeds name the Son. The invocation at Keren was checked against the Asmara text. No conclusion about permissible omissions follows from parentheses alone.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP5",
+      "sha256": "aa5b496126a0e3df6595faf7b23153f8411ea8e3b2c0ec9303514e68943d80af",
+      "locus": "PP5, Title"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP6",
+      "sha256": "ccc1baf7d106427212587c1a5b4b5bb3e82ed64daf00391a3d9efa7ec28d2a6c",
+      "locus": "PP6, Invocation and entrance"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP15",
+      "sha256": "e8a65b03e791711c6006b049cf0b0fb4d569fb2c7e61c694bd22d62d9466f5e5",
+      "locus": "PP15, Servi tui, Mark and Nicaea"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP16",
+      "sha256": "f6cf102a25fc4d60241c073fcfeb2a0118588bf8946bc0fc39106c31731d2065",
+      "locus": "PP16, Councils, Saiuros and following names"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP25",
+      "sha256": "1716dd30277d0ca8202acebdd5a0ca02bcf8f3d7dcbd2fb7e192ead4ae4a8ca0",
+      "locus": "PP25, Populus dicit, Credo"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP26",
+      "sha256": "78886570520aa1547c03dc34a463d27370ada61abb070cf0e53a72222a2f1099",
+      "locus": "PP26, Procession and worship clauses"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP31",
+      "sha256": "1e25c743af1d8b438cd85df54c304f79ebeaa554cd4102285326bd0cf5767688",
+      "locus": "PP31, Sanctus and beginning of the account of the Supper"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP32",
+      "sha256": "d0bfa392e8b6a1d0b99056a4922a0cb1d27985d540a7bf3ddb34ffeda90966da",
+      "locus": "PP32, Bread and cup in Latin and Ge’ez, responses and remembrance"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP33",
+      "sha256": "d728dbdc8e2654868b60791ee3119b56d4258eb29e1f1a1bd692df81f7a3e27e",
+      "locus": "PP33, Invocation, prayer for communicants and opening of fraction prayer"
+    },
+    {
+      "url": "https://books.google.com/books?id=tGk8AAAAcAAJ&pg=PP40",
+      "sha256": "ac6dde6eef29b7f000275eda63ef04f63096913f5914ba24540303b1553e3993",
+      "locus": "PP40, End of the Apostles and dated imprint"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00347/full/1900,/0/default.jpg",
+      "sha256": "89faf0d00a32049386889d086e5dff4ebac13299dd89971abd5b4fc941dd8b78",
+      "locus": "Image 347, f. 158r, entrance"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00352/full/1900,/0/default.jpg",
+      "sha256": "bc34ba2da54062fd7b1d9c3ef0c58f7c4a81276fd7bf0a22441de1c438271dc8",
+      "locus": "Image 352, f. 160v, absolution through Basil"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00353/full/1900,/0/default.jpg",
+      "sha256": "7a27369a031371d895eb753b042883011f7fab878d79a28b456cd54d246947cf",
+      "locus": "Image 353, f. 161r, three councils"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00358/full/1900,/0/default.jpg",
+      "sha256": "a9f25fa1dae9ae7e8842daa10a5073e5fd4edde627f2b307fff06137108fbc42",
+      "locus": "Image 358, f. 163v, Creed"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10199036_00362/full/1900,/0/default.jpg",
+      "sha256": "a54b2b28a20b62a3f7ae0323b9c770346018bfa482bf176e8b7aa51658af2731",
+      "locus": "Image 362, f. 165v, Supper, remembrance and petition for Spirit and power"
+    },
+    {
+      "url": "https://archive.org/download/ethiopicliturgyi00mercuoft/ethiopicliturgyi00mercuoft.pdf",
+      "sha256": "aaee45cf7a2434c8e880771e61e4f9a8bfe6bc69b9263506a21f7bad8e022bae",
+      "locus": "Translation, p. 316 lines 9–17. Facsimile, p. 414 upper right (PDF p. 432) and pp. 441–442 (PDF pp. 459–460), Creed beginning at foot of right column and continuing on next page."
+    },
+    {
+      "url": "https://archive.org/download/greekliturgies00swai/greekliturgies00swai.pdf",
+      "sha256": "d118c1137dc16b3149b936d0a01bf58fe43ec13bac89fd59be1419b79347343d",
+      "locus": "PDF pp. 409, 428 (printed p. 368, absolution), 452–454 (printed pp. 392–394, missing Creed leaf in A, Creed from B)."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3222909",
+      "sha256": "b126e66ae9150799dac65757a503d7d9ebad0ac0368110a1c07847d315dd7c01",
+      "locus": "Bonn PDF pp. 38, 44–45. Creed, words, offering, invocation, blessing and prayer for those receiving."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/liturgy/Blin-Mass%20Part-1%20(Web).pdf",
+      "sha256": "673b3e3b1421279f394702b5cb7c4aadc09968b3e71d90c598a41114dd8b4c1d",
+      "locus": "Part 1, Ge’ez column pp. 39 and 45–46, running headings and Marian openings pp. 79–80, 105–106 and 126–127."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/topics/Catholic%20Mass%20Book.pdf",
+      "sha256": "bc94f557f3c4481d8ecf9f26b167813f3e4efb1dd45ccc695ba4129759848b77",
+      "locus": "Keren study p. 5. Compared columns marked 1913 and 1945 with the prayer in the printed books of Asmara and Keren."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/topics/History.Blin.Mass.pdf",
+      "sha256": "66a72e7cd853f7358b1476d03d53344169ee87abd02e63b1f7441750f9d2ee2d",
+      "locus": "Keren, 16 June 2009, pp. 1–2, dates and scope of the typed booklet, use of selected prayers, need for a more literal translation based on the 1945 book."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00577/full/full/0/default.jpg",
+      "sha256": "92c761bce5bba2b0f35b3ebdad32e07f9a36072a4d3c8e54ed441c719940117d",
+      "locus": "Munich Cod.armen. 6, image 577, Urts colophon"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00236/full/full/0/default.jpg",
+      "sha256": "2287ba36902f1f992d9b2bcbff97e204853a734af424a12b357268fc23c811ce",
+      "locus": "Munich Cod.armen. 6, image 236, Metsop colophon"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00247/full/780,/0/default.jpg",
+      "sha256": "7c6a017a1278b58e38629b1f2fb2b65a541dfa95c479ac4c149a34205fa5d662",
+      "locus": "Munich Cod.armen. 6, image 247, Urts vesting"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00248/full/780,/0/default.jpg",
+      "sha256": "50681770b6bd8b99d440a7943041e2f4676a344d98147f783174fbc352fcfc44",
+      "locus": "Munich Cod.armen. 6, image 248, Urts vesting and washing"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00249/full/780,/0/default.jpg",
+      "sha256": "7828caa30753a0b13dfceb17802a6a0331d8bfbf7f5e49493412518611bca5a0",
+      "locus": "Munich Cod.armen. 6, image 249, Urts opening"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00256/full/780,/0/default.jpg",
+      "sha256": "58132feb7a030b62eaba18f87948eb21270c995429cf306b4d080141b5b20201",
+      "locus": "Munich Cod.armen. 6, image 256, Urts confession"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00510/full/780,/0/default.jpg",
+      "sha256": "041f2448656db16cc6a5a7cbe93bd1800942da7a65046c4e60d6122bf54d2ee3",
+      "locus": "Munich Cod.armen. 6, image 510, Roman vesting"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00512/full/780,/0/default.jpg",
+      "sha256": "0fcd1a9bed5bf356643e38478bb57dd71d3e81a4c782eff26ca5a7884e41326b",
+      "locus": "Munich Cod.armen. 6, image 512, Roman confession"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00513/full/780,/0/default.jpg",
+      "sha256": "79b3bb099acbce3c8cab15fac85e4f4490f780eb68b6310ffa18212dbd1bfaff",
+      "locus": "Munich Cod.armen. 6, image 513, Roman confession"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00100/full/780,/0/default.jpg",
+      "sha256": "988e7b9834501731a721e3525cffee1bab863af70641437fda89bae02aaf8bda",
+      "locus": "Munich Cod.armen. 6, image 100, Metsop vesting and confession"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00101/full/780,/0/default.jpg",
+      "sha256": "b92d9483ffab2478fb8518d4bfdd9c74998c88bde0b8ef3920d0f705d1b17110",
+      "locus": "Munich Cod.armen. 6, image 101, Metsop confession"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00163/full/780,/0/default.jpg",
+      "sha256": "04fcc4691789cc49ab151ea2dbad55af005a1cf832bdd9c99bd5d67d1950bb77",
+      "locus": "Munich Cod.armen. 6, image 163, Metsop conclusion"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00164/full/780,/0/default.jpg",
+      "sha256": "cb90936154fb669c2d9239ce87f5e14b4069b8656214d793c196c7f4056435f4",
+      "locus": "Munich Cod.armen. 6, image 164, Metsop dismissal and communion"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00165/full/780,/0/default.jpg",
+      "sha256": "95857f2014bd4089c4d5c007572eeccaf96a00cf6c9c90992108fb414a7e1893",
+      "locus": "Munich Cod.armen. 6, image 165, Metsop Communion prayers"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00166/full/780,/0/default.jpg",
+      "sha256": "a5dd8844ecbd47c9a58edbcdb2a11154eb9ec22283377482da41d42e1f2d2b80",
+      "locus": "Munich Cod.armen. 6, image 166, Next heading after Metsop conclusion"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00360/full/780,/0/default.jpg",
+      "sha256": "5bcf98f12b8894bd0135f22da5dbb87f0ece0c5d989628e7bfbad95f973dfa23",
+      "locus": "Munich Cod.armen. 6, image 360, Urts conclusion"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00361/full/780,/0/default.jpg",
+      "sha256": "bae5e24eaba36580b0c12d8336e3124e3886c1e5b28589bef77a9a5a14b23631",
+      "locus": "Munich Cod.armen. 6, image 361, Urts dismissal"
+    },
+    {
+      "url": "https://arar.sci.am/Content/263929/matenaget%206.pdf",
+      "sha256": "489f230a68d2da028829ea43b1efbeaf497829188043c68bfe75c30345816631",
+      "locus": "Catalogue no. 6, pp. VII, 15, 19–20, especially p. VII, dates for the two parts of the bound volume."
+    },
+    {
+      "url": "https://azioneromana.com/scans/v07/0788.webp",
+      "sha256": "ce3ff25c2169a94e656cbecb50828a308a3b5c821dd03e660691e1d2499c768f",
+      "locus": "Original columns 1311–1312 in the digitized volume, §§ 5–6 on the Coptic and Ethiopian rites and the author’s signature."
+    },
+    {
+      "url": "https://azioneromana.com/it/article/libri-liturgici",
+      "sha256": "329c52bd46e8acf7b9f5ad7bb9ddfff21ed9650395bcc6845c33d4225c957cbc",
+      "locus": "Article identification, author, date and link to the printed columns 1311–1312."
+    },
+    {
+      "url": "https://www.nrt.be/es/articles/download/2588",
+      "sha256": "d98da07158cb6bb65b7a303ea2c19a0569e0904521567e50460f1ca6b78fae20",
+      "locus": "Editorial note to p. 449 and account of the Congregation’s printing programme on p. 461 (PDF pp. 2 and 14)."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/liturgy/Blin-Geez%20Mass%20Preamble.pdf",
+      "sha256": "95b4e601876156d811c9007b666b113c88f5048c5f50805d962d1176c5b1cbf5",
+      "locus": "Read pp. 1–3, particularly §§ 3–4 and 6–7, and checked the signature and seal on p. 3."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/liturgy/Blin-Geez-Mass-cover.pdf",
+      "sha256": "67ef55d6fc8903dabcdc1ab98831b47b69c06bd2be761615b5d9eab3862eaa5b",
+      "locus": "Separate cover of the Keren Mass book, imprimatur on printed p. ii, date in day-month-year order."
+    },
+    {
+      "url": "https://ethiopiancalendar.info/calendar/1938",
+      "sha256": "424d49e2cada877658b9cc15880bb2cc9af20d970ad5438f64c9acbfed05704b",
+      "locus": "Year 1938, month 3 begins 10 November 1945. Used solely to check the divergent dates in the Keren preamble."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/liturgy/Blin-Mass%20Part-2%20(Web).pdf",
+      "sha256": "8841d20900ec6326574319cc1bd8728838d085cdf5042c42aee1fe2e0d1a07d4",
+      "locus": "Running headings in part 2, especially pp. 150, 176, 199, 221, 245, 271 and 295. Read title on p. 294 and opening on p. 295."
+    },
+    {
+      "url": "http://www.eparchyofkeren.com/liturgy/Blin-Mass%20Part-3%20(Web).pdf",
+      "sha256": "750fa164ee3253f1a3725cc303f65942058e2f93fc4f49389d72501fc9855bf8",
+      "locus": "Running headings in part 3, continuation of Gregory of Nyssa at p. 301, then pp. 315, 337, 358, 381, 403 and 423."
+    },
+    {
+      "url": "https://www.ifao.egnet.net/bifao/062/02/",
+      "sha256": "1df2e72e1dc522c3d72c8a80b5a096c1b2c82e487a54f32dd913fb0d527b96df",
+      "locus": "pp. 5, 11–12 (PDF pp. 2, 8–9), review of Doresse and Lanne, especially the account of pp. 1–5 and 14–33."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/documents/16029/0/Atanassova%2C%2BThe%2BPrimary%2BSources/5f4fb257-fdbb-45a6-8fd2-04f281447742?version=1.0",
+      "sha256": "2900403aaa40d45fed9e87d9039dac528184c28943cf7d5bd4b8d12bfee9e481",
+      "locus": "p. 72 (PDF p. 30), Louvain, ms. Lefort copt. s. n., ff. 1–4, Anaphora Basilii, and bibliography p. 92."
+    },
+    {
+      "url": "https://archive.org/download/ocp-62-1996-fasc.-i/OCP-26-%281960%29_djvu.txt",
+      "sha256": "df0d7d496eb70658240216fd6f9149dbd7c462641fb7e8333d2feda88a096112",
+      "locus": "Raes 1960, p. 401, opening paragraphs of Un nouveau document de la Liturgie de S. Basile."
+    }
+  ]
+}

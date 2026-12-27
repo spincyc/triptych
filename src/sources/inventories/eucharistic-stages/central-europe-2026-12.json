@@ -100,9 +100,9 @@
       "url": "https://theo-logos.pl/bitstreams/342043cf-fe54-4c8a-a43d-ff5074e9011e/download",
       "kind": "scholarship",
       "inspection": "PDF read, pp. 355–359; p. 355 quotes the rule of the synod of 1577 in Latin.",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The acts of the synod and the advice of 1583 were read only as reported there."
+      "limitations": "The advice of 1583 is known here through Nowak. The printed provincial act is recorded separately."
     },
     {
       "id": "central-europe-2026-12:malesa-2014",
@@ -110,9 +110,9 @@
       "url": "https://theo-logos.pl/bitstreams/2c246dab-e57b-4f17-beb4-4c3c05459dc7/download",
       "kind": "scholarship",
       "inspection": "PDF read, pp. 98–101.",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The author reports Sczaniecki and Nowowiejski; the acts themselves were not opened."
+      "limitations": "Malesa reports Sczaniecki and Nowowiejski. The printed chapter on the Roman books is dated under 1577."
     },
     {
       "id": "central-europe-2026-12:litawa-2021",
@@ -129,10 +129,10 @@
       "title": "Missae propriae patronorum et festorum Regni Poloniae (Antwerp: Plantin Press, 1611)",
       "url": "https://archive.org/details/dbc.wroc.pl.pl-wrzno--xvii-20336_2",
       "kind": "primary-book",
-      "inspection": "Read images of the title, calendar pp. 3–4 and selected Masses on pp. 6–9 and 12–19.",
-      "checked_on": "2026-12-26",
+      "inspection": "Read images of the title, calendar pp. 3–4 and selected Masses on pp. 6–9 and 12–19. Calendar, pp. 3–4 (PDF 2–3), and Hyacinth, pp. 19–20 (PDF 10–11). Checked 2026-12-27.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The printing gives the stated propers. No comparison with the 1605 printing or evidence of use in each diocese is assumed."
+      "limitations": "The calendar and prayers establish what this edition offers. The local date of observance cannot be inferred."
     },
     {
       "id": "central-europe-2026-12:wroclaw-1738-book",
@@ -473,6 +473,26 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The study reports the inventory findings and the required lists. Individual surviving books and their Mass texts have yet to be identified."
+    },
+    {
+      "id": "central-europe-2026-12:piotrkow-1577-acts",
+      "title": "Stanisław Karnkowski, Constitutiones synodorum metropolitanae ecclesiae Gnesnensis provincialium (Kraków, 1579), book V",
+      "url": "https://jbc.bj.uj.edu.pl/Content/1007287/",
+      "kind": "primary-act",
+      "inspection": "Book V, opening (PDF 365), chs. XXII–XXIII, f. 172r–v (PDF 381–382), and papal brief with covering instrument, ff. 187v–188v (PDF 412–414). Title on PDF 23.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Karnkowski prints the reviewed constitutions. A deadline for bringing the books into use gives no date of compliance at any particular altar."
+    },
+    {
+      "id": "central-europe-2026-12:piotrkow-1607-acts",
+      "title": "Concilium provinciale Regni Poloniae, Piotrków, 1607 (Kraków, 1610)",
+      "url": "https://jbc.bj.uj.edu.pl/Content/849470/",
+      "kind": "primary-act",
+      "inspection": "Title (PDF 9), edict of Archbishop Baranowski with the brief of Paul V (PDF 11–14), opening of the acts (PDF 15), De veneratione sanctorum, sig. C2r (PDF 27), and close (PDF 30).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The edition prints the acts after Roman review. The feast rules do not give a date when any church last used its diocesan missal. The reference to offices does not identify a printed supplement of Masses."
     }
   ],
   "stages": [
@@ -839,12 +859,12 @@
       "id": "central-europe-2026-12:piotrkow-1577",
       "tradition_id": "central-europe-2026-12:poland",
       "label": "A synod takes the Roman Missal",
-      "date_label": "19 May 1577; one scholar thinks of 1578",
+      "date_label": "19 May 1577",
       "start_year": 1577,
-      "end_year": 1578,
+      "end_year": 1577,
       "date_kind": "approval",
       "status": "documented",
-      "scope": "Only the points told here, as this witness gives them.",
+      "scope": "Provincial acts of Gniezno as printed in 1579.",
       "components": [
         "ordinary",
         "chant",
@@ -852,9 +872,19 @@
       ],
       "witness_ids": [],
       "witness_label": "Synod of the Polish Church at Piotrków",
-      "summary": "The synod receives the Roman Missal and Breviary of the time after the Council of Trent for the whole province.",
+      "summary": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod.",
       "text_coverage": "not-transcribed",
       "evidence": [
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+          "locus": "Book V, opening (PDF 365) and ff. 187v–188v (PDF 412–414)",
+          "claim": "The acts date the synod at Piotrków to 19 May 1577. Gregory XIII dates his brief 29 December 1577. Archbishop Jakub Uchański transmits it from Łowicz on 19 February 1578."
+        },
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
         {
           "source_id": "central-europe-2026-12:nowak-2003",
           "locus": "p. 355",
@@ -866,7 +896,7 @@
           "claim": "Sczaniecki: the synod of 1578 discussed the Roman Missal; the synod of 1577 asked the pope to confirm old customs."
         }
       ],
-      "limitations": "Nowak quotes the rule under the year 1577. Malesa, after Sczaniecki, says that the Roman Missal was discussed at Piotrków in 1578. The acts were not opened.",
+      "limitations": "The acts place the rule under 1577. The archbishop’s letter of 1578 transmits the papal brief. The print does not settle whether further discussion took place in 1578 or when individual churches complied.",
       "reception": "Books of the old kind were still used and discussed after the synod."
     },
     {
@@ -963,6 +993,11 @@
           "source_id": "central-europe-2026-12:missae-propriae-1611-book",
           "locus": "Calendar p. 3 and pp. 16–17, St Erasmus at Płock",
           "claim": "The Easter season and the period after Pentecost have different introits, Protexisti and Sacerdotes Dei, and different Gospels. Both Secrets open Munera tibi and both Postcommunions open Refecti participatione. The Postcommunions differ in their petitions."
+        },
+        {
+          "source_id": "central-europe-2026-12:missae-propriae-1611-book",
+          "locus": "Calendar p. 4 and Hyacinth pp. 19–20",
+          "claim": "The calendar lists Hyacinth on 16 August, double, commemorating the octaves of the Assumption and Lawrence. The two alternative collects begin Adesto Domine supplicationibus nostris and Deus qui beatum Hyacinthum. Luke 12 and the Creed follow. The postcommunion asks for protection through Hyacinth’s intercession."
         }
       ],
       "limitations": "The printing establishes the texts offered in 1611. Nowak also names a 1605 edition.",
@@ -2870,6 +2905,44 @@
       ],
       "limitations": "The date on the black book may have another meaning besides the year of printing. The saints’ lists do not identify the prayers.",
       "reception": "Inventories establish holdings and a stated requirement. They leave open which books the clergy used on particular days."
+    },
+    {
+      "id": "central-europe-2026-12:piotrkow-1607-calendar",
+      "tradition_id": "central-europe-2026-12:poland",
+      "label": "The province sets the feasts of Hyacinth and Casimir",
+      "date_label": "8–12 October 1607",
+      "start_year": 1607,
+      "end_year": 1607,
+      "date_kind": "approval",
+      "status": "documented",
+      "scope": "The Gniezno provincial synod under Cardinal Bernard Maciejowski. Execution was deferred until Roman approval.",
+      "components": [
+        "calendar",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Concilium provinciale Regni Poloniae, sig. C2r",
+      "summary": "The synod sets Hyacinth on the Sunday after the Assumption and Casimir on 4 March with a double office. It directs the bishops to seek Roman confirmation of Sokołowski’s offices for the patrons of the province.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+          "locus": "Edict and brief, PDF 11–14, opening of the acts, PDF 15, and De nuntio ad Sedem Apostolicam mittendo, PDF 30",
+          "claim": "The synod met on 8–12 October 1607. It deferred execution of the constitutions until apostolic review and approval. Paul V approved the revised acts on 4 October 1608. Archbishop Baranowski promulgated them at Łowicz on 12 March 1609."
+        },
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "The synod sets Hyacinth on the Sunday after the Assumption and Casimir on 4 March with a double office. It directs the bishops to seek Roman confirmation of Sokołowski’s offices for the patrons of the province."
+        },
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "Transferred feasts are not to be celebrated for the people, except for the Annunciation and the feasts of Adalbert and Stanislaus."
+        }
+      ],
+      "limitations": "The edition prints the acts after Roman review. The feast rules do not give a date when any church last used its diocesan missal. The reference to offices does not identify a printed supplement of Masses.",
+      "reception": "The synod met on 8–12 October 1607. It deferred execution of the constitutions until apostolic review and approval. Paul V approved the revised acts on 4 October 1608. Archbishop Baranowski promulgated them at Łowicz on 12 March 1609."
     }
   ],
   "transitions": [
@@ -3691,37 +3764,53 @@
     },
     {
       "id": "central-europe-2026-12:to-piotrkow-1577",
-      "from_stage": "central-europe-2026-12:rorantists-1543",
+      "from_stage": "western-collations-2026-12:krakow-1532-tomicki",
       "to_stage": "central-europe-2026-12:piotrkow-1577",
       "kind": "reception",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "The synod receives the Roman Missal and Breviary of the time after the Council of Trent for the whole province.",
+      "evidence_level": "primary-description",
+      "summary": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod.",
       "components": [
-        "ordinary"
+        "ordinary",
+        "chant"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "The dioceses print their own Missals, among them Kraków in 1532.",
-          "after": "“To remove the variety in prayers and church song” the synod receives the Roman Missals and Breviaries “for the use of this province”.",
-          "locus_before": "Missal of Kraków 1532",
-          "locus_after": "p. 355",
+          "before": "The 1532 printing is a corrected Missal for Kraków.",
+          "after": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod.",
+          "locus_before": "Leaf n6, title",
+          "locus_after": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
           "evidence": [
             {
-              "source_id": "central-europe-2026-12:nowak-2003",
-              "locus": "p. 355",
-              "claim": "“To remove the variety in prayers and church song” the synod receives the Roman Missals and Breviaries “for the use of this province”."
+              "source_id": "western-collations-2026-12:krakow-1532-ordo",
+              "locus": "Leaf n6, title",
+              "claim": "The 1532 printing is a corrected Missal for Kraków."
             },
             {
-              "source_id": "central-europe-2026-12:malesa-2014",
-              "locus": "pp. 98–99",
-              "claim": "Sczaniecki: the synod of 1578 discussed the Roman Missal; the synod of 1577 asked the pope to confirm old customs."
+              "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+              "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+              "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
             }
           ]
         }
       ],
       "evidence": [
+        {
+          "source_id": "western-collations-2026-12:krakow-1532-ordo",
+          "locus": "Leaf n6, title",
+          "claim": "The 1532 printing is a corrected Missal for Kraków."
+        },
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+          "locus": "Book V, opening (PDF 365) and ff. 187v–188v (PDF 412–414)",
+          "claim": "The acts date the synod at Piotrków to 19 May 1577. Gregory XIII dates his brief 29 December 1577. Archbishop Jakub Uchański transmits it from Łowicz on 19 February 1578."
+        },
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
         {
           "source_id": "central-europe-2026-12:nowak-2003",
           "locus": "p. 355",
@@ -3733,7 +3822,7 @@
           "claim": "Sczaniecki: the synod of 1578 discussed the Roman Missal; the synod of 1577 asked the pope to confirm old customs."
         }
       ],
-      "limitations": "The two records follow each other in time. It is not claimed that one was made from the other.",
+      "limitations": "Karnkowski prints the reviewed constitutions. A deadline for bringing the books into use gives no date of compliance at any particular altar.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -3753,11 +3842,16 @@
       "changes": [
         {
           "component": "chant",
-          "before": "The record before this one does not speak of this point.",
+          "before": "The provincial rule calls for conformity to the Roman books. It gives no particular preface melody.",
           "after": "Most wished to keep the Kraków melody of the preface, the customs of the province and the old readings, and to drop the sequences because of the cost of printing.",
-          "locus_before": "The earlier record named in this comparison.",
+          "locus_before": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
           "locus_after": "p. 356",
           "evidence": [
+            {
+              "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+              "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+              "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+            },
             {
               "source_id": "central-europe-2026-12:nowak-2003",
               "locus": "p. 356",
@@ -3768,12 +3862,17 @@
       ],
       "evidence": [
         {
+          "source_id": "central-europe-2026-12:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
+        {
           "source_id": "central-europe-2026-12:nowak-2003",
           "locus": "p. 356",
           "claim": "Most wished to keep the Kraków melody of the preface, the customs of the province and the old readings, and to drop the sequences because of the cost of printing."
         }
       ],
-      "limitations": "The two records follow each other in time. It is not claimed that one was made from the other.",
+      "limitations": "One is a rule for the province, the other a report of advice on printing.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -6400,6 +6499,85 @@
         }
       ],
       "limitations": "The reply concerns Kraków. It does not revoke the Lutsk rule by name.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "central-europe-2026-12:piotrkow-1607-to-propers-1611",
+      "from_stage": "central-europe-2026-12:piotrkow-1607-calendar",
+      "to_stage": "central-europe-2026-12:polish-saints-1611",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The Mass supplement agrees with the provincial rule for Casimir but gives a fixed date for Hyacinth.",
+      "components": [
+        "calendar"
+      ],
+      "changes": [
+        {
+          "component": "calendar",
+          "before": "The synod orders a double office for Casimir on 4 March in all churches of the dioceses.",
+          "after": "Casimir is a double on 4 March, with a commemoration of Lucius.",
+          "locus_before": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "locus_after": "Calendar p. 3, 4 March",
+          "evidence": [
+            {
+              "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+              "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+              "claim": "The synod orders a double office for Casimir on 4 March in all churches of the dioceses."
+            },
+            {
+              "source_id": "central-europe-2026-12:missae-propriae-1611-book",
+              "locus": "Calendar p. 3, 4 March",
+              "claim": "Casimir is a double on 4 March, with a commemoration of Lucius."
+            }
+          ]
+        },
+        {
+          "component": "calendar",
+          "before": "Hyacinth falls on the next Sunday after the Assumption throughout the dioceses of the province.",
+          "after": "The calendar lists a double on 16 August and commemorates the octaves of the Assumption and Lawrence. Two alternative collects appear on p. 19.",
+          "locus_before": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "locus_after": "Calendar p. 4, 16 August, and Mass pp. 19–20",
+          "evidence": [
+            {
+              "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+              "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+              "claim": "Hyacinth falls on the next Sunday after the Assumption throughout the dioceses of the province."
+            },
+            {
+              "source_id": "central-europe-2026-12:missae-propriae-1611-book",
+              "locus": "Calendar p. 4, 16 August, and Mass pp. 19–20",
+              "claim": "The calendar lists a double on 16 August and commemorates the octaves of the Assumption and Lawrence. Two alternative collects appear on p. 19."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "The synod orders a double office for Casimir on 4 March in all churches of the dioceses."
+        },
+        {
+          "source_id": "central-europe-2026-12:missae-propriae-1611-book",
+          "locus": "Calendar p. 3, 4 March",
+          "claim": "Casimir is a double on 4 March, with a commemoration of Lucius."
+        },
+        {
+          "source_id": "central-europe-2026-12:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "Hyacinth falls on the next Sunday after the Assumption throughout the dioceses of the province."
+        },
+        {
+          "source_id": "central-europe-2026-12:missae-propriae-1611-book",
+          "locus": "Calendar p. 4, 16 August, and Mass pp. 19–20",
+          "claim": "The calendar lists a double on 16 August and commemorates the octaves of the Assumption and Lawrence. Two alternative collects appear on p. 19."
+        }
+      ],
+      "limitations": "The provincial statute and the printed calendar are different kinds of evidence. The date printed in the supplement alone cannot settle how the provincial Sunday observance was kept or whether the rule was repealed.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,

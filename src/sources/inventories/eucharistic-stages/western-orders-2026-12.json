@@ -264,6 +264,16 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "This is the official summary. It does not contain the prayers or the original decree."
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1921-ordinarium",
+      "title": "Ordinarium juxta ritum Sacri Ordinis Fratrum Praedicatorum, Rome, 1921, issued by order of Louis Theissling",
+      "url": "https://bc.dominikanie.pl/dlibra/doccontent?id=286",
+      "kind": "primary-book",
+      "inspection": "Dominican digital library, item 286. Read the title, Approbatio, preface and index at DjVu openings 4–6, 8–9 and 145. Compared directions for the Mass in the appendix on pp. 238–243 and 248–251, openings 130–132 and 135–136.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The editor transcribes the Roman prototype and presents the appendix separately. The approval concerns this edition. It does not make the appendix evidence for what friars did in 1921."
     }
   ],
   "stages": [
@@ -1077,6 +1087,59 @@
       ],
       "limitations": "A confirmation of proper texts does not date the adoption of the complete Roman Missal or identify the first printing.",
       "reception": "The summary gives no date of use in individual abbeys."
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1921-theissling",
+      "tradition_id": "dominican",
+      "label": "Theissling orders the printing of the Dominican Ordinarium",
+      "date_label": "2 June 1921, approval for printing",
+      "start_year": 1921,
+      "end_year": 1921,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Publication of the medieval Ordinarium with an appendix on ministers, Communion and private Mass.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Rome, Collegio Angelico, Ordinarium, 1921",
+      "summary": "Theissling approved a transcript of the Roman prototype. Its appendix distinguishes showing the Host after consecration from raising the chalice slightly during the account of the supper.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Title and Approbatio, openings 4–5",
+          "claim": "Louis Theissling orders the printing of an edition conforming to the prototype in the Order’s archive. His approval is dated Rome, 2 June 1921."
+        },
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Preface, opening 6 and pp. XI–XIII, openings 8–9",
+          "claim": "The editor lists fourteen books and distinguishes the Ordinarium from the missals. He places the copying of this Ordinarium after the chapter of 1259 and before that of 1262."
+        },
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Appendix, pp. 239–240, §§67–73",
+          "claim": "At the offering the priest receives the chalice with Calicem salutaris and raises it slightly in both hands for Suscipe sancta Trinitas. After washing his hands he bows for In spiritu humilitatis and turns for Orate fratres."
+        },
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Appendix, p. 241, §§78–79",
+          "claim": "At Te igitur the priest bows deeply without bending the knees. He pauses briefly at both Mementos without naming anyone aloud."
+        },
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Appendix, p. 242, §§84–86",
+          "claim": "After consecration the priest shows the Host to those standing behind him. At Accipiens et hunc he lifts the cup slightly, sets it down for the sign of the cross, lifts it again and sets it down and covers it after the words about forgiveness of sins."
+        },
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Appendix, p. 250, De Missis privatis, §§128–132",
+          "claim": "When private Mass follows Prime immediately the single Confiteor at Mass suffices. The priest omits the sequence and says the Canon so quietly that those nearby cannot make it out."
+        }
+      ],
+      "limitations": "The year dates the approval for printing. The contents of this historical edition do not establish the directions of the altar missal of 1923.",
+      "reception": "Theissling explains that he wished to set the old rite before the Congregation of Rites while considering changes to the calendar and psalter."
     }
   ],
   "transitions": [
@@ -2856,9 +2919,9 @@
     {
       "id": "western-orders-2026-12:gap-dominican-1596-primary",
       "tradition_id": "dominican",
-      "period": "1553–1603",
-      "missing": "A reading of Paolo Castrucci's Dominican Missal of Venice 1595/1596 (Sessa & Baretio), to see whether Suscepimus Deus had already moved before Xavierre's Rome printing of 1603; also the text of ASOP 39 (1969) pp. 250–251 and the editions of Theissling, the Ordinarium of 1921 and the missal of 1923.",
-      "next_source": "B3Kat 1596 Venice Sessa & Baretio Dominican Missal copy; Analecta Sacri Ordinis Fratrum Praedicatorum 39 (1969) pp. 250–251; Rome 1921 Ordinarium O.P.",
+      "period": "1553–1969",
+      "missing": "The Venice Missal of Paolo Castrucci, 1595/1596, to determine whether Suscepimus Deus had moved before Xavierre’s Rome printing of 1603. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
+      "next_source": "B3Kat, Venice 1596, Sessa and Baretio. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
       "consequence": "Prevents assigning the exact first printing of the Suscepimus Deus collect/Gospel change between 1553 and 1603."
     },
     {

@@ -15,7 +15,7 @@
       "id": "polish-historic-uses:krakow",
       "label": "Kraków diocesan use",
       "family": "latin",
-      "scope": "Historic printed Missale Cracoviense sequence (1484–1545) through the Provincial Synods of Piotrków (1577–1607) adopting the Roman Missal.",
+      "scope": "Printed Missals of Kraków from 1484 to 1545 and the provincial rules of 1577 and 1607.",
       "coverage_note": "The entries come from an older list of Polish books made for this page; not every book in that list has an entry yet."
     },
     {
@@ -104,9 +104,9 @@
       "url": "https://pressto.amu.edu.pl/index.php/b/article/download/28480/25658/60163",
       "kind": "scholarship",
       "inspection": "PDF read on 2026-12-23: it is not about the Polish reception of the Roman Missal.",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-27",
       "status": "lead",
-      "limitations": "A scholar's synthesis; the prints of the synods of Piotrków were not read independently."
+      "limitations": "The article on books from Braniewo does not support either synod. The printed acts are recorded separately."
     },
     {
       "id": "polish-historic-uses:krakow-1484-istc",
@@ -257,6 +257,26 @@
       "checked_on": "2026-12-23",
       "status": "inspected",
       "limitations": "One copy. Folio numbers are those in ink; the labels of the viewer are one higher. The rest of the book was not read."
+    },
+    {
+      "id": "polish-historic-uses:piotrkow-1577-acts",
+      "title": "Stanisław Karnkowski, Constitutiones synodorum metropolitanae ecclesiae Gnesnensis provincialium (Kraków, 1579), book V",
+      "url": "https://jbc.bj.uj.edu.pl/Content/1007287/",
+      "kind": "primary-act",
+      "inspection": "Book V, opening (PDF 365), chs. XXII–XXIII, f. 172r–v (PDF 381–382), and papal brief with covering instrument, ff. 187v–188v (PDF 412–414). Title on PDF 23.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Karnkowski prints the reviewed constitutions. A deadline for bringing the books into use gives no date of compliance at any particular altar."
+    },
+    {
+      "id": "polish-historic-uses:piotrkow-1607-acts",
+      "title": "Concilium provinciale Regni Poloniae, Piotrków, 1607 (Kraków, 1610)",
+      "url": "https://jbc.bj.uj.edu.pl/Content/849470/",
+      "kind": "primary-act",
+      "inspection": "Title (PDF 9), edict of Archbishop Baranowski with the brief of Paul V (PDF 11–14), opening of the acts (PDF 15), De veneratione sanctorum, sig. C2r (PDF 27), and close (PDF 30).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The edition prints the acts after Roman review. The feast rules do not give a date when any church last used its diocesan missal. The reference to offices does not identify a printed supplement of Masses."
     }
   ],
   "stages": [
@@ -501,34 +521,47 @@
     {
       "id": "polish-historic-uses:krakow-1577-1607-piotrkow",
       "tradition_id": "polish-historic-uses:krakow",
-      "label": "Provincial Synods of Piotrków (1577, 1607) & 1606 Polish Roman propers",
+      "label": "Piotrków receives the Roman books and later sets feast days",
       "date_label": "1577–1607",
       "start_year": 1577,
       "end_year": 1607,
       "date_kind": "approval",
-      "status": "provisional",
-      "scope": "Tridentine reception at Piotrków (1577), 1606 Missae propriae Patronorum Regni Poloniae, and Cardinal Maciejowski's 1607 Piotrków synod completing Roman Missal unification.",
+      "status": "documented",
+      "scope": "Provincial legislation affecting Kraków.",
       "components": [
         "ordinary",
-        "propers",
-        "rubrics",
-        "calendar"
+        "chant",
+        "calendar",
+        "rubrics"
       ],
-      "witness_ids": [
-        "western:ce-krakow-poland1606propers"
-      ],
-      "witness_label": "Provincial Synods of Piotrków (1577, 1607); Missae propriae Patronorum et festorum Regni Poloniae (1606)",
-      "summary": "Following Tridentine reception at the 1577 Provincial Synod of Piotrków and publication of the 1606 Missae propriae Patronorum Regni Poloniae, the 1607 Synod of Piotrków under Cardinal Bernard Maciejowski definitively unified Polish diocesan celebration around the Tridentine Missale Romanum.",
+      "witness_ids": [],
+      "witness_label": "Provincial acts of 1577 and 1607 in the Kraków editions of 1579 and 1610",
+      "summary": "In 1577 the province of Gniezno received the Roman Missal and Breviary and ordered the chant books brought into line. In 1607 the synod set rules for particular feasts, including those of Hyacinth and Casimir.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "polish-historic-uses:polish-reception",
-          "locus": "Post-Tridentine Polish reception study",
-          "claim": "Documents the 1577 and 1607 Synods of Piotrków and 1606 national proper supplement."
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, opening (PDF 365) and ff. 187v–188v (PDF 412–414)",
+          "claim": "The acts date the synod at Piotrków to 19 May 1577. Gregory XIII dates his brief 29 December 1577. Archbishop Jakub Uchański transmits it from Łowicz on 19 February 1578."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "Edict and brief, PDF 11–14, opening of the acts, PDF 15, and De nuntio ad Sedem Apostolicam mittendo, PDF 30",
+          "claim": "The synod met on 8–12 October 1607. It deferred execution of the constitutions until apostolic review and approval. Paul V approved the revised acts on 4 October 1608. Archbishop Baranowski promulgated them at Łowicz on 12 March 1609."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "The synod sets Hyacinth on the Sunday after the Assumption and Casimir on 4 March with a double office. It directs the bishops to seek Roman confirmation of Sokołowski’s offices for the patrons of the province."
         }
       ],
-      "limitations": "The rule of the synod of Piotrków of 1577 that receives the Roman Missal and Breviary for the province is quoted by Władysław Nowak. Its acts were not opened. Another study, after Sczaniecki, says that the synod of 1577 asked the pope to confirm old customs and that the Roman Missal was discussed at Piotrków in 1578. So the year of the change is not quite certain.",
-      "reception": "Superseded the independent Missale Cracoviense in favour of the Roman Missal with Polish patron-saint propers."
+      "limitations": "The provincial provisions give no date when the churches of Kraków last celebrated from their diocesan books. The order to seek confirmation concerns offices. It does not establish the approval of a set of Masses in 1606.",
+      "reception": "The printed acts establish provincial orders. Local observance needs separate evidence."
     },
     {
       "id": "polish-historic-uses:gniezno-c1482-ms",
@@ -608,34 +641,47 @@
     {
       "id": "polish-historic-uses:gniezno-1577-1607-piotrkow",
       "tradition_id": "polish-historic-uses:gniezno",
-      "label": "Provincial Synods of Piotrków (1577, 1607) Roman Missal adoption",
+      "label": "Piotrków receives the Roman books and later sets feast days",
       "date_label": "1577–1607",
       "start_year": 1577,
       "end_year": 1607,
       "date_kind": "approval",
-      "status": "provisional",
-      "scope": "Adoption of the Tridentine Roman Missal across the metropolitan province of Gniezno (1577–1607).",
+      "status": "documented",
+      "scope": "Provincial legislation affecting Gniezno.",
       "components": [
         "ordinary",
-        "propers",
-        "rubrics",
-        "calendar"
+        "chant",
+        "calendar",
+        "rubrics"
       ],
-      "witness_ids": [
-        "western:ce-krakow-poland1606propers"
-      ],
-      "witness_label": "Provincial Synods of Piotrków (1577, 1607)",
-      "summary": "Under the metropolitan authority of Gniezno at the Provincial Synods of Piotrków (1577 and 1607 under Cardinal Bernard Maciejowski), the independent Missale Gnesnense was retired in favour of the 1570 Roman Missal with Polish patron-saint propers.",
+      "witness_ids": [],
+      "witness_label": "Provincial acts of 1577 and 1607 in the Kraków editions of 1579 and 1610",
+      "summary": "In 1577 the province of Gniezno received the Roman Missal and Breviary and ordered the chant books brought into line. In 1607 the synod set rules for particular feasts, including those of Hyacinth and Casimir.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "polish-historic-uses:polish-reception",
-          "locus": "Piotrków 1577 & 1607 synods",
-          "claim": "Documents metropolitan adoption of the Roman Missal for the Gniezno province."
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, opening (PDF 365) and ff. 187v–188v (PDF 412–414)",
+          "claim": "The acts date the synod at Piotrków to 19 May 1577. Gregory XIII dates his brief 29 December 1577. Archbishop Jakub Uchański transmits it from Łowicz on 19 February 1578."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "Edict and brief, PDF 11–14, opening of the acts, PDF 15, and De nuntio ad Sedem Apostolicam mittendo, PDF 30",
+          "claim": "The synod met on 8–12 October 1607. It deferred execution of the constitutions until apostolic review and approval. Paul V approved the revised acts on 4 October 1608. Archbishop Baranowski promulgated them at Łowicz on 12 March 1609."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "The synod sets Hyacinth on the Sunday after the Assumption and Casimir on 4 March with a double office. It directs the bishops to seek Roman confirmation of Sokołowski’s offices for the patrons of the province."
         }
       ],
-      "limitations": "The rule of the synod of Piotrków of 1577 that receives the Roman Missal and Breviary for the province is quoted by Władysław Nowak. Its acts were not opened. Another study, after Sczaniecki, says that the synod of 1577 asked the pope to confirm old customs and that the Roman Missal was discussed at Piotrków in 1578. So the year of the change is not quite certain.",
-      "reception": "Unified Polish metropolitan worship with the Tridentine Roman Missal."
+      "limitations": "The provincial provisions give no date when the churches of Gniezno last celebrated from their diocesan books. The order to seek confirmation concerns offices. It does not establish the approval of a set of Masses in 1606.",
+      "reception": "The printed acts establish provincial orders. Local observance needs separate evidence."
     },
     {
       "id": "polish-historic-uses:poznan-1505",
@@ -939,24 +985,39 @@
       "from_stage": "polish-historic-uses:krakow-1509-1545",
       "to_stage": "polish-historic-uses:krakow-1577-1607-piotrkow",
       "kind": "reception",
-      "status": "provisional",
-      "evidence_level": "scholarly-description",
-      "summary": "Post-Tridentine replacement of the independent Missale Cracoviense by the 1570 Roman Missal with Polish patron-saint propers via the Synods of Piotrków (1577, 1607).",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "In 1577 the province of Gniezno received the Roman Missal and Breviary and ordered the chant books brought into line. In 1607 the synod set rules for particular feasts, including those of Hyacinth and Casimir.",
       "components": [
         "ordinary",
-        "propers",
-        "rubrics",
-        "calendar"
+        "chant",
+        "calendar",
+        "rubrics"
       ],
       "changes": [],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:polish-reception",
-          "locus": "Piotrków synods 1577 & 1607",
-          "claim": "Documents formal Roman Missal adoption across Polish dioceses including Kraków."
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, opening (PDF 365) and ff. 187v–188v (PDF 412–414)",
+          "claim": "The acts date the synod at Piotrków to 19 May 1577. Gregory XIII dates his brief 29 December 1577. Archbishop Jakub Uchański transmits it from Łowicz on 19 February 1578."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "Edict and brief, PDF 11–14, opening of the acts, PDF 15, and De nuntio ad Sedem Apostolicam mittendo, PDF 30",
+          "claim": "The synod met on 8–12 October 1607. It deferred execution of the constitutions until apostolic review and approval. Paul V approved the revised acts on 4 October 1608. Archbishop Baranowski promulgated them at Łowicz on 12 March 1609."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "The synod sets Hyacinth on the Sunday after the Assumption and Casimir on 4 March with a double office. It directs the bishops to seek Roman confirmation of Sokołowski’s offices for the patrons of the province."
         }
       ],
-      "limitations": "Secondary scholarly synthesis.",
+      "limitations": "The provincial provisions give no date when the churches of Kraków last celebrated from their diocesan books. The order to seek confirmation concerns offices. It does not establish the approval of a set of Masses in 1606.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -994,24 +1055,39 @@
       "from_stage": "polish-historic-uses:gniezno-1506-1555",
       "to_stage": "polish-historic-uses:gniezno-1577-1607-piotrkow",
       "kind": "reception",
-      "status": "provisional",
-      "evidence_level": "scholarly-description",
-      "summary": "Metropolitan adoption of the Tridentine Roman Missal at the Provincial Synods of Piotrków (1577, 1607), retiring the independent Missale Gnesnense.",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "In 1577 the province of Gniezno received the Roman Missal and Breviary and ordered the chant books brought into line. In 1607 the synod set rules for particular feasts, including those of Hyacinth and Casimir.",
       "components": [
         "ordinary",
-        "propers",
-        "rubrics",
-        "calendar"
+        "chant",
+        "calendar",
+        "rubrics"
       ],
       "changes": [],
       "evidence": [
         {
-          "source_id": "polish-historic-uses:polish-reception",
-          "locus": "Piotrków synods 1577 & 1607",
-          "claim": "Documents Gniezno metropolitan unification under the Roman Missal."
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, opening (PDF 365) and ff. 187v–188v (PDF 412–414)",
+          "claim": "The acts date the synod at Piotrków to 19 May 1577. Gregory XIII dates his brief 29 December 1577. Archbishop Jakub Uchański transmits it from Łowicz on 19 February 1578."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1577-acts",
+          "locus": "Book V, ch. XXIII, f. 172r–v (PDF 381–382)",
+          "claim": "The synod receives the Roman Missal and Breviary for the province. It orders chant to conform to these books and directs bishops and chapters to pay for whatever the old graduals and antiphoners lack. The work must be finished and put into use before the next provincial synod."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "Edict and brief, PDF 11–14, opening of the acts, PDF 15, and De nuntio ad Sedem Apostolicam mittendo, PDF 30",
+          "claim": "The synod met on 8–12 October 1607. It deferred execution of the constitutions until apostolic review and approval. Paul V approved the revised acts on 4 October 1608. Archbishop Baranowski promulgated them at Łowicz on 12 March 1609."
+        },
+        {
+          "source_id": "polish-historic-uses:piotrkow-1607-acts",
+          "locus": "De veneratione sanctorum, sig. C2r (PDF 27)",
+          "claim": "The synod sets Hyacinth on the Sunday after the Assumption and Casimir on 4 March with a double office. It directs the bishops to seek Roman confirmation of Sokołowski’s offices for the patrons of the province."
         }
       ],
-      "limitations": "Secondary scholarly synthesis.",
+      "limitations": "The provincial provisions give no date when the churches of Gniezno last celebrated from their diocesan books. The order to seek confirmation concerns offices. It does not establish the approval of a set of Masses in 1606.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -1094,9 +1170,9 @@
       "id": "polish-historic-uses:piotrkow-primary-acts-and-collation",
       "tradition_id": "polish-historic-uses:krakow",
       "period": "1577–1607",
-      "missing": "The printed texts of the Provincial Synods of Piotrków of 1577 and 1607; and a comparison of the Warmia prints of 1497 and 1587, and of the Kraków prints of 1484 and 1532 outside the Order of Mass.",
-      "next_source": "Polona / Jagiellonian Digital Library scans of Statuta Synodi Provincialis Petricoviensis (1577, 1607) and Missale Varmiense (1587).",
-      "consequence": "All six historic Polish diocesan uses now have entries here, but the books themselves have not been fully compared."
+      "missing": "Which prayers, readings and ceremonies differ between the Warmia prints of 1497 and 1587 and between the Kraków prints of 1484 and 1532 outside the Order of Mass?",
+      "next_source": "Collate corresponding days in complete copies, beginning with the opening of Advent and Holy Week. Check visitation inventories for actual use of the Roman books.",
+      "consequence": "The 1579 edition places the reception of the Roman books in the acts of 19 May 1577. The 1607 acts regulate particular feasts. Neither passage dates the last use of a diocesan book."
     }
   ]
 }

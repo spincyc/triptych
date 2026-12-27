@@ -248,10 +248,10 @@
       "title": "H. A. Wilson, The Gregorian Sacramentary under Charles the Great (London, 1915)",
       "url": "https://archive.org/details/gregoriansacrame00cath",
       "kind": "critical-edition",
-      "inspection": "The opening order of Mass, p. 1, was read.",
-      "checked_on": "2026-12-23",
+      "inspection": "The opening order of Mass, p. 1, was read. Read the apparatus on p. 1 and the editorial method on p. xliv against the two Vatican copies.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Edited from Frankish copies of the book that Pope Hadrian sent."
+      "limitations": "The main text follows Reg. lat. 337. The directions vary between the Frankish copies."
     },
     {
       "id": "roman-origins:admonitio-789",
@@ -912,6 +912,21 @@
           "source_id": "roman-origins:desacramentis-pl16",
           "locus": "book IV, section 27, col. 464",
           "claim": "The older related prayer stops at “summus sacerdos Melchisedech”."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-316-images",
+          "locus": "f. 182r",
+          "claim": "After Melchizedek the Canon describes the offering as a holy sacrifice and a spotless victim."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-337-images",
+          "locus": "f. 5v",
+          "claim": "After Melchizedek the Canon describes the offering as a holy sacrifice and a spotless victim."
+        },
+        {
+          "source_id": "early-western-round2-bav-ott-lat-313-images",
+          "locus": "f. 10v",
+          "claim": "After Melchizedek the Canon describes the offering as a holy sacrifice and a spotless victim."
         }
       ],
       "limitations": "The report was written about seventy years after Leo. That the words are missing in northern Italy about 400 agrees with it but does not prove it.",
@@ -1281,6 +1296,21 @@
           "source_id": "roman-origins:liber-pontificalis",
           "locus": "p. 313, note 5",
           "claim": "The words stand in the prayer “Hanc igitur”; the nearest earlier phrase is in the Verona book."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-316-images",
+          "locus": "f. 181r",
+          "claim": "The ordinary Hanc igitur asks for peace, rescue from damnation and a place among the elect."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-337-images",
+          "locus": "f. 4v",
+          "claim": "The ordinary Hanc igitur asks for peace, rescue from damnation and a place among the elect."
+        },
+        {
+          "source_id": "early-western-round2-bav-ott-lat-313-images",
+          "locus": "f. 10r",
+          "claim": "The ordinary Hanc igitur asks for peace, rescue from damnation and a place among the elect."
         }
       ],
       "limitations": "The year within his reign is not known. Bede’s “tria verba” means three requests, not three words.",
@@ -1422,29 +1452,49 @@
     {
       "id": "roman-origins:hadrian-order",
       "tradition_id": "roman-origins:mass-at-rome",
-      "label": "The order of Mass in Pope Hadrian’s book",
-      "date_label": "784–791",
+      "label": "The short order in copies of the Gregorian sacramentary",
+      "date_label": "Book sent in 784–791, order preserved in ninth-century copies",
       "start_year": 784,
       "end_year": 791,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "A half-page order of Mass at the head of the book sent to Charlemagne.",
+      "scope": "The dispatch of the Roman book to Charlemagne and the short order of Mass in its Frankish transmission.",
       "components": [
         "ordinary",
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "“How the Roman Mass is celebrated”, first page of the sacramentary sent by Hadrian I",
-      "summary": "Entrance chant, Kyrie, Gloria, prayer, reading, gradual or alleluia, Gospel, offertory, prayer over the gifts, and then the preface aloud. There is no Creed.",
+      "witness_label": "Qualiter missa Romana celebratur in the Gregorian sacramentaries edited by Wilson",
+      "summary": "The short order moves from the entrance chant through Kyrie, Gloria, the prayer, reading, gradual or alleluia and Gospel to the offertory. It names no Creed. Both Vatican copies then specify a prayer over the gifts and a direction to speak aloud.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "roman-origins:hadrianum-wilson",
           "locus": "p. 1",
           "claim": "Prints the order “Qualiter missa Romana celebratur”."
+        },
+        {
+          "source_id": "roman-origins:hadrianum-wilson",
+          "locus": "pp. xliv and 1, nn. 10–12",
+          "claim": "Wilson prints Reg. lat. 337. He reports et oblatione for et dicitur oratio in Cambrai and the absence there of the direction to speak aloud."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-337-images",
+          "locus": "ff. 2r–v",
+          "claim": "The bishop may use the Gloria on Sundays and feasts and priests only at Easter. During the litany neither Gloria nor Alleluia is sung. After the prayer over the offering the priest says Per omnia aloud."
+        },
+        {
+          "source_id": "early-western-round2-bav-ott-lat-313-images",
+          "locus": "ff. 7v–8v",
+          "claim": "The same restrictions govern the Gloria and Alleluia. Qua completa specifies that the priest speaks aloud once the prayer over the offerings is complete."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "pp. 46–48, especially nn. 140 and 145",
+          "claim": "Westwell cautions that the title and short order may have been added in Francia. He identifies the direction to raise the voice as Carolingian, partly because it is absent in Cambrai. The letter about the book does not establish that Charlemagne intended to impose it everywhere."
         }
       ],
-      "limitations": "The text survives in Frankish copies. The order is a summary; what it leaves out was not always absent.",
+      "limitations": "The dates refer to the dispatch. Neither the order nor its direction about the priest’s voice can be securely assigned to the lost book. The order is a summary and cannot by itself establish omissions in practice.",
       "reception": "The book itself is on the page of the first Mass books."
     },
     {
@@ -3778,7 +3828,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "A prayer over the gifts is named.",
+      "summary": "The short order in both Vatican books names the prayer over the gifts.",
       "components": [
         "ordinary"
       ],
@@ -3813,9 +3863,29 @@
           "source_id": "roman-origins:ordo-1-atchley",
           "locus": "sections 15–16, p. 136",
           "claim": "Names none."
+        },
+        {
+          "source_id": "roman-origins:hadrianum-wilson",
+          "locus": "pp. xliv and 1, nn. 10–12",
+          "claim": "Wilson prints Reg. lat. 337. He reports et oblatione for et dicitur oratio in Cambrai and the absence there of the direction to speak aloud."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-337-images",
+          "locus": "ff. 2r–v",
+          "claim": "The bishop may use the Gloria on Sundays and feasts and priests only at Easter. During the litany neither Gloria nor Alleluia is sung. After the prayer over the offering the priest says Per omnia aloud."
+        },
+        {
+          "source_id": "early-western-round2-bav-ott-lat-313-images",
+          "locus": "ff. 7v–8v",
+          "claim": "The same restrictions govern the Gloria and Alleluia. Qua completa specifies that the priest speaks aloud once the prayer over the offerings is complete."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "pp. 46–48, especially nn. 140 and 145",
+          "claim": "Westwell cautions that the title and short order may have been added in Francia. He identifies the direction to raise the voice as Carolingian, partly because it is absent in Cambrai. The letter about the book does not establish that Charlemagne intended to impose it everywhere."
         }
       ],
-      "limitations": "Prayers of this kind are already in older Mass books. This is the first short order of Mass that names one.",
+      "limitations": "The quotation follows Reg. lat. 337. Cambrai differs. Prayers of this kind are already found in older Mass books. The wording of the lost Roman exemplar is unknown.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5048,15 +5118,15 @@
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "440–600",
       "missing": "The text of the Canon at Rome before the first Mass books. The copy that Vigilius sent in 538 is lost.",
-      "next_source": "Bernard Botte’s edition of the Canon.",
-      "consequence": "Additions given to Leo and Gregory rest on reports, not on two texts laid side by side."
+      "next_source": "Use Botte’s critical apparatus to seek earlier independent evidence for the phrases after Melchizedek and in Hanc igitur. Compare the Roman papal notices with the Milanese parallel and the three later Vatican copies.",
+      "consequence": "The two passages occur in the Gelasian and both Gregorian manuscripts checked. No surviving copy compared here dates the additions to the pontificate of Leo or Gregory."
     },
     {
       "id": "roman-origins:gap-other-ordines",
       "tradition_id": "roman-origins:mass-at-rome",
       "period": "750–1100",
       "missing": "The distribution of the directions about silence, private prayers and the breaking of bread across copies of the later Roman orders.",
-      "next_source": "Use Andrieu I, pp. 5–6, nos. V and VI, for Mabillon II and III. Check Bamberg Lit. 54 and Cambridge Corpus Christi College 265 for V. The four entries under VI reproduce Cassander’s edition and cannot count as four independent early readings. Then compare silence, private prayer and fraction.",
+      "next_source": "Use Andrieu I, pp. 5–6, nos. V and VI, for Mabillon II and III. Check Bamberg Lit. 54 and Cambridge Corpus Christi College 265 for V. The four entries under VI reproduce Cassander’s edition and cannot count as four independent early readings. Then compare silence, private prayer and fraction. For comparison at the preface distinguish the instruction in Reg. lat. 337 and Ott. lat. 313 from its absence in Cambrai as reported by Wilson.",
       "consequence": "The printed text of II explicitly distinguishes the silent opening from the louder Nobis quoque. III gives directions for the fraction. Neither establishes when the practices began."
     },
     {

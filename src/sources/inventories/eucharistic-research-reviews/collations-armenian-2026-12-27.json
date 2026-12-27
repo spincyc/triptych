@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-armenian-2026-12-27",
+  "title": "The Armenian books from Urts to Venice and worship at Elbasan",
+  "lane": "armenian",
+  "side": "eastern and western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+  "coverage_rows": [
+    "albanian",
+    "armenian"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "narrowed": 5
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Armenian Eucharistic book states: ancestral witnesses, Roman editions and Catholic reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "dispositions": [
+        {
+          "gap": "armenian-eucharistic-stages:gap-medieval",
+          "period": "Tenth to fifteenth centuries",
+          "status": "narrowed",
+          "finding": "The two colophons give Armenian years 876 and 881. Kalemkiar catalogues the Urts and Metsop books as 1427 and 1432 respectively. Twenty-four readings compared across the two Armenian Masses include confession, Pilate, the procession, the cup, the joint epiclesis and the dismissal. The Roman order has its own confession.",
+          "checked": [
+            "armenian-eucharistic-stages:kalemkiar1892",
+            "armenian-eucharistic-stages:munich6"
+          ],
+          "next": "Read Lyon Or. 15 and San Lazzaro 1411 against both Munich orders. Test the exemplar report and separate the sources of the 1847 edition."
+        },
+        {
+          "gap": "armenian-eucharistic-stages:gap-1642-ancestry",
+          "period": "1630s–1677",
+          "status": "narrowed",
+          "finding": "The two Roman orders change the placement of handwashing, the invocations in the confession, the deacon’s own confession and the memorial over water. Both already specify adding water and omit the Crucifixion clause. Comparison with Metsop identifies five earlier variants without establishing dependence.",
+          "checked": [
+            "armenian-eucharistic-stages:ordo1642",
+            "armenian-eucharistic-stages:rome1677",
+            "armenian-eucharistic-stages:munich6"
+          ],
+          "next": "Find the editorial papers identifying the sources of these choices."
+        },
+        {
+          "gap": "armenian-eucharistic-stages:gap-1823",
+          "period": "1677–1823",
+          "status": "narrowed",
+          "finding": "The opening, preparation and readings yielded thirteen further comparisons. Venice p. 26 mentions those commemorated that day. The remembrance dialogue already occurs in Rome’s ministers’ booklet. Both prescribe water and give the short Trisagion.",
+          "checked": [
+            "armenian-eucharistic-stages:rome1677",
+            "armenian-eucharistic-stages:venice1823"
+          ],
+          "next": "Check uncollated litanies, hymns and private prayers. Compare separate surviving issues and establish the composition of the Yerevan copy."
+        },
+        {
+          "gap": "armenian-eucharistic-stages:gap-cilician-books",
+          "period": "1307-1375",
+          "status": "narrowed",
+          "finding": "Both Munich books outside Cilicia have the christological Trisagion and a direction for wine that does not mention water. Rome 1677 and Venice 1823 specify a little water and omit the clause in the Trisagion.",
+          "checked": [
+            "armenian-eucharistic-stages:munich6",
+            "armenian-eucharistic-stages:rome1677",
+            "armenian-eucharistic-stages:venice1823"
+          ],
+          "next": "Read a dated Cilician original at these two points. The Munich copies cannot show the reception of the councils in Cilicia."
+        }
+      ]
+    },
+    {
+      "use": "Eastern Churches with few records",
+      "inventory": "src/sources/inventories/eucharistic-stages/eastern-thin-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "eastern-thin-2026-12:gap-albanian-book",
+          "period": "1929–2026",
+          "status": "narrowed",
+          "finding": "Rrënjët reports a Mass in the reopened church during 1991–1997 and closure from Fr Sofron’s death through its October 2007 account. Pace identifies his centre with St Peter’s. Fr Giuseppe De Guglielmo independently recalls Mass at St Peter’s and distinguishes the 1997 dedication of St Pius X. Munarini reports no clergy of the rite in 2016. The current parish timetable is for St Pius X. Neither language nor book is identified.",
+          "checked": [
+            "eastern-thin-2026-12:rrenjet-2007",
+            "eastern-thin-2026-12:munarini-2016",
+            "eastern-thin-2026-12:elbasan-orione-2022",
+            "eastern-thin-2026-12:elbasan-parish-directory"
+          ],
+          "next": "The Elbasan records of the Basilian Sisters of St Macrina, Fr Sofron’s papers at Grottaferrata and any register of visiting celebrants held by the Apostolic Administration of Southern Albania."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Locate the dated colophons, the Roman translation and the Armenian orders within Cod.armen. 6 before comparing the printed orders."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/armenian.json": "dfec4e5509904c73400d7fa8fb86549dbf2a216de73a2b572f77e41bdd4db29a",
+    "src/sources/inventories/eucharistic-stages/eastern-thin-2026-12.json": "e843ae02f19a048c381e5e64995fd0c10f9f34e5be542f9c25a85c1c7311eee1"
+  },
+  "versions": [
+    {
+      "id": "armenian-eucharistic-stages:munich1427",
+      "label": "Urts liturgicon, the second book in Munich Cod.armen. 6",
+      "date_label": "1427, Armenian year 876",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Munich, Bayerische Staatsbibliothek, arm. 6: Athanasius with Chrysostom, Basil, Roman and Gregory the Illuminator"
+    },
+    {
+      "id": "armenian-eucharistic-stages:apostolic-1841-1880",
+      "label": "Nineteenth-century Jerusalem and Etchmiadzin/Vagharshapat Apostolic controls",
+      "date_label": "1841–1880, Jerusalem 1841 and 1873 and Vagharshapat 1866 and 1880",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Jerusalem (1841, 1873) and Vagharshapat/Etchmiadzin (1866, 1880) Armenian Apostolic Khorhrdatetr editions"
+    },
+    {
+      "id": "armenian-eucharistic-stages:metsop1432",
+      "label": "The Armenian Mass in the Metsop breviary",
+      "date_label": "1432, Armenian year 881",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Munich, Bayerische Staatsbibliothek, Cod.armen. 6, first part, Metsop"
+    },
+    {
+      "id": "eastern-thin-2026-12:albanian-elbasan-sofron",
+      "label": "Mass at the reopened church in Elbasan",
+      "date_label": "1991–1997, reported in 2007",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Rrënjët, Fr Giuseppe De Guglielmo and Nik Pace as quoted by Giuseppe Munarini"
+    },
+    {
+      "id": "eastern-thin-2026-12:albanian-elbasan-clergy",
+      "label": "Munarini reports that the Albanian Byzantine Church has no priests of its own rite",
+      "date_label": "2016",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Giuseppe Munarini and the Apostolic Administration of Southern Albania"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "armenian-eucharistic-stages:lyon1314-to-munich1427",
+      "from_stage": "armenian-eucharistic-stages:lyon1314",
+      "to_stage": "armenian-eucharistic-stages:munich1427",
+      "change_count": 0
+    },
+    {
+      "transition": "armenian-eucharistic-stages:urts1427-to-metsop1432",
+      "from_stage": "armenian-eucharistic-stages:munich1427",
+      "to_stage": "armenian-eucharistic-stages:metsop1432",
+      "change_count": 24
+    },
+    {
+      "transition": "armenian-eucharistic-stages:opening1642-1677",
+      "from_stage": "armenian-eucharistic-stages:ordo1642-state",
+      "to_stage": "armenian-eucharistic-stages:rome1677-state",
+      "change_count": 10
+    },
+    {
+      "transition": "armenian-eucharistic-stages:opening1677-1823",
+      "from_stage": "armenian-eucharistic-stages:rome1677-state",
+      "to_stage": "armenian-eucharistic-stages:venice1823-state",
+      "change_count": 13
+    },
+    {
+      "transition": "armenian-eucharistic-stages:metsop1432-rome1642",
+      "from_stage": "armenian-eucharistic-stages:metsop1432",
+      "to_stage": "armenian-eucharistic-stages:ordo1642-state",
+      "change_count": 5
+    }
+  ],
+  "independent_review": "The numerals on Munich images 236 and 577 were read separately and checked against Kalemkiar. The two dates refer to different parts of the bound volume. The order of binding reverses their chronology.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00110894/manifest",
+      "sha256": "4ee6bafaa601b651c249e1aded801698994ebee88d4cbdaf62b761ce6a4f29f6",
+      "locus": "Cod.armen. 6, both parts, image sequence and canvas identifiers"
+    },
+    {
+      "url": "https://arar.sci.am/Content/263929/matenaget%206.pdf",
+      "sha256": "489f230a68d2da028829ea43b1efbeaf497829188043c68bfe75c30345816631",
+      "locus": "Printed pp. VII, 15, 17, 19–20, PDF 10, 27, 29, 31–32. Catalogue entries and two colophons."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00235/full/full/0/default.jpg",
+      "sha256": "c7913882edfc718fa7dbd2e3ff7dcdbe9cd9e71916ce506f8a9f91f3bccd0c38",
+      "locus": "Metsop colophon, image 235"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00236/full/full/0/default.jpg",
+      "sha256": "2287ba36902f1f992d9b2bcbff97e204853a734af424a12b357268fc23c811ce",
+      "locus": "Metsop colophon, image 236"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00577/full/full/0/default.jpg",
+      "sha256": "92c761bce5bba2b0f35b3ebdad32e07f9a36072a4d3c8e54ed441c719940117d",
+      "locus": "Urts colophon, image 577"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00099/full/full/0/default.jpg",
+      "sha256": "8cfe21416152b11ac083123b30c52a5b6bd81ef0575464541110e3c2ab078577",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 99"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00100/full/full/0/default.jpg",
+      "sha256": "1499e1803d976e655c0ee6174fa08fc3e0f419a325f310bcd1637d05bdc5c5a0",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 100"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00101/full/full/0/default.jpg",
+      "sha256": "4967b27c3f3912b0f9b2d2f075c221d78bc43ec9e23e693daf7aa9f4d894a0f4",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 101"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00102/full/full/0/default.jpg",
+      "sha256": "6cec7fba9bb719600d0e04fd7dc93110f6193733738d0b19b995156fe8b01d0e",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 102"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00103/full/780,/0/default.jpg",
+      "sha256": "afb42294bc8eaa7c1519cf49edaeff6f027405d1b2e20bc6e63fb5f35d5af961",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 103"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00104/full/780,/0/default.jpg",
+      "sha256": "0d53374d9d6c07cc451eb1517faf122cb16ad7bf3fbf8029afb284cdff9f0cac",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 104"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00105/full/780,/0/default.jpg",
+      "sha256": "685db27fadb2efb5cca36296cbb09e35bfe234df1a294a8f520cfcf288e35ef5",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 105"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00106/full/780,/0/default.jpg",
+      "sha256": "ea518dbcd441ccc7603b51f768e600d240c3162046fa52d3dd55e05c83ef7a59",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 106"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00107/full/780,/0/default.jpg",
+      "sha256": "6768a11187d006c1b61c59e409c2c01bea53a44a36a9e427e2a24803fbcc1c14",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 107"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00108/full/780,/0/default.jpg",
+      "sha256": "99d9901c590042a8051b9c2438be48d804be969d9f2f2d4e4438890939a14b09",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 108"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00109/full/780,/0/default.jpg",
+      "sha256": "e20ae779c0dafeb39794568e7d79a6783484da7dcde600853ae9952ec2a6d234",
+      "locus": "Metsop vesting, confession, preparatory prayers and gifts, image 109"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00112/full/full/0/default.jpg",
+      "sha256": "d2944ce601d601e2931c37beae5ed6fd307d569a20faa9e42ccefd4150e0a616",
+      "locus": "Metsop Trisagion, image 112"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00115/full/full/0/default.jpg",
+      "sha256": "fc08c7d480cf1c9dafc9717a140a5093f7a11d721ec1d55c49c70d7e7f1031c1",
+      "locus": "Metsop Gospel and Creed, image 115"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00116/full/780,/0/default.jpg",
+      "sha256": "1dd8cc863e7cd77df1f6516cea747d81d9eb98f543df85a21ef916eb56a6b132",
+      "locus": "Metsop Gospel and Creed, image 116"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00117/full/full/0/default.jpg",
+      "sha256": "fef9a18e82b3c30d4e07a6dad2cd3d355cd393e1618a70a604735be38bd89842",
+      "locus": "Metsop Gospel and Creed, image 117"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00118/full/full/0/default.jpg",
+      "sha256": "57ed51e17ca2e45be63eab6a3ade99d6d057f56da8e7278c4b72cb75930b4dfd",
+      "locus": "Metsop Gospel and Creed, image 118"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00129/full/780,/0/default.jpg",
+      "sha256": "dc460a8be449bfea29c457ced740e4f1176ea3889ae79568d005e83b8ef56ec5",
+      "locus": "Metsop anaphora, image 129"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00130/full/780,/0/default.jpg",
+      "sha256": "da00d533c15089dd87ccfb13f09c5a30d8661a1614c0198611ca79efdf329caf",
+      "locus": "Metsop anaphora, image 130"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00131/full/full/0/default.jpg",
+      "sha256": "00ab077fd3699d9b1d119de775e237685b5681fd7a2cbf79da6fa0cdd42ecaee",
+      "locus": "Metsop anaphora, image 131"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00132/full/full/0/default.jpg",
+      "sha256": "c9b442facb79c9fdb0fa14dc73515efa142c6d299fcc9fd7b473a907acb5eab3",
+      "locus": "Metsop anaphora, image 132"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00133/full/780,/0/default.jpg",
+      "sha256": "77ac5ffb8bf55f3448234f2a5c2e037aa93e3ff2e6cecbcf993b0dd00b424de5",
+      "locus": "Metsop anaphora, image 133"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00134/full/full/0/default.jpg",
+      "sha256": "ece85a0e33de48baa6031e2ba07ab3be257f987e31e829d3843747f5219173c0",
+      "locus": "Metsop anaphora, image 134"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00135/full/full/0/default.jpg",
+      "sha256": "6b031fa0213a73df4edddaae0270c5cbf46ee01ce356dd7f8e0725a6f906aa1b",
+      "locus": "Metsop anaphora, image 135"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00136/full/full/0/default.jpg",
+      "sha256": "68e7b28d2ee6d001007d0c2df66c2e49edd7962c15003e124473ac31cdb44bd4",
+      "locus": "Metsop anaphora, image 136"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00137/full/full/0/default.jpg",
+      "sha256": "68cc0bc1917041f000f4f7b40d61580597fec0f37930d698f8d035bc0590e12d",
+      "locus": "Metsop anaphora, image 137"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00138/full/full/0/default.jpg",
+      "sha256": "1e42d9650853cb4368a7c1794dfc32ceddf1296a57159568ac0fd4b5865e929e",
+      "locus": "Metsop anaphora, image 138"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00139/full/full/0/default.jpg",
+      "sha256": "4f8e044c35f48c3c5b9274599381b0d71679a93cc8ede9bee4451999442f3e44",
+      "locus": "Metsop anaphora, image 139"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00161/full/full/0/default.jpg",
+      "sha256": "f8df182429be062411e2ce8d9906ed6be0547caeb0a33c08350ca85679d5b12f",
+      "locus": "Metsop thanksgiving and dismissal, image 161"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00162/full/full/0/default.jpg",
+      "sha256": "eed6b1a7476649b3a760fa0f636260346c2b3d89de8dbc8c45f83b1f15a81565",
+      "locus": "Metsop thanksgiving and dismissal, image 162"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00163/full/full/0/default.jpg",
+      "sha256": "36bb6b22c4449ea44bfb535b4cd2527ec8f683b387a94c3c6bbdd37cbc4eeaa3",
+      "locus": "Metsop thanksgiving and dismissal, image 163"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00164/full/full/0/default.jpg",
+      "sha256": "4bfa852a9764c2985faef28bcfa124fa0a5fdc068f308a6a97175c040f3a0f2e",
+      "locus": "Metsop thanksgiving and dismissal, image 164"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00165/full/full/0/default.jpg",
+      "sha256": "85cac1583f0a7661b73cc128582bc532ec328cc2d70996befd710101ff718261",
+      "locus": "Metsop thanksgiving and dismissal, image 165"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00166/full/full/0/default.jpg",
+      "sha256": "462929ae2a684ad095ac05b07c8b9674af8635846058ab6e972ed56b3311f7cc",
+      "locus": "Metsop thanksgiving and dismissal, image 166"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00247/full/full/0/default.jpg",
+      "sha256": "3b3796ce84bfd03348628bd0061f22f3b904973649b6da81fc94608ff8cacebe",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 247"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00248/full/full/0/default.jpg",
+      "sha256": "18c4e2ec0552facfeac1d34b54113dca1852ae36580ec9133d37b5c6ae192885",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 248"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00249/full/full/0/default.jpg",
+      "sha256": "440f6579e033db7d04fa712226d2d0f5303376e627e2dbfbc42426479167ba0d",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 249"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00250/full/full/0/default.jpg",
+      "sha256": "1e3ca913791d91973ba25570c6b5e4ac3fdf3fc02169e71d3403466bd8ef2fdc",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 250"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00251/full/full/0/default.jpg",
+      "sha256": "429284183c4ad68a15a85328b864e31df9264d75a6e69e034b2406e44e852c20",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 251"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00252/full/full/0/default.jpg",
+      "sha256": "340cf9254491281c8bc6c10d738daa9096b77e0ba876f6acccb465c276b3ccfb",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 252"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00253/full/full/0/default.jpg",
+      "sha256": "fb4841db71a1e79690762c75bf46068bb4521078c033ae6bd67f2dc5c9d24598",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 253"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00254/full/full/0/default.jpg",
+      "sha256": "0f67614c33e5495564f0d31e2135215f1d81149af92385020aac31b6e07bdb34",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 254"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00255/full/full/0/default.jpg",
+      "sha256": "de30d1572516a7dd21496f0a99d88fd7ff21468c8f1d602adddc7021ad55993a",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 255"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00256/full/full/0/default.jpg",
+      "sha256": "ce280145868290fe2581831dd07297e9e4b28e23bda6a3169e60f934d7b31d08",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 256"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00257/full/full/0/default.jpg",
+      "sha256": "bd229b5ca4fde15b88872d251e33e58b4e4f40e7a2870733d162213f452e6a91",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 257"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00258/full/full/0/default.jpg",
+      "sha256": "abdc326ad3f65d0c8a701600f86336d553ee796d5f551744a0a03a3cd3d88d68",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 258"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00259/full/full/0/default.jpg",
+      "sha256": "71b45df9d8c80dc1c4dff0b2124dbc00f3babc442bc218c75f6cb7d75c044f13",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 259"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00260/full/full/0/default.jpg",
+      "sha256": "2f08200848f3bc887f28b8a57986753c4e832d68727b3f65ee4c7e9217c71b58",
+      "locus": "Urts vesting, washing, preparatory prayers, confession and gifts, image 260"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00275/full/780,/0/default.jpg",
+      "sha256": "19e7471bf62e5ba840ad873ae9dabb94a06b384d528db919f8462fcee20c6009",
+      "locus": "Urts entrance prayer and Trisagion, image 275"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00278/full/780,/0/default.jpg",
+      "sha256": "c1dfa98633c7a6bf956edc9293e7db19def67aa80ec7b1afe26c6d0593f66cf0",
+      "locus": "Urts entrance prayer and Trisagion, image 278"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00290/full/full/0/default.jpg",
+      "sha256": "0d17310f200fa87d0236e2d9c57656d46d83e83526f5647a74747481b11e6268",
+      "locus": "Urts Gospel and Creed, image 290"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00291/full/full/0/default.jpg",
+      "sha256": "bb2db386973e2316494b29e33896498f86f194c5b05df1de3a51e8cd7d4873ec",
+      "locus": "Urts Gospel and Creed, image 291"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00292/full/full/0/default.jpg",
+      "sha256": "c3f3926f72a8c956592f99e51d0780fb892f961b2420caa9a66c504c47c3ffc1",
+      "locus": "Urts Gospel and Creed, image 292"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00293/full/full/0/default.jpg",
+      "sha256": "c99ada9c46590b4e666df04a5f6e124fa58778cb5e772efb25216c2d703de2c5",
+      "locus": "Urts Gospel and Creed, image 293"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00294/full/full/0/default.jpg",
+      "sha256": "f685e934c157141e1326c0826c487519b339bd77847ce8b999bdb211d0167f8a",
+      "locus": "Urts Gospel and Creed, image 294"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00295/full/full/0/default.jpg",
+      "sha256": "e3ea2df516e5a393aa951b784e296d97d719ab7f05f40a13574859dcfcd3ff3a",
+      "locus": "Urts Gospel and Creed, image 295"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00320/full/full/0/default.jpg",
+      "sha256": "52d86c8aced68b6ffb4ac8cee304ed87baf131df43987d1c2d115699002bd356",
+      "locus": "Urts anaphora, image 320"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00321/full/full/0/default.jpg",
+      "sha256": "086337291f2d9e7521353c8ac31f63304f1e434f947c98f0d0096298552e3cd2",
+      "locus": "Urts anaphora, image 321"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00322/full/full/0/default.jpg",
+      "sha256": "87cd383a022555d98504fd23512c10fd2b6f3127ccd3aabf559a2874700e959d",
+      "locus": "Urts anaphora, image 322"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00323/full/full/0/default.jpg",
+      "sha256": "b78260f76047e520bc4704109db6decebd0b9acbcb3ddc012bdbcc52f9026c9a",
+      "locus": "Urts anaphora, image 323"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00324/full/full/0/default.jpg",
+      "sha256": "42810153d9796e6234fbbad50d9fa3a92fa2408f3ae956a6630c7bcccfa09ce9",
+      "locus": "Urts anaphora, image 324"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00325/full/full/0/default.jpg",
+      "sha256": "c171a5288b81f15a541f484cffb80325c6757ee32f065d0fb8c1f96c7ff6c234",
+      "locus": "Urts anaphora, image 325"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00326/full/full/0/default.jpg",
+      "sha256": "7ae0e1b1dcd58b13dc4d2fb50b45ba4ae24303bc597fe0136e3f9b4eca0bf74b",
+      "locus": "Urts anaphora, image 326"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00327/full/full/0/default.jpg",
+      "sha256": "06d846b8c95dc4f4094444389ae07311ee9a4d5269930c645015575ab91bccb5",
+      "locus": "Urts anaphora, image 327"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00328/full/full/0/default.jpg",
+      "sha256": "58edb60476990e9a3f29aec4c3759f83d9798cc12a48c8fde43dc0257c27fb41",
+      "locus": "Urts anaphora, image 328"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00329/full/full/0/default.jpg",
+      "sha256": "eef7e6055d227f86efa637bb6a8da6724ce55274626cee5fae809e74558ad974",
+      "locus": "Urts anaphora, image 329"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00354/full/780,/0/default.jpg",
+      "sha256": "c5bccefe41b9a260e006d09a18a76af0b43d10916469cffeb0ca6ac64979f7ad",
+      "locus": "Urts thanksgiving and dismissal, image 354"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00358/full/780,/0/default.jpg",
+      "sha256": "215f9cf8e374bb011f2ead990e6ffb7aef76a4176c00c7a761cf0b29fdb3bdba",
+      "locus": "Urts thanksgiving and dismissal, image 358"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00359/full/780,/0/default.jpg",
+      "sha256": "3854a3ce0ae2eb705c4cd95bd4701368ffb6e8481ebaff593908aacc0d971ecb",
+      "locus": "Urts thanksgiving and dismissal, image 359"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00360/full/780,/0/default.jpg",
+      "sha256": "5bcf98f12b8894bd0135f22da5dbb87f0ece0c5d989628e7bfbad95f973dfa23",
+      "locus": "Urts thanksgiving and dismissal, image 360"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00361/full/780,/0/default.jpg",
+      "sha256": "bae5e24eaba36580b0c12d8336e3124e3886c1e5b28589bef77a9a5a14b23631",
+      "locus": "Urts thanksgiving and dismissal, image 361"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00509/full/full/0/default.jpg",
+      "sha256": "11727977e35d748491b72b7ab4ce3f15ea74996e9d39376725978415bbe9144f",
+      "locus": "Urts Roman Mass, opening, image 509"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00510/full/780,/0/default.jpg",
+      "sha256": "041f2448656db16cc6a5a7cbe93bd1800942da7a65046c4e60d6122bf54d2ee3",
+      "locus": "Urts Roman Mass, opening, image 510"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00511/full/780,/0/default.jpg",
+      "sha256": "4e8dc48df50db17c175cdbd4f35947a2fd9da41e470bd851d1b2bbb50db9ce85",
+      "locus": "Urts Roman Mass, opening, image 511"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00512/full/780,/0/default.jpg",
+      "sha256": "0fcd1a9bed5bf356643e38478bb57dd71d3e81a4c782eff26ca5a7884e41326b",
+      "locus": "Urts Roman Mass, opening, image 512"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00110894_00513/full/780,/0/default.jpg",
+      "sha256": "79b3bb099acbce3c8cab15fac85e4f4490f780eb68b6310ffa18212dbd1bfaff",
+      "locus": "Urts Roman Mass, opening, image 513"
+    },
+    {
+      "url": "https://books.google.com/books?id=ct5lAAAAcAAJ",
+      "sha256": "9faf9690874ce2797d0cf1e7344711dbf2e76da33082488e0685e881e2d5a8bc",
+      "locus": "Ordo pp. 1–4, 8–16, 20–25, 36–40, PDF 13–16, 20–28, 32–37, 48–52, Armenian and Latin columns."
+    },
+    {
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc",
+      "locus": "Lyturgia pp. 1–8, PDF 43–52, including pp. 4–5 which are scanned twice. Ministerium pp. 2–4 and 6–8, PDF 68–70 and 72–74."
+    },
+    {
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "sha256": "81812bd4c2895111788582de47144fabb2500f9f923b22bb441274cbee7a8bb6",
+      "locus": "Printed pp. 19–20, 22–39, PDF 23–24 and 26–43. Vesting to Gospel, including illustration before washing."
+    },
+    {
+      "url": "https://gazetarrenjet.wordpress.com/wp-content/uploads/2018/03/rrc3abnjc3abt_4_2007.pdf",
+      "sha256": "e2d8d71fbd69a6fbf61b5e9e44269067b01de3885b79287e56e6d5544c6e0fab",
+      "locus": "Read the heading and byline on p. 1 and the continuation on p. 5, especially the closing paragraphs in Albanian and Italian, columns 2 and 4."
+    },
+    {
+      "url": "https://epa.oszk.hu/05300/05319/00004/pdf/EPA05319_eastern_theological_journal_2016_2.pdf",
+      "sha256": "85d164977b5b35297c002da2eab6ba005766e286d98c0d971c2c7718d58edc64",
+      "locus": "Read p. 300, section 6 and note 95, and p. 274, note 27, which identifies the 2003 publication of Nik Pace’s conference paper. PDF images 107 and 81."
+    },
+    {
+      "url": "https://www.donorioneitalia.it/2022/11/albania-30-anni-di-presenza-orionina/",
+      "sha256": "be8fa6895f39b9644f10537899c05508d0c36cd2280b757b777aff216ee4e9ae",
+      "locus": "Read the date of arrival at Elbasan, the account by Fr Giuseppe De Guglielmo of Mass at St Peter’s and the next paragraph on the dedication of St Pius X."
+    },
+    {
+      "url": "https://kishakatolikejug.com/en/famullite/elbasan-en/",
+      "sha256": "9c910efe85a8cd7c9e5c14b3322f0e7e8a03ce5dcc57fbd5e6669cd73057c086",
+      "locus": "Read the church heading, Mass times and priests on the Elbasan parish page on 27 December 2026."
+    }
+  ]
+}

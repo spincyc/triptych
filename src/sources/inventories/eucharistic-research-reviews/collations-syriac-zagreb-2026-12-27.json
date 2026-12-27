@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-syriac-zagreb-2026-12-27",
+  "title": "Syriac, Chaldean and Malabar books, worship in Cyprus and the rites of Zagreb",
+  "lane": "syriac-zagreb",
+  "side": "eastern and western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+  "coverage_rows": [
+    "ruthenian",
+    "syriac",
+    "chaldean",
+    "syro-malabar",
+    "modern-source-adaptations",
+    "zagreb"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "narrowed": 6,
+    "open": 5
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Chaldean Catholic book states and earlier East Syriac anaphoral witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+      "dispositions": [
+        {
+          "gap": "chaldean-east-syriac:gap-2020-act",
+          "period": "2019–2020",
+          "status": "narrowed",
+          "finding": "Arabic readings through the peace now compared. The 2020 book locates an additional acclamation after the Gospel announcement, changes heads of state to rulers and places the direction for signing before the Amen.",
+          "checked": [
+            "2014 pp. 12–19",
+            "2020 PDF 12–16 and 19–23"
+          ],
+          "next": "Inspect the printed رُتب القداس and the November 2019 letter. Check the force of the brackets at PDF 27 and complete the Sunday and feast comparison outside the fourth prayer, then examine the weekday order separately."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-translations",
+          "period": "1936–present",
+          "status": "narrowed",
+          "finding": "English specifies the right side of the bema, a silence after the petitions and folded arms at the first prayer. It also identifies the Son as firstborn of all creation in the Nicene Creed.",
+          "checked": [
+            "English pp. 13–16, 19–20",
+            "Arabic PDF 12–16, 19–23"
+          ],
+          "next": "Compare Sako’s report of al-Ṣāʾigh’s 1936 Arabic booklet with the 223-page bilingual book listed by Maḥmūd p. 45. Check both independently of the 96-page Chaldean order on p. 91. Seek the 1982 Yashuran French edition and compare the original 2020 collection with Fides 71516 before merging records."
+        },
+        {
+          "gap": "chaldean-east-syriac:sulaqa-giamil-gap",
+          "period": "1553",
+          "status": "open",
+          "finding": "The Internet Archive title and year search did not recover the requested edition.",
+          "checked": [
+            "title:(relationes) AND year:1902"
+          ],
+          "next": "Paris, Bibliothèque du Saulchoir, 284 C 207 (CCFr 3491499). Check Giamil, Genuinae relationes (Rome, 1902), pp. 17–23, and the papal register for Julius III against Habbi, L’Orient syrien 11 (1966), pp. 108–109 and 221. The CMS India sample of Giamil does not contain these pages."
+        },
+        {
+          "gap": "chaldean-east-syriac:gap-cyprus-book",
+          "period": "1445-1553",
+          "status": "narrowed",
+          "finding": "The Latin union text separates the permission to celebrate from the Latin custom required for mixed marriages. A 1450 letter concerns adherence to the union. Lusignano, f. 35r, records a place for the community among those processing for Corpus Christi or St Mark. The printed account is later than the target period and cannot supply the missing book.",
+          "checked": [
+            "Florence session 14, Latin and English",
+            "Hackett pp. 529–530 and 533–534",
+            "Lusignano, title and ff. 34r–35r",
+            "Skoufari, pp. 148–149 n. 11"
+          ],
+          "next": "Check East Syriac manuscript catalogues and colophons under Nicosia and Famagusta for ownership or use at a named church. Distinguish such evidence from copying on Cyprus alone. Compare any Eucharistic rubric involving oil with the wording of Timothy’s profession."
+        }
+      ]
+    },
+    {
+      "use": "Syro-Malabar book states, editorial changes and restoration reception",
+      "inventory": "src/sources/inventories/eucharistic-stages/malabar.json",
+      "dispositions": [
+        {
+          "gap": "stages-malabar-2003-revision",
+          "period": "1985–2003",
+          "status": "narrowed",
+          "finding": "The shared post-institution position of the prayer of the gathered servants and the two groups of three crosses can now be verified in both Syriac printings. The later volume adds verbal signing instructions. Its p. 38 was scanned twice. The approval and missing preliminaries are not recovered.",
+          "checked": [
+            "stages-malabar-1962-book pp. 1–3, 27–34 and 36–38",
+            "stages-malabar-2003-ia PDF 2–4, 26–32 and 35–36"
+          ],
+          "next": "A complete copy with its opening pages (CMSIndia RR-042, contact required; Pontifical Oriental Institute or Dicastery for the Eastern Churches library); Synodal News 2002–2004 for a notice of approval; a comparison of the copy of 2003 (archive.org taksa2003bwsuriyani) with the book of 1962, PDF 136–75."
+        }
+      ]
+    },
+    {
+      "use": "Syriac Catholic and Syro-Malankara Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/west-syriac.json",
+      "dispositions": [
+        {
+          "gap": "west-syriac-stages-beirut1926-exemplar",
+          "period": "1881–1926",
+          "status": "narrowed",
+          "finding": "The Arabic Lord’s Prayer names offences and sins and includes the doxology already in 1905. Beirut also gives Arabic alternatives for the appeal before the prayer and the invitation to bow after it. The earlier comparison of the Arabic cup cue now includes the intervening book.",
+          "checked": [
+            "Mosul pp. 30–34",
+            "Sharfeh PDF 385–387, printed pp. 52–54, in that order",
+            "Beirut pp. 33–38, declaration and title PDF 66–67"
+          ],
+          "next": "Check the patriarchal records for the declaration on Beirut PDF 66. Compare Beirut pp. 3–14 and 37–63 with the corresponding sections at Sharfeh and Mosul and check the priest’s cues against the 1922 Missale."
+        }
+      ]
+    },
+    {
+      "use": "England, the North, Aquileia, Hungary and Braga: how local uses came in and went out",
+      "inventory": "src/sources/inventories/eucharistic-stages/england-north.json",
+      "dispositions": [
+        {
+          "gap": "england-north:venice-1456-act-gap",
+          "period": "1456",
+          "status": "open",
+          "finding": "The Harvard scan labelled volume 7 has material of 1404 on p. 71. It cannot supply the requested permission from this locator.",
+          "checked": [
+            "IA ecclesiaeveneta01pasqgoog metadata and p. 71"
+          ],
+          "next": "Check the internal decade numbering of Corner against Meneghetti’s reference, then the register of Callixtus III for 12 December 1456."
+        },
+        {
+          "gap": "england-north:zagreb-1689-act-gap",
+          "period": "1689",
+          "status": "narrowed",
+          "finding": "Péterffy II prints the June 1690 act in full. Chapter V protects cathedral rites, supplies Roman rubrics where the local rubric fails, and requires candidates for approval to celebrate Mass before an examiner. It leaves the reported 1689 instrument unidentified.",
+          "checked": [
+            "Dankó pp. 106–107",
+            "Knauz pp. 412–413",
+            "Péterffy II pp. 403–406, 409",
+            "Csomó p. 56 n. 24"
+          ],
+          "next": "Check the Zagreb chapter records and Esztergom correspondence for 1689 against Kniewald, Proprium de tempore zagrebačke stolne crkve (1941), pp. 96–98, and Péterffy, II, pp. 403–406."
+        }
+      ]
+    },
+    {
+      "use": "Bounded regional Eucharistic book states and approved component sets",
+      "inventory": "src/sources/inventories/eucharistic-stages/regional-variants.json",
+      "dispositions": [
+        {
+          "gap": "regional-variants:pittsburgh-gap",
+          "period": "1964–2007",
+          "status": "open",
+          "finding": "Keleher examines the 2004 draft. The additional study text is expressly marked May 2015 working draft. Neither supplies a signed 2007 altar edition.",
+          "checked": [
+            "Keleher PDF 7, 11, 19–20",
+            "Detroit study text cover"
+          ],
+          "next": "Original 1964/65, Parma 1970, Passaic 1996 and 2007 clergy books and dated approval leaves."
+        },
+        {
+          "gap": "regional-variants:zaire-gap",
+          "period": "1988 onward",
+          "status": "open",
+          "finding": "The Tangaza study cites Kinshasa 1989 p. 7 and recounts the 1988 approval. It does not supply the physical approval leaf at this locus.",
+          "checked": [
+            "Tangaza, The Specificity of the Zairean Rite, PDF 11–12"
+          ],
+          "next": "Inspect the 1989 Kinshasa edition identified in BnF cb18026140n, especially the imprint, effective date, calendar and alternatives after readings, in prefaces and in the doxology. Compare with the decree and the service booklets of 2019 and 2023."
+        },
+        {
+          "gap": "regional-variants:divineworship-gap",
+          "period": "2003–2015 and later",
+          "status": "open",
+          "finding": "The liturgia.it pew booklet gives a retrospective Advent 2015 statement. It cannot verify the earlier experimental text or replace the signed approval.",
+          "checked": [
+            "Order booklet PDF 1 and 43"
+          ],
+          "next": "Check the signed decree, Rubrical Directory and Communion rubrics of the altar Missal against the separate Order booklet. Locate the booklet used at Warwick Street on 10 October 2013."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "The Internet Archive title and year search did not recover the requested edition.",
+    "Compare the Syriac signings, the bilingual service books and their page numbers. Check the dates of diocesan acts against their printed summaries and texts."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/chaldean.json": "78ab52c643701f5cc5f04a630ee98e4e3f43cbab58e007c67235dcf3f0c81abc",
+    "src/sources/inventories/eucharistic-stages/malabar.json": "e92c56fc8df026fe035c24f6a2a62c02a8e9c0cb8139b6ad6ac0e341e17a5c0a",
+    "src/sources/inventories/eucharistic-stages/west-syriac.json": "572152494e40683070f01287e5d645d00b87ffe6a3e7f3351dd0fd4d449b8c9e",
+    "src/sources/inventories/eucharistic-stages/england-north.json": "9902cd5414dea104f9870b4aedaad43230defad3db888f704038cc5011c71bc9",
+    "src/sources/inventories/eucharistic-stages/regional-variants.json": "d2c8198a37fd4ecad64cf2d5903d239c99627199226b6181091b3bc1cb06c51a"
+  },
+  "versions": [
+    {
+      "id": "chaldean-east-syriac:cyprus1445",
+      "label": "Union of the Chaldeans of Cyprus: no oil in the Eucharist",
+      "date_label": "7 August 1445",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Council of Florence, session 14"
+    },
+    {
+      "id": "chaldean-east-syriac:cyprus-procession-1573",
+      "label": "Cypriot Christians in the procession for Corpus Christi",
+      "date_label": "1573, publication of the account",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Lusignano, Chorograffia, f. 35r"
+    },
+    {
+      "id": "stages-malabar-restoration-publications-1959-1960",
+      "label": "Restoration issued in complementary books",
+      "date_label": "1960; complementary books published 1959–1960",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Ordo celebrationis Quddasa (Rome 1959); Supplementum Mysteriorum (Rome 1960); Taksa d’Quddasa (Alwaye 1960)"
+    },
+    {
+      "id": "stages-malabar-typica-2003",
+      "label": "Syriac typical edition of 2003",
+      "date_label": "2003",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Order of the Mysteries with the First Hallowing of Mar Addai and Mar Mari, Editio Typica, Rome 2003"
+    },
+    {
+      "id": "west-syriac-stages-sharfeh1905-diaconicon",
+      "label": "Rahmani's Sharfeh book for the deacon and server",
+      "date_label": "1905",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Kitab khidmat al-quddas hasab taqs al-kanisa al-suryaniyya al-antakiyya, compiled by Ignatius Ephrem II Rahmani, Sharfeh: Syriac patriarchal press, 1905"
+    },
+    {
+      "id": "west-syriac-stages-beirut1926-service",
+      "label": "Beirut short book for the deacon and server, with Rahmani's order to conform to it",
+      "date_label": "1926 (patriarchal conformity declaration 15 May 1926)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Khidmat al-quddas al-suryani (Beirut: Syriac Press, 1926; ULB Bonn 4156832)"
+    },
+    {
+      "id": "england-north:zagreb-1689",
+      "label": "The agreement at Zagreb as dated by Csomó",
+      "date_label": "1689",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Csomó’s account"
+    },
+    {
+      "id": "england-north:zagreb-1634",
+      "label": "Zagreb asks to keep its rites",
+      "date_label": "19 June 1634",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Diocesan synod quoted by Dankó"
+    },
+    {
+      "id": "england-north:zagreb-1635",
+      "label": "Urban VIII requires the Roman books",
+      "date_label": "28 September 1635",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Rescript quoted by Dankó"
+    },
+    {
+      "id": "england-north:zagreb-1690",
+      "label": "The cathedral keeps its own rubrics",
+      "date_label": "5–7 June 1690",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Constitutions of the diocesan synod, chapter V"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "chaldean-east-syriac:apostles-readings2020",
+      "from_stage": "chaldean-east-syriac:baghdad2014",
+      "to_stage": "chaldean-east-syriac:baghdad2020",
+      "change_count": 7
+    },
+    {
+      "transition": "chaldean-east-syriac:arabic-to-english-service2020",
+      "from_stage": "chaldean-east-syriac:baghdad2020",
+      "to_stage": "chaldean-east-syriac:english-baghdad2020",
+      "change_count": 5
+    },
+    {
+      "transition": "stages-malabar-syriac-1960-to-2003",
+      "from_stage": "stages-malabar-restoration-publications-1959-1960",
+      "to_stage": "stages-malabar-typica-2003",
+      "change_count": 2
+    },
+    {
+      "transition": "west-syriac-stages-mosul1881-to-sharfeh1905",
+      "from_stage": "west-syriac-stages-mosul1881-service",
+      "to_stage": "west-syriac-stages-sharfeh1905-diaconicon",
+      "change_count": 12
+    },
+    {
+      "transition": "west-syriac-stages-sharfeh1905-to-beirut1926",
+      "from_stage": "west-syriac-stages-sharfeh1905-diaconicon",
+      "to_stage": "west-syriac-stages-beirut1926-service",
+      "change_count": 12
+    },
+    {
+      "transition": "west-syriac-stages-mosul1881-to-beirut1926-communion",
+      "from_stage": "west-syriac-stages-mosul1881-service",
+      "to_stage": "west-syriac-stages-beirut1926-service",
+      "change_count": 6
+    },
+    {
+      "transition": "england-north:zagreb-1511-to-1689",
+      "from_stage": "northern-central-regional:zagreb1511",
+      "to_stage": "england-north:zagreb-1689",
+      "change_count": 1
+    },
+    {
+      "transition": "england-north:zagreb-1689-to-1788",
+      "from_stage": "england-north:zagreb-1689",
+      "to_stage": "northern-central-regional:zagreb-1788-vrhovac",
+      "change_count": 1
+    },
+    {
+      "transition": "england-north:zagreb-1634-to-1635",
+      "from_stage": "england-north:zagreb-1634",
+      "to_stage": "england-north:zagreb-1635",
+      "change_count": 1
+    },
+    {
+      "transition": "england-north:zagreb-1635-to-1690",
+      "from_stage": "england-north:zagreb-1635",
+      "to_stage": "england-north:zagreb-1690",
+      "change_count": 2
+    }
+  ],
+  "independent_review": "The 1960 imprint and two groups of crosses were checked against the 2003 book. A second reading of Beirut confirmed the words for offences and sins. The order of the Sharfeh images was checked against the printed Syriac numerals. The Zagreb accounts distinguish the 1788 decision from the subsequent declaration and proclamation.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://kerala-digital-archive.sgp1.digitaloceanspaces.com/original/8b9c6fcb0593877910a6cd8e89790717181ea303.pdf",
+      "sha256": "1f0e23661f066162882b45b4253ad84e028934780d837ac95de3534da5ad4453",
+      "locus": "Alwaye 1960 Syriac portion, printed pp. 1–3, 27–34, 36–38, especially pp. 30–31 (PDF 107–106) in the GPURA volume of 1962."
+    },
+    {
+      "url": "https://archive.org/details/taksa2003bwsuriyani",
+      "sha256": "e167b2ca3c480b9e0551ac094a66f7b419d3a36a1632a69d254952fe18d36a6d",
+      "locus": "Syriac order, printed pp. 12–14, 35–40 and 42 (PDF 2–4, 26–32, 36), especially PDF 28–30 for the institution. Repeated images of p. 38 distinguished."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11041552_00434/full/940,/0/default.jpg",
+      "sha256": "9cb8c48ca5e30e7724e192b04bce6ff89f9298493966d74a09de7aa7a182f17c",
+      "locus": "Knauz p. 412, Latin chapter and source n. 2"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11041552_00435/full/940,/0/default.jpg",
+      "sha256": "64acc0f18ea06e955459f073bbe3d1219137249eefe406753922d899093a8181",
+      "locus": "Knauz p. 413, Kerčelić, particularly n. 2"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11041558_00114/full/940,/0/default.jpg",
+      "sha256": "3d1242b8d30e0e8c57cebb5c6824ef0bb07395036ddeb3931ff616cc57426c67",
+      "locus": "Dankó p. 106 and nn. 1–2"
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11041558_00115/full/940,/0/default.jpg",
+      "sha256": "48ba223345f97382bf1ba7578431a3557fe85d39a6ad92f5b3109e6cc78da3f9",
+      "locus": "Dankó p. 107 and nn. 1–3"
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/310934",
+      "sha256": "1089aee7ced25a8ed3c091ce31b063f5772d05becf0e44778de5599704b3e773",
+      "locus": "Mosul pp. 30–34 (PDF 359–355), particularly p. 32, Arabic after the Syriac Lord’s Prayer."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/4156832",
+      "sha256": "fcf06a2045fcc1928f837a4b6e7a7264213833be011a4f13b5cfb6bf0a03cd5c",
+      "locus": "Beirut title and declaration PDF 67–66, pp. 33–38 (PDF 35–30), especially pp. 34–35."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3724368",
+      "sha256": "a6e0d3174445bfa192f6693bcfe78a838881f1d0a7fbc5f3596f5ecdfec9903f",
+      "locus": "Sharfeh PDF 385–387, pp. 52–54, from the appeal before the Lord’s Prayer through the acclamations. PDF 381–389, 408–392 and 423–417 also inspected for context and sequence."
+    },
+    {
+      "url": "https://archive.org/download/chaldeancatholicholymasstextwitharabicandsyriac/Chaldean-catholic-holy-mass-text-with-arabic-and-syriac.pdf",
+      "sha256": "befa5cd5e70763c6e86286791c2c57067961db86eb1dc2b2f7f60a731e44cbdf",
+      "locus": "Rechecked pp. 12–19 for the readings, Creed, commemoration and first prayer of the Apostles."
+    },
+    {
+      "url": "https://files.ecatholic.com/32718/documents/2022/8/03%20Arabic%20Mass%20-%202020%20-%20St%20Peters.pdf?t=1659997972000",
+      "sha256": "c14144d8df98aa3d075affcd841775a7fc95b434d86df12abd978ecfe7a6cb74",
+      "locus": "Checked the Arabic column at PDF 12–16 and 19–23 against the earlier order and the English service book."
+    },
+    {
+      "url": "https://www.marabrahamcc.org/documents/english-mass-2020.pdf",
+      "sha256": "35a29648e79b684069bc18b26b491c9d094127357667671cd1b0ebf4d02fbeed",
+      "locus": "Checked pp. 13–16 and 19–20 against the Arabic order of the same year."
+    },
+    {
+      "url": "https://adm0502.synology.me/blava0704/knihy/p/pet/peterfikarolsj/sacraconcilia/peterfikar_sacraconci_2.pdf",
+      "sha256": "13bbe4f8b50179dcb1d4ef476a36ca09cefe1ec4450dcc6cede042bd4d707c48",
+      "locus": "Péterffy II, title (PDF 8), pp. 403–406, 409 (PDF 422–425, 430). Especially 405 ch. II § II, 405–406 ch. V §§ I–II, 406 ch. VI § I."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A(relationes)%20AND%20year%3A1902&rows=100&output=json",
+      "sha256": "1a78800459330864fe9e50fdcc6dae6028dfdd53519e40ca8b25c6d5a461b066",
+      "locus": "Internet Archive title relationes and year 1902 returned zero matches."
+    },
+    {
+      "url": "https://archive.org/metadata/ecclesiaeveneta01pasqgoog",
+      "sha256": "05e94805bbab4d7bdc91526b4665ef0481178ed706e0dbc3b24ad0a184416d36",
+      "locus": "Volume field 7, identifier ecclesiaeveneta01pasqgoog"
+    },
+    {
+      "url": "https://archive.org/download/ecclesiaeveneta01pasqgoog/ecclesiaeveneta01pasqgoog.pdf",
+      "sha256": "d72ecb171ab4f96750d215d1d16d03fb2517da9caf5bdf402d205c4f876ea40a",
+      "locus": "Printed p. 71 (PDF 86) concerns correspondence of 1404."
+    },
+    {
+      "url": "https://liturgia.it/content/DivineWorshipPewMissalWEB.pdf",
+      "sha256": "dcec20500bfd875df4f7a527a12a1532f3b817b854bcf658bcb37dc83aa6f6d4",
+      "locus": "Title and retrospective on PDF 43."
+    },
+    {
+      "url": "https://www.byzcath.org/etc/Keleher-Studies-Byz-Liturgy-1.pdf",
+      "sha256": "3c026ebd1be9394bbaf2bd791272015024e3bd0a17a50b7dd342c05a768ff642",
+      "locus": "PDF 7, 11, 19–20, on the 12 October 2004 draft."
+    },
+    {
+      "url": "https://www.stnicksdetroit.com/_files/ugd/a0331e_cb4e2d3f9c4f4ac9937a84b59612350f.pdf",
+      "sha256": "502f5a1ee5ccaa21de340cc60655b5fe22f421a1d06acf7cb51aad9af6674b96",
+      "locus": "Title, working draft May 2015."
+    },
+    {
+      "url": "https://repository.tangaza.ac.ke/server/api/core/bitstreams/54b7e729-4e5e-48cc-a9da-84272ec42923/content",
+      "sha256": "b782af52636346cb6e744b332afa327673eaf186d5877d487dcd50b674673b98",
+      "locus": "PDF 11–12, reference to the 1989 Kinshasa edition and approval chronology."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/145655",
+      "sha256": "bee444d79695f040df86b977e3963801a7c4789666523550cc719cd4b569b683",
+      "locus": "Hrg and Kolanović, pp. 195–196 (PDF 16–17), protocol 208 nos. 82 and 90, decision of bishop and chapter and objections."
+    },
+    {
+      "url": "https://www.ldysinger.com/%40magist/1431_Florence-Basel-Ferrara-Rome_ec17/04_Florence_11-14.htm",
+      "sha256": "87ae1b614a270a562b7b1055efd5ebcfd4e27abe4f311111ea9a2e530d75aa84",
+      "locus": "Session 14, introduction to Timothy’s profession, clauses on the sacraments and oil, and final privileges for divine services and marriages."
+    },
+    {
+      "url": "https://archive.org/download/historyoforthodo00hack/historyoforthodo00hack.pdf",
+      "sha256": "107c996e7d024d0a1bd910ca0da16cce8d9af8a0aad8efab3801e609faadf702",
+      "locus": "Title (PDF 11), pp. 529–530, 533–534 (PDF 569–570, 573–574), especially the Latin letter of 1450 printed at p. 533 n. 2."
+    },
+    {
+      "url": "https://archive.org/download/chorograffiaetbr00lusi/chorograffiaetbr00lusi.pdf",
+      "sha256": "42ba5f9e3222413f4e7a1a6aa95e63f0cd7174f9122b0decee24338c5ec29e62",
+      "locus": "Title (PDF 5), ff. 34r–35r (PDF 79–81), especially the upper paragraph of f. 35r on the procession for Corpus Christi or St Mark."
+    },
+    {
+      "url": "https://www.research.unipd.it/bitstream/11577/3425056/1/E_Skoufari_tesi_dott_2008.pdf",
+      "sha256": "63c7ab63d27276b58f5a2c84599dfa7fccb8b43c58158e3a6a67aac9f74dd003",
+      "locus": "Skoufari, Il regno della Repubblica, pp. 148–149 (PDF 156–157), n. 11, references to the Italian and French texts. Only the Italian original was checked."
+    }
+  ]
+}

@@ -1,0 +1,642 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-slavonic-ruthenian-2026-12-27",
+  "title": "Slavonic Roman books, Ruthenian use and the Czech liturgy",
+  "lane": "slavonic-ruthenian",
+  "side": "eastern and western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+  "coverage_rows": [
+    "ruthenian",
+    "slovak",
+    "slavonic-roman"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "narrowed": 3
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "Byzantine Catholic liturgies: collated text changes, missing acts and declared gaps (December 2026 review)",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "byzantine-collations-2026-12:pittsburgh-parma-passaic-texts",
+          "period": "1970–2007",
+          "status": "narrowed",
+          "finding": "Keleher locates the full 1970 Parma letter in a 1996 English Ordo distinct from the 1996 Passaic text. He also identifies a 1975 congregational booklet used in Parma, with a description of its antiphons and verses.",
+          "checked": [
+            "byzantine-collations-2026-12:keleher-2006",
+            "https://metropolitancantorinstitute.org/NewServiceBooks.html"
+          ],
+          "next": "Check pp. 123–130 of the 1996 English Ordo celebrationis for the letter of 8 April 1970. Compare the celebrant’s books held by the chanceries of Parma and Passaic and the Metropolitan Cantor Institute with the 1975 booklet edited by Chelena."
+        },
+        {
+          "gap": "byzantine-collations-2026-12:czech-books",
+          "period": "before 2006 and after",
+          "status": "narrowed",
+          "finding": "The Prague 2007 book prints the 15 July 2006 approval. Its two little litanies can be compared with the undated Otrokovice notice of the usual omission of the first. The Creed brackets the Filioque.",
+          "checked": [
+            "http://reckokatolici-otrokovice.cz/svlitcz.pdf",
+            "https://3006cec2e8.clvaw-cdnwnd.com/3273be68d10c87aa222d0e86ee23d75e/200005269-2bad82badb/V%C3%BDro%C4%8D%C3%AD_25_let_AE_m.pdf?ph=3006cec2e8",
+            "https://reckokatolici-otrokovice.webnode.cz/bohosluzby/o-liturgii/"
+          ],
+          "next": "Consult M. Špaček, Krátká historie českých překladů byzantské liturgie, Řeckokatolický kalendář 2007, pp. 33–38, and the translation file to identify the draft revised for approval. Compare its litanies, Creed and epiclesis against Prague 2007."
+        }
+      ]
+    },
+    {
+      "use": "Historical Slavonic Roman celebrant-book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
+      "dispositions": [
+        {
+          "gap": "slavonic-roman:original-copies",
+          "period": "1483–1905",
+          "status": "narrowed",
+          "finding": "March calendar and Masses collated across 1631, 1741 and 1893. Two distinct 1881 publications identified in the 1741 volume. The 1896 copy reaches [173] before its index and [182] after the imprimaturs. Manuscript notes document actual use of the 1893 book in Ljubljana.",
+          "checked": [
+            "slavonic-roman:nsk1631",
+            "slavonic-roman:nsk1741",
+            "slavonic-roman:1893",
+            "slavonic-roman:nsk1896",
+            "slavonic-roman:lokmer2008",
+            "https://glagolitic.eu/api.php?books=iiif&id=15281",
+            "https://glagolitic.eu/api.php?books=iiif&id=15504",
+            "https://digitalna.nsk.hr/api.php?pr=iiif&id=579116"
+          ],
+          "next": "Compare Senj 15.724 and 15.795 with the separate 1881 publications in NSK RIIA-4-3. Locate the original 1741 Ordinary and the 1789 supplement. Compare individual Masses in the 1706, 1896 and 1905 printings, especially the separately headed section after the imprimaturs in the Prvić Luka copy. Check further copies of 1483 and records of use outside Ljubljana."
+        }
+      ]
+    },
+    {
+      "use": "The Liturgy in the smaller Byzantine Catholic Churches and in the Greek books behind them",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine-small-2026-12.json",
+      "dispositions": []
+    }
+  ],
+  "searches": [
+    "Separate additions bound with earlier missals from their first printing and test reports of local use against copy-specific annotations."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/byzantine-collations-2026-12.json": "37c646c146c8d2f2481dc32664c989a3e467540ad35a5f87f980525297b88da9",
+    "src/sources/inventories/eucharistic-stages/slavonic-roman.json": "3c5145d26bdd6a4bbad1b56a6b0db05080a24897fcb154ef37f12726c070a3ec",
+    "src/sources/inventories/eucharistic-stages/byzantine-small-2026-12.json": "3fdf4cf2650e5027f924f4c3daa0d4ee4e204b560b7ad41380cedd462c0cb541"
+  },
+  "versions": [
+    {
+      "id": "byzantine-collations-2026-12:pittsburgh-parma-1970",
+      "label": "Eparchy of Parma: Divine Liturgy text and rubrics of 1970",
+      "date_label": "letter of 8 April 1970",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Letter of Bishop Emil Mihalik, 8 April 1970"
+    },
+    {
+      "id": "byzantine-collations-2026-12:czech-chrysostom-2006",
+      "label": "Updated Czech text of the Liturgy of St John Chrysostom",
+      "date_label": "15 July 2006",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Approval of 15 July 2006 (Congregation for the Eastern Churches)"
+    },
+    {
+      "id": "byzantine-collations-2026-12:parma-people-1975",
+      "label": "A people’s booklet used in Parma",
+      "date_label": "1975",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_label": "Thomas R. Chelena, assisted by David Petras, The Divine Liturgy of the Byzantine Church, 1975"
+    },
+    {
+      "id": "byzantine-collations-2026-12:czech-prague-2007",
+      "label": "Prague prints the approved Czech Liturgy of St John Chrysostom",
+      "date_label": "2007",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Svatá Božská liturgie našeho otce svatého Jana Zlatoústého (Prague, 2007)"
+    },
+    {
+      "id": "slavonic-roman:1631",
+      "label": "Urban VIII revision mandate for Slavonic Roman missal",
+      "date_label": "29 April 1631; posted 29 November 1631",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Urban VIII revision mandate for Slavonic Roman missal"
+    },
+    {
+      "id": "slavonic-roman:1631-calendar",
+      "label": "Calendar of the 1631 Levaković Slavonic Roman missal",
+      "date_label": "Printed at Rome, Propaganda Fide, 1631",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "NSK RIIA-4-2a, Missal rimskij va ezik slovenskij, Rome 1631"
+    },
+    {
+      "id": "slavonic-roman:1741",
+      "label": "Karaman/Sović 1741 Slavonic Roman missal with an expanded calendar",
+      "date_label": "1741",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "The Karaman/Sović edition in East Slavonic (the language according to Lokmer)"
+    },
+    {
+      "id": "slavonic-roman:1893-witness",
+      "label": "Parčić 1893 Glagolitic Roman missal recognized under Leo XIII",
+      "date_label": "1893",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Parčić's edition, which restores the Croatian Church Slavonic"
+    },
+    {
+      "id": "slavonic-roman:1881-ordo",
+      "label": "Parčić certifies the Slavonic Order and Canon of Mass",
+      "date_label": "1881",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Parčić certifies the Slavonic Order and Canon of Mass"
+    },
+    {
+      "id": "slavonic-roman:1881-appendix",
+      "label": "A supplement for the Slavonic missal of 1741",
+      "date_label": "1881",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "A supplement for the Slavonic missal of 1741"
+    },
+    {
+      "id": "slavonic-roman:1896",
+      "label": "Parčić’s missal in the Prvić Luka copy of 1896",
+      "date_label": "1896",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Parčić’s missal in the Prvić Luka copy of 1896"
+    },
+    {
+      "id": "slavonic-roman:ljubljana-1902",
+      "label": "Sung Mass at Trnovo in Ljubljana",
+      "date_label": "1902",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Notes following the imprimaturs in the Ljubljana copy of the 1893 missal"
+    },
+    {
+      "id": "slavonic-roman:ljubljana-1913",
+      "label": "Glagolitic Mass in Ljubljana in August 1913",
+      "date_label": "1913",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Notes and press clipping in the Ljubljana copy of the 1893 missal"
+    },
+    {
+      "id": "byzantine-small-2026-12:czech-chrysostom-2006",
+      "label": "Czech text of Chrysostom’s Liturgy approved by Rome, 2006",
+      "date_label": "15 July 2006",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "notice in SICO 2006"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "slavonic-roman:1631-to-1741-calendar-additions",
+      "from_stage": "slavonic-roman:1631-calendar",
+      "to_stage": "slavonic-roman:1741",
+      "change_count": 6
+    },
+    {
+      "transition": "slavonic-roman:1741-to-1893-calendar-additions",
+      "from_stage": "slavonic-roman:1741",
+      "to_stage": "slavonic-roman:1893-witness",
+      "change_count": 5
+    },
+    {
+      "transition": "slavonic-roman:1893-to-1896-extent",
+      "from_stage": "slavonic-roman:1893-witness",
+      "to_stage": "slavonic-roman:1896",
+      "change_count": 1
+    }
+  ],
+  "independent_review": "Two readings of the annotations on PDF 787 and the clipping on 788 distinguish the dated celebrations at Trnovo from the pastor’s later recollection. The clipping is evidence of testimony about a restriction. It is not the text of an official order.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://glagolitic.eu/api.php?books=iiif&id=15281",
+      "sha256": "5eed6d3603bcecab8df65c88a8335a23470229e6a34b8db72c2c07851333507b",
+      "locus": "IIIF canvas order for the 1631 copy"
+    },
+    {
+      "url": "https://glagolitic.eu/api.php?books=iiif&id=15504",
+      "sha256": "86feb79e56ffc04cd33b72fbf1b7dc34ac89766ec17d2d6a31ec9419269b5544",
+      "locus": "IIIF canvas order for the 1741 with 1881 insertions copy"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/api.php?pr=iiif&id=579116",
+      "sha256": "eb5e0970d4dc84a73e8e72c9aba66fe5274c6b0bf9ad0d314855d867a92c1f3b",
+      "locus": "IIIF canvas order for the 1896 copy"
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "sha256": "d613911749c4a72ed6cc33093997795d6a01955a4d18cc9776a24dacafb1a8f4",
+      "locus": "PDF 25–26 March calendar, 307–309 Canon, 447–451 and 455–456 March Masses, 780–788 final numbered page, index, approvals, notes of local use and clippings"
+    },
+    {
+      "url": "https://hrcak.srce.hr/en/file/66978",
+      "sha256": "92b408dada5ffc30890699a4bdb424ee476ff5ec30e690526365408d32fdc1cf",
+      "locus": "Printed 181, 193, 195 and 197 on the Senj copies and pagination"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/6/g7/7vl/6g77vlte27eg.jpg",
+      "sha256": "d30e671ab44bff28055bfcaa16a158da71e908825fc57cca2371e1d051b5e47a",
+      "locus": "NSK copy titled 1631, canvas 3, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/v/rz/dvl/vrzdvliae1zr.jpg",
+      "sha256": "67b5fa86862ee1a9e4b9ec70b05144feb891739f29ba31164f166274e8c16361",
+      "locus": "NSK copy titled 1631, canvas 41, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/9/g5/jl5/9g5jl5f3v9lr.jpg",
+      "sha256": "756d3d7de4babf1a2d0c836ee8de0424288b29ea79ae6d960f3c1e106035850d",
+      "locus": "NSK copy titled 1631, canvas 544, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/j/gn/75k/jgn75ktakb5r.jpg",
+      "sha256": "15ebfb2cae2d3187ce603b1a97e994da6e83b9449dd1bb5a51905512133d840a",
+      "locus": "NSK copy titled 1631, canvas 545, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/v/rz/dvl/vrzdvliapv5r.jpg",
+      "sha256": "ec84978a6da4d395973ad7ebc8d67022085c73cb37f859c75f8a20ed127a6972",
+      "locus": "NSK copy titled 1631, canvas 546, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/3/gl/meo/3glmeohjo2br.jpg",
+      "sha256": "d0a96e798a951aaddfef58baafb88176d01269bc95b4d49897c06c984105bc74",
+      "locus": "NSK copy titled 1631, canvas 547, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/o/r8/dzm/or8dzmipo3dr.jpg",
+      "sha256": "c96ada48ddc50c0dbac33c22a02a571e26c624eee3932f42623de22dfb6d4450",
+      "locus": "NSK copy titled 1631, canvas 401, Canon through the Lord’s Prayer"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/z/gv/v26/zgvv26i4nokg.jpg",
+      "sha256": "f0b1be88d3b789bc471dc090e1230f9e171a90699ea52e75ae805ca701a5499a",
+      "locus": "NSK copy titled 1631, canvas 402, Canon through the Lord’s Prayer"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/4/rj/me9/4rjme9hlo5lg.jpg",
+      "sha256": "8b5e6b9783f8f809ded4fa3bcd6c2e91eddb8e0118ef0b776e2cd6c1502e3eaa",
+      "locus": "NSK copy titled 1631, canvas 403, Canon through the Lord’s Prayer"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/d/r9/ajm/dr9ajmcm4vvr.jpg",
+      "sha256": "895f8c3b520ff424ed4dd90d3142254c5663e4fe7917d3e5069becebb90dd6f7",
+      "locus": "NSK copy titled 1631, canvas 404, Canon through the Lord’s Prayer"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/4z/j6t/g4zj6t89a75g.jpg",
+      "sha256": "6b5f58b73e53923b65f28fbb1b286d812784421dac84654fd59d11c494d1338b",
+      "locus": "NSK copy titled 1741, canvas 5, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/37/a9t/r37a9t19ezpr.jpg",
+      "sha256": "4de7933306f7fd7d447cfdee121741332f97b36609c9736e0cdef0911e011618",
+      "locus": "NSK copy titled 1741, canvas 31, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/pa/21c/rpa21cpem35g.jpg",
+      "sha256": "4060c7cfb7b234ede2a0bc1fdf6737c34f7417aff79e5b21693f3b58987e63c0",
+      "locus": "NSK copy titled 1741, canvas 479, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/b2/14i/gb214io8lvog.jpg",
+      "sha256": "e59322d9a92a04609141715f34cc6d3822c54d9c1a7814d243e50cdbe0e8f6fe",
+      "locus": "NSK copy titled 1741, canvas 480, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/5j/l5f/g5jl5f1e385r.jpg",
+      "sha256": "09c9e929ebd87f772135701f688024b3d95c7953a9fc652edca5745f7ac6e5b5",
+      "locus": "NSK copy titled 1741, canvas 481, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/n7/5kt/gn75kt21a5nr.jpg",
+      "sha256": "4aa1d27cf27545413ae8b22d29d9bd4a152a0ecc721584d4c58c328243556a72",
+      "locus": "NSK copy titled 1741, canvas 482, title or March calendar and Masses"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/o7/p2t/go7p2t1o54og.jpg",
+      "sha256": "6e5a012090f3feb65aa05f4c382d3b2eea5e477c7b3918a087bb6725922bc112",
+      "locus": "NSK copy titled 1741, canvas 329, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/km/e6h/gkme6hb4157g.jpg",
+      "sha256": "496713c08448c48cb7efec6205faa9fd139091075ea0fa6a19694c1ec28538da",
+      "locus": "NSK copy titled 1741, canvas 331, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/vv/26i/gvv26i5nkv3g.jpg",
+      "sha256": "66675578c9cf52205611de4c4176ea8f6b269700fcf77432c0de9708fb031515",
+      "locus": "NSK copy titled 1741, canvas 336, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/n7/5kt/gn75kt218m5r.jpg",
+      "sha256": "7ea3c091f2fc8a121d1d1eb3f93e04a4533e88fca063683faecccb383bee7d44",
+      "locus": "NSK copy titled 1741, canvas 346, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/zd/vli/rzdvlil9d15r.jpg",
+      "sha256": "ae7c0baf688fb8e7eb7a427965e3a4e915222b54afd80d70edaef2fb63965669",
+      "locus": "NSK copy titled 1741, canvas 347, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/lm/eoh/glmeohbkp8br.jpg",
+      "sha256": "0ea924c5a2e8a8b6dd372f981a1632cabd1b3625316758d337594c57b3c484e0",
+      "locus": "NSK copy titled 1741, canvas 348, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/77/vlt/g77vltj9dvlg.jpg",
+      "sha256": "ab805d9500fa575401ddc8b2997b7e724e7a3acffd26de76ccc9f787cc8b6da5",
+      "locus": "NSK copy titled 1741, canvas 349, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/4z/j6t/g4zj6t89ak1g.jpg",
+      "sha256": "90b1ff4c7022c46d4c3aadfc8371515345d80d2483c04653f9aa67623501605a",
+      "locus": "NSK copy titled 1741, canvas 352, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/km/e6h/gkme6hb41p7g.jpg",
+      "sha256": "15825755312a4e109925039dd24d090cfa304d08e8241aa9f38a542f90711441",
+      "locus": "NSK copy titled 1741, canvas 353, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/27/3jt/g273jt219n3r.jpg",
+      "sha256": "bca54e92623ca1175e78bac087e600dddcbc3501c2ac6f241b2be33ee9ae1037",
+      "locus": "NSK copy titled 1741, canvas 354, separate 1881 Order and Canon"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/37/a9t/r37a9t19d5dr.jpg",
+      "sha256": "a997f7be984203549a9716c472ff808c41ef28603914cf055217138fadeafa52",
+      "locus": "NSK copy titled 1741, canvas 694, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/8d/zmi/r8dzmimope3r.jpg",
+      "sha256": "4f715e449e0fe58edecac65a7af47e3fc0c6d3c6617e6a0a95b07189246be1d0",
+      "locus": "NSK copy titled 1741, canvas 695, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/vv/26i/gvv26i5n476g.jpg",
+      "sha256": "ef2ff756860d620ef228ac93d16cf162bb23f02d8865dcfdbba150a5cd87312e",
+      "locus": "NSK copy titled 1741, canvas 696, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/jm/e9h/rjme9hbolemg.jpg",
+      "sha256": "992dffe431f52ce275178a36cb20fe237c21bad4e441312b6b664204dde45603",
+      "locus": "NSK copy titled 1741, canvas 697, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/d3/v2t/gd3v2t89ol8r.jpg",
+      "sha256": "8aae610bd762a3c6273fb6f0e93369de54de25dafbcfefb46b3332233347c6e2",
+      "locus": "NSK copy titled 1741, canvas 700, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/ev/21i/rev21ij54lzg.jpg",
+      "sha256": "bcdd017cfe5fde3dd40b8b1004eed0e36a3f56beedf5130599663137bfcc85c7",
+      "locus": "NSK copy titled 1741, canvas 702, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/b2/14i/gb214io8ljzg.jpg",
+      "sha256": "14ecc396563b1beadcd0a2c18e05d1b03eeca6befcc25742688b97f5b0e2946f",
+      "locus": "NSK copy titled 1741, canvas 704, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/5j/l5f/g5jl5f1e329r.jpg",
+      "sha256": "2c6e4689da8946e040c3dec020e8de91845f9a03a80f0b79282c2f859ef52b8b",
+      "locus": "NSK copy titled 1741, canvas 705, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/n7/5kt/gn75kt21a4br.jpg",
+      "sha256": "53b056bc93082753d80b73c0bfd9b2b3c9247e7caf7325bf4e9175a1d5cd806a",
+      "locus": "NSK copy titled 1741, canvas 706, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/zd/vli/rzdvlil9an4r.jpg",
+      "sha256": "8d4b7f8b8689eb242344b8f31ed0a5c49e1269620eb90afd9c3a135e8c0e1da4",
+      "locus": "NSK copy titled 1741, canvas 707, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/lm/eoh/glmeohbkjllr.jpg",
+      "sha256": "5a0863f835ef868ac14f2b2e42b742a64dddf467450d715d645a03240671d14e",
+      "locus": "NSK copy titled 1741, canvas 708, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/77/vlt/g77vltj9epmg.jpg",
+      "sha256": "8a516439b5df9f28e38c32e540325bd9d34a7103fd5f29c9759c721d1302ddec",
+      "locus": "NSK copy titled 1741, canvas 709, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/o7/p2t/go7p2t1odpjg.jpg",
+      "sha256": "3c5869d0d9571ae8a440ba811062395f3ccd2397ed0acf04d66feca1ac4f7c94",
+      "locus": "NSK copy titled 1741, canvas 711, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/4z/j6t/g4zj6t89vpzg.jpg",
+      "sha256": "49c284cbc377380391177ba0cb15a753aa822b19c68e9207e60f9eeed8e4de86",
+      "locus": "NSK copy titled 1741, canvas 712, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/km/e6h/gkme6hb4vl5g.jpg",
+      "sha256": "584c48123a3701a115c663179e52a65c91053d1c13956e33cf81ff3ec1ac47ff",
+      "locus": "NSK copy titled 1741, canvas 713, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/n7/5kt/gn75kt21aeor.jpg",
+      "sha256": "f896b6d274c17c193e3bfccc31ecec8c9382d48dad4970a49b68db83c07ad282",
+      "locus": "NSK copy titled 1741, canvas 807, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/r/zd/vli/rzdvlil9a6mr.jpg",
+      "sha256": "ae639012c875ae21ae00988c67d165089d9dd417a92c07d6061f6d3fedbde4ba",
+      "locus": "NSK copy titled 1741, canvas 808, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/lm/eoh/glmeohbkj1nr.jpg",
+      "sha256": "68c174a97d5ddc99a2d1648eaa8d3a14f20c5ccf8fe3101000162df8b1e7ff73",
+      "locus": "NSK copy titled 1741, canvas 809, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://glagolitic.eu/edb6zs2a/part/g/77/vlt/g77vltj9eajg.jpg",
+      "sha256": "d67d2d84dbef7dbcd819d1e7bd8d73cd0b33b78021bac6c4d8d0a22370a5e51d",
+      "locus": "NSK copy titled 1741, canvas 810, end of Roman pagination and separate 1881 Appendix"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2059611",
+      "sha256": "3dbf26322cabbc24428783064b70aa2fcafd43654c43f711ea8e27fce777e608",
+      "locus": "NSK copy titled 1896, canvas 7, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2059612",
+      "sha256": "65411751fa2cd393cfdd1cdb10c27c8812ab74a9895268a4f458dfc0c99300c8",
+      "locus": "NSK copy titled 1896, canvas 8, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060751",
+      "sha256": "b3f0c8a553877ca2345bde888b772758038b9a368f69f3c45cc5126eb8e6b571",
+      "locus": "NSK copy titled 1896, canvas 707, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060752",
+      "sha256": "0ef6b0119581fb4c4894320f48d744d92c90cedb52c3279215a785839426bb22",
+      "locus": "NSK copy titled 1896, canvas 708, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060823",
+      "sha256": "423d3e91b5d186b2f4876b93d69412e980235a12b0dcd99ad04609f195ccdd94",
+      "locus": "NSK copy titled 1896, canvas 779, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060826",
+      "sha256": "5c94695efcddd675a9d3e9a61de6846b2f3e2e865b0cda5958fef4410f074ac8",
+      "locus": "NSK copy titled 1896, canvas 782, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060827",
+      "sha256": "19216722ee0a14d04e2b335d27955efd0dbf50d3fb5e97d5a42dd7f98b1098d1",
+      "locus": "NSK copy titled 1896, canvas 783, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060828",
+      "sha256": "e92494b77d2d9bab6949ccf854cef7896651f4da123cc95b3c2c63d10bcd7226",
+      "locus": "NSK copy titled 1896, canvas 784, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060829",
+      "sha256": "6f639054172b9b341c4dd258e938e16734050b0ba708d817da2e60a89208f47d",
+      "locus": "NSK copy titled 1896, canvas 785, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060830",
+      "sha256": "8a7647dcb6f6b1645872eeb44ef39efbd4bfa25b67dddb3418de7fc1d2293d28",
+      "locus": "NSK copy titled 1896, canvas 786, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060831",
+      "sha256": "65c91567e8b6ad16eb3bda03349526c91e42f0367075a5ad3bbf70c3f4f7c5fc",
+      "locus": "NSK copy titled 1896, canvas 787, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060832",
+      "sha256": "9a8e005b7b98566e274f5a4bdfccdb1ebbe6d8c8f87daa2537aac8b153d4d1f4",
+      "locus": "NSK copy titled 1896, canvas 788, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060833",
+      "sha256": "db38658960e56f15556c273a589f180b0175a1ce582eb0ac8930e4e82e0a6535",
+      "locus": "NSK copy titled 1896, canvas 789, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060834",
+      "sha256": "3f354dcd172d2af7344b4d94ca6bd1622417ad2897ee4999f9cb467281c712d0",
+      "locus": "NSK copy titled 1896, canvas 790, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060835",
+      "sha256": "c71dffd542dd9c017ffa14fd29802a07b2f2cbaa7766ef64ad69f10b470e4377",
+      "locus": "NSK copy titled 1896, canvas 791, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060836",
+      "sha256": "052882f144d2724ea17f505af7c90b6b4aea0a2975f9f0934a2e388bd8b4f26b",
+      "locus": "NSK copy titled 1896, canvas 792, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060837",
+      "sha256": "2709ee1b7bc169a20c131071428744c2a84dba1b487d2131130638988795940c",
+      "locus": "NSK copy titled 1896, canvas 793, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060838",
+      "sha256": "ee063b03b6b9a2246ff1353d46688472b75134a080fadea6fd3cc3d73f2818b3",
+      "locus": "NSK copy titled 1896, canvas 794, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060839",
+      "sha256": "d38a0e9df449dc8950891337510d0235144e692f63d7434317835441833306c6",
+      "locus": "NSK copy titled 1896, canvas 795, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060840",
+      "sha256": "188a898b6138883f43ca223b3f99e1e4e5c5d0193dd32280ac92668de2f2e125",
+      "locus": "NSK copy titled 1896, canvas 796, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060841",
+      "sha256": "f8da9fc503532074b50b315eeecd65caf791682e4567d2a633b33abf165e755b",
+      "locus": "NSK copy titled 1896, canvas 797, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060842",
+      "sha256": "4f313b7fe454154b518826b2f96ba2b4dd9ab441ee93d51e3ee2a755d6a34be9",
+      "locus": "NSK copy titled 1896, canvas 798, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060843",
+      "sha256": "7dff3c93b5ef5b207be9a0fef7cae9f7f06b07643c45df93805e61a0f25db628",
+      "locus": "NSK copy titled 1896, canvas 799, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060844",
+      "sha256": "2747185b4011bac296517c5c32f5accd5391d7f194c3fc5283431720659ffc3e",
+      "locus": "NSK copy titled 1896, canvas 800, title, permission or extent and ordering of numbered series"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060845",
+      "sha256": "42aacb0672503df27a5d13c2107924b58dd487d021a195d49526c9d82caa99cf",
+      "locus": "NSK copy titled 1896, canvas 801, 1881 supplement, opening, final index and imprint"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060940",
+      "sha256": "54e39cec55c35c174662e18f9e89c84ea623bed74f4ee01e8b331bb87484fabb",
+      "locus": "NSK copy titled 1896, canvas 896, 1881 supplement, opening, final index and imprint"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060941",
+      "sha256": "cb8480ce4169cc13500c44fc783a036ddd932d58a59a0714294a8399d0fc5a2c",
+      "locus": "NSK copy titled 1896, canvas 897, 1881 supplement, opening, final index and imprint"
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=2060942",
+      "sha256": "cfc6f4416fc909d51009ca19bf1f3f8a2317f9c6702949ae08fff3420e55a795",
+      "locus": "NSK copy titled 1896, canvas 898, 1881 supplement, opening, final index and imprint"
+    },
+    {
+      "url": "https://www.byzcath.org/etc/Keleher-Studies-Byz-Liturgy-1.pdf",
+      "sha256": "3c026ebd1be9394bbaf2bd791272015024e3bd0a17a50b7dd342c05a768ff642",
+      "locus": "PDF 45–47, printed pp. 37 n. 75, 38 n. 78, 39 n. 79. Mihalik’s 1970 directions and Chelena’s 1975 booklet"
+    },
+    {
+      "url": "https://metropolitancantorinstitute.org/NewServiceBooks.html",
+      "sha256": "496c93b5dba3bc33007eeaf6e59acc70d64e07171cd692b1ebaaa1c4968721ee",
+      "locus": "The New Service Books, Part 1, paragraph on three earlier texts and the 2007 common text"
+    },
+    {
+      "url": "http://reckokatolici-otrokovice.cz/svlitcz.pdf",
+      "sha256": "dcbeddf0843ebeb3e3f563248493a43f134d299c53991658057daff714917e4f",
+      "locus": "PDF pp. 1–2, 21–22, 44, 47–49, 57, 59, 62, 66, 99"
+    },
+    {
+      "url": "https://3006cec2e8.clvaw-cdnwnd.com/3273be68d10c87aa222d0e86ee23d75e/200005269-2bad82badb/V%C3%BDro%C4%8D%C3%AD_25_let_AE_m.pdf?ph=3006cec2e8",
+      "sha256": "bd180944c0085d817318e2ea56fe1a37c5065b1508eb7a5ef0fd1a263c00053e",
+      "locus": "PDF 56, printed p. 109, Liturgické knihy"
+    },
+    {
+      "url": "https://reckokatolici-otrokovice.webnode.cz/bohosluzby/o-liturgii/",
+      "sha256": "1e1c1d0f7403f0dd808b54911391d4d91a7ad98ec144e5fdd232f5219b40a12a",
+      "locus": "Stručně o českém překladu and O obsahu svaté liturgie, Liturgie katechumenů and Liturgie věřících"
+    }
+  ]
+}

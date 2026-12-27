@@ -330,7 +330,7 @@
       "title": "Missale Lugdunense, Lyon, 1737, Ordinarium Missae and Canon",
       "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA226",
       "kind": "primary-book",
-      "inspection": "Read the title, introductory letter and selected prayers on pp. 226–227, 231–232, 265–267, 276 and 278–284. The Ordinary begins on p. 226 and the Canon on p. 265.",
+      "inspection": "Read the title, introductory letter and selected prayers on pp. 226–227, 231–232, 265–267, 276 and 278–284. The Ordinary begins on p. 226 and the Canon on p. 265. Also read the opening of the sung prefaces on p. 233 and the section without chant on pp. 260–264.",
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The page numbers refer to the series that contains the Ordinary. No full comparison of the prefaces or chant."
@@ -340,7 +340,7 @@
       "title": "Missale Romano-Lugdunense, Paris and Lyon, 1866, Ordo Missae and Canon",
       "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA209",
       "kind": "primary-book",
-      "inspection": "Read the title, Ordo Missae, Ritus Lugdunensis, pp. 209–213, and selected pages of the Canon, pp. 247–248 and 255–261.",
+      "inspection": "Read the title, Ordo Missae, Ritus Lugdunensis, pp. 209–213, and selected pages of the Canon, pp. 247–248 and 255–261. Also read the prefaces without chant, Google Books RA1-PA237 through RA1-PA246, ending on p. 246 bis. Checked the solemn prefaces on pp. 214–215, 229–230 and 239–240.",
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The differences concern these printed orders. A direction elsewhere in the book may supplement the one in the Ordinary."
@@ -2876,18 +2876,23 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "scholarly-description",
-      "summary": "The cup is lifted too.",
+      "summary": "Bonniwell dates the showing of the chalice after consecration.",
       "components": [
         "rubrics"
       ],
       "changes": [
         {
           "component": "rubrics",
-          "before": "The cup is not shown.",
-          "after": "The cup is lifted after the consecration.",
-          "locus_before": "Legg, pp. 80–81, for the thirteenth century",
+          "before": "The printed Canon gives the words over the chalice and passes from the command to remember to Unde et memores without directing the priest to show the chalice.",
+          "after": "Bonniwell dates the showing of the chalice after consecration to the second half of the sixteenth century.",
+          "locus_before": "Venice 1484, registered Order of Mass, Simili modo to Unde et memores, reading lines 51–52",
           "locus_after": "Bonniwell, pp. 127 and 187",
           "evidence": [
+            {
+              "source_id": "western-uses-orders-2026-11:src-op-1484-archive",
+              "locus": "Venice 1484, registered Order of Mass, Simili modo to Unde et memores, reading lines 51–52",
+              "claim": "The printed Canon gives the words over the chalice and passes from the command to remember to Unde et memores without directing the priest to show the chalice."
+            },
             {
               "source_id": "orders-lyon:bonniwell",
               "locus": "p. 127, note, and p. 187",
@@ -2911,9 +2916,19 @@
           "source_id": "orders-lyon:legg-tracts",
           "locus": "pp. 80–81",
           "claim": "Has the older rule."
+        },
+        {
+          "source_id": "western-orders-2026-12:dominican-1921-ordinarium",
+          "locus": "Appendix, p. 242, §§84–86",
+          "claim": "After consecration the priest shows the Host to those standing behind him. At Accipiens et hunc he lifts the cup slightly, sets it down for the sign of the cross, lifts it again and sets it down and covers it after the words about forgiveness of sins."
+        },
+        {
+          "source_id": "western-uses-orders-2026-11:src-op-1484-archive",
+          "locus": "Venice 1484, registered Order of Mass, Simili modo to Unde et memores, reading lines 51–52",
+          "claim": "The printed Canon gives the words over the chalice and passes from the command to remember to Unde et memores without directing the priest to show the chalice."
         }
       ],
-      "limitations": "No act of the Order was found, and the Missal of 1484 was not checked for this gesture.",
+      "limitations": "The earlier direction for lifting the chalice slightly during the narrative differs from showing it after consecration. The silence of the printed Canon of 1484 does not establish local practice. The act introducing the later showing remains unidentified.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -4846,7 +4861,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "Lyon retains the opening versicles and the joint offering of bread and wine. Changes include the absolution, the prayer at the chalice, the response about the sacrifice and the Agnus Dei for the dead.",
+      "summary": "Lyon retains the opening versicles and the joint offering of bread and wine. Changes include the absolution, the prayer at the chalice, the response about the sacrifice and the Agnus Dei for the dead. The later book gives separate prefaces for Corpus Christi, the Lyon martyrs and Masses for the dead.",
       "components": [
         "ordinary",
         "anaphoras"
@@ -5079,6 +5094,329 @@
               "claim": "The priest says the prayer three times in a slightly raised voice, devoutly and humbly. The printed text has no direction after “dignus” to continue quietly."
             }
           ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The series opens with the Nativity.",
+          "after": "The series opens with Advent. Its preface celebrates the promised Saviour who teaches the ignorant, justifies sinners and helps the weak. The rubric includes Christmas Eve.",
+          "locus_before": "Praefationes sine cantu, p. 260, opening of the series",
+          "locus_after": "Praefationes sine cantu, opening page before p. 238 bis, RA1-PA237",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 260, opening of the series",
+              "claim": "The series opens with the Nativity."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, opening page before p. 238 bis, RA1-PA237",
+              "claim": "The series opens with Advent. Its preface celebrates the promised Saviour who teaches the ignorant, justifies sinners and helps the weak. The rubric includes Christmas Eve."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Christmas preface names the three Masses of Christmas, the Circumcision, the Presentation, the Purification and Corpus Christi.",
+          "after": "The Christmas rubric covers the interval to Epiphany except the octave day of John the Apostle. It also names the Purification, the Transfiguration and the Holy Name of Jesus.",
+          "locus_before": "Praefationes sine cantu, pp. 260–261, Nativity and Epiphany",
+          "locus_after": "Praefationes sine cantu, opening page before p. 238 bis, RA1-PA237",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, pp. 260–261, Nativity and Epiphany",
+              "claim": "The Christmas preface names the three Masses of Christmas, the Circumcision, the Presentation, the Purification and Corpus Christi."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, opening page before p. 238 bis, RA1-PA237",
+              "claim": "The Christmas rubric covers the interval to Epiphany except the octave day of John the Apostle. It also names the Purification, the Transfiguration and the Holy Name of Jesus."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The rubric limits the preface to Epiphany itself. The same page ends the special Communicantes there.",
+          "after": "The preface and the proper Communicantes extend through the octave.",
+          "locus_before": "Praefationes sine cantu, p. 261, In Epiphania",
+          "locus_after": "Praefationes sine cantu, p. 238 bis, In Epiphania Domini",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 261, In Epiphania",
+              "claim": "The rubric limits the preface to Epiphany itself. The same page ends the special Communicantes there."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 238 bis, In Epiphania Domini",
+              "claim": "The preface and the proper Communicantes extend through the octave."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The next preface after Epiphany is that of the Cross.",
+          "after": "A Lenten preface intervenes from Ash Wednesday through the Saturday before Passion Sunday, except on feasts with their own preface. It praises fasting for curbing vices and lifting the mind.",
+          "locus_before": "Praefationes sine cantu, p. 261, after Epiphany",
+          "locus_after": "Praefationes sine cantu, pp. 238–239 bis, In Quadragesima",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 261, after Epiphany",
+              "claim": "The next preface after Epiphany is that of the Cross."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, pp. 238–239 bis, In Quadragesima",
+              "claim": "A Lenten preface intervenes from Ash Wednesday through the Saturday before Passion Sunday, except on feasts with their own preface. It praises fasting for curbing vices and lifting the mind."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Cross rubric names Passion Sunday, Palm Sunday and the feasts of the Finding and Exaltation of the Cross.",
+          "after": "The rubric runs from Passion Sunday up to but excluding Holy Thursday, except on feasts with their own preface. It includes Masses of the Cross and Passion.",
+          "locus_before": "Praefationes sine cantu, p. 261, De Cruce",
+          "locus_after": "Praefationes sine cantu, p. 239 bis, In Missis de Passione et de S. Cruce",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 261, De Cruce",
+              "claim": "The Cross rubric names Passion Sunday, Palm Sunday and the feasts of the Finding and Exaltation of the Cross."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 239 bis, In Missis de Passione et de S. Cruce",
+              "claim": "The rubric runs from Passion Sunday up to but excluding Holy Thursday, except on feasts with their own preface. It includes Masses of the Cross and Passion."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "In this series the Easter preface follows the Cross.",
+          "after": "Between the Passion and Easter prefaces stands a Holy Thursday preface. It names Christ as priest and victim and links his self-offering at the supper to the command to offer.",
+          "locus_before": "Praefationes sine cantu, p. 261, from De Cruce to Praefatio paschalis",
+          "locus_after": "Praefationes sine cantu, p. 239 bis, In Cena Domini",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 261, from De Cruce to Praefatio paschalis",
+              "claim": "In this series the Easter preface follows the Cross."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 239 bis, In Cena Domini",
+              "claim": "Between the Passion and Easter prefaces stands a Holy Thursday preface. It names Christ as priest and victim and links his self-offering at the supper to the command to offer."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Easter preface runs from Holy Saturday through the Sunday after Easter. It distinguishes the night from the day.",
+          "after": "The Easter preface extends to the Ascension unless a proper preface intervenes. The wording for the night and day gives way after the Saturday in white to a form without either noun.",
+          "locus_before": "Praefationes sine cantu, pp. 261–262, Easter",
+          "locus_after": "Praefationes sine cantu, p. 240 bis, In Paschate",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, pp. 261–262, Easter",
+              "claim": "The Easter preface runs from Holy Saturday through the Sunday after Easter. It distinguishes the night from the day."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 240 bis, In Paschate",
+              "claim": "The Easter preface extends to the Ascension unless a proper preface intervenes. The wording for the night and day gives way after the Saturday in white to a form without either noun."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Ascension preface follows the Easter inserts for the Canon.",
+          "after": "A preface for Pothinus and companions and Irenaeus and companions now stands here. It describes the faith as sown through the martyrs’ toil and made fruitful by their blood. Votive Masses of the martyrs are included.",
+          "locus_before": "Praefationes sine cantu, p. 262, between Easter and Ascension",
+          "locus_after": "Praefationes sine cantu, pp. 240–241 bis, De SS. Pothino et Soc. et de SS. Irenaeo et Soc.",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 262, between Easter and Ascension",
+              "claim": "The Ascension preface follows the Easter inserts for the Canon."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, pp. 240–241 bis, De SS. Pothino et Soc. et de SS. Irenaeo et Soc.",
+              "claim": "A preface for Pothinus and companions and Irenaeus and companions now stands here. It describes the faith as sown through the martyrs’ toil and made fruitful by their blood. Votive Masses of the martyrs are included."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The rubric assigns the preface to Ascension Day and expressly limits the special Communicantes to that day.",
+          "after": "The preface runs to the eve of Pentecost, excluding that vigil, with exceptions for proper prefaces. The special Communicantes continues through the Ascension octave.",
+          "locus_before": "Praefationes sine cantu, pp. 262–263, Ascension",
+          "locus_after": "Praefationes sine cantu, pp. 241–242 bis, In Ascensione Domini",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, pp. 262–263, Ascension",
+              "claim": "The rubric assigns the preface to Ascension Day and expressly limits the special Communicantes to that day."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, pp. 241–242 bis, In Ascensione Domini",
+              "claim": "The preface runs to the eve of Pentecost, excluding that vigil, with exceptions for proper prefaces. The special Communicantes continues through the Ascension octave."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The rubric runs from the vigil through the following Saturday. The prayer speaks of the Spirit poured out today.",
+          "after": "The same span is given. A new direction for votive Masses of the Holy Spirit omits the words about today.",
+          "locus_before": "Praefationes sine cantu, p. 263, Pentecost",
+          "locus_after": "Praefationes sine cantu, p. 242 bis, In Pentecoste",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 263, Pentecost",
+              "claim": "The rubric runs from the vigil through the following Saturday. The prayer speaks of the Spirit poured out today."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 242 bis, In Pentecoste",
+              "claim": "The same span is given. A new direction for votive Masses of the Holy Spirit omits the words about today."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Trinity rubric also assigns this preface to the Transfiguration.",
+          "after": "The Transfiguration takes the Christmas preface. The Trinity preface is assigned also to votive Masses of the Trinity and Sundays without their own preface.",
+          "locus_before": "Praefationes sine cantu, p. 263, Trinity",
+          "locus_after": "Praefationes sine cantu, opening page before p. 238 bis and p. 242 bis",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 263, Trinity",
+              "claim": "The Trinity rubric also assigns this preface to the Transfiguration."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, opening page before p. 238 bis and p. 242 bis",
+              "claim": "The Transfiguration takes the Christmas preface. The Trinity preface is assigned also to votive Masses of the Trinity and Sundays without their own preface."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Corpus Christi takes the Christmas preface, which describes the light made known through the Incarnation.",
+          "after": "Corpus Christi has a preface of the Blessed Sacrament. Christ offers and is himself the offering. He invites the faithful to the sacred banquet and becomes their food.",
+          "locus_before": "Praefationes sine cantu, p. 260, De Nativitate",
+          "locus_after": "Praefationes sine cantu, p. 243 bis, De SS. Sacramento",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 260, De Nativitate",
+              "claim": "Corpus Christi takes the Christmas preface, which describes the light made known through the Incarnation."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 243 bis, De SS. Sacramento",
+              "claim": "Corpus Christi has a preface of the Blessed Sacrament. Christ offers and is himself the offering. He invites the faithful to the sacred banquet and becomes their food."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Marian preface immediately follows the Trinity preface.",
+          "after": "A preface here for the birth of John the Baptist recalls his response in the womb and the loosening of his father’s tongue.",
+          "locus_before": "Praefationes sine cantu, pp. 263–264, Trinity to Mary",
+          "locus_after": "Praefationes sine cantu, pp. 243–244 bis, De Nativitate S. Joannis Baptistae",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, pp. 263–264, Trinity to Mary",
+              "claim": "The Marian preface immediately follows the Trinity preface."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, pp. 243–244 bis, De Nativitate S. Joannis Baptistae",
+              "claim": "A preface here for the birth of John the Baptist recalls his response in the womb and the loosening of his father’s tongue."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "No separate preface of the saints stands between Trinity and Mary.",
+          "after": "The preface for All Saints, also assigned to patrons and titular saints lacking a proper preface, speaks of the example, fellowship and intercession of the saints.",
+          "locus_before": "Praefationes sine cantu, pp. 263–264, Trinity to Mary",
+          "locus_after": "Praefationes sine cantu, p. 244 bis, De Sanctis",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, pp. 263–264, Trinity to Mary",
+              "claim": "No separate preface of the saints stands between Trinity and Mary."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 244 bis, De Sanctis",
+              "claim": "The preface for All Saints, also assigned to patrons and titular saints lacking a proper preface, speaks of the example, fellowship and intercession of the saints."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The series passes from Trinity to Mary without a dedication preface.",
+          "after": "The dedication preface asks God to hear the faithful who call upon him in the church. It describes priests offering praise and the people fulfilling vows.",
+          "locus_before": "Praefationes sine cantu, pp. 263–264, Trinity to Mary",
+          "locus_after": "Praefationes sine cantu, pp. 244–245 bis, De Dedicatione",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, pp. 263–264, Trinity to Mary",
+              "claim": "The series passes from Trinity to Mary without a dedication preface."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, pp. 244–245 bis, De Dedicatione",
+              "claim": "The dedication preface asks God to hear the faithful who call upon him in the church. It describes priests offering praise and the people fulfilling vows."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The variable titles named in the rubric include the Conception.",
+          "after": "The rubric specifies the Immaculate Conception. It also assigns a separate expression for the Seven Sorrows and another for Mount Carmel.",
+          "locus_before": "Praefationes sine cantu, p. 264, Marian preface",
+          "locus_after": "Praefationes sine cantu, p. 245 bis, De B. Maria Virgine",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 264, Marian preface",
+              "claim": "The variable titles named in the rubric include the Conception."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 245 bis, De B. Maria Virgine",
+              "claim": "The rubric specifies the Immaculate Conception. It also assigns a separate expression for the Seven Sorrows and another for Mount Carmel."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The rubric expressly assigns the common preface to Masses for the dead at any time of year.",
+          "after": "A distinct preface for the dead follows the common one. It sets the certainty of death against the promised resurrection and contrasts an earthly dwelling with an eternal one.",
+          "locus_before": "Praefationes sine cantu, p. 264, common preface",
+          "locus_after": "Praefationes sine cantu, p. 246 bis, Pro Defunctis",
+          "evidence": [
+            {
+              "source_id": "orders-lyon:lyon-1737-ordo",
+              "locus": "Praefationes sine cantu, p. 264, common preface",
+              "claim": "The rubric expressly assigns the common preface to Masses for the dead at any time of year."
+            },
+            {
+              "source_id": "orders-lyon:lyon-1866-ordo",
+              "locus": "Praefationes sine cantu, p. 246 bis, Pro Defunctis",
+              "claim": "A distinct preface for the dead follows the common one. It sets the certainty of death against the promised resurrection and contrasts an earthly dwelling with an eternal one."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -5101,9 +5439,19 @@
           "source_id": "orders-lyon:lyon-1866-ordo",
           "locus": "pp. 212–213, 255–261",
           "claim": "The rubric now explicitly allows singing Libera nos at solemn Mass. The joint offering, Agnus before the mixing prayer, prayers before Communion and joint formula naming both Body and Blood survive. Placeat still follows the dismissal."
+        },
+        {
+          "source_id": "orders-lyon:lyon-1737-ordo",
+          "locus": "pp. 233, 260 and 264, headings and assignments",
+          "claim": "The sung and unsung series both begin with Christmas. Corpus Christi takes the Christmas preface. The common preface serves for the dead."
+        },
+        {
+          "source_id": "orders-lyon:lyon-1866-ordo",
+          "locus": "pp. 214–215, 229–230 and 239–240, solemn series",
+          "claim": "The solemn prefaces also include Advent, the Blessed Sacrament and the dead."
         }
       ],
-      "limitations": "This compares two books more than a century apart. The changes could have entered any time between them. The books do not establish how the cathedral or other churches carried out the directions.",
+      "limitations": "This compares two books more than a century apart. The changes could have entered any time between them. The books do not establish how the cathedral or other churches carried out the directions. The comparisons of prefaces cover the two sections without chant. A prayer absent from one such section could still occur in a proper or another part of that book.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -5140,7 +5488,7 @@
       "tradition_id": "dominican",
       "period": "1216–1256",
       "missing": "The Order of Mass before Humbert, and the act by which the cup came to be shown.",
-      "next_source": "Missals from before 1256 that the study of 2014 names, among them one at the Getty Museum (Ludwig V 5) and Vatican, lat. 10773; the acts of the chapters of 1551 to 1600. Gleeson identifies a further witness at Paris, BnF Latin 8884, ff. 126vb–133rb, with general rubrics at ff. 292rb–293vb.",
+      "next_source": "Compare early Dominican manuscripts with the distinction between the Host and chalice in the 1921 Ordinarium, appendix p. 242. Seek a later chapter act ordering the showing of the chalice after consecration.",
       "consequence": "What Humbert changed in the Mass itself cannot be shown."
     },
     {
@@ -5163,8 +5511,8 @@
       "id": "orders-lyon:gap-lyon-missals",
       "tradition_id": "lyon-romano-lugdunense",
       "period": "814–1904",
-      "missing": "The earlier manuscript orders, the Lyon missals of 1487, 1620 and 1904 and the remaining portions of 1737 and 1866, especially the prefaces and the rubrics outside the Ordinary.",
-      "next_source": "Collate the newly read pages with the Lyon copies and with the missal of 1771 to date the intervening changes.",
+      "missing": "The earlier manuscript orders, the Lyon missals of 1487, 1620 and 1904 and the parts of 1737 and 1866 outside the passages compared. The prefaces without chant have now been compared. The full musical settings, rubrics outside the Ordinary and proper Masses still require comparison.",
+      "next_source": "Check the corresponding prefaces in Montazet’s Missal of 1771, especially those of the Lyon martyrs, Corpus Christi and the dead. Compare the solemn and ferial chants separately.",
       "consequence": "The two printed orders show particular differences from the confession through the last Gospel. They leave the date and local application of individual changes open."
     },
     {

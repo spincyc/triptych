@@ -8,7 +8,7 @@
       "id": "hispanic-gallican:spain",
       "label": "The old Spanish Mass, as councils and writers show it",
       "family": "Hispanic / Mozarabic",
-      "scope": "What councils, writers, letters and chronicles say about the Mass in Spain from about 300 to 1851. It holds no Mass book.",
+      "scope": "Councils, writers, letters and chronicles on the Mass in Spain from about 300 to 1851, checked against the surviving books.",
       "coverage_note": "The books themselves stand under the Hispanic traditions A and B. This record joins them and does not repeat them. The words of the Mass before about 700 are mostly unknown."
     },
     {
@@ -49,13 +49,13 @@
     },
     {
       "id": "hispanic-gallican:ildefonsus-julian-pl96",
-      "title": "Julian’s praise of Ildefonsus and Felix’s Life of Julian, Patrologia Latina 96",
+      "title": "Julian of Toledo, prayer before De comprobatione aetatis sextae, Mass prayers, praise of Ildefonsus and Felix’s Life of Julian, Patrologia Latina 96",
       "url": "https://archive.org/details/patrologiaecursu96mign",
       "kind": "critical-edition",
-      "inspection": "Cols. 43–44 and 449–450 were read. Read in the scan’s text layer, which has reading errors.",
-      "checked_on": "2026-12-23",
+      "inspection": "Cols. 43–44 and 449–450 were read. Read in the scan’s text layer, which has reading errors. On 27 December 2026 read the page images at col. 537 and cols. 757–760, including the editorial notice, the opening prayer of the treatise and the corresponding Mass prayer.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Two short lives by admirers. They name the works but do not quote the prayers."
+      "limitations": "The lives name works without quoting prayers. The later editor compares the prayer opening the treatise with a prayer in printed missals. Neither the attribution nor this resemblance dates its use at Mass."
     },
     {
       "id": "hispanic-gallican:frankfurt-794",
@@ -75,7 +75,7 @@
       "inspection": "The Introduction, pp. XIV–XXXII, and the notice of the Verona manuscript (cols. 947–949) were read. Read in the scan’s text layer, which has reading errors.",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "Férotin dates the manuscript Toledo 35.3 to the ninth century; later scholars date it to about 1075–1200. His other volume, the Liber Ordinum of 1904, could not be opened and is known here from his own references."
+      "limitations": "Férotin dates the manuscript Toledo 35.3 to the ninth century; later scholars date it to about 1075–1200. His outline draws on several books. The separate edition of 1904 gives one detailed order."
     },
     {
       "id": "hispanic-gallican:florez-3",
@@ -326,6 +326,16 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The report concerns the surviving copy. The full review, Bernard’s edition and the manuscript have not been collated."
+    },
+    {
+      "id": "hispanic-gallican:ferotin-1904",
+      "title": "Marius Férotin, Le Liber Ordinum en usage dans l’Église wisigothique et mozarabe d’Espagne (Paris, 1904)",
+      "url": "https://books.google.com/books?id=2O81AQAAMAAJ&pg=PA229",
+      "kind": "critical-edition",
+      "inspection": "Read the title, pp. XVII–XVIII, XXI, XXIV and XXVII–XXIX, cols. 227–243, 299–302 and 331–334 in Google Books 2O81AQAAMAAJ. The second part, no. II, was read throughout with the variants, from the bow before the opening chant to Deo gratias.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Férotin prints Silos B with readings from Madrid M and other books. His A and B are manuscript sigla. Both Silos books belong to the northern tradition. This is a reading of the edition, without direct inspection of the manuscripts."
     }
   ],
   "stages": [
@@ -701,7 +711,7 @@
       ],
       "witness_ids": [],
       "witness_label": "Life of Julian by Felix of Toledo",
-      "summary": "Felix, a later archbishop, says that Julian left a book of Masses for the whole year in four parts: some prayers mended, some completed, some new.",
+      "summary": "Felix says that Julian left a book of Masses for the whole year in four parts. Julian revised some prayers, completed others and wrote some anew. A later rubric links both men with the revision of a prayer after the names.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -713,9 +723,29 @@
           "source_id": "hispanic-gallican:ildefonsus-julian-pl96",
           "locus": "cols. 43–44",
           "claim": "Says that Ildefonsus, too, had written Masses."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Col. 230 and n. 1, Accedam ad te",
+          "claim": "Férotin attributes the prayer before the opening chant to Julian. It asks that a seraph cleanse the priest’s lips. He reports that A and M lack both this prayer and its rubric."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Introduction, p. XXI and cols. 331–334, Oratio post nomina offerentium, especially col. 332 n. 1",
+          "claim": "A later rubric names Felix as revising the prayer at Julian’s urging and reports a council prescribing its use at every Mass. The prayer begins Concede nobis and asks pardon, humility and patience. Férotin finds no surviving conciliar act confirming this rule."
+        },
+        {
+          "source_id": "hispanic-gallican:ildefonsus-julian-pl96",
+          "locus": "Col. 537 and cols. 757–760, Monitum and Oratio",
+          "claim": "Accedam ad te opens a treatise addressed to Ervig. It invokes a seraph and a coal from the altar and goes on to pray for the prince. A related prayer after the washing of hands in the Mass lacks that final intercession."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Cols. 299–302, XIII, and cols. 332–334",
+          "claim": "The plea for pardon and the petitions against pride and insults in the long Post nomina also occur in two prayers of the Mass for the priest and his friends or household. This parallel gives no direction of borrowing."
         }
       ],
-      "limitations": "The book itself is lost as a separate work. Scholars have linked one of the two later Spanish traditions with it; that is a guess.",
+      "limitations": "The annual book is lost as a separate work. Neither the editor’s attribution of Accedam nor the later rubric associating Julian with Concede nobis proves that the surviving words were in that book.",
       "reception": "Prayers under Julian’s name were quoted in 794."
     },
     {
@@ -800,7 +830,7 @@
       ],
       "witness_ids": [],
       "witness_label": "The manuscripts used by Marius Férotin, above all Toledo 35.3–35.7 and the books from Silos",
-      "summary": "A Mass usually has nine prayers of its own. The names, the peace, the breaking of the bread, the Creed, the Our Father and a blessing in three parts follow in a fixed order. In one votive Mass the manuscripts differ over the words for those travelling in the prayer for peace.",
+      "summary": "A Mass usually has nine prayers of its own. The Silos book of 1052 gives a votive Mass for many needs. It names those who offer, prays for peace, gives the words over the bread and cup and blesses the people before Communion. Its prayer for peace passes from the sick to those under punishment. Another copy includes travellers between them.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -817,9 +847,39 @@
           "source_id": "hispanic-gallican:janini-votive-1984",
           "locus": "pp. 99 and 107, Missa votiva omnimoda, P II, M f. 136v, S 205 and Férotin 233",
           "claim": "In the prayer for peace Janini finds itineribus constitutos in Silos 3 and reports it absent in Silos 4 and Emilianense 56. He also points to Bobbio 417."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "pp. XVII–XVIII, XXIV, XXVII–XXIX",
+          "claim": "Férotin bases his edition on Silos B, finished on 18 May 1052, and identifies the same Mass in Madrid M at f. 134 and Silos A at f. 44."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Second part, no. II, cols. 229–233, B f. 167 onwards",
+          "claim": "The priest bows before the altar. The opening chant and prayer precede Isaiah, the psalm, Romans and John. The Laudes and Sacrificium follow the Gospel. The heading Missa omnimoda recurs at col. 233."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Cols. 234–236, Missa to Ad Pacem",
+          "claim": "The priest asks forgiveness for himself, then prays for others. Saints, clergy, givers, people and dead are named before Post Nomina. At the peace the list passes directly from morbis obrutos to suppliciis deditos."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Cols. 236–238, Aures ad Dominum to Post Pridie",
+          "claim": "The preface leads to Sanctus and Post Sanctus. The Missa secreta gives the words over bread and cup and a response of faith. The next prayer asks God to hallow the offerings without naming the Holy Spirit in the petition."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Cols. 239–241, including col. 239 n. 1",
+          "claim": "Suscipiatur precedes the invitation to the Our Father. The editor places the breaking here. No separate Creed is given here. After Libera nos the priest puts a particle in the chalice, then comes the call to bow and a threefold blessing."
+        },
+        {
+          "source_id": "hispanic-gallican:ferotin-1904",
+          "locus": "Cols. 241–243, Ad Accedentes to the end of II",
+          "claim": "Gustate et videte is followed by other chants, including one for Easter. Two closing prayers are given. The dismissal ends eamus cum pace and the answer is Deo gratias."
         }
       ],
-      "limitations": "The copies are later than most of the prayers. Férotin dates the chief book, Toledo 35.3, to the ninth century; later scholars date it to about 1075–1200, so the end of the range is set wide.",
+      "limitations": "The order for this votive Mass cannot stand for every feast and Sunday. The copies are later than most of the prayers. Férotin dates Toledo 35.3 to the ninth century. Later scholars place it about 1075–1200.",
       "reception": "Copied at Toledo and Silos while the Roman books came in elsewhere."
     },
     {
@@ -4836,17 +4896,9 @@
       "id": "hispanic-gallican:gap-spanish-words",
       "tradition_id": "hispanic-gallican:spain",
       "period": "400–700",
-      "missing": "The words of the Mass in Spain before about 700. The councils and Isidore describe the Mass but quote almost no prayers.",
-      "next_source": "Studies that date single prayers by their sources, and the Verona prayer book, whose first leaf has five prayers of one Mass.",
-      "consequence": "The prayers in the surviving books cannot be dated one by one here."
-    },
-    {
-      "id": "hispanic-gallican:gap-liber-ordinum",
-      "tradition_id": "hispanic-gallican:spain",
-      "period": "about 1052",
-      "missing": "Férotin’s edition of the Liber Ordinum (1904), with the fullest old order of Mass, could not be opened. The scan that carries its name holds another book.",
-      "next_source": "HathiTrust volume uc1.31158004355375, Férotin (1904), or Janini’s edition of the pontifical. Check the order in full and the votive Mass at Férotin 233.",
-      "consequence": "Férotin’s 1912 summary still supplies the order. Janini’s published collation adds a variant at the peace in a single votive Mass."
+      "missing": "Which surviving prayers can be dated word for word before 700? The attribution of Accedam and the report of a revision of Concede nobis survive in later evidence.",
+      "next_source": "Check the first leaf of the Verona prayer book and the oldest dated witnesses of the two prayers. Look for independent evidence of when the prayer opening Julian’s treatise entered the Mass.",
+      "consequence": "The rubric records an association with Julian and Felix. It cannot date each reading or establish that a council required the prayer throughout Spain."
     },
     {
       "id": "hispanic-gallican:gap-burgos-1080",

@@ -30,7 +30,7 @@
       "label": "Czech-language Byzantine Divine Liturgy",
       "family": "Byzantine",
       "scope": "Holy See-approved Czech text of the Divine Liturgy of St John Chrysostom.",
-      "coverage_note": "Only the approval of the updated translation is recorded; the book and its predecessor were not seen."
+      "coverage_note": "The Prague book of 2007 prints the 2006 approval. The earlier Czech text remains unidentified."
     }
   ],
   "sources": [
@@ -189,8 +189,8 @@
       "title": "S. Keleher, Studies on the Byzantine Liturgy 1",
       "url": "https://www.byzcath.org/etc/Keleher-Studies-Byz-Liturgy-1.pdf",
       "kind": "scholarship",
-      "inspection": "Read printed pp. 32–33 (with n. 5) and 37; also PDF pp. 41 and 78 n. 5, on the approval of 10 December 1964 and its protocol 380/62.",
-      "checked_on": "2026-12-23",
+      "inspection": "Read printed pp. 32–33 (with n. 5) and 37; also PDF pp. 41 and 78 n. 5, on the approval of 10 December 1964 and its protocol 380/62. Printed pp. 37–39, especially nn. 75, 78 and 79, were checked for Parma and Passaic.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "A critique of the 2006 draft translation, written by an opponent of it."
     },
@@ -373,6 +373,36 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The summary does not identify the church for which the book was written."
+    },
+    {
+      "id": "byzantine-collations-2026-12:prague-czech-2007",
+      "title": "Svatá Božská liturgie našeho otce svatého Jana Zlatoústého (Prague, 2007)",
+      "url": "http://reckokatolici-otrokovice.cz/svlitcz.pdf",
+      "kind": "primary-book",
+      "inspection": "Read the title, approval and imprint, the two little litanies, Creed, institution, epiclesis, fraction and thanksgiving.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The Exarchate marks this book for internal use. Only selected prayers and rubrics were checked."
+    },
+    {
+      "id": "byzantine-collations-2026-12:prague-exarchate-2021",
+      "title": "Ročenka Řeckokatolické církve 2021, Liturgické knihy",
+      "url": "https://3006cec2e8.clvaw-cdnwnd.com/3273be68d10c87aa222d0e86ee23d75e/200005269-2bad82badb/V%C3%BDro%C4%8D%C3%AD_25_let_AE_m.pdf?ph=3006cec2e8",
+      "kind": "official-retrospective",
+      "inspection": "Read the liturgical commission’s publication list on p. 109.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The list identifies the edition and approval without comparing earlier translations."
+    },
+    {
+      "id": "byzantine-collations-2026-12:otrokovice-czech",
+      "title": "Řeckokatolická farnost v Otrokovicích, O svaté liturgii v kostce",
+      "url": "https://reckokatolici-otrokovice.webnode.cz/bohosluzby/o-liturgii/",
+      "kind": "official-retrospective",
+      "inspection": "Read the parish account of the Czech translation, the little litanies and the anaphora.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The guide is undated. Its account of common practice supplies no binding instruction."
     }
   ],
   "stages": [
@@ -803,9 +833,14 @@
           "source_id": "byzantine-collations-2026-12:mci-service-books-history",
           "locus": "Paragraph on the four texts in use",
           "claim": "Says new texts of the Divine Liturgy were promulgated in Parma in 1970, also used in Van Nuys."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:keleher-2006",
+          "locus": "Printed p. 37 n. 75, PDF 45",
+          "claim": "Keleher says that most instructions permitting abbreviations left the longer forms available. He locates the full letter in the English Ordo celebrationis of 1996, pp. 123–130."
         }
       ],
-      "limitations": "The two sources disagree on whether Parma had a new text or the 1965 text with new rubrics. The book was not seen.",
+      "limitations": "The accounts leave open whether the changes affected the translation itself or the directions for using it. The 1996 English Ordo cited by Keleher as a source for the Parma letter must be distinguished from the Passaic text of that year.",
       "reception": "Parma and Van Nuys only."
     },
     {
@@ -939,17 +974,27 @@
       ],
       "witness_ids": [],
       "witness_label": "Approval of 15 July 2006 (Congregation for the Eastern Churches)",
-      "summary": "The Congregation approved an updated Czech translation. The word 'updated' shows that an earlier Czech text existed; it was not identified.",
+      "summary": "The Congregation approved the updated Czech translation. The Prague edition of 2007 prints the same approval date.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "byzantine-stages:oriental-liturgical-approval-register",
           "locus": "Entry dated 15 July 2006",
           "claim": "Records approval of the updated text of the Czech translation of the Liturgy of St John Chrysostom."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "P. 2, approval",
+          "claim": "Names the Congregation for the Eastern Churches and gives Rome, 15 July 2006."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otrokovice-czech",
+          "locus": "Stručně o českém překladu, closing paragraph",
+          "claim": "The parish explicitly accepts the Czech translation approved on that date."
         }
       ],
-      "limitations": "The text and its predecessor were not seen.",
-      "reception": "Not established beyond the approval."
+      "limitations": "The preceding Czech text remains unidentified.",
+      "reception": "The Greek Catholic parish at Otrokovice expressly welcomes this translation in its undated guide."
     },
     {
       "id": "byzantine-collations-2026-12:ukrainian-synodal-english-1988",
@@ -1203,6 +1248,108 @@
       ],
       "limitations": "Galadza dates the booklet approximately to the thirteenth century. The catalogue cited for the separate anaphora places it around the tenth century. Neither the date nor the original location is settled.",
       "reception": "Medieval Melkite comparison. Use at Antioch or inheritance by the Catholics of 1724 has not been demonstrated."
+    },
+    {
+      "id": "byzantine-collations-2026-12:parma-people-1975",
+      "tradition_id": "pittsburgh-divine-liturgies",
+      "label": "A people’s booklet used in Parma",
+      "date_label": "1975",
+      "start_year": 1975,
+      "end_year": 1975,
+      "date_kind": "publication",
+      "status": "provisional",
+      "scope": "The booklet for the second Eastern Churches Day at Hillside, Illinois, as described by Keleher.",
+      "components": [
+        "ordinary",
+        "propers"
+      ],
+      "witness_ids": [],
+      "witness_label": "Thomas R. Chelena, assisted by David Petras, The Divine Liturgy of the Byzantine Church, 1975",
+      "summary": "The booklet outlines the Divine Liturgy around what the congregation sings. It gives all three antiphons for Sundays, weekdays and feasts of the Lord and includes verses for the prokeimena and Alleluia.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:keleher-2006",
+          "locus": "Printed p. 38 and n. 78, PDF 46",
+          "claim": "Keleher names the editors and occasion and describes the antiphons, propers and verses."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:keleher-2006",
+          "locus": "Printed p. 39 and n. 79, PDF 47",
+          "claim": "He reports use for several years in Parma. His identification of a particular English Psalter as a possible source is conjectural."
+        }
+      ],
+      "limitations": "Known through Keleher’s description. This congregational booklet cannot establish the celebrant’s text, its authorization or the date of any change in the altar book.",
+      "reception": "Reported use in the Eparchy of Parma for several years. No date of withdrawal is given."
+    },
+    {
+      "id": "byzantine-collations-2026-12:czech-prague-2007",
+      "tradition_id": "byzantine-collations-2026-12:czech-language",
+      "label": "Prague prints the approved Czech Liturgy of St John Chrysostom",
+      "date_label": "2007",
+      "start_year": 2007,
+      "end_year": 2007,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "Czech-speaking Catholics of Byzantine rite.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Svatá Božská liturgie našeho otce svatého Jana Zlatoústého (Prague, 2007)",
+      "summary": "The Exarchate prints both little litanies, brackets the Filioque in the Creed and assigns separate parts to priest, deacon and people in the anaphora.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "Title, p. 2 and colophon on PDF 99",
+          "claim": "The Prague book carries the 2006 approval and the Czech Greek Catholic Apostolic Exarchate’s imprint for internal use in 2007."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-exarchate-2021",
+          "locus": "Liturgické knihy, p. 109 (PDF 56)",
+          "claim": "The Exarchate lists the Czech Chrysostom under Prague 2007 with the approval of 15 July 2006."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "Pp. 21–22, after the first and second antiphons",
+          "claim": "After each antiphon the deacon resumes the petitions for peace and protection and the people ask for mercy."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:otrokovice-czech",
+          "locus": "O obsahu svaté liturgie, Liturgie katechumenů, antiphons",
+          "claim": "The guide describes two little litanies and reports the usual omission of the first in Czech."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "P. 44, Creed, procession of the Holy Spirit",
+          "claim": "Red brackets enclose the Czech equivalent of “and the Son” in the procession clause."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "P. 47, institution and anamnesis",
+          "claim": "Priest and deacon bow deeply after each saying over bread and cup. The people answer Amen each time. Concelebrants pronounce the words together. The memorial includes the second coming."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "Pp. 48–49, epiclesis",
+          "claim": "The invocation asks for the Spirit upon the worshippers and gifts. At the deacon’s prompts the priest blesses bread, chalice and both together. The deacon answers the last blessing with three Amens."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "P. 57, fraction diagram and directions",
+          "claim": "The diagram assigns IC to the chalice, XC to the celebrating clergy and the two remaining portions to communicants."
+        },
+        {
+          "source_id": "byzantine-collations-2026-12:prague-czech-2007",
+          "locus": "P. 62, Modlitba díkůvzdání",
+          "claim": "Thanksgiving for participation in the mysteries includes a petition for guidance before the invitation to depart in peace."
+        }
+      ],
+      "limitations": "The brackets alone do not say when to recite the clause. No preceding Czech exemplar was available for comparison.",
+      "reception": "The Otrokovice parish guide reports that the first little litany is usually omitted in Czech celebrations. It gives no starting date."
     }
   ],
   "transitions": [
@@ -2971,9 +3118,9 @@
       "id": "byzantine-collations-2026-12:pittsburgh-parma-passaic-texts",
       "tradition_id": "pittsburgh-divine-liturgies",
       "period": "1970–2007",
-      "missing": "The Parma book of 1970 and the Passaic book of 1996.",
-      "next_source": "The chanceries of Parma and Passaic; the Metropolitan Cantor Institute library.",
-      "consequence": "Differences between eparchies before 2007 cannot be shown."
+      "missing": "The full Parma directions and corresponding altar text of 1970, the Passaic text of 1996 and its decree, and a copy of the 1975 congregational booklet.",
+      "next_source": "Check pp. 123–130 of the 1996 English Ordo celebrationis for the letter of 8 April 1970. Compare the celebrant’s books held by the chanceries of Parma and Passaic and the Metropolitan Cantor Institute with the 1975 booklet edited by Chelena.",
+      "consequence": "The reported contents of the people’s booklet and the scope of optional abbreviations do not resolve differences in the celebrant’s wording between the two eparchies."
     },
     {
       "id": "byzantine-collations-2026-12:slovak-1976-1986-texts",
@@ -2995,9 +3142,9 @@
       "id": "byzantine-collations-2026-12:czech-books",
       "tradition_id": "byzantine-collations-2026-12:czech-language",
       "period": "before 2006 and after",
-      "missing": "The earlier Czech text and the updated book approved in 2006.",
-      "next_source": "Read “Český překlad liturgie svatého Jana Zlatoústého” in 10 let Apoštolského exarchátu (2006), ISBN 80-239-8531-0. Check the editions it names against the file of the approved translation.",
-      "consequence": "Only an approval is recorded."
+      "missing": "The earlier Czech text behind the approved revision.",
+      "next_source": "Consult M. Špaček, Krátká historie českých překladů byzantské liturgie, Řeckokatolický kalendář 2007, pp. 33–38, and the translation file to identify the draft revised for approval. Compare its litanies, Creed and epiclesis against Prague 2007.",
+      "consequence": "The printed readings and parish practice are attested separately. Changes from the earlier Czech version cannot yet be assigned."
     },
     {
       "id": "byzantine-collations-2026-12:german-2010-recognitio",

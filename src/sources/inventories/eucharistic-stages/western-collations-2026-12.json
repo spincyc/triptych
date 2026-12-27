@@ -37,14 +37,14 @@
       "label": "Use of Bangor",
       "family": "latin",
       "scope": "Diocese of Bangor, named in the 1549 Prayer Book preface.",
-      "coverage_note": "No surviving missal has been shown to carry this use."
+      "coverage_note": "The Bangor Pontifical preserves Mass prayers. The missal formerly assigned to Bangor is associated with Great Easton in Essex. An independent local use has yet to be verified."
     },
     {
       "id": "western-collations-2026-12:lincoln",
       "label": "Use of Lincoln",
       "family": "latin",
       "scope": "Diocese of Lincoln, named in the 1549 Prayer Book preface.",
-      "coverage_note": "Only named; no missal has been read."
+      "coverage_note": "A rubric in the missal fragment in Oxford, Bodleian MS Tanner 4 identifies Lincoln by name. Three Advent Sundays and part of Ember Wednesday survive."
     }
   ],
   "sources": [
@@ -547,6 +547,66 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "A concordance of editions and witnesses, without direct verification of each manuscript."
+    },
+    {
+      "id": "western-collations-2026-12:henderson-york-ii",
+      "title": "W. G. Henderson, Missale ad usum insignis Ecclesiae Eboracensis II (Durham, 1874)",
+      "url": "https://archive.org/download/missaleadusumins02cath/missaleadusumins02cath.pdf",
+      "kind": "critical-edition",
+      "inspection": "Title and pp. ix–xiii, appendix VI heading and pp. 330–331, 333–335, appendix VII heading and pp. 343–348 (PDF 7, 13–17, 351, 358–359, 361–363, 369, 371–376).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The appendix headings reverse the ordering suggested by the preface. This is an edition of extracts with cross-references and editorial completions. The two witnesses are independent of York."
+    },
+    {
+      "id": "western-collations-2026-12:bod-tanner",
+      "title": "Bodleian Library, Catalogi codicum manuscriptorum IV, Codices Thomae Tanneri",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Catalogi_codicum_manuscriptorum_Bibliothecae_Bodleianae_pars_quarta_codices_viri_admodum_reverendum_Thomae_Tanneri%2C_S._T._P._episcopi_Asaphensis%2C_complectens_%28IA_CatalogiCodicumManuscriptorumBiblioth4%29.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Cols. 4 and 6, no. 4, item 10 and start of 11 (PDF 9–10).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The catalogue dates the composite volume broadly to the late thirteenth and fourteenth centuries. Henderson dates the missal leaves separately."
+    },
+    {
+      "id": "western-collations-2026-12:wordsworth-old",
+      "title": "Wordsworth and Littlehales, The Old Service-Books of the English Church",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/The_old_service-books_of_the_English_Church_%28IA_oldservicebook00word%29.pdf",
+      "kind": "scholarship",
+      "inspection": "Introduction p. 11 and n. 1 (PDF 33).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Refers to Henderson’s edition. This is the same fragment."
+    },
+    {
+      "id": "western-collations-2026-12:bangor-university",
+      "title": "Bangor University, The Bangor Pontifical",
+      "url": "https://www.bangor.ac.uk/archives-and-special-collections/the-bangor-pontifical",
+      "kind": "institutional-catalogue",
+      "inspection": "Description of the ownership notes on f. 164v, dating, episcopal blessings, votive Masses and Sarum affiliation.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The identity of the first owner is probable. The account describes the manuscript rather than reproducing its text."
+    },
+    {
+      "id": "western-collations-2026-12:nlw-492f",
+      "title": "National Library of Wales, NLW MS 492F, Great Easton Missal",
+      "url": "https://archifau.llyfrgell.cymru/index.php/missale-ad-usum-bangor-sic",
+      "kind": "institutional-catalogue",
+      "inspection": "Scope and content, publication notes and former title (web reader extract).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The Great Easton identification rests on the catalogue. The manuscript images were unavailable."
+    },
+    {
+      "id": "western-collations-2026-12:bod-tanner-summary",
+      "title": "E. Solopova and M. Holford, Bodleian Libraries, MS Tanner 4 (Summary Catalogue 9824)",
+      "url": "https://raw.githubusercontent.com/bodleian/medieval-mss/master/collections/Tanner/MS_Tanner_4.xml",
+      "kind": "institutional-catalogue",
+      "inspection": "TEI manuscript_9010, identification, contents, origin, provenance, record history and bibliography.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "A summary of the volume. The entry cites the Quarto Catalogue and van Dijk but gives no date specific to the missal leaves."
     }
   ],
   "stages": [
@@ -1465,6 +1525,116 @@
       ],
       "limitations": "The bounds cover the dated examples. The date of Hrvoje’s Missal remains debated. The annotations in Borg. ill. 4 cannot settle its date. No prayers have been collated here.",
       "reception": "The Vrbnik dedication identifies an intended church. No direct descent of the 1483 printing from a particular manuscript is claimed."
+    },
+    {
+      "id": "western-collations-2026-12:lincoln-advent",
+      "tradition_id": "western-collations-2026-12:lincoln",
+      "label": "Advent in the Lincoln missal fragment",
+      "date_label": "15th century according to Henderson",
+      "start_year": 1401,
+      "end_year": 1500,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Advent in the Lincoln missal fragment.",
+      "components": [
+        "propers",
+        "rubrics",
+        "lectionary",
+        "chant"
+      ],
+      "witness_ids": [],
+      "witness_label": "Oxford, Bodleian Library, MS Tanner 4, ff. 133–135, through Henderson",
+      "summary": "A rubric names the use of Lincoln. The fragment contains three Sunday Masses, weekday readings and part of Ember Wednesday.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:bod-tanner",
+          "locus": "Cols. 4 and 6, Tanner 4, item 10",
+          "claim": "The two-column fragment begins on f. 133. Its second column names Lincoln in the sequence rubric. The next item starts on f. 136."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "Appendix VII heading, pp. 343–344",
+          "claim": "Henderson dates the fragment to the fifteenth century. After Salus aeterna the rubric names Lincoln and excepts the Annunciation and Purification from the seasonal suspension of sequences. The secret begins Haec sacra nos and the postcommunion Suscipiamus."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "p. 344",
+          "claim": "For a ferial Mass boys sing the gradual and Alleluia. The choir lies prostrate from the Sanctus until the Per omnia before the Agnus Dei. The instruction includes a seasonal exception."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "pp. 345–348 and preface p. x",
+          "claim": "Advent II has Laetatus sum after the Alleluia and the sequence Regnantem sempiterna. Advent III has Precamur nostras where Henderson lists Qui regis for Sarum, York and Hereford. Ember Wednesday has two readings from Isaiah before the Gospel."
+        },
+        {
+          "source_id": "western-collations-2026-12:wordsworth-old",
+          "locus": "p. 11 n. 1 and text",
+          "claim": "The authors identify the same fifteenth-century missal fragment and point to its sequences."
+        },
+        {
+          "source_id": "western-collations-2026-12:bod-tanner-summary",
+          "locus": "MS Tanner 4, origin, provenance and printed descriptions",
+          "claim": "The catalogue dates the volume to the late thirteenth and fourteenth centuries and reports a late fifteenth-century binding. It directs readers to van Dijk V, p. 185 for the Mass fragment."
+        }
+      ],
+      "limitations": "The date follows the editors. The catalogue dates the composite book differently and reports a break in Luke earlier than the endpoint printed by Henderson. No Ordinary or Canon can be recovered from these leaves.",
+      "reception": "The surviving material establishes no uniform observance throughout the diocese."
+    },
+    {
+      "id": "western-collations-2026-12:bangor-pontifical",
+      "tradition_id": "western-collations-2026-12:bangor",
+      "label": "Mass prayers in the Bangor Pontifical",
+      "date_label": "First quarter of the 14th century",
+      "start_year": 1301,
+      "end_year": 1325,
+      "date_kind": "attestation",
+      "status": "documented",
+      "scope": "Mass prayers in the Bangor Pontifical.",
+      "components": [
+        "anaphoras",
+        "ordinary",
+        "propers",
+        "rubrics"
+      ],
+      "witness_ids": [],
+      "witness_label": "Bangor Cathedral, Pontifical of Bishop Anian, held by Bangor University",
+      "summary": "The bishop’s book includes Masses for the dead, the Canon and prayers at Communion. Its association with Bangor is secure. The prayers do not establish a distinct diocesan use.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-collations-2026-12:bangor-university",
+          "locus": "The Manuscript and ownership notes on f. 164v",
+          "claim": "The university dates the book to the first quarter of the fourteenth century and identifies the owner as probably Anian Sais. A later note records the gift to the cathedral in 1485. The university places the pontifical in the Sarum family."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "Appendix VI, pp. 330–331",
+          "claim": "The postcommunion for priests and bishops asks that their souls share eternal joys in the land of the living. The secret for a priest recalls his service at the altar. The prefaces include seasonal directions for the Communicantes."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "pp. 333–334",
+          "claim": "The priest stretches out his hands in the form of a cross before Unde et memores. He signs himself with the paten during Libera nos and breaks the host into three parts before the peace. The commingling follows Agnus Dei."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "pp. 334–335",
+          "claim": "After the peace the prayers begin Deus Pater, fons et origo, Domine Jesu Christe, Fili Dei vivi and Corporis et sanguinis tui. Separate prayers follow each of three pourings. Placeat follows completion of Mass."
+        },
+        {
+          "source_id": "western-collations-2026-12:henderson-york-ii",
+          "locus": "Preface pp. xii–xiii",
+          "claim": "Henderson finds close agreement with Sarum and singles out three differences in prayers for the living and dead."
+        },
+        {
+          "source_id": "western-collations-2026-12:nlw-492f",
+          "locus": "Scope and content and former title",
+          "claim": "The separate missal once attributed to Bangor by Maskell has the Great Easton dedication on 4 August and a local death recorded on 20 August. The library identifies its origin as Essex and its use as probably Sarum."
+        }
+      ],
+      "limitations": "The dating follows Bangor University. Henderson’s heading associates Anian with 1268. The edition and catalogues were read without the originals. The Great Easton missal does not supply the missing diocesan text.",
+      "reception": "The surviving material establishes no uniform observance throughout the diocese."
     }
   ],
   "transitions": [
@@ -2909,17 +3079,17 @@
       "id": "western-collations-2026-12:bangor-gap",
       "tradition_id": "western-collations-2026-12:bangor",
       "period": "to 1549",
-      "missing": "A missal that carries the use of Bangor.",
-      "next_source": "The preface of the Prayer Book of 1549 names the use. Maskell, Ancient Liturgy (1882), pp. lxxix-lxxxii discusses the manuscript that was once said to be of this use.",
-      "consequence": "The use is named in law but not witnessed."
+      "missing": "A missal whose Mass texts can be attributed to a distinct use of Bangor.",
+      "next_source": "Check any proposed diocesan fragments against the Sarum prayers and the episcopal material in Henderson II, pp. 330–335. For the rejected attribution of NLW MS 492F follow A. J. Collins, The Bangor Missal, National Library of Wales Journal 4, pp. 57–60 and 5, p. 227.",
+      "consequence": "Bangor’s episcopal book has Mass prayers. Maskell’s candidate for a distinct Bangor missal belongs to Great Easton in Essex."
     },
     {
       "id": "western-collations-2026-12:lincoln-gap",
       "tradition_id": "western-collations-2026-12:lincoln",
       "period": "to 1549",
-      "missing": "A missal that carries the use of Lincoln.",
-      "next_source": "The 1549 Prayer Book preface; the fragments discussed by Maskell and Wordsworth.",
-      "consequence": "The use is named in law but not witnessed."
+      "missing": "Further leaves of the Lincoln missal beyond the Advent fragment, especially the Ordinary and Canon.",
+      "next_source": "Consult S. J. P. van Dijk, Latin Liturgical Manuscripts in the Bodleian Library V (1957), p. 185 on the date and extent of the fragment. Check Bodleian MS Tanner 4, ff. 133–135 against Henderson II, pp. 343–348, especially the end of Luke 1. Test possible companion leaves against the weekday readings and sequences in his table on p. x. The second part of the Leeds vicar’s missal on p. xi is a conjectural candidate.",
+      "consequence": "The sequence rubric identifies Lincoln by name. The fragment supplies Mass texts for Advent but cannot establish the text of the Canon."
     },
     {
       "id": "western-collations-2026-12:ordines-romani-gap",

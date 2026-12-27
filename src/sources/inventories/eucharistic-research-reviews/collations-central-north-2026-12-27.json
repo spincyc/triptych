@@ -1,0 +1,753 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-central-north-2026-12-27",
+  "title": "Danish, German, Polish and Croatian diocesan evidence",
+  "lane": "central-north",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+  "coverage_rows": [
+    "zagreb",
+    "salzburg-gurk-seckau",
+    "danish-uses",
+    "polish-uses",
+    "schleswig",
+    "central-amiet-additional-german-uses"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "narrowed": 8
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "The Latin Mass in Poland, Bohemia and Moravia",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json",
+      "dispositions": []
+    },
+    {
+      "use": "Salzburg and Münster books and German-speaking diocesan Mass propers",
+      "inventory": "src/sources/inventories/eucharistic-stages/german-regional.json",
+      "dispositions": [
+        {
+          "gap": "german-regional:salzburg-collation",
+          "period": "1498–1642",
+          "status": "narrowed",
+          "finding": "The calendar survey reaches each month. The 1506 print names Narcissus and Leopold where 1498 and 1605 leave blank lines. Advent I still has Matthew 21 and the two older Marian prayers in 1506. The acts and the date of local implementation remain unknown.",
+          "checked": [
+            "german-regional:salzburg-1498-mdz",
+            "german-regional:salzburg-1506-mdz",
+            "german-regional:salzburg-1605-mdz"
+          ],
+          "next": "Compare Advent I and the autumn feasts in the 1507 and 1510 books. Seek f. 257 of the Vienna print in a second copy and the archival acts of 1596 and 1605."
+        }
+      ]
+    },
+    {
+      "use": "The Latin Mass in the North, round the Baltic, in Hungary, Croatia and Slovenia",
+      "inventory": "src/sources/inventories/eucharistic-stages/north-danube-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "north-danube-2026-12:gap-roskilde-schleswig",
+          "period": "before 1536",
+          "status": "narrowed",
+          "finding": "Roskilde has two Marian forms of the Gloria on PDF p. 49. The Schleswig index also lists two on pp. 317 and 319. It does not give the additions, and the archived Schleswig scan breaks off at image 309. The Tøstrup photograph confirms that the Schleswig print follows the first Gloria with one for Our Lady. Its continuation and the second Marian form listed in the index on p. 319 remain to be read against the two forms at Roskilde.",
+          "checked": [
+            "northwest-round2:schleswig-1486-copenhagen",
+            "northwest-round2:source-kb-roskilde-fragments",
+            "northwest-round2:schleswig-kyriale",
+            "northwest-round2:schleswig-canon",
+            "northwest-round2:roskilde-kyriale",
+            "northwest-round2:schleswig-tostrup p. 179"
+          ],
+          "next": "Compare Copenhagen LN 178a 2° copy 1, PDF pp. 48–49, with Schleswig Hielmst. 41 2°, especially pp. 317 and 319, and with Roskilde Hielmst. 525 4°, a12r. Check the Aarhus pieces and Office witnesses separately."
+        },
+        {
+          "gap": "north-danube-2026-12:gap-zagreb-1687",
+          "period": "1687 to 1689",
+          "status": "narrowed",
+          "finding": "The synod of 1687 combines Roman and Zagreb material in the Office for three saints. The cathedral exception in the rule for ceremonies is explicit in 1690. Neither clause dates a separate agreement.",
+          "checked": [
+            "northern-central-regional:ruspini-1916"
+          ],
+          "next": "Compare the chapter minutes and Esztergom correspondence of 1687–1689 with the distinct clauses of 1687 and 1690 cited by Ruspini, p. 323, notes 67–68."
+        }
+      ]
+    },
+    {
+      "use": "Bounded northern and central European Latin missal book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/northern-central-regional.json",
+      "dispositions": [
+        {
+          "gap": "northern-central-regional:halberstadt-collation",
+          "period": "c. 1498–1511",
+          "status": "narrowed",
+          "finding": "The calendar survey now reaches December. The March additions in the older copy are in ink. The selected prayers and readings of the first Sunday of Advent do not identify a substantial correction.",
+          "checked": [
+            "northern-central-regional:halberstadt-1498-mdz",
+            "northern-central-regional:halberstadt-1511-mdz"
+          ],
+          "next": "Check the Canon of the two Munich copies, then look for a dated explicit in another copy of GW M24400. Distinguish annotations from printed revisions."
+        },
+        {
+          "gap": "northern-central-regional:zagreb-1788-primary-decree",
+          "period": "1788",
+          "status": "narrowed",
+          "finding": "The imperial instruction of 30 October 1787 concerns the cathedral choir. Ruspini places the bishop’s order on 5 October 1788 and the last service in the old rite on 11 October. His report does not identify that service as Mass or quote the bishop’s effective date.",
+          "checked": [
+            "northern-central-regional:ruspini-1916"
+          ],
+          "next": "Compare Zagreb cathedral visitation protocol 208, no. 82, with the draft at no. 98, the September regulation at no. 112 and the objections at no. 90. Check the cathedral service records for 11–12 October 1788."
+        }
+      ]
+    },
+    {
+      "use": "British local, Danish, Icelandic, Schleswig and Norwegian Mass-book witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/northwest-round2.json",
+      "dispositions": [
+        {
+          "gap": "northwest-round2:roskilde1484-gap",
+          "period": "Circa 1484 Roskilde print",
+          "status": "narrowed",
+          "finding": "The Schleswig parallels help identify three Lenten days in Roskilde, including Jeremiah 18 and John 17 on the Saturday before Palm Sunday. They cannot establish the order of leaves in another edition.",
+          "checked": [
+            "northwest-round2:source-kb-roskilde-fragments",
+            "northwest-round2:schleswig-1486-copenhagen"
+          ],
+          "next": "Compare LN 178a 2° copy 1, PDF pp. 8–11 and 24–27, against other fragments of GW M2439810 in Sweden and Norway. Check the leaf signatures and type."
+        },
+        {
+          "gap": "northwest-round2:nordic-direct-text-collation",
+          "period": "1483–1537",
+          "status": "narrowed",
+          "finding": "The first Marian Gloria on p. 49 of the Roskilde fragments has Spiritus et alme after Iesu Christe. The index to the 1522 print quotes the same phrase in the second Marian Gloria. This gives a point of comparison without establishing textual descent.",
+          "checked": [
+            "northwest-round2:source-kb-roskilde-fragments",
+            "northwest-round2:roskilde-kyriale"
+          ],
+          "next": "Compare Copenhagen LN 178a 2° copy 1, PDF p. 49, with Hielmst. 525 4°, a12r and the accompanying Masses. Match Schleswig Abt. 400.6 Nr. 88 with RARA Musik L 46 and check the Stockholm and Uppsala holdings in GW M2439810."
+        }
+      ]
+    },
+    {
+      "use": "Historic Polish Latin Diocesan Uses (Wrocław, Kraków, Gniezno, Poznań, Płock, Warmia)",
+      "inventory": "src/sources/inventories/eucharistic-stages/polish-historic-uses.json",
+      "dispositions": [
+        {
+          "gap": "polish-historic-uses:piotrkow-primary-acts-and-collation",
+          "period": "1577–1607",
+          "status": "narrowed",
+          "finding": "The 1579 edition places the reception of the Roman books in the acts of 19 May 1577. The 1607 acts regulate particular feasts. Neither passage dates the last use of a diocesan book.",
+          "checked": [
+            "polish-historic-uses:piotrkow-1577-acts",
+            "polish-historic-uses:piotrkow-1607-acts"
+          ],
+          "next": "Collate corresponding days in complete copies, beginning with the opening of Advent and Holy Week. Check visitation inventories for actual use of the Roman books."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Compare winter and Lenten formularies, calendar discrepancies and the entries for the Ordinary. Separate provincial acts from their confirmation."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/central-europe-2026-12.json": "13e6fd6df1df603858427090c69a89a83c6077d156d38c72395fce6541e5b207",
+    "src/sources/inventories/eucharistic-stages/german-regional.json": "84c3c9d3d53936edc54c359898aa7a62818ba09e5557f42aff3cfc23616f985f",
+    "src/sources/inventories/eucharistic-stages/north-danube-2026-12.json": "efb8f9c79392eb72530e6e49c4e429b0f29991879c9d1940b1518129d7c5598a",
+    "src/sources/inventories/eucharistic-stages/northern-central-regional.json": "e58dcc7c937c29c610d96d2032a818fa53c46b9707854204cc24ac58b8912af4",
+    "src/sources/inventories/eucharistic-stages/northwest-round2.json": "9cd29232d1a827196e74733c08a26b5cef03a1ed9e3f50340ca20f3ba08ac4b7",
+    "src/sources/inventories/eucharistic-stages/polish-historic-uses.json": "7a5e9cc9ba8263a7519b72733b4b71971c811a03af184937f9745f21d9a88d73"
+  },
+  "versions": [
+    {
+      "id": "central-europe-2026-12:piotrkow-1577",
+      "label": "A synod takes the Roman Missal",
+      "date_label": "19 May 1577",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Synod of the Polish Church at Piotrków"
+    },
+    {
+      "id": "central-europe-2026-12:polish-saints-1611",
+      "label": "Own Masses for the saints of Poland",
+      "date_label": "1611",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Masses for the patrons and feasts of the Kingdom of Poland, Antwerp"
+    },
+    {
+      "id": "central-europe-2026-12:piotrkow-1607-calendar",
+      "label": "The province sets the feasts of Hyacinth and Casimir",
+      "date_label": "8–12 October 1607",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Concilium provinciale Regni Poloniae, sig. C2r"
+    },
+    {
+      "id": "german-regional:salzburg-1498",
+      "label": "1498 Missale Salisburgense, Stuchs for Rynman",
+      "date_label": "13 August 1498 printing (catalogue colophon date)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB 2 Inc.c.a. 3667"
+    },
+    {
+      "id": "german-regional:salzburg-1605",
+      "label": "Missale Salisburgense, Roman basis with Salzburg feasts",
+      "date_label": "1605 printed and distributed",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Archive of the Archdiocese of Salzburg copy pictured by DomQuartier"
+    },
+    {
+      "id": "german-regional:salzburg-1506",
+      "label": "The Salzburg Missal printed at Vienna",
+      "date_label": "1506",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Vienna, Missale Salisburgense, Munich Res/2 Liturg. 299"
+    },
+    {
+      "id": "northern-central-regional:halberstadt-c1498",
+      "label": "Missale Halberstatense with Archbishop Ernst's mandate",
+      "date_label": "ca. 1498 printing (BSB/GW attribution; mandate undated)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB 2 Inc.s.a. 879 f (MDZ bsb00032887; USUARIUM 5818; Google Books xhKLX-OS2c0C)"
+    },
+    {
+      "id": "northern-central-regional:halberstadt-1511",
+      "label": "Missale celeberrimi Halberstattensis episcopatus",
+      "date_label": "1511 printing (closing address dated 1511)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "BSB 2 Liturg. 223 (MDZ bsb00017961 / bsb10942166; VD16 M 5577)"
+    },
+    {
+      "id": "northern-central-regional:zagreb-1788-vrhovac",
+      "label": "Vrhovac orders the Roman rite at Zagreb cathedral",
+      "date_label": "5 October 1788, decision recorded in the visitation inventory",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Decision of the bishop and chapter, Zagreb cathedral visitation, protocol 208, no. 82"
+    },
+    {
+      "id": "northern-central-regional:zagreb-1794-visitation",
+      "label": "The visitation upholds the Roman rite at Zagreb cathedral",
+      "date_label": "1794, renewed in 1800",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Visitation decrees, De choro et ritu, introduction and § 1"
+    },
+    {
+      "id": "northwest-round2:roskilde1522",
+      "label": "1522 Canon secundum usum ecclesiae Roschildensis",
+      "date_label": "1522 Nyborg publication",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Copenhagen Hielmst. 525 4° copy of Paulus Raeff print"
+    },
+    {
+      "id": "northwest-round2:schleswig1486",
+      "label": "1486 Missale Slesvicense",
+      "date_label": "1486 Stephan Arndes printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Copenhagen Hielmst. 41 2° copy 1, Usuarium book 46"
+    },
+    {
+      "id": "northwest-round2:roskilde1484",
+      "label": "Circa 1484 Roskilde missal print",
+      "date_label": "Circa 1484 Mainz printing attribution",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "GW M2439810 / ISTC im00717700, Peter Schöffer incunable"
+    },
+    {
+      "id": "polish-historic-uses:krakow-1577-1607-piotrkow",
+      "label": "Piotrków receives the Roman books and later sets feast days",
+      "date_label": "1577–1607",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Provincial acts of 1577 and 1607 in the Kraków editions of 1579 and 1610"
+    },
+    {
+      "id": "polish-historic-uses:gniezno-1577-1607-piotrkow",
+      "label": "Piotrków receives the Roman books and later sets feast days",
+      "date_label": "1577–1607",
+      "date_kind": "approval",
+      "status": "documented",
+      "witness_label": "Provincial acts of 1577 and 1607 in the Kraków editions of 1579 and 1610"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "central-europe-2026-12:to-piotrkow-1577",
+      "from_stage": "western-collations-2026-12:krakow-1532-tomicki",
+      "to_stage": "central-europe-2026-12:piotrkow-1577",
+      "change_count": 1
+    },
+    {
+      "transition": "central-europe-2026-12:to-advice-1583",
+      "from_stage": "central-europe-2026-12:piotrkow-1577",
+      "to_stage": "central-europe-2026-12:advice-1583",
+      "change_count": 1
+    },
+    {
+      "transition": "central-europe-2026-12:piotrkow-1607-to-propers-1611",
+      "from_stage": "central-europe-2026-12:piotrkow-1607-calendar",
+      "to_stage": "central-europe-2026-12:polish-saints-1611",
+      "change_count": 2
+    },
+    {
+      "transition": "german-regional:salzburg-1498-1605-calendar",
+      "from_stage": "german-regional:salzburg-1498",
+      "to_stage": "german-regional:salzburg-1605",
+      "change_count": 16
+    },
+    {
+      "transition": "german-regional:salzburg-1498-to-1506",
+      "from_stage": "german-regional:salzburg-1498",
+      "to_stage": "german-regional:salzburg-1506",
+      "change_count": 2
+    },
+    {
+      "transition": "german-regional:salzburg-1506-to-1605",
+      "from_stage": "german-regional:salzburg-1506",
+      "to_stage": "german-regional:salzburg-1605",
+      "change_count": 8
+    },
+    {
+      "transition": "northern-central-regional:halberstadt-c1498-to-1511",
+      "from_stage": "northern-central-regional:halberstadt-c1498",
+      "to_stage": "northern-central-regional:halberstadt-1511",
+      "change_count": 6
+    },
+    {
+      "transition": "northwest-round2:roskilde-1484-to-1522",
+      "from_stage": "northwest-round2:roskilde1484",
+      "to_stage": "northwest-round2:roskilde1522",
+      "change_count": 0
+    },
+    {
+      "transition": "northwest-round2:roskilde-c1484-and-schleswig-1486",
+      "from_stage": "northwest-round2:roskilde1484",
+      "to_stage": "northwest-round2:schleswig1486",
+      "change_count": 5
+    },
+    {
+      "transition": "polish-historic-uses:krakow-1545-to-piotrkow",
+      "from_stage": "polish-historic-uses:krakow-1509-1545",
+      "to_stage": "polish-historic-uses:krakow-1577-1607-piotrkow",
+      "change_count": 0
+    },
+    {
+      "transition": "polish-historic-uses:gniezno-1555-to-piotrkow",
+      "from_stage": "polish-historic-uses:gniezno-1506-1555",
+      "to_stage": "polish-historic-uses:gniezno-1577-1607-piotrkow",
+      "change_count": 0
+    }
+  ],
+  "independent_review": "The Roskilde and Schleswig photographs show different words in the postcommunion and a different order in the secret. The Tøstrup reproduction shows the start of a Marian Gloria. The synodal acts distinguish the Polish assembly from approval and promulgation.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://jbc.bj.uj.edu.pl/Content/1007287/",
+      "sha256": "81b170707a2f477c836d046daf3a24be335ee3904c3f77332ec4826d6eebb3d7",
+      "locus": "Book V, opening (PDF 365), chs. XXII–XXIII, f. 172r–v (PDF 381–382), and papal brief with covering instrument, ff. 187v–188v (PDF 412–414). Title on PDF 23."
+    },
+    {
+      "url": "https://jbc.bj.uj.edu.pl/Content/849470/",
+      "sha256": "585b29418f6226f186c6e93e113c38270ac042cc25e15f8967018070328e8a21",
+      "locus": "Title (PDF 9), edict of Archbishop Baranowski with the brief of Paul V (PDF 11–14), opening of the acts (PDF 15), De veneratione sanctorum, sig. C2r (PDF 27), and close (PDF 30)."
+    },
+    {
+      "url": "https://archive.org/download/dbc.wroc.pl.pl-wrzno--xvii-20336_2/pl-wrzno--xvii-20336_2.pdf",
+      "sha256": "2c035cb93065f9431f7dee1a6bc9ba64a880f58ae67da2d98fc30d37ac4b3b95",
+      "locus": "Calendar, pp. 3–4 (PDF 2–3), and Hyacinth, pp. 19–20 (PDF 10–11)."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00009/full/1050,/0/default.jpg",
+      "sha256": "a282a09f7b399d77a94ee74efe6e9c83752190c9f41cc9cb54f0c2684313256e",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 9."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00010/full/1050,/0/default.jpg",
+      "sha256": "539b950f1a327d8803fc0c9cebcd5335729c0eaef29265ed82e849e005314a7a",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 10."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00011/full/1050,/0/default.jpg",
+      "sha256": "505a2b5ad0421db53413192dec28a587c1b3290b31f1682a1cd93e598a68934c",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 11."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00012/full/1050,/0/default.jpg",
+      "sha256": "7c983d9aa7d0da868b98a4c0bbc59f71d6e829600ffb30accfc90f518157e0f0",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 12."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00013/full/1050,/0/default.jpg",
+      "sha256": "790b73d66fccdfb697580c8e5ee93d1dbd8f23051dabf916ff0bd708ff73e388",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 13."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00014/full/1050,/0/default.jpg",
+      "sha256": "0b67b1d2922e8cbced3b0917dd26be0bc5241daa8e3053f84afe178106949e30",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 14."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00015/full/1050,/0/default.jpg",
+      "sha256": "8210b8054cfd80d9fe7f6f31690925f0ea6a588df1b643b9f7354d3c25de51c7",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00016/full/1050,/0/default.jpg",
+      "sha256": "91e47ae6ca98e698912bfddf8b0b8832d1d2418876f33225ba66edbff5fe2c01",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 16."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00017/full/1050,/0/default.jpg",
+      "sha256": "5fc2ba4ce909103638007946bb5c7db0444182ae34050723ba4cfe2e149bb5c8",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 17."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00018/full/1050,/0/default.jpg",
+      "sha256": "7d7d6dde5ce1641977379712550cb271053445e140271f39476d020b8fa29383",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 18."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00019/full/1050,/0/default.jpg",
+      "sha256": "eea96b80fceaf7c86e8f3bc8093b94af9b4fbd39645511492206faa521afd50e",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 19."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00038/full/980,/0/default.jpg",
+      "sha256": "feddf751721f4ce7ccf574669ac5a439f7d7f823e34b0219010b75b560f11a80",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 38."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00039/full/980,/0/default.jpg",
+      "sha256": "e83e5f71ca5ce3b875e60b71213d588dc8f8d4db9d86f271e94df2f8949f1dee",
+      "locus": "Canvases 9–19, February–December, including annotations on 10 and 16. Canvases 38–39, first Sunday of Advent and weekday instructions. Image 39."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00008/full/1050,/0/default.jpg",
+      "sha256": "f5447d9b2233b6fc817c129e849a2aaa6bf9f27460bcbc2b41d6946d62e207fe",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 8."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00009/full/1050,/0/default.jpg",
+      "sha256": "b7881d6c0e4951ee3920dbf89b81d84b66f156b115a3f1dae002d07080594c72",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 9."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00010/full/1050,/0/default.jpg",
+      "sha256": "2f25b9df35d6de378ca7cec66f0f89b878809ff572b01e4f8e0bf882af95185e",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 10."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00011/full/1050,/0/default.jpg",
+      "sha256": "204a29508aead4caefc7dd68f6d9ff10dc7b0289e020750e1ba7d12639287f95",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 11."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00012/full/1050,/0/default.jpg",
+      "sha256": "1fb957c911831f7db2411e054e834239891dd72b639d050728b76b0c24cca7d1",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 12."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00013/full/1050,/0/default.jpg",
+      "sha256": "dfbb8db8c4a9e9bb580b23aeeecebc26e290d98e3a80fbc2bdc512990c975338",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 13."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00014/full/1050,/0/default.jpg",
+      "sha256": "77e24cd0bb71cdf998f31de0e3b33aea6900b44581abd66c0bb2a3eb3c80d4e5",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 14."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00015/full/1050,/0/default.jpg",
+      "sha256": "6875578f30f12105cf0361b4c922f2997a5de3991cfebcda7c6b3cc25b871fcf",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00016/full/1050,/0/default.jpg",
+      "sha256": "2a48e237ede040264d9f4ebea939c29f3c46c5e58f60b43348ab3728c0883679",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 16."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00017/full/1050,/0/default.jpg",
+      "sha256": "c5a14ee92103ea5b0477531049be5aee3998a877f5a4bdb2edafd04c7fd4b305",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 17."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00018/full/1050,/0/default.jpg",
+      "sha256": "9d619924e9e0b237caa30423af1810543b33d92eb2e5754113fbd18dda2574cf",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 18."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00041/full/980,/0/default.jpg",
+      "sha256": "03141d15999879fa6aa1034a5b57f00b47c2289c51ca066ac746d3b53e9b3d2c",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 41."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00042/full/980,/0/default.jpg",
+      "sha256": "64ccf18ec5f6306e8d7df659c387dc6ab7ab32adb51845771486364b57984af2",
+      "locus": "Canvases 8–18, February–December, and 41–42, first Sunday of Advent and weekday instructions. Image 42."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00039/full/1800,/0/default.jpg",
+      "sha256": "eb1cd3f4c0b66571f09b4702e8077ca39398975a3b8fc84ba719eba4dd73e486",
+      "locus": "High resolution check of MDZ bsb00032887-39 for the March annotations or first Sunday of Advent."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00017961_00042/full/1800,/0/default.jpg",
+      "sha256": "b8b60aea6df93f13f0c9267c41e993dcdc5ab7f6e1d2e94fdf2b7ce13c449cfb",
+      "locus": "High resolution check of MDZ bsb00017961-42 for the March annotations or first Sunday of Advent."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032887_00010/full/1800,/0/default.jpg",
+      "sha256": "f4380f2a81cad98f30ba98b2a3a123518f2b6921520c2a05f66c40544964876f",
+      "locus": "High resolution check of MDZ bsb00032887-10 for the March annotations or first Sunday of Advent."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018162076-001/den-kbd-pil-130018162076-001_text.pdf",
+      "sha256": "8aef8fa5fda2feb70d0f8d1068b9b795c59206bbb518776762c3aff831ae1f81",
+      "locus": "Reread the Lenten prayers, readings and chant on PDF pp. 8–11 against Schleswig. On p. 11 the prayer of Jesus beginning Sublevatis belongs to John 17. PDF p. 49, both columns, Gloria for Our Lady."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018163447-001/den-kbd-pil-130018163447-001.pdf",
+      "sha256": "19cdf5235482fac817bc1ce1cd692cdbf7d83e66680bfe945ebf07e1d40f65c6",
+      "locus": "Internet Archive den-kbd-pil-130018163447-001. Embedded JPEG images /Im136–137 and /Im149–150, identified by the printed headings Feria VI and Sabbato and the matching lessons."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018163447-001/den-kbd-pil-130018163447-001.pdf",
+      "sha256": "0320ea100bd7de559c576047ac7b5551108c0aa1d05ea03b9edf78feb7d4739a",
+      "locus": "Unaltered complete JPEG /Im136 at zero-based offset 232798956, 1838638 bytes in schleswig.pdf."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018163447-001/den-kbd-pil-130018163447-001.pdf",
+      "sha256": "d2f628e4d525babe885f9ee32105912eaddd1f132df23a6bdcb4d35066a499e5",
+      "locus": "Unaltered complete JPEG /Im137 at zero-based offset 234638180, 1833609 bytes in schleswig.pdf."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018163447-001/den-kbd-pil-130018163447-001.pdf",
+      "sha256": "396cab8dd929235b33311927f4b23fdea2139d2af1022d990bb623171c655be0",
+      "locus": "Unaltered complete JPEG /Im149 at zero-based offset 256454066, 1836550 bytes in schleswig.pdf."
+    },
+    {
+      "url": "https://archive.org/download/den-kbd-pil-130018163447-001/den-kbd-pil-130018163447-001.pdf",
+      "sha256": "2fa9404084cd0678fcd59bcdbc1526f319a8c0da29ba21c4c047c76250a6430e",
+      "locus": "Unaltered complete JPEG /Im150 at zero-based offset 258291202, 1811720 bytes in schleswig.pdf."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00016/full/1050,/0/default.jpg",
+      "sha256": "10f3b37ad061a6597c776467e2ae28fb5cb2031a7868a2bda84865810e701910",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 16."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00017/full/1050,/0/default.jpg",
+      "sha256": "d50644b05ace2c8305d37869bdba42dd12be9d030780a9606e466908279f3a43",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 17."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00018/full/1050,/0/default.jpg",
+      "sha256": "d9d649e12c87f41d187b09fc52078ddbf07d15a94896573c0f5e9a043584707e",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 18."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00019/full/1050,/0/default.jpg",
+      "sha256": "9eefa3cb24770c85397450f0406edb8428846bd9c572632194960c72c958981f",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 19."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00020/full/1050,/0/default.jpg",
+      "sha256": "85b533b92d71848cf6bc5e761fbf0a70b3348975a5c9d6179e3c482f948e9066",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 20."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00022/full/1050,/0/default.jpg",
+      "sha256": "c2893a2a7742c5a31a3c7723c2077fd19590addd6c0abb1ce1f4afb477c916ad",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 22."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00023/full/1050,/0/default.jpg",
+      "sha256": "487d6e2a4f48cb967c82509c59acacfc544bdb30b62687cca1f43ed711415402",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 23."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00024/full/1050,/0/default.jpg",
+      "sha256": "d4df3f7867538291ad6aabc5f2745c219f4c20dc251d525f2ea9ab82578bec1d",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 24."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00029/full/980,/0/default.jpg",
+      "sha256": "be5f61913989b3d98d6f61f0fdbd00c66a1b79fc13d82ac37e1e81aeea910029",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 29."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032991_00030/full/980,/0/default.jpg",
+      "sha256": "af7436cb845dd3283e5f1b8a81318571a2a92598b84c24a8a658158816c3300d",
+      "locus": "Canvases 16–20 and 22–24, selected dates in April–August and October–December. Canvases 29–30, first Sunday of Advent and following prayers. Image 30."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00008/full/1050,/0/default.jpg",
+      "sha256": "9c5de31d1ccda968c3b59300da717c35c5edb2beaf01de5490a865b80d28012d",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 8."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00009/full/1050,/0/default.jpg",
+      "sha256": "46893cbdf83b5c278ec46ae15d91d577f15bcc1aad485e142b1a522a608bffa1",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 9."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00010/full/1050,/0/default.jpg",
+      "sha256": "ec8e0f250465a0f9f5ba29d8f515a8c9e568d21a1d3b14b73b9d6304cf10f707",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 10."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00011/full/1050,/0/default.jpg",
+      "sha256": "bd05a698986485b3618f3baf349e31fd35e97f968069fd298ecf91ede4e93de1",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 11."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00012/full/1050,/0/default.jpg",
+      "sha256": "e7129b15d8c3215f8e8ab1ae155e4bab0477b286dedb980a67f7943f50c69a82",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 12."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00014/full/1050,/0/default.jpg",
+      "sha256": "8496b2d7bcebb89439364ec1f32804419cac9b1eb4bd6df64c3896f57e937c60",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 14."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00015/full/1050,/0/default.jpg",
+      "sha256": "ebac40d82f12299f0a3d453a11fc6533a986dd1f8cfe32573d7d2c330f00ac94",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 15."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00016/full/1050,/0/default.jpg",
+      "sha256": "18c35637332e3edb305812f7e1f724ec9c239bccb4e78a7f1cf7021079ce6070",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 16."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00027/full/1180,/0/default.jpg",
+      "sha256": "ac89df23de4ca1fa8c349ab3b7d2a8744eec9d9faa1a8aadd015bcbefc805dbe",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 27."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00028/full/1180,/0/default.jpg",
+      "sha256": "823f1738f19c444cb1dcb354b7aa601808aeb403fbb02499c954ae6d39bcf073",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 28."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00477/full/1230,/0/default.jpg",
+      "sha256": "e23e4312a4a5f3f651738e0f5d328bb1fa3c207c2801a0bd83117869f637e996",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 477."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00478/full/1230,/0/default.jpg",
+      "sha256": "66aa9116c11a515b5f32f10f2aafbdd15ebc1610b49d833a118b3521849562f1",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 478."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00549/full/980,/0/default.jpg",
+      "sha256": "49de7fcd0be3eab75d4eb44a3fa20f962bd43acc11b26e10c9fb1050fc6fe395",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 549."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00550/full/1150,/0/default.jpg",
+      "sha256": "bc13992e68a69da8fcc1fb89c099d890198c21b4b08fcb9be601a9365872b2b2",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 550."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00022261_00551/full/980,/0/default.jpg",
+      "sha256": "c5f15f5ff177988e78ea2986d2ffb1a9c47be140c33d220328930617dd3a3853",
+      "locus": "Canvases 8–12 and 14–16, selected dates in April–August and October–December. Canvases 27–28, Advent I, 477–478, Narcissus, and 549–551, printed foliation. Image 551."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00049/full/1050,/0/default.jpg",
+      "sha256": "59eb59b5c3e09edd882db2ad605df297cd03311ad7f902e8213737b9f7815c70",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 49."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00050/full/1050,/0/default.jpg",
+      "sha256": "1348670bc8d5bd2fd4084d2637fd93046678ea8caf65a7d331f17e3d9c4b5619",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 50."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00051/full/1050,/0/default.jpg",
+      "sha256": "e30dea47ddc9367c162b6904e6849fd286701d4990f8b07846c3873b3f270518",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 51."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00052/full/1050,/0/default.jpg",
+      "sha256": "8b415dcb3d222ff0dfafe02acd1be1a09ad3586f8f5782821acd2b144a3de93f",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 52."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00053/full/1050,/0/default.jpg",
+      "sha256": "e3b401a51643be955cb52201fe9321594e39a52815f4820a4505dc931b1d1771",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 53."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00055/full/1050,/0/default.jpg",
+      "sha256": "ec837555a0932a50618084365bfa60478b1a8703e15a7b014ce5599d2bce136c",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 55."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00056/full/1050,/0/default.jpg",
+      "sha256": "b38b07604c84018813edc2120b7704a2327e5075d652c171e8b55de24b8f1d72",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 56."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00057/full/1050,/0/default.jpg",
+      "sha256": "c9dcc8ec42300817002b58e3d57033a160f1df3790c578f87fe9dd4aa559ead8",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 57."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00065/full/980,/0/default.jpg",
+      "sha256": "b41a1905cb13f5458e92ce1624918c3de642640c0412fb28c5044aa1163a404a",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 65."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00066/full/1180,/0/default.jpg",
+      "sha256": "0088a8ff5c64fb7da32af1600bd792c57d15e790ac14d86b3a43999913a9a54d",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 66."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057620_00067/full/1180,/0/default.jpg",
+      "sha256": "a9405c965a66e019c86f2d2fcb48638fcbc658ad8b594e029203bbe9cf8760e8",
+      "locus": "Canvases 49–53 and 55–57, selected calendar entries. Canvases 65–67, Advent I and additional prayers. Image 67."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/46/conspectus/69",
+      "sha256": "ab4043fbd4fe6b2a525ad93adb3100ef2758a1a92b29abd19b226b5ca4ee3317",
+      "locus": "Book 46, Kyriale 1–4, pp. 317, 319–320."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/46/conspectus/23",
+      "sha256": "0724df476ae3758d46a29e7d607152cdb0e6d600f60b3537443791f7f0d19aef",
+      "locus": "Book 46, entries at pp. 336, 340–341 and 343."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/870/conspectus/69",
+      "sha256": "1a08f514a17eae2fd566be567bb8ee7bb3f3dffca3329d3652e102ee470eac19",
+      "locus": "Book 870, Kyriale 30–33, pp. 35–36 (a11v–a12r)."
+    },
+    {
+      "url": "https://slaegtsbibliotek.dk/2024/940411.pdf",
+      "sha256": "ae22042d2c2b3dee850402280162f361134d8e8641d1d9f1b76d3427bb8d8824",
+      "locus": "Printed p. 179 (PDF 174), upper left, photograph of Gloria and caption."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/69637",
+      "sha256": "725b2a1cd6fe0efd8065ba8a45fc2acedb7db04d8c3e5948a8d5cd0d0c1a0a4d",
+      "locus": "Printed pp. 321–334 (PDF 1–14), § 6, especially notes 67–69, 76–77, 89–91 and 104. The printed pagination runs four pages behind the catalogue."
+    }
+  ]
+}

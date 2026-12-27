@@ -38,10 +38,10 @@
       "title": "The Gregorian Sacramentary under Charles the Great, ed. H. A. Wilson (Henry Bradshaw Society 49, London, 1915)",
       "url": "https://archive.org/details/gregoriansacrame00cath",
       "kind": "critical-edition",
-      "inspection": "The pages named in each record were read, and pp. 1–127, 151–218 and 233–301 were counted. Pages 2 and 92 were read as page images, the rest in the scan’s text layer, which has reading errors.",
-      "checked_on": "2026-12-23",
+      "inspection": "The pages named in each record were read, and pp. 1–127, 151–218 and 233–301 were counted. Pages 2 and 92 were read as page images, the rest in the scan’s text layer, which has reading errors. Rechecked pp. xxiii n. 1, xliv, 1–5, 120–122 and 143 n. 7 on the images, including the variants.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Wilson prints three manuscripts together: Cambrai 164, Vatican Reg. lat. 337 and Vatican Ottob. lat. 313. The newer edition by Deshusses was not open."
+      "limitations": "The base text of the Gregorian book is Vatican Reg. lat. 337. Wilson records readings of Cambrai 164 and Ott. lat. 313 in his apparatus. The newer edition by Deshusses remains to be checked."
     },
     {
       "id": "early-roman-books-2026-12:wilson-index-1892",
@@ -304,13 +304,13 @@
     {
       "id": "early-roman-books-2026-12:popes-book",
       "tradition_id": "early-western-gregorian",
-      "label": "What the pope’s own book holds",
-      "date_label": "copied 811–813; sent to Charlemagne 784–791",
+      "label": "The Gregorian sacramentary in Frankish copies",
+      "date_label": "Cambrai copy 811–813, Roman book sent in 784–791",
       "start_year": 811,
       "end_year": 813,
       "date_kind": "attestation",
       "status": "documented",
-      "scope": "Contents of the book that Pope Hadrian I sent to Charlemagne, from the edition of 1915.",
+      "scope": "The Gregorian book before the later supplement, as transmitted in the Frankish copies edited in 1915.",
       "components": [
         "propers",
         "anaphoras",
@@ -320,17 +320,37 @@
         "ordinary"
       ],
       "witness_ids": [],
-      "witness_label": "Cambrai, Bibliothèque municipale, 164, with Vatican Reg. lat. 337 and Ottob. lat. 313, in Wilson’s edition",
-      "summary": "The pope’s book for the great days of the year at Rome, with the churches where he said Mass. It has no Masses for ordinary Sundays.",
+      "witness_label": "Cambrai 164 in Wilson’s apparatus, with Reg. lat. 337 as base and readings of Ott. lat. 313",
+      "summary": "The collection provides Masses and Roman station churches for the great days of the year. The ordinary Sunday series is in the supplement.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "early-roman-books-2026-12:popes-book-edition",
-          "locus": "pp. 1–127",
-          "claim": "The text of the pope’s book."
+          "locus": "pp. xxiii n. 1, xliv, 1–127 and 143 n. 7",
+          "claim": "Wilson explains his choice of Reg. lat. 337 as the base, prints the Gregorian collection and reports where Cambrai ends."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "p. 29, nn. 86–88",
+          "claim": "Westwell gives 811–812 for Cambrai. He reads XXI where Wilson reads XXII."
+        },
+        {
+          "source_id": "early-western-round2-westwell-2024",
+          "locus": "pp. 46–48, especially nn. 140 and 145",
+          "claim": "Westwell cautions that the title and short order may have been added in Francia. He identifies the direction to raise the voice as Carolingian, partly because it is absent in Cambrai. The letter about the book does not establish that Charlemagne intended to impose it everywhere."
+        },
+        {
+          "source_id": "early-western-round2-bav-reg-lat-337-images",
+          "locus": "ff. 139v–140r (0288–0289), with Wilson p. 143 n. 7",
+          "claim": "Below the prayer for ordaining a pope a different hand has added a prayer for a deceased bishop. The next page opens the numbered list with two blessings of the candle. The first Sunday after Epiphany is VIII."
+        },
+        {
+          "source_id": "early-western-round2-bav-ott-lat-313-images",
+          "locus": "ff. 103r–105r",
+          "claim": "Hucusque begins directly after the prayer for ordaining a pope. The list on f. 105r opens with one blessing of the candle. The first Sunday after Epiphany is VII."
         }
       ],
-      "limitations": "The edition joins three manuscripts. The copy of Cambrai is dated by Bishop Hildoard; the book that was sent is lost.",
+      "limitations": "The Roman book is lost. The date is for the Cambrai witness. Wilson and Westwell disagree on the numeral in its inscription. Material present in a Frankish copy cannot automatically be assigned to the book sent by Hadrian.",
       "reception": "It was copied in the Frankish kingdom and soon received a supplement."
     },
     {
@@ -3566,8 +3586,8 @@
       "tradition_id": "early-western-gregorian",
       "period": "about 750–850",
       "missing": "The modern editions by Jean Deshusses (the pope’s book, the supplement and Alcuin’s Masses).",
-      "next_source": "Deshusses, Spicilegium Friburgense 16 (1971, second edition 1979), the sacramentary with variants from 35 early manuscripts and the Aniane supplement. Compare vol. 24 (1979) for votive and festal Masses, prefaces and blessings, then vol. 28 (1982) for further texts. See the review in Notitiae 20, p. 169.",
-      "consequence": "The counts rest on the edition of 1915 and are lower limits."
+      "next_source": "Deshusses, Spicilegium Friburgense 16 (1971, second edition 1979), the sacramentary with variants from 35 early manuscripts and the Aniane supplement. Compare vol. 24 (1979) for votive and festal Masses, prefaces and blessings, then vol. 28 (1982) for further texts. See the review in Notitiae 20, p. 169. Check first the two candle blessings and Sunday VIII in the table of Reg. lat. 337 against the single candle blessing and Sunday VII in Ott. lat. 313.",
+      "consequence": "The counts are lower limits based on Wilson’s edition. The two manuscript tables already show why chapter numbers cannot be applied across all copies."
     },
     {
       "id": "early-roman-books-2026-12:gap-full-missals",

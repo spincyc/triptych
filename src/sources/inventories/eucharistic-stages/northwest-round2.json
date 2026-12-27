@@ -432,7 +432,7 @@
       "title": "Royal Danish Library, LN 178a 2° copy 1, [Missale Hafniense vetus] (Roskilde c. 1484 fragments), Internet Archive den-kbd-pil-130018162076-001",
       "url": "https://archive.org/details/den-kbd-pil-130018162076-001",
       "kind": "primary-book",
-      "inspection": "Metadata and thumbnail survey of 74 images on 2026-10-22. One-based PDF pp. 8–11, 16–19, 24–27, 32–35, 40–41, 46–49, 54–55, 60–63 and 68–71, selected readings, prefaces, Gloria, propers and rubrics, checked 2026-12-27.",
+      "inspection": "Metadata and thumbnail survey of 74 images on 2026-10-22. One-based PDF pp. 8–11, 16–19, 24–27, 32–35, 40–41, 46–49, 54–55, 60–63 and 68–71, selected readings, prefaces, Gloria, propers and rubrics, checked 2026-12-27. Reread the Lenten prayers, readings and chant on PDF pp. 8–11 against Schleswig. On p. 11 the prayer of Jesus beginning Sublevatis belongs to John 17. Checked 2026-12-27. Rechecked PDF p. 49, both columns, for the Gloria for Our Lady.",
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The scan permits identification of several prayers and readings. Neither the arrangement of the mounts nor their presence at Copenhagen proves original order, origin or use. The edition identification follows the catalogues."
@@ -516,6 +516,56 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The red and black types survive in very narrow strips. Assignment and date are catalogue judgements. No complete Mass is legible on these pieces."
+    },
+    {
+      "id": "northwest-round2:schleswig-1486-copenhagen",
+      "title": "Royal Danish Library, LN 185 2° copy 1, Missale Slesvicense (Schleswig, 1486)",
+      "url": "https://archive.org/download/den-kbd-pil-130018163447-001/den-kbd-pil-130018163447-001.pdf",
+      "kind": "primary-book",
+      "inspection": "Internet Archive den-kbd-pil-130018163447-001. Embedded JPEG images /Im136–137 and /Im149–150, identified by the printed headings Feria VI and Sabbato and the matching lessons.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The archived PDF breaks off in image /Im309. The four intact image streams were read directly. Their numbers are PDF object names. The date and shelfmark come from the catalogue. This copy cannot establish the contents of the missing Canon."
+    },
+    {
+      "id": "northwest-round2:schleswig-kyriale",
+      "title": "Miklós István Földváry et al., USUARIUM, Schleswig 1486, Mass ordinary",
+      "url": "https://usuarium.elte.hu/book/46/conspectus/69",
+      "kind": "institutional-catalogue",
+      "inspection": "Book 46, Kyriale 1–4, pp. 317, 319–320.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The index gives headings and incipits. The printed leaves were not inspected."
+    },
+    {
+      "id": "northwest-round2:schleswig-canon",
+      "title": "Miklós István Földváry et al., USUARIUM, Schleswig 1486, Canon of the Mass",
+      "url": "https://usuarium.elte.hu/book/46/conspectus/23",
+      "kind": "institutional-catalogue",
+      "inspection": "Book 46, entries at pp. 336, 340–341 and 343.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Only the indexed rubrics and incipits were checked. The printed leaves were not inspected."
+    },
+    {
+      "id": "northwest-round2:roskilde-kyriale",
+      "title": "Miklós István Földváry et al., USUARIUM, Roskilde 1522, Mass ordinary",
+      "url": "https://usuarium.elte.hu/book/870/conspectus/69",
+      "kind": "institutional-catalogue",
+      "inspection": "Book 870, Kyriale 30–33, pp. 35–36 (a11v–a12r).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The index identifies two Marian Gloria tropes by short excerpts. The printed leaf was not inspected."
+    },
+    {
+      "id": "northwest-round2:schleswig-tostrup",
+      "title": "Sønderjyllands Historie, vol. 1, Indtil 1815 (Aabenraa, 2008), photograph of the Schleswig Missal",
+      "url": "https://slaegtsbibliotek.dk/2024/940411.pdf",
+      "kind": "scholarship",
+      "inspection": "Printed p. 179 (PDF 174), upper left, photograph of Gloria and caption.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The caption attributes the copy to Tøstrup church in southern Angeln. The photograph stops near the start of the Marian Gloria. The rest of the copy and the date of its arrival at the church are unverified."
     }
   ],
   "stages": [
@@ -758,22 +808,28 @@
       "end_year": 1522,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Canon of Mass, some Masses and Common of Saints explicitly named in the title.",
+      "scope": "Canon, selected Masses, Common of Saints and a Kyriale.",
       "components": [
         "anaphoras",
-        "propers"
+        "propers",
+        "ordinary"
       ],
       "witness_ids": [
         "western:roskilde-canon-1522"
       ],
       "witness_label": "Copenhagen Hielmst. 525 4° copy of Paulus Raeff print",
-      "summary": "The title in the catalogue names a Canon for the use of Roskilde and some Masses. It is part of a missal, not a whole one.",
+      "summary": "The title names a Canon for Roskilde with some Masses. The index identifies two Marian forms of the Gloria on a12r, including one with Spiritus et alme.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "northwest-round2:source-roskilde1522",
           "locus": "Book 870, Original title, Age, Printer, Shelfmark",
           "claim": "Identifies the exact print of 1522 and what it contains."
+        },
+        {
+          "source_id": "northwest-round2:roskilde-kyriale",
+          "locus": "Kyriale 32–33, p. 36 (a12r)",
+          "claim": "Two entries for Our Lady identify additions to the Gloria. The first includes Mariae Unigenite and the second Spiritus et alme."
         }
       ],
       "limitations": "No complete annual missal, local reform or relation to the c.1484 Roskilde print follows from this title.",
@@ -821,30 +877,71 @@
       "end_year": 1486,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Schleswig-church missal with catalogued calendar, Mass cycles, Ordinary, Canon, sequences and rubrics.",
+      "scope": "The Schleswig missal, with selected Lenten texts checked in the Copenhagen copy.",
       "components": [
         "calendar",
         "propers",
         "ordinary",
         "anaphoras",
         "chant",
-        "rubrics"
+        "rubrics",
+        "lectionary"
       ],
       "witness_ids": [
         "western:slesvicense-1486"
       ],
       "witness_label": "Copenhagen Hielmst. 41 2° copy 1, Usuarium book 46",
-      "summary": "The transcribed original title expressly names the Schleswig church's order and rite; the catalogue assigns Arndes and 1486.",
+      "summary": "The Schleswig print contains the Friday Gospel of Lazarus and, later, the council in John 11. On the Saturday before Palm Sunday the prayer of Jesus in John 17 follows Jeremiah 18 and the chants.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "northwest-round2:source-schleswig1486",
           "locus": "Book 46, Original title and contents rows 13–538",
           "claim": "Identifies the exact printing and some of its contents."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im136",
+          "claim": "The opening chant and collect have the same beginnings. Between them are directions for the Kyrie, omission of the Gloria and Flectamus genua."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im136–137",
+          "claim": "The same pairing occurs, with the gradual Bonum est confidere and the Gospel of Lazarus."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im137 and /Im149",
+          "claim": "After each of these graduals Schleswig points to the tract Domine non secundum peccata before the Gospel."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im149, column b",
+          "claim": "The Secret Praesta nobis misericors Deus has semper altaribus servire and participatione perpetua. The prayer headed Completa begins Sumpti sacramenti."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im149–150",
+          "claim": "The collect begins Proficiat quaesumus Domine plebs tibi dicata. A gradual, Eripe me, stands between Jeremiah 18 and John 17."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-kyriale",
+          "locus": "Kyriale 1–4, pp. 317, 319–320",
+          "claim": "The index lists a Gloria, two more under De Domina nostra and Item de Domina nostra, then the Credo. It gives no distinctive words from either Marian form."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-canon",
+          "locus": "Canon of the Mass, pp. 336, 340–341, 343",
+          "claim": "After Te igitur on p. 336, the index records arms extended in the form of a cross at Unde et memores, a bow with hands crossed at Supplices and five crosses with the Host at Per ipsum."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-tostrup",
+          "locus": "Printed p. 179 (PDF 174), upper left, photograph of Gloria and caption.",
+          "claim": "In the first Gloria, Domine Deus Agnus Dei follows Iesu Christe directly. After Amen the heading De domina nostra introduces a second Gloria. The caption identifies the copy as coming from Tøstrup church."
         }
       ],
       "limitations": "Other Copenhagen copy records represent the same print. No separate 1512 Schleswig missal, textual revision or church-by-church reception is established.",
-      "reception": "Jurisdictional dedication appears in the title; local actual use remains untraced."
+      "reception": "The photographed copy is attributed to Tøstrup church. Its arrival and the local observance of the rubrics are undated."
     },
     {
       "id": "northwest-round2:danicum-ra4613",
@@ -1243,7 +1340,8 @@
         "lectionary",
         "ordinary",
         "anaphoras",
-        "rubrics"
+        "rubrics",
+        "chant"
       ],
       "witness_ids": [
         "western:roscildense-c1484"
@@ -1265,7 +1363,7 @@
         {
           "source_id": "northwest-round2:source-kb-roskilde-fragments",
           "locus": "One-based PDF pp. 10–11",
-          "claim": "Another passage from John 11 concerns the council and Caiaphas. The rubric names the Saturday before Palm Sunday. The next page has Jeremiah and the Gospel from John 12 beginning with those who went up to the feast."
+          "claim": "The council and Caiaphas in John 11 precede the rubric for Saturday before Palm Sunday. Page 11 gives Jeremiah 18 and John 17, opening with Jesus raising his eyes to heaven and addressing his Father."
         },
         {
           "source_id": "northwest-round2:source-kb-roskilde-fragments",
@@ -1311,6 +1409,36 @@
           "source_id": "northwest-round2:source-kb-roskilde-fragments",
           "locus": "One-based PDF pp. 68–71",
           "claim": "The prayers include those for a bishop, the sick and relief from pestilence. A Mass in time of pestilence has an account of the plague among the people on p. 70."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF p. 8",
+          "claim": "Meditatio cordis mei and the psalm Caeli enarrant lead to Deus qui ineffabilibus mundum renovas sacramentis."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF pp. 8–9",
+          "claim": "The reading about Elijah and the widow’s son is followed by Bonum est confidere and the Gospel of Lazarus in John 11."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF pp. 9–10",
+          "claim": "The Gospel follows Bonum est confidere and, the following Friday, the gradual Pacifice loquebantur. No tract is marked between them."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF p. 10, column b",
+          "claim": "The Secret Praesta nobis misericors Deus has servire semper altaribus and perpetua participatione. The postcommunion begins Sumpti sacrificii."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF pp. 10–11",
+          "claim": "The Saturday collect begins Proficiat quaesumus omnipotens Domine plebs tibi dicata. The Gospel beginning Sublevatis Iesus oculis in caelum follows Jeremiah directly."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "PDF p. 49, left and right columns",
+          "claim": "The Gloria for Our Lady inserts Spiritus et alme after Iesu Christe. A second Gloria follows a heading that mentions Salve sancta parens."
         }
       ],
       "limitations": "Several Danish fragments can be identified by their readings. The association of every piece with the same edition and its place of use, and the relationship to 1522, remain to be established.",
@@ -1717,9 +1845,187 @@
           "source_id": "northwest-round2:source-roskilde1522",
           "locus": "USUARIUM 870",
           "claim": "Documents 1522 Roskilde Canon/Common printing."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "PDF p. 49, left and right columns",
+          "claim": "The Gloria for Our Lady inserts Spiritus et alme after Iesu Christe. A second Gloria follows a heading that mentions Salve sancta parens."
+        },
+        {
+          "source_id": "northwest-round2:roskilde-kyriale",
+          "locus": "Kyriale 32–33, p. 36 (a12r)",
+          "claim": "Two entries for Our Lady identify additions to the Gloria. The first includes Mariae Unigenite and the second Spiritus et alme."
         }
       ],
-      "limitations": "The two are different kinds of book (fragments of a full missal, and a book of the Canon and Commons); their texts were not compared.",
+      "limitations": "The fragment contains Spiritus et alme, also listed in the index of the 1522 book. The latter text has yet to be read in full. The shared phrase alone cannot establish a line of descent.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "northwest-round2:roskilde-c1484-and-schleswig-1486",
+      "from_stage": "northwest-round2:roskilde1484",
+      "to_stage": "northwest-round2:schleswig1486",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Parts of three Lenten Masses survive in both the Roskilde fragments and the Schleswig Missal. They share prayers and readings, but some of the directions before the Gospel differ.",
+      "components": [
+        "propers",
+        "lectionary",
+        "chant"
+      ],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "Meditatio cordis mei and the psalm Caeli enarrant lead to Deus qui ineffabilibus mundum renovas sacramentis.",
+          "after": "The opening chant and collect have the same beginnings. Between them are directions for the Kyrie, omission of the Gloria and Flectamus genua.",
+          "locus_before": "Copenhagen LN 178a, PDF p. 8",
+          "locus_after": "Copenhagen LN 185, /Im136",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-kb-roskilde-fragments",
+              "locus": "Copenhagen LN 178a, PDF p. 8",
+              "claim": "Meditatio cordis mei and the psalm Caeli enarrant lead to Deus qui ineffabilibus mundum renovas sacramentis."
+            },
+            {
+              "source_id": "northwest-round2:schleswig-1486-copenhagen",
+              "locus": "Copenhagen LN 185, /Im136",
+              "claim": "The opening chant and collect have the same beginnings. Between them are directions for the Kyrie, omission of the Gloria and Flectamus genua."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "The reading about Elijah and the widow’s son is followed by Bonum est confidere and the Gospel of Lazarus in John 11.",
+          "after": "The same pairing occurs, with the gradual Bonum est confidere and the Gospel of Lazarus.",
+          "locus_before": "Copenhagen LN 178a, PDF pp. 8–9",
+          "locus_after": "Copenhagen LN 185, /Im136–137",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-kb-roskilde-fragments",
+              "locus": "Copenhagen LN 178a, PDF pp. 8–9",
+              "claim": "The reading about Elijah and the widow’s son is followed by Bonum est confidere and the Gospel of Lazarus in John 11."
+            },
+            {
+              "source_id": "northwest-round2:schleswig-1486-copenhagen",
+              "locus": "Copenhagen LN 185, /Im136–137",
+              "claim": "The same pairing occurs, with the gradual Bonum est confidere and the Gospel of Lazarus."
+            }
+          ]
+        },
+        {
+          "component": "chant",
+          "before": "The Gospel follows Bonum est confidere and, the following Friday, the gradual Pacifice loquebantur. No tract is marked between them.",
+          "after": "After each of these graduals Schleswig points to the tract Domine non secundum peccata before the Gospel.",
+          "locus_before": "Copenhagen LN 178a, PDF pp. 9–10",
+          "locus_after": "Copenhagen LN 185, /Im137 and /Im149",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-kb-roskilde-fragments",
+              "locus": "Copenhagen LN 178a, PDF pp. 9–10",
+              "claim": "The Gospel follows Bonum est confidere and, the following Friday, the gradual Pacifice loquebantur. No tract is marked between them."
+            },
+            {
+              "source_id": "northwest-round2:schleswig-1486-copenhagen",
+              "locus": "Copenhagen LN 185, /Im137 and /Im149",
+              "claim": "After each of these graduals Schleswig points to the tract Domine non secundum peccata before the Gospel."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The Secret Praesta nobis misericors Deus has servire semper altaribus and perpetua participatione. The postcommunion begins Sumpti sacrificii.",
+          "after": "The Secret Praesta nobis misericors Deus has semper altaribus servire and participatione perpetua. The prayer headed Completa begins Sumpti sacramenti.",
+          "locus_before": "Copenhagen LN 178a, PDF p. 10, column b",
+          "locus_after": "Copenhagen LN 185, /Im149, column b",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-kb-roskilde-fragments",
+              "locus": "Copenhagen LN 178a, PDF p. 10, column b",
+              "claim": "The Secret Praesta nobis misericors Deus has servire semper altaribus and perpetua participatione. The postcommunion begins Sumpti sacrificii."
+            },
+            {
+              "source_id": "northwest-round2:schleswig-1486-copenhagen",
+              "locus": "Copenhagen LN 185, /Im149, column b",
+              "claim": "The Secret Praesta nobis misericors Deus has semper altaribus servire and participatione perpetua. The prayer headed Completa begins Sumpti sacramenti."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "The Saturday collect begins Proficiat quaesumus omnipotens Domine plebs tibi dicata. The Gospel beginning Sublevatis Iesus oculis in caelum follows Jeremiah directly.",
+          "after": "The collect begins Proficiat quaesumus Domine plebs tibi dicata. A gradual, Eripe me, stands between Jeremiah 18 and John 17.",
+          "locus_before": "Copenhagen LN 178a, PDF pp. 10–11",
+          "locus_after": "Copenhagen LN 185, /Im149–150",
+          "evidence": [
+            {
+              "source_id": "northwest-round2:source-kb-roskilde-fragments",
+              "locus": "Copenhagen LN 178a, PDF pp. 10–11",
+              "claim": "The Saturday collect begins Proficiat quaesumus omnipotens Domine plebs tibi dicata. The Gospel beginning Sublevatis Iesus oculis in caelum follows Jeremiah directly."
+            },
+            {
+              "source_id": "northwest-round2:schleswig-1486-copenhagen",
+              "locus": "Copenhagen LN 185, /Im149–150",
+              "claim": "The collect begins Proficiat quaesumus Domine plebs tibi dicata. A gradual, Eripe me, stands between Jeremiah 18 and John 17."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF p. 8",
+          "claim": "Meditatio cordis mei and the psalm Caeli enarrant lead to Deus qui ineffabilibus mundum renovas sacramentis."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im136",
+          "claim": "The opening chant and collect have the same beginnings. Between them are directions for the Kyrie, omission of the Gloria and Flectamus genua."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF pp. 8–9",
+          "claim": "The reading about Elijah and the widow’s son is followed by Bonum est confidere and the Gospel of Lazarus in John 11."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im136–137",
+          "claim": "The same pairing occurs, with the gradual Bonum est confidere and the Gospel of Lazarus."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF pp. 9–10",
+          "claim": "The Gospel follows Bonum est confidere and, the following Friday, the gradual Pacifice loquebantur. No tract is marked between them."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im137 and /Im149",
+          "claim": "After each of these graduals Schleswig points to the tract Domine non secundum peccata before the Gospel."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF p. 10, column b",
+          "claim": "The Secret Praesta nobis misericors Deus has servire semper altaribus and perpetua participatione. The postcommunion begins Sumpti sacrificii."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im149, column b",
+          "claim": "The Secret Praesta nobis misericors Deus has semper altaribus servire and participatione perpetua. The prayer headed Completa begins Sumpti sacramenti."
+        },
+        {
+          "source_id": "northwest-round2:source-kb-roskilde-fragments",
+          "locus": "Copenhagen LN 178a, PDF pp. 10–11",
+          "claim": "The Saturday collect begins Proficiat quaesumus omnipotens Domine plebs tibi dicata. The Gospel beginning Sublevatis Iesus oculis in caelum follows Jeremiah directly."
+        },
+        {
+          "source_id": "northwest-round2:schleswig-1486-copenhagen",
+          "locus": "Copenhagen LN 185, /Im149–150",
+          "claim": "The collect begins Proficiat quaesumus Domine plebs tibi dicata. A gradual, Eripe me, stands between Jeremiah 18 and John 17."
+        }
+      ],
+      "limitations": "Two diocesan uses compared side by side. The dates of the prints do not imply a revision or dependence. A chant absent at one point on a page need not have been omitted in performance.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,
@@ -1755,17 +2061,17 @@
       "id": "northwest-round2:roskilde1484-gap",
       "tradition_id": "roskilde-mass-books",
       "period": "Circa 1484 Roskilde print",
-      "missing": "Which surviving leaves belong to the edition of about 1484? Establish the original sequence and check each against another copy.",
-      "next_source": "Compare the identified Copenhagen PDF pages of LN 178a 2° copy 1 with fragments listed under GW M2439810. In particular match pp. 8–11 and 24–27 against the separate Swedish and Norwegian holdings.",
-      "consequence": "The Copenhagen pieces include multiple Lenten and later Gospel readings. The widow and Lazarus passages occupy successive PDF pages 8 and 9. The page order does not assign every piece to an original gathering."
+      "missing": "Which surviving leaves belong to the Roskilde print of about 1484, and how did its gatherings run?",
+      "next_source": "Compare LN 178a 2° copy 1, PDF pp. 8–11 and 24–27, against other fragments of GW M2439810 in Sweden and Norway. Check the leaf signatures and type.",
+      "consequence": "The Schleswig parallels help identify three Lenten days in Roskilde, including Jeremiah 18 and John 17 on the Saturday before Palm Sunday. They cannot establish the order of leaves in another edition."
     },
     {
       "id": "northwest-round2:iceland-extra-gap",
       "tradition_id": "icelandic-scardense-missal",
       "period": "Fourteenth–sixteenth century Icelandic Mass witnesses",
-      "missing": "A comparison of the leaves of Scardense, Gufudal, the Mass texts of Þorlákr, the supplement of Magnus and the groups of fragments; exactly where they were used and how their texts are related.",
-      "next_source": "AM Acc. 7 Hs 1–2 images, AM 241a II fol., AM 98 II 8°, and the Icelandic fragment repertoire with physical leaf concordance.",
-      "consequence": "A reused leaf, supplement or later Árni Magnússon copy is not promoted into a separate medieval recension."
+      "missing": "The texts of Þorlákur, the supplement of Magnus, the leaves of Scardense and Gufudal and the other fragments still need direct comparison and localization.",
+      "next_source": "Compare the leaves of AM Acc. 7 Hs 1–2 with AM 241a II fol. and AM 98 II 8°. Establish which chants and prayers survive for each feast and compare the Magnus material with the two ordinal margins. Identify the intervening decree for 20 July separately.",
+      "consequence": "Icelandic additions in AM 679 and AM 680a can be compared with the 1519 Masses of Magnus. The Bartholomew prayers are legible on two reconstructed leaves. For Þorlákur the Roman act of 1984 and two modern diocesan calendars permit a separate check of the summer rank. They cannot supply the medieval text."
     },
     {
       "id": "northwest-round2:norway-reception-gap",
@@ -1787,9 +2093,9 @@
       "id": "northwest-round2:nordic-direct-text-collation",
       "tradition_id": "odense-missal-prints",
       "period": "1483–1537",
-      "missing": "Can another copy supply overlapping text for Odense 1483 and 1501, and for Roskilde about 1484 and 1522? Which fragments survive at Stockholm and Uppsala?",
-      "next_source": "Match Schleswig Abt. 400.6 Nr. 88 with RARA Musik L 46 and check the Stockholm and Uppsala holdings in GW M2439810. Seek overlaps in the Masses accompanying the 1522 Roskilde Canon.",
-      "consequence": "The Odense photographs preserve parts of lines. Several Roskilde readings are identifiable, but they cannot establish the ancestry of a later Canon or supply a matched set of leaves."
+      "missing": "How much of each Marian Gloria agrees in Roskilde about 1484 and 1522? What further passages overlap there and in the two Odense editions of 1483 and 1501? Which fragments survive at Stockholm and Uppsala?",
+      "next_source": "Compare Copenhagen LN 178a 2° copy 1, PDF p. 49, with Hielmst. 525 4°, a12r and the accompanying Masses. Match Schleswig Abt. 400.6 Nr. 88 with RARA Musik L 46 and check the Stockholm and Uppsala holdings in GW M2439810.",
+      "consequence": "The first Marian Gloria on p. 49 of the Roskilde fragments has Spiritus et alme after Iesu Christe. The index to the 1522 print quotes the same phrase in the second Marian Gloria. This gives a point of comparison without establishing textual descent."
     }
   ]
 }

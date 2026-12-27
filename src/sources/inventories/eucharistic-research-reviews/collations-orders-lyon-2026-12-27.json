@@ -1,0 +1,775 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "collations-orders-lyon-2026-12-27",
+  "title": "Constance, Passau, Lyon and religious orders including the Minims",
+  "lane": "orders-lyon",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/central-orders-2026-12.json",
+  "coverage_rows": [
+    "lyon",
+    "cistercian",
+    "dominican",
+    "orders-other"
+  ],
+  "baseline": "b36e827792",
+  "assessment": {
+    "closed": 1,
+    "narrowed": 8,
+    "open": 1
+  },
+  "scope": "The assessments below cover the questions investigated in this follow-up to the baseline review. Other questions retain their earlier assessments. Closed means that the named question was answered. Narrowed means that evidence resolved part of it. Open includes unsuccessful searches, access limits and evidence that could not answer the question. Both open and narrowed questions remain in the inventories.",
+  "uses": [
+    {
+      "use": "German and Polish dioceses, Benedictines and other orders: how their Mass books moved to the Roman Missal",
+      "inventory": "src/sources/inventories/eucharistic-stages/central-orders-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "central-orders-2026-12:constance-gap",
+          "period": "before 1603",
+          "question": "The end of Corpus tuum and what follows the heading of John’s Gospel in the 1505 missal.",
+          "status": "closed",
+          "finding": "The last unnumbered leaf in Zürich Ro 4 | F, VD16 M 5582, supplies both passages. Corpus tuum ends with a petition against the stain of sin. John 1:14 and Quod ore sumpsimus follow. The verso gives the blessing rubric, Placeat and John 1:1–14. Another setting dated the same day confirms the sequence.",
+          "checked": [
+            "central-orders-2026-12:constance-1505-zurich images 309–311, 534",
+            "central-orders-2026-12:constance-1505-m5583 images 331–333, 576",
+            "Vienna, PR132-IA16–17, matching upper lines and visible headings",
+            "central-orders-2026-12:constance-1603-book pp. 262 and 264"
+          ]
+        },
+        {
+          "gap": "central-orders-2026-12:passau-gap",
+          "period": "after 1491",
+          "status": "narrowed",
+          "finding": "Kobler dates the introduction of the Roman Missal and its full scheme of colours in Passau to 1608. The local act and the course of reception remain unknown.",
+          "checked": [
+            "central-orders-2026-12:kobler-colours III.B.1"
+          ],
+          "next": "Check local acts at Passau in 1608 and Eichstätt in 1619. For Würzburg compare the 1613 Missal with the Roman editions."
+        }
+      ]
+    },
+    {
+      "use": "Cistercian corrected missals: 1487, 1606 and 1657 witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/cistercian.json",
+      "dispositions": [
+        {
+          "gap": "cistercian-1606-1657-pre1606",
+          "period": "Before 1606",
+          "status": "narrowed",
+          "finding": "Compared the 1487 and 1606 Communion passages directly. The mixing prayer changes position. Eight comparisons distinguish what these pages print from conclusions about earlier practice.",
+          "checked": [
+            "cistercian-1606-1657-1487-book images 228–229 and 234",
+            "cistercian-1606-1657-1606-book images 251–253"
+          ],
+          "next": "Check the remaining rubrics and seasonal Masses in BSB bsb00044164 beyond the Ordinary and the first two Sundays of Advent. Consult Canivez, Statuta VII, the original chapter acts, BL Add. 46203 and Fribourg L 158."
+        },
+        {
+          "gap": "cistercian-1606-1657-wide-revision",
+          "period": "1606–1657",
+          "status": "narrowed",
+          "finding": "Inspected all eleven calendar pages outside March in both books. Selected changes include Cistercian feasts, dates of commemorations and Masses within octaves. The entries do not establish the texts of those Masses.",
+          "checked": [
+            "cistercian-1606-1657-1606-book images 15–16 and 18–26",
+            "cistercian-1606-1657-1657-book files 0023–0024 and 0026–0034"
+          ],
+          "next": "Compare the sanctoral Masses corresponding to the new entries for 17 April, 16 June, 16 October and 13 November. Continue through the Sundays after Pentecost and Holy Week in the two prints."
+        },
+        {
+          "gap": "cistercian-1606-1657-post-canon-source-damage",
+          "period": "1657 printing, wider post-Canon continuation",
+          "status": "open",
+          "finding": "Decoded the native FIDES files for all three disputed pages. The fold covers the ends in the right column of 0278, the lower left of 0281 and the mark after the legible Amen on 0282. Reopening these originals provides no independent restoration.",
+          "checked": [
+            "cistercian-1606-1657-1657-book page files 0278, 0281 and 0282"
+          ],
+          "next": "Find another copy in the same setting or post-conservation images showing those line endings."
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Carthusians, Cistercians, Premonstratensians, Dominicans and Carmelites, and of Lyon",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-lyon:gap-dominican-before-1256",
+          "period": "1216–1256",
+          "status": "narrowed",
+          "finding": "The 1921 appendix distinguishes showing the Host after consecration and a slight lifting of the chalice during the narrative. The registered 1484 reading has no rubric for showing the chalice between Simili modo and Unde et memores.",
+          "checked": [
+            "western-orders-2026-12:dominican-1921-ordinarium pp. 241–242",
+            "western-uses-orders-2026-11:src-op-1484-archive registered reading lines 50–52"
+          ],
+          "next": "Compare early Dominican manuscripts with the distinction between the Host and chalice in the 1921 Ordinarium, appendix p. 242. Seek a later chapter act ordering the showing of the chalice after consecration."
+        },
+        {
+          "gap": "orders-lyon:gap-lyon-missals",
+          "period": "814–1904",
+          "status": "narrowed",
+          "finding": "Compared the two sections without chant. Corpus Christi and the dead have distinct prefaces by 1866. The later book also changes seasonal assignments and includes a preface for the Lyon martyrs.",
+          "checked": [
+            "orders-lyon:lyon-1737-ordo pp. 233, 260–264",
+            "orders-lyon:lyon-1866-ordo RA1-PA237–246 and pp. 214–215, 229–230, 239–240"
+          ],
+          "next": "Check the corresponding prefaces in Montazet’s Missal of 1771, especially those of the Lyon martyrs, Corpus Christi and the dead. Compare the solemn and ferial chants separately."
+        }
+      ]
+    },
+    {
+      "use": "The Mass of the Benedictines and Cluny, the Gilbertines, the friars, the Jesuits, the canons and the knightly orders",
+      "inventory": "src/sources/inventories/eucharistic-stages/orders-two-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "orders-two-2026-12:gap-minims",
+          "period": "1500–1756",
+          "status": "narrowed",
+          "finding": "The statutes printed in 1632 distinguish the Roman Office from the directions for conventual Mass. They report the repeal in 1578 of the Ember observance for the dead and prescribe a solemnly sung Mass in other houses of the province when a friar under conventual obedience dies. The adoption date remains unknown.",
+          "checked": [
+            "orders-two-2026-12:minim-isnard-1632 title, pp. 32–35, 76–77, 254–255",
+            "orders-two-2026-12:minim-rusconi-2012 pp. 257, 260, 266, 269 and 284"
+          ],
+          "next": "Check the chapter acts printed at Copertino in 1585 (CNCE 30621) and Venice in 1596 (CNCE 24183). The inventory submitted on 28 June 1600, Paris, Archives nationales, LL 1563, f. 1v, points to two Roman houses at ff. 5 and 65 and to Paola at f. 74. Check for altar books and evidence of their use."
+        }
+      ]
+    },
+    {
+      "use": "Western Religious Order Liturgical Rites — Promulgations, Editions, Revisions, and Transitions Expansion (2026-12-08)",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json",
+      "dispositions": [
+        {
+          "gap": "western-orders-2026-12:gap-dominican-1596-primary",
+          "period": "1553–1603",
+          "status": "narrowed",
+          "finding": "Theissling approved a transcript of the Roman prototype. Its appendix distinguishes showing the Host after consecration from raising the chalice slightly during the account of the supper.",
+          "checked": [
+            "western-orders-2026-12:dominican-1921-ordinarium openings 4–6, 8–9, 130–132, 135–136 and 145"
+          ],
+          "next": "B3Kat, Venice 1596, Sessa and Baretio. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39."
+        }
+      ]
+    },
+    {
+      "use": "Western Diocesan Uses (Iberian, French, German) and Religious-Order Liturgical Depth",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json",
+      "dispositions": [
+        {
+          "gap": "western-uses-orders-2026-11:gap-dominican-intermediate",
+          "period": "1482 Scotus direct inspection, 1604–1933 intermediate editions, and 1969 CD 98/69 primary decree",
+          "status": "narrowed",
+          "finding": "The 1921 edition prints the medieval Ordinarium, with private Mass directions in its appendix. The editor distinguishes its copying from the adoption of the standard books. This publication cannot stand for the Mass book of 1923.",
+          "checked": [
+            "western-orders-2026-12:dominican-1921-ordinarium preface pp. XI–XIII and appendix pp. 241–242, §§78–79, 84–86, and pp. 249–251, especially p. 250, §§128–132",
+            "western-uses-orders-2026-11:src-op-1484-archive reading lines 34–41 and 50–52"
+          ],
+          "next": "Collate the 1482 edition with Florence, BNC, Magl. A.7.10, images 179–198 in Usuarium 448. Seek the intermediate missals at the BnF and BSB and the text of the 1969 decree in the Dominican archives and Notitiae."
+        }
+      ]
+    }
+  ],
+  "searches": [
+    "Identify both settings through the colophons and adjoining leaves. Check the surviving calendars, prayers, prefaces and private Mass directions on the page."
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/central-orders-2026-12.json": "a930ab0c704893cdd4e0217cef51114872013b39a9b219f824fdcf88b7ff36bb",
+    "src/sources/inventories/eucharistic-stages/cistercian.json": "bb6b8e01cab4a334906266a8ddabd0ed65a177160c580319ffc85a5baf96e11b",
+    "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json": "6bede974b37964446d3b8ff9d07900871b8ae018c7a0f405b207199462a6c02b",
+    "src/sources/inventories/eucharistic-stages/orders-two-2026-12.json": "9cf3b03dec2d03497066d91df78a313b7988535819ff132758d2b9061298fb55",
+    "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json": "8b84e84fd832708a1dfcbee841fe057eb2aaac062ffda661a23ce5a9bd412b7a",
+    "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json": "c68d702831e26e70b5a61da29d0cbe708b56bf3dccfcafa2a7de991d0391a8f7"
+  },
+  "versions": [
+    {
+      "id": "central-orders-2026-12:constance-1505",
+      "label": "The Constance Missal printed at Augsburg",
+      "date_label": "8 October 1505, with a letter of 8 May 1504",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Vienna, Austrian National Library, jh9JAAAAcAAJ. Zürich, Ro 4 | F. Munich, BSB 2 Liturg. 213 b and Res/2 Liturg. 213."
+    },
+    {
+      "id": "central-orders-2026-12:passau-1491",
+      "label": "A printed Missal of Passau",
+      "date_label": "1491 (catalogue date)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Bavarian State Library, MDZ bsb00032993"
+    },
+    {
+      "id": "cistercian-1606-1657-1487",
+      "label": "1487 corrected Cistercian missal",
+      "date_label": "4 September 1487",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale Cisterciense, Strasbourg, Johann Grüninger, 1487; BSB 2 Inc.c.a. 1921, bsb 00044164; USUARIUM 423"
+    },
+    {
+      "id": "cistercian-1606-1657-1606",
+      "label": "1606 Romanizing Cistercian missal",
+      "date_label": "1606",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Missale ad usum Sacri Ordinis Cisterciensis, Paris, Dionysia Cavellat, 1606; BSB 2 Liturg. 205 a"
+    },
+    {
+      "id": "orders-two-2026-12:minim-ember-1578",
+      "label": "The Minims revoke a requirement for Ember Masses for the dead",
+      "date_label": "1578, as reported in 1632",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Isnard, Codex minimus, part II, Lyon, 1632"
+    },
+    {
+      "id": "orders-two-2026-12:minim-isnard-1632-witness",
+      "label": "Conventual Mass and Masses for deceased Minims",
+      "date_label": "1632, publication in Lyon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Isnard, Codex minimus, part II, Lyon, 1632"
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1921-theissling",
+      "label": "Theissling orders the printing of the Dominican Ordinarium",
+      "date_label": "2 June 1921, approval for printing",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_label": "Rome, Collegio Angelico, Ordinarium, 1921"
+    },
+    {
+      "id": "western-uses-orders-2026-11:dominican-1256-prototype",
+      "label": "Humbert’s standard books and the portable copy",
+      "date_label": "1255–1263 (revision by the chapter in 1256; portable copy BL Add. MS 23935)",
+      "date_kind": "attestation",
+      "status": "documented",
+      "witness_label": "Rome, Santa Sabina XIV L 1 and British Library Add. MS 23935"
+    }
+  ],
+  "placements": [
+    {
+      "transition": "central-orders-2026-12:constance-1505-1603",
+      "from_stage": "central-orders-2026-12:constance-1505",
+      "to_stage": "central-orders-2026-12:constance-1603",
+      "change_count": 17
+    },
+    {
+      "transition": "cistercian-1606-1657-1487-1606-comparison",
+      "from_stage": "cistercian-1606-1657-1487",
+      "to_stage": "cistercian-1606-1657-1606",
+      "change_count": 12
+    },
+    {
+      "transition": "cistercian-1606-1657-revision",
+      "from_stage": "cistercian-1606-1657-1606",
+      "to_stage": "cistercian-1606-1657-1657",
+      "change_count": 19
+    },
+    {
+      "transition": "orders-lyon:venice-to-cup",
+      "from_stage": "western-uses-orders-2026-11:dominican-1484-venice",
+      "to_stage": "orders-lyon:dominican-cup-shown",
+      "change_count": 1
+    },
+    {
+      "transition": "orders-lyon:lyon-1737-to-1866",
+      "from_stage": "regional-variants:lyon-1737-rochebonne",
+      "to_stage": "regional-variants:lyon1866",
+      "change_count": 29
+    }
+  ],
+  "independent_review": "Two 1505 settings were checked independently at the Communion prayers and the conclusion of Mass. A second reading of the Cistercian witnesses confirmed a shared petition in Domine Iesu. The word order in Placeat differs. Damage to the 1657 witness still obstructs individual readings.",
+  "unexamined": "The current gap record gives the outstanding question and the next evidence to seek. A catalogue record or report of a decree cannot supply uninspected prayers. Silence in one witness does not establish absence in practice.",
+  "storage": "The checks list sources, locators and leads. Acquisitions record the SHA-256 of the bytes inspected wherever a file was obtained. A repeated digest denotes the same bytes. Links to individual book pages use the public viewer where available. Web inspections without a local file carry no digest. No scans are reproduced here.",
+  "acquisitions": [
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/20570952",
+      "sha256": "4e1a953a8ccbf7c686de34c1308e50ecc779903d2cb96455ff136e8e1cbfd924",
+      "locus": "Letter of Bishop Hugh of Landenberg."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/20571256",
+      "sha256": "990af478125ca408354cde770d423af8fef55d0e44c79665a9415065999eb54b",
+      "locus": "Final unnumbered recto before CXXXIII. Communion through Quod ore sumpsimus."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/20571257",
+      "sha256": "985f21d345e3f767f6bb205c23cfe51ddd62943161e2c2a5fb6577b5cab3a259",
+      "locus": "Final unnumbered verso before CXXXIII. Placeat and John 1:1–14."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/20571258",
+      "sha256": "227605fbd2be6b05f6de4fd272cbc9b999b2b931c4fb5e062c3224d52f4af72f",
+      "locus": "CXXXIIIr begins the Mass for the vigil of Andrew."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/20571481",
+      "sha256": "be31781bd574a13721b8b2580b3ce411cf0dc4c3ee7039cb69caadb8865f9d87",
+      "locus": "Colophon, lower right, after f. XL."
+    },
+    {
+      "url": "https://www.e-rara.ch/download/webcache/1000/20571487",
+      "sha256": "5172f13faaaa4e94618d4d958e12216b882260feacb26062cfa43f0915a0acb1",
+      "locus": "Ratdolt’s printer’s mark."
+    },
+    {
+      "url": "https://www.e-rara.ch/i3f/v20/20570946/manifest",
+      "sha256": "b9873579707b1b4b90dfb6766f29d4107f704ad336e1a4ed17e74d323ab3050c",
+      "locus": "Zürich, Ro 4 | F, extent and VD16 M 5582. The printed sequence through CXXXII resumes with CXXXIII."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00017924/manifest",
+      "sha256": "ba961da576562d06d54fec05d15480535fe61060f920d3dfd5b6cd57848017f9",
+      "locus": "BSB manifest, date, identifier and shelfmark, Res/2 Liturg. 213, VD16 M 5583."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00017927/manifest",
+      "sha256": "8a31370be5f1e55f60fed73a19ecc5f7fb82a595e048f4f2bc8e692816bc3d6c",
+      "locus": "BSB manifest, date, identifier and shelfmark, 2 Liturg. 213 b, VD16 M 5582."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00017924_00331/full/1450,/0/default.jpg",
+      "sha256": "fbf2ff739a84086cd03a1f00405b4e5b76675f229bd5991cb00ac402d4cf801d",
+      "locus": "Last recto before CLIX. Prayers at Communion and John 1:14."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00017924_00332/full/1450,/0/default.jpg",
+      "sha256": "aa0c358abab25d7123cbf63866436cfa2e048b32e4cbb7a8a1fbb6ba2c6ba210",
+      "locus": "Verso with Placeat and the full prologue, John 1:1–14."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00017924_00333/full/952,/0/default.jpg",
+      "sha256": "e04c40cc32d14fcad6842a4479c7a9b932ff53a291f81003f43d396171b69d0a",
+      "locus": "CLIXr. The vigil of Andrew."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00017924_00576/full/1450,/0/default.jpg",
+      "sha256": "89e4e7ee6d615e212892177608184a4fadaedd9832061cffc69b5f1c15f96ca7",
+      "locus": "XLIIv, colophon at right, eighth day before the Ides of October 1505."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00322/full/1080,/0/default.jpg",
+      "sha256": "d74957941e2457eb0d2b4b1ead732e819ad2139713a3f8240cb57a83e2e6253b",
+      "locus": "p. 262, prayers after reception, gestures at purification."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10869678_00324/full/1080,/0/default.jpg",
+      "sha256": "399302c996a3372bb50119dc976228c0ec0f70668b58fee7c3ae220c17546240",
+      "locus": "p. 264, ending of Mass and the direction for John or another Gospel."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA260",
+      "sha256": "67990ab052a25dca5b6de9b44cc28367c3d16cea0fbc53521da9d0d618e3cfd7",
+      "locus": "Lyon 1737, Praefationes sine cantu, p. 260, Nativity."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA261",
+      "sha256": "9acacbd62c366e2a6c998e435a46b82dd89c5ef62691dfeba1aba56d8f5068c2",
+      "locus": "Lyon 1737, Praefationes sine cantu, p. 261, Epiphany, Holy Cross, Easter."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA262",
+      "sha256": "c070d1a0af634ab43d9ad124ff0686a5826f2b60ca6ae24598fccc21086a3329",
+      "locus": "Lyon 1737, Praefationes sine cantu, p. 262, Easter Hanc igitur, Ascension."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA263",
+      "sha256": "15910ab74688319177db506b4a816f8c492777dd868a4d33fac546c67fd0423a",
+      "locus": "Lyon 1737, Praefationes sine cantu, p. 263, Pentecost and Trinity."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA264",
+      "sha256": "770c89305457b5f126f26bb4a3348257fb045ea30122ee9aa28fa1b763348173",
+      "locus": "Lyon 1737, Praefationes sine cantu, p. 264, Mary, Apostles, common preface and Masses for the dead."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA237",
+      "sha256": "990d862b09d4f37656bb92ef6a0a45c40e0a6e90ad2fbe85d63a6dbb1d2e1a47",
+      "locus": "Lyon 1866, Praefationes sine cantu, opening page before p. 238 bis, Advent and Nativity."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA238",
+      "sha256": "d8d406db893fd95cc6f84936ceaa70f7c6eed5ce20cd38ea4e77824cbba1f606",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 238 bis, Nativity and Epiphany, Lent."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA239",
+      "sha256": "19bb4f3ccdc6fcfaddca4738ff335cb50e78d0f6f22e1e56217b7aa8f6c8bb5b",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 239 bis, Lent, Passion and Holy Thursday."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA240",
+      "sha256": "9247aa029a7b33182d86f10ff4884f441c974fb5774156b4fdd53a81390f100b",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 240 bis, Easter and local martyrs."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA241",
+      "sha256": "b1bb6133c148ee052e8de7268628e658369910127779c877d1305d50564baddd",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 241 bis, Local martyrs and Ascension."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA242",
+      "sha256": "fce2bab5d3c3ee8ca9e1b694f974b00a78f212ca75723e6538a6473764d91304",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 242 bis, Ascension, Pentecost and Trinity."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA243",
+      "sha256": "0d95ecacdcdc1b353f79b88aef5d925c74078336eeed1945cc07afd9f8555954",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 243 bis, Trinity, Corpus Christi and John the Baptist."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA244",
+      "sha256": "c805c2ef7f34b559c84e8fc6529adcbc838e575a31ad58c6abee3bce1afe3e05",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 244 bis, John the Baptist, saints and dedication."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA245",
+      "sha256": "d4708df7c5798480790b429e4263141e93166c42afe090fe9c3391bac9d57652",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 245 bis, Dedication, Mary and Apostles."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=RA1-PA246",
+      "sha256": "1e03ced60f0e0edcbdce0139bc5aae1127a13a084066d711a04a1d1695091ab5",
+      "locus": "Lyon 1866, Praefationes sine cantu, p. 246 bis, Apostles, common preface and Masses for the dead."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA214",
+      "sha256": "c32fccbd5fdb073b298786f96c324c51df806b7b1f3086cf8d45b7f1e06351c3",
+      "locus": "Lyon 1866, Praefationes cum cantu solemni, p. 214."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA215",
+      "sha256": "7ed1225e6911d87dc65ab392b560e583dfd63e4642af5dc8d5ad130618183a7f",
+      "locus": "Lyon 1866, Praefationes cum cantu solemni, p. 215."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA229",
+      "sha256": "1636452889725335daf15fa6c8361300cb88adaab27aed40e36677b5c7db1b80",
+      "locus": "Lyon 1866, Praefationes cum cantu solemni, p. 229."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA230",
+      "sha256": "bd5c45ec0c40e2bc569d410a19db86741c1635089d43d5894bb6ebbc9d82355e",
+      "locus": "Lyon 1866, Praefationes cum cantu solemni, p. 230."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA239",
+      "sha256": "db8d93671baf19c7c82a9540c13cc35bb6bcaed30ef56b2d5a8e32c0c758e757",
+      "locus": "Lyon 1866, Praefationes cum cantu solemni, p. 239."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z9T7c1doCiwC&pg=PA240",
+      "sha256": "87bd0e809d3b933c6e8c77f92cc27ad88f3877e38a4ee4955cf50720600523b0",
+      "locus": "Lyon 1866, Praefationes cum cantu solemni, p. 240."
+    },
+    {
+      "url": "https://books.google.com/books?id=9roP10y24aIC&pg=RA1-PA233",
+      "sha256": "b7fae82df313d681a7f9c3dc0107102585aa058dd68867891617552d3fa4f9c7",
+      "locus": "Lyon 1737, opening of Praefationes cum cantu, Christmas, p. 233."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/Ordinarium_Theissling_1921.djvu",
+      "sha256": "7da82399f24e7db0a2ff78661d56706ae150f973b0acbb877aba2de258bea909",
+      "locus": "Indirect document index, in source order."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0010_0001.djbz",
+      "sha256": "cf9ad6b7b4ae932b2c408af32525d669df0119752d1e28a26342d3ffcb453563",
+      "locus": "Associated shared dictionary for the page images."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/shared_anno.iff",
+      "sha256": "9c01f386b6e346e52dfe2739c36d0c30c879cde3d9daebed01cd490975f1ea62",
+      "locus": "Shared annotations for the page images."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0004_0001.djvu",
+      "sha256": "9657412d4bb90a01a6c877a663b476921db39159b2bf8ce0c985252e4d50cd7a",
+      "locus": "Ordinarium 1921, opening 4. Title leaf and imprint."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0005_0001.djvu",
+      "sha256": "a16b0a8d6e9d13f1334583d94f99be0ccb7fb7f32fcffbab10b3aed2ba619e5f",
+      "locus": "Ordinarium 1921, opening 5. Approbatio of 2 June 1921."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0006_0001.djvu",
+      "sha256": "b5c1214cafcc416d9b54c8c8ee99f443ff1eed81af2e5ec7e58f939431662fb6",
+      "locus": "Ordinarium 1921, opening 6. Imprimatur, opening of the preface and list of fourteen books."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0008_0001.djvu",
+      "sha256": "8ca9b35cae704656590243c6627c58a41c187c74cf3b2576308c0aa76c32fc7b",
+      "locus": "Ordinarium 1921, opening 8. Preface pp. X–XI."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0009_0001.djvu",
+      "sha256": "0b951473b0d7dc04f2853f0aeb2e2b465e230e873ffa47eab9c9280c018215dd",
+      "locus": "Ordinarium 1921, opening 9. Preface pp. XII–XIII."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0130_0001.djbz",
+      "sha256": "9bd8422592e8a17e3ac09da2b31ba5a316686b51b97e76dc4754c8f90abde1d0",
+      "locus": "Associated shared dictionary for the page images."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0130_0001.djvu",
+      "sha256": "f7a45bcab94240dbdb183135168c6be18a818fe0874685ca57a5a147d31be857",
+      "locus": "Ordinarium 1921, opening 130. Appendix pp. 238–239, offering, §§67–71."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0140_0001.djbz",
+      "sha256": "a8c60fc15a1e26ec07098c3ecb76679ca1e17897ae095ee6508d460005778dcc",
+      "locus": "Associated shared dictionary for the page images."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0131_0001.djvu",
+      "sha256": "08ad07445bac8a8d2dea4d5cc2856d9177b62a44f54abefe30ed482311943281",
+      "locus": "Ordinarium 1921, opening 131. Appendix pp. 240–241, opening of Canon and Mementos."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0132_0001.djvu",
+      "sha256": "febe4f2e06bb3042dd766761428d194b681e1d0a463b09820c42e3af1f87fbe5",
+      "locus": "Ordinarium 1921, opening 132. Appendix pp. 242–243, §§84–93, showing the Host and handling the cup."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0135_0001.djvu",
+      "sha256": "20bcf95b51cef1a9c5f381b83c3ab359abd4d327ff70f91bbacfb3e7371fff3c",
+      "locus": "Ordinarium 1921, opening 135. Appendix pp. 248–249, Missale minorum altarium."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0136_0001.djvu",
+      "sha256": "b64b2fe1bae8e89a4b91019d9520c038327319f1230753107d91c33d8429625e",
+      "locus": "Ordinarium 1921, opening 136. Appendix pp. 250–251, private Mass, §§128–139."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0150_0001.djbz",
+      "sha256": "d3aeec7bc7fec9b6094170dda7274c8d4fcdd6e55be1348d3e4b6644cd8edde3",
+      "locus": "Associated shared dictionary for the page images."
+    },
+    {
+      "url": "https://bc.dominikanie.pl/Content/286/0145_0001.djvu",
+      "sha256": "708fabed8de1a946cc785800684aec1c792d6de1cd808619f8dd276cc28a17bd",
+      "locus": "Ordinarium 1921, opening 145. Index pp. 268–269."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00015/full/1100,/0/default.jpg",
+      "sha256": "49c614192f6a9931cd9296335448ee05b2c48d34ba8959d30d8e2dfd595e54b5",
+      "locus": "1606, BSB bsb10496382 calendar, January."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00016/full/1100,/0/default.jpg",
+      "sha256": "83306d776743a8a1c52bdb04cf6065c3f7e090828a42d4dab7a681340940b28b",
+      "locus": "1606, BSB bsb10496382 calendar, February."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00018/full/1100,/0/default.jpg",
+      "sha256": "0dd86561c34673259f9698b747522ee97ff47bde74f68ac141c8acc8438cfb43",
+      "locus": "1606, BSB bsb10496382 calendar, April."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00019/full/1100,/0/default.jpg",
+      "sha256": "370f0489dcdce04ecb619f91659666db730371f50d9891426901cc910f0aa191",
+      "locus": "1606, BSB bsb10496382 calendar, May."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00020/full/1100,/0/default.jpg",
+      "sha256": "0c1aa6ccb5c25b8da5d9b5ab557d0bb33037e14ac81e5a8078a754e219ac3b4e",
+      "locus": "1606, BSB bsb10496382 calendar, June."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00021/full/1100,/0/default.jpg",
+      "sha256": "80804d5556af9934460f7b8b3c78f340a1f5bb26a41e7c1aff2e76856cea6a11",
+      "locus": "1606, BSB bsb10496382 calendar, July."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00022/full/1100,/0/default.jpg",
+      "sha256": "cabe7a41af5cd3d956300887f95dd00bc7c7bebc502e2aa54cd6c7c97683f0f6",
+      "locus": "1606, BSB bsb10496382 calendar, August."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00023/full/1100,/0/default.jpg",
+      "sha256": "9c9c3c656183cc5c6e21c36d1adb7cfccf8ea6df5f4c3f97bdbf9f00eea64120",
+      "locus": "1606, BSB bsb10496382 calendar, September."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00024/full/1100,/0/default.jpg",
+      "sha256": "8fd4cd0ccfe2e2c33b3f136fe4ac66617fea3410e335e14e65336b1cc89e6e44",
+      "locus": "1606, BSB bsb10496382 calendar, October."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00025/full/1100,/0/default.jpg",
+      "sha256": "883cbb5d3e6d80e804ddb0edbff0e80445a52efcd1f48e69544b9f208fa0bf67",
+      "locus": "1606, BSB bsb10496382 calendar, November."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00026/full/1100,/0/default.jpg",
+      "sha256": "49192270a6ba64dc3885b05e1a872a95c58769c3941664b695de3be8c45069c2",
+      "locus": "1606, BSB bsb10496382 calendar, December."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657.djvu",
+      "sha256": "08cff0130a6891a46a4c9a247be3f5392424da24d5f76548c43c5b5627db779f",
+      "locus": "Indirect document index, in source order."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/shared_anno.iff",
+      "sha256": "af707c77503377397fabd114a5775918b8a83962045aa2cb7a19bc6b9bd5cd7d",
+      "locus": "Shared annotations for the page images."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0023.djvu",
+      "sha256": "70394f3228636d3de14f10ca69c0645dbc6b18e9affac71e187596c22da77b7b",
+      "locus": "1657, FIDES file 0023, January calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0024.djvu",
+      "sha256": "1453f463ae6ca3976f51aeb31f9f75e4adef2ce97a19bbd6baa8e5c16b6117fc",
+      "locus": "1657, FIDES file 0024, February calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0026.djvu",
+      "sha256": "49f3e40a0986ad24344c519dab1b352bbcbeae78187aac949398a8de22fe5cb3",
+      "locus": "1657, FIDES file 0026, April calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0027.djvu",
+      "sha256": "98c56829d170eff160c6cae537a2956e66aa10134a10a2b51070d2a8e6f7a678",
+      "locus": "1657, FIDES file 0027, May calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0028.djvu",
+      "sha256": "bc15125fce65cd22d7643e0460752492cbe4f3c121629bc43136637790d852cc",
+      "locus": "1657, FIDES file 0028, June calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0029.djvu",
+      "sha256": "a217817f7d735d6fc79772662aa01dae626fffae8997dfe39a9c3fad125104bf",
+      "locus": "1657, FIDES file 0029, July calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0030.djvu",
+      "sha256": "8351172edd256e49b60ebd673dce5f2a6f7b6177372dc91a1f9202688ccb2b61",
+      "locus": "1657, FIDES file 0030, August calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0031.djvu",
+      "sha256": "6621f244bec63a5c02e655e5c564d314e40c9a1bfde76fe06bf82052cb18733d",
+      "locus": "1657, FIDES file 0031, September calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0032.djvu",
+      "sha256": "2aa60f6a3c07e04db3f5c38a95976e7615f2f385afd1cd040aa48d438e59cec8",
+      "locus": "1657, FIDES file 0032, October calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0033.djvu",
+      "sha256": "050ed790c8675add37c4ea430995c52f7e05d7ce8d550b14dfffc308ea8f2e65",
+      "locus": "1657, FIDES file 0033, November calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0034.djvu",
+      "sha256": "fcdb401e50c82aeffe55ff328c45f8ecc94ef5555934708d1a9a0c912d461d8c",
+      "locus": "1657, FIDES file 0034, December calendar."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0278.djvu",
+      "sha256": "909471eb13a35729f4fb013372b53cd02e78bfda421e664e7b94348658149685",
+      "locus": "1657, FIDES file 0278, damaged text after the Canon."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0281.djvu",
+      "sha256": "15c6789bf12722b6e9476f32db7b8d2ce1d260ead8ddc3603741cfe6948c2856",
+      "locus": "1657, FIDES file 0281, damaged text after the Canon."
+    },
+    {
+      "url": "https://digital.fides.org.pl/Content/3755/DjVu/DJVU/KrzeszowOSB_Missale_Cisterciense_1657_0282.djvu",
+      "sha256": "d778b27a88699210d9efb7de9e831861ca471b21170f401432fb54b604bad828",
+      "locus": "1657, FIDES file 0282, damaged text after the Canon."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00228/full/1320,/0/default.jpg",
+      "sha256": "3a9400c3a44e63fc678e371e4d9834a3f021c5e5fa6c2b72da2af5a2b01deaa9",
+      "locus": "1487, Pater noster and Libera nos."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00229/full/1320,/0/default.jpg",
+      "sha256": "65e7ee499ef76397c17db689d3f6d737272fb3338de041b92f2250fd3ba0dbe1",
+      "locus": "1487, Pax Domini through Meritis et precibus."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb00044164_00234/full/1320,/0/default.jpg",
+      "sha256": "899e64ad62b845d62e3d42d21d431c179a0e22c488a634d6f5950cdb51cf5de6",
+      "locus": "1487, Confiteor through the blessing of wine."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00251/full/1350,/0/default.jpg",
+      "sha256": "8d96a4f6e59cc314e44f6b8941cdae10ec886b7640e61a413512670c176303de",
+      "locus": "1606, p. 197, sung Pater noster."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00252/full/1350,/0/default.jpg",
+      "sha256": "fb1b4afc2aeeeae6ce51f66043d784ac715c3cdf9f331f514f9a1aee3c542ec5",
+      "locus": "1606, p. 198, Libera to the first two invocations of Agnus Dei."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v3/bsb10496382_00253/full/1350,/0/default.jpg",
+      "sha256": "f8d0c9d64c737ad77ce8da54cfd1d20ee4258b17bd0f67033fcc35fab10bb045",
+      "locus": "1606, p. 199, Agnus Dei to departure."
+    },
+    {
+      "url": "https://www.rdklabor.de/wiki/Farbe%2C_liturgisch_%28In_der_kath._Kirche%29",
+      "sha256": "78f279846c9d33dbc041662147aa43d6d5dcc097da5a20f165725cbd2b8cf440",
+      "locus": "RDK VII (1974), III.B.1, In Missalien der deutschen Diözesen, paragraph beginning In manchen Diözesen."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA1",
+      "sha256": "76d57a8ac952c2ad8de4195991fc3cbf85f280cec4fbea572ce7fa17587eca42",
+      "locus": "Google Books PA1, Title page and Lyon imprint, 1632."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA32",
+      "sha256": "53108bde28ff59fe7daaeecb15d89d5cc205fe38cd9c157e54257b2c6ef96147",
+      "locus": "P. 32, Missa, Regula Fratrum 13, ordinary manner of celebrating and commemoration."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA33",
+      "sha256": "b1ea33781a2dc5ff71c96b083a848423d861d1d04648cbd71280acac1ee97ae4",
+      "locus": "P. 33, Missa, sisters and oblates, bell for conventual Mass."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA34",
+      "sha256": "1eb78ce7fef1d9f6203fff7f73ce423bba208e95da78c628ccab3d176f989f2d",
+      "locus": "P. 34, Missa, timing outside Lent and in Lent, Cær. 3 and Ibid. 5."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA35",
+      "sha256": "34bf674db7794b7072a76475a87b6e871bcba229e613c56f4cc1e5010721b3cf",
+      "locus": "P. 35, Missa, first Mass and prohibition concerning Spanish friars."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA76",
+      "sha256": "1c41c0d6f0961ff2c14a811b6d8d28906b165ddd801f042062256f7f51bbb7ea",
+      "locus": "P. 76, Officium Fratrum defunctorum, especially the last seven lines."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA77",
+      "sha256": "db7b7a0b4a75ba364db8b912caceaf56216d6dbb85f940ca4a15166064c210e8",
+      "locus": "P. 77, Officium Fratrum defunctorum, conclusion and revocation, followed by Officium Divinum."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA254",
+      "sha256": "1e1171bf00770909bc61809ac376e6a1fa256183cb98ad6371c360ffdae273ec",
+      "locus": "P. 254, Sacrista, first Mass and custody of the Eucharist."
+    },
+    {
+      "url": "https://books.google.com/books?id=Z6MlfMRDPi4C&pg=PA255",
+      "sha256": "369d282ec64361b4dbf08cdec8bd2aadc12d3942ee1a2a3639a412a0af46524e",
+      "locus": "P. 255, Sacrista, continuation and care of liturgical vessels."
+    },
+    {
+      "url": "https://www.comitato-diocesano-san-gennaro-guardia-donore-alla-cripta.it/_downloads/31842fec9161ea4f09d05aa39bde85d6",
+      "sha256": "5d99821f804c282bd838ad2bbf1ff1b22837b067ce79ede064a62f30ed8c27bc",
+      "locus": "Printed pp. 257, 260, 266, 269, 284 (PDF 4, 7, 13, 16, 31). The last transcribes the opening of Paris LL 1563."
+    }
+  ]
+}

@@ -30,7 +30,7 @@
       "label": "Mass books of Passau",
       "family": "latin",
       "scope": "One printed Missal of the diocese of Passau, 1491.",
-      "coverage_note": "Only the prayers at the opening and at the offertory were read. When this use ended is not known here."
+      "coverage_note": "The opening and offering prayers are known from the missal of 1491. A survey puts introduction of the Roman Missal at Passau in 1608."
     }
   ],
   "sources": [
@@ -213,6 +213,36 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The lower parts of the final leaf are obscured on both sides. The text after Communion breaks off in Corpus tuum and the Gospel heading on the other side can be read only through the title. No concealed words have been supplied."
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505-zurich",
+      "title": "Missale, Augsburg, Erhard Ratdolt, 1505. Zentralbibliothek Zürich, Ro 4 | F, VD16 M 5582",
+      "url": "https://www.e-rara.ch/zuz/content/titleinfo/20570946",
+      "kind": "primary-book",
+      "inspection": "e-rara images 5, 309–311, 534 and 540. The episcopal letter, both sides of the unnumbered leaf immediately before CXXXIII, the opening of the saints’ Masses, colophon and printer’s mark. The opening of Corpus tuum breaks across lines as in Vienna.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "An independent copy of the printing. The readings come from Zürich. The repair to the Vienna leaf still covers its lower portion."
+    },
+    {
+      "id": "central-orders-2026-12:constance-1505-m5583",
+      "title": "Missale Constantiense, Augsburg, Erhard Ratdolt, 1505. Bayerische Staatsbibliothek, Res/2 Liturg. 213, VD16 M 5583",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb00017924?page=331",
+      "kind": "primary-book",
+      "inspection": "BSB manifest, images 331–333 and 576. The last leaf before CLIX, the vigil of Andrew, and the colophon in the right column of XLIIv.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "VD16 distinguishes this printing from M 5582. The page setting and the numbering where the saints’ Masses begin differ. No claim about priority."
+    },
+    {
+      "id": "central-orders-2026-12:kobler-colours",
+      "title": "Friedrich Kobler, part III of Farbe, liturgisch (In der kath. Kirche), RDK VII (1974), cols. 54–121",
+      "url": "https://www.rdklabor.de/wiki/Farbe%2C_liturgisch_%28In_der_kath._Kirche%29",
+      "kind": "scholarship",
+      "inspection": "Part III.B.1, on diocesan missals and the introduction of Roman liturgical colours.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The dates occur in a survey of vestment colours. It does not identify the local acts of introduction."
     }
   ],
   "stages": [
@@ -813,7 +843,7 @@
       "end_year": 1505,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "The diocesan use of Constance in two copies of Ratdolt’s missal.",
+      "scope": "The diocesan use of Constance in two Ratdolt printings dated the same day.",
       "components": [
         "ordinary",
         "rubrics",
@@ -821,8 +851,8 @@
         "anaphoras"
       ],
       "witness_ids": [],
-      "witness_label": "Bavarian State Library, MDZ bsb00017927, and Austrian National Library, Google Books jh9JAAAAcAAJ",
-      "summary": "The First Sunday of Advent gives rules for the Gloria and Creed. The book supplies eight ways to begin the Gloria and music for the Prefaces and the Lord’s Prayer. In Masses of Mary the Gloria has extra praises of her. The priest prays over the gifts and asks both brothers and sisters to pray. The Canon includes a king. The blessing precedes the Placeat.",
+      "witness_label": "Vienna, Austrian National Library, jh9JAAAAcAAJ. Zürich, Ro 4 | F. Munich, BSB 2 Liturg. 213 b and Res/2 Liturg. 213.",
+      "summary": "The First Sunday of Advent gives rules for the Gloria and Creed. The book supplies eight ways to begin the Gloria and music for the Prefaces and the Lord’s Prayer. In Masses of Mary the Gloria has extra praises of her. The priest prays over the gifts and asks both brothers and sisters to pray. The Canon includes a king. The blessing precedes the Placeat. The priest says Corpus tuum, the verse on the Word made flesh and Quod ore sumpsimus. The opening of John follows Placeat.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -864,9 +894,24 @@
           "source_id": "central-orders-2026-12:constance-1505-vienna",
           "locus": "PR132-IA13 to IA17, Libera nos to the Gospel heading. Compare PP30 and PR133.",
           "claim": "The priest takes the paten, kisses it and breaks the Host in three. The mixing prayer and Agnus Dei precede prayers for peace and Communion. After the forms for receiving the Host and chalice the start of Corpus tuum survives. The reverse places Placeat after the blessing and introduces John, as the wine blessing also indicates. The next leaf starts the vigil of Andrew."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-zurich",
+          "locus": "Images 5 and 534, episcopal letter and colophon",
+          "claim": "The letter names Hugh of Landenberg. The colophon names the use of Constance and Ratdolt at Augsburg and gives 8 October 1505."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-zurich",
+          "locus": "Images 309–311, last unnumbered leaf before CXXXIII and CXXXIIIr",
+          "claim": "Corpus tuum ends by asking that no stain of sin remain where the sacraments have entered. John 1:14 and Quod ore sumpsimus follow. After the blessing the priest bows at the middle of the altar for Placeat, which ends in vitam eternam. Amen. The verso then prints John 1:1–14. The next leaf opens the vigil of Andrew."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-m5583",
+          "locus": "Images 331–333 and 576, last leaf before CLIX, CLIXr and XLIIv",
+          "claim": "The sequence of Corpus tuum, John 1:14 and Quod ore sumpsimus recurs here. Here too Placeat follows the blessing and ends in vitam eternam. Amen. The prologue follows through John 1:14. The vigil of Andrew begins on CLIX. The colophon also names Ratdolt at Augsburg and gives 8 October 1505."
         }
       ],
-      "limitations": "The Munich scan skips the Ordinary after CXXXII. The Vienna copy supplies those eight leaves. Damage at the foot of the last one hides the end of the prayer after Communion and text below the title of John’s Gospel.",
+      "limitations": "Munich 2 Liturg. 213 b skips the Ordinary after CXXXII. Vienna preserves those leaves under a repair that obscures the foot of the last one. Zürich Ro 4 | F preserves the concluding prayers and John in the same printing. Munich Res/2 Liturg. 213 prints these passages in a different setting.",
       "reception": "The opening specifies the use of Constance. The book alone cannot date its introduction in individual parishes."
     },
     {
@@ -946,10 +991,15 @@
           "source_id": "central-orders-2026-12:passau-1491-book",
           "locus": "images 328–329",
           "claim": "The opening and the offertory."
+        },
+        {
+          "source_id": "central-orders-2026-12:kobler-colours",
+          "locus": "III.B.1, In Missalien der dt. Diözesen",
+          "claim": "Among the dioceses that adopted the Roman colour scheme in full, Kobler dates introduction of the Missal to 1608 at Passau and 1619 at Eichstätt."
         }
       ],
       "limitations": "Only two images were read.",
-      "reception": "Not known."
+      "reception": "Kobler dates the introduction of the Roman Missal and its full scheme of colours in Passau to 1608. The local act and the course of reception remain unknown."
     },
     {
       "id": "central-orders-2026-12:gniezno-krakow-1492",
@@ -3694,6 +3744,82 @@
               "claim": "Placeat precedes the blessing and closes through Christ our Lord. For the dead the priest says Placeat after Requiescant, omits the blessing and proceeds to John."
             }
           ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Corpus tuum precedes Quod ore sumpsimus, which ends through Christ our Lord.",
+          "after": "Quod ore sumpsimus comes first. The minister pours a little wine into the chalice for the purification before the priest continues with Corpus tuum.",
+          "locus_before": "Zürich Ro 4 | F, image 309, lower half",
+          "locus_after": "Munich, p. 262, right column",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-zurich",
+              "locus": "Zürich Ro 4 | F, image 309, lower half",
+              "claim": "Corpus tuum precedes Quod ore sumpsimus, which ends through Christ our Lord."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 262, right column",
+              "claim": "Quod ore sumpsimus comes first. The minister pours a little wine into the chalice for the purification before the priest continues with Corpus tuum."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "In Corpus tuum the priest calls himself a miserable sinner and says he drank unworthily. He asks that no stain of sin remain where the sacraments entered.",
+          "after": "The priest no longer calls himself a sinner or says he drank unworthily here. He asks that no stain of sins remain in him whom the pure and holy sacraments have refreshed.",
+          "locus_before": "Zürich Ro 4 | F, image 309, Corpus tuum",
+          "locus_after": "Munich, p. 262, right column",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-zurich",
+              "locus": "Zürich Ro 4 | F, image 309, Corpus tuum",
+              "claim": "In Corpus tuum the priest calls himself a miserable sinner and says he drank unworthily. He asks that no stain of sin remain where the sacraments entered."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 262, right column",
+              "claim": "The priest no longer calls himself a sinner or says he drank unworthily here. He asks that no stain of sins remain in him whom the pure and holy sacraments have refreshed."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After Corpus tuum the priest says the verse about the Word made flesh, through the words about grace and truth.",
+          "after": "The prayer ends with a conclusion addressed to Christ. The directions for wiping the fingers and chalice follow immediately.",
+          "locus_before": "Zürich Ro 4 | F, image 309, Et verbum caro factum est",
+          "locus_after": "Munich, p. 262, right column",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-zurich",
+              "locus": "Zürich Ro 4 | F, image 309, Et verbum caro factum est",
+              "claim": "After Corpus tuum the priest says the verse about the Word made flesh, through the words about grace and truth."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 262, right column",
+              "claim": "The prayer ends with a conclusion addressed to Christ. The directions for wiping the fingers and chalice follow immediately."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the blessing and Placeat the book prints John’s prologue from the beginning through the verse on grace and truth.",
+          "after": "The priest reads the beginning of John or another Gospel according to the general rubrics. The direction for Masses of the dead specifies John.",
+          "locus_before": "Zürich Ro 4 | F, image 310, Sequitur evangelium Johannis",
+          "locus_after": "Munich, p. 264, right column",
+          "evidence": [
+            {
+              "source_id": "central-orders-2026-12:constance-1505-zurich",
+              "locus": "Zürich Ro 4 | F, image 310, Sequitur evangelium Johannis",
+              "claim": "After the blessing and Placeat the book prints John’s prologue from the beginning through the verse on grace and truth."
+            },
+            {
+              "source_id": "central-orders-2026-12:constance-1603-book",
+              "locus": "Munich, p. 264, right column",
+              "claim": "The priest reads the beginning of John or another Gospel according to the general rubrics. The direction for Masses of the dead specifies John."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -3731,6 +3857,11 @@
           "source_id": "central-orders-2026-12:constance-1505-vienna",
           "locus": "PR132-IA13 to IA17, Libera nos to the Gospel heading. Compare PP30 and PR133.",
           "claim": "The priest takes the paten, kisses it and breaks the Host in three. The mixing prayer and Agnus Dei precede prayers for peace and Communion. After the forms for receiving the Host and chalice the start of Corpus tuum survives. The reverse places Placeat after the blessing and introduces John, as the wine blessing also indicates. The next leaf starts the vigil of Andrew."
+        },
+        {
+          "source_id": "central-orders-2026-12:constance-1505-zurich",
+          "locus": "Images 309–311, last unnumbered leaf before CXXXIII and CXXXIIIr",
+          "claim": "Corpus tuum ends by asking that no stain of sin remain where the sacraments have entered. John 1:14 and Quod ore sumpsimus follow. After the blessing the priest bows at the middle of the altar for Placeat, which ends in vitam eternam. Amen. The verso then prints John 1:1–14. The next leaf opens the vigil of Andrew."
         }
       ],
       "limitations": "The differences are between two printed orders. Neither first introduction nor local performance can be dated from them. The lower portion of the final leaf in the older Ordinary is obscured.",
@@ -3758,20 +3889,12 @@
       "consequence": "For the time after 1494 all changes rest on one study."
     },
     {
-      "id": "central-orders-2026-12:constance-gap",
-      "tradition_id": "central-orders-2026-12:constance",
-      "period": "before 1603",
-      "missing": "The end of Corpus tuum and what follows the heading of John’s Gospel in the 1505 missal.",
-      "next_source": "Compare the lower portions of both sides of the last unnumbered leaf after CXXXII with an intact copy of Ratdolt’s 1505 printing.",
-      "consequence": "The intact portions in Vienna supply the offertory, Canon and Communion prayers missing in the Munich scan. The words under the repair are still uncertain."
-    },
-    {
       "id": "central-orders-2026-12:passau-gap",
       "tradition_id": "central-orders-2026-12:passau",
       "period": "after 1491",
-      "missing": "When and by whose order Passau, Würzburg, Bamberg and Eichstätt took the Roman Missal.",
+      "missing": "The orders introducing the Roman Missal at Passau, Würzburg, Bamberg and Eichstätt, and dates for Würzburg and Bamberg. Kobler reports 1608 for Passau and 1619 for Eichstätt.",
       "next_source": "Würzburg Missal of 1613 at Berlin; diocesan archives; Tübinger Theologische Quartalschrift 1885, pp. 469 ff.",
-      "consequence": "Hoeynck (p. 292) counts Würzburg and Eichstätt among the dioceses that improved their own office after the Roman one. No act was found."
+      "consequence": "The dates in a study of liturgical colours give a starting point for locating the acts. They do not establish when older books ceased to be used in individual churches."
     }
   ]
 }
