@@ -1523,8 +1523,10 @@ taking only 46:2 keeps its own description.
 Two whole-passage descriptions may also nest strictly. The narrowest one
 covering the appointment takes precedence, regardless of file order.
 For instance, the Holy Name Alleluia takes Psalm 144:21 alone. The Fourth
-Sunday of Advent takes both 18 and 21. Equal or crossing scopes remain
-ambiguous and the loader rejects them.
+Sunday of Advent takes both 18 and 21. Equal scopes are always ambiguous.
+Crossing scopes require an exact caption on at least one side, so they
+cannot both apply to the same selection. Thus the Sunday stanzas of
+Psalm 18:8–11 and the Offertory at 18:9–12 can have different captions.
 Where a new caption would change a published v3 table, give the caption
 `since_presentation: orientation-v4`. The v3 table then retains its original
 wording. Both versions use the same Scripture addresses and dates.

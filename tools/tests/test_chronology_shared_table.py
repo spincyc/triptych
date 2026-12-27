@@ -503,6 +503,19 @@ class SharedTableTests(unittest.TestCase):
         john, = units["critical.gospel-of-john.final-editing"].claims
         self.assertEqual(john.orientation_qualification, "probable date")
 
+    def test_overlapping_selections_can_never_both_match_an_exact_caption(self):
+        def load(second):
+            rows = [dict(scope=dict(book="Ps", chapter=18, first=first, last=last),
+                         whole_passage=True, exact_passage=exact, label="Test",
+                         basis="Test", sources=["test"])
+                    for first, last, exact in [(9, 12, False), (*second, True)]]
+            with mock.patch.object(corpus, "_document", return_value={"contexts": rows}):
+                return corpus._load_orientation_contexts(corpus.CORPUS_ROOT, corpus._canon_books())
+
+        self.assertEqual(len(load((8, 11))), 2)
+        with self.assertRaisesRegex(corpus.ChronologyError, "overlapping orientation"):
+            load((9, 12))
+
     def test_whole_passage_captions_require_strict_nesting(self):
         def load(*ranges):
             rows = [dict(scope=dict(book="Ps", chapter=144, first=first, last=last),

@@ -2056,16 +2056,18 @@ def _load_orientation_contexts(root: Path, books: dict[str, int]) -> tuple[Orien
             if span.system != CANONICAL_SYSTEM or span.chapter is None or span.first is None or span.last is None:
                 raise ChronologyError(f"{where}: context requires an exact canonical verse scope")
             verses.update((span.token, span.chapter, verse) for verse in range(span.first, span.last + 1))
-        for previous, previous_whole in scopes:
+        for previous, previous_whole, previous_exact in scopes:
             if verses.isdisjoint(previous):
                 continue
             # A whole-appointment caption may include a narrower per-verse
             # description, as when an acclamation joins John 1:17 and 41.
             # The narrowest applicable caption wins. Two ordinary descriptions
-            # must still be disjoint, and equal or crossing scopes are ambiguous.
-            if not (whole_passage or previous_whole) or not (verses < previous or previous < verses):
+            # must still be disjoint. A caption requiring an exact appointment
+            # cannot compete for a smaller, overlapping selection.
+            nested = (whole_passage or previous_whole) and (verses < previous or previous < verses)
+            if verses == previous or not (nested or exact or previous_exact):
                 raise ChronologyError(f"{where}: overlapping orientation descriptions")
-        scopes.append((verses, whole_passage))
+        scopes.append((verses, whole_passage, exact))
         contexts.append((len(verses), not whole_passage, context))
     return tuple(item[2] for item in sorted(contexts, key=lambda item: item[:2]))
 

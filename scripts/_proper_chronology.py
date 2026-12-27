@@ -1752,8 +1752,10 @@ def _orientation_contexts_by_locus(found: Dossier, presentation: str | None = No
                 if len(covered) == len(members):
                     # A description of a complete processional psalm can
                     # mention verses absent from a shorter Sunday antiphon.
-                    if item.exact_passage and len(set(covered)) != sum(
-                            span.last - span.first + 1 for span in item.scope):
+                    if item.exact_passage and len(set(covered)) != len({
+                        (span.token, span.chapter, verse) for span in item.scope
+                        for verse in range(span.first, span.last + 1)
+                    }):
                         continue
                     for locus in covered:
                         contexts[element.key, locus] = item
