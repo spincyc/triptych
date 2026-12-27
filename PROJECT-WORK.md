@@ -63,6 +63,13 @@ identifies the authorized excerpts and the pages still needed from printed
 books. All eleven dated Spanish responses agreed with the acquisition
 records.
 
+The [U.S. Missal review](workflows/reviews/gpt-lent-to-palm-2027/us-missal.md)
+corrects the Prayer over the People on Lent IV, Lent V and Palm Sunday.
+The weekday option does not extend to those Sundays. Collation of the
+Latin Lectionary also identified an alternative at the second Scrutiny
+and a difference in the last stanza of the Spanish psalm on Lent III.
+Reconcile the two U.S. Lent handbooks with these witnesses.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
