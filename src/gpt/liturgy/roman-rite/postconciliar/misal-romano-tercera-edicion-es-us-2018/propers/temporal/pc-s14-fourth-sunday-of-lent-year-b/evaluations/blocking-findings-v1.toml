@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
-iteration = 1
+stage = "homily-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1fdbc82b052351d6"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-NUM-001"
+severity = "advisory"
+location = "sections/homilia-10-homilia.tex, líneas 1 y 5"
+problem = "Al volver a la escena del desierto se repite cómo Moisés puso en alto la serpiente y cómo vivía quien la miraba. En Nm 21, 7, antes de recibir el remedio, los israelitas reconocen ante Moisés que han pecado contra Dios y contra él. Ese detalle anticiparía la distinción entre reconocer el pecado y reparar el daño al prójimo."
+required_result = "Se podría abreviar el comienzo de la línea 5 para dar lugar al v. 7 sin atribuirlo al Evangelio proclamado. Por ejemplo, «Los israelitas reconocieron ante Moisés que habían pecado al hablar contra Dios y contra él. Moisés rogó por ellos y el Señor le mandó hacer la serpiente de bronce». Conservar después el paso de mirar a creer."
 
 [[advisories]]
 stage = "study-review"
