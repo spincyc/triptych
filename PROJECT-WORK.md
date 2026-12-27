@@ -35,6 +35,11 @@ initial independent print inspection of the twelve winter handbooks.
 Work is open on the assigned branch. Reserve the site build and deployment
 checks until after editorial work. No new publication is requested.
 
+The [first Pages attempt](workflows/reviews/gpt-lent-to-palm-2027/deployment.md)
+for the winter publications failed during checkout of print partition 5.
+Production still served the previous revision at 08:19 UTC. Verification
+of the new production routes awaits a successful deployment.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
