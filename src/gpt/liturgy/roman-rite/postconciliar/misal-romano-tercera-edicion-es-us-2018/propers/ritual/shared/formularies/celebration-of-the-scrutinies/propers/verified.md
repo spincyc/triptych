@@ -115,7 +115,7 @@ de LTP de 2024. Para las opciones intermedias se consultaron los
 
 | Guion diocesano | Intercesiones A y B | Exorcismos A y B |
 | --- | --- | --- |
-| [Primero](https://owensborodiocese.org/wp-content/uploads/02-FIRST-SCRUTINY-SP.pdf), 153–154 | Confesión humilde del pecado y necesidades de las familias. El testimonio de la samaritana, la verdadera adoración y el servicio a los pobres. | Liberación del engaño y curación de las heridas ocultas. La adopción, el yugo de Cristo y la fe que obra por el amor. |
+| [Primero](https://owensborodiocese.org/wp-content/uploads/02-FIRST-SCRUTINY-SP.pdf), 153–154 | A pide la humilde confesión del pecado, la esperanza de las familias y la perseverancia de los fieles en las obras de misericordia (pp. 2–3). B recuerda el testimonio de la samaritana y la verdadera adoración. Pide que quienes carecen de la palabra de Dios puedan acercarse al Evangelio de Cristo (pp. 4–5). | Liberación del engaño y curación de las heridas ocultas. La adopción, el yugo de Cristo y la fe que obra por el amor. |
 | [Segundo](https://owensborodiocese.org/wp-content/uploads/04-SECOND-SCRUTINY-SP.pdf), 167–168 | La libertad de la cruz y la oración por los perseguidos. La curación y el testimonio. | Liberación de la mentira y fidelidad del ciego de nacimiento. El bautismo de Jesús, el Espíritu y la esperanza de ver a Dios cara a cara. |
 | [Tercero](https://owensborodiocese.org/wp-content/uploads/05-THIRD-SCRUTINY-SP.pdf), 174–175 | La fe y el consuelo de los que lloran. Las ataduras del pecado y el deseo de la Eucaristía. | Lázaro como signo de la resurrección, la fe, la esperanza y la caridad. Liberación del dominio de la muerte en el camino hacia la fuente y el banquete. |
 

@@ -108,7 +108,7 @@ supply the intervening alternatives for comparison.
 
 | Diocesan witness | Intercessions A and B | Exorcism A and B |
 | --- | --- | --- |
-| [First](https://owensborodiocese.org/wp-content/uploads/02-FIRST-SCRUTINY.pdf), 153–154 | Honest acknowledgment of sin and the needs of families. The woman's witness, true worship and service of the poor. | Christ exposes self-deception and heals hidden wounds. Adoption, Christ's yoke and faith active in love. |
+| [First](https://owensborodiocese.org/wp-content/uploads/02-FIRST-SCRUTINY.pdf), 153–154 | A asks for honesty about sin, hope for families and works of charity among the faithful (pp. 2–3). B recalls the woman’s witness and true worship. It asks that those who lack God’s word may come to Christ’s Gospel (pp. 4–5). | Christ exposes self-deception and heals hidden wounds. Adoption, Christ's yoke and faith active in love. |
 | [Second](https://owensborodiocese.org/wp-content/uploads/04-SECOND-SCRUTINY.pdf), 167–168 | Freedom through the Cross and prayer for the persecuted. Healing and testimony to Christ. | Freedom from falsehood and the fidelity of the man born blind. The Baptism of Jesus, the Spirit and the hope of seeing God face to face. |
 | [Third](https://owensborodiocese.org/wp-content/uploads/05-THIRD-SCRUTINY.pdf), 174–175 | Faith and consolation for mourners. Release from sin's bonds and desire for the Eucharist. | Lazarus as a sign of risen life, faith, hope and charity. Rescue from death's dominion on the way to the font and banquet. |
 
