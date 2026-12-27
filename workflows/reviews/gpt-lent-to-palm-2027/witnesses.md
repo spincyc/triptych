@@ -56,18 +56,24 @@ reference. The verse column gives the acclamation before the Gospel.
   The calendar, OLM and [English page](https://bible.usccb.org/bible/readings/022127.cfm)
   specify 9a, then 10. The English verse cites Mt 17,5. OLM 26 points to
   25. The Spanish psalm response expresses trust, closer to v. 10 than
-  the walking of v. 9 in its label. Torres Amat restarts numbering in
-  Sal 115, so the stanzas there use 1.6.7-8.9-10 and the response locus
-  remains 114,9. The Pedro Damián link after the Gospel supplies no
+  the walking of v. 9 in its label. The 1883 Torres Amat printing continues
+  Sal 115 at 10, giving 10.15.16-17.18-19 (vol. III, cols. 84–85,
+  AI158 images 63–64). The Emendatio files and the Clementine restart
+  at 1, giving 1.6.7-8.9-10. The response locus remains 114,9. The Pedro Damián link after the Gospel supplies no
   alternative to this Sunday.
 - **III.** The brief Decalogue omits the images prohibition and the
   rationale for Sabbath rest. The web heading gives only Sal 18. The
   fourth stanza concerns mouth and heart (v. 15), as on [3 March 2024](https://bible.usccb.org/es/bible/lecturas/030324-YearB.cfm)
-  (`69739019`). OLM 29 and the earlier [Cuaresma handbook](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/50-pozo.tex)
-  give v. 11, gold and honey. Both loci are distinct in Torres Amat.
-  Keep the two witnesses explicit. The short Samaritan Gospel omits the
+  (`69739019`). OLM 29 gives v. 11, gold and honey.
+  The [Cuaresma handbook](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/lent/sections/50-pozo.tex)
+  now identifies both endings. At Jn 2,22, the unusual spelling
+  *paladras* in the verse file also appears in the 1883 printing
+  (vol. IV, col. 133, AI159 image 112, 549fa6c3).
+  The short Samaritan Gospel omits the
   husbands but retains the townspeople’s confession.
-- **IV and V.** OLM 31 cites Jn 8,12 and the web verse specifies 12b.
+- **IV and V.** In no. 32 the Spanish text connects 2 Cr 36,16 and 19
+  with the arrival of the Chaldean king from 17a. See the
+  [comparison with English](scrutinies.md#reading-extents). OLM 31 cites Jn 8,12 and the web verse specifies 12b.
   The short healing ends with worship, the long with the Pharisees.
   In 35 the verse stops before the Father’s honor. In 34 the web verse
   takes the opening of 25 and the promise in 26 (OLM 25a.26). The short
