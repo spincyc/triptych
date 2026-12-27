@@ -45,3 +45,40 @@ Resolve the work's language history across its editions before adding
 English fragments. That change would affect the fingerprints used by
 existing studies. It calls for a separate review of those bindings and
 a fresh collation of each selected passage against its printing.
+
+## The cloud and the gift of sight
+
+The previously indexed selection in Rabanus, *Exodus* II.2, concerns
+the difficulty of starting in virtue. Its coverage of the chapter
+left the significance of the pillar unresolved. On a fresh reading
+of the [facsimile, pp. 27–28](https://www.documentacatholicaomnia.eu/02m/0788-0856,_Rabanus_Maurus,_Commentariorum_In_Exodum_Libri_Quatuor,_MLT.pdf#page=27),
+the biblical lemma precedes several distinct explanations. In PL 108,
+col. 63 C–D, under the printed attribution *Ex Isidoro*, the cloud
+signifies Christ. The pillar supports human weakness. Night and day
+lead to the opposition of sight and blindness in John 9:39. The
+[three sentences](../../../src/sources/works/rabanus-maurus/commentaria-in-exodum/editions/migne-google-work-facsimile/passages/2-2-pillar.toml)
+stand separately in the index. No independent attribution to Isidore
+was attempted. This link concerns the Exodus option at the second
+Scrutiny. Only the long Gospel includes the saying in verse 39.
+
+## The cry of the crowd on Palm Sunday
+
+In [Tractate LI.2](../../../src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/leipzig-2014-migne-pl35/artifacts/complete-latin-tei-48f4c147/source.xml#L17470-L17475),
+Augustine calls Hosanna the voice of a suppliant. He then describes
+the force of an interjection. Identifying the attitude of someone
+who pleads leaves open the question of how to translate the word.
+In [the English version](../../../src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-7/editions/2026-09-17-ccel-web/artifacts/ccel-text-266502c9/source.txt#L22979-L22988),
+Innes writes “worshipping.” His [notes 1028 and 1029](../../../src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-7/editions/2026-09-17-ccel-web/artifacts/ccel-text-266502c9/source.txt#L23235-L23244)
+make two different decisions. The first gives the literal sense of
+*obsecrantis* and objects to its fit here. The second argues for a
+Hebrew meaning on the evidence of the psalm. Attribute that lexical
+argument to the translator. Thomas, *Super Ioannem* XII, lect. 3,
+[87499], gives both an explanation of the plea for salvation and
+Augustine's account of the interjection.
+
+Bede, *In Marci Evangelium* IV, moves from the two thieves in Mark
+15:27 to the chief priests and scribes in verse 31. The Latin and
+both translations in the index now point to 15:25–27 and 31–32.
+The selection gives no separate exposition of the intervening verses.
+In particular, the passersby's challenge in verse 30 belongs to
+different speakers.
