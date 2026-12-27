@@ -61,6 +61,16 @@ class PageTests(unittest.TestCase):
         self.assertIn("Apoc. 7:2--12", self.section)
         self.assertNotIn("Revelation", self.section)
 
+    def test_apocalypse_keeps_durands_exception_beside_his_johannine_dates(self):
+        row, = [row for row in self.projected.orientation_rows
+                if any(c.subject == "composition.apocalypse" for c in row.group.claims)]
+        self.assertEqual([(c.date, c.disposition) for c in row.group.claims],
+                         [("81 A.D. to 96 A.D.", "disputed"), ("90 A.D. to 100 A.D.", "disputed")])
+        compact = wiring.orientation_date(row, compact=True)
+        self.assertIn("A.D. 81–96", compact)
+        self.assertIn("c. A.D. 90–100 (Durand calls the Apocalypse a possible exception)", compact)
+        self.assertIn("from the year 90 to 100 (approximately); except perhaps the Apocalypse", self.section)
+
     def test_every_dated_candidate_carries_its_raw_label_and_sources(self):
         for row in self.projected.orientation_rows:
             for claim in row.group.claims:

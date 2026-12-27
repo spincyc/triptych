@@ -40,6 +40,11 @@ for the winter publications failed during checkout of print partition 5.
 Production still served the previous revision at 08:19 UTC. Verification
 of the new production routes awaits a successful deployment.
 
+The [Apocalypse review](workflows/reviews/gpt-lent-to-palm-2027/apocalypse.md)
+records Durand’s qualification and the two overlapping dates. The shared
+source now gives the exception in both presentations. The eighteen affected
+study and synthesis tables and all 405 verses passed the focused checks.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

@@ -1582,12 +1582,11 @@ units:
     title: The Apocalypse of St John
     scope: {book: Apoc}
     note: >-
-      Van den Biesen's article records the tradition and at once records what
-      stands against it — "Tradition assigns the Apocalypse to the reign of
-      Domitian. But according to the computation given above, the Seer himself
-      assigns his work to the reign of Vespasian" — and a second Catholic
-      Encyclopedia article dates the Johannine writings differently, so neither
-      claim is preferred.
+      Van den Biesen defends the tradition that John wrote under Domitian.
+      He takes the apparent date under Vespasian in the reckoning of the
+      kings as a literary device. Durand gives an approximate date for
+      the Johannine writings and allows that the Apocalypse may be an
+      exception. The two intervals overlap. Neither has priority here.
     dates:
       - profile: catholic-traditional-v1
         disposition: disputed
@@ -1619,20 +1618,22 @@ units:
         basis_class: traditional-catholic
         basis: >-
           Durand's article "The New Testament" in the Catholic Encyclopedia
-          (vol. 14, 1912) includes the Apocalypse in the Johannine corpus it
-          dates "from the year 90 to 100 (approximately)", adding the
-          qualification "except perhaps the Apocalypse, which some modern
-          critics date from about the end of the reign of Nero, A.D. 68".
+          (vol. 14, 1912, p. 531, col. 2, III, d) dates the Johannine writings
+          collectively. He qualifies that date with "except perhaps the
+          Apocalypse, which some modern critics date from about the end of
+          the reign of Nero, A.D. 68".
         sources: [artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c]
         note: >-
-          The A.D. 68 exception is attributed by the article to "some modern
-          critics" and is not authored here; this profile does not treat modern
-          critical chronology as an authority.
+          Durand attributes the earlier date of A.D. 68 to "some modern
+          critics". Their proposal falls outside the traditional profile.
+        orientation_qualification: Durand calls the Apocalypse a possible exception
         date:
           precision: interval
           from: {year: 90, era: ad}
           to: {year: 100, era: ad}
-          label: "from the year 90 to 100 (approximately)"
+          label: >-
+            The Johannine writings belong to the end of the first century,
+            from the year 90 to 100 (approximately); except perhaps the Apocalypse
 
   # --- ot-composition ----------------------------------------------------
   - id: composition.third-book-of-kings

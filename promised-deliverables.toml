@@ -168,8 +168,13 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "apocalypse"
   criterion = "Resolve the qualification on the composition date of Revelation at its source and check consumers."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "src/sources/chronology/composition.yaml",
+    "tools/tests/test_proper_chronology_page.py",
+    "workflows/reviews/gpt-lent-to-palm-2027/apocalypse.md",
+  ]
 
   [[deliverables.requirements]]
   id = "print"
