@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "ec3072df4b913207"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 1
+stage = "study-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -69,6 +69,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "PASS"
+run_id = "ec3072df4b913207"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-JN12-GRANO"
@@ -76,3 +88,19 @@ severity = "advisory"
 location = "research/interpretations.md:109–112,265"
 problem = "La mención de la soledad del grano en la tesis puede desconcertar a quien lee Jn 12, 24 en Torres Amat (AI159, col. 152) o en la página española de la USCCB para el 14 de marzo. Ambos dicen que queda infecundo. El matiz de quedarse solo sí consta en el latín que comenta Agustín (LI, 9, línea 743) y en la antífona latina de la Comunión (Misal de 2002, PDF 158)."
 required_result = "Al desarrollar la tesis, identificar el testimonio de cada imagen. Podría decirse «El grano que no muere queda infecundo. San Agustín lee en latín que se queda solo y reconoce en el fruto la fe de muchos pueblos». Para la Comunión, «La antífona latina vuelve a la imagen del grano que, al morir, deja de estar solo»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-001"
+severity = "advisory"
+location = "sections/30-obedience.tex:32-34"
+problem = "Crisóstomo identifica a los creyentes al explicar por quiénes oró el Hijo. Al comentar Hb 5, 9 en la misma homilía VIII, 2, destaca el fruto de sus padecimientos para otros y exhorta a obedecer a quienes escuchan con dificultad. El enlace entre ambos comentarios es razonable, pero «el predicador encuentra confirmación de su respuesta» le atribuye expresamente ese paso al predicador."
+required_result = "Distinguir el enlace que propone el estudio de lo que dice la homilía. Por ejemplo, «Al explicar el v. 9, Crisóstomo habla del bien que la obediencia del Hijo alcanza a otros. Podemos reconocer aquí el fruto de su oración por los creyentes»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "sections/20-treatment.tex:73-75,248-251"
+problem = "El estudio identifica bien su base latina en el inventario y el apéndice. En el comentario, «oímos al sacerdote hablar de esa alegría» puede hacer esperar una mención expresa en español, aunque la colecta del boletín de Charlotte habla del ánimo con que avanzamos. «La diferencia se oye» también deja dudoso en qué lengua se han comparado las primeras palabras de las dos oraciones sobre las ofrendas. El Misal latino, pp. 255 y 976, sí sustenta ambas observaciones."
+required_result = "Precisar en el comentario el matiz de la colecta y la lengua del cotejo. Por ejemplo, «En este domingo se omite el Gloria. Ya en la colecta pedimos a Dios ánimo para avanzar en el amor de su Hijo». Y para las ofrendas, «En latín, las dos oraciones sobre las ofrendas empiezan igual. Difieren al recordar lo que Dios ha dado a sus siervos»."
