@@ -8396,11 +8396,10 @@ events:
             statement: "And when Moses saw all things finished, he blessed them"
           label: "And when Moses saw all things finished, he blessed them"
   # === lane ezechiel ===
-  # --- Ezechiel: the prophet's ministry, and the fourteen oracles he dates ---
-  # Ezechiel dates his own oracles by the years of the captivity of Joachin,
-  # which is why every claim below is `relative` and anchored to
-  # israel.exile.second-captivity rather than converted to a year of any era.
-  # No inspected source performs that conversion, so this corpus does not.
+  # --- Ezechiel: the prophet's ministry and the book's fourteen datelines ---
+  # Ezechiel counts the years from the captivity of Joachin. The numbered
+  # years remain relative to that deportation. The ministry has a minimum
+  # duration and the word to the watchman follows the call by seven days.
   - id: israel.exile.ezechiel.ministry
     title: The prophetic ministry of Ezechiel among the exiles by the river Chobar
     note: >-
@@ -8849,12 +8848,10 @@ events:
           - bible:douay-rheims:Ezech.33.21
           - bible:douay-rheims:Ezech.33.22
         note: >-
-          This is the one dateline in the book that names the era it counts in,
-          "our captivity", which is why every other dateline in Ezechiel is
-          anchored to the same event. What the messenger reports is a separate
-          and earlier event, israel.exile.third-captivity, which is bound to
-          this passage under retrospective-event and holds its own disputed
-          dates.
+          Ezechiel dates the arrival of the messenger by "our captivity".
+          The destruction of Jerusalem that the messenger reports is an
+          earlier event with its own disputed dates, israel.exile.third-captivity.
+          The passage gives no date for the oracles that follow.
         date:
           precision: relative
           relative:

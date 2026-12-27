@@ -3061,6 +3061,28 @@ class TrackedHardCaseTests(unittest.TestCase):
             {claim.date.anchor for claim in call.claims},
         )
 
+    def test_ezechiel_dates_the_messengers_arrival_only(self) -> None:
+        arrival = "israel.exile.ezechiel.news-of-the-fall-of-jerusalem"
+        for locus in ("Ezech.33.21", "Ezech.33.22"):
+            with self.subTest(locus=locus):
+                news = [item for item in self.ask(locus).assertions if item.subject == arrival]
+                self.assertEqual([item.relation for item in news], ["narrated-event"])
+                self.assertEqual(news[0].claim.date.anchor, "israel.exile.second-captivity")
+        self.assertIn("retrospective-event", self.relations("Ezech.33.21"))
+        for locus in ("Ezech.33.23", "Ezech.36.23", "Ezech.36.26", "Ezech.37.12",
+                      "Ezech.37.14", "Ezech.39.29"):
+            with self.subTest(locus=locus):
+                answer = self.ask(locus)
+                self.assertNotIn(arrival, {item.subject for item in answer.assertions})
+                self.assertIn(("historical-setting", "israel.exile.second-captivity"),
+                              {(item.relation, item.subject) for item in answer.assertions})
+                self.assertEqual({item.subject for item in answer.assertions
+                                  if item.relation == "prophecy-given"},
+                                 {"israel.exile.ezechiel.ministry"})
+        self.assertIn("israel.exile.ezechiel.vision-of-the-new-temple",
+                      {item.subject for item in self.ask("Ezech.40.1").assertions
+                       if item.relation == "prophecy-given"})
+
     def test_a_containing_span_is_not_the_event_an_episode_is_offset_from(self) -> None:
         """The cold audit's A4-017, and §10.0's "Containment is not offset".
 

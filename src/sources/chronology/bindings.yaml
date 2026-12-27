@@ -3205,13 +3205,9 @@ bindings:
     sources: [bible:douay-rheims:Ex.40.34, bible:douay-rheims:Ex.40.36]
   # === lane ezechiel ===
   # === bind-ezechiel ===================================================
-  # The book of Ezechiel, whose fourteen datelines are the most precise
-  # self-dating in the prophets. Each dated oracle is bound at the extent the
-  # next dateline fixes, except where Schets's "Ezekiel" in the Catholic
-  # Encyclopedia marks a structural boundary of its own; every such decision is
-  # stated on the binding that made it. Two bindings cover the whole book,
-  # because the exile is the occasion of all of it and the ministry is the span
-  # all of it was uttered in.
+  # The exile and the ministry give the book its historical setting and
+  # the span of the prophet's activity. Of the fourteen datelines, 33:21
+  # dates the arrival of the fugitive. See the narrative binding below.
   - relation: historical-setting
     event: israel.exile.second-captivity
     scope:
@@ -3239,18 +3235,14 @@ bindings:
     scope:
       - {book: Ezech}
     note: >-
-      The span, not a day: every oracle in the book was uttered inside the
-      ministry, and the ministry's own claim is relative and bounded only at
-      its beginning. Schets's "Ezekiel" gives the bound and its hedge: "From
+      Schets's "Ezekiel" gives the minimum duration of the ministry. "From
       Ezek. xxix, 17 it appears that he prophesied during at least twenty-two
-      years." The chapters that carry a dateline of their own are bound again,
-      more narrowly, below; this binding is what reaches the chapters that
-      carry none — Ezech. 12-19, 25, 30:1-19 and 33:1-20 — and it reaches them
-      with a span and not with a date those chapters do not have.
+      years." The oracles in Ezech. 12-19, 25, 30:1-19, 33:1-20 and 33:23-39:29
+      have this broad setting. None has a dateline of its own.
     sources:
       - artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070
       - bible:douay-rheims:Ezech.29.17
-  # --- the fourteen datelines, in the order they stand in the book ----------
+  # --- dated oracles in the order they stand in the book -------------------
   - relation: prophecy-given
     event: israel.exile.ezechiel.call
     scope:
@@ -3423,24 +3415,6 @@ bindings:
       - bible:douay-rheims:Ezech.32.17
       - artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070
   - relation: prophecy-given
-    event: israel.exile.ezechiel.news-of-the-fall-of-jerusalem
-    scope:
-      - {book: Ezech, chapter: 33, through: 39, first: 21, last: 29}
-    note: >-
-      Boundary fixed at 39:29 because the next and last dateline falls at 40:1.
-      This is the longest carry in the book and it is stated plainly: only the
-      coming of the fugitive at 33:21-22 is dated, and the restoration oracles
-      that follow it — the shepherds and the second David (xxxiv), Mount Seir
-      and the new spirit (xxxv-xxxvii), the dry bones (xxxvii), and Gog
-      (xxxviii-xxxix) — carry no dateline of their own. Schets's "Ezekiel"
-      treats them as one movement from that announcement, opening the third
-      part at xxxiii and running it unbroken to xlviii, so no earlier boundary
-      is available from the source, and the next dateline is the only bound
-      Scripture gives.
-    sources:
-      - bible:douay-rheims:Ezech.33.21
-      - artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070
-  - relation: prophecy-given
     event: israel.exile.ezechiel.vision-of-the-new-temple
     scope:
       - {book: Ezech, chapter: 40, through: 48, first: 1, last: 35}
@@ -3484,8 +3458,7 @@ bindings:
       occasion of the death of his wife, God forbids him to mourn openly, in
       order to teach the exiles that they should be willing to lose that which
       is dearest to them without grieving over it (xxiv)." The scope stops at
-      24:20 and does not take the chapter, and no other chapter of Ezechiel is
-      bound under this relation.
+      24:20. The next narrative binding concerns the fugitive in 33:21-22.
     sources:
       - bible:douay-rheims:Ezech.24.18
       - bible:douay-rheims:Ezech.24.19
@@ -3501,15 +3474,21 @@ bindings:
       The city is laid waste" (33:21), and "the hand of the Lord had been upon
       me in the evening, before he that was fled came: and he opened my mouth
       till he came to me in the morning, and my mouth being opened, I was silent
-      no more" (33:22). The event is the coming of the fugitive, and it is the
-      same event whose dateline dates the oracles that follow, which is why it
-      is bound twice over these two verses and under two relations: the arrival
-      is what these verses narrate, and the day of the arrival is when the
-      oracles of xxxiii-xxxix were given. What the fugitive REPORTS is a third
-      thing, earlier than either, and is bound below under retrospective-event.
+      no more" (33:22). The date belongs to the fugitive's arrival. The
+      destruction he reports belongs to the earlier event bound below.
+      Ezechiel 33:23 opens a new word of the Lord. The promise of cleansing
+      begins with another such word at 36:16 and the vision of the bones
+      opens at 37:1. Schets groups the oracles of restoration by subject.
+      Neither that grouping nor their order in the book dates them to the
+      day the news arrived. The next dateline at 40:1 belongs to a new vision.
     sources:
       - bible:douay-rheims:Ezech.33.21
       - bible:douay-rheims:Ezech.33.22
+      - bible:douay-rheims:Ezech.33.23
+      - bible:douay-rheims:Ezech.36.16
+      - bible:douay-rheims:Ezech.37.1
+      - bible:douay-rheims:Ezech.40.1
+      - artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05737b-06e3e070-article-text
   # --- what two of Ezechiel's datelines look back to ------------------------
   - relation: retrospective-event
     event: israel.exile.third-captivity
