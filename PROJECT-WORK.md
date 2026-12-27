@@ -143,6 +143,23 @@ promises in chapters 36 and 37 have no datelines. All 29 tests for
 the difficult chronology cases passed. The four U.S. studies that
 use the promises require new projections and independent review.
 
+Both English Lent II sets have passed editorial review. The English
+U.S. Palm Sunday study passed on the second reading. The 1962 Spanish
+Lent II research now locates Leo’s three quotations in the published
+Sabbatismus translation. All 512 paragraphs in the new EPUB agree
+with the earlier Spanish text. The first English 1962 Passion Sunday
+draft is ready for review.
+
+Two changes require renewed review for Lent III. The Spanish 1962
+study consulted the 1978 Spanish Thomas for comparison but declared
+it as a source of published wording. The amended record passed the
+rights check for all 60 sources. The U.S. English study depends on
+the two full chronology files that changed at `aab4427960`. The new
+record for both Lent IV studies gives the two dates for Nabuzardan’s
+arrival in the fifth month of the nineteenth year of Nabuchodonosor.
+Kings gives day seven and Jeremias day ten. All 30 focused tests passed.
+The English and Spanish Lent III chronology outputs are unchanged.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
