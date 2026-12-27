@@ -49,16 +49,28 @@ provider = "gpt"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
 stage = "research-review"
 iteration = 1
 disposition = "PASS"
+run_id = "b677a64a3a297e36"
+workflow = "proper-study"
+workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
-stage = "research-review"
+stage = "study-review"
 iteration = 1
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
@@ -76,3 +88,11 @@ severity = "advisory"
 location = "research/interpretations.md:271, Is 50:4–7, reading II"
 problem = "“The open ear comes before the supporting word” can sound like a description of verse order. Isaiah 50:4 names the tongue and its service to the weary before describing the awakened ear. The open ear follows in v. 5 and the blows in v. 6."
 required_result = "When developing this inference, make the connection explicit. For example, “Isaiah first tells us how the servant helps the weary. The morning lesson that follows shows how he learns what to say.”"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-SOLDIERS-REPLY"
+severity = "advisory"
+location = "sections/30-crown.tex:35–37"
+problem = "“The answer the soldiers want is easy to supply” leaves the reader looking for a question from the soldiers. In Mark 15:2–5 Pilate questions Jesus. In 15:16–20 the soldiers stage their own mock salute."
+required_result = "Give the transition a clear speaker and question, for example, “The soldiers make a joke of Pilate’s question about kingship. They dress the prisoner in purple and salute him as king.”"
