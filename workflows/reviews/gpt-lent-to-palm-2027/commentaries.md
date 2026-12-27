@@ -162,3 +162,19 @@ The December bilingual EPUB yielded all 512 previously retained
 Spanish paragraphs in their original order. The eight for this sermon
 occupy lines 246–253. The [translation credit and license](../../../THIRD_PARTY.md)
 apply to the Spanish text reproduced there.
+
+## The morning watch and the three uses of spirit
+
+The [abridged English Augustine on Psalm 129](../../../src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-09-05-english-npnf8-ccel-web-2026-09-05/artifacts/ccel-npnf108-text-d6841950/source.txt#L62291-L62313)
+takes two steps. Section 7 asks what Israel should hope for from
+the morning watch. That whole line belongs to verse 6 in the
+[Clementine](../../../src/sources/bibles/clementine-vulgate/chapters/Ps/129.json).
+Section 8 returns to the same watch to explain why Christ’s rising
+gives sinners hope. The reason lies in verses 7 and 8, on mercy and
+redemption. The two sections cover verse 6 and verses 6–8 respectively.
+
+In [the same volume on Psalm 50, §17](../../../src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-09-05-english-npnf8-ccel-web-2026-09-05/artifacts/ccel-npnf108-text-d6841950/source.txt#L20260-L20279),
+the request for joy leads Augustine back to the upright spirit, the Holy
+Spirit and the principal spirit. He reports a Trinitarian interpretation.
+He also allows the upright spirit to be the penitent’s own, in need
+of renewal. That comparison takes in all three verses, 12–14.
