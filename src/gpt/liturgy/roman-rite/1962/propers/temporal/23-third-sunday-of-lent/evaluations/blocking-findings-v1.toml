@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "6297285331d7df01"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "study-review"
+id = "STU-007"
+severity = "advisory"
+location = "sections/40-keepers.tex:47–50"
+problem = "The phrase about a mother who fed her child and was herself nourished makes the parallel sound like Schuster’s. The woman in Luke 11:27 speaks of nursing, and Bede develops that detail. Schuster, The Sacramentary II, pp. 95–96, pairs Mary’s giving the Son his humanity with her own spiritual nourishment by the Word. His discussion on p. 97 does not specify nursing."
+required_result = "Keep the image of nursing with Luke and Bede and state Schuster’s own comparison directly. For example, “Schuster recalls that Mary gave the Son his human flesh and was herself nourished by the word of God.”"

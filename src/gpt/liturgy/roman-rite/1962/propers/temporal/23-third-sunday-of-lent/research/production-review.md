@@ -1,0 +1,92 @@
+# Third Sunday of Lent, 28 February 2027
+
+## Expansive English study
+
+The 1962 Roman Mass is given in eleven parts, including the Preface of
+Lent. The study for adult parish readers follows two questions through
+the whole Mass. What does the stronger man do with his spoils? What
+does keeping God's word ask of someone who has heard it? Each reading
+includes the four senses. A final comparison returns to the prayer
+after Communion.
+
+The first submission contained 8,273 words. The opening contributed 271,
+the commentary 2,387, the two readings 2,421 and 2,950 respectively,
+and the comparison 244. The count includes the prose under each sense
+and excludes headings, labels, the map, appointed texts, notes,
+chronology and apparatus. Hyphenated words count once.
+
+## Evidence and limits
+
+I read the appointment record, scope, context and proposed readings
+and checked 34 stored artifact digests against the research receipts.
+I compared the printed Mass on pp. 91–92 and the preface on p. 286 of
+the 1962 Missal with the appointed texts. I used the existing research
+collation for the calendar, the earlier Pustet witness and the common
+liturgical completions. The seven biblical excerpts were checked against
+the registered Douay–Rheims–Challoner text. The notes distinguish the
+biblical wording from the form sung or read in the Mass.
+
+I checked the historical hand missal images, including the Sunday forms
+and the alternate English rendering of the Secret on p. 704 under
+September Ember Wednesday. The English witnesses have distinct dates
+and uses. They do not establish the Latin appointment for 1962.
+
+I checked passages in Bede and Ambrose on Luke, Chrysostom and Thomas
+on Ephesians, Thomas on fasting, Augustine and Bellarmine on the psalms,
+and Schuster on the station and Mass. The restricted commentaries supply
+interpretations in paraphrase. Schuster's psalm number for the Gradual
+does not displace Psalm 9 in the Missal. The readings relate the texts
+as prayed together and make no claim that a compiler intended either
+argument.
+
+## Initial author checks
+
+Research preflight and component validation passed. All 40 bindings
+validated, with no reproduction detected for the four restricted
+sources. All eleven references are used. The chronology covers seven
+scriptural elements with eighteen orientation rows. Generation metadata
+validated and the generated files were current. The study manifest
+loaded and all seven required source roles resolved to nonempty files.
+
+The study converted with Pandoc and Python Markdown 3.11.4. The Markdown
+retains all eleven text anchors in order, two sets of four senses and
+74 footnote definitions. Its SHA-256 digest was
+`3b4674183f836a36c970df5f26376ebf88b6f0586819b93291869726e504c6ef`.
+
+Family validation stopped at the missing synthesis entry point. The
+synthesis and homily remain to be authored. This stage included no print
+proof, independent review or web acceptance.
+
+## Study revision 1
+
+The first independent study review requested three corrections and
+made three further suggestions. I checked the 34 artifact digests again
+and reread the passages at issue. The accepted research is unchanged.
+
+- STU-001. Thomas, *Super Eph.* 5, lecture 4, §87819, asks how
+  believers can be light when even John the Baptist was not the light.
+  The study now explains participation as sharing Christ’s light.
+- STU-002. Chrysostom, *Homilies on Ephesians* XVIII, NPNF I.13,
+  lines 12874–12901, contrasts the slaughter of sheep with the deaths
+  of people through greed. The study no longer assumes what the miser owns.
+- STU-003. The spirit resolves to go back before seeing the house in
+  Luke 11:24–26. Both discussions of Ephesians 5:5–7 distinguish Paul’s
+  warning from a possible attempt to deceive his hearers.
+- STU-004 through STU-006. The second part of the Gradual contains the
+  change of number Bellarmine explains at Psalm 9, no. 3. The commentary
+  describes the address in the Epistle without specifying the reader
+  and asks directly how God helped Lawrence in his martyrdom (Schuster,
+  *The Sacramentary* II, p. 96).
+
+The same count now gives 8,302 words, comprising 283 in the opening,
+2,393 in the commentary, 2,434 and 2,948 in the interpretations and
+244 in the comparison. The research component and content checks passed,
+including all 40 bindings. The study manifest resolved all seven source
+roles. The whole publication check still awaits the synthesis and homily.
+
+Pandoc and Python Markdown 3.11.4 preserved the corrected passages, all
+eleven anchors in order, both sets of four senses and 74 notes. The new
+Markdown SHA-256 is
+`a0ae4aa61717fe6d73334e57c7d196d02077ea46a5cfdbf7a6142fbe4f7ce19c`.
+Independent review of this revision and web acceptance remain pending.
+No print edition was produced.
