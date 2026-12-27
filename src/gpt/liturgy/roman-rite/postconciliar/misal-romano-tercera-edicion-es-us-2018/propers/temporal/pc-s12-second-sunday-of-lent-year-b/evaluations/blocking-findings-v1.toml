@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
-stage = "synthesis-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 6
+advisory_count = 7
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "30fc2257f40b0fbd"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily-10-spoken.tex, línea 15, «a quienes les creyeran les habría costado»"
+problem = "En una sola frase, el primer «les» remite a los discípulos y el segundo a quienes creerían su relato. Al oírla una sola vez cuesta distinguir a quién le habría resultado tan difícil ver morir a Jesús."
+required_result = "Distinguir a los oyentes de los discípulos con frases breves. Cabe recuperar también el primer peligro que señala Beda al comentar Mc 9, 8 de Torres Amat. Por ejemplo, «San Beda explica por qué convenía esperar. A unos les habría parecido increíble lo que contaban los tres. Otros tal vez les habrían creído. Después de oír hablar de tanta gloria, ver morir a Jesús en la cruz habría podido hacerles perder la fe»."
 
 [[advisories]]
 stage = "research-review"
