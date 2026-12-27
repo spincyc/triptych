@@ -1,5 +1,5 @@
 % Sistema monocromo de pictogramas litúrgicos en TikZ puro para el Rito Romano
-% posconciliar. Refleja con exactitud IGMR 274--275: únicamente DOS grados de
+% posconciliar. Refleja con exactitud IGMR~274--275: únicamente DOS grados de
 % inclinación (inclinación de cabeza e inclinación profunda), genuflexión
 % sencilla, sin solita oscula, más un glifo propio para el servicio del diácono.
 
@@ -60,9 +60,9 @@
   }%
 }
 
-% --- 2. REVERENCIAS (IGMR 274--275: DOS GRADOS DE INCLINACIÓN + GENUFLEXIÓN SENCILLA) ---
+% --- 2. REVERENCIAS (IGMR~274--275: DOS GRADOS DE INCLINACIÓN + GENUFLEXIÓN SENCILLA) ---
 
-% Inclinación de cabeza (IGMR 275a)
+% Inclinación de cabeza (IGMR~275a)
 \newcommand{\PictoBowHead}[1][0.44]{%
   \PCPictoGlyph[#1]{%
     \fill[black] (0.34,0.63) circle (0.085);
@@ -73,7 +73,7 @@
   }%
 }
 
-% Inclinación profunda de cuerpo (IGMR 275b)
+% Inclinación profunda de cuerpo (IGMR~275b)
 \newcommand{\PictoBowDeep}[1][0.44]{%
   \PCPictoGlyph[#1]{%
     \fill[black] (0.54,0.44) circle (0.085);
@@ -84,7 +84,7 @@
   }%
 }
 
-% Genuflexión sencilla (IGMR 274)
+% Genuflexión sencilla (IGMR~274)
 \newcommand{\PictoGenuflect}[1][0.44]{%
   \PCPictoGlyph[#1]{%
     \fill[black] (0.26,0.61) circle (0.085);
@@ -269,17 +269,17 @@
   \footnotesize
   \begin{tabularx}{\linewidth}{@{}c>{\raggedright\arraybackslash}X c>{\raggedright\arraybackslash}X@{}}
     \toprule
-    \textbf{Signo} & \textbf{Postura o reverencia (IGMR 274--275)} & \textbf{Signo} & \textbf{Gesto, objeto u oficio} \\
+    \textbf{Signo} & \textbf{Postura o reverencia (IGMR~274--275)} & \textbf{Signo} & \textbf{Gesto, objeto u oficio} \\
     \midrule
     \PictoStand[0.52] & \textbf{De pie:} erguido, manos juntas al pecho. & \PictoHandsJoined[0.52] & \textbf{Manos juntas:} palmas unidas al pecho. \\
-    \PictoKneel[0.52] & \textbf{De rodillas:} erguido (Plegaria Eucarística, IGMR 43 EE.\,UU.). & \PictoCross[0.52] / \PictoTripleCross[0.52] & \textbf{Cruces:} Señal de la Cruz; triple cruz del Evangelio. \\
+    \PictoKneel[0.52] & \textbf{De rodillas:} erguido (Plegaria Eucarística, IGMR~43 EE.\,UU.). & \PictoCross[0.52] / \PictoTripleCross[0.52] & \textbf{Cruces:} Señal de la Cruz; triple cruz del Evangelio. \\
     \PictoSit[0.52] & \textbf{Sentado:} atento en la banca, manos quietas. & \PictoBreast[0.52] & \textbf{Golpe de pecho:} \emph{Confiteor} (\emph{mea culpa}). \\
     \PictoWalk[0.52] & \textbf{Caminar / procesión:} paso sereno y reverente. & \PictoBook[0.52] & \textbf{Libro:} sostener firme el Misal en sede o altar. \\
     \PictoBowHead[0.52] & \textbf{Inclinación de cabeza (274, 275a):} Trinidad, Jesús, María, santo; o con cruz/cirios. & \PictoCruets[0.52] / \PictoLavabo[0.52] & \textbf{Dones y lavabo:} vinajeras; jarro, jofaina y manutergio. \\
-    \PictoBowDeep[0.52] & \textbf{Inclinación profunda (275b, 277):} de cintura al altar, Credo e incienso. & \PictoBell[0.52] / \PictoPaten[0.52] & \textbf{Campanilla y bandeja:} campanilla (costumbre, 150); bandeja plana (RS 93). \\
+    \PictoBowDeep[0.52] & \textbf{Inclinación profunda (275b, 277):} de cintura al altar, Credo e incienso. & \PictoBell[0.52] / \PictoPaten[0.52] & \textbf{Campanilla y bandeja:} campanilla (costumbre, 150); bandeja plana (RS~93). \\
     \PictoGenuflect[0.52] & \textbf{Genuflexión (274):} rodilla derecha al sagrario solo al entrar y salir. & \PictoCrossCarry[0.52] / \PictoCandle[0.52] & \textbf{Cruz y cirios:} a nivel; solo inclinación de cabeza. \\
     \PictoListen[0.52] & \textbf{Escuchar:} atender la Palabra, el Prefacio y las oraciones. & \PictoHandoff[0.52] & \textbf{Entregar / recibir:} pasar o retirar objetos sin besarlos. \\
-    \PictoDeacon[0.52] & \textbf{Oficio del diácono (171--186):} el monaguillo cede al diácono. & \PictoThurible[0.52] / \PictoBoat[0.52] & \textbf{Incienso (276--277; CE 92--93):} $3\times 2$ mayor, $2\times 2$ santos, sencillo al altar. \\
+    \PictoDeacon[0.52] & \textbf{Oficio del diácono (171--186):} el monaguillo cede al diácono. & \PictoThurible[0.52] / \PictoBoat[0.52] & \textbf{Incienso (276--277; CE~92--93):} $3\times 2$ mayor, $2\times 2$ santos, sencillo al altar. \\
     \bottomrule
   \end{tabularx}%
   \endgroup

@@ -1,0 +1,44 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-audit"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/source-audit.md"
+
+[[structure]]
+role = "edition-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/edition-manifest.md"
+
+[[structure]]
+role = "flash-card-manifest"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/research/flash-card-manifest.md"
+
+[[structure]]
+role = "responses"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/cue-reference.tex"
+
+[[structure]]
+role = "ceremonial-route"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/sung-parish-ceremony.tex"
+
+[[structure]]
+role = "role-sheets"
+data = "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/sung-parish-role-sheets.tex"
+
+[document]
+type = "server-postconciliar-sung-guide-v1"
+
+[document.main]
+pdftitle = 'Servir en la Misa parroquial cantada'
+pdfsubject = 'Guía completa de niveles progresivos, diagramas y posturas según la IGMR para servir en la Misa parroquial cantada sin diácono del Rito Romano posconciliar (latín de 2008 / español de 2018 para los Estados Unidos)'
+edition-locale = "2008-latin-2018-us-spanish"
+title = 'Servir en la Misa parroquial cantada'
+subtitle = 'Movimiento ordenado, señales claras y servicio reverente'
+audience-line = 'Hojas de oficio progresivas de los Niveles 1 a 3, cronología y señales litúrgicas para monaguillos de 8 a 14 años'
+opening = ['sections/00-begin']
+form-statement = '''Misa parroquial cantada sin diácono (\emph{Missa sine diacono}), regida por la \emph{Institutio Generalis Missalis Romani} (IGMR, tercera edición típica de 2002/2008; edición estadounidense en español de la USCCB de 2019, con adaptaciones de 2010/2011 y enmiendas de 2021), la Instrucción \emph{Redemptionis Sacramentum} (2004), el \emph{Caeremoniale Episcoporum} (1984, nn.~70, 91--94) y las orientaciones de la USCCB para monaguillos.'''
+boundary-statement = '''Esta guía cubre el recorrido ordinario completo de una Misa parroquial cantada sin diácono, incluyendo tanto la ruta base sin incienso como la rama explícita con incienso. Los monaguillos laicos nunca purifican los vasos sagrados (IGMR~163, 192, 279; \emph{Redemptionis Sacramentum}, n.~119), no proclaman el Evangelio ni las lecturas bíblicas por el hecho de servir (IGMR~59, 101) y no distribuyen la Sagrada Comunión salvo diputación expresa aparte (IGMR~162; \emph{Redemptionis Sacramentum}, nn.~151--156). Para las respuestas habladas o cantadas en español, los monaguillos siguen el \emph{Misal Romano} (2018), el \emph{Leccionario} mexicano en uso en los Estados Unidos o la hoja parroquial aprobada.'''
+roster-statement = '''El equipo base comprende un Crucífero (CR), un Librero (LB), dos Acólitos/Cirialeros (Ac1, Ac2) y un Maestro de ceremonias o Monaguillo mayor (MC). En la rama con incienso se incorporan un Turiferario (TU) y un Navetero (NV); en fiestas pueden añadirse portadores de hachones para la Plegaria Eucarística. Ningún oficio desaparece cuando sirve un equipo parroquial reducido: el MC debe reasignar cada tarea antes de revestirse.'''
+safety-statement = '''Todo monaguillo joven necesita ensayo supervisado y adaptado a su propia iglesia antes de portar una cruz procesional pesada o ciriales encendidos, manejar carbón encendido e incienso, sostener el \emph{Misal Romano} en la sede presidencial o circular con seguridad alrededor de un altar exento.'''
+ceremonial-references = '''Control ceremonial secundario: Peter J.\ Elliott, \emph{Ceremonies of the Modern Roman Rite} (ed.\ rev., San Francisco: Ignatius Press, 2005); siempre que el comentario difiera de la IGMR o de las adaptaciones de la USCCB, prevalece la IGMR.'''
