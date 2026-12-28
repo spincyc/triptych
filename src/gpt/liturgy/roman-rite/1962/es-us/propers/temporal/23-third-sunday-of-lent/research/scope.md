@@ -161,3 +161,4 @@ Se consultaron el 27 de diciembre de 2026. El registro de fuentes identifica la 
 | [newadvent-14530a-0a19aa2c-article-text](<https://www.newadvent.org/cathen/14530a.htm>) | 14530a, línea 33 | public-domain | 2026-08-26 | 52109 | `c4e12a4a6127e8af8b7ac8e2176448f78a2be2cb2080ab5ffb6f885f8fcaa259` |
 | `verse-text-47-matthew-2d02758d` | Mt 12, 21-30. 42-46 | public-domain | 2026-07-30 | 118864 | `2d02758d2f4144cb6a7f6ed2a799dca61ee95c51bb4f28af3d64f253176281d6` |
 | `verse-text-55-galatians-000c0a2a` | Ga 4, 1-7 | public-domain | 2026-07-30 | 15489 | `000c0a2a91820f64f1bdbb95ed1ef55d3f8c85dcfd9238ac661da0631c9adab4` |
+| `selected-luke-3-23-0afb738e` | Beda, IV, PL 92, 480B–C, línea 21, cotejada con la línea 1087 del HTML | public-domain | 2026-12-26 | 21146 | `0afb738e151ba1aa995c863a8fc0d11cd9abaa61cb4da10aa7b99bb2808d31f7` |
