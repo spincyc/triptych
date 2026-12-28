@@ -4,7 +4,7 @@ schema_version = 1
 id = "catena-fragments-and-depth-2026-12-28"
 owner = "src/sources/commentary/README.md"
 promise = "Investigate the two remaining chapter gaps and seek independent expositions in the six books with the most single-work verses."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "cyril"
@@ -118,8 +118,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "verification"
   criterion = "Reconcile the indexes and catalog, verify verse counts and check the new reader records and reviewed evidence."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "docs/catena-collection.md",
+    "docs/septuagint-index.md",
+    "src/sources/inventories/source-family-migration-v1.toml",
+  ]
 
 [[deliverables]]
 id = "catena-evidence-and-depth-2026-12-27"

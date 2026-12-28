@@ -11,19 +11,28 @@ Last reconciled: 2026-12-28.
 
 <!-- promised-deliverable: catena-fragments-and-depth-2026-12-28 -->
 
-This phase continues from `a37ce2bed3`. Two continuous commentaries
-lack a chapter in the [recorded extents](src/sources/commentary/work-extents.yaml).
-The searches concern Cyril of Alexandria on John 11 and Eusebius of
-Caesarea on Isaiah 61. A quotation in a different chapter can elucidate
-a verse even when the consecutive exposition has not survived.
+The review began at `a37ce2bed3`. It examined the two chapter gaps
+listed at that point in the [work extents](src/sources/commentary/work-extents.yaml)
+and the six books with the most single-work verses in the
+[depth register](docs/catena-collection.md). In those six books,
+311 of the 376 verses gained at least one more work.
 
-Of the 600 verses with one commentary work, 376 belong to the first six
-books in the [depth register](docs/catena-collection.md). They are
-Genesis (80), Job (70), Proverbs (69), 2 Kings (59, Vulgate 4 Kings),
-Exodus (58) and 1 Maccabees (40). The baseline is 119,770 fragments
-from 389 works. Recheck the selected verses against independent
-commentary. Preserve a gap where there is no established explanation.
-Record sources, exclusions and the verified changes in depth.
+| Book | One work before | Gained another work | One work after |
+| --- | ---: | ---: | ---: |
+| Genesis | 80 | 76 | 4 |
+| Job | 70 | 69 | 1 |
+| Proverbs | 69 | 69 | 0 |
+| 2 Kings (Vulgate 4 Kings) | 59 | 39 | 20 |
+| Exodus | 58 | 20 | 38 |
+| 1 Maccabees | 40 | 38 | 2 |
+| **Six books** | **376** | **311** | **65** |
+
+The collection grew from 119,770 fragments in 389 works to 120,211
+in 394 works. Verse counts treat excerpts and translations of the
+same work as a single witness at a verse. Of the 35,809 printed Clementine
+verses, 289 now have one work, 8,189 have two and 27,331 have at least
+three. Every verse retains commentary. The six lost Eusebius links are
+the only reductions in the number of works at a verse.
 
 The [Haydock review](src/sources/commentary/acquisitions/2026-12-28-haydock-genesis-job-proverbs.json)
 compared 100 numbered notes in 63 chapters against the expanded EPUB.
@@ -106,8 +115,26 @@ Hugh explains the opening reply there. Job 3:2 remains with Gregory
 alone. Aquinas’s literal exposition runs through the book. The 48
 selections here represent only part of it.
 
-The chapter investigations, the six book reviews and integration checks
-are open. The whole-work collection continues separately.
+The historical text checks cover 117 new text files and 441 new
+passage records. The ten changes to existing passage records concern
+only their descriptions. In the built reader, all 449 new or revised
+indexed records matched their text, basis and verse ranges in 481
+chapter placements across nine books. The two remaining records
+are the Greek and English quotations at Isaiah 61:1.
+
+The Catena, coverage and reader structure checks passed, as did the
+individual source checks, the 17 author-scope tests and the three
+publication checks. The separate discovery tests still have the same
+five failures at Genesis 1 and Matthew 9 recorded in the previous
+review. Translation type remains unestablished for 3,260 passages
+in 47 earlier editions.
+
+The [whole-work collection](docs/catena-collection.md) continues.
+Aquinas’s exposition of Job is now the only work with unrepresented
+chapters inside a recorded continuous extent. The next chapters to
+check in Parma are 2–3, 5, 7, 10, 14, 17, 24, 27–28, 30–32 and 37–39.
+Exodus has the most verses with a single work, followed by Nehemiah
+and 1 Chronicles.
 
 ## Catena Omnia evidence and depth, 27 December 2026
 
