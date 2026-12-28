@@ -31,6 +31,16 @@ The Parma text reads *cervus* where the Clementine reads *servus*.
 At 3:2 the exposition quotes the speech formula before explaining the
 curse. The links to Aquinas stop at 3:1 and resume at 3:3.
 
+[Tostado’s Exodus commentary](src/sources/commentary/acquisitions/2026-12-28-exodus-further-latin.json)
+explains all 38 targets in 35 selections. The discussion of silver bases
+in 38:26–27 expressly returns to the quantities in chapter 36. The work
+runs through forty chapters. The selections reach chapters 34–40.
+
+[The Latin review of Deuteronomy](src/sources/commentary/acquisitions/2026-12-28-deuteronomy-further-latin.json)
+adds 25 passages by Menochio, Hummelauer and Tostado. They reach 21 of
+22 targets. Tostado discusses the verses beside 6:23 without explaining
+the promise of entry into the land at that verse.
+
 The six investigations and the checks on the integrated collection are open.
 
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026

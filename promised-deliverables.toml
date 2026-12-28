@@ -21,8 +21,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "exodus"
   criterion = "Review the remaining 38 Exodus verses, distinguishing commentary on the construction from commentary on the instructions."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-exodus-further-latin.json",
+    "src/sources/commentary/fragment-loci/Ex.yaml",
+    "src/sources/commentary/work-extents.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "nehemiah"

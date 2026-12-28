@@ -1,0 +1,258 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Further Latin explanations of Deuteronomy in Alonso Tostado, Giovanni Stefano Menochio and Franz von Hummelauer",
+  "bound": "The 22 Deuteronomy verses with only Cornelius a Lapide at 25f1d4c7d7. The results here count these Latin selections alone. The earlier review of Haydock covered 293 notes in this book and admitted 280 (2026-12-26-haydock-old-testament.json). Hugh, Lyra and Denis had supplied additional explanations at 74 of the preceding 96 targets (2026-12-27-deuteronomy-latin.json).",
+  "targets": [
+    "1:18",
+    "2:31",
+    "5:30",
+    "5:33",
+    "6:19",
+    "6:23",
+    "7:24",
+    "9:19",
+    "9:29",
+    "10:11",
+    "11:31",
+    "15:15",
+    "15:20",
+    "15:23",
+    "24:22",
+    "28:62",
+    "29:8",
+    "30:7",
+    "30:8",
+    "31:4",
+    "31:22",
+    "32:45"
+  ],
+  "discovery": "Ran commentary-work-index discover with Vulgate numbering and max-results 0 on all 22 targets. Ten returned chapter leads. The other twelve returned existing fragments without leads. Checked the book harvest for titles and searched for other Latin volumes. The Pentateuch alias for Tostado spans the separate Exodus and Deuteronomy commentaries. Each has its own title page.",
+  "catalogue_searches": [
+    {
+      "catalogue": "Internet Archive Advanced Search, live text collection",
+      "checked_on": "2026-12-28",
+      "query": "(creator:(Menochio) OR creator:(Tirinus) OR creator:(Menochius) OR title:(Menochii) OR title:(Tirini)) AND mediatype:(texts)",
+      "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28Menochio%29+OR+creator%3A%28Tirinus%29+OR+creator%3A%28Menochius%29+OR+title%3A%28Menochii%29+OR+title%3A%28Tirini%29%29+AND+mediatype%3A%28texts%29&rows=500&output=json",
+      "results": 83
+    },
+    {
+      "catalogue": "Internet Archive Advanced Search, live text collection",
+      "checked_on": "2026-12-28",
+      "query": "(title:(Deuteronomium) OR title:(Deuteronomii) OR title:(Pentateuchum) OR title:(pentateuchus)) AND year:[1480 TO 1910] AND mediatype:(texts)",
+      "url": "https://archive.org/advancedsearch.php?q=%28title%3A%28Deuteronomium%29+OR+title%3A%28Deuteronomii%29+OR+title%3A%28Pentateuchum%29+OR+title%3A%28pentateuchus%29%29+AND+year%3A%5B1480+TO+1910%5D+AND+mediatype%3A%28texts%29&rows=500&output=json",
+      "results": 121
+    },
+    {
+      "catalogue": "Internet Archive Advanced Search, live text collection",
+      "checked_on": "2026-12-28",
+      "query": "(creator:(Menochio) OR creator:(Menochius) OR creator:(Tirinus) OR creator:(Tirin) OR creator:(Hummelauer) OR creator:(Tostado) OR creator:(Lorinus)) AND language:(eng) AND mediatype:(texts)",
+      "url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28Menochio%29+OR+creator%3A%28Menochius%29+OR+creator%3A%28Tirinus%29+OR+creator%3A%28Tirin%29+OR+creator%3A%28Hummelauer%29+OR+creator%3A%28Tostado%29+OR+creator%3A%28Lorinus%29%29+AND+language%3A%28eng%29+AND+mediatype%3A%28texts%29&rows=500&output=json",
+      "results": 7
+    },
+    {
+      "catalogue": "Charles Conroy, biblical bibliography, online edition",
+      "checked_on": "2026-12-28",
+      "query": "Tirinus and Menochio, variant titles and collected editions",
+      "url": "https://www.cjconroy.net/bib/comm-gen.htm"
+    },
+    {
+      "catalogue": "Charles Conroy, biblical bibliography, online edition",
+      "checked_on": "2026-12-28",
+      "query": "Hummelauer, Commentarius in Deuteronomium, Paris 1901",
+      "url": "https://www.cjconroy.net/bib/deut-comm.htm"
+    }
+  ],
+  "method": "Used complete PDFs, their chapter headings and running heads, and text searches including seven-character sequences of the normalized Clementine verses. Read candidate passages on the printed pages, checked the chapter divisions and compared the readings with the Clementine Vulgate. Verse numbers and references to omitted verses were checked separately. The additional text PDFs listed here served only to locate material.",
+  "locator_pdfs": [
+    {
+      "source_url": "https://archive.org/download/jbc.bj.uj.edu.pl.NDIGDRUK082327/NDIGDRUK082327_text.pdf",
+      "sha256": "5f49562472e2006e03baa281afe81d95ba980ddb2879e3d22bedb3a3bf430abc",
+      "byte_size": 18394934
+    },
+    {
+      "source_url": "https://archive.org/download/commentariusind00hummgoog/commentariusind00hummgoog_text.pdf",
+      "sha256": "7de442e849b64161d9922f0a4411c2bd9420e3898644ceb592966f03598299d5",
+      "byte_size": 43157199
+    }
+  ],
+  "results": {
+    "passages": 25,
+    "distinct_deuteronomy_verses": 36,
+    "targets_with_additions": 21,
+    "targets_without_additions": 1,
+    "editions_by_target": {
+      "1:18": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "2:31": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "5:30": [
+        "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa"
+      ],
+      "5:33": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "6:19": [
+        "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa"
+      ],
+      "6:23": [],
+      "7:24": [
+        "edition.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1",
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "9:19": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "9:29": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "10:11": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "11:31": [
+        "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa"
+      ],
+      "15:15": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux",
+        "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa"
+      ],
+      "15:20": [
+        "edition.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1",
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "15:23": [
+        "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa"
+      ],
+      "24:22": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "28:62": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "29:8": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "30:7": [
+        "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa"
+      ],
+      "30:8": [
+        "edition.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1",
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "31:4": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "31:22": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ],
+      "32:45": [
+        "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux"
+      ]
+    }
+  },
+  "witnesses": [
+    {
+      "edition_id": "edition.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1",
+      "source_url": "https://archive.org/download/jbc.bj.uj.edu.pl.NDIGDRUK082327/NDIGDRUK082327.pdf",
+      "sha256": "01afbe4c87506188e05bfc8eacab3270f14a4820a1217f12c443fbf735078941",
+      "inspection": "Menochio’s short explanations are set separately from the biblical text. Checked the notes in the Rusand page images after locating the chapter headings in the Internet Archive text layer.",
+      "passages": 3,
+      "deuteronomy_verses": 4,
+      "targets": [
+        "7:24",
+        "15:20",
+        "30:8"
+      ],
+      "pdf_locations": [
+        "p. 349, v. 24, PDF p. 389",
+        "p. 362, v. 19, explicitly citing v. 20, PDF p. 402",
+        "p. 389, v. 8, PDF p. 429"
+      ]
+    },
+    {
+      "edition_id": "edition.franz-von-hummelauer.commentarius-in-deuteronomium.1901-paris-lethielleux",
+      "source_url": "https://archive.org/download/commentariusind00hummgoog/commentariusind00hummgoog.pdf",
+      "sha256": "78c69c4387ae888f8028cc21ae7476deaf5b8d2e82745bdea7db79f404d35c1c",
+      "inspection": "Read the printed introduction and verse discussions in the page images. The additional Internet Archive text layer helped locate passages. Two selections in the introduction address the repeated command to remember slavery in Egypt.",
+      "passages": 16,
+      "deuteronomy_verses": 28,
+      "targets": [
+        "1:18",
+        "2:31",
+        "5:33",
+        "7:24",
+        "9:19",
+        "9:29",
+        "10:11",
+        "15:15",
+        "15:20",
+        "24:22",
+        "28:62",
+        "29:8",
+        "30:8",
+        "31:4",
+        "31:22",
+        "32:45"
+      ],
+      "pdf_locations": [
+        "p. 114, Introductio, Secundae seriei legum, PDF p. 131",
+        "p. 122, Introductio, no. 26, PDF p. 139",
+        "pp. 184–185, v. 18, PDF pp. 203–204",
+        "p. 202, v. 31, PDF p. 221",
+        "pp. 235–236, v. 33 (30), PDF pp. 256–257",
+        "p. 254, v. 24, PDF p. 275",
+        "p. 261, v. 19, PDF p. 282",
+        "p. 262, discussion of etiam hac vice, PDF p. 283",
+        "p. 267, v. 11, PDF p. 288",
+        "p. 344, v. 20, PDF p. 369",
+        "p. 470, v. 62, PDF p. 503",
+        "p. 477, vv. 7–8 (6–7), PDF p. 510",
+        "p. 486, v. 8, PDF p. 519",
+        "p. 492, after v. 5, PDF p. 525",
+        "p. 501, v. 19, explicitly citing v. 22, PDF p. 536",
+        "p. 532, v. 45, PDF p. 573"
+      ]
+    },
+    {
+      "edition_id": "edition.alonso-tostado.commentaria-in-deuteronomium.1596-venice-sessa",
+      "source_url": "https://archive.org/download/ARes061081/ARes061081.pdf",
+      "sha256": "8e9cd7906fc2c536ad91165f32de7fbc1961d640b0f5fbc1ab8dc53e96075ef7",
+      "inspection": "Read the glosses in the 1596 page images. Compared the abbreviated lemmata with the Clementine verse text. The location in each passage follows the chapter divisions in the body of the printing.",
+      "passages": 6,
+      "deuteronomy_verses": 8,
+      "targets": [
+        "5:30",
+        "6:19",
+        "11:31",
+        "15:15",
+        "15:23",
+        "30:7"
+      ],
+      "pdf_locations": [
+        "f. 30r, right column D, PDF p. 65",
+        "f. 34r, right column B, PDF p. 73",
+        "f. 59r, right column C immediately before the heading Cap. XII, PDF p. 123",
+        "ff. 84v–85r, right column K to left column A, PDF pp. 174–175",
+        "f. 86r, foot of left column E to head of right column A, PDF p. 177",
+        "f. 160v, right column H, PDF p. 326"
+      ]
+    }
+  ],
+  "decisions": [
+    "At 9:29 Hummelauer, p. 262, treats the appeal of 9:25–29 as an intercession recalling the covenant. The verse at the top of p. 264 has no independent explanation there. Only the earlier discussion is admitted.",
+    "At 11:31–32 the heading Cap. XII in Tostado’s running title on f. 59r anticipates the chapter break. The two closing lemmata before the break explain how the exhortation prepares for chapter 12.",
+    "At 15:20 the note of Menochio under verse 19 appeals explicitly to the following verse to establish which firstlings the household could eat. Hummelauer explains the reach of the word domus.",
+    "At 24:22 Hummelauer’s verse note on p. 415 ends with a reference to verse 18. The introduction on pp. 114 and 122 interprets both occurrences directly. Tostado on f. 131v treats the similar words in 24:18 before he reaches the law of gleaning. That earlier comment was excluded.",
+    "At 31:22 Hummelauer discusses the setting down of the song under 31:19. Only those two verses are linked."
+  ],
+  "remaining_in_this_latin_review": [
+    "6:23"
+  ],
+  "limits": [
+    "At 6:23 Hummelauer p. 249 recites the verse in the biblical sequence before discussing verse 24. Tostado f. 34v moves from the signs in Egypt to Praecepitque nobis. Neither supplies a distinct explanation of the intervening verse there. A separately verified exposition of the land promise could fill this Latin gap.",
+    "Additional screening included the 1603 Venice Lyra volume I (artifact.nicholas-of-lyra.postilla-moralis-super-totam-bibliam.1603-venice-iuntas-1.exodus-scan-64d19d6b), Tirinus in the 1645 Antwerp edition, PDF pp. 206–223 (https://archive.org/download/10327451bsb/10327451bsb_text.pdf), and Lorin in https://archive.org/details/bub_gb_SqtEt2eGpSkC. Variant spellings, unreliable recognition and small print limit the checks. No equivalence between a text match and an explanation is assumed.",
+    "The complete source PDFs are identified by hash and remain remote. Only the specified passages are transcribed and verified. These checks establish neither complete review of the works nor the absence of further explanations or translations."
+  ]
+}

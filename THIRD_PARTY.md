@@ -2884,3 +2884,21 @@ The historical printings are in the US public domain. Their facsimiles stay remo
 ### Thomas Aquinas on Job
 
 Thomas Aquinas’s *Expositio in librum beati Job* in the [Parma 1863 edition](https://archive.org/details/sanctithomaeaqui14thom) is in the United States public domain by date of publication. The selections reproduce the historical Latin from volume XIV of the *Opera omnia*.
+
+### Latin commentaries on the Pentateuch and historical books
+
+Alonso Tostado’s Latin *Commentaria in Exodum* survives here in selections from
+the second part of the [1596 Venice printing](https://archive.org/details/ARes06105).
+The historical text is in the US public domain by age. The University of
+Seville copy carries the [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/).
+The facsimile stays remote. The checked Latin transcription excludes modern material.
+
+The checked Latin extracts from Alonso Tostado on Deuteronomy (Venice, 1596), Jacobus Tirinus
+on Kings and Paralipomenon (Antwerp, 1645), Giovanni Stefano Menochio on Deuteronomy (Lyon and
+Paris, 1825) and Franz von Hummelauer on Deuteronomy (Paris, 1901) are in the US public domain
+by age. The selections reproduce the historical wording alone. The [Seville
+copy](https://archive.org/metadata/ARes061081) bears a Public Domain Mark and the [Jagiellonian
+Library](https://archive.org/metadata/jbc.bj.uj.edu.pl.NDIGDRUK082327) describes its copy as
+public domain. Redistribution of the [Munich](https://archive.org/metadata/10327451bsb) and
+[California](https://archive.org/metadata/commentariusind00hummgoog) digital images remains
+unresolved. All four complete scans remain remote.

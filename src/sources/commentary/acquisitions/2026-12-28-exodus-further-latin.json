@@ -1,0 +1,826 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Alonso Tostado on the remaining Exodus verses and a comparison with the Glossa ordinaria",
+  "bound": "At 25f1d4c7d7 the 38 Exodus verses remaining in 2026-12-28-exodus.json each held only work.cornelius-a-lapide.commentarius-in-exodum. This review covers those verses in Latin. Independent work in other languages is outside these counts.",
+  "method": "Compare the explanations against each Clementine clause. Require more than a lemma, a chapter referral or the application of a parallel command to the narrative of execution. In particular at 36:26 require an actual count of the north-side bases. One Tostado passage can explain multiple clauses. Count this work once per verse.",
+  "discovery": [
+    "Web searches for “Tostado Abulensis Exodum Exodus 36 37 Caput XXXVI super exodum pdf Commentaria Alfonsi Tostati Episcopi Abulensis exodum commentaria” and “Tostado Commentaria in Exodum Colonia 1613 tomo 2 Tostati opera omnia tomus secundus bsb internet archive Exodum” led to the Munich witness at https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10635248/manifest and the edition list at https://www.prdl.org/author_view.php?a_id=3702&limit=500&s=0. The first Munich part still has chapter 23 near its end.",
+    "The Internet Archive query creator:(\"Tostado\" OR \"Tostatus\" OR \"Tostati\") AND language:lat returned 20 items including ARes06105. Its two parts give the complete sequence. The existing harvested title Tostatus, Commentaria in Pentateuchum includes Commentaria in Exodum. The Exodus work holds only the Exodus constituent.",
+    "The Exodus fragment changes on origin/main at e4db50ae58 contain no Tostado. No work under his name appeared there in the source library."
+  ],
+  "checked_texts": [
+    "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-checked-42922a4e"
+  ],
+  "reviews": [
+    {
+      "work_id": "work.alonso-tostado.commentaria-in-exodum",
+      "edition_id": "edition.alonso-tostado.commentaria-in-exodum.1596-venice-sessa",
+      "print": "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-scan-532b4748",
+      "print_url": "https://archive.org/download/ARes06105/ARes06105.pdf",
+      "print_sha256": "532b4748974a16b34e178038c094c322576b0579cbed09fbc309f9c0ef85cb30",
+      "print_bytes": 247755760,
+      "print_pages": 1049,
+      "print_sha1": "c9d4b06f4d2fa419b9c3556001247030c2eb170f",
+      "print_md5": "b9c284f81ec43eff3406ffa8141a28fc",
+      "catalogue": "https://fama.us.es/permalink/34CBUA_US/18mroog/alma991005045999704987",
+      "item": "https://archive.org/details/ARes06105",
+      "metadata": "https://archive.org/metadata/ARes06105",
+      "latin": "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-checked-42922a4e",
+      "latin_sha256": "42922a4e8de3fb4d9371e17059cb72311318e4e0f711630eb6be27cccbc26360",
+      "source_check": "The University of Seville volume A Res. 06/1/05 contains two separately foliated parts. Title pages on PDF pp. 9 and 603 name Alphonsus Tostatus, bishop of Ávila. The first part opens with In Exodum commentaria on p. 11, the text and exposition of Exodus 1:1 on p. 13 and ends in chapter XXIII on p. 602. The second begins with chapter XXIIII on p. 605. Nubes quippe Domini on p. 1035 and Per cunctas mansiones suas on p. 1039 treat 40:36. A survey of the tabernacle follows. Chapter XL ends with Deo gratias and the Rampazetana colophon on p. 1044.",
+      "extent_check": "The PDF pages below are a visual sample of one running head per chapter in order. They are internal pages, not chapter boundaries. Compare the textual lemmata as some heads change too early. The XXXIX heads over part of chapter 38 precede Capitulum XXXIX on p. 1010.",
+      "pdf_running_head_by_chapter": {
+        "1": 15,
+        "2": 27,
+        "3": 45,
+        "4": 56,
+        "5": 71,
+        "6": 82,
+        "7": 93,
+        "8": 110,
+        "9": 126,
+        "10": 137,
+        "11": 143,
+        "12": 175,
+        "13": 205,
+        "14": 233,
+        "15": 248,
+        "16": 264,
+        "17": 288,
+        "18": 300,
+        "19": 318,
+        "20": 366,
+        "21": 434,
+        "22": 478,
+        "23": 509,
+        "24": 614,
+        "25": 640,
+        "26": 686,
+        "27": 705,
+        "28": 720,
+        "29": 758,
+        "30": 793,
+        "31": 815,
+        "32": 844,
+        "33": 919,
+        "34": 954,
+        "35": 972,
+        "36": 983,
+        "37": 994,
+        "38": 1000,
+        "39": 1013,
+        "40": 1035
+      },
+      "procedure": "Retrieved the complete file through byte ranges and checked both published digests. The derivative carries a warning about invalid JP2 headers. Used the Internet Archive searchable layer only to locate the lemmata. Checked each transcription on the page images rendered directly from the same item’s JP2 sequence. A PDF page number is one greater than its zero-based leaf index. The PDF rendering and JP2 image of the Tribus temporibus anni page agree. No OCR-only passage admitted.",
+      "transformation": "One selection per line, in order of the principal passage. Join line and page breaks, omit running heads, marginalia, signatures and catchwords, expand scribal and typographic contractions including final barred t and the ampersand. Normalize long s, ligatures, e caudata, u and v, i and j, accents, capitalization, spacing and punctuation. Retain short chapter citations and printed discrepancies. The contexts and acquisition identify unusual readings.",
+      "image_route": "https://archive.org/download/ARes06105/ARes06105_jp2.zip/ARes06105_jp2%2FARes06105_{leaf:04d}.jp2&ext=jpg",
+      "page_images": [
+        {
+          "pdf_page": 9,
+          "leaf": 8,
+          "jpeg_sha256": "1b596996688df07d1411fda9c00285f9e411d38b644218b6a1dfd29b412851f0"
+        },
+        {
+          "pdf_page": 11,
+          "leaf": 10,
+          "jpeg_sha256": "ad49126c905bcdb8f5cfe17247e42b86828cd4ed639e51f3865d56ba0d59d32d"
+        },
+        {
+          "pdf_page": 13,
+          "leaf": 12,
+          "jpeg_sha256": "12a7bcbf44e3b031af39a9f1bf36d0aea7012381b1eebff907c743d4ac0803f4"
+        },
+        {
+          "pdf_page": 602,
+          "leaf": 601,
+          "jpeg_sha256": "ccf5e16d2f9c513039a7d6208687bb06437d32598a9f3a4c2299afb8764d9204"
+        },
+        {
+          "pdf_page": 603,
+          "leaf": 602,
+          "jpeg_sha256": "4443363a1bf1dd1ef2685d771b9ad0be39bfb3d3d60e0d8a2620b08ecd0dd097"
+        },
+        {
+          "pdf_page": 605,
+          "leaf": 604,
+          "jpeg_sha256": "cecf83318fa4b38edd1f93a9460eef419db8fd8348352079e7f7da7e9a16b8a0"
+        },
+        {
+          "pdf_page": 958,
+          "leaf": 957,
+          "jpeg_sha256": "adf94108f77dee8a4ff8b0cc2af51cf8c3005f452d2f4b5e7bd16df5e489ca61"
+        },
+        {
+          "pdf_page": 973,
+          "leaf": 972,
+          "jpeg_sha256": "ebd3c44b48050b40a3a032a722dcecae02659494c99f3de691118b6cef0d2b35"
+        },
+        {
+          "pdf_page": 974,
+          "leaf": 973,
+          "jpeg_sha256": "3ba3567017278c5b4b11fbc5b7142ab9f28c6c0768e00b0059816ef4f080f51c"
+        },
+        {
+          "pdf_page": 975,
+          "leaf": 974,
+          "jpeg_sha256": "7f9906bef15cdb5152a86e00c3828f003ffa7392fe0999e47d97d0e2d50573ed"
+        },
+        {
+          "pdf_page": 983,
+          "leaf": 982,
+          "jpeg_sha256": "e804a4596c9e3982ea84a1a3105da941640be3af2ca5d02f270b863c42a4ee7b"
+        },
+        {
+          "pdf_page": 984,
+          "leaf": 983,
+          "jpeg_sha256": "301c23f8e75ee3341d498afdc4cbd908472f8c98be08f8060681c06093dd3ab5"
+        },
+        {
+          "pdf_page": 985,
+          "leaf": 984,
+          "jpeg_sha256": "772e8e60e10c57ea8b418ed50d5b10df1469d6cc4ce3e12d367080b5e675c904"
+        },
+        {
+          "pdf_page": 986,
+          "leaf": 985,
+          "jpeg_sha256": "d933c7e3f5397578e994f600388c6bc57e79f4e38f8172ad6e9361fb245416d8"
+        },
+        {
+          "pdf_page": 987,
+          "leaf": 986,
+          "jpeg_sha256": "99c177336ff1f99d65dd80149b253ad2c4a7730332537223d1d17f24456e4dba"
+        },
+        {
+          "pdf_page": 988,
+          "leaf": 987,
+          "jpeg_sha256": "d986e808b82b7cc51a1fec93325305582dd43cfb280383bd309b696af0b78b48"
+        },
+        {
+          "pdf_page": 991,
+          "leaf": 990,
+          "jpeg_sha256": "19e6db0dedd87cab6f9e0ea76a5ae66449805509b44c1f1d1589d92934729c81"
+        },
+        {
+          "pdf_page": 992,
+          "leaf": 991,
+          "jpeg_sha256": "f55ecdb086128a5b58f1bc60da084d629bf9c9dc509cc529f5d5a72f3338f801"
+        },
+        {
+          "pdf_page": 994,
+          "leaf": 993,
+          "jpeg_sha256": "1dd49fd592040deded66ed220a15c70531d0d708d8c14ba7fd4ee9e8dd5d4a0b"
+        },
+        {
+          "pdf_page": 997,
+          "leaf": 996,
+          "jpeg_sha256": "aea7a5941431f652751b2548f05406d89cbd01efd4fd980c993460f2b643d6c6"
+        },
+        {
+          "pdf_page": 998,
+          "leaf": 997,
+          "jpeg_sha256": "7d699d1ce39806f533f0bcd1b7606e7e512fd8def76fd08bb3542385df860170"
+        },
+        {
+          "pdf_page": 1000,
+          "leaf": 999,
+          "jpeg_sha256": "7e32ecb5e4071be944785f2c8e27651f2cc053d70f1b37245fe0e58806fc51c1"
+        },
+        {
+          "pdf_page": 1005,
+          "leaf": 1004,
+          "jpeg_sha256": "392a2a2973843b1b7659e79fa22cef80e0592bf6ea602da15fd552967e618766"
+        },
+        {
+          "pdf_page": 1008,
+          "leaf": 1007,
+          "jpeg_sha256": "51ddc3f59b582de37c8f6d3829d6bf9a88de3510b9f0e01b375576edbb1596be"
+        },
+        {
+          "pdf_page": 1009,
+          "leaf": 1008,
+          "jpeg_sha256": "0c0a18ff1c75f32de76a0fe897c08067e8c57a11b949317d73606c6db203e022"
+        },
+        {
+          "pdf_page": 1010,
+          "leaf": 1009,
+          "jpeg_sha256": "66bb34146f714c6da02dc1d64d36e8a6bca2661fa0b9b9d020c33ec9062649a9"
+        },
+        {
+          "pdf_page": 1012,
+          "leaf": 1011,
+          "jpeg_sha256": "b99f08d610b72c2724a3406f8be74b229fc0508fc81429d81f7bd529eefd3e89"
+        },
+        {
+          "pdf_page": 1013,
+          "leaf": 1012,
+          "jpeg_sha256": "b791b838359ac7c6627415706fbe5e68c60015ee8eab4b2cc8bcd48bee0dadba"
+        },
+        {
+          "pdf_page": 1014,
+          "leaf": 1013,
+          "jpeg_sha256": "6138dcf0e685f5b7028b9c4de18a9f2158a8f968f9032510922bda16afc07568"
+        },
+        {
+          "pdf_page": 1029,
+          "leaf": 1028,
+          "jpeg_sha256": "a9651cb768f0f07e1de4c0a8f9235b8252ce5039ed9bbe43d87907f0fab2f9d1"
+        },
+        {
+          "pdf_page": 1030,
+          "leaf": 1029,
+          "jpeg_sha256": "acecefda2b322183036f08c50e27ff62c229abcf1a2a96ebc3387fe9eeb0c755"
+        },
+        {
+          "pdf_page": 1035,
+          "leaf": 1034,
+          "jpeg_sha256": "46643793caf6bbcaccbb78a0068a00b6d226d7dc2ebe6a1c4042bc14e5f24d1c"
+        },
+        {
+          "pdf_page": 1039,
+          "leaf": 1038,
+          "jpeg_sha256": "6ecc4f9588679bd7f00b8f0c94a4d19b72c5a1b7cdc6c06f538553f10aff0f9a"
+        },
+        {
+          "pdf_page": 1044,
+          "leaf": 1043,
+          "jpeg_sha256": "6cf64de61f35b172ec1eddf4928dec71e02d7c08953f7f152e6832ede1c9d951"
+        }
+      ],
+      "comparisons": [
+        {
+          "line": 1,
+          "addresses": [
+            "34:23"
+          ],
+          "part": "II",
+          "location": "f. 178v, left column, before q. XX",
+          "pdf_pages": [
+            958
+          ],
+          "explanation": "Tostado identifies the three occasions on which the men of Israel had to go up to the sanctuary. He names the feasts and assigns a month to each."
+        },
+        {
+          "line": 2,
+          "addresses": [
+            "35:12"
+          ],
+          "part": "II",
+          "location": "f. 186r, right column, B–D",
+          "pdf_pages": [
+            973
+          ],
+          "explanation": "Tostado describes the contents of the ark, the use of its poles and the position of the propitiatory. The partition between the two chambers explains what the veil hid from view.",
+          "reading": "Read foederis for the form with e caudata."
+        },
+        {
+          "line": 3,
+          "addresses": [
+            "35:13"
+          ],
+          "part": "II",
+          "location": "f. 186r, right column, D–E",
+          "pdf_pages": [
+            973
+          ],
+          "explanation": "Tostado explains what stood on the table, how it was carried and when the loaves were changed. He distinguishes the priests’ right to eat the bread."
+        },
+        {
+          "line": 4,
+          "addresses": [
+            "35:16"
+          ],
+          "part": "II",
+          "location": "f. 186v, left column, before q. II",
+          "pdf_pages": [
+            974
+          ],
+          "explanation": "Tostado locates the hollow altar outside the tent, explains its name and compares its perforated grate with a sieve. He calculates the height of the grate and explains the use of the poles. The following question on the vessels is separate."
+        },
+        {
+          "line": 5,
+          "addresses": [
+            "35:18"
+          ],
+          "part": "II",
+          "location": "ff. 186v, lower right to 187r, upper left",
+          "pdf_pages": [
+            974,
+            975
+          ],
+          "explanation": "The bronze pegs anchor the cords that keep the coverings and curtains taut in the wind. Tostado gives a vernacular term for the pegs.",
+          "reading": "The vernacular form here reads staccas. Expand the barred final t of extenderentur."
+        },
+        {
+          "line": 6,
+          "addresses": [
+            "36:9"
+          ],
+          "part": "II",
+          "location": "f. 191r, right column, C–D",
+          "pdf_pages": [
+            983
+          ],
+          "explanation": "The twenty-eight cubits left a gap of one cubit at either side. Tostado explains how the longer covering reached the floor and what it meant for all the curtains to have the same measure."
+        },
+        {
+          "line": 7,
+          "addresses": [
+            "36:10"
+          ],
+          "part": "II",
+          "location": "f. 191v, upper left",
+          "pdf_pages": [
+            984
+          ],
+          "explanation": "Tostado distinguishes the two large assembled coverings from the smaller curtains that made up each group of five.",
+          "reading": "The final word is printed corrinae for cortinae."
+        },
+        {
+          "line": 8,
+          "addresses": [
+            "36:11-12"
+          ],
+          "part": "II",
+          "location": "f. 191v, left column, Ex utroque latere",
+          "pdf_pages": [
+            984
+          ],
+          "explanation": "Tostado explains why the loops had to be on one edge of each great curtain. The two edges had to face one another for the joining described in verse 12 to work."
+        },
+        {
+          "line": 9,
+          "addresses": [
+            "36:15"
+          ],
+          "part": "II",
+          "location": "f. 191v, lower right, K",
+          "pdf_pages": [
+            984
+          ],
+          "explanation": "Tostado adds the width of the roof to the height of each wall to explain why the goats’ hair covering measured thirty cubits in length. His lemma above this extract gives the width as octo, although his subsequent calculation uses four as in the Clementine text.",
+          "reading": "The selection covers the length of a single piece. The nearby lemma has octo for the width, but the calculation below uses quatuor."
+        },
+        {
+          "line": 10,
+          "addresses": [
+            "36:16"
+          ],
+          "part": "II",
+          "location": "f. 192r, left column, B",
+          "pdf_pages": [
+            985
+          ],
+          "explanation": "The pieces within each group were sewn together. The groups were coupled with clasps and loops. Eleven pieces could not be evenly divided."
+        },
+        {
+          "line": 11,
+          "addresses": [
+            "36:21"
+          ],
+          "part": "II",
+          "location": "f. 192r, right column, C",
+          "pdf_pages": [
+            985
+          ],
+          "explanation": "The board’s length determines the height of the tent. Twenty widths of one and a half cubits account for the length of either long wall."
+        },
+        {
+          "line": 12,
+          "addresses": [
+            "36:22"
+          ],
+          "part": "II",
+          "location": "f. 192r, right column, D",
+          "pdf_pages": [
+            985
+          ],
+          "explanation": "Tostado defines the joint by the recess or projection with which one board fitted into the next and explains how it prevented separation."
+        },
+        {
+          "line": 13,
+          "addresses": [
+            "36:23"
+          ],
+          "part": "II",
+          "location": "f. 192v, upper left",
+          "pdf_pages": [
+            986
+          ],
+          "explanation": "The direction is identified by the south wind. Tostado distinguishes the geographical sense of plaga from two other uses."
+        },
+        {
+          "line": 14,
+          "addresses": [
+            "36:24"
+          ],
+          "part": "II",
+          "location": "f. 192v, left column, Cum quadraginta basibus",
+          "pdf_pages": [
+            986
+          ],
+          "explanation": "Tostado distinguishes the sockets of the boards from the broad bases of the columns. Each board received a pair of tapered supports that also went into the ground."
+        },
+        {
+          "line": 15,
+          "addresses": [
+            "36:25"
+          ],
+          "part": "II",
+          "location": "f. 192v, lower left to upper right",
+          "pdf_pages": [
+            986
+          ],
+          "explanation": "Tostado relates the name of the north side to the wind. The lemma reads quadraginta tabulas, although the explanation requires twenty boards on each side. He addresses the forty bases separately in his reckoning of the silver.",
+          "reading": "Retain quadraginta in the lemma. The explanation says the north had as many boards as the south, twenty."
+        },
+        {
+          "line": 16,
+          "addresses": [
+            "36:29-30"
+          ],
+          "part": "II",
+          "location": "f. 192v, right column, H–K",
+          "pdf_pages": [
+            986
+          ],
+          "explanation": "Tostado explains how the joints and bars held the eight western boards together and how two narrow corner boards joined the six larger ones. Even the narrow boards required two bases each."
+        },
+        {
+          "line": 17,
+          "addresses": [
+            "36:32"
+          ],
+          "part": "II",
+          "location": "f. 193r, left column, C",
+          "pdf_pages": [
+            987
+          ],
+          "explanation": "The three boarded walls explain the repetition of five bars. Tostado assigns the first two sets to the south and north and the additional five to the west."
+        },
+        {
+          "line": 18,
+          "addresses": [
+            "36:34"
+          ],
+          "part": "II",
+          "location": "f. 193v, lower right, I–K",
+          "pdf_pages": [
+            988
+          ],
+          "explanation": "The gold sheets covered both sides of the boards. Tostado explains how the sockets held, where the rings were fixed and why even the bars were gilded."
+        },
+        {
+          "line": 19,
+          "addresses": [
+            "37:2"
+          ],
+          "part": "II",
+          "location": "f. 195r, left column, before q. I",
+          "pdf_pages": [
+            991
+          ],
+          "explanation": "Tostado compares the gold border encircling the ark to a king’s crown encircling his head. Tostado rules out the inference that it was round."
+        },
+        {
+          "line": 20,
+          "addresses": [
+            "37:3"
+          ],
+          "part": "II",
+          "location": "f. 195r, lower left, q. I",
+          "pdf_pages": [
+            991
+          ],
+          "explanation": "Tostado explains the casting of four rings by the need for two pairs to take two carrying poles."
+        },
+        {
+          "line": 21,
+          "addresses": [
+            "37:3-5"
+          ],
+          "part": "II",
+          "location": "f. 195v, upper left",
+          "pdf_pages": [
+            992
+          ],
+          "explanation": "Tostado identifies the maker, explains the gilding and shows how the description of the poles against the sides of the ark clarifies why the rings were near the corners."
+        },
+        {
+          "line": 22,
+          "addresses": [
+            "37:15"
+          ],
+          "part": "II",
+          "location": "f. 196v, right column, G",
+          "pdf_pages": [
+            994
+          ],
+          "explanation": "The poles followed the common choice of wood for the sanctuary. Tostado explains that their gilding made them match the table."
+        },
+        {
+          "line": 23,
+          "addresses": [
+            "37:22"
+          ],
+          "part": "II",
+          "location": "f. 198r, right column, D",
+          "pdf_pages": [
+            997
+          ],
+          "explanation": "Tostado explains ductilia by describing how the branches and ornaments were hammered out of the shaft itself.",
+          "reading": "The lemma uses procedent for the Clementine erant. Expand the barred final t of affigentur and tenuabitur."
+        },
+        {
+          "line": 24,
+          "addresses": [
+            "37:27"
+          ],
+          "part": "II",
+          "location": "f. 198v, lower left, K",
+          "pdf_pages": [
+            998
+          ],
+          "explanation": "Tostado describes a raised strip of gold and explains why he understands two rings on each of two sides, immediately below the rim."
+        },
+        {
+          "line": 25,
+          "addresses": [
+            "37:28"
+          ],
+          "part": "II",
+          "location": "f. 198v, upper right, F",
+          "pdf_pages": [
+            998
+          ],
+          "explanation": "Tostado relates the wood of the poles to the other wooden fittings of the tabernacle and specifies how the gold sheets were attached."
+        },
+        {
+          "line": 26,
+          "addresses": [
+            "38:2"
+          ],
+          "part": "II",
+          "location": "f. 199v, upper left, q. I",
+          "pdf_pages": [
+            1000
+          ],
+          "explanation": "Tostado explains the horns as projections made from the boards of the altar and describes the four kinds of utensils that could hang there."
+        },
+        {
+          "line": 27,
+          "addresses": [
+            "38:20"
+          ],
+          "part": "II",
+          "location": "f. 202r, lower left, E",
+          "pdf_pages": [
+            1005
+          ],
+          "explanation": "Tostado explains the diminutive paxillus and shows how the pointed bronze stakes held the cords in the ground. The page header reads XXXIX, although the lemma belongs to chapter 38.",
+          "reading": "The running head reads XXXIX. The text belongs to chapter 38. The lemma here has singular Paxillus."
+        },
+        {
+          "line": 28,
+          "addresses": [
+            "38:26-27",
+            "36:23-26",
+            "36:30"
+          ],
+          "part": "II",
+          "location": "ff. 203v, lower right to 204r, upper left",
+          "pdf_pages": [
+            1008,
+            1009
+          ],
+          "explanation": "Under the bases at the entrance, Tostado cites chapter 36 in counting the hundred silver bases. Forty under each long side, sixteen on the west and four at the veil make up that total. The reckoning explicitly assigns forty bases to the north by totidem and the subtotal of eighty. The print also cites chapter 22 in error. Tostado postulates five further bases.",
+          "reading": "The running head on the second leaf reads XXXIX. Keep the printed cuiuilibet and the anomalous reference to chapter 22. The accompanying citation of chapter 36 introduces the detailed count of the bases."
+        },
+        {
+          "line": 29,
+          "addresses": [
+            "38:30"
+          ],
+          "part": "II",
+          "location": "f. 204r, lower right, E",
+          "pdf_pages": [
+            1009
+          ],
+          "explanation": "Tostado offers two readings of fusae, identifies the supports of the five entrance columns and explains why the wood altar is called bronze.",
+          "reading": "The running head reads XXXIX. The chapter heading in the body of the text follows the end of chapter 38 on the next page."
+        },
+        {
+          "line": 30,
+          "addresses": [
+            "38:31"
+          ],
+          "part": "II",
+          "location": "f. 204v, left column, before Capitulum XXXIX",
+          "pdf_pages": [
+            1010
+          ],
+          "explanation": "Tostado counts the courtyard columns on all four sides and explains why the text singles out the entrance in specifying the bronze bases."
+        },
+        {
+          "line": 31,
+          "addresses": [
+            "39:6"
+          ],
+          "part": "II",
+          "location": "f. 205v, right column, G–H",
+          "pdf_pages": [
+            1012
+          ],
+          "explanation": "Tostado explains how setting the onyx left its face exposed and how the names were cut and coloured to make them legible."
+        },
+        {
+          "line": 32,
+          "addresses": [
+            "39:14"
+          ],
+          "part": "II",
+          "location": "f. 206r, right column, B",
+          "pdf_pages": [
+            1013
+          ],
+          "explanation": "Tostado counts one name on each breastpiece stone and six names on each shoulder stone."
+        },
+        {
+          "line": 33,
+          "addresses": [
+            "39:23"
+          ],
+          "part": "II",
+          "location": "f. 206v, right column, H–I",
+          "pdf_pages": [
+            1014
+          ],
+          "explanation": "Tostado explains that real metal bells alternated with the pomegranate ornaments.",
+          "reading": "The lemma reads de auro mundissimo and posuerat. The Clementine has de auro purissimo and posuerunt."
+        },
+        {
+          "line": 34,
+          "addresses": [
+            "40:19"
+          ],
+          "part": "II",
+          "location": "f. 214r, right column, D–E",
+          "pdf_pages": [
+            1029
+          ],
+          "explanation": "Tostado reconstructs the order of placing the ark, fixing the columns and hanging the veil that hid the ark from priests entering the sanctuary."
+        },
+        {
+          "line": 35,
+          "addresses": [
+            "40:23"
+          ],
+          "part": "II",
+          "location": "f. 214v, right column, G",
+          "pdf_pages": [
+            1030
+          ],
+          "explanation": "Tostado describes the oil vessels and explains that the arrangement of the lamps followed the branches of the lampstand."
+        }
+      ]
+    }
+  ],
+  "other_checks": [
+    {
+      "witness": "Glossa ordinaria on Exodus, marginal and interlinear glosses in the chapter views of Gloss-e",
+      "edition": "Martin Morard, with Annalisa Chiodetti, transcription of the glosses by Armelle Le Huërou. Strasbourg, A. Rusch, 1480, vol. I, Erfurt, ff. 55va–103vb, as identified at https://gloss-e.irht.cnrs.fr/php/editions.php?id=glo&numLivre=04. The modern edition reserves rights. Used for discovery only.",
+      "pages": [
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_34&id=liber&numLivre=04",
+          "sha256": "9d384ca7b7039ca978d4aa37c6b7a05c53d556642940ab858c46d5747952129f"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_35&id=liber&numLivre=04",
+          "sha256": "24c2eaf8c42a388e0ff5c2daddd0977ca9eec86049ce79486feaf80ba37fc58a"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_36&id=liber&numLivre=04",
+          "sha256": "75cb1eb2d9d95509ab6e13fb3b7f145546079cc7974c45713d4a05c5fbdc2225"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_37&id=liber&numLivre=04",
+          "sha256": "596ced66a1eb541ada558e092e896d2aa06e1cdb9ec7a56555473ea4a040c192"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_38&id=liber&numLivre=04",
+          "sha256": "8ea54ad78e95d65dc9084c94a9d1f98a366524028a0237ec15a890de555a6b58"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_39&id=liber&numLivre=04",
+          "sha256": "041e4a4c58507b8aff619ce754095408ae98021d167fbfdaf57fae591930b2af"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_40&id=liber&numLivre=04",
+          "sha256": "b61040fbd65a63150ba8536fa313acba08b726a5c4751e4b3fcda61b4efaeb41"
+        }
+      ],
+      "procedure": "Compared the biblical clauses and the attached marginal and interlinear comments with the target verses, including adjacent clauses around the ark. The absence of a comment in the chapter display says nothing about other recensions.",
+      "leads": [
+        "34:23. Two unsigned interlinear notes relate the three occasions to spring, summer and autumn and to faith in the Trinity.",
+        "37:2. The unsigned marginal note on the gold crown relates the four Gospels and the spread of the Church to the unity of faith. The preceding ISIDORUS label stands with the ark in 37:1. The interlinear note on gold inside and out also belongs to 37:1.",
+        "37:4–5. The marginal Vectes quoque bears ISIDORUS. It connects teachers with the wood and the gold, and the carrying poles with the rings. Its language about the command to plate the wood agrees with the issue recorded for the Quaestiones in Vetus Testamentum in 2026-12-28-exodus.json. Attachment to 37:4 in the later gloss cannot by itself transfer Isidore’s exposition of the instructions to the construction account.",
+        "38:20. The marginal Paxillos quoque bears STRABO. It places pegs at the tops of the columns and relates pegs and cords to teachers and the threefold interpretation of Scripture. The manuscript catalogue describes a separate Exodus commentary based on Rabanus in Verona, Biblioteca Capitolare LXIX, ff. 1r–64r. A match between the printed note and that work remains unverified.",
+        "No other target supplied a distinct gloss in the reviewed display. In particular the material on offerings at 36:1–4 cannot address the later dimensions. The chapter 39 display supplied no attached comments."
+      ],
+      "attribution": "The ordinary gloss is a compilation. No reliable assignment of these unsigned units to an individual author, or secure independent earlier passage for the two named borrowings, was established. The labels are preserved as leads only.",
+      "sources": [
+        "https://library.missouri.edu/specialcollections/exhibits/show/fragmenta-manuscripta/devotional-books/bible",
+        "https://glossen.germ-ling.uni-bamberg.de/glossed_contents/13338",
+        "https://la.wikisource.org/wiki/Quaestiones_in_Vetus_Testamentum"
+      ]
+    }
+  ],
+  "targets": [
+    "34:23",
+    "35:12",
+    "35:13",
+    "35:16",
+    "35:18",
+    "36:9",
+    "36:10",
+    "36:11",
+    "36:12",
+    "36:15",
+    "36:16",
+    "36:21",
+    "36:22",
+    "36:23",
+    "36:24",
+    "36:25",
+    "36:26",
+    "36:29",
+    "36:30",
+    "36:32",
+    "36:34",
+    "37:2",
+    "37:3",
+    "37:4",
+    "37:5",
+    "37:15",
+    "37:22",
+    "37:27",
+    "37:28",
+    "38:2",
+    "38:20",
+    "38:30",
+    "38:31",
+    "39:6",
+    "39:14",
+    "39:23",
+    "40:19",
+    "40:23"
+  ],
+  "added_by_work": {
+    "work.alonso-tostado.commentaria-in-exodum": [
+      "34:23",
+      "35:12",
+      "35:13",
+      "35:16",
+      "35:18",
+      "36:9",
+      "36:10",
+      "36:11",
+      "36:12",
+      "36:15",
+      "36:16",
+      "36:21",
+      "36:22",
+      "36:23",
+      "36:24",
+      "36:25",
+      "36:26",
+      "36:29",
+      "36:30",
+      "36:32",
+      "36:34",
+      "37:2",
+      "37:3",
+      "37:4",
+      "37:5",
+      "37:15",
+      "37:22",
+      "37:27",
+      "37:28",
+      "38:2",
+      "38:20",
+      "38:30",
+      "38:31",
+      "39:6",
+      "39:14",
+      "39:23",
+      "40:19",
+      "40:23"
+    ]
+  },
+  "additional_verses": [
+    "38:26",
+    "38:27"
+  ],
+  "remaining": [],
+  "limit": "All 38 target verses gain one work in 35 selections. The count of bases also reaches 38:26–27. The north-side count comes from Tostado’s explicit comparison with chapter 36 at 38:26. His total of 105 bases and the erroneous chapter 22 reference remain visible. These selections leave chapters 1–33 and other portions of the commentary uncollected. Authorship of the individual glosses and an English counterpart to any Latin selection remain open."
+}
