@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-27.
+Last reconciled: 2026-12-28.
 
 ## Lent II through Palm Sunday, 2027
 
@@ -180,10 +180,11 @@ both U.S. Lent IV records. The Spanish studies retain the [limits of
 the evidence](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md)
 for the printed Missal and Lectionary.
 
-At the first comparison across all twenty research submissions, all
-4,420 file digests and 697 distinct commentary links matched the
-review copies. The 101 bindings marked for translation wording included
-no restricted sources. The subsequent review of Spanish 1962 Palm Sunday
+The first comparison of the twenty research submissions covered
+4,400 evidence files, twenty review packets and 697 distinct
+commentary links. All matched the review copies. The 101 bindings marked
+for translation wording included no restricted sources.
+The subsequent review of Spanish 1962 Palm Sunday
 distinguished the mockers in Augustine’s first exposition of Psalm 21
 from the man they mock. The revised sources await a second reading.
 
@@ -205,9 +206,9 @@ homilies when archiving the reviews.
 All twenty studies passed independent review, including the three
 outstanding in the last report. Both Palm Sunday studies and their
 source records carry the full notices next to 827, 838 and 843.
-The checks of all 4,423 files and 697 commentary links found no
-change since the latest research reviews. The twenty authors’ trial
-conversions agree with the automatic checks apart from revision
+The checks of 4,403 evidence files, twenty review packets and
+697 commentary links found no change since the latest research
+reviews. The twenty authors’ trial conversions agree with the automatic checks apart from revision
 timestamps. These trials precede the separate inspection of each
 published form. Both U.S. Lent III syntheses have changes pending.
 
@@ -271,6 +272,26 @@ The revised sentence in `1bac471028` relates Christ’s prayer to the
 Communion antiphon without implying that it is sung in that case.
 The corrected U.S. Spanish Lent III count in `b5d3f69429` is 3,794
 words. That recount left the synthesis unchanged.
+
+All twenty new web reviews passed. The 100 current approvals across
+research, study, synthesis, homily and web matched their files on
+28 December. The seven web advisories bring the total to 39. The
+typesetting change in `477500b65b` required three new conversions for
+the Spanish U.S. studies of Lent II, Lent IV and Palm Sunday. Comparison
+with the twenty sealed studies found only 105 changes from hyphen to
+en dash, all in verse ranges.
+
+The local previews covered the 62 new readers and the two revised U.S.
+Lent handbooks at 320, 390 and 1280 pixels. All 82 wide tables took
+keyboard input at 390 pixels. The two U.S. Palm Sunday synthesis
+proofs received individual inspection of all 24 pages. The
+[print findings](workflows/reviews/gpt-lent-to-palm-2027/print.md#palm-sunday-in-the-united-states)
+record the same pagination problem as in the Epiphany Vigil pair.
+The two Passiontide books now have 61 English bindings and 57 Spanish
+bindings, including three additional scans of Torres Amat. Together
+with the Sunday records, the 22 sets contain 1,780 bindings.
+The four early local publication checks require the complete set of
+browser data. The final checks will use that common set.
 
 ## Winter handbooks, guide corrections and maintenance
 

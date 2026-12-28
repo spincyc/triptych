@@ -2,8 +2,8 @@
 
 On 27 December 2026 six independent readers each took a pair of winter
 handbooks, one in English and one in U.S. Spanish. A seventh examined
-the new Passiontide pair. The final section concerns the long tables
-in the two Epiphany Vigil syntheses. Page numbers count
+the new Passiontide pair. The last two sections concern the long tables
+in the Epiphany Vigil and Palm Sunday syntheses. Page numbers count
 **physical pages in PDF order** from the title page. Where a
 printed number differs it is given separately.
 
@@ -53,6 +53,8 @@ entire extracted text.
 | [Passiontide, 1962 ES](../../../src/gpt/liturgy/roman-rite/1962/es-us/seasons/passiontide/main.tex) | 37 | 1–4, 27–37 | 193 | `096c4fb6f44dc834b7f01aff3ebccba7cd2f1fec6385761436c4fb156e73bf43` |
 | [Epiphany Vigil, U.S. EN](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex) | 11 | 2–3 | 1880 | `35022e2e15d82d5a33cfce9ddd23dbdee1d645350099d874c160a7783b8ead52` |
 | [Epiphany Vigil, U.S. ES](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s09-epiphany-of-the-lord-abc-vigil/synthesis.tex) | 12 | 2–3 | 1880 | `4abc12b27f9258a8016131fca62eeacc6e14de71551bb98ad135403465660911` |
+| [Palm Sunday, U.S. EN](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/synthesis.tex) | 12 | 1–12 | 1890 | `8472bd6e903ae6740b656a4424830d0b81a03e9df9175da64f85f6541a9f44da` |
+| [Palm Sunday, U.S. ES](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/synthesis.tex) | 12 | 1–12 | 1890 | `870b3726703efe52a48e5ca3104a84142637fa46f501706c963be22ad8d9f791` |
 
 ## Finding the right text on paper
 
@@ -162,3 +164,24 @@ files. Themes move to pp. 4–5 and commentary to p. 6. Both proofs
 therefore fail the [print pagination requirement](../../../guidance/liturgy/postconciliar-propers.md#L558).
 A print correction needs to preserve every appointment and date
 qualification in the shared chronology table.
+
+### Palm Sunday in the United States
+
+On 28 December two further independent readers each inspected all
+twelve pages of one synthesis. The two receipts include the web
+declarations as they stood at `7093fdaccb`. The subsequent inspection
+entries in `b81c468046` are the only differences in the 1,890 inputs
+for each proof. The PDF checksums above identify the copies inspected.
+
+Both proofs fit the twelve-page limit. The inventory and the four
+senses fit on p. 1. The table of dates and settings breaks after
+Mark 14:17–25 on p. 2. It resumes with Mark 14:26–72 on p. 3. Both
+proofs therefore fail the same pagination requirement as the Epiphany
+Vigil pair. Themes occupy pp. 4–5 and commentary pp. 6–10. The scope
+and references occupy the remainder, with little text on p. 12.
+
+The Spanish table repeats the disputed dates of the Crucifixion four
+times. Neither reader found clipped text or overlapping lines. In
+both languages pp. 1, 3 and 5 identify the centurion’s confession at
+Mark 15:39 as the end of the short Passion. Only the long reading
+continues to the burial at 15:47.
