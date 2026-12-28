@@ -1510,45 +1510,6 @@
       "reception": "He finds the printed Missals close to the manuscripts."
     },
     {
-      "id": "england-north:aquileia-order-1494",
-      "tradition_id": "italian-local-round2:aquileia",
-      "label": "The Order of Mass in the Missal of 1494",
-      "date_label": "1494",
-      "start_year": 1494,
-      "end_year": 1494,
-      "date_kind": "publication",
-      "status": "documented",
-      "scope": "Gloria, offering and communion.",
-      "components": [
-        "ordinary",
-        "propers",
-        "rubrics"
-      ],
-      "witness_ids": [],
-      "witness_label": "Missale Aquileiense, Augsburg 1494, ff. CIIIv–CIIII and XXVv–XXVI",
-      "summary": "The Order of Mass has many of the prayers of the later Roman Missal. Its Gloria for feasts of Mary and its words before communion are different.",
-      "text_coverage": "not-transcribed",
-      "evidence": [
-        {
-          "source_id": "italian-local-round2:aquileia1494",
-          "locus": "ff. CIIIv–CIIII",
-          "claim": "The Gloria with words about Mary, and the prayers over bread and wine."
-        },
-        {
-          "source_id": "italian-local-round2:aquileia1494",
-          "locus": "ff. XXVv–XXVI",
-          "claim": "The prayers at communion."
-        },
-        {
-          "source_id": "england-north:debiasio-2010",
-          "locus": "p. 36",
-          "claim": "Patriarch Donato had the Missal printed and imposed it; in 1497 a valley of the diocese already used only the Roman one."
-        }
-      ],
-      "limitations": "Three openings of the book were read on images, not the whole book.",
-      "reception": "Ordered for all priests of the patriarchate, but not used by all."
-    },
-    {
       "id": "england-north:venice-1456",
       "tradition_id": "england-north:venice-st-mark",
       "label": "Roman permission at the cathedral of Venice",
@@ -4208,7 +4169,7 @@
     {
       "id": "england-north:paulinus-to-1494",
       "from_stage": "england-north:paulinus-hymns",
-      "to_stage": "england-north:aquileia-order-1494",
+      "to_stage": "italian-local-round2:italian-aquileia-1494",
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "primary-description",
@@ -4258,7 +4219,7 @@
     {
       "id": "england-north:processional-to-1494",
       "from_stage": "england-north:aquileia-processional",
-      "to_stage": "england-north:aquileia-order-1494",
+      "to_stage": "italian-local-round2:italian-aquileia-1494",
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "primary-description",
@@ -4435,7 +4396,7 @@
     },
     {
       "id": "england-north:aquileia-1494-to-roman",
-      "from_stage": "england-north:aquileia-order-1494",
+      "from_stage": "italian-local-round2:italian-aquileia-1494",
       "to_stage": "italian-local-round2:italian-aquileia-1596-suppression",
       "kind": "reception",
       "status": "documented",

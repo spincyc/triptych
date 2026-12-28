@@ -42,6 +42,17 @@ class InputGates(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'select actual'):
             owner.validate_plan(dict(plan,entries=[]),catalogue,raw)
 
+    def test_validate_plan_accepts_separate_stage_history_and_refuses_missing_stage_history(self):
+        catalogue,_,_=self.fixture()
+        catalogue.pop('stage_history')
+        raw=json.dumps(catalogue).encode()
+        stage_history={'stages':[{'id':'st-1'}],'transitions':[{'id':'tr-1'}]}
+        plan={'schema':owner.SCHEMA,'catalogue_sha256':owner.digest(raw),
+              'entries':['book'],'stages':['st-1'],'transitions':['tr-1']}
+        self.assertEqual(owner.validate_plan(plan,catalogue,raw,stage_history=stage_history),plan)
+        with self.assertRaisesRegex(ValueError,'stage history'):
+            owner.validate_plan(plan,catalogue,raw)
+
     def test_loopback_only_no_credentials(self):
         for url in ['https://example.test/history/','http://example.test/history/',
                     'http://user:secret@127.0.0.1/history/','http://127.0.0.1/other/']:
@@ -135,7 +146,7 @@ class ProductSnapshotGates(unittest.TestCase):
     def browser(self,root,out,url,site,*,data_root):
         self.assertTrue(self.active)
         self.assertEqual(data_root,self.data)
-        return SimpleNamespace(checks=[],
+        return SimpleNamespace(checks=[],data_root=data_root,
             start=lambda:self.events.append('start'),
             close=lambda:self.events.append('close'),
             save=lambda name,value:self.events.append('save:'+name))
@@ -199,6 +210,74 @@ class ProductSnapshotGates(unittest.TestCase):
             status,stdout,stderr=self.run_main()
         self.assertEqual(status,0,stderr)
         self.assertEqual(seen, [(gz_target, gz_raw, 'book')])
+
+    def test_deduplicated_catalogue_loads_stage_history_from_stage_history_gz(self):
+        from _gzip_packs import gzip_bytes
+        (self.data/'structure/act-history/catalogue.json').unlink()
+        dedup_catalogue = {k: v for k, v in self.catalogue.items() if k != 'stage_history'}
+        cat_raw = gzip_bytes(json.dumps(dedup_catalogue).encode())
+        cat_target = self.data/'structure/act-history/catalogue.json.gz'
+        cat_target.write_bytes(cat_raw)
+        stage_payload = {
+            'schema': 'triptych-eucharistic-stage-history/v1',
+            'entries': [],
+            'comparisons': [],
+            'stage_history': {
+                'stages': [{'id': 'stage-1'}],
+                'transitions': [{'id': 'trans-1'}],
+            },
+        }
+        stage_raw = gzip_bytes(json.dumps(stage_payload).encode())
+        stage_target = self.data/'structure/act-history/stage-history.json.gz'
+        stage_target.write_bytes(stage_raw)
+        (self.data/'structure/act-history/index.json').write_text(
+            json.dumps({
+                'default': 'latin-missal',
+                'slices': [],
+                'catalogue_path': 'catalogue.json.gz',
+                'stage_history_path': 'stage-history.json.gz',
+            })
+        )
+        plan = {
+            'schema': owner.SCHEMA,
+            'catalogue_sha256': owner.digest(cat_raw),
+            'entries': ['book'],
+            'stages': ['stage-1'],
+            'transitions': ['trans-1'],
+        }
+        (self.root/'plan.json').write_text(json.dumps(plan))
+        seen = []
+        def exercise_dedup(browser, catalogue, raw, active_plan, source):
+            self.assertNotIn('stage_history', catalogue)
+            loaded_history, rel, loaded_stage_raw = owner.load_stage_history(browser.data_root, catalogue)
+            seen.append((source, rel, loaded_stage_raw == stage_raw, loaded_history['stages'][0]['id']))
+            self.events.append('exercise')
+        with (patch.object(owner,'verified_products',self.products),
+              patch.object(owner,'Browser',side_effect=self.browser),
+              patch.object(owner,'exercise',side_effect=exercise_dedup)):
+            status,stdout,stderr=self.run_main()
+        self.assertEqual(status,0,stderr)
+        self.assertEqual(seen, [(cat_target, 'stage-history.json.gz', True, 'stage-1')])
+
+    def test_malformed_or_missing_stage_history_fails_closed(self):
+        from _gzip_packs import gzip_bytes
+        (self.data/'structure/act-history/catalogue.json').unlink()
+        dedup_catalogue = {k: v for k, v in self.catalogue.items() if k != 'stage_history'}
+        cat_raw = gzip_bytes(json.dumps(dedup_catalogue).encode())
+        (self.data/'structure/act-history/catalogue.json.gz').write_bytes(cat_raw)
+        (self.data/'structure/act-history/index.json').write_text(
+            json.dumps({
+                'default': 'latin-missal',
+                'slices': [],
+                'catalogue_path': 'catalogue.json.gz',
+                'stage_history_path': 'stage-history.json.gz',
+            })
+        )
+        with self.assertRaisesRegex(ValueError, 'missing'):
+            owner.load_stage_history(self.data, dedup_catalogue)
+        (self.data/'structure/act-history/stage-history.json.gz').write_bytes(gzip_bytes(b'{"schema":"bad"}'))
+        with self.assertRaisesRegex(ValueError, 'malformed'):
+            owner.load_stage_history(self.data, self.catalogue)
 
     def test_failed_verification_never_starts_a_browser(self):
         with (patch.object(owner,'verified_products',side_effect=ValueError('stale descriptor')),

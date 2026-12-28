@@ -190,13 +190,14 @@ class ActHistoryStructureTests(unittest.TestCase):
         self.assertEqual(edition_xrefs["count"], len(edition_xrefs["editions"]))
         self.assertGreater(edition_xrefs["count"], 0)
         catalogue = read_json_or_gz(projected / "catalogue.json.gz")
+        self.assertNotIn("stage_history", catalogue)
         self.assertEqual(comparison_paths(), {path.relative_to(projected).as_posix()
                                              for path in (projected / "comparisons").rglob("*") if path.is_file()})
         self.assertEqual(comparison_paths(), {row["projection_path"] for row in catalogue["comparisons"]})
         self.assertEqual(native_text_paths(), {row["projection_path"] for row in catalogue["native_texts"]})
         self.assertEqual(native_text_paths(), {path.relative_to(projected).as_posix()
                                               for path in (projected / "native-texts").rglob("*.json.gz")})
-        for stage in catalogue["stage_history"]["stages"]:
+        for stage in stage_history["stage_history"]["stages"]:
             for binding in stage.get("text_projections", [stage] if stage.get("text_binding") else []):
                 native = read_json_or_gz(projected / binding["text_projection_path"])
                 self.assertEqual(binding["text_binding"], native["adapter_id"])
@@ -678,6 +679,108 @@ class ActHistoryStructureTests(unittest.TestCase):
                     parent.rmdir()
                 if retained.exists():
                     retained.rename(parent)
+
+
+class CatalogueDeduplicationProjectionTests(unittest.TestCase):
+    def test_build_structure_projection_omits_stage_history_from_catalogue_and_preserves_enrichment(self) -> None:
+        from contextlib import nullcontext
+        from _gzip_packs import gzip_bytes
+        import _eucharistic_texts as eucharistic_texts
+
+        tool = load_tool(captured_projection=False)
+        with temporary_directory() as held:
+            tmp = pathlib.Path(held)
+            fake_root = tmp / "repo"
+            out = tmp / "out"
+            routing = fake_root / tool.eucharistic_history.DEFAULT_SOURCE
+            routing.parent.mkdir(parents=True, exist_ok=True)
+            routing.write_text("# fixture\n", encoding="utf-8")
+            mass_inv = fake_root / tool.mass_parts.INVENTORY
+            mass_inv.parent.mkdir(parents=True, exist_ok=True)
+            mass_inv.write_text("# fixture\n", encoding="utf-8")
+
+            sample_catalogue = {
+                "schema": tool.eucharistic_history.SCHEMA,
+                "scope_ref": "fixture-scope",
+                "counts": {"entries": 1},
+                "entries": [{
+                    "id": "rec-1",
+                    "family": "roman",
+                    "title": "Missale 1570",
+                    "date_label": "1570",
+                    "act_ref": None,
+                    "presentation_group": {"id": "roman", "label": "Roman"},
+                    "source_record": {"source_library_edition_id": "edition.fixture.1570"},
+                }],
+                "native_texts": [],
+                "comparisons": [{
+                    "id": "pair-1",
+                    "label": "pair-1",
+                    "projection_path": "comparisons/pair-1.json.gz",
+                    "left": {"record_id": "rec-1"},
+                    "right": {"record_id": "rec-2"},
+                }],
+                "cross_references": {"by_record_id": {}, "by_stage_id": {}},
+                "stage_history": {
+                    "schema": "triptych-eucharistic-stages/v1",
+                    "traditions": [{"id": "roman", "label": "Roman", "scope": "Scope."}],
+                    "sources": [],
+                    "stages": [{
+                        "id": "st-1",
+                        "tradition_id": "roman",
+                        "label": "Stage 1570",
+                        "date_label": "1570",
+                        "text_coverage": "not-transcribed",
+                        "witness_ids": ["rec-1"],
+                    }],
+                    "transitions": [],
+                    "gaps": [],
+                    "inputs": [{"path": "fixture.json", "sha256": "0" * 64, "byte_size": 2}],
+                },
+            }
+
+            def fake_structure(_data, target_out):
+                (target_out / FAMILY).mkdir(parents=True, exist_ok=True)
+                return {"stations": 0, "lines": 0, "default": "latin-missal"}
+
+            def fake_mass_parts_write(built_root, _repo_root):
+                on_disk = read_json_or_gz(built_root / "catalogue.json.gz")
+                self.assertNotIn("stage_history", on_disk)
+                on_disk["comparisons"][0]["title"] = "Enriched Reader Comparison Title"
+                (built_root / "catalogue.json.gz").write_bytes(
+                    gzip_bytes(tool.eucharistic_history.json_bytes(on_disk))
+                )
+
+            with (
+                mock.patch.object(tool, "ROOT", fake_root),
+                mock.patch.object(tool, "load", return_value={"slice": "latin-missal"}),
+                mock.patch.object(tool, "check"),
+                mock.patch.object(tool, "structure", side_effect=fake_structure),
+                mock.patch.object(eucharistic_texts, "replay_library", lambda _root: nullcontext()),
+                mock.patch.object(tool.eucharistic_history, "catalogue", return_value=sample_catalogue),
+                mock.patch.object(tool.eucharistic_history, "compare", return_value={"id": "pair-1"}),
+                mock.patch.object(tool.eucharistic_history, "write_comparison"),
+                mock.patch.object(tool.eucharistic_history, "verify_comparison_batch"),
+                mock.patch.object(tool.mass_parts, "write_products", side_effect=fake_mass_parts_write),
+                mock.patch.object(tool, "write_manifest"),
+            ):
+                result = tool.build_structure_projection((fake_root / "dummy.toml",), out)
+
+            built = result["root"]
+            disk_cat = read_json_or_gz(built / "catalogue.json.gz")
+            self.assertNotIn("stage_history", disk_cat)
+            self.assertEqual(disk_cat["comparisons"][0]["title"], "Enriched Reader Comparison Title")
+
+            disk_stage = read_json_or_gz(built / "stage-history.json.gz")
+            self.assertEqual(disk_stage["schema"], "triptych-eucharistic-stage-history/v1")
+            self.assertEqual(disk_stage["stage_history"]["stages"][0]["id"], "st-1")
+            self.assertNotIn("inputs", disk_stage["stage_history"])
+            self.assertEqual(disk_stage["comparisons"][0]["title"], "Enriched Reader Comparison Title")
+
+            xrefs = json.loads((built / "edition-cross-references.json").read_text(encoding="utf-8"))
+            ed = xrefs["editions"]["edition.fixture.1570"]
+            self.assertEqual([s["id"] for s in ed["stages"]], ["st-1"])
+            self.assertEqual([c["title"] for c in ed["comparisons"]], ["Enriched Reader Comparison Title"])
 
 
 if __name__ == "__main__":

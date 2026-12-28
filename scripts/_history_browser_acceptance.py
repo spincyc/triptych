@@ -100,11 +100,14 @@ def siblings_preserved(before, after, selected):
         return {row['binding']:(row['open'],row['units']) for row in rows if row['binding']!=selected}
     return others(before)==others(after)
 
-def validate_plan(plan, catalogue, raw):
+def validate_plan(plan, catalogue, raw, *, stage_history=None):
     if plan.get('schema')!=SCHEMA or plan.get('catalogue_sha256')!=digest(raw):
         raise ValueError('plan schema or frozen catalogue digest does not match')
+    history = stage_history if stage_history is not None else catalogue.get('stage_history')
+    if not isinstance(history, dict) or not isinstance(history.get('stages'), list) or not isinstance(history.get('transitions'), list):
+        raise ValueError('stage history projection is missing or malformed')
     tables = {key:catalogue[table] for key,table in [('entries','entries'),('groups','presentation_groups'),('native_bindings','native_texts'),('comparisons','comparisons')]}
-    tables.update({key:catalogue['stage_history'][key] for key in ['stages','transitions']})
+    tables.update({key:history[key] for key in ['stages','transitions']})
     selected = 0
     for key,rows in tables.items():
         values = plan.get(key,[])
@@ -210,25 +213,52 @@ class Browser:
             self.server.server_close()
         if self.fd is not None: os.close(self.fd)
 
-def catalogue_relative_path(data_root):
+def _manifest_relative_path(data_root, field, stem):
     base = Path(data_root) / 'structure/act-history'
     manifest = base / 'index.json'
     if manifest.is_file():
         try:
-            declared = json.loads(manifest.read_bytes()).get('catalogue_path')
+            declared = json.loads(manifest.read_bytes()).get(field)
         except (OSError, ValueError, AttributeError):
             declared = None
         if isinstance(declared, str) and re.fullmatch(r'[a-z0-9][a-z0-9._/-]*\.json(?:\.gz)?', declared) and '..' not in declared:
             return declared
-    if (base / 'catalogue.json.gz').is_file():
-        return 'catalogue.json.gz'
-    return 'catalogue.json'
+    if (base / (stem + '.json.gz')).is_file():
+        return stem + '.json.gz'
+    return stem + '.json'
+
+
+def catalogue_relative_path(data_root):
+    return _manifest_relative_path(data_root, 'catalogue_path', 'catalogue')
+
+
+def stage_history_relative_path(data_root):
+    return _manifest_relative_path(data_root, 'stage_history_path', 'stage-history')
+
+
+def load_stage_history(data_root, catalogue):
+    """Load stage_history from stage-history.json[.gz], falling back to legacy catalogue.stage_history."""
+    base = Path(data_root) / 'structure/act-history'
+    relative = stage_history_relative_path(data_root)
+    stage_file = base / relative
+    if stage_file.is_file():
+        raw = stage_file.read_bytes()
+        doc = loads_json_or_gz(raw)
+        if not isinstance(doc, dict) or not isinstance(doc.get('stage_history'), dict):
+            raise ValueError('stage-history projection is malformed')
+        return doc['stage_history'], relative, raw
+    if isinstance(catalogue.get('stage_history'), dict):
+        return catalogue['stage_history'], None, None
+    raise ValueError('stage-history projection is missing')
 
 
 def exercise(b,catalogue,raw,plan,source):
-    history=catalogue['stage_history']
+    history,stage_rel,stage_raw=load_stage_history(b.data_root,catalogue)
     served_catalogue='../browse/structure/act-history/'+catalogue_relative_path(b.data_root)
     b.check('fresh-served-catalogue',b.fetch(served_catalogue)==raw)
+    if stage_rel is not None and stage_raw is not None:
+        served_stage='../browse/structure/act-history/'+stage_rel
+        b.check('fresh-served-stage-history',b.fetch(served_stage)==stage_raw)
     pins=source_owner_pins(b.root,catalogue['inputs'])
     b.check('fresh-source-owners',all(p['sha256']==r['sha256'] and p['byte_size']==r['byte_size'] for p,r in zip(pins,catalogue['inputs'])),
             {'file_bytes':sum(p['verification']=='file-bytes' for p in pins),
@@ -342,6 +372,8 @@ def exercise(b,catalogue,raw,plan,source):
         b.check('comparison-source-served:'+identifier,data==(b.data_root/'structure/act-history'/row['projection_path']).read_bytes())
         b.capture('comparison-'+identifier,selector,index)
     b.check('final-catalogue-stable',b.fetch(served_catalogue)==raw and source.read_bytes()==raw)
+    if stage_rel is not None and stage_raw is not None:
+        b.check('final-stage-history-stable',b.fetch(served_stage)==stage_raw and (b.data_root/'structure/act-history'/stage_rel).read_bytes()==stage_raw)
     b.check('final-owners-stable',source_owner_pins(b.root,catalogue['inputs'],expected=pins)==pins)
     log=b.call('POST','/log',{'type':'browser'})
     b.save('browser-log',log)
@@ -371,7 +403,8 @@ def main(argv=None, *, examples=()):
             raw=source.read_bytes()
             if raw!=verified.read_bytes(): raise ValueError('frozen catalogue does not match verified current browser products')
             catalogue=loads_json_or_gz(raw)
-            plan=validate_plan(requested_plan,catalogue,raw)
+            stage_history,_,_=load_stage_history(products.data_root,catalogue)
+            plan=validate_plan(requested_plan,catalogue,raw,stage_history=stage_history)
             out=owned_output(root,args.out)
             site=inside(root,args.site).resolve() if args.site else None
             if site and not (site/'history/index.html').is_file(): raise ValueError('preview history route is missing')

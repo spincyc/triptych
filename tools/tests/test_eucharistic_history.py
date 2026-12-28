@@ -209,6 +209,24 @@ source_ids=["library"]
             history.write_catalogue(self.catalogue(), target, check=True)
         self.assertEqual("stale", target.read_text())
 
+    def test_write_catalogue_can_omit_stage_history_without_mutating_payload(self):
+        from _gzip_packs import read_json_or_gz
+        payload = self.catalogue()
+        self.assertIn("stage_history", payload)
+        expected_stage_history = payload["stage_history"]
+        for name in ("catalogue.json", "catalogue.json.gz"):
+            with self.subTest(name=name):
+                target = self.root / name
+                history.write_catalogue(payload, target, include_stage_history=False)
+                history.write_catalogue(payload, target, check=True, include_stage_history=False)
+                self.assertIn("stage_history", payload)
+                self.assertIs(payload["stage_history"], expected_stage_history)
+                written = read_json_or_gz(target)
+                self.assertNotIn("stage_history", written)
+                self.assertEqual(written["entries"], payload["entries"])
+                with self.assertRaisesRegex(history.HistoryError, "differs"):
+                    history.write_catalogue(payload, target, check=True, include_stage_history=True)
+
     def test_exact_source_hash_mutation_denies_emission(self):
         (self.root / "witness.txt").write_text("different source")
         with self.assertRaisesRegex(history.HistoryError, "source hash mismatch"):

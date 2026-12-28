@@ -289,7 +289,9 @@ def _resolve(relative: str, root: Path, index) -> bytes | None:
         raise ValueError(f"invalid History product: {relative}")
     with _sources(root, index) as (act, history):
         if selected == "catalogue.json":
-            return history.json_bytes(_catalogue(root, index, act, history))
+            return history.json_bytes(
+                history.catalogue_for_disk(_catalogue(root, index, act, history), include_stage_history=False)
+            )
         if selected == "stage-history.json":
             return history.json_bytes(history.stage_history_projection(_catalogue(root, index, act, history)))
         if selected == "edition-cross-references.json":

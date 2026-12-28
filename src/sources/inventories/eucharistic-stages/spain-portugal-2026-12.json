@@ -1052,33 +1052,6 @@
       "reception": "One title of the book speaks of the “new custom” of the cathedral."
     },
     {
-      "id": "spain-portugal-2026-12:salamanca-1533-mass",
-      "tradition_id": "residual-western-round3:salamanca",
-      "label": "The Mass in the Salamanca Missal of 1533",
-      "date_label": "1533",
-      "start_year": 1533,
-      "end_year": 1533,
-      "date_kind": "publication",
-      "status": "documented",
-      "scope": "The Mass in the Salamanca Missal of 1533",
-      "components": [
-        "rubrics"
-      ],
-      "witness_ids": [],
-      "witness_label": "Missale Salmanticense, 1533",
-      "summary": "A full guide for Mass and for the Communion of the people.",
-      "text_coverage": "not-transcribed",
-      "evidence": [
-        {
-          "source_id": "spain-portugal-2026-12:salamanca-1533-book",
-          "locus": "ff. 17r and following; pp. 37–38 and 291–356 of the scan",
-          "claim": "The order for giving Communion and the order of Mass."
-        }
-      ],
-      "limitations": "The opening words are enough to know a prayer, not to compare it word for word.",
-      "reception": "Its title promises help for priests."
-    },
-    {
       "id": "spain-portugal-2026-12:toledo-1551-order",
       "tradition_id": "residual-western-round3:toledo-roman",
       "label": "The Mass in the Toledo Missal of 1551",
@@ -1107,34 +1080,6 @@
       ],
       "limitations": "The title page has 1551, the last leaf 1550. No older Toledo Missal was compared, so what was new in 1551 is not known.",
       "reception": "Chapter and cathedral kept it until 1573."
-    },
-    {
-      "id": "spain-portugal-2026-12:seville-1565-order",
-      "tradition_id": "residual-western-round3:seville",
-      "label": "The Mass in the Seville Missal of 1565",
-      "date_label": "1565",
-      "start_year": 1565,
-      "end_year": 1565,
-      "date_kind": "publication",
-      "status": "documented",
-      "scope": "The Mass in the Seville Missal of 1565",
-      "components": [
-        "ordinary",
-        "rubrics"
-      ],
-      "witness_ids": [],
-      "witness_label": "Missale Hispalense, 1565",
-      "summary": "Prayers at the offering, and the feasts of 18 December and 16 July.",
-      "text_coverage": "not-transcribed",
-      "evidence": [
-        {
-          "source_id": "spain-portugal-2026-12:seville-1565-book",
-          "locus": "ff. 165r–186r, 236v, 280r and 282r",
-          "claim": "The order of Mass and the feasts."
-        }
-      ],
-      "limitations": "The opening words are enough to know a prayer, not to compare it word for word.",
-      "reception": "Archbishop Fernando de Valdés had the book corrected."
     },
     {
       "id": "spain-portugal-2026-12:palencia-1567-mass",
@@ -3458,7 +3403,7 @@
     {
       "id": "spain-portugal-2026-12:roman-to-salamanca",
       "from_stage": "spain-portugal-2026-12:roman-order",
-      "to_stage": "spain-portugal-2026-12:salamanca-1533-mass",
+      "to_stage": "residual-western-round3:salamanca1533",
       "kind": "reception",
       "status": "documented",
       "evidence_level": "scholarly-description",
@@ -4298,7 +4243,7 @@
     },
     {
       "id": "spain-portugal-2026-12:seville-to-1575",
-      "from_stage": "spain-portugal-2026-12:seville-1565-order",
+      "from_stage": "residual-western-round3:seville1565",
       "to_stage": "spain-portugal-2026-12:seville-1575",
       "kind": "reception",
       "status": "documented",
@@ -4499,7 +4444,7 @@
     {
       "id": "spain-portugal-2026-12:roman-to-seville",
       "from_stage": "spain-portugal-2026-12:roman-order",
-      "to_stage": "spain-portugal-2026-12:seville-1565-order",
+      "to_stage": "residual-western-round3:seville1565",
       "kind": "reception",
       "status": "documented",
       "evidence_level": "scholarly-description",
@@ -4558,7 +4503,7 @@
     },
     {
       "id": "spain-portugal-2026-12:toledo-to-blue",
-      "from_stage": "spain-portugal-2026-12:seville-1565-order",
+      "from_stage": "residual-western-round3:seville1565",
       "to_stage": "spain-portugal-2026-12:seville-blue-1617",
       "kind": "witness-succession",
       "status": "documented",

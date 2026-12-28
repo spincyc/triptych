@@ -365,7 +365,7 @@
       "end_year": 1494,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Earlier Aquileian printing compared with the 1519 Canon, Communion prayers and a sample from the temporal.",
+      "scope": "Earlier Aquileian printing compared for the Gloria, offertory, Canon, Communion prayers and a sample from the temporal.",
       "components": [
         "propers",
         "ordinary",
@@ -376,13 +376,23 @@
         "western:italian-aquileia-1494"
       ],
       "witness_label": "Missale Aquileiense, 1494 facsimile",
-      "summary": "The facsimile frontispiece names the Aquileian church; the colophon dates completion at Augsburg, 23 December 1494. The Canon's Communicantes and Libera nos carry the Roman saint lists without local additions.",
+      "summary": "The facsimile frontispiece names the Aquileian church; the colophon dates completion at Augsburg, 23 December 1494. The Order of Mass shares many prayers with the later Roman Missal, and the Canon's Communicantes and Libera nos carry the Roman saint lists without local additions, while its Gloria for feasts of Mary and its words before communion differ.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "italian-local-round2:aquileia1494",
           "locus": "facsimile images 4–5; Usuarium origin 393 row 6908",
           "claim": "The original front leaves name the Aquileian church and preserve a prefatory text about its local custom."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "ff. CIIIv–CIIII",
+          "claim": "The Gloria with words about Mary, and the prayers over bread and wine."
+        },
+        {
+          "source_id": "italian-local-round2:aquileia1494",
+          "locus": "ff. XXVv–XXVI",
+          "claim": "The prayers at communion."
         },
         {
           "source_id": "italian-local-round2:aquileia1494-card",
@@ -418,10 +428,15 @@
           "source_id": "italian-local-round2:aquileia1494-ratdolt",
           "locus": "PDF 521, f. XLr, column 2",
           "claim": "The colophon identifies the Aquileian rite and Erhard Ratdolt in Augsburg, with the date X Kal. Ianuarii 1494."
+        },
+        {
+          "source_id": "england-north:debiasio-2010",
+          "locus": "p. 36",
+          "claim": "Patriarch Donato had the Missal printed and imposed it; in 1497 a valley of the diocese already used only the Roman one."
         }
       ],
-      "limitations": "The matching sections do not establish descent. The Canon of the Pentius printing remains unlocated.",
-      "reception": "Local intended book identity, not documented adoption at each church."
+      "limitations": "Selected openings and sections were read on page images, not the whole book. The matching sections do not establish descent. The Canon of the Pentius printing remains unlocated.",
+      "reception": "Patriarch Donato had the missal printed and ordered it for the priests of the patriarchate (De Biasio, p. 36), yet it was not used by all — in 1497 a valley of the diocese already used only the Roman missal — and adoption across individual churches is not documented."
     },
     {
       "id": "italian-local-round2:italian-aquileia-1508",

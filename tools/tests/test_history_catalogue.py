@@ -604,7 +604,7 @@ class TimelineControllerTests(unittest.TestCase):
 
     def test_retained_1657_canon_links_every_unit_to_its_exact_source_passage(self):
         payload = read_json('structure/act-history/native-texts/cistercian-1657-canon.json', ROOT)
-        history = read_json('structure/act-history/catalogue.json', ROOT)["stage_history"]
+        history = read_json('structure/act-history/stage-history.json', ROOT)["stage_history"]
         stage = next(s for s in history["stages"] if s["id"] == payload["stage_ids"][0])
         binding = next(
             b for b in stage.get("text_projections", [stage])
@@ -1094,10 +1094,11 @@ class TimelineControllerTests(unittest.TestCase):
 
     def test_projected_stage_comparisons_load_actual_source_payloads_only_when_opened(self):
         data=read_json('structure/act-history/catalogue.json', ROOT)
-        history=data.get("stage_history")
+        stage_doc=read_json('structure/act-history/stage-history.json', ROOT)
+        history=stage_doc.get("stage_history")
         if not history:
             self.skipTest("stage projection has not been generated")
-        comparisons={c["id"]:c for c in data["comparisons"]}
+        comparisons={c["id"]:c for c in stage_doc["comparisons"]}
         exercised=[]
         for transition in history["transitions"]:
             for index,identifier in enumerate(transition["comparison_ids"]):
@@ -1105,7 +1106,7 @@ class TimelineControllerTests(unittest.TestCase):
                     row=comparisons[identifier]
                     payload=read_json("structure/act-history/" + row["projection_path"], ROOT)
                     fragment="structure/act-history/"+row["projection_path"]
-                    options=dict(data=data,hash="#transition="+transition["id"],fragments={fragment:payload})
+                    options=dict(data=data,stage_data=stage_doc,hash="#transition="+transition["id"],fragments={fragment:payload})
                     closed=self.drive(history,**options)
                     self.assertEqual(closed["calls"],["structure/act-history/index.json","structure/act-history/stage-history.json"])
                     opened=self.drive(history,**options,actions=[dict(do="stage-comparison",index=index)])
@@ -1199,7 +1200,9 @@ class CatalogueControllerTests(unittest.TestCase):
         return json.loads(run.stdout)
 
     def test_catalogue_fetches_only_its_projection_and_preserves_date_uncertainty(self):
-        got = self.drive()
+        data = catalogue()
+        self.assertNotIn("stage_history", data)
+        got = self.drive(data)
         self.assertEqual(got["calls"], ["structure/act-history/index.json", "structure/act-history/catalogue.json"])
         self.assertTrue(got["mapHidden"])
         self.assertFalse(got["catalogueHidden"])

@@ -4845,7 +4845,9 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
         import _eucharistic_texts as eucharistic_texts
         with eucharistic_texts.replay_library(ROOT):
             catalogue = eucharistic_history.catalogue(routing, ROOT, act_loader=load, compressed=True)
-            eucharistic_history.write_catalogue(catalogue, root / "catalogue.json.gz")
+            eucharistic_history.write_catalogue(
+                catalogue, root / "catalogue.json.gz", include_stage_history=False
+            )
             for declaration in catalogue["native_texts"]:
                 payload = eucharistic_history.native_text(declaration["adapter_id"], ROOT)
                 if payload["binding_sha256"] != declaration["binding_sha256"]:
@@ -4865,10 +4867,13 @@ def build_structure_projection(sources: tuple[Path, ...], out: Path) -> dict:
             if catalogue["comparisons"]:
                 eucharistic_history.verify_comparison_batch(ROOT, catalogue, adapter_cache)
             # Run before writing stage-history and edition-cross-references so both inherit
-            # the reader-facing comparison titles added to catalogue.json.gz.
+            # the reader-facing comparison titles added to catalogue.json.gz. Preserve the
+            # in-memory stage_history because catalogue.json.gz omits the redundant copy
+            # emitted beside it in stage-history.json.gz.
             if (ROOT / mass_parts.INVENTORY).is_file():
                 mass_parts.write_products(root, ROOT)
-                catalogue = read_json_or_gz(root / "catalogue.json.gz")
+                enriched = read_json_or_gz(root / "catalogue.json.gz")
+                catalogue = {**enriched, "stage_history": catalogue["stage_history"]}
             eucharistic_history.write_stage_history(
                 eucharistic_history.stage_history_projection(catalogue),
                 root / "stage-history.json.gz",

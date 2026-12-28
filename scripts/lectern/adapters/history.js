@@ -63,29 +63,73 @@ module.exports = function history(realm) {
     return value;
   }
 
-  function cataloguePath() {
+  const ABSENT = Symbol('absent');
+  function tryReadFile(relative) {
+    try { return file(relative); } catch (_) { return ABSENT; }
+  }
+
+  function manifestPath(field, fallback) {
     const manifest = tryFile('index.json');
-    const declared = manifest && typeof manifest.catalogue_path === 'string' ? manifest.catalogue_path : '';
+    const declared = manifest && typeof manifest[field] === 'string' ? manifest[field] : '';
     if (declared && /^[a-z0-9][a-z0-9._/-]*\.json(?:\.gz)?$/.test(declared) && !declared.includes('..')) {
       return declared;
     }
-    return 'catalogue.json';
+    return fallback;
   }
 
-  /* catalogue.json[.gz]: read once, checked once, as the page does. */
+  function cataloguePath() {
+    return manifestPath('catalogue_path', 'catalogue.json');
+  }
+
+  function stageHistoryPath() {
+    return manifestPath('stage_history_path', 'stage-history.json');
+  }
+
+  // PORT: history.js:4059-4075 stageHistoryEnvelopeValid (fallback while page-slice omits it).
+  function stageHistoryEnvelopeValid(doc) {
+    if (typeof P.stageHistoryEnvelopeValid === 'function') return P.stageHistoryEnvelopeValid(doc);
+    if (P.catalogueValid(doc)) return true;
+    const object = (value) => value && typeof value === 'object' && !Array.isArray(value);
+    const string = (value) => typeof value === 'string';
+    if (!object(doc) || doc.schema !== 'triptych-eucharistic-stage-history/v1' ||
+        !Array.isArray(doc.entries) || !Array.isArray(doc.comparisons)) return false;
+    const ids = new Set();
+    return doc.entries.every((row) => {
+      if (!object(row) || !row.id || ids.has(row.id)) return false;
+      ids.add(row.id);
+      if (!string(row.id) || !string(row.title) || !string(row.date_label)) return false;
+      if (row.act_ref !== null && (!object(row.act_ref) ||
+          !/^[a-z0-9][a-z0-9-]*$/.test(row.act_ref.slice || '') ||
+          !/^[a-z0-9][a-z0-9-]*$/.test(row.act_ref.station_id || ''))) return false;
+      return true;
+    });
+  }
+
+  /* catalogue.json[.gz] and stage-history.json[.gz]: read once, checked once, as the page does. */
   let held = null;
   function loaded() {
     if (held) return held;
     const data = file(cataloguePath());
-    // page: history.js:2559
+    // page: history.js:3912
     if (!P.catalogueValid(data)) throw new Error('The source catalogue has an unsupported or malformed record.');
-    // page: history.js:2748
-    if (!P.stageHistoryValid(data.stage_history)) throw new Error('The historical stage projection is missing or malformed.');
-    const history = data.stage_history;
+    // page: history.js:4191-4198 — prefer stage-history.json[.gz]; fall back to catalogue.json[.gz] only when absent.
+    const stageDoc = tryReadFile(stageHistoryPath());
+    let history;
+    if (stageDoc !== ABSENT) {
+      if (!stageHistoryEnvelopeValid(stageDoc) || !P.stageHistoryValid(stageDoc.stage_history)) {
+        throw new Error('The historical stage projection is missing or malformed.');
+      }
+      history = stageDoc.stage_history;
+    } else {
+      if (!P.stageHistoryValid(data.stage_history)) {
+        throw new Error('The historical stage projection is missing or malformed.');
+      }
+      history = data.stage_history;
+    }
     held = {
       data,
       history,
-      keys: M.stageLayout(history), // page: history.js:2758 — the keys every view prints
+      keys: M.stageLayout(history), // page: history.js:4209 — the keys every view prints
       overview: M.overviewModel(data),
       byStage: new Map(history.stages.map((s) => [s.id, s])),
       byTransition: new Map(history.transitions.map((t) => [t.id, t])),

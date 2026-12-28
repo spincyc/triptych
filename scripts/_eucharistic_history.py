@@ -1181,8 +1181,19 @@ def write_stage_history(payload: dict, out: Path, *, check: bool = False) -> dic
     return {"schema": STAGE_HISTORY_SCHEMA, "counts": payload["counts"], "current" if check else "written": str(out)}
 
 
-def write_catalogue(payload: dict, out: Path, *, check: bool = False) -> dict:
-    wanted = projection_bytes(payload, out)
+def catalogue_for_disk(payload: dict, *, include_stage_history: bool = False) -> dict:
+    """Return the catalogue mapping ready for serialization without mutating `payload`."""
+    if include_stage_history or "stage_history" not in payload:
+        return payload
+    return {key: value for key, value in payload.items() if key != "stage_history"}
+
+
+def write_catalogue(
+    payload: dict, out: Path, *, check: bool = False, include_stage_history: bool = True
+) -> dict:
+    wanted = projection_bytes(
+        catalogue_for_disk(payload, include_stage_history=include_stage_history), out
+    )
     if check:
         if not out.is_file() or out.is_symlink() or out.read_bytes() != wanted:
             raise HistoryError(f"catalogue projection differs or is missing: {out}")

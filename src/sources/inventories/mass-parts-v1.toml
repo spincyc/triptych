@@ -52,6 +52,7 @@ for_comparison = [
   "byzantine-depth-2026-12:patristic-byzantine",
   "global-mission-ancient-north-africa",
   "eastern-origins-2026-12:slavonic-manuscripts",
+  "byzantine-early-slavonic-mixed",
   "byzantine-greek-manuscript-witnesses",
   "geez-rome-1548-print"
 ]
@@ -4953,9 +4954,9 @@ id = "ruthenian"
 title = "Ruthenian and Ukrainian"
 called = "the Divine Liturgy in the Ruthenian books"
 group = "Byzantine"
-about = "The Church Slavonic Liturgy: first in manuscripts of Rus’, then in the books of the Ruthenian Greek Catholics, printed at Vilnius, Univ, Supraśl, Pochaiv, Lviv and Rome. For the time before the 12th century, see Greek."
+about = "The Church Slavonic Liturgy: first in early manuscripts from Sinai and Rus’, then in the books of the Ruthenian Greek Catholics, printed at Vilnius, Univ, Supraśl, Pochaiv, Lviv and Rome. For the Greek origins, see Greek."
 open = "1692.creed"
-traditions = ["byzantine-ruthenian", "eastern-expansion-2026-11:belarusian-uniate", "eastern-origins-2026-12:slavonic-manuscripts"]
+traditions = ["byzantine-ruthenian", "eastern-expansion-2026-11:belarusian-uniate", "eastern-origins-2026-12:slavonic-manuscripts", "byzantine-early-slavonic-mixed"]
 texts = ["ruthenian", "ruthenian-lviv"]
 
 [[uses.parts]]
@@ -5595,6 +5596,23 @@ state = "replaced"
 says = "A new translation into present-day Ukrainian replaces all others, in Ukraine and abroad. It is in force from 25 March 2024."
 pin = "ef65dc86661a"
 transition = "eastern-local-2026-12:ukrainian-1968-to-2024"
+change = 0
+
+# ---- Ruthenian and Ukrainian, sinai-11c
+
+[[events]]
+use = "ruthenian"
+id = "sinai-11c"
+title = "A Sinai Slavonic book receives a list of names"
+stages = ["byzantine-stages:sinai-demetrius"]
+
+[[changes]]
+use = "ruthenian"
+part = "anaphora"
+state = "added"
+says = "In a Slavonic liturgical book at Sinai, Demetrius later adds a diptych naming Mastal, Petrunia and Romald where the main copy of the Apollinaris liturgy had left the passage out."
+pin = "2f764f353101"
+transition = "byzantine-stages:sinai-diptych-addition"
 change = 0
 
 # ---- Ruthenian and Ukrainian, slavonic-12c
@@ -22044,6 +22062,14 @@ id = "1975"
 title = "Own Masses of the Trappists"
 stages = ["ocso-next:proper1975"]
 
+# ---- Benedictine, 1983
+
+[[events]]
+use = "benedictine"
+id = "1983"
+title = "Trappists: Mass of Blessed Maria Gabriella Sagheddu"
+stages = ["ocso-next:gabriella1983-component"]
+
 [[changes]]
 use = "benedictine"
 part = "receiving"
@@ -22321,6 +22347,15 @@ state = "first"
 says = "Rome approves the Trappists’ own Latin Masses in 1975. Trappists are Cistercians of the stricter branch and live by the Rule of Saint Benedict."
 pin = "51d75e7328c1"
 transition = "orders-two-2026-12:cistercian-to-ocso-1975"
+change = 0
+
+[[changes]]
+use = "benedictine"
+part = "feasts"
+state = "added"
+says = "Following her beatification, Rome confirms a Latin and Italian Mass collect for Blessed Maria Gabriella Sagheddu and adds her celebration on 22 April to the Trappist calendar."
+pin = "ad0149e49cc6"
+transition = "western-orders-2026-12:ocso-1983-shared-to-gabriella"
 change = 0
 
 [[set_aside]]
@@ -23228,6 +23263,12 @@ id = "minim-rule-1506"
 title = "The fourth rule for Minim friars"
 stages = ["orders-two-2026-12:minim-rule-1506"]
 
+[[events]]
+use = "friars"
+id = "servite-additions"
+title = "Servites: Masses added later to a medieval Missal"
+stages = ["other-orders:servite-pal505-additions"]
+
 [[changes]]
 use = "friars"
 part = "feasts"
@@ -23444,6 +23485,24 @@ pin = "0316cbd2c3f0"
 transition = "orders-two-2026-12:ofm-1269-to-1299"
 change = 1
 
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "replaced"
+says = "The second typical edition of the Discalced Carmelite proper replaces the 1971–1972 calendar and sets regional memorial ranks for India, Italy and France."
+pin = "6a0b31049fb8"
+transition = "western-orders-2026-12:ocd-1972-to-2025-altera"
+change = 0
+
+[[changes]]
+use = "friars"
+part = "feasts"
+state = "added"
+says = "Later hands add a three-prayer Mass for the ruler after the Palm Sunday procession rubrics of a fourteenth-century Servite Missal, followed by further Masses on the closing leaves."
+pin = "1339bef490ec"
+transition = "western-orders-2026-12:servite-pal505-base-to-additions"
+change = 0
+
 # ============================================================================
 # Canons and knights
 # ============================================================================
@@ -23615,6 +23674,14 @@ id = "1500"
 title = "Canons of Windesheim: a rule book"
 stages = ["canonical-orders:windesheim-pal479"]
 
+# ---- Canons and knights, 1521
+
+[[events]]
+use = "canons-knights"
+id = "1521"
+title = "Canons of Windesheim: the printed ordinal"
+stages = ["canonical-orders:windesheim-1521"]
+
 # ---- Canons and knights, 1505
 
 [[events]]
@@ -23682,6 +23749,15 @@ state = "first"
 says = "A rule book of the canons of Windesheim, a group of Dutch and German houses, has a chapter of warnings for the priest: things to take care of while he says the Canon."
 pin = "ea72fc5f017e"
 transition = "orders-two-2026-12:barnwell-to-windesheim"
+change = 0
+
+[[changes]]
+use = "canons-knights"
+part = "book"
+state = "added"
+says = "The Windesheim ordinal printed at Deventer in 1521 includes a calendar that the earlier manuscript lacks."
+pin = "ade5dd7de557"
+transition = "canonical-orders:windesheim-print-succession"
 change = 0
 
 [[changes]]
@@ -28789,6 +28865,33 @@ stages = ["central-europe-round3:stage-mainz-c1503"]
 use = "mainz"
 part = "feasts"
 state = "added"
+says = "In April the later Mainz calendar adds Florentius (3), Pope Celestine (6), Bishop Adalarius (20), Adalbert beside George (23), Wendelin (24), the Major Litany beside Mark (25) and Cletus and Marcellinus (26)."
+pin = "6f1880c9cc85"
+transition = "central-europe-round3:trans-mainz-1482-c1503"
+change = 0
+
+[[changes]]
+use = "mainz"
+part = "feasts"
+state = "added"
+says = "In May the later Mainz calendar adds Bishop Walpertus (2), Florian beside the Crown of Thorns (4), the Revelation of Saint Michael (8), the translation of Saint Nicholas (9), Ivo and Potentiana (19) and Pope Felix (30)."
+pin = "1bee2b2ad7b4"
+transition = "central-europe-round3:trans-mainz-1482-c1503"
+change = 1
+
+[[changes]]
+use = "mainz"
+part = "feasts"
+state = "added"
+says = "In June the later Mainz calendar adds Morandus beside Erasmus (3), Archbishop Claudius (6), Bishop Medard (8), Onuphrius (13), Bishop Basil (14) and Bishop Deodatus (20)."
+pin = "7e9ca65e32f7"
+transition = "central-europe-round3:trans-mainz-1482-c1503"
+change = 2
+
+[[changes]]
+use = "mainz"
+part = "feasts"
+state = "added"
 says = "Mainz now names Cyril on 9 July and Emperor Henry on 14 July."
 pin = "716e955871ae"
 transition = "central-europe-round3:trans-mainz-1482-c1503"
@@ -28925,6 +29028,15 @@ change = 3
 [[changes]]
 use = "salzburg"
 part = "calendar"
+state = "replaced"
+says = "The 1605 Salzburg calendar replaces the local feast ranks with Roman double, semidouble and commemoration ranks, adds daily octave days for the Nativity of Mary, and titles 29 September the Dedication of Saint Michael."
+pin = "cd13cab44cd5"
+transition = "german-regional:salzburg-1498-1605-calendar"
+change = 0
+
+[[changes]]
+use = "salzburg"
+part = "calendar"
 state = "added"
 says = "September gains Roman feasts such as Januarius and Wenceslaus."
 pin = "e7d7c85775a9"
@@ -28939,6 +29051,24 @@ says = "September loses local feasts such as Erentrude, Emmeram and Lambert."
 pin = "0178dc74ef8b"
 transition = "german-regional:salzburg-1498-1605-calendar"
 change = 2
+
+[[changes]]
+use = "salzburg"
+part = "calendar"
+state = "replaced"
+says = "In January the 1605 Salzburg calendar drops Erhard (8) and Praejectus (25), puts Hilary first on 14 January and the Chair of Saint Peter at Rome first on 18 January with Felix and Prisca commemorated, and uses Roman double and semidouble ranks."
+pin = "804901a37801"
+transition = "german-regional:salzburg-1498-1605-calendar"
+change = 4
+
+[[changes]]
+use = "salzburg"
+part = "calendar"
+state = "added"
+says = "In January the 1605 Salzburg calendar adds Telesphorus (5), Hyginus (11), Paul the First Hermit with Maurus (15), Marius, Martha, Audifax and Abachum (19), Polycarp (26) and John Chrysostom (27)."
+pin = "9f3bf23afab8"
+transition = "german-regional:salzburg-1498-1605-calendar"
+change = 5
 
 # ---- Salzburg, 1100
 
@@ -29218,6 +29348,12 @@ says = "On 7 December Ambrose takes the place of the octave of Andrew."
 pin = "4e9b1fec305d"
 transition = "german-regional:salzburg-1498-1605-calendar"
 change = 15
+
+[[set_aside]]
+use = "salzburg"
+transition = "german-regional:salzburg-1498-1605-calendar"
+change = 3
+why = "Continuity: Salzburg keeps its three September feasts (Translation of Rupert, Dedication of Salzburg cathedral and Translation of Virgil) on 24–26 September, expressing their red-letter rank in the Roman grading as doubles."
 
 [[set_aside]]
 use = "salzburg"
@@ -32354,7 +32490,7 @@ stages = ["england-north:aquileia-processional"]
 use = "aquileia"
 id = "1494"
 title = "The Missal of Aquileia is printed"
-stages = ["england-north:aquileia-order-1494", "italian-local-round2:italian-aquileia-1494"]
+stages = ["italian-local-round2:italian-aquileia-1494"]
 
 # ---- Aquileia, Venice and Benevento, 1456
 
@@ -35184,11 +35320,29 @@ change = 1
 [[changes]]
 use = "germany"
 part = "calendar"
+state = "removed"
+says = "The Eichstätt calendar of 1494 leaves 21 July blank, dropping Saint Praxedis."
+pin = "ca728cf090af"
+transition = "central-europe-round3:trans-eichstatt-1486-1494"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "calendar"
 state = "added"
 says = "Eichstätt celebrates on 12 October the day when the body of Saint Walburga was brought to the city. The Missal of 1486 leaves that day empty."
 pin = "b0e336fa0494"
 transition = "central-europe-round3:trans-eichstatt-1486-1494"
 change = 1
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "The Eichstätt calendar of 1494 adds a vigil on 31 October, where the 1486 book left the day blank."
+pin = "950317dd20c1"
+transition = "central-europe-round3:trans-eichstatt-1486-1494"
+change = 2
 
 [[changes]]
 use = "germany"
@@ -35198,6 +35352,24 @@ says = "The head of the diocese of Halberstadt writes that the handwritten Mass 
 pin = "a13682d43495"
 transition = "germany-2026-12:micrologus-to-halberstadt-mandate"
 change = 0
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "reworded"
+says = "On 18 December the Bamberg calendar of 1499 titles Saint Wunibald abbot rather than confessor and bishop."
+pin = "103f2b126e4f"
+transition = "central-europe-round3:trans-bamberg-1490-1499"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "removed"
+says = "On 1 July the Bamberg calendar of 1499 keeps Pope Gaius but drops the vigil marked in 1490."
+pin = "9fe7e1338cc0"
+transition = "central-europe-round3:trans-bamberg-1490-1499"
+change = 1
 
 [[changes]]
 use = "germany"
@@ -35221,10 +35393,46 @@ change = 0
 use = "germany"
 part = "calendar"
 state = "added"
+says = "The Eichstätt calendar of 1517 adds the octave of the Visitation of Mary on 9 July."
+pin = "f06496a4c5ef"
+transition = "central-europe-round3:trans-eichstatt-1494-1517"
+change = 0
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "The Eichstätt calendar of 1517 adds Saint Christopher beside Saint James the Apostle on 25 July."
+pin = "b91cd8941dbb"
+transition = "central-europe-round3:trans-eichstatt-1494-1517"
+change = 1
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
 says = "Eichstätt adds the feast of the Transfiguration of Christ on 6 August."
 pin = "3456591236f5"
 transition = "central-europe-round3:trans-eichstatt-1494-1517"
 change = 2
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "The Eichstätt calendar of 1517 adds the octave of the Nativity of Mary beside Saint Nicomedes on 15 September."
+pin = "3d40c2b567cc"
+transition = "central-europe-round3:trans-eichstatt-1494-1517"
+change = 3
+
+[[changes]]
+use = "germany"
+part = "calendar"
+state = "added"
+says = "The Eichstätt calendar of 1517 adds Saint Wolfgang beside the vigil on 31 October."
+pin = "827ff68d72cd"
+transition = "central-europe-round3:trans-eichstatt-1494-1517"
+change = 4
 
 [[changes]]
 use = "germany"
@@ -36804,6 +37012,18 @@ use = "poland"
 transition = "central-europe-2026-12:piotrkow-1607-to-propers-1611"
 change = 0
 why = "The provincial synod and the printed Mass supplement give Casimir the rank of double on 4 March. This agreement concerns the cited passages. The two full texts have no paired transcription here."
+
+[[set_aside]]
+use = "poland"
+transition = "regional-variants:poland1986-to-2009-10"
+change = 0
+why = "Told from another link to the same enlarged 2009 Polish Missal, which records the expanded Masses for the saints."
+
+[[set_aside]]
+use = "poland"
+transition = "regional-variants:poland1986-to-2009-10"
+change = 1
+why = "Told from another link to the same enlarged 2009 Polish Missal, which records the additional saint celebrations."
 
 # ============================================================================
 # Bohemia and Moravia
@@ -41477,7 +41697,7 @@ stages = ["iberian-historic-batch4:valencia-1528"]
 use = "iberia"
 id = "1533"
 title = "The Salamanca Missal"
-stages = ["spain-portugal-2026-12:salamanca-1533-mass", "residual-western-round3:salamanca1533"]
+stages = ["residual-western-round3:salamanca1533"]
 
 # ---- Spain and Portugal, 1551
 
@@ -41493,7 +41713,7 @@ stages = ["spain-portugal-2026-12:toledo-1551-order", "residual-western-round3:t
 use = "iberia"
 id = "1565"
 title = "The Seville Missal and the rules of Évora"
-stages = ["spain-portugal-2026-12:seville-1565-order", "residual-western-round3:seville1565", "spain-portugal-2026-12:evora-rules-1565"]
+stages = ["residual-western-round3:seville1565", "spain-portugal-2026-12:evora-rules-1565"]
 
 # ---- Spain and Portugal, 1567
 
@@ -41969,6 +42189,15 @@ says = "The feast of the Holy Name of Jesus gets a day in the calendar of Valenc
 pin = "c6c114bcf7c9"
 transition = "iberian-historic-batch4:valencia-calendar-1509-1528"
 change = 0
+
+[[changes]]
+use = "iberia"
+part = "feasts"
+state = "removed"
+says = "The 1528 Valencia calendar leaves 27 January blank, omitting the commemoration of Saint John Chrysostom printed there in 1509."
+pin = "72f3ecff2ef8"
+transition = "iberian-historic-batch4:valencia-calendar-1509-1528"
+change = 1
 
 [[changes]]
 use = "iberia"
@@ -44376,6 +44605,51 @@ state = "rubric"
 says = "Clapping, swaying and dance steps may have a place at Mass among peoples who move in this way when they sing, Rome says. The condition is that it is the prayer of all and not a show."
 pin = "0b3cdc69b25d"
 transition = "missions-2026-12:to-inculturation-1994"
+change = 0
+
+# ---- Local forms, 1991-brazil
+
+[[events]]
+use = "local-forms"
+id = "1991-brazil"
+title = "Brazil’s fifth prayer in the 1991 Missal"
+stages = ["global-mission-regional-2026-11:brazil-ep5-1991"]
+
+[[changes]]
+use = "local-forms"
+part = "canon"
+state = "reworded"
+transition = "global-mission-regional-2026-11:brazil1974-to-1991"
+change = 0
+
+# ---- Local forms, 2018
+
+[[events]]
+use = "local-forms"
+id = "2018"
+title = "A published edition for Broome"
+stages = ["global-mission-regional-2026-11:broome-2018-edition"]
+
+[[changes]]
+use = "local-forms"
+part = "book"
+state = "replaced"
+transition = "global-mission-regional-2026-11:broome1973-to-2018"
+change = 0
+
+# ---- Local forms, 2023
+
+[[events]]
+use = "local-forms"
+id = "2023"
+title = "Brazil’s fifth prayer in the 2023 Missal"
+stages = ["global-mission-regional-2026-11:brazil-ep5-2023"]
+
+[[changes]]
+use = "local-forms"
+part = "canon"
+state = "reworded"
+transition = "global-mission-regional-2026-11:brazil1991-to-2023"
 change = 0
 
 # ============================================================================

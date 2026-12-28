@@ -1799,6 +1799,130 @@ class AdapterContextTrimTests(unittest.TestCase):
         )
         self.assertEqual(done.returncode, 0, done.stderr)
 
+    def test_history_adapter_loads_deduplicated_stage_history_and_fails_closed(self) -> None:
+        script = r"""
+const assert = require('node:assert');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const ROOT = process.argv[1];
+const BROWSER = path.join(ROOT, 'src', 'web', 'browser');
+const adapterPath = path.join(ROOT, 'scripts/lectern/adapters/history.js');
+
+function makeHistory(files) {
+  const reads = [];
+  const loaded = new Set();
+  globalThis.window = globalThis;
+  globalThis.self = globalThis;
+  globalThis.location = { search: '', hash: '', pathname: '/' };
+  globalThis.document = { getElementById: () => null, querySelector: () => null, currentScript: null };
+  const realm = {
+    ROOT,
+    script(rel) {
+      if (loaded.has(rel)) return;
+      vm.runInThisContext(fs.readFileSync(path.join(BROWSER, rel), 'utf8'), { filename: rel });
+      loaded.add(rel);
+    },
+    read(rel) {
+      reads.push(rel);
+      return Object.prototype.hasOwnProperty.call(files, rel) ? files[rel] : undefined;
+    },
+  };
+  delete require.cache[require.resolve(adapterPath)];
+  return { api: require(adapterPath)(realm), reads };
+}
+
+const stageHistory = {
+  schema: 'triptych-eucharistic-stages/v1',
+  traditions: [{ id: 'tr', label: 'Tradition', scope: 'Scope.' }],
+  sources: [{ id: 'src', title: 'Source', inspection: 'Inspected', status: 'inspected' }],
+  stages: [{
+    id: 'st1', tradition_id: 'tr', status: 'documented', date_kind: 'attestation',
+    text_coverage: 'not-transcribed', label: 'Stage 1', date_label: '1570',
+    scope: 'Scope', summary: 'Summary', witness_label: 'Witness', limitations: 'Limits',
+    reception: 'Reception', components: ['ordinary'], witness_ids: ['rec-1'],
+    evidence: [{ source_id: 'src', locus: 'p. 1', claim: 'Claim' }],
+    start_year: 1570, end_year: 1570,
+  }],
+  transitions: [],
+  gaps: [],
+  limitations: [],
+};
+
+const entry = {
+  id: 'rec-1', family: 'roman', title: 'Missale 1570', date_label: '1570',
+  record_kind: 'printed-witness', evidence_status: 'accepted',
+  text_status: 'not-transcribed', substantive_status: 'substantive-established',
+  origin: { inventory: 'inv', table: 'tbl', id: 'rec-1' },
+  source_record: {}, sources: [], links: [], chronology: null, act_ref: null,
+};
+
+const dedupCatalogue = {
+  schema: 'triptych-eucharistic-history/v1',
+  entries: [entry],
+  limitations: ['Test only.'],
+  text_sets: [],
+  comparisons: [],
+};
+
+const stageEnvelope = {
+  schema: 'triptych-eucharistic-stage-history/v1',
+  entries: [{ id: 'rec-1', title: 'Missale 1570', date_label: '1570', act_ref: null }],
+  comparisons: [],
+  stage_history: stageHistory,
+};
+
+// 1. Deduplicated catalogue.json.gz + stage-history.json.gz via manifest.
+const dedup = makeHistory({
+  'structure/act-history/index.json': {
+    default: 'latin-missal', slices: [],
+    catalogue_path: 'catalogue.json.gz',
+    stage_history_path: 'stage-history.json.gz',
+  },
+  'structure/act-history/catalogue.json.gz': dedupCatalogue,
+  'structure/act-history/stage-history.json.gz': stageEnvelope,
+});
+assert.strictEqual(dedup.api.opening().traditions[0].stages, 1);
+assert.strictEqual(dedup.api.stage('st1').witnesses[0].label, 'Missale 1570 · 1570');
+assert.ok(dedup.reads.includes('structure/act-history/catalogue.json.gz'));
+assert.ok(dedup.reads.includes('structure/act-history/stage-history.json.gz'));
+
+// 2. Legacy fallback when stage-history.json is absent.
+const legacy = makeHistory({
+  'structure/act-history/index.json': { default: 'latin-missal', slices: [] },
+  'structure/act-history/catalogue.json': { ...dedupCatalogue, stage_history: stageHistory },
+});
+assert.strictEqual(legacy.api.opening().traditions[0].stages, 1);
+
+// 3. Malformed stage-history.json.gz fails closed even if catalogue carries legacy stage_history.
+const malformed = makeHistory({
+  'structure/act-history/index.json': {
+    default: 'latin-missal', slices: [],
+    catalogue_path: 'catalogue.json.gz',
+    stage_history_path: 'stage-history.json.gz',
+  },
+  'structure/act-history/catalogue.json.gz': { ...dedupCatalogue, stage_history: stageHistory },
+  'structure/act-history/stage-history.json.gz': { schema: 'wrong/v0', entries: [], comparisons: [], stage_history: stageHistory },
+});
+assert.throws(() => malformed.api.opening(), /historical stage projection is missing or malformed/);
+
+// 4. Absent stage-history.json.gz with deduplicated catalogue fails closed.
+const absent = makeHistory({
+  'structure/act-history/index.json': {
+    default: 'latin-missal', slices: [],
+    catalogue_path: 'catalogue.json.gz',
+    stage_history_path: 'stage-history.json.gz',
+  },
+  'structure/act-history/catalogue.json.gz': dedupCatalogue,
+});
+assert.throws(() => absent.api.opening(), /historical stage projection is missing or malformed/);
+"""
+        done = subprocess.run(
+            [NODE, "-e", script, str(ROOT)],
+            capture_output=True, text=True, cwd=ROOT, timeout=30,
+        )
+        self.assertEqual(done.returncode, 0, done.stderr)
+
     def test_real_history_law_liturgy_and_refusal_protocol_still_work(self) -> None:
         self.assertEqual(bridge.call("history", "timeline", {})["state"]["start"], 1550)
         self.assertEqual(bridge.call("law", "lookup", "CIC 1983 c. 1008", "")["view"], "canon")
