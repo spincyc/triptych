@@ -293,6 +293,21 @@ with the Sunday records, the 22 sets contain 1,780 bindings.
 The four early local publication checks require the complete set of
 browser data. The final checks will use that common set.
 
+All twenty Sunday workflows reached local acceptance on 28 December.
+The [review history](workflows/reviews/gpt-lent-to-palm-2027/CYCLES.md)
+links the 1,151 original packets and 1,151 results under the individual
+studies. All matched the originals. The 368 local links checked in
+the reviews and audits resolved. The independent [reader checks](workflows/reviews/gpt-lent-to-palm-2027/readers.md)
+cover both handbooks, all three editions of each Sunday set and the
+two revised U.S. Lent handbooks.
+
+The GPT inventory now includes both shared formularies for the
+Scrutinies under their own U.S. Missal editions. All 325 previous
+document records remained unchanged. The 22 additions bring the total
+to 347. The source library checked 30,741 bindings. The eight local
+print partitions compiled 1,398 distinct editions, 31,036 pages in
+all. The separate print findings still apply.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
