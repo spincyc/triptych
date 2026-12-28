@@ -1,6 +1,54 @@
 schema_version = 1
 
 [[deliverables]]
+id = "catena-job-and-five-books-2026-12-28"
+owner = "src/sources/commentary/README.md"
+promise = "Investigate the sixteen chapters of Job outstanding in Aquinas and seek additional works at the 135 single-work verses in the next five books."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "job"
+  criterion = "Check the Parma text in the sixteen chapters of Job and admit explanatory units against their Clementine verses."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "exodus"
+  criterion = "Review the remaining 38 Exodus verses, distinguishing commentary on the construction from commentary on the instructions."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "nehemiah"
+  criterion = "Check the 27 Nehemiah verses, including the sealed list."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "chronicles"
+  criterion = "Check the 25 verses of 1 Chronicles, distinguishing interpretation from lists."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "kings"
+  criterion = "Check the 23 verses of 1 Kings, numbered 3 Kings in the Vulgate."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "deut"
+  criterion = "Check the 22 remaining Deuteronomy verses for independent explanatory readings."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Reconcile the verse counts, catalog, reader and coverage report with the reviewed selections."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "catena-fragments-and-depth-2026-12-28"
 owner = "src/sources/commentary/README.md"
 promise = "Investigate the two remaining chapter gaps and seek independent expositions in the six books with the most single-work verses."

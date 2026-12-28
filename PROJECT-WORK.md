@@ -7,6 +7,24 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Catena Omnia, Aquinas on Job and the five books with the most single-work verses
+
+<!-- promised-deliverable: catena-job-and-five-books-2026-12-28 -->
+
+This review starts at `25f1d4c7d7`. The [previous review](#catena-omnia-surviving-fragments-and-single-work-verses-28-december-2026)
+found 16 chapters of Aquinas’s literal exposition of Job without an
+indexed passage. The Parma edition supplies the starting point for
+Job 2–3, 5, 7, 10, 14, 17, 24, 27–28, 30–32 and 37–39.
+
+The [depth register](docs/catena-collection.md) then had 289 verses
+with one work, of which 135 belonged to Exodus (38), Nehemiah (27),
+1 Chronicles (25), 1 Kings (23) and Deuteronomy (22). The collection
+had 120,211 fragments from 394 works. Compare independent commentary
+with these verses, document exclusions and count each work once per
+verse, including when it has several versions.
+
+The six investigations and the checks on the integrated collection are open.
+
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026
 
 <!-- promised-deliverable: catena-fragments-and-depth-2026-12-28 -->
