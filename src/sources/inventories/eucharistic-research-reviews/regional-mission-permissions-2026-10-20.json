@@ -43,6 +43,43 @@
     "orders-other"
   ],
   "semantics": "A dated permission is an authority event scoped to its named people and place; a printing is a book witness; an actual celebration or directly attested operative rule is reception evidence. None alone proves a new rite, substantive textual transition, universal adoption, or ancestry. This receipt records verified bounded findings and leads, not a complete permission census for every diocese, order, mission, or historical century.",
+  "register_counts": {
+    "reconciled_on": "2026-12-27",
+    "by_register": {
+      "regional-mission-permissions-2026-10-20": 57,
+      "regional-permissions-next-phase-2026-10-20": 2,
+      "permissions-batch4-2026-10-21": 70,
+      "permissions-batch5-2026-10-22": 29
+    },
+    "raw_findings": 158,
+    "distinct_findings": 156,
+    "active_permission_findings": 153,
+    "by_evidence_basis": {
+      "original-instrument": 40,
+      "official-journal-report": 45,
+      "reproduced-instrument": 2,
+      "official-retrospective": 12,
+      "unlabelled": 54
+    },
+    "uncaveated_original_instruments": 35,
+    "counting_rule": "Count permissions rows across the four receipts. Exclude integrated copies marked duplicate_of to obtain distinct findings. For the active register also exclude targets of supersedes in permissions and in scoped_supersessions below. Retain the earlier rows for citations, use reports and evidence outside the replaced scope. These are research findings, including leads and restrictions. They do not count grants, distinct events or new books.",
+    "evidence_rule": "The breakdown counts active findings by their own evidence_basis. An absent label stays unlabelled. For the uncaveated count exclude the five entries in permissions-batch5-2026-10-22 register_counts.original_instrument_strict.batch5_with_stated_caveat. This reconciliation adds no source inspections or evidence promotions.",
+    "historical_checkpoints": "The next-phase integration counts of 20 October 2026 and the Batch 4 and 5 counts of 21 and 22 October are historical. The 49 regional findings then included the two next-phase replacements for India and Broome. Batch 5 counted 148 distinct findings and 147 active after replacing zaire-1988. Its two overlapping pairs were still active at that date. On 25 November the regional register gained eight findings and three non-admissions. The counts and scoped decisions here govern the combined register."
+  },
+  "scoped_supersessions": [
+    {
+      "permission_id": "china-romanae-sedis-antistes-1615",
+      "supersedes": "china-1615-1670-1680",
+      "scope": "For Paul V’s brief of 27 June 1615, use the operative text in the 1907 Collectanea. It permits a covered head for celebrants in China and Roman-rite celebration in literary Chinese by ordained Chinese priests. The compilation abridges the derogation clause.",
+      "retained_evidence": "The earlier finding still records the reported Holy Office decree of 26 March 1615, the 1670 Buglio printing and the reported unsuccessful application in 1680. Approval and use of that printing remain unproved."
+    },
+    {
+      "permission_id": "india-consilium-twelve-adaptations-letter-1969",
+      "supersedes": "india-1969",
+      "scope": "For the Consilium’s twelve ceremonial concessions to the Catholic Bishops’ Conference of India, use the letter printed in Notitiae. Local introduction was discretionary after catechesis. The heading supplies 25 April 1969 and Prot. 802/69. The letter lacks a printed subscription and approves no new anaphora.",
+      "retained_evidence": "Keep india-1969 for the reported March 1970 clarification and the celebration at Rome’s Propaganda Fide college on 15 February 1970. The report leaves open which concessions were used."
+    }
+  ],
   "review_files": {
     "storage": "untracked research packets, pinned by SHA-256; claims retained below repeat public source URL and locus",
     "roman_mission_permits_packet_sha256": "8cb286cada534c5634a6904892000f448248c91eddfb7008ea2d847912473733",
@@ -87,7 +124,8 @@
       "actual_use_state": "Approval established; first dated use of the exact approved printing not established."
     },
     {
-      "id": "india-1969",
+      "id": "india-1969-integrated-copy",
+      "duplicate_of": "india-1969",
       "class": "regional-ritual-permission-with-dated-celebration",
       "authority": "Consilium, Cardinal Benno Gut, protocol 802/69; later optional-implementation clarification reported from Cardinal Valerian Gracias, CBCI president",
       "date": "1969-04-25 permission; March 1970 conference reaffirmation reported; 1970-02-15 dated celebration",
@@ -126,7 +164,8 @@
       "actual_use_state": "Recognized adaptations reported; exact first use not established."
     },
     {
-      "id": "broome-2024",
+      "id": "broome-2024-integrated-copy",
+      "duplicate_of": "broome-2024",
       "class": "conference-approved-adaptation-roman-recognitio-unverified",
       "authority": "Australian Catholic Bishops Conference; earlier diocesan experimental permission reported by that conference",
       "date": "2024-05-07 conference vote; May 1973 diocesan experimental permission reported retrospectively; 2018 publication reported by conference",

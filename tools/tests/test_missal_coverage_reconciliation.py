@@ -180,6 +180,44 @@ class ReconciliationTests(unittest.TestCase):
         self.assertEqual([], payload["findings"])
         self.assertEqual(["church"], payload["research_limits"]["coverage_rows_without_stages"])
 
+    def test_taxonomy_requires_exact_membership_and_real_geography(self):
+        path = REPORT.history.TAXONOMY_PATH
+        self.write(path, '[traditions.one]\nrite_family="byzantine"\nregion="rome-italy"\nsubregion="Rome"\n')
+        audit = REPORT.Audit(self.root)
+        audit.taxonomy({"one"})
+        self.assertEqual([], audit.findings)
+        self.write(path, '[traditions.two]\nrite_family="byzantine"\nregion="unknown"\nsubregion=" "\n')
+        audit.taxonomy({"one"})
+        self.assertEqual({"missing-subregion", "stale-membership"}, {row["code"] for row in audit.findings})
+
+    def test_permission_register_distinguishes_copies_and_scoped_supersessions(self):
+        name = REPORT.PERMISSION_REGISTER
+        path = REPORT.REVIEWS + name + ".json"
+        original = {"id": "first", "scope": "A historical report."}
+        duplicate = {**original, "id": "copy", "duplicate_of": "first"}
+        fresh = {"id": "second", "evidence_basis": "original-instrument"}
+        packet = {"id": name, "permissions": [original, duplicate, fresh],
+                  "scoped_supersessions": [{"permission_id": "second", "supersedes": "first",
+                                             "scope": "Approval", "retained_evidence": "Reception"}],
+                  "register_counts": {"by_register": {name: 3}, "raw_findings": 3, "distinct_findings": 2,
+                                      "active_permission_findings": 1, "by_evidence_basis": {"original-instrument": 1},
+                                      "uncaveated_original_instruments": 1}}
+
+        def codes():
+            self.write(path, json.dumps(packet))
+            audit = REPORT.Audit(self.root)
+            audit.permissions()
+            return {row["code"] for row in audit.findings}
+
+        self.assertEqual(set(), codes())
+        duplicate["scope"] = "Different evidence"
+        self.assertEqual({"invalid-permission-copy"}, codes())
+        packet["permissions"].append(original)
+        self.assertIn("duplicate-id", codes())
+        self.assertIn("stale-permission-count", codes())
+        packet["scoped_supersessions"][0]["supersedes"] = "missing"
+        self.assertIn("invalid-supersession", codes())
+
     def test_container_requires_an_explicit_matching_segment_on_this_row(self):
         del self.candidate["source_segment_ids"]
         self.write_inventory()
@@ -413,6 +451,8 @@ class ReconciliationTests(unittest.TestCase):
                       ("by-tradition", "fixture-tradition", [], "provisional"),
                       ("unrelated", "elsewhere", ["western:candidate"], "documented")])
         row = self.coverage["eastern_church_coverage"][0]
+        self.write(REPORT.history.TAXONOMY_PATH,
+                   '[traditions.fixture-tradition]\nrite_family="byzantine"\nregion="rome-italy"\nsubregion="Rome"\n')
         row["canonical_tradition_ids"] = ["fixture-tradition"]
         row["dossier_coverage"].update(dossier_ids=["retired-dossier"], stage_ids=["retired-stage"])
         self.write_coverage()
@@ -467,6 +507,8 @@ class ReconciliationTests(unittest.TestCase):
         row = self.coverage["eastern_church_coverage"][0]
         row["canonical_tradition_ids"] = ["fixture-tradition"]
         row["dossier_coverage"]["gap_ids"] = ["fixture-stages:known-gap"]
+        self.write(REPORT.history.TAXONOMY_PATH,
+                   '[traditions.fixture-tradition]\nrite_family="byzantine"\nregion="rome-italy"\nsubregion="Rome"\n')
         self.write_coverage()
         self.refreshed()
         self.assertEqual([], REPORT.run(self.root)["findings"])

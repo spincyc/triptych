@@ -58,6 +58,8 @@ EXAMPLES = {
 
 BASE = "src/sources/inventories/"
 COVERAGE = BASE + "eucharistic-stage-coverage-v1.json"
+REVIEWS = BASE + "eucharistic-research-reviews/"
+PERMISSION_REGISTER = "regional-mission-permissions-2026-10-20"
 INVENTORIES = {
     "eastern": (BASE + "eastern-eucharistic-books-timeline-v1.toml", "records", "church_coverage", "eastern_church_coverage"),
     "western": (BASE + "western-eucharistic-books-timeline-v1.toml", "candidates", "coverage", "western_trajectory_coverage"),
@@ -218,6 +220,67 @@ class Audit:
                 self.equal(node["manifest_path"], record.path.relative_to(self.root).as_posix(),
                            location + ".manifest_path", "stale-artifact-metadata")
 
+    def taxonomy(self, traditions):
+        rows = self.read(history.TAXONOMY_PATH).get("traditions", {})
+        self.members(rows, traditions, history.TAXONOMY_PATH)
+        for key, row in rows.items():
+            if not isinstance(row, dict) or not isinstance(row.get("subregion"), str) or not row["subregion"].strip():
+                self.finding("invalid", "missing-subregion", key, "Give the geographic scope of this tradition.")
+                continue
+            for field, choices in (("rite_family", history.RITE_FAMILIES), ("region", history.GEOGRAPHIC_REGIONS)):
+                if row.get(field) not in {item["id"] for item in choices}:
+                    self.finding("invalid", "unknown-" + field, key, f"Unknown taxonomy {field}.")
+
+    def permissions(self):
+        # Historical receipts keep their original counts. Only the consolidated
+        # register describes the current set, including scoped replacements.
+        packets = {path.stem: self.read(path.relative_to(self.root).as_posix())
+                   for path in sorted((self.root / REVIEWS).glob("*permission*.json"))}
+        register = packets.get(PERMISSION_REGISTER, {})
+        declared = register.get("register_counts", {})
+        counts, rows, caveats = {}, [], set()
+        for name, packet in packets.items():
+            entries = packet.get("permissions", [])
+            if not isinstance(entries, list) or packet.get("id") != name:
+                self.finding("invalid", "invalid-permission-register", name, "Expected a named permission list.")
+                continue
+            rows.extend(entries)
+            counts[name] = len(entries)
+            strict = packet.get("register_counts", {}).get("original_instrument_strict", {})
+            caveats.update(strict.get("batch5_with_stated_caveat", []))
+        indexed = self.index(rows, "permissions")
+        distinct = {k: v for k, v in indexed.items() if "duplicate_of" not in v}
+        for key in indexed.keys() - distinct.keys():
+            row = indexed[key]
+            original = distinct.get(row["duplicate_of"]) if isinstance(row["duplicate_of"], str) else None
+            if not original or row != {**original, "id": key, "duplicate_of": original["id"]}:
+                self.finding("invalid", "invalid-permission-copy", key, "Integrated copy differs from its source.")
+        replacements = [(key, row["supersedes"]) for key, row in distinct.items() if "supersedes" in row]
+        for item in register.get("scoped_supersessions", []):
+            if not all(isinstance(item.get(k), str) and item[k].strip()
+                       for k in ("permission_id", "supersedes", "scope", "retained_evidence")):
+                self.finding("invalid", "invalid-supersession", PERMISSION_REGISTER, "Incomplete scoped replacement.")
+                continue
+            replacements.append((item["permission_id"], item["supersedes"]))
+        retired = set()
+        for successor, target in replacements:
+            if (not isinstance(target, str) or target not in distinct or successor not in distinct
+                    or target == successor or target in retired):
+                self.finding("invalid", "invalid-supersession", successor, "Expected one distinct earlier finding.")
+                continue
+            retired.add(target)
+        active = {k: v for k, v in distinct.items() if k not in retired}
+        self.refs([s for s, _ in replacements], active, PERMISSION_REGISTER, "active-successor")
+        original = {k for k, v in active.items() if v.get("evidence_basis") == "original-instrument"}
+        self.refs(sorted(caveats), original, PERMISSION_REGISTER, "original-instrument")
+        totals = {"by_register": counts, "raw_findings": len(rows), "distinct_findings": len(distinct),
+                  "active_permission_findings": len(active),
+                  "by_evidence_basis": dict(Counter(row.get("evidence_basis", "unlabelled") for row in active.values())),
+                  "uncaveated_original_instruments": len(original - caveats)}
+        for field, actual in totals.items():
+            self.equal(declared.get(field), actual, PERMISSION_REGISTER + "." + field, "stale-permission-count")
+        self.actual["permissions"] = totals
+
     def run(self):
         routing = self.read(history.DEFAULT_SOURCE)
         documents = {key: self.read(spec[0]) for key, spec in INVENTORIES.items()}
@@ -261,6 +324,10 @@ class Audit:
                         self.finding("invalid", "duplicate-" + key, relative, f"Duplicate {key} id: {row_id}")
                     owners[row_id] = identifier
                 target.update(indexed)
+        if traditions or (self.root / history.TAXONOMY_PATH).exists():
+            self.taxonomy(traditions)
+        if (self.root / REVIEWS).is_dir():
+            self.permissions()
         witness_ids = {family + ":" + key for family in candidates for key in candidates[family]}
         for route in routing.get("act_slices", []):
             try:
