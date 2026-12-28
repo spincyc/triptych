@@ -41,6 +41,13 @@ the valley and the mountain. Lyra turns to David’s rise to kingship.
 Counting Haydock as one compilation, 29 targets now have two works,
 36 have three and four have four.
 
+The [4 Kings selections](src/sources/commentary/acquisitions/2026-12-28-fourth-kings-latin.json)
+give another reading at 39 of 59 targets. Twenty remain with Lapide
+alone. Twenty-five selections are from Hugh, two from Lyra and eight
+from Gaspar Sánchez. The Antwerp volume of 1624 contains
+Sánchez’s commentary on Kings and Paralipomenon. His Lyon commentary
+on Ruth and other historical books is a different work.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

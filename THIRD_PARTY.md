@@ -2850,3 +2850,7 @@ distinguishes checked references from provisional heading matches.
 **Gaspar Sánchez, *In libros Ruth usque ad Machabaeos* (Lyon, 1627).** The selections on Ezra, Judith and Esther reproduce the public-domain Latin commentary. The acquisition records identify the edition, facsimile, pages and section divisions. The facsimile and the host’s presentation are excluded.
 
 **Albert the Great, *Super Baruch* and *Super Threnos*.** The Latin follows *Opera omnia*, ed. Auguste Borgnet, XVIII (Paris, Vivès, 1893), pp. 243–353 and 355–445, in the public domain in the United States. The Toronto and [Waterloo](https://www.arts.uwaterloo.ca/~albertus/Downloading.html) scans remain with the repositories. The acquisition records identify the electronic texts used to locate or compare readings. Only the historical commentary is transcribed here. The edition’s notes and the modern electronic presentations are excluded.
+
+The selections from Gaspar Sánchez on 4 Kings reproduce public-domain Latin
+from the Antwerp printing of 1624, [Zentralbibliothek Zürich, e-rara](https://doi.org/10.3931/e-rara-133874).
+The scanned pages and modern additions are excluded.

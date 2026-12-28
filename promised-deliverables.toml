@@ -58,8 +58,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "kings"
   criterion = "Check for a second work at the 59 original 2 Kings targets and document admitted explanations and outstanding verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-fourth-kings-latin.json",
+    "src/sources/commentary/fragment-loci/4Kings.yaml",
+    "src/sources/works/gaspar-sanchez/in-quatuor-libros-regum-et-duos-paralipomenon/work.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "exodus"
