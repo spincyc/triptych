@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[advisories]]
@@ -124,3 +124,11 @@ severity = "advisory"
 location = "research/scope.md:78,141 and research/source-dispositions.toml:466"
 problem = "The wider Bede reference pairs PL 92, 475D–480D with HTML lines 1065–1087. Line 1087 ends the comment on Luke 11:28 in 480C. The 480D marker occurs on line 1088 during the discussion of Jonah at Luke 11:29. The admitted excerpt already ends correctly at 480C."
 required_result = "Give PL 92, 475D–480C for lines 1065–1087 in the two scope references and the wider disposition’s locus. Preserve the stable disposition ID and the admitted excerpt."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-BEDA-001"
+severity = "advisory"
+location = "research/scope.md:78,141 and research/source-dispositions.toml:466"
+problem = "El registro de la unidad extensa de Beda da como límite 480D. En latin-html-52293023, la línea 1087 termina el comentario a Lc 11, 28 en 480C. La marca 480D aparece en la línea 1088, ya en el comentario a Lc 11, 29 («Turbis autem concurrentibus»). La cita del estudio y el extracto seleccionado terminan correctamente en 480C."
+required_result = "En la próxima revisión del registro, indicar en la descripción de scope.md «Beda, In Lucam IV, PL 92, 475D–480C, sobre Lc 11, 14-28» y en la tabla «IV, PL 92, 475D–480C». En source-dispositions.toml, usar «Beda, In Lucam IV, PL 92, 475D–480C, líneas 1065–1087 del HTML». Conservar la cita del estudio."

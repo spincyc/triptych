@@ -192,3 +192,26 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/6297285331d7df01/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Reviews after integration, 28 December 2026
+
+Run `6297285331d7df01` passed fresh independent reviews of the
+research (3), study (2), synthesis (1) and homily (1). The reviewed
+inputs matched the current sources and evidence. Three advisories
+remain in the [findings](../evaluations/blocking-findings-v1.toml).
+They concern who makes the accusation in the study’s opening, the
+order of speakers described in the homily note and the cadence of
+the homily’s close.
+
+In web review 1, GPT-6 Codex compared the study in Markdown and
+rendered HTML with the TeX and generated chronology. All eleven
+appointed texts, 18 chronology rows, 74 notes and 157 internal links
+survived conversion. A fresh conversion matched the reviewed Markdown
+byte for byte. The [receipt](web-artifact.json) gives its SHA-256 as
+`bcbc61da040f9ce6815d21aeae371dd91673ea34ad0d0780c17c3a5272dbf225`.
+
+All three entrypoints passed content validation and the converter’s
+fidelity checks. The local alpha records and the three reader links
+in row 23 remain unchanged. Only the study received independent web
+inspection. The reviewer did not test live links, open the study in a
+browser or inspect a print edition.

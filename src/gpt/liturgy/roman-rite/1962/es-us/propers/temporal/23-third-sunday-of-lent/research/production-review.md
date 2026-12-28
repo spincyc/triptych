@@ -88,3 +88,38 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/0
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/047d629e28c0351b/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Revisiones posteriores a la integración, 28 de diciembre de 2026
+
+En la ejecución `047d629e28c0351b` de `proper-study` v26 pasaron las
+revisiones independientes de la investigación (`research-review-0003`),
+el estudio (`study-review-0002`), la síntesis (`synthesis-review-0002`)
+y la homilía (`homily-review-0001`). Los archivos de cada revisión
+(248, 21, 18 y 12, respectivamente) coinciden con los actuales.
+
+Las observaciones `RES-BEDE-001` y `WEB-BEDA-001` precisan el alcance del
+comentario de san Beda a Lc 11, 14-28. Las líneas 1065–1087 del texto
+latino corresponden a *In Lucam* IV, PL 92, cols. 475D–480C. La marca
+480D aparece en la línea 1088, al tratar de Jonás en Lc 11, 29.
+En la próxima revisión de la investigación habrá que corregir el límite
+en la descripción y la tabla de `scope.md` y en el campo `locus` de
+`beda-lucas-iv-475d-480d` en `source-dispositions.toml`. Esta unidad extensa
+sigue pendiente de cotejo con el impreso. La cita del estudio y el párrafo
+admitido sobre Lc 11, 28 ya terminan en 480C.
+
+La revisión independiente del estudio (`web-review-0001`) cotejó el
+Markdown y el HTML local con el original en TeX, incluidas las dos tablas,
+los 101 enlaces internos y las 46 notas. La nueva conversión reprodujo
+los 82 880 bytes revisados, con SHA-256
+`d1fdcc5f983c6b7dde74d769d429f0160d879b1ecdd2a930c42bf79807538f59`.
+El cambio de la presentación de los intervalos de versículos en la
+cronología compartida (`477500b65b`) modificó la huella general de
+generación. Se conservaron las huellas del contenido y de las fuentes
+de esta Misa.
+
+Se confirmaron los tres registros locales de la edición alfa y los
+enlaces a Estudio, Síntesis y Homilía de la fila 23 del catálogo español.
+Las tres obras pasaron los controles de conversión. La síntesis y la
+homilía siguen pendientes de inspección web independiente. El cotejo
+del estudio no incluyó pruebas en navegador ni revisión impresa.
+Quedan pendientes la comprobación final de publicación y las del sitio.

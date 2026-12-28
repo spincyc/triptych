@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -140,11 +140,3 @@ severity = "advisory"
 location = "sections/00-opening.tex:9–10"
 problem = "The context identifies the accusation as a bystander’s explanation, but read aloud, ‘The prince of devils has helped Jesus’ can briefly sound like the narrator’s assertion."
 required_result = "Keep the accusation and its speakers together, for example ‘Some in the crowd say the prince of devils has helped Jesus. Others ask for a sign from heaven.’"
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-001"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent.md:708 (footnote 40; source src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/30-stronger.tex:120) and line 636 (References)"
-problem = "Footnote 40 cites St. Thomas Aquinas, Commentary on Ephesians, chapter 5, lecture 4, §87819, whereas the other five footnotes to the same work (footnotes 57, 65, 67, 68, and 69, including footnote 68 to the same chapter 5, lecture 4) omit any five-digit number and References lists 'Latin, Turin, 1953' with the Corpus Thomisticum URL without explaining Corpus Thomisticum electronic unit numbers. In the 1953 Turin (Marietti) edition, chapter 5, lecture 4 does not carry §87819; 87819 is Corpus Thomisticum's web unit identifier for the entire lecture. Because 'chapter 5, lecture 4' already locates the exact lecture in both print and online witnesses, a reader is not misdirected, so this is non-blocking."
-required_result = "Either remove '§87819' from footnote 40 to match footnotes 57, 65, 67, 68, and 69, or clarify in References that five-digit unit numbers refer to Corpus Thomisticum web units rather than Marietti section numbers."
