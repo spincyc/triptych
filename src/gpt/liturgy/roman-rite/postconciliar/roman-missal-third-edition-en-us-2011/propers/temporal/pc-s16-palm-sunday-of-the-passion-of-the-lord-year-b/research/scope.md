@@ -243,9 +243,9 @@ The translation-absence inventory
 (`src/sources/commentary/translation-absences.yaml`, entries for
 *Super Philippenses* and *Expositio super Isaiam*) records the limits
 on Larcher and Duffy for Philippians and St. Hilaire for Isaiah.
-For John 12 the registered Thomas editions yielded no usable published
-English. The inventory's example concerns chapter 20. I used the
-Latin directly for 12 and drew no further rights conclusion.
+For John 12 the inventory lists the English volume covering chapters
+6–12. I found no permission there to reproduce the English of lectures
+1 and 3 and used the Latin directly.
 Dalgairns’s Oxford *Catena* selections registered under Bede cover
 Mark 10. They do not supply the checked units here. For Jerome the
 Historical Christian Faith edition lacks a named translator. Machine
