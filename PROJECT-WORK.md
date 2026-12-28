@@ -29,7 +29,10 @@ same commentary can strengthen a reading without changing its depth.
 
 The [collection register](docs/catena-collection.md) and
 [acquisition evidence](src/sources/commentary/acquisitions/) distinguish
-verified selections from outstanding units. All six reviews are open.
+verified selections from outstanding units. The [Haydock review](src/sources/commentary/acquisitions/2026-12-27-haydock-esther-judith-chronicles-ezra.json)
+examined 153 notes at single-work verses across 36 chapters. It admits 47
+on Esther, 25 on Judith, 21 on 2 Chronicles and 20 on Ezra. Forty remain
+outside this selection. The Latin reviews and integrated checks are open.
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies
