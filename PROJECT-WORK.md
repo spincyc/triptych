@@ -13803,6 +13803,28 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
+**Intervening printings and manuscripts, 28 December 2026.** The
+[nine independent reviews and next searches](docs/catholic-rites-deep-research-plan.md#intervening-printings-and-manuscript-checks-on-28-december-2026)
+add two documented stages and five comparisons between witnesses. The
+1777 Roman book for Armenian deacons and singers has its own Creed reading.
+The 1855 Qozhaya opening belongs to John the Apostle. Its reading cannot
+date the change in the Twelve Apostles. All 335 base letters of the selected
+Sahidic passage agree with the manuscript. The Western checks cover Braga,
+the Dominicans, Tournai, the Glagolitic narrative, the Carthusians and the
+last gatherings of Bobbio. The timeline now has 2,031 stages and 1,709
+transitions. The Mass ledger has 3,504 entries, with 220 more changes from
+text comparisons in the reader.
+
+**Verification of `5b89e1d6c0` and `6e6b10a77c`.** After rebuilding from
+the final sources, coverage reconciliation had no findings, the source
+library and delivery checks passed, and all 346 focused tests passed.
+Three independent local builds agreed on all references across 719 commits
+and 84 editions. The integrity checks passed before and after garbage
+collection. All 1,618 history files across 526 stations matched the local
+site byte for byte. GitHub Pages verification passed with warnings for site
+size (851.37 MB), file count (14,072) and the largest TeX transport
+(10.69 MB). The work remains local on `feature/missal-timeline`.
+
 **Missal research, 28 December 2026.** The [six follow-up investigations](docs/catholic-rites-deep-research-plan.md#six-follow-up-investigations-on-28-december-2026)
 cover Braga, Tournai, Bobbio, the Glagolitic Canon, Dominican and Maronite
 printings and six partial stages that had no link to a checked selection.
