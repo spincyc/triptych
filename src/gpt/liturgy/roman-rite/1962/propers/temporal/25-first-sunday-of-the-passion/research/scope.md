@@ -65,6 +65,12 @@ depends on them. The bounded second pass used native commentaries, Latin
 terms and parallel editions. I followed the Passion Sunday heading in
 Schuster independently of the index.
 
+The figures below record the original search. On repeating all ten
+queries after the library update, I found the same works listed and
+one additional work held for each passage. The index now counts
+Nicholas of Lyra’s *Postilla litteralis* among the holdings. It returned
+no fragment of that work for the appointed verses.
+
 The table uses A for Augustine's Psalm expositions, in the historic
 English NPNF I.8 under the Hebrew-numbered titles, and B for St Robert
 Bellarmine, in O’Sullivan's historical English abridgment, under Vulgate
