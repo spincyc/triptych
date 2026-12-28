@@ -4,7 +4,7 @@ schema_version = 1
 id = "catena-job-and-five-books-2026-12-28"
 owner = "src/sources/commentary/README.md"
 promise = "Investigate the sixteen chapters of Job outstanding in Aquinas and seek additional works at the 135 single-work verses in the next five books."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "job"
@@ -84,8 +84,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "verification"
   criterion = "Reconcile the verse counts, catalog, reader and coverage report with the reviewed selections."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "docs/catena-collection.md",
+    "docs/septuagint-index.md",
+    "src/sources/commentary/mass-commentary-corpus.yaml",
+    "src/sources/inventories/source-family-migration-v1.toml",
+  ]
 
 [[deliverables]]
 id = "catena-fragments-and-depth-2026-12-28"

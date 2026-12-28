@@ -19,9 +19,8 @@ Job 2–3, 5, 7, 10, 14, 17, 24, 27–28, 30–32 and 37–39.
 The [depth register](docs/catena-collection.md) then had 289 verses
 with one work, of which 135 belonged to Exodus (38), Nehemiah (27),
 1 Chronicles (25), 1 Kings (23) and Deuteronomy (22). The collection
-had 120,211 fragments from 394 works. Compare independent commentary
-with these verses, document exclusions and count each work once per
-verse, including when it has several versions.
+had 120,211 fragments from 394 works. The counts below treat several
+excerpts or translations of the same work as one work at a verse.
 
 [The Parma review](src/sources/commentary/acquisitions/2026-12-28-job-parma-chapters.json)
 adds 21 selections on 87 verses. Aquinas now has 69 selections on 180
@@ -79,7 +78,56 @@ addresses the burial in 1 Kings 14:18 in a signed dictionary article.
 He attributes the people’s mourning to their affection for the boy.
 The selection links only the sentence that explains this verse.
 
-The six investigations and the checks on the integrated collection are open.
+All 135 targets in the five books gained at least one more work.
+Job 3:2 brings the total to 136. The last two columns count the works
+now available for those verses alone.
+
+| Book | One work before | Two works now | Three or more now |
+| --- | ---: | ---: | ---: |
+| Exodus | 38 | 30 | 8 |
+| Nehemiah | 27 | 7 | 20 |
+| 1 Chronicles | 25 | 6 | 19 |
+| 1 Kings | 23 | 11 | 12 |
+| Deuteronomy | 22 | 10 | 12 |
+| Job | 1 | 1 | 0 |
+| **Total** | **136** | **65** | **71** |
+
+The [collection](docs/catena-collection.md) now holds 120,422 fragments
+from 407 works. Of the 35,809 printed Clementine verses, 153 have one
+work, 8,124 have two and 27,532 have three or more. Comparing the works
+at each verse before and after this review gives 701 new links across
+415 verses. Every previous link remains.
+
+The checksums and sizes match the 23 newly recorded downloads and
+the 32 transcription files. Each of the 211 new selections matches its
+source line. All 232 placements in 73 chapters across nine books match
+the recorded work, text, grounds for inclusion and verse ranges. Counting
+the works afresh in all 1,334 chapter files gives the same 161,781 links
+between works and verses as the source records.
+
+The Catena, coverage and source checks passed. All 3,287 reader files
+matched a fresh build.
+The [Mass commentary search](src/sources/commentary/mass-commentary-corpus.yaml)
+gained 43 eligible leads as the authors’ standing was established.
+The 65 tests of author standing, collection priorities, rights and
+undated works passed. The separate commentary discovery tests still
+have the five failures at Genesis 1 and Matthew 9 recorded in the
+previous review. Translation type remains unclassified for 3,260
+passages in 47 earlier editions.
+
+Two commentaries now have gaps within their [recorded extents](src/sources/commentary/work-extents.yaml).
+The next review can start there, then turn to the four books with
+the most single-work verses. Lapide stands alone at all 71 of those
+verses.
+
+| Order | Work or book | What to check |
+| ---: | --- | --- |
+| 1 | Tostado on Exodus | Venice, 1596, chapters 1–33. Check which explanations of the instructions also refer to their execution. |
+| 2 | Trochon on Deuteronomy | Paris, 1895, chapters 1, 3–4, 7–9, 11–14, 16–29 and 32–34. Distinguish Trochon’s notes from Bayle’s translation. |
+| 3 | 2 Kings (Vulgate 4 Kings) | Seek another reading for 20 verses, including eight in chapter 15. |
+| 4 | Tobit | Check 20 verses against the Vulgate wording, beginning with the six in chapter 5. |
+| 5 | Judith | Review 18 verses, including the four in Judith’s speech in chapter 8. |
+| 6 | Joshua | Check the nine verses in chapter 13 and the four in chapters 23–24. |
 
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026
 
