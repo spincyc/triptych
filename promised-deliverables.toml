@@ -1,6 +1,54 @@
 schema_version = 1
 
 [[deliverables]]
+id = "catena-evidence-and-depth-2026-12-27"
+owner = "src/sources/commentary/README.md"
+promise = "Repair the Holy Family evidence, collate the vulnerable Lapide readings, supply Albert's missing chapters and research the three groups of single-work verses in the agreed order."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "holy-family"
+  criterion = "Collate Sirach 3:14–17 with Vivès and check and correct both Gemini studies and the Claude English evidence."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "lapide"
+  criterion = "Compare the Esther 14:13, Proverbs 8:32–33 and 15:33 and Sirach 11:15–16 readings with print, recording any unreliable translations."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "albert"
+  criterion = "Verify and index commentary in all nine missing chapters of Baruch and Lamentations from Borgnet XVIII with explicit limits on completeness."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "esther-judith"
+  criterion = "Examine Sánchez, Hugh and Haydock for the priority Esther and Judith verses, indexing verified explanations and identifying gaps."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "exodus-deuteronomy"
+  criterion = "Check Hugh and Lyra in the priority Exodus and Deuteronomy chapters and record verified additions and outstanding gaps."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "chronicles-ezra"
+  criterion = "Investigate independent commentary on 2 Chronicles and Ezra with special attention to 2 Chronicles 6 and 34 and Ezra 10. Record verified additions and remaining gaps."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Reconcile the source inventories and derived coverage, check fragment and publication bindings and verify the recorded depth changes."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "gemini-winter-handbooks-and-jan17-propers-2026-12-28"
 owner = "PROJECT-WORK.md"
 promise = "Independently research, author, blind-cold-review, remediate, verify, and integrate on feature/triptych/propers ten Gemini publications (18 readers) in English and U.S. Spanish: 1962 Epiphany and Time after Epiphany seasonal handbooks, U.S. postconciliar Ordinary Time seasonal handbooks, and the Sunday 17 January 2027 three-document proper studies (1962 13-second-after-epiphany and U.S. PC-S28-B)."

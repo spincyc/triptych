@@ -7,6 +7,31 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Catena Omnia evidence and depth, 27 December 2026
+
+<!-- promised-deliverable: catena-evidence-and-depth-2026-12-27 -->
+
+The six priorities below follow reconciliation with main at `81a2b1f2df`.
+Every printed Clementine verse had an indexed work. Of 35,809 verses, 1,007
+had only one. The register counts distinct works, so a better edition of the
+same commentary can strengthen a reading without changing its depth.
+
+1. Check Lapide on Sirach 3:14–17 against Vivès and repair the English and
+   Spanish Holy Family Year B evidence, including the separate English study.
+2. Check the readings at Esther 14:13, Proverbs 8:32–33 and 15:33, and
+   Sirach 11:15–16 against the printed Latin.
+3. Supply Albert the Great's missing chapter coverage in Baruch 1–5 and
+   Lamentations 1–4 from Borgnet XVIII.
+4. Seek independent explanations in Esther and Judith, beginning with
+   Esther 13–16 and Judith 5–7 and 10.
+5. Revisit Exodus 36–39 and Deuteronomy 6, 11 and 28–31 in Hugh and Lyra.
+6. Check 2 Chronicles and Ezra, especially 2 Chronicles 6 and 34 and Ezra 10.
+
+The [collection register](docs/catena-collection.md) and
+[acquisition evidence](src/sources/commentary/acquisitions/) distinguish
+verified selections from outstanding units. All six reviews are open.
+Whole-work collection continues separately.
+
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies
 
 <!-- promised-deliverable: gemini-winter-handbooks-and-jan17-propers-2026-12-28 -->
