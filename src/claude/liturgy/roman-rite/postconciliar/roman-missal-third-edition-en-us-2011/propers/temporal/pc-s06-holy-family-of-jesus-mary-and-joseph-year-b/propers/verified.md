@@ -78,8 +78,11 @@ the Missal and of the Lectionary is reproduced nowhere in this leaf.
    - *How the one commentator read here handles it.* Cornelius a Lapide, on
      Vulgate 3:4–5, keeps *Qui diligit Deum* but explains it as loving God *by
      honouring parents*, and reports the Syriac, "He who honours his father, his
-     sins will be forgiven". On 3:16 he takes "the sin of the mother" as the
-     mother's impatience and harshness patiently borne.
+     sins will be forgiven". At 3:16 he considers a sin offering and an
+     offence against one’s mother before preferring a third explanation.
+     The child patiently bears the mother’s impatience and harsh words.
+     The abridged English gives this last reading. The Latin sets out all
+     three (Vivès, 1891, IX, pp. 120–121).
    - *What the segments leave out.* Vulgate 3:8, *Qui timet Dominum honorat
      parentes*, the *Ordo*'s titulus; 3:9–13, the father's blessing that
      establishes the houses of children and the mother's curse that uproots

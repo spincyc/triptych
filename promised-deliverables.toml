@@ -9,8 +9,16 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "holy-family"
   criterion = "Collate Sirach 3:14–17 with Vivès and check and correct both Gemini studies and the Claude English evidence."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-27-lapide-sirach.json",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/renderings.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "lapide"

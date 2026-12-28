@@ -148,7 +148,7 @@ read; of Theodoret only Psalm 104:1–15.
 
 | Witness | Locus and form | What it says there | Role |
 | --- | --- | --- | --- |
-| Lapide | *In Ecclesiasticum* 3:3, 3:4–5, 3:16; English of the lapide.org Latin (passages) | God transferred his honour and authority to parents as his vicars; keeps the Clementine *Qui diligit Deum* and explains it as loving God by honouring parents, reporting the Syriac "he who honours his father, his sins will be forgiven"; the mother's "sin" at 3:16 is her harshness patiently borne | support; textual witness (section 7) |
+| Lapide | *In Ecclesiasticum* 3:3, 3:4–5 (Lapide.org English) and 3:16 (Latin, Vivès 1891, IX, pp. 120–121) | God transferred his honour and authority to parents as his vicars; keeps the Clementine *Qui diligit Deum* and explains it as loving God by honouring parents, reporting the Syriac "he who honours his father, his sins will be forgiven"; the third reading of 3:16, which he prefers, concerns the mother’s harshness patiently borne | support; textual witness (section 7) |
 | Bede | Hom. I.15, *In Purificatione*, PL 94 (OCR lines 5247 and 5258–5571) | Quotes Ecclus 3:20, *Quanto magnus es* (in his form *tanto humilia te in omnibus*), of Mary, who above the law by privilege submitted to it as an example of humility | carrier for the join to the Gospel, Reading 1; the verse is outside the reading |
 | Hilary | *Tract. in Ps.* 127 | Not on Sirach; analogue for the fear of the Lord and the household (3.3) | analogue |
 | Rabanus Maurus, Lyra, Denis | — | Not registered | lead |

@@ -32,7 +32,7 @@ The [collection register](docs/catena-collection.md) and
 verified selections from outstanding units. The [Haydock review](src/sources/commentary/acquisitions/2026-12-27-haydock-esther-judith-chronicles-ezra.json)
 examined 153 notes at single-work verses across 36 chapters. It admits 47
 on Esther, 25 on Judith, 21 on 2 Chronicles and 20 on Ezra. Forty remain
-outside this selection. The Latin reviews and integrated checks are open.
+outside this selection.
 
 The [Sirach comparison](src/sources/commentary/acquisitions/2026-12-27-lapide-sirach.json)
 supplies eight expositions from Vivès IX. The older digital Latin stays
@@ -45,11 +45,9 @@ Lapide distinguishes love of vice from an intention to die. At 15:33 he
 speaks specifically of God's humility. The [withdrawal records](src/sources/inventories/catena-text-marks-v1.toml)
 point saved links to the two new machine translations from Vivès V.
 
-
 A second reading of the 20 English paragraphs against the Latin clarified
 the petitioner in the quotation attributed to Anselm and the possessive
 in the quotation of Sirach 11:1. The translations have no human review.
-
 
 [Exodus](src/sources/commentary/acquisitions/2026-12-27-exodus-latin.json) and
 [Deuteronomy](src/sources/commentary/acquisitions/2026-12-27-deuteronomy-latin.json)
@@ -59,7 +57,6 @@ Exodus targets and 74 of 96 in Deuteronomy. Denis treats the presentation
 of the tabernacle in Exodus 39:31–43 as a unit. A general direction to
 read an earlier chapter does not by itself supply a new verse explanation.
 The records identify the 58 and 22 remaining targets respectively.
-
 
 [Esther and Judith](src/sources/commentary/acquisitions/2026-12-27-esther-judith-latin.json)
 have 128 more Latin notes by Sánchez and Hugh. With Haydock, they leave
@@ -72,7 +69,6 @@ the 126 initial targets. Lyra explains the divisions of Solomon’s prayer.
 Sánchez treats the list in Ezra 10 collectively. His references back
 to Kings do not add an exposition of the corresponding Chronicles text.
 
-
 Albert the Great now has commentary in every chapter of
 [Baruch](src/sources/commentary/acquisitions/2026-12-27-albert-baruch.json)
 and [Lamentations](src/sources/commentary/acquisitions/2026-12-27-albert-threnos.json).
@@ -83,6 +79,14 @@ without a verse link. The second reading of selected pages confirmed
 Baruch 4:36–37 under chapter V, the opening word of 2:29 under 2:28
 and the duplicate number 13 at Lamentations 2:12–13. The chapter count
 does not establish a complete English version or cover the printed indexes.
+
+The two Holy Family Year B studies now cite Vivès IX, pp. 119–121,
+for Sirach 3:14–17. Lapide begins the explanation of v. 15 under §14
+and of v. 17 under §16. The Mass reading ends at 17a. At v. 16 he favors
+the third of three readings, the child’s patience with an aging mother.
+The Spanish quotation translates the Latin directly. The separate English
+research file retains the abridged English alongside the complete §16.
+The three sets of source bindings and dispositions were checked again.
 
 Whole-work collection continues separately.
 
