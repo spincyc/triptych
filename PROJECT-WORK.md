@@ -13803,10 +13803,61 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
+**Batch 6 continuation, 27 December 2026.** The first six research tasks
+following the Phase 2 review cover the geography and permission registers,
+comparison links, the Bobbio and Tournai Canons, Glagolitic Roman books of
+1483 and 1893, Braga 1538 and the Latin column of Cummiskey 1861, and the
+evidence for descent in seven edition sequences. The starting point is
+`81a2b1f2df` on both main and the workspace branch. Of the 65 stages with
+partial text, 57 have explicit native bindings to 71 checked constituents.
+Only independently collated additions may enter the generated text history.
+The scope of this pass is local research and integration.
+
+The [research report](docs/catholic-rites-deep-research-plan.md#batch-6-continuation-on-27-december-2026)
+records the evidence and remaining work in order. The new selections bring the
+total to 77 checked texts and 2,417 units. Of 2,026 stages, 69 have partial
+text and 63 link to a checked selection. Of the nine previously unlinked
+transitions with checked texts at both ends, two now link relevant comparisons
+and seven explain the difference in scope. The 158 permission rows account
+for 156 distinct findings, 153 active. All 375 traditions have a subregion.
+The Mass-part index places 3,437 changes across 66 uses.
+
+The Maronite comparison now follows the Twelve Apostles heading in Beirut
+1908. Its five selections remain separate from the account of the 1888
+revision. Four copies confirm 18 February 1603 for Xavierre’s letter.
+The seven ancestry reviews support no new claims of direct inheritance.
+Further work includes Braga 1558, Tournai 1509 and 1527, the hands in the
+Bobbio additions and the intervening Maronite printings. Four new facsimile
+selections have an offline delivery archive. No publication was attempted.
+
+**Local verification, 27–28 December.** The source catalogue snapshot and
+delivery declarations were refreshed. Source Library validation passed
+against the retained text and external metadata. The four new offline
+payloads were separately hydrated and checked by hash. Coverage reconciliation
+returned no findings, the release bindings were current and the promised
+deliverables ledger passed. The 13 browser-data families built. Replaying
+the history matched all 1,606 files across 526 stations. The generated data
+retains the seven comparison limits and links the 1908 witness only to its
+own text stage.
+
+Replaying the export exposed two previously untested cases on main. In the
+1962 Proper, the exporter now checks each cited line range within its passage
+and the labels on tabular source rows. It verifies 3,399 Latin bodies and
+records one entirely nonspoken editorial direction as omitted. In the Como
+dossier the HTTPS WordPress upload path had triggered the local home
+directory check. The scanner still rejects a private path elsewhere in that
+same URL or source record. Three local builds produced identical ref maps
+for 703 commits, 333 branches and 610 tags, including all 92 reconstruction
+branches and 77 versions. The content scan and Git integrity checks before
+and after garbage collection passed. No text set was skipped. The separate
+corpus reconstruction verified 5,952 units across 92 text sets, including
+the 77 checked versions. The expanded suite passed all 345 tests, including
+the reader replay. The deployment source checks passed.
+
 **Deep research, primary collations, cold-review remediation, and Phase 2 data/payload hygiene, 26 and 27 December 2026: local feature branch.**
 Six research commits on `feature/missal-timeline` (rebased onto the `origin/main` baseline that absorbed the 23–24 December work), a full cold-review remediation pass, and a Phase 2 pre-existing data/payload hygiene pass across dossiers, catalogues, comparisons, acts, relationships, connections, Mass parts, coverage crosswalk, browser/Lectern loaders, and documentation brought the canonical all-rite inventories to their reconciled `2026-12-27` state:
 
-- **Stage dossiers and taxonomy.** 70 dossiers map **375** traditions (adding Vietnam Tết, Korea festivals, Japan vernacular, Oceania missions, Baltic vernacular, and Nordic vernacular, and merging duplicate single-stage `icelandic-nidaros-fragment` into `nidaros-provincial-missal`), **2,024** book stages (**1,923** documented, **101** provisional, **65** text-bound), **1,694** transitions (**1,649** documented, **45** provisional; **132** `text-collated` with `0` OCR-only claims remaining, **803** `primary-description`, **723** `scholarly-description`, **36** `bibliographic-only`; **27** transitions linking **145** distinct comparison IDs), **518** declared gaps (36 closed across 47 new review JSONs), and **2,278** dossier sources. Only 8 traditions remain at zero stages (including 5 French dioceses; 9 formerly unstaged French uses and the Albanian Byzantine tradition now carry staged records).
+- **Stage dossiers and taxonomy.** 70 dossiers map **375** traditions (adding Vietnam Tết, Korea festivals, Japan vernacular, Oceania missions, Baltic vernacular, and Nordic vernacular, and merging duplicate single-stage `icelandic-nidaros-fragment` into `nidaros-provincial-missal`), **2,024** book stages (**1,923** documented, **101** provisional, **65** partial, **57** explicitly linked), **1,694** transitions (**1,649** documented, **45** provisional; **132** `text-collated` with `0` OCR-only claims remaining, **803** `primary-description`, **723** `scholarly-description`, **36** `bibliographic-only`; **27** transitions linking **145** distinct comparison IDs), **518** declared gaps (36 closed across 47 new review JSONs), and **2,278** dossier sources. Only 8 traditions remain at zero stages (including 5 French dioceses; 9 formerly unstaged French uses and the Albanian Byzantine tradition now carry staged records).
 - **Catalogues, texts, relationships, and Mass parts.** **1,538** Western candidates (`1,481` sources, `151` routes), **458** Eastern records (`453` sources, `23` church rows), and **133** legacy witnesses (**2,129** core / **2,450** projected); **71** timeline-indexed native `text_versions` (`47` `la`, `10` `syr`, `4` `grc`, `4` `cu`, `3` `hy`, `1` `ar`, `1` `cop`, `1` `gez`) across **71** checked files (**2,346** units; exact 1:1 parity after retiring the 3 unreviewed `byzantine-greek-{1738,1754,1873}` draft files and companion extent files) and **293** source-hashed witness comparisons (`3` duplicate `placeat-*` comparisons merged and removed); **307** typed cross-tradition relationships across **229** entities (`303` sources); **64** cross-rite chains, **32** parallels, and **2** families in `eucharistic-connections-v1.json`; **219** unique Latin acts and **235** Eastern acts; and **3,413** placed Mass-part change entries (**171** `set_aside`, **1,234** declared events, **0** unplaced items in `scripts/_mass_parts.py suggest`) across **66** uses, **100** stories, **17** themes, **24** churches, and **107** connections in `mass-parts-v1.toml` (including Sinai Glagolitic `byzantine-early-slavonic-mixed` wired into `ruthenian`).
 - **Cold-review remediation, Phase 2 hygiene, and payload deduplication.** Merged ten duplicate/split stages across the two passes (Tournai 1498, Lviv 2024, five Hanoi Tết formularies into one stage, plus inherited cross-dossier duplicates `aquileia-order-1494`, `salamanca-1533-mass`, `seville-1565-order`, and `iceland1250`), detached shared witness `western:ambrosian-1751-1902` from untranscribed `ambrosian-1751` (`0` spurious 1902 comparisons on `1712-to-1751-order`), downgraded six inherited OCR/machine-text-only `text-collated` transitions to `primary-description` while verifying Henry Bradshaw Society vol. II pp. 101, 110–112, and 115–117 directly on page images for `roman-1474-to-printed-1481-1561`, reversed the backward `1670–1675 → 1548` Ge'ez transition, harmonized 1969 *Institutio Generalis* vs. unread printed *Ordo Missae* notes and Ambrosian 1594 Canon attribution, deduplicated redundant `stage_history` from emitted `catalogue.json.gz` (**3,653,598 → 1,363,636 bytes**, `-62.7%`, with `stage-history.json.gz`, Lectern's `scripts/lectern/adapters/history.js`, `scripts/_reader_history_products.py`, and `scripts/_history_browser_acceptance.py` reading `stage-history.json[.gz]` directly), refreshed `eucharistic-stage-coverage-v1.json` (`0` dangling stage/gap IDs), fixed all 16 GFM-only internal anchor mismatches in `docs/catholic-rites-history.md` (`0` broken in both Python-Markdown and GFM), synchronized `docs/catholic-rites-history.md` and `docs/catholic-rites-deep-research-plan.md`, and replaced two removed `src/web/data/` evidence paths in `promised-deliverables.toml`.
 

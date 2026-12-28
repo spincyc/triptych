@@ -88,9 +88,9 @@ before touching the target output directory or pushing:
      must contain zero body text beneath the banner.
    - Zero emitted blobs anywhere in the repository may contain `text_status:` front matter,
      local machine home paths (`/home/<user>/`, `/Users/<user>/`), private keys, or tokens.
-     In a stage source’s HTTPS `url` field, `/home/wp-content/uploads/`
-     immediately after a domain is a WordPress web path. The scanner still
-     checks the rest of that URL and every other field.
+     For HTTPS citations in the stage dossiers, the scanner recognizes a
+     WordPress uploads directory beneath the site’s home page. It still
+     checks the remainder of the URL and every other field.
 
 ### Licensing Boundary on Every Branch
 
