@@ -7,6 +7,27 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Catena Omnia, surviving fragments and single-work verses, 28 December 2026
+
+<!-- promised-deliverable: catena-fragments-and-depth-2026-12-28 -->
+
+This phase continues from `a37ce2bed3`. Two continuous commentaries
+lack a chapter in the [recorded extents](src/sources/commentary/work-extents.yaml).
+The searches concern Cyril of Alexandria on John 11 and Eusebius of
+Caesarea on Isaiah 61. A quotation in a different chapter can elucidate
+a verse even when the consecutive exposition has not survived.
+
+Of the 600 verses with one commentary work, 376 belong to the first six
+books in the [depth register](docs/catena-collection.md). They are
+Genesis (80), Job (70), Proverbs (69), 2 Kings (59, Vulgate 4 Kings),
+Exodus (58) and 1 Maccabees (40). The baseline is 119,770 fragments
+from 389 works. Recheck the selected verses against independent
+commentary. Preserve a gap where there is no established explanation.
+Record sources, exclusions and the verified changes in depth.
+
+The chapter investigations, the six book reviews and integration checks
+are open. The whole-work collection continues separately.
+
 ## Catena Omnia evidence and depth, 27 December 2026
 
 <!-- promised-deliverable: catena-evidence-and-depth-2026-12-27 -->
