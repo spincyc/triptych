@@ -913,6 +913,25 @@ def _all_blobs(repo: Path) -> dict[str, bytes]:
     return blobs
 
 
+def _forbidden_global_marker(path: str, text: str) -> str | None:
+    """Distinguish a WordPress upload URL in a source citation from a home directory."""
+    for name, pattern in FORBIDDEN_GLOBAL_PATTERNS:
+        if not pattern.search(text):
+            continue
+        if name == "machine-home-path" and path.startswith("atlas/stages/") and path.endswith(".json"):
+            # Only the matched URL prefix is web routing. Keep checking all
+            # other paths, including any in the rest of the same URL.
+            uploads = {
+                match.span(1) for match in re.finditer(
+                    r'"url"\s*:\s*"https://(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}(/home/wp-content/)uploads/',
+                    text)
+            }
+            if all(match.span() in uploads for match in pattern.finditer(text)):
+                continue
+        return name
+    return None
+
+
 def _scan_staged_repository(
     repo: Path,
     allowed_text_hashes: set[str],
@@ -981,11 +1000,11 @@ def _scan_staged_repository(
             body = read_blob(oid)
             text = body.decode("utf-8", errors="replace")
 
-            for pattern_name, pattern in FORBIDDEN_GLOBAL_PATTERNS:
-                if pattern.search(text):
-                    raise PublishRepoError(
-                        f"zero-leak scan refused {commit_oid[:12]}:{path} (matched {pattern_name})"
-                    )
+            pattern_name = _forbidden_global_marker(path, text)
+            if pattern_name:
+                raise PublishRepoError(
+                    f"zero-leak scan refused {commit_oid[:12]}:{path} (matched {pattern_name})"
+                )
 
             # Text payload blobs under version/*, reconstruction/*, or atlas:editions/*/text/*
             if path.startswith("text/") or (path.startswith("editions/") and "/text/" in path):

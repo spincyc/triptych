@@ -137,6 +137,22 @@ at = "quo-primum-1570"
 '''
 
 
+class AtlasCitationTests(unittest.TestCase):
+    def test_upload_url_does_not_hide_local_paths_or_other_forbidden_material(self):
+        path = "atlas/stages/example.json"
+        url = "https://parish.example.org/home/wp-content/uploads/2018/11/history.pdf"
+        scan = parallel._forbidden_global_marker
+        self.assertIsNone(scan(path, json.dumps({"url": url})))
+        for other in ("/home/wp-content/uploads/2018/", "file:///home/researcher/scan.pdf",
+                      "/Users/researcher/scan.pdf", url + "?from=/home/researcher/file"):
+            with self.subTest(other=other):
+                self.assertEqual("machine-home-path", scan(path, json.dumps([{"url": url}, {"url": other}])))
+        self.assertEqual("machine-home-path", scan("text/sample.txt", json.dumps({"url": url})))
+        self.assertEqual("machine-home-path", scan(path, json.dumps({"note": url})))
+        self.assertEqual("private-key-material", scan(path, json.dumps(
+            {"url": url, "note": "-----BEGIN PRIVATE KEY-----"})))
+
+
 class ChronologicalEpochTests(unittest.TestCase):
     def test_chronological_epoch_shifts_by_10000_years_and_is_strictly_monotone(self):
         dates = [
