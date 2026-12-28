@@ -198,3 +198,26 @@ y dio la misma huella SHA-256 que el estudio anterior a la integración,
 `77fde0a942126cf0f1a59f3e64ef045b7e5806a13c6b78cfef53fa6708e1ae1b`.
 Queda pendiente la nueva revisión independiente. No se preparó
 prueba impresa.
+
+## Síntesis en español después de la integración · derive-synthesis-0002
+
+El recuento de los temas (760 palabras) y del comentario (2924)
+da 3684 palabras, con las exclusiones de la primera entrega.
+Se mantienen las tres entradas, las opciones de los nn. 37 y 38
+y las dos explicaciones de la súplica de Jesús. En Mc 15, 31-34,
+Beda explica por qué el Rey puede salvar a otros y pedir auxilio.
+Agustín reconoce en el Sal 21 (22) la voz de los pecadores.
+
+Se cotejaron las dos citas de Beda con la versión de Sabbatismus
+y las dos traducciones de santo Tomás con el latín de los comentarios
+a Mateo y a los Salmos. En Mc 14, 36 y Mc 15, 2. 31. 39 se comprobaron
+las diferencias entre Torres Amat (IV, cols. 73 y 75–76) y la página
+española de la USCCB. Siguen pendientes los cotejos del Misal indicados
+en el estudio.
+
+Pasaron las 17 comprobaciones de contenido de la síntesis, las de
+componentes, generación y procedencia y la validación del manifiesto
+para las tres ediciones. La conversión a Markdown solo difiere de la
+prueba anterior en la línea de última revisión. Su huella SHA-256 es
+`e7bc5d941794a376a399dfa97acd7b07dc4dd4f51cf11554519245c11b20e640`.
+Queda pendiente la revisión independiente. No se preparó prueba impresa.

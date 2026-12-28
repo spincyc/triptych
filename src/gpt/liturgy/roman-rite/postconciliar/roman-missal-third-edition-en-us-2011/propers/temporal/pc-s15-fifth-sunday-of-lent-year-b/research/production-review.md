@@ -301,3 +301,33 @@ Markdown SHA-256
 The printed-book limits and the uncertainty about the Sunday Prayer
 over the People at the Ritual Mass remain. This check includes no
 print export or independent reader review.
+
+## Concise study · 28 December 2026 · derive-synthesis 3
+
+I compared the concise study with the current expansive study and
+checked the inventory against both dated U.S. selections and the
+Third Scrutiny. The themes still contain 686 words and the commentary
+3,220, for 3,906 by the count above. In John 12:26–27 the servant
+can follow even in fear. The same promise offers the visitors a
+share in Christ's life. Augustine develops the two points in
+Tractates LII.1–3 and LI.11–12. In Hebrews 5:7, Chrysostom (VIII.3)
+directs attention to the believers for whom Christ prayed. Thomas
+(lecture 1) allows deliverance through resurrection.
+
+I checked the new Latin selection from Thomas on John 11:3 [87489].
+It concerns the sisters' message about their brother's illness.
+The arguments about Martha and the unbinding still rest on lectures
+4 and 6. In the Haydock facsimile, Berthier's proposal on Psalm 129
+remains conditional (p. 790). Witham's introductions to Romans and
+Hebrews (pp. 1478 and 1581) agree with the alternatives retained
+in the table. The reader text and credits need no changes.
+
+Assembly, publication schema, component, metadata, provenance,
+web declaration and synthesis content checks passed. They covered
+60 bindings, 38 restricted sources, 41 chronology rows and 10
+references. The isolated conversion of the selected synthesis gave
+Markdown SHA-256
+`dd14c03cc368c274327703557f26272c59d0340625c2e7b4b32c2367e20be275`.
+The printed-book limits and uncertainty about the Prayer over the
+People at the Ritual Mass remain. This check included no independent
+reader inspection or print export.
