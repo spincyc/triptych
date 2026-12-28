@@ -50,6 +50,16 @@ A second reading of the 20 English paragraphs against the Latin clarified
 the petitioner in the quotation attributed to Anselm and the possessive
 in the quotation of Sirach 11:1. The translations have no human review.
 
+
+[Exodus](src/sources/commentary/acquisitions/2026-12-27-exodus-latin.json) and
+[Deuteronomy](src/sources/commentary/acquisitions/2026-12-27-deuteronomy-latin.json)
+now include 104 more passages from Hugh of Saint-Cher, Nicholas of Lyra
+and Denis the Carthusian. They give a second work to 38 of the 96 initial
+Exodus targets and 74 of 96 in Deuteronomy. Denis treats the presentation
+of the tabernacle in Exodus 39:31–43 as a unit. A general direction to
+read an earlier chapter does not by itself supply a new verse explanation.
+The records identify the 58 and 22 remaining targets respectively.
+
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies

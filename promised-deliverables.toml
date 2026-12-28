@@ -39,8 +39,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "exodus-deuteronomy"
   criterion = "Check Hugh and Lyra in the priority Exodus and Deuteronomy chapters and record verified additions and outstanding gaps."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-27-exodus-latin.json",
+    "src/sources/commentary/acquisitions/2026-12-27-deuteronomy-latin.json",
+    "src/sources/commentary/fragment-loci/Ex.yaml",
+    "src/sources/commentary/fragment-loci/Deut.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "chronicles-ezra"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-2.exodus-checked-56f90dee"
+edition_id = "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-2"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The United States publication term for the Latin printed at Montreuil in 1897 has expired. The transcription contains the historical text only. It excludes the PDF images, modern notices and OCR layer."
+retrieved = "2026-12-27"
+sha256 = "56f90dee5538b700b7a181ffe415cb68a8c9f5fadf3af1215c9d9ac6aa78a1f1"
+byte_size = 8154
+path = "src/sources/works/denis-the-carthusian/enarrationes-in-universam-bibliam/editions/1897-montreuil-2/artifacts/exodus-checked-56f90dee/exodus.txt"
+derived_from = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-2.ia-scan-8da0a820"
+encoding = "utf-8"
+indexable = true
+provenance = "Located the articles in the Montreuil volume using the contents and machine text, then read and checked the Latin on the page images at the printed pages and PDF positions given in each locator. Compared the lemmata and objects of explanation with the Clementine Vulgate. The file is the second volume within the Internet Archive item."
+transformation = "One selection per line. Supply the locator in braces. Join print lines and divided words, normalize spacing, preserve the printed lemmata within the exposition and retain variant readings. Omit running heads, margin references, editorial apparatus and typographical distinctions."

@@ -1,0 +1,192 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-27",
+  "subject": "Exodus in three Latin commentaries",
+  "bound": "At 81a2b1f2df, 96 verses of Exodus had one distinct work, including 66 in chapters 36–39. This review follows those verses and the surrounding explanations. It also checks earlier descriptions of the tabernacle for direct discussion of the later account.",
+  "checked_texts": [
+    "artifact.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus-wellcome-1.exodus-law-checked-d74aa156",
+    "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1.ex-f-89v-latin-05997fad",
+    "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1.ex-f-90r-latin-98bbe593",
+    "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1.ex-f-90v-latin-65a395f4",
+    "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-2.exodus-checked-56f90dee"
+  ],
+  "method": "Read the commentary on facsimile pages and compare its lemmata with the Clementine Vulgate. Use the author’s explanation to determine the verse range. A bare heading, biblical column, general referral or parallel instruction supplies no extra link. Passage records give the pages and locations within them.",
+  "reviews": [
+    {
+      "author": "Nicholas of Lyra",
+      "source": "artifact.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus-wellcome-1.wellcome-vol-1-pdf-9f80a330",
+      "scope": "The small marginal text of the literal postil. New readings on PDF pp. 190, 198–202, 206 and 213. Compared the original PDF with the full-size images from the same Wellcome copy. Examined the tabernacle instructions and diagrams on pp. 206–216, the earlier selections at 217–219, and the later account at 235–239 and 241. Kept the Additio and Replica separate.",
+      "finding": "On p. 213 Lyra explicitly tests the location and number of the rings against chapter 38. His quotation of 38:5 and identification of the mesh refer back to the grate in 38:4. His figures illustrate two constructions of the altar. The descriptions and figures of curtains and boards on pp. 210–212 concern chapter 26. The note straddling pp. 236 and 239 refers remaining details to that chapter. The explanation of the additional bar in 36:33 does not extend to the surrounding measurements."
+    },
+    {
+      "author": "Hugh of Saint-Cher",
+      "source": "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1",
+      "scope": "BSB bsb10634911, vol. I. Checked notes in and around the law sections at canvases 203 and 209–215, the instructions at 215–222, and the later selection at 230–235. New transcriptions on 210–212. Each image record pins the individual canvas.",
+      "finding": "The law against kidnapping follows the curse on a parent in this printing. Its wording identifies 21:16 in the Clementine order. On canvas 215 the incipit of chapter 25 precedes notes beginning at first fruits in verse 2. On 230 the gloss keyed to appearing before God follows the promise about the land in 34:24. In 36–39 many details are present only in the central Scripture columns. Explanations of the instructions in chapters 25–28 do not independently establish commentary on their execution."
+    },
+    {
+      "author": "Denis the Carthusian",
+      "source": "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-2.ia-scan-8da0a820",
+      "scope": "Montreuil, 1897, Opera omnia II. Used machine text to find articles. Read selected explanations on PDF pp. 93–94, 96, 105–106 and 133–137. The OCR was a finding aid. The printed pages control all readings.",
+      "finding": "Article LXI explains the artisans’ shared assignment and why the Sabbath command applies to all the listed tasks. Article LXVII identifies the extra bar in 36:33 and refers other construction details to chapter 26. Article LXVIII distinguishes parts of the sanctuary and names particular objects. Article LXIX comments on the workmen but passes from gold and silver to the next chapter without a separate explanation of 38:29–31. Article LXX explains the collective presentation of the completed work in 39:31–43. It does not comment on each item separately. Article LXXI moves from 40:18 to 40:20 and recites 40:22–23 without a separate gloss."
+    }
+  ],
+  "discovery": {
+    "catalogue": "https://archive.org/advancedsearch.php",
+    "query": "creator:(Dionysius Carthusianus) OR creator:(Denys le Chartreux) OR title:(Dionysii Carthusiani) OR title:(enarrationes Mosaicae)",
+    "fields": [
+      "identifier",
+      "title"
+    ],
+    "rows": 400,
+    "returned": 35,
+    "metadata": "https://archive.org/metadata/dionysii-enarr.-genesis-exodus-1-19",
+    "metadata_sha256": "2b343c8bd08ba5a87171c94a92987a77c56f43ff3c44cccdaf820c7de41e1df1",
+    "ocr_locator": "https://archive.org/download/dionysii-enarr.-genesis-exodus-1-19/Dionysii%20Enarr.%20Exodus%2020-40%2C%20Leviticus%2C%20Numeros%2C%20Deuteronomium_djvu.txt",
+    "ocr_sha256": "69955e84584091d0d67cf94aca69bd6f47a6fe53c61b6a5841cb6ebf4247df42"
+  },
+  "selected_passages": {
+    "Nicholas of Lyra": 14,
+    "Hugh of Saint-Cher": 7,
+    "Denis the Carthusian": 11
+  },
+  "formerly_single_work_by_chapter": {
+    "18": [
+      8,
+      10
+    ],
+    "21": [
+      16,
+      30,
+      31,
+      36
+    ],
+    "22": [
+      6,
+      8,
+      16,
+      19,
+      22
+    ],
+    "23": [
+      6
+    ],
+    "25": [
+      1
+    ],
+    "29": [
+      17,
+      23,
+      41
+    ],
+    "31": [
+      9,
+      10,
+      11
+    ],
+    "35": [
+      20
+    ],
+    "37": [
+      23,
+      29
+    ],
+    "38": [
+      4,
+      5,
+      22
+    ],
+    "39": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "40": [
+      7,
+      21,
+      26
+    ]
+  },
+  "remaining_single_work_by_chapter": {
+    "34": [
+      23
+    ],
+    "35": [
+      12,
+      13,
+      16,
+      18
+    ],
+    "36": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      32,
+      34,
+      36,
+      37
+    ],
+    "37": [
+      2,
+      3,
+      4,
+      5,
+      15,
+      22,
+      26,
+      27,
+      28
+    ],
+    "38": [
+      2,
+      6,
+      7,
+      20,
+      29,
+      30,
+      31
+    ],
+    "39": [
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      28,
+      30
+    ],
+    "40": [
+      19,
+      23
+    ]
+  },
+  "limit": "These are the results for the selected witnesses and the stated baseline. The remaining verses may have other commentary."
+}
