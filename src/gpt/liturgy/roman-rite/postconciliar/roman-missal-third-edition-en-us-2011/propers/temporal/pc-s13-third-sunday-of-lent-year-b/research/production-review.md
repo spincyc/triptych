@@ -339,3 +339,31 @@ provenance, web declaration and synthesis preflight passed. The checks
 covered 39 appointments, 134 bindings, 46 chronology rows and nine
 references. The printed book limitations above still apply. These are
 author checks only. No site or print build was made.
+
+## Homily · derive-homily 2 · 28 December 2026
+
+I reread both studies and checked *The price of a dove* against the
+first interpretation for an adult U.S. parish assembly on 28 February
+2027. Both lengths of Exodus 20 in no. 29 retain verses 2 and 17.
+The additional Thomas passages concern 20:5 in the longer reading
+and John 4:39, 41 in Year A. Neither affects the homily.
+
+In John 2:16 Jesus singles out the sellers of doves. Augustine on
+John X.6 identifies the price they seek in the Church as honor.
+The comparison with Paul's refusal of personal allegiance and the
+example of rent money belong to the homily. In the silent reading
+test the giver's demand for loyalty explains why he owes his brother
+an apology. The last sentence lets the brother speak again. This
+invitation differs from speaking up for a neighbor in Lent I and
+keeping a promise of help in Lent II.
+
+I checked the three quotations in Challoner at 1 Corinthians 1:13
+and John 2:19, Chrysostom on First Corinthians IV.5, Thomas on John
+II.3 and First Corinthians I.3, and the four Sunday prayers in the
+2002 Latin Missal, pp. 227 and 229. The printed edition limits above
+remain. The 1,390 spoken words take an estimated 11 minutes 7 seconds
+at 125 words per minute. There was no timed human delivery.
+
+The entrypoint remained current. Content schema, components, metadata,
+provenance, web declaration and homily preflight passed with 134
+bindings and six references. The speech and note are unchanged.

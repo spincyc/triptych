@@ -145,3 +145,28 @@ El pasaje sobre el número de los que creyeron explica lo sucedido después.
 Pasaron las comprobaciones de los componentes, la estructura de las dos
 ediciones lingüísticas, los archivos generados, los metadatos y el contenido.
 Se conservan la síntesis y sus créditos. No se hizo prueba impresa.
+
+## derive-homily-0002 · Comprobación tras la integración
+
+La homilía para la asamblea parroquial hispana de adultos conserva sus
+1 412 palabras. A 130–140 palabras por minuto se estiman de 10 min 5 s
+a 10 min 52 s. Se leyó de corrido en silencio, sin cronometraje humano.
+Se comparó la invitación con las de los tres domingos anteriores de la
+serie. Aquí se pide por el bien que sigue haciendo quien nos ofendió.
+
+Se cotejaron ambas formas de Ex 20, 1 Cor 1, 22-25, Jn 3, 16 y Jn 2, 13-25
+en la página española del n.º 29. Se confirmó la diferencia de Jn 2, 23
+en Torres Amat, tomo IV, col. 133. La promesa de levantar el templo
+procede de la interpretación del signo. La de la confianza explica por
+qué la reserva de Jesús no permite tachar de fingida la fe que atestigua
+el mismo evangelista. Se comprobó el argumento de Agustín en el Tratado
+XI, 2-4 y el de Tomás al final de la lección 3 sobre Jn 2. El caso de
+los dos voluntarios aplica esa distinción al perdón que pedimos en las
+ofrendas. Se cotejaron el Credo y las dos oraciones en las pp. 142–143
+del archivo del Misal latino. Se mantienen los límites sobre el Misal
+en español y el Leccionario mexicano impreso.
+
+Pasaron las comprobaciones de archivos generados, componentes, metadatos,
+procedencia y contenido de la homilía, junto con la del esquema de los
+tres documentos. Se conservan el texto, la nota y los créditos. No se
+hizo prueba impresa.
