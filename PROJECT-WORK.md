@@ -20,10 +20,55 @@ rebasing onto `origin/main` (`e4db50ae58`):
 3. **1962 Time after Epiphany seasonal handbooks** (`liturgy/roman-rite/1962/{,es-us/}seasons/time-after-epiphany`)
 4. **Sunday 17 January 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/13-second-after-epiphany` and `postconciliar/{roman-missal-third-edition-en-us-2011,misal-romano-tercera-edicion-es-us-2018}/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`)
 
-Status (`2026-12-28`): Rebased cleanly onto `e4db50ae58`; authorizations
-recorded in `guidance/liturgy/propers-production-plan.md`; canonical shared
-`PC-S28` Missal owners (`weeks/02`) and EN/ES registry dispositions created;
-parallel EN authoring wave starting.
+Status (`2026-12-28`): Local work is complete on `feature/triptych/propers`
+(unpushed, awaiting maintainer review and push authorization). All twelve
+requirements in `promised-deliverables.toml` passed:
+
+- **Authorizations & shared owners:** Recorded 2026-12-28 authorizations in
+  `guidance/liturgy/propers-production-plan.md`; created canonical EN and ES
+  `PC-S28` Missal owners (`shared/ordinary-time/weeks/02/propers/verified.md`)
+  and adopted `PC-S28-B` in Gemini's EN and ES registries.
+- **English leaves (5 leaves / 9 readers, all independently blind-cold-reviewed,
+  remediated, and verified with pinned `Markdown==3.11.4` `tools/web-edition`
+  and `tools/print-document build`):**
+  - `1962/seasons/epiphany` (*Keeping Epiphany*, 54 pp., 36,329 rendered words,
+    165 bindings, 0 overfulls)
+  - `1962/seasons/time-after-epiphany` (*Keeping the Time after Epiphany*,
+    72 pp., 45,878 rendered words, 195 bindings)
+  - `postconciliar/...-en-us-2011/seasons/ordinary-time` (*Walking with the
+    Lord*, 63 pp., 39,298 rendered words, 84 bindings, 0 overfulls)
+  - `1962/propers/temporal/13-second-after-epiphany` (37 pp. study / 10 pp.
+    synthesis / 4 pp. homily with 1,547 spoken words; 60 bindings/dispositions;
+    0 overfulls, 0 colophon spills)
+  - `postconciliar/...-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`
+    (33 pp. study / 10 pp. synthesis / 4 pp. homily with 1,442 spoken words;
+    124 bindings/dispositions; 0 overfulls, 0 colophon spills)
+- **U.S. Spanish leaves (`es-US`, 5 leaves / 9 readers, natively written with
+  *ustedes*, `spanishwitness` + `renderings.toml`, Torres Amat study Bible, and
+  original Latin/Greek or Sabbatismus CC BY-SA 4.0 witnesses, all independently
+  blind-cold-reviewed, remediated, and verified across all editions):**
+  - `1962/es-us/seasons/epiphany` (*Celebrar la Epifanía*, 50 pp., 33,387
+    rendered words, 132 bindings, 0 overfulls)
+  - `1962/es-us/seasons/time-after-epiphany` (*Vivir el Tiempo después de
+    Epifanía*, 62 pp., 40,525 rendered words, 144 bindings)
+  - `postconciliar/...-es-us-2018/seasons/ordinary-time` (*Caminar con el
+    Señor*, 68 pp., 45,442 rendered words, 90 bindings, 0 overfulls)
+  - `1962/es-us/propers/temporal/13-second-after-epiphany` (44 pp. study /
+    11 pp. synthesis / 3 pp. homily with 1,527 spoken words; 53 bindings /
+    dispositions; 0 overfulls, 0 colophon spills)
+  - `postconciliar/...-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`
+    (*II Domingo del Tiempo Ordinario*, 38 pp. study / 11 pp. synthesis / 4 pp.
+    homily with 1,462 spoken words; 109 bindings/dispositions; 0 overfulls,
+    0 colophon spills)
+- **Repository integration & gates:** Wired all four catalogs (`library/` and
+  `es/library/` for 1962 and Postconciliar), added 18 alpha release records
+  under `release/publications/gemini/`, resolved classifications and refreshed
+  `src/sources/inventories/gemini-publications-v1.toml` (`publications=188`,
+  `source_surface_files=5498`), verified `tools/release-bindings status` (0
+  stale), `tools/document-types refresh --all --check`, `make
+  check-site-languages` (70/70 tests OK), `make check-deployment-sources`
+  (629 documents, 1,051 outputs, 0 source schema errors), and
+  `tools/tpt check-promised-deliverables --require-complete`.
 
 ## Lent II through Palm Sunday, 2027
 

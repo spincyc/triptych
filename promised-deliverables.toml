@@ -4,7 +4,7 @@ schema_version = 1
 id = "gemini-winter-handbooks-and-jan17-propers-2026-12-28"
 owner = "PROJECT-WORK.md"
 promise = "Independently research, author, blind-cold-review, remediate, verify, and integrate on feature/triptych/propers ten Gemini publications (18 readers) in English and U.S. Spanish: 1962 Epiphany and Time after Epiphany seasonal handbooks, U.S. postconciliar Ordinary Time seasonal handbooks, and the Sunday 17 January 2027 three-document proper studies (1962 13-second-after-epiphany and U.S. PC-S28-B)."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "authorizations-and-owners"
@@ -22,7 +22,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-1962-epiphany-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Epiphany seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/seasons/epiphany/publication.toml",
@@ -33,7 +33,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-1962-epiphany-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Epiphany seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/seasons/epiphany/publication.toml",
@@ -44,7 +44,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-1962-after-epiphany-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Time after Epiphany seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/seasons/time-after-epiphany/publication.toml",
@@ -55,7 +55,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-1962-after-epiphany-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Time after Epiphany seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany/publication.toml",
@@ -66,7 +66,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-pc-ordinary-time-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Ordinary Time seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/seasons/ordinary-time/publication.toml",
@@ -77,7 +77,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-pc-ordinary-time-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Ordinary Time seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time/publication.toml",
@@ -88,7 +88,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-13-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Second Sunday after the Epiphany (13) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany/publication.toml",
@@ -99,7 +99,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-13-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Second Sunday after the Epiphany (13) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany/publication.toml",
@@ -110,7 +110,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s28-b-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Second Sunday in Ordinary Time, Year B (PC-S28-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/publication.toml",
@@ -121,7 +121,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s28-b-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Second Sunday in Ordinary Time, Year B (PC-S28-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b/publication.toml",
@@ -132,7 +132,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "integration-and-gates"
   criterion = "Wire catalogs, alpha release records, Gemini source inventories, and release bindings, and pass document-schema, content-preflight, source-library, site-languages, web-edition, print/native-print, and deployment-sources gates locally on feature/triptych/propers."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "library/traditional-latin-mass.md",
@@ -140,6 +140,7 @@ state = "in_progress"
     "es/library/traditional-latin-mass.md",
     "es/library/novus-ordo-liturgy.md",
     "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
   ]
 
 [[deliverables]]
