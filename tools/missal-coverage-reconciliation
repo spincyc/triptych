@@ -222,13 +222,16 @@ class Audit:
 
     def taxonomy(self, traditions):
         rows = self.read(history.TAXONOMY_PATH).get("traditions", {})
+        if not isinstance(rows, dict):
+            self.finding("invalid", "invalid-taxonomy", history.TAXONOMY_PATH, "Expected a traditions table.")
+            return
         self.members(rows, traditions, history.TAXONOMY_PATH)
         for key, row in rows.items():
             if not isinstance(row, dict) or not isinstance(row.get("subregion"), str) or not row["subregion"].strip():
                 self.finding("invalid", "missing-subregion", key, "Give the geographic scope of this tradition.")
                 continue
             for field, choices in (("rite_family", history.RITE_FAMILIES), ("region", history.GEOGRAPHIC_REGIONS)):
-                if row.get(field) not in {item["id"] for item in choices}:
+                if not isinstance(row.get(field), str) or row[field] not in {item["id"] for item in choices}:
                     self.finding("invalid", "unknown-" + field, key, f"Unknown taxonomy {field}.")
 
     def permissions(self):
@@ -236,19 +239,32 @@ class Audit:
         # register describes the current set, including scoped replacements.
         packets = {path.stem: self.read(path.relative_to(self.root).as_posix())
                    for path in sorted((self.root / REVIEWS).glob("*permission*.json"))}
-        register = packets.get(PERMISSION_REGISTER, {})
-        declared = register.get("register_counts", {})
+        register = packets.get(PERMISSION_REGISTER)
+        if not isinstance(register, dict) or not isinstance(register.get("register_counts"), dict):
+            self.finding("invalid", "invalid-permission-register", PERMISSION_REGISTER, "Missing register counts.")
+            return
+        declared = register["register_counts"]
         counts, rows, caveats = {}, [], set()
         for name, packet in packets.items():
-            entries = packet.get("permissions", [])
-            if not isinstance(entries, list) or packet.get("id") != name:
+            if not isinstance(packet, dict) or packet.get("id") != name or not isinstance(packet.get("permissions"), list):
                 self.finding("invalid", "invalid-permission-register", name, "Expected a named permission list.")
                 continue
+            entries = packet["permissions"]
             rows.extend(entries)
             counts[name] = len(entries)
-            strict = packet.get("register_counts", {}).get("original_instrument_strict", {})
-            caveats.update(strict.get("batch5_with_stated_caveat", []))
+            stats = packet.get("register_counts", {})
+            strict = stats.get("original_instrument_strict", {}) if isinstance(stats, dict) else None
+            ids = strict.get("batch5_with_stated_caveat", []) if isinstance(strict, dict) else None
+            if not isinstance(ids, list) or any(not isinstance(k, str) or not k.strip() for k in ids):
+                self.finding("invalid", "invalid-permission-caveats", name, "Expected a list of caveated findings.")
+                continue
+            caveats.update(ids)
         indexed = self.index(rows, "permissions")
+        for key, row in indexed.items():
+            basis = row.get("evidence_basis", "unlabelled")
+            if not isinstance(basis, str) or not basis.strip():
+                self.finding("invalid", "invalid-evidence-basis", key, "Expected a nonempty evidence label.")
+                return
         distinct = {k: v for k, v in indexed.items() if "duplicate_of" not in v}
         for key in indexed.keys() - distinct.keys():
             row = indexed[key]
@@ -256,9 +272,14 @@ class Audit:
             if not original or row != {**original, "id": key, "duplicate_of": original["id"]}:
                 self.finding("invalid", "invalid-permission-copy", key, "Integrated copy differs from its source.")
         replacements = [(key, row["supersedes"]) for key, row in distinct.items() if "supersedes" in row]
-        for item in register.get("scoped_supersessions", []):
-            if not all(isinstance(item.get(k), str) and item[k].strip()
-                       for k in ("permission_id", "supersedes", "scope", "retained_evidence")):
+        scoped = register.get("scoped_supersessions", [])
+        if not isinstance(scoped, list):
+            self.finding("invalid", "invalid-supersession", PERMISSION_REGISTER, "Expected a list of replacements.")
+            return
+        for item in scoped:
+            if not isinstance(item, dict) or not all(
+                    isinstance(item.get(k), str) and item[k].strip()
+                    for k in ("permission_id", "supersedes", "scope", "retained_evidence")):
                 self.finding("invalid", "invalid-supersession", PERMISSION_REGISTER, "Incomplete scoped replacement.")
                 continue
             replacements.append((item["permission_id"], item["supersedes"]))

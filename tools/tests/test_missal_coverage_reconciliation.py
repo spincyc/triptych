@@ -189,6 +189,27 @@ class ReconciliationTests(unittest.TestCase):
         self.write(path, '[traditions.two]\nrite_family="byzantine"\nregion="unknown"\nsubregion=" "\n')
         audit.taxonomy({"one"})
         self.assertEqual({"missing-subregion", "stale-membership"}, {row["code"] for row in audit.findings})
+        for value, code in [('traditions=[]', 'invalid-taxonomy'),
+                            ('[traditions.one]\nrite_family="byzantine"\nregion=[]\nsubregion="Rome"', 'unknown-region')]:
+            self.write(path, value)
+            audit = REPORT.Audit(self.root)
+            audit.taxonomy({"one"})
+            self.assertEqual([code], [row["code"] for row in audit.findings])
+
+    def test_malformed_permission_metadata_reports_findings(self):
+        name = REPORT.PERMISSION_REGISTER
+        path = REPORT.REVIEWS + name + ".json"
+        for changes, code in [
+                ({"register_counts": None}, "invalid-permission-register"),
+                ({"register_counts": {"original_instrument_strict": {"batch5_with_stated_caveat": [None]}}},
+                 "invalid-permission-caveats"),
+                ({"scoped_supersessions": [None]}, "invalid-supersession"),
+                ({"permissions": [{"id": "entry", "evidence_basis": []}]}, "invalid-evidence-basis")]:
+            with self.subTest(changes=changes):
+                self.write(path, json.dumps({"id": name, "register_counts": {}, "permissions": [], **changes}))
+                audit = REPORT.Audit(self.root)
+                audit.permissions()
+                self.assertIn(code, {row["code"] for row in audit.findings})
 
     def test_permission_register_distinguishes_copies_and_scoped_supersessions(self):
         name = REPORT.PERMISSION_REGISTER
