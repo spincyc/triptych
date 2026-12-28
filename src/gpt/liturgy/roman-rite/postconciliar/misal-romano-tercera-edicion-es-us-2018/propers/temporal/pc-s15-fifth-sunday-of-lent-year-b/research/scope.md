@@ -236,8 +236,9 @@ describe la base bíblica y no la formulación española de la súplica.
   en Jerusalén, hacia 1048–1015 a. C. en ese cómputo. Se separan los
   vv. 3-4 de 12-15 y se identifica la respuesta 12a. Tanto la súplica
   inicial como la segunda piden purificación. En Sal 129 (130) el
-  título gradual no da nombre ni ocasión. La nota de Haydock sobre
-  el v. 1 recoge como hipótesis la composición tras el pecado de David.
+  título gradual no da nombre ni ocasión. La nota al v. 1 en la edición
+  de Haydock recoge la hipótesis de Berthier de que David pudo componer
+  el salmo después de su pecado.
   El límite crítico de hacia 165 a. C. para la composición anterior a esa fecha se refiere al Salterio.
 - Jr 31 recuerda la salida de Egipto. El crecimiento del libro a
   partir del rollo de hacia 604 a. C. no fecha el oráculo.
@@ -259,7 +260,8 @@ describe la base bíblica y no la formulación española de la súplica.
   sin fechar la visión, la vuelta a Israel y la redacción del libro.
 - Rm 1, 7 nombra a los destinatarios. Para la escritura se proponen
   Corinto o Cencreas, hacia 57–58 d. C. Véanse Rm 15, 25-26, los
-  argumentos de Cornelio a Lápide y las notas de Haydock. Para Hb,
+  argumentos de Cornelio a Lápide y, en la edición de Haydock, la
+  introducción de Robert Witham a Romanos y su nota a Rm 15, 25-28. Para Hb,
   Italia, quizá Roma, y hacia el 63 dentro de propuestas del 60 al
   64 son datos de la tradición sobre su composición. No establecen
   autoría ni lugar de la súplica.

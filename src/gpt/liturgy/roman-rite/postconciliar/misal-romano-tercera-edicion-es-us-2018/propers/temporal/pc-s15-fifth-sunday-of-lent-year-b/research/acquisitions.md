@@ -106,6 +106,7 @@ directa de las reservas sobre cada edición.
 | [newadvent-08334a-dd4ae528-article-text](<https://www.newadvent.org/cathen/08334a.htm>) | Jeremias, línea 45 | 2026-08-26 | public-domain | 39977 | `d90971c5159e5d8000aeced4cc2ff634fa8ed80574d609f84fe29ab6a360784e` |
 | [newadvent-08438a-7620a92c-article-text](<https://www.newadvent.org/cathen/08438a.htm>) | Gospel of St. John, línea 95 | 2026-08-26 | public-domain | 42873 | `0315e7dac54885ebbb5324b88bd95105c1a946a23a67e544115cae55fd563cef` |
 | [newadvent-08179b-d4ee13fd-article-text](<https://www.newadvent.org/cathen/08179b.htm>) | Isaias, líneas 11 y 25 | 2026-08-26 | public-domain | 37289 | `9b40deed12c9b2a23e91a0ed829049ba2c313e22b0b8442224d2cea7c8d4a2f7` |
+| [ia-facsimile-pdf-9d2dd602](<https://archive.org/download/haydock-douay-rheims-catholic-bible/Haydock%20Douay-Rheims%20Catholic%20Bible.pdf>) | PDF 20, 826, 1560 y 1582 | 2026-08-21 | unresolved | 327647532 | `9d2dd602cc4a574a8300936c37b7e2f1b3be938803acc6a607cbf5622a2fcab2` |
 | [psalms-introduction-0940c05d](<https://bible.usccb.org/bible/psalms/0>) | Introducción al Salterio, HTML 914–917 | 2026-12-26 | restricted | 74502 | `0940c05d3ebc21777c8287c6681cb72d5e581314c5cebd995628c2a7f29799bd` |
 | [john-introduction-html-05da16d9](<https://bible.usccb.org/bible/john/0>) | Introducción a Juan, HTML 669–679 | 2026-12-27 | restricted | 59350 | `05da16d96f532c6f768d8266dc72dae5ae5a190024baf4188171af155d306a81` |
 
@@ -131,6 +132,12 @@ tamaño y la huella corresponden al texto extraído de New Advent. Se
 conserva la fecha de adquisición del original. La consulta de las fichas
 de pasaje para la [cronología](chronology.toml) y los lugares no supone
 haber cotejado de nuevo cada edición ni el comentario íntegro.
+
+En el facsímil de la edición de Haydock se cotejaron las atribuciones
+de tres fichas. En el Sal 129, 1 la nota sobre David termina en «Bert.».
+La propuesta de fecha en la introducción a Romanos y la de lugar en la
+nota a Rm 15, 25-28 llevan la sigla «Wi.». La advertencia del volumen
+identifica a Robert Witham. La consulta se limitó a esos datos históricos.
 
 De las introducciones de la *New American Bible, Revised Edition* se
 consultaron las fichas de los extractos `psalms-reader-fb2773a2` y
