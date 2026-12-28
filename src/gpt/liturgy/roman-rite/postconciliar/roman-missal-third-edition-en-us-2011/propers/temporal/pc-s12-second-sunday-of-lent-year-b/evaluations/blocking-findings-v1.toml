@@ -50,23 +50,23 @@ run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 2
 accepted_count = 1
-advisory_count = 3
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
@@ -95,45 +95,99 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 1
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "c6286bdee089138e"
+workflow = "proper-study"
+workflow_version = 26
+standing = 2
+accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md lines 341-343 and 666 (canonical source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/40-listening.tex lines 49-51, footnote 59)"
+problem = "Under 'Why the Father speaks twice', footnote 59 cites 'Thomas, Summa theologiae, third part, question 45, article 4, main reply and reply to objection 2' for a paragraph asking why the Father speaks again at the Transfiguration and explaining adoption by grace at Baptism and glory at the Transfiguration. Direct inspection of Summa theologiae III q. 45 a. 4 (src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/artifacts/pg19950-body-4597132e/source.txt lines 22668-22725, and verified passages iii-45-4-reply-1.toml and iii-45-4-reply-2.toml) shows that Reply to Objection 2 addresses why the Holy Spirit appeared as a dove at Baptism and as a bright cloud at the Transfiguration so that the whole Trinity is manifested—a subject absent from this paragraph. The question of speaking twice belongs to Objection 1 and Reply to Objection 1, while the adoption-and-conformity argument in the paragraph is carried by the main reply (corpus), which is already bound in research/source-bindings.toml."
+required_result = "Correct footnote 59 in sections/40-listening.tex to remove the erroneous 'and reply to objection 2' citation so that it cites 'Thomas, Summa theologiae, third part, question 45, article 4, main reply' (already bound and sufficient for every claim in the paragraph; do not add an unbound locus unless research binds III.45.4.reply-1), and regenerate the canonical web conversion."
+repair_target = "study"
+
+[[findings]]
+stage = "web-review"
+id = "WEB-002"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md lines 217 and 606 (canonical source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/30-gift.tex line 9, footnote 29)"
+problem = "The second paragraph under 'Why it has to be Isaac' opens 'In the next chapter God calls Isaac the only son. St. Augustine begins with the apparent contradiction. Who was Ishmael's father?' and cites only Augustine, The City of God XVI.32 (footnote 29). Direct inspection of the bound witnesses shows this conflates Augustine's argument with Chrysostom's: in The City of God XVI.32 (Dods vol. II, lines 5873-5909), Augustine's Genesis lemma calls Isaac 'well-beloved son' rather than 'only son', and the apparent contradiction Augustine resolves is within Genesis 21:12-13 ('How then is it said, \"In Isaac shall thy seed be called,\" when God calls Ishmael also his seed?'). The question about calling Isaac 'only-begotten' and asking 'Of whom was Ishmael sprung?' belongs to John Chrysostom, Homilies on Hebrews 25.3 (NPNF first series, vol. 14, lines 46040-46045)."
+required_result = "Revise sections/30-gift.tex lines 9-11 so that Augustine is credited accurately with reconciling God's two statements about Abraham's 'seed' in Genesis 21:12-13 (through Romans 9 on the children of promise), while the question about calling Isaac 'only-begotten' despite Ishmael ('Of whom was Ishmael sprung?') is attributed to John Chrysostom in Homilies on Hebrews 25.3, keeping footnotes 29 and 30 aligned with each Father's actual text, and regenerate the canonical web conversion."
+repair_target = "study"
 
 [[accepted]]
 stage = "synthesis-review"
 id = "SYN-001"
 severity = "accepted"
-location = "sections/synthesis-04-themes.tex:8, compared with sections/20-treatment.tex:9"
-problem = "The concise version adds that Bellarmine credits Augustine for the two kinds of fear. The expansive study explains the same distinction under Bellarmine alone. The credit comes from O’Sullivan’s Bellarmine on Psalm 26:8–9, line 941, and the cited condensed Augustine on Psalm 27 §§8–9 does not spell it out."
-required_result = "For strict verbal alignment with the expansive study, introduce the example with ‘St. Robert Bellarmine distinguishes two kinds of fear.’"
-accepted_because = "The sentence accurately reports what Bellarmine says in the very passage the expansive study uses. It marks the attribution as indirect and adds no independent appeal to Augustine. Removing the credit would trade a true, more precise attribution for a less informative one."
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-04-themes.tex:8 (compared with sections/20-treatment.tex:9)"
+problem = "The concise thematic opening states that St. Robert Bellarmine credits St. Augustine with the distinction between servile and holy fear, whereas the expansive study introduces the same distinction under Bellarmine alone. Direct inspection of O'Sullivan's Bellarmine on Psalm 26:8-9 (line 941) confirms that Bellarmine explicitly attributes this distinction to Augustine, while the cited condensed NPNF Augustine on Psalm 27 §§8-9 does not spell it out."
+required_result = "For strict verbal alignment with the expansive study, introduce the example with 'St. Robert Bellarmine distinguishes two kinds of fear.'"
+accepted_because = "The sentence accurately reports what Bellarmine says in the very passage the expansive study uses, marks the attribution to Augustine as indirect, and adds no independent appeal to Augustine. Removing the credit would trade a true, more precise attribution for a less informative one."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-90-notes.tex:10"
+problem = "Reference 2 lists Romans 8:22--25, 29 as biblical context in Douay--Rheims Challoner, but sections/homily-10-spoken.tex draws explicitly only on Romans 8:23 (within 8:22--25, waiting and groaning for the redemption of the body at line 29) and on Philippians 3:21 via St. Thomas Aquinas, Summa theologiae III, q. 45, a. 1, corpus (bodies made like Christ's glorious body at lines 17 and 51), without specifically citing or paraphrasing Romans 8:29."
+required_result = "If sections/homily-90-notes.tex is revised in a future pass, either remove the unused ', 29' from Reference 2 (leaving 'Romans 8:22--25') or note that St. Thomas's bodily-conformity promise in Reference 5 cites Philippians 3:21."
 
 [[advisories]]
 stage = "study-review"
 id = "STU-001"
 severity = "advisory"
-location = "sections/20-treatment.tex:9, on the two kinds of fear"
-problem = "Bellarmine does give the comparison of servants, but O’Sullivan on Psalm 26:8–9 expressly credits Augustine with the distinction between servile and holy fear. The transition from the preceding paragraph can make this sound like Bellarmine’s independent discovery."
-required_result = "Identify the debt through the source actually cited. For example, “Bellarmine credits Augustine with a way to tell these two fears apart. What does the servant want his master to do?” Keep the contrast that follows and the reference to Bellarmine."
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/20-treatment.tex:9"
+problem = "Bellarmine gives the comparison of the two servants in O'Sullivan's abridgment on Psalm 26:8-9, but expressly credits St. Augustine with the distinction between servile and holy fear. The transition from the preceding paragraph can make this read as Bellarmine's independent distinction."
+required_result = "Identify Bellarmine's explicit debt to Augustine through the cited passage (for example, 'Bellarmine credits Augustine with a way to tell these two fears apart: what does the servant want his master to do?') while keeping the contrast and citation to Bellarmine."
 
 [[advisories]]
 stage = "study-review"
 id = "STU-002"
 severity = "advisory"
-location = "sections/30-gift.tex:35, on the purpose of the oath"
-problem = "“The oath is for the sake of those who doubt him” loses the corrective force of Augustine’s conclusion in City of God XVI.32. He calls the oath both confirmation of the promise and a rebuke to unbelief."
-required_result = "Retain both parts of Augustine’s thought, for example, “For Augustine the oath confirms what God has promised and rebukes those who will not believe him.”"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/30-gift.tex:35"
+problem = "'The oath is for the sake of those who doubt him' compresses Augustine's conclusion in The City of God XVI.32, which calls God's oath both a confirmation of the promise and a reproof to the unbelieving."
+required_result = "Retain both parts of Augustine's conclusion (for example, 'For Augustine the oath confirms what God has promised and rebukes those who will not believe him.')."
 
 [[advisories]]
 stage = "study-review"
 id = "STU-003"
 severity = "advisory"
-location = "sections/40-listening.tex:63, final sentence"
-problem = "The warning about concealing an injury arrives without a case or question about concealment. It interrupts the comparison between two commands with precise limits just before the discussion of public testimony."
-required_result = "Keep the boundary explicit through the particular event and time Jesus specifies. For example, “Jesus tells the three to keep silent about what they saw on the mountain until he has risen.” End the paragraph there."
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/40-listening.tex:63"
+problem = "The closing sentence ('There is no warrant here for requiring anyone to conceal an injury.') arrives without a raised question about concealing harm and interrupts the comparison between Abraham's second command and the disciples' time-bounded silence before the discussion of public testimony."
+required_result = "Keep the boundary explicit through the event and time Jesus specifies (for example, 'Jesus tells the three to keep silent about what they saw on the mountain until he has risen.') and end the paragraph there."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex:5"
+problem = "After derive-synthesis 1 modified sections/synthesis-05-commentary.tex to align with the repaired canonical study, generation-metadata.tex records only the author-study 1 repair of WEB-001 and WEB-002 in the canonical study and does not record the derive-synthesis 1 concise-study alignment contribution (or a separate model contribution entry if another model or runtime performed derive-synthesis 1)."
+required_result = "Update generation-metadata.tex to reflect the actual model contribution for the derive-synthesis 1 alignment of sections/synthesis-05-commentary.tex (appending a separate entry if model, qualifiers, or runtime differed, or noting the synthesis alignment on the matching contribution)."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/production-review.md:156-158"
+problem = "The derive-synthesis 1 entry records the citation and attribution alignment cleanly but omits the updated substantive word count of the concise study (now 3,396 substantive words: 720 in sections/synthesis-04-themes.tex and 2,676 in sections/synthesis-05-commentary.tex, up from 3,375 in derive-synthesis 0)."
+required_result = "Record the updated concise-study substantive word count (3,396 words: 720 in thematic pages and 2,676 in developed commentary) in the derive-synthesis 1 section of research/production-review.md."

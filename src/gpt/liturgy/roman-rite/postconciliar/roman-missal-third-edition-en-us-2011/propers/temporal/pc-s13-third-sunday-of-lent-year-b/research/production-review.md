@@ -226,3 +226,54 @@ and six references. The isolated Markdown conversion preserved the
 entire speech after normalizing apostrophes. Author probe SHA-256
 `d9505f081616508f596cb5544f155fd6c787cf2c609f16f66a2317b68ff33622`.
 Independent review remains separate. No site or print build was made.
+
+## Research · research 4 · 28 December 2026
+
+Narrow repair for `WEB-001` only; no other research records, source
+bindings, interpretations, or authored study sections were altered.
+
+In `research/chronology-inputs.toml`, replaced all internal shorthand
+prefixes (`S`, `R`, `A/R`, and bare `A`/`B`) across all 39 element
+`name` fields and non-scriptural reasons with plain reader-facing
+English labels matching the study's map and text headings (`Sunday
+Entrance, eyes`, `Sunday Entrance, new spirit`, `First Scrutiny
+Entrance, new spirit`, `First Scrutiny Entrance, thirst`, `Year B`
+and `Year A and First Scrutiny` readings, psalms, responses, verses,
+and Gospels, `Sunday Communion, Year B`, `Sunday Communion, Year A`,
+`First Scrutiny Communion`, and corresponding plain labels for the
+composed prayers). Removed the duplicated `6:69` on `peter`
+(`Year B response (Lectionary John 6:68c)`) and replaced raw ASCII
+hyphens with en dashes on `peace` (`Year A and First Scrutiny second
+reading (Lectionary Rom. 5:1–2, 5–8)`).
+
+Regenerated `research/chronology.toml`, `research/chronology-annotations.tex`,
+`research/chronology-table.tex` (row keys unchanged), and
+`generated/scriptural-date-location.tex` (`generated/scriptural-date-location-page.tex`
+unchanged) via `tools/tpt proper-chronology record --write`,
+`tools/tpt proper-chronology annotations --presentation orientation-v4 --write`,
+and `tools/tpt document-types refresh`. Verified zero remaining internal
+shorthand prefixes, raw ASCII verse-range hyphens, or duplicate `6:69`
+labels across all 21 passage groups in the table and evidence notes, as
+well as zero orientation-v4 production-vocabulary or straight-quote
+matches.
+
+Verified `scripts/_proper_study.py check --phase research --require-source-dispositions --mode source`,
+`tools/tpt document-types refresh --check`, and
+`tools/tpt check-content-preflight` for both `research` (including
+`chronology-record-current`, `chronology-annotations-current`, and
+`chronology-claims-supported`, 21 scriptural elements, 60 corpus
+assertions, 59 projected candidates, 46 orientation rows) and
+`synthesis` editions. An isolated Markdown conversion probe of the
+canonical study confirmed all 21 passage groups and evidence headings
+render cleanly in reader form (probe Markdown SHA-256
+`1c1e0306258b2217479250c902060f7f22494813ec71924e3be4bae6db56682b`).
+Downstream canonical web rebuild and independent review remain for
+subsequent stages.
+
+## Concise study · derive-synthesis 2 · 28 December 2026
+
+Confirmed after `study-review 2` that `synthesis.tex` imports the regenerated `generated/scriptural-date-location-page.tex` directly and that all concise prose sections (`sections/synthesis-*.tex`) remain aligned with the canonical study; no concise study prose edits required.
+
+## Homily · derive-homily 1 · 28 December 2026
+
+Confirmed after `synthesis-review 2` that `sections/homily-10-spoken.tex` and `sections/homily-90-notes.tex` are unaffected by the `WEB-001` chronology label repair and remain aligned with the canonical study; no homily prose edits required.

@@ -177,3 +177,43 @@ include 32 restricted sources. All 30 spoken paragraphs matched the
 isolated Markdown conversion after normalizing apostrophes. The
 delivery note agrees with the final count. This author check included
 no independent review, rendered inspection or print proof.
+
+## Expansive study · 28 December 2026 · author-study 2
+
+Targeted repair for blocking web-review finding `WEB-001` (`repaired`).
+The body prose, substantive word count (8,276 words in the opening,
+explanations, two interpretations and comparison), appointed texts and
+research scope and limits are unchanged.
+
+- Verified Augustine's *De consensu evangelistarum* passage records at
+  `src/sources/works/augustine/de-consensu-evangelistarum/editions/2026-sophia-scriptura-csel43-latin/passages/2-127-128.toml`
+  (printed CSEL 43:228–231; transcription lines 181–182) and
+  `src/sources/works/augustine/de-consensu-evangelistarum/editions/2026-sophia-scriptura-csel43-latin/passages/3-54-56.toml`
+  (printed CSEL 43:341–344; transcription lines 266–268), together with
+  `edition.toml` (Franz Weihrich, ed., CSEL 43, 1904).
+- Updated `sections/90-apparatus.tex` (References, item 8) to replace
+  the transcription line numbers `pp.~181--182, 266--268` with the
+  verified printed CSEL 43 page ranges `pp.~228--231, 341--344`.
+- Checked `sections/synthesis-90-apparatus.tex` and
+  `sections/homily-90-notes.tex` (as well as all companion sections):
+  neither cites *Harmony of the Gospels* / CSEL 43 or repeats
+  `181--182` or `266--268`, and no companion files were edited here.
+  Advisory finding `WEB-002` was left untouched under this narrow
+  repair scope.
+- Appended the contribution record to `generation-metadata.tex`.
+
+Verification passed after the repair: `document-types refresh --check`
+reported the generated entrypoints current; `document-schema check`
+reported 0 content schema errors across 3 outputs;
+`check-proper-components --phase content --edition research`,
+`check-generation-metadata`, `check-web-edition`, and
+`check-content-preflight --edition research` (79 bindings, 32
+restricted, 41 chronology rows, 12 used references) all passed. The
+isolated `web-edition` probe with pandoc 3.11 and Python Markdown
+3.11.4 succeeded, preserved all 25 unique appointed targets, and
+emitted `pp. 228–231, 341–344` in References item 8 (probe Markdown
+SHA-256
+`33e2c2b65d95dfa97f8f30efbd30c5278fe3c931d1bfbfd8b3b2e3449d60f29d`).
+Independent review of the updated canonical study, companion
+re-derivation and review, and canonical web generation and review
+remain separate. No print proof was requested.

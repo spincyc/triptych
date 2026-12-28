@@ -111,3 +111,52 @@ outputs passed. The isolated Markdown conversion from homily.tex passed.
 Author probe SHA-256
 `5b2dd041a8a17eb4deeb6e672b03d0690284430bb659c6aaeb760ecf95c45dec`.
 No independent homily review, site inspection or print export at this stage.
+
+## Expansive study · 28 December 2026 · author-study 1
+
+Narrow repair of the two blocking web-review findings on the canonical
+expansive study (`WEB-001` and `WEB-002`, both `repaired`), leaving all
+other study prose, research records, and companion outputs unchanged.
+
+- `WEB-001` (`repaired`): Corrected footnote 59 in
+  `sections/40-listening.tex` from `main reply and reply to objection 2`
+  to `main reply` for St. Thomas Aquinas, *Summa theologiae* III, q. 45,
+  a. 4, after direct verification of the bound English Dominican witness
+  and the verified Latin passages for `III.45.4.corpus`,
+  `III.45.4.reply-1`, and `III.45.4.reply-2`.
+- `WEB-002` (`repaired`): Revised `sections/30-gift.tex` lines 9–11 and
+  footnotes 29–30 after direct verification of the bound witnesses for
+  St. Augustine, *The City of God* XVI.32 (Dods, vol. II), and St. John
+  Chrysostom, *Homilies on Hebrews* 25.1–3 (NPNF first series, vol. 14,
+  Keble/Gardiner). Augustine is now credited accurately with reconciling
+  God's two statements about Abraham's “seed” in Genesis 21:12–13
+  through St. Paul in Romans 9:7–8 on the children of promise, while the
+  question about calling Isaac “only-begotten” despite Ishmael (“What
+  then? Of whom was Ishmael sprung?”) is attributed to Chrysostom in
+  *Homilies on Hebrews* 25.3.
+
+Appended the repair contribution entry to `generation-metadata.tex`. The
+opening, commentary, two interpretations, and comparison now contain
+7,355 words by whitespace count after removing headings, environment
+lines, sense labels, and footnotes. The existing scope and collation
+limits remain unchanged.
+
+Verification passed on the repaired canonical study:
+`document-types refresh --check` reported the leaf current;
+`check-generation-metadata` passed (1 canonical record, 0 inherited);
+`check-content-preflight --edition research` passed (53 bindings, 16
+chronology rows, 13 used references, 12 reader-facing files clear of
+house-voice and numbered-section defects, and no restricted text
+reproduced); and the isolated web-edition probe conversion using Pandoc
+3.11 and Python Markdown 3.11.4 passed. Author probe Markdown SHA-256
+`55252cf7e1b10d6921684c11288e2742916f5676f9c09d3cbf24aa2267576152`. No
+companion edits, print export, or independent re-review took place in
+this stage.
+
+## Concise study · 28 December 2026 · derive-synthesis 1
+
+Aligned `sections/synthesis-05-commentary.tex` with the repaired canonical study after `study-review 1`: separated Augustine's Genesis 21:12–13 / Romans 9:7–8 seed-of-promise distinction from Chrysostom's *Homilies on Hebrews* 25.1–3 question on calling Isaac only-begotten despite Ishmael, and corrected the *Summa theologiae* III, q. 45, a. 4 footnote from `replies to objections 2--4` to `replies to objections 3 and 4`. Substantive count is 3,396 words (720 in thematic pages and 2,676 in developed commentary). All other concise study sections remain unchanged.
+
+## Homily · 28 December 2026 · derive-homily 1
+
+Verified after `synthesis-review 1` that `sections/homily-10-spoken.tex` and `sections/homily-90-notes.tex` do not cite *The City of God* XVI.32, Chrysostom on Hebrews 25, or *Summa theologiae* III, q. 45, a. 4, and remain aligned with the repaired canonical study; no homily text edits required.

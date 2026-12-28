@@ -204,3 +204,49 @@ SHA-256
 `f498d6eb83a46807dd05e9f016f5a2013157a6a611e162c30a89ec34a141ecac`.
 Independent review and reader inspection remain separate. No site
 build or print export took place.
+
+## Expansive study · 27 December 2026 · author-study 2
+
+Independent web review returned two blocking findings (`WEB-001` and
+`WEB-002`) and two advisories (`WEB-003` and `WEB-004`). This narrow
+repair addressed only the two blocking findings without altering body
+prose, research records, appointment inventories, or the terminal
+apparatus; the substantive exposition retains the 8,495-word body
+counted in `author-study 1`, and the source limits recorded above remain
+in force.
+
+- WEB-001 (repaired). Restored one level-2 (`\section`) heading per
+  major study component so component and interpretation boundaries are
+  clear in `[TOC]` and the rendered HTML outline. In
+  `sections/10-texts.tex`, kept `\section{Scripture and prayers of the
+  Mass}` as the sole level-2 heading for all 36 appointed elements,
+  grouped the introductory items under `\subsection{The procession,
+  entrance and Collect}`, demoted the four remaining liturgical
+  groupings to `\subsection`, and demoted all 36 element entries to
+  `\subsubsection` while keeping every `\label{proper-<key>}` directly
+  after its heading. In `sections/20-treatment.tex`, added the
+  component-level heading `\section{Commentary on the prayers and
+  readings}`, demoted its four liturgical groupings to `\subsection`,
+  and demoted their 14 sub-topics to `\subsubsection`.
+- WEB-002 (repaired). Inserted `\subsection{The four senses}`
+  immediately before `\begin{fourSenses}` in both
+  `sections/30-obedience.tex` and `sections/40-gathering.tex`, so each
+  interpretation's four-senses block stands as an addressable level-3
+  sibling of its argument subsections (`#the-four-senses` and
+  `#the-four-senses_1`).
+- Advisory findings `WEB-003` and `WEB-004` in `sections/90-apparatus.tex`
+  were left untouched outside the authorized blocking-repair scope.
+
+Verification passed after the edits: `tools/tpt document-types refresh
+--check`, `publication.toml` schema validation,
+`tools/tpt check-content-preflight --edition research` (59 bindings,
+38 restricted sources, 41 chronology rows, 12 used references, 144
+inspected headings), `scripts/_proper_study.py check --phase content
+--edition research --mode source`, `tools/check-generation-metadata`,
+and `tools/check-web-edition`. The isolated web probe at
+`build/tpt-runs/4e6e8b7aed71795b/artifacts/author-study-0002/web-probe`
+with pandoc 3.11 and Python Markdown 3.11.4 produced Markdown SHA-256
+`b5856f4722f0a868d056a8eaba278168d9187d9bfbebc7d537e35e9266dfd0bc` with
+10 top-level H2 chapters in `[TOC]`, 36 unique `proper-*` targets on
+their `h4` headings, and both four-senses blocks headed at `h3`. No
+site build, print export, or independent web acceptance is claimed.

@@ -50,16 +50,16 @@ run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
-accepted_count = 0
-advisory_count = 2
+standing = 1
+accepted_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
@@ -71,7 +71,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 3
+iteration = 4
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
@@ -95,28 +95,66 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
-accepted_count = 0
+accepted_count = 1
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "d6100a5bd1df3d59"
+workflow = "proper-study"
+workflow_version = 26
+standing = 1
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md lines 575-758 (source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml -> generated/scriptural-date-location.tex and research/chronology-table.tex)"
+problem = "Internal single-letter research shorthand copied from instance/manifest.md and research/scope.md (S for the Sunday formulary, R for the First Scrutiny Ritual Mass, A/R for Year A or First Scrutiny, and bare A/B) appears across all 21 passage groups of Scriptural Date and Location and Evidence for each date (27 table rows, evidence headings, and cross-references using S, R, or A/R alone: lines 575, 583, 588, 591, 594, 597, 599, 601, 608, 613, 615, 619, 628, 652, 666, 674, 678, 682, 690, 696, 702, 704, 706, 722, 736, 742, 754, plus bare A/B on lines 576, 578, 580, 586, 603, 606, 611, 617, 620 and their evidence headings). Nowhere in the 993-line canonical web study are S, R, or A/R defined; the table legend (line 622) defines only Vg. and Heb. In Catholic liturgical usage R normally means Response, making labels such as 'R Entrance, thirst', 'R Communion', and 'A/R Response' confusing, and Appendix: Liturgical Resolution ten lines below (line 768) states that 'A' in Ritual Masses I.2 A means the first of the three Scrutinies—conflicting with 'A' = Year A and 'R' = First Scrutiny in the table above. In the same chronology-inputs.toml name fields, 'A/R Second reading, Romans 5:1-2,5-8 (Vulgate through 9a): Rom. 5:1–2,5–9a' (lines 619, 754) prints raw ASCII hyphens beside en dashes, and 'B Response, John 6:68c (Vulgate 6:69): John 6:69' (lines 617, 748) repeats '6:69' back-to-back. This recurring notation defect breaks the orientation-v4 reader-form requirement and web-review readability criteria."
+required_result = "In src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml, replace every internal shorthand prefix (S, R, A/R, and bare A/B) in the [[elements]] name fields with plain reader-facing labels consistent with the study's own headings, fix the ASCII hyphens in the Romans label, and remove the duplicated '6:69' in the John 6 response label. For example: rewrite 'S Entrance, eyes' as 'Sunday Entrance, eyes'; 'R Entrance, thirst' as 'First Scrutiny Entrance, thirst'; 'A/R First reading' as 'Year A and First Scrutiny first reading'; 'B First reading, long' as 'Year B first reading, long'; 'B Response, John 6:68c (Vulgate 6:69)' as 'Year B response (Lectionary John 6:68c)'; and 'A/R Second reading, Romans 5:1-2,5-8 (Vulgate through 9a)' as 'Year A and First Scrutiny second reading (U.S. Rom. 5:1–2, 5–8)'. Regenerate research/chronology.toml, research/chronology-annotations.tex, research/chronology-table.tex, generated/scriptural-date-location.tex, generated/scriptural-date-location-page.tex, and the canonical web Markdown so every passage label in Scriptural Date and Location and Evidence for each date is intelligible without internal research files."
+repair_target = "research"
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "accepted"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/synthesis-01-inventory.tex:4"
+problem = "The Entrance Antiphon row introduces parenthetical abbreviations 'Sunday (S)' and 'First Scrutiny Ritual Mass (R)', which are never used again anywhere in the concise study now that the regenerated Scriptural Date and Location table (research/chronology-annotations.tex) uses plain labels ('Sunday', 'First Scrutiny') instead of single-letter prefixes."
+required_result = "Remove the unused '(S)' and '(R)' parenthetical tags from the Entrance Antiphon row so it reads 'Sunday, cf.~Ps 25:15--16 or cf.~Ezek 36:23--26. First Scrutiny Ritual Mass, Ezek 36:23--26 or cf.~Is 55:1.' if this settled inventory file is ever reopened."
+accepted_because = "Both letters are defined inline beside their plain names ('Sunday (S)', 'First Scrutiny Ritual Mass (R)'), mislead no reader, and sit inside settled Page 1 inventory prose outside REVIEW_SCOPE; reopening synthesis authoring solely to drop six benign characters costs a repair round and risks shifting Page 1 table wrapping for no reader benefit."
 
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
 severity = "advisory"
-location = "sections/homily-10-spoken.tex:1–3"
-problem = "The opening says some Corinthians claimed Paul for their side, then almost immediately says some claimed to belong to Paul. The listener hears the nature of the quarrel twice before hearing Paul’s question."
-required_result = "Let the second paragraph explain the factions once. The first could read “When a quarrel broke out among the Christians in Corinth, Saint Paul wrote to ask them to stop.”"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex:1-3"
+problem = "The opening states that some Corinthians claimed Saint Paul for their side in the first sentence, then repeats in the fourth sentence that some claimed to belong to Paul before introducing Paul's question from 1 Corinthians 1:13."
+required_result = "State the Corinthian faction once in the second paragraph so the first paragraph reads without repeating the claim to belong to Paul (for example: 'When a quarrel broke out among the Christians in Corinth, Saint Paul wrote to ask them to stop.')."
 
 [[advisories]]
 stage = "study-review"
 id = "STU-001"
 severity = "advisory"
-location = "sections/40-trust.tex:55, with sections/10-texts.tex:144–149"
-problem = "“The title itself” can sound like the heading of Psalm 94. Augustine in Expositions on the Psalms 94.8 draws confidence from calling God our Maker. His invitation to weep is visible in the printed Challoner stanza, though a listener hears a call to kneel at Psalm 95:6 in the Year A Lectionary."
-required_result = "Name the words that give Augustine confidence and make the difference in wording audible. For example, “Where we hear a call to kneel at Mass, Augustine and the Douay Bible speak of weeping. Augustine finds courage to confess in the words ‘our Maker.’ The one who made us can restore his own work.”"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/40-trust.tex:55 (with src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/10-texts.tex:144-149)"
+problem = "The phrase \"the title itself\" can be mistaken for the Davidic superscription of Psalm 94 rather than the divine title \"our Maker\" from which Augustine draws confidence in Expositions on the Psalms 94.8; in addition, Augustine and the printed Challoner stanza invite weeping/mourning while the U.S. Year A Lectionary at Psalm 95:6 invites bowing and kneeling."
+required_result = "Clarify that Augustine draws confidence to confess from calling God \"our Maker\" and note the difference between kneeling in the Lectionary and weeping in Challoner and Augustine, for example: \"Where we hear a call to kneel at Mass, Augustine and the Douay Bible speak of weeping. Augustine finds courage to confess in the words 'our Maker.' The one who made us can restore his own work.\""
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md line 772 (source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-apparatus.tex line 12)"
+problem = "The sunday-b row in Appendix: Liturgical Resolution names 'the Communion from Psalm 83' without a parenthetical Hebrew number or local numbering cue, whereas The Mass on the Third Sunday of Lent (line 41) labels the same Communion 'Psalm 84' (Hebrew numbering) and The Scripture passages and the prayers (line 269) prints 'Psalm 83 (84):4–5'. A reader comparing the two tables sees two different psalm numbers without an inline cross-reference in the branch table."
+required_result = "Update the sunday-b row in src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-apparatus.tex to read 'Psalm 83 (84)' so the branch table matches the dual psalm numbering used in The Scripture passages and the prayers and Scriptural Date and Location."

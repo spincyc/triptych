@@ -50,23 +50,23 @@ run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 2
 accepted_count = 0
-advisory_count = 4
+advisory_count = 5
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
@@ -95,7 +95,7 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
@@ -105,13 +105,35 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[advisories]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "advisory"
-location = "sections/homily-10-spoken.tex:3, final sentence"
-problem = "“Tell us what he suffered” suggests that Hebrews 5:8 describes the sufferings. It tells us what the Son learned through them. Line 39 gives the sense accurately, so the argument remains clear."
-required_result = "Keep the opening contrast without implying a description of the Passion. For example, “In the very next breath the letter speaks of his suffering.”"
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "4e6e8b7aed71795b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 2
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L51-L403 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/10-texts.tex L1, L63, L161, L371, L413; sections/20-treatment.tex L1, L77, L215, L364)"
+problem = "The heading hierarchy breaks component boundaries and obscures interpretation boundaries in the rendered [TOC] and HTML document outline. In sections/10-texts.tex, the level-2 heading 'Scripture and prayers of the Mass' (L51) introduces all 36 appointed biblical passages and prayers—including the U.S. Lectionary readings—yet contains only the five introductory-rite entries before the remaining 31 entries break out into four sibling level-2 headings ('Year B, the grain of wheat' L79, 'Year A, the raising of Lazarus' L123, 'After the homily at the Third Scrutiny' L205, and 'The Eucharist and the blessing' L225), leaving the umbrella chapter without any Scripture readings in the collapsible reader TOC. Immediately below, sections/20-treatment.tex carries no component-level heading and emits four more peer level-2 headings ('The prayers of people in danger' L289, 'The promise to Jeremiah and the prayer of the Son' L311, 'The graves of Israel and the tomb of Lazarus' L347, and 'The elect and the people at the altar' L387) directly ahead of #lane-obedience (L405), #lane-gathering (L477), and 'The prayer and the harvest' (L561), flattening appointed texts, passage-by-passage commentary, and the two whole-Mass interpretations into twelve undifferentiated top-level chapters."
+required_result = "Restore one level-2 (\\section) heading per major study component so component and interpretation boundaries are clear in [TOC] and the HTML outline: in sections/10-texts.tex, keep \\section{Scripture and prayers of the Mass} as the single level-2 heading for all 36 appointed texts (either grouping the introductory rites and the four remaining liturgical parts as \\subsection headings with the 36 element entries as \\subsubsection headings retaining every \\label{proper-<key>} immediately after its heading, or placing all 36 entries directly as \\subsection headings under that one \\section); in sections/20-treatment.tex, add one component-level \\section heading for the passage-by-passage treatment, demoting its four liturgical groupings to \\subsection and their fourteen sub-topics to \\subsubsection; then regenerate the canonical web conversion."
+repair_target = "study"
+
+[[findings]]
+stage = "web-review"
+id = "WEB-002"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L451-L475, L533-L559 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/30-obedience.tex L185, L231-L245; sections/40-gathering.tex L227, L277-L290)"
+problem = "Neither interpretation's four-senses block (fourSenses definition list) has a heading of its own. In the rendered Markdown and HTML outline, the whole-Mass four-senses distillation of #lane-obedience (L461-L475) sits directly inside '### What a godparent undertakes' (L451), and the whole-Mass four-senses distillation of #lane-gathering (L545-L559) sits directly inside '### After the elect have gone' (L533). A reader sees the prose jump from the Blessing and Scrutiny directly into 'Literal.' on Egypt, Jeremiah, Hebrews, and Bethany with no heading separating the narrow final subsection from the interpretation's four-senses synthesis, and neither four-senses block appears in the reader's section outline."
+required_result = "Insert a level-3 subsection heading (for example \\subsection{The four senses}) immediately before \\begin{fourSenses} in both sections/30-obedience.tex and sections/40-gathering.tex, and regenerate the canonical web conversion so each interpretation's four-senses block stands as an addressable sibling of its argument subsections."
+repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -125,14 +147,30 @@ required_result = "Distinguish the two appeals when drafting. A asks that the el
 stage = "study-review"
 id = "STU-005"
 severity = "advisory"
-location = "sections/20-treatment.tex:27–30, on Thomas Aquinas, Commentary on the Psalms 42, no. 1 [87219]"
-problem = "The phrase “the cause for which a man suffers” can suggest that Thomas is explaining why each man incurred a penalty. He illustrates the difference in their cases by how they bear a common adversity, contrasting patience and impatience. The preceding account of merciful judgment is sound, and neither interpretation depends on the narrower wording."
-required_result = "Make Thomas’s example explicit. For instance, “Two people may face the same hardship. God can distinguish the patience of one from the impatience of the other.”"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/20-treatment.tex:29-32"
+problem = "Standing advisory carried forward from iteration 1 (body prose unchanged by the iteration-2 heading repair): the wording 'God can distinguish the cause for which a man suffers even when his penalty looks exactly like another's' on Thomas Aquinas, Commentary on the Psalms, Psalm 42, no. 1, can suggest that Thomas is explaining why each person incurred a judicial penalty rather than contrasting how people bear a common adversity (patience vs. impatience, as recorded in the prior study review and synthesis check of [87219]; the restricted Latin web text was not re-fetched in this offline pass). Neither interpretation turns on the narrower phrasing."
+required_result = "If revised in a future pass, state Thomas's contrast directly in terms of shared hardship rather than a judicial penalty (for example, that two people may endure the same hardship while God distinguishes the patience of one from the impatience of the other)."
 
 [[advisories]]
 stage = "synthesis-review"
 id = "SYN-PS42-ADVERSITY"
 severity = "advisory"
-location = "sections/synthesis-04-themes.tex:20–22"
-problem = "“The same penalty” can suggest that both men have been sentenced. Thomas on Psalm 42, no. 1, describes adversity shared by good and wicked people and distinguishes their responses to it. The commentary at lines 6–10 makes the broader meaning clear."
-required_result = "Use “even when both suffer the same misfortune” or illustrate Thomas's distinction with the patience of one sufferer and the impatience of another."
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/synthesis-04-themes.tex:20-22"
+problem = "Standing advisory carried forward from iteration 1 (unchanged outside REVIEW_SCOPE): 'even when both suffer the same penalty' on St. Thomas Aquinas, Commentary on the Psalms, Psalm 42, no. 1, can suggest a judicial sentence rather than shared adversity borne with patience or impatience. The developed commentary at sections/synthesis-05-commentary.tex:6-10 states the broader sense clearly ('The good and the wicked can suffer the same misfortune')."
+required_result = "If revised in a future pass, replace 'the same penalty' with 'the same misfortune' or 'the same hardship' so the wording reflects shared adversity rather than a judicial sentence."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L780 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L121-L122)"
+problem = "In References, the hyperlink on the entire work title '*General Instruction of the Roman Missal*' points only to Chapter II (https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2) while the entry cites 'chapters II, VII and VIII' (including GIRM 360, 365, and 372 in Appendix: Liturgical Resolution), leaving the bound Chapter VII and Chapter VIII URLs unlinked."
+required_result = "Remove the Chapter II hyperlink from the book title and link chapters II, VII, and VIII individually to their respective USCCB URLs (girm-chapter-2, girm-chapter-7, and girm-chapter-8) from research/source-bindings.toml, matching the per-section links already used in the Missale Romanum and Thomas Aquinas entries."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-004"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L772 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L95-L96)"
+problem = "Appendix: Scope and Qualifications refers to 'The publisher’s index' locating the U.S. Sunday and ritual Masses at pages 116 and 972, but neither the appendix nor References names the publisher (Catholic Book Publishing), leaving the page numbers unattributed across U.S. printings of the 2011 Roman Missal."
+required_result = "Identify Catholic Book Publishing where the index pagination is cited in sections/90-apparatus.tex (for example 'The Catholic Book Publishing general index locates the U.S. Sunday and ritual Masses at pages 116 and 972') or add that publisher identification in References."

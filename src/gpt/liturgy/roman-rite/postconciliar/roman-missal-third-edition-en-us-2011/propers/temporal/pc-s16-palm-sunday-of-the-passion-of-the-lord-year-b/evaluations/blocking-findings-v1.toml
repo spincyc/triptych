@@ -50,16 +50,16 @@ run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 1
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
@@ -83,19 +83,19 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
@@ -105,13 +105,34 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "b677a64a3a297e36"
+workflow = "proper-study"
+workflow_version = 26
+standing = 1
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md line 819 (References, item 8); canonical source src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/90-apparatus.tex line 59"
+problem = "References item 8 cites Augustine's Harmony of the Gospels as 'Corpus Scriptorum Ecclesiasticorum Latinorum 43, pp. 181-182, 266-268.' Those numbers are not printed pages of Franz Weihrich's CSEL 43 (1904): they are physical line numbers (181-182 and 266-268) of the tracked normalized source.txt file recorded in research/source-bindings.toml and in src/sources/works/augustine/de-consensu-evangelistarum/editions/2026-sophia-scriptura-csel43-latin/passages/2-127-128.toml and 3-54-56.toml. Those same bound passage records state the actual printed CSEL 43 pages as pp. 228-231 (for II.127-128) and pp. 341-344 (for III.54-56). Printing internal transcription line numbers as printed page numbers misleads a reader consulting CSEL 43 and leaks internal digitization coordinates into reader-facing References."
+required_result = "In sections/90-apparatus.tex line 59 (References, item 8), remove the erroneous 'pp.~181--182, 266--268' and either replace them with the verified CSEL 43 printed page ranges 'pp.~228--231, 341--344' (matching the bound passage records for II.127-128 and III.54-56) or omit page numbers and cite CSEL 43 (ed. Franz Weihrich, 1904) alongside the section loci already given in footnotes 3 and 10, then regenerate the canonical web conversion."
+repair_target = "study"
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
 severity = "advisory"
-location = "sections/homily-10-spoken.tex:13"
-problem = "The paragraph calls the exchange mockery, but ‘what it would take to convince them’ can still sound like a sincere condition for belief. Mark 15:31–32 reports a taunt, and Bede on verse 32 explicitly calls the promise false."
-required_result = "Report the condition as the mockers' own claim. For example, ‘The chief priests and the scribes were making fun of Jesus among themselves. They admitted he had saved others. They said they would believe he was the King of Israel if they saw him come down from the cross.’"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/homily-10-spoken.tex:13"
+problem = "Although the following sentence notes that the chief priests and scribes were making fun of Jesus and line 35 calls them mockers, opening paragraph 7 with 'talking among themselves about what it would take to convince them that Jesus was the King of Israel' momentarily makes Mark 15:31-32's scoffing taunt sound like a sincere discussion of terms; Bede on Mark 15:32 explicitly identifies their promise to believe as fraudulent."
+required_result = "State the condition from the outset as mockery rather than a candid inquiry, for example: 'By then the chief priests and the scribes were mocking him among themselves. Even as they made fun of him they admitted he'd saved others, and they taunted him to come down from the cross so they might see and believe.'"
 
 [[advisories]]
 stage = "research-review"
@@ -122,25 +143,25 @@ problem = "“The open ear comes before the supporting word” can sound like a 
 required_result = "When developing this inference, make the connection explicit. For example, “Isaiah first tells us how the servant helps the weary. The morning lesson that follows shows how he learns what to say.”"
 
 [[advisories]]
-stage = "study-review"
-id = "STU-SOLDIERS-REPLY"
-severity = "advisory"
-location = "sections/30-crown.tex:35–37"
-problem = "“The answer the soldiers want is easy to supply” leaves the reader looking for a question from the soldiers. In Mark 15:2–5 Pilate questions Jesus. In 15:16–20 the soldiers stage their own mock salute."
-required_result = "Give the transition a clear speaker and question, for example, “The soldiers make a joke of Pilate’s question about kingship. They dress the prisoner in purple and salute him as king.”"
-
-[[advisories]]
 stage = "synthesis-review"
 id = "SYN-001"
 severity = "advisory"
-location = "sections/synthesis-04-themes.tex:27–29"
-problem = "The last man named in the Passion paragraph is the Roman officer. At the preparation of the gifts, the reader has to supply the priest as the subject of both “he asks” and “he thanks.”"
-required_result = "Name the speaker when the scene changes. “In the Prayer over the Offerings the priest asks for our reconciliation with God. In the Preface he thanks the Father for what the innocent Christ has done for us sinners.”"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-04-themes.tex:27-29"
+problem = "The preceding paragraph ends with the Roman officer confessing the Son of God, so at the preparation of the gifts the pronouns in 'In the Prayer over the Offerings he asks for our reconciliation with God. In the Preface he thanks the Father...' lack an explicit nearby antecedent and require the reader to supply 'the priest'."
+required_result = "Name the priest explicitly when the liturgical action shifts to the altar prayers, for example: 'In the Prayer over the Offerings the priest asks for our reconciliation with God. In the Preface he thanks the Father for what the innocent Christ has done for us sinners.'"
 
 [[advisories]]
 stage = "synthesis-review"
 id = "SYN-002"
 severity = "advisory"
-location = "sections/synthesis-01-inventory.tex:10"
-problem = "The arrival row correctly allows a substitute chant in each form, but “another suitable chant in either form” leaves the subject of the chant implicit. Palm Sunday no. 10 specifies the Lord’s entrance for the Procession. No. 14 uses the broader direction for the Solemn Entrance. Both can be checked in The Lord’s Entrance, p. 308."
-required_result = "Distinguish the two directions in the arrival row. For example, “10. Responsory or another chant about the Lord’s entrance. 14. At the Solemn Entrance, the same responsory or another suitable chant.”"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-01-inventory.tex:10"
+problem = "The Arrival row reads '10, 14. Responsory or another suitable chant in either form,' which leaves implicit that Palm Sunday no. 10 (Procession) specifies another chant about the Lord's entrance whereas no. 14 (Solemn Entrance) uses the broader 'another suitable chant' direction."
+required_result = "Distinguish the two rubric directions in the Arrival row, for example: '10. Responsory or another chant about the Lord's entrance. 14. At the Solemn Entrance, the same responsory or another suitable chant.'"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md line 275 (rendered as <h4 id=\"the-burial-154047-long-form-only\"> under <h3 id=\"proper-passion-short\">); canonical source src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex line 284"
+problem = "In the rendered HTML heading hierarchy, 'The burial, 15:40-47, long form only' is an h4 (\\subsubsection) structurally nested inside <h3 id=\"proper-passion-short\">The Passion according to Mark, short form</h3>, even though Mark 15:40-47 belongs exclusively to the long form and the preceding line states 'The short account ends here.' Because the prose and heading wording prevent confusion for readers, this does not block on its own, but it produces an inaccurate document outline."
+required_result = "Promote \\subsubsection{The burial, 15:40--47, long form only} in sections/10-texts.tex line 284 to an unlabelled \\subsection (for example, \\subsection{Conclusion of the long Passion: the burial, 15:40--47}) so the HTML heading hierarchy closes #proper-passion-short before Mark 15:40-47 while leaving all 25 declared proper-* anchors unchanged."
