@@ -246,6 +246,19 @@ including the author register used by every study. The publication
 check returned all twenty runs to research for fresh review. The first
 inspection records identify the earlier versions only.
 
+The twenty renewed research reviews passed. At registration the twenty
+sets had 1,662 source bindings and 1,983 decisions on the use of sources.
+For the English U.S. studies the additions distinguish the two lengths
+of the readings in Lent III and locate the comments on John 9:1 and
+11:3 for Lent IV and V. For the Spanish studies the checks distinguish
+the several contributors to Haydock’s notes. The Latin paragraph of
+Bede admitted for Lent III in 1962 ends at PL 92, 480C. The wider unit
+is still deferred.
+
+On 28 December all twenty expansive studies passed the renewed author
+checks and content preflights without a change to the reader text.
+The independent readings of these versions follow separately.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
