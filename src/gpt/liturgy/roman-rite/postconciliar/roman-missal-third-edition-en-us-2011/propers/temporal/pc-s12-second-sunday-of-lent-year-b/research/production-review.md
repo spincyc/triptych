@@ -175,3 +175,25 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/c6286bdee089138e/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Reviews after integration, 28 December 2026
+
+Run `c6286bdee089138e`, iteration 2. Independent reviews passed for
+the research, study, synthesis, homily and study conversion. The current
+inputs matched all five reviews, including 252 research files and 49
+commentary links. The study reviewer noted one spelling difference
+(`STU-HEB-017`). Challoner prints “only begotten” in Hebrews 11:17.
+The study uses the hyphenated form found in Chrysostom's translator.
+That advisory remains open.
+
+In web review 2, GPT-6 Codex compared the study in Markdown and static
+HTML with its TeX and generated chronology. A fresh conversion reproduced
+all 79,584 reviewed bytes, SHA-256
+`c884e7375780b967f3d461fa1ef395dd63d0c3bc87c0ee58a4d70325b32b3485`.
+The three readers passed conversion checks. The synthesis and homily
+still need independent web inspection. This review covered no browser
+viewport, print edition or live page.
+
+The three existing local alpha records match the declared outputs under
+`perpetual-public-repository-2026`. The U.S. English catalog has one
+marker and the study, synthesis and homily links in the GPT Year B cell.

@@ -49,11 +49,11 @@ provider = "gpt"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
-accepted_count = 1
+accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
@@ -107,21 +107,12 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 2
 disposition = "PASS"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
-accepted_count = 1
+accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[accepted]]
-stage = "web-review"
-id = "WEB-001"
-severity = "accepted"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md line 397 (src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/40-escucha.tex line 79)"
-problem = "Footnote 30 (San Beda, Exposición del Evangelio de Marcos, III, sobre Mc 9, 8 de Torres Amat) is placed at the end of a five-sentence paragraph whose final two sentences summarize the post-Easter horizon and the disciples' questioning in Mc 9, 8–9, whereas Bede's tracked commentary (L255–L256) comments only on Mc 9, 8 (the scandal of the cross) and skips Mc 9, 9."
-required_result = "Move footnote 30 to the end of the third sentence ('...podría hacerle perder la fe.[^30]') so the citation scope visually closes right after Bede's remark rather than after the study's summary of Mc 9, 8–9."
-accepted_because = "The final two sentences do not attribute the Mc 9, 9 discussion to Bede, footnote 30 accurately names Mc 9, 8 alone, no reader is misled, and moving the marker would reopen settled study prose and require rebuilding the web conversion for zero substantive change."

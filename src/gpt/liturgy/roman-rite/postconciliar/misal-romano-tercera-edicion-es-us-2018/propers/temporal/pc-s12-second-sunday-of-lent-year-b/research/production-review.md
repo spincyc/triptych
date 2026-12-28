@@ -67,3 +67,28 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/3
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/30fc2257f40b0fbd/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Revisiones posteriores a la integración, 28 de diciembre de 2026
+
+En la ejecución `30fc2257f40b0fbd` se aprobaron la investigación
+(`research-review-0002`), el estudio (`study-review-0002`), la síntesis
+(`synthesis-review-0001`) y la homilía (`homily-review-0001`). Los
+archivos y las fuentes actuales coinciden con los de esas revisiones.
+Siguen vigentes los límites del [cotejo de los libros impresos](scope.md).
+
+La revisión `web-review-0001` pidió repetir la conversión del estudio
+(`WEB-RANGES`). Al cambiar la presentación de los intervalos de versículos
+en la cronología y sus notas, la copia anterior dejó de coincidir con el
+texto generado para Sal 26 (27), 8–9 y Mc 9, 2–10. Tras regenerarla,
+GPT-6 Codex cotejó el Markdown y el artículo en HTML local con el original
+en TeX y aprobó el estudio en `web-review-0002`. Se conservaron los 14
+destinos, las 13 filas del inventario, las 16 de la cronología, las dos
+interpretaciones con sus cuatro sentidos, las 17 citas y las 32 notas.
+Una nueva conversión reprodujo los 81 270 bytes del Markdown revisado,
+con SHA-256 `2ace402c5c090e13ccaf7d172152d93f9b798f13883cc82e6e981c038443b897`.
+
+Se comprobaron las tres entradas en TeX, los registros locales de la
+edición alfa y los tres enlaces del año B en el catálogo en español.
+Las tres conversiones pasaron los controles de fidelidad. La síntesis y
+la homilía quedan pendientes de inspección web independiente. Esta
+revisión no incluyó pruebas en navegador, impresión ni despliegue.
