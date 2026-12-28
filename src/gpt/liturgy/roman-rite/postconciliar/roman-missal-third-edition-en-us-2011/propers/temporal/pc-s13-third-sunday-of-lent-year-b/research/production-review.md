@@ -292,3 +292,28 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/d6100a5bd1df3d59/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Expansive study · author-study 3 · 28 December 2026
+
+After integration I counted 8,735 words by the method above. The
+study keeps the two Sunday choices and the First Scrutiny distinct.
+The two additional passages in the research record confirm the limits
+of the shorter readings. Thomas on Exodus 20:5 (*Summa theologiae*
+II–II, 108.4, reply 1) sees time for repentance in the delay across
+generations. Only the longer reading includes that verse. His comment
+on John 4 (IV.5, 87448) compares those who believed the woman with
+the greater number who heard Christ. The shorter Gospel keeps 39a
+and 40–42 and omits the explanation in 39b. Neither passage requires
+a change to the study.
+
+I checked the demand for a sign against Chrysostom on John XXIII.2–3
+and the imperative in John 2:19 against Thomas II.3. Augustine XI.2–4
+accepts the profession of faith and asks what a catechumen still awaits.
+Chrysostom XXIV.1 warns how quickly belief in signs can fade. The
+study distinguishes these explanations and leaves the limits on
+printed books and ritual texts stated above in place.
+
+Source, component, metadata and content checks passed for the study,
+including 134 bindings and 46 chronology rows. The author conversion
+kept all 39 targets and matched the earlier Markdown digest above.
+Independent review of the current sources remains separate.

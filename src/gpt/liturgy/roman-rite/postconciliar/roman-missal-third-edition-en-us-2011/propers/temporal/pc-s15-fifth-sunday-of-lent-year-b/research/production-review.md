@@ -266,3 +266,38 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/4e6e8b7aed71795b/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Expansive study · 28 December 2026 · author-study 3
+
+I rechecked the English study after integration. The opening, commentary,
+two interpretations and comparison still contain 8,495 words, excluding
+headings, footnotes, environment commands and sense labels. I compared
+both Sunday sets with the dated readings and checked the 36 appointments
+against the inventory, including the Third Scrutiny.
+
+In Hebrews 5, Chrysostom asks why Jesus would have to beg for his
+resurrection when he has the power to take up his life again. He takes
+the prayer to concern believers (VIII.3). Thomas distinguishes two ways
+to save someone from death (lecture 1). In John 12, Augustine's example
+of Judas providing food explains why serving Jesus requires following
+him (LI.11–12). Both arguments remain clear in the study.
+
+The additional selection from Thomas on John 11, lecture 1 [87489],
+agrees with the Latin on the sisters' message in verse 3. It concerns
+friendship and illness, including the objection from Job 4:7. The
+study's discussion of Martha and the unbinding of Lazarus still draws
+on lectures 4 and 6. I checked the Haydock facsimile at printed
+pp. 790, 1478 and 1581. Berthier allows a possible Davidic occasion
+for Psalm 129. Witham gives 57 or 58 for Romans and about 63 for
+Hebrews. The study requires no change to its text or credits.
+
+The assembly, publication, component, provenance, web declaration
+and research content checks passed with 60 bindings, 38 restricted
+sources, 41 chronology rows and 12 used references. The isolated
+conversion with pandoc 3.11 and Markdown 3.11.4 retained 36 distinct
+targets in source order and a four-senses heading for each interpretation.
+Markdown SHA-256
+`2e851a961ae30b0a2da593b3a472d896c4445461321314f7c9d858941403caf0`.
+The printed-book limits and the uncertainty about the Sunday Prayer
+over the People at the Ritual Mass remain. This check includes no
+print export or independent reader review.

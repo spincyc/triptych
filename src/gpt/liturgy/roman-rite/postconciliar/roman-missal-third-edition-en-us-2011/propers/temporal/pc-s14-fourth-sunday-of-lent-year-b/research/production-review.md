@@ -315,3 +315,36 @@ The [run record](../evaluations/proper-study-results/346f44981d8d4b52/record.md)
 findings, repairs and subsequent decisions.
 
 The revised synthesis retained its count of 3,829 words.
+
+## Expansive study after integration · author-study 3
+
+The new binding 182 covers Thomas on John 9:1. I compared the Latin
+selection with *Super Ioannem* 9, lecture 1 [87479]. Thomas follows
+Augustine in seeing humanity in the man born blind. The selection
+ends before the disciples ask whose sin caused his blindness.
+Chrysostom, *Homilies on John* LVI, explains why Jesus rules out the
+two causes they propose. The discussion of the sign and the hearing
+of sinners in John 9:31 still rests on Thomas's third lecture [87481],
+Chrysostom LVIII and Augustine, *Tractates on John* XLIV.13.
+
+I reread both interpretations against their sources. Rabanus takes
+the additional words about God in Jerusalem from Ezra 1:3 and asks
+how God can also travel with each exile (PL 109, 537D–538C).
+Augustine, *John* XII.13, asks how a sinner can do the truth before
+coming to the light. The light has already shown him what to confess.
+The distinction between confession and the work of putting a wrong
+right survives the comparison.
+
+The manuscript and credits remain unchanged. The same exclusions give
+8,390 substantive words. The Latin order at nos. 31, 32 and 746
+confirms the separate Sunday and Scrutiny choices. The limits on the
+printed U.S. books, Latin edition and Graduals still apply.
+
+The generated files were current. The content schema, 13 study
+source roles, components, generation metadata, provenance and research
+preflight passed with 182 bindings, 50 restricted sources, 51 chronology
+rows and 15 used references. The isolated conversion with pandoc and
+Markdown 3.11.4 retained all 37 anchors in order. Its Markdown SHA-256
+was `b05254a11a9cd750893cbeae29bd7db169cdf0c439529742f2f7ec27d3e653c0`.
+Independent study and web reviews remain separate. No print export
+was made.
