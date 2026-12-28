@@ -229,9 +229,11 @@ en fecha de la escena.
   las dos fechas en disputa para la llegada. Los versículos siguientes
   (4 Re 25, 9 y Jr 52, 13) narran el incendio sin fecharlo por separado.
   En los vv. 19 y 20 de Crónicas se distingue la caída de la ciudad
-  de la servidumbre. El año del mundo 3416 (Haydock según Ussher) y los
-  años 586, 587 o 588 a. C. (Reid y Meistermann, Schets, Petavio
-  según Sloet) son propuestas. Los setenta años de 20-21 y Jr
+  de la servidumbre. En la compilación de Haydock, la nota a Sal 70,
+  1 (p. 740) atribuye a Ussher el año del mundo 3416 para la caída
+  de Jerusalén. Se conserva esa cifra sin convertirla. Otras propuestas
+  son 586, 587 o 588 a. C. (Reid y Meistermann, Schets, Petavio
+  según Sloet). Los setenta años de 20-21 y Jr
   25, 11-12 son una duración, con marco más amplio que la ruina
   del templo. Para 22-23 se conserva el intervalo de las propuestas
   sobre Ciro, 538–536 a. C. La composición de Crónicas hacia fines
@@ -243,8 +245,12 @@ en fecha de la escena.
   versión el título de cántico gradual. Los vv. 3-4 describen la ciudad
   unida y la subida de las tribus. La petición de paz comienza en el
   v. 6. Se desconoce la fecha de la ocasión. Sal 136 nombra a
-  David y Jeremías en el título de Torres Amat. Haydock considera
-  la época de Jeremías y Belarmino permite la anticipación profética.
+  David y Jeremías en el título de Torres Amat. En la nota a Sal 136,
+  1 de la compilación de Haydock (p. 794), Challoner refiere el título
+  a la época de Jeremías y al cautiverio de Babilonia. La misma nota
+  recoge la posibilidad de que los cautivos expresaran su dolor en
+  Babilonia (Bossuet) o a la vuelta (Calmet). Belarmino permite la
+  anticipación profética.
   Los vv. 1, 3 y 7 sitúan el lamento de los cautivos en Babilonia
   después de la destrucción. La mención de Edom en 7 queda fuera.
   No se deduce un autor ni un día de composición del poema. El
