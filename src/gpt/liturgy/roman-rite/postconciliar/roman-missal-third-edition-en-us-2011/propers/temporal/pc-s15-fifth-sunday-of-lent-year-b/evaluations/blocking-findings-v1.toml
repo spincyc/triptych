@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
@@ -107,33 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L51-L403 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/10-texts.tex L1, L63, L161, L371, L413; sections/20-treatment.tex L1, L77, L215, L364)"
-problem = "The heading hierarchy breaks component boundaries and obscures interpretation boundaries in the rendered [TOC] and HTML document outline. In sections/10-texts.tex, the level-2 heading 'Scripture and prayers of the Mass' (L51) introduces all 36 appointed biblical passages and prayers—including the U.S. Lectionary readings—yet contains only the five introductory-rite entries before the remaining 31 entries break out into four sibling level-2 headings ('Year B, the grain of wheat' L79, 'Year A, the raising of Lazarus' L123, 'After the homily at the Third Scrutiny' L205, and 'The Eucharist and the blessing' L225), leaving the umbrella chapter without any Scripture readings in the collapsible reader TOC. Immediately below, sections/20-treatment.tex carries no component-level heading and emits four more peer level-2 headings ('The prayers of people in danger' L289, 'The promise to Jeremiah and the prayer of the Son' L311, 'The graves of Israel and the tomb of Lazarus' L347, and 'The elect and the people at the altar' L387) directly ahead of #lane-obedience (L405), #lane-gathering (L477), and 'The prayer and the harvest' (L561), flattening appointed texts, passage-by-passage commentary, and the two whole-Mass interpretations into twelve undifferentiated top-level chapters."
-required_result = "Restore one level-2 (\\section) heading per major study component so component and interpretation boundaries are clear in [TOC] and the HTML outline: in sections/10-texts.tex, keep \\section{Scripture and prayers of the Mass} as the single level-2 heading for all 36 appointed texts (either grouping the introductory rites and the four remaining liturgical parts as \\subsection headings with the 36 element entries as \\subsubsection headings retaining every \\label{proper-<key>} immediately after its heading, or placing all 36 entries directly as \\subsection headings under that one \\section); in sections/20-treatment.tex, add one component-level \\section heading for the passage-by-passage treatment, demoting its four liturgical groupings to \\subsection and their fourteen sub-topics to \\subsubsection; then regenerate the canonical web conversion."
-repair_target = "study"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-002"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L451-L475, L533-L559 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/30-obedience.tex L185, L231-L245; sections/40-gathering.tex L227, L277-L290)"
-problem = "Neither interpretation's four-senses block (fourSenses definition list) has a heading of its own. In the rendered Markdown and HTML outline, the whole-Mass four-senses distillation of #lane-obedience (L461-L475) sits directly inside '### What a godparent undertakes' (L451), and the whole-Mass four-senses distillation of #lane-gathering (L545-L559) sits directly inside '### After the elect have gone' (L533). A reader sees the prose jump from the Blessing and Scrutiny directly into 'Literal.' on Egypt, Jeremiah, Hebrews, and Bethany with no heading separating the narrow final subsection from the interpretation's four-senses synthesis, and neither four-senses block appears in the reader's section outline."
-required_result = "Insert a level-3 subsection heading (for example \\subsection{The four senses}) immediately before \\begin{fourSenses} in both sections/30-obedience.tex and sections/40-gathering.tex, and regenerate the canonical web conversion so each interpretation's four-senses block stands as an addressable sibling of its argument subsections."
-repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -163,7 +145,7 @@ required_result = "If revised in a future pass, replace 'the same penalty' with 
 stage = "web-review"
 id = "WEB-003"
 severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L780 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L121-L122)"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L788 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L121-L122)"
 problem = "In References, the hyperlink on the entire work title '*General Instruction of the Roman Missal*' points only to Chapter II (https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2) while the entry cites 'chapters II, VII and VIII' (including GIRM 360, 365, and 372 in Appendix: Liturgical Resolution), leaving the bound Chapter VII and Chapter VIII URLs unlinked."
 required_result = "Remove the Chapter II hyperlink from the book title and link chapters II, VII, and VIII individually to their respective USCCB URLs (girm-chapter-2, girm-chapter-7, and girm-chapter-8) from research/source-bindings.toml, matching the per-section links already used in the Missale Romanum and Thomas Aquinas entries."
 
@@ -171,6 +153,6 @@ required_result = "Remove the Chapter II hyperlink from the book title and link 
 stage = "web-review"
 id = "WEB-004"
 severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L772 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L95-L96)"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L780 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L95-L96)"
 problem = "Appendix: Scope and Qualifications refers to 'The publisher’s index' locating the U.S. Sunday and ritual Masses at pages 116 and 972, but neither the appendix nor References names the publisher (Catholic Book Publishing), leaving the page numbers unattributed across U.S. printings of the 2011 Roman Missal."
 required_result = "Identify Catholic Book Publishing where the index pagination is cited in sections/90-apparatus.tex (for example 'The Catholic Book Publishing general index locates the U.S. Sunday and ritual Masses at pages 116 and 972') or add that publisher identification in References."

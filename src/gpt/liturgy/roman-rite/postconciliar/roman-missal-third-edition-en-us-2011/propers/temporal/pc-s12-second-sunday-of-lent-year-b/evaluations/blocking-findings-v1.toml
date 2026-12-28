@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 1
 advisory_count = 6
 observation_count = 0
@@ -107,33 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "c6286bdee089138e"
 workflow = "proper-study"
 workflow_version = 26
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md lines 341-343 and 666 (canonical source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/40-listening.tex lines 49-51, footnote 59)"
-problem = "Under 'Why the Father speaks twice', footnote 59 cites 'Thomas, Summa theologiae, third part, question 45, article 4, main reply and reply to objection 2' for a paragraph asking why the Father speaks again at the Transfiguration and explaining adoption by grace at Baptism and glory at the Transfiguration. Direct inspection of Summa theologiae III q. 45 a. 4 (src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/artifacts/pg19950-body-4597132e/source.txt lines 22668-22725, and verified passages iii-45-4-reply-1.toml and iii-45-4-reply-2.toml) shows that Reply to Objection 2 addresses why the Holy Spirit appeared as a dove at Baptism and as a bright cloud at the Transfiguration so that the whole Trinity is manifested—a subject absent from this paragraph. The question of speaking twice belongs to Objection 1 and Reply to Objection 1, while the adoption-and-conformity argument in the paragraph is carried by the main reply (corpus), which is already bound in research/source-bindings.toml."
-required_result = "Correct footnote 59 in sections/40-listening.tex to remove the erroneous 'and reply to objection 2' citation so that it cites 'Thomas, Summa theologiae, third part, question 45, article 4, main reply' (already bound and sufficient for every claim in the paragraph; do not add an unbound locus unless research binds III.45.4.reply-1), and regenerate the canonical web conversion."
-repair_target = "study"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-002"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md lines 217 and 606 (canonical source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/30-gift.tex line 9, footnote 29)"
-problem = "The second paragraph under 'Why it has to be Isaac' opens 'In the next chapter God calls Isaac the only son. St. Augustine begins with the apparent contradiction. Who was Ishmael's father?' and cites only Augustine, The City of God XVI.32 (footnote 29). Direct inspection of the bound witnesses shows this conflates Augustine's argument with Chrysostom's: in The City of God XVI.32 (Dods vol. II, lines 5873-5909), Augustine's Genesis lemma calls Isaac 'well-beloved son' rather than 'only son', and the apparent contradiction Augustine resolves is within Genesis 21:12-13 ('How then is it said, \"In Isaac shall thy seed be called,\" when God calls Ishmael also his seed?'). The question about calling Isaac 'only-begotten' and asking 'Of whom was Ishmael sprung?' belongs to John Chrysostom, Homilies on Hebrews 25.3 (NPNF first series, vol. 14, lines 46040-46045)."
-required_result = "Revise sections/30-gift.tex lines 9-11 so that Augustine is credited accurately with reconciling God's two statements about Abraham's 'seed' in Genesis 21:12-13 (through Romans 9 on the children of promise), while the question about calling Isaac 'only-begotten' despite Ishmael ('Of whom was Ishmael sprung?') is attributed to John Chrysostom in Homilies on Hebrews 25.3, keeping footnotes 29 and 30 aligned with each Father's actual text, and regenerate the canonical web conversion."
-repair_target = "study"
 
 [[accepted]]
 stage = "synthesis-review"

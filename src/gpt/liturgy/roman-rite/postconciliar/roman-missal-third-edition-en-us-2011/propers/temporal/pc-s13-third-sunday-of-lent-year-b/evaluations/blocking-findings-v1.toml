@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 1
 advisory_count = 3
 observation_count = 0
@@ -107,24 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md lines 575-758 (source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml -> generated/scriptural-date-location.tex and research/chronology-table.tex)"
-problem = "Internal single-letter research shorthand copied from instance/manifest.md and research/scope.md (S for the Sunday formulary, R for the First Scrutiny Ritual Mass, A/R for Year A or First Scrutiny, and bare A/B) appears across all 21 passage groups of Scriptural Date and Location and Evidence for each date (27 table rows, evidence headings, and cross-references using S, R, or A/R alone: lines 575, 583, 588, 591, 594, 597, 599, 601, 608, 613, 615, 619, 628, 652, 666, 674, 678, 682, 690, 696, 702, 704, 706, 722, 736, 742, 754, plus bare A/B on lines 576, 578, 580, 586, 603, 606, 611, 617, 620 and their evidence headings). Nowhere in the 993-line canonical web study are S, R, or A/R defined; the table legend (line 622) defines only Vg. and Heb. In Catholic liturgical usage R normally means Response, making labels such as 'R Entrance, thirst', 'R Communion', and 'A/R Response' confusing, and Appendix: Liturgical Resolution ten lines below (line 768) states that 'A' in Ritual Masses I.2 A means the first of the three Scrutinies—conflicting with 'A' = Year A and 'R' = First Scrutiny in the table above. In the same chronology-inputs.toml name fields, 'A/R Second reading, Romans 5:1-2,5-8 (Vulgate through 9a): Rom. 5:1–2,5–9a' (lines 619, 754) prints raw ASCII hyphens beside en dashes, and 'B Response, John 6:68c (Vulgate 6:69): John 6:69' (lines 617, 748) repeats '6:69' back-to-back. This recurring notation defect breaks the orientation-v4 reader-form requirement and web-review readability criteria."
-required_result = "In src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml, replace every internal shorthand prefix (S, R, A/R, and bare A/B) in the [[elements]] name fields with plain reader-facing labels consistent with the study's own headings, fix the ASCII hyphens in the Romans label, and remove the duplicated '6:69' in the John 6 response label. For example: rewrite 'S Entrance, eyes' as 'Sunday Entrance, eyes'; 'R Entrance, thirst' as 'First Scrutiny Entrance, thirst'; 'A/R First reading' as 'Year A and First Scrutiny first reading'; 'B First reading, long' as 'Year B first reading, long'; 'B Response, John 6:68c (Vulgate 6:69)' as 'Year B response (Lectionary John 6:68c)'; and 'A/R Second reading, Romans 5:1-2,5-8 (Vulgate through 9a)' as 'Year A and First Scrutiny second reading (U.S. Rom. 5:1–2, 5–8)'. Regenerate research/chronology.toml, research/chronology-annotations.tex, research/chronology-table.tex, generated/scriptural-date-location.tex, generated/scriptural-date-location-page.tex, and the canonical web Markdown so every passage label in Scriptural Date and Location and Evidence for each date is intelligible without internal research files."
-repair_target = "research"
 
 [[accepted]]
 stage = "synthesis-review"

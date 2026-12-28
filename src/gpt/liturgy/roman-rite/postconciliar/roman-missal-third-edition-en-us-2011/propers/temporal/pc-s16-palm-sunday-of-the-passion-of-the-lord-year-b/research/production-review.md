@@ -217,3 +217,15 @@ SHA-256
 Independent review of the updated canonical study, companion
 re-derivation and review, and canonical web generation and review
 remain separate. No print proof was requested.
+
+## Independent reviews, 28 December 2026
+
+In GPT proper-study run `b677a64a3a297e36`, research review 1 passed (after 1 prior round(s); advisory RES-ISAIAH-ORDER); study review 2 passed (after 2 prior round(s)); synthesis review 1 passed (after 1 prior round(s); advisory SYN-001, SYN-002); homily review 1 passed (after 1 prior round(s); advisory HOM-001). Repaired blocking findings and standing advisories remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+
+An independent Gemini cold web review 1 passed for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md`, SHA-256 `a5c07275299d679a2d2935441f2de4ebc02e72fccbdec48ca721823602fa0431`) following the narrow blocking repairs after web review 0. The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The review excluded companion editions and print export.
+
+## Local publication records, 28 December 2026
+
+All 40 packet hashes and 39 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `a5c07275299d679a2d2935441f2de4ebc02e72fccbdec48ca721823602fa0431`); companions await full-site browser inspection.
+
+Under `release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b{,-synthesis,-homily}.json`, three `alpha` records carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.

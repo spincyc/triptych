@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
@@ -107,24 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md line 819 (References, item 8); canonical source src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/90-apparatus.tex line 59"
-problem = "References item 8 cites Augustine's Harmony of the Gospels as 'Corpus Scriptorum Ecclesiasticorum Latinorum 43, pp. 181-182, 266-268.' Those numbers are not printed pages of Franz Weihrich's CSEL 43 (1904): they are physical line numbers (181-182 and 266-268) of the tracked normalized source.txt file recorded in research/source-bindings.toml and in src/sources/works/augustine/de-consensu-evangelistarum/editions/2026-sophia-scriptura-csel43-latin/passages/2-127-128.toml and 3-54-56.toml. Those same bound passage records state the actual printed CSEL 43 pages as pp. 228-231 (for II.127-128) and pp. 341-344 (for III.54-56). Printing internal transcription line numbers as printed page numbers misleads a reader consulting CSEL 43 and leaks internal digitization coordinates into reader-facing References."
-required_result = "In sections/90-apparatus.tex line 59 (References, item 8), remove the erroneous 'pp.~181--182, 266--268' and either replace them with the verified CSEL 43 printed page ranges 'pp.~228--231, 341--344' (matching the bound passage records for II.127-128 and III.54-56) or omit page numbers and cite CSEL 43 (ed. Franz Weihrich, 1904) alongside the section loci already given in footnotes 3 and 10, then regenerate the canonical web conversion."
-repair_target = "study"
 
 [[advisories]]
 stage = "homily-review"
@@ -163,5 +154,5 @@ stage = "web-review"
 id = "WEB-002"
 severity = "advisory"
 location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md line 275 (rendered as <h4 id=\"the-burial-154047-long-form-only\"> under <h3 id=\"proper-passion-short\">); canonical source src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex line 284"
-problem = "In the rendered HTML heading hierarchy, 'The burial, 15:40-47, long form only' is an h4 (\\subsubsection) structurally nested inside <h3 id=\"proper-passion-short\">The Passion according to Mark, short form</h3>, even though Mark 15:40-47 belongs exclusively to the long form and the preceding line states 'The short account ends here.' Because the prose and heading wording prevent confusion for readers, this does not block on its own, but it produces an inaccurate document outline."
-required_result = "Promote \\subsubsection{The burial, 15:40--47, long form only} in sections/10-texts.tex line 284 to an unlabelled \\subsection (for example, \\subsection{Conclusion of the long Passion: the burial, 15:40--47}) so the HTML heading hierarchy closes #proper-passion-short before Mark 15:40-47 while leaving all 25 declared proper-* anchors unchanged."
+problem = "In the rendered HTML heading hierarchy, 'The burial, 15:40–47, long form only' remains an h4 (\\subsubsection) structurally nested inside <h3 id=\"proper-passion-short\">The Passion according to Mark, short form</h3>, even though Mark 15:40–47 belongs exclusively to the long form and the preceding line states 'The short account ends here.' Because the prose and heading wording prevent confusion for readers, this remains non-blocking, though it leaves an inaccurate document outline."
+required_result = "Promote \\subsubsection{The burial, 15:40--47, long form only} in src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex line 284 to an unlabelled \\subsection (for example, \\subsection{Conclusion of the long Passion: the burial, 15:40--47}) so the HTML heading hierarchy closes #proper-passion-short before Mark 15:40–47 while leaving all 25 declared proper-* anchors unchanged."

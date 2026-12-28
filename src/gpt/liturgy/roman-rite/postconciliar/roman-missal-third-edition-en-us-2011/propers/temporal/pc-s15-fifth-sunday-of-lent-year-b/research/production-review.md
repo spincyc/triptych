@@ -250,3 +250,15 @@ with pandoc 3.11 and Python Markdown 3.11.4 produced Markdown SHA-256
 10 top-level H2 chapters in `[TOC]`, 36 unique `proper-*` targets on
 their `h4` headings, and both four-senses blocks headed at `h3`. No
 site build, print export, or independent web acceptance is claimed.
+
+## Independent reviews, 28 December 2026
+
+In GPT proper-study run `4e6e8b7aed71795b`, research review 2 passed (after 2 prior round(s); advisory RES-EXORCISM-CALL); study review 2 passed (after 2 prior round(s); advisory STU-005); synthesis review 2 passed (after 2 prior round(s); advisory SYN-PS42-ADVERSITY); homily review 1 passed (after 1 prior round(s)). Repaired blocking findings and standing advisories remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+
+An independent Gemini cold web review 1 passed for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md`, SHA-256 `2e851a961ae30b0a2da593b3a472d896c4445461321314f7c9d858941403caf0`) following the narrow blocking repairs after web review 0. The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The review excluded companion editions and print export.
+
+## Local publication records, 28 December 2026
+
+All 47 packet hashes and 46 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `2e851a961ae30b0a2da593b3a472d896c4445461321314f7c9d858941403caf0`); companions await full-site browser inspection.
+
+Under `release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b{,-synthesis,-homily}.json`, three `alpha` records carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.

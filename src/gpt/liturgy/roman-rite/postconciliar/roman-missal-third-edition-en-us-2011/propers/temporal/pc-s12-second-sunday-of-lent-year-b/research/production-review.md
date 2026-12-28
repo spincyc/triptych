@@ -160,3 +160,15 @@ Aligned `sections/synthesis-05-commentary.tex` with the repaired canonical study
 ## Homily · 28 December 2026 · derive-homily 1
 
 Verified after `synthesis-review 1` that `sections/homily-10-spoken.tex` and `sections/homily-90-notes.tex` do not cite *The City of God* XVI.32, Chrysostom on Hebrews 25, or *Summa theologiae* III, q. 45, a. 4, and remain aligned with the repaired canonical study; no homily text edits required.
+
+## Independent reviews, 28 December 2026
+
+In GPT proper-study run `c6286bdee089138e`, research review 1 passed (after 1 prior round(s)); study review 1 passed (after 1 prior round(s); advisory STU-001, STU-002, STU-003); synthesis review 1 passed (after 1 prior round(s); advisory SYN-002, SYN-003; accepted SYN-001); homily review 1 passed (after 1 prior round(s); advisory HOM-001). Repaired blocking findings and standing advisories remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+
+An independent Gemini cold web review 1 passed for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md`, SHA-256 `c884e7375780b967f3d461fa1ef395dd63d0c3bc87c0ee58a4d70325b32b3485`) following the narrow blocking repairs after web review 0. The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The review excluded companion editions and print export.
+
+## Local publication records, 28 December 2026
+
+All 37 packet hashes and 36 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `c884e7375780b967f3d461fa1ef395dd63d0c3bc87c0ee58a4d70325b32b3485`); companions await full-site browser inspection.
+
+Under `release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b{,-synthesis,-homily}.json`, three `alpha` records carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
