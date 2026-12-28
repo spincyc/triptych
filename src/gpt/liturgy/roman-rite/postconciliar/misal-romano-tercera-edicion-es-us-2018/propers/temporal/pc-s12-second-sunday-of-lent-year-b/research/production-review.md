@@ -51,14 +51,19 @@ En Gn 22, 1-2. 9-13. 15-18, el padre que había obedecido al partir escucha el m
 
 **Comprobaciones.** Se generó la entrada de la homilía sin cambiar las de los estudios ni sus dos tablas de fechas. Se verificaron la estructura común de las dos lenguas, la procedencia, los componentes, el manifiesto de los tres documentos y la declaración web. Pasaron los controles de contenido de la homilía, incluidos los cuatro de español, con 56 vinculaciones, 25 fuentes restringidas y cinco referencias. La comprobación general de conversión se detuvo al enumerar publicaciones sin todas las entradas. La conversión directa de esta homilía con el mismo conversor conservó íntegros los 22 párrafos. SHA-256 del Markdown de prueba antes de la confirmación en Git, `117eb40786661ca17ec3e6c27538e8d325e83131c0b65fd94fbadaad9b222461`. Quedan para otras etapas la revisión independiente y la inspección del lector. No se hizo prueba de imprenta.
 
-## Independent reviews, 27 December 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-In GPT proper-study run `30fc2257f40b0fbd`, research review 1 passed after 1 prior revision round(s) (advisory RES-ES-LECTURA-001); study review 1 passed after 1 prior revision round(s) (advisory STU-ES-JURAMENTO, STU-ES-SILENCIO, STU-ES-ASPERSION); synthesis review 0 passed (advisory SYN-SALMO-001, SYN-ENTRADA-001); homily review 0 passed (advisory HOM-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Investigación 1](../evaluations/proper-study-results/30fc2257f40b0fbd/research-review-0001.json) · [Estudio 1](../evaluations/proper-study-results/30fc2257f40b0fbd/study-review-0001.json) · [Síntesis 0](../evaluations/proper-study-results/30fc2257f40b0fbd/synthesis-review-0000.json) · [Homilía 0](../evaluations/proper-study-results/30fc2257f40b0fbd/homily-review-0000.json) · [Edición web 0](../evaluations/proper-study-results/30fc2257f40b0fbd/web-review-0000.json)
 
-An independent Gemini cold web review 0 passed (accepted WEB-001) for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md`, SHA-256 `f6b58171ca271eccfe4b68b8c085808b8ba202654014fd467b27fa1bee48a37e`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+En la ejecución `30fc2257f40b0fbd` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`f6b58171ca271eccfe4b68b8c085808b8ba202654014fd467b27fa1bee48a37e`.
 
-## Local publication records, 27 December 2026
-
-All 27 packet hashes and 26 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `f6b58171ca271eccfe4b68b8c085808b8ba202654014fd467b27fa1bee48a37e`); the synthesis and homily readers remain converter-verified only.
-
-Under `release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/`, separate `alpha` records for `pc-s12-second-sunday-of-lent-year-b`, `pc-s12-second-sunday-of-lent-year-b-synthesis`, and `pc-s12-second-sunday-of-lent-year-b-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `es/library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/30fc2257f40b0fbd/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/30fc2257f40b0fbd/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.

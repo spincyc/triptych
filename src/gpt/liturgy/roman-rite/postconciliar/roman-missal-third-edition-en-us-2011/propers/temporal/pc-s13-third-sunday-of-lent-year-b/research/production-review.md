@@ -278,14 +278,17 @@ Confirmed after `study-review 2` that `synthesis.tex` imports the regenerated `g
 
 Confirmed after `synthesis-review 2` that `sections/homily-10-spoken.tex` and `sections/homily-90-notes.tex` are unaffected by the `WEB-001` chronology label repair and remain aligned with the canonical study; no homily prose edits required.
 
-## Independent reviews, 28 December 2026
+## Reviews before integration, 27–28 December 2026
 
-In GPT proper-study run `d6100a5bd1df3d59`, research review 4 passed (after 4 prior round(s)); study review 2 passed (after 2 prior round(s); advisory STU-001); synthesis review 2 passed (after 2 prior round(s); accepted SYN-003); homily review 1 passed (after 1 prior round(s); advisory HOM-001). Repaired blocking findings and standing advisories remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Research 4](../evaluations/proper-study-results/d6100a5bd1df3d59/research-review-0004.json) · [Study 2](../evaluations/proper-study-results/d6100a5bd1df3d59/study-review-0002.json) · [Synthesis 2](../evaluations/proper-study-results/d6100a5bd1df3d59/synthesis-review-0002.json) · [Homily 1](../evaluations/proper-study-results/d6100a5bd1df3d59/homily-review-0001.json) · [Web study 1](../evaluations/proper-study-results/d6100a5bd1df3d59/web-review-0001.json)
 
-An independent Gemini cold web review 1 passed for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md`, SHA-256 `b0db56ca7a96613357f5a0dbf7652a70616968bcfab5298eb9587b47518ac072`) following the narrow blocking repairs after web review 0. The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The review excluded companion editions and print export.
+Run `d6100a5bd1df3d59` passed the five reviews above. The web reviewer
+compared the study in Markdown and rendered HTML against its TeX source.
+The synthesis and homily need separate inspection. The reviewed study
+had SHA-256 `b0db56ca7a96613357f5a0dbf7652a70616968bcfab5298eb9587b47518ac072`.
 
-## Local publication records, 28 December 2026
-
-All 55 packet hashes and 54 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `b0db56ca7a96613357f5a0dbf7652a70616968bcfab5298eb9587b47518ac072`); companions await full-site browser inspection.
-
-Under `release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b{,-synthesis,-homily}.json`, three `alpha` records carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Three local alpha records and the catalog links were in place before
+integration with the main branch. The [first publication check](../evaluations/proper-study-results/d6100a5bd1df3d59/publication-gates-0000.json)
+found changes to shared files used in the research and web reviews.
+The [run record](../evaluations/proper-study-results/d6100a5bd1df3d59/record.md) preserves the original
+findings, repairs and subsequent decisions.

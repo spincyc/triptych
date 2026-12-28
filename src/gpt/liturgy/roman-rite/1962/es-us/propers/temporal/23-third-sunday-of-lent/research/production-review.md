@@ -72,14 +72,19 @@ En la lectura de ensayo sobre el texto se aclaró quién se quedó con el dinero
 
 Pasaron los controles de contenido, español, fuentes, componentes, procedencia, declaración web y generación de la entrada. La comprobación conjunta del esquema de las tres obras terminó sin errores. Los 22 párrafos se conservaron íntegros en la conversión de prueba a Markdown, con huella SHA-256 `31e15bcb2c3f1f8ca54c87b7a00354bcf65d67eba65d422111d453fc1d47c4e0`. Quedan pendientes la revisión independiente y la inspección de la edición web. No se hizo prueba de imprenta.
 
-## Independent reviews, 27 December 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-In GPT proper-study run `047d629e28c0351b`, research review 2 passed after 2 prior revision round(s) (advisory RES-BEDA-480C); study review 1 passed after 1 prior revision round(s) (advisory STU-005, STU-006); synthesis review 1 passed after 1 prior revision round(s) (advisory SYN-AMBROSIO-FUENTE); homily review 0 passed (advisory HOM-OFERTORIO-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Investigación 2](../evaluations/proper-study-results/047d629e28c0351b/research-review-0002.json) · [Estudio 1](../evaluations/proper-study-results/047d629e28c0351b/study-review-0001.json) · [Síntesis 1](../evaluations/proper-study-results/047d629e28c0351b/synthesis-review-0001.json) · [Homilía 0](../evaluations/proper-study-results/047d629e28c0351b/homily-review-0000.json) · [Edición web 0](../evaluations/proper-study-results/047d629e28c0351b/web-review-0000.json)
 
-An independent Gemini cold web review 0 passed for the canonical study (`build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent.md`, SHA-256 `d1fdcc5f983c6b7dde74d769d429f0160d879b1ecdd2a930c42bf79807538f59`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+En la ejecución `047d629e28c0351b` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`d1fdcc5f983c6b7dde74d769d429f0160d879b1ecdd2a930c42bf79807538f59`.
 
-## Local publication records, 27 December 2026
-
-All 36 packet hashes and 35 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `d1fdcc5f983c6b7dde74d769d429f0160d879b1ecdd2a930c42bf79807538f59`); the synthesis and homily readers remain converter-verified only.
-
-Under `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/`, separate `alpha` records for `23-third-sunday-of-lent`, `23-third-sunday-of-lent-synthesis`, and `23-third-sunday-of-lent-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `es/library/traditional-latin-mass.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/047d629e28c0351b/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/047d629e28c0351b/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.

@@ -210,14 +210,19 @@ de esa prueba, con la marca de tiempo de las fuentes sin confirmar, fue
 Quedan pendientes la revisión independiente y la inspección de la edición
 web. No se generó ningún PDF.
 
-## Independent reviews, 27 December 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-In GPT proper-study run `e25d6bf25b38cfb4`, research review 1 passed after 1 prior revision round(s) (advisory RES-CRISOSTOMO-001); study review 1 passed after 1 prior revision round(s) (advisory STU-004, STU-005); synthesis review 1 passed after 1 prior revision round(s); homily review 0 passed (advisory HOM-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Investigación 1](../evaluations/proper-study-results/e25d6bf25b38cfb4/research-review-0001.json) · [Estudio 1](../evaluations/proper-study-results/e25d6bf25b38cfb4/study-review-0001.json) · [Síntesis 1](../evaluations/proper-study-results/e25d6bf25b38cfb4/synthesis-review-0001.json) · [Homilía 0](../evaluations/proper-study-results/e25d6bf25b38cfb4/homily-review-0000.json) · [Edición web 0](../evaluations/proper-study-results/e25d6bf25b38cfb4/web-review-0000.json)
 
-An independent Gemini cold web review 0 passed (accepted WEB-001) for the canonical study (`build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent.md`, SHA-256 `3927a43c02c997d2302148e867fa2741c336afb4429b3a7e2a2900af40dbe926`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+En la ejecución `e25d6bf25b38cfb4` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`3927a43c02c997d2302148e867fa2741c336afb4429b3a7e2a2900af40dbe926`.
 
-## Local publication records, 27 December 2026
-
-All 30 packet hashes and 29 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `3927a43c02c997d2302148e867fa2741c336afb4429b3a7e2a2900af40dbe926`); the synthesis and homily readers remain converter-verified only.
-
-Under `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/`, separate `alpha` records for `24-fourth-sunday-of-lent`, `24-fourth-sunday-of-lent-synthesis`, and `24-fourth-sunday-of-lent-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `es/library/traditional-latin-mass.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/e25d6bf25b38cfb4/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/e25d6bf25b38cfb4/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.

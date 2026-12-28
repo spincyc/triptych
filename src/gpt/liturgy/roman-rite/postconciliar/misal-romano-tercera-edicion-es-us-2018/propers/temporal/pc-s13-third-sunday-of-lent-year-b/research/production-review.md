@@ -82,14 +82,23 @@ Tras `study-review 2`, se alinearon `sections/synthesis-05-commentary.tex` (dist
 
 Confirmado tras `synthesis-review 2` que el texto hablado (`sections/homily-10-spoken.tex`, 1.412 palabras) no menciona el Sal 94 (95) ni el reparto de revisores y permanece sin cambios. Se añadió en `sections/homily-90-notes.tex` la identificación de la edición española de san Agustín (*Obras completas de San Agustín*, Biblioteca de Autores Cristianos, versión digital en Augustinus.it) para mantener plena coherencia con el estudio y la síntesis, y se registró la contribución de `derive-synthesis-0002` y `derive-homily-0001` en `generation-metadata.tex`.
 
-## Revisiones independientes, 28 de diciembre de 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-En la ejecución `proper-study` `0e0ccfc9973a3339`, research review 3 passed (after 3 prior round(s)); study review 2 passed (after 2 prior round(s)); synthesis review 2 passed (after 2 prior round(s); advisory SYN-AUDIT-001); homily review 1 passed (after 1 prior round(s)). Los hallazgos cerrados y las observaciones vigentes constan en [el registro de hallazgos](../evaluations/blocking-findings-v1.toml).
+[Investigación 3](../evaluations/proper-study-results/0e0ccfc9973a3339/research-review-0003.json) · [Estudio 2](../evaluations/proper-study-results/0e0ccfc9973a3339/study-review-0002.json) · [Síntesis 2](../evaluations/proper-study-results/0e0ccfc9973a3339/synthesis-review-0002.json) · [Homilía 1](../evaluations/proper-study-results/0e0ccfc9973a3339/homily-review-0001.json) · [Edición web 1](../evaluations/proper-study-results/0e0ccfc9973a3339/web-review-0001.json)
 
-Una revisión web fría independiente de Gemini (iteración 1) aprobó el estudio canónico (`build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md`, SHA-256 `eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8`) tras las correcciones puntuales de la iteración 0. Se cotejaron el texto Markdown y el HTML renderizado (`scripts/_markdown_render.py`) contra todas las secciones TeX, anclas, tablas, sentidos, cronología, notas, enlaces, sello de revisión y colofón de derechos. La revisión excluyó la inspección de los documentos derivados y la exportación impresa.
+En la ejecución `0e0ccfc9973a3339` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8`.
 
-## Registros locales de publicación, 28 de diciembre de 2026
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/0e0ccfc9973a3339/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/0e0ccfc9973a3339/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
 
-Coincidieron los 51 resúmenes de paquetes y los 50 resúmenes de resultados de la ejecución `0e0ccfc9973a3339` con los archivos actuales. Pasó `artifact-gates` y `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b` validó el estudio canónico y ambos documentos derivados. La [declaración web](../web-edition.toml) registra la inspección web del estudio frente al [recibo del artefacto web](web-artifact.json) (SHA-256 `eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8`).
-
-Se crearon los tres registros `alpha` bajo `release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b{,-synthesis,-homily}.json` con autorización permanente `perpetual-public-repository-2026`, y se enlazaron las tres ediciones en `es/library/novus-ordo-liturgy.md` junto con un marcador canónico. Quedan pendientes la compuerta final de publicación, `make prepare-browser-data`, `make check-sources` y las compuertas del sitio completo.
+En la iteración 2 de la síntesis pasaron las 17 comprobaciones
+de contenido, la de documentos generados y la de componentes. Se
+confirmaron 127 vínculos y 46 filas de la tabla cronológica.

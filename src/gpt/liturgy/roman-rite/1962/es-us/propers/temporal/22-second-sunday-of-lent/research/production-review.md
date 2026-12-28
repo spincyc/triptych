@@ -84,14 +84,19 @@ El estudio conciso mantiene 3.294 palabras de exposición (665 en `sections/conc
 
 Confirmado tras `synthesis-review 3` que `sections/homily/` no cita a Schuster ni a Belarmino sobre el Sal 105 y permanece plenamente alineada con el estudio canónico reparado; no se requirieron cambios en la homilía.
 
-## Revisiones independientes, 28 de diciembre de 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-En la ejecución `proper-study` `ce0723e62d49a038`, research review 3 passed (after 3 prior round(s); advisory RES-001); study review 3 passed (after 3 prior round(s)); synthesis review 3 passed (after 3 prior round(s); advisory SYN-005); homily review 1 passed (after 1 prior round(s); advisory HOM-001). Los hallazgos cerrados y las observaciones vigentes constan en [el registro de hallazgos](../evaluations/blocking-findings-v1.toml).
+[Investigación 3](../evaluations/proper-study-results/ce0723e62d49a038/research-review-0003.json) · [Estudio 3](../evaluations/proper-study-results/ce0723e62d49a038/study-review-0003.json) · [Síntesis 3](../evaluations/proper-study-results/ce0723e62d49a038/synthesis-review-0003.json) · [Homilía 1](../evaluations/proper-study-results/ce0723e62d49a038/homily-review-0001.json) · [Edición web 1](../evaluations/proper-study-results/ce0723e62d49a038/web-review-0001.json)
 
-Una revisión web fría independiente de Gemini (iteración 1) aprobó el estudio canónico (`build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md`, SHA-256 `fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7`) tras las correcciones puntuales de la iteración 0. Se cotejaron el texto Markdown y el HTML renderizado (`scripts/_markdown_render.py`) contra todas las secciones TeX, anclas, tablas, sentidos, cronología, notas, enlaces, sello de revisión y colofón de derechos. La revisión excluyó la inspección de los documentos derivados y la exportación impresa.
+En la ejecución `ce0723e62d49a038` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7`.
 
-## Registros locales de publicación, 28 de diciembre de 2026
-
-Coincidieron los 57 resúmenes de paquetes y los 56 resúmenes de resultados de la ejecución `ce0723e62d49a038` con los archivos actuales. Pasó `artifact-gates` y `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent` validó el estudio canónico y ambos documentos derivados. La [declaración web](../web-edition.toml) registra la inspección web del estudio frente al [recibo del artefacto web](web-artifact.json) (SHA-256 `fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7`).
-
-Se crearon los tres registros `alpha` bajo `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent{,-synthesis,-homily}.json` con autorización permanente `perpetual-public-repository-2026`, y se enlazaron las tres ediciones en `es/library/traditional-latin-mass.md` junto con un marcador canónico. Quedan pendientes la compuerta final de publicación, `make prepare-browser-data`, `make check-sources` y las compuertas del sitio completo.
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/ce0723e62d49a038/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/ce0723e62d49a038/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.

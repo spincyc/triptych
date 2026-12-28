@@ -146,14 +146,19 @@ de español pasaron. Se comprobó la conversión aislada de la nota con
 Pandoc. Faltan la revisión independiente y la inspección web.
 No se exportó un PDF.
 
-## Independent reviews, 27 December 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-In GPT proper-study run `ec3072df4b913207`, research review 1 passed after 1 prior revision round(s) (advisory RES-JN12-GRANO); study review 0 passed (advisory STU-001, STU-002); synthesis review 1 passed after 1 prior revision round(s); homily review 0 passed (advisory HOM-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Investigación 1](../evaluations/proper-study-results/ec3072df4b913207/research-review-0001.json) · [Estudio 0](../evaluations/proper-study-results/ec3072df4b913207/study-review-0000.json) · [Síntesis 1](../evaluations/proper-study-results/ec3072df4b913207/synthesis-review-0001.json) · [Homilía 0](../evaluations/proper-study-results/ec3072df4b913207/homily-review-0000.json) · [Edición web 0](../evaluations/proper-study-results/ec3072df4b913207/web-review-0000.json)
 
-An independent Gemini cold web review 0 passed (advisory WEB-001, WEB-002) for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md`, SHA-256 `ed9fa92293074c6cf03cef9da1990a2393d657da51a23520df786da83cf8c22e`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+En la ejecución `ec3072df4b913207` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`ed9fa92293074c6cf03cef9da1990a2393d657da51a23520df786da83cf8c22e`.
 
-## Local publication records, 27 December 2026
-
-All 27 packet hashes and 26 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `ed9fa92293074c6cf03cef9da1990a2393d657da51a23520df786da83cf8c22e`); the synthesis and homily readers remain converter-verified only.
-
-Under `release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/`, separate `alpha` records for `pc-s15-fifth-sunday-of-lent-year-b`, `pc-s15-fifth-sunday-of-lent-year-b-synthesis`, and `pc-s15-fifth-sunday-of-lent-year-b-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `es/library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/ec3072df4b913207/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/ec3072df4b913207/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.

@@ -229,14 +229,17 @@ normalizing spaces and apostrophes. The note and references follow
 the spoken text. Markdown SHA-256
 `20bc9274a2de8c52a285d15f1bd5ee93ff0a44f3ada96883c7dc7e1511b124e4`.
 
-## Independent reviews, 27 December 2026
+## Reviews before integration, 27–28 December 2026
 
-In GPT proper-study run `c09f4ccd48ec78ec`, research review 3 passed after 3 prior revision round(s); study review 1 passed after 1 prior revision round(s); synthesis review 1 passed after 1 prior revision round(s) (advisory SYN-CREED-001); homily review 0 passed (advisory HOM-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Research 3](../evaluations/proper-study-results/c09f4ccd48ec78ec/research-review-0003.json) · [Study 1](../evaluations/proper-study-results/c09f4ccd48ec78ec/study-review-0001.json) · [Synthesis 1](../evaluations/proper-study-results/c09f4ccd48ec78ec/synthesis-review-0001.json) · [Homily 0](../evaluations/proper-study-results/c09f4ccd48ec78ec/homily-review-0000.json) · [Web study 0](../evaluations/proper-study-results/c09f4ccd48ec78ec/web-review-0000.json)
 
-An independent Gemini cold web review 0 passed (advisory WEB-001, WEB-002) for the canonical study (`build/web/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion.md`, SHA-256 `a224f7edc9634d67d249c8a7bea85d4d37a858c8967f61caa7e00528b8f61118`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+Run `c09f4ccd48ec78ec` passed the five reviews above. The web reviewer
+compared the study in Markdown and rendered HTML against its TeX source.
+The synthesis and homily need separate inspection. The reviewed study
+had SHA-256 `a224f7edc9634d67d249c8a7bea85d4d37a858c8967f61caa7e00528b8f61118`.
 
-## Local publication records, 27 December 2026
-
-All 38 packet hashes and 37 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `a224f7edc9634d67d249c8a7bea85d4d37a858c8967f61caa7e00528b8f61118`); the synthesis and homily readers remain converter-verified only.
-
-Under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/`, separate `alpha` records for `26-second-sunday-of-the-passion`, `26-second-sunday-of-the-passion-synthesis`, and `26-second-sunday-of-the-passion-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `library/traditional-latin-mass.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Three local alpha records and the catalog links were in place before
+integration with the main branch. The [first publication check](../evaluations/proper-study-results/c09f4ccd48ec78ec/publication-gates-0000.json)
+found changes to shared files used in the research and web reviews.
+The [run record](../evaluations/proper-study-results/c09f4ccd48ec78ec/record.md) preserves the original
+findings, repairs and subsequent decisions.

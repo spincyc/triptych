@@ -67,14 +67,19 @@ Se cotejaron en el Misal latino de 2002 (PDF 149-150) la oración sobre las ofre
 
 **Comprobación.** Se cotejaron con el texto definitivo la nota, las cuatro referencias y los tiempos. La prueba con Pandoc conservó íntegro el texto hablado y los enlaces de la nota. Pasaron la comprobación de archivos generados, componentes, metadatos y procedencia, el esquema de contenido de las tres salidas y los controles de contenido de la homilía, incluidos los de español, referencias, 124 vinculaciones y 47 fuentes restringidas. Quedan pendientes la revisión independiente y la inspección web. No se generó un PDF.
 
-## Independent reviews, 27 December 2026
+## Revisiones anteriores a la integración, 27–28 de diciembre de 2026
 
-In GPT proper-study run `1fdbc82b052351d6`, research review 2 passed after 2 prior revision round(s); study review 1 passed after 1 prior revision round(s) (advisory STU-008, STU-009); synthesis review 1 passed after 1 prior revision round(s); homily review 0 passed (advisory HOM-NUM-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+[Investigación 2](../evaluations/proper-study-results/1fdbc82b052351d6/research-review-0002.json) · [Estudio 1](../evaluations/proper-study-results/1fdbc82b052351d6/study-review-0001.json) · [Síntesis 1](../evaluations/proper-study-results/1fdbc82b052351d6/synthesis-review-0001.json) · [Homilía 0](../evaluations/proper-study-results/1fdbc82b052351d6/homily-review-0000.json) · [Edición web 0](../evaluations/proper-study-results/1fdbc82b052351d6/web-review-0000.json)
 
-An independent Gemini cold web review 0 passed (accepted WEB-001, WEB-002; advisory WEB-003) for the canonical study (`build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md`, SHA-256 `0b82b0a3ab2ec2506da311f171f01f4c27b17214ba4620870a786d2a6e249e13`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+En la ejecución `1fdbc82b052351d6` se aprobaron esas cinco revisiones. La
+última cotejó el estudio en Markdown y en HTML con el original en TeX.
+La comparación se limitó al estudio. La síntesis y la homilía requieren
+su propia inspección. El SHA-256 de la conversión revisada fue
+`0b82b0a3ab2ec2506da311f171f01f4c27b17214ba4620870a786d2a6e249e13`.
 
-## Local publication records, 27 December 2026
-
-All 34 packet hashes and 33 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `0b82b0a3ab2ec2506da311f171f01f4c27b17214ba4620870a786d2a6e249e13`); the synthesis and homily readers remain converter-verified only.
-
-Under `release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/`, separate `alpha` records for `pc-s14-fourth-sunday-of-lent-year-b`, `pc-s14-fourth-sunday-of-lent-year-b-synthesis`, and `pc-s14-fourth-sunday-of-lent-year-b-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `es/library/novus-ordo-liturgy.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.
+Los tres registros locales de la edición alfa y los enlaces del catálogo
+precedieron a la incorporación de los cambios de la rama principal.
+La [primera comprobación de publicación](../evaluations/proper-study-results/1fdbc82b052351d6/publication-gates-0000.json)
+detectó cambios en los archivos compartidos que sustentan la investigación
+y la edición web. El [expediente](../evaluations/proper-study-results/1fdbc82b052351d6/record.md)
+conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
