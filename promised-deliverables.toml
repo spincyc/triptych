@@ -58,8 +58,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "job"
   criterion = "Check for a second work at the 70 original Job targets and document admitted explanations and outstanding verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-job-latin.json",
+    "src/sources/commentary/fragment-loci/Job.yaml",
+    "src/sources/inventories/source-containment-v1.toml",
+    "src/sources/works/thomas-aquinas/expositio-super-iob-ad-litteram/work.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "proverbs"

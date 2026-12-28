@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.job-checked-cfbeaed4"
+edition_id = "edition.thomas-aquinas.opera-omnia-volume-14.1863-parma"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Parma printing of 1863 is in the United States public domain by publication date. This file contains only readings from that historical edition."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription of selected explanations in Thomas Aquinas, Expositio in librum beati Job, Opera omnia XIV (Parma, 1863), pp. 2–147. The complete volume was fetched again on 2026-12-28 and its digest matched aab1181a5bf4152a7d88720042574f8203ec8a5938a4baa709298f32e0c229f2. The optical text assisted discovery. The scanned pages control the readings. In this constituent add 16 to the printed page to find the PDF page."
+retrieved = "2026-12-28"
+sha256 = "cfbeaed493d4075ae421e9227822b7ab1ae7721eb4b5116299c9005826f61845"
+byte_size = 56660
+path = "src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/job-checked-cfbeaed4/job-latin.txt"
+derived_from = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-pdf-aab1181a"
+transformation = "Read on the page images. One selected exposition per LF-terminated UTF-8 line in biblical order. Spaces and quotation marks are normalized, line-end divisions rejoined and worn letters restored from context where clear. Italics, repeated quotation marks, running heads, biblical text blocks, note calls and apparatus are omitted. The biblical words cited within the exposition remain."
+indexable = true
+encoding = "utf-8"

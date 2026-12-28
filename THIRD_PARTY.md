@@ -2880,3 +2880,7 @@ volume I](https://archive.org/details/bibliorumsacroru01strauoft), University
 of Toronto, Kelly Library. Augustin Calmet’s Genesis and Exodus notes
 come from [Paris, 1724, volume I, part 1](https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Genese_Exode.pdf).
 The historical printings are in the US public domain. Their facsimiles stay remote.
+
+### Thomas Aquinas on Job
+
+Thomas Aquinas’s *Expositio in librum beati Job* in the [Parma 1863 edition](https://archive.org/details/sanctithomaeaqui14thom) is in the United States public domain by date of publication. The selections reproduce the historical Latin from volume XIV of the *Opera omnia*.

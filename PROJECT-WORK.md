@@ -98,6 +98,14 @@ not explain the later account. Calmet’s Paris volume of 1724 contains
 both Genesis and Exodus. Recording his standing brings 68 previously
 unreviewed leads into the Mass commentary search.
 
+[Job](src/sources/commentary/acquisitions/2026-12-28-job-latin.json)
+gains another work at 69 of 70 targets. In the Parma volume Thomas
+Aquinas explains what Job is answering at 23:1. His count of earlier
+speeches at 19:3 does not by itself interpret the heading at 19:1.
+Hugh explains the opening reply there. Job 3:2 remains with Gregory
+alone. Aquinas’s literal exposition runs through the book. The 48
+selections here represent only part of it.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

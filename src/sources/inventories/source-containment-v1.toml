@@ -71,7 +71,7 @@
 
 schema = "triptych-source-containment/v1"
 record_type = "source-containment"
-audited_on = "2026-10-26"
+audited_on = "2026-12-28"
 numbering = "vulgate"
 
 [shapes]
@@ -776,7 +776,15 @@ id = "work.thomas-aquinas.opera-omnia-volume-14"
 manifest_sha256 = "cfe33a678d3d848ec6631c524c38f7eb98468ac8e500ccc163ef445353d90239"
 status = "partial"
 basis = "Work title: 'Opera omnia, volume 14: Expositio in aliquot libros Veteris Testamenti et in Psalmos L'; description: 'the biblical commentaries remain separate constituent works.' The Isaiah segment and the exact volume OCR table of contents locate distinct constituents."
-unresolved = "Only the Isaiah, Psalms and Jeremiah constituents are recorded here. The remaining table-of-contents entries are outside this bounded review."
+unresolved = "Only the Job, Isaiah, Psalms and Jeremiah constituents are recorded here. The remaining table-of-contents entries are outside this bounded review."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Expositio super Iob ad litteram"
+work_id = "work.thomas-aquinas.expositio-super-iob-ad-litteram"
+scripture = ["Job 1-42"]
+locator = "pp. 1–147, PDF pp. 17–163"
+basis = "The Parma heading on p. 1 names the Expositio in librum beati Job. The prologue distinguishes the literal exposition from Gregory’s treatment of the mysteries. Chapter I follows on p. 2 and chapter XLII runs through the final words of Job on p. 147."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
