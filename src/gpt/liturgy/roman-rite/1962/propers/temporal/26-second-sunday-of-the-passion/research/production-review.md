@@ -302,3 +302,35 @@ Its SHA-256 is
 `a7acd9e4eb279e2d1aae24aae469aa5973dc1179f27323d5c907075445f81b83`.
 The reader text and contribution record are unchanged. Fresh
 independent review remains open. No site or print proof was built.
+
+## English homily, author submission 1
+
+I reread both studies and checked the homily after integration. The
+changes in the four shared registers leave the cited passages intact.
+In Psalm 68 (69):21 the sufferer seeks someone to grieve “together
+with me.” Augustine, *Expositions* LXIX, §23, distinguishes Peter’s
+fear of death from Christ’s grief for his persecutors. The hospital
+visit applies that distinction. Hearing why the woman keeps asking
+about supper changes what her visitor can do for her husband.
+
+I checked the Missal at pp. XXXIII, [130] and 135–141. Both Gospel
+options include the sponge and vinegar. Only the Passion includes
+the request to watch in Matthew 26:38. Communion retains the second
+prayer to the Father in 26:42 in either case. I compared the garden
+scene with Chrysostom, *Matthew* LXXXIII, the cup with Thomas,
+*Matthew* XXVI, lecture 5, first explanation of verse 42, and the
+offering at Communion with Schuster II, p. 182.
+
+I read the speech silently for one hearing and compared its opening
+and invitation with the five preceding Sundays. For an adult parish
+assembly the 1,391 words give an estimated 11 minutes 8 seconds at
+125 words a minute. No human delivery was timed.
+
+The refresh, three-output content schema, homily component, provenance,
+metadata, web eligibility and homily preflight checks passed. All
+six references were used. The 73 bindings include ten restricted
+sources. The isolated Markdown conversion preserves the speech after
+normalizing spaces and apostrophes. Only the revision line differs
+from the first conversion. SHA-256
+`6ba2a4537a8789531063f9d779ed23d2e668bad90979b25a90ecac76ff63dc14`.
+The manuscript and credits are unchanged. Independent review remains open.
