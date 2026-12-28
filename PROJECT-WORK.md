@@ -23,6 +23,14 @@ had 120,211 fragments from 394 works. Compare independent commentary
 with these verses, document exclusions and count each work once per
 verse, including when it has several versions.
 
+[The Parma review](src/sources/commentary/acquisitions/2026-12-28-job-parma-chapters.json)
+adds 21 selections on 87 verses. Aquinas now has 69 selections on 180
+distinct verses across all 42 chapters of Job. This leaves much of the
+commentary untranscribed. At 7:2 Aquinas explains a deer seeking shade.
+The Parma text reads *cervus* where the Clementine reads *servus*.
+At 3:2 the exposition quotes the speech formula before explaining the
+curse. The links to Aquinas stop at 3:1 and resume at 3:3.
+
 The six investigations and the checks on the integrated collection are open.
 
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026

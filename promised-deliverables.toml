@@ -9,8 +9,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "job"
   criterion = "Check the Parma text in the sixteen chapters of Job and admit explanatory units against their Clementine verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-job-parma-chapters.json",
+    "src/sources/commentary/fragment-loci/Job.yaml",
+    "src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/job-chapters-6f0b0bad/job-chapters.txt",
+  ]
 
   [[deliverables.requirements]]
   id = "exodus"

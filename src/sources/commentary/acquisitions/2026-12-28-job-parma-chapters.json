@@ -1,0 +1,219 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Thomas Aquinas on Job in the sixteen chapters without an indexed selection from his literal exposition",
+  "work_id": "work.thomas-aquinas.expositio-super-iob-ad-litteram",
+  "edition_id": "edition.thomas-aquinas.expositio-super-iob-ad-litteram.1863-parma",
+  "transcription_artifact": "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.job-chapters-6f0b0bad",
+  "transcription_sha256": "6f0b0badfa047ffaa20996bbc14cc2d75291dbc89c869fdc8b46dcb800a9bfef",
+  "source_artifact": "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-pdf-aab1181a",
+  "source_url": "https://archive.org/download/sanctithomaeaqui14thom/sanctithomaeaqui14thom.pdf",
+  "sha256": "aab1181a5bf4152a7d88720042574f8203ec8a5938a4baa709298f32e0c229f2",
+  "bound": "At 25f1d4c7d7 the Parma edition of this work had 48 selections on 93 distinct Clementine verses in 26 chapters. These 21 selections explain 87 more verses in the other 16 chapters. Together the 69 passages reach 180 verses in all 42 chapters.",
+  "chapters": [
+    2,
+    3,
+    5,
+    7,
+    10,
+    14,
+    17,
+    24,
+    27,
+    28,
+    30,
+    31,
+    32,
+    37,
+    38,
+    39
+  ],
+  "method": "Downloaded the registered Parma volume again and checked its length and digest. Used the optical text to locate chapters and read the commentary on the scanned pages. The left and right columns are a and b. PDF page numbers count from one. Compared each argument with the Clementine verses in 20-job.tsv. Each line retains a continuous explanation, including the biblical phrases Aquinas quotes as he goes. The separate biblical text blocks and incidental references to other passages confer no coverage.",
+  "boundaries": [
+    "The two selections from chapter 3 distinguish the nature of the curse from the two wishes. The intervening speech formula has no separate explanation.",
+    "The three parts of chapter 5, lectio III, run from correction and healing through the seven afflictions to the promised blessings and final appeal. The transitions are Et quia septem tribulationes tetigerat and Post immunitatem autem a malis.",
+    "Chapter 7, lectio I, follows the analogies of soldier and worker through Job’s experience of waiting. At 7:2 Parma reads cervus in both the biblical text and the exposition. The latter explains the animal seeking shade in the heat. The Clementine reads servus.",
+    "Chapter 14, lectio II, returns to the worker awaiting payment. Lectio III develops the figure of the tree and the question of resurrection. The next lecture begins at 14:13.",
+    "The questions to Job in 38:1–3 stop before the discussion of the foundations of the earth. At the whirlwind Aquinas allows either an audible voice or inward inspiration. In 39:31–35, after the final examples of the hawk and eagle, he takes the latter reading and distinguishes three ways Job speaks in the book."
+  ],
+  "units": [
+    {
+      "line": 1,
+      "job": "2:11-13",
+      "parma": "11ab",
+      "pdf": "27",
+      "subject": "Why the friends come to console Job and why they remain silent",
+      "extent": "Aquinas distinguishes the friends’ common belief in providence from their disagreement about its rewards. He explains the visit, the signs of grief, the seven days and the friends’ judgment that Job could hear no words of comfort."
+    },
+    {
+      "line": 2,
+      "job": "3:1",
+      "parma": "12ab",
+      "pdf": "28",
+      "subject": "Job’s seven days of silence and the meaning of his curse",
+      "extent": "Aquinas explains how Job can grieve and still speak deliberately. He distinguishes three senses of cursing and applies the distinction to the day of Job’s birth."
+    },
+    {
+      "line": 3,
+      "job": "3:3",
+      "parma": "12b–13a",
+      "pdf": "28–29",
+      "subject": "Why Job speaks of the day of birth and the night of conception",
+      "extent": "Aquinas compares suffering to the bitterness of medicine. He explains the two wishes and their order. The introductory words from verse 2 appear within the quotation only."
+    },
+    {
+      "line": 4,
+      "job": "5:17-19",
+      "parma": "24a–25a",
+      "pdf": "40–41",
+      "subject": "The difference between correction and condemnation",
+      "extent": "Aquinas explains the promise of healing and the number seven. He distinguishes the freedom from suffering that Eliphaz expects in this life from the freedom that a person may gain in spirit."
+    },
+    {
+      "line": 5,
+      "job": "5:20-22",
+      "parma": "25ab",
+      "pdf": "41",
+      "subject": "The seven afflictions",
+      "extent": "Aquinas counts the seven dangers, beginning with famine and war. He distinguishes harm to the body from harm to a person’s reputation, and private dangers from those affecting a whole people."
+    },
+    {
+      "line": 6,
+      "job": "5:23-27",
+      "parma": "25b",
+      "pdf": "41",
+      "subject": "The goods Eliphaz promises Job",
+      "extent": "Aquinas relates the pact with the stones to fertile land. He explains peace with beasts and family, numerous descendants, a timely death and the appeal to Job to consider what he has heard."
+    },
+    {
+      "line": 7,
+      "job": "7:1-4",
+      "parma": "29ab",
+      "pdf": "45",
+      "subject": "The soldier, the hired worker and the restless night",
+      "extent": "Aquinas compares the soldier waiting for victory with the worker waiting for wages. He explains why Job’s empty months and laborious nights point beyond the present life. The Parma reading cervus at 7:2 gives the example of a deer seeking shade."
+    },
+    {
+      "line": 8,
+      "job": "10:9-13",
+      "parma": "45a–46b",
+      "pdf": "61–62",
+      "subject": "Formation from clay and life in the womb",
+      "extent": "Job asks his maker to remember him. Aquinas distinguishes the creation of the first human being from generation in the womb, and the gift of life from its preservation. He returns to the question of whether God can forget his work."
+    },
+    {
+      "line": 9,
+      "job": "14:5-6",
+      "parma": "59ab",
+      "pdf": "75",
+      "subject": "The day the hired worker longs for",
+      "extent": "Aquinas distinguishes the limits of a human lifetime under providence from the bodily causes of death. The worker awaiting pay in Job 7 returns when Job speaks of the day he expects after death."
+    },
+    {
+      "line": 10,
+      "job": "14:7-12",
+      "parma": "59a–60b",
+      "pdf": "75–76",
+      "subject": "The felled tree and the resurrection of the dead",
+      "extent": "Aquinas contrasts the tree that sprouts again with a body that has turned to dust. He examines the inference that nothing remains after death and gives several readings of the words about the wearing away of heaven."
+    },
+    {
+      "line": 11,
+      "job": "17:13-16",
+      "parma": "70b–71b",
+      "pdf": "86–87",
+      "subject": "The grave as Job’s house",
+      "extent": "Aquinas explains the language of kinship with decay and worms. Job tests the hope of earthly reward proposed by Eliphaz by asking what prosperity a man might expect in the grave."
+    },
+    {
+      "line": 12,
+      "job": "24:23-25",
+      "parma": "90b–91b",
+      "pdf": "106–107",
+      "subject": "The time allowed for repentance",
+      "extent": "Aquinas reads the ripening grain as an image of deferred punishment. The concluding challenge answers Eliphaz’s charge that Job has denied providence."
+    },
+    {
+      "line": 13,
+      "job": "27:1-7",
+      "parma": "94a–95a",
+      "pdf": "110–111",
+      "subject": "Job resumes the argument and swears by the living God",
+      "extent": "Aquinas explains why Job speaks again when Sophar falls silent. He interprets the oath, the breath that sustains it and Job’s refusal to join his friends in judging people by their fortunes."
+    },
+    {
+      "line": 14,
+      "job": "28:23-28",
+      "parma": "98b–99b",
+      "pdf": "114–115",
+      "subject": "The place of wisdom and the fear of the Lord",
+      "extent": "Aquinas traces wisdom from God to the ordering of wind and rain. He distinguishes the way angels receive wisdom from human inquiry and explains how the fear of God leads to wisdom."
+    },
+    {
+      "line": 15,
+      "job": "30:25-31",
+      "parma": "104ab",
+      "pdf": "120",
+      "subject": "From weeping with the afflicted to the mourning harp",
+      "extent": "Aquinas contrasts Job’s former care for the poor with his abandonment by friends. He explains the dragons and ostriches, the bodily symptoms and the sounds of mourning that replace music."
+    },
+    {
+      "line": 16,
+      "job": "31:13-15",
+      "parma": "106b",
+      "pdf": "122",
+      "subject": "Why Job must hear a servant’s case",
+      "extent": "Aquinas distinguishes inflicting harm from failing to give justice. Because master and servant share a common nature and one Creator, Job must answer to God for the way he treats his servants."
+    },
+    {
+      "line": 17,
+      "job": "32:1-6",
+      "parma": "109ab",
+      "pdf": "125",
+      "subject": "The silence of the three friends and the anger of Eliu",
+      "extent": "Aquinas explains why the friends cease to answer, why Eliu is angry with both sides, and how his concern for truth overcomes his reluctance to interrupt his elders."
+    },
+    {
+      "line": 18,
+      "job": "37:14-18",
+      "parma": "124a–125a",
+      "pdf": "140–141",
+      "subject": "The paths of the clouds and the making of the heavens",
+      "extent": "Eliu calls Job to consider the works of God. Aquinas follows the questions about rain, sunlight, wind and warmth to the comparison of the heavens with cast bronze."
+    },
+    {
+      "line": 19,
+      "job": "38:1-3",
+      "parma": "126a–127a",
+      "pdf": "142–143",
+      "subject": "The Lord answers out of the whirlwind",
+      "extent": "Aquinas explains why the answer is addressed to Job and how the whirlwind may be understood. He identifies Eliu’s errors in the rebuke and explains why God now asks the questions."
+    },
+    {
+      "line": 20,
+      "job": "39:26-30",
+      "parma": "134b–135a",
+      "pdf": "150–151",
+      "subject": "The hawk’s wings and the eagle’s nest",
+      "extent": "Aquinas explains how the flight, nesting and feeding of the birds illustrate the divine command at work in natural instinct."
+    },
+    {
+      "line": 21,
+      "job": "39:31-35",
+      "parma": "135ab",
+      "pdf": "151",
+      "subject": "What Job regrets in his reply to the Lord",
+      "extent": "Aquinas explains why the Lord challenges the silent Job to speak. He identifies the two things Job wishes he had left unsaid and distinguishes them from a third charge that Job does not admit."
+    }
+  ],
+  "excluded": [
+    {
+      "job": "3:2",
+      "parma": "12b",
+      "pdf": "28",
+      "reason": "On p. 12b Quomodo autem maledixerit introduces a quotation beginning Et locutus est and continuing into Pereat dies. Aquinas explains the objects and order of the wishes in 3:3. He does not interpret et locutus est itself. The discussion of opening the mouth belongs to 3:1."
+    }
+  ],
+  "english": "This is Latin from the 1863 printing. The work’s English translation search and rights finding in translation-absences.yaml still apply.",
+  "limit": "Only the selected arguments have been transcribed. Reaching each chapter leaves much of the commentary outside these passages. No claim of complete transcription or collation is made."
+}
