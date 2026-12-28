@@ -178,3 +178,26 @@ the request for joy leads Augustine back to the upright spirit, the Holy
 Spirit and the principal spirit. He reports a Trinitarian interpretation.
 He also allows the upright spirit to be the penitent’s own, in need
 of renewal. That comparison takes in all three verses, 12–14.
+
+## Combining the two commentary indexes
+
+The December 27 integration kept the additions on both sides of the
+Exodus, Luke and John lists. In the thirteen books changed for Lent, a
+comparison by passage identifier recovered all 55,373 rows in order,
+including 268 additions and 20 revisions from this series. All 697
+distinct references in the twenty Sunday research records resolved to
+the same entries as before the rebase.
+
+The [whole-work register](../../../src/sources/inventories/catena-whole-work-reviews-v1.toml)
+also identifies each reviewed unit by its Scripture references and
+translation links. Six of the 690 edition records needed new checksums.
+The checks reproduced the previous six values with the earlier entries
+and then validated the following changes, leaving the unit lists,
+assigned passages and text witnesses intact.
+
+| Commentary | Previously reviewed units | Change to the evidence |
+| --- | ---: | --- |
+| Bede on Mark, Latin and English | 5 and 17 | In book IV the next lemma after Mark 15:27 is 15:31. The Spanish selection has the same break. |
+| Rabanus on Exodus, Latin | 84 | Book II, chapters 2–4 and 13. The fuller references distinguish the crossing of the sea and the canticle from the short selections above. Chapter 13 also distinguishes the two forms of coveting. |
+| Theodoret on the Psalms, Greek and English | 151 each | At the end of Psalm 135 the discussion of the title of Psalm 136 quotes its opening verse about the rivers of Babylon. Both texts therefore also point to 136:1 in Vulgate numbering. |
+| Chrysostom on John, Greek | 88 | Homily 66 now links the two Oxford excerpts about Lazarus and the entry into Jerusalem alongside the complete translation. The two additions cover excerpts only. |

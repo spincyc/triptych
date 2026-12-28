@@ -235,6 +235,17 @@ directions on paper and page breaks to revisit. Both Epiphany Vigil
 syntheses preserve the dates and Durand’s qualification but need
 a different page break before they could pass as print editions.
 
+The next handoff contained twenty installed sets at the first
+publication check. Seven studies had returned from web review and
+passed after repairs. On 27 December the maintainer requested a
+rebase onto the current main branch. The integration through
+`81a2b1f2df` retained the original study and companion sources.
+All 697 cited [commentary passages](workflows/reviews/gpt-lent-to-palm-2027/commentaries.md)
+still resolved to the same records. Twelve shared source files changed,
+including the author register used by every study. The publication
+check returned all twenty runs to research for fresh review. The first
+inspection records identify the earlier versions only.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->
