@@ -226,3 +226,32 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/e
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/e25d6bf25b38cfb4/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Revisiones posteriores a la integración, 28 de diciembre de 2026
+
+En la ejecución `e25d6bf25b38cfb4` se aprobaron de nuevo la investigación
+(`research-review-0002`), el estudio (`study-review-0002`), la síntesis
+(`synthesis-review-0002`) y la homilía (`homily-review-0001`). De los
+2 133 archivos de la investigación cambiaron cuatro registros compartidos.
+Se conservaron las 28 referencias a pasajes de comentarios. Los archivos
+actuales coinciden con los examinados en las cuatro revisiones.
+
+Queda una observación sobre la síntesis (`SYN-SAL-001`). Al comentar
+el Sal 121 (122), 7, san Juan Crisóstomo pregunta de qué sirve la paz
+a quienes pasan hambre. El ejemplo de la familia sin pan procede del
+estudio. La síntesis se lo atribuye al predicador. Se conserva el texto
+aprobado con esa observación.
+
+En `web-review-0001`, GPT-6 en Codex cotejó de forma independiente el
+estudio en Markdown y el HTML generado en memoria con las secciones en
+TeX y los testimonios citados. Verificó, entre otros puntos, las cursivas
+de las nueve citas de Torres Amat, las 18 filas de la cronología y las
+46 notas con sus enlaces de regreso. La revisión pasó con la misma
+huella SHA-256 que la conversión examinada en `web-review-0000`,
+`3927a43c02c997d2302148e867fa2741c336afb4429b3a7e2a2900af40dbe926`.
+
+Se confirmaron los tres registros locales de la edición alfa y los tres
+enlaces de la fila 24 del catálogo español. Los tres documentos pasaron
+las pruebas de conversión. La inspección independiente
+de la edición web se limitó al estudio. No se examinó el sitio en un
+navegador ni se generaron ejemplares impresos en esta etapa.

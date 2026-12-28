@@ -241,3 +241,23 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/c0a295272e3b9c00/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Reviews after integration, 28 December 2026
+
+In run `c0a295272e3b9c00`, research review 3, study review 2,
+synthesis review 1 and homily review 1 passed. Their inputs still
+match the current sources and evidence. The synthesis reviewer
+recommended citing General Rubrics 480–481 for the priest’s voice
+during the Secret and its audible ending (`SYN-RUB-001`).
+
+Web review 1 passed for the study. The independent reviewer compared
+the Markdown and rendered HTML with the TeX, including the two sets of
+four senses, the tables and all 75 linked notes. A fresh conversion
+matched the reviewed Markdown byte for byte, with SHA-256
+`934fd9543f4bf784c2f39833703c22dc1d2753b2f1e926d0e73b3284c7db2df9`.
+
+The three entrypoints passed the content schema and web conversion
+checks. The three local alpha records agree with the links in row 24
+of the Traditional Latin Mass catalog. The synthesis and homily
+readers still await independent inspection. These checks did not
+cover browser presentation, live destinations or print.
