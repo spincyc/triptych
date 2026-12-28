@@ -3320,7 +3320,8 @@ id = "armenian"
 title = "The Armenian Liturgy"
 section = "anaphora"
 about = """
-The anaphora of the Badarak in three Catholic printings: Rome 1642, Rome 1677 and Venice 1823.
+Six passages of the Badarak in Rome 1642 and 1677, Venice 1823 and Vienna 1858.
+The Vienna title names a Roman exemplar without a year.
 """
 
 [[uses.states]]
@@ -3345,6 +3346,14 @@ parent = "1677"
 texts = ["armenian-1823-badarak-anaphora"]
 change = "The Mekhitarists of Venice follow Rome 1677 and print more of the Sanctus"
 shows = ["+զօրութեանց լի են երկինք եւ երկիր"]
+
+[[uses.states]]
+id = "1858"
+date = "1858"
+act = "eastern-liturgies/armenian-vienna-1858"
+texts = ["armenian-1858-badarak-anaphora"]
+change = "Vienna prints longer invitations from the deacon and continues the Sanctus through the final Hosanna"
+shows = ["+զմիտս ձեր աստուածային երկիւղիւ", "+ովսաննա ի բարձունս"]
 
 [[uses]]
 id = "ruthenian"
@@ -3660,8 +3669,8 @@ id = "maronite"
 title = "The Maronite Liturgy"
 section = "anaphora"
 about = """
-The words of institution and the epiclesis in the anaphora of the Twelve Apostles: Rome 1594 and
-Beirut 1908.
+Five passages of the Twelve Apostles in Rome 1594 and 1762 and Beirut 1908.
+The Roman book dated 1762 carries an approbation of 10 April 1763.
 """
 
 [[uses.states]]
@@ -3672,10 +3681,19 @@ texts = ["maronite-1594-anaphora"]
 change = "The Medici Press prints the first Maronite Missal"
 
 [[uses.states]]
+id = "1762"
+date = "1762"
+date_role = "printed"
+act = "eastern-liturgies/maronite-propaganda-1763"
+texts = ["maronite-1762-anaphora"]
+change = "Rome groups the opening cues, prints an Amen after the bread and shortens the response to the invocation"
+shows = ["+ܘܠܥܠ ܘܢܘܕܐ", "+ܐܡܝܢ", "+ܩܘܪ"]
+
+[[uses.states]]
 id = "1908"
 date = "1908"
 texts = ["maronite-1908-anaphora"]
-change = "The Beirut Missal prints 'and hallowed' over both bread and cup where the Rome printing omits it"
+change = "Beirut prints ‘and sanctified’ over both bread and cup"
 shows = ["+ܘܩܕܫ"]
 
 # Single witnesses. They are set beside another use and claim no descent.
