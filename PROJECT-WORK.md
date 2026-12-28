@@ -55,6 +55,25 @@ stops one verse earlier. [The Latin 1 Kings review](src/sources/commentary/acqui
 reaches 18 of 23. Denis explains the prediction in 14:12–13. The later
 quotation of the burial in 14:18 supplies no further explanation by him.
 
+[Calmet](src/sources/commentary/acquisitions/2026-12-28-calmet-histories.json)
+supplies 30 notes reaching 45 of the 97 targets outside Exodus. His
+comment on 1 Chronicles 4:21 identifies the change to Sela’s line.
+The reference back to Pharez leaves the boundaries uncertain, so only
+verse 21 is linked. [Martini](src/sources/commentary/acquisitions/2026-12-28-martini-annotations.json)
+explains the governors’ allowance and the signatories’ role in Nehemiah.
+[Crelier, Scío and Fillion](src/sources/commentary/acquisitions/2026-12-28-exodus-vernacular.json)
+add independent readings at eight Exodus targets.
+
+In Deuteronomy, [Trochon](src/sources/commentary/acquisitions/2026-12-28-deuteronomy-trochon.json)
+discusses the entry into the land in the father’s answer at 6:21.
+[Fillion](src/sources/commentary/acquisitions/2026-12-28-deuteronomy-fillion.json)
+interprets 6:21–25 as an appeal to obedience. These reach the remaining
+verse, 6:23. [Fillion’s later volumes](src/sources/commentary/acquisitions/2026-12-28-fillion-kings-chronicles-job.json)
+also explain the turn to petition in 1 Chronicles 17:23, Jonathan’s report
+of the enthronement, Solomon’s blessing and Amri’s wars in 1 Kings.
+At Job 3:2 Fillion reads the speech formula as an answer to the friends’
+unspoken judgment. This gives the verse a second work alongside Gregory.
+
 The six investigations and the checks on the integrated collection are open.
 
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026

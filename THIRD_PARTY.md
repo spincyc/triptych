@@ -2910,3 +2910,38 @@ The Lethielleux volumes credit Claude Clair with the French commentary on
 and [Esdras and Nehemiah](https://www.liberius.net/livres/La_Sainte_Bible_-_Esdras_et_Nehemias_000001049.pdf). The printed texts are in the US
 public domain by age. The scans, including the modern material supplied
 by Bibliothèque Saint Libère, stay with the hosts.
+
+### Crelier, Fillion and Scío on Scripture
+
+Henri-Joseph Crelier’s French notes on [Exodus, Paris, 1895](https://www.liberius.net/livres/La_Sainte_Bible_-_L_Exode_000000944.pdf)
+accompany Abbé Bayle’s translation of Scripture. Bibliothèque Saint Libère
+authorizes noncommercial reproduction of its 2011 facsimile. The facsimile
+remains at its host.
+
+Louis-Claude Fillion’s French notes on Exodus and Deuteronomy come from
+[La Sainte Bible commentée, Paris, 1894, volume I](https://archive.org/details/lasaintebibletex01fill),
+University of Toronto, Kelly Library. Fillion on 1 Kings, 1 Chronicles
+and Job follows the seventh edition, Paris, 1922, [volume II](https://archive.org/details/lasaintebibletex02fill)
+and [volume III](https://archive.org/details/lasaintebibletex03fill).
+The Spanish notes credited to Felipe
+Scío de San Miguel come from [La Biblia Vulgata latina, Madrid, 1807,
+volume II](https://archive.org/details/labibliavulgatal02scio), Princeton
+Theological Seminary Library. The historical printings are in the
+United States public domain by age. The transcriptions include only the
+printed commentary. The scans and modern digitization material stay remote.
+
+### Calmet, Trochon and Martini
+
+The additional notes by Augustin Calmet follow the Paris printings of
+[Numbers and Deuteronomy](https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Nombres_Deuteronome.pdf), [Third Kings](https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Samuel_1-Rois.pdf),
+[Chronicles](https://archive.org/download/bub_gb_DbMFdCxPIdEC/bub_gb_DbMFdCxPIdEC.pdf) and [Esdras](https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Esd_Neh_Tob_Jud_Esth.pdf).
+The edition records distinguish title-page dates from catalogue estimates.
+
+Charles Trochon wrote the French commentary on [Deuteronomy](https://www.liberius.net/livres/La_Sainte_Bible_-_Le_Deuteronome_000000950.pdf). The public-domain text follows the 1895 Paris printing. The scan stays at Bibliothèque Saint Libère.
+
+Antonio Martini’s [eighteenth-century Italian annotations](https://seminario-vc.atcult.it/semarc/resource?uri=30563)
+are in the US public domain. The two selections follow the historical notes
+as displayed at Scrutatio for [Nehemiah 5](https://www.scrutatio.it/bibbia/lettura/it/martini/16/5)
+and [Nehemiah 10](https://www.scrutatio.it/bibbia/lettura/it/martini/16/10).
+Their precise print exemplar remains unidentified. The site’s markup and
+presentation are excluded.

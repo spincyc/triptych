@@ -1473,6 +1473,71 @@ standing_basis = "Vigouroux, Dictionnaire de la Bible, II, col. 793, identifies 
 basis_sources = ["https://scriptura.fsspx.org/fr/dictionnaire/vigouroux/clair", "https://www.liberius.net/livres/La_Sainte_Bible_-_Les_Paralipomenes_000001038.pdf"]
 confession = "Catholic"
 
+# Biblical commentators. Sources fetched in full with curl and checked on 2026-12-28.
+
+[[persons]]
+id = "henri-joseph-crelier"
+namespaces = ["henri-joseph-crelier"]
+name = "Henri-Joseph Crelier"
+names = ["Henri-Joseph Crelier", "H.-J. Crelier"]
+died = "22 April 1889"
+standing = "ecclesiastical-writer"
+standing_basis = "Philippe Hebeisen, Dictionnaire du Jura, records Crelier’s priestly ordination in 1842, his chaplaincy to the Dames du Sacré-Cœur at Besançon in 1855–1868 and his parish at Rebeuvelier in 1868–1871. The Paris edition names Abbé H.-J. Crelier as commentator on Exodus."
+basis_sources = ["https://www.diju.ch/f/notices/detail/624", "https://www.liberius.net/livres/La_Sainte_Bible_-_L_Exode_000000944.pdf"]
+confession = "Catholic"
+
+[[persons]]
+id = "louis-claude-fillion"
+namespaces = ["louis-claude-fillion"]
+name = "Louis-Claude Fillion"
+names = ["Louis-Claude Fillion", "L.-Cl. Fillion", "Aloisius Claudius Fillion"]
+died = "12 October 1927"
+standing = "ecclesiastical-writer"
+standing_basis = "The Bibliothèque nationale de France authority notice records the Sulpician priest’s ordination in 1867, his teaching at the Institut catholique de Paris and membership of the Pontifical Biblical Commission. The 1894 title page names him as priest of Saint-Sulpice and professor of Scripture at the Institut catholique."
+basis_sources = ["https://catalogue.bnf.fr/ark%3A/12148/cb12462723f", "https://archive.org/download/lasaintebibletex01fill/lasaintebibletex01fill.pdf"]
+confession = "Catholic"
+
+[[persons]]
+id = "felipe-scio-de-san-miguel"
+namespaces = ["felipe-scio-de-san-miguel"]
+name = "Felipe Scío de San Miguel"
+names = ["Felipe Scío de San Miguel", "Phelipe Scio de San Miguel", "Felipe Scio de San Miguel", "Felipe Scío de Riaza"]
+died = "9 April 1796"
+standing = "ecclesiastical-writer"
+standing_basis = "José Mª Rubio, Iglesia en Segovia, October 2021, p. 6, records Scío’s entry into the Piarist order, priestly ordination in 1761 and service as provincial of Castile. Appointed to the see of Segovia in December 1795, he died in Valencia before entering the diocese. The 1807 title page names him as the former Piarist provincial and credits him with the annotated Bible."
+basis_sources = ["https://diocesisdesegovia.es/wp-content/uploads/2024/07/10_OCTUBRE_2021.pdf", "https://archive.org/download/labibliavulgatal02scio/labibliavulgatal02scio.pdf"]
+confession = "Catholic"
+
+[[persons]]
+id = "charles-trochon"
+namespaces = ["charles-trochon"]
+name = "Charles Trochon"
+names = ["Charles Trochon", "Abbé Trochon"]
+died = "26 August 1888"
+standing = "ecclesiastical-writer"
+standing_basis = "The Paris title page and the diocesan catalogue credit Abbé Charles Trochon with the commentary. Wikimanche records his ordination in 1867, teaching at the minor seminary of Saint-Lô and service as a parish priest. The BnF gives the dates 1843–1888."
+basis_sources = [
+  "https://www.liberius.net/livres/La_Sainte_Bible_-_Le_Deuteronome_000000950.pdf",
+  "https://bibliothequediocesaine21.fr/index.php?id=41689&lvl=author_see",
+  "https://www.wikimanche.fr/Charles_Trochon",
+  "https://catalogue.bnf.fr/ark:/12148/cb31497648d",
+]
+confession = "Catholic"
+
+[[persons]]
+id = "antonio-martini"
+namespaces = ["antonio-martini"]
+name = "Antonio Martini"
+names = ["Antonio Martini", "Monsignor Antonio Martini"]
+died = "31 December 1809"
+standing = "ecclesiastical-writer"
+standing_basis = "Ewan Macpherson, Catholic Encyclopedia, ‘Antonio Martini’, identifies the biblical scholar as Archbishop of Florence. The Milan seminary catalogue assigns the Italian translation and notes to Martini and lists Esdras and Nehemiah in volume 7."
+basis_sources = [
+  "https://www.newadvent.org/cathen/09730b.htm",
+  "https://seminario-vc.atcult.it/semarc/resource?uri=30563",
+]
+confession = "Catholic"
+
 # Corporate attribution, 2026-12-17. The conference's page names no
 # individual writer. This entry covers only the identified commentary.
 [[corporate_authors]]

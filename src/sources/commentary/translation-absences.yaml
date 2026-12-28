@@ -754,13 +754,22 @@ absences:
   - '"Augustin Calmet" "Genesis 12" "Genesis 16" commentary English translation Abraham Genesis 12:6 Genesis 16:16 commentary literal'
   - 'Calmet "Genesis 36" "English translation" commentary Calmet Genesis xxxvi Esau 23 31 41 46'
   - '(creator:("Augustin Calmet") OR creator:("Calmet, Augustin") OR creator:("Augustine Calmet")) AND language:(eng)'
-  reason: No English translation of the selected Genesis and Exodus notes in the first part of volume I was verified.
+  - "\"Calmet's Literal Commentary\" \"Deuteronomy\" Moses Song French translation English King Josue"
+  - "\"Calmet's Literal Commentary\" English \"Nehemiah\" OR \"Chronicles\" covenant \"King\" genealogy"
+  - "\"Calmet's Literal Commentary\" \"Kings\" \"Adonias\" Solomon Naboth English French translated"
+  - "Augustin Calmet \"literal commentary\" English translation \"Nehemiah\" \"Kings\" 1 Kings 3 Kings Bible notes English commentary translations"
+  - "\"Calmet\" \"English translation\" literal commentary \"Deuteronomy\" or \"Chronicles\" 1 paralipomenon English French commentary notes"
+  reason: No English translation was verified for the selected notes on Genesis, Exodus, Deuteronomy, 1 Kings, 1 Chronicles or Nehemiah.
   evidence: >-
     The bibliography at https://www.cjconroy.net/bib/comm-gen.htm lists French editions and Mansi’s Latin
     translation. The English-language Internet Archive search returned 20 records for other titles, including
     the Bible dictionary and The Phantom World. Web results include titles of English translations of other books,
     for instance https://www.academia.edu/181416762/Calmets_Literal_Commentary_on_the_Book_of_Wisdom_An_English_Translation.
     A note attributed to Calmet in another commentator’s compilation does not establish a complete translation.
+    Searches on Moses’ song, the sealed covenant, the genealogies and the reign of Solomon found English
+    discussions and references in other books, including https://www.via.bible/en/calmet-matthieu/. Conroy also
+    describes the partial English translation of Calmet’s dissertations, a separate publication from the running
+    commentary.
   overturned_by: A redistributable English rendering corresponding to any of the selected notes.
 - work_id: work.thomas-aquinas.expositio-super-iob-ad-litteram
   language: en
@@ -883,6 +892,79 @@ absences:
     Bayle with the French biblical translation and Clair with the commentary. The Internet Archive search for
     English works under the author names returned no records.
   overturned_by: An identifiable, redistributable English translation of either of these notes by Claude Clair.
+- work_id: work.henri-joseph-crelier.exode
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - '"Crelier" "Exodus" "translation" English Bible commentary The Holy Bible Henri Joseph -Exode'
+  - '"L''Exode" "Crelier" translation in English La Sainte Bible Lethielleux commentary Catholic English WorldCat
+    edition'
+  - creator:(Crelier) AND language:(eng)
+  reason: No English translation of the selected notes of Crelier on Exodus was verified.
+  evidence: The Lethielleux title page gives Bayle’s translation of Scripture into French. Web searches located
+    French volumes. Internet Archive advanced search returned no English-language record under Crelier.
+  overturned_by: A redistributable English rendering corresponding to any selected note.
+- work_id: work.louis-claude-fillion.la-sainte-bible-commentee
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - '"Fillion" "The Holy Bible" Exodus commentary translated from french La Sainte Bible commentée Catholic
+    English translation volumes'
+  - Louis-Claude Fillion English translation commentary Exodus Pentateuch Vulgate Catholic library collected
+    works Fillion archive.org
+  - '"Fillion" "Deuteronomy" La sainte bible commentée "English translation" Torah Commentary Fillion'
+  - creator:(Fillion) AND language:(eng)
+  - "\"L.-Cl. Fillion\" Commentary \"Job\" \"and he spoke\" English translation Sainte Bible 3:2"
+  - "\"Fillion\" Bible \"English translation\" Kings Chronicles Paralipomenon Solomon commentary 1 Kings Fillion"
+  - "\"Fillion\" \"1 Chronicles\" Bible commentary \"English\" English translation 1922 Levites Bible commentée Louis Claude"
+  reason: No English translation of the selected notes on Exodus, Deuteronomy, 1 Kings, 1 Chronicles or Job was verified.
+  evidence: The web searches yielded no corresponding English text of these notes from volumes I–III. Of 26 Internet
+    Archive records returned by the English-language creator search, the titles include Fillion’s Life of Christ,
+    a Psalter, a Biblia Sacra and works by namesakes. None identifies an English edition of the selected commentary.
+  overturned_by: A redistributable English rendering corresponding to any selected note.
+- work_id: work.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - '"Felipe Scío" English translation notes Bible Vulgate Exodus English version annotations Spanish commentaries'
+  - '"Phelipe Scio" "The Holy Bible" Exodus English edition translated Notes Commentary'
+  - '"La Biblia Vulgata latina" Scio annotations in English translated Exodus English Catholic commentaries'
+  - creator:("Scio de San Miguel" OR "Scío de San Miguel") AND language:(eng)
+  reason: No English translation of the selected Spanish notes on Exodus was verified.
+  evidence: The web results described the Spanish Bible. Internet Archive returned three English-tagged records,
+    labibliavulgatal0001donf, labibliavulgatal0006unse and labibliavulgatal0007unse. Their titles and volume
+    descriptions identify volumes 1, 6 and 7 of La Biblia Vulgata latina. The last title explicitly says traducida
+    en español. None establishes an English counterpart of the notes in volume II.
+  overturned_by: A redistributable English rendering corresponding to any selected note.
+- work_id: work.charles-trochon.le-deuteronome
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - '"Trochon" "Deuteronomy" "English translation" Lethielleux commentary Bible Deutéronome'
+  - 'creator:(Trochon) AND language:(eng)'
+  reason: No English translation of the selected Deuteronomy notes was verified.
+  evidence: >-
+    The web search returned citations of Trochon and the French book. Bayle translated Scripture
+    into French. The English-language Internet Archive search returned only introductionletu0003ctro
+    and introductionletu0000ctro, both catalogued as introductions to the study of Scripture.
+  overturned_by: A verifiable English version of these notes with permission to reproduce it.
+- work_id: work.antonio-martini.vecchio-testamento-annotazioni
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - '"Antonio Martini" "Nehemiah" English translation notes Old Testament Bible annotazioni Neemia Martini'
+  - 'creator:("Martini, Antonio" OR "Antonio Martini") AND language:(eng)'
+  reason: No English version of the selected Italian notes on Nehemiah was verified.
+  evidence: >-
+    The web results included discussions of Italian versions of the Bible. The English-language
+    Internet Archive creator search returned no matches. The witnesses at Scrutatio and
+    https://scriptura.fsspx.org/it/versetto/neh/5/15 present the annotation in Italian.
+  overturned_by: A redistributable English version covering the selected annotations.
 
 also_found:
 - work_id: work.rabanus-maurus.expositio-in-librum-esther

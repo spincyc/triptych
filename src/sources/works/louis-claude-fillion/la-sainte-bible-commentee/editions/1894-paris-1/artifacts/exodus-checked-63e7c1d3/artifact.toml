@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1.exodus-checked-63e7c1d3"
+edition_id = "edition.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The French notes in this 1894 printing are in the United States public domain by age. The digital facsimile remains with its host. The selections contain only the historical text."
+provenance = "Used the searchable text to locate notes under Exodus 34–40. Checked both selections in the printed columns on pp. 304 and 306, PDF pp. 356 and 358."
+retrieved = "2026-12-28"
+sha256 = "63e7c1d31860d88a6a204f0eead2549a21ca336d335a139c15d706d8261a1d6d"
+byte_size = 464
+indexable = true
+derived_from = "artifact.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1.pentateuch-scan-05b23bc7"
+transformation = "One selection per line. Join words broken at line or page ends, omit initial verse and note numbers and normalize spacing, apostrophes, small capitals and punctuation. Keep the Latin lemmata and internal verse references. The first selection begins and ends at the dashes separating adjacent subjects."
+path = "src/sources/works/louis-claude-fillion/la-sainte-bible-commentee/editions/1894-paris-1/artifacts/exodus-checked-63e7c1d3/exodus.txt"
+encoding = "utf-8"

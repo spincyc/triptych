@@ -45,8 +45,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "chronicles"
   criterion = "Check the 25 verses of 1 Chronicles, distinguishing interpretation from lists."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-first-chronicles.json",
+    "src/sources/commentary/acquisitions/2026-12-28-calmet-histories.json",
+    "src/sources/commentary/acquisitions/2026-12-28-fillion-kings-chronicles-job.json",
+    "src/sources/commentary/fragment-loci/1Par.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "kings"
@@ -57,8 +64,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "deut"
   criterion = "Check the 22 remaining Deuteronomy verses for independent explanatory readings."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-deuteronomy-further-latin.json",
+    "src/sources/commentary/acquisitions/2026-12-28-deuteronomy-trochon.json",
+    "src/sources/commentary/acquisitions/2026-12-28-deuteronomy-fillion.json",
+    "src/sources/commentary/fragment-loci/Deut.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "verification"

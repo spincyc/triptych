@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.charles-trochon.le-deuteronome.1895-paris.deuteronome-checked-ac2b4d3e"
+edition_id = "edition.charles-trochon.le-deuteronome.1895-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1895 French commentary is in the US public domain by age. The modern PDF, with a notice on PDF p. 3, stays at Bibliothèque Saint Libère. Only the historical notes are transcribed."
+provenance = "Compared the numbered French notes with the page images. The OCR served to locate passages. The acquisition record distinguishes explanatory comments from lists of parallels."
+retrieved = "2026-12-28"
+sha256 = "ac2b4d3e9864121e8b79cb26460aa85c674df4a5694b95dd81a9bb2e9511ed3d"
+byte_size = 2026
+indexable = true
+derived_from = "artifact.charles-trochon.le-deuteronome.1895-paris.deuteronome-scan-49276d61"
+transformation = "One complete note per line. Omit the heading number, join broken words and normalize spacing, apostrophes, small capitals, ellipses and the verse sign. Retain the printed references and the Latin lemmata."
+path = "src/sources/works/charles-trochon/le-deuteronome/editions/1895-paris/artifacts/deuteronome-checked-ac2b4d3e/deuteronome.txt"
+encoding = "utf-8"

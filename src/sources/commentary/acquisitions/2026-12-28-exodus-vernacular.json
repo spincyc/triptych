@@ -1,0 +1,261 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "French and Spanish notes on the assembly and furnishing of the tabernacle",
+  "bound": "The 38 remaining verses in 2026-12-28-exodus.json had only Cornelius a Lapide at 25f1d4c7d7. The counts below isolate the contribution of these three vernacular commentaries. Separate searches of Latin sources can cover the same verses.",
+  "method": "Read the lower commentary columns apart from the facing translations. Check each selection on the page image and join its own claims to the wording in the Clementine Exodus text. Where a note on the instructions cites a later account, include the later verse only if the note also explains a specific expression or detail there. Count each commentator once at an address, including where two notes reach the same verse.",
+  "numbering_witness": "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-02-exodus-489219e2",
+  "comparison_witness": "artifact.church-of-england.king-james-version.ebible-engkjv.verse-text-02-exodus-6384dfb0",
+  "discovery": [
+    "Checked local commentary-work-index discovery for Exodus 26, 27 and 34–40 in Vulgate numbering, including all results for Exodus 36, and searched the harvest aliases and author inventory for these commentators. The three works below supplied no existing match.",
+    "French searches included “Louis Claude Fillion Bible commentée Genèse Exode tome 1 PDF la sainte bible commentée”, “Bible Fillion La Sainte Bible commentée Tome 1 site:archive.org” and “Bayle l’exode la sainte bible Lethielleux abbé Aix traduction française texte vulgate PDF”. The title pages distinguish Crelier from Bayle and identify the second edition of Fillion’s tome I.",
+    "Spanish searches included “Biblia Scio Exodo tomo primero La Biblia vulgata latina tomo II Madrid Exodo notas pdf Google books Felipe Scio San Miguel” and “Felipe Scio San Miguel Biblia vulgata latina éxodo tomo II Archive.org”. The title page places Exodus in the second volume of the Madrid third edition. The annotation calls distinguish the notes from the translated Scripture.",
+    "The English translation review records the web and Internet Archive creator searches in translation-absences.yaml. The selected witnesses reproduce the historical French and Spanish notes."
+  ],
+  "checked_texts": [
+    "artifact.henri-joseph-crelier.exode.1895-paris-lethielleux.exodus-checked-4a09748e",
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1.exodus-checked-63e7c1d3",
+    "artifact.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones.1807-madrid-2.exodus-checked-4e05f330"
+  ],
+  "reviews": [
+    {
+      "work_id": "work.henri-joseph-crelier.exode",
+      "print": "artifact.henri-joseph-crelier.exode.1895-paris-lethielleux.exodus-scan-edda6d64",
+      "print_sha256": "edda6d645cf810d2a64d01a100c301c0d4e9bcf57789673c5e520e61aaef5926",
+      "procedure": "Compared the notes under Exodus 34–40 and the references back to the instructions of chapters 25–31. Checked the citations in the note on 26:31 against the actual veil clauses. In the comparison text of the King James Version, 35:12, 39:34 and 40:21 have the “vail of the covering”. The Clementine addresses are 35:12, 39:34 and 40:19. Crelier himself comments on the last occurrence under 40:19 on p. 303.",
+      "comparisons": [
+        {
+          "passage_id": "passage.henri-joseph-crelier.exode.1895-paris-lethielleux.exodus-26-31",
+          "line": 1,
+          "addresses": [
+            "26:31",
+            "35:12",
+            "39:34",
+            "40:19"
+          ],
+          "basis": "Crelier explains the partition in 26:31 and the longer Hebrew expression for the covering veil at three later occurrences. The curtain divides the tent in two and screens the ark. The veil occurs at Clementine 39:34 and 40:19, the latter corresponding to his Hebrew reference XL, 21. Paris 1895, pp. 220–221."
+        },
+        {
+          "passage_id": "passage.henri-joseph-crelier.exode.1895-paris-lethielleux.exodus-35-18",
+          "line": 2,
+          "addresses": [
+            "35:18"
+          ],
+          "basis": "Crelier explains the first mention of the cords. They fastened the tent and the courtyard curtains to stakes driven into the ground. Paris 1895, p. 282."
+        },
+        {
+          "passage_id": "passage.henri-joseph-crelier.exode.1895-paris-lethielleux.exodus-40-19",
+          "line": 3,
+          "addresses": [
+            "40:19"
+          ],
+          "basis": "Crelier identifies the veil hung before the ark as the dividing curtain specified in 26:31. The entrance curtain appears separately in 40:26. Paris 1895, p. 303."
+        }
+      ],
+      "omissions": "The references at 34:23 and 35:13, 16 and the directions to compare the earlier specifications for 36:8–19 and 20–34 do not explain the individual details. The discussion at 37:1–9 concerns Beseleel’s agency. The estimate of wealth at the end of chapter 38 leaves the specific uses of the bronze unexplained. The discussion of the missing Urim and Thummim at 39:8–20 supplies no gloss on the names on the stones. There is no comment on the ordering of the lamps in 40:23."
+    },
+    {
+      "work_id": "work.louis-claude-fillion.la-sainte-bible-commentee",
+      "print": "artifact.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1.pentateuch-scan-05b23bc7",
+      "print_sha256": "05b23bc771e82b8675ec457bb2f0ef6fb3bc7460d8a32d38124db20c1e2435f4",
+      "procedure": "Compared the comments printed below the text of Exodus 34–40 with the Clementine verses. On p. 304 the dash-delimited comment explicitly treats verses 23 and 24. On p. 306 the author marks off the sacred precincts and assigns successive numbers of the list to each.",
+      "comparisons": [
+        {
+          "passage_id": "passage.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1.exodus-34-23-24",
+          "line": 1,
+          "addresses": [
+            "34:23",
+            "34:24"
+          ],
+          "basis": "Fillion understands the three appearances before the Lord as annual pilgrimages to the sanctuary. He glosses the verb in the promise about the land in light of the Hebrew meaning “will covet”. Paris 1894, p. 304."
+        },
+        {
+          "passage_id": "passage.louis-claude-fillion.la-sainte-bible-commentee.1894-paris-1.exodus-35-10-19",
+          "line": 2,
+          "addresses": [
+            "35:10",
+            "35:11",
+            "35:12",
+            "35:13",
+            "35:14",
+            "35:15",
+            "35:16",
+            "35:17",
+            "35:18",
+            "35:19"
+          ],
+          "basis": "Fillion says the call extends to everyone with the requisite skill. He organizes the inventory by function and location, distinguishing the tent, the furnishings of the Holy of Holies, the Holy Place and the courtyard, then the priestly garments. He gives the verse boundaries for each group. Paris 1894, p. 306."
+        }
+      ],
+      "omissions": "The divisions of the construction account on pp. 308–309 label the fabric and framework and refer back to chapter 26. They leave the individual quantities, joins and fittings unexplained. Headings and references on chapters 37–39 likewise do not explain the target details. The note on 40:22–23 places the lampstand, without explaining the ordering of the lamps in verse 23."
+    },
+    {
+      "work_id": "work.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones",
+      "print": "artifact.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones.1807-madrid-2.exodus-leviticus-numbers-scan-ab20135f",
+      "print_sha256": "ab20135f853544d26caeb646303ea4f07ff59f828daeb6dcb30b08cc1fecaec3",
+      "procedure": "Checked the Spanish annotation calls and internal quotations against the Latin and Spanish columns. The imprint on PDF p. 5 assigns the annotation to Scío. The Biblioteca Nacional de España notes the assistance of Benito Feliú de San Pedro (https://www.bne.es/export/sites/BNWEB1/es/Micrositios/Exposiciones/libreria-secreta-luis-de-usoz/Documentos/3.5._Luis_de_Usoz_y_la_Biblia.docx.pdf). The records follow the printed attribution without deciding who drafted a particular note.",
+      "comparisons": [
+        {
+          "passage_id": "passage.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones.1807-madrid-2.exodus-27-2",
+          "line": 1,
+          "addresses": [
+            "27:2",
+            "38:2"
+          ],
+          "basis": "Scío weighs two senses of the horns. The report of the construction in 38:2 says they projected from the corners. He takes that wording as evidence for distinct projections at all four corners. Madrid 1807, pp. 158–159."
+        },
+        {
+          "passage_id": "passage.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones.1807-madrid-2.exodus-35-13-14",
+          "line": 2,
+          "addresses": [
+            "35:13",
+            "35:14"
+          ],
+          "basis": "Scío explains why bread and oil occur in a list of objects for the craftsmen. The workers would make the table and lampstand so that the bread could be set out and the lamps lit promptly. He identifies the oil in the next verse explicitly. Madrid 1807, p. 210."
+        },
+        {
+          "passage_id": "passage.felipe-scio-de-san-miguel.biblia-vulgata-latina-anotaciones.1807-madrid-2.exodus-38-30",
+          "line": 3,
+          "addresses": [
+            "38:30"
+          ],
+          "basis": "Scío glosses vasijas, corresponding to vasa, as a term that includes implements and utensils used with the altar. Madrid 1807, p. 225."
+        }
+      ],
+      "omissions": "At 27:2 the quotation of 38:1–2 names the altar in verse 1. The argument turns on the horns projecting from its corners in verse 2. Amos 3:14 supplies corroboration. At 36:11–12 variant Spanish renderings alone do not explain the construction. The comment on 37:14 addresses the position of the rings. It does not explain the making of the poles in 37:15. The note about metal totals at 38:29 does not extend to the stakes in 38:31."
+    }
+  ],
+  "other_checks": [
+    {
+      "witness": "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai156-scans",
+      "sha256": "799cfa31c522a59183b096508464bedbb8337aea001d64b5a8d95350f4d65b10",
+      "finding": "Checked the searchable text of the 1883 Barcelona volume, PDF pp. 111–112 and 115–117, including the notes on the later construction chapters. Cross-references such as those under 34:23 and chapter 36 did not establish a separate explanation for the target verses. No Torres Amat selection added."
+    },
+    {
+      "witness": "https://archive.org/download/dictionnairedela21vigo/dictionnairedela21vigo_djvu.txt",
+      "sha256": "0872014ff24c280254e913232b692585cd3c338c120177ab53464b123e6b25dd",
+      "finding": "Lead only. The searchable text of Clou, I, 2°, signed H. Lesêtre in Vigouroux’s Dictionnaire de la Bible, connects the bronze stakes with the cords at Exodus 38:20, 31. A future review would need to check the signed article and those references against the printed columns and establish the identity and scope of the contribution. No dictionary locus claimed."
+    }
+  ],
+  "selected_passages": 8,
+  "languages": {
+    "fr": 5,
+    "es": 3
+  },
+  "distinct_new_explanations": 8,
+  "formerly_single_work_by_chapter": {
+    "34": [
+      23
+    ],
+    "35": [
+      12,
+      13,
+      16,
+      18
+    ],
+    "36": [
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      32,
+      34
+    ],
+    "37": [
+      2,
+      3,
+      4,
+      5,
+      15,
+      22,
+      27,
+      28
+    ],
+    "38": [
+      2,
+      20,
+      30,
+      31
+    ],
+    "39": [
+      6,
+      14,
+      23
+    ],
+    "40": [
+      19,
+      23
+    ]
+  },
+  "improved_single_work_by_chapter": {
+    "34": [
+      23
+    ],
+    "35": [
+      12,
+      13,
+      16,
+      18
+    ],
+    "38": [
+      2,
+      30
+    ],
+    "40": [
+      19
+    ]
+  },
+  "remaining_single_work_by_chapter": {
+    "36": [
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      32,
+      34
+    ],
+    "37": [
+      2,
+      3,
+      4,
+      5,
+      15,
+      22,
+      27,
+      28
+    ],
+    "38": [
+      20,
+      31
+    ],
+    "39": [
+      6,
+      14,
+      23
+    ],
+    "40": [
+      23
+    ]
+  },
+  "limit": "Eight of the 38 targets receive an additional work in this review. Thirty receive no further work from these selections. Crelier and Fillion overlap at 35:12 and 35:18. Fillion and Scío overlap at 35:13. Both Crelier notes reaching 40:19 count as one work. No claim of complete coverage of the volumes or of the absence of other commentary follows."
+}
