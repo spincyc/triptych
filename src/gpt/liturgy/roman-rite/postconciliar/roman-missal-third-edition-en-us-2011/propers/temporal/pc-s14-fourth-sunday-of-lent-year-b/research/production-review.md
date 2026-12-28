@@ -194,3 +194,106 @@ SHA-256 is
 `cfe939fd42456cf17c3b01a05f1ecd809c03d4390de1ccffe865ab2531d68da5`.
 Independent homily review and reader inspection remain separate.
 No site build or print export was performed.
+
+## Research repair · 27 December 2026 · research 3
+
+Narrow repair for `WEB-001` only; no section prose, bindings, source
+dispositions, or other leaves were modified. In
+`research/chronology-inputs.toml`, all 37 `[[elements]].name` entries
+and the 18 corresponding `non_scriptural_reason` notes were updated to
+replace unexplained `S`, `R`, `A/R`, and bare `A`/`B` shorthand with
+plain reader-facing English labels matching the study's map and text
+headings (`Sunday Entrance`, `Second Scrutiny Entrance`,
+`First reading, Year B`, `First reading, Year A and Second Scrutiny`,
+`First reading, Second Scrutiny alternative`,
+`Responsorial Psalm, Year B`, `Response, Year B`,
+`Responsorial Psalm, Year A and Second Scrutiny`,
+`Response, Year A and Second Scrutiny`, `Second reading, Year B`,
+`Second reading, Year A and Second Scrutiny`,
+`Verse before the Gospel, Year B`,
+`Verse before the Gospel, Year A and Second Scrutiny`,
+`Gospel, Year B`, `Gospel, Year A and Second Scrutiny, long`,
+`Gospel, Year A and Second Scrutiny, short`,
+`Sunday Communion, Year B`, `Sunday Communion, Year A`,
+`Second Scrutiny Communion`, and matching plain-English labels for the
+18 non-scriptural prayers and rites). Element keys, ordering, owners,
+citations, numbering systems, and relationships are unchanged.
+
+Regenerated `research/chronology.toml` and
+`research/chronology-annotations.tex` (`orientation-v4`;
+`research/chronology-table.tex` row keys are unchanged and verified
+current) via `tools/tpt proper-chronology`, and regenerated
+`generated/scriptural-date-location.tex`
+(`generated/scriptural-date-location-page.tex` unchanged and verified
+current) via `tools/tpt document-types refresh`. Confirmed zero
+remaining `S`, `R`, `A/R`, or bare `A`/`B` shorthand labels across the
+chronology inputs, generated chronology artifacts, generated date
+sections, and an isolated Markdown conversion of the canonical study.
+
+Verified `tools/tpt proper-chronology record --check`,
+`tools/tpt proper-chronology annotations --presentation orientation-v4 --check`,
+`tools/tpt document-types refresh --check`, `tools/check-content-preflight`
+(181 bindings, 19 scriptural elements, 55 corpus assertions, 51
+orientation rows), and `scripts/_proper_study.py check --phase research
+--require-source-dispositions --mode source` all pass. Independent
+research review, downstream study revision, companion updates, canonical
+web snapshot regeneration, and web acceptance remain separate stages.
+
+## Expansive study · 28 December 2026 · author-study 2
+
+Narrow repair for carried web-review finding `WEB-002` only; no body
+prose, research records, synthesis or homily files, or other leaves were
+modified. Verified every Augustine *Expositions on the Psalms* and
+Bellarmine *Commentary on the Book of Psalms* citation against the bound
+NPNF I.8 (`1888-english-npnf-anonymous-first-thirty`, `1888-oxford-coxe`)
+and O'Sullivan 1866 (`2026-09-05-osullivan-ecatholic2000`) passages and
+aligned all eight footnotes and both reference entries across
+`sections/20-treatment.tex`, `sections/30-rebuilding.tex`,
+`sections/40-light.tex`, and `sections/90-apparatus.tex`:
+
+- Augustine *Expositions* footnotes now follow Hebrew-first dual
+  numbering matching NPNF I.8: `Psalm 25 (Vg. 24)` (`sections/20-treatment.tex`,
+  `sections/30-rebuilding.tex`), `Psalm 23 (Vg. 22)` (`sections/30-rebuilding.tex`,
+  `sections/40-light.tex`), `Psalm 122 (Vg. 121)` (`sections/30-rebuilding.tex`),
+  and `Psalm 137 (Vg. 136)` (`sections/40-light.tex`).
+- Bellarmine *Commentary* footnotes now follow Vulgate-first dual
+  numbering matching O'Sullivan 1866: `Psalm 136 (Heb. 137)`
+  (`sections/20-treatment.tex`, `sections/40-light.tex`),
+  `Psalm 24 (Heb. 25)` (`sections/20-treatment.tex`, `sections/40-light.tex`),
+  `Psalm 22 (Heb. 23)` (`sections/30-rebuilding.tex`), and
+  `Psalm 121 (Heb. 122)` (`sections/30-rebuilding.tex`).
+- References item 8 (`sections/90-apparatus.tex`) now notes that NPNF
+  I.8 vol. 8 uses Hebrew Psalm numbering, and Reference item 14 notes
+  that O'Sullivan's 1866 Bellarmine translation uses Vulgate Psalm
+  numbering.
+- Appended one model-contribution entry to `generation-metadata.tex`.
+
+Substantive body word count remains unchanged at 8,390 words (only
+footnotes and References were updated), and all previously recorded
+source limits remain in force. Read-only check of the companion files
+for downstream derivation: `sections/synthesis-05-commentary.tex`
+(lines 44, 88, 100, 104) retains bare Vulgate Bellarmine numbers
+(`Psalm 136`, `Psalm 24`, `Psalm 22`, `Psalm 121`) and
+`sections/synthesis-90-apparatus.tex` (line 9 and Reference item 8) does
+not state that O'Sullivan's edition uses Vulgate numbering (Augustine's
+synthesis footnotes already use Hebrew-with-Vulgate parentheses);
+`sections/homily-10-spoken.tex` and `sections/homily-90-notes.tex` carry
+no bare Vulgate Augustine or Bellarmine psalm numbers. Neither companion
+was edited in this stage.
+
+Verified `tools/tpt document-types refresh --check`,
+`tools/check-generation-metadata`, `tools/tpt check-content-preflight
+--edition research` (181 bindings, 50 restricted sources, 51 orientation
+rows, 15 used references, 12 reader-facing files),
+`scripts/_proper_study.py check --phase content --edition research
+--require-presentation --require-format --require-authority
+--require-orientation --require-orientation-v4 --mode source`, and an
+isolated `tools/tpt web-edition` probe (Markdown 3.11.4, all 37 unique
+anchors preserved, Markdown SHA-256
+`c7422abe31efe679217f76b4a8ea1dc329db846318da00a045b32483f0a91d6e`) all
+pass. Independent study review, companion updates, canonical web
+regeneration, and web acceptance remain separate stages.
+
+## Concise study · 28 December 2026 · derive-synthesis 2
+
+Aligned `sections/synthesis-05-commentary.tex` (four footnotes citing Bellarmine and Augustine on Psalms 137/136, 25/24, 23/22, and 122/121) and `sections/synthesis-90-apparatus.tex` (scope note and References items 5 and 8) with the repaired canonical study after `study-review 2`, giving dual Hebrew/Vulgate psalm numbering matching NPNF I.8 (Hebrew-first) and O'Sullivan 1866 (Vulgate-first). All other concise study sections remain unchanged.

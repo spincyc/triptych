@@ -50,16 +50,16 @@ run_id = "346f44981d8d4b52"
 workflow = "proper-study"
 workflow_version = 26
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 2
 accepted_count = 0
-advisory_count = 3
-observation_count = 0
+advisory_count = 6
+observation_count = 1
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
@@ -71,6 +71,30 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "346f44981d8d4b52"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "346f44981d8d4b52"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
 iteration = 2
 disposition = "PASS"
 run_id = "346f44981d8d4b52"
@@ -82,49 +106,84 @@ advisory_count = 1
 observation_count = 0
 
 [[stages]]
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
 workflow_version = 26
-standing = 0
+standing = 2
 accepted_count = 0
-advisory_count = 1
-observation_count = 0
+advisory_count = 3
+observation_count = 1
 
-[[stages]]
-stage = "synthesis-review"
-iteration = 1
-disposition = "PASS"
-run_id = "346f44981d8d4b52"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md lines 583-783 (Scriptural Date and Location table lines 583, 584, 597, 600, 603, 616, 623, 625, 630, 633 and Evidence for each date lines 641, 645, 683, 691, 693, 697, 699, 701, 705, 711, 719, 729, 733, 753, 759, 773, 783), generated from src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/research/chronology-inputs.toml"
+problem = "Twenty-eight passage labels, evidence headings, and cross-references in Scriptural Date and Location use the unexplained single-letter internal shorthand codes S, R, and A/R (for example, 'S Entrance: Cf. Is. 66:10-11', 'R Entrance: Cf. Ps. 24:15-16', 'R First reading, alternative: Ex. 13:21-22', 'A/R Response: Ps. 23:1'). Nowhere in the canonical study or web edition are S or R defined; those codes exist only as internal shorthand in tracked research records (research/scope.md and instance/manifest.md) copied into the element name fields of research/chronology-inputs.toml. Worse, the study's own map table (lines 27-69) names the two forms 'Sunday' and 'Scrutiny'—both starting with S—so an uninstructed reader can easily misread S as Scrutiny and R as Reading or Response."
+required_result = "Replace the opaque S, R, and A/R shorthand prefixes in research/chronology-inputs.toml element name fields with plain reader-facing labels matching the study's map and text headings (such as 'Sunday Entrance', 'Scrutiny Entrance', 'Year B First reading', 'Year A / Scrutiny First reading', 'Scrutiny First reading, alternative', 'Year A Communion', 'Scrutiny Communion'), regenerate research/chronology.toml, research/chronology-annotations.tex, research/chronology-table.tex, and generated/scriptural-date-location*.tex, and regenerate the canonical web edition so every row, heading, and cross-reference in Scriptural Date and Location uses readable, self-explanatory notation."
+repair_target = "research"
+
+[[findings]]
+stage = "web-review"
+id = "WEB-002"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md lines 882 ([^8]), 898 ([^16]), 928 ([^31]), 936 ([^35]), 942 ([^38]), 952 ([^43]), 960 ([^47]), 964 ([^49]), and References lines 848 (item 8) and 860 (item 14), from sections/20-treatment.tex lines 21 and 45, sections/30-rebuilding.tex lines 55, 67, and 85, sections/40-light.tex lines 25, 43, and 47, and sections/90-apparatus.tex lines 57 and 63"
+problem = "The study declares at line 29 that 'Psalms are numbered in the Hebrew order, with the Douay or Vulgate number in parentheses,' and Reference 8 cites Augustine's Expositions on the Psalms exclusively in Philip Schaff's Nicene and Post-Nicene Fathers, first series, vol. 8—which uses Hebrew Psalm numbering (Psalm 23 for 'The Lord is my shepherd,' Psalm 25 for 'Mine eyes are ever unto the Lord,' Psalm 122 for 'Jerusalem that is being built,' Psalm 137 for 'By the waters of Babylon'). However, three footnotes cite Augustine by bare Vulgate numbers that send a reader of NPNF I.8 to the wrong psalm: [^16] cites 'Augustine, Expositions on the Psalms, Psalm 24, sections 15-16' (where NPNF I.8 Psalm 24 is 'The earth is the Lord's' and lacks sections 15-16), and [^31] and [^49] cite 'Augustine, Expositions, Psalm 22' (which in NPNF I.8 is 'My God, my God, why hast Thou forsaken me?'). Furthermore, [^16] directly contradicts [^35], which cites the exact same passage as 'Psalm 25 in the English collection, sections 15-16.' In addition, Bellarmine footnotes [^8], [^16], [^31], [^38], [^43], and [^47] give bare Vulgate numbers (Psalms 136, 24, 22, 121) without stating in the notes or Reference 14 that O'Sullivan's 1866 translation follows Vulgate numbering."
+required_result = "Bring every Augustine and Bellarmine psalm footnote into exact agreement with the editions named in References and with a clear dual-numbering convention: correct [^16] to Psalm 25 (Vg. 24), [^31] and [^49] to Psalm 23 (Vg. 22), align [^35] and [^38] to the same format (Psalm 25 (Vg. 24) and Psalm 122 (Vg. 121)), add Psalm 137 (Vg. 136) to [^43], and mark Bellarmine's Vulgate numbering explicitly in Reference 14 and in footnotes [^8], [^16], [^31], [^38], [^43], and [^47] (for example, 'Psalm 22 (Heb. 23)')."
+repair_target = "study"
 
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
 severity = "advisory"
-location = "sections/homily-10-spoken.tex:49, compared with the English Year B Lent II homily line 47 and Lent III homily line 51"
-problem = "The appeal starts with “If you've” for a third Sunday running and repeats last Sunday’s “go back to” cadence. The action is distinct and well earned here because the people who laughed also need to hear the correction."
-required_result = "Let the people who heard the joke determine the wording of the appeal. For example, “Tell the people who laughed with you what you got wrong about her.” Keep the following protection of the singer’s privacy."
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/sections/homily-10-spoken.tex:49, compared with src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-10-spoken.tex:47 and src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex:51"
+problem = "The closing pastoral appeal opens with 'If you've' for a third consecutive Sunday in the Year B Lenten series and repeats the Third Sunday's 'go back to' cadence, even though the concrete repair requested here (correcting public mockery before those who laughed) is distinct and earned by 2 Chronicles 36 and John 3:21."
+required_result = "If revised in a future pass, vary the opening cadence of the appeal so the listeners who laughed shape the sentence directly (for example, 'Tell the people who laughed with you why you were wrong') while retaining the following sentence protecting the bass singer's privacy."
 
 [[advisories]]
 stage = "research-review"
 id = "RES-PREFACE-VOICE"
 severity = "advisory"
-location = "research/interpretations.md, lines 284–285, second interpretation, Gifts and thanksgiving"
-problem = "The proposal says Lent II asks how attachment to passing goods distorts judgment. Preface II of Lent (Missale Romanum 2002, no. 40) gives thanks for a season of purification and freedom from disordered attachments. The question about judgment is the study’s application. Lines 130–131 already give a sound account of the Preface."
-required_result = "Keep the speaker clear when drafting. For example, write ‘In the second Preface of Lent we thank God for a season in which we can attend to passing things and hold fast to eternal goods.’ Then ask ‘When has my attachment to something passing clouded my judgment of another person?’"
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/research/interpretations.md lines 284-285 (second interpretation, Gifts and thanksgiving)"
+problem = "The research proposal states that Preface II of Lent asks how attachment to passing goods distorts judgment, whereas Missale Romanum 2002, no. 40 (as summarized accurately in the shared Sunday owner and at lines 130-131 of research/interpretations.md) gives thanks for a season of purification and freedom from disordered attachments; the question about distorted judgment is the study's own application."
+required_result = "Keep the Preface's own thanksgiving for purification and freedom from disordered attachments distinct from the study's application to distorted judgment whenever prose draws on this line."
 
 [[advisories]]
-stage = "study-review"
-id = "STU-006"
+stage = "synthesis-review"
+id = "SYN-001"
 severity = "advisory"
-location = "sections/20-treatment.tex line 45, sections/30-rebuilding.tex lines 55 and 67, sections/40-light.tex line 47"
-problem = "The notes alternate between Latin and English Psalm numbers for Augustine. The same passage on the snare appears as Psalm 24 in the treatment and Psalm 25 in the first interpretation. The shepherd notes cite Psalm 22. The cited English Expositions in Nicene and Post-Nicene Fathers I.8 print those passages under XXV and XXIII, respectively, and give the Latin equivalents in notes 633 and 615. Both numbers are defensible, but a reader following an unqualified 22 to that edition’s heading finds the Crucifixion."
-required_result = "Use paired numbers for Augustine, for example ‘Psalm 25 (24), sections 15–16’ for the snare and ‘Psalm 23 (22), sections 1–6’ for the shepherd, retaining sections 2–6 where appropriate. Keep Bellarmine’s own numbering."
+location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/generation-metadata.tex L7"
+problem = "The iteration-2 concise-study alignment updated four footnotes in sections/synthesis-05-commentary.tex and the scope note and References items 5 and 8 in sections/synthesis-90-apparatus.tex, and recorded the pass in research/production-review.md (without restating the unchanged substantive word count), but did not update generation-metadata.tex, whose line 7 contribution entry mentions only the canonical study footnotes and references."
+required_result = "Update generation-metadata.tex to record the iteration-2 concise-study psalm-numbering alignment (either extending the line 7 WEB-002 contribution description or adding a contribution entry for the concise study) and record the unchanged substantive word count under the derive-synthesis 2 entry in research/production-review.md."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md lines 926 ([^30]) and 856 (References item 12), from sections/30-rebuilding.tex line 53 and sections/90-apparatus.tex line 61"
+problem = "Footnote [^30] cites 'Gregory of Nyssa, Life of Moses II, on the crossing, passage 361 in the Greek text of Sophia Scriptura,' whereas Reference 12 lists only 'Gregory of Nyssa, Life of Moses, Greek, Migne, Patrologia Graeca, vol. 44' with neither column number nor Sophia Scriptura. In the registered Greek witness, unit 361 corresponds to Migne Patrologia Graeca 44, col. 361a-d (whereas Book II of Life of Moses contains only 321 sections in standard numbering), so calling it 'passage 361' mislabels a Migne column/digital-corpus unit and leaves Reference 12 disconnected from the footnote."
+required_result = "Cite the Migne column directly in footnote [^30] to match Reference 12 (for example, 'Gregory of Nyssa, Life of Moses II, on the crossing, Patrologia Graeca, vol. 44, col. 361A-D'), and if the Sophia Scriptura digital text is named in the note, cite it consistently in Reference 12 as well."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-004"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md lines 283 and 868 ([^1]) and line 840 (References item 4), from sections/10-texts.tex line 277 and sections/90-apparatus.tex line 53"
+problem = "Footnote [^1] uses the acronym 'ICEL' ('ICEL, Antiphonary, p. 27') without expanding it on first and sole use; Reference 4 spells out 'International Commission on English in the Liturgy' without noting the acronym."
+required_result = "Spell out 'International Commission on English in the Liturgy, Antiphonary, p. 27' in footnote [^1] (or expand it on first use) so no unfamiliar acronym appears unexpanded."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-005"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md line 838 (References item 3), from sections/90-apparatus.tex line 52"
+problem = "Reference 3 attaches the Chapter II URL (https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2) to the book title 'General Instruction of the Roman Missal' while citing 'chapters II, VII and VIII,' even though research/retrievals.md holds exact USCCB URLs for chapters II, VII, and VIII separately."
+required_result = "Link chapters II, VII, and VIII individually to their respective verified USCCB URLs (matching the pattern used for John chapters 3 and 8-9 in Reference 13) so readers can reach all three cited chapters directly."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md lines 588, 591, 611, 615, 659, and 721 (Scriptural Date and Location)"
+note = "The shared chronology corpus prints 'A.M. 3416 (Haydock reporting Ussher)' without expanding A.M. (Anno Mundi) in the table footnote or evidence header; expanding A.M. alongside Vg. and Heb. would belong to the shared chronology projection rather than this leaf."
