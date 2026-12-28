@@ -2,20 +2,27 @@
   "schema_version": 1,
   "record_type": "eucharistic-book-collation",
   "book_id": "glagolitic-1483-host-formula",
-  "title": "Independent collation of the formula over the bread in the 1483 Glagolitic missal",
+  "title": "The five speeches in the institution narrative of the Glagolitic missal of 1483",
   "status": "verified",
   "independent": true,
   "complete_extent_verified": true,
-  "reviewer": "Independent AI reviewer of the Glagolitic formula over the bread",
-  "checked_on": "2026-12-27",
-  "binding_sha256": "5c03dba7e2550843bf073888ae609a33762b7595d3a99212265658830dae7675",
-  "extent_sha256": "fad19395aecc2e3b5f576dfedbfc62974b6e8e964997656e8c8db21386aeba59",
+  "reviewer": "Independent AI reader of the two Glagolitic printings",
+  "checked_on": "2026-12-28",
+  "binding_sha256": "1b20e5ba4b3879011ff2087d3b8e1f9d31c41b1809cd1cf489db6f0778a7b787",
+  "extent_sha256": "8a5811987e1216491ca19c087479e767db6724061454ede716649797a0b4f4a9",
   "witness_sha256": {
-    "glagolitic-1483-canon": "3f789650077b5bb8772f7f36daf7948949b06f7a925a11124e685867ecc09e47"
+    "glagolitic-1483-canon": "3f789650077b5bb8772f7f36daf7948949b06f7a925a11124e685867ecc09e47",
+    "glagolitic-1483-canon-loc": "e9e2e0d19e027462dc8fbfc21bbed023dc73edc685226af5e9af6ec9397d44ee"
   },
   "unit_sha256": {
-    "unit.glagolitic-1483-host-formula.consecration-of-the-bread": "a7726a41847187a8e78a6bb8543f7691ed56e1eb334775afee7eca54ca1bd723"
+    "unit.glagolitic-1483-host-formula.invitation-to-eat": "a1a324d12f0b8080a3f810f0063903619ed42af0df36e5566c93b101c0bc7152",
+    "unit.glagolitic-1483-host-formula.consecration-of-the-bread": "a7726a41847187a8e78a6bb8543f7691ed56e1eb334775afee7eca54ca1bd723",
+    "unit.glagolitic-1483-host-formula.invitation-to-drink": "493f3579acd5e72c2358967054c8d129cf5bdfed52aa5c5ca9160d779e4a1d93",
+    "unit.glagolitic-1483-host-formula.consecration-of-the-cup": "e19b4508bac2cd9bfe73b653c4293707d9a9f0429b8f37c35ea3bf7ef537e1d0",
+    "unit.glagolitic-1483-host-formula.command-of-remembrance": "7f0562d5f4daf0cd1e805f20ad3c62e892b947c6612da45726afbcc7f2714267"
   },
-  "scope": "All five words from the large Slovo after the invitation to the point before the red direction, left column, lines 5–6 on NSK RI-4°-62 a, canvas 246. The invitation, direction, formula over the cup and the rest of the missal are outside this collation.",
-  "method": "Read the page and its enlargement before consulting the transcription. Compared the angular type with the alphabet in Fučić, p. 24. The first line ends in the middle of the third word after Slovo. On the next line Tvrido is followed by a short upright stroke. The fourth word has yat and the last has a joined m and o, followed by e and a raised point. The reading joins the broken word, represents the stroke by štapić, separates m and o and retains the point as a middle dot. I checked all five words and the initial against these conventions. I extracted the original JPEGs from p. 6 of the 80-page part and p. 28 of the last part. Both match their delivery hashes for canvases 246 and 428. I inspected the lower right colophon on 428, where the date follows the library’s reading. I checked the one included page, the 79 excluded pages in the census, the source and transcription bytes, and the unit, book and extent hashes. The binding covers the formula alone in a physically incomplete copy."
+  "scope": "Zagreb, NSK RI-4°-62 a, canvas 246, left column, lines 4–6, and Washington, Library of Congress PDF 248, left column, lines 15–21. Both invitations, the words over bread and cup, and the command of remembrance.",
+  "method": "I compared the two invitations, the two formulas and the command with the angular type on the enlarged pages. In Zagreb the formula over the bread crosses the line break after the first letters of the verb. The damaged type in line 19 of the cup passage is clear in Washington. The last three units follow that copy continuously. I checked the break before the enlarged initial on line 20 and the end of the command immediately before the red direction on the next line. I verified the complete page census and unit order, the witness and transcription files and all five line hashes.",
+  "normalization_limit": "Joined sorts are separated. Upright strokes are represented by štapić. Overlines are omitted without supplying letters. The invitation to drink runs directly into the formula.",
+  "review_limit": "Narrative and directions interposed between the speeches fall outside the checked text. The selection establishes neither descent nor the wording of the whole Canon."
 }

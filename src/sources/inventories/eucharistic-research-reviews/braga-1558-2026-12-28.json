@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "braga-1558-2026-12-28",
+  "title": "Braga 1558 compared with the 1538 missal and a supplemented copy of the 1924 edition",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "braga"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Braga images",
+  "scope": "Direct comparison of selected words and rubrics on three pairs of printed pages. The working copy of 1924 supplies further checks. No complete 1558 scan, new text binding, musical collation or claim of descent.",
+  "review_files": {
+    "research_packet_sha256": "a2645b38d6d615b71536c144e7a74cd204064d297bbe3edfc7b830e19ad6c0e8",
+    "independent_review_sha256": "7ed06a7859a31046381100ae1d652163cc004e1db1afd7b0623be93cdb4b1100"
+  },
+  "review_method": "The Braga researcher supplied an acquisition packet. A separate AI reader then checked the linked images and comparison pages against the proposed readings. All 17 file lengths and SHA-256 digests matched. The review covers the cited passages only.",
+  "reconciliation": [
+    "I checked six photographs against the article links. The title, preface headings and dismissal page identify and delimit the material. The remaining three images support separate comparisons of the opening dialogue, the places for names and the procession.",
+    "I checked all three pairs on the actual page images and the 1924 parallels. The original packet grouped the first two printings under one mixed account. The dossier now distinguishes three direct observations from the reports of Carvalho and Pinheiro.",
+    "The 1558 title credits João de Borgonha. Coimbra also identifies Pierre Fradin as printer. Paris B-1478, Coimbra Cofre 29 and the photographed private copy have separate evidentiary roles.",
+    "The photograph has a single ad in the repeated Introibo where Pinheiro p. 249 duplicates it. His p. 283 agrees with the sequence at the door. No additional ad is attributed to the photographed text.",
+    "The 1924 edition, dated inserts and undated marginal intervention have separate limits. The decree establishes its own date of effect. No date of amendment or local observance is inferred."
+  ],
+  "uses": [
+    {
+      "id": "braga",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "transitions": [
+        "latin-uses:braga-1538-1558-opening-canon-procession",
+        "latin-uses:braga-limpo-ordo",
+        "latin-uses:braga-1558-1924-succession"
+      ],
+      "gaps": [
+        "latin-uses:braga-primary-pairs",
+        "latin-uses:braga-layer-map"
+      ],
+      "finding": "The 1558 printing changes the dialogue before the confession, the number of places for names and the procession at the door relative to the surviving pages of 1538.",
+      "disposition": "Retain three direct comparisons separately from the accounts of the earlier Ave Maria, offering of the host and blessing of the branches. The 1558–1924 comparison remains mixed. The immediate exemplar and dates of introduction remain open.",
+      "next_source": "Check 1558 fols. 1r–v, 72r and following, and 106r–107v in BnF B-1478 or Coimbra Cofre 29 and obtain another 1538 copy preserving fol. 112."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:braga-1538",
+      "date_label": "16 July 1538",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1538"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The existing native constituent covers the blessing on fol. 42r–v. The new comparisons use other leaves of the same copy."
+    },
+    {
+      "id": "latin-uses:braga-1558",
+      "date_label": "1558",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1558"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Direct evidence from a private copy. No new native transcription. The Paris and Coimbra records help identify further copies."
+    },
+    {
+      "id": "latin-uses:braga-1924",
+      "date_label": "1924",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:inter-multiplices-gravesque-curas-1924",
+        "latin-missal:decretum-missalis-bracarensis-1924"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The printed base provides the later comparator. The date refers to the typical edition."
+    },
+    {
+      "id": "latin-uses:braga-1924-supplemented",
+      "date_label": "Bound supplements through 21 November 1961 (1924 body)",
+      "date_kind": "attestation",
+      "witness_ids": [
+        "western:braga-1924-supplemented-altar-copy"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "One altar copy. The last dated supplement and the separate undated Joseph annotation document different interventions."
+    }
+  ],
+  "observations": [
+    {
+      "component": "ordinary",
+      "before": "1538, fol. 111v, PDF 236, last two lines at right. The abbreviated response to Introibo runs directly into Confiteor Deo. The next surviving leaf is 113.",
+      "after": "1558, photograph 9.jpg, left column. The repeated Introibo has one ad. Its response is followed by Adiutorium, Qui fecit and a moderate bow before the confession. The ministers kneel to answer Misereatur.",
+      "limit": "The 1538 copy lacks fol. 112, so the comparison ends at the start of the confession. The photograph starts within a rubric. Its identification as fol. 106v relies on the index sequence."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1538, fol. 113r, PDF 237, left column. Te igitur has four name markers including one for the celebrant after the king. The Memento of the living has one.",
+      "after": "1558, fol. 121r, photograph 12.jpg. The third name, for the king, leads directly to all the orthodox. The living have two markers at the head of the right column.",
+      "limit": "These are counts of printed places for names. The pages cannot determine whom a particular celebrant named."
+    },
+    {
+      "component": "rubrics",
+      "before": "1538, fol. 43r–v, PDF 99–100. Four further verses follow Plebs Hebrea. A distinct blessing before Attollite is reserved to cathedrals with the archbishop or bishop present. The rubric excludes parish churches.",
+      "after": "1558, fol. 75r, photograph 8.jpg, right column. Immediately after the response to Plebs Hebrea the celebrant is to take the cross and strike the door while singing Attollite.",
+      "limit": "This is the procession at the church door. The blessing of branches took place earlier. No musical settings were compared."
+    }
+  ],
+  "later_comparisons": [
+    "Rome 1924, pp. 151–154, PDF 244–247. On p. 152 the response after Plebs leads directly to the door rubric as on 1558 fol. 75r.",
+    "Rome 1924, p. 246, PDF 339. An explicit instruction to strike the breast three times intervenes within the confession. The photographed 1558 text moves directly from omission to three admissions of fault. USUARIUM records a threefold strike in the earlier directions at image 24. Only the placement of the direction can be compared here.",
+    "Rome 1924, p. 314, PDF 407, left column. Four places in Te igitur match the count in 1538. Two in the Memento of the living match the count in 1558.",
+    "The asterisks on p. 315, PDF 408, join the marginal mention of Joseph to the ordinary Communicantes between the references to Mary and the Apostles. No corresponding amendment is visible in the Ascension form on p. 264, PDF 357.",
+    "AAS 54, p. 873, decree III of 13 November 1962, effective 8 December 1962, also covers proper forms. The note is undated. It adds no leaf to the twenty-one supplements through 21 November 1961. The separate slip for Portugal cites a decree of 1957. Neither the slip nor the note supplies a new edition date."
+  ],
+  "searches": [
+    {
+      "repository": "New Liturgical Movement, 23 September 2026",
+      "url": "https://www.newliturgicalmovement.org/2026/09/a-missal-for-rite-of-braga-1558.html",
+      "checked": "The article and six linked photographs of a privately held Braga missal. The title confirms the place and year.",
+      "remaining": "The article supplies no institutional shelfmark. The photographs examined leave the earlier Ordinarium, the Ave Maria, the prayers over the host and the blessing of branches outside the frame."
+    },
+    {
+      "repository": "Biblioteca Nacional de Portugal, RES-1633-A",
+      "url": "https://purl.pt/14877",
+      "checked": "Printed leaves on either side of the loss, plus the procession on fol. 43r–v.",
+      "remaining": "Recover fol. 112 from another copy. The rest of the missal was outside this comparison."
+    },
+    {
+      "repository": "Internet Archive, Missale Bracarense 1924",
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "checked": "Read the procession, confession, Ascension form and opening of the Canon including the marginal addition.",
+      "remaining": "Other proper forms and dates of local use remain open. The earlier page census supplies the insert count. This review did not repeat that census."
+    },
+    {
+      "repository": "Acta Apostolicae Sedis 54",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-54-1962-ocr.pdf",
+      "checked": "Read decree III on p. 873, including the final direction concerning special forms of Communicantes.",
+      "remaining": "No Braga register or document dating the annotation was located in this material."
+    },
+    {
+      "repository": "USUARIUM, Eötvös Loránd University, book 5767",
+      "url": "https://usuarium.elte.hu/book/5767/view",
+      "checked": "Catalogue locators for BnF B-1478. The Mass conspectus distinguishes the earlier Ordinarium and the later Ordo. The Palm Sunday response provided a heading alone.",
+      "remaining": "No Paris leaf inspected. Check images 23–24, 27, 165 and following, and 233–236 against the originals."
+    },
+    {
+      "repository": "Pinheiro, comparative tables",
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "checked": "Checked the first columns on pp. 249 and 283 against the Ordo and the procession photographs.",
+      "remaining": "Inspect the printed leaves corresponding to pp. 247, 260 and 274–280 before treating the other readings as direct."
+    },
+    {
+      "repository": "João Pedro d’Alvarenga, inventory of Portuguese sources",
+      "url": "https://research.unl.pt/ws/portalfiles/portal/3570362/RPM_ns_4.1_ALVARENGA_317_1066_1_PB.pdf",
+      "checked": "The 2017 inventory identifies several 1558 copies on p. 196. Trento FSM 44 is incomplete.",
+      "remaining": "The inventory leaves the precise losses at Trento unspecified. Its report that Coimbra could not be located is qualified by the later exhibition record."
+    },
+    {
+      "repository": "Biblioteca Geral da Universidade de Coimbra",
+      "url": "https://impactum-journals.uc.pt/bbguc/article/download/12027/8841/50955",
+      "checked": "The 2022 catalogue identifies Cofre 29, describes its binding and records the Lyon imprint.",
+      "remaining": "The relevant Braga leaves were not reproduced in the entry."
+    },
+    {
+      "repository": "Castro e Silva, catalogue 144",
+      "url": "https://www.castroesilva.com/catalogos/cat144.pdf",
+      "checked": "Item 57 illustrates the same subjects as the Sá da Costa listing.",
+      "remaining": "These images add no view of the blessing or the opening prayers. No copy identity inferred from matching subjects."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f23.highres",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k993722f/f165/full/1200,/0/native.jpg",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f233.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://www.swanngalleries.com/auction-lot/catholic-liturgy-missal-missale-iuxta-usum-ordine_9a34c5e969",
+      "status": "HTTP 403 on direct retrieval. No readings attributed to this copy."
+    }
+  ],
+  "unresolved_leads": [
+    "1538, missing fol. 112 in BNP RES-1633-A.",
+    "1558, printed opening directions, kneeling Ave Maria and choice of prayers over the host.",
+    "1558, exact wording of the blessing, including the readings concerning Passion or cross and glory or grace.",
+    "1558, Trento FSM 44, identity of missing leaves.",
+    "1924 altar copy, dates on blurred approval lines, date and place of the Joseph amendment and evidence of practice for the proper forms."
+  ],
+  "next_copies": [
+    "Paris BnF B-1478, Gallica bpt6k993722f",
+    "Coimbra, Biblioteca Geral, Cofre 29",
+    "Lisbon, BNP Res. 1309 A. and Res. 1932–1934 A.",
+    "Braga, Res. 70 P. and Res. 71 P.",
+    "Évora, Séc. XVI-1803, XVI-1804 and XVI-1808."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://www.newliturgicalmovement.org/2026/09/a-missal-for-rite-of-braga-1558.html",
+      "sha256": "8035ee20ac4648255e9efa2236a05f70b3b8bceb94d0187bea752a0dcc26417b",
+      "bytes": 522304,
+      "locus": "Peter Kwasniewski, A Missal for the Use of Braga, 1558, New Liturgical Movement, 23 September 2026. Account of the privately held copy photographed in Milwaukee and links to the images.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/a/AVvXsEhoAfpFnFqTmpixM55b_lTaCql4tfrQNlzAM4BbIVD9dwB0YPXo5xYOKN__LkXwzGzEt7SB7NpbAQJ8r_sIucK21L5EUarQe6jMl8XGd7BFfPsDpBvXpQwu1rdTaldLGdpODvBnn8ht8oVhUBSI1ZiY8AOA07Ukl_D50wRcYJFicwHIWK_ZafVX",
+      "sha256": "0701c1686166723ee80cd527c2b0c1687a266fb38fb8446adcb495dfa2aaa7f4",
+      "bytes": 807953,
+      "locus": "First photograph. The title identifies Braga, Lyon, João de Borgonha and 1558.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKI639CbjWqQjOxPN3iY-hIv9lYaGtExOtJVdHNYWQFjn2XP7EmvbGpBsnvEWU7lGTr-Hs0YNCSbRKmnPu_0JPDp7I79_JtijyWJ8J6_0mDrzmWNBsBxrYCiynuDeSHjV2Cf4bO17qpy9XuwrBGj1DpRicfPsCGplMzG8rgpEEPGt8s_L3mbNt/s4000/8.jpg",
+      "sha256": "b556bae41461ea6c54e159e0d0fe8d0143833d6c7f484549c1f5c25f56573066",
+      "bytes": 576465,
+      "locus": "8.jpg, fol. 75r, signature k iii, both columns. Procession outside and inside the church, ending with the start of Attollite.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfdwRPmBdHLJPUX-7tWj7t4JhGPejpX5gh6YUfEDSuBcJmPVDUPg5xrc7RzzuiuGud5-aWYph4O13FlOh2ngSUU6sHGMcmtcfy3fAMq7HXBu987DZ12eAd6vNB1fvP56DYMElVNOd-yGwGxyhbTUwEvH-caWk0Nyhtv66Y9jv7wpBM_YGASIkJ/s4000/9.jpg",
+      "sha256": "f1f689951edebbdff4c52301390241a953bdaac20a182ce92c2683bdf0341838",
+      "bytes": 671238,
+      "locus": "9.jpg, cropped Ordo ad celebrandam missam. Left column from the direction to repeat Introibo through the ministers’ answer. Fol. 106v is a proposed identification.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG1m752w_fbKa24T2ra33fN7eXpTfCDxs9Si_fL2Hg5PTXgmZBORbGMLyRvT1o1K_-s1ITVxcdNe8_wREGWUtimb-VP_BMxZ9Z93M3hAyC_MvZGtbZza7uTSByWqgcYTgx5nqTf9sBxIPrBFrmCmpwV-eXFD0RmT9ofdUGtsuMPNWN4YdhSSIz/s4000/10.jpg",
+      "sha256": "23b592bc739c50438f29256fe281d8ede90128d9e5d2d2fd487db25bb9d7e1ec",
+      "bytes": 798272,
+      "locus": "10.jpg, fols. 108v–109r. Ferial and Christmas preface headings.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRvmwFuHcLwAPI017ADNUu_xEqT6EerzGnzzJahMEKmfxqvpqLEW8Iny-xvOm4NB6cGpllgFXT5JIvxOZ84JwriFrXQkWO78F76ARI9ZslV0i6meF1F73nJdFR6p8BCBrPqAp0916gLBJTt_WdC7idhrJdE5B2NinRSsb6h3MV3CyeZuNrmEB1/s4000/12.jpg",
+      "sha256": "302574e6d2edd02f44e4c43a5789835f52adfb3effddc81c80a933be40eb7bc2",
+      "bytes": 702773,
+      "locus": "12.jpg, fol. 121r. Heading on the printed crosses, Te igitur and both parts of the Memento for the living across the column break.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3QAHpxNrDn5afrnFk_ALbJ7hCR_UfFfKKuN78MZQDKdg8U5IdyBQ9UWLE0Nv9Q-hRKVBz_3zfQwQ1eY3E4IhYUfC5CS9PKKA28cTsiUcJnD5SxWR-EdxEz4xcbWPgOjXxgtd-XUCYQR_2WN4d9n9E5sjNOpzjqC_YoM2dKy75yT7BzAPYlf0M/s4000/13.jpg",
+      "sha256": "704ddd033ce72c7f889065d324cddf1bdb0ed8c54876d238da2bb18b7c97373d",
+      "bytes": 555524,
+      "locus": "13.jpg, fol. 125r, right column. The heading for Masses without Gloria introduces Benedicamus after the Ite settings.",
+      "retention": "Disposable research copy only. No permission to redistribute the photographs was identified."
+    },
+    {
+      "url": "https://purl.pt/14877",
+      "sha256": "cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d",
+      "bytes": 422386823,
+      "locus": "Lisbon, Biblioteca Nacional de Portugal, RES-1633-A. PDF 99–100, 236 and 237, fols. 43r–v, 111v and 113r. The complete 368-page file preserves a copy with losses.",
+      "retention": "Reuse the existing BNP source under its recorded Public Domain Mark. No additional pages proposed for publication."
+    },
+    {
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "sha256": "2be6474d75f495f79a74eac962355aa880d08b326915c3a3547ae7be82930841",
+      "bytes": 176021172,
+      "locus": "Rome 1924, digitized working copy. PDF 244–247, 339, 357 and 407–408, printed pp. 151–154, 246, 264 and 314–315.",
+      "retention": "Use the existing acquisition for inspection. Mixed dates and rights preclude treating the whole scan as the 1924 text. No redistribution proposed."
+    },
+    {
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-54-1962-ocr.pdf",
+      "sha256": "fb64f5f96696b5dd2aa6dce86dfc6e6437246732c303824d659277cf88646208",
+      "bytes": 4176239,
+      "locus": "Acta Apostolicae Sedis 54 (1962), p. 873, decree III, date, insertion point, application to proper forms and date of effect.",
+      "retention": "Research and citation only. Keep the digest and locator. No redistribution proposed."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/view",
+      "sha256": "5a7bcef384869083f23b5674f63e79d9cf8184a36ca21e6b7b11a6c4f50150fc",
+      "bytes": 57123,
+      "locus": "USUARIUM book 5767, BnF B-1478. The index locates fols. 1r, 72r, 106r, 108r and 121r at images 23, 165, 233, 237 and 263.",
+      "retention": "Catalogue reference only. Credit USUARIUM, Eötvös Loránd University, Budapest, Miklós István Földváry and collaborators."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectus/69",
+      "sha256": "0ec1747ea7be1476c6e0600b701c756ed7b63aeaadacc0dfd42d18a2fbdefec6",
+      "bytes": 132681,
+      "locus": "USUARIUM book 5767, Ordinary. Items 899081–899094, 899124–899125, 899258–899280 and 899303–899304, including rubric details in the title attributes.",
+      "retention": "Catalogue reference only. Credit USUARIUM, Eötvös Loránd University, Budapest, Miklós István Földváry and collaborators."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectus/79",
+      "sha256": "0288a04a98e7dadaf7a5d6ce115d5df8fd4dd644a2ea76113e3ce37d209ae2b0",
+      "bytes": 15152,
+      "locus": "USUARIUM book 5767, Palm Sunday conspectus. No item rows in the retrieved response.",
+      "retention": "Catalogue reference only. Credit USUARIUM, Eötvös Loránd University, Budapest, Miklós István Földváry and collaborators."
+    },
+    {
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "sha256": "3f1d117b3dc83a2a434feef5172e0ba41c2b03d19887741d5b4ee458499f268f",
+      "bytes": 7077105,
+      "locus": "Sérgio Miguel Mota Pinheiro, appendix E p. 249 and appendix F p. 283, left columns. The comparison of the blessing in appendix F pp. 274–280 remains indirect.",
+      "retention": "Research and citation only. Keep the digest and locator. No redistribution proposed."
+    },
+    {
+      "url": "https://research.unl.pt/ws/portalfiles/portal/3570362/RPM_ns_4.1_ALVARENGA_317_1066_1_PB.pdf",
+      "sha256": "19ea2402ee74f269015bed5bad7e4d0dc91ba0f850a3cf0e7c2f7eaa75bb6dcc",
+      "bytes": 2381167,
+      "locus": "João Pedro d’Alvarenga, 2017, p. 196, PDF 30. The 1558 entry lists copies and flags the incomplete Trento witness.",
+      "retention": "Research and citation only. Keep the digest and locator. No redistribution proposed."
+    },
+    {
+      "url": "https://impactum-journals.uc.pt/bbguc/article/download/12027/8841/50955",
+      "sha256": "ec0047bbae866c45286b2c29566a1586c61142c514ba436436e3cd2aa2a83451",
+      "bytes": 614522,
+      "locus": "Boletim da Biblioteca Geral da Universidade de Coimbra 52 (2022), p. 390, PDF 96. Cofre 29, imprint and identification of the Nativity woodcut on fol. 30r.",
+      "retention": "Research and citation only. Keep the digest and locator. No redistribution proposed."
+    },
+    {
+      "url": "https://www.castroesilva.com/catalogos/cat144.pdf",
+      "sha256": "a6b78320288e2d6a58fb660900935e217bbac7a62d1966248a837cffcafc18ae",
+      "bytes": 4287368,
+      "locus": "Castro e Silva, catalogue 144, no. 57, PDF 43. The photographs show the title, Advent and dismissals.",
+      "retention": "Research and citation only. Keep the digest and locator. No redistribution proposed."
+    }
+  ]
+}

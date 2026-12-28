@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "carthusian-1561-offertory",
+  "title": "Carthusian Missal, Pavia 1561, water in the chalice through Orate fratres",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "All earlier material, including the Gloria and Credo",
+    "All later material, including the Canon and concluding rites",
+    "Running heads, leaf or page numbers, catchwords and marginal references"
+  ],
+  "scope": "The complete printed sequence from Quando mittit aquam through Orate fratres pro me peccatore ad dominum deum nostrum, including the directions for offering the chalice and incensing the altar. The water rubric follows the text ending nobis evangelium pacis. Orate closes the right column.",
+  "transcribed_by": "AI source transcriber for the Carthusian Missal, Pavia 1561, water in the chalice through Orate fratres",
+  "stage_ids": [
+    "latin-uses:carthusian-1561"
+  ],
+  "catalogue_witness_ids": [
+    "western:carthusian-1561-pavia"
+  ],
+  "components": [
+    "ordinary",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "28 September 1561",
+    "start_year": 1561,
+    "end_year": 1561,
+    "evidence": [
+      {
+        "source_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.canvas-00498",
+        "locus": "BSB canvas 498, final three red lines of the colophon. The imprint gives Pavia and 28 September 1561."
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "bsb10197405-256",
+      "edition_id": "edition.carthusian-order.missale-cartusiense.1561-pavia",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00256-3dfd9393",
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.canvas-00256",
+          "locus": "Fol. 107v, final two lines of the left column (Quando mittit aquam) and the right column from De latere to the end of Orate fratres."
+        }
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/carthusian-1561-offertory-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/carthusian-1561-offertory-review.json",
+  "units": [
+    {
+      "unit_id": "unit.carthusian-1561.offertory.01",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "water-rubric"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-water-rubric",
+      "text_sha256": "3f230bcf486f5464181fb908ec5e0a89a4f0503f5430714e497b8f66c47aa37b",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.02",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "de-latere"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-de-latere",
+      "text_sha256": "78884012728c0346de565c3e519a1d34d662773a9de29f348ddfac413f857a66",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.03",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "offering-rubric"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-offering-rubric",
+      "text_sha256": "3ad029e20b83899ce5d68a323cf9f6322561720f504f425bb74c5c0aaef14f56",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.04",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "in-spiritu"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-in-spiritu",
+      "text_sha256": "90518b0bd277769569922574b5912521dbcf00a14383028100d82843d26a99fd",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.05",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "placing-rubric"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-placing-rubric",
+      "text_sha256": "aff67e94b9f5868c9da8c9f970811431f45bc15014611dc8c24371ac18b00fd0",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.06",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "placing-in-nomine"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-placing-in-nomine",
+      "text_sha256": "7dce8c6ccb6bc56f4fdd72f6cf2280871b64113e45dba9421ce9e20ed3259f15",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.07",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "thurible-rubric"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-thurible-rubric",
+      "text_sha256": "57fe4168a46c675a8575228cd51e3318f884853222041808deda221074b6335b",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.08",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "dirigatur"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-dirigatur",
+      "text_sha256": "7a01803e5d8401fac035b6a91894a060dc64256bb1297278cffca0fd76bf991e",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.09",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "incensing-rubric"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-incensing-rubric",
+      "text_sha256": "5d9bce420493a343800eb3b6c48b35de29110d41d6d036f646f40a618e15806d",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.10",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "incensing-in-nomine"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-incensing-in-nomine",
+      "text_sha256": "7dce8c6ccb6bc56f4fdd72f6cf2280871b64113e45dba9421ce9e20ed3259f15",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.11",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "circle-rubric"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-circle-rubric",
+      "text_sha256": "3178d3ee8509583cab5d16fa8a6b500fec502a6d6c289387bef10667d733335e",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.12",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "altar-rubric"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-altar-rubric",
+      "text_sha256": "d40f17ee8c4bf651b02be3fb185a5a00ad3c93d3c955fd8f00caa361860a3cdb",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.13",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "turning-rubric"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-turning-rubric",
+      "text_sha256": "24806a99ad289e70792c2d5b1f5d9b8996753ac7d5a972520d02aa1d35afb4c0",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    },
+    {
+      "unit_id": "unit.carthusian-1561.offertory.14",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "orate-fratres"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "invitation",
+      "witness_id": "bsb10197405-256",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-orate-fratres",
+      "text_sha256": "0c5c6ba36cf80aae3482ff640e0288936a68961251d08b48aebef98c02ee45ce",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side."
+    }
+  ]
+}

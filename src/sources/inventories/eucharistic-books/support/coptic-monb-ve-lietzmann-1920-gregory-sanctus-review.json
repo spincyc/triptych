@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+  "title": "Independent collation of the Sahidic Sanctus passage in Lietzmann’s 1920 edition of the Liturgy of Gregory",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "Independent AI reviewer of the Gregory passage against IGNCA 31490",
+  "checked_on": "2026-12-28",
+  "binding_sha256": "197fc520f9d10d8fe9e057baad9b1582dcbc08f29a1b7f0821c13736f97c7463",
+  "extent_sha256": "7082218dbc4904a0d32591756ad49ce12b20de9a08222c11f680e03aece2774f",
+  "witness_sha256": {
+    "monb-ve-lietzmann-1920": "9c13593a235dc1f74bf77a0eb6445b2d108a80dc2eae95f7de80b90f703ec4e1"
+  },
+  "unit_sha256": {
+    "unit.monb-ve-lietzmann-1920.gregory.sanctus": "534613bd6d16872716f5726b3d918ff141542f14d8ec8a27b47dedd373dd492a"
+  },
+  "scope": "One passage in Hans Lietzmann’s 1920 edition, printed p. 4 (IGNCA 31490, PDF p. 11), in the Sahidic text headed Liturgia S. Gregorii alexandrina and marked ⲕⲍ (manuscript p. 27). The passage begins with ⲛⲧⲟⲕ ⲅⲁⲣ after ⲉⲧⲉⲕⲙⲛⲧⲛⲟϭ and ends at the stop after ⲟⲩⲡⲁⲛⲁⲅⲓⲟⲥ, immediately before ϥⲥⲟⲧⲡ ⲉⲙⲁⲧⲉ. The rest of the fragment, the parallel Greek reconstruction and the German translation are outside this reading.",
+  "method": "I read the enlarged Coptic type independently and compared all 69 words across ten printed lines with the five lines of the transcription. The corrected ⲛⲥⲉⲣⲁⲫⲓⲛ has the same phi as ⲛⲧⲉⲕⲥⲟⲫⲓⲁ further down the page. I checked the raised stop after ⲛⲛⲉⲩⲟⲩⲉⲣⲏⲧⲉ, the joined words across breaks, the three occurrences of ⲁⲅⲓⲟⲥ and the three of ⲕⲟⲩⲁⲁⲃ. I checked the title and contents on PDF pp. 4 and 6, the editor’s identification and conventions on pp. 8–10, the parallel translation on p. 12 and the continuation and change to Cyril on pp. 13 and 15. I checked the article boundaries at PDF pp. 8 and 26 and the start of the following article on PDF p. 27 of the full scan. I compared all 26 JPEG 2000 image streams in the extract against the corresponding pages of the original PDF. All matched byte for byte in order. I recomputed the hashes of the PDF, transcription, selection, extent and binding.",
+  "review_limit": "I checked the printed edition only. Atanassova, pp. 68 and 73, identifies Vatican Borg. copt. 109, fasc. 100 with MONB.VE and reports Suciu’s identification of the same hand in another fragment. This supports a late tenth-century date for the manuscript. The colophon of 25 January 990 belongs to Vatican 111.1, fol. 8.",
+  "normalization_limit": "The transcription follows Lietzmann’s word divisions and punctuation in lowercase Coptic. It omits line markers and hyphens. No speakers or missing words are supplied.",
+  "extent_kind": "constituent",
+  "whole_book_complete": false,
+  "literal_artifact_sha256": {
+    "artifact.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus-checked-sahidic-35ae57a7": "35ae57a79d6f033d1392ea4df45f6d78787144ec7901ee78b494c519985b5ae0"
+  },
+  "source_package_sha256": "a1ac56dc97da8843df26624426f50fa28100325c9b0701683cd35a780c7d98c9",
+  "jpeg2000_stream_sha256": {
+    "pdf-page-011": "7582636de5620c58d259c645a034a5ebaa541174dcc9882fa576158a0da1d965"
+  },
+  "historical_parentage_authorized": false,
+  "text_inheritance": false
+}

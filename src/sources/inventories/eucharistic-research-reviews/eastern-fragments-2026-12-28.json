@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "eastern-fragments-2026-12-28",
+  "title": "The Gregory passage in MONB.VE and the Vienna Armenian Badarak of 1858",
+  "lane": "eastern-fragments",
+  "side": "eastern",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "coptic",
+    "armenian"
+  ],
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent catalogue reviewer and reader of the Sahidic selection. A separate AI reader collated Vienna 1858.",
+  "scope": "Two existing catalogue witnesses now have checked selections. Each independent collation covers the declared passage only. The version list also identifies related sources and unresolved exemplars.",
+  "review_files": {
+    "research_packet_sha256": "e9ac29cd2e7ffa06c40026a18cffd80f98911261d489760c8b60cdd12cb02da0",
+    "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-review.json": "9f6b26162ce1e7cbe7746bc1a9508151a4b86a3b9728cdd282ada5b335b0d24b",
+    "src/sources/inventories/eucharistic-books/support/armenian-1858-badarak-anaphora-review.json": "7216270b49e9c770ae8e7b83ff6df08f50692839bfb1cce6f4b7810a47af1398"
+  },
+  "uses": [
+    {
+      "id": "coptic",
+      "inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+      "stage_id": "alexandrian-stages-white-monastery-monbve",
+      "witnesses": [
+        "eastern:coptic-ms-monb-ve"
+      ],
+      "sources": [
+        "coptic-src-sahidic-euchologia",
+        "coptic-src-atanassova-2014",
+        "coptic-src-lietzmann1920",
+        "coptic-src-mihalyko2026"
+      ],
+      "coverage_placement": "MONB.VE is a contextual witness in the Coptic row. The manuscript stage belongs to the Sahidic tradition. The 1920 article supplies the selected text. The Catholic sequence has no additional edition or adoption date here.",
+      "edition_id": "edition.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig",
+      "text_binding": "native-book:coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+      "passages": [
+        "passage.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus"
+      ],
+      "transitions": [
+        "alexandrian-stages-monbve-to-gabriel-ii"
+      ],
+      "gaps": [],
+      "finding": "Lietzmann identified Gregory on manuscript pp. 27–28 of Vatican Borg. copt. 109, fasc. 100. On printed p. 4 the account of the angels leads to three occurrences of ⲁⲅⲓⲟⲥ followed by three of ⲕⲟⲩⲁⲁⲃ. Atanassova identifies the leaves with MONB.VE and reports Suciu’s match to the hand in Vatican 111.1, fol. 8. That separate colophon bears the date 25 January 990.",
+      "disposition": "Retain a single checked Sahidic passage on manuscript p. 27. The stage bounds of 975–1000 express uncertainty about copying. The edition dates to 1920. The account of Gabriel II rests on other evidence. The selection establishes neither transmission to a Catholic book nor the frequency of celebration."
+    },
+    {
+      "id": "armenian",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "stage_id": "armenian-eucharistic-stages:vienna1858-state",
+      "witnesses": [
+        "eastern:armenian-vienna1858"
+      ],
+      "sources": [
+        "armenian-src-vienna1858",
+        "armenian-src-bib1851",
+        "brightman-1896-greek-prayers"
+      ],
+      "coverage_placement": "Vienna 1858 is a candidate in the Armenian row and a dated publication in the Armenian Catholic dossier. Six sections of the anaphora are checked. The book as a whole remains partial.",
+      "edition_id": "edition.armenian-church.lyturgia-armena.1858-vienna-mekhitarists",
+      "text_binding": "native-book:armenian-1858-badarak-anaphora",
+      "passages": [
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-01-opening-dialogue",
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-02-preface-thanksgiving",
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-03-sanctus",
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-04-post-sanctus-institution",
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-05-anamnesis-oblation",
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-06-epiclesis",
+        "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-facsimile"
+      ],
+      "transitions": [
+        "armenian-eucharistic-stages:venice1823-to-vienna1858"
+      ],
+      "gaps": [
+        "armenian-eucharistic-stages:gap-1823",
+        "armenian-eucharistic-stages:gap-1879"
+      ],
+      "finding": "Vienna names a Roman exemplar with no date. Venice 1823 specifies Rome 1677. On pp. 36–37 Vienna adds Amen before the people’s greeting and prints both invitations more fully. The Sanctus continues through Hosanna where Venice p. 47 stops at երկիր. Both books give three blessings over the bread, three over the cup and one over both. The closing petition has սա եղիցի in Vienna and եղիցի սա in Venice.",
+      "disposition": "Keep the two printed witnesses distinct and compare their six corresponding passages. The Creed and concluding Gospel cues belong to the page comparisons outside the checked text. The printed differences cannot establish a change of performance. The immediate Roman exemplar and any direct dependence on Venice remain open."
+    }
+  ],
+  "versions": [
+    {
+      "label": "White Monastery Great Euchologion, MONB.VE, late tenth century",
+      "witness_ids": [
+        "eastern:coptic-ms-monb-ve"
+      ],
+      "stage_id": "alexandrian-stages-white-monastery-monbve",
+      "date_kind": "attestation",
+      "text_coverage": "partial",
+      "disposition": "Fragmentary witness. Only the passage from Gregory is represented here."
+    },
+    {
+      "label": "Lietzmann, Leipzig 1920, Oriens Christianus, new series 9, pp. 1–19",
+      "witness_ids": [
+        "eastern:coptic-ms-monb-ve"
+      ],
+      "text_set": "coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+      "disposition": "Printed edition of Gregory and Cyril. The first ten Sahidic rows of p. 4 contain the selection. The publication supplies no second historical stage."
+    },
+    {
+      "label": "MONB.VD",
+      "witness_ids": [
+        "eastern:coptic-ms-monb-vd"
+      ],
+      "disposition": "Companion manuscript only. The project describes seven surviving leaves and dates the hand to the eleventh century."
+    },
+    {
+      "label": "MONB.VF",
+      "witness_ids": [
+        "eastern:coptic-ms-monb-vf"
+      ],
+      "disposition": "Companion manuscript only. The project places it in the tenth or eleventh century and Atanassova in the ninth or tenth."
+    },
+    {
+      "label": "MONB.VG",
+      "witness_ids": [
+        "eastern:coptic-ms-monb-vg"
+      ],
+      "disposition": "Companion manuscript only. The project proposes the late seventh or early eighth century and Atanassova the tenth."
+    },
+    {
+      "label": "Rome 1677, Armenian Lyturgia",
+      "witness_ids": [
+        "eastern:arm-1677-liturgia"
+      ],
+      "stage_id": "armenian-eucharistic-stages:rome1677-state",
+      "date_kind": "publication",
+      "text_coverage": "partial",
+      "disposition": "The date of the exemplar identified by Venice. It cannot be supplied for Vienna from that statement alone."
+    },
+    {
+      "label": "Venice 1823, San Lazzaro, Michigan copy",
+      "witness_ids": [
+        "eastern:arm-1823"
+      ],
+      "stage_id": "armenian-eucharistic-stages:venice1823-state",
+      "date_kind": "publication",
+      "text_coverage": "partial",
+      "text_set": "armenian-1823-badarak-anaphora",
+      "disposition": "Six corresponding passages on pp. 46–53. The two concluding Gospel readings on pp. 69–70 are outside that comparison."
+    },
+    {
+      "label": "Roman exemplar cited by Vienna 1858",
+      "witness_ids": [],
+      "disposition": "Unresolved. Vienna PDF 3 gives the place of printing alone. No specific impression assigned."
+    },
+    {
+      "label": "Vienna 1858, Mekhitarist Khorhrdatetr",
+      "witness_ids": [
+        "eastern:armenian-vienna1858"
+      ],
+      "stage_id": "armenian-eucharistic-stages:vienna1858-state",
+      "date_kind": "publication",
+      "text_coverage": "partial",
+      "text_set": "armenian-1858-badarak-anaphora",
+      "disposition": "The ARAR copy supplies the anaphora through the last prayer of the epiclesis on pp. 36–42. The intercessions follow."
+    },
+    {
+      "label": "Vienna 1879 and the 1904 second printing",
+      "witness_ids": [
+        "eastern:armenian-vienna1879",
+        "eastern:armenian-vienna1904"
+      ],
+      "stage_id": "armenian-eucharistic-stages:vienna1879",
+      "date_kind": "publication",
+      "text_coverage": "not-transcribed",
+      "disposition": "Later comparison remains open. The Ordinary still needs to be located for both printings."
+    }
+  ],
+  "searches": [
+    {
+      "repertoire": "Central Archaeological Library, accession 31490, Internet Archive",
+      "scope": "Journal title and contents on PDF 4 and 6, article on PDF 8–26 and following title on PDF 27. The introduction identifies the leaves and explains the editorial punctuation. The independent reading uses the Coptic block on PDF 11.",
+      "unexamined": "No new collation of Vatican images or the rest of the fragment. The German translation, Greek reconstruction and Cyril text are excluded."
+    },
+    {
+      "repertoire": "Sahidic Euchologia project and scholarly reconstructions",
+      "scope": "Descriptions of MONB.VD, VE, VF and VG. Atanassova pp. 67–68 and 71–73 for the fragments, hand and sigla. Mihálykó’s reconstruction and note 5 for competing divisions of the anaphoras. Atanassova counts thirteen. Mihálykó proposes twelve and allows eleven to fifteen.",
+      "unexamined": "The earlier project inventory reports 75 image files and 109 transcriptions across four codices, with 87 unavailable or protected positions. The present work did not collate those files or fill lost pages."
+    },
+    {
+      "repertoire": "Pan-Armenian Digital Library, edition 268727",
+      "scope": "The provider PDF contains 84 images. The title appears on PDF 3. The selection covers PDF 38–44. The concluding Gospel cue is on PDF 56. A separate table occupies PDF 67–81 and the index follows on PDF 82.",
+      "unexamined": "The remainder of the Mass, intercessions, tables and index have no new checked transcription. Completeness of the physical volume remains open."
+    },
+    {
+      "repertoire": "Venice 1823 and Vienna 1858, Armenian celebrants’ books",
+      "scope": "Compared the six corresponding sections of the Badarak using the existing Michigan copy and the Vienna scan. The dossier also records page evidence for the Creed and concluding Gospel.",
+      "unexamined": "Other issues of 1823, the identity of Vienna’s Roman exemplar and the later Ordinary of 1879 and 1904 require separate work."
+    }
+  ],
+  "acquisitions": [
+    {
+      "source_id": "coptic-src-lietzmann1920",
+      "artifact_id": "artifact.goerres-gesellschaft.oriens-christianus.1920-leipzig-ns-09.ignca-pdf-a1ac56dc",
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "bytes": 49357893,
+      "sha256": "a1ac56dc97da8843df26624426f50fa28100325c9b0701683cd35a780c7d98c9",
+      "pages": 198,
+      "locus": "PDF 4 title, 6 contents, 8–26 article, 27 next article. Printed pp. 1–3 introduction, p. 4 Gregory.",
+      "proposed_storage": "Keep the complete journal volume external. The retained excerpt ends before the next article."
+    },
+    {
+      "source_id": "coptic-src-lietzmann1920",
+      "artifact_id": "artifact.goerres-gesellschaft.oriens-christianus.1920-leipzig-ns-09.ignca-pages-1-26-9c13593a",
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "bytes": 5344545,
+      "sha256": "9c13593a235dc1f74bf77a0eb6445b2d108a80dc2eae95f7de80b90f703ec4e1",
+      "pages": 26,
+      "locus": "Complete PDF pages 1–26, retaining the provider’s page numbers.",
+      "proposed_storage": "Retain the 26-page extract with front matter and the complete article in source delivery.",
+      "delivery_archive_sha256": "05722566e628096b6de2cf9491cffba2c19c540b9c182e19cf024a81741e8f52"
+    },
+    {
+      "source_id": "coptic-src-lietzmann1920",
+      "artifact_id": "artifact.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus-checked-sahidic-35ae57a7",
+      "bytes": 1053,
+      "sha256": "35ae57a79d6f033d1392ea4df45f6d78787144ec7901ee78b494c519985b5ae0",
+      "locus": "Printed p. 4, first ten Sahidic rows, five normalized lines.",
+      "proposed_storage": "Keep the UTF-8 text with its passage selectors and links to the facsimile."
+    },
+    {
+      "source_id": "armenian-src-vienna1858",
+      "artifact_id": "artifact.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.arar-pdf-35f6e0a2",
+      "url": "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf",
+      "bytes": 68775752,
+      "sha256": "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53",
+      "pages": 84,
+      "locus": "PDF 3, 38–44, 56–57 and 67–82 of 84.",
+      "proposed_storage": "Retain the complete provider PDF in source delivery.",
+      "delivery_archive_sha256": "05722566e628096b6de2cf9491cffba2c19c540b9c182e19cf024a81741e8f52"
+    },
+    {
+      "source_id": "armenian-src-vienna1858",
+      "artifact_id": "artifact.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-checked-armenian-2f9c6db2",
+      "bytes": 9219,
+      "sha256": "2f9c6db27a704f924619c9f9b390f6b711fb0686011e95ee1ba01c4714fab2c6",
+      "locus": "Printed pp. 36–42, six sections in 46 normalized lines.",
+      "proposed_storage": "Keep the UTF-8 text with its passage selectors and links to the facsimile."
+    },
+    {
+      "source_id": "armenia-1823",
+      "artifact_id": "artifact.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.google-pdf-81812bd4",
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "bytes": 6288302,
+      "sha256": "81812bd4c2895111788582de47144fabb2500f9f923b22bb441274cbee7a8bb6",
+      "pages": 88,
+      "locus": "Venice 1823, printed pp. 46–53 and 68–71 (PDF 50–57 and 72–75).",
+      "proposed_storage": "Reuse the registered derivative of the Michigan page images for comparison.",
+      "delivery_archive_sha256": "55f36035c5412493e6d9a84393af841d7be46f1a4d727f1df297032ed1636224"
+    },
+    {
+      "source_id": "coptic-src-atanassova-2014",
+      "url": "https://copt-ot.adw-goe.de/documents/16029/0/Atanassova%2C%2BPrimary%2BSources.pdf/ab513d70-ca67-4297-819a-b23f6bb3eef3?version=1.0",
+      "bytes": 1090655,
+      "sha256": "2900403aaa40d45fed9e87d9039dac528184c28943cf7d5bd4b8d12bfee9e481",
+      "locus": "Diliana Atanassova, The Primary Sources of Southern Egyptian Liturgy (2014), pp. 67–68 and 71–73.",
+      "proposed_storage": "Research copy only. Retain the citation and checksum."
+    },
+    {
+      "source_id": "coptic-src-mihalyko2026",
+      "url": "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-",
+      "bytes": 71491,
+      "sha256": "346d5c55cd2e15117319d65a117ed50de9baa275c95664b64b08cf1220a5a57f",
+      "locus": "Agnes Mihalyko, The Twelve Anaphoras of Ibn Sabbāʿ and the Great Euchologion of the White Monastery, argument, note 5 and contents list.",
+      "proposed_storage": "Research copy only. Retain the citation and checksum."
+    },
+    {
+      "source_id": "coptic-src-sahidic-euchologia",
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/monb.ve",
+      "bytes": 29004,
+      "sha256": "b15c4586a7cd0799f0c93182d7351d41cc7f038091cad11db8ab2b1bb865d81d",
+      "locus": "Final reconstruction paragraph.",
+      "proposed_storage": "Research copy only. Retain the citation and checksum."
+    },
+    {
+      "source_id": "coptic-src-sahidic-euchologia",
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/monb.vd",
+      "bytes": 30575,
+      "sha256": "ee28e7ff1ebe1177c8c407880ff74f1cfb57705daa8ad7cd417b65194578e44b",
+      "locus": "Opening description.",
+      "proposed_storage": "Research copy only. Retain the citation and checksum."
+    },
+    {
+      "source_id": "coptic-src-sahidic-euchologia",
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/monb.vf",
+      "bytes": 29585,
+      "sha256": "09ed215026a7ad9503ddc2e23e7585fc833b310343168c5a361a98dd32b9fadf",
+      "locus": "Opening description and quire reconstruction.",
+      "proposed_storage": "Research copy only. Retain the citation and checksum."
+    },
+    {
+      "source_id": "coptic-src-sahidic-euchologia",
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/monb.vg",
+      "bytes": 28705,
+      "sha256": "ff38a7ad35adb01b52356f4e62273763b1a4e7c3fe9024547a53de257ed96340",
+      "locus": "Opening description, Quecke summary and Cairo addition.",
+      "proposed_storage": "Research copy only. Retain the citation and checksum."
+    }
+  ],
+  "independent_review": {
+    "receipts": [
+      {
+        "book_id": "coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+        "reviewer": "Independent AI reviewer of the Gregory passage against IGNCA 31490",
+        "receipt": "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-review.json",
+        "expected": "One uninterrupted passage from the account of the angels through the first sentence after the threefold Agios.",
+        "verified_units": [
+          "unit.monb-ve-lietzmann-1920.gregory.sanctus"
+        ],
+        "scope": "One passage in Hans Lietzmann’s 1920 edition, printed p. 4 (IGNCA 31490, PDF p. 11), in the Sahidic text headed Liturgia S. Gregorii alexandrina and marked ⲕⲍ (manuscript p. 27). The passage begins with ⲛⲧⲟⲕ ⲅⲁⲣ after ⲉⲧⲉⲕⲙⲛⲧⲛⲟϭ and ends at the stop after ⲟⲩⲡⲁⲛⲁⲅⲓⲟⲥ, immediately before ϥⲥⲟⲧⲡ ⲉⲙⲁⲧⲉ. The rest of the fragment, the parallel Greek reconstruction and the German translation are outside this reading.",
+        "reconciliation": "The independent reading of 69 words on ten printed rows agrees with the five normalized lines after correction of phi in ⲛⲥⲉⲣⲁⲫⲓⲛ. The preceding word in the locator begins with epsilon. The 26 JPEG 2000 image streams matched the original in order. No speaker assignments or missing words were supplied."
+      },
+      {
+        "book_id": "armenian-1858-badarak-anaphora",
+        "reviewer": "Independent AI reader of the Armenian facsimile, Eastern editions review",
+        "receipt": "src/sources/inventories/eucharistic-books/support/armenian-1858-badarak-anaphora-review.json",
+        "expected": "Opening dialogue, preface, Sanctus, post-Sanctus and institution, anamnesis and oblation, epiclesis.",
+        "verified_units": [
+          "unit.arm-1858.badarak.01-opening-dialogue",
+          "unit.arm-1858.badarak.02-preface-thanksgiving",
+          "unit.arm-1858.badarak.03-sanctus",
+          "unit.arm-1858.badarak.04-post-sanctus-institution",
+          "unit.arm-1858.badarak.05-anamnesis-oblation",
+          "unit.arm-1858.badarak.06-epiclesis"
+        ],
+        "scope": "Six units on printed pp. 36–37, [38–39] and 40–42, PDF 38–44 of the Vienna 1858 book. The selection starts at Քահանայն դարձցի before Շնորհք on p. 36. It ends at ի թողութիւն մեղաց on p. 42, before the next instruction Եւ ապա տարածեալ զձեռս.",
+        "reconciliation": "The independent reader compared all 46 lines with PDF 38–44. PDF 40 appears blank. The post-Sanctus begins on PDF 41. The text retains eleven crosses and stops before the direction that introduces the intercessions. No words were supplied from Venice."
+      }
+    ],
+    "reconciliation": "The research packet, catalogue rows, edition and passage records, article segment, text bindings, extent records and signed reviews agree. The two scans match their registered delivery digests and sizes. The six native paths agree in order across the Armenian comparison. All twelve Armenian passage hashes and the Sahidic selection hash were recomputed from the registered text.",
+    "comparison_id": "armenian-1823-to-1858-badarak",
+    "limits": "Both dated stages retain partial text coverage. The two new text versions have no parents. These checks authorize no historical parentage or text inheritance."
+  },
+  "storage": "Source delivery retains the Vienna scan and the journal excerpt. The source manifests record the applicable rights decisions. Modern manuscript transcriptions, photographs and scholarship remain outside the published text.",
+  "remaining_gaps": [
+    {
+      "use": "coptic",
+      "next_step": "Compare the edited reading with permitted manuscript images. Reassess the division of the anaphoras at the lost leaves, including the disputed text at p. 81. Keep conflicting dates for the companion codices visible."
+    },
+    {
+      "use": "armenian",
+      "next_step": "Identify the Roman exemplar used in Vienna. Compare the remaining prayers and Gospel settings with other issues of Venice 1823 and the later Vienna Ordinary when available."
+    }
+  ]
+}

@@ -1282,6 +1282,21 @@ bytes, page counts, source notices and U.S. public-domain bases. The 1922 book
 is separate from the auxiliary Mosul 1881 diaconicon. Acquiring either complete
 provider PDF does not establish a complete checked transcription.
 
+The Austrian National Library (Österreichische Nationalbibliothek), Vienna,
+[22.D.32 ALT PRUNK](https://data.onb.ac.at/rec/AC10127298), supplies seven
+pages of the Maronite *Missale Syriacum* through
+[Austrian Books Online](https://www.onb.ac.at/en/digital-offers/austrian-books-online)
+with Google. Five unchanged JPEGs show the Rome 1762 Komarek title, the
+10 April 1763 approbation and printed pp. 169, 171 and 176. A ZIP preserves
+the remaining two JPEGs of pp. 173–174. A viewing PDF embeds them unchanged.
+All seven images retain the
+[No Copyright – Non-Commercial Use Only 1.0](https://rightsstatements.org/vocab/NoC-NC/1.0/)
+condition. The [item manifest](https://api.onb.ac.at/iiif/presentation/v3/manifest/1082C8FC)
+gives `2031-03-11T00:00` as the expiry of the commercial reuse restriction.
+The five Classical Syriac selections from the Anaphora of the Twelve Apostles
+on pp. 171, 173–174 and 176 follow the U.S. public-domain printing. Both
+the historical text and the scans are outside Triptych’s CC BY 4.0 licence.
+
 Armenian 1642, 1677 and 1823 witnesses are retained as exact provider-image ZIP
 masters and lossless viewing PDFs. All 332 offered page IDs are accounted for;
 physical-volume completeness remains unverified. The 1677 bound volume contains
@@ -1291,6 +1306,30 @@ Artifact manifests state the mechanical-facsimile and historical U.S.
 public-domain bases, preserve Google marks and notices, and distinguish them
 from project packaging. They do not assert a general Google redistribution
 licence or place Google's material under CC BY 4.0.
+
+The Pan-Armenian Digital Library supplies the complete 84-page PDF of the
+Vienna 1858 Mekhitarist celebrant’s book
+([item 268727](https://arar.sci.am/dlibra/publication/292692/edition/268727)).
+Six Classical Armenian selections cover the Badarak anaphora from
+the direction before the opening dialogue through the petition before the
+intercessions (printed pp. 36–42, PDF pp. 38–44). The historical printing
+and its unchanged mechanical facsimile have a recorded U.S. public-domain
+basis. Triptych claims no separate library licence.
+
+The Central Archaeological Library copy of *Oriens Christianus*, Neue Serie
+IX (Leipzig, 1920), accession 31490, comes from the Archaeological Survey of
+India collection at the Indira Gandhi National Centre for the Arts via
+[Internet Archive](https://archive.org/details/in.gov.ignca.31490). The
+offline PDF preserves the preliminary matter and Hans Lietzmann’s complete
+*Sahidische Bruchstücke der Gregorios- und Kyrillosliturgie* (printed pp. 1–19,
+PDF pp. 8–26). The U.S. public-domain finding covers PDF pp. 1–26 and their
+mechanical reproduction. Rights for the rest of the 198-page volume remain
+unresolved and the complete PDF stays remote. The Sahidic transcription
+covers the cherubim and seraphim, Sanctus and first following acclamation
+in the Gregory fragment of MONB.VE as edited by Lietzmann (manuscript p. 27,
+printed p. 4, PDF p. 11). This selection includes no manuscript images or
+modern third-party transcriptions. These Armenian and Coptic texts and
+facsimiles remain outside Triptych’s CC BY 4.0 licence.
 
 Bounded Cistercian, Dominican and Carmelite comparisons retain selected primary
 page images and independently checked historical Latin selections. These are
@@ -1303,6 +1342,16 @@ notices, exact image hashes, normalization and transcription scope are recorded
 per artifact. All these third-party images and historical texts remain excluded
 from Triptych's CC BY 4.0 licence. Modern research PDFs and protected modern
 service-book bodies used during research are not imported by these registrations.
+
+The two Venice Giunta Carmelite calendars each supply all 31 October dates
+and their printed feast entries. The 1574 reading uses the original JPEG
+`ARes10417_0019.jpg` from the Biblioteca de la Universidad de Sevilla copy
+([ARes10417](https://archive.org/details/ARes10417)). A rendering of PDF
+p. 20 shows the same page. The 1621 reading uses the rendering of PDF p. 22
+from the National Central Library of Rome copy digitized by Google
+([bub_gb_PUEgJFAvalgC](https://archive.org/details/bub_gb_PUEgJFAvalgC)).
+Internet Archive records [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+for both items. Provider marks remain intact. The complete PDFs stay remote.
 
 The continuation also retains the complete provider PDFs of the Chaldean
 Propaganda missal of 1767 and the Syriac Catholic Propaganda missal of 1843.
@@ -1319,13 +1368,20 @@ The OCR remains uncorrected evidence. Its retention does not make all its
 readings verified or turn the critical edition into a medieval liturgical
 state. Neither delivery is relicensed under CC BY 4.0.
 
-The Carthusian witness formerly catalogued as 1620 is the Lyon 1627 printing,
-whose title names the chapter of 1622. Its selected BSB images retain the
-provider's No Copyright–Non-Commercial Use Only notice and attribution;
-the exact complete PDF is recorded remotely because it exceeds the single
-Git-object size limit. The independently checked historical Latin selections
-have their own public-domain basis, separate from the image conditions.
-No general redistribution licence is inferred from online availability.
+The Carthusian page images come from München, Bayerische Staatsbibliothek.
+The Pavia 1561 images (Res/2 Liturg. 195,
+[bsb10197405](https://www.digitale-sammlungen.de/en/view/bsb10197405))
+preserve the title, fol. 107v and the colophon on canvases 7, 256 and 498.
+The Lyon 1627 printing (2 Liturg. 197,
+[bsb10496380](https://www.digitale-sammlungen.de/en/view/bsb10496380)),
+formerly catalogued as 1620, names the chapter of 1622 on its title.
+Canvases 7 and 229–231 are retained. The complete Lyon PDF stays remote
+because of its size. The scans retain the library’s
+[No Copyright – Non-Commercial Use Only 1.0](https://rightsstatements.org/vocab/NoC-NC/1.0/)
+condition. The Latin offertory readings from the water rubric through
+*Orate fratres* (Pavia fol. 107v and Lyon pp. 204–205) have their own
+U.S. public-domain basis. Both the readings and the images remain outside
+Triptych’s CC BY 4.0 licence.
 
 The Toledo 1500 *Missale mixtum* images are supplied by Biblioteca de
 Castilla-La Mancha, Patrimonio Digital de Castilla-La Mancha, Inc.1, record
@@ -1436,16 +1492,13 @@ transcription of any manuscript or book state. These historical source texts
 and facsimiles are excluded from Triptych's CC BY 4.0 licence.
 
 The Rome 1893 Slavonic *Missale Romanum*, edited by Dragutin Antun Parčić,
-is represented by its hash-identified complete 792-page scan and a retained
-lossless derivative of source pages 7–13. Its historical printing and mechanical
-facsimile have a recorded U.S. public-domain basis. The original exceeds
-1.3 GB and remains remote. In addition to the seven preliminary pages,
-the original JPEG from PDF p. 308 (printed p. 242) preserves the words over
-the bread. The remaining 784 pages are outside the selection.
-The complete provider OCR is separately retained unchanged;
-its poor Glagolitic recognition is not a checked reading text and supplies
-no verified textual coverage. Their historical wording and images are not
-offered under Triptych's CC BY 4.0 licence.
+comes from [Internet Archive](https://archive.org/details/missale-romanum-slavonico-idiomate-1893).
+The complete 792-page scan exceeds 1.3 GB and stays remote. A lossless PDF
+preserves the preliminary pages 7–13. The original JPEGs from PDF pp. 308–309
+preserve printed pp. 242–243. The remaining 783 pages are outside the image
+selection. The historical printing and mechanical facsimile have a recorded
+U.S. public-domain basis. The complete provider OCR is retained unchanged.
+Its poor Glagolitic recognition supplies no verified textual coverage.
 
 The 1483 Glagolitic Roman Missal is supplied by the National and University
 Library in Zagreb (NSK), RI-4°-62 a, whose manifest marks it public domain
@@ -1456,9 +1509,21 @@ remain separately identified. These mechanical facsimiles have a recorded
 U.S. public-domain basis. Complete delivery does not restore missing leaves:
 NSK describes 211 of 220 leaves and misbinding. The retained colophon image
 is not an independently verified native transcription.
-The separate readings of the five Church Slavonic words over the bread
-from NSK canvas 246 and Parčić’s p. 242 follow the images. The source text
-and both Glagolitic transcriptions are excluded from CC BY 4.0.
+
+A second copy of the 1483 printing comes from the
+[Library of Congress, rbc0001.2022vollb14164](https://www.loc.gov/resource/rbc0001.2022vollb14164/).
+The Library reports no known U.S. restrictions on the collection. PDF p. 248
+is retained uncropped from its remote 433-page scan. The 1483 printing and
+its mechanical facsimiles have a recorded U.S. public-domain basis.
+
+The five Church Slavonic units in each edition cover the direct speech in
+the institution narrative.
+For 1483, NSK canvas 246 supplies the invitation to eat and the words over
+the bread. Because line 19 is rubbed in Zagreb, the Washington page supplies
+the invitation to drink, the words over the cup and the command of remembrance.
+For 1893, printed p. 242 supplies the first three units and p. 243 the final
+two. Both Glagolitic transcriptions, the source images and the provider OCR
+are excluded from Triptych’s CC BY 4.0 licence.
 
 Lucas Jelić's *Fontes historici liturgiae glagolito-romanae*
 (Veglae, 1906) is retained as a complete 544-page scan of the historical

@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "maronite-witnesses-2026-12-28",
+  "title": "Maronite missals from Rome to Beirut, the eight headings and the Twelve Apostles",
+  "lane": "maronite-witnesses",
+  "side": "eastern",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/maronite.json",
+  "coverage_rows": [
+    "maronite"
+  ],
+  "independent": true,
+  "reviewer": "Independent AI reader of the Roman and Beirut Maronite witnesses",
+  "scope": "Review of the 1716 copy leads, dating and repertoire of the Vienna witness, the corresponding Beirut headings and five selections in three printings. These decisions concern the historical dossier. Version labels include unresolved printings and groups of copies.",
+  "review_files": {
+    "research_packet_sha256": "5d2f77cd4e93dfdcc09e88218cb38ff079969c5927f1eb675be76898c0c32e50",
+    "independent_review_sha256": "f32babf5f52632dad83a40a2317716ed310738119e7bed5664d78e49cc396e03"
+  },
+  "uses": [
+    {
+      "id": "maronite-1716",
+      "witnesses": [
+        "eastern:mar-1716"
+      ],
+      "sources": [
+        "maronite-1716-catalogue-lead",
+        "maronite-kaufhold1988-munster1716"
+      ],
+      "gap": "maronite-1716-primary",
+      "finding": "Braidense MILE040858 identifies a Latin and Syriac Rome Propaganda Fide printing of 1716, [84], [500] pages with descending Syriac numbers. The copy at GERLI.0740 came from the dukes of Parma. According to Kaufhold, Münster Ms. orient. 6 preserves only p. 181 from printed pp. 169–181 of the Twelve Apostles. Eight supplementary manuscript leaves give a different text.",
+      "disposition": "Keep Milan as a lead for the title, preface and pp. 169–181. Compare p. 181 with Münster. Neither catalogue supplies the selected readings."
+    },
+    {
+      "id": "maronite-1762-dating",
+      "witnesses": [
+        "eastern:mar-1763"
+      ],
+      "sources": [
+        "maronite-onb1762-book"
+      ],
+      "gap": "maronite-1763-count",
+      "finding": "ÖNB canvas 430 dates the Komarek title to 1762. Canvas 428 mentions the earlier printing. On canvas 3, J. S. Assemani’s Latin approval of 10 April 1763 reports comparison with the Propaganda Fide edition of 1716. The completion note on canvas 4 gives Rome and 2 Nisan. I cannot resolve its year group.",
+      "disposition": "Keep the title date and approval together on the Rome 1762–1763 stage. The approval identifies the edition used in comparison. It leaves both the physical exemplar and any textual differences unspecified."
+    },
+    {
+      "id": "maronite-repertoire",
+      "witnesses": [
+        "eastern:mar-1763",
+        "eastern:mar-dibs-1908"
+      ],
+      "sources": [
+        "maronite-onb1762-book",
+        "maronite-1908-book"
+      ],
+      "transitions": [
+        "maronite-reduction1763",
+        "maronite-reorder1888"
+      ],
+      "heading_concordance": [
+        {
+          "heading": "Peter, head of the Apostles",
+          "vienna_heading_canvas": 226,
+          "vienna_institution_canvases": [
+            221,
+            220
+          ],
+          "bonn_heading_pdf": 330,
+          "bonn_heading_part_2": 107
+        },
+        {
+          "heading": "Twelve Apostles",
+          "vienna_heading_canvas": 196,
+          "vienna_institution_canvases": [
+            192,
+            191
+          ],
+          "bonn_heading_pdf": 318,
+          "bonn_heading_part_2": 95
+        },
+        {
+          "heading": "James, brother of Our Lord",
+          "vienna_heading_canvas": 183,
+          "vienna_institution_canvases": [
+            177,
+            176
+          ],
+          "bonn_heading_pdf": 310,
+          "bonn_heading_part_2": 87
+        },
+        {
+          "heading": "John, apostle and evangelist",
+          "vienna_heading_canvas": 156,
+          "vienna_institution_canvases": [
+            152,
+            151
+          ],
+          "bonn_heading_pdf": 292,
+          "bonn_heading_part_2": 69
+        },
+        {
+          "heading": "Mark",
+          "vienna_heading_canvas": 137,
+          "vienna_institution_canvases": [
+            133,
+            132
+          ],
+          "bonn_heading_pdf": 279,
+          "bonn_heading_part_2": 56
+        },
+        {
+          "heading": "Xystus, pope of Rome",
+          "vienna_heading_canvas": 116,
+          "vienna_institution_canvases": [
+            113,
+            112
+          ],
+          "bonn_heading_pdf": 264,
+          "bonn_heading_part_2": 41
+        },
+        {
+          "heading": "Roman Church",
+          "vienna_heading_canvas": 103,
+          "vienna_institution_canvases": [
+            101,
+            100
+          ],
+          "bonn_heading_pdf": 352,
+          "bonn_heading_part_2": 129
+        },
+        {
+          "heading": "John Maron",
+          "vienna_heading_canvas": 94,
+          "vienna_institution_canvases": [
+            89,
+            88
+          ],
+          "bonn_heading_pdf": 255,
+          "bonn_heading_part_2": 32
+        }
+      ],
+      "finding": "In descending Vienna canvas order, the Twelve Apostles closes on 184 and James opens on 183. Xystus begins below the rule on 116. All eight entries have separate bread and cup narratives. The order for signing the chalice on Good Friday has its own heading on 72. In the Bonn copy, Roman Church moves from seventh to first. The relative order of the other seven stays the same.",
+      "disposition": "Accept the eight headings and distinguish the Good Friday order. The reason for the count of nine in Dib and Beggiani remains unresolved. Omission from 1716 and priority of the 1888 rearrangement remain matters of scholarly description."
+    },
+    {
+      "id": "maronite-twelve-apostles",
+      "witnesses": [
+        "eastern:mar-1592-94",
+        "eastern:mar-1763",
+        "eastern:mar-dibs-1908"
+      ],
+      "sources": [
+        "maronite-1594-book",
+        "maronite-onb1762-book",
+        "maronite-1908-book"
+      ],
+      "transitions": [
+        "maronite-1594-to-1762-twelve-apostles",
+        "maronite-1762-to-1908-twelve-apostles"
+      ],
+      "gap": "maronite-lebanese-printings",
+      "passages_under_independent_review": [
+        "Opening. The replies interspersed on Rome 1594 PDF 127 give way to three connected cues below the peace on Vienna 194, printed p. 171. The preceding Amen closes the peace. Bonn 317 also has the short cues.",
+        "Bread. Rome 1594 PDF 128–129 passes from the words over the bread to the cup direction. Vienna 192, p. 173, prints an Amen between them. In Bonn 316, Part 2 p. 93, ܘܩܕܫ follows the blessing before the breaking. Vienna passes directly from blessing to breaking.",
+        "Cup. Rome 1594 PDF 129 and Vienna 191, p. 174, give the cup immediately after the blessing. Bonn 316 inserts ܘܩܕܫ before the giving. The Amen opens Bonn 315, Part 2 p. 92.",
+        "Invocation. Rome 1594 PDF 130 prints the full Kyrie eleison across a line break. Vienna 189, p. 176, first line, abbreviates the reply to ܥܢܝܢܝ ܡܪܝܐ as ܩܘܪ. Bonn 315 also abbreviates the response.",
+        "Petitions. In Rome 1594 PDF 130, Vienna 189 lines 1–5 and Bonn 314 lines 1–4, both the Body and Blood petitions end with the request for our salvation and an Amen."
+      ],
+      "disposition": "Accept the three differences between the Roman witnesses and the two differences between Vienna and Bonn as selected textual comparisons. Keep both transitions as witness succession. The passages do not identify the first edition to make each change, a physical exemplar or a line of descent. Separate native collation governs any literal text binding.",
+      "transcription_check": "In all three copies the cup preamble reads ܕܟܝܬܐ and the bread preamble reads ܩܕܝܫܬܐ. The word ܪܐܙܐ begins with resh in the cup formula, including Rome 1594 PDF 129 line 6. Correct the earlier endpoint transcriptions. These agreements supply no additional historical change."
+    }
+  ],
+  "versions": [
+    {
+      "label": "Rome 1592–1594",
+      "stage_id": "maronite-rome1592-1594",
+      "witness_ids": [
+        "eastern:mar-1592-94"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The Syriac title and completion dates belong to one printing. Checked the Twelve Apostles selections."
+    },
+    {
+      "label": "Rome 1608, alpha group",
+      "disposition": "Context only. A proposed grouping of copies. The physical exemplars remain unresolved."
+    },
+    {
+      "label": "Rome 1608, beta group",
+      "stage_id": "maronite-rome1608-beta",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "Context only. Copy assignments and commemorations still require inspection."
+    },
+    {
+      "label": "Rome 1716, Propaganda Fide",
+      "stage_id": "maronite-rome1716",
+      "witness_ids": [
+        "eastern:mar-1716"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Milan and Münster are catalogue leads for one printing. The selected readings remain unavailable."
+    },
+    {
+      "label": "Rome 1762, Komarek, approved 1763",
+      "stage_id": "maronite-rome1762-1763",
+      "witness_ids": [
+        "eastern:mar-1763"
+      ],
+      "disposition": "One Vienna copy. Checked the headings, narrative locations, date evidence and selected text. Five selections are under independent review for a separate native text record. This historical review grants no text coverage."
+    },
+    {
+      "label": "Qozhaya 1816",
+      "stage_id": "maronite-qozhaya1816",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1816"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Reported printing. Its Twelve Apostles, calendar and Gospel appendix require direct inspection."
+    },
+    {
+      "label": "Qozhaya 1838",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1838"
+      ],
+      "disposition": "Unexamined reprint grouped with 1816 in the dossier. The two blessings remain to be checked."
+    },
+    {
+      "label": "Qozhaya 1855",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1855"
+      ],
+      "disposition": "Unexamined reprint grouped with 1816 in the dossier. The two blessings remain to be checked."
+    },
+    {
+      "label": "Qozhaya 1872",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1872"
+      ],
+      "disposition": "Unexamined reprint grouped with 1816 in the dossier. The two blessings remain to be checked."
+    },
+    {
+      "label": "Beirut 1888, Dibs",
+      "stage_id": "maronite-dibs1888",
+      "witness_ids": [
+        "eastern:mar-dibs-1888"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The change of order in this printing remains an attribution from later sources. The target pages have yet to be located."
+    },
+    {
+      "label": "Beirut 1908, second printing",
+      "stage_id": "maronite-dibs1908-twelve-apostles",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Checked the eight headings and selected text under the Twelve Apostles."
+    }
+  ],
+  "searches": [
+    {
+      "repertoire": "Vienna, Austrian National Library, 22.D.32 ALT PRUNK",
+      "scope": "The 434-canvas manifest, title and approval, beginning of the preface, completion note, eight headings and their bread and cup passages, selected Twelve Apostles passages and the Good Friday heading.",
+      "unexamined": "Other copies and a continuous reading of the volume, including the calendar and lections."
+    },
+    {
+      "repertoire": "Rome 1594 via Internet Archive and Beirut 1908 via Bonn",
+      "scope": "Rome PDF 127–130, eight Bonn headings and whole PDF 318–314. The heading concordance gives the checked page numbers in both sets of Bonn ordinals.",
+      "unexamined": "Other narrative texts in these two editions, a new transcription of the Bonn preface and the readings in whole PDF 11–240."
+    },
+    {
+      "repertoire": "Braidense catalogue, Kaufhold excerpt, Google Books, Internet Archive item metadata and Arenberg",
+      "scope": "The named catalogue records and the five partial or excluded matches in acquisitions.",
+      "unexamined": "Milan and Münster page images, the full Kaufhold article, other copies and unindexed or restricted material."
+    },
+    {
+      "repertoire": "Internet Archive advanced search",
+      "scope": "The eight recorded queries cover Latin, Arabic, Syriac and transliterated names, selected dates, language and publisher fields. I verified that every reply contains its reported number of records. Results overlap. No additional printing supplied the passages sought.",
+      "unexamined": "Unindexed images, alternate spellings, inaccurate or missing metadata and the contents of other search hits. These searches cannot exclude surviving copies.",
+      "proposed_storage": "Keep query URLs, counts and digests. Discard the result files.",
+      "responses": [
+        {
+          "query": "title:(Maronite OR Maronitarum OR Maronite* OR Maronites) AND date:[1700-01-01 TO 1912-12-31]",
+          "n_found": 23,
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28Maronite+OR+Maronitarum+OR+Maronite%2A+OR+Maronites%29+AND+date%3A%5B1700-01-01+TO+1912-12-31%5D&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 6908,
+          "sha256": "763dd3953d237e33d1dac1f3d18006aea4e4d3c0ba625d486a9464c4c2537e8e"
+        },
+        {
+          "query": "title:(qurbana OR qurobo OR qurbono OR qurbano OR qurbon OR qurbana OR liturgiae) AND date:[1700-01-01 TO 1911-12-31]",
+          "n_found": 36,
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28qurbana+OR+qurobo+OR+qurbono+OR+qurbano+OR+qurbon+OR+qurbana+OR+liturgiae%29+AND+date%3A%5B1700-01-01+TO+1911-12-31%5D&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 8587,
+          "sha256": "c190ab8c9866f40aa71b26b667a848c8ed4e8f24deef8c97a7b5fbc42046e4a8"
+        },
+        {
+          "query": "title:(\"القداس\" OR \"القربان\") AND date:[1700-01-01 TO 1920-12-31]",
+          "n_found": 4,
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3%22+OR+%22%D8%A7%D9%84%D9%82%D8%B1%D8%A8%D8%A7%D9%86%22%29+AND+date%3A%5B1700-01-01+TO+1920-12-31%5D&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 2625,
+          "sha256": "5d7747e7eb4cdc395f05080e8acba70cdac4088073bce585a974f275aa009ca9"
+        },
+        {
+          "query": "title:(syriacum OR missale) AND title:(antiochenae OR Maronitarum)",
+          "n_found": 2,
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28syriacum+OR+missale%29+AND+title%3A%28antiochenae+OR+Maronitarum%29&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 697,
+          "sha256": "28a528f8b309c6d5d0d7e6cf560a0af364fdd773dce42d20915bea05c4f1bd0d"
+        },
+        {
+          "query": "language:(syr OR syc OR syriac) AND year:(1716 OR 1762 OR 1763 OR 1816 OR 1838 OR 1855 OR 1872 OR 1888 OR 1908)",
+          "n_found": 20,
+          "url": "https://archive.org/advancedsearch.php?q=language%3A%28syr+OR+syc+OR+syriac%29+AND+year%3A%281716+OR+1762+OR+1763+OR+1816+OR+1838+OR+1855+OR+1872+OR+1888+OR+1908%29&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 6239,
+          "sha256": "4e6c835ecfef0c8cf6f719ed615ea2de0af8071c5ca593ed18fae0c5e60d3cb1"
+        },
+        {
+          "query": "title:(ܩܘܪܒܢܐ OR ܕܩܘܪܒܢܐ OR ܛܟܣܐ OR ܕܡܪܘܢܝܐ OR ܡܪܘܢܝܐ OR \"قزحيا\")",
+          "n_found": 89,
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28%DC%A9%DC%98%DC%AA%DC%92%DC%A2%DC%90+OR+%DC%95%DC%A9%DC%98%DC%AA%DC%92%DC%A2%DC%90+OR+%DC%9B%DC%9F%DC%A3%DC%90+OR+%DC%95%DC%A1%DC%AA%DC%98%DC%A2%DC%9D%DC%90+OR+%DC%A1%DC%AA%DC%98%DC%A2%DC%9D%DC%90+OR+%22%D9%82%D8%B2%D8%AD%D9%8A%D8%A7%22%29&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 34880,
+          "sha256": "8ca2e45885c00cf5691eaa310713efd5b60abf05e493bb86245b581af3abcf46"
+        },
+        {
+          "query": "(\"maronite\" OR \"القداس\" OR \"قربان\" OR \"المارونية\" OR \"قزحيا\" OR \"ܩܘܪܒܢܐ\") AND year:(1716 OR 1762 OR 1763 OR 1816 OR 1838 OR 1855 OR 1872 OR 1888 OR 1908) AND mediatype:texts",
+          "n_found": 2,
+          "url": "https://archive.org/advancedsearch.php?q=%28%22maronite%22+OR+%22%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3%22+OR+%22%D9%82%D8%B1%D8%A8%D8%A7%D9%86%22+OR+%22%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D9%88%D9%86%D9%8A%D8%A9%22+OR+%22%D9%82%D8%B2%D8%AD%D9%8A%D8%A7%22+OR+%22%DC%A9%DC%98%DC%AA%DC%92%DC%A2%DC%90%22%29+AND+year%3A%281716+OR+1762+OR+1763+OR+1816+OR+1838+OR+1855+OR+1872+OR+1888+OR+1908%29+AND+mediatype%3Atexts&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 2159,
+          "sha256": "a4286c0249690e556eb0b940ee96898c863f237881e79b5fd8f0279765832e9b"
+        },
+        {
+          "query": "(publisher:(قزحيا OR \"المطبعة المارونية\" OR \"المارونية\" OR qozhaya OR quzhayya OR Qozhayya)) AND date:[1815-01-01 TO 1909-12-31]",
+          "n_found": 3,
+          "url": "https://archive.org/advancedsearch.php?q=%28publisher%3A%28%D9%82%D8%B2%D8%AD%D9%8A%D8%A7+OR+%22%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D8%A9+%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D9%88%D9%86%D9%8A%D8%A9%22+OR+%22%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D9%88%D9%86%D9%8A%D8%A9%22+OR+qozhaya+OR+quzhayya+OR+Qozhayya%29%29+AND+date%3A%5B1815-01-01+TO+1909-12-31%5D&fl%5B%5D=title&fl%5B%5D=identifier&fl%5B%5D=date&fl%5B%5D=publisher&rows=600&output=json",
+          "bytes": 2472,
+          "sha256": "235c05d83f5df38378843034c57afc2af376a5a0615c3771f15483c0029cbdaa"
+        }
+      ]
+    }
+  ],
+  "acquisitions": [
+    {
+      "source_id": "maronite-1594-book",
+      "artifact_id": "artifact.maronite-church.qurbono.1594-rome-medici.ia-scan-pdf-dbab3b5b",
+      "url": "https://archive.org/download/bub_gb_5Eqy8WGF9aQC/bub_gb_5Eqy8WGF9aQC.pdf",
+      "bytes": 16323194,
+      "sha256": "dbab3b5b32f51018a1b6bcaf2674e1ffe4958ac151ed12fe746c44b1184d83b1",
+      "scope": "Rome 1594, complete provider file. I checked PDF 127–130, including the running heads on 127 and 129.",
+      "proposed_storage": "Reuse the registered PDF."
+    },
+    {
+      "source_id": "maronite-onb1762-book",
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/ABO_+Z221480402",
+      "bytes": 798433,
+      "sha256": "4a6c3c9a869a6af572aa32e6411fd8acae2769a4db066a4ff3e8a4fa18489838",
+      "canonical_manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1082C8FC",
+      "rights": "https://rightsstatements.org/vocab/NoC-NC/1.0/",
+      "proposed_storage": "Cite the Austrian National Library, Vienna, 22.D.32 ALT PRUNK. Retain canvases 430, 3, 196, 194, 192, 191 and 189 for the separate native text review under the recorded noncommercial terms. Cite the other 25 images remotely.",
+      "scope": "The first checksum covers the manifest. Page numbers below are one-based canvas ordinals. Each image URL matches the painting body for its canvas. The reviewer fetched fourteen additional images for the seven institution narratives outside the Twelve Apostles.",
+      "images": [
+        {
+          "canvas": 430,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4uDhewnBdT/full/max/0/default.jpg",
+          "bytes": 1106354,
+          "sha256": "9cc80df6811731023fbf7803b265319e494804b747e62048fd54e7b01a24c2ad"
+        },
+        {
+          "canvas": 428,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4uDDg7xLF3/full/max/0/default.jpg",
+          "bytes": 1251697,
+          "sha256": "2b1797b0b041126ecccdc99fd1fe946f840ecb22d418cbeaf23e2e90c17b00f4"
+        },
+        {
+          "canvas": 226,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ppFi5Eqeh/full/max/0/default.jpg",
+          "bytes": 1295268,
+          "sha256": "3e6510152a38b149d4186e1d665043bb8f8037e4fe7d7df77199280dbac63e6b"
+        },
+        {
+          "canvas": 221,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ppF9MagwK/full/max/0/default.jpg",
+          "bytes": 1426523,
+          "sha256": "9f30044d0f5a9e37fd2e005752881c63ee76774cf75fa46874a518515ac55667"
+        },
+        {
+          "canvas": 220,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ppF2p3ro3/full/max/0/default.jpg",
+          "bytes": 1168642,
+          "sha256": "b047e2aa7af6b631333c14d5c1bbcc155053021bc2313476e8ba1a0bc1013068"
+        },
+        {
+          "canvas": 196,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngG1oxNC9/full/max/0/default.jpg",
+          "bytes": 1320500,
+          "sha256": "0bc7ee79340a4f301aaf25e9450989bda2ff30341ef1710c0fe5c635412702c5"
+        },
+        {
+          "canvas": 194,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFnithub/full/max/0/default.jpg",
+          "bytes": 1148501,
+          "sha256": "3b2d9a79aaff61cc7ef022e7cc9442477db7cf1ff50ff8d22a05da7bd71dc294"
+        },
+        {
+          "canvas": 192,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFZdq3d3/full/max/0/default.jpg",
+          "bytes": 1445398,
+          "sha256": "35d360a00e073a5260f68a06f6356e0c5707fbfecede981943fe9cb93011871a"
+        },
+        {
+          "canvas": 191,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFT6JDUm/full/max/0/default.jpg",
+          "bytes": 1267406,
+          "sha256": "2a3ab7cbde58b8cbeb830d82f23477a94b613ab3ddc586f9238c5abb8f7f2344"
+        },
+        {
+          "canvas": 189,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfmUGUN6M/full/max/0/default.jpg",
+          "bytes": 1287848,
+          "sha256": "cdc00c28e554d88fbdea402037b2c871645d7b84d76f3380b8fd165ad792bf75"
+        },
+        {
+          "canvas": 184,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfkuYpDNy/full/max/0/default.jpg",
+          "bytes": 1105395,
+          "sha256": "5e04e6f970a9db3151ad95555f0de8b77df3df33bd0345e4673e591f61ba1889"
+        },
+        {
+          "canvas": 183,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfko1HPEh/full/max/0/default.jpg",
+          "bytes": 1295953,
+          "sha256": "229ba4f3e19fdf5f384e66fed558889b2d239649ccb5a1f40b1508167afa2611"
+        },
+        {
+          "canvas": 177,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfGN1LDHB/full/max/0/default.jpg",
+          "bytes": 1522095,
+          "sha256": "c1ab5ceb1aed7ef5e1be372950092ef4a9a8ee9ec712136b8abb9f377b6419e3"
+        },
+        {
+          "canvas": 176,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfGFToP8u/full/max/0/default.jpg",
+          "bytes": 1167124,
+          "sha256": "213cf25be528e55cd0046d95e980b4aeca054e34e7be0b074bfd6e6b11ff6db4"
+        },
+        {
+          "canvas": 156,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neGV7eQ5f/full/max/0/default.jpg",
+          "bytes": 1262313,
+          "sha256": "99b122951f638405ecc8ae7e736cf1844d4f26bc5c5bbed16c4236b4532bc3aa"
+        },
+        {
+          "canvas": 152,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neG2wX5WZ/full/max/0/default.jpg",
+          "bytes": 1438095,
+          "sha256": "5c2607c94da416608d643bf009ec12c7bbf1b951b22805a00403f4ebb44cfc6c"
+        },
+        {
+          "canvas": 151,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neFvPzFNH/full/max/0/default.jpg",
+          "bytes": 1344350,
+          "sha256": "096c667cbd11c47bf98dbf6e9a1ceedb5363921e0538e86cbac2c760b73feea4"
+        },
+        {
+          "canvas": 137,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGqK2FAh/full/max/0/default.jpg",
+          "bytes": 1388508,
+          "sha256": "c753a9e468987a50d79c4a55a49c68a484b22ee58b4df1f4cbdfc28c983514e4"
+        },
+        {
+          "canvas": 133,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGP8tvbb/full/max/0/default.jpg",
+          "bytes": 1547028,
+          "sha256": "bc0510abd488c9e13c7250045083e9bec4e332ba17fedb3f5ac32109724e055e"
+        },
+        {
+          "canvas": 132,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGGbN6TK/full/max/0/default.jpg",
+          "bytes": 1220564,
+          "sha256": "8d044050e71d495df4c4b0d8c29fc4fd57536e6cc9090def2d26adfc3d4ed03a"
+        },
+        {
+          "canvas": 116,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ncGxRLRyB/full/max/0/default.jpg",
+          "bytes": 1200418,
+          "sha256": "5dd947141e76e5777d444beffe1b0764faf4a709b4c23c76242735bff8b06db4"
+        },
+        {
+          "canvas": 113,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ncGcnjwYM/full/max/0/default.jpg",
+          "bytes": 1421892,
+          "sha256": "7c9587bd60a78adefed18c7960977485d34d6af68916cc83306f5f200ec3fce5"
+        },
+        {
+          "canvas": 112,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ncGWFD7Q5/full/max/0/default.jpg",
+          "bytes": 1115594,
+          "sha256": "4489d41a6d26c4dce01cbab3636d2599df395fd1d2f09ab316db3cf3c08bf511"
+        },
+        {
+          "canvas": 103,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nbmjcfT1j/full/max/0/default.jpg",
+          "bytes": 1338554,
+          "sha256": "d31a88c86f97078b4db86d3813c00f1f907bf86fcdf49c8fa517846f2cb07028"
+        },
+        {
+          "canvas": 101,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nbmWXbnjB/full/max/0/default.jpg",
+          "bytes": 1529034,
+          "sha256": "ccdc311e5d983133f3a4eb17988cb98c65943b102463261e81addf2a240cb701"
+        },
+        {
+          "canvas": 100,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nbmPz4xau/full/max/0/default.jpg",
+          "bytes": 1259187,
+          "sha256": "f19c40dcd917dca0378cbbac1a548576a220ac7e882f40e6e4e7e3fbd4975431"
+        },
+        {
+          "canvas": 94,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kUmvF4nkh/full/max/0/default.jpg",
+          "bytes": 1150043,
+          "sha256": "c28a8418ba463848f7f354fc52c8b94bfb472384f19cbfc7f7edda4f8ef0a2dc"
+        },
+        {
+          "canvas": 89,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kUHbneSwT/full/max/0/default.jpg",
+          "bytes": 1413026,
+          "sha256": "264a23c5bc3f7e741592c20b2cf42a315613bec1b30c7d371658f2bc9ed0ee76"
+        },
+        {
+          "canvas": 88,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kUHVF7coB/full/max/0/default.jpg",
+          "bytes": 1122010,
+          "sha256": "aceeb7fe0fad27932152e40a95c187e39768d6a2dc91473831c6888b116ae014"
+        },
+        {
+          "canvas": 72,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kTmvor9Qu/full/max/0/default.jpg",
+          "bytes": 1177422,
+          "sha256": "26ca7f2a6ec12161a35b4a6057a4f4de5d411ca37bfbfacc926d59d9d4764580"
+        },
+        {
+          "canvas": 4,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kQHygNN17/full/max/0/default.jpg",
+          "bytes": 1288704,
+          "sha256": "3d0ac2e7fc23e6d1bdf4ebdd675a7311e0edc904b3f246b3dcb35d50ea11bacf"
+        },
+        {
+          "canvas": 3,
+          "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kQHs8qXrq/full/max/0/default.jpg",
+          "bytes": 1386422,
+          "sha256": "688f8302c83c34a2058b439e3625823ec6c617146db55da43f1d71c6182fa2fb"
+        }
+      ],
+      "institution_pair": [
+        {
+          "artifact_id": "artifact.maronite-church.qurbono.1762-rome-komarek.institution-page-images-7b963f0f",
+          "sha256": "7b963f0fa4c59256faf37b8503d34996de453ccabfe2b18cdfa8c535e8537c36",
+          "bytes": 2713034
+        },
+        {
+          "artifact_id": "artifact.maronite-church.qurbono.1762-rome-komarek.institution-facsimile-97b285cb",
+          "sha256": "97b285cb129189d266c7b38f299d502480e3de7346c66273525e4c0b93c41e9b",
+          "bytes": 2714251
+        }
+      ],
+      "verification": "The ZIP contains canvases 192 and 191 in reading order. I extracted the two original JPEG streams from the PDF and matched each to both its ZIP member and its IIIF image."
+    },
+    {
+      "source_id": "maronite-1908-book",
+      "artifact_id": "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.pages-0224-0447-5b0fbb00",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "bytes": 67659959,
+      "sha256": "5b0fbb003b4e8deb29c7f2a785a51494a7afd83135e25537f942595ec26f1594",
+      "scope": "Beirut 1908, Bonn Part 2. The URL identifies the book. The digest belongs to the registered derivative of whole PDF 224–447. Subtract 223 from whole PDF ordinals to find the corresponding page in Part 2.",
+      "proposed_storage": "Reuse the registered PDF.",
+      "parent_artifact_id": "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.bonn-scan-pdf-8dc5d7fd",
+      "parent_sha256": "8dc5d7fd921fa75e14423328a0b1db95f152eda97b9cf7593e180ebfb4fd9ed1"
+    },
+    {
+      "source_id": "maronite-1716-catalogue-lead",
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "bytes": 34178,
+      "sha256": "3faa41e25ee1694095aec781632c3744aa0ea58461bc2919497c6fa513a12f06",
+      "scope": "Milan, Braidense MILE040858, GERLI.0740. Publication details and copy notes.",
+      "proposed_storage": "Remote catalogue reference."
+    },
+    {
+      "source_id": "maronite-kaufhold1988-munster1716",
+      "url": "https://syriac-anaphoras.org/catalogue/html/kaufhold_2.html",
+      "bytes": 5881,
+      "sha256": "c8d699d12e7edb59e68bc3f2f0dd0277b5782b2a79296678f307ea87e7488c41",
+      "scope": "Kaufhold excerpt for Münster Ms. orient. 6, including the printed and manuscript Twelve Apostles.",
+      "proposed_storage": "Remote catalogue reference."
+    },
+    {
+      "url": "https://books.google.com/books?id=-SIptwAACAAJ",
+      "bytes": 16911,
+      "sha256": "a8f925e804c4a3f14e415b2a3ec77fe52c2e5b8aebbc8f1240c42da58a78bca9",
+      "disposition": "The record offers metadata for the Rome 1716 missal.",
+      "proposed_storage": "Keep the reference only. Exclude from the text comparison."
+    },
+    {
+      "url": "https://archive.org/metadata/AAlexandrina-142162",
+      "bytes": 11272,
+      "sha256": "4d65991e8875fdb91d337526e1f28ae1368ad59e6ed50e5cd3aef8a4e3cc4a19",
+      "disposition": "Manārat al-aqdās is a commentary published in 1888.",
+      "proposed_storage": "Keep the reference only. Exclude from the text comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=yCSqswEACAAJ",
+      "bytes": 19118,
+      "sha256": "de869cfd32a816e62b6554de3d075ce29715292f08a99e56b895f84aba700f4d",
+      "disposition": "The Maronite book in this record dates to 1992.",
+      "proposed_storage": "Keep the reference only. Exclude from the text comparison."
+    },
+    {
+      "url": "https://archive.org/metadata/unset0000unse_w5y6",
+      "bytes": 23907,
+      "sha256": "baa1949cd258379b95264ff1620fe50add61aea5ce2a4260212eec77df2cdb36",
+      "disposition": "The Princeton item dates to 1936.",
+      "proposed_storage": "Keep the reference only. Exclude from the text comparison."
+    },
+    {
+      "url": "https://www.my.arenbergauctions.com/en/catalogue/detail/3830",
+      "bytes": 51675,
+      "sha256": "73842cbc588e0f4e43db4738c5c1b8035b2a97b12d85b5b5df7de3cd97ea9007",
+      "disposition": "The auction describes a Syriac printing of 1843.",
+      "proposed_storage": "Keep the reference only. Exclude from the text comparison."
+    }
+  ],
+  "independent_review": {
+    "expectation": "I looked for an individual heading and a bread and cup narrative for each of eight anaphoras. I checked the separately headed Good Friday order as a possible explanation for a ninth item and tested the Bonn order against all eight names.",
+    "examined": "I used the supplied loci, read the Vienna page images, requested the seven additional narrative pairs from the manifest and rendered the Rome and Beirut PDFs independently. I checked the endpoint files against the registered artifact digests, the images against the manifest and the saved files against the reported hashes. I compared the two proposed transitions with the dossier.",
+    "reconciliation": "All eight expected names correspond across the copies. James and Xystus have distinct headings and narratives. The five selected passages have the expected locations within the Twelve Apostles. No other anaphora supplies a missing reading.",
+    "limits": "These checks establish the local readings and the order in the two copies. They do not explain every historical count, establish the wording of intervening printings or amount to full collation of eight anaphoras."
+  },
+  "remaining_gaps": [
+    {
+      "id": "maronite-1608-copies",
+      "next_step": "Identify alpha and beta exemplars and verify individual readings before assigning the variants to copies."
+    },
+    {
+      "id": "maronite-1716-primary",
+      "next_step": "Inspect Milan GERLI.0740, especially the preface and printed pp. 169–181. Check Münster p. 181 separately."
+    },
+    {
+      "id": "maronite-1763-count",
+      "next_step": "Resolve the year group in the completion note. Compare Gemayel’s Beirut Oriental Library copy with Vienna and investigate NEST Beirut and Biblioteca Nacional Brazil. Check how the accounts reporting nine classified the Good Friday order."
+    },
+    {
+      "id": "maronite-lebanese-printings",
+      "next_step": "Check the two blessings and order of headings in Qozhaya 1816, 1838, 1855, 1872 and Dibs 1888. Locate the Gospel appendix and complete the Bonn preface and readings checks."
+    }
+  ]
+}

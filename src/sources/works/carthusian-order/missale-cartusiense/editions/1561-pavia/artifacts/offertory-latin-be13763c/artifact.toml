@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.carthusian-order.missale-cartusiense.1561-pavia.offertory-latin-be13763c"
+edition_id = "edition.carthusian-order.missale-cartusiense.1561-pavia"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful Latin transcription of the 1561 printing, public domain in the United States by expiration of its publication term. The transcription contains no modern translation, editorial reconstruction or source image. The historical text is excluded from Triptych’s CC BY 4.0 license."
+provenance = "Direct reading of Fol. 107v, BSB canvas 256. Fol. 107v, final two lines of the left column (Quando mittit aquam) and the right column from De latere to the end of Orate fratres."
+retrieved = "2026-12-28"
+sha256 = "be13763c6136ac76feb0b923077b3e20c2417c2d6c51f4048325035549ba2f9e"
+byte_size = 940
+path = "src/sources/works/carthusian-order/missale-cartusiense/editions/1561-pavia/artifacts/offertory-latin-be13763c/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00256-3dfd9393"
+transformation = "Transcribe each rubric and spoken text in reading order. Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Preserve virgules with a space on each side. Write one NFC UTF-8 line per unit, each ending in LF."
+notes = "The complete printed sequence from Quando mittit aquam through Orate fratres pro me peccatore ad dominum deum nostrum, including the directions for offering the chalice and incensing the altar. The water rubric follows the text ending nobis evangelium pacis. Orate closes the right column."

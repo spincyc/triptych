@@ -2,20 +2,27 @@
   "schema_version": 1,
   "record_type": "eucharistic-book-collation",
   "book_id": "glagolitic-1893-host-formula",
-  "title": "Independent collation of the formula over the bread in the 1893 Glagolitic missal",
+  "title": "The five speeches in the institution narrative of the Glagolitic missal of 1893",
   "status": "verified",
   "independent": true,
   "complete_extent_verified": true,
-  "reviewer": "Independent AI reviewer of the Glagolitic formula over the bread",
-  "checked_on": "2026-12-27",
-  "binding_sha256": "20f2dff0011622d2ecf5fb4634ea060ac71453250391722954211b103df07685",
-  "extent_sha256": "c15a9ec74cf96258d4250ef84996242f0a337795f5a3307f376872ebdd89ba37",
+  "reviewer": "Independent AI reader of the two Glagolitic printings",
+  "checked_on": "2026-12-28",
+  "binding_sha256": "39aae9b928555dfa46a8e412e180daca26129229750ee92dadf47a59db8de5b0",
+  "extent_sha256": "63d6ccd53f24f60cb05819bebb892eb643becdf395cf0b09f8ef947621aceb0c",
   "witness_sha256": {
-    "glagolitic-1893-canon": "189ef5f26d21cacb8f731f27a9b7a69324ac5bdc0d1b276ee67e754545bc8544"
+    "glagolitic-1893-canon": "189ef5f26d21cacb8f731f27a9b7a69324ac5bdc0d1b276ee67e754545bc8544",
+    "glagolitic-1893-canon-p243": "3d1f6e0fd60cf700126de41cddda5095d1148e3bf00028e7a6a6056aaa5e4781"
   },
   "unit_sha256": {
-    "unit.glagolitic-1893-host-formula.consecration-of-the-bread": "bd47e5f863401d34171fcae39c5eff46eb9786a91b6dfb57ba6a2338f1cd21f0"
+    "unit.glagolitic-1893-host-formula.invitation-to-eat": "4172f394ab83fbb36c4b48a2f5f57a9c800cbd598c727139ba4dea2ea8a5a018",
+    "unit.glagolitic-1893-host-formula.consecration-of-the-bread": "bd47e5f863401d34171fcae39c5eff46eb9786a91b6dfb57ba6a2338f1cd21f0",
+    "unit.glagolitic-1893-host-formula.invitation-to-drink": "0e12bcd94e9c881a18cc388f6b73ce3c4954e59f4d0aad84747224385032d493",
+    "unit.glagolitic-1893-host-formula.consecration-of-the-cup": "5de6134bbc9e3a79ca7c0193bf0a668886d5f9d2a816bd4e3f513196b709be10",
+    "unit.glagolitic-1893-host-formula.command-of-remembrance": "f9cf9b044d0defb68865eb62d0dd5140b41be54ba29d18fe8c9af6b5626e75eb"
   },
-  "scope": "The complete black display line between two red directions at the right of printed p. 242 in the 1893 Roman missal, PDF p. 308. The invitation, rubrics, formula over the cup and the rest of the missal are outside this collation.",
-  "method": "Read the whole page and an enlargement of the line before consulting the transcription. Compared the angular type with the alphabet in Fučić, p. 24. The five words begin with enlarged Slovo. The third word ends with a full-height serifed upright stroke, represented by štapić. The fourth begins with an enlarged Tvrido followed by yat. The final m, o and e are distinct, followed by a low point. I checked every letter, both capitals and the stop against the recorded normalization. I extracted the JPEG on p. 308 from the complete PDF and compared it byte for byte with the single page in the binding. I also inspected the title and Rome imprint dated MDCCCXCIII on p. 7. I checked the single-page census, the source and transcription bytes, and the unit, book and extent hashes."
+  "scope": "Rome, printed pp. 242 right and 243 left (PDF 308–309). Both invitations, the words over bread and cup, and the command of remembrance.",
+  "method": "I checked both invitations and the separate line for the bread on p. 242, including the split word at the end of the page. I matched all six large lines for the cup on p. 243, the two colons around the mystery of faith and the two lines of smaller type for the command. The first occurrence of the verb in the command is followed by the future auxiliary. I verified the complete page census and unit order, the witness and transcription files and all five line hashes.",
+  "normalization_limit": "Line breaks and their hyphens are removed. Initials, punctuation and the upright strokes are retained in the normalized reading.",
+  "review_limit": "Narrative and directions interposed between the speeches fall outside the checked text. The selection establishes neither descent nor the wording of the whole Canon."
 }

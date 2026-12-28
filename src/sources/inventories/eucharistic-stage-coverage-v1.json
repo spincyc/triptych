@@ -3,32 +3,32 @@
   "record_type": "eucharistic-book-stage-coverage-audit",
   "audit_id": "stage-coverage-v1",
   "title": "Coverage limits and next evidence for the Eucharistic book-stage chronology",
-  "checked_on": "2026-12-27",
+  "checked_on": "2026-12-28",
   "scope": "Coverage crosswalk of the canonical candidate inventories and stage dossiers at the input hashes below. This audit reconciles their declared evidence, witnesses and gaps; it creates no stages, transitions, local reception claims or text-completion claims.",
   "inputs": [
     {
       "id": "presentation",
       "path": "src/sources/inventories/catholic-eucharistic-history-v1.toml",
-      "sha256": "d2473b88965f0aca21a8cbb02f5040cdbf75dd2678a0fc46297dfa9f186f6687",
-      "byte_size": 792677
+      "sha256": "851931eb93db2b18fac1fd04ce0431030b3e048fe5d7151ea310c02e985a4495",
+      "byte_size": 817664
     },
     {
       "id": "eastern",
       "path": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
-      "sha256": "bedec63a08093ad617dc36889cde97690d6cc26fb164ab20685f9cb7979de034",
-      "byte_size": 1547471
+      "sha256": "dd70ae4cabb6ce326d2f68d3687a8a9c92620eef79fd0e10ee97d6c4c434da4f",
+      "byte_size": 1554740
     },
     {
       "path": "src/sources/inventories/eastern-liturgies-acts-v1.toml",
-      "sha256": "804d4f3fa0348cc51dfff717fb00af068dc9de3b0408ede327d1a14519f6528b",
-      "byte_size": 299860,
+      "sha256": "b758312e66859044ca9b9a2e0a76bfe59db2a4a00e72f08e99012c6d70e6cff2",
+      "byte_size": 299820,
       "id": "eastern-liturgies"
     },
     {
       "id": "dossier:alexandrian-stages",
       "path": "src/sources/inventories/eucharistic-stages/alexandrian.json",
-      "sha256": "ad32bc59589e9aa64ad184de79a55a56dacae729f8f22d4038bbd96ffe49a413",
-      "byte_size": 238113
+      "sha256": "d18e71867510654d163f91634e26045a864f0cd22aa0ea35bf9c46b4a32f56cc",
+      "byte_size": 242740
     },
     {
       "id": "dossier:ambrosian",
@@ -39,8 +39,8 @@
     {
       "id": "dossier:armenian-eucharistic-stages",
       "path": "src/sources/inventories/eucharistic-stages/armenian.json",
-      "sha256": "564c980abb08b9a1ee19b6abfd102eb42d9ab9500ba1d7a0cc505fe6ec4f3a72",
-      "byte_size": 333649
+      "sha256": "a0994d9d3a933162c97d49ccd85fed5599dc345e9fca2f0783ebe9c5292a26e3",
+      "byte_size": 334107
     },
     {
       "id": "dossier:bursfelde",
@@ -87,8 +87,8 @@
     {
       "id": "dossier:early-western-round2",
       "path": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
-      "sha256": "199bd0fbab658907cfc2f6b72310fc089db57a4a2b72f50e9b62117fb69ac94e",
-      "byte_size": 151326
+      "sha256": "5980cc8422ded9a88e835e209dfc64a74672e6b824193ac54013d4e841090063",
+      "byte_size": 159888
     },
     {
       "id": "dossier:eastern-expansion-2026-11",
@@ -165,8 +165,8 @@
     {
       "id": "dossier:latin-uses",
       "path": "src/sources/inventories/eucharistic-stages/latin-uses.json",
-      "sha256": "54656b93614f3650b9ea95aacce910e5c3b1558e4f6cc25e9773012765546834",
-      "byte_size": 318087
+      "sha256": "afdd85f62aeca45a23948b137496548b8bdfc79109c2bfd3828d5141375fd9f8",
+      "byte_size": 346459
     },
     {
       "id": "dossier:stages-malabar",
@@ -177,8 +177,8 @@
     {
       "id": "dossier:maronite",
       "path": "src/sources/inventories/eucharistic-stages/maronite.json",
-      "sha256": "5cb88e1513b767dd9a0dac046621e3885f59ca43bf733635c34428325203e1f7",
-      "byte_size": 143862
+      "sha256": "e4e3ac575cc18fbc2b0f6d5897061fe32d8b8b9e4db816f78c329fecb21a5482",
+      "byte_size": 154704
     },
     {
       "id": "dossier:monza-local-next",
@@ -267,8 +267,8 @@
     {
       "id": "dossier:slavonic-roman",
       "path": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
-      "sha256": "0242da7622c880f810578d9020e081b6ee6804fe5f63b65d82faf6789c9566d0",
-      "byte_size": 94263
+      "sha256": "fbfacf8b6636403a8b15db486459a16dc19c288ca5b3c65da716045129824039",
+      "byte_size": 121006
     },
     {
       "id": "dossier:west-syriac-stages",
@@ -279,14 +279,14 @@
     {
       "id": "dossier:western-orders-2026-12",
       "path": "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json",
-      "sha256": "ac1a6f546a2fe043ca769a35748e27756a7506cf0caa628ea804913ed498b54d",
-      "byte_size": 178270
+      "sha256": "0785fa2b916bbf9e77748ba333f58e2e9f844bc0bc024a554d95c20a37713adb",
+      "byte_size": 207349
     },
     {
       "id": "dossier:western-originals-batch3",
       "path": "src/sources/inventories/eucharistic-stages/western-originals-batch3.json",
-      "sha256": "035ed30fd7348609961e8b3ba68c7767f73bcacf0ddbffa5af1bb87544706d8c",
-      "byte_size": 111687
+      "sha256": "09a449af69548085ef5d85ff1ad9a53127c466439264b32af95a402f7e809396",
+      "byte_size": 134496
     },
     {
       "id": "dossier:western-uses-orders-2026-11",
@@ -297,14 +297,14 @@
     {
       "id": "legacy_latin",
       "path": "src/sources/inventories/latin-missal-acts-v1.toml",
-      "sha256": "8ff9363a3c86b85e45deabf7f5896965220e385629f7a1e9a5ce620ee9559939",
-      "byte_size": 609136
+      "sha256": "433c89794251d7ab859189d545fe8dada63216111f48cf214eb6642c22c3038d",
+      "byte_size": 613824
     },
     {
       "id": "western",
       "path": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
-      "sha256": "360ae3237a85d75b52192b57d3038d55c4d9624aa144ca6e8e8d6d21e7bfc371",
-      "byte_size": 3083699
+      "sha256": "7dcf81209528a6c13718cf29cd8950cdc848568be0c3d52f2f5f3b1f53b75d59",
+      "byte_size": 3104774
     },
     {
       "id": "dossier:byzantine-collations-2026-12",
@@ -423,8 +423,8 @@
     {
       "id": "dossier:orders-lyon",
       "path": "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json",
-      "sha256": "6bede974b37964446d3b8ff9d07900871b8ae018c7a0f405b207199462a6c02b",
-      "byte_size": 230721
+      "sha256": "c94e971c11c64f358c5fd86ca76b524a4571ddce957addbff8e2f5a66de2b1e6",
+      "byte_size": 232094
     },
     {
       "id": "dossier:orders-two-2026-12",
@@ -461,7 +461,7 @@
     "eastern_census_slots": 23,
     "western_coverage_trajectories": 151,
     "eastern_candidates": 458,
-    "western_candidates": 1539,
+    "western_candidates": 1540,
     "presentation_groups": 233,
     "eastern_empty_candidate_slots_at_input": [
       "albanian"
@@ -650,6 +650,306 @@
         "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6"
       ],
       "source_kind": "primary-book"
+    },
+    {
+      "id": "eastern:maronite-src-braidense1716",
+      "inventory_id": "maronite-src-braidense1716",
+      "inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+      "inspection": "Braidense MILE040858 records a Latin and Syriac quarto printed at Rome by Propaganda Fide in 1716, [84], [500] pp. The entry for GERLI. 0740 traces it to the liturgical library of the dukes of Parma. Only the catalogue was read.",
+      "urls": [
+        "https://opac.bibliotecabraidense.org/bid/MILE040858"
+      ],
+      "source_kind": "library-catalogue"
+    },
+    {
+      "id": "western:iberian-braga-fragment-braganca",
+      "inventory_id": "iberian-braga-fragment-braganca",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "pp.376–378; exact hash in acquisitions",
+      "urls": [
+        "https://revistas.ucp.pt/index.php/theologica/article/download/11932/11400/22403"
+      ],
+      "source_kind": "scholarly-fragment-edition"
+    },
+    {
+      "id": "western:iberian-braga-notitiae-073",
+      "inventory_id": "iberian-braga-notitiae-073",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Notitiae 8 (1972) pp.145–150; exact hash in acquisitions",
+      "urls": [
+        "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-073-1972.pdf"
+      ],
+      "source_kind": "official-journal-account"
+    },
+    {
+      "id": "western:western-braga1924-supplemented-copy",
+      "inventory_id": "western-braga1924-supplemented-copy",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Prior acquisition reused (PDF SHA-256 2be6474d75f495f79a74eac962355aa880d08b326915c3a3547ae7be82930841, 1,210 pages). On 2026-10-21 every page was mapped from its text layer and each insert boundary viewed as rendered page images: body pp. 1-828 at PDF 94-1005, second pagination [1]-[194] at PDF 1008-1210, twenty-one dated supplement inserts, duplicate run PDF 534-573. Selected formularies (Palm Sunday pp. 146-149; Sacred Heart p. 613 and insert PDF 758-764; Assumption p. 726 and insert PDF 884-885; Christ the King insert PDF 964-971) were read from the images. archive.org was unreachable from the lane host on 2026-10-21; identity rests on the retained hash. Cold review 2026-10-21: the host metadata lists the PDF at 176,021,172 bytes with SHA-1 5d782a7de0df09bde3f3c99a01f44e136ec8390b, matching the retained file; the Christ the King insert carries Turin, not Rites or Braga, approval. The added line for Joseph on p. 315 has an asterisk matching the one in the body at sed et. No equivalent mark appears on p. 264 for the Ascension.",
+      "urls": [
+        "https://archive.org/details/missale-bracarense-1924"
+      ],
+      "source_kind": "primary-book"
+    },
+    {
+      "id": "western:western-braga1558-kwasniewski",
+      "inventory_id": "western-braga1558-kwasniewski",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Read the title and imprint, the Palm Sunday procession on fol. 75r (8.jpg), the left column of the Ordo ad celebrandam missam (9.jpg), the opening of the Canon on fol. 121r (12.jpg) and the dismissals on fol. 125r (13.jpg). Also viewed the prefaces on fols. 108v–109r (10.jpg).",
+      "urls": [
+        "https://www.newliturgicalmovement.org/2026/09/a-missal-for-rite-of-braga-1558.html"
+      ],
+      "source_kind": "primary-book"
+    },
+    {
+      "id": "western:western-braga1558-conspectus",
+      "inventory_id": "western-braga1558-conspectus",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Read the item records and the longer rubrics in their title attributes, especially 899081–899094, 899124–899125, 899258–899280 and 899303–899304. The index distinguishes directions near the front from the later text of the Order of Mass.",
+      "urls": [
+        "https://usuarium.elte.hu/book/5767/conspectus/69"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:western-braga1558-coimbra",
+      "inventory_id": "western-braga1558-coimbra",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Read p. 390 (PDF 96), including the Lyon imprint, shelfmark Cofre 29, binding and the reference to the exhibited Nativity woodcut on fol. 30r.",
+      "urls": [
+        "https://impactum-journals.uc.pt/bbguc/article/download/12027/8841/50955"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:western-braga-joseph-1962",
+      "inventory_id": "western-braga-joseph-1962",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Read decree III on printed p. 873 (PDF 873) for the date, effective date, insertion point and application to proper forms of Communicantes.",
+      "urls": [
+        "https://www.vatican.va/archive/aas/documents/AAS-54-1962-ocr.pdf"
+      ],
+      "source_kind": "primary-act"
+    },
+    {
+      "id": "western:dominican-usuarium",
+      "inventory_id": "dominican-usuarium",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Opened use table. 1256 Ordinary/Correctorium entry; printed missals1482,1484,1494,1500,1512. Catalogue contains multiple records for same years and many other genres.",
+      "urls": [
+        "https://usuarium.elte.hu/origin/231/view"
+      ],
+      "source_kind": "university-research-catalogue"
+    },
+    {
+      "id": "western:ocarroll-1979-pericopes",
+      "inventory_id": "ocarroll-1979-pericopes",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Maura O’Carroll, AFP49(1979)79–103, inspected rendered PDF pp.80–84 and comparison tables. Dates BLAdd23935 to1255–1263; compares its Temporal pericopes with SantaSabinaXIVL1 and critically edited Franciscan Ordines. Wrapper is two pages; scholarly conclusions remain attributed, not a fresh manuscript collation.",
+      "urls": [
+        "https://heyjoe.fbk.eu/index.php/afp/article/download/8504/8505/8506"
+      ],
+      "source_kind": "original-manuscript-comparison"
+    },
+    {
+      "id": "western:french-census-7100-usuarium",
+      "inventory_id": "french-census-7100-usuarium",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Complete individual catalogue item HTML inspected on 2026-10-20; title, origin, age, holding and catalogue identifiers recorded with their limits. Metadata only; no original-book completeness, textual revision, approval or local-use claim. Exact acquired bytes/hash pinned by the reviewed French250 census receipt; raw HTML redistribution not established.",
+      "urls": [
+        "https://usuarium.elte.hu/book/7100/view"
+      ],
+      "source_kind": "university-liturgical-catalogue-item-metadata"
+    },
+    {
+      "id": "western:western-dominican1600-bncf",
+      "inventory_id": "western-dominican1600-bncf",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Checked all four images in the Florence digital selection BNCF0003289490 on 28 December 2026. The title and colophon date this printing to 1600. The other images give the opening of Beccaria’s letter and the first page of Advent I.",
+      "urls": [
+        "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490"
+      ],
+      "source_kind": "primary-book"
+    },
+    {
+      "id": "western:western-dominican1600-edit16",
+      "inventory_id": "western-dominican1600-edit16",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Checked EDIT16 CNCE 38926, the title photograph and holdings on 28 December 2026. The catalogue describes a quarto with 38 preliminary and 300 numbered leaves and lists copies in Florence, Genoa and Palermo.",
+      "urls": [
+        "https://edit16.iccu.sbn.it/titolo/CNCE038926"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:amiet-nonfrance-book-7573",
+      "inventory_id": "amiet-nonfrance-book-7573",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Complete individual catalogue HTML inspected 2026-10-20: Praesens missale fuit domini Karoli Tornacensis episcopi; Tournai (BE); Missal ( Mass ); age 1509; Amiet , 1548 USTC , 436778. Copy: BNF Paris , VELINS-785; printer: not stated. No original book or linked payload inspected. Exact private response SHA-256 954bd931b001ec17115b564cc36907b86e05dd108f50aa57e218211d97d50fe1, 17234 bytes.",
+      "urls": [
+        "https://usuarium.elte.hu/book/7573/view"
+      ],
+      "source_kind": "university-liturgical-catalogue-individual-book"
+    },
+    {
+      "id": "western:amiet-nonfrance-book-7574",
+      "inventory_id": "amiet-nonfrance-book-7574",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Complete individual catalogue HTML inspected 2026-10-20: Missale ad usum insignis ecclesiae Tornacensis; Tournai (BE); Missal ( Mass ); age 1527; Amiet , 1549 USTC , 437374. Copy: not stated; printer: not stated. No original book or linked payload inspected. Exact private response SHA-256 8dfe2ced9aa960a24f37e7adad9110d66dddb99e001dfa0a316a950d7f6731ee, 16593 bytes.",
+      "urls": [
+        "https://usuarium.elte.hu/book/7574/view"
+      ],
+      "source_kind": "university-liturgical-catalogue-individual-book"
+    },
+    {
+      "id": "western:amiet-nonfrance-book-7575",
+      "inventory_id": "amiet-nonfrance-book-7575",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Complete individual catalogue HTML inspected 2026-10-20: Missale ad usum insignis ecclesiae Tornacensis; Tournai (BE); Missal ( Mass ); age 1540; Amiet , 1550 USTC , 438089. Copy: BNF Paris , VELINS-236; printer: not stated. No original book or linked payload inspected. Exact private response SHA-256 ba9029da8017062148e33bbad4dee0bde853a30b0e555bb9c9e3d2deab67ec0f, 17152 bytes.",
+      "urls": [
+        "https://usuarium.elte.hu/book/7575/view"
+      ],
+      "source_kind": "university-liturgical-catalogue-individual-book"
+    },
+    {
+      "id": "western:tournai-1498-ghent-original",
+      "inventory_id": "tournai-1498-ghent-original",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Ghent University Library BHSL.RES.1379: original title PP 5 and Temporale incipit PP 21 name Tournai use; colophon PP 582 gives Paris, Higman, Houtmart and 20 October 1498. January/December calendar, Preface, Canon boundaries, Commune/Sanctorale starts and final preparation pages inspected. All 580 offered images acquired; no whole-book textual collation. The complete Canon from the direction before Te igitur through the response before Oremus was read on PP 307–310 in a separate four-page facsimile. The introits, collects and Epistles for Sundays IV and VIII were compared on Ghent PP 245 and 253.",
+      "urls": [
+        "https://books.google.com/books?id=HldPAAAAcAAJ"
+      ],
+      "source_kind": "holding-library-original-printing-digitization"
+    },
+    {
+      "id": "western:tournai-1540-prague-original",
+      "inventory_id": "tournai-1540-prague-original",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Prague, National Library of the Czech Republic, 65 C 001101. Manuscriptorium lists 554 canvases in the IIIF manifest (SHA-256 836c32a054544c9556c32582afc8dccf9df34c5c69430f5c56eec90b02850866). Checked the title, opening, date numerals, Canon, Lord’s Prayer, blessing and colophon on canvases 7, 23, 67, 69, 292–301, 304–305 and 553. SHA-256 of the concatenated raw JPEG digests in that order is 368a9430593e8d6b3571d72116ef00e52ab16a10ea2e6d48f1ed8e22df089da5. The introits, collects and Epistles for Sundays IV and VIII were compared on Prague canvases 234 and 242.",
+      "urls": [
+        "https://collectiones.manuscriptorium.com/assorted/NKCR__/NKCR__/0/NKCR__-NKCR__65_C_001101_0710OS0-cs/"
+      ],
+      "source_kind": "holding-library-original-printing-digitization"
+    },
+    {
+      "id": "western:tournai-1509-bp16",
+      "inventory_id": "tournai-1509-bp16",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "The title attributes correction for the church and diocese of Tournai to delegates of the bishop, dean and chapter. BP16 names Charles Du Hautbois as editor. It identifies the printer by Raoul Cousturier’s types and Antoine Durieu as the bookseller who commissioned the Paris printing. The copies include BnF VELINS-785, Ghent BHSL.RES.1197, Austin and an incomplete Tournai copy.",
+      "urls": [
+        "https://bp16.bnf.fr/ark:/12148/cb418743843/"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:tournai-1509-ghent",
+      "inventory_id": "tournai-1509-ghent",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Fields 245, 260, 300 and 500 describe the title, printing and foliation, the date 21 October in the colophon and a coloured engraving on parchment before the Canon at t4. Field 561 records a label from Saint Peter’s Abbey, Ghent, with the words pour bien. Field 581 cites Machiels L 383. The holdings give Rozier 9.",
+      "urls": [
+        "https://libugent.alma.exlibrisgroup.com/view/sru/32RUG_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D990020810440409161&maximumRecords=50&startRecord=1&recordSchema=marcxml"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:tournai-1509-austin",
+      "inventory_id": "tournai-1509-austin",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Fields 245 and 500 take the title from A1 and report the colophon as Paris, at Antoine du Rieu’s expense, 21 October 1509. Gathering A lies between preliminary leaves seven and eight. The full-page illustrations of God the Father and the Crucifixion are on vellum. A heraldic device covers a printed device on the first leaf. Fields 791 and 979 identify the Garcia Collection.",
+      "urls": [
+        "https://utexas.alma.exlibrisgroup.com/view/sru/01UTAU_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D991034874739706011&recordSchema=marcxml"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:tournai-weale-1886",
+      "inventory_id": "tournai-weale-1886",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "Read the scanned entries and abbreviation keys. Weale gives 290 leaves in 1498, 294 in 1509 and 274 each in 1527 and 1540. He dates the 1509 printing to 21 October and the Antwerp printing by Christophorus Ruremundensis to 18 October 1527. He records two vellum leaves in each of the 1527 copies at the Grand Séminaire of Mechelen and the municipal libraries of Douai and Cambrai.",
+      "urls": [
+        "https://archive.org/details/bibliographiali00wealgoog/page/n221/mode/1up"
+      ],
+      "source_kind": "scholarship"
+    },
+    {
+      "id": "western:tournai-1527-ustc",
+      "inventory_id": "tournai-1527-ustc",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "USTC names Christoffel van Ruremund as printer for Michael Hillenius and Willem Vorsterman at Antwerp. Its collation totals 274 leaves. Its copies section lists Leuven’s Centrale Bibliotheek and the municipal collections at Cambrai and Douai.",
+      "urls": [
+        "https://www.ustc.ac.uk/editions/437374"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:tournai-1527-van-der-biest",
+      "inventory_id": "tournai-1527-van-der-biest",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "The publisher’s text on p. 34 reports Sundays counted after Trinity and gives Romans 8:12–17 for VIII and 8:18–23 for IV. Note 26 cites ff. cx and cvii in that order, naming an Antwerp 1527 Tournai missal and Leuven’s Maurits Sabbe Library, P264.12/Fo MISS.",
+      "urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/9783111452975/pdf#page=42"
+      ],
+      "source_kind": "scholarship"
+    },
+    {
+      "id": "western:tournai-leuven-title",
+      "inventory_id": "tournai-leuven-title",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "The two records returned are for a 1929(?) supplement and the Antwerp 1540 missal (9912826540101488). The latter gives Hillenius and a collation of eight preliminary leaves and groups of 128, fourteen, 82 and 42 leaves.",
+      "urls": [
+        "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.title%3DTornacensis+AND+alma.title%3DMissale&maximumRecords=50&startRecord=1&recordSchema=marcxml"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:tournai-mechelen-library",
+      "inventory_id": "tournai-mechelen-library",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "The Maurits Sabbe Library houses books from the old Mechelen seminary library, including sixteenth-century editions. Some of this collection can be located only through its card catalogue.",
+      "urls": [
+        "https://bib.kuleuven.be/english/heritage/heritagecollections/provenance/provenance-collections"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "western:tournai-1860",
+      "inventory_id": "tournai-1860",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "inspection": "The municipal catalogue places the 1509 missal (842) between 1498 and 1540. It describes a well-preserved vellum copy with coloured and gilded initials. No. 847 concerns the breviary.",
+      "urls": [
+        "https://archive.org/details/cataloguedelabi00wilbgoog/page/n284/mode/1up"
+      ],
+      "source_kind": "institutional-catalogue"
+    },
+    {
+      "id": "eastern:maronite-src-onb1762",
+      "inventory_id": "maronite-src-onb1762",
+      "inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+      "inspection": "Complete 434-image IIIF sequence acquired; title (canvas 430), half-title (432) and approbation (3) leaves viewed; contact sheets of all canvases. The eight anaphoras in the Vienna copy, in order, are Peter, the Twelve Apostles, James, John, Mark, Xystus, the Roman Church and John Maron (ÖNB canvases 226, 196, 183, 156, 137, 116, 103 and 94). Canvas 183 calls James the brother of the Lord. Canvas 116 names Xystus, pope of Rome. Eustathius is absent, as Gemayel reports. The Good Friday signing of the chalice follows separately (72). Dib and Beggiani give nine without saying whether they count that order. In the Twelve Apostles, pp. 171, 173–174 and 176 already show the short cues, the Amen after the bread and the abbreviated Kyrie found in Beirut 1908. The words over bread and cup still go from blessing to breaking or giving without the verb for sanctifying.",
+      "urls": [
+        "https://data.onb.ac.at/rec/AC10127298"
+      ],
+      "source_kind": "primary-book-image-sequence"
+    },
+    {
+      "id": "eastern:coptic-src-lietzmann1920",
+      "inventory_id": "coptic-src-lietzmann1920",
+      "inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+      "inspection": "The journal title and printed pp. 1–4 identify the Vatican leaves, the anaphora and the text. The first ten Sahidic lines on p. 4 were independently read against the scan.",
+      "urls": [
+        "https://archive.org/details/in.gov.ignca.31490/page/n10/mode/1up"
+      ],
+      "source_kind": "critical-edition"
+    },
+    {
+      "id": "eastern:coptic-src-mihalyko2026",
+      "inventory_id": "coptic-src-mihalyko2026",
+      "inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+      "inspection": "Reviewed the possible counts, the alternative identification of the line ending on p. 81, note 5 and the contents for pp. 27–28. The author treats twelve as a possible reconstruction and allows eleven to fifteen.",
+      "urls": [
+        "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-"
+      ],
+      "source_kind": "scholarship"
     }
   ],
   "catalogue_proposals": [
@@ -11584,8 +11884,8 @@
       "documented_stage_count": 20,
       "provisional_stage_count": 2,
       "text_coverage_counts": {
-        "not-transcribed": 20,
-        "partial": 2
+        "not-transcribed": 19,
+        "partial": 3
       },
       "status": "canonical-bounded-dossier-snapshot",
       "title": "Maronite Qurbono: bounded manuscript and printed-book stages"
@@ -12339,10 +12639,10 @@
     {
       "dossier_id": "western-orders-2026-12",
       "title": "Western Religious Order Liturgical Rites — Promulgations, Editions, Revisions, and Transitions Expansion (2026-12-08)",
-      "documented_stage_count": 23,
+      "documented_stage_count": 24,
       "provisional_stage_count": 3,
       "text_coverage_counts": {
-        "not-transcribed": 26
+        "not-transcribed": 27
       },
       "traditions": []
     },
@@ -12379,9 +12679,9 @@
         }
       ],
       "documented_stage_count": 15,
-      "provisional_stage_count": 1,
+      "provisional_stage_count": 3,
       "text_coverage_counts": {
-        "not-transcribed": 13,
+        "not-transcribed": 15,
         "partial": 3
       },
       "status": "canonical-bounded-dossier-snapshot",
@@ -14468,14 +14768,18 @@
           "coptic-chaine1912",
           "coptic-lietzmann1926",
           "coptic-hammerschmidt1957",
-          "coptic-src-synodus-1898-bonn"
+          "coptic-src-synodus-1898-bonn",
+          "coptic-src-lietzmann1920",
+          "coptic-src-mihalyko2026"
         ],
         "source_urls": [
           "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/253288",
           "https://archive.org/details/revue-de-orient-chretien_1912_17",
           "https://archive.org/details/MesseUndHerrenmahlEineStudieZurGeschichteDerLiturgie",
           "https://api.pageplace.de/preview/DT0400.9783112470480_A46374007/preview-9783112470480_A46374007.pdf",
-          "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/324533/manifest"
+          "https://digitale-sammlungen.ulb.uni-bonn.de/i3f/v20/324533/manifest",
+          "https://archive.org/details/in.gov.ignca.31490/page/n10/mode/1up",
+          "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
         "target": "The 1736 Arabic Creed is a checked complete constituent, with partial whole-book coverage. Check the scholarly attribution to Vat.copt.17 at further loci, inspect original 1898/1934/1971 books and establish precise rubric, anaphora and later reception changes. Current owning route limit: Inspect the original 1898 and 1934 books and later Coptic/Arabic revisions; preserve 1934 as bibliography-only and Vat.copt.17 as collateral, without asserted Catholic reception or direct parentage. Coptic lane addition (2026-10-19): retrieve the full-view 1898 copy (HathiTrust oxu1.308011427) and the 1898 synodal acts; inspect the Rome 1971 book and the 1990 Basil liturgy with its patriarchal preface, and establish how the 1987–2009 Basil printings relate to the 1975–1990 revision; check images of the two Catholic manuscript Euchologia (Coptic Museum Liturgy 265 and BnF Arabe 5969), keeping the later correction layer of Liturgy 265 distinct. eastern-gaps batch 4 (2026-10-21): HathiTrust oxu1.308011427 is the 1902 Orthodox Euchologion of ʿAbd al-Masīḥ Ṣalīb, not the 1898 Catholic book, and no longer counts as a route to it; the 1898, 1934 and 1971 originals remain unlocated online. eastern-gaps batch 5 (2026-10-22): the 1898 synod acts (Rome 1899; Bonn copy) are read as the normative frame of the Catholic Euchologion (three anaphoras with incense offices, approved exemplars, obligatory printed exemplar, consecration and invocation rubrics). The 1898 book itself was not found in the HathiTrust catalogue API, archive.org, BnF or ULB Bonn's 92-title Coptic section; the Oxford HathiTrust item is the 1902 Orthodox Euchologion."
@@ -14976,8 +15280,8 @@
           "eastern-origins-2026-12:edessa-root"
         ],
         "text_coverage_counts": {
-          "not-transcribed": 26,
-          "partial": 2
+          "not-transcribed": 25,
+          "partial": 3
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
         "gap_ids": [
@@ -15037,7 +15341,7 @@
       ],
       "component_profile": "syriac",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "Independently verify early imprints and manuscripts, Qozhaya reprints and anaphora selection; resolve Syriac/Garshuni/Arabic original composition in 1959/1973/1992 books. No complete series collation. Maronite lane (2026-10-19): the 1762 missal's title (1762) and approbation (10 April 1763) are now read on one acquired copy, but its anaphora count is not; Qozhaya 1816-1872 and Beirut 1888 remain reported printings; 1959, 1973, 1992 and 2005 originals are unacquired, the 2005 book being known from its decree reproduced in the 2012 English edition. eastern-gaps batch 4 (2026-10-21): the 1762 missal's eight anaphora headings and its Good Friday chalice order are read on the ONB copy; the Bonn 1908 copy prints the same eight in a new order; Vat. sir. 431 f. 45 is inspected; decree 43/1973 and decree 1512/2005 are read in the approved 2012 edition, giving a documented 2005 stage. Still open: a 1716 copy (partial roster via Kaufhold and Feulner), Qozhaya 1816–1872 and Dibs 1888, the 1959 script edition, the 1992 and 2005 Arabic/Syriac originals. eastern-gaps batch 5 (2026-10-22): the original Arabic 2005 people's volume is read (decree 1512/2005, introduction citing decree 43/1973, presentation naming 1992 as the first, trial printing, index of eight anaphoras); Gemayel 1970 describes every printed edition 1594-1959, supporting the Qozhaya Gospel-appendix stage (1816) and the unapproved 1959 practical edition stage. maronite-experiment1972 stays provisional. Still open: originals of 1716, Qozhaya, 1888, 1959, 1973 and 1992, the 2005 celebrant's volumes and any 1972 text.",
+      "missing_stage_chain": "Compare a 1716 copy, beginning with Braidense GERLI. 0740, the Qozhaya printings of 1816–1872 and Beirut 1888. The eight headings in Rome 1762 and Beirut 1908 are known. Date the changed responses and wording in the Twelve Apostles more closely. The 1959 edition in Arabic script and the 1992 and 2005 Arabic and Syriac originals remain outstanding.",
       "next_sources": {
         "inventory_source_ids": [
           "maronite",
@@ -15045,7 +15349,9 @@
           "book-mar-dibs-1908",
           "maronite-src-kaufhold1988",
           "maronite-src-ia2005",
-          "maronite-src-gemayel1970"
+          "maronite-src-gemayel1970",
+          "maronite-src-braidense1716",
+          "maronite-src-onb1762"
         ],
         "source_urls": [
           "https://www.stmaron.org/qurbono",
@@ -15055,10 +15361,12 @@
           "https://digi.vatlib.it/view/MSS_Vat.sir.431",
           "https://syriac-anaphoras.org/catalogue/html/kaufhold_2.html",
           "https://archive.org/details/Maronite_Missal",
-          "https://archive.org/details/unset0000unse_t9k0"
+          "https://archive.org/details/unset0000unse_t9k0",
+          "https://opac.bibliotecabraidense.org/bid/MILE040858",
+          "https://data.onb.ac.at/rec/AC10127298"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "Independently verify early imprints and manuscripts, Qozhaya reprints and anaphora selection; resolve Syriac/Garshuni/Arabic original composition in 1959/1973/1992 books. No complete series collation. Current owning route limit: Independently verify early imprints and manuscripts, Qozhaya reprints and anaphora selection; resolve Syriac/Garshuni/Arabic original composition in 1959/1973/1992 books. No complete series collation. Maronite lane (2026-10-19): the 1762 missal's title (1762) and approbation (10 April 1763) are now read on one acquired copy, but its anaphora count is not; Qozhaya 1816-1872 and Beirut 1888 remain reported printings; 1959, 1973, 1992 and 2005 originals are unacquired, the 2005 book being known from its decree reproduced in the 2012 English edition. eastern-gaps batch 4 (2026-10-21): the 1762 missal's eight anaphora headings and its Good Friday chalice order are read on the ONB copy; the Bonn 1908 copy prints the same eight in a new order; Vat. sir. 431 f. 45 is inspected; decree 43/1973 and decree 1512/2005 are read in the approved 2012 edition, giving a documented 2005 stage. Still open: a 1716 copy (partial roster via Kaufhold and Feulner), Qozhaya 1816–1872 and Dibs 1888, the 1959 script edition, the 1992 and 2005 Arabic/Syriac originals. eastern-gaps batch 5 (2026-10-22): the original Arabic 2005 people's volume is read (decree 1512/2005, introduction citing decree 43/1973, presentation naming 1992 as the first, trial printing, index of eight anaphoras); Gemayel 1970 describes every printed edition 1594-1959, supporting the Qozhaya Gospel-appendix stage (1816) and the unapproved 1959 practical edition stage. maronite-experiment1972 stays provisional. Still open: originals of 1716, Qozhaya, 1888, 1959, 1973 and 1992, the 2005 celebrant's volumes and any 1972 text."
+        "target": "Compare a 1716 copy, beginning with Braidense GERLI. 0740, the Qozhaya printings of 1816–1872 and Beirut 1888. The eight headings in Rome 1762 and Beirut 1908 are known. Date the changed responses and wording in the Twelve Apostles more closely. The 1959 edition in Arabic script and the 1992 and 2005 Arabic and Syriac originals remain outstanding."
       },
       "caveat": "No claim of universal adoption, present obligation, complete chronology or a required unique Church edition.",
       "contextual_ancestry_candidates": [
@@ -19526,9 +19834,9 @@
         {
           "candidate_id": "braga-1558",
           "label": "Missale juxta usum et ordinem Almae Bracarensis Ecclesiae",
-          "start_year": null,
-          "end_year": null,
-          "date_role": "catalogue/publication date or candidate date as qualified; not necessarily approval or effective date",
+          "start_year": 1558,
+          "end_year": 1558,
+          "date_role": "publication year on the title",
           "status": "inventory-witness-candidate-not-a-stage"
         },
         {
@@ -19550,22 +19858,31 @@
       ],
       "component_profile": "western",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "The Hail Mary, offering of the host, Palm Sunday colours and distribution of branches have specific witnesses. The first edition to change each direction and the intervening practice remain open.",
+      "missing_stage_chain": "Photographs of the 1558 book show the confession, the Palm Sunday procession and the opening of the Canon. The opening Hail Mary, the blessing of branches and the offering of the host are still known here from extracts. The date of each change remains open.",
       "next_sources": {
         "inventory_source_ids": [
           "iberian-braga-fragment-braganca",
           "iberian-braga-notitiae-073",
           "western-braga1538-primary",
-          "western-braga1924-supplemented-copy"
+          "western-braga1924-supplemented-copy",
+          "western-braga1558-kwasniewski",
+          "western-braga1558-conspectus",
+          "western-braga1558-coimbra",
+          "western-braga-joseph-1962"
         ],
         "source_urls": [
           "https://purl.pt/14877",
           "https://gallica.bnf.fr/ark:/12148/bpt6k993722f",
           "https://revistas.ucp.pt/index.php/theologica/article/download/11932/11400/22403",
-          "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-073-1972.pdf"
+          "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1970/notitiae-08-%281972%29/Notitiae-073-1972.pdf",
+          "https://archive.org/details/missale-bracarense-1924",
+          "https://www.newliturgicalmovement.org/2026/09/a-missal-for-rite-of-braga-1558.html",
+          "https://usuarium.elte.hu/book/5767/conspectus/69",
+          "https://impactum-journals.uc.pt/bbguc/article/download/12027/8841/50955",
+          "https://www.vatican.va/archive/aas/documents/AAS-54-1962-ocr.pdf"
         ],
         "inspection": "Owning inventory and dossier metadata reviewed for this crosswalk; underlying source inspection and limits remain in their dated source records.",
-        "target": "Inspect the original 1558 leaves alongside Pinheiro’s appendices and the 1538 and 1924 editions. Trace the intermediate rubrics and subsequent revisions."
+        "target": "Inspect the original 1558 blessing of branches on f. 72r and adjacent leaves, the start of the opening prayers, the offering and the conclusion. Check the missing f. 112 against another 1538 copy. Verify the undated marginal addition in other 1924 altar books."
       },
       "caveat": "A catalogue witness, indexed use, component relationship or dossier does not establish a complete chronological sequence.",
       "existing_catalogue_ids": [
@@ -22547,6 +22864,7 @@
         "dominican-early-prints",
         "dominican-1553-venice-giunta",
         "dominican-1596-venice-sessa",
+        "dominican-1600-venice-sessa",
         "dominican-1603-rome-ciacconi",
         "dominican-1933-1939-1965",
         "dominican-master-exemplar-add23935",
@@ -22604,13 +22922,14 @@
           "orders-lyon:dominican-friars-1245",
           "orders-lyon:dominican-cup-shown",
           "orders-lyon:dominican-1589-chapter",
-          "western-orders-2026-12:dominican-1921-theissling"
+          "western-orders-2026-12:dominican-1921-theissling",
+          "western-orders-2026-12:dominican-1600-sessa"
         ],
         "assigned_family": "Dominican use",
         "scope": "only identified uses and components; not other local uses",
         "provisional_stage_ids": [],
         "text_coverage_counts": {
-          "not-transcribed": 14,
+          "not-transcribed": 15,
           "partial": 5
         },
         "date_limit": "Stage dates are the canonical dossier values, not an uninterrupted period of use or local adoption. Complementary-volume completion dates remain distinct from first-volume publication.",
@@ -22650,6 +22969,14 @@
           "start_year": 1596,
           "end_year": 1596,
           "date_role": "publication year printed on the title page",
+          "status": "inventory-witness-candidate-not-a-stage"
+        },
+        {
+          "candidate_id": "dominican-1600-venice-sessa",
+          "label": "Missale iuxta ritum fratrum Ordinis predicatorum under Ippolito Maria Beccaria (Venice, Giovanni Bernardo Sessa, 1600)",
+          "start_year": 1600,
+          "end_year": 1600,
+          "date_role": "publication year on title page and colophon",
           "status": "inventory-witness-candidate-not-a-stage"
         },
         {
@@ -22785,7 +23112,7 @@
           "label": "De Missali Romano et novo calendario pro O.F.P.",
           "start_year": 1969,
           "end_year": 1969,
-          "date_role": "approval: decree summary read in Notitiae 5 (1969) pp. 359–360",
+          "date_role": "decree date cited in 1985 promulgation letter",
           "status": "inventory-witness-candidate-not-a-stage"
         },
         {
@@ -22839,7 +23166,7 @@
       ],
       "component_profile": "western",
       "component_coverage": "incomplete-not-certified",
-      "missing_stage_chain": "The 1921 Ordinarium reproduces a medieval source. Its appendix describes the showing of the Host and a slight raising of the chalice. The silence of the registered 1484 passage leaves the earlier practice uncertain. The two Sunday formularies remain in their earlier order in Venice 1596. The printing of 1600 is needed to narrow the change before Rome 1603.",
+      "missing_stage_chain": "The 1921 Ordinarium reproduces a medieval source. Its appendix describes the showing of the Host and a slight raising of the chalice. The silence of the registered 1484 passage leaves the earlier practice uncertain. The two Sunday formularies remain in their earlier order in Venice 1596. The four images from Venice 1600 include part of Advent I. The Canon and the Sunday pairings before Rome 1603 still require the interior leaves.",
       "next_sources": {
         "inventory_source_ids": [
           "dominican-usuarium",
@@ -22858,7 +23185,9 @@
           "mendicant-src-op-claverie2019",
           "french-census-7100-usuarium",
           "orders-src-notitiae-1969-op",
-          "western-dominican1596-onb"
+          "western-dominican1596-onb",
+          "western-dominican1600-bncf",
+          "western-dominican1600-edit16"
         ],
         "source_urls": [
           "https://usuarium.elte.hu/origin/231/view",
@@ -22876,10 +23205,12 @@
           "https://www.op.org/wp-content/uploads/2026/05/AD-02-Beatorum-Petri-Caverie-et-Sociorum-LT-FR.pdf",
           "https://usuarium.elte.hu/book/7100/view",
           "https://www.cultodivino.va/content/dam/cultodivino/rivista-notitiae/1960/notitiae-05-%281969%29/Notitiae-048-1969.pdf",
-          "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6"
+          "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6",
+          "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490",
+          "https://edit16.iccu.sbn.it/titolo/CNCE038926"
         ],
         "inspection": "Owning inventory and dated research-receipt metadata reviewed for this crosswalk; direct source inspection and limits remain in their source records.",
-        "target": "Inspect the early exemplars, the 1596 and intervening missals, and the distinct 1923 missal. Check later approvals separately."
+        "target": "Check the Canon and the Masses beginning Suscepimus Deus and Ecce Deus in the Sessa printing of 1600. Inspect the early exemplars, the distinct 1923 missal and later approvals separately."
       },
       "caveat": "A catalogue witness, indexed use, component relationship or dossier does not establish a complete chronological sequence.",
       "existing_catalogue_ids": [
@@ -38796,9 +39127,12 @@
           "western-originals-batch3:tournai-1540",
           "low-countries-2026-12:tournai-1600"
         ],
-        "provisional_stage_ids": [],
+        "provisional_stage_ids": [
+          "western-originals-batch3:tournai-1509",
+          "western-originals-batch3:tournai-1527"
+        ],
         "text_coverage_counts": {
-          "not-transcribed": 2,
+          "not-transcribed": 4,
           "partial": 1
         },
         "gap_ids": [
@@ -38806,12 +39140,12 @@
         ],
         "scope": "The Ghent copy of the Paris printing of 1498, its transcribed Canon and selected comparisons with the 1540 book in Prague. The synod of 1600 gives directions for high Mass.",
         "reception_limit": "Both printings name Tournai use. Neither an act of adoption nor the use of either copy in a particular church has been established.",
-        "date_limit": "The two publication dates follow the printed colophons. The date of the synod refers to the directions on ceremonies. Dates of actual use remain open."
+        "date_limit": "The dates of 1498 and 1540 follow the printed colophons. The intervening dates depend on catalogue and scholarly reports. The date of the synod refers to the directions on ceremonies. Dates of actual use remain open."
       },
       "witnesses": [
         {
           "candidate_id": "amiet-nonfrance-tournai-1509-7573",
-          "label": "Praesens missale fuit domini Karoli Tornacensis episcopi",
+          "label": "Presens missale … secundum verum usum ecclesie et diocesis Tornacensis",
           "start_year": 1509,
           "end_year": 1509,
           "date_role": "catalogue-reported-printing-year; not approval or adoption",
@@ -38850,17 +39184,35 @@
           "amiet-nonfrance-book-7574",
           "amiet-nonfrance-book-7575",
           "tournai-1498-ghent-original",
-          "tournai-1540-prague-original"
+          "tournai-1540-prague-original",
+          "tournai-1509-bp16",
+          "tournai-1509-ghent",
+          "tournai-1509-austin",
+          "tournai-weale-1886",
+          "tournai-1527-ustc",
+          "tournai-1527-van-der-biest",
+          "tournai-leuven-title",
+          "tournai-mechelen-library",
+          "tournai-1860"
         ],
         "source_urls": [
           "https://usuarium.elte.hu/book/7573/view",
           "https://usuarium.elte.hu/book/7574/view",
           "https://usuarium.elte.hu/book/7575/view",
           "https://books.google.com/books?id=HldPAAAAcAAJ",
-          "https://collectiones.manuscriptorium.com/assorted/NKCR__/NKCR__/0/NKCR__-NKCR__65_C_001101_0710OS0-cs/"
+          "https://collectiones.manuscriptorium.com/assorted/NKCR__/NKCR__/0/NKCR__-NKCR__65_C_001101_0710OS0-cs/",
+          "https://bp16.bnf.fr/ark:/12148/cb418743843/",
+          "https://libugent.alma.exlibrisgroup.com/view/sru/32RUG_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D990020810440409161&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+          "https://utexas.alma.exlibrisgroup.com/view/sru/01UTAU_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D991034874739706011&recordSchema=marcxml",
+          "https://archive.org/details/bibliographiali00wealgoog/page/n221/mode/1up",
+          "https://www.ustc.ac.uk/editions/437374",
+          "https://www.degruyterbrill.com/document/doi/10.1515/9783111452975/pdf#page=42",
+          "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.title%3DTornacensis+AND+alma.title%3DMissale&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+          "https://bib.kuleuven.be/english/heritage/heritagecollections/provenance/provenance-collections",
+          "https://archive.org/details/cataloguedelabi00wilbgoog/page/n284/mode/1up"
         ],
         "inspection": "Owning accepted catalogue review and source metadata reconciled only; this audit adds no external inspection event.",
-        "target": "Compare the remaining gatherings of the Ghent and Prague copies. Inspect the 1509 and 1527 printings and the BnF copy of 1540. Check the diocesan and chapter records for authority and actual use."
+        "target": "Check the Canon and the elevation in original copies of 1509 and 1527. Confirm the edition and full shelfmark of the Leuven witness cited for the two Sunday Epistles. Compare the remaining gatherings in Ghent and Prague with the Paris copy of 1540. Check diocesan and chapter records for authority and use."
       },
       "caveat": "Catalogue clusters and first canonical witness admissions are research objects, not distinct-edition, native-recension, complete-copy or local-reception counts.",
       "inventory_status": "selected-original-witness-and-catalogue-leads-documented",

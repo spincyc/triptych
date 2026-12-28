@@ -2,13 +2,13 @@
   "schema_version": 1,
   "record_type": "eucharistic-native-book",
   "id": "glagolitic-1893-host-formula",
-  "title": "Words of consecration over the bread in the 1893 Glagolitic Roman Missal",
+  "title": "Words of institution in the 1893 Glagolitic Roman Missal",
   "extent_kind": "constituent",
   "excluded_book_divisions": [
-    "The invitation to eat, the rubrics on either side of the formula, the words over the cup and all other parts of the Canon",
+    "The narrative introducing each speech, all rubrics including those interposed between the selected words, and all other parts of the Canon",
     "The rest of the Order of Mass, the propers, calendar, supplementary rites and front matter"
   ],
-  "scope": "The five words of consecration over the bread in the Roman Canon. The two red directions in the right column delimit the complete black display line, including its final point. The page also bears part of the narrative over the cup. The words of consecration over the cup occur on the next page.",
+  "scope": "All the direct speech attributed to Christ in the institution narrative of the Roman Canon. The selection contains both invitations, both formulas of consecration and the command of remembrance. Printed p. 242 gives the first three units. The formula over the cup and the command are on p. 243. Both images come from the same copy.",
   "transcribed_by": "AI transcriber of the Roman Glagolitic missals",
   "stage_ids": [
     "slavonic-roman:1893-witness"
@@ -43,6 +43,27 @@
         {
           "source_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.host-formula-extent",
           "locus": "Rome 1893, Roman Canon, printed p. 242, original PDF p. 308, right column, isolated line in large black type"
+        },
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.institution-speech-extent",
+          "locus": "Rome 1893, printed p. 242, PDF p. 308, right column"
+        }
+      ],
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "glagolitic-1893-canon-p243",
+      "edition_id": "edition.catholic-church.missale-romanum.1893-rome-slavonic-parcic",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1893-rome-slavonic-parcic.canon-p243-3d1f6e0f",
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.cup-speech-extent",
+          "locus": "Rome 1893, printed p. 243, PDF p. 309, left column"
         }
       ],
       "scope_pages": [
@@ -57,13 +78,34 @@
   "collation_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1893-host-formula-review.json",
   "units": [
     {
+      "unit_id": "unit.glagolitic-1893-host-formula.invitation-to-eat",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "invitation-to-eat"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "invitation",
+      "witness_id": "glagolitic-1893-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.invitation-to-eat",
+      "text_sha256": "4172f394ab83fbb36c4b48a2f5f57a9c800cbd598c727139ba4dea2ea8a5a018"
+    },
+    {
       "unit_id": "unit.glagolitic-1893-host-formula.consecration-of-the-bread",
       "native_path": [
         "canon-missae",
         "institution-narrative",
         "consecration-of-the-bread"
       ],
-      "source_order": 1,
+      "source_order": 2,
       "language": "cu",
       "component": "anaphoras",
       "kind": "consecration-formula",
@@ -76,6 +118,69 @@
       ],
       "passage_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.host-formula",
       "text_sha256": "bd47e5f863401d34171fcae39c5eff46eb9786a91b6dfb57ba6a2338f1cd21f0"
+    },
+    {
+      "unit_id": "unit.glagolitic-1893-host-formula.invitation-to-drink",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "invitation-to-drink"
+      ],
+      "source_order": 3,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "invitation",
+      "witness_id": "glagolitic-1893-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.invitation-to-drink",
+      "text_sha256": "0e12bcd94e9c881a18cc388f6b73ce3c4954e59f4d0aad84747224385032d493"
+    },
+    {
+      "unit_id": "unit.glagolitic-1893-host-formula.consecration-of-the-cup",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-cup"
+      ],
+      "source_order": 4,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1893-canon-p243",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.consecration-of-the-cup",
+      "text_sha256": "5de6134bbc9e3a79ca7c0193bf0a668886d5f9d2a816bd4e3f513196b709be10"
+    },
+    {
+      "unit_id": "unit.glagolitic-1893-host-formula.command-of-remembrance",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "command-of-remembrance"
+      ],
+      "source_order": 5,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "command",
+      "witness_id": "glagolitic-1893-canon-p243",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.command-of-remembrance",
+      "text_sha256": "f9cf9b044d0defb68865eb62d0dd5140b41be54ba29d18fe8c9af6b5626e75eb"
     }
   ]
 }

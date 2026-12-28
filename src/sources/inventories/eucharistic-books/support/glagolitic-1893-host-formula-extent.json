@@ -1,13 +1,17 @@
 {
   "schema_version": 1,
   "record_type": "eucharistic-book-extent",
-  "title": "Extent of the 1893 Glagolitic formula over the bread",
+  "title": "Extent of the words of institution in the 1893 Glagolitic Roman Missal",
   "book_id": "glagolitic-1893-host-formula",
   "status": "complete",
   "unresolved": [],
   "omitted": [],
   "expected_unit_ids": [
-    "unit.glagolitic-1893-host-formula.consecration-of-the-bread"
+    "unit.glagolitic-1893-host-formula.invitation-to-eat",
+    "unit.glagolitic-1893-host-formula.consecration-of-the-bread",
+    "unit.glagolitic-1893-host-formula.invitation-to-drink",
+    "unit.glagolitic-1893-host-formula.consecration-of-the-cup",
+    "unit.glagolitic-1893-host-formula.command-of-remembrance"
   ],
   "pages": [
     {
@@ -20,10 +24,27 @@
       ],
       "role": "text",
       "unit_ids": [
-        "unit.glagolitic-1893-host-formula.consecration-of-the-bread"
+        "unit.glagolitic-1893-host-formula.invitation-to-eat",
+        "unit.glagolitic-1893-host-formula.consecration-of-the-bread",
+        "unit.glagolitic-1893-host-formula.invitation-to-drink"
       ],
-      "description": "Rome 1893, Roman Canon, printed p. 242, original PDF p. 308, right column, isolated line in large black type. The five words of consecration over the bread in the Roman Canon. The two red directions in the right column delimit the complete black display line, including its final point."
+      "description": "Rome 1893, printed p. 242, PDF p. 308, right column. The two-line invitation to eat and the isolated line over the bread occur in the upper part of the column. The invitation to drink ends at the foot of the page."
+    },
+    {
+      "witness_id": "glagolitic-1893-canon-p243",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.glagolitic-1893-host-formula.consecration-of-the-cup",
+        "unit.glagolitic-1893-host-formula.command-of-remembrance"
+      ],
+      "description": "Rome 1893, printed p. 243, PDF p. 309, left column. The whole six-line display passage over the cup and the following command in two lines of smaller type."
     }
   ],
-  "normalization": "Unicode Glagolitic in NFC. The enlarged initials of the first and fourth words are capitalized. The full-height serifed stroke at the end of the third word is represented by štapić (U+2C5C). Spaces mark word divisions. The baseline full stop remains. No vowel is supplied for the upright stroke."
+  "normalization": "Unicode Glagolitic in NFC. Spaces separate words. Enlarged initials are capitalized. Joined letters are separated. The upright stroke is written as štapić (U+2C5C), without supplying a vowel. The printed punctuation is retained. The end-of-line hyphens in the invitation to drink, the cup formula and the command are omitted as the words are joined. The invitation to drink ends on p. 242. Each of the next two units begins after a separate direction in red on p. 243."
 }

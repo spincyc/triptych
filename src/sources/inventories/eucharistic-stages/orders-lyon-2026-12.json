@@ -133,7 +133,7 @@
       "inspection": "Pages 19–21, 48–84, 119–129, 171–199 and 281–295 were read, in part.",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "In copyright: cited, not quoted. The acts of the general chapters of 1589 and 1596 are known here only through him."
+      "limitations": "Cited by reference. The Last Gospel provision was also verified in the printed acts of 1589."
     },
     {
       "id": "orders-lyon:smith-2014",
@@ -817,17 +817,22 @@
         "rubrics"
       ],
       "witness_ids": [],
-      "witness_label": "Known from Bonniwell’s study",
+      "witness_label": "Acts of the general chapter, Rome 1589, in Reichert V, p. 281",
       "summary": "All priests of the Order are to say the beginning of John’s Gospel at the end of Mass.",
       "text_coverage": "not-transcribed",
       "evidence": [
+        {
+          "source_id": "western-orders-2026-12:src-dominican-acts-v",
+          "locus": "Rome 1589, Reichert V, p. 281, first two lines (PDF 295)",
+          "claim": "The chapter orders every priest throughout the Order to say the Gospel beginning In principio erat Verbum after Mass."
+        },
         {
           "source_id": "orders-lyon:bonniwell",
           "locus": "p. 284",
           "claim": "Reports the order of the chapter."
         }
       ],
-      "limitations": "The acts of the chapter were not read.",
+      "limitations": "The decree establishes the obligation. Whether each missal prints the Gospel is a separate question.",
       "reception": "The Order of Mass of 1604 does not print this Gospel; that of 1933 does."
     },
     {
@@ -2940,19 +2945,24 @@
       "to_stage": "orders-lyon:dominican-1589-chapter",
       "kind": "revision",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "The last Gospel comes in.",
+      "evidence_level": "primary-description",
+      "summary": "The chapter requires the beginning of John’s Gospel after Mass.",
       "components": [
         "ordinary"
       ],
       "changes": [
         {
           "component": "ordinary",
-          "before": "The Order does not say a Gospel at the end of Mass.",
+          "before": "Bonniwell describes an older Dominican custom of omitting the Last Gospel.",
           "after": "All priests are to say “In principio” at the end of Mass.",
-          "locus_before": "Legg, p. 84, for the thirteenth century",
-          "locus_after": "Bonniwell, p. 284",
+          "locus_before": "Bonniwell, p. 284",
+          "locus_after": "Rome 1589, Reichert V, p. 281, first two lines (PDF 295)",
           "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-acts-v",
+              "locus": "Rome 1589, Reichert V, p. 281, first two lines (PDF 295)",
+              "claim": "The chapter orders every priest throughout the Order to say the Gospel beginning In principio erat Verbum after Mass."
+            },
             {
               "source_id": "orders-lyon:bonniwell",
               "locus": "p. 284",
@@ -2963,12 +2973,17 @@
       ],
       "evidence": [
         {
+          "source_id": "western-orders-2026-12:src-dominican-acts-v",
+          "locus": "Rome 1589, Reichert V, p. 281, first two lines (PDF 295)",
+          "claim": "The chapter orders every priest throughout the Order to say the Gospel beginning In principio erat Verbum after Mass."
+        },
+        {
           "source_id": "orders-lyon:bonniwell",
           "locus": "p. 284",
           "claim": "Reports the order and says that it ended an old custom."
         }
       ],
-      "limitations": "The act was not read.",
+      "limitations": "Bonniwell describes the earlier practice. The pages inspected in the 1553 printing do not establish where or when individual priests began reciting this Gospel.",
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
@@ -4213,7 +4228,8 @@
       "comparison_ids": [],
       "historical_parentage": "attributed",
       "git_ancestry": false,
-      "text_inheritance": false
+      "text_inheritance": false,
+      "comparison_limit": "Both checked October calendars exclude the entrance psalm, the preparation of the cup and the final blessing."
     },
     {
       "id": "orders-lyon:1621-to-1680",

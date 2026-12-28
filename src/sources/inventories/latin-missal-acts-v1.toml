@@ -1784,7 +1784,7 @@ its use: conformed TO THE NORM AND CUSTOM OF THE CHURCH OF JERUSALEM. The
 Holy Sepulchre attribution is the book's, printed in 1574, and not a modern
 scholarly gloss [verified at the Internet Archive metadata record].
 """
-read_from = "not-read"
+read_from = "page-image"
 rights = "public-domain"
 rights_basis = "A 1574 printing; CC public-domain mark, Biblioteca de la Universidad de Sevilla [verified]."
 digitisation = "https://archive.org/details/ARes10417 -- 653 images, PDF 82,736,407 bytes, OCR 1,593,698 bytes [verified]"
@@ -1803,7 +1803,7 @@ restitutum. Et reuerendissimi prioris generalis magistri Sebastiani Fantoni
 Romani iussu` -- restored by decree of the General Chapter, and by the order of
 the Prior General [verified at the Internet Archive metadata record].
 """
-read_from = "not-read"
+read_from = "page-image"
 rights = "public-domain"
 rights_basis = "A 1621 printing; CC public-domain mark, National Central Library of Rome [verified]."
 digitisation = "https://archive.org/details/bub_gb_PUEgJFAvalgC -- 628 images, PDF 69,366,657 bytes [verified]"
@@ -2463,13 +2463,13 @@ The 1574 Venice printing by the Giunta press, 653 images. Distinct in press and 
 citation = "See the witness record 1574-missale-carmelitarum-venetiis for the imprint, the extent and the repository."
 attested_in = ["1574-missale-carmelitarum-venetiis"]
 read_from = "page-image"
-effect = "No text departure is installed in this recovered act tree. A bounded selected calendar row is now independently transcribed and compared in the separate book-stage and text-corpus projections."
+effect = "The calendar is compared separately in the book history. No departure from a base text is encoded in this act."
 effect_established = false
 source_library_work_id = "work.carmelite-order.missale"
 source_library_edition_id = "edition.carmelite-order.missale.1574-venice-giunta"
-source_library_passage_ids = ["passage.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry"]
-source_library_checked_text_artifact_ids = ["artifact.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry-checked-latin-f0b5c2c2"]
-locus = "Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry. This is not complete-book collation."
+source_library_passage_ids = ["passage.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-01-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-02-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-03-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-04-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-06-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-07-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-08-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-09-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-10-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-11-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-12-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-13-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-14-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-15-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-16-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-17-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-18-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-19-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-20-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-21-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-22-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-23-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-24-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-25-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-26-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-27-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-28-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-29-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-30-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-31-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-calendar-original"]
+source_library_checked_text_artifact_ids = ["artifact.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry-checked-latin-f0b5c2c2", "artifact.carmelite-order.missale.1574-venice-giunta.october-feasts-latin-e4c252db"]
+locus = "October calendar, printed dates 1–31 and feast cells, Internet Archive ARes10417 image 0019 (PDF 20)."
 
 [[acts]]
 id = "cartusiense-spirae-1496"
@@ -2710,14 +2710,14 @@ Romani iussu` [verified].
 """
 attested_in = ["1621-missale-carmelitarum-venetiis"]
 read_from = "page-image"
-locus = "Title and bounded selected source pages independently inspected; exact loci, hashes and normalization are retained by passage.carmelite-order.missale.1621-venice-giunta.october-05-calendar-entry. This is not complete-book collation."
+locus = "October calendar, printed dates 1–31 and feast cells, Internet Archive bub_gb_PUEgJFAvalgC PDF 22."
 date_note = "The year is the printing's, 1621, and the precision is `year`: the chapter's own date is not on the title page and is not invented."
-effect = "No text departure is installed in this recovered act tree. A bounded selected calendar row is now independently transcribed and compared in the separate book-stage and text-corpus projections."
+effect = "The calendar is compared separately in the book history. No departure from a base text is encoded in this act."
 effect_established = false
 source_library_work_id = "work.carmelite-order.missale"
 source_library_edition_id = "edition.carmelite-order.missale.1621-venice-giunta"
-source_library_passage_ids = ["passage.carmelite-order.missale.1621-venice-giunta.october-05-calendar-entry"]
-source_library_checked_text_artifact_ids = ["artifact.carmelite-order.missale.1621-venice-giunta.october-05-calendar-entry-checked-latin-3033d681"]
+source_library_passage_ids = ["passage.carmelite-order.missale.1621-venice-giunta.october-05-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-01-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-02-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-03-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-04-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-06-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-07-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-08-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-09-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-10-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-11-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-12-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-13-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-14-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-15-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-16-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-17-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-18-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-19-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-20-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-21-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-22-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-23-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-24-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-25-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-26-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-27-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-28-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-29-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-30-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-31-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-calendar"]
+source_library_checked_text_artifact_ids = ["artifact.carmelite-order.missale.1621-venice-giunta.october-feasts-day-05-latin-896c1fd2", "artifact.carmelite-order.missale.1621-venice-giunta.october-feasts-latin-92b091af"]
 
 [[acts]]
 id = "cartusiense-capitulum-1679"

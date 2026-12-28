@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "dominican-1600-2026-12-28",
+  "title": "The Venice 1600 Dominican Missal between Beccaria’s revision and Xavierre’s Roman printing",
+  "lane": "dominican-1600",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "dominican"
+  ],
+  "scope": "One new witness for the Dominican trajectory. The Florence images permit comparison at Advent I. The Canon and Sundays after Trinity require separate comparisons across the gap. The 1550 and 1604 entries delimit the existing sequence and were outside this page review.",
+  "review_files": {
+    "research_packet_sha256": "6c73da283c4fc8aa3ff5f9e45d2380cdca93e288cefbe6938fdfb32d7e38cffb",
+    "independent_review_sha256": "8b95265a402994b28003d8af3e953fc71780f97773210f3858778a7fcba0de43"
+  },
+  "uses": [
+    {
+      "id": "dominican",
+      "candidate_id": "dominican-1600-venice-sessa",
+      "stage_id": "western-orders-2026-12:dominican-1600-sessa",
+      "finding": "The 1600 title and colophon agree on the year of publication. The first Advent Sunday shows a longer printed conclusion to the third collect than either Venice 1596 or Rome 1603.",
+      "disposition": "Retain Venice 1600 as a documented publication with selected pages inspected and no transcription. Compare it to both adjacent witnesses at Advent I only. The evidence leaves the first printing of the revised Sunday pairings and the exemplars used for typesetting open.",
+      "next_source": "Compare the preliminary gatherings, full address, Advent Gospel, Canon, Communion prayers and Sundays from Omnes gentes through Dum clamarem in a complete copy of Venice 1600."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Biblioteca nazionale centrale di Firenze",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490",
+      "outcome": "Checked the image list and all four available pages of BNCF0003289490. The rest of the book is outside this selection."
+    },
+    {
+      "repository": "EDIT16",
+      "url": "https://edit16.iccu.sbn.it/titolo/CNCE038926",
+      "outcome": "The search for missale predicatorum returned 14 records including CNCE 38926. Checked its description, three holdings and sole title photograph against Florence, with CNCE 40217 as a 1596 control. No census of the other editions or physical copies was attempted."
+    },
+    {
+      "repository": "SBN and Biblioteca Universitaria di Napoli",
+      "url": "https://id.sbn.it/bid/CFIE000180",
+      "outcome": "CFIE000180 links to the Florence selection. The Naples record supplies the shelfmark and a conflicting preliminary count. No Naples leaves were available in these records."
+    },
+    {
+      "repository": "Österreichische Nationalbibliothek",
+      "url": "https://data.onb.ac.at/rep/10885EE6",
+      "outcome": "Read images 5, 10, 55, 77, 241 and 298–302 of the 1596 missal. Other leaves, including its colophon, were outside this review."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10164238",
+      "outcome": "Read bsb10869682 image 220 and bsb10164238 images 7, 61–62, 266–267 and 332–336. Other leaves and other settings of 1603 remain outside this comparison."
+    },
+    {
+      "repository": "Traditio OP, Reichert’s edition of the Dominican general chapter acts",
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20IX%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20IV%29.pdf",
+      "outcome": "Checked eleven printed pages in volumes IV–VI at the loci below. Other chapters, archival originals and evidence of local implementation remain unexamined."
+    },
+    {
+      "repository": "Internet Archive",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28missale%29%20AND%20year%3A%5B1596%20TO%201603%5D&fl%5B%5D=identifier&fl%5B%5D=title&rows=100&page=1&output=json",
+      "outcome": "Five records matched the title term missale and indexed years 1596–1603. None identified the Venice 1600 Sessa missal. Different titles, unindexed copies and other years remain open."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:dominican-1550",
+      "date_label": "1550",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:praedicatorum-venetiis-1550"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1553",
+      "date_label": "1553",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1553-venice-giunta"
+      ]
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1596-castrucci",
+      "date_label": "1595 colophon; 1596 title page (Venice: Sessa & Baretio)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1596-venice-sessa"
+      ]
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1600-sessa",
+      "date_label": "1600, Venice, Giovanni Bernardo Sessa",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1600-venice-sessa"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1603-rome-ciacconi"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1604",
+      "date_label": "1604",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:praedicatorum-xavierre-1604"
+      ]
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "use": "dominican",
+      "dates": [
+        "1551 (Grenoble)",
+        "1562 (Bloomington, Munich and Paris)",
+        "1575 (Paris)",
+        "1579 (Lisbon)",
+        "1587 (Lyon)",
+        "1590 (Chicago and Rome)"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-amiet-missels"
+      ],
+      "finding": "Amiet p. 119 supplies earlier leads carried forward for the interval before 1596. Their readings remain unchecked here."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1600 (Naples SALA 12 171 7, SI 39526)",
+        "1600 (Colmar VIII/246)",
+        "1600 (Genoa 1.C.VIII.5)",
+        "1600 (Palermo IT-PA0064)"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-dominican-1600-naples",
+        "western-orders-2026-12:src-amiet-missels",
+        "western-orders-2026-12:src-genoa-music",
+        "western-orders-2026-12:src-dominican-1600-edit16"
+      ],
+      "finding": "The Naples catalogue at CFIE000180 explicitly gives 18 preliminary leaves, matching the damaged SBN notation. EDIT16 gives 38. The fingerprint segment also differs, A-s& in SBN and A-s* in EDIT16. The earlier reports of 36 for Colmar and 40 for Genoa remain bibliographic leads. Compare the actual gatherings before separating issues."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1603 (BSB bsb11057591)"
+      ],
+      "finding": "Check the corresponding settings in this additional copy before extending the comparison beyond bsb10164238."
+    }
+  ],
+  "placements": [
+    {
+      "transition": "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed"
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1600-sessa",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "western-orders-2026-12:dominican-1600-sessa",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished"
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1600-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1600-sessa",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished"
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed"
+    },
+    {
+      "transition": "latin-uses:dominican-1553-1603-recombination",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "revision",
+      "historical_parentage": "unestablished"
+    }
+  ],
+  "storage": "Retain public routes, loci and acquisition hashes. Keep the scans, search responses, research packet and independent reading notes in temporary storage. No source images or new native texts enter distribution.",
+  "acquisitions": [
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490&azione=readBook",
+      "locus": "BNCF0003289490, institutional image list",
+      "sha256": "cb07b18b6716a2ca022caaf2e2234189c36dec201b44a2a83b197665456cce88",
+      "byte_size": 1167
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289491&azione=showImg&sequence=1",
+      "locus": "Title, BNCF0003289491",
+      "sha256": "86a8d0b1819e92b9004c6b52a0b87c0306430cde089647f4d03cc8a4155b29a7",
+      "byte_size": 410087
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289492&azione=showImg&sequence=2",
+      "locus": "Signature ✠2, BNCF0003289492",
+      "sha256": "205534d77896264a371e10842aca75f9e4650e6807e476880d30c481d2eff8e9",
+      "byte_size": 313532
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289493&azione=showImg&sequence=3",
+      "locus": "Signature A, BNCF0003289493",
+      "sha256": "3411bea7276c690b882298263c9df250a4564e503388b5ad8b7168ea79741913",
+      "byte_size": 258761
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289494&azione=showImg&sequence=4",
+      "locus": "Colophon after Good Friday Passion, BNCF0003289494",
+      "sha256": "848c67e79289cc0911ee6067bba91b80d6ce81e93b150d6e836d05e757500c82",
+      "byte_size": 223220
+    },
+    {
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/title?id=CNCE038926",
+      "locus": "EDIT16 CNCE 38926",
+      "sha256": "7c63ede806b30718b3cfc25b2c07778fc621765b72360a1e949e65b2078d5310",
+      "byte_size": 8549
+    },
+    {
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/detail-search-biblios?id=CNCE038926&bib_stato=ITALIANA&detail=full",
+      "locus": "EDIT16 holdings",
+      "sha256": "e15234a6b4573a2e2e9e846f33478fb02f35d3c261cd00a27d81e0518d49fd7f",
+      "byte_size": 1451
+    },
+    {
+      "url": "https://public-api.prod.os01.ocp.cineca.it/api/v1/apipublic/resource/9E5C7CD2A3AB4AEFB670F9A59AB5EDDC/manifest/087B91EB9B534CB2BA9CB5B0E7E056B3",
+      "locus": "EDIT16 title photograph",
+      "sha256": "6bac2c1581b9684f9183b240bb730346b8f01a67fc7e13a15a42fd8997a2614d",
+      "byte_size": 3374
+    },
+    {
+      "url": "https://public-api.prod.os01.ocp.cineca.it/api/v1/apipublic/resource/iiif/3/4DB890ED5CBD6762E0631004FE0A249C/full/max/0/default.jpg",
+      "locus": "EDIT16 title photograph, 512 × 691",
+      "sha256": "52cae287925d4f61794aacf05f3bacc326224d5f96588049649524292b4c5996",
+      "byte_size": 88160
+    },
+    {
+      "url": "https://opac.sbn.it/o/opac-api/title?id=CFIE000180&core=sbn",
+      "locus": "SBN CFIE000180",
+      "sha256": "b06dceaf07ad44e3c266da91940d75ba7d62430fbf93d167291a7c97389e4637",
+      "byte_size": 14128
+    },
+    {
+      "url": "https://polosbn.bnnonline.it/SebinaOpac/Opac.do?q=BID:CFIE000180",
+      "locus": "Biblioteca Universitaria di Napoli, local record CFIE000180",
+      "sha256": "cab02e35203bae9499424b0ecca9efba0735d311e51cec1696c6146af41189e7",
+      "byte_size": 158693
+    },
+    {
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/title?id=CNCE040217",
+      "locus": "EDIT16 comparison, 1596",
+      "sha256": "ee255eec949277e9a33ec4da8335d1b2fdd5c01d6dca121b3bcc28d5cf95461d",
+      "byte_size": 8775
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00220/full/1750,/0/default.jpg",
+      "locus": "1553, BSB bsb10869682, image 220",
+      "sha256": "5f8832ed46f6504ea1d7df72496f0a2929007e00e3084dd47e037247b54a814e",
+      "byte_size": 864852
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kQJ6DuC9P/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 5",
+      "sha256": "20178dd2e16f0c4318c6af57a889f0bb4c6996d432cae3c84086c16d1a0126b5",
+      "byte_size": 645794
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kQnQgKXxd/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 10",
+      "sha256": "26f37ebb8865f660d06f124d5bbf74e0662cac3a2e4ec1e4f73b2fc3a72e9103",
+      "byte_size": 569628
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kSnW6HenV/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 55",
+      "sha256": "c1abff77bf36c6711f0385d27784f489fd90523a93271780347353be3ef1376d",
+      "byte_size": 537221
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnVXWJ8H/full/950,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 77",
+      "sha256": "bdc520262037643e3427e5565380ee7020f58509d49d0b1e9d590064aba0d6d2",
+      "byte_size": 368955
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqEuhjfzZ/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 241",
+      "sha256": "b4d44b5e256634dc022721e2d545bc854b8b3f4f6487fd8bc931810d38756bb1",
+      "byte_size": 535801
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4psk7Nqwdb/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 298",
+      "sha256": "6ded21b88cd4c9a6dd0a5238f762bd0a40fbc9c538c46a33c8c90759fa273aae",
+      "byte_size": 642070
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pskDvNmms/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 299",
+      "sha256": "77f257a0caf1cb9e95a6139524099b1b052d76a0dc5b5605a0d07a159a9e4358",
+      "byte_size": 660309
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzj8winth/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 300",
+      "sha256": "3ec7df3657e0ee6aa1095c8968e922040e505bc350a8a26f2a96a43a0ae384db",
+      "byte_size": 655822
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzjFVFd2y/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 301",
+      "sha256": "0b0af780ea2441ad6912d0ceb415b7f99ca5a712b3c53bdfbe43cfb7192987b1",
+      "byte_size": 666847
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzjN2nTBF/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB 10885EE6, image 302",
+      "sha256": "bc648ecd518825241a6ce2dcb31567869a86ee231463a71dfaefc9b5b1241740",
+      "byte_size": 652746
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00007/full/1500,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 7",
+      "sha256": "5d4d2fe658ff00bfa35c06588df51b41550412c8cefc4173e1362eecd2db6997",
+      "byte_size": 736724
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00061/full/950,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 61",
+      "sha256": "cba11b0f6518ff1e2f27d000e3ccde129d14007b44b98980c946f35e15e14ec5",
+      "byte_size": 335522
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00062/full/1300,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 62",
+      "sha256": "e00b3a67596e366cc739045423cd5798086e8a12307d17bac2eccc542d5b8dfe",
+      "byte_size": 519786
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00266/full/1750,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 266",
+      "sha256": "3a18f47cafcced8312e8bd1d16178b06a9a70bc9a16dcc3a2d2494afb11250b3",
+      "byte_size": 703732
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00267/full/1750,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 267",
+      "sha256": "d04de1f5ca84c4e4d6e9689a4fb7fe9fe8b9b667b5c6dcf1168fd8f8ef9e38f4",
+      "byte_size": 745297
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00332/full/1500,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 332",
+      "sha256": "33f8f59fd952aa70e33b1fd230ccabd8983d43d845b05121f81f20ba66d143fc",
+      "byte_size": 676013
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00333/full/1500,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 333",
+      "sha256": "e2a71147fe8a7fb9c9c093f0ba666f5ce566c8907ec7c381612bf5b8bcbdc723",
+      "byte_size": 649770
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00334/full/1500,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 334",
+      "sha256": "38d034dedd1feda5a721b1169f63f81113e9fcf4468b43c0fd392494690c8e30",
+      "byte_size": 654268
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00335/full/1500,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 335",
+      "sha256": "be91574fd1ba5841071522134f58de7ab0cfac41e268c844d4369012adcda029",
+      "byte_size": 675520
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00336/full/1500,/0/default.jpg",
+      "locus": "1603, BSB bsb10164238, image 336",
+      "sha256": "d080b08c90f2e04f2cf081d8c4ede679ecaf9602cacf3459eba4bad186f2f4ff",
+      "byte_size": 664831
+    },
+    {
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20IX%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20IV%29.pdf",
+      "locus": "B. M. Reichert, ed., Acta capitulorum generalium Ordinis Praedicatorum, vol. IV, pp. 106, 321 and 351",
+      "sha256": "e55a6ab83999faaeb5058254f127605a2b0c91932f130194078997283664f3fa",
+      "byte_size": 35722257
+    },
+    {
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20X%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20V%29.pdf",
+      "locus": "B. M. Reichert, ed., Acta capitulorum generalium Ordinis Praedicatorum, vol. V, pp. 293, 335, 364–365 and 393",
+      "sha256": "38a8fbf95a827e9d63e7612e3cc27eac3cfc1467c22215e7b26236a49b96cc50",
+      "byte_size": 26962771
+    },
+    {
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20XI%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20VI%29.pdf",
+      "locus": "B. M. Reichert, ed., Acta capitulorum generalium Ordinis Praedicatorum, vol. VI, pp. 30 and 55–56",
+      "sha256": "02ef9b8348fc77979fc79b979dbd0ef9e430b475acabfb2a9a489c1f83a65f84",
+      "byte_size": 25091452
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28missale%29%20AND%20year%3A%5B1596%20TO%201603%5D&fl%5B%5D=identifier&fl%5B%5D=title&rows=100&page=1&output=json",
+      "locus": "Internet Archive, title missale, years 1596 through 1603",
+      "sha256": "a89418d4c9287f9a11e4c809d30eb8b324db696ccd76784c93dbf1371b2bc94f",
+      "byte_size": 1236
+    },
+    {
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/titles-search?core=titoli&monocampo=missale%20predicatorum",
+      "locus": "EDIT16, missale predicatorum",
+      "sha256": "e1ae4a5dad089653ff32b7851cb04c073779dac45a98e5c373b1e5cc0ad2ac62",
+      "byte_size": 10848
+    }
+  ],
+  "independent_review": {
+    "reviewer": "Independent AI reader of the Dominican printed witnesses and chapter acts",
+    "checked_on": "2026-12-28",
+    "verdict_sha256": "8b95265a402994b28003d8af3e953fc71780f97773210f3858778a7fcba0de43",
+    "scope": "Direct comparison of the selected missal pages and separate renderings of the chapter acts. Rechecked acquisition sizes and digests, the research packet and its five drafts.",
+    "reconciliation": "The expected list contained one new catalogue witness, one documented stage limited to propers, rubrics and lectionary, and two comparisons of the printed Advent conclusion. All appear in the Dominican coverage row and dossiers as expected. The additional comparison of the adjacent Sundays agrees with the images. The revised account records the count of 18 in Naples flagged during review. Existing attributions do not establish which exemplar the printers used.",
+    "findings": {
+      "florence": "The four images in the BNCF0003289490 list show the title, the beginning of Beccaria’s address, the start of Advent I and the colophon after the Passion. The title dates Beccaria’s reform to 1595. Both the Venetian imprint and the colophon have MDC. The latter names Giovanni Bernardo Sessa. The address mentions Romeo, the Rosary and Hyacinth, then breaks at Pauli with Castrucij as catchword. ÖNB 10885EE6 images 5 and 10 give the earlier 1596 Sessa and Baretio imprint and a longer stretch of this address. BSB bsb10164238 image 7 names Xavierre and bears the Roman imprint of 1603.",
+      "advent": "At Advent I, ÖNB image 77, Florence signature A and BSB images 61–62 all place Deus qui charitatis dona third, before the commemoration rubric and Romans 13. The three printed prompts are “Per dominum.”, “Per dominum. in vnitate eiusdem Spiritus.” and “Per.” respectively. Rome also specifies the stopping point before the verse when Ad te levavi is repeated after Gloria Patri. Neither difference proves a change in performance. Florence omits Gloria in excelsis except on saints’ feasts. Its page ends before the Gospel.",
+      "canon": "At Simili modo, BSB bsb10869682 f. 89v, image 220, has postea quam and et dedit for the chalice. The bread narrative already has deditque. In Venice 1596 f. 81r, ÖNB image 241, the chalice has postea quam and deditque. Rome 1603 pp. 196–197, BSB images 266–267, has post quam and deditque. Both Venetian leaves read nos tui servi in Unde et memores. Rome reads nos servi tui. The Florence selection supplies no intermediate reading.",
+      "sundays": "Venice 1596 ff. 109v–111v and Rome 1603 pp. 262–266 preserve the pairings of Introit, Epistle and Communion in the three rows below. The Roman collect and Gospel in each case correspond to the next Mass in the Venetian sequence. At Suscepimus, the Secret of the following Venetian Mass begins Suscipe munera quaesumus Domine, while Rome has Suscipe quaesumus Domine munera. Sit nobis Domine also moves with the Secret. Deus qui legalium and Tua nos Domine close Omnes gentes in Rome.",
+      "control": "The opening of a fourth pair, Dum clamarem, offers a partial check on those same leaves. Venice IX and Rome VIII both have 1 Corinthians 12. Pateant aures with Luke 19 gives way to Deus qui omnipotentiam with Luke 18, the pair beginning in Venice X. Only the opening is compared here. This does not establish the pattern for the whole season or for 1600.",
+      "chapters_iv": "Reichert IV p. 106, lines 14–18, places the wine ablution before wiping the mouth and washing the fingers at Genoa in 1513. Salamanca 1551, p. 321, lines 14–25, delegates correction and suspends new printing. Rome 1553, p. 351, lines 15–19 and 30–39, approves the corrected books and asks superiors to obtain a revised missal to correct others. The chapter leaves the impression unspecified.",
+      "chapters_v": "Reichert V pp. 293 and 335 show orders for review and printing in 1589 and use of the corrected books in 1592. Valencia 1596, pp. 364–365, regulates kneeling, the mention of Dominic in collects and preaching on the appointed Gospel. Naples 1600, p. 393, requires two ablutions, citing Genoa and newly printed rubrics. ÖNB image 55 already distinguishes a silent first ablution from a second over the fingers in 1596. Naples supplies no unique link to Venice 1600.",
+      "chapters_vi": "Reichert VI p. 30, Rome 1601, calls especially for changing the Gospels. It gives no list of Sundays or pericopes. Valladolid 1605, pp. 55–56, confirms agreements with Ciacconi and cites the record before Manuel Trigo on 6 June 1605. These acts identify no copy used to set the missal."
+    },
+    "sundays_after_the_octave_of_trinity": [
+      {
+        "introit": "Omnes gentes",
+        "venice": "VI",
+        "rome": "V",
+        "epistle": "Romans 6",
+        "communion": "Inclina Domine",
+        "venice_collect_gospel": "Deus virtutum and Mark 8",
+        "rome_collect_gospel": "Deus cuius providentia and Matthew 7"
+      },
+      {
+        "introit": "Suscepimus Deus",
+        "venice": "VII",
+        "rome": "VI",
+        "epistle": "Romans 8",
+        "communion": "Gustate et videte",
+        "venice_collect_gospel": "Deus cuius providentia and Matthew 7",
+        "rome_collect_gospel": "Largire nobis and Luke 16"
+      },
+      {
+        "introit": "Ecce Deus",
+        "venice": "VIII",
+        "rome": "VII",
+        "epistle": "1 Corinthians 10",
+        "communion": "Primum quaerite",
+        "venice_collect_gospel": "Largire nobis and Luke 16",
+        "rome_collect_gospel": "Pateant aures and Luke 19"
+      }
+    ]
+  }
+}

@@ -1955,16 +1955,16 @@ source_inspection_dates = ["latin-uses:carm1574 = 2026-10-16", "latin-uses:carm1
 id = "western:braga-1558"
 substantive_status = "substantive-established"
 source_ref = "src/sources/inventories/eucharistic-stages/latin-uses.json#latin-uses:carvalho"
-basis = "Carvalho reports fixed opening prayers with Ave Maria, additional offertory prayers and a final Salve Regina in the 1558 Ordo. The Palm Sunday account contrasts seven blessing prayers plus preface with six plus preface; the earlier count was directly checked in the 1538 book."
-scope = "Source-described 1558 Ordo additions and Palm Sunday arrangement; after-state remains scholarly-described, without Carmelite borrowing or exact book ancestry."
+basis = "The 1558 photographs show Adiutorium before the confession and a shorter Palm Sunday rite at the door. Te igitur drops the fourth name after the king. The Memento of the living has two places for names. Carvalho describes the Ave Maria, offertory and final Salve Regina."
+scope = "Printed opening dialogue, Canon and Palm procession. The blessing of branches and further prayers are known from scholarly descriptions."
 evidence_level = "scholarly-description"
 stage_dossier_ref = "src/sources/inventories/eucharistic-stages/latin-uses.json"
-stage_transition_ids = ["latin-uses:braga-limpo-ordo"]
-stage_source_ids = ["latin-uses:carvalho", "latin-uses:braga1538-primary"]
-source_urls = ["https://ciencia.ucp.pt/ws/files/43665339/1852_article_3991_1_10_20191019.pdf", "https://purl.pt/14877"]
-locus = "p. 164; p. 164, note 141; Fol. 42r–v, PDF 97–98"
-limitations = "The earlier Palm blessing count now has direct primary-page verification. The 1558 comparison remains a scholarly description; exact source-text ancestry is unestablished. No direct dependence on a Carmelite missal is asserted."
-source_inspection_dates = ["latin-uses:carvalho = 2026-10-16", "latin-uses:braga1538-primary = 2026-12-27"]
+stage_transition_ids = ["latin-uses:braga-limpo-ordo", "latin-uses:braga-1538-1558-opening-canon-procession"]
+stage_source_ids = ["latin-uses:carvalho", "latin-uses:braga1538-primary", "latin-uses:braga1558-kwasniewski"]
+source_urls = ["https://ciencia.ucp.pt/ws/files/43665339/1852_article_3991_1_10_20191019.pdf", "https://purl.pt/14877", "https://www.newliturgicalmovement.org/2026/09/a-missal-for-rite-of-braga-1558.html"]
+locus = "Carvalho p. 164 and n. 141. Braga 1538 ff. 42r–43v, 111v and 113r. Braga 1558 photographs of the Ordo and ff. 75r and 121r."
+limitations = "The photographed 1558 procession supplies no direct evidence for the number or wording of the prayers blessing the branches. The earlier copy lacks f. 112. Neither dependence on a specific book nor a date of first introduction follows."
+source_inspection_dates = ["latin-uses:carvalho = 2026-10-16", "latin-uses:braga1538-primary = 2026-12-28", "latin-uses:braga1558-kwasniewski = 2026-12-28"]
 
 [[classifications]]
 id = "western:esztergom-1484"
@@ -3057,7 +3057,7 @@ unit_ids = ["syro-malabar-1906-addai-mari.01-opening-dialogue", "syro-malabar-19
 id = "maronite-1594-to-1908-twelve-apostles"
 kind = "same-prayer-witness-comparison"
 membership_status = "established"
-basis = "Rome 1594, PDF 127–130, and Beirut 1908, Bonn Part 2, PDF 94–91, each give the Twelve Apostles in abbreviated form at the opening. Beirut prints ܘܩܕܫ over both bread and cup, an Amen after the bread and ܪܐܙܐ where Rome has ܐܪܙܐ. Beirut abbreviates the response to the invocation as ܩܘܪ. The two petitions agree in this consonantal reading."
+basis = "Rome 1594, PDF 127–130, and Beirut 1908, Bonn Part 2, PDF 94–91, each give the Twelve Apostles in abbreviated form at the opening. Beirut prints ܘܩܕܫ over both bread and cup and an Amen after the bread. Both copies read ܕܟܝܬܐ and ܪܐܙܐ in the cup narrative. Beirut abbreviates the response to the invocation as ܩܘܪ. The two petitions agree in this consonantal reading."
 apparatus_caveat = "The Beirut heading is on Part 2 p. 95. The earlier selection from pp. 127 and 125–122 belongs to the Roman Church anaphora under the heading on p. 129 and has been replaced. These five selections exclude intervening prayers, rubrics and vocalization. They cannot date the changes or establish a chain of copying."
 source_refs = ["passage.maronite-church.qurbono.1594-rome-medici.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-05-epiclesis-consecration"]
 [comparisons.left]
@@ -7790,17 +7790,162 @@ unit_ids = ["unit.liege-1499.canon.opening-rubric", "unit.liege-1499.canon.te-ig
 
 [[comparisons]]
 id = "glagolitic-host-formula-1483-and-1893"
-label = "Words over the bread in the Glagolitic Roman Missals of 1483 and 1893"
+label = "The words of institution in the Glagolitic Roman Missals of 1483 and 1893"
 kind = "same-prayer-witness-comparison"
 membership_status = "established"
-basis = "Both print the same five Church Slavonic words in the Roman Canon after the invitation to eat. In the Zagreb copy of 1483 the formula crosses two lines on canvas 246. Parčić’s edition sets it on a separate line on p. 242."
-apparatus_caveat = "The readings mark enlarged initials and distinguish the middle point of 1483 from the full stop of 1893. Both render the upright stroke after the third word’s last consonant as štapić. The invitation, rubrics and words over the cup lie outside the comparison. Agreement here cannot identify the exemplar of either book."
-source_refs = ["passage.catholic-church.missale-romanum.1483-glagolitic-nsk.host-formula-extent", "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.host-formula-extent"]
+basis = "Both books give the invitation to eat, the formula over the bread, the invitation to drink, the formula over the cup and the command of remembrance. The five words over the bread agree. In the cup formula the first printing has izlivaet se and the Roman printing izlietь se. In the command, 1483 has tvorite twice where 1893 has tvoriti budete and sьtvorite."
+apparatus_caveat = "The Zagreb and Washington copies have the same setting on this leaf. The two units over the bread follow Zagreb. The three units beginning with the invitation to drink follow Washington throughout because the Zagreb copy is rubbed on line 19. The upright stroke is represented by štapić. The readings separate joined letters and omit small marks above letters in 1483. The narrative and red directions are outside the selected speech. In 1893 directions intervene before each formula and before the command. These differences do not identify an exemplar."
+source_refs = ["passage.catholic-church.missale-romanum.1483-glagolitic-nsk.institution-speech-extent", "passage.catholic-church.missale-romanum.1483-glagolitic-nsk.cup-speech-extent", "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.institution-speech-extent", "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.cup-speech-extent"]
 [comparisons.left]
 text_set = "glagolitic-1483-host-formula"
 record_id = "western:slavonic-roman-1483"
-unit_ids = ["unit.glagolitic-1483-host-formula.consecration-of-the-bread"]
+unit_ids = ["unit.glagolitic-1483-host-formula.invitation-to-eat", "unit.glagolitic-1483-host-formula.consecration-of-the-bread", "unit.glagolitic-1483-host-formula.invitation-to-drink", "unit.glagolitic-1483-host-formula.consecration-of-the-cup", "unit.glagolitic-1483-host-formula.command-of-remembrance"]
 [comparisons.right]
 text_set = "glagolitic-1893-host-formula"
 record_id = "western:slavonic-roman-1893"
-unit_ids = ["unit.glagolitic-1893-host-formula.consecration-of-the-bread"]
+unit_ids = ["unit.glagolitic-1893-host-formula.invitation-to-eat", "unit.glagolitic-1893-host-formula.consecration-of-the-bread", "unit.glagolitic-1893-host-formula.invitation-to-drink", "unit.glagolitic-1893-host-formula.consecration-of-the-cup", "unit.glagolitic-1893-host-formula.command-of-remembrance"]
+
+[[text_sets]]
+id = "carmelite-1574-october-feasts"
+adapter = "native-book:carmelite-1574-october-feasts"
+
+[[text_versions]]
+id = "carmelite-1574-october-feasts"
+text_set = "carmelite-1574-october-feasts"
+parents = []
+
+[[text_sets]]
+id = "carmelite-1621-october-feasts"
+adapter = "native-book:carmelite-1621-october-feasts"
+
+[[text_versions]]
+id = "carmelite-1621-october-feasts"
+text_set = "carmelite-1621-october-feasts"
+parents = []
+
+[[text_sets]]
+id = "carthusian-1561-offertory"
+adapter = "native-book:carthusian-1561-offertory"
+
+[[text_versions]]
+id = "carthusian-1561-offertory"
+text_set = "carthusian-1561-offertory"
+parents = []
+
+[[text_sets]]
+id = "carthusian-1627-offertory"
+adapter = "native-book:carthusian-1627-offertory"
+
+[[text_versions]]
+id = "carthusian-1627-offertory"
+text_set = "carthusian-1627-offertory"
+parents = []
+
+[[comparisons]]
+id = "carmelite-1574-1621-october-feasts"
+label = "October in the Carmelite missals of 1574 and 1621"
+kind = "parallel-liturgical-unit-comparison"
+membership_status = "established"
+basis = "The two Venice calendars align by printed date from October 1 through 31. The 1574 entry for October 6 names Michael’s octave and the patriarchs Abraham, Isaac and Jacob. October 8 names Simeon the prophet. Both dates have empty feast cells in 1621. In 1574 the eleven thousand virgins have the main entry on October 21 and Hilarion appears on October 22. In 1621 Hilarion has the main entry on October 21, with the virgins commemorated there."
+apparatus_caveat = "The alignment covers the printed dates and feast cells, including their ranks, vigils and references. It excludes calendar calculations, the Masses to which the references point and handwritten changes. A blank cell is represented by the date alone and says nothing about other parts of either book. The sign for et in 1574 is expanded and ampersands in 1621 are retained. The two printings establish neither the date of a change nor a line of descent."
+source_refs = ["passage.carmelite-order.missale.1574-venice-giunta.october-01-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-02-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-03-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-04-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-05-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-06-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-07-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-08-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-09-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-10-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-11-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-12-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-13-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-14-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-15-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-16-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-17-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-18-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-19-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-20-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-21-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-22-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-23-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-24-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-25-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-26-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-27-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-28-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-29-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-30-calendar-entry", "passage.carmelite-order.missale.1574-venice-giunta.october-31-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-01-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-02-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-03-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-04-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-05-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-06-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-07-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-08-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-09-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-10-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-11-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-12-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-13-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-14-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-15-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-16-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-17-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-18-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-19-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-20-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-21-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-22-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-23-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-24-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-25-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-26-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-27-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-28-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-29-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-30-calendar-entry", "passage.carmelite-order.missale.1621-venice-giunta.october-31-calendar-entry"]
+[comparisons.left]
+text_set = "carmelite-1574-october-feasts"
+record_id = "latin-missal:carmelitarum-venetiis-1574"
+unit_ids = ["unit.carmelite-1574.october.day-01", "unit.carmelite-1574.october.day-02", "unit.carmelite-1574.october.day-03", "unit.carmelite-1574.october.day-04", "unit.carmelite-1574.october.day-05", "unit.carmelite-1574.october.day-06", "unit.carmelite-1574.october.day-07", "unit.carmelite-1574.october.day-08", "unit.carmelite-1574.october.day-09", "unit.carmelite-1574.october.day-10", "unit.carmelite-1574.october.day-11", "unit.carmelite-1574.october.day-12", "unit.carmelite-1574.october.day-13", "unit.carmelite-1574.october.day-14", "unit.carmelite-1574.october.day-15", "unit.carmelite-1574.october.day-16", "unit.carmelite-1574.october.day-17", "unit.carmelite-1574.october.day-18", "unit.carmelite-1574.october.day-19", "unit.carmelite-1574.october.day-20", "unit.carmelite-1574.october.day-21", "unit.carmelite-1574.october.day-22", "unit.carmelite-1574.october.day-23", "unit.carmelite-1574.october.day-24", "unit.carmelite-1574.october.day-25", "unit.carmelite-1574.october.day-26", "unit.carmelite-1574.october.day-27", "unit.carmelite-1574.october.day-28", "unit.carmelite-1574.october.day-29", "unit.carmelite-1574.october.day-30", "unit.carmelite-1574.october.day-31"]
+[comparisons.right]
+text_set = "carmelite-1621-october-feasts"
+record_id = "latin-missal:carmelitarum-capitulum-1621"
+unit_ids = ["unit.carmelite-1621.october.day-01", "unit.carmelite-1621.october.day-02", "unit.carmelite-1621.october.day-03", "unit.carmelite-1621.october.day-04", "unit.carmelite-1621.october.day-05", "unit.carmelite-1621.october.day-06", "unit.carmelite-1621.october.day-07", "unit.carmelite-1621.october.day-08", "unit.carmelite-1621.october.day-09", "unit.carmelite-1621.october.day-10", "unit.carmelite-1621.october.day-11", "unit.carmelite-1621.october.day-12", "unit.carmelite-1621.october.day-13", "unit.carmelite-1621.october.day-14", "unit.carmelite-1621.october.day-15", "unit.carmelite-1621.october.day-16", "unit.carmelite-1621.october.day-17", "unit.carmelite-1621.october.day-18", "unit.carmelite-1621.october.day-19", "unit.carmelite-1621.october.day-20", "unit.carmelite-1621.october.day-21", "unit.carmelite-1621.october.day-22", "unit.carmelite-1621.october.day-23", "unit.carmelite-1621.october.day-24", "unit.carmelite-1621.october.day-25", "unit.carmelite-1621.october.day-26", "unit.carmelite-1621.october.day-27", "unit.carmelite-1621.october.day-28", "unit.carmelite-1621.october.day-29", "unit.carmelite-1621.october.day-30", "unit.carmelite-1621.october.day-31"]
+
+[[comparisons]]
+id = "carthusian-1561-1627-offertory"
+label = "The Carthusian offertory from the water rubric through Orate fratres, 1561 and 1627"
+kind = "parallel-liturgical-unit-comparison"
+membership_status = "established"
+basis = "Pavia (fol. 107v) and Lyon (pp. 204–205) both print De latere, In spiritu humilitatis and the invitation Orate fratres pro me peccatore. Pavia passes directly from remissionem peccatorum to the direction for offering the chalice. Lyon continues with In nomine Patris, then gives the handwashing rubric, the start of Lavabo and a direction to continue for two or three verses. In the offering prayer Pavia prints suscipiamur domine a te and Lyon suscipiamur a te Domine. Lyon also specifies where to set down the chalice and how to hold the thurible."
+apparatus_caveat = "The fourteen units in Pavia and seventeen in Lyon cover the same ritual sequence. The extra directions and psalm text in Lyon shift the later unit numbers. The transcriptions include the printed rubrics and stop after the invitation, without supplying a reply or unprinted psalm verses. Gloria, Credo and the rest of the Ordinary lie outside the comparison. These readings establish differences between the two printings only. The 1582 Ordinarium and 1603 missal are outside this alignment."
+source_refs = ["passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-water-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-de-latere", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-offering-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-in-spiritu", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-placing-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-placing-in-nomine", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-thurible-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-dirigatur", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-incensing-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-incensing-in-nomine", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-circle-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-altar-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-turning-rubric", "passage.carthusian-order.missale-cartusiense.1561-pavia.offertory-orate-fratres", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-water-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-de-latere", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-handwashing-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-lavabo", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-further-verses", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-offering-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-in-spiritu", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-placing-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-placing-in-nomine", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-thurible-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-dirigatur", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-incensing-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-incensing-in-nomine", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-circle-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-altar-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-turning-rubric", "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-orate-fratres"]
+[comparisons.left]
+text_set = "carthusian-1561-offertory"
+record_id = "western:carthusian-1561-pavia"
+unit_ids = ["unit.carthusian-1561.offertory.01", "unit.carthusian-1561.offertory.02", "unit.carthusian-1561.offertory.03", "unit.carthusian-1561.offertory.04", "unit.carthusian-1561.offertory.05", "unit.carthusian-1561.offertory.06", "unit.carthusian-1561.offertory.07", "unit.carthusian-1561.offertory.08", "unit.carthusian-1561.offertory.09", "unit.carthusian-1561.offertory.10", "unit.carthusian-1561.offertory.11", "unit.carthusian-1561.offertory.12", "unit.carthusian-1561.offertory.13", "unit.carthusian-1561.offertory.14"]
+[comparisons.right]
+text_set = "carthusian-1627-offertory"
+record_id = "western:carthusian-1627"
+unit_ids = ["unit.carthusian-1627.offertory.01", "unit.carthusian-1627.offertory.02", "unit.carthusian-1627.offertory.03", "unit.carthusian-1627.offertory.04", "unit.carthusian-1627.offertory.05", "unit.carthusian-1627.offertory.06", "unit.carthusian-1627.offertory.07", "unit.carthusian-1627.offertory.08", "unit.carthusian-1627.offertory.09", "unit.carthusian-1627.offertory.10", "unit.carthusian-1627.offertory.11", "unit.carthusian-1627.offertory.12", "unit.carthusian-1627.offertory.13", "unit.carthusian-1627.offertory.14", "unit.carthusian-1627.offertory.15", "unit.carthusian-1627.offertory.16", "unit.carthusian-1627.offertory.17"]
+
+[[text_sets]]
+id = "armenian-1858-badarak-anaphora"
+adapter = "native-book:armenian-1858-badarak-anaphora"
+
+[[text_versions]]
+id = "armenian-1858-badarak-anaphora"
+text_set = "armenian-1858-badarak-anaphora"
+parents = []
+
+[[text_sets]]
+id = "coptic-monb-ve-lietzmann-1920-gregory-sanctus"
+adapter = "native-book:coptic-monb-ve-lietzmann-1920-gregory-sanctus"
+
+[[text_versions]]
+id = "coptic-monb-ve-lietzmann-1920-gregory-sanctus"
+text_set = "coptic-monb-ve-lietzmann-1920-gregory-sanctus"
+parents = []
+
+[[comparisons]]
+id = "armenian-1823-to-1858-badarak"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Six matching sections of the Armenian Badarak from the blessing to the closing petition of the epiclesis in Venice 1823 (pp. 46–53) and Vienna 1858 (pp. 36–42). Vienna puts Ամէն before the people’s greeting and prints both of the deacon’s invitations at greater length. The Sanctus continues through the final Hosanna where Venice stops at երկիր. Both give three blessings over the bread, three over the cup and one over both. The final petition reads եղիցի սա in Venice and սա եղիցի in Vienna."
+apparatus_caveat = "These are the words and directions in two celebrants’ books. A longer printed response does not by itself show a change in performance. The readings differ in abbreviation, punctuation and the rendering of եւ. Vienna names a Roman exemplar without specifying its year. The shared sequence establishes no direct descent from Venice."
+source_refs = ["passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-01-opening-dialogue", "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-02-preface-thanksgiving", "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-03-sanctus", "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-04-post-sanctus-institution", "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-05-anamnesis-oblation", "passage.armenian-church.lyturgia-armena.1823-venice-san-lazzaro.badarak-anaphora-06-epiclesis", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-01-opening-dialogue", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-02-preface-thanksgiving", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-03-sanctus", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-04-post-sanctus-institution", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-05-anamnesis-oblation", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-06-epiclesis"]
+[comparisons.left]
+text_set = "armenian-1823-badarak-anaphora"
+record_id = "eastern:arm-1823"
+unit_ids = ["unit.arm-1823.badarak.01-opening-dialogue", "unit.arm-1823.badarak.02-preface-thanksgiving", "unit.arm-1823.badarak.03-sanctus", "unit.arm-1823.badarak.04-post-sanctus-institution", "unit.arm-1823.badarak.05-anamnesis-oblation", "unit.arm-1823.badarak.06-epiclesis"]
+[comparisons.right]
+text_set = "armenian-1858-badarak-anaphora"
+record_id = "eastern:armenian-vienna1858"
+unit_ids = ["unit.arm-1858.badarak.01-opening-dialogue", "unit.arm-1858.badarak.02-preface-thanksgiving", "unit.arm-1858.badarak.03-sanctus", "unit.arm-1858.badarak.04-post-sanctus-institution", "unit.arm-1858.badarak.05-anamnesis-oblation", "unit.arm-1858.badarak.06-epiclesis"]
+
+[[text_sets]]
+id = "maronite-1762-anaphora"
+adapter = "native-book:maronite-1762-anaphora"
+
+[[text_versions]]
+id = "maronite-1762-anaphora"
+text_set = "maronite-1762-anaphora"
+parents = []
+
+[[comparisons]]
+id = "maronite-1594-to-1762-twelve-apostles"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Rome 1594, PDF 127–130, and Rome 1762, printed pp. 171, 173–174 and 176, both identify the Twelve Apostles. In 1762 the priest’s three opening cues run together, an Amen follows the words over the bread and the response to the invocation is abbreviated to ܩܘܪ. Both books go directly from blessing to breaking the bread and from blessing to giving the cup. The cup narrative and the two petitions agree in this consonantal reading."
+apparatus_caveat = "The Vienna heading is on p. 169, Austrian National Library canvas 196. The four text pages are canvases 194, 192, 191 and 189. The selection omits rubrics, vocalization and intervening prayers. The 1716 text remains unchecked. The differences establish neither their first occurrence nor a direct copying relationship."
+source_refs = ["passage.maronite-church.qurbono.1594-rome-medici.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-05-epiclesis-consecration"]
+[comparisons.left]
+text_set = "maronite-1594-anaphora"
+record_id = "eastern:mar-1592-94"
+unit_ids = ["maronite-1594-anaphora.01-opening-dialogue", "maronite-1594-anaphora.02-institution-bread", "maronite-1594-anaphora.03-institution-chalice", "maronite-1594-anaphora.04-epiclesis-call", "maronite-1594-anaphora.05-epiclesis-consecration"]
+[comparisons.right]
+text_set = "maronite-1762-anaphora"
+record_id = "eastern:mar-1763"
+unit_ids = ["maronite-1762-anaphora.01-opening-dialogue", "maronite-1762-anaphora.02-institution-bread", "maronite-1762-anaphora.03-institution-chalice", "maronite-1762-anaphora.04-epiclesis-call", "maronite-1762-anaphora.05-epiclesis-consecration"]
+
+[[comparisons]]
+id = "maronite-1762-to-1908-twelve-apostles"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Rome 1762, printed pp. 171, 173–174 and 176, and Beirut 1908, Bonn Part 2, PDF 94–91, give the same three opening cues, an Amen over each gift, the short response ܩܘܪ and the same two petitions. Beirut prints ܘܩܕܫ, “and sanctified”, after ܘܒܪܟ both before breaking the bread and before giving the cup."
+apparatus_caveat = "The Twelve Apostles headings are on Vienna p. 169 (canvas 196) and Bonn Part 2, PDF 95. This consonantal comparison excludes rubrics, vocalization and intervening prayers. The Qozhaya printings and Beirut 1888 have yet to be checked at these places. The first appearance of ܘܩܕܫ and the Beirut editors’ exemplar remain open."
+source_refs = ["passage.maronite-church.qurbono.1762-rome-komarek.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-05-epiclesis-consecration"]
+[comparisons.left]
+text_set = "maronite-1762-anaphora"
+record_id = "eastern:mar-1763"
+unit_ids = ["maronite-1762-anaphora.01-opening-dialogue", "maronite-1762-anaphora.02-institution-bread", "maronite-1762-anaphora.03-institution-chalice", "maronite-1762-anaphora.04-epiclesis-call", "maronite-1762-anaphora.05-epiclesis-consecration"]
+[comparisons.right]
+text_set = "maronite-1908-anaphora"
+record_id = "eastern:mar-dibs-1908"
+unit_ids = ["maronite-1908-anaphora.01-opening-dialogue", "maronite-1908-anaphora.02-institution-bread", "maronite-1908-anaphora.03-institution-chalice", "maronite-1908-anaphora.04-epiclesis-call", "maronite-1908-anaphora.05-epiclesis-consecration"]

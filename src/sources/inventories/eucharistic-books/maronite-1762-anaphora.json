@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "maronite-1762-anaphora",
+  "title": "Maronite Missal, Rome 1762, five selections from the Anaphora of the Twelve Apostles",
+  "scope": "Five Classical Syriac selections under the Twelve Apostles heading on printed p. 169 (Austrian National Library, canvas 196). The three opening cues are on p. 171, the words over the bread and cup with both responses on pp. 173–174, and the invocation, short response and two petitions with their Amens on p. 176. The canvases run in descending order.",
+  "transcribed_by": "OpenAI Codex, Maronite source transcriber for the Vienna copy",
+  "stage_ids": [
+    "maronite-rome1762-1763"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:mar-1763"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "syr"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Preliminary matter, common order and all anaphoras other than the Twelve Apostles. The title, approbation and heading identify the witness.",
+    "The initial prayers and peace, preface, Sanctus, prayer following it, anamnesis, prayer before the invocation, intercessions and all other prayers outside these five selections.",
+    "Rubrics, speaker labels, parallel Garshuni, illustrations, catchwords and running heads.",
+    "Good Friday order, calendar, lections and other matter outside this anaphora."
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Rome 1762 imprint, approbation 10 April 1763 in the same copy",
+    "start_year": 1762,
+    "end_year": 1763,
+    "evidence": [
+      {
+        "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-430",
+        "locus": "Title and imprint, ÖNB canvas 430. The Latin title names the Maronites. The imprint gives Rome, MDCCLXII, and the Komarek press."
+      },
+      {
+        "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-003",
+        "locus": "Approbatio, ÖNB canvas 3, centre of page. J. S. Assemani reports comparison with the 1716 Propaganda Fide missal and agreement with it. He dates the approbation 10 April 1763 at the Vatican Library."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/maronite-1762-anaphora-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/maronite-1762-anaphora-review.json",
+  "witnesses": [
+    {
+      "id": "onb-1082c8fc-194",
+      "edition_id": "edition.maronite-church.qurbono.1762-rome-komarek",
+      "artifact_id": "artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-194-3b2d9a79",
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-196",
+          "locus": "Printed p. 169, ÖNB canvas 196, red heading above the illustration"
+        },
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-194",
+          "locus": "Printed p. 171, ÖNB canvas 194, first full line below the two columns"
+        }
+      ]
+    },
+    {
+      "id": "onb-1082c8fc-192-191",
+      "edition_id": "edition.maronite-church.qurbono.1762-rome-komarek",
+      "artifact_id": "artifact.maronite-church.qurbono.1762-rome-komarek.institution-facsimile-97b285cb",
+      "scope_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-196",
+          "locus": "Printed p. 169, ÖNB canvas 196, red heading above the illustration"
+        },
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-192",
+          "locus": "Printed p. 173, ÖNB canvas 192, selection PDF p. 1, below the illustration of the Last Supper"
+        },
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-191",
+          "locus": "Printed p. 174, ÖNB canvas 191, selection PDF p. 2, first nine lines beneath the running head"
+        }
+      ]
+    },
+    {
+      "id": "onb-1082c8fc-189",
+      "edition_id": "edition.maronite-church.qurbono.1762-rome-komarek",
+      "artifact_id": "artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-189-cdc00c28",
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-196",
+          "locus": "Printed p. 169, ÖNB canvas 196, red heading above the illustration"
+        },
+        {
+          "source_id": "passage.maronite-church.qurbono.1762-rome-komarek.canvas-189",
+          "locus": "Printed p. 176, ÖNB canvas 189, lines 1–5 beneath the running head"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "maronite-1762-anaphora.01-opening-dialogue",
+      "native_path": [
+        "anaphoras",
+        "twelve-apostles",
+        "01-opening-dialogue"
+      ],
+      "source_order": 1,
+      "language": "syr",
+      "component": "anaphoras",
+      "kind": "dialogue",
+      "witness_id": "onb-1082c8fc-194",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-01-opening-dialogue",
+      "text_sha256": "46fec1aa7f402afbb72034e196f00b117b64045f10e978740933b69d5dbec691"
+    },
+    {
+      "unit_id": "maronite-1762-anaphora.02-institution-bread",
+      "native_path": [
+        "anaphoras",
+        "twelve-apostles",
+        "02-institution-bread"
+      ],
+      "source_order": 2,
+      "language": "syr",
+      "component": "anaphoras",
+      "kind": "institution-narrative",
+      "witness_id": "onb-1082c8fc-192-191",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-02-institution-bread",
+      "text_sha256": "a04f866fe7d66a99874963c9612647fe894bd4ec9c645fade50e1545ea4fc3c5"
+    },
+    {
+      "unit_id": "maronite-1762-anaphora.03-institution-chalice",
+      "native_path": [
+        "anaphoras",
+        "twelve-apostles",
+        "03-institution-chalice"
+      ],
+      "source_order": 3,
+      "language": "syr",
+      "component": "anaphoras",
+      "kind": "institution-narrative",
+      "witness_id": "onb-1082c8fc-192-191",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-03-institution-chalice",
+      "text_sha256": "f61b65a82a22a84cc43b8fb15a256a7c7d34d6d15613e2eecb606d2a4c9fdb46"
+    },
+    {
+      "unit_id": "maronite-1762-anaphora.04-epiclesis-call",
+      "native_path": [
+        "anaphoras",
+        "twelve-apostles",
+        "04-epiclesis-call"
+      ],
+      "source_order": 4,
+      "language": "syr",
+      "component": "anaphoras",
+      "kind": "dialogue",
+      "witness_id": "onb-1082c8fc-189",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-04-epiclesis-call",
+      "text_sha256": "7162dafe508c19b91c84b72225ca3957993c086426a9bbdb5d3894ed114bf26e"
+    },
+    {
+      "unit_id": "maronite-1762-anaphora.05-epiclesis-consecration",
+      "native_path": [
+        "anaphoras",
+        "twelve-apostles",
+        "05-epiclesis-consecration"
+      ],
+      "source_order": 5,
+      "language": "syr",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "onb-1082c8fc-189",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-05-epiclesis-consecration",
+      "text_sha256": "7c11417135875f9a032f9276b8b4541289a2e8f66ed02928a1bda59212bbed05"
+    }
+  ]
+}

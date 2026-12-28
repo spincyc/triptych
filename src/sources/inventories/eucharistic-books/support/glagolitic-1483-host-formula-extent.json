@@ -1,13 +1,17 @@
 {
   "schema_version": 1,
   "record_type": "eucharistic-book-extent",
-  "title": "Extent of the 1483 Glagolitic formula over the bread",
+  "title": "Extent of the words of institution in the 1483 Glagolitic Roman Missal",
   "book_id": "glagolitic-1483-host-formula",
   "status": "complete",
   "unresolved": [],
   "omitted": [],
   "expected_unit_ids": [
-    "unit.glagolitic-1483-host-formula.consecration-of-the-bread"
+    "unit.glagolitic-1483-host-formula.invitation-to-eat",
+    "unit.glagolitic-1483-host-formula.consecration-of-the-bread",
+    "unit.glagolitic-1483-host-formula.invitation-to-drink",
+    "unit.glagolitic-1483-host-formula.consecration-of-the-cup",
+    "unit.glagolitic-1483-host-formula.command-of-remembrance"
   ],
   "pages": [
     {
@@ -20,9 +24,26 @@
       ],
       "role": "text",
       "unit_ids": [
+        "unit.glagolitic-1483-host-formula.invitation-to-eat",
         "unit.glagolitic-1483-host-formula.consecration-of-the-bread"
       ],
-      "description": "NSK RI-4°-62 a, canvas 246, part 241–320, p. 6, left column, lines 5–6. The five words of consecration over the bread in the Roman Canon. The enlarged initial follows the point after the invitation on line 5. The formula ends at the point on line 6 just before the red direction."
+      "description": "NSK RI-4°-62 a, canvas 246, part 241–320, p. 6, left column, lines 4–6. From the enlarged P after the introduction to the invitation through the point before the first red direction."
+    },
+    {
+      "witness_id": "glagolitic-1483-canon-loc",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.glagolitic-1483-host-formula.invitation-to-drink",
+        "unit.glagolitic-1483-host-formula.consecration-of-the-cup",
+        "unit.glagolitic-1483-host-formula.command-of-remembrance"
+      ],
+      "description": "Library of Congress rbc0001.2022vollb14164, source PDF p. 248, retained p. 1, left column, lines 15–21. From the invitation to drink through the final word before the three-line red direction. The initial of the command follows the point on line 20."
     },
     {
       "witness_id": "glagolitic-1483-canon",
@@ -38,8 +59,8 @@
       ],
       "role": "outside-constituent",
       "unit_ids": [],
-      "description": "Pages 1–5 and 7–80 in the same part lie outside the formula. This part follows the bound sequence even where the copy is out of order."
+      "description": "Pages 1–5 and 7–80 of this Zagreb part lie outside the chosen speech. The pages follow the binding of the incomplete copy."
     }
   ],
-  "normalization": "Unicode Glagolitic in NFC. The larger initial is capitalized. The upright stroke after the third word’s final consonant is represented by štapić (U+2C5C). It is a short plain stroke here. The joined m and o in the final word are represented separately. The printed line break within the third word is joined, spaces mark word divisions and the final point is a middle dot. No vowel is supplied for the upright stroke."
+  "normalization": "Unicode Glagolitic in NFC. Spaces separate words. Enlarged initials are capitalized. Joined letters are separated. The upright stroke is written as štapić (U+2C5C), without supplying a vowel. Words split across lines are joined. Raised t over o is written as two letters in ot and otpućenie. The small marks above letters are omitted without expansion. In the words over the cup they include marks over the last letter of est and izlivaet, over r in krvi and over the preposition v. The points are middle dots. No stop is added after the invitation to drink or at the end of the command."
 }

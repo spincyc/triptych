@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.carmelite-order.missale.1574-venice-giunta.october-feasts-latin-e4c252db"
+edition_id = "edition.carmelite-order.missale.1574-venice-giunta"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful Latin transcription of the 1574 printing, public domain in the United States by expiration of its publication term. The transcription contains no modern translation, editorial reconstruction or source image. The historical text is excluded from Triptych’s CC BY 4.0 license."
+provenance = "Direct reading of October calendar, IA image ARes10417_0019.jpg (PDF page 20). October calendar, IA image ARes10417_0019.jpg (PDF page 20). Days 1–31, from Remigij through Quintini and the vigil. The continuation lines for Macarij and Germani belong to days 22 and 30."
+retrieved = "2026-12-28"
+sha256 = "e4c252db9778e5c8c39b42977660148c678203b9f0a2adbc243e3bed86144a12"
+byte_size = 1332
+path = "src/sources/works/carmelite-order/missale/editions/1574-venice-giunta/artifacts/october-feasts-latin-e4c252db/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.carmelite-order.missale.1574-venice-giunta.ia-october-344bc5fa"
+transformation = "Transcribe days 1–4 and 6–31 in print order. The day 5 reading is retained separately as a single-line passage. A numeral alone records an empty feast cell. Keep printed dates, abbreviations, macrons, spelling, case and stops. Normalize long s to s and ligature or tailed e to ae. Join continuations and regularize spaces. Render the sign for et as et. Write one NFC UTF-8 line per unit, each ending in LF."
+notes = "All 31 printed date numerals and their feast cells for October, including commemorations, ranks, local qualifications, vigils and references as printed. A date numeral alone marks an empty feast cell in this column. It says nothing about observance elsewhere."

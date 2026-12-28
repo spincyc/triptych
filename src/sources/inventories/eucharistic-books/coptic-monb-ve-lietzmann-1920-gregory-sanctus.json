@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+  "title": "White Monastery MONB.VE, Gregory’s Sanctus and first following acclamation in Lietzmann’s 1920 edition",
+  "scope": "Sahidic text of the Gregory fragment of MONB.VE as edited by Hans Lietzmann, manuscript p. 27 (ⲕⲍ), printed p. 4 (PDF 11). From ⲛⲧⲟⲕ ⲅⲁⲣ after the four-point stop, through the account of the cherubim and seraphim, the triple ⲁⲅⲓⲟⲥ and the first following acclamation beginning with the triple ⲕⲟⲩⲁⲁⲃ. Ends at the stop after ⲟⲩⲡⲁⲛⲁⲅⲓⲟⲥ before ϥⲥⲟⲧⲡ.",
+  "transcribed_by": "OpenAI Codex, AI transcriber of the 1920 Sahidic printing",
+  "stage_ids": [
+    "alexandrian-stages-white-monastery-monbve"
+  ],
+  "catalogue_witness_ids": [
+    "eastern:coptic-ms-monb-ve"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "cop"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The editorial introduction, translations, reconstructed Greek and apparatus.",
+    "The opening words on the surviving Gregory leaf before ⲛⲧⲟⲕ ⲅⲁⲣ and the continuation from ϥⲥⲟⲧⲡ, including the rest of the Gregory fragment.",
+    "The Cyril fragments. No other leaves of the Great Euchologion or companion codices are represented."
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Leipzig, 1920 publication of Lietzmann’s edition",
+    "start_year": 1920,
+    "end_year": 1920,
+    "evidence": [
+      {
+        "source_id": "passage.goerres-gesellschaft.oriens-christianus.1920-leipzig-ns-09.title",
+        "locus": "PDF 4, journal title page. Neue Serie, neunter Band appears above the imprint Leipzig, Otto Harrassowitz, 1920."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-review.json",
+  "witnesses": [
+    {
+      "id": "monb-ve-lietzmann-1920",
+      "edition_id": "edition.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig",
+      "artifact_id": "artifact.goerres-gesellschaft.oriens-christianus.1920-leipzig-ns-09.ignca-pages-1-26-9c13593a",
+      "segment_id": "segment.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.oriens-christianus-pages-1-19",
+      "scope_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "segment.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.oriens-christianus-pages-1-19",
+          "locus": "Printed pp. 1–19 (PDF 8–26). The contents on PDF 6 place the next contribution at p. 20. The Gregory selection is on printed p. 4 (PDF 11), at the manuscript page sign ⲕⲍ."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.monb-ve-lietzmann-1920.gregory.sanctus",
+      "native_path": [
+        "anaphoras",
+        "gregory",
+        "sanctus"
+      ],
+      "source_order": 1,
+      "language": "cop",
+      "component": "anaphoras",
+      "kind": "prayer-and-acclamation",
+      "witness_id": "monb-ve-lietzmann-1920",
+      "witness_pages": [
+        [
+          11,
+          11
+        ]
+      ],
+      "passage_id": "passage.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus",
+      "text_sha256": "534613bd6d16872716f5726b3d918ff141542f14d8ec8a27b47dedd373dd492a",
+      "verified_against_artifact_id": "artifact.goerres-gesellschaft.oriens-christianus.1920-leipzig-ns-09.ignca-pages-1-26-9c13593a",
+      "verified_against_artifact_sha256": "9c13593a235dc1f74bf77a0eb6445b2d108a80dc2eae95f7de80b90f703ec4e1"
+    }
+  ]
+}

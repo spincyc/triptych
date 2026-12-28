@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-p204-latin-2022262d"
+edition_id = "edition.carthusian-order.missale-cartusiense.1627-lyon-pillehotte"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful Latin transcription of the 1627 printing, public domain in the United States by expiration of its publication term. The transcription contains no modern translation, editorial reconstruction or source image. The historical text is excluded from Triptych’s CC BY 4.0 license."
+provenance = "Direct reading of Printed p. 204, BSB canvas 230. Printed p. 204, right column from Quando mittit aquam through Dirigatur. The catchword Deinde anticipates the incensing rubric."
+retrieved = "2026-12-28"
+sha256 = "2022262d4e56fe78300bceb40073ea78f9d91a1ca63e8464df373c2db01ff46e"
+byte_size = 865
+path = "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/offertory-p204-latin-2022262d/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00230-24435bff"
+transformation = "Transcribe each rubric and spoken text in reading order. Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde. Write one NFC UTF-8 line per unit, each ending in LF."
+notes = "The complete printed sequence from Quando mittit aquam through Orate fratres pro me peccatore ad Dominum Deum nostrum, including the directions for offering the chalice and incensing the altar. The Lavabo ends with laudis tuae and a direction to continue for two or three verses. No further verses are supplied. The next section starts In fine Missae dicitur."

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.carmelite-order.missale.1621-venice-giunta.october-feasts-day-05-latin-896c1fd2"
+edition_id = "edition.carmelite-order.missale.1621-venice-giunta"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful Latin transcription of the 1621 printing, public domain in the United States by expiration of its publication term. The transcription contains no modern translation, editorial reconstruction or source image. The historical text is excluded from Triptych’s CC BY 4.0 license."
+provenance = "Read directly from PDF page 22, printed October calendar. The rank on day 5 is printed dup.min. The l in dupl.minus. on day 4 has no counterpart on day 5. This reading corrects dupl. min. in the earlier transcription of 16 October 2026. The date remains October 5."
+retrieved = "2026-12-28"
+sha256 = "896c1fd2570231f1218347754799fc84f4f9c57c4f2630093edf8313efec3450"
+byte_size = 59
+path = "src/sources/works/carmelite-order/missale/editions/1621-venice-giunta/artifacts/october-feasts-day-05-latin-896c1fd2/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.carmelite-order.missale.1621-venice-giunta.pdf-page-22-image-87dc3360"
+transformation = "Transcribe only the printed date numeral and feast cell for October 5, including its page reference. Keep printed dates, abbreviations, macrons, spelling, case and stops. Normalize long s to s and ligature or tailed e to ae. Join continuations and regularize spaces. Retain ampersands. Omit the continuation mark before virg. 413 and disregard handwritten changes. Write one NFC UTF-8 line followed by LF."
+notes = "The rank on day 5 is printed dup.min. The l in dupl.minus. on day 4 has no counterpart on day 5. This reading corrects dupl. min. in the earlier transcription of 16 October 2026. The date remains October 5."

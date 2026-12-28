@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "tournai-intermediate-2026-12-28",
+  "title": "The 1509 and 1527 Tournai missals between the Ghent and Prague witnesses",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "Independent AI reader of the Tournai witnesses, Western Dominican research lane",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "tournai"
+  ],
+  "scope": "Publication and copy evidence for Paris 1509 and Antwerp 1527, with a direct comparison of Sundays IV and VIII in Paris 1498 and Antwerp 1540.",
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/western-originals-batch3.json": "09a449af69548085ef5d85ff1ad9a53127c466439264b32af95a402f7e809396",
+    "research_packet_sha256": "91b2ecf27ba6376dd16d22535d4cb7950b5b8aee0972feb494bfcbbc1e7e6718",
+    "independent_review_sha256": "9c515c3b2101ca0e073ecc3f30741ed03fed374da8f1d735fe67b1677d3fa77b"
+  },
+  "uses": [
+    {
+      "id": "tournai",
+      "tradition_id": "historic-tournai-use",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-originals-batch3.json",
+      "transitions": [
+        "western-originals-batch3:tournai-1498-1540",
+        "western-originals-batch3:tournai-1498-1527",
+        "western-originals-batch3:tournai-1527-1540"
+      ],
+      "gap": "western-originals-batch3:tournai-text-and-reception",
+      "finding": "The 1498 Sunday headings count from the octave of Pentecost. The 1540 headings count from Trinity. The two readings have the same biblical ranges in the inspected copies. A scholarly account reports the latter reckoning in 1527.",
+      "disposition": "Keep both intermediate printings provisional. The date of the first change, the exact text of the intervening books, their exemplars and local reception remain open.",
+      "next_source": "Check t4 and the Canon in Ghent BHSL.RES.1197 against BnF VELINS-785 and the Austin copy, allowing for its misplaced gathering A. Compare the statutes read at the synod of 15 December 1509 (BP16_101638, Brussels III 68.813 A R.). Check the Mechelen card catalogue at the Maurits Sabbe Library and the title and colophon of the volume cited as P264.12/Fo MISS before comparing ff. cvii and cx with Douai and Cambrai. Compare Prague with BnF VELINS-236. Check chapter records and parish inventories against the provincial council at Mons in 1586 and the synod of Tournai in 1600."
+    }
+  ],
+  "versions": [
+    {
+      "id": "western-originals-batch3:tournai-1498",
+      "date_label": "20 October 1498 printing completion, original colophon",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:tournai-1498-ghent-higman"
+      ],
+      "status": "documented",
+      "catalogue_status": "bounded-original-witness-inspected",
+      "disposition": "Ghent PP 245 and 253 support the earlier Sunday headings, readings and prayers. The previously registered Canon remains a separate constituent."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1509",
+      "date_label": "21 October 1509, colophon as reported by the catalogues",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1509-7573"
+      ],
+      "status": "provisional",
+      "catalogue_status": "checked-catalogue-metadata",
+      "disposition": "The reported colophon and three institutional records establish the bibliographic lead. An illustration before the Canon at t4 is a locator. No liturgical wording or sequence has been verified in this printing."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1527",
+      "date_label": "18 October 1527, date reported by Weale",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1527-7574"
+      ],
+      "status": "provisional",
+      "catalogue_status": "checked-catalogue-metadata",
+      "disposition": "The date rests on Weale and the readings on Van Der Biest. Retain the attributed reading assignments as scholarly evidence. The abbreviated Leuven shelfmark leaves the copy unresolved."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1540",
+      "date_label": "24 March 1540, date printed in the colophon",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1540-7575"
+      ],
+      "status": "documented",
+      "catalogue_status": "bounded-original-witness-inspected",
+      "disposition": "Prague 234b and 242a support the later Sunday headings and collect variant. These comparisons add no transcription and identify no exemplar."
+    }
+  ],
+  "review": {
+    "expected_printings": [
+      1498,
+      1509,
+      1527,
+      1540
+    ],
+    "reconciliation": "Four printings expected from Weale and the institutional records. All four occur in the western coverage row and as stages. The two intervening stages remain provisional. The reported 1527 readings support two provisional comparisons. No text comparison is assigned to 1509.",
+    "observations": [
+      "Ghent BHSL.RES.1379, PP 245, both columns. The running head counts Sunday IV after the octave of Pentecost. Dominus illuminatio mea and Protector in te sperantium precede Romans 8:18–23. The chapter number follows Ad Romanos.",
+      "Ghent PP 253, right column. Sunday VIII again counts from the octave of Pentecost. Suscepimus Deus precedes the collect, which reads non fallit. The chapter number is present. The reading runs from Debitores sumus through coheredes autem Christi, part of Romans 8:17.",
+      "Prague 65 C 001101, canvas 234, right column. The running head counts Sunday IV after Trinity. The same introit and collect openings precede the numbered Romans reading. It ends with the redemption of the body in verse 23 and the printed conclusion.",
+      "Prague 242, left column. The heading counts Sunday VIII after Trinity. The collect after Suscepimus Deus has non fallitur. Ad Romanos omits the chapter number. The epistle ends at the same words within verse 17 as Ghent.",
+      "Prague canvases 233 and 235 give the folio numbers cvi and cvii. The epistle on 234 is on cvi verso. The Mass continues on cvii recto with the Gospel from Luke 6. Canvases 241 and 243 place 242 on cx verso. The folio references supplied by the modern study for 1527 cannot be applied to the 1540 readings without qualification.",
+      "BP16_101371 and the Ghent record describe delegated correction. Austin MARC 500 calls du Rieu the printer, but its colophon extract states who paid. BP16 distinguishes the anonymous Paris printer, the types of Raoul Cousturier and the bookseller. The dossier appropriately credits du Rieu with financing.",
+      "Austin’s count using 140 numbered leaves in its corrected series totals 294, as in Weale. Ghent flags 127 as erroneous. Physical completeness remains open. The Tournai municipal catalogue, no. 842, describes condition. Weale and BP16 report an incomplete municipal copy. No. 847 is a different book, the breviary.",
+      "Weale, pp. 202–203 and the preliminary register, lists the four expected printings. For 1527, Malines G.S. means the Grand Séminaire of Mechelen. Douai V. and Cambrai V. are the municipal libraries. USTC lists Leuven, Douai and Cambrai. This does not prove the identity of any two copies.",
+      "Van Der Biest, p. 34 and note 26, reports Romans 8:12–17 for VIII and Romans 8:18–23 for IV after Trinity. The note lists cx and cvii respectively. The bibliography on p. 42 repeats the short shelfmark. The study’s conjecture about preaching is insufficient to establish use of that volume.",
+      "The Leuven title query returns a supplement tentatively dated 1929 and a 1540 missal. A Cambrai missal of 1527 has the longer shelfmark P264.12/F° MISS Came 1527. The shared prefix cannot identify the Tournai copy. The Mechelen collection at Leuven is partly indexed on cards."
+    ]
+  },
+  "searches": [
+    {
+      "repository": "Weale, Bibliographia liturgica (1886)",
+      "url": "https://archive.org/details/bibliographiali00wealgoog/page/n221/mode/1up",
+      "checked": "Tornacum, pp. 202–203, with the library register. Four editions in 1498–1540.",
+      "remaining": "Other uses and later supplements lie outside the checked entries. Historical holdings require current verification."
+    },
+    {
+      "repository": "BnF BP16 and Tournai municipal catalogue",
+      "url": "https://bp16.bnf.fr/ark:/12148/cb418743843/",
+      "additional_urls": [
+        "https://catalogue.bnf.fr/ark:/12148/cb36817995g",
+        "https://bp16.bnf.fr/ark:/12148/cb41874651z/",
+        "https://archive.org/details/cataloguedelabi00wilbgoog/page/n284/mode/1up"
+      ],
+      "checked": "BP16_101371, VELINS-785 and municipal entries 841–843 and 847. BP16_101638 describes statutes read on 15 December 1509 and printed about 1510.",
+      "remaining": "No consultation of the reserved volume or the text of the statutes. A mandate to use a particular missal remains unverified."
+    },
+    {
+      "repository": "Ghent and Austin MARC records",
+      "url": "https://libugent.alma.exlibrisgroup.com/view/sru/32RUG_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D990020810440409161&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "additional_urls": [
+        "https://utexas.alma.exlibrisgroup.com/view/sru/01UTAU_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D991034874739706011&recordSchema=marcxml"
+      ],
+      "checked": "Ghent BHSL.RES.1197 and Austin Benson -Q- GZZ 264.025 C2861M 1509, including the reported colophon and copy notes.",
+      "remaining": "Complete gatherings, Canon and evidence of performance remain unexamined."
+    },
+    {
+      "repository": "USUARIUM and USTC",
+      "url": "https://www.ustc.ac.uk/editions/437374",
+      "additional_urls": [
+        "https://usuarium.elte.hu/book/7573/view",
+        "https://usuarium.elte.hu/book/7574/view",
+        "https://www.ustc.ac.uk/editions/436778"
+      ],
+      "checked": "USUARIUM 7573 and 7574, USTC 436778 and 437374. Neither USTC record supplied a digitisation.",
+      "remaining": "These searches do not exclude other copies or digital surrogates."
+    },
+    {
+      "repository": "Jarrik Van Der Biest, The Students and Their Books (2025)",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111452975/pdf#page=42",
+      "additional_urls": [
+        "https://www.degruyterbrill.com/document/doi/10.1515/9783111452975/pdf#page=50"
+      ],
+      "checked": "Independently read the indexed publisher text for p. 34 and note 26 and the bibliographical entry on p. 42.",
+      "remaining": "Direct downloads returned empty responses. No chapter file or PDF hash is claimed. The missal itself remains unexamined."
+    },
+    {
+      "repository": "KU Leuven Libraries",
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.title%3DTornacensis+AND+alma.title%3DMissale&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "additional_urls": [
+        "https://bib.kuleuven.be/english/heritage/heritagecollections/provenance/provenance-collections",
+        "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.title%3DMissale+AND+alma.main_pub_date%3D1527&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+        "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.all_for_ui%3DTornacensis+AND+alma.main_pub_date%3D1527&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+        "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D9912826540101488&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+        "https://theo.kuleuven.be/apps/press/theologyresearchnews/2020/12/21/manuscripts-woodcuts-in-a-missal-for-cambrai/"
+      ],
+      "checked": "Title, publication year and item queries, Mechelen collection description and Cambrai shelfmark control.",
+      "remaining": "The card catalogue and original Antwerp volume at the Maurits Sabbe Library remain to be checked."
+    },
+    {
+      "repository": "Internet Archive",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28missale+OR+missel%29+AND+%28Tournay+OR+Tornacensis+OR+Tornacense+OR+Tournai%29+AND+date%3A%5B1497+TO+1542%5D&fl=identifier%2Ctitle%2Cdate&rows=60&output=json",
+      "checked": "The title query for missale or missel with four Tournai name forms and dates 1497–1542 returned no records.",
+      "remaining": "Other date ranges, spellings, languages and unindexed holdings were outside this query."
+    },
+    {
+      "repository": "Ghent and Prague image sequences",
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP245",
+      "additional_urls": [
+        "https://collectiones.manuscriptorium.com/assorted/NKCR__/NKCR__/0/NKCR__-NKCR__65_C_001101_0710OS0-cs/"
+      ],
+      "checked": "Ghent PP 245 and 253 and Prague 234b and 242a. Four neighbouring Prague rectos supplied folio numbers.",
+      "remaining": "The rest of these books and other copies were outside the independent Sunday check. The prior Canon review is separate."
+    }
+  ],
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP245",
+      "locus": "Ghent BHSL.RES.1379, PP 245",
+      "bytes": 126792,
+      "sha256": "aa7d577af179a353300f4e6ea970db9b1034533a115bad8adbf3a5bdbf74515f",
+      "retention": "Existing registered Ghent image sequence. Preserve Google attribution. No new facsimile distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP253",
+      "locus": "Ghent BHSL.RES.1379, PP 253",
+      "bytes": 126529,
+      "sha256": "a532354539be71060370785e5e1deeeb89e1cb900c489172194af5cdd5984805",
+      "retention": "Existing registered Ghent image sequence. Preserve Google attribution. No new facsimile distribution."
+    },
+    {
+      "url": "https://collectiones.manuscriptorium.com/assorted/NKCR__/NKCR__/0/NKCR__-NKCR__65_C_001101_0710OS0-cs/",
+      "locus": "Prague 65 C 001101, IIIF manifest",
+      "bytes": 699362,
+      "sha256": "836c32a054544c9556c32582afc8dccf9df34c5c69430f5c56eec90b02850866",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000233/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 233, folio number control",
+      "bytes": 1792249,
+      "sha256": "cb0e7d49e60e0e4de4bc020152c0f1c7f0b16d3d0cdcf1e23b07d1855cb9be64",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000234/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 234 column b",
+      "bytes": 1772598,
+      "sha256": "f2032f1c7d09231faf6cb4215cf8788bbc9a02f9a085c4ed102e68dd55c83d26",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000235/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 235, folio number control",
+      "bytes": 1790735,
+      "sha256": "9c626db72fdab416355b506a3f07c312f3f8940dcdbf7aa17a22418a961e3e2f",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000241/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 241, folio number control",
+      "bytes": 1798317,
+      "sha256": "4fc5c91af9fa8849caa3bd6c55bdc270f2d49c729cc924e272057afbeb9c5028",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000242/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 242 column a",
+      "bytes": 1734605,
+      "sha256": "6f16913697e5354f96969760b9f8bb93e6306c9ec34567ca6b040360007d7156",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000243/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 243, folio number control",
+      "bytes": 1796354,
+      "sha256": "05d37d8fcbd415054cc4ec4e346cd7e64a6cc822404a9a10602051028834b65b",
+      "retention": "Private comparison under the Manuscriptorium NoC-NC statement. No new facsimile distribution."
+    },
+    {
+      "url": "https://bp16.bnf.fr/ark:/12148/cb418743843/",
+      "locus": "BP16_101371, title, imprint and copies",
+      "bytes": 27411,
+      "sha256": "b3e74815a4a86de4118e540a4dac3a62bbe5bd8fbfd5410260f5054d8026f818",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://libugent.alma.exlibrisgroup.com/view/sru/32RUG_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D990020810440409161&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "locus": "Ghent 990020810440409161, MARC 245, 260, 300, 500, 561 and holdings",
+      "bytes": 6543,
+      "sha256": "c68b4133d26b022a6d4789ad1859e1a3ce4c8c52c43c487fe20eb6f873cfeafe",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://utexas.alma.exlibrisgroup.com/view/sru/01UTAU_INST?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D991034874739706011&recordSchema=marcxml",
+      "locus": "Austin 991034874739706011, MARC 245, 260, 300, 500, 791, 979 and holdings",
+      "bytes": 8119,
+      "sha256": "860d749397522e800d13fc26dd23adb087c0136e1c74f2f5678bc4ac321a7866",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://archive.org/download/bibliographiali00wealgoog/bibliographiali00wealgoog.pdf",
+      "locus": "Weale, pp. ix–xii and 202–203, library register and Tornacum",
+      "bytes": 5985475,
+      "sha256": "288f014be769b189e20e84433ba0d6c7f573d0c64f72aadd8dfb7862e75a597f",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/437374",
+      "locus": "USTC 437374, imprint, collation and copies",
+      "bytes": 35872,
+      "sha256": "6d0c9d5a0a3af66bc38d5fc60e60cbb675488482de8b93f4e32295ff5239f29a",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.title%3DTornacensis+AND+alma.title%3DMissale&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "locus": "Leuven title query, MARC 9996226112101488 and 9912826540101488",
+      "bytes": 9523,
+      "sha256": "a702e578e7f1c1ada1e0cbc6e7f81ef6841f02cc33004d465313f9bb6d616fc6",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://bib.kuleuven.be/english/heritage/heritagecollections/provenance/provenance-collections",
+      "locus": "KU Leuven provenance collections, Old Library of the Grootseminarie of Mechelen",
+      "bytes": 52247,
+      "sha256": "f7c194d060d3b1860a4ca74eb569fc7dbd970e6175d2deecfc9041329ed8b281",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://archive.org/download/cataloguedelabi00wilbgoog/cataloguedelabi00wilbgoog.pdf",
+      "locus": "Tournai municipal catalogue, vol. I, p. 248, nos. 841–843 and 847",
+      "bytes": 29923304,
+      "sha256": "9aa94bb3826c6b4d8a539375524163c88d37610c266bccb355555ceb74d5daaa",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb36817995g",
+      "locus": "BnF VELINS-785, permission for consultation",
+      "bytes": 74785,
+      "sha256": "92358089963017fd236345dde8c67e2573de8362df2215ed13dbad33c0cf85d1",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://bp16.bnf.fr/ark:/12148/cb41874651z/",
+      "locus": "BP16_101638, statute date and locations",
+      "bytes": 25377,
+      "sha256": "42398c280947a6bd9de5662a2e851ce2e3f11d1f99f49c7641c1f94c0aea96ca",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/436778",
+      "locus": "USTC 436778, digitisation field",
+      "bytes": 35822,
+      "sha256": "ea9369726a149cc54a32d1a67a29b47d493fefd5ad78a4a6107f5c3421695098",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7573/view",
+      "locus": "USUARIUM 7573, edition references",
+      "bytes": 17434,
+      "sha256": "57b4ed76bfb829394ea266ed58ee384ab78bf994e04286222a2166b1d31a3609",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7574/view",
+      "locus": "USUARIUM 7574, edition references",
+      "bytes": 16793,
+      "sha256": "f1c743363e7e953b9f11116696fbfd4f1dec90deb0ef698954af4ea0f3cca95f",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://theo.kuleuven.be/apps/press/theologyresearchnews/2020/12/21/manuscripts-woodcuts-in-a-missal-for-cambrai/",
+      "locus": "KU Leuven, Cambrai missal shelfmark",
+      "bytes": 78515,
+      "sha256": "145f97a1b96a834f7e80d54c1e8dd352e221578fd26bd63f29ed18982528fb60",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.title%3DMissale+AND+alma.main_pub_date%3D1527&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "locus": "KU Leuven, Missale with publication year 1527",
+      "bytes": 38923,
+      "sha256": "ea7242590c76f68739a48946d8e4c5fe1ef85b80d2893f822e7d36a138ec416f",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.all_for_ui%3DTornacensis+AND+alma.main_pub_date%3D1527&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "locus": "KU Leuven, Tornacensis with publication year 1527",
+      "bytes": 6401,
+      "sha256": "f15379f8480bf6286eea39b9ebf53473c69e3979d95516ec2a2fdb20ff8fb51c",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=searchRetrieve&query=alma.mms_id%3D9912826540101488&maximumRecords=50&startRecord=1&recordSchema=marcxml",
+      "locus": "KU Leuven 9912826540101488, imprint and leaf count",
+      "bytes": 5965,
+      "sha256": "42a95f37e8bec2c9e3c3618c735758c0ad531ad7cb4c4300dfecf3774d27f240",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28missale+OR+missel%29+AND+%28Tournay+OR+Tornacensis+OR+Tornacense+OR+Tournai%29+AND+date%3A%5B1497+TO+1542%5D&fl=identifier%2Ctitle%2Cdate&rows=60&output=json",
+      "locus": "Internet Archive, 1497–1542 title query",
+      "bytes": 636,
+      "sha256": "a3a6a657725d1fb4bad8cdc48550f933f5e76e08bc9d580ebd82982367596615",
+      "retention": "Research copy only. Retain the citation and digest without distributing the file."
+    }
+  ],
+  "unresolved_leads": [
+    "The Canon and corrections in the 1509 printing, including the leaf at t4.",
+    "The full Leuven shelfmark and the Sunday, Canon and elevation passages in the 1527 printing.",
+    "The statutes read at Tournai on 15 December 1509 and any local mandate or record of use."
+  ],
+  "limitations": "This review concerns printed variants, bibliographic evidence and the stated readings. Shared readings and leaf counts establish no textual parentage. The exact ending of Romans 8:17 in the 1527 volume remains uncertain.",
+  "git_parent_authorized": false,
+  "text_inheritance": false
+}

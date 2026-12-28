@@ -1459,13 +1459,13 @@ collation_status = "Independent image review of the five Twelve Apostles selecti
 source_title_status = "Title and date leaves directly inspected; exact page ranges in canonical source passages"
 source_library_work_id = "work.maronite-church.qurbono"
 source_library_edition_id = "edition.maronite-church.qurbono.1594-rome-medici"
-source_artifact_ids = ["artifact.maronite-church.qurbono.1594-rome-medici.ia-scan-pdf-dbab3b5b", "artifact.maronite-church.qurbono.1594-rome-medici.anaphora-checked-syriac-8e7bc0bd"]
+source_artifact_ids = ["artifact.maronite-church.qurbono.1594-rome-medici.ia-scan-pdf-dbab3b5b", "artifact.maronite-church.qurbono.1594-rome-medici.anaphora-checked-syriac-5331ef7d"]
 original_scan_artifact_id = "artifact.maronite-church.qurbono.1594-rome-medici.ia-scan-pdf-dbab3b5b"
 acquisition_sha256 = "dbab3b5b32f51018a1b6bcaf2674e1ffe4958ac151ed12fe746c44b1184d83b1"
 acquisition_byte_count = 16323194
 acquisition_pdf_pages = 300
 retained_scan_payloads = ["src/sources/works/maronite-church/qurbono/editions/1594-rome-medici/artifacts/ia-scan-pdf-dbab3b5b/scan.pdf"]
-source_library_checked_text_artifact_ids = ["artifact.maronite-church.qurbono.1594-rome-medici.anaphora-checked-syriac-8e7bc0bd"]
+source_library_checked_text_artifact_ids = ["artifact.maronite-church.qurbono.1594-rome-medici.anaphora-checked-syriac-5331ef7d"]
 source_library_passage_ids = ["passage.maronite-church.qurbono.1594-rome-medici.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-facsimile"]
 
 [[records]]
@@ -1476,10 +1476,10 @@ book_label = "Qurbono, second printed edition"
 date = "1716"
 language = "Syriac; Arabic"
 kind = "historical-revision-candidate"
-evidence = "official-retrospective-inspected; named-as-approved-comparator-in-1763-approbation; historical-bibliography"
-source_ids = ["maronite", "maronite-src-onb1762", "maronite-src-brightman1896", "maronite-src-feulner2000", "maronite-src-kaufhold1988"]
-note = "Roman anaphora inserted; Sharar removed. Exact book uninspected. Maronite lane addition (2026-10-19): the 1763 approbation in the ONB copy of the 1762 missal names a missal printed by Propaganda Fide in 1716 as the approved book it was collated against. Brightman (1896, p. lvii) lists Rome 1716 for the ordo communis. Anaphora count: Dib and the 1992 introduction give fourteen; Klampfl's Feulner-based list gives thirteen. Braidense MILE040858 ([84], [500] p.) remains a search-snippet lead. eastern-gaps batch 4 (2026-10-21): Kaufhold (Oriens Christianus 72, 1988, pp. 108f) describes Münster UB Ms. orient. 6, a defective 1716 copy whose surviving anaphoras are Twelve Apostles, James, John, Mark, Matthew the Shepherd, Xystus and Eustathius; Feulner/Klampfl cite pp. 332–337 for John Chrysostom and count 13 anaphoras (Dib: 14). No digitized 1716 copy located. eastern-gaps batch 5 (2026-10-22): Gemayel 1970 (pp. 41, 45, 49-50, viewed) quotes the 1716 preface and gives the contents as thirteen anaphoras followed by the signing-of-the-chalice anaphora, with a table: Marutha replaced by Roman Church, John bar Shushan by John Maron, the first Chrysostom by a second text, Sharar adapted as the chalice order; printing begun 1715, completed 1716. The 2005 presentation (p. 33) concurs. Book still unseen."
-source_urls = ["https://www.stmaron.org/qurbono"]
+evidence = "official-retrospective-inspected; named-as-approved-comparator-in-1763-approbation; historical-bibliography and Braidense catalogue entry"
+source_ids = ["maronite", "maronite-src-onb1762", "maronite-src-brightman1896", "maronite-src-feulner2000", "maronite-src-kaufhold1988", "maronite-src-braidense1716", "maronite-src-gemayel1970"]
+note = "Roman anaphora inserted; Sharar removed. Exact book uninspected. Maronite lane addition (2026-10-19): the 1763 approbation in the ONB copy of the 1762 missal names a missal printed by Propaganda Fide in 1716 as the approved book it was collated against. Brightman (1896, p. lvii) lists Rome 1716 for the ordo communis. Anaphora count: Dib and the 1992 introduction give fourteen; Klampfl's Feulner-based list gives thirteen. Braidense MILE040858 records a Latin and Syriac quarto printed at Rome by Propaganda Fide in 1716, [84], [500] pp. The entry for GERLI. 0740 traces it to the liturgical library of the dukes of Parma. Only the catalogue was read. eastern-gaps batch 4 (2026-10-21): Kaufhold (Oriens Christianus 72, 1988, pp. 108f) describes Münster UB Ms. orient. 6, a defective 1716 copy whose surviving anaphoras are Twelve Apostles, James, John, Mark, Matthew the Shepherd, Xystus and Eustathius; Feulner/Klampfl cite pp. 332–337 for John Chrysostom and count 13 anaphoras (Dib: 14). No digitized 1716 copy located. eastern-gaps batch 5 (2026-10-22): Gemayel 1970 (pp. 41, 45, 49-50, viewed) quotes the 1716 preface and gives the contents as thirteen anaphoras followed by the signing-of-the-chalice anaphora, with a table: Marutha replaced by Roman Church, John bar Shushan by John Maron, the first Chrysostom by a second text, Sharar adapted as the chalice order; printing begun 1715, completed 1716. The 2005 presentation (p. 33) concurs. Book still unseen."
+source_urls = ["https://www.stmaron.org/qurbono", "https://opac.bibliotecabraidense.org/bid/MILE040858"]
 date_basis = "Source and evidence type named in this row; publication, approval, effective date and retrospective attribution are not interchangeable."
 text_acquisition = "not-acquired"
 full_contents_examined = false
@@ -1502,27 +1502,31 @@ book_label = "Missale Syriacum juxta ritum Ecclesiae Antiochenae nationis Syroru
 date = "1762 title imprint; approbation 10 April 1763 (same copy); 1763 in the official 1992 introduction; 1762-1763 in Dib and Beggiani"
 language = "Syriac with Garshuni passages observed on inspected pages; Latin title and approbation leaves"
 kind = "historical-abridgment-candidate"
-evidence = "primary-title-and-approbation-inspected (ONB copy); official-retrospective-inspected"
-source_ids = ["maronite", "maronite-src-onb1762"]
-note = "Repertoire reduction is reported, but the exact count is unresolved: the official introduction says eight, while the reviewed Maronite stage dossier records nine in Dib/Beggiani. Original title, colophon and removed titles remain uninspected; do not invent a reconciliation. Maronite lane addition (2026-10-19): the ONB copy's title page reads Rome 1762 (Komarek's Typographia Linguarum Orientalium), and its approbation by J. S. Assemani, Vatican Library, is dated 10 April 1763 and states that the missal was collated with the missal printed by Propaganda Fide in 1716 and found to agree with it. Both dates therefore stand on one book: title 1762, approbation 1763. The approbation's statement of agreement fits the 1992 introduction's description of later editions as copies of 1716 apart from trimming; it does not by itself settle the anaphora count, which remains unverified. Canvas 4 of the same copy, the last text page in reading order (catchword REIM.), carries a Garshuni printer's note that names Rome and appears to give a month and year of completion; it has not been transcribed, and its date must be read before the 1762 title and 1763 approbation are treated as the book's complete date evidence. eastern-gaps batch 4 (2026-10-21): anaphora headings read on the Austrian National Library copy, canvases 226, 196, 183, 156, 137, 116, 103 and 094: Peter head of the Apostles, Twelve Apostles, Xystus, John, Mark, Eustathius, Roman Church and John Maron, each with its own institution narrative; then a Good Friday order headed anaphora of the signing of the holy chalice (canvas 072). Whether Dib's and Beggiani's 'nine' counts that order is not stated by them. The printer's note on canvas 4 is only partly read. eastern-gaps batch 5 (2026-10-22): canvas 4 note re-read: completion of printing in Rome on 2 Nisan under Clement XIII (year tentative); Gemayel 1970 pp. 52-56 renders it as 2 April 1763 and describes an Antonine-funded reprint of 1716 omitting five anaphoras, naming Eustathius among them, while the ONB copy has Eustathius (canvas 116) and lacks James. Conflict unresolved."
+evidence = "Title, approbation, headings and selected passages read on the ÖNB images. The official retrospective and Gemayel supply context."
+source_ids = ["maronite", "maronite-src-onb1762", "maronite-src-gemayel1970"]
+note = "The title names Komarek’s press in Rome and bears the year 1762 (ÖNB canvas 430). The printer’s note gives 2 Nisan under Clement XIII (4), dated 2 April 1763 by Gemayel, pp. 52–56. On 10 April 1763 Assemani attested comparison with the 1716 printing (3). This approval cannot settle which prayers were kept. The eight anaphoras in the Vienna copy, in order, are Peter, the Twelve Apostles, James, John, Mark, Xystus, the Roman Church and John Maron (ÖNB canvases 226, 196, 183, 156, 137, 116, 103 and 94). Canvas 183 calls James the brother of the Lord. Canvas 116 names Xystus, pope of Rome. Eustathius is absent, as Gemayel reports. The Good Friday signing of the chalice follows separately (72). Dib and Beggiani give nine without saying whether they count that order. In the Twelve Apostles, pp. 171, 173–174 and 176 already show the short cues, the Amen after the bread and the abbreviated Kyrie found in Beirut 1908. The words over bread and cup still go from blessing to breaking or giving without the verb for sanctifying."
 source_urls = ["https://www.stmaron.org/qurbono", "https://data.onb.ac.at/rec/AC10127298"]
 date_basis = "Source and evidence type named in this row; publication, approval, effective date and retrospective attribution are not interchangeable."
-text_acquisition = "complete-provider-image-sequence-acquired-in-research-scratch (434 IIIF images; remote retention proposed)"
+text_acquisition = "Five selections from the Twelve Apostles checked in Syriac."
 full_contents_examined = false
 research_priority = "source-language"
-version_status = "substantive-revision-reported; exact-textual-difference-unverified"
+version_status = "Eight anaphoras and a separate Good Friday order. The exact relationship to 1716 remains open."
 chronology_start = 1762
 chronology_end = 1763
 chronology_kind = "title-imprint-and-approbation-dates"
-chronology_certainty = "title-and-approbation-dates-read-on-page-images-of-one-copy; Garshuni printer's note (canvas 4) untranscribed; variant issues unchecked"
-acquisition_status = "scan-acquired-scratch"
-transcription_status = "not-transcribed"
-collation_status = "not-collated"
+chronology_certainty = "Title and approbation read on the copy. Gemayel supplies the year in the printer’s note."
+acquisition_status = "Seven images retained. The two images of the cup passage are also preserved together in a two-page facsimile."
+transcription_status = "Partial. Checked the five passages from the Twelve Apostles on pp. 171, 173–174 and 176."
+collation_status = "Independent image collation of the five passages from the Twelve Apostles on pp. 171, 173–174 and 176."
 source_title_status = "Latin title page viewed; Syriac title on the same page not transcribed"
 stage_evidence_id = "maronite-rome1762-1763"
 title_aliases = ["Qurbono, third printed edition"]
 imprint = "Romae MDCCLXII, Ex Typographia Linguarum Orientalium Komarek ad Oratorium Sancti Marcelli; superiorum facultate"
 holding = "Austrian National Library 22.D.32 ALT PRUNK (barcode +Z221480402), digitized 2016"
+source_library_edition_id = "edition.maronite-church.qurbono.1762-rome-komarek"
+source_library_passage_ids = ["passage.maronite-church.qurbono.1762-rome-komarek.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1762-rome-komarek.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-196", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-194", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-192", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-191", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-189", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-003", "passage.maronite-church.qurbono.1762-rome-komarek.canvas-430"]
+source_library_checked_text_artifact_ids = ["artifact.maronite-church.qurbono.1762-rome-komarek.anaphora-p171-syriac-f9efe372", "artifact.maronite-church.qurbono.1762-rome-komarek.anaphora-p173-174-syriac-33d1896f", "artifact.maronite-church.qurbono.1762-rome-komarek.anaphora-p176-syriac-c36332eb"]
+source_artifact_ids = ["artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-194-3b2d9a79", "artifact.maronite-church.qurbono.1762-rome-komarek.institution-facsimile-97b285cb", "artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-189-cdc00c28", "artifact.maronite-church.qurbono.1762-rome-komarek.anaphora-p171-syriac-f9efe372", "artifact.maronite-church.qurbono.1762-rome-komarek.anaphora-p173-174-syriac-33d1896f", "artifact.maronite-church.qurbono.1762-rome-komarek.anaphora-p176-syriac-c36332eb", "artifact.maronite-church.qurbono.1762-rome-komarek.institution-page-images-7b963f0f", "artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-003-688f8302", "artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-196-0bc7ee79", "artifact.maronite-church.qurbono.1762-rome-komarek.onb-canvas-430-9cc80df6"]
 
 [[records]]
 id = "mar-dibs-1888"
@@ -1559,8 +1563,8 @@ date = "1908"
 language = "Classical Syriac in the checked selections"
 kind = "historical-edition-candidate"
 evidence = "official-retrospective-inspected; primary-book-scan-front-matter (bounded image inspection by acquisition lane) and direct reading of the Twelve Apostles selections"
-source_ids = ["maronite", "bonn-mar1908", "book-mar-dibs-1908"]
-note = "Beirut; introduction attributes anaphora reordering and wording revision to Dibs editions collectively. Changes between these two impressions remain unchecked. eastern-gaps batch 4 (2026-10-21): anaphora headings read at PDF 352–255: Roman Church, Peter, Twelve Apostles, Mark, John, Xystus, Eustathius, John Maron (the eight 1762 titles in a new order); the Garshuni preface (PDF 439) is located but not transcribed. eastern-gaps batch 5 (2026-10-22): Gemayel 1970 p. 61 calls the 1908 printing the ninth edition, identical to 1888 except for added celebration directions (Manara), also issued separately in 1908 by the Lebanese Missionaries."
+source_ids = ["maronite", "bonn-mar1908", "book-mar-dibs-1908", "maronite-src-gemayel1970"]
+note = "The eight headings are the Roman Church, Peter, the Twelve Apostles, James, John, Mark, Xystus and John Maron (Bonn PDF 352, 330, 318, 310, 292, 279, 264 and 255). Only the Roman Church changes its position relative to the others, moving from seventh in the 1762 printing to first here. The introduction attributes revision to the Dibs editions together. Gemayel, p. 61, describes the second printing as identical to 1888 apart from added directions (Manara), also printed separately in 1908. The 1888 edition still awaits comparison."
 source_urls = ["https://www.stmaron.org/qurbono", "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113", "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3088113"]
 date_basis = "Source and evidence type named in this row; publication, approval, effective date and retrospective attribution are not interchangeable."
 text_acquisition = "complete-provider-pdf-acquired-and-registered"
@@ -1578,14 +1582,14 @@ collation_status = "Independent image review of the five Twelve Apostles selecti
 source_title_status = "Holding catalogue romanization retained; native-script title not transcribed in this research record"
 source_library_work_id = "work.maronite-church.qurbono"
 source_library_edition_id = "edition.maronite-church.qurbono.1908-beirut-maronite-press-second-printing"
-source_artifact_ids = ["artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.bonn-scan-pdf-8dc5d7fd", "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.pages-0001-0223-07f785ad", "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.pages-0224-0447-5b0fbb00", "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-checked-syriac-088174c5"]
+source_artifact_ids = ["artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.bonn-scan-pdf-8dc5d7fd", "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.pages-0001-0223-07f785ad", "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.pages-0224-0447-5b0fbb00", "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-checked-syriac-4cd83b12"]
 original_scan_artifact_id = "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.bonn-scan-pdf-8dc5d7fd"
 acquisition_sha256 = "8dc5d7fd921fa75e14423328a0b1db95f152eda97b9cf7593e180ebfb4fd9ed1"
 acquisition_byte_count = 112477135
 acquisition_pdf_pages = 447
 retained_scan_payloads = ["src/sources/works/maronite-church/qurbono/editions/1908-beirut-maronite-press-second-printing/artifacts/pages-0001-0223-07f785ad/pages-0001-0223.pdf", "src/sources/works/maronite-church/qurbono/editions/1908-beirut-maronite-press-second-printing/artifacts/pages-0224-0447-5b0fbb00/pages-0224-0447.pdf"]
 scan_storage_note = "Exact provider parent and all page content retained; see source-library artifact records for whole-PDF versus split-part storage"
-source_library_checked_text_artifact_ids = ["artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-checked-syriac-088174c5"]
+source_library_checked_text_artifact_ids = ["artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-checked-syriac-4cd83b12"]
 source_library_passage_ids = ["passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-facsimile"]
 
 [[records]]
@@ -4078,7 +4082,7 @@ candidate_ids = ["mar-1592-94", "mar-1716", "mar-1763", "mar-dibs-1888", "mar-di
 ancestry_candidate_ids = ["syr-add14523-james", "syr-add14690-anaphoras", "maronite-ms-bnf-syr71-1454", "maronite-ms-aleppo619-1490", "maronite-ms-bnf-syr73-1509", "maronite-ms-bnf-syr79", "maronite-ms-bnf-syr78", "maronite-ms-vat-sir431", "maronite-ms-bnf-syr438-1706-cold"]
 deferred_or_origin_review_candidate_ids = ["mar-1959", "mar-1973", "mar-1992", "maronite-bkerke-2005", "maronite-sharar-2008", "maronite-english-2012"]
 coverage_status = "incomplete"
-missing_chronology = "Independently verify early imprints and manuscripts, Qozhaya reprints and anaphora selection; resolve Syriac/Garshuni/Arabic original composition in 1959/1973/1992 books. No complete series collation. Maronite lane (2026-10-19): the 1762 missal's title (1762) and approbation (10 April 1763) are now read on one acquired copy, but its anaphora count is not; Qozhaya 1816-1872 and Beirut 1888 remain reported printings; 1959, 1973, 1992 and 2005 originals are unacquired, the 2005 book being known from its decree reproduced in the 2012 English edition. eastern-gaps batch 4 (2026-10-21): the 1762 missal's eight anaphora headings and its Good Friday chalice order are read on the ONB copy; the Bonn 1908 copy prints the same eight in a new order; Vat. sir. 431 f. 45 is inspected; decree 43/1973 and decree 1512/2005 are read in the approved 2012 edition, giving a documented 2005 stage. Still open: a 1716 copy (partial roster via Kaufhold and Feulner), Qozhaya 1816–1872 and Dibs 1888, the 1959 script edition, the 1992 and 2005 Arabic/Syriac originals."
+missing_chronology = "Compare a 1716 copy, beginning with Braidense GERLI. 0740, the Qozhaya printings of 1816–1872 and Beirut 1888. The eight headings in Rome 1762 and Beirut 1908 are known. Date the changed responses and wording in the Twelve Apostles more closely. The 1959 edition in Arabic script and the 1992 and 2005 Arabic and Syriac originals remain outstanding."
 relationship_limit = "Candidate linkage establishes research relevance only; it does not establish universal adoption, present obligation, or completeness."
 
 [[church_coverage]]
@@ -11632,13 +11636,13 @@ book_label = "MONB.VE, Great Euchologion of the White Monastery (Lanne's 'Grand 
 date = "End of the 10th century (scribal hand matched to a colophon of 25 January 990)"
 language = "Sahidic Coptic"
 kind = "fragmentary-manuscript-witness"
-evidence = "manuscript-images-and-diplomatic-transcriptions-acquired; project-and-survey-dating"
-source_ids = ["coptic-src-sahidic-euchologia", "coptic-src-atanassova-2014"]
-source_urls = ["https://coptot.manuscriptroom.com/web/sahidic-euchologia/home"]
+evidence = "Project manuscript descriptions, Atanassova’s survey, Mihálykó’s reconstruction and the text printed by Lietzmann."
+source_ids = ["coptic-src-sahidic-euchologia", "coptic-src-atanassova-2014", "coptic-src-lietzmann1920", "coptic-src-mihalyko2026"]
+source_urls = ["https://coptot.manuscriptroom.com/web/sahidic-euchologia/home", "https://archive.org/details/in.gov.ignca.31490/page/n10/mode/1up", "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-"]
 holding_shelfmark = "Cairo Coptic Museum Inv. 3911; Paris Copte 129(20) and 133(2); London Or. 3580 A.13; Vatican Borg. copt. 109 fasc. 100"
-note = "Fragments of thirteen anaphoras, including the Anaphora of St Thomas; originally at least 227 (Atanassova) or 232 (VMR) written pages. Lanne's 1958 edition is an edition date, not a rite date."
+note = "The surviving leaves preserve several Sahidic anaphoras, among them Gregory and Thomas. Atanassova counted thirteen. Mihálykó shows how different divisions of the fragments could yield eleven to fifteen. The exact number and frequency of use remain uncertain. Lietzmann’s 1920 edition supplies manuscript p. 27. The date of the manuscript rests on comparison with a separate colophon of 25 January 990."
 date_basis = "Copy date by palaeography; not a composition date, and not a duration of use."
-text_acquisition = "all-publicly-offered-images-and-transcriptions-acquired-in-research-scratch"
+text_acquisition = "Selected Sahidic text from the 1920 edition."
 full_contents_examined = false
 research_priority = "source-language"
 version_status = "pre-reform-local-repertoire; fragmentary"
@@ -11647,11 +11651,16 @@ chronology_start = 975
 chronology_end = 1000
 chronology_kind = "manuscript-palaeographic-copy-date"
 chronology_certainty = "palaeographic-attribution-with-dated-colophon-reported"
-acquisition_status = "all-offered-images-and-transcriptions-in-research-scratch; storage-restricted"
-transcription_status = "project-diplomatic-transcriptions-acquired-not-checked"
-collation_status = "not-collated"
+acquisition_status = "The journal title and the historical edition are retained. Manuscript images and modern transcriptions remain separate."
+transcription_status = "Partial. Checked the Sanctus and its immediate context in Gregory on manuscript p. 27, printed p. 4 of Lietzmann’s edition."
+collation_status = "Independent image collation of the Sanctus and its immediate context in Gregory on manuscript p. 27, printed p. 4 of Lietzmann’s edition."
 source_title_status = "Project siglum; no manuscript title asserted"
-rights_note = "Images carry holding-library rights (BnF, BAV, IFAO, RMO and others); transcriptions are modern scholarly work. Restricted."
+rights_note = "Modern diplomatic transcriptions and manuscript images have separate restrictions. The checked Sahidic text derives from the public-domain 1920 printing."
+source_library_edition_id = "edition.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig"
+source_library_passage_ids = ["passage.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus"]
+source_library_checked_text_artifact_ids = ["artifact.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus-checked-sahidic-35ae57a7"]
+source_artifact_ids = ["artifact.goerres-gesellschaft.oriens-christianus.1920-leipzig-ns-09.ignca-pages-1-26-9c13593a", "artifact.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.gregory-sanctus-checked-sahidic-35ae57a7"]
+source_segment_ids = ["segment.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.oriens-christianus-pages-1-19"]
 
 [[records]]
 id = "coptic-ms-monb-vd"
@@ -12356,19 +12365,19 @@ rights_note = "Modern copyrighted national bibliography published by the Nationa
 [[sources]]
 id = "armenian-src-vienna1858"
 url = "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf"
-checked_on = "2026-10-19"
+checked_on = "2026-12-28"
 evidence_type = "primary-book-scan"
 title = "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ, ըստ օրինակին տպելոյ ի Հռոմ (Vienna: Mekhitarist monastery, 1858)"
-inspection = "Title PDF 3; first text page PDF 5; separate title 'Գլուխ եւ համար ընթերցուածոց եւ աւետարանաց պատարագաց' PDF 67 (printed 1); last table page PDF 81 (printed 15); contact sheet of all 84 images"
+inspection = "Title PDF 3; first text page PDF 5; separate title 'Գլուխ եւ համար ընթերցուածոց եւ աւետարանաց պատարագաց' PDF 67 (printed 1); last table page PDF 81 (printed 15); contact sheet of all 84 images. The anaphora on printed pp. 36–42 (PDF 38–44) was read against Venice 1823, pp. 46–53. The page after the Sanctus (PDF 40) is blank in this copy."
 locus = "Title PDF 3; first text page PDF 5; separate title 'Գլուխ եւ համար ընթերցուածոց եւ աւետարանաց պատարագաց' PDF 67 (printed 1); last table page PDF 81 (printed 15); contact sheet of all 84 images"
-limitation = "No collation with Rome 1677 or Venice 1823."
-text_acquisition = "complete-offered-file-acquired-in-research-scratch"
+limitation = "The Roman exemplar remains undated and the comparison excludes much of the book."
+text_acquisition = "complete-provider-pdf-retained"
 full_contents_examined = false
 hash_state = "sha256-computed"
 sha256 = "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53"
 byte_size = 68775752
 page_count = 84
-research_artifact_path = ".scratch/full-research-20261019/armenian/research/acquisitions/xorhrdatetr1858.pdf"
+research_artifact_path = "src/sources/works/armenian-church/lyturgia-armena/editions/1858-vienna-mekhitarists/artifacts/arar-pdf-35f6e0a2/xorhrdatetr1858.pdf"
 rights_note = "Underlying text: printed 1858, public domain. No provider terms page was located on arar.sci.am. The edition page (https://arar.sci.am/dlibra/publication/292692/edition/268727) offers 'Show content' and a download button (https://arar.sci.am/Content/268727/download/) to anonymous users. The 'Secured publication' text in the retained arar.sci.am HTML is a hidden, generic access-request dialog present on every retained edition page, not a restriction on this item."
 
 [[sources]]
@@ -13010,13 +13019,13 @@ source_ids = ["armenian-src-vienna1858", "armenian-src-bib1851", "brightman-1896
 source_urls = ["https://arar.sci.am/dlibra/publication/292692/edition/268727"]
 note = "Title page inspected: printed 'according to the exemplar printed in Rome'. The whole delivered scan has 84 images: 64 pages of the Mass order and a separately paginated 15-page table of Mass lessons and Gospels (Գլուխ եւ համար ընթերցուածոց եւ աւետարանաց պատարագաց). Brightman lists Vienna 1858; the 1893 price list gives '(1858) 1879'. The Creed (printed pp. 31–32, PDF 33–34: before all ages, consubstantial, procession from the Father and the Son, and the Nicene anathema before the doxology), deacon's invitations, Sanctus, anaphora blessings, and concluding Gospel cue have been collated on page images against Venice 1823; whole-book collation remains open."
 date_basis = "Date identifies only the event named in chronology_kind; it is not a period of use, an approval of another book, or a composition date."
-text_acquisition = "complete-offered-file-acquired-in-research-scratch"
+text_acquisition = "complete-provider-pdf-retained"
 full_contents_examined = false
 research_priority = "source-language"
-version_status = "dependent-printing; bounded-creed-anaphora-and-gospel-collated-with-venice-1823; whole-book-not-collated"
-acquisition_status = "scan-held-in-scratch; not-canonically-registered"
-transcription_status = "not-transcribed"
-collation_status = "creed-anaphora-and-concluding-gospel-collated-with-venice-1823; whole-book-not-collated"
+version_status = "Printed after an undated Roman exemplar. The Creed, anaphora and Gospel passages were compared with Venice 1823."
+acquisition_status = "All 84 provider images retained in the registered PDF."
+transcription_status = "Partial. Checked six parts of the anaphora on pp. 36–42."
+collation_status = "Independent image collation of six parts of the anaphora on pp. 36–42."
 source_title_status = "Title page image inspected"
 chronology_start = 1858
 chronology_end = 1858
@@ -13026,6 +13035,10 @@ acquisition_sha256 = "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583
 acquisition_byte_count = 68775752
 acquisition_pdf_pages = 84
 evidence_loci = "PDF 3 (title), 5 (first text page), 67 and 81 (lesson table)"
+source_library_edition_id = "edition.armenian-church.lyturgia-armena.1858-vienna-mekhitarists"
+source_library_passage_ids = ["passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-01-opening-dialogue", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-02-preface-thanksgiving", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-03-sanctus", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-04-post-sanctus-institution", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-05-anamnesis-oblation", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-06-epiclesis", "passage.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-facsimile"]
+source_library_checked_text_artifact_ids = ["artifact.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-checked-armenian-2f9c6db2"]
+source_artifact_ids = ["artifact.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.arar-pdf-35f6e0a2", "artifact.armenian-church.lyturgia-armena.1858-vienna-mekhitarists.badarak-anaphora-checked-armenian-2f9c6db2"]
 
 [[records]]
 id = "armenian-vienna1877-deacons"
@@ -13589,22 +13602,34 @@ ancestry_status = "comparison-only-until-affiliation-and-text-checked"
 # Full research pass 2026-10-19, lane maronite: reviewed packet and cold-final dispositions.
 
 [[sources]]
+id = "maronite-src-braidense1716"
+url = "https://opac.bibliotecabraidense.org/bid/MILE040858"
+checked_on = "2026-12-28"
+evidence_type = "library-catalogue"
+title = "Biblioteca Nazionale Braidense, MILE040858, Missale Syriacum, Rome 1716"
+inspection = "Braidense MILE040858 records a Latin and Syriac quarto printed at Rome by Propaganda Fide in 1716, [84], [500] pp. The entry for GERLI. 0740 traces it to the liturgical library of the dukes of Parma. Only the catalogue was read."
+locus = "Publication, physical description and copy notes for GERLI. 0740"
+text_acquisition = "not-acquired"
+hash_state = "not-computed"
+full_contents_examined = false
+
+[[sources]]
 id = "maronite-src-onb1762"
 title = "Missale Syriacum juxta ritum Ecclesiae Antiochenae nationis Syrorum Maronitarum (Rome 1762, Komarek), ONB 22.D.32 ALT PRUNK"
 url = "https://data.onb.ac.at/rec/AC10127298"
 download_url = "https://api.onb.ac.at/iiif/presentation/v3/manifest/ABO_+Z221480402"
 evidence_type = "primary-book-image-sequence"
-inspection = "Complete 434-image IIIF sequence acquired; title (canvas 430), half-title (432) and approbation (3) leaves viewed; contact sheets of all canvases."
-locus = "Canvas 430 title imprint Romae MDCCLXII, Ex Typographia Linguarum Orientalium Komarek ad Oratorium Sancti Marcelli; canvas 3 approbation by J. S. Assemani, Vatican Library, 10 April 1763; canvas 4 Garshuni printer's note (not transcribed)"
-text_acquisition = "complete-provider-image-sequence-acquired-in-research-scratch; proposed-storage-remote"
+inspection = "Complete 434-image IIIF sequence acquired; title (canvas 430), half-title (432) and approbation (3) leaves viewed; contact sheets of all canvases. The eight anaphoras in the Vienna copy, in order, are Peter, the Twelve Apostles, James, John, Mark, Xystus, the Roman Church and John Maron (ÖNB canvases 226, 196, 183, 156, 137, 116, 103 and 94). Canvas 183 calls James the brother of the Lord. Canvas 116 names Xystus, pope of Rome. Eustathius is absent, as Gemayel reports. The Good Friday signing of the chalice follows separately (72). Dib and Beggiani give nine without saying whether they count that order. In the Twelve Apostles, pp. 171, 173–174 and 176 already show the short cues, the Amen after the bread and the abbreviated Kyrie found in Beirut 1908. The words over bread and cup still go from blessing to breaking or giving without the verb for sanctifying."
+locus = "Canvas 430 title imprint Romae MDCCLXII, Ex Typographia Linguarum Orientalium Komarek ad Oratorium Sancti Marcelli; canvas 3 approbation by J. S. Assemani, Vatican Library, 10 April 1763; canvas 4 Garshuni printer's note (not transcribed) See also canvases 226 through 72 for the headings and 196–189 for the passages compared."
+text_acquisition = "Complete 434-image sequence acquired in October for research. Seven images retained for verification, including a separate two-page facsimile of the institution narrative."
 hash_state = "sha256-computed"
 sha256 = "7f15c2445d92fa4f84e3e676d23515ee878e460e1522d259d4db1bf559a53700"
 byte_count = 532830838
 full_contents_examined = false
 research_artifact_path = ".scratch/full-research-20261019/maronite/research/onb1762-complete-images.zip"
 rights_note = "Book public domain; digitization NoC-NC (https://rightsstatements.org/vocab/NoC-NC/1.0/), commercial-use restriction to 2031-03-11; see packet acquisition maronite-acq-onb1762-images."
-limitation = "Body not collated; anaphora headings not counted; the Garshuni printer's note on canvas 4, which names Rome and appears to give a month and year of completion, is not transcribed; one copy only."
-checked_on = "2026-10-19"
+limitation = "One copy. The year in the printer’s note on canvas 4 remains uncertain on the image. Only selected passages within one anaphora have been compared."
+checked_on = "2026-12-28"
 
 [[sources]]
 id = "maronite-src-gemayel1965"
@@ -13638,7 +13663,7 @@ hash_state = "per-page-sha256-in-lane-receipt"
 full_contents_examined = false
 research_artifact_path = ".scratch/batch5-20261022/eastern-gaps/sub-maronite/acq/gemayel1970/pages/"
 rights_note = "1970 in-copyright monograph (Beth Mardutho / Princeton scan); cite only."
-limitation = "Scholarly description; few page loci in the books described; names Eustathius among the 1763 omissions against the ONB copy."
+limitation = "Gemayel gives few page references in the books he describes. His account of the omission of Eustathius agrees with the headings in the Vienna copy."
 checked_on = "2026-10-22"
 
 [[sources]]
@@ -20613,3 +20638,33 @@ full_contents_examined = false
 source_ids = ["georgian-src-tamarati1910-nplg"]
 note = "Non-sui iuris Georgian Byzantine-rite Catholic historical context (Constantinople Feriköy monastery 1861, press from 1870, per Tamarati 1910 lead); undated repertoire lead pending exact Byzantine service-book title/imprint identification."
 source_urls = ["https://dspace.nplg.gov.ge/handle/1234/321677"]
+
+[[sources]]
+id = "coptic-src-lietzmann1920"
+url = "https://archive.org/details/in.gov.ignca.31490/page/n10/mode/1up"
+title = "Hans Lietzmann, Sahidische Bruchstücke der Gregorios- und Kyrillosliturgie, Oriens Christianus, new series 9 (1920), pp. 1–19"
+checked_on = "2026-12-28"
+evidence_type = "critical-edition"
+inspection = "The journal title and printed pp. 1–4 identify the Vatican leaves, the anaphora and the text. The first ten Sahidic lines on p. 4 were independently read against the scan."
+locus = "Printed pp. 1 and 4 (PDF 8 and 11), manuscript p. 27"
+limitation = "Lietzmann edited photographs. The selection follows his printed text and does not constitute a new edition of the manuscript."
+text_acquisition = "edition-pages-retained"
+hash_state = "sha256-computed"
+full_contents_examined = false
+sha256 = "9c13593a235dc1f74bf77a0eb6445b2d108a80dc2eae95f7de80b90f703ec4e1"
+byte_size = 5344545
+
+[[sources]]
+id = "coptic-src-mihalyko2026"
+url = "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-"
+title = "Ágnes T. Mihálykó, The twelve anaphoras of Ibn Sabbāʻ and the Great Euchologion of the White Monastery (MONB.VE), 14 September 2026"
+checked_on = "2026-12-28"
+evidence_type = "scholarship"
+inspection = "Reviewed the possible counts, the alternative identification of the line ending on p. 81, note 5 and the contents for pp. 27–28. The author treats twelve as a possible reconstruction and allows eleven to fifteen."
+locus = "Discussion of the missing pages, note 5 and reconstruction of pp. 27–28"
+limitation = "The alternatives depend on the boundaries of prayers on missing leaves. No precise total can be established from the surviving pages."
+text_acquisition = "Research copy of the article in HTML."
+hash_state = "sha256-computed"
+full_contents_examined = false
+sha256 = "346d5c55cd2e15117319d65a117ed50de9baa275c95664b64b08cf1220a5a57f"
+byte_size = 71491

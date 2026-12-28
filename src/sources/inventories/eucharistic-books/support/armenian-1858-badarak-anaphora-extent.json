@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-extent",
+  "book_id": "armenian-1858-badarak-anaphora",
+  "title": "Vienna 1858 Badarak, extent of the anaphora selection",
+  "status": "complete",
+  "unresolved": [],
+  "omitted": [],
+  "expected_unit_ids": [
+    "unit.arm-1858.badarak.01-opening-dialogue",
+    "unit.arm-1858.badarak.02-preface-thanksgiving",
+    "unit.arm-1858.badarak.03-sanctus",
+    "unit.arm-1858.badarak.04-post-sanctus-institution",
+    "unit.arm-1858.badarak.05-anamnesis-oblation",
+    "unit.arm-1858.badarak.06-epiclesis"
+  ],
+  "scope": "Classical Armenian prayers, dialogue, responses and directions on pp. 36–42 (PDF 38–44). Begins at the direction Քահանայն դարձցի before the blessing Շնորհք on p. 36. Ends with the petition Որպէս զի սա եղիցի through ի թողութիւն մեղաց on p. 42, before the direction Եւ ապա տարածեալ զձեռս and the intercessions. The six divisions allow comparison with the earlier Armenian celebrants’ books.",
+  "pages": [
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Covers, title and service before p. 36."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          38,
+          38
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1858.badarak.01-opening-dialogue",
+        "unit.arm-1858.badarak.02-preface-thanksgiving"
+      ],
+      "description": "P. 36 from the priest’s turn and blessing through the dialogue and the first three lines of the preface prayer. Earlier dialogue at the top of this page is outside the selection."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          39,
+          39
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1858.badarak.02-preface-thanksgiving",
+        "unit.arm-1858.badarak.03-sanctus"
+      ],
+      "description": "P. 37 continues the preface and ends with the Sanctus through the final Hosanna."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          40,
+          40
+        ]
+      ],
+      "role": "non-text",
+      "unit_ids": [],
+      "description": "Unnumbered [38] appears blank in this scan."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          41,
+          41
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1858.badarak.04-post-sanctus-institution"
+      ],
+      "description": "Unnumbered [39] begins the post-Sanctus and ends with the introduction to the words over the bread."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          42,
+          42
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1858.badarak.04-post-sanctus-institution",
+        "unit.arm-1858.badarak.05-anamnesis-oblation"
+      ],
+      "description": "P. 40 gives the institution, the paragraph Եւ զսոյն and the first part of the anamnesis."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          43,
+          43
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1858.badarak.05-anamnesis-oblation",
+        "unit.arm-1858.badarak.06-epiclesis"
+      ],
+      "description": "P. 41 completes the offering and dialogue and begins the epiclesis through the first bread blessing."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          44,
+          44
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.arm-1858.badarak.06-epiclesis"
+      ],
+      "description": "P. 42 through the end of the audible petition. The next direction and the intercessions below it are outside the selection."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          45,
+          66
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Remaining service and prayers through p. 64."
+    },
+    {
+      "witness_id": "arm-1858-arar",
+      "ranges": [
+        [
+          67,
+          84
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Separately paginated references to lessons and Gospels (PDF 67–81), New Testament index and closing leaves."
+    }
+  ]
+}

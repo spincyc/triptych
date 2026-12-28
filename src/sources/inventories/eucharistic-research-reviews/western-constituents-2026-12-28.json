@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "western-constituents-2026-12-28",
+  "title": "October in two Carmelite calendars, the Carthusian offertory and the Glagolitic words of institution",
+  "lane": "western-constituents",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "reviewer": "Independent AI reviewer of the catalogue links and six signed collations",
+  "independent": true,
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "related_inventories": [
+    "src/sources/inventories/latin-missal-acts-v1.toml",
+    "src/sources/inventories/catholic-eucharistic-history-v1.toml"
+  ],
+  "coverage_rows": [
+    "carmelite",
+    "carthusian",
+    "slavonic-roman"
+  ],
+  "scope": "Six existing witnesses support three comparisons. Each signed review covers the declared constituent in full. The six stages retain partial coverage of their books. The Carmelite witness IDs belong to the Latin missal acts. The Carthusian and Slavonic Roman IDs belong to the western inventory.",
+  "review_files": {
+    "legacy_west_research_packet_sha256": "8a1ba9a4d5645879087d122823f09d4e779c780b6af08421d7cc25e495a2fb59",
+    "glagolitic_research_packet_sha256": "03af54be574fc3534eecf626f1465f60f42d8ada33413b73b76d280d700e1506",
+    "src/sources/inventories/eucharistic-books/support/carmelite-1574-october-feasts-review.json": "c9c5d52d0bf808a06ee245fcdcb46bfb94fbad57435235ea540e91edf900a4b6",
+    "src/sources/inventories/eucharistic-books/support/carmelite-1621-october-feasts-review.json": "3f4ab49e9dade7e6722dc513ed2857b96d1e03e90c4ef7272168261943347c6c",
+    "src/sources/inventories/eucharistic-books/support/carthusian-1561-offertory-review.json": "c1cc3963836105be9727327177b0e5411cd22952958906a2f200e2c96e6a1ac2",
+    "src/sources/inventories/eucharistic-books/support/carthusian-1627-offertory-review.json": "62983d50e9c5422bbd4addc9418f53d905bfb9ba24eb42d743457df9f456a81e",
+    "src/sources/inventories/eucharistic-books/support/glagolitic-1483-host-formula-review.json": "5420e069908cdf115a011118271423bc16f2b026e3280eaff92cb1490c2e9f36",
+    "src/sources/inventories/eucharistic-books/support/glagolitic-1893-host-formula-review.json": "9baff62f850d31312d20c54b482419da932de72e38e3da5c743f293187b42c36"
+  },
+  "uses": [
+    {
+      "id": "carmelite",
+      "finding": "Venice 1574 has seven empty feast cells in October, including the fifth. Venice 1621 has fifteen. Its fifth names Teresa with a commemoration of Placidus and companions. The sixth and eighth have entries in 1574 and empty cells in 1621. Hilarion moves from the twenty-second to the twenty-first, where the eleven thousand virgins now receive a commemoration.",
+      "disposition": "Compare all 31 printed dates and feast cells from each copy. The existing comparison for October 5 overlaps this one. Count the date only once. Calendar calculations, manuscript changes and the Masses referenced in the cells lie outside the text. A blank cell alone cannot establish suppression of a feast.",
+      "next_source": "Check the chapter acts and intervening calendars for the introduction of Teresa’s feast. The brief of 26 September 1584 reprinted in the 1621 book names no feast. The year of printing leaves the date of the chapter decree open."
+    },
+    {
+      "id": "carthusian",
+      "finding": "Pavia 1561 goes straight from the water prayer ending in remissionem peccatorum to the offering rubric. Lyon 1627 continues with In nomine Patris, directs the washing of hands and prints the opening of Lavabo. Lyon also changes the word order in In spiritu and specifies where to set the chalice and how to hold the thurible.",
+      "disposition": "The sequence from Quando mittit aquam through Orate fratres pro me peccatore has fourteen units in Pavia and seventeen in Lyon. The invitation closes both selections. Lyon directs two or three further psalm verses without printing them. The title cites a chapter of 1622. The legacy identifier latin-missal:cartusiense-1620 also refers to the 1627 imprint.",
+      "next_source": "Compare the 1582 Ordinarium and the 1603 missal with the directions in these two sequences. The prints alone cannot establish the celebrant’s actual actions or identify a printer’s exemplar."
+    },
+    {
+      "id": "slavonic-roman",
+      "finding": "The five words over the bread agree in wording, with differences in capitalization and punctuation. Both invitations begin Primite in 1483 and Priměte in 1893. The cup formula has izlivaet se in 1483 and izlietь se in 1893. The earlier command repeats tvorite where the later one has tvoriti budete and sьtvorite.",
+      "disposition": "Both bindings retain their original host-formula identifiers. Each now covers both invitations, both formulas and the command of remembrance. For 1483 the first two units follow Zagreb. Wear on line 19 led the readers to follow Washington continuously for the last three. These are two copies of one setting. Narrative and directions lie outside the direct speech. The 1893 direction before the command was observed separately.",
+      "next_source": "Compare the remaining Canon in both 1483 copies and the intervening Glagolitic printings. The checked passages leave the origin of the variants open."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:carmelite-1574",
+      "date_label": "1574",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:carmelitarum-venetiis-1574"
+      ],
+      "catalogue_record": "latin-missal:carmelitarum-venetiis-1574",
+      "inventory": "src/sources/inventories/latin-missal-acts-v1.toml",
+      "binding": "carmelite-1574-october-feasts",
+      "units": 31
+    },
+    {
+      "id": "latin-uses:carmelite-1621",
+      "date_label": "1621",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:carmelitarum-capitulum-1621"
+      ],
+      "catalogue_record": "latin-missal:carmelitarum-capitulum-1621",
+      "inventory": "src/sources/inventories/latin-missal-acts-v1.toml",
+      "binding": "carmelite-1621-october-feasts",
+      "units": 31
+    },
+    {
+      "id": "latin-uses:carthusian-1561",
+      "date_label": "28 September 1561 (colophon); licence 28 August 1560",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1561-pavia"
+      ],
+      "catalogue_record": "western:carthusian-1561-pavia",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "binding": "carthusian-1561-offertory",
+      "units": 14
+    },
+    {
+      "id": "latin-uses:carthusian-1627",
+      "date_label": "1627",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1627",
+        "latin-missal:cartusiense-1620"
+      ],
+      "catalogue_record": "western:carthusian-1627",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "binding": "carthusian-1627-offertory",
+      "units": 17
+    },
+    {
+      "id": "slavonic-roman:1483-editio-princeps",
+      "date_label": "1483-02-22",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1483"
+      ],
+      "catalogue_record": "western:slavonic-roman-1483",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "binding": "glagolitic-1483-host-formula",
+      "units": 5
+    },
+    {
+      "id": "slavonic-roman:1893-witness",
+      "date_label": "1893",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1893"
+      ],
+      "catalogue_record": "western:slavonic-roman-1893",
+      "inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "binding": "glagolitic-1893-host-formula",
+      "units": 5
+    }
+  ],
+  "placements": [
+    {
+      "coverage_row": "carmelite",
+      "transition": "latin-uses:carmelite-october-calendar",
+      "from_stage": "latin-uses:carmelite-1574",
+      "to_stage": "latin-uses:carmelite-1621",
+      "kind": "revision",
+      "historical_parentage": "unestablished",
+      "comparison": "carmelite-1574-1621-october-feasts"
+    },
+    {
+      "coverage_row": "carthusian",
+      "transition": "latin-uses:carthusian-1561-1627-ordinary-agreement",
+      "from_stage": "latin-uses:carthusian-1561",
+      "to_stage": "latin-uses:carthusian-1627",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison": "carthusian-1561-1627-offertory"
+    },
+    {
+      "coverage_row": "slavonic-roman",
+      "transition": "slavonic-roman:1483-to-1893-institution",
+      "from_stage": "slavonic-roman:1483-editio-princeps",
+      "to_stage": "slavonic-roman:1893-witness",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison": "glagolitic-host-formula-1483-and-1893"
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Internet Archive, Biblioteca de la Universidad de Sevilla",
+      "url": "https://archive.org/details/ARes10417",
+      "outcome": "Venice 1574, title on PDF page 7 and October on PDF page 20. The original image ARes10417_0019.jpg supplies the clearer reading of the red ink. The other months and referenced propers fall outside the comparison."
+    },
+    {
+      "repository": "Internet Archive, Biblioteca nazionale centrale di Roma",
+      "url": "https://archive.org/details/bub_gb_PUEgJFAvalgC",
+      "outcome": "Venice 1621, title on PDF page 3 and October on page 22. The raised continuation belongs to October 21. The printed reading on October 26 remains visible under a stroke. No other month or manuscript revision is covered."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek, bsb10197405",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10197405",
+      "outcome": "The title and colophon on canvases 7 and 498 identify the Pavia printing. Canvas 256 supplies f. 107v. The preceding Gospel blessings, chants and remaining Ordinary are outside the selected sequence."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek, bsb10496380",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10496380",
+      "outcome": "The title on canvas 7 gives Lyon 1627. Canvases 230–231 supply pp. 204–205. The catchword Deinde is read once at the start of the next page. The preceding Gospel blessing and subsequent dismissal chants remain outside the selection."
+    },
+    {
+      "repository": "Nacionalna i sveučilišna knjižnica u Zagrebu, RI-4°-62 a",
+      "url": "https://digitalna.nsk.hr/api.php?pr=iiif&id=681720",
+      "outcome": "Canvas 246, left column, lines 4–6, controls the invitation to eat and formula over the bread. The 432 supplied canvases represent an incomplete copy. The rest of the book falls outside this collation."
+    },
+    {
+      "repository": "Library of Congress, rbc0001.2022vollb14164",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "outcome": "PDF page 248, left column, lines 15–21, supplies the invitation to drink, formula over the cup and command. No reconstruction of the surrounding narrative or missing Zagreb leaves was made."
+    },
+    {
+      "repository": "Internet Archive, Rome 1893",
+      "url": "https://archive.org/details/missale-romanum-slavonico-idiomate-1893",
+      "outcome": "Printed pp. 242–243, PDF pages 308–309, supply all five spoken passages. The rest of the Canon and the other Masses fall outside this comparison."
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "use": "carmelite",
+      "dates": [
+        "1584 (printing privilege)",
+        "1574–1621 (intervening calendars and chapter acts)"
+      ],
+      "finding": "No intervening printing assigning the October entries was verified for this review."
+    },
+    {
+      "use": "carthusian",
+      "dates": [
+        "1582 (Ordinarium)",
+        "1603 (missal)"
+      ],
+      "finding": "These intervening books remain outside the two-way comparison. The older Paris and Lyon exemplars mentioned in the Pavia licence require separate identification."
+    },
+    {
+      "use": "slavonic-roman",
+      "dates": [
+        "1494",
+        "1528",
+        "1531",
+        "1631",
+        "1706",
+        "1741",
+        "1881 (Ordo)",
+        "1896",
+        "1905"
+      ],
+      "finding": "These related witnesses or components have no five-part comparison in this review. The 1483 printing place remains disputed. The 1893 permission identifies no specific Latin exemplar."
+    }
+  ],
+  "acquisitions": [
+    {
+      "book_id": "carmelite-1574-october-feasts",
+      "url": "https://archive.org/metadata/ARes10417",
+      "locus": "Internet Archive item metadata",
+      "form": "Repository description",
+      "sha256": "c4664ace7afebd1f2c1c2b03c19b34c3208ff7b6ec8a754666c5ab1d2586dbc0",
+      "byte_size": 119918,
+      "storage": "temporary"
+    },
+    {
+      "book_id": "carmelite-1574-october-feasts",
+      "url": "https://archive.org/download/ARes10417/ARes10417.pdf",
+      "locus": "Full source PDF for the title and October images",
+      "form": "Source PDF",
+      "sha256": "285e485761ac716d3eb93dedbea8652d2328a6c1dc29d37bb78b0837919b33c3",
+      "byte_size": 82736407,
+      "storage": "remote",
+      "artifact_id": "artifact.carmelite-order.missale.1574-venice-giunta.ia-complete-pdf-285e4857"
+    },
+    {
+      "book_id": "carmelite-1574-october-feasts",
+      "url": "https://archive.org/download/ARes10417/ARes10417.pdf#page=7",
+      "locus": "Title page, PDF page 7",
+      "form": "PDF rendering",
+      "sha256": "a13f0f27e05a26e6c9252f231f529be6becd448938c6e66bbc16c0fef067aa84",
+      "byte_size": 2422259,
+      "storage": "registered",
+      "artifact_id": "artifact.carmelite-order.missale.1574-venice-giunta.pdf-page-7-image-a13f0f27"
+    },
+    {
+      "book_id": "carmelite-1574-october-feasts",
+      "url": "https://archive.org/download/ARes10417/ARes10417_images.zip/ARes10417_0019.jpg",
+      "locus": "October calendar, IA image ARes10417_0019.jpg, corresponding to PDF page 20",
+      "form": "Repository JPEG",
+      "sha256": "344bc5fa4204b43edbc06ca1b777c58aa43e2d55a61eeb3fa4dc01bebfef4060",
+      "byte_size": 1804321,
+      "storage": "registered",
+      "artifact_id": "artifact.carmelite-order.missale.1574-venice-giunta.ia-october-344bc5fa"
+    },
+    {
+      "book_id": "carmelite-1574-october-feasts",
+      "url": "https://archive.org/download/ARes10417/ARes10417.pdf#page=20",
+      "locus": "October calendar, PDF page 20",
+      "form": "PDF rendering",
+      "sha256": "e1380012bf32d0c2f84f0a2dd60364df73bf84bb41984ca09547c0ee6a1ef24c",
+      "byte_size": 1949596,
+      "storage": "registered",
+      "artifact_id": "artifact.carmelite-order.missale.1574-venice-giunta.pdf-page-20-image-e1380012"
+    },
+    {
+      "book_id": "carmelite-1621-october-feasts",
+      "url": "https://archive.org/metadata/bub_gb_PUEgJFAvalgC",
+      "locus": "Internet Archive item metadata",
+      "form": "Repository description",
+      "sha256": "b6a2b6c190d6c18d28f238c4de70b7f8ffff498385f911f1136602911565581f",
+      "byte_size": 127574,
+      "storage": "temporary"
+    },
+    {
+      "book_id": "carmelite-1621-october-feasts",
+      "url": "https://archive.org/download/bub_gb_PUEgJFAvalgC/bub_gb_PUEgJFAvalgC.pdf",
+      "locus": "Full source PDF for the title and October images",
+      "form": "Source PDF",
+      "sha256": "9cca5de5e8e8f2e2c49210cc878ee79b518472dfa9caa0bd60295cbcbcffccac",
+      "byte_size": 69366657,
+      "storage": "remote",
+      "artifact_id": "artifact.carmelite-order.missale.1621-venice-giunta.ia-complete-pdf-9cca5de5"
+    },
+    {
+      "book_id": "carmelite-1621-october-feasts",
+      "url": "https://archive.org/download/bub_gb_PUEgJFAvalgC/bub_gb_PUEgJFAvalgC.pdf#page=3",
+      "locus": "Title page, PDF page 3",
+      "form": "PDF rendering",
+      "sha256": "6d116dbb1b5ca851bf164643878b02390d27c6a55769ebd8d800152c1649e030",
+      "byte_size": 2228186,
+      "storage": "registered",
+      "artifact_id": "artifact.carmelite-order.missale.1621-venice-giunta.pdf-page-3-image-6d116dbb"
+    },
+    {
+      "book_id": "carmelite-1621-october-feasts",
+      "url": "https://archive.org/download/bub_gb_PUEgJFAvalgC/bub_gb_PUEgJFAvalgC.pdf#page=22",
+      "locus": "October calendar, PDF page 22",
+      "form": "PDF rendering",
+      "sha256": "87dc3360cfb91571aea9619cc815b1a4cd9ab7fa790736573ee067fc622c166c",
+      "byte_size": 549680,
+      "storage": "registered",
+      "artifact_id": "artifact.carmelite-order.missale.1621-venice-giunta.pdf-page-22-image-87dc3360"
+    },
+    {
+      "book_id": "carthusian-1561-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10197405/manifest",
+      "locus": "BSB IIIF manifest",
+      "form": "Repository description",
+      "sha256": "98622d66ba9ca2856722564174b2ae87f4ab4fb252e177c7a9e3c8d966f3dda0",
+      "byte_size": 475057,
+      "storage": "temporary"
+    },
+    {
+      "book_id": "carthusian-1561-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00007/full/1800,/0/default.jpg",
+      "locus": "Title page, BSB canvas 7, cartouche at head",
+      "form": "Repository JPEG",
+      "sha256": "0c6af9309d2ceb7f14c0abc25b219fb34223f992e2ac1e3cd6cf1a2a10fec6a7",
+      "byte_size": 1112944,
+      "storage": "registered",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00007-0c6af930"
+    },
+    {
+      "book_id": "carthusian-1561-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00498/full/1800,/0/default.jpg",
+      "locus": "Colophon, BSB canvas 498, last three red lines below Series Chartarum",
+      "form": "Repository JPEG",
+      "sha256": "6b6c4a640162b4709f0d26866d2c37c1d3c737573a964d240879e9229b457797",
+      "byte_size": 722781,
+      "storage": "registered",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00498-6b6c4a64"
+    },
+    {
+      "book_id": "carthusian-1561-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00256/full/1800,/0/default.jpg",
+      "locus": "Fol. 107v, BSB canvas 256, last two lines of the left column and entire right column",
+      "form": "Repository JPEG",
+      "sha256": "3dfd9393d38cda58eeb6d76d73139c9fb3d3aaf0c2a619fa9c7295cdb91c8870",
+      "byte_size": 828860,
+      "storage": "registered",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00256-3dfd9393"
+    },
+    {
+      "book_id": "carthusian-1627-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10496380/manifest",
+      "locus": "BSB IIIF manifest",
+      "form": "Repository description",
+      "sha256": "3f16e9ba32d10b8d2124a7888b2d2f8eaaeac9e69fe2a5001b1ed0e3a6508c63",
+      "byte_size": 496550,
+      "storage": "temporary"
+    },
+    {
+      "book_id": "carthusian-1627-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00007/full/1800,/0/default.jpg",
+      "locus": "Unnumbered title, BSB canvas 7",
+      "form": "Repository JPEG",
+      "sha256": "a28debe62a639c19c9abbd4210853db306a222835a5c87e2eb698ff6e7737d04",
+      "byte_size": 844637,
+      "storage": "registered",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00007-a28debe6"
+    },
+    {
+      "book_id": "carthusian-1627-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00230/full/1800,/0/default.jpg",
+      "locus": "Printed p. 204, BSB canvas 230",
+      "form": "Repository JPEG",
+      "sha256": "24435bff3951330039591e8df9e1adb8a188227038fa2acacd56c587c7aba0cc",
+      "byte_size": 812659,
+      "storage": "registered",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00230-24435bff"
+    },
+    {
+      "book_id": "carthusian-1627-offertory",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00231/full/1800,/0/default.jpg",
+      "locus": "Printed p. 205, BSB canvas 231",
+      "form": "Repository JPEG",
+      "sha256": "249f27c4ad9e61df890014bdb2b9ee3c0661021c0c8b4c466020cf8e1a1e9767",
+      "byte_size": 769199,
+      "storage": "registered",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00231-249f27c4"
+    },
+    {
+      "book_id": "glagolitic-1483-host-formula",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5118779",
+      "locus": "NSK RI-4°-62 a, canvas 246, left column, lines 4–6",
+      "form": "Repository JPEG",
+      "sha256": "dca36d9dfc220f5dd6ce6feef4096f03c1eda6d030227960c2e1c64120b9246b",
+      "byte_size": 1067246,
+      "storage": "embedded in the registered PDF",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1483-glagolitic-nsk.nsk-canvases-0241-0320"
+    },
+    {
+      "book_id": "glagolitic-1483-host-formula",
+      "url": "https://digitalna.nsk.hr/api.php?pr=iiif&id=681720",
+      "locus": "NSK RI-4°-62 a, canvas 246, part 241–320, p. 6, left column, lines 4–6",
+      "form": "Lossless PDF part, canvases 241–320",
+      "sha256": "3f789650077b5bb8772f7f36daf7948949b06f7a925a11124e685867ecc09e47",
+      "byte_size": 79672905,
+      "storage": "registered",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1483-glagolitic-nsk.nsk-canvases-0241-0320"
+    },
+    {
+      "book_id": "glagolitic-1483-host-formula",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "locus": "Washington PDF p. 248",
+      "form": "Full source PDF",
+      "sha256": "507491347f40a20757edcffe9bf636b2fb3f7d09b9d3db43f52f8067ef1ff43c",
+      "byte_size": 81490454,
+      "storage": "remote",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1483-glagolitic-nsk.loc-scan-50749134"
+    },
+    {
+      "book_id": "glagolitic-1483-host-formula",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "locus": "Library of Congress rbc0001.2022vollb14164, source PDF p. 248, retained p. 1, left column, lines 15–21",
+      "form": "Single page extracted as PDF",
+      "sha256": "e9e2e0d19e027462dc8fbfc21bbed023dc73edc685226af5e9af6ec9397d44ee",
+      "byte_size": 268648,
+      "storage": "registered",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1483-glagolitic-nsk.loc-canon-p248-e9e2e0d1"
+    },
+    {
+      "book_id": "glagolitic-1893-host-formula",
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "locus": "Rome 1893, printed pp. 242–243, PDF pp. 308–309",
+      "form": "Full source PDF",
+      "sha256": "d613911749c4a72ed6cc33093997795d6a01955a4d18cc9776a24dacafb1a8f4",
+      "byte_size": 1323591298,
+      "storage": "remote",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1893-rome-slavonic-parcic.whole-scan-d6139117"
+    },
+    {
+      "book_id": "glagolitic-1893-host-formula",
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "locus": "Rome 1893, printed p. 242, PDF p. 308, right column",
+      "form": "JPEG extracted from PDF",
+      "sha256": "189ef5f26d21cacb8f731f27a9b7a69324ac5bdc0d1b276ee67e754545bc8544",
+      "byte_size": 1764927,
+      "storage": "registered",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1893-rome-slavonic-parcic.canon-p242-189ef5f2"
+    },
+    {
+      "book_id": "glagolitic-1893-host-formula",
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "locus": "Rome 1893, printed p. 243, PDF p. 309, left column",
+      "form": "JPEG extracted from PDF",
+      "sha256": "3d1f6e0fd60cf700126de41cddda5095d1148e3bf00028e7a6a6056aaa5e4781",
+      "byte_size": 1728610,
+      "storage": "registered",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1893-rome-slavonic-parcic.canon-p243-3d1f6e0f"
+    }
+  ],
+  "storage": "Keep the registered facsimiles and literal text under their source-library artifact IDs. The form field distinguishes original files from page extractions, renderings and PDF parts. The full parent PDFs remain external. The two research packets and working copies are temporary. Retain each signed review with its binding and extent.",
+  "independent_review": {
+    "checked_on": "2026-12-28",
+    "scope": "The four Latin selections are accounted for by the legacy west packet and the two Church Slavonic selections by the Glagolitic packet. Each independent image reader recorded the exact extent and exclusions in the signed review linked above.",
+    "reconciliation": "The expected list comprised two October grids of 31 dates, two offertories of 14 and 17 units and two sets of five speeches. All 103 units match the ordered extent lists, comparison sides, passage lines and signed hashes. The six review files match their current bindings and extents. All selected text artifact IDs and passage IDs resolve through the corresponding catalogue records. No stage claims a complete missal.",
+    "limits": "This review reconciles the research packets and independent image collations. It does not establish a direct exemplar, authorize a text parent or count the witnesses as six revisions.",
+    "collations": [
+      {
+        "book_id": "carmelite-1574-october-feasts",
+        "reviewer": "Independent AI reviewer of the Carmelite October calendars",
+        "checked_on": "2026-12-28",
+        "status": "verified",
+        "scope": "All 31 printed dates and feast cells in October, from Remigij through the vigil after Quintini on ARes10417_0019.jpg, corresponding to PDF page 20. This excludes the heading, calendar calculations, solar notice, illustration and the Masses to which the numbers refer."
+      },
+      {
+        "book_id": "carmelite-1621-october-feasts",
+        "reviewer": "Independent AI reviewer of the Carmelite October calendars",
+        "checked_on": "2026-12-28",
+        "status": "verified",
+        "scope": "All 31 printed dates and feast cells in October, from Remigij through the commemoration of Quintini on PDF page 22. This excludes headings, calendar calculations, manuscript interventions and the Masses to which the numbers refer."
+      },
+      {
+        "book_id": "carthusian-1561-offertory",
+        "reviewer": "OpenAI Codex, independent AI reader of the Carthusian offertories",
+        "checked_on": "2026-12-28",
+        "status": "verified",
+        "scope": "BSB bsb10197405, canvas 256. The last two lines in the left column give Quando mittit aquam in calicem dicit after the Gospel blessings. The right column begins De latere and ends with Orate fratres pro me peccatore ad dominum deum nostrum."
+      },
+      {
+        "book_id": "carthusian-1627-offertory",
+        "reviewer": "OpenAI Codex, independent AI reader of the Carthusian offertories",
+        "checked_on": "2026-12-28",
+        "status": "verified",
+        "scope": "BSB bsb10496380, canvases 230–231. The right column of p. 204 runs from the water rubric below the Gospel blessing through Dirigatur. The left column of p. 205 continues with Deinde thurificat and ends the sequence with Orate fratres before In fine Missae dicitur."
+      },
+      {
+        "book_id": "glagolitic-1483-host-formula",
+        "reviewer": "Independent AI reader of the two Glagolitic printings",
+        "checked_on": "2026-12-28",
+        "status": "verified",
+        "scope": "Zagreb, NSK RI-4°-62 a, canvas 246, left column, lines 4–6, and Washington, Library of Congress PDF 248, left column, lines 15–21. Both invitations, the words over bread and cup, and the command of remembrance."
+      },
+      {
+        "book_id": "glagolitic-1893-host-formula",
+        "reviewer": "Independent AI reader of the two Glagolitic printings",
+        "checked_on": "2026-12-28",
+        "status": "verified",
+        "scope": "Rome, printed pp. 242 right and 243 left (PDF 308–309). Both invitations, the words over bread and cup, and the command of remembrance."
+      }
+    ]
+  },
+  "git_parent_authorized": false,
+  "text_inheritance": false
+}

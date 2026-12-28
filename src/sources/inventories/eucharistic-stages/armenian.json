@@ -113,8 +113,8 @@
       "title": "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ ըստ օրինակին տպելոյ ի Հռոմ (Vienna: Mekhitarist monastery, 1858), Pan-Armenian Digital Library copy",
       "url": "https://arar.sci.am/dlibra/publication/292692/edition/268727",
       "kind": "primary-book",
-      "inspection": "Retained 84-image PDF from the work of 2026-10-19 (SHA-256 35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53). Read on 2026-10-22: title PDF 3; Creed printed p. 31 (PDF 33) and anathema and doxology printed p. 32 (PDF 34), at 200 dpi. Armenian OCR used only to find the page. On 26 December 2026 the 84-image PDF was retrieved again and its checksum verified. The title and Creed were checked again and printed pp. 36–42 (PDF 38–44) were read for the dialogue, anaphora and rubrics through the epiclesis. The conclusion on pp. 53–55 (PDF 55–57) and start of the Alleluias on p. [56] (PDF 58) were also checked.",
-      "checked_on": "2026-10-22",
+      "inspection": "Retained 84-image PDF from the work of 2026-10-19 (SHA-256 35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53). Read on 2026-10-22: title PDF 3; Creed printed p. 31 (PDF 33) and anathema and doxology printed p. 32 (PDF 34), at 200 dpi. Armenian OCR used only to find the page. On 26 December 2026 the 84-image PDF was retrieved again and its checksum verified. The title and Creed were checked again and printed pp. 36–42 (PDF 38–44) were read for the dialogue, anaphora and rubrics through the epiclesis. The conclusion on pp. 53–55 (PDF 55–57) and start of the Alleluias on p. [56] (PDF 58) were also checked. The six selections on printed pp. 36–42 were independently checked against the images on 28 December.",
+      "checked_on": "2026-12-28",
       "status": "inspected",
       "limitations": "The title names a Roman exemplar without a year. The comparison covers the Creed, selected passages of the anaphora and the conclusion in the celebrant’s order. It cannot determine which printed copy the editors used."
     },
@@ -1551,7 +1551,7 @@
     {
       "id": "armenian-eucharistic-stages:vienna1858-state",
       "tradition_id": "armenian-eucharistic-stages:catholic",
-      "label": "Khorhrdatetr of the Mekhitarists of Vienna, 1858, following the Roman edition",
+      "label": "Khorhrdatetr of the Vienna Mekhitarists after a Roman exemplar, 1858",
       "date_label": "Vienna, 1858: publication",
       "start_year": 1858,
       "end_year": 1858,
@@ -1592,8 +1592,9 @@
           "claim": "The opening of John 1 is followed by the people’s response and the prayer for protection."
         }
       ],
-      "limitations": "The comparison with Venice 1823 covers the Creed, selected prayers and directions through the epiclesis and the last Gospel. The Ordinary of 1879 remains unavailable for comparison.",
-      "reception": "A printing of the Mekhitarists of Vienna that expressly follows the Roman edition; their price lists still offered it in 1893 beside that of 1879."
+      "limitations": "The title gives no year for the Roman exemplar. The six checked sections run from the opening dialogue through the last petition of the epiclesis. The comparison also considers the Creed and concluding Gospel on the images. The 1879 Ordinary remains unavailable.",
+      "reception": "A printing of the Mekhitarists of Vienna that expressly follows the Roman edition; their price lists still offered it in 1893 beside that of 1879.",
+      "text_binding": "native-book:armenian-1858-badarak-anaphora"
     },
     {
       "id": "armenian-eucharistic-stages:synod-rome-1911",
@@ -3276,7 +3277,7 @@
         {
           "component": "anaphoras",
           "before": "The deacon’s two prompts stop at the verbs for lifting up and giving thanks.",
-          "after": "The deacon invites the people to lift their minds to God in heaven and to thank the Lord with their whole heart.",
+          "after": "The deacon invites the people to lift their minds in the fear of God and to thank the Lord with their whole heart.",
           "locus_before": "Venice p. 46 (PDF 50)",
           "locus_after": "Vienna p. 36 (PDF 38)",
           "evidence": [
@@ -3377,8 +3378,10 @@
           "claim": "The order gives the fuller dialogue and Sanctus. It retains the two verbs after the Sanctus, Christ drinking from the cup, the repeated blessings and the closing petition aloud. It abbreviates John’s prologue."
         }
       ],
-      "limitations": "Vienna names Rome without specifying a year. Direct dependence on Venice 1823 remains unproved. Comparison of the two celebrants’ books covers selected prayers and rubrics. More or fewer words printed for a response or reading cannot establish a change in performance.",
-      "comparison_ids": [],
+      "limitations": "Vienna names Rome without specifying a year. Direct dependence on Venice 1823 remains unproved. Comparison of the two celebrants’ books covers selected prayers and rubrics. More or fewer words printed for a response or reading cannot establish a change in performance. The linked text covers the anaphora. The Creed and Gospel cues were checked separately.",
+      "comparison_ids": [
+        "armenian-1823-to-1858-badarak"
+      ],
       "historical_parentage": "unestablished"
     },
     {

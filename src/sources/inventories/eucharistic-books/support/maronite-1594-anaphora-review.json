@@ -2,26 +2,26 @@
   "schema_version": 1,
   "record_type": "eucharistic-book-collation",
   "book_id": "maronite-1594-anaphora",
-  "title": "Independent collation of five selections from the Anaphora of the Twelve Apostles in the 1594 Maronite Missal",
+  "title": "Independent collation of five selections from the Twelve Apostles in the 1594 Maronite Missal",
   "status": "verified",
   "independent": true,
   "complete_extent_verified": true,
-  "reviewer": "OpenAI Codex, independent AI reader for the 1594 Maronite Missal",
-  "checked_on": "2026-12-27",
-  "binding_sha256": "ae8f2970d04b64c2e36b095c762e0379aab788cff8738a9551c64e8c74a272e9",
-  "extent_sha256": "690406aff931f679468d6bb73a8274151e19b094b8857c0e6c469b10f50c5d89",
+  "reviewer": "Independent AI reader of the Roman and Beirut Maronite witnesses",
+  "checked_on": "2026-12-28",
+  "binding_sha256": "eff525b266d84b2d88d32ff00bcaf7fb33a808fa2213b7cd73acf6937d376707",
+  "extent_sha256": "f09df2a544bdaeaa6a2e5dba58fc393f61f86783c5444bca594a56203e0593cf",
   "witness_sha256": {
     "maronite-1594-rome-medici-ia-pdf": "dbab3b5b32f51018a1b6bcaf2674e1ffe4958ac151ed12fe746c44b1184d83b1"
   },
   "unit_sha256": {
     "maronite-1594-anaphora.01-opening-dialogue": "3bcde386d02ee82c608482a9175674f5827391f75c2e986202ceda2b766b465c",
     "maronite-1594-anaphora.02-institution-bread": "56f9b269f417fff64ff32d8728b0666864ad05dfdca5615cf555c0cf012b3517",
-    "maronite-1594-anaphora.03-institution-chalice": "635cde76a9b75a2e0c59c90ea5d0db1f40dd101e494e78f8d513c61b62873067",
+    "maronite-1594-anaphora.03-institution-chalice": "f61b65a82a22a84cc43b8fb15a256a7c7d34d6d15613e2eecb606d2a4c9fdb46",
     "maronite-1594-anaphora.04-epiclesis-call": "370fde7314420d2fb04704c93716250f8bec4b473095278cfbb3136384919a81",
     "maronite-1594-anaphora.05-epiclesis-consecration": "7c11417135875f9a032f9276b8b4541289a2e8f66ed02928a1bda59212bbed05"
   },
-  "scope": "The five selections on printed pp. 39–42 of the Twelve Apostles section, PDF pp. 127–130. The section heading on PDF p. 126 and the running heads on pp. 127 and 129 identify the anaphora.",
-  "method": "I verified the PDF hash and page count and read the selections from fresh renders with enlarged details. The Latin title on PDF p. 5 and colophon on p. 296 give Rome and 1594. The native title on p. 9 carries a Latin imprint dated 1592. I compared the opening cues on p. 127, lines 4–5, the five lines below the woodcut on p. 128 and the cup passage on p. 129, lines 2–8, through the first Amen. On p. 130, lines 7–8, the response breaks after ܩܘܪܝܐ and resumes with ܐܠܝܣܘܢ. The parallel on p. 121, line 8, shows the two words together with both alaphs. I checked the corrected response and both petitions on p. 130, lines 8–12, through the second Amen. I matched all five passage ranges and hashes to the normalized text and checked the page account against all 300 PDF page numbers.",
-  "normalization_limit": "The consonantal reading keeps the six short cues and responses beginning with ܚܘܒܐ. It omits speaker labels, continuation marks, rubrics, points, crosses and ornaments. The crosses interrupting ܘܒܪܟ in both institution passages do not supply additional words. The bread passage ends with ܕܝܠܝ. Only the cup passage has a following Amen. The cup text reads ܐܪܙܐ and the first petition begins ܘܠܪܐܙܐ. Both petitions include ܢܥܒܕ ܕܢܗܘܐ ܠܦܘܪܩܢܐ ܕܝܠܢ.",
-  "review_limit": "Complete only for the five specified selections. The intervening prayers, other anaphoras and full missal are outside this collation. The two imprints in this copy do not by themselves attest separate textual states or establish a line of descent to a later printing."
+  "scope": "Five selections in the Twelve Apostles, printed pp. 39–42, Rome Medici PDF 127–130. The heading is on PDF 126, with running heads on 127 and 129.",
+  "method": "I inspected fresh renders from the 300-page PDF. The Latin title on PDF 5 and colophon on 296 give Rome 1594. The Syriac title on 9 has an imprint of 1592. I checked the six short cues and replies on 127, lines 4–5, and the five lines over the bread below the woodcut on 128. The next page starts with the direction for the cup. I read 129 from the first black line through the Amen below the second rule. I checked the invocation on 130, lines 7–8, against the uninterrupted parallel on 121, line 8, and read both petitions on 130 through the Amen on line 12. I verified the facsimile digests, the page census including each unit’s loci, the source passage links, the physical lines and all five text hashes.",
+  "normalization_limit": "The blessing over each gift reads ܘܒܪܟ across the printed crosses. The bread passage has ܩܕܝܫܬܐ and ends with ܕܝܠܝ. The first black line of the cup passage instead ends with ܕܟܝܬܐ. In the second line between the two rules, ܪܐܙܐ begins with a dotted resh before alaph. This corrects the previous readings of the adjective and the order of the first two letters. The response to the invocation retains the final alaph of ܩܘܪܝܐ and the initial alaph of ܐܠܝܣܘܢ across the break. The first petition begins ܘܠܪܐܙܐ. The consonantal text omits vocalization, punctuation, crosses, speaker labels and rubrics.",
+  "review_limit": "The two title dates belong to this copy. They do not establish successive textual versions. This review covers all five selections. The intervening prayers, other anaphoras and remaining contents of the missal lie outside the declared extent."
 }

@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.maronite-church.qurbono.1594-rome-medici.anaphora-checked-syriac-5331ef7d"
+edition_id = "edition.maronite-church.qurbono.1594-rome-medici"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful bounded reading transcription of original-language liturgical text from Missale Chaldaicum iuxta ritum Ecclesiae nationis Maronitarum (Rome Medici, 1594) — Anaphora of the Twelve Apostles Core, whose United States copyright term has expired by publication date (1594 (Syriac title 1592)). Derived directly from tracked public-domain facsimile artifact.maronite-church.qurbono.1594-rome-medici.ia-scan-pdf-dbab3b5b without modern translation or editorial reconstruction. Third-party historical text is excluded from Triptych's CC BY 4.0 license."
+provenance = "Rechecked on 2026-12-27 against the original scan. The reading of the invocation response corrects a dropped alaph in the November transcription by lane-t2-syriac. On PDF p. 130, lines 7–8, both the final alaph of ܩܘܪܝܐ and the initial alaph of ܐܠܝܣܘܢ are visible. The parallel on PDF p. 121, line 8, has the pair on a single line. The 2026-12-28 check of PDF 129 confirmed ܕܟܝܬܐ in the cup narrative and ܪܐܙܐ at the start of the mystery of faith. The bread narrative retains ܩܕܝܫܬܐ."
+retrieved = "2026-11-25"
+sha256 = "5331ef7d0a011bb9dd396a533db830e7e06ae0549f7234ec90a2849091b76606"
+byte_size = 1033
+path = "src/sources/works/maronite-church/qurbono/editions/1594-rome-medici/artifacts/anaphora-checked-syriac-5331ef7d/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.maronite-church.qurbono.1594-rome-medici.ia-scan-pdf-dbab3b5b"
+transformation = "Consonantal Classical Syriac in UTF-8 NFC. Use single spaces and one LF-terminated line per selection. Retain the printed consonants of the abbreviated cues and responses. Omit vowel points, seyame, pronunciation and abbreviation marks, punctuation, crosses, elongation, page furniture, red rubrics, speaker labels, continuation marks and parallel Garshuni or Arabic. Join the parts of ܘܒܪܟ separated by red crosses. Supply no missing text."
+notes = "Five selections from the Twelve Apostles in the 1594 Medici printing, PDF pages 127–130. These include the opening cues, the words over bread and cup, the invocation with its response and the two petitions. Intervening prayers and rubrics are outside the selection."

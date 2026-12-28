@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "carthusian-1627-offertory",
+  "title": "Carthusian Missal, Lyon 1627, water in the chalice through Orate fratres",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "All earlier material, including the Gloria and Credo",
+    "All later material, including the Canon and concluding rites",
+    "Running heads, leaf or page numbers, catchwords and marginal references"
+  ],
+  "scope": "The complete printed sequence from Quando mittit aquam through Orate fratres pro me peccatore ad Dominum Deum nostrum, including the directions for offering the chalice and incensing the altar. The Lavabo ends with laudis tuae and a direction to continue for two or three verses. No further verses are supplied. The next section starts In fine Missae dicitur.",
+  "transcribed_by": "AI source transcriber for the Carthusian Missal, Lyon 1627, water in the chalice through Orate fratres",
+  "stage_ids": [
+    "latin-uses:carthusian-1627"
+  ],
+  "catalogue_witness_ids": [
+    "western:carthusian-1627"
+  ],
+  "components": [
+    "ordinary",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1627",
+    "start_year": 1627,
+    "end_year": 1627,
+    "evidence": [
+      {
+        "source_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.canvas-00007",
+        "locus": "BSB canvas 7, title and Lyon imprint of 1627. The title dates the chapter to 1622."
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "bsb10496380-230",
+      "edition_id": "edition.carthusian-order.missale-cartusiense.1627-lyon-pillehotte",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00230-24435bff",
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.canvas-00230",
+          "locus": "Printed p. 204, right column from Quando mittit aquam through Dirigatur. The catchword Deinde anticipates the incensing rubric."
+        }
+      ]
+    },
+    {
+      "id": "bsb10496380-231",
+      "edition_id": "edition.carthusian-order.missale-cartusiense.1627-lyon-pillehotte",
+      "artifact_id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00231-249f27c4",
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.canvas-00231",
+          "locus": "Printed p. 205, left column from Deinde thurificat through Orate fratres, before In fine Missae dicitur."
+        }
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/carthusian-1627-offertory-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/carthusian-1627-offertory-review.json",
+  "units": [
+    {
+      "unit_id": "unit.carthusian-1627.offertory.01",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "water-rubric"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-water-rubric",
+      "text_sha256": "b5443514ab16c2095b8cf0223260fc4398b7454ae7da9d4b49eb9179c462eb33",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.02",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "de-latere"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-de-latere",
+      "text_sha256": "af68cc13578765f6e05b3809e2c3a1913437810979edadbace6d6ee716ff5f6c",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.03",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "handwashing-rubric"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-handwashing-rubric",
+      "text_sha256": "bf6505e27450eeb48f915e0ff64ae7ab65cbfbf6876150cc79684e9af60b41c5",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.04",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "lavabo"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-lavabo",
+      "text_sha256": "fd829a3ef9e222860bf0df55b5c53eefa694b7e8d672a78d949de87c7a04687c",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.05",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "further-verses"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-further-verses",
+      "text_sha256": "0d6142eeb07e24a8bf56fa971e6f153b4a81dc945aabc5c81b2dcca3529b4dee",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.06",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "offering-rubric"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-offering-rubric",
+      "text_sha256": "a6c8923069e608f4acaf459a1b4353e50181b1f20cc119a2ed481108f31bd95a",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.07",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "in-spiritu"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-in-spiritu",
+      "text_sha256": "a969c46779c453979d3e83a8d0a23bb540885cb1105c5de40fc2b4a9e823ec5d",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.08",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "placing-rubric"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-placing-rubric",
+      "text_sha256": "776d003484d36de1295a55a132ab1ad63dc230db12e44bc2928c264c6a041808",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.09",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "placing-in-nomine"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-placing-in-nomine",
+      "text_sha256": "df7ca26549d05bd3ac6c4571628d04e285d92f10f7db91d1d4c5eb282105a249",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.10",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "thurible-rubric"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-thurible-rubric",
+      "text_sha256": "b8974c0ce992765f58baca7be441b164b24134794613c25ba37f7f63ba9448c9",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.11",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "dirigatur"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10496380-230",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-dirigatur",
+      "text_sha256": "cb8953683e8a257790379216837db7dd41df0e75f8e1010ddaf842fe1dca90a0",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.12",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "incensing-rubric"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-231",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-incensing-rubric",
+      "text_sha256": "5d9bce420493a343800eb3b6c48b35de29110d41d6d036f646f40a618e15806d",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.13",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "incensing-in-nomine"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "bsb10496380-231",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-incensing-in-nomine",
+      "text_sha256": "591a2c7206d3cace2b845f84254d8a1235fcafb51f19ebbbe9cc500b808b2954",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.14",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "circle-rubric"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-231",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-circle-rubric",
+      "text_sha256": "3178d3ee8509583cab5d16fa8a6b500fec502a6d6c289387bef10667d733335e",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.15",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "altar-rubric"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-231",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-altar-rubric",
+      "text_sha256": "a6483253c5d5e7d2cd4c533df43fe47b8cc94c8f00de348800c8b0be0f62edc9",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.16",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "turning-rubric"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bsb10496380-231",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-turning-rubric",
+      "text_sha256": "24806a99ad289e70792c2d5b1f5d9b8996753ac7d5a972520d02aa1d35afb4c0",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    },
+    {
+      "unit_id": "unit.carthusian-1627.offertory.17",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "orate-fratres"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "invitation",
+      "witness_id": "bsb10496380-231",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-orate-fratres",
+      "text_sha256": "62c688f3f09ec6d0e188ce8741c099c609eaae90913f947dedc91d9b25fd287c",
+      "normalization": "Expand contractions and the sign for et. Normalize long s to s, i/j to i (I in Iesu), u/v by sound and ligature or tailed e to ae. Omit accents and join initials and divided words. Render each printed red cross as ✠. Keep the printed stops and omit the repeated catchword Deinde."
+    }
+  ]
+}

@@ -12356,10 +12356,37 @@ stages = ["maronite-rome1762-1763"]
 
 [[changes]]
 use = "maronite"
+part = "dialogue"
+state = "reworded"
+says = "In the Twelve Apostles the three opening cues now run together without the responses between them."
+pin = "eebdd64b64a8"
+transition = "maronite-1594-to-1762-twelve-apostles"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "The people’s Amen after the words over the bread is already printed here. The blessing still leads directly to breaking the bread."
+pin = "c2a3081cdb35"
+transition = "maronite-1594-to-1762-twelve-apostles"
+change = 1
+
+[[changes]]
+use = "maronite"
+part = "epiclesis"
+state = "reworded"
+says = "The printer shortens the Kyrie after “Answer me, Lord” to ܩܘܪ."
+pin = "87c41d52c858"
+transition = "maronite-1594-to-1762-twelve-apostles"
+change = 2
+
+[[changes]]
+use = "maronite"
 part = "anaphoras"
 state = "removed"
-says = "Eight anaphoras remain, of thirteen or fourteen. Scholars count them differently."
-pin = "59227fd4b1d9"
+says = "The book gives eight anaphoras followed by a separate order for signing the chalice on Good Friday."
+pin = "1b5f9d519ce6"
 transition = "maronite-reduction1763"
 change = 0
 
@@ -12367,8 +12394,8 @@ change = 0
 use = "maronite"
 part = "anaphoras"
 state = "removed"
-says = "James, Matthew the Shepherd, John Chrysostom, Dionysius and Cyril have no heading in the copy that was read."
-pin = "c72c5808f00b"
+says = "The headings include James and Xystus. They omit Eustathius, Matthew the Shepherd, John Chrysostom, Dionysius and Cyril."
+pin = "c17f428fd73b"
 transition = "maronite-reduction1763"
 change = 1
 
@@ -12419,8 +12446,8 @@ change = 0
 use = "maronite"
 part = "anaphoras"
 state = "moved"
-says = "The same eight anaphoras stand in another order."
-pin = "3c8f0c1608d3"
+says = "In the 1908 copy the other seven anaphoras keep their relative order."
+pin = "0bc7a52e7929"
 transition = "maronite-reorder1888"
 change = 1
 
@@ -12441,6 +12468,24 @@ id = "1908"
 title = "Dibs’s edition, printed again"
 texts = ["maronite/1908"]
 stages = ["maronite-dibs1908-twelve-apostles"]
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "Compared with Rome 1762, Beirut adds “and sanctified” before the breaking of the bread. Both books print the people’s Amen."
+pin = "de9d285267ca"
+transition = "maronite-1762-to-1908-twelve-apostles"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "Beirut also adds “and sanctified” before giving the cup. Both books retain the Amen."
+pin = "2e88b6ead08c"
+transition = "maronite-1762-to-1908-twelve-apostles"
+change = 1
 
 [[changes]]
 use = "maronite"
@@ -14669,7 +14714,7 @@ pin = "59aa1b3165c1"
 transition = "armenian-eucharistic-stages:rome1677-venice1823-reception"
 change = 0
 
-# ---- Armenian, 2007
+# ---- Armenian, 1858
 
 [[events]]
 use = "armenian"
@@ -14691,8 +14736,8 @@ change = 0
 use = "armenian"
 part = "dialogue"
 state = "added"
-says = "The deacon’s calls now spell out that the people should lift their minds to God in heaven and thank the Lord with their whole heart."
-pin = "8ba279f97cb7"
+says = "The deacon’s calls now spell out that the people should lift their minds in the fear of God and thank the Lord with their whole heart."
+pin = "61261517a395"
 transition = "armenian-eucharistic-stages:venice1823-to-vienna1858"
 change = 1
 
@@ -15502,8 +15547,8 @@ stages = ["alexandrian-stages-gabriel-ii-1131-1145", "oriental-depth-2026-12:gab
 use = "coptic"
 part = "anaphoras"
 state = "rubric"
-says = "Only the three known prayers may be used: Basil, Gregory and Cyril. Some people in Upper Egypt still used others; pieces of at least thirteen survive."
-pin = "5bdcb2e1358f"
+says = "Gabriel names Basil, Gregory and Cyril. Other anaphoras require the patriarch’s examination. The White Monastery fragments also preserve a prayer of Thomas."
+pin = "b20c4a400761"
 transition = "alexandrian-stages-monbve-to-gabriel-ii"
 change = 0
 
@@ -19691,11 +19736,37 @@ stages = ["western-orders-2026-12:dominican-1596-castrucci"]
 
 [[changes]]
 use = "dominican"
+part = "canon"
+state = "reworded"
+says = "Over the chalice “deditque” replaces “et dedit”."
+pin = "f6cebe7c8620"
+transition = "western-orders-2026-12:dominican-1553-to-1596-castrucci"
+change = 1
+
+[[changes]]
+use = "dominican"
 part = "communion"
 state = "reworded"
 says = "The prayer “Domine Iesu Christe” ends with “cum eodem Patre” where the Venice printing of 1553 had “cum eodem Deo Patre”."
 pin = "a5a11384bbf5"
 transition = "western-orders-2026-12:dominican-1553-to-1596-castrucci"
+change = 0
+
+# ---- Dominican, 1600
+
+[[events]]
+use = "dominican"
+id = "1600"
+title = "The Sessa printing at Venice"
+stages = ["western-orders-2026-12:dominican-1600-sessa"]
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "added"
+says = "For the third prayer on Advent Sunday the printer adds “in vnitate eiusdem Spiritus” after “Per dominum”."
+pin = "2d4e334e4459"
+transition = "western-orders-2026-12:dominican-1596-to-1600-sessa"
 change = 0
 
 # ---- Dominican, 1603
@@ -19707,6 +19778,51 @@ title = "Master General Xavierre’s Missal"
 acts = ["latin-missal/praedicatorum-xavierre-1603"]
 stages = ["latin-uses:dominican-1603"]
 texts = ["dominican/1603"]
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "removed"
+says = "The same third prayer on Advent Sunday closes in print with “Per.”"
+pin = "5ea9e7d79157"
+transition = "western-orders-2026-12:dominican-1600-to-1603-xavierre"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "reworded"
+says = "The words over the chalice now begin “Simili modo post quam”. The 1596 printing has “postea quam”."
+pin = "bea0c87414b0"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 2
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "reworded"
+says = "In “Unde et memores” the words “nos tui servi” change order to “nos servi tui”."
+pin = "cbee8f5a4cee"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 3
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "moved"
+says = "The Sundays beginning “Omnes gentes” and “Ecce Deus” receive the collects previously printed for the Sundays following them."
+pin = "4cbbc2decd31"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 4
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "moved"
+says = "“Omnes gentes” takes Matthew 7 and “Ecce Deus” takes Luke 19. Each keeps its earlier Epistle."
+pin = "cc65059c54f6"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 5
 
 [[changes]]
 use = "dominican"
@@ -20061,8 +20177,8 @@ change = 0
 use = "dominican"
 part = "end"
 state = "added"
-says = "Every priest must now say the beginning of John’s Gospel at the end of Mass. Before, the Order had not done so."
-pin = "2e64c1f43f88"
+says = "The general chapter at Rome requires every priest of the Order to say the beginning of John’s Gospel after Mass."
+pin = "aa0b3c659b58"
 transition = "orders-lyon:salamanca-to-1589"
 change = 0
 
@@ -20818,6 +20934,15 @@ use = "carthusian"
 id = "1627"
 title = "The Missal of Lyon"
 stages = ["latin-uses:carthusian-1627"]
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "reworded"
+says = "In offering the chalice the priest says “suscipiamur a te Domine” where the Pavia printing has “suscipiamur domine a te”."
+pin = "bde60508fe43"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 2
 
 [[changes]]
 use = "carthusian"
@@ -24050,6 +24175,11 @@ name = "Offertory prayers"
 group = "Offering"
 
 [[uses.parts]]
+id = "canon"
+name = "The Canon"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
 id = "communion"
 name = "Communion of the people"
 group = "Communion"
@@ -24087,21 +24217,48 @@ stages = ["latin-uses:braga-1558"]
 use = "braga"
 part = "opening"
 state = "added"
+says = "After the answer to “Introibo” come “Our help” and its response. The priest bows before the confession."
+pin = "47ba6425e5ca"
+transition = "latin-uses:braga-1538-1558-opening-canon-procession"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "reworded"
+says = "The space for a fourth name after the king disappears. In the commemoration of the living two spaces replace one."
+pin = "9372d563c3e7"
+transition = "latin-uses:braga-1538-1558-opening-canon-procession"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "removed"
+says = "At the church door the refrain after “Plebs Hebrea” leads straight to the striking of the door. The four extra verses and the cathedral blessing of 1538 are absent."
+pin = "5ed77fd02de2"
+transition = "latin-uses:braga-1538-1558-opening-canon-procession"
+change = 2
+
+[[changes]]
+use = "braga"
+part = "opening"
+state = "added"
 says = "The opening prayers are fixed, with the Hail Mary."
-pin = "dd2a332446c7"
+pin = "69954f7da418"
 transition = "latin-uses:braga-limpo-ordo"
 change = 0
-names = "Fixed opening prayers with Ave Maria"
+names = "fixed opening prayers including Ave Maria"
 
 [[changes]]
 use = "braga"
 part = "offertory"
 state = "added"
 says = "Offertory prayers are added."
-pin = "90cefaa299df"
+pin = "4e40ad0ecef7"
 transition = "latin-uses:braga-limpo-ordo"
 change = 0
-names = "offertory prayers added"
+names = "additional offertory prayers"
 
 [[changes]]
 use = "braga"
@@ -24148,6 +24305,24 @@ id = "1924"
 title = "The Missal approved by Pius XI"
 acts = ["latin-missal/decretum-missalis-bracarensis-1924"]
 stages = ["latin-uses:braga-1924"]
+
+[[changes]]
+use = "braga"
+part = "opening"
+state = "rubric"
+says = "The direction to strike the breast three times now appears within the confession. An earlier instruction in the 1558 book already called for the gesture."
+pin = "7ce70a13396e"
+transition = "latin-uses:braga-1558-1924-succession"
+change = 4
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "The priest again has a place for his name after the king, as in 1538. Both spaces in the commemoration of the living remain."
+pin = "f3a74869b8d2"
+transition = "latin-uses:braga-1558-1924-succession"
+change = 5
 
 [[changes]]
 use = "braga"
@@ -25031,6 +25206,15 @@ stages = ["slavonic-roman:1494-senj"]
 use = "glagolitic"
 part = "canon"
 state = "reworded"
+says = "Senj prints vasь in the words over the cup and adds ubo after Siě in the command of remembrance."
+pin = "d3c9cec3ed8e"
+transition = "slavonic-roman:1483-to-1494"
+change = 1
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
 says = "Over the bread the 1483 printing puts the short word bo before the verb. Senj puts the verb first and follows it with ubo."
 pin = "242ed30ada45"
 transition = "slavonic-roman:1483-to-1494"
@@ -25043,6 +25227,15 @@ use = "glagolitic"
 id = "1528"
 title = "Modrušanin’s Venice Missal"
 stages = ["slavonic-roman:1528-venice-modrusanin"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Venice returns to vi over the cup. The command again goes straight from Siě to eliko."
+pin = "2e2f054ab1e3"
+transition = "slavonic-roman:1494-to-1528"
+change = 1
 
 [[changes]]
 use = "glagolitic"
@@ -25061,6 +25254,24 @@ id = "1531"
 title = "Bishop Kožičić’s Missal, Rijeka"
 acts = ["latin-missal/slavonico-fluminis-1531"]
 stages = ["slavonic-roman:1531-rijeka-kozicic"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The Rijeka printing has vasь and izliet where Venice has vi and izlivaet."
+pin = "cc86ba129c32"
+transition = "slavonic-roman:1528-to-1531"
+change = 1
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "The formulas over bread and cup now stand out in larger type on separate lines. The command returns to smaller type."
+pin = "2fa0f597ad02"
+transition = "slavonic-roman:1528-to-1531"
+change = 2
 
 [[changes]]
 use = "glagolitic"
@@ -25115,6 +25326,42 @@ id = "1893"
 title = "Parčić’s Missal"
 acts = ["latin-missal/slavonico-1893"]
 stages = ["slavonic-roman:1893-witness"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Both invitations begin Priměte where the 1483 printing has Primite. The five words over the bread agree."
+pin = "2082f2e3d2df"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "In the formula over the cup “izlietь se” takes the place of “izlivaet se” in the 1483 printing."
+pin = "b8fdb8f08570"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 1
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The command of remembrance uses “tvoriti budete” and then “sьtvorite”. The 1483 book has “tvorite” twice."
+pin = "15ed83eba7a4"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 2
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "The priest is told to set the chalice on the corporal before the command of remembrance. In 1483 no direction separates the two utterances."
+pin = "c2986db50538"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 3
 
 [[changes]]
 use = "glagolitic"
@@ -39227,6 +39474,24 @@ use = "low-countries"
 id = "1540-tournai"
 title = "The Tournai Missal sold in Antwerp"
 stages = ["western-originals-batch3:tournai-1540"]
+
+[[changes]]
+use = "low-countries"
+part = "readings"
+state = "rubric"
+says = "Sundays IV and VIII are counted after Trinity. Both Epistles retain their passages from Romans 8. The printer gives the chapter number only on Sunday IV."
+pin = "3335ef645c00"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 7
+
+[[changes]]
+use = "low-countries"
+part = "pray"
+state = "reworded"
+says = "The collect for Sunday VIII reads “non fallitur” where the printing of 1498 has “non fallit”."
+pin = "66a970d016e1"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 8
 
 [[changes]]
 use = "low-countries"
@@ -54424,7 +54689,7 @@ steps = [
   { at = "coptic/1131.anaphoras" },
   { at = "armenian/1513.anaphoras" },
   { at = "malabar/1599.anaphora", says = "The anaphoras of Theodore" },
-  { at = "maronite/1763.anaphoras", says = "Eight anaphoras" },
+  { at = "maronite/1763.anaphoras", says = "The book gives eight anaphoras" },
   { at = "geez/1945.anaphoras" },
   { at = "maronite/1973.anaphoras" },
   { at = "malankara/1987.anaphora" },

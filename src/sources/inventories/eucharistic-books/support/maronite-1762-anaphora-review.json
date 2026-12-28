@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "maronite-1762-anaphora",
+  "title": "Independent collation of five selections from the Twelve Apostles in the 1762 Maronite Missal",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "Independent AI reader of the Roman and Beirut Maronite witnesses",
+  "checked_on": "2026-12-28",
+  "binding_sha256": "33dba92a0ff4e3d9f0035b9eac8bb7f3e67d01fab80f19fe942ec779ceff89b2",
+  "extent_sha256": "90f421d37aded3cae18341861c773f01a8a16f925469fe5f62f91b1d005936b2",
+  "witness_sha256": {
+    "onb-1082c8fc-194": "3b2d9a79aaff61cc7ef022e7cc9442477db7cf1ff50ff8d22a05da7bd71dc294",
+    "onb-1082c8fc-192-191": "97b285cb129189d266c7b38f299d502480e3de7346c66273525e4c0b93c41e9b",
+    "onb-1082c8fc-189": "cdc00c28e554d88fbdea402037b2c871645d7b84d76f3380b8fd165ad792bf75"
+  },
+  "unit_sha256": {
+    "maronite-1762-anaphora.01-opening-dialogue": "46fec1aa7f402afbb72034e196f00b117b64045f10e978740933b69d5dbec691",
+    "maronite-1762-anaphora.02-institution-bread": "a04f866fe7d66a99874963c9612647fe894bd4ec9c645fade50e1545ea4fc3c5",
+    "maronite-1762-anaphora.03-institution-chalice": "f61b65a82a22a84cc43b8fb15a256a7c7d34d6d15613e2eecb606d2a4c9fdb46",
+    "maronite-1762-anaphora.04-epiclesis-call": "7162dafe508c19b91c84b72225ca3957993c086426a9bbdb5d3894ed114bf26e",
+    "maronite-1762-anaphora.05-epiclesis-consecration": "7c11417135875f9a032f9276b8b4541289a2e8f66ed02928a1bda59212bbed05"
+  },
+  "scope": "Five selections of the Twelve Apostles in the Austrian National Library copy 22.D.32 ALT PRUNK. Printed pp. 171, 173–174 and 176 correspond to canvases 194, 192–191 and 189.",
+  "method": "I checked the Komarek imprint of 1762 on canvas 430, the approval of 10 April 1763 on 3 and the heading on 196 against the 434-canvas manifest. I read the three cues in the first full line below the two columns on 194. I checked the original images under the Last Supper illustration on 192 through the first nine lines on 191, then the invocation, response and both petitions on 189 through the second Amen on line 5. I extracted the two JPEG streams from the facsimile PDF and matched each byte for byte to its ZIP member and the original IIIF image in reading order. I verified the facsimile digests, the page census including each unit’s loci, the source passage links, the physical lines and all five text hashes.",
+  "normalization_limit": "The Amen before the opening cues belongs to the peace. In the bread narrative, ܩܕܝܫܬܐ appears at the start of the second line. The blessing ܘܒܪܟ leads directly to ܘܩܨܐ. An Amen follows the large formula before the cup rubric. The cup opens on the last line of p. 173 through ܢܣܒ. Count the catchword ܒܐܝܕܝܐ once, at the head of p. 174. The third word there is ܕܟܝܬܐ. The blessing leads directly to ܘܝܗܒ. The second large line has ܪܐܙܐ and the fifth is followed by the response. I retained the three consonants of the abbreviated reply ܩܘܪ on p. 176. The consonantal text omits vocalization, punctuation, crosses, speaker labels and rubrics.",
+  "review_limit": "The two dates document this copy. The approval names the 1716 missal without supplying readings from it or identifying a particular exemplar. This review covers all five selections. The intervening prayers, other anaphoras and remaining contents of the missal lie outside the declared extent."
+}

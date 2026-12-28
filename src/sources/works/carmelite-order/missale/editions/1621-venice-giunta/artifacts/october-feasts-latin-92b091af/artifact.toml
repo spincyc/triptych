@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.carmelite-order.missale.1621-venice-giunta.october-feasts-latin-92b091af"
+edition_id = "edition.carmelite-order.missale.1621-venice-giunta"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Faithful Latin transcription of the 1621 printing, public domain in the United States by expiration of its publication term. The transcription contains no modern translation, editorial reconstruction or source image. The historical text is excluded from Triptych’s CC BY 4.0 license."
+provenance = "Direct reading of October calendar, PDF page 22. October calendar, PDF page 22. Days 1–31, from Remigij through the vigil and the commemoration of Quintini. The carryover virg. 413 completes the entry for day 21."
+retrieved = "2026-12-28"
+sha256 = "92b091af4c6326781b4d18bc87aba363d5f5a85c665235f758e2162b8cae82c9"
+byte_size = 755
+path = "src/sources/works/carmelite-order/missale/editions/1621-venice-giunta/artifacts/october-feasts-latin-92b091af/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.carmelite-order.missale.1621-venice-giunta.pdf-page-22-image-87dc3360"
+transformation = "Transcribe days 1–4 and 6–31 in print order. The day 5 reading is retained separately as a single-line passage. A numeral alone records an empty feast cell. Keep printed dates, abbreviations, macrons, spelling, case and stops. Normalize long s to s and ligature or tailed e to ae. Join continuations and regularize spaces. Retain ampersands. Omit the continuation mark before virg. 413 and disregard handwritten changes. Write one NFC UTF-8 line per unit, each ending in LF."
+notes = "All 31 printed date numerals and their feast cells for October, including commemorations, ranks, local qualifications, vigils and references as printed. A date numeral alone marks an empty feast cell in this column. It says nothing about observance elsewhere."
