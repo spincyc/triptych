@@ -274,3 +274,31 @@ with Pandoc 3.11 and Python Markdown 3.11.4 kept all 32 anchors in
 order and 74 footnotes. Its SHA-256 is
 `a224f7edc9634d67d249c8a7bea85d4d37a858c8967f61caa7e00528b8f61118`.
 Fresh independent reviews remain open. No print proof was made.
+
+## English concise study, author submission 2
+
+I compared all six questions with the expansive study after
+integration. The changes to four shared registers leave the cited
+arguments intact. In Philippians VII Chrysostom explains why a king
+can put aside the purple. Thomas, Philippians II, lecture 2, explains
+how the Son can assume the condition of a servant while remaining
+God. In Psalm 21 the man Augustine describes in Expositions XXII,
+1–3 asks to keep or recover his prosperity. In Bellarmine's second
+explanation Christ already desires our redemption. I checked those
+passages and the distinction in Matthew between the request to watch
+in 26:38 and the prayer at Communion in 26:42.
+
+I counted 3,899 substantive words by the previous method, 441 and
+392 in the two parts of Themes and Movement and 3,066 in the
+commentary. The six synthesis components, their sources and the
+inventory of 32 appointments agree with the selected entrypoint.
+The refresh, content schema, component, generation metadata, web
+eligibility and synthesis preflight checks passed. The checks covered
+73 bindings, ten restricted sources, 114 chronology assertions,
+48 orientation rows and eight references.
+
+The isolated Markdown conversion retained all 39 footnotes.
+Its SHA-256 is
+`a7acd9e4eb279e2d1aae24aae469aa5973dc1179f27323d5c907075445f81b83`.
+The reader text and contribution record are unchanged. Fresh
+independent review remains open. No site or print proof was built.

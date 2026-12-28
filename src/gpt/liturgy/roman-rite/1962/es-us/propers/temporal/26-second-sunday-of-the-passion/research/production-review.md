@@ -95,3 +95,37 @@ de los textos 827, 838 y 843. Su SHA-256 es
 `745e979a4689f8937bc17d5a6ba0fec56a4eaed353ae70439df8ad538c492b86`.
 Esta comprobación de autor no incluye revisión independiente ni prueba
 impresa.
+
+## Comprobación de la síntesis tras la integración · derive-synthesis-0002
+
+El 28 de diciembre de 2026 se corrigió una frase de «El cáliz que pasa
+de unos a otros» (SYN-COM-001). El Evangelio breve solo se admite en
+la segunda o tercera Misa del celebrante si es rezada. En esa Misa el
+celebrante lee en voz alta la antífona de la Comunión. Se comprobó en
+el Misal de 1962, pp. XXXV y LXIII, rúbrica general 511 i y *Ritus
+servandus* XI, 1, y pp. 140–141, rúbrica 11 y nn. 851 y 854. La síntesis
+conserva la relación entre Mt 27, 45-52 y la segunda oración de Jesús
+en el huerto sin dar por supuesto el canto en esa Misa.
+
+Las nuevas entradas de los índices para Jn 12, 2 y Lc 19, 10 no afectan
+a la explicación del hosanna ni a la paz en el cielo en Lc 19, 38.
+Se cotejaron el fragmento 19.36 de san Cirilo y la cuarta antífona,
+que anuncia paz en la tierra. Se verificaron las cinco citas en bloque
+con Torres Amat, t. III, col. 15, el griego del Crisóstomo sobre los
+amigos, el latín de santo Tomás sobre Mt 26, 42 y 27, 46 y el de
+Belarmino sobre el Sal 68, t. I, p. 448. Al explicar la petición del
+cáliz se distinguen el bien de los miembros por quienes bebe el Señor
+y el ejemplo que reciben de él en la explicación atribuida a san Hilario.
+
+Con el criterio anterior se contaron 3425 palabras de exposición,
+809 en los temas y 2616 en el comentario. Pasaron los controles de
+componentes, procedencia, esquema y contenido, incluidas las cuatro
+pruebas de español, las siete referencias, las 101 vinculaciones y las
+48 filas de la cronología. Las 32 claves y el orden de los componentes
+coinciden en los dos idiomas.
+
+Se verificaron los 16 archivos de la síntesis. La conversión de prueba
+(SHA-256 `8b10f2acb464424263793ef2ec4404c494bb9ebf3971271cae2b5a17408ecd41`)
+solo cambió en la frase corregida y la fecha de revisión provisional.
+Esta comprobación de autor no comprende la revisión independiente, la
+inspección de la edición web definitiva ni una prueba impresa.
