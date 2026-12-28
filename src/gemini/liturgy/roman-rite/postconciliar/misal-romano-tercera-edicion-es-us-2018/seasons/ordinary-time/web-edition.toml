@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/seasons/ordinary-time"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-28"
+inspected = "2026-12-28"
+inspected_by = "Gemini 4 Neon, Antigravity Spanish post-cold-review remediation & verification"
+inspection = "Site renderer HTML and Markdown audit against canonical TeX sources and compiled 68-page PDF (0 LaTeX errors, 0 Overfull \\hbox warnings; no headless Chromium viewport capture inside sandbox). All 40 internal fragment links resolved, zero raw TeX macros, zero empty table headers, all 2026-2036 calendar years intact, all Appendix B hymn stanzas separated by blank-line paragraphs and verified to parse cleanly in CommonMark/Pandoc HTML. 45442 rendered Markdown tokens (44589 alphanumeric content words; 26479 body prose words across Chapters 1-10). Markdown SHA-256 0dd70851eac596beea23000187d5905dade1f5d75cc0c2e998fe8b120e2a61b2."

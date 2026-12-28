@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/seasons/epiphany"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-28"
+inspected = "2026-12-28"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish authoring & verification"
+inspection = "Site renderer Markdown audit against TeX sources and compiled 50-page PDF (no headless Chromium viewport capture inside sandbox). All 39 fragment links resolved. Zero raw TeX macros, zero empty table headers, separate stanza paragraphs for Crudelis Herodes and O sola magnarum urbium, all 2026-2036 calendar years intact. 33387 rendered words. Markdown SHA-256 459c0c53aae73a3c4be1c64fb26316b7867644968929e92eea1528725c178616."

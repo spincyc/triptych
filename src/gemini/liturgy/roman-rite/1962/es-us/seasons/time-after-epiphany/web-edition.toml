@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/seasons/time-after-epiphany"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-28"
+inspected = "2026-12-28"
+inspected_by = "Gemini 3.1 Pro, Antigravity Spanish seasonal handbook verification"
+inspection = "Post-remediation site renderer Markdown and 62-page compiled PDF audit against frozen TeX sources (no headless Chromium viewport capture inside sandbox). All 46 fragment links resolved across 16 anchors. Zero raw TeX macros, zero empty table headers, zero raw backticks outside the Triptych rights footer, zero raw dollar signs or malformed quotes in Ch. 8 math notation, zero unresolved cross-references, all 11 calendar years 2026-2036 intact, all hymn stanzas cleanly separated in both Markdown and PDF, and D Referencias present in print TOC. 40525 rendered words (39556 prose words). Markdown SHA-256 dcdc6621f88c66ec974d54d3e91b782ac5b8228d915896e85c911c8dc8b64f47."
