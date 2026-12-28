@@ -1,0 +1,115 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-27",
+  "subject": "Latin postils and commentaries on 2 Paralipomenon and 1 Esdras",
+  "bound": "At 81a2b1f2df, 126 Clementine verses in these two books had one distinct work. The screen covered 2 Paralipomenon 4, 6, 10, 33 and 34 and 1 Esdras 4 and 7–10. Count each verse from that initial list once if any selection here reaches it. Count passages by work and primary book. The separate Haydock review does not enter these counts.",
+  "results": {
+    "2Par": {
+      "initial_single_work_verses": 72,
+      "latin_passages": {
+        "work.hugh-of-saint-cher.postilla-in-totam-bibliam": 47,
+        "work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam": 15
+      },
+      "initial_verses_reached_by_these_latin_selections": 66,
+      "initial_verses_outside_these_latin_selections": [
+        "4:15",
+        "10:9",
+        "10:10",
+        "10:12",
+        "10:13",
+        "10:14"
+      ]
+    },
+    "1Esd": {
+      "initial_single_work_verses": 54,
+      "latin_passages": {
+        "work.hugh-of-saint-cher.postilla-in-totam-bibliam": 22,
+        "work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam": 19,
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": 13
+      },
+      "initial_verses_reached_by_these_latin_selections": 53,
+      "initial_verses_outside_these_latin_selections": [
+        "4:22"
+      ]
+    }
+  },
+  "witnesses": [
+    {
+      "edition_id": "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1",
+      "source_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634911/manifest",
+      "sha256": "4a049774a410449d6dc57d4b9bd6a25dd0f784c02caa1c5f46ce04b78b270244",
+      "byte_size": 898542,
+      "selected_canvases": {
+        "2Par": [
+          689,
+          691,
+          692,
+          696,
+          716,
+          717
+        ],
+        "1Esd": [
+          726,
+          730,
+          731,
+          732,
+          733
+        ]
+      },
+      "review": "Read the small type keyed to the biblical columns in the Venice printing. The note on prayer in a dedicated church at 2 Paralipomenon 6:26 crosses from canvas 691 to 692. The note beginning Usque ad under 1 Esdras 7:22 explicitly raises the apparent difficulty in 7:20. The images remain remote. The links identify this printed recension."
+    },
+    {
+      "artifact_id": "artifact.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.ia-vol-2-pdf-4a77b000",
+      "selected_pdf_pages": {
+        "2Par": [
+          38,
+          39,
+          40,
+          41,
+          63,
+          64
+        ],
+        "1Esd": [
+          72,
+          73,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      "review": "Read the marginal postil in the Boston Public Library scan, volume II. Preserve the raised sign before orationis in the division of Solomon’s prayer and the contracted forms of rōcinator in the explanation of Reum’s office. A printed psalm number of 121 in the discussion of the ark was retained. The actual words quoted and interpreted there identify Clementine Psalm 131:10."
+    },
+    {
+      "artifact_id": "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.rome-pdf-9df7823e",
+      "selected_pdf_pages": {
+        "1Esd": [
+          81,
+          85,
+          86,
+          89,
+          91,
+          92,
+          95,
+          96
+        ]
+      },
+      "review": "Read the numbered comments in the Rome scan of Lyon 1627. The conclusion on p. 80 dates the commentary on this book to 29 November 1623. Sections with difficult marginal readings were checked against the adjacent headings. The paragraph between X §§13 and 15 begins Vers. 15. 16. 16. 17. 18. Its marginal number is inferred. OCR assisted in locating pages only."
+    }
+  ],
+  "scope_of_links": [
+    "Lyra divides the prayer in 2 Paralipomenon 6:3–42 into seven petitions and a conclusion, distinguishing two sorts of prayers about war. He returns to the first petition to explain the sequence of thanksgiving, posture, request and correction. This is an analysis of the unit. The shorter marginal notes supply separate explanations of particular words.",
+    "At 2 Paralipomenon 34:14 Lyra divides the episode of the book into the king’s fear, consultation and renewal of the covenant. Hugh supplies individual notes, including his reading of the promise of peace in verse 28.",
+    "At 1 Esdras 8 Sánchez distinguishes the register before the fast in verse 21 and the entrusted goods before departure in verse 31. Lyra explains the travel chronology of the embassy to Eddo and the origins of those recruited. The explanation of the register concerns the families and recruitment collectively.",
+    "Sánchez explicitly follows the names at 1 Esdras 10 through verse 43. His description of the enumeration skips the pledge and ram of verse 19. Section 16 separately disputes Cajetan’s reading of the whole list in relation to the priests’ pledge, the offering and the treatment of wives. Section 15 is confined to Clementine verse 44, despite the printed heading. No individual biography is inferred from these collective explanations."
+  ],
+  "chronicles_cross_references": {
+    "witness": "Gaspar Sánchez, In quatuor libros Regum et duos Paralipomenon commentarii, Antwerp 1624, Zürich, Zentralbibliothek, separately delivered Chronicles section and index.",
+    "catalogue": "https://doi.org/10.3931/e-rara-133874",
+    "source_url": "https://www.e-rara.ch/download/pdf/30010801.pdf",
+    "sha256": "db7d015c807a572610d5c8b5299a266a1859ada10caec84ad2f25366716d52e0",
+    "byte_size": 36986926,
+    "finding": "PDF pp. 13–14 and 17, printed columns 1683–1685 and 1692. At chapters 4, 6, 10, 33 and 34 the author directs readers respectively to 3 Kings 7, 8 from verse 12, 12, and 4 Kings 21 and 22–23. These pointers supply no separate exposition here. No passage or automatic transfer of Kings commentary was admitted from this delivery."
+  },
+  "limits": "The selections are checked readings of historical printings, with conventional abbreviations expanded. They do not establish an authorial text or complete collection of the works. At 2 Paralipomenon 4:15 the notes on the bases stop short of the sea and oxen. At 10:9–14 Hugh explains the scorpions in verse 11. The variant at verse 14, parallel references to Kings and chapter headings do not establish further links. At 1 Esdras 4:22 the checked explanations concern the preceding order and the interruption of work. None separately establishes the warning about neglect. Additional commentary in parallel histories, other recensions and unselected paragraphs remains open."
+}

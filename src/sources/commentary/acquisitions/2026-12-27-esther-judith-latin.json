@@ -1,0 +1,224 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-27",
+  "subject": "Latin readings of Esther and Judith in Gaspar Sánchez and Hugh of Saint-Cher",
+  "bound": "The 198 Clementine verses in these books with a single distinct work at 81a2b1f2df supplied the initial list. The principal targets were Esther 13–16 and Judith 5–7 and 10. Count each initial address once even where several entries explain the same verse. The separate Haydock review is shown for comparison. A change of language within the existing Lapide work does not increase the count of works.",
+  "results": {
+    "Esth": {
+      "initial_single_work_verses": 105,
+      "latin_passages": {
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": 34,
+        "work.hugh-of-saint-cher.postilla-in-totam-bibliam": 31
+      },
+      "initial_verses_reached_by_these_latin_selections": 80,
+      "initial_verses_reached_by_chapter": [
+        "3:3–5",
+        "3:12",
+        "4:3–11",
+        "4:17",
+        "10:10–11",
+        "11:1",
+        "11:12",
+        "13:1–5",
+        "13:7–11",
+        "13:15–18",
+        "14:5–6",
+        "14:8–10",
+        "14:12",
+        "14:18–19",
+        "15:1–12",
+        "15:14–19",
+        "16:2–23"
+      ],
+      "also_reached_by_separate_haydock_review": 30,
+      "additional_to_haydock": 50,
+      "initial_verses_outside_these_latin_selections": [
+        "1:20",
+        "1:21",
+        "1:22",
+        "3:14",
+        "4:12",
+        "4:13",
+        "4:14",
+        "5:6",
+        "5:9",
+        "5:10",
+        "5:11",
+        "5:12",
+        "5:13",
+        "10:9",
+        "10:12",
+        "10:13",
+        "11:4",
+        "12:4",
+        "14:4",
+        "14:7",
+        "14:11",
+        "14:13",
+        "14:17",
+        "15:13",
+        "16:24"
+      ],
+      "remaining_after_latin_and_haydock": [
+        "1:20",
+        "1:22",
+        "4:12",
+        "5:9",
+        "5:10",
+        "10:9",
+        "10:13",
+        "12:4"
+      ]
+    },
+    "Jdt": {
+      "initial_single_work_verses": 93,
+      "latin_passages": {
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": 22,
+        "work.hugh-of-saint-cher.postilla-in-totam-bibliam": 41
+      },
+      "initial_verses_reached_by_these_latin_selections": 57,
+      "initial_verses_reached_by_chapter": [
+        "3:4–6",
+        "4:14",
+        "5:10–25",
+        "5:29",
+        "6:1–6",
+        "6:12–13",
+        "6:17–18",
+        "7:17–21",
+        "9:18–19",
+        "10:6–10",
+        "10:14–18",
+        "11:1–2",
+        "14:7–12",
+        "14:14"
+      ],
+      "also_reached_by_separate_haydock_review": 7,
+      "additional_to_haydock": 50,
+      "initial_verses_outside_these_latin_selections": [
+        "1:3",
+        "1:10",
+        "2:7",
+        "2:8",
+        "2:9",
+        "2:10",
+        "2:11",
+        "2:15",
+        "3:3",
+        "3:14",
+        "3:15",
+        "4:7",
+        "7:2",
+        "7:3",
+        "7:10",
+        "7:11",
+        "8:14",
+        "8:15",
+        "8:16",
+        "8:18",
+        "8:19",
+        "8:20",
+        "9:3",
+        "9:4",
+        "9:5",
+        "9:11",
+        "9:17",
+        "11:3",
+        "12:5",
+        "12:8",
+        "12:9",
+        "12:11",
+        "13:26",
+        "13:31",
+        "14:13",
+        "15:1"
+      ],
+      "remaining_after_latin_and_haydock": [
+        "1:3",
+        "1:10",
+        "2:7",
+        "2:8",
+        "2:10",
+        "3:15",
+        "8:14",
+        "8:15",
+        "8:16",
+        "8:19",
+        "9:11",
+        "9:17",
+        "11:3",
+        "12:8",
+        "12:11",
+        "13:26",
+        "13:31",
+        "15:1"
+      ]
+    }
+  },
+  "witnesses": [
+    {
+      "artifact_id": "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.rome-pdf-9df7823e",
+      "selected_pdf_pages": {
+        "Esth": [
+          349,
+          350,
+          379,
+          380,
+          381,
+          382,
+          384,
+          385,
+          387,
+          388,
+          389,
+          391,
+          392
+        ],
+        "Jdt": [
+          274,
+          275,
+          276,
+          277,
+          278,
+          281,
+          282,
+          298,
+          299,
+          313,
+          314
+        ]
+      },
+      "review": "Checked the SHA-256 of the Rome PDF and read the printed columns of the Lyon 1627 edition. Each selection follows a marginally numbered section. The dates 28 May and 10 July 1624 come respectively from the closing notices on Judith, p. 302 (PDF 322), and Esther, p. 371 (PDF 393)."
+    },
+    {
+      "edition_id": "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1",
+      "source_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634911/manifest",
+      "sha256": "4a049774a410449d6dc57d4b9bd6a25dd0f784c02caa1c5f46ce04b78b270244",
+      "byte_size": 898542,
+      "selected_canvases": {
+        "Esth": [
+          814,
+          815,
+          820,
+          821,
+          822
+        ],
+        "Jdt": [
+          796,
+          797,
+          798,
+          803,
+          804
+        ]
+      },
+      "review": "Checked the keys against the biblical columns in the Venice 1703 printing. Canvas 809 closes the postil on Judith and introduces Esther under Hugh’s name. Canvas 822 closes the postil on Esther. The BSB images remain remote. The individual entry dates remain unknown."
+    }
+  ],
+  "scope_of_links": [
+    "At Esther 13–16 the selections include the charges against the Jews, the two prayers, the queen’s audience and the counter-edict. The postil on Ego sum supplies the explanation at 15:12. Its citation reads Gen. 14. b. At 16:5 the postil records both funiculis and the Clementine cuniculis.",
+    "At Judith 5:10 the postil interprets the clay and brick and explains the plagues. The two short keyed entries at 5:11 identify the Exodus passages behind Achior’s account. Sánchez independently explains the pursuit and defeat in §25. His §26 includes two successive headings at 5:14 and 5:15. No original single-work verse in Judith 5 remains after this and the Haydock review.",
+    "The group headings in Sánchez cover the citizens’ appeal and prayer at Judith 7:15–21, Judith’s departure at 10:6–10 and her reception at 10:14–18. The short postils on particular lemmata retain their individual addresses. Internal citations supply no further edges.",
+    "The single-work list measures distinct works. Adjacent verses already served by multiple works may occur in the same numbered section or have a separate keyed postil on the selected leaf. Such addresses contribute nothing to the initial counts."
+  ],
+  "limits": "This review samples both editions. It does not exhaust either commentary or establish the authorial wording of a later printed postil. At Esther XIII §7 a blot obscures the last digit of a reference to chapter 3. The transcription marks [8?] from the quoted charge. No selection was made from Esther XV §7, XVI §14 or Judith V §24 where parts of the print were difficult to resolve. Quotations of other authors and printed cross-references are retained as part of the historical text and have not been independently authenticated. The remaining addresses are open for direct review in these or other witnesses."
+}

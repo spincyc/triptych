@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1.f-386v-judith-latin-d5bed436"
+edition_id = "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The United States publication term of the Latin printed at Venice in 1703 has expired. This transcription contains only the historical text. It excludes the BSB images and the modern Gloss-e edition."
+provenance = "Transcribed directly from the marginal postil on Judith in Pezzana, vol. I, f. 386v. München, Bayerische Staatsbibliothek, 2 P.lat. 769-1, bsb10634911. IIIF manifest https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634911/manifest (SHA-256 4a049774a410449d6dc57d4b9bd6a25dd0f784c02caa1c5f46ce04b78b270244)."
+retrieved = "2026-12-27"
+sha256 = "d5bed43638228b33b769c5114d225aa7e043d34b47848a2cf6e7045edeb19f98"
+byte_size = 1143
+path = "src/sources/works/hugh-of-saint-cher/postilla-in-totam-bibliam/editions/1703-venice-pezzana-1/artifacts/f-386v-judith-latin-d5bed436/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1.judith-bsb-00804-a3387a16"
+transformation = "One complete selected postil entry per UTF-8 line in biblical order. Omit keys, catchwords and peripheral reference signs. Join words divided across lines, resolve long s and nasal abbreviation signs, remove type changes and normalize spacing. Retain lemma brackets and internal references."
+notes = "The transcription covers selected explanations. The biblical column, titles and intervening matter are excluded. Locators give the printed keys. A repeated key is distinguished by the lemma and verse."

@@ -60,6 +60,18 @@ of the tabernacle in Exodus 39:31–43 as a unit. A general direction to
 read an earlier chapter does not by itself supply a new verse explanation.
 The records identify the 58 and 22 remaining targets respectively.
 
+
+[Esther and Judith](src/sources/commentary/acquisitions/2026-12-27-esther-judith-latin.json)
+have 128 more Latin notes by Sánchez and Hugh. With Haydock, they leave
+eight single-work verses in Esther and eighteen in Judith. All the targets
+in Esther 13–16 and Judith 5–7 and 10 now have a second work.
+
+[2 Chronicles and Ezra](src/sources/commentary/acquisitions/2026-12-27-chronicles-ezra-latin.json)
+have 116 further Latin passages. Hugh, Lyra and Sánchez cover 119 of
+the 126 initial targets. Lyra explains the divisions of Solomon’s prayer.
+Sánchez treats the list in Ezra 10 collectively. His references back
+to Kings do not add an exposition of the corresponding Chronicles text.
+
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies
