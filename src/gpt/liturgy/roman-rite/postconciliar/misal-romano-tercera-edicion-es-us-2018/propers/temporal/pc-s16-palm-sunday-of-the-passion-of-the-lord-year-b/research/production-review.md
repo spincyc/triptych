@@ -173,3 +173,28 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/a
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/a58fac11da71afe8/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Estudio en español después de la integración · author-study-0001
+
+El nuevo recuento, con las exclusiones de la primera entrega, da
+8311 palabras de exposición. Se mantienen los 25 elementos, las tres
+formas de entrada y las dos interpretaciones con sus cuatro sentidos.
+Los cambios en los registros de autores, obras y traducciones no
+afectan a los pasajes en que se apoyan esas interpretaciones.
+
+El cotejo de las dos formas de la Pasión en la página española del
+21 de marzo y de Torres Amat, IV, cols. 73–76, confirmó la distinción
+entre las respuestas a Pilato y entre los dos grupos que se burlan
+de Jesús. En el Sal 21 (22) el llamamiento a Israel corresponde al
+v. 25a de Torres Amat, III, col. 15. Se comprobaron las cuatro citas
+de Beda en la versión de Sabbatismus y las tres de santo Tomás en
+latín. Siguen pendientes el cotejo integral de la reimpresión latina
+de 2008 y el de las pp. 131–143 del Misal de altar en español.
+
+Pasaron las 17 comprobaciones de contenido, las de procedencia,
+componentes y generación y la validación del manifiesto para los
+tres documentos. La conversión de prueba conservó los 25 destinos
+y dio la misma huella SHA-256 que el estudio anterior a la integración,
+`77fde0a942126cf0f1a59f3e64ef045b7e5806a13c6b78cfef53fa6708e1ae1b`.
+Queda pendiente la nueva revisión independiente. No se preparó
+prueba impresa.
