@@ -2854,3 +2854,12 @@ distinguishes checked references from provisional heading matches.
 The selections from Gaspar Sánchez on 4 Kings reproduce public-domain Latin
 from the Antwerp printing of 1624, [Zentralbibliothek Zürich, e-rara](https://doi.org/10.3931/e-rara-133874).
 The scanned pages and modern additions are excluded.
+
+### Cyril of Alexandria on John 11
+
+The surviving fragments of Book VII appear in P. E. Pusey’s [Greek edition, vol. II](https://upload.wikimedia.org/wikipedia/commons/9/92/S.p.n._Cyrilli_archiep._Alexandrini_in_D._Joannis_Evangelium_accedunt_fragmenta_varia_necnon_tractatus_ad_Tiberium_diaconum_duo._Vol._II._%28Oxonii%2C_1872%29.pdf#page=275)
+(Oxford, 1872), pp. 263–298, and Thomas Randell’s [English translation, vol. II](https://archive.org/download/CyrilOfAlexandriaCommentaryOnJohnVolume2Tr.T.Randell/cyril_of_alexandria_commentary_on_john2.pdf#page=126)
+(London, 1885), pp. 110–136. Both printings are in the United States public domain by date of publication.
+The checked selections include Randell’s translation of a quotation from Syriac at John 11:41–42.
+[Roger Pearse’s public-domain transcription](https://www.tertullian.org/fathers/cyril_on_john_07_book7.htm)
+assisted comparison with the London print. The scans remain with their hosts.

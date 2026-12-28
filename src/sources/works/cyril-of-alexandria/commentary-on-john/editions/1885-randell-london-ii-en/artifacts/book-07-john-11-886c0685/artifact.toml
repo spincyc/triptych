@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-john.1885-randell-london-ii-en.book-07-john-11-886c0685"
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.1885-randell-london-ii-en"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1885 printing is in the United States public domain by publication date. The text contains only selections from that printing."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription of selected Book VII explanations on John 11, checked against the page images of Randell II, pp. 110–136. Roger Pearse’s 2005 public-domain transcription assisted collation (https://www.tertullian.org/fathers/cyril_on_john_07_book7.htm). Readings follow the London print."
+retrieved = "2026-12-28"
+sha256 = "886c06853dc06f58647e08dca3abcab23b601c00f0ae3f4ad0161120d263fdce"
+byte_size = 47175
+path = "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/1885-randell-london-ii-en/artifacts/book-07-john-11-886c0685/book-07-john-11.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-john.1885-randell-london-ii-en.volume-ii-pdf-971de477"
+transformation = "Retain the commentary and its embedded quotations, omitting the separate Gospel lemmata, running heads, marginal references, note marks, footnotes and type changes. Join words divided at line or page ends and normalize spacing and quotation marks. Each UTF-8 line ends with LF. Use one line per selected paragraph or part thereof. Split the comment on verse 40 at the boundary in Pusey and retain only the second scholion. Set the separate explanation from Syriac on its own line."
+indexable = true
+encoding = "utf-8"

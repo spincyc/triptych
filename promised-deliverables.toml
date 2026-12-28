@@ -9,8 +9,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "cyril"
   criterion = "Check surviving fragments of Cyril on John 11 and index verified explanatory material with its transmission limits."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-cyril-john.json",
+    "src/sources/commentary/fragment-loci/John.yaml",
+    "src/sources/commentary/work-extents.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "eusebius"

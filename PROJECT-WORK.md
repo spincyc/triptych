@@ -65,6 +65,16 @@ as a lead. The three affected publications pass their content checks.
 The separate research handoff check still finds the same 30 unrelated
 binding mismatches in four Claude studies as before this change.
 
+The [John 11 fragments](src/sources/commentary/acquisitions/2026-12-28-cyril-john.json)
+give 33 Greek readings with their English counterparts and a further
+English passage translated from Syriac on 11:41–42. Pusey and Randell
+both point from the sisters’ piety to Jesus’ love for them in verse 5.
+Verse 30 occurs only in a heading. The fragments explain 55 of 56
+verses, but the continuous text of Books VII and VIII remains lost.
+The first scholion at verse 40 has a competing attribution to Cyril
+of Jerusalem and is excluded. The notes on verse 54 identify the
+closing words that Corderius attributes to Origen.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

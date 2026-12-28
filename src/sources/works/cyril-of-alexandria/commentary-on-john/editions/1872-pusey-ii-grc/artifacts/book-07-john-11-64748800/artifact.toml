@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-john.1872-pusey-ii-grc.book-07-john-11-64748800"
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.1872-pusey-ii-grc"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1872 printing is in the United States public domain by publication date. The text contains only selections from that printing."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription of selected Book VII explanations on John 11, checked against the page images of Pusey II, pp. 263–298."
+retrieved = "2026-12-28"
+sha256 = "647488004c38dfd40a2227b431baf291535919e57ac48335ee49c60306ec3b89"
+byte_size = 66361
+path = "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/1872-pusey-ii-grc/artifacts/book-07-john-11-64748800/book-07-john-11.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-john.1872-pusey-ii-grc.volume-ii-pdf-4f3896cb"
+transformation = "Retain the commentary and its embedded quotations, omitting the separate Gospel lemmata, running heads, marginal references, note marks, footnotes and type changes. Join words divided at line or page ends and normalize spacing and quotation marks. Each UTF-8 line ends with LF. Use NFC Greek and retain printed paragraph divisions. Represent the high stop by the middle dot. Omit the first scholion on verse 40 and the Syriac text on verses 41–42."
+indexable = true
+encoding = "utf-8"
