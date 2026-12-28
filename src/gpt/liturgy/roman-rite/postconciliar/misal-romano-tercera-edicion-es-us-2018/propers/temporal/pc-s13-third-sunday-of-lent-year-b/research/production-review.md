@@ -127,3 +127,21 @@ conservó los 39 destinos y las dos series de cuatro sentidos. Su SHA-256
 es `eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8`.
 No se modificaron el estudio ni los créditos. Quedan pendientes la
 revisión independiente y la nueva inspección web. No se hizo prueba impresa.
+
+## derive-synthesis-0003 · Síntesis tras la integración
+
+El recuento de la exposición da **3 794 palabras**, 730 en los temas y
+3 064 en el comentario. Con el criterio de la primera entrega, sin títulos,
+etiquetas, órdenes de composición, notas, paréntesis ni citas en bloque,
+se reproducen las 3 044 palabras del comentario de la iteración 1. La
+precisión sobre el «hoy» del Sal 94 (95), 8 añadió veinte palabras. Este
+recuento corrige el total de 3 839 indicado en la iteración 2 para el
+mismo texto.
+
+Se cotejaron con el estudio las dos interpretaciones, las tres formas
+de celebración y las cinco citas. Para la franqueza de la samaritana se
+comprobó el comienzo de la lección 5 de santo Tomás sobre Jn 4, n.º 87448.
+El pasaje sobre el número de los que creyeron explica lo sucedido después.
+Pasaron las comprobaciones de los componentes, la estructura de las dos
+ediciones lingüísticas, los archivos generados, los metadatos y el contenido.
+Se conservan la síntesis y sus créditos. No se hizo prueba impresa.

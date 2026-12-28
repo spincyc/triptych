@@ -317,3 +317,25 @@ Source, component, metadata and content checks passed for the study,
 including 134 bindings and 46 chronology rows. The author conversion
 kept all 39 targets and matched the earlier Markdown digest above.
 Independent review of the current sources remains separate.
+
+## Concise study · derive-synthesis 3 · 28 December 2026
+
+I counted 714 words in the themes and 3,297 in the commentary by the
+method above, 4,011 in all. At John 2:19 Thomas distinguishes permission
+and prediction from a command. At 2:23–25 Chrysostom expects enthusiasm
+to fade, while Augustine sees a believer still awaiting Baptism and
+Communion. I checked Thomas on John II.3, Chrysostom XXIII.2–3 and
+XXIV.1, and Augustine XI.2–4 against the comparison.
+
+The two new Thomas passages leave the comparison unchanged. The shorter
+Exodus reading omits 20:5 but keeps both prohibitions at 20:17. The
+shorter Gospel retains John 4:39a and 40–42. Only the longer one gives
+the reason for the first believers’ faith in 39b. I checked both cuts
+against the dated U.S. readings. The Year A Sunday option and First
+Scrutiny retain their separate prayers.
+
+Assembly, output selection, content schema, components, metadata,
+provenance, web declaration and synthesis preflight passed. The checks
+covered 39 appointments, 134 bindings, 46 chronology rows and nine
+references. The printed book limitations above still apply. These are
+author checks only. No site or print build was made.
