@@ -15,8 +15,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "lapide"
   criterion = "Compare the Esther 14:13, Proverbs 8:32–33 and 15:33 and Sirach 11:15–16 readings with print, recording any unreliable translations."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-27-lapide-proverbs-esther.json",
+    "src/sources/commentary/acquisitions/2026-12-27-lapide-sirach.json",
+    "src/sources/inventories/catena-text-marks-v1.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "albert"

@@ -33,6 +33,18 @@ verified selections from outstanding units. The [Haydock review](src/sources/com
 examined 153 notes at single-work verses across 36 chapters. It admits 47
 on Esther, 25 on Judith, 21 on 2 Chronicles and 20 on Ezra. Forty remain
 outside this selection. The Latin reviews and integrated checks are open.
+
+The [Sirach comparison](src/sources/commentary/acquisitions/2026-12-27-lapide-sirach.json)
+supplies eight expositions from Vivès IX. The older digital Latin stays
+withdrawn. The English under 11:14 quotes verses 15–17 without explaining
+them. It now indexes verse 14 alone. The Aristotle book number at 119b
+remains illegible in both copies.
+
+The printed Esther 14:13 supports the existing English. At Proverbs 8:36
+Lapide distinguishes love of vice from an intention to die. At 15:33 he
+speaks specifically of God's humility. The [withdrawal records](src/sources/inventories/catena-text-marks-v1.toml)
+point saved links to the two new machine translations from Vivès V.
+
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies

@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentarius-in-librum-esther.1891-paris-vives.latin-text-da9a093c"
+edition_id = "edition.cornelius-a-lapide.commentarius-in-librum-esther.1891-paris-vives"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Lapide’s Latin and the editorial matter in this 1891 Paris printing are in the public domain in the United States. The printing predates 1931. Triptych reproduces only the historical text and identifies the scan remotely."
+provenance = "Transcribed from the page images in column order and checked against the print on p. 397 of Vivès IV (1891)."
+retrieved = "2026-12-27"
+sha256 = "da9a093c0c89d59219494b52305c0d863bd8a43249c4defd014208124204dc3a"
+byte_size = 874
+path = "src/sources/works/cornelius-a-lapide/commentarius-in-librum-esther/editions/1891-paris-vives/artifacts/latin-text-da9a093c/source.txt"
+indexable = true
+derived_from = "artifact.cornelius-a-lapide.commentarius-in-librum-esther.1891-paris-vives.uanl-part-27-bcf1b0f4"
+transformation = "Join words divided across printed lines, normalize spacing, set small capitals in sentence case and Roman numerals in capitals, and omit running heads and marginal labels. Preserve the printed wording and references in plain text."
+encoding = "utf-8"

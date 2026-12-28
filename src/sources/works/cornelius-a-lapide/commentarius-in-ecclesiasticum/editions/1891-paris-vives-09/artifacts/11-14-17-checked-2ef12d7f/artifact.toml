@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentarius-in-ecclesiasticum.1891-paris-vives-09.11-14-17-checked-2ef12d7f"
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ecclesiasticum.1891-paris-vives-09"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Paris Latin text was published in 1891, before 1931. This transcription records historic wording with mechanical normalization and bracketed identification of damaged type. No modern translation or publisher text is copied."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-27"
+sha256 = "2ef12d7f521730efedd280b8919c08b63e43a1b823301ba2c9617def298bfabe"
+byte_size = 22089
+indexable = true
+encoding = "utf-8"
+path = "src/sources/works/cornelius-a-lapide/commentarius-in-ecclesiasticum/editions/1891-paris-vives-09/artifacts/11-14-17-checked-2ef12d7f/checked.txt"
+derived_from = "artifact.cornelius-a-lapide.commentarius-in-ecclesiasticum.1891-paris-vives-09.uanl-part-55-955afe4b"
+transformation = "Read the 1891 page images in column order at 192 dpi, enlarging doubtful words. Local OCR helped locate text. Check doubtful type against the separate 1874 facsimile. Join line-end divisions, omit running titles and marginal cues, retain paragraph breaks and set off the verse lines. Use one UTF-8 line per paragraph or verse line. Render small capitals as capitals, omit italic styling, normalize spacing, accents and quotation punctuation. [q. d.] marks the faded abbreviation after pœnæ on 344b, confirmed by the 1874 printing on the same printed page."
+provenance = "Cap. XI, §§14–17, printed pp. 344b–348b in UANL part 55, PDF pp. 2–4. Compared selected readings with artifact.cornelius-a-lapide.commentarius-in-ecclesiasticum.1874-paris-vives-09.canadien-francais-4881e967. The acquisition and English comparison are documented in 2026-12-27-lapide-sirach.json."

@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentarius-in-ecclesiasticum.1891-paris-vives-09.03-14-17-checked-72329255"
+edition_id = "edition.cornelius-a-lapide.commentarius-in-ecclesiasticum.1891-paris-vives-09"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Paris Latin text was published in 1891, before 1931. This transcription records historic wording with mechanical normalization and bracketed identification of damaged type. No modern translation or publisher text is copied."
+rights_jurisdiction = "United States"
+retrieved = "2026-12-27"
+sha256 = "7232925518193d52d130fd4f92c16a5632748fc0fb253ffaeb118eb1844720fc"
+byte_size = 12588
+indexable = true
+encoding = "utf-8"
+path = "src/sources/works/cornelius-a-lapide/commentarius-in-ecclesiasticum/editions/1891-paris-vives-09/artifacts/03-14-17-checked-72329255/checked.txt"
+derived_from = "artifact.cornelius-a-lapide.commentarius-in-ecclesiasticum.1891-paris-vives-09.uanl-part-21-5622af58"
+transformation = "Read the 1891 page images in column order at 192 dpi, enlarging doubtful words. Local OCR helped locate text. Check doubtful type against the separate 1874 facsimile. Join line-end divisions, omit running titles and marginal cues, retain paragraph breaks and set off the verse lines. Use one UTF-8 line per paragraph or verse line. Render small capitals as capitals, omit italic styling, normalize spacing, accents and quotation punctuation. [illeg.] replaces the unreadable Aristotle book number at 119b in both facsimiles."
+provenance = "Cap. III, §§14–17, printed pp. 119b–121b in UANL part 21, PDF pp. 1–2. Compared selected readings with artifact.cornelius-a-lapide.commentarius-in-ecclesiasticum.1874-paris-vives-09.canadien-francais-4881e967. The acquisition and English comparison are documented in 2026-12-27-lapide-sirach.json."

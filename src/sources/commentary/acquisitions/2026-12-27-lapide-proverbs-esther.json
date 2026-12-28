@@ -1,0 +1,126 @@
+{
+  "checked_on": "2026-12-27",
+  "subject": "Cornelius a Lapide on Proverbs 8:32–36, Proverbs 15:33 and Esther 14:13",
+  "scope": "Three complete expositions with English readings whose previously aligned Latin had been withdrawn. The earlier Latin records remain withdrawn. Only the printed wording supplies the new Latin.",
+  "discovery": {
+    "command": "tools/tpt commentary-work-index discover --passage 'Proverbs 8:32-36' --passage 'Proverbs 15:33' --passage 'Esther 14:13' --max-results 0 --json",
+    "print_queries": [
+      "Cornelius a Lapide Commentaria in Scripturam Sacram Vivès In Proverbia Salomonis UANL Tomus 1891 PDF",
+      "Cornelius a Lapide Commentaria in Scripturam Sacram Vivès In Esther UANL Tomus Paris PDF 1891",
+      "site:cdigital.dgb.uanl.mx 1080014741_C Cornelii a lapide Esther In Proverbia"
+    ],
+    "english_queries": [
+      "\"Cornelius a Lapide\" \"Commentary on the Proverbs of Solomon\" English translation book Proverbs 8 32 36 Commentary on Esther 14:13",
+      "\"Cornelius a Lapide\" \"Commentaria in Esther\" English translation Commentary on Esther English translation"
+    ],
+    "english_result": "Checked the registered Lapide.org English against print and revisited the three chapter pages. This search found no independent English rendering of these expositions.",
+    "volume_indexes": [
+      "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014744_T4/1080014744_T4.html",
+      "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014745_T5/1080014745_T5.html"
+    ],
+    "file_boundaries": "The Universidad Autónoma de Nuevo León indexes link separate PDF files. Volume IV assigns Esther to parts 25 through 27. Volume V assigns chapter VIII to parts 17 through 19 and chapter XV to parts 34 and 35. All these parts and both preliminary files were retrieved. The 1877 Canadien français PDF of volume V was retrieved in one file."
+  },
+  "method": "Read each printed column on page images, including the heading or numbered lemma and the transition to the next division. Check the verse numbers against the Clementine Vulgate. Transcribe in reading order, joining line breaks and suppressing running titles and marginal labels. Preserve the references as printed. Their attribution to earlier writers has not been independently verified.",
+  "controlling_artifacts": [
+    {
+      "facsimile": "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.canadienfrancais-39a8230e",
+      "transcription": "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.latin-text-45748eee",
+      "english": "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.2026-triptych-gpt-english.english-text-5274f84d",
+      "imprint": "Tomus quintus, In Proverbia Salomonis, edited by Augustinus Crampon, Paris, Ludovicus Vivès, 1877. Title on PDF p. 1."
+    },
+    {
+      "facsimile": "artifact.cornelius-a-lapide.commentarius-in-librum-esther.1891-paris-vives.uanl-part-27-bcf1b0f4",
+      "transcription": "artifact.cornelius-a-lapide.commentarius-in-librum-esther.1891-paris-vives.latin-text-da9a093c",
+      "imprint": "Tomus quartus, edited by Jos. Max. Peronne, Paris, Ludovicus Vivès, 1891. Title in UANL part 01, PDF p. 5."
+    }
+  ],
+  "supplementary_facsimiles": [
+    {
+      "source_url": "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014744_T4/1080014744_01.pdf",
+      "sha256": "52752bc23d7bf801439e9aead22c81307fc741175d831f1ac31fcac0bf122010",
+      "byte_size": 855961,
+      "page_count": 5,
+      "locator": "PDF p. 5, right",
+      "finding": "Title, editor and date of the Esther witness."
+    },
+    {
+      "source_url": "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014745_T5/1080014745_01.pdf",
+      "sha256": "9194c0e2ab4bda1c64882791481920b8c5f58a76d502b7f99607ccf369d437be",
+      "byte_size": 862129,
+      "page_count": 5,
+      "locator": "PDF p. 5, right",
+      "finding": "The comparison printing of volume V is the 1891 Paris edition edited by Augustinus Crampon."
+    },
+    {
+      "source_url": "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014745_T5/1080014745_19.pdf",
+      "sha256": "0c6ae9eef666594bc79f7f560b98f2a46c7a65f99025b4b376e1edd30895533c",
+      "byte_size": 3046799,
+      "page_count": 6,
+      "locator": "PDF pp. 5–6, printed pp. 242–244",
+      "finding": "The same division into four lemmata appears in 1891. In the quotation attributed to Anselm on p. 243, column 2, the later print repeats the clause about the mother’s merits. The 1877 text first gives the clause about the merits of the person invoking her. The following quotation of Ecclesiasticus in 1891 leaves a space after omnes qui where 1877 prints concupiscitis me. The transcription follows 1877 throughout."
+    },
+    {
+      "source_url": "http://cdigital.dgb.uanl.mx/la/1080014741_C/1080014745_T5/1080014745_35.pdf",
+      "sha256": "39fc24ac6f61541adb04156366a143e034ef725a65e12ff7b70b68f92ab89dd3",
+      "byte_size": 4137149,
+      "page_count": 8,
+      "locator": "PDF pp. 7–8, printed pp. 477–479",
+      "finding": "The fifth saying on p. 478, column 2, includes Dei in both impressions. The 1877 print also supplies the full closing citations on p. 479."
+    }
+  ],
+  "comparisons": [
+    {
+      "print_passage_id": "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.008-32-36",
+      "locator": "Vivès V (1877), pp. 242–244, PDF pp. 257–259. Quarta pars capitis through the last quotation before chapter IX.",
+      "prior_english": {
+        "passage_id": "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-claude.chapter-8-verses-32-36",
+        "manifest_sha256": "6d6b9ea123c2fcdbc76981dd6ff1bb8aee7469d580584cfdc03964767ae8d2b8",
+        "physical_line_ranges": [
+          [
+            1372,
+            1376
+          ]
+        ],
+        "source_url": "https://lapide.org/22_proverbia_08.html#verse-32"
+      },
+      "finding": "The prior English omits the distinction between ferio and ferior in verses 32–33. In verse 34 it substitutes a servant waiting for his master for a pupil waiting for school to open. Verse 35 loses the discussion of divine favor, human free will and prevenient grace, the Pelagian objections and the reply, and the application to Mary and Elizabeth. Verse 36 says the sinner actively chooses death. Lapide expressly distinguishes loving death materially from loving it formally. The sinner loves the vices leading to death. The prior English also introduces John 14:6. Replace the full section.",
+      "paired_english_id": "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.2026-triptych-gpt-english.008-32-36"
+    },
+    {
+      "print_passage_id": "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.015-33",
+      "locator": "Vivès V (1877), p. 477, column 2 through p. 479, column 2, PDF pp. 492–494. Lemma 33 through the reference to Ecclesiasticus before chapter XVI.",
+      "prior_english": {
+        "passage_id": "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.lapide-org-claude.chapter-15-verse-33",
+        "manifest_sha256": "71aa2fa79532fd725df15cbffbe991b0a9b8e5fd39bf09c480249735833f0f03",
+        "physical_line_ranges": [
+          [
+            3235,
+            3243
+          ]
+        ],
+        "source_url": "https://lapide.org/22_proverbia_15.html#verse-33"
+      },
+      "finding": "The prior English follows the four readings, ten sayings and conclusion. In the fifth saying, line 3241, it omits Dei from per humilitatem Dei. This removes the distinction between the pride of the angels and God’s humility by which frail human nature rose to heaven. Replace the whole exposition.",
+      "paired_english_id": "passage.cornelius-a-lapide.commentarius-in-proverbia-salomonis.2026-triptych-gpt-english.015-33"
+    },
+    {
+      "print_passage_id": "passage.cornelius-a-lapide.commentarius-in-librum-esther.1891-paris-vives.014-13",
+      "locator": "Vivès IV (1891), p. 397, column 2, UANL part 27, PDF p. 2. Paragraph 13 between 11 and 15.",
+      "prior_english": {
+        "passage_id": "passage.cornelius-a-lapide.commentarius-in-librum-esther.lapide-org-claude.chapter-14-verse-13",
+        "manifest_sha256": "3eff625d99da6dc49e2cfd6fc6fdc25f779d4fa22b878410fd40442a65725301",
+        "physical_line_ranges": [
+          [
+            440,
+            441
+          ]
+        ],
+        "source_url": "https://lapide.org/19_esther_14.html#verse-13"
+      },
+      "finding": "The prior English follows the whole passage. It gives Darius, the preacher’s prayer, the comparison with a kid before a lion, Paul and Nero, Proverbs 20:2 and the reference to the next chapter. It reproduces the printed reference to Augustine, book I, chapter XV. Retain the English. The separately aligned Latin changes the preacher’s prayer and the wording of tremit ut cappella.",
+      "paired_english_id": "passage.cornelius-a-lapide.commentarius-in-librum-esther.lapide-org-claude.chapter-14-verse-13"
+    }
+  ],
+  "translation": "GPT-6 (OpenAI AI model) translated both complete Proverbs units for Triptych from the 1877 Latin, including quoted Scripture. The translation was checked passage by passage by the model and has had no human review.",
+  "rights": "The Latin comes from nineteenth-century printings in the public domain in the United States. Only the historical wording is transcribed. The PDFs remain remote. The new English follows Triptych’s CC BY 4.0 terms."
+}

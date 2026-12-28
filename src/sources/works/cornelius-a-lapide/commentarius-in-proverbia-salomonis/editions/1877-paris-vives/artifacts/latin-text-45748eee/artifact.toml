@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.latin-text-45748eee"
+edition_id = "edition.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Lapide’s Latin and the editorial matter in this 1877 Paris printing are in the public domain in the United States. The printing predates 1931. Triptych reproduces only the historical text and identifies the scan remotely."
+provenance = "Transcribed and checked against the page images of Vivès V (1877), pp. 242–244 and 477–479, in column order. The 1891 impression was consulted for comparison."
+retrieved = "2026-12-27"
+sha256 = "45748eee3cd3728167111184de819c4e12e7e7dbbdf0f397bd56240a19c55083"
+byte_size = 20929
+path = "src/sources/works/cornelius-a-lapide/commentarius-in-proverbia-salomonis/editions/1877-paris-vives/artifacts/latin-text-45748eee/source.txt"
+indexable = true
+derived_from = "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.canadienfrancais-39a8230e"
+transformation = "Join words divided across printed lines, normalize spacing, set small capitals in sentence case and Roman numerals in capitals, and omit running heads and marginal labels. Preserve the printed wording and references in plain text. Set each paragraph on one line, with a blank line between the sections. Give Hebrew in consonants and normalize Greek accents."
+encoding = "utf-8"

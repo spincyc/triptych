@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.2026-triptych-gpt-english.english-text-5274f84d"
+edition_id = "edition.cornelius-a-lapide.commentarius-in-proverbia-salomonis.2026-triptych-gpt-english"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-4.0"
+rights_jurisdiction = "International"
+rights_basis = "Translated for Triptych by GPT-6 (OpenAI AI model) from public-domain Latin. Triptych contributors offer this translation under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/"
+provenance = "GPT-6 translated both passages from the verified Latin transcription of Vivès V (1877), pp. 242–244 and 477–479, after comparison of the earlier English with the printed pages."
+retrieved = "2026-12-27"
+sha256 = "5274f84d23d54db03a33f882e03a91d769ec1abca76cbf6abd96a85b21ef9b9d"
+byte_size = 24046
+path = "src/sources/works/cornelius-a-lapide/commentarius-in-proverbia-salomonis/editions/2026-triptych-gpt-english/artifacts/english-text-5274f84d/source.txt"
+indexable = true
+projected_from = ["artifact.cornelius-a-lapide.commentarius-in-proverbia-salomonis.1877-paris-vives.latin-text-45748eee"]
+transformation = "Translate the whole Latin text in the same order, keeping the verse divisions, quotations and attributions. Each line corresponds to a paragraph of the Latin. A blank line separates the two passages."
+encoding = "utf-8"
