@@ -248,3 +248,27 @@ componentes, generación y procedencia, la validación del manifiesto y
 la conversión de prueba de las tres ediciones. Se conservan el texto
 y las atribuciones. Siguen pendientes los cotejos impresos indicados
 en la nota y la nueva revisión independiente.
+
+## Revisiones después de la integración · 28 de diciembre de 2026
+
+En la ejecución `a58fac11da71afe8` se aprobaron la investigación
+(`research-review-0002`), el estudio (`study-review-0001`), la síntesis
+(`synthesis-review-0002`) y la homilía (`homily-review-0001`). Los cuatro
+conjuntos de archivos y fuentes coinciden con los que se revisaron.
+Quedan por cotejar las páginas del Misal de altar en español y la
+numeración del Leccionario mexicano impreso.
+
+La revisión `web-review-0001` pidió repetir la conversión del estudio.
+Había cambiado el signo que separa los números de los versículos en
+quince lugares del cuadro cronológico y sus notas. Se conservaron los
+límites de los pasajes y las fechas. Tras la nueva conversión
+(`generate-web-0002`), la revisión independiente `web-review-0002`
+aprobó el estudio en Markdown y HTML tras cotejarlo con el original en
+TeX y las fuentes. La conversión actual reproduce los 119 105 bytes
+revisados, con huella SHA-256
+`f0079e8ba7787c444913f061ccc74ee0c4a36730597e67493b6f7b28ac484f0f`.
+
+Se comprobaron las tres declaraciones locales de la edición alfa y los
+enlaces del año B en el catálogo en español. La inspección del estudio
+no incluye la síntesis ni la homilía. Tampoco se hizo una prueba en
+navegador ni se preparó una edición impresa en esta revisión.

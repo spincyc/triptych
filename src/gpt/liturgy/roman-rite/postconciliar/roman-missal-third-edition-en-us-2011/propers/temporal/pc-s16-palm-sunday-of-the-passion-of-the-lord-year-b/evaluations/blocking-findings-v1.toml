@@ -49,7 +49,7 @@ provider = "gpt"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 2
 disposition = "PASS"
 standing = 0
@@ -107,7 +107,7 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
@@ -143,8 +143,8 @@ required_result = "Name the priest at the first petition, as in “In the Prayer
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-002"
+id = "WEB-PASSION-OUTLINE"
 severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md line 275 (rendered as <h4 id=\"the-burial-154047-long-form-only\"> under <h3 id=\"proper-passion-short\">); canonical source src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex line 284"
-problem = "In the rendered HTML heading hierarchy, 'The burial, 15:40–47, long form only' remains an h4 (\\subsubsection) structurally nested inside <h3 id=\"proper-passion-short\">The Passion according to Mark, short form</h3>, even though Mark 15:40–47 belongs exclusively to the long form and the preceding line states 'The short account ends here.' Because the prose and heading wording prevent confusion for readers, this remains non-blocking, though it leaves an inaccurate document outline."
-required_result = "Promote \\subsubsection{The burial, 15:40--47, long form only} in src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex line 284 to an unlabelled \\subsection (for example, \\subsection{Conclusion of the long Passion: the burial, 15:40--47}) so the HTML heading hierarchy closes #proper-passion-short before Mark 15:40–47 while leaving all 25 declared proper-* anchors unchanged."
+location = "sections/10-texts.tex:230,271–273 and canonical Markdown lines 236,268–270"
+problem = "The heading for the burial (Mark 15:40–47) is one level below the short-form heading, so heading navigation groups it under that form. The explicit stop at verse 39 and the words ‘long form only’ keep the reading boundary clear in the text."
+required_result = "Place the long form’s resumption at the same heading level as the short form, preserving the stop at 15:39, the long-only label and the single shared passage."

@@ -233,3 +233,27 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/b677a64a3a297e36/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Reviews after integration · 28 December 2026
+
+Run `b677a64a3a297e36` passed fresh independent reviews of the research
+(2), study (3), synthesis (2) and homily (2). The current inputs matched
+all four reviews. The research review covered 363 files and 58 commentary
+links. The limits on collation of the U.S. altar Missal and Lectionary,
+the emended Latin reprint and both Graduals remain.
+
+Web review 2 passed for the study. The reviewer compared the Markdown
+and rendered HTML with the TeX, including both lengths of the Passion.
+The [advisory](../evaluations/blocking-findings-v1.toml)
+`WEB-PASSION-OUTLINE` concerns heading navigation. The burial appears
+under the short form in the outline. The text ends the short form at
+Mark 15:39 and labels 15:40–47 “long form only.”
+
+A fresh conversion matched the reviewed study byte for byte. The
+[receipt](web-artifact.json) and web review both give SHA-256
+`a5c07275299d679a2d2935441f2de4ebc02e72fccbdec48ca721823602fa0431`.
+The three entrypoints passed the content and conversion checks. The
+synthesis and homily have converter checks only for their web editions.
+The Year B catalog links, single publication marker and three local
+alpha records were verified unchanged. This inspection covered no
+browser, live site or print edition.
