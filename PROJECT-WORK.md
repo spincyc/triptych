@@ -33,6 +33,14 @@ At Proverbs 15:33, for example, Calmet reads humility as readiness to
 learn from a master. The two electronic witnesses differ at “be wise”
 and “become wise.” The transcription follows the unexpanded text.
 
+[Proverbs](src/sources/commentary/acquisitions/2026-12-28-proverbs-latin.json)
+has a second work at all 69 targets. The Venice postils contribute
+69 readings printed under Hugh of Saint-Cher’s name and twelve from
+Nicholas of Lyra. At 15:33 Hugh illustrates humility before glory by
+the valley and the mountain. Lyra turns to David’s rise to kingship.
+Counting Haydock as one compilation, 29 targets now have two works,
+36 have three and four have four.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

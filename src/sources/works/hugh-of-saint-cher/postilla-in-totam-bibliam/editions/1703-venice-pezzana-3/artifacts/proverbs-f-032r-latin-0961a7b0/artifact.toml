@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-3.proverbs-f-032r-latin-0961a7b0"
+edition_id = "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-3"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The United States publication term of the Latin printed at Venice in 1703 has expired. The transcription contains only the historical text. It excludes the BSB images and the modern Gloss-e edition."
+provenance = "Transcribed directly from the postil on Proverbs in Pezzana, vol. III, f. 32r. München, Bayerische Staatsbibliothek, 2 P.lat. 769-3/4, bsb10634913. IIIF manifest https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634913/manifest (SHA-256 02f77b95a8c02c022f3a6eeac64997756b63c82dcf2fb702d0fe077890a7dcf9)."
+retrieved = "2026-12-28"
+sha256 = "0961a7b047a0b77ae35dcb09c08e14354c115a6a4385d7d08bece31ed87aacf3"
+byte_size = 1301
+path = "src/sources/works/hugh-of-saint-cher/postilla-in-totam-bibliam/editions/1703-venice-pezzana-3/artifacts/proverbs-f-032r-latin-0961a7b0/text.txt"
+indexable = true
+encoding = "utf-8"
+derived_from = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-3.proverbs-bsb-00065-fa9b9814"
+transformation = "One selection per UTF-8 line in biblical order. Omit marginal keys, reference signs outside the text, catchwords and changes of type. Join divided words, expand nasal contractions and resolve long s. Normalize spacing, punctuation, accents and i/j and u/v forms. Retain printed lemma delimiters and internal references."
+notes = "Selections from the commentary exclude the biblical columns. Each line contains the explanation of one verse or clause. The passage records identify the marginal keys."

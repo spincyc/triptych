@@ -46,8 +46,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proverbs"
   criterion = "Check for a second work at the 69 original Proverbs targets and document admitted explanations and outstanding verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-proverbs-latin.json",
+    "src/sources/commentary/fragment-loci/Prov.yaml",
+    "src/sources/commentary/translation-absences.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "kings"
