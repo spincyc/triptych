@@ -192,3 +192,25 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/1a89b7e467e30160/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Reviews after integration, 28 December 2026
+
+In run `1a89b7e467e30160`, research review 2, study review 1,
+synthesis review 2, homily review 1 and web review 1 passed. Their
+recorded inputs matched the current sources and evidence. The source
+and content checks passed for all three entrypoints. The reviewers
+left advisories on the attribution of a note in Haydock, the voices
+of Peter and Paul, punctuation in the Gospel excerpt and the homily’s
+closing cadence.
+
+The independent GPT-6 Codex reviewer compared the study in Markdown
+and locally rendered article HTML with the TeX, checking all 84 notes
+and 177 internal links. A fresh conversion matched the receipt in `web-artifact.json`
+and the earlier study byte for byte. Its SHA-256 was
+`ffe9bfc8a5c575f04bc224f267ba8ccfef8b3b991cd48404da2f9d8c753e9779`.
+The review covered neither browser layout nor print.
+
+The three local alpha records and the three links in the ChatGPT
+column of row 22 in the Traditional Latin Mass catalog were already
+correct. All three readers passed conversion checks. Only the study
+received independent web inspection in this review.

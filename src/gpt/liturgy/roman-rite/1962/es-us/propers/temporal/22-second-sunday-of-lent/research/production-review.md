@@ -108,3 +108,25 @@ Tras la integración se contaron de nuevo 6705 palabras de exposición con el cr
 Se cotejaron las once piezas latinas con el texto verificado y se consultaron las pp. 79, 80 y 286 del Misal de 1962. Se comprobaron los ocho pasajes de Torres Amat y las seis aclaraciones en cursiva, las tres citas de san León en la versión de Sabbatismus y las traducciones propias de san Agustín y san Juan Crisóstomo. En 1 Ts 4, 6 se mantiene la diferencia entre el adulterio en Crisóstomo y la avaricia en santo Tomás. Para Schuster se consultó la edición inglesa, II, pp. 78–79. La explicación de Belarmino sobre Sal 105 (106), 3 se encuentra en Vivès, II, p. 221.
 
 Pasaron las comprobaciones de estructura, procedencia, componentes, castellano y contenido. Siguen vigentes los 63 vínculos, con 24 fuentes restringidas sin reproducción. La conversión de prueba conserva las once anclas y las catorce citas en bloque. El SHA-256 del archivo Markdown es `fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7`. Queda pendiente la nueva revisión independiente. No se hizo una exportación impresa.
+
+## Revisiones posteriores a la integración, 28 de diciembre de 2026
+
+En la ejecución `ce0723e62d49a038` de `proper-study` v26 pasaron las
+revisiones independientes de la investigación, el estudio y la síntesis
+(iteración 4 de cada una) y de la homilía (iteración 2). Los archivos
+actuales coinciden con los revisados. El registro de la revisión web del estudio
+(`web-review-0002`) identifica 30 archivos de contenido y 182 de documentación
+y fuentes. La conversión conserva el mismo SHA-256 que antes de la
+integración, ahora comprobado con las fuentes actualizadas
+(`fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7`).
+
+El cotejo del estudio en Markdown y HTML con el original en TeX incluyó
+las seis aclaraciones en cursiva de Torres Amat, las 17 filas de la
+cronología y las 40 notas. Las tres ediciones pasaron los controles de
+conversión. La síntesis y la homilía siguen pendientes de inspección web
+independiente. Esta revisión no incluyó pruebas en navegador ni impresión.
+
+Se confirmaron los tres registros locales de la edición alfa y los
+enlaces a Estudio, Síntesis y Homilía en la fila 22 del catálogo español
+de la Misa tradicional. La comprobación final de publicación y las del
+sitio se realizan por separado.

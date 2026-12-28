@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -107,20 +107,12 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-003"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md line 517 (Referencias); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/90-apparatus.tex line 30"
-problem = "The Referencias entry for St. Thomas Aquinas's Suma de teología (Biblioteca de Autores Cristianos) gives page ranges ('pp. 429–430' for II-II q. 147 a. 1 and 'pp. 386–391' for III q. 45 aa. 1-4) without naming the BAC volume numbers and imprint (Madrid, tomos IV y V, 1994) needed to resolve those page numbers, and mentions Corpus Thomisticum for III q. 45 a. 4 ad 3 without linking the registered Corpus Thomisticum URL (https://www.corpusthomisticum.org/sth4040.html) as the preceding entry does for Super Psalmos and Super I Thess."
-required_result = "Add the BAC volume and imprint details (Madrid, tomos IV y V, 1994) beside the page numbers in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/90-apparatus.tex line 30 and hyperlink Corpus Thomisticum to https://www.corpusthomisticum.org/sth4040.html."

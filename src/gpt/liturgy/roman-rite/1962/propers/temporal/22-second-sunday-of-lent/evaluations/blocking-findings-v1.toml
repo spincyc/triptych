@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[advisories]]
@@ -148,3 +148,19 @@ severity = "advisory"
 location = "sections/10-appointed-text.tex:118 and propers/verified.md:138"
 problem = "Both copies of the Gospel excerpt add a comma after Peter. Lasance and Walsh, page 266, prints “Jesus took Peter and James, and John his brother”. The words and sense are intact."
 required_result = "Remove the comma after Peter in the Lasance and Walsh excerpt and its collation, retaining the comma after James."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-PAUL-QUESTION"
+severity = "advisory"
+location = "sections/00-opening.tex lines 23–26, canonical Markdown line 21, note 3"
+problem = "“Now Paul asks what our brother has to fear from us” briefly assigns the study’s question to Paul. In 1 Thessalonians 4:6 Paul warns against wronging a brother. The question arises when we hear that warning after the Introit."
+required_result = "Let the reader ask the question and Paul give the warning. For example, “What might our brother have to fear from us? Paul warns us on the authority of the Lord Jesus against taking advantage of him.”"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-GROWTH-SPEAKER"
+severity = "advisory"
+location = "sections/40-brother.tex lines 221–231, canonical Markdown line 475, note 74"
+problem = "In “when he asks a community” the nearest possible speakers are the generous man and Chrysostom. Paul last appeared five sentences earlier. The note identifies 1 Thessalonians 4:9–10, but a listener could miss the return from the illustration to Paul’s own appeal."
+required_result = "Identify Paul where the paragraph returns to his letter. For example, “Paul asks the Thessalonians, already known for their brotherly love throughout Macedonia, to grow in it still more.”"
