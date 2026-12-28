@@ -1,0 +1,40 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Keeping the Time after Epiphany: A Companion to the 1962 Roman Rite"
+pdfsubject = "A seasonal handbook for keeping the Time after Epiphany in the 1962 Roman Rite (14 January through None of the Saturday before Septuagesima Sunday): the theology of Christ's manifestation in ordinary life; the Roman history of the Sundays after Epiphany, Candlemas, and the 1960 Codex Rubricarum; domestic prayer, work, and church law; sustained exposition of the Second through Sixth Sundays after Epiphany and the resumed Sundays after Pentecost; the Purification of the Blessed Virgin Mary (2 February), the January and February sanctoral feasts, and the two Saturday Masses of Our Lady; and the Farewell to Alleluia at First Vespers of Septuagesima; with an evergreen daily course, received prayers and hymns, calendar tables, and references."
+pdfkeywords = "Time after Epiphany, 1962 Roman Rite, Wedding at Cana, Leper and Centurion, Stilling of the Storm, Wheat and Cockle, Mustard Seed, Resumed Sundays, Candlemas, Purification, Ave Regina caelorum, Conversion of St. Paul, St. Agnes, St. Francis de Sales, St. Scholastica, Septuagesima, Church Fathers, prayer"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Keeping the Time after Epiphany"
+subtitle = "A Companion to the 1962 Roman Rite"
+title-detail = '''\textit{Missale Romanum} and \textit{Breviarium Romanum} of 1962\\[0.35em]
+under the \textit{Codex Rubricarum} of 26 July 1960'''
+title-notice = '''For your parish's liturgical schedule and local obligations of precept or
+penance, consult your diocese and parish calendar; \textit{About This Book}
+explains the liturgical books, translations, and church law cited here.'''
+body = [
+  'sections/01-entering-the-time-after-epiphany',
+  'sections/02-the-manifested-lord-in-ordinary-life',
+  'sections/03-how-rome-built-the-time-after-epiphany',
+  'sections/04-prayer-the-household-and-the-discipline-of-green-time',
+  'sections/05-opening-days-and-second-sunday-cana',
+  'sections/06-third-sunday-leper-and-centurion',
+  'sections/07-fourth-sunday-stilling-of-the-storm',
+  'sections/08-fifth-and-sixth-sundays-and-resumed-sundays',
+  'sections/09-candlemas-purification-and-presentation',
+  'sections/10-january-sanctoral-doctors-hermits-and-martyrs',
+  'sections/11-february-saints-lourdes-and-marian-saturdays',
+  'sections/12-the-threshold-of-septuagesima-farewell-to-alleluia',
+]
+apparatus = [
+  'sections/90-daily-course',
+  'sections/92-received-prayers',
+  { source = 'sections/95-about-this-book', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]

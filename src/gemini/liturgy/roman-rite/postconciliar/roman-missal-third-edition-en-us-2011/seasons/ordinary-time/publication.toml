@@ -1,0 +1,38 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Walking with the Lord: A Handbook for Ordinary Time in the Postconciliar Roman Rite"
+pdfsubject = "A seasonal handbook for Ordinary Time (Tempus per annum) in the Postconciliar Roman Rite (United States), across both Part I (Monday or Tuesday after the Baptism of the Lord through the Tuesday before Ash Wednesday) and Part II (Monday after Pentecost through Saturday of the Thirty-fourth Week before Evening Prayer I of the First Sunday of Advent): the theology of the Lord's Day and daily sanctification; historical development from second-century Sunday worship and the Roman sacramentaries through Vatican II and the third typical edition; the 33- and 34-week calendar arithmetic, Sunday A/B/C and weekday I/II Lectionaries, Liturgy of the Hours, domestic prayer, and U.S. canon law; sustained week-by-week exposition of Weeks I through XXXIV, the June Solemnities of the Lord (Trinity, Corpus Christi, Sacred Heart), Mary Mother of the Church, the nine fixed feasts and solemnities replacing Ordinary Time Sundays, and Our Lord Jesus Christ, King of the Universe; with an evergreen 34-week course, verified public-domain prayers, hymns, collects, and canticles, scope appendix, and references."
+pdfkeywords = "Ordinary Time, Tempus per annum, Postconciliar Roman Rite, Roman Missal, Lectionary for Mass, Liturgy of the Hours, Most Holy Trinity, Corpus Christi, Sacred Heart, Christ the King, Church Fathers"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Walking with the Lord"
+subtitle = "A Handbook for Ordinary Time in the Postconciliar Roman Rite"
+title-detail = '''\textit{Missale Romanum} (Third Typical Edition) and \textit{The Roman Missal} (U.S., 2011)\\[0.35em]
+with the United States \textit{Lectionary for Mass} and \textit{Liturgy of the Hours}'''
+title-notice = '''For your parish's Mass times, local calendar notices, and diocesan
+particulars, consult your diocese and parish bulletin; controlling books,
+copyright boundaries, and current Church law are listed at the close.'''
+body = [
+  "sections/01-entering-ordinary-time",
+  "sections/02-theology-of-ordinary-time",
+  "sections/03-history-and-calendar-order",
+  "sections/04-mass-lectionary-hours-home-and-law",
+  "sections/05-part-one-winter-ordinary-time",
+  "sections/06-resumption-and-solemnities-after-pentecost",
+  "sections/07-early-summer-weeks-10-to-16",
+  "sections/08-high-summer-weeks-17-to-23",
+  "sections/09-autumn-weeks-24-to-30",
+  "sections/10-closing-weeks-and-christ-the-king",
+]
+apparatus = [
+  "sections/90-daily-course",
+  "sections/92-received-prayers",
+  { source = "sections/95-about-this-book", roles = ["scope-appendix"] },
+  { source = "sections/99-references", roles = ["references"] },
+]

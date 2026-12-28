@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/seasons/time-after-epiphany"
+
+eligibility = "eligible"
+contents = true
+blocking_constructs = []
+reviewed = "2026-12-28"
+inspected = "2026-12-28"
+inspected_by = "gemini-4-neon, Antigravity cold-review remediation & verification"
+inspection = "Site renderer HTML and Markdown audit via tools/web-edition against TeX sources and compiled 72-page PDF (no headless Chromium viewport capture inside sandbox). All 26 fragment links resolved. Zero raw TeX macros, zero empty table headers. 45878 rendered words. Markdown SHA-256 f2c22fb2f247d3c8b5f1f72b74a455e366c3d9bf14173bf6d115afa1f4f84d3c."

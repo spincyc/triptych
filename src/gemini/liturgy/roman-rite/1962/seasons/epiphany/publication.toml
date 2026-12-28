@@ -1,0 +1,40 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Keeping Epiphany: A Companion to the 1962 Roman Rite"
+pdfsubject = "A seasonal handbook for keeping Epiphanytide in the 1962 Roman Rite (First Vespers of 5 January through 13 January inclusive): the theology of the threefold manifestation (the Magi, the Jordan Baptism, and the Wedding at Cana); the history of 6 January, the Vatican station at St. Peter's, the 1892-1921 institution of the Holy Family, and the 1955-1960 simplification of the Vigil and Octave; domestic prayer, canon law, and historic Epiphany customs; First Vespers, the Mass and Hours of Epiphany, the pre-Sunday ferias and Our Lady on Saturday, the Feast of the Holy Family, the post-Sunday ferias (In excelso throno) and Pope St. Hyginus, the Commemoration of the Baptism of the Lord, and the threshold of Time after Epiphany on 14 January; with an evergreen daily course, received prayers and hymns, calendar rules, and references."
+pdfkeywords = "Epiphany, Epiphanytide, 1962 Roman Rite, Threefold Manifestation, Magi, Holy Family, Baptism of the Lord, Wedding at Cana, First Sunday after Epiphany, St. Hyginus, St. Hilary of Poitiers, Church Fathers, prayer"
+title-style = "series-detail"
+series-line = "A Triptych Seasonal Handbook"
+title = "Keeping Epiphany"
+subtitle = "A Companion to the 1962 Roman Rite"
+title-detail = '''\textit{Missale Romanum} and \textit{Breviarium Romanum} of 1962\\[0.35em]
+under the \textit{Codex Rubricarum} of 26 July 1960'''
+title-notice = '''For your parish's liturgical schedule and local obligations of precept or
+penance, consult your diocese and parish calendar; \textit{About This Book}
+explains the liturgical books, translations, and church law cited here.'''
+body = [
+  'sections/01-entering-the-manifestation',
+  'sections/02-the-threefold-manifestation',
+  'sections/03-how-rome-built-epiphanytide',
+  'sections/04-prayer-home-law-and-custom',
+  'sections/05-vigil-and-first-vespers',
+  'sections/06-epiphany-of-the-lord-mass',
+  'sections/07-epiphany-hours-and-hymns',
+  'sections/08-ferias-before-holy-family',
+  'sections/09-feast-of-the-holy-family',
+  'sections/10-first-sunday-mass-and-st-hyginus',
+  'sections/11-baptism-of-the-lord',
+  'sections/12-closing-christmastide-into-the-year',
+]
+apparatus = [
+  'sections/90-daily-course',
+  'sections/92-received-prayers',
+  { source = 'sections/95-about-this-book', roles = ['scope-appendix'] },
+  { source = 'sections/99-references', roles = ['references'] },
+]
