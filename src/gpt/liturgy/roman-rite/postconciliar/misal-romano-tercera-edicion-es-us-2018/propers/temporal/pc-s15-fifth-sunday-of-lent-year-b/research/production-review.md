@@ -162,3 +162,25 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/e
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/ec3072df4b913207/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Revisiones posteriores a la integración, 28 de diciembre de 2026
+
+En la ejecución `ec3072df4b913207` pasaron las nuevas revisiones de la
+investigación (2), el estudio (1), la síntesis (2) y la homilía (1).
+Los archivos y las fuentes actuales coinciden con los que se revisaron.
+La observación `HOM-001` sobre la repetición de «dice» al presentar
+Hb 5, 8 en la homilía quedó como sugerencia de estilo.
+
+En `web-review-0001` se cotejó el estudio en Markdown y HTML con el
+original en TeX. Se conservaron las 36 anclas, las tres tablas, las
+notas, las 32 citas con sus atribuciones y los cuatro sentidos de cada
+interpretación. El estudio distingue la opción de las lecturas del
+año A de su uso obligatorio en el tercer escrutinio. La nueva conversión
+coincide byte por byte con la revisada. Su SHA-256 sigue siendo
+`ed9fa92293074c6cf03cef9da1990a2393d657da51a23520df786da83cf8c22e`.
+
+Se comprobaron las tres entradas, los registros locales de la edición
+alfa y los enlaces del año B en el catálogo en español. Las tres
+conversiones pasaron los controles automáticos. La síntesis y la homilía
+siguen sin inspección independiente de sus versiones web. No se probó
+el sitio en un navegador ni se comprobaron los enlaces en vivo.

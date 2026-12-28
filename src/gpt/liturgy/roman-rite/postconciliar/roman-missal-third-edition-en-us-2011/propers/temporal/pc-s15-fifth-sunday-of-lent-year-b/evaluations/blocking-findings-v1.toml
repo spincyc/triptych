@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 5
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -140,19 +140,3 @@ severity = "advisory"
 location = "sections/synthesis-90-apparatus.tex:11–13 and sections/synthesis-04-themes.tex:26–28, following sections/90-apparatus.tex:26"
 problem = "The phrase “at the altar” can sound like a direction about where the priest stands for the Collect. Missale Romanum, Lent 1, p. 196 places the Collect after veneration and optional incensation of the altar without assigning a place for its recitation. The ordinary sequence in the General Instruction 123–127 includes moving to the chair. The Mass and the prayer are correctly identified."
 required_result = "Use the sequence already given in sections/10-texts.tex:19–22. The appendix could say “After venerating the altar and incensing it if appropriate, the priest says the Collect of the Mass, omitting the introductory rites and, as appropriate, the Kyrie.” In Themes, “We pray the same Sunday Collect with either Gospel” suffices."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-003"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L788 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L121-L122)"
-problem = "In References, the hyperlink on the entire work title '*General Instruction of the Roman Missal*' points only to Chapter II (https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2) while the entry cites 'chapters II, VII and VIII' (including GIRM 360, 365, and 372 in Appendix: Liturgical Resolution), leaving the bound Chapter VII and Chapter VIII URLs unlinked."
-required_result = "Remove the Chapter II hyperlink from the book title and link chapters II, VII, and VIII individually to their respective USCCB URLs (girm-chapter-2, girm-chapter-7, and girm-chapter-8) from research/source-bindings.toml, matching the per-section links already used in the Missale Romanum and Thomas Aquinas entries."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-004"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md L780 (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex L95-L96)"
-problem = "Appendix: Scope and Qualifications refers to 'The publisher’s index' locating the U.S. Sunday and ritual Masses at pages 116 and 972, but neither the appendix nor References names the publisher (Catholic Book Publishing), leaving the page numbers unattributed across U.S. printings of the 2011 Roman Missal."
-required_result = "Identify Catholic Book Publishing where the index pagination is cited in sections/90-apparatus.tex (for example 'The Catholic Book Publishing general index locates the U.S. Sunday and ritual Masses at pages 116 and 972') or add that publisher identification in References."

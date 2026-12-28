@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "ec3072df4b913207"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "ec3072df4b913207"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -124,19 +124,3 @@ severity = "advisory"
 location = "sections/homily-10-spoken.tex:25, dos primeras frases"
 problem = "«La carta dice algo sorprendente» anuncia al oyente cómo recibir el pasaje y obliga a repetir «Dice» enseguida. Es un caso aislado. La dificultad se entiende al oír que el Hijo aprendió a obedecer."
 required_result = "Conservar el orden de las dos referencias a la obediencia y dejar que el oyente perciba la dificultad. Las dos frases pueden decirse de una vez con «Antes de hablarnos de nuestra obediencia, la carta dice que el Hijo de Dios aprendió a obedecer»."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-001"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md:765 (from src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/90-apparatus.tex:125-131)"
-problem = "In Referencias, the San Agustín, Comentarios a los salmos bullet lists four consulted psalms—Sal 17 (18), Sal 42 (43), Sal 50 (51), and Sal 129 (130)—and closes with a single hyperlink labeled Augustinus.it pointing to https://www.augustinus.it/spagnolo/esposizioni_salmi/esposizione_salmo_187_testo.htm. That URL is the frameless body-only page for Sal 129 (130) alone (excluding navigation frames) rather than the Spanish Augustinus.it index, leaving Sal 17 (017), Sal 42 (057), and Sal 50 (066) unlinked even though all four exact URLs are registered in research/source-bindings.toml and research/acquisitions.md and the site's numeric filenames do not match biblical psalm numbers."
-required_result = "Either link each of the four psalms directly to its registered Augustinus.it URL (esposizione_salmo_017_testo.htm for Sal 17 (18), 057 for Sal 42 (43), 066 for Sal 50 (51), and 187 for Sal 129 (130), matching the per-locus linking used for Santo Tomás de Aquino in the same list) or link the label Augustinus.it to the Spanish index URL (https://www.augustinus.it/spagnolo/index.htm) while optionally linking each psalm individually; also consider expanding BAC to Biblioteca de Autores Cristianos (BAC) on first use in Referencias."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-002"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b.md:324,785 (from src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/20-treatment.tex:53-54,244)"
-problem = "The abbreviation IGMR is expanded on first use inside footnote 2 (Instrucción General del Misal Romano (IGMR), nn. 48 y 51-52), which in print appears at the foot of the same page before the body reference (IGMR 65-71). In the web edition, however, Markdown footnotes render at the very bottom of the page after Referencias and the rights colophon, so a reader scrolling straight through body prose encounters (IGMR 65-71) and the appendix citations (IGMR 360, 372, 48 y 87) without an inline expansion unless they jump to footnote 2."
-required_result = "Spell out Instrucción General del Misal Romano (IGMR) inline on its first body occurrence (or at the first body reference in sections/20-treatment.tex:244, e.g., «Instrucción General del Misal Romano (IGMR), nn. 65-71») so linear web readers see the expansion without following an endnote at the foot of the page."

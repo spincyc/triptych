@@ -363,3 +363,27 @@ from the first conversion only in its revision line. Markdown SHA-256
 `c585219e24d8dfbb9d511bc40d0960a5d7ec85881bef009cf40777df96a4afef`.
 Printed-book limits remain. This check included no timed human
 delivery, independent reader inspection or print export.
+
+## Reviews after integration · 28 December 2026
+
+In run `4e6e8b7aed71795b`, research, study and synthesis passed
+independent review at iteration 3, and the homily at iteration 2.
+The current inputs matched those reviews. Three advisories remain
+on the example of rain (`STU-RAIN-001`), the place of the Collect
+(`SYN-STATION-LOCATION`) and the wording about suffering in Hebrews
+5:8 (`HOM-HEB-001`). The limits on print collation and the question
+of the Sunday Prayer over the People at the Third Scrutiny remain.
+
+Web review 2 passed. The reviewer compared the complete study in
+Markdown and rendered HTML with the assembled source, including the
+two lengths of the Lazarus Gospel, the directions for the Scrutiny,
+36 appointed anchors, 41 chronology rows and both sets of four senses.
+A fresh conversion reproduced the reviewed Markdown byte for byte,
+SHA-256 `2e851a961ae30b0a2da593b3a472d896c4445461321314f7c9d858941403caf0`.
+The Chromium inspection above belongs to the earlier review.
+
+All three entrypoints passed the content schema and conversion checks.
+The local alpha records match the three Year B links in the English
+postconciliar catalog. The synthesis and homily readers have only
+converter verification. This check covered no site build, print export
+or deployment.
