@@ -74,6 +74,11 @@ of the enthronement, Solomon’s blessing and Amri’s wars in 1 Kings.
 At Job 3:2 Fillion reads the speech formula as an answer to the friends’
 unspoken judgment. This gives the verse a second work alongside Gregory.
 
+[Paul-Marie Renard](src/sources/commentary/acquisitions/2026-12-28-third-kings-funeral.json)
+addresses the burial in 1 Kings 14:18 in a signed dictionary article.
+He attributes the people’s mourning to their affection for the boy.
+The selection links only the sentence that explains this verse.
+
 The six investigations and the checks on the integrated collection are open.
 
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026

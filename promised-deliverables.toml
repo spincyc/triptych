@@ -58,8 +58,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "kings"
   criterion = "Check the 23 verses of 1 Kings, numbered 3 Kings in the Vulgate."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-third-kings-latin.json",
+    "src/sources/commentary/acquisitions/2026-12-28-fillion-kings-chronicles-job.json",
+    "src/sources/commentary/acquisitions/2026-12-28-third-kings-funeral.json",
+    "src/sources/commentary/fragment-loci/3Kings.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "deut"

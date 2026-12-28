@@ -2945,3 +2945,11 @@ as displayed at Scrutatio for [Nehemiah 5](https://www.scrutatio.it/bibbia/lettu
 and [Nehemiah 10](https://www.scrutatio.it/bibbia/lettura/it/martini/16/10).
 Their precise print exemplar remains unidentified. The site’s markup and
 presentation are excluded.
+
+### Paul-Marie Renard on Abia
+
+The comment on 1 Kings 14:18 comes from the signed article on Jeroboam’s
+son in Fulcran Vigouroux’s [Dictionnaire de la Bible, volume I, part 1,
+column 44](https://archive.org/download/dictionnairedela11vigo/dictionnairedela11vigo.pdf#page=92).
+The French text of the 1912 Paris printing is in the US public domain.
+The facsimile and its modern text layer remain at Internet Archive.
