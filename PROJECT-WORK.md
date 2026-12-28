@@ -45,6 +45,11 @@ Lapide distinguishes love of vice from an intention to die. At 15:33 he
 speaks specifically of God's humility. The [withdrawal records](src/sources/inventories/catena-text-marks-v1.toml)
 point saved links to the two new machine translations from Vivès V.
 
+
+A second reading of the 20 English paragraphs against the Latin clarified
+the petitioner in the quotation attributed to Anselm and the possessive
+in the quotation of Sirach 11:1. The translations have no human review.
+
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies
