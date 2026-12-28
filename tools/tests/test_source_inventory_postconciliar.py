@@ -1,4 +1,4 @@
-"""General-calendar studies participate in the existing edition-owned inventory."""
+"""Postconciliar studies and shared formularies use the edition-owned inventory."""
 
 from __future__ import annotations
 
@@ -18,6 +18,10 @@ EDITION_ROOT = ("liturgy/roman-rite/postconciliar/"
 DOCUMENT = f"{EDITION_ROOT}/general-calendar/pc-r07-all-saints-abc"
 SHARED = f"{EDITION_ROOT}/general-calendar/shared/formularies/pc-r07-all-saints/propers/verified.md"
 OWNER = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+SPANISH_ROOT = ("liturgy/roman-rite/postconciliar/"
+                "misal-romano-tercera-edicion-es-us-2018/propers")
+SPANISH_OWNER = ("owner.liturgy.roman-rite.postconciliar."
+                 "misal-romano-tercera-edicion-es-us-2018-propers")
 TEMPORAL = f"{EDITION_ROOT}/temporal/pc-s51-twenty-fifth-sunday-in-ordinary-time-year-a"
 
 
@@ -111,6 +115,7 @@ class PostconciliarSourceInventoryTests(unittest.TestCase):
     def test_unknown_shared_roots_and_cross_provider_files_remain_unowned(self):
         for relative in (
             SHARED.replace("general-calendar/shared/", "general-calendar/sharedness/"),
+            SHARED.replace("general-calendar/shared/", "ritual/sharedness/"),
             SHARED.replace("general-calendar/shared/", "unknown-calendar/shared/"),
             SHARED.replace("en-us-2011", "en-gb-2011"),
         ):
@@ -131,28 +136,54 @@ class PostconciliarSourceInventoryTests(unittest.TestCase):
         # A later edition-locale starts with only its registry; its first run
         # creates temporal/shared. The owner row bootstrap wrote then lacks
         # that optional root, and refresh must migrate it, not refuse it.
-        spanish = ("liturgy/roman-rite/postconciliar/"
-                   "misal-romano-tercera-edicion-es-us-2018/propers")
-        spanish_owner = ("owner.liturgy.roman-rite.postconciliar."
-                         "misal-romano-tercera-edicion-es-us-2018-propers")
         self.edition("gpt")
-        self.write(f"src/gpt/{spanish}/registry/README.md", "Registro.\n")
+        self.write(f"src/gpt/{SPANISH_ROOT}/registry/README.md", "Registro.\n")
         self.run_tool("bootstrap", "inventories/gpt.toml", "--provider", "gpt",
                       "--audited-on", "2026-10-25")
         self.review("inventories/gpt-review.toml", [TEMPORAL])
         self.run_tool("classify", "inventories/gpt.toml", "--review", "inventories/gpt-review.toml")
         owner = next(row for row in tomllib.loads((self.root / "inventories/gpt.toml").read_text())["owners"]
-                     if row["id"] == spanish_owner)
-        self.assertEqual(owner["roots"], [f"src/gpt/{spanish}/registry"])
-        self.write(f"src/gpt/{spanish}/temporal/shared/formularies/pc-s01-first-sunday-of-advent/"
+                     if row["id"] == SPANISH_OWNER)
+        self.assertEqual(owner["roots"], [f"src/gpt/{SPANISH_ROOT}/registry"])
+        self.write(f"src/gpt/{SPANISH_ROOT}/temporal/shared/formularies/pc-s01-first-sunday-of-advent/"
                    "propers/verified.md", "Formulario verificado.\n")
         self.run_tool("refresh", "inventories/gpt.toml", "--review", "inventories/gpt-review.toml",
                       "--audited-on", "2026-10-25")
         owner = next(row for row in tomllib.loads((self.root / "inventories/gpt.toml").read_text())["owners"]
-                     if row["id"] == spanish_owner)
-        self.assertEqual(owner["roots"], [f"src/gpt/{spanish}/registry",
-                                          f"src/gpt/{spanish}/temporal/shared"])
+                     if row["id"] == SPANISH_OWNER)
+        self.assertEqual(owner["roots"], [f"src/gpt/{SPANISH_ROOT}/registry",
+                                          f"src/gpt/{SPANISH_ROOT}/temporal/shared"])
         self.run_tool("check", "inventories/gpt.toml", "--review", "inventories/gpt-review.toml")
+
+    def test_refresh_adds_first_ritual_witness_to_each_us_edition_owner(self):
+        editions = ((EDITION_ROOT, OWNER), (SPANISH_ROOT, SPANISH_OWNER))
+        witness = "formularies/celebration-of-the-scrutinies/propers/verified.md"
+        for provider in ("gpt", "claude"):
+            self.edition(provider)
+            self.write(f"src/{provider}/{SPANISH_ROOT}/registry/README.md", "Registro.\n")
+            self.run_tool("bootstrap", f"inventories/{provider}.toml", "--provider", provider,
+                          "--audited-on", "2026-12-28")
+        inventory, review = "inventories/gpt.toml", "inventories/gpt-review.toml"
+        self.review(review, [TEMPORAL])
+        self.run_tool("classify", inventory, "--review", review)
+        before = tomllib.loads((self.root / inventory).read_text())
+        for edition, owner_id in editions:
+            root = f"src/gpt/{edition}/ritual/shared"
+            owner = next(row for row in before["owners"] if row["id"] == owner_id)
+            self.assertNotIn(root, owner["roots"])
+            self.write(f"{root}/{witness}", "Ritual Mass audit.\n")
+        self.run_tool("refresh", inventory, "--review", review, "--audited-on", "2026-12-28")
+        after = tomllib.loads((self.root / inventory).read_text())
+        for edition, owner_id in editions:
+            with self.subTest(edition=edition):
+                root = f"src/gpt/{edition}/ritual/shared"
+                owner = next(row for row in after["owners"] if row["id"] == owner_id)
+                self.assertEqual(owner["kind"], "edition-proper-owner")
+                self.assertIn(root, owner["roots"])
+                source = next(row for row in after["files"] if row["path"] == f"{root}/{witness}")
+                self.assertEqual((source["owners"], source["kind"]), ([owner_id], "proper-verification"))
+        self.run_tool("check", inventory, "--review", review)
+        self.run_tool("check", "inventories/claude.toml")
 
     def test_legacy_refresh_exception_does_not_accept_other_owner_changes(self):
         self.edition("gpt")

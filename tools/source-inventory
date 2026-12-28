@@ -186,6 +186,10 @@ def _postconciliar_general_shared(locale: str) -> str:
     return f"liturgy/roman-rite/postconciliar/{locale}/propers/general-calendar/shared"
 
 
+def _postconciliar_ritual_shared(locale: str) -> str:
+    return f"liturgy/roman-rite/postconciliar/{locale}/propers/ritual/shared"
+
+
 POSTCONCILIAR_OWNER = _postconciliar_owner(POSTCONCILIAR_PROPER_LOCALES[0])
 POSTCONCILIAR_GENERAL_SHARED = _postconciliar_general_shared(POSTCONCILIAR_PROPER_LOCALES[0])
 BIOGRAPHY_OWNER = "owner.biographies.shared"
@@ -349,6 +353,7 @@ PROVIDER_NONPUBLICATION_OWNERS = (
                 f"liturgy/roman-rite/postconciliar/{locale}/propers/shared",
                 f"liturgy/roman-rite/postconciliar/{locale}/propers/temporal/shared",
                 _postconciliar_general_shared(locale),
+                _postconciliar_ritual_shared(locale),
             ],
             "kind": "edition-proper-owner",
         }
@@ -877,8 +882,9 @@ def _inventory_classification_errors(
 def _optional_owner_roots(provider: str) -> set[str]:
     """Owner roots that exist only once a provider's first run creates them."""
     return {
-        f"src/{provider}/{_postconciliar_general_shared(locale)}"
+        f"src/{provider}/{shared(locale)}"
         for locale in POSTCONCILIAR_PROPER_LOCALES
+        for shared in (_postconciliar_general_shared, _postconciliar_ritual_shared)
     } | {
         f"src/{provider}/liturgy/roman-rite/postconciliar/{locale}/propers/{shared}"
         for locale in POSTCONCILIAR_PROPER_LOCALES[1:]
@@ -985,10 +991,9 @@ def _owner_within_rules(owner: dict[str, Any], expected: dict[str, Any] | None,
 
 
 def _active_owners(root: Path, provider: str) -> list[dict[str, Any]]:
-    # General-calendar (PC-R or PC-G) owners are created only when that provider
-    # first consumes one. Do not require an empty general-calendar tree in other
-    # providers. A later edition-locale's shared records likewise appear only
-    # when its first run registers them; its registry is required from the start.
+    # General calendar and Ritual Mass records belong to their edition.
+    # Each shared tree appears only when that provider first uses it.
+    # A later edition-locale needs its registry from the start.
     replacement_roots = _optional_owner_roots(provider)
     owners = [
         {"id": owner["id"], "kind": owner["kind"],
