@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 4
 observation_count = 0
@@ -107,33 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md line 599 ([^37]) and line 595 ([^35]); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/40-brother.tex lines 39 and 33"
-problem = "Footnote 37 cites St. Robert Bellarmine's closing distinction on Ps 105:3 as 'San Roberto Belarmino, Explanatio in Psalmos, II, Sal 105, final del comentario al v. 3, pp. 220-221.' However, the verified registered passage record src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-105-explanation-3.toml establishes that the entire commentary on v. 3 stands on p. 221 (Vivès, II, 221a–b), not across pp. 220–221. Research/production-review.md (under derive-synthesis-0001) confirms the synthesis companion already corrected this same locus to p. 221, leaving the canonical study disagreeing with both the verified source record and its companion synthesis. In addition, footnotes 35 and 37 in sections/40-brother.tex use ASCII hyphens ('pp. 78-79', 'pp. 220-221') rather than the TeX en-dash ('--' / '–') used for page ranges in sections/20-commentary.tex and sections/90-apparatus.tex."
-required_result = "Update footnote 37 in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/40-brother.tex (line 39) from 'pp.~220-221' to 'p.~221' so that it matches the verified passage locus (Vivès, II, 221a–b), normalize page-range dashes in sections/40-brother.tex to TeX en-dashes ('--') wherever multi-page ranges remain, and regenerate the canonical web conversion."
-repair_target = "study"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-002"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md lines 521 (Referencias), 535 ([^5]), 545 ([^10]), and 595 ([^35]); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/scope.md line 39, sections/90-apparatus.tex line 34, sections/20-commentary.tex lines 21 and 51, and sections/40-brother.tex line 33"
-problem = "Referencias and footnotes 5, 10, and 35 direct Spanish readers to the 1925 London English translation of Bl. Ildefonso Schuster ('Edición de Londres, Burns Oates & Washbourne, 1925, traducción de Arthur Levelis-Marke', vol. II, pp. 78–79) without any recorded search in research/scope.md for the original Italian Liber Sacramentorum (Marietti, vol. III for Lent; note that Italian vol. II is already registered in src/sources/works/ildefonso-schuster/the-sacramentary/editions/1933-marietti-volume-2-italian) or a published Spanish edition, contrary to the Spanish review rule forbidding English-language books directed to Spanish readers where Spanish or original-language primary sources exist. Compounding this, the canonical study cites the English volume solely under the Italian/Latin title 'Liber sacramentorum, tomo II' (omitting its English title, The Sacramentary) even though src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-burns-oates-washbourne-volume-2-english/edition.toml explicitly warns that the contents of the English and Italian second volumes differ (Italian vol. II ends at Septuagesima and does not contain the Second Sunday of Lent)."
-required_result = "Conduct and record in research/scope.md a proportionate search for the original Italian Liber Sacramentorum (vol. III covering Lent) or a published Spanish edition. If an original Italian or Spanish witness is lawfully accessible, register and verify the Second Sunday of Lent entry there and update the canonical study's Referencias and footnotes 5, 10, and 35 to cite that witness. If a documented bounded search establishes that neither Italian nor Spanish is lawfully accessible, record that bound in research/scope.md and update Referencias and footnotes 5, 10, and 35 so that the study either cites the consulted 1925 London edition accurately by its English title (The Sacramentary (Liber Sacramentorum), vol. II, explicitly noting the English volume numbering so Spanish readers are not misdirected to Italian/Spanish vol. II) or relies on the primary Latin, Greek, and Spanish witnesses already verified."
-repair_target = "research"
 
 [[advisories]]
 stage = "homily-review"
@@ -164,5 +146,5 @@ stage = "web-review"
 id = "WEB-003"
 severity = "advisory"
 location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md line 517 (Referencias); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/90-apparatus.tex line 30"
-problem = "The Referencias entry for St. Thomas Aquinas's Suma de teología (Biblioteca de Autores Cristianos) gives page ranges ('pp. 429–430' for II-II q. 147 a. 1 and 'pp. 386–391' for III q. 45 aa. 1-4) without naming the BAC volume numbers (tomos IV y V, Madrid, 1994) needed to resolve those page numbers, and mentions Corpus Thomisticum for III q. 45 a. 4 ad 3 without linking the registered Corpus Thomisticum URL (https://www.corpusthomisticum.org/sth4040.html) as the preceding entry does for Super Psalmos and Super I Thess."
-required_result = "Add the BAC volume/imprint details (Madrid, tomos IV y V, 1994) beside the page numbers in sections/90-apparatus.tex line 30 and hyperlink Corpus Thomisticum to https://www.corpusthomisticum.org/sth4040.html."
+problem = "The Referencias entry for St. Thomas Aquinas's Suma de teología (Biblioteca de Autores Cristianos) gives page ranges ('pp. 429–430' for II-II q. 147 a. 1 and 'pp. 386–391' for III q. 45 aa. 1-4) without naming the BAC volume numbers and imprint (Madrid, tomos IV y V, 1994) needed to resolve those page numbers, and mentions Corpus Thomisticum for III q. 45 a. 4 ad 3 without linking the registered Corpus Thomisticum URL (https://www.corpusthomisticum.org/sth4040.html) as the preceding entry does for Super Psalmos and Super I Thess."
+required_result = "Add the BAC volume and imprint details (Madrid, tomos IV y V, 1994) beside the page numbers in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/90-apparatus.tex line 30 and hyperlink Corpus Thomisticum to https://www.corpusthomisticum.org/sth4040.html."

@@ -77,6 +77,11 @@ Cada fila reúne las ediciones disponibles por proveedor; *Estudio* enlaza con c
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion -->
 
 La fila 16 remite al Quinto Domingo después de Epifanía reanudado, por sus oraciones,
 Epístola y Evangelio comunes. Sus cantos provienen del Vigésimo Tercer Domingo después de
@@ -107,11 +112,11 @@ Pentecostés. La guía de invierno está prevista. [Misal de 1962, RGMR 298](htt
 | 19 | **Domingo de Sexagésima** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima-homily.html) | Previsto | Previsto |
 | 20 | **Domingo de Quincuagésima** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima-homily.html) | Previsto | Previsto |
 | 21 | **Primer Domingo de Cuaresma** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/21-first-sunday-of-lent-homily.html) | Previsto | Previsto |
-| 22 | **Segundo Domingo de Cuaresma** | Previsto | Previsto | Previsto |
-| 23 | **Tercer Domingo de Cuaresma** | Previsto | Previsto | Previsto |
-| 24 | **Cuarto Domingo de Cuaresma** | Previsto | Previsto | Previsto |
-| 25 | **Primer Domingo de Pasión (Domingo de Pasión)** | Previsto | Previsto | Previsto |
-| 26 | **Segundo Domingo de Pasión (Domingo de Ramos)** | Previsto | Previsto | Previsto |
+| 22 | **Segundo Domingo de Cuaresma** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent-homily.html) | Previsto | Previsto |
+| 23 | **Tercer Domingo de Cuaresma** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent-homily.html) | Previsto | Previsto |
+| 24 | **Cuarto Domingo de Cuaresma** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent-homily.html) | Previsto | Previsto |
+| 25 | **Primer Domingo de Pasión (Domingo de Pasión)** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion-homily.html) | Previsto | Previsto |
+| 26 | **Segundo Domingo de Pasión (Domingo de Ramos)** | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion-homily.html) | Previsto | Previsto |
 | 27 | **Misa de la Cena del Señor** | Previsto | Previsto | Previsto |
 | 28 | **Solemne acción litúrgica de la Pasión y Muerte del Señor** | Previsto | Previsto | Previsto |
 | 29 | **Vigilia Pascual** | Previsto | Previsto | Previsto |

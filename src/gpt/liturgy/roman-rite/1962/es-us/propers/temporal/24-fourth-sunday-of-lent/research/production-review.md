@@ -209,3 +209,15 @@ de esa prueba, con la marca de tiempo de las fuentes sin confirmar, fue
 `93b0c2a739d1eab46464ad7472bc8b0c0233e52d6f82ba8e322b231da754f5cd`.
 Quedan pendientes la revisión independiente y la inspección de la edición
 web. No se generó ningún PDF.
+
+## Independent reviews, 27 December 2026
+
+In GPT proper-study run `e25d6bf25b38cfb4`, research review 1 passed after 1 prior revision round(s) (advisory RES-CRISOSTOMO-001); study review 1 passed after 1 prior revision round(s) (advisory STU-004, STU-005); synthesis review 1 passed after 1 prior revision round(s); homily review 0 passed (advisory HOM-001). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+
+An independent Gemini cold web review 0 passed (accepted WEB-001) for the canonical study (`build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent.md`, SHA-256 `3927a43c02c997d2302148e867fa2741c336afb4429b3a7e2a2900af40dbe926`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+
+## Local publication records, 27 December 2026
+
+All 30 packet hashes and 29 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `3927a43c02c997d2302148e867fa2741c336afb4429b3a7e2a2900af40dbe926`); the synthesis and homily readers remain converter-verified only.
+
+Under `release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/`, separate `alpha` records for `24-fourth-sunday-of-lent`, `24-fourth-sunday-of-lent-synthesis`, and `24-fourth-sunday-of-lent-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `es/library/traditional-latin-mass.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.

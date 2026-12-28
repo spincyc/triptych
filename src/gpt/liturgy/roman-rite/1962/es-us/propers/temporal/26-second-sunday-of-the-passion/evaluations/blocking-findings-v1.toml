@@ -49,13 +49,13 @@ provider = "gpt"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
-observation_count = 0
+advisory_count = 3
+observation_count = 1
 
 [[stages]]
 stage = "homily-review"
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "e2d5b1863f91430c"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 1
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -120,3 +132,16 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex:76, en relación con la línea 70 y sections/concise/01-inventory.tex:26"
 problem = "El inventario explica bien que el Evangelio más breve solo cabe en una segunda o tercera Misa rezada. Al referirse a esa Misa en particular, «la Iglesia canta al comulgar» puede hacer esperar que se cante allí la antífona. El Misal indica que el celebrante la lee en voz alta (p. 140, rúbrica 11, rúbricas generales 511 i y Ritus servandus XI, 1). La mención del canto en la línea 70 es general y la relación con la oración del huerto se entiende en ambas formas."
 required_result = "Precisar la acción en la línea 76, por ejemplo «Aun cuando el Evangelio empezó con las tinieblas del Calvario, en la antífona de la Comunión oímos la oración que Jesús hizo mientras dormían sus amigos». Si se unifica también la línea 70, puede decirse «Al explicar la segunda petición, la de la antífona de la Comunión, se pregunta de quién ha de pasar el cáliz»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion.md:86,182,216 (src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/sections/10-appointed-text.tex:27,149,196)"
+problem = "The three required verbatim English qualified-rights notices under Bendición de los ramos · 827 (line 86), Antífona 5 y alabanza de Jerusalén · 838 y 839 (line 182), and Oración al concluir la procesión · 843 (line 216) are wrapped in \\texttt{...} inside \\properlocus{Aviso original en inglés. «\\texttt{...}»} in canonical TeX. In the web conversion, those 311-, 311-, and 522-character prose notices become inline Markdown code spans (`...`) and render as multi-line monospace <code> elements with shaded accent pill styling under release/public-alpha/assets/site.css rather than subordinate prose (and line 216 also receives a smart apostrophe in project’s inside the code span). Because all three notices remain complete, legible, and clearly introduced in Spanish, this is a minor visual presentation blemish rather than a blocking defect."
+required_result = "When next revising the canonical study, remove \\texttt{...} around the three verbatim English qualified-rights notices in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/sections/10-appointed-text.tex (lines 27, 149, and 196), keeping each notice in plain guillemets inside \\properlocus{...} (verified not to trigger house-voice, english-leakage, or citation-format screens), and regenerate the web edition so they render as subordinate prose rather than shaded monospace inline code elements."
+
+[[observations]]
+stage = "web-review"
+location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion.md:702-908"
+note = "The generated Scriptural Date and Location table (#sec:date-location, 48 rows) and its evidence notes (#sec:date-location-evidence, 48 items) match research/chronology-table.tex, research/chronology-annotations.tex, and generated/scriptural-date-location.tex without loss. Their English body text is emitted by the shared chronology pipeline under an explicit Spanish notice ('Por ahora, tanto la tabla como las notas se presentan en inglés.') rather than being an omitted translation in this leaf."
