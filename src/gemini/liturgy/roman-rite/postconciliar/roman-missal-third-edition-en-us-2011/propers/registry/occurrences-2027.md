@@ -47,3 +47,13 @@ and corroborated against dated official United States calendar witnesses.
 - **Canonical shared Missal formulary owner:** [`pc-s10-baptism-of-the-lord`](../temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md).
 - **Liturgical year and cycle:** Liturgical Year 2026–2027 (`Y = 2027`, Sunday Cycle B, Weekday Cycle I); Year B matches `PC-S10-B` exactly (preserving both the common Year A readings and the Year B alternative `Is 55:1–11` / `Is 12:2–3, 4bcd, 5–6` / `1 Jn 5:1–9` / `Mk 1:7–11`).
 - **Precedence & witnesses:** Table of Liturgical Days, Part II, place 5 (Feast of the Lord, NUALC nn. 33, 38, 59); no conflicting General or U.S. Proper Calendar celebration falls on 10 January. Verified directly from USCCB *Liturgical Calendar 2027*, `christmas-handbook-pc-christmas-time-2026-2027` (artifact pp. 15–17) and registered USCCB Daily Readings metadata `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-14-page-for-2027-01-10.lectionary-21-bf48bc75` (SHA-256 `bf48bc75c50db371ddaecf20cb6a63b1ecb927e47e7039a2327cc634abfc1962`).
+
+### 2027-01-17 (Sunday) — Second Sunday in Ordinary Time (`PC-S28-B`)
+
+- **Civil date:** Sunday, 17 January 2027 (`2027-01-17`).
+- **Resolved celebration:** Second Sunday in Ordinary Time (*Dominica II per annum*, first Sunday of Ordinary Time in Liturgical Year 2027, following Ordinary Time Week I which opened Monday, 11 January 2027).
+- **Permanent parent and formula key:** `PC-S28` / `PC-S28-B` (Lectionary No. 65, Year B).
+- **Full publication slug:** `pc-s28-second-sunday-in-ordinary-time-year-b`.
+- **Canonical shared Missal formulary owner:** [`weeks/02`](../temporal/shared/ordinary-time/weeks/02/propers/verified.md).
+- **Liturgical year and cycle:** Liturgical Year 2026–2027 (`Y = 2027`, Sunday Cycle B, Weekday Cycle I); Year B matches `PC-S28-B` (`1 Sm 3:3b–10, 19`; `Ps 40 [Vg. 39]:2, 4ab, 7–8a, 8b–9, 10`; `1 Cor 6:13c–15a, 17–20`; `Jn 1:41, 17b`; `Jn 1:35–42`).
+- **Precedence & witnesses:** Table of Liturgical Days, Part II, place 6 (Sunday in Ordinary Time, NUALC nn. 4, 43–44, 59); omits the Obligatory Memorial of St. Anthony, Abbot (17 January, Part III, place 10) without commemoration. Verified directly from USCCB *Liturgical Calendar 2027* (`passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.ordinary-time-week-numbering`, SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce`), *Ordo lectionum Missae* (1981) n. 65, and registered USCCB Daily Readings metadata `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-15-page-for-2027-01-17.lectionary-65-8188a1eb` (SHA-256 `8188a1ebb9bcf8e4a3060953bd37cc08ca621b5688c94a807c10b91552befebd`).

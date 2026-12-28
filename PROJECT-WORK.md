@@ -7,6 +7,24 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies
+
+<!-- promised-deliverable: gemini-winter-handbooks-and-jan17-propers-2026-12-28 -->
+
+On 28 December 2026 the maintainer authorized ten Gemini publications (18
+readers) in English and U.S. Spanish on `feature/triptych/propers` after
+rebasing onto `origin/main` (`e4db50ae58`):
+
+1. **1962 Epiphany seasonal handbooks** (`liturgy/roman-rite/1962/{,es-us/}seasons/epiphany`)
+2. **U.S. postconciliar Ordinary Time seasonal handbooks** (`liturgy/roman-rite/postconciliar/{roman-missal-third-edition-en-us-2011,misal-romano-tercera-edicion-es-us-2018}/seasons/ordinary-time`)
+3. **1962 Time after Epiphany seasonal handbooks** (`liturgy/roman-rite/1962/{,es-us/}seasons/time-after-epiphany`)
+4. **Sunday 17 January 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/13-second-after-epiphany` and `postconciliar/{roman-missal-third-edition-en-us-2011,misal-romano-tercera-edicion-es-us-2018}/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`)
+
+Status (`2026-12-28`): Rebased cleanly onto `e4db50ae58`; authorizations
+recorded in `guidance/liturgy/propers-production-plan.md`; canonical shared
+`PC-S28` Missal owners (`weeks/02`) and EN/ES registry dispositions created;
+parallel EN authoring wave starting.
+
 ## Lent II through Palm Sunday, 2027
 
 <!-- promised-deliverable: gpt-lent-to-palm-2027 -->

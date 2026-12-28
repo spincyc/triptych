@@ -843,6 +843,26 @@ source owner. This decision adds no separate Ritual Mass publication.
 - Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b`.
 - Authorized 2026-12-27: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b`.
 
+On 28 December 2026 the maintainer authorized four additional Gemini proper
+targets on `feature/triptych/propers` under the three-document contract for
+Sunday, 17 January 2027, across both the 1962 Roman Missal and the
+postconciliar Roman Missal in English and U.S. Spanish: the 1962 Second Sunday
+after the Epiphany (`13-second-after-epiphany`, EN and ES) and the U.S.
+postconciliar Second Sunday in Ordinary Time, Year B (`PC-S28-B`,
+`pc-s28-second-sunday-in-ordinary-time-year-b`, EN and ES), alongside six
+Gemini seasonal handbooks in English and U.S. Spanish (1962 Epiphany, 1962 Time
+after Epiphany, and U.S. postconciliar Ordinary Time). Each target is an
+independent Gemini production under its own calendar family and language rules,
+borrowing no prose or interpretations from GPT or Claude and never crossing
+1962 and postconciliar paths; each Spanish leaf is written natively in U.S.
+Catholic Spanish (*ustedes*) keeping its English Gemini counterpart's section
+architecture without translating English prose.
+
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction
