@@ -518,7 +518,8 @@ class NativeBookTests(unittest.TestCase):
 
     def test_retained_page_image_can_bind_a_complete_constituent(self):
         book, extent, review, save = native_fixture(self)
-        self.records["artifact.fixture-book.scan"].data.update(artifact_type="facsimile-image", page_count=1)
+        image = self.records["artifact.fixture-book.scan"].data
+        image.update(artifact_type="facsimile-image", media_type="image/png", page_count=1)
         book.update(extent_kind="constituent", excluded_book_divisions=["Other divisions outside the held image"])
         book["witnesses"][0]["scope_pages"] = [[1, 1]]
         book["units"].pop()
@@ -526,9 +527,21 @@ class NativeBookTests(unittest.TestCase):
         extent["pages"].pop()
         review["unit_sha256"].pop("unit.fixture.2")
         save()
-        result = self.load()
-        self.assertTrue(result["scope"]["complete_declared_extent"])
-        self.assertFalse(result["scope"]["whole_book_complete"])
+        for kind in ("facsimile-image", "page-scan-image"):
+            with self.subTest(artifact_type=kind):
+                image["artifact_type"] = kind
+                result = self.load()
+                self.assertTrue(result["scope"]["complete_declared_extent"])
+                self.assertFalse(result["scope"]["whole_book_complete"])
+
+    def test_page_scan_requires_one_image_page(self):
+        native_fixture(self)
+        image = self.records["artifact.fixture-book.scan"].data
+        for media, pages in (("text/plain", 1), ("image/png", 2)):
+            with self.subTest(media_type=media, page_count=pages):
+                image.update(artifact_type="page-scan-image", media_type=media, page_count=pages)
+                with self.assertRaisesRegex(texts.AdapterError, "exact retained facsimile"):
+                    self.load()
 
     def test_scan_pdf_page_range_and_facsimile_pdf_are_accepted_direct_facsimiles(self):
         for artifact_type in ("scan-pdf-page-range", "facsimile-pdf"):

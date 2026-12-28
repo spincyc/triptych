@@ -1282,6 +1282,12 @@ def _native_segment(sources: _Sources, segment_id: str, edition_id: str) -> tupl
 
 
 def _native_facsimile(sources: _Sources, artifact: dict) -> bool:
+    # A retained scan of one page (e.g. the Carmelite October calendars)
+    # has its own one-page census, independent of the parent volume.
+    if artifact.get("artifact_type") == "page-scan-image":
+        return artifact.get("page_count") == 1 and artifact.get("media_type") in (
+            "image/png", "image/jpeg", "image/tiff",
+        )
     direct_types = {
         "scan",
         "scan-pdf",
