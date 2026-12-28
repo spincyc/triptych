@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "parentage-west-2026-12-27",
+  "title": "Printed exemplars of the Dominican, Cistercian and Hispano-Mozarabic missals",
+  "lane": "parentage-west",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "dominican",
+    "cistercian",
+    "hispano-mozarabic"
+  ],
+  "scope": "The new catalogue witness is Vienna 22.B.8 ALT PRUNK for Venice 1596. The other books already have records. These comparisons identify intervening readings and leave the exemplars of the complete passages open.",
+  "review_files": {
+    "research_packet_sha256": "fda52fccaf75344598dd2506b85e19838bb72d8400ad32713f03d0e30fcd957d",
+    "independent_review_sha256": "6a03ec6ea999dce64b56a1a100bf50c4b6db3352727eab6a2cc598f301f5b053"
+  },
+  "uses": [
+    {
+      "id": "dominican",
+      "finding": "Suscepimus Deus still has Deus cuius providentia and Matthew 7 in Venice 1596. In Rome 1603 it has Largire nobis and Luke 16. The older Secret and prayer after Communion close the preceding Mass. The three prayers checked in the 1596 Ordinary retain earlier wording with variants.",
+      "disposition": "The interval is narrower. No source inspected specifies which impression supplied a complete Canon or Order of Mass.",
+      "next_source": "Collate Venice 1600 in Colmar or Genoa and the other Munich copy of Rome 1603."
+    },
+    {
+      "id": "cistercian",
+      "finding": "The 1606 Epiphany variants in the prefaces and Canon differ. Paris 1617 agrees with the earlier preface wording and omits the second set of insertions in the Canon. It keeps the joint offering with a fuller conclusion. Separate offerings appear in 1657.",
+      "disposition": "The two changes can be distinguished. Neither grant identifies the earlier edition used for the complete offertory, Canon or chant of the Lord’s Prayer.",
+      "next_source": "Search the acts and correction copies of the 1618 and 1651 chapters."
+    },
+    {
+      "id": "hispano-mozarabic",
+      "finding": "The 1804 note for the bread blessing recalls its position in the first edition and a shorter internal parallel. The notes on the Creed, fraction and Lord’s Prayer compare other readings with Lesley’s.",
+      "disposition": "Use of Lesley is clear. The source of each entire constituent remains unidentified.",
+      "next_source": "Identify the printer’s copy or instructions for p. XVI and cols. 12–17. Compare the Altieri readings mentioned at col. 1214."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "USUARIUM and Österreichische Nationalbibliothek",
+      "url": "https://usuarium.elte.hu/book/4565/view",
+      "outcome": "USUARIUM identified the Vienna book. ÖNB 10885EE6 supplied the primary images. Only selected leaves of the 604 were examined in detail."
+    },
+    {
+      "repository": "Amiet, Dominican entries and Biblioteca Universitaria di Genova",
+      "outcome": "The 1551–1604 listings on p. 119 and Genoa no. 301 locate the next copies. Catalogue descriptions leave the text of Venice 1600 open."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek, Internet Archive and FIDES",
+      "outcome": "The image and PDF loci below were checked against the printed stages. Other pages and the unexamined copies in the leads remain outside this review. The BSB image service supplied individual pages of Rome 1804 when PDF regeneration timed out."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:dominican-1550",
+      "date_label": "1550",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:praedicatorum-venetiis-1550"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1553",
+      "date_label": "1553",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1553-venice-giunta"
+      ]
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1596-castrucci",
+      "date_label": "1595 colophon; 1596 title page (Venice: Sessa & Baretio)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1596-venice-sessa"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1603-rome-ciacconi"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1604",
+      "date_label": "1604",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:praedicatorum-xavierre-1604"
+      ]
+    },
+    {
+      "id": "cistercian-1606-1657-1606",
+      "date_label": "1606",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:cistercian-1606"
+      ]
+    },
+    {
+      "id": "western-orders-2026-12:cistercian-1617-paris",
+      "date_label": "1617 (verified title-page printing year)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:monastic-cistercian-1617"
+      ]
+    },
+    {
+      "id": "cistercian-1606-1657-1657",
+      "date_label": "1657",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:cistercian-1657"
+      ]
+    },
+    {
+      "id": "hispano-mozarabic-1755",
+      "date_label": "1755: Rome imprint",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:mozarabicum-lesley-1755"
+      ]
+    },
+    {
+      "id": "hispano-mozarabic-1804",
+      "date_label": "1804: Rome imprint",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:mozarabic-1804"
+      ]
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "use": "dominican",
+      "dates": [
+        "1551 (Grenoble)",
+        "1562 (Bloomington, Munich and Paris)",
+        "1575 (Paris)",
+        "1579 (Lisbon)",
+        "1587 (Lyon)",
+        "1590 (Chicago and Rome)",
+        "1600 (Colmar and Genoa)"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-amiet-missels",
+        "western-orders-2026-12:src-genoa-music"
+      ],
+      "finding": "Amiet p. 119 supplies bibliographic leads. Entry 1857 B and the Genoa catalogue no. 301 locate copies of Venice 1600. The listed preliminary leaf counts differ. The prior report of a 1576 Bettini edition remains unverified."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1603 (another Munich copy)"
+      ],
+      "finding": "The imprint and letter of BSB bsb11057591 were checked on images 3 and 7. The Canon and Order of Mass in this copy still need to be compared with bsb10164238 and Rome 1604."
+    },
+    {
+      "use": "cistercian",
+      "dates": [
+        "1618",
+        "1651",
+        "1655"
+      ],
+      "finding": "The chapter acts and the revisers’ copies remain to be traced. Vaussin’s mandate in the 1657 book dates to 1655. It mentions three revisers commissioned in May 1651 without naming them."
+    },
+    {
+      "use": "hispano-mozarabic",
+      "dates": [
+        "1500",
+        "1804"
+      ],
+      "finding": "The notes in 1804 distinguish the earlier printing and cite readings in the Altieri copy. No new identification of that copy or intervening printing is proposed."
+    }
+  ],
+  "placements": [
+    {
+      "transition": "latin-uses:dominican-1550-1553-heading",
+      "from_stage": "latin-uses:dominican-1550",
+      "to_stage": "latin-uses:dominican-1553"
+    },
+    {
+      "transition": "latin-uses:dominican-1553-1603-recombination",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "latin-uses:dominican-1603"
+    },
+    {
+      "transition": "latin-uses:dominican-1603-1604-witnesses",
+      "from_stage": "latin-uses:dominican-1603",
+      "to_stage": "latin-uses:dominican-1604"
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci"
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "latin-uses:dominican-1603"
+    },
+    {
+      "transition": "western-orders-2026-12:cistercian-1606-to-1617",
+      "from_stage": "cistercian-1606-1657-1606",
+      "to_stage": "western-orders-2026-12:cistercian-1617-paris"
+    },
+    {
+      "transition": "western-orders-2026-12:cistercian-1617-to-1657",
+      "from_stage": "western-orders-2026-12:cistercian-1617-paris",
+      "to_stage": "cistercian-1606-1657-1657"
+    },
+    {
+      "transition": "cistercian-1606-1657-revision",
+      "from_stage": "cistercian-1606-1657-1606",
+      "to_stage": "cistercian-1606-1657-1657"
+    },
+    {
+      "transition": "hispano-mozarabic-1755-to-1804",
+      "from_stage": "hispano-mozarabic-1755",
+      "to_stage": "hispano-mozarabic-1804"
+    }
+  ],
+  "storage": "Keep source links and inspection records. The research packet, individual image manifests and independent reviews are temporary working files pinned by their hashes. The manifests list image URLs, byte counts and SHA-256 digests in the order given below. No new scans are distributed.",
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/bub_gb_FqVWqqFkUDsC/bub_gb_FqVWqqFkUDsC.pdf",
+      "locus": "PDF 5–8 and 289–290",
+      "sha256": "7754c4c5e9affe0fcb631d058da7d807652e15248676af4aca35b6d10855055e",
+      "byte_size": 49352442
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_lefoIUlq2sgC/bub_gb_lefoIUlq2sgC.pdf",
+      "locus": "PDF 3 and 5–7",
+      "sha256": "7e7d61dbc7b45a53d7c16cd1e86d3a8f301dba8158e0c8441b00e69a5ff01eaf",
+      "byte_size": 66629552
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_MUSVRjksEEkC/bub_gb_MUSVRjksEEkC.pdf",
+      "locus": "PDF 5, 7–8, 262–265 and 271–272",
+      "sha256": "1e546964e6482f0b701a95d741d5d1f99313703f9299b16f3e10568c86bef1a1",
+      "byte_size": 25093366
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/dominican/Studies/amiet-missels_et_breviaires_imprimes-1990.pdf",
+      "locus": "p. 119",
+      "sha256": "b288cfc32be336c8eb47db084e06177bdadd9a4c1dd09ccaf4a635c0862abdfe",
+      "byte_size": 9136029
+    },
+    {
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/Manoscritti_musicali.pdf",
+      "locus": "p. 112, no. 301",
+      "sha256": "8472e19163e40277d69a6c7dea453008bc1a2d7af048e98d3ff456dd86c7a07d",
+      "byte_size": 782572
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/dominican/Texts/bonniwell-history.pdf",
+      "locus": "pp. 310–311",
+      "sha256": "ce139368e44ad9c2796f9e89fa7fb99d3fd9041a1c466b2fb18bc1fc23d15836",
+      "byte_size": 91594703
+    },
+    {
+      "url": "https://www.mozarabesdetoledo.es/Cr%C3%B3nicaMoz%C3%A1rabe_98.pdf",
+      "locus": "pp. 18–19",
+      "sha256": "13a2d25f928a6e94edddf11efe7d71ff642d1a136eacd69e87e1fcff82c0497e",
+      "byte_size": 721179
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6",
+      "locus": "ÖNB 22.B.8 ALT PRUNK, manifest for 604 images",
+      "sha256": "fbf244a979590a705796278f41be6f4fa39e9a15118d1302ef5471b8d5896be6",
+      "byte_size": 1109412
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6",
+      "images": [
+        5,
+        10,
+        11,
+        12,
+        33,
+        38,
+        48,
+        247,
+        248,
+        249,
+        250,
+        299,
+        300,
+        301,
+        598
+      ],
+      "locus": "Venice 1596, title, letters, rubrics, prayers, Sundays VII and VIII, colophon",
+      "image_manifest_sha256": "68cefd5ebdc03421517842c87e783f6df0c08e118e61fb47d84f9763a5b43020",
+      "images_bytes": 8560671
+    },
+    {
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10869682",
+      "images": [
+        6,
+        222,
+        223,
+        276,
+        277
+      ],
+      "locus": "Romeo, Julius III, Communion and Sunday VII",
+      "image_manifest_sha256": "778cc861ab69bd678e50a751b1d248a6fb9bfab0125663d47e4fee2154d988a3",
+      "images_bytes": 3124782
+    },
+    {
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10164238",
+      "images": [
+        11,
+        270,
+        271,
+        333,
+        334
+      ],
+      "locus": "Xavierre, Communion and Sunday VI",
+      "image_manifest_sha256": "0bab0ad7d80df23d0f9665b9f854f3e0d93f9e3dcc540871145e9c535e067bd3",
+      "images_bytes": 2824013
+    },
+    {
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10496382",
+      "images": [
+        27,
+        235,
+        236,
+        237,
+        238,
+        239,
+        245,
+        246
+      ],
+      "locus": "Annotanda, offertory, prefaces and Canon",
+      "image_manifest_sha256": "77de2b78124dc152cd934453f96dd7b2e0e8e16821d23d19d658998ceff8cdae",
+      "images_bytes": 4690011
+    },
+    {
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10869679",
+      "images": [
+        22,
+        29,
+        30,
+        321,
+        667,
+        699,
+        701
+      ],
+      "locus": "Blessings, Creed, fraction, Lord’s Prayer, Illustratio and editorial notes",
+      "image_manifest_sha256": "f1f66cec6e5a20831dda75880d963213985f6452fe776c32aac7617ee305b78f",
+      "images_bytes": 3961491
+    },
+    {
+      "url": "https://digital.fides.org.pl/dlibra/publication/3978/edition/3755/content",
+      "images": [
+        7,
+        8,
+        9,
+        234,
+        235,
+        236
+      ],
+      "locus": "1657, mandate, Monitum and offertory",
+      "image_manifest_sha256": "04fc9988569bf743b5db988d2a31bdfba514571a39a3e88120c05afbca7dc030",
+      "images_bytes": 5577661
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_jC65fvjqLnwC/bub_gb_jC65fvjqLnwC.pdf",
+      "locus": "PDF 8, close of Xavierre’s letter",
+      "sha256": "bbf1900ff011a9a98420c76268a341471cdaafc5550590b955c6e9383d60f97a",
+      "byte_size": 63889040
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00011/full/full/0/default.jpg",
+      "locus": "Image 11, date above the signature",
+      "sha256": "39d0631a179763c7fed614b3c453cbf4faba0ace6982260286d725b4f47c76d0",
+      "byte_size": 1524091
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00003/full/1600,/0/default.jpg",
+      "locus": "Second Munich copy, title and Rome imprint",
+      "sha256": "4c41f2a834590dbb8af9edff2a256bcab8db9c9ddaa438920c64e30d479890ea",
+      "byte_size": 745741
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00007/full/1600,/0/default.jpg",
+      "locus": "Second Munich copy, image 7, date above the signature",
+      "sha256": "faf9bba02893102cd6b90ab129f3cae1977d8937bd709176df1eb517c5ad5afe",
+      "byte_size": 766426
+    }
+  ],
+  "independent_review": {
+    "reviewer": "Independent AI reader for ÖNB 22.B.8 ALT PRUNK, Braga lane",
+    "checked_on": "2026-12-27",
+    "verdict_sha256": "6a03ec6ea999dce64b56a1a100bf50c4b6db3352727eab6a2cc598f301f5b053",
+    "scope": "Independent image reading of Vienna 1596 and Rome 1603 for the new inventory witness.",
+    "reconciliation": "The reader confirmed the dates, shelfmark, names and addresses, Communion prayers and Sundays on twelve Vienna images, and checked both corresponding pages of Rome 1603. The comparison distinguishes numquam and cum eodem Patre from 1553 and the two word orders of the Secret. The reviewer found no named exemplar."
+  },
+  "letter_date_check": {
+    "finding": "The date in Xavierre’s letter is 18 February 1603. The typeset xviij has three dotted strokes after xv. The final two form the same pair as at the end of Februarij. The first three witnesses below print the year as .DCIII. The 1604 missal supplies the M.",
+    "loci": [
+      "BSB bsb10164238, image 11",
+      "BSB bsb11057591, image 7, with MDCIII on the title at image 3",
+      "Internet Archive bub_gb_jC65fvjqLnwC, PDF 8, leaf n7",
+      "Internet Archive bub_gb_lefoIUlq2sgC, PDF 7"
+    ],
+    "limit": "The letter dates the act. It cannot establish the imprint date of the copy lacking a title page."
+  }
+}

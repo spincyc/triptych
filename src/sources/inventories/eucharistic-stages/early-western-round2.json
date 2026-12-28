@@ -247,10 +247,10 @@
       "title": "The Bobbio Missal, vol. I, Facsimile (Henry Bradshaw Society 53, 1917), registered complete scan",
       "url": "https://archive.org/details/bobbiomissalgall01cath",
       "kind": "primary-book",
-      "inspection": "The 616-page facsimile (SHA-256 697f4c50…1023) shows the first gathering at PDF 13, 23–25 and 28, the daily Mass and opening of the Canon at 31–36, the change of hand at 512–513, the ruler’s Mass and adjacent leaves at 513–522 and the added material at 594–602. Checked the photographed folio numbers, headings and selected prayers against Lowe’s text.",
-      "checked_on": "2026-12-26",
+      "inspection": "The 616-page scan (SHA-256 697f4c50…1023) shows the first gathering at PDF 13, 23–25 and 28, the daily Mass at 31–33, the Canon at 34–43, the ruler’s Mass and adjoining leaves at 512–522 and additions at 594–602. Checked the title at PDF 7, the complete Canon through f. 16r, line 8, and selected prayers elsewhere against the companion Text.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The facsimile was published in 1917. The current Gallica images were unavailable. Several cursive passages are faint, especially f. 295v. The descriptions of these passages depend on Lowe’s edition."
+      "limitations": "The gutter obscures letters, several rubrics are pale and the additions on f. 295v are badly faded. The edited reading follows Lowe where the image alone is insufficient."
     },
     {
       "id": "early-western-round2-isos-stowe-images",
@@ -447,10 +447,40 @@
       "title": "E. A. Lowe (ed.), The Bobbio Missal, A Gallican Mass-Book (MS. Paris. Lat. 13246), Text (Henry Bradshaw Society 58, London, 1920)",
       "url": "https://archive.org/download/bobbiomissalgall0058cath/bobbiomissalgall0058cath.pdf",
       "kind": "critical-edition",
-      "inspection": "Printed title and pp. 1–10, 151–154 and 177–180 (PDF 7, 17–26, 167–170 and 193–196) checked in page images against selected facsimile plates. The note on p. 8 explains the angle brackets. Page 151 n. 2 credits Mabillon with the titles for the ruler’s Mass.",
-      "checked_on": "2026-12-26",
+      "inspection": "The 228-page scan (SHA-256 94ef8fca…95d3) identifies the volume as Text, 1920, at PDF 7. Checked printed pp. 1–13, 151–154 and 177–180 (PDF 17–29, 167–170 and 193–196), including the conventions on p. 8, §§9–19 throughout and the notes on the interpolated Mass and additions.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "Lowe’s transcription and attribution of hands are editorial judgments. His numbering identifies these passages. The damaged text on f. 295v cannot be read continuously even in the edition."
+      "limitations": "The edition includes additions and cancelled readings together. Lowe supplies headings and notes earlier editorial interventions. His p. 180 n. 10 cites a parallel for reconstructing the first bread blessing."
+    },
+    {
+      "id": "early-western-round2-bobbio-wdl-20010",
+      "title": "Paris, BnF Latin 13246, Bobbio Missal, World Digital Library 20010 (Library of Congress item 2021668241)",
+      "url": "https://www.loc.gov/item/2021668241/",
+      "kind": "primary-book",
+      "inspection": "The catalogue identifies the National Library of France as holder. Checked the 614-page colour PDF wdl_20010.pdf (SHA-256 56d521ada48318127e521449686671643389a8ec25c5aa148bb9c7ac7d0b9187), especially the Canon at PDF 26–35, the changes of script and prefaces at 504–514, and the damaged leaf and following page at 594–595. Compared the images with the 1917 facsimile and Lowe’s Text.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "This is a second reproduction of the same manuscript. The current Gallica manifest returned HTTP 403. Ink showing through the parchment makes f. 295v particularly difficult to read."
+    },
+    {
+      "id": "early-western-round2-bobbio-lowe-1924",
+      "title": "E. A. Lowe, The Palaeography of the Bobbio Missal, in A. Wilmart, E. A. Lowe and H. A. Wilson, The Bobbio Missal, Notes and Studies (Henry Bradshaw Society 61, London, 1924)",
+      "url": "https://archive.org/download/bobbiomissalgall0000cath/bobbiomissalgall0000cath.pdf",
+      "kind": "scholarship",
+      "inspection": "Checked the title, key to hands before p. 63, and pp. 65, 71–72, 97–99 and 105 (PDF 7, 78, 81, 87–88, 113–115 and 121 of 188, SHA-256 095d8305…37b7). Compared Lowe’s assignments with the changes of script in the page images.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Lowe argues from handwriting, abbreviations and the physical book. His proposed dating and grouping of scribes are judgments about the manuscript."
+    },
+    {
+      "id": "early-western-round2-bobbio-stegeman-2014",
+      "title": "Hans Stegeman, The Growth of an Austrasian Identity (University of Groningen, 2014)",
+      "url": "https://pure.rug.nl/ws/portalfiles/portal/12512850/Complete_dissertation.pdf",
+      "kind": "scholarship",
+      "inspection": "Checked the university cover and p. 66, especially n. 131 (PDF 1 and 69), which quotes Rosamond McKitterick, The scripts of the Bobbio Missal, p. 50, on the chronology of the book and its additions.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "An indirect report of McKitterick’s chronology. The note omits part of her sentence and does not set out her evidence for assigning particular leaves to scribes."
     },
     {
       "id": "early-western-round2-de-gaiffier-1963",
@@ -903,8 +933,8 @@
         "western:bobbio-bnf13246"
       ],
       "witness_label": "Paris BnF Latin 13246, the so-called Bobbio Missal",
-      "summary": "In the daily Mass the headings Post nomina and Ad pacem precede the preface and the Roman Canon. The separate Mass for a ruler asks for victory and peace through biblical examples. Its preface breaks off. A longer version on f. 255 asks for a long and peaceful reign.",
-      "text_coverage": "not-transcribed",
+      "summary": "In the daily Mass, Post nomina and Ad pacem lead to the preface, Sanctus and Roman Canon. The Canon includes special clauses for Christmas and Easter and a commemoration of the dead. The inserted Mass for a ruler asks for victory and peace. Its preface breaks off on f. 253r. A longer parallel on f. 255 asks for a long and peaceful reign.",
+      "text_coverage": "partial",
       "evidence": [
         {
           "source_id": "early-western-round2-elmss-1033",
@@ -919,12 +949,27 @@
         {
           "source_id": "early-western-round2-bobbio-facsimile-1917",
           "locus": "ff. 10r–12v (PDF 31–36), Missa Romensis cotidiana",
-          "claim": "The daily Mass invokes Peter and his keys. On f. 10v Post nomina asks for the sanctification of the gifts and cleansing from sin. Ad pacem asks that the people’s offering benefit all. The preface leads to the threefold Sanctus on f. 11r and Te igitur on f. 11v."
+          "claim": "The daily Mass invokes Peter and his keys. On f. 10v Post nomina asks for the sanctification of the gifts and cleansing from sin. Ad pacem asks that the people’s offering benefit all. The preface leads to the threefold Sanctus on f. 11r and the decorated T of Te igetur on f. 11v."
         },
         {
           "source_id": "early-western-round2-bobbio-lowe-1920",
           "locus": "pp. 9–10, §§4–11, especially p. 10 nn. 6, 8 and 12",
           "claim": "Lowe notes spaces for names in the Memento. The Communicantes has Christmas and Easter clauses on f. 12r. On f. 12v the names after Cosmas and Damian include Hilary, Martin, Ambrose, Augustine, Gregory, Jerome and Benedict. Lowe tentatively associates a cross before Hilary with omission in use."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-facsimile-1917",
+          "locus": "ff. 11v–16r, especially ff. 13v–14r, 15r and 16r, lines 1–9 (PDF 34–43)",
+          "claim": "The Canon begins after the Sanctus. The words over the bread and cup span the turn from f. 13v to f. 14r. The commemoration of the dead precedes Nobis quoque. The doxology ends on f. 16r, line 8, immediately before Oremus."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-lowe-1920",
+          "locus": "pp. 10–13, §§9–19, especially p. 11 n. 17, p. 12 n. 19 and p. 13 nn. 1–4",
+          "claim": "Lowe prints the added suis in the account of the bread and both added and cancelled names in Nobis quoque. He wonders whether signs around the commemoration of the dead indicated an omission in use. The reading retains the passage."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-wdl-20010",
+          "locus": "ff. 13v, 15r–16r (PDF 30, 33–35)",
+          "claim": "The colour copy shows suis above the line after oculis, the pale heading after pacis and changes to the list of martyrs on f. 15v. The repeated names in Lowe’s text reflect changes at different places in the list."
         },
         {
           "source_id": "early-western-round2-bobbio-facsimile-1917",
@@ -955,10 +1000,51 @@
           "source_id": "early-western-round2-bobbio-lowe-1920",
           "locus": "pp. 177–180, §§580–589, especially p. 177 n. 1 and p. 180 nn. 9–10",
           "claim": "Lowe tentatively links ff. 291v–295v to the scribe of the opening gathering. A household blessing recalls rescues including the three young men from the furnace. A discussion of hours for celebrating Mass follows. The petitions on ff. 294v–295r ask forgiveness for a penitent, and Lowe reads fragments of bread blessings on f. 295v."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-wdl-20010",
+          "locus": "ff. 250v–251r, 253r–255v (PDF 504–505, 509–514)",
+          "claim": "The decorated R on f. 251r starts a more closely spaced script. The preface stops at paucissima on f. 253r. Crosses punctuate the cursive text that ends with a large AMEN on f. 254r. Only faint marks and writing showing through are visible on the verso. The heading and opening on f. 255r begin a fresh preface."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-lowe-1920",
+          "locus": "pp. 153–154, §§496–498 and the notice after §497",
+          "claim": "Lowe identifies pen trials on f. 254v. The two prefaces differ from the outset. Where §496 has nostra exilitas, §498 reads sed nostra exiguetas and continues beyond paucissima into praise and a petition for the ruler."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-lowe-1924",
+          "locus": "Key before p. 63, p. 65, Ruling and Parchment, and p. 97 n. 2",
+          "claim": "Lowe assigns the five pages of the ruler’s Mass to a second hand, M², writing in uncial that he considers contemporary. He counts 28 ruled lines in this Mass against the usual 21 or 22 and distinguishes the parchment of the partial gathering, ff. 251–254."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-lowe-1924",
+          "locus": "Key before p. 63 and pp. 71–72, Script of the Added Portions",
+          "claim": "Lowe groups ff. 1–8v and 292v–295v under A and ff. 253v–254r and 291v–292r under a. Although the latter have fewer uncial forms, he attributes both groups to one scribe on the evidence of the shape of t and the way i crosses d. A distinctive r also occurs in the main hand, but its different t weighs against identifying that scribe with the writer of the additions."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-lowe-1924",
+          "locus": "pp. 98–99, Date, and p. 105, Origin",
+          "claim": "The mixed script and forms of abbreviation lead Lowe to reject a seventh-century date. He favours France but cannot place the copy at a particular centre."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-stegeman-2014",
+          "locus": "p. 66 n. 131, citing McKitterick, p. 50",
+          "claim": "Stegeman reports a different chronology. McKitterick places the main copy around 700 and the additions in the first half of the eighth century, with the insertion of the ruler’s Mass last."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-wdl-20010",
+          "locus": "ff. 295v–296r (PDF 594–595), especially the lowest lines",
+          "claim": "The colour image shows surviving strokes at the top and bottom of f. 295v but extensive fading across the page. The letters ha are visible at the foot of f. 295v. A short line appears beneath the main text on f. 296r."
+        },
+        {
+          "source_id": "early-western-round2-bobbio-lowe-1920",
+          "locus": "p. 180, §§586–589, nn. 9–10, 13 and 17",
+          "claim": "Lowe leaves open whether the preceding penitential prayer once continued on the verso. He supplies the heading for the bread blessings, points to a parallel in Gerbert for the first blessing and places the end of the third on the last line of f. 296r."
         }
       ],
-      "limitations": "The date range applies to the main copy. Neither the insertion nor the cursive additions have been dated here. The titles of the ruler’s prayers come from an editor. The parallel on f. 255 does not establish how the shorter text was used. Bobbio is the place of discovery. The catalogue suggests an origin in south-eastern France.",
-      "reception": "A manuscript later found at Bobbio; no broader regional or ecclesial reception established."
+      "limitations": "The date range concerns the main copy. The handwriting supports several stages of work, but the dates of the additions remain proposals. Lowe’s edition preserves variants together and cannot establish which words a priest used. Mabillon supplied the headings of the ruler’s Mass. Its broken preface cannot safely be completed from f. 255. Bobbio is the place of discovery.",
+      "reception": "A manuscript later found at Bobbio; no broader regional or ecclesial reception established.",
+      "text_binding": "native-book:bobbio-lowe-1917-canon-missae"
     },
     {
       "id": "early-western-round2-stowe",
@@ -2280,10 +2366,10 @@
     {
       "id": "early-western-round2-gap-bobbio",
       "tradition_id": "early-western-bobbio",
-      "period": "Eighth-century core and additions",
-      "missing": "Independent dating of the ruler’s Mass and the cursive additions, and confirmation of the proposed shared hand on ff. 1–8, 253v–254 and 291v–295. The faded bread blessings on f. 295v remain fragmentary.",
-      "next_source": "Compare current BnF Latin 13246 images with Lowe’s discussion of the script in HBS 61 and the facsimile, especially ff. 251r, 253r–255v and 295v.",
-      "consequence": "The main Mass and the inserted prayers can be compared by function and content. The longer preface on f. 255 provides a parallel without establishing the order in which the versions arose."
+      "period": "Core around 700 and additions of uncertain date",
+      "missing": "The sequence and dates of the additions remain uncertain. Lowe’s assignment of A and a to one writer needs independent comparison. The text of the bread blessings on f. 295v remains fragmentary even in colour.",
+      "next_source": "Check Rosamond McKitterick, The scripts of the Bobbio Missal (2004), pp. 19–52, especially the diagram of quire GG on p. 49 and the chronology on p. 50. Compare the original or higher-resolution BnF images of ff. 1–8, 253v–254r and 291v–296r for the forms of t and di and the surviving ink on f. 295v.",
+      "consequence": "The separate hands and the two versions of the preface can be described without assigning a sequence of liturgical revisions. The first bread blessing cannot be treated as a continuous reading of this leaf."
     },
     {
       "id": "early-western-round2-gap-stowe",

@@ -914,8 +914,8 @@ change = 1
 use = "roman"
 part = "rubrics"
 state = "first"
-says = "At a read Mass the people kneel to the end and stand only for the Gospel. Even those who know no Latin should not say other prayers, but follow the priest and offer with him in their hearts."
-pin = "f12003602d3a"
+says = "At a read Mass the people kneel until the blessing and stand for the Gospel. They follow the priest and offer with him, even if they know no Latin. They may pray privately at the adoration of the sacrament and while the priest prays the Canon silently."
+pin = "e38e7a080f85"
 transition = "roman-stages-1474-to-burchard-1502"
 change = 2
 
@@ -923,8 +923,8 @@ change = 2
 use = "roman"
 part = "communion"
 state = "first"
-says = "The server brings the kiss of peace to the people on a small plate or picture that each one kisses: people of rank first, then the others, women last."
-pin = "966f2f46fcc3"
+says = "The server brings the instrument of peace to each person to kiss, greeting people of rank first, then the others, women last. The Milan book already gave the greeting and response."
+pin = "1e76f267dcca"
 transition = "roman-stages-1474-to-burchard-1502"
 change = 3
 
@@ -12440,6 +12440,43 @@ use = "maronite"
 id = "1908"
 title = "Dibs’s edition, printed again"
 texts = ["maronite/1908"]
+stages = ["maronite-dibs1908-twelve-apostles"]
+
+[[changes]]
+use = "maronite"
+part = "dialogue"
+state = "reworded"
+says = "In the Twelve Apostles the priest’s three opening cues run together. In Rome in 1594 the book also gave cues for the responses."
+pin = "12f5f7d7a15e"
+transition = "maronite-1594-to-1908-twelve-apostles"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "Over the bread Beirut prints “and sanctified” between blessing and breaking. The people answer Amen before the words over the cup."
+pin = "368b0e30aeb8"
+transition = "maronite-1594-to-1908-twelve-apostles"
+change = 1
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "Over the cup too, Beirut prints “and sanctified”. Both books include the people’s Amen."
+pin = "02c4ab3b8bf5"
+transition = "maronite-1594-to-1908-twelve-apostles"
+change = 2
+
+[[changes]]
+use = "maronite"
+part = "epiclesis"
+state = "reworded"
+says = "After “Answer me, Lord” the 1594 book prints the words Kyrie eleison. The 1908 book gives three letters as a cue."
+pin = "44181b4c5d55"
+transition = "maronite-1594-to-1908-twelve-apostles"
+change = 3
 
 # ---- Maronite, 1959
 
@@ -19644,6 +19681,23 @@ pin = "ea4b121bc8d5"
 transition = "latin-uses:dominican-1550-1553-heading"
 change = 0
 
+# ---- Dominican, 1596
+
+[[events]]
+use = "dominican"
+id = "1596"
+title = "Castrucci’s revision, Venice"
+stages = ["western-orders-2026-12:dominican-1596-castrucci"]
+
+[[changes]]
+use = "dominican"
+part = "communion"
+state = "reworded"
+says = "The prayer “Domine Iesu Christe” ends with “cum eodem Patre” where the Venice printing of 1553 had “cum eodem Deo Patre”."
+pin = "a5a11384bbf5"
+transition = "western-orders-2026-12:dominican-1553-to-1596-castrucci"
+change = 0
+
 # ---- Dominican, 1603
 
 [[events]]
@@ -19707,6 +19761,24 @@ says = "“Placeat” ends “Per Christum Dominum nostrum”. It had ended “Q
 pin = "4122ff8576e5"
 transition = "latin-uses:dominican-1553-1603-recombination"
 change = 5
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "moved"
+says = "The Secret for “Suscepimus Deus” comes from the following Sunday of the 1596 book. The opening words of the request to receive the gifts change order."
+pin = "d8c8b4aaacd0"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "moved"
+says = "The prayer after Communion now begins “Sit nobis Domine reparatio”, also from the following Sunday of 1596. The earlier prayer closes the preceding Mass."
+pin = "35910e9f7bc8"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 1
 
 # ---- Dominican, 1604
 
@@ -20169,6 +20241,23 @@ state = "reworded"
 transition = "western-collations-2026-12:cistercian-1590-to-1606"
 change = 1
 
+# ---- Cistercian, 1617
+
+[[events]]
+use = "cistercian"
+id = "1617"
+title = "The Paris Missal of 1617"
+stages = ["western-orders-2026-12:cistercian-1617-paris"]
+
+[[changes]]
+use = "cistercian"
+part = "season"
+state = "moved"
+says = "In 1606 the Canon and the preface gave different texts for Epiphany. The 1617 book keeps the reading by the preface and prints only the ordinary form in the Canon."
+pin = "ec08fd112821"
+transition = "western-orders-2026-12:cistercian-1606-to-1617"
+change = 0
+
 # ---- Cistercian, 1657
 
 [[events]]
@@ -20250,6 +20339,15 @@ says = "In March the calendar gains Saint Joseph, Saint Joachim and Saint Gabrie
 pin = "e46640779255"
 transition = "cistercian-1606-1657-revision"
 change = 5
+
+[[changes]]
+use = "cistercian"
+part = "offertory"
+state = "replaced"
+says = "As late as 1617 the priest offered bread and wine together. In 1657 he says “Receive, holy Trinity” after the separate offerings and the washing of hands. The answer to “Pray, brothers” now begins “May the Lord receive”."
+pin = "34e8923ca644"
+transition = "western-orders-2026-12:cistercian-1617-to-1657"
+change = 0
 
 # ---- Cistercian, 1119
 
@@ -24024,6 +24122,24 @@ pin = "c9f4d1640306"
 transition = "latin-uses:braga-limpo-ordo"
 change = 1
 
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "rubric"
+says = "In 1538 the bishop turns east after the sermon and says “Let us pray”. Pinheiro’s account of 1558 allows a priest to give the blessing too. Three exchanges with the people come before the invitation to pray."
+pin = "ebbbdde7da6b"
+transition = "latin-uses:braga-limpo-ordo"
+change = 2
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "reworded"
+says = "In the 1558 text quoted by Pinheiro, the crowds both call Christ king and praise him. In 1538 they only call him king."
+pin = "eefd6c6585c6"
+transition = "latin-uses:braga-limpo-ordo"
+change = 3
+
 # ---- Braga, 1924
 
 [[events]]
@@ -24041,6 +24157,42 @@ says = "The book has six prayers to bless the palms, in another order, and anoth
 pin = "814a41b12a82"
 transition = "latin-uses:braga-1538-1924-palm-blessing"
 change = 0
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "reworded"
+says = "The last prayer of 1538 comes second. It names the cross where the earlier prayer spoke of the Passion. The printer marks one blessing in place of three."
+pin = "0ba32e0644de"
+transition = "latin-uses:braga-1538-1924-palm-blessing"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "reworded"
+says = "The prayer that recalls Noah moves from first place to third and asks for the grace of the blessing where 1538 asks for its glory."
+pin = "2c04dd377e52"
+transition = "latin-uses:braga-1538-1924-palm-blessing"
+change = 2
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "rubric"
+says = "After the preface the choir sings the Sanctus to the weekday tune. In 1538 the next prayer followed the preface directly."
+pin = "2708de933424"
+transition = "latin-uses:braga-1538-1924-palm-blessing"
+change = 3
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "moved"
+says = "The third prayer of 1538 opens the blessing. The words about the crowd praising Christ agree with the reading reported for 1558."
+pin = "660ccd0ad57a"
+transition = "latin-uses:braga-1538-1924-palm-blessing"
+change = 4
 
 # ---- Braga, 1961
 
@@ -24867,6 +25019,40 @@ id = "answers"
 name = "What the people answer"
 group = "The whole book"
 
+# ---- Glagolitic, 1494
+
+[[events]]
+use = "glagolitic"
+id = "1494"
+title = "The Senj Missal"
+stages = ["slavonic-roman:1494-senj"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Over the bread the 1483 printing puts the short word bo before the verb. Senj puts the verb first and follows it with ubo."
+pin = "242ed30ada45"
+transition = "slavonic-roman:1483-to-1494"
+change = 0
+
+# ---- Glagolitic, 1528
+
+[[events]]
+use = "glagolitic"
+id = "1528"
+title = "Modrušanin’s Venice Missal"
+stages = ["slavonic-roman:1528-venice-modrusanin"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Venice again puts the particle before the verb in the words over the bread. Both are abbreviated."
+pin = "47e448ae2264"
+transition = "slavonic-roman:1494-to-1528"
+change = 0
+
 # ---- Glagolitic, 1531
 
 [[events]]
@@ -24880,8 +25066,8 @@ stages = ["slavonic-roman:1531-rijeka-kozicic"]
 use = "glagolitic"
 part = "canon"
 state = "reworded"
-says = "The Canon is translated again from the Latin, in language younger and closer to Croatian."
-pin = "4e45e6927e28"
+says = "Over the cup the Venice book reads “new and eternal”. The Rijeka printing reads “new and old”, which Mihaljević considers an error."
+pin = "8706fbe7c221"
 transition = "slavonic-roman:1528-to-1531"
 change = 0
 
@@ -39033,6 +39219,77 @@ use = "low-countries"
 id = "1540"
 title = "Four Masses at the end of the Missal of Liège"
 stages = ["western-originals-batch3:liege-1540"]
+
+# ---- Low-countries, 1540-tournai
+
+[[events]]
+use = "low-countries"
+id = "1540-tournai"
+title = "The Tournai Missal sold in Antwerp"
+stages = ["western-originals-batch3:tournai-1540"]
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "rubric"
+says = "In Te igitur the first and third crosses now stand before dona and sancta. Both the 1498 and 1540 printings leave a place for the king’s name after the bishop’s."
+pin = "f5fb17517040"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "raising"
+state = "rubric"
+says = "After showing the Body and the chalice, the priest still extends his arms in the form of a cross."
+pin = "7a2130012915"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "rubric"
+says = "In Unde et memores a sixth cross appears between sanctum and vite. Across the Canon the two books print 26 and 27 crosses respectively."
+pin = "648e98dbd458"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "rubric"
+says = "Three directions that left the subject understood now name the priest. He signs himself, uncovers the chalice and lays down the host."
+pin = "3de84d53f834"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 3
+
+[[changes]]
+use = "low-countries"
+part = "canon"
+state = "reworded"
+says = "After Anastasia in Nobis quoque the book adds “and” before “with all your saints”."
+pin = "0f2f5961ae6a"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 4
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "added"
+says = "A second setting of the Lord’s Prayer is printed for Masses for the dead. Both settings stop at tentationem. The 1498 setting includes the answer “But deliver us from evil” and Amen."
+pin = "4c950a6236fa"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 5
+
+[[changes]]
+use = "low-countries"
+part = "end"
+state = "rubric"
+says = "The priest still blesses the people before bowing for Placeat."
+pin = "449aa015b4c7"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 6
 
 # ---- The Low Countries, 1565
 
@@ -54178,7 +54435,7 @@ steps = [
 [[stories]]
 id = "people-peace"
 title = "Do the people share in the kiss of peace?"
-one_sentence = "In the second century all gave it to one another; in 1502 a server carried it to them on a small plate; the directions of 1570 that we compared no longer name the people, and since 1969 all may share a sign of peace again."
+one_sentence = "In the second century all gave it to one another. In 1502 a server carried the instrument of peace to the people. The directions of 1570 that we compared no longer name the people. Since 1969 all may share a sign of peace again."
 certainty = "Each step is read in a book or in a writer of the time. Four chapters of the directions of 1570 were compared, not the whole Missal, and what people really did after 1570 is not shown."
 theme = "peace"
 steps = [

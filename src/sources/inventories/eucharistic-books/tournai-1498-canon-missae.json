@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "tournai-1498-canon-missae",
+  "title": "Canon of the Mass in the Tournai missal of 1498",
+  "scope": "The Latin Canon of the 1498 Tournai missal in Ghent University Library, BHSL.RES.1379. The text runs from Iunctis manibus before Te igitur on PP 307 to the sung Amen before Oremus on PP 310. It includes the directions and 26 crosses. The running title Canon continues over later rites through PP 312.",
+  "transcribed_by": "tournai-latin-transcriber-2026-12-27",
+  "stage_ids": [
+    "western-originals-batch3:tournai-1498"
+  ],
+  "catalogue_witness_ids": [
+    "western:tournai-1498-ghent-higman"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The calendar, introductory matter, Masses of the seasons and preceding Ordinary, Creed and prefaces.",
+    "The seasonal Canon variants on PP 305 and the Crucifixion on PP 306.",
+    "Oremus and the following rites on PP 310–312, beginning with the introduction to the Lord’s Prayer.",
+    "The Common, Masses of the saints and other formularies, preparation for Mass, offertory instructions and the rest of the volume.",
+    "Running titles, decorative initials as artwork, type colour, divider marks and musical notation."
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "20 October 1498, completion of printing in Paris",
+    "start_year": 1498,
+    "end_year": 1498,
+    "evidence": [
+      {
+        "source_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.title-divisions-colophon",
+        "locus": "PP 582, final lines of the right column, corresponding to page 14 of the earlier selection. The colophon names Johannes Higman and Wilhelm Houtmart."
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/tournai-1498-canon-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/tournai-1498-canon-missae-review.json",
+  "witnesses": [
+    {
+      "id": "tournai-1498-ghent-canon",
+      "edition_id": "edition.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379",
+      "artifact_id": "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-facsimile-1311a9d4",
+      "scope_pages": [
+        [
+          1,
+          4
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-facsimile",
+          "locus": "Pages 1–4 of the Canon facsimile, continuous from PP 307 through PP 310."
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.tournai-1498.canon.opening-rubric",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "opening-rubric"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "rubric",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-opening-rubric",
+      "text_sha256": "92dbb49d3f43f94bf13120d62c0d2cf8ddd331ec5c808cde5a7381c07b3b73a9"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.te-igitur",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "te-igitur"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-te-igitur",
+      "text_sha256": "867674a9a372635231d250be334c99f87dbb2bb80d6bf7a00f8927865c17dd3d"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.memento-vivorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "memento-vivorum"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-memento-vivorum",
+      "text_sha256": "35a928c1bd4b8f08dfe9c09a064b92aa1cee28479b64e2ec5ac35dc4064242f5"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.communicantes",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "communicantes"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-communicantes",
+      "text_sha256": "b96aa510e034fcb3358915507c674f129f3e7690a0ab8637d2d15d9a003aaa26"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.hanc-igitur",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "hanc-igitur"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-hanc-igitur",
+      "text_sha256": "c61a4e75dedb03168568add2606f1e367f6ee7562b8e1954311db677f7bbdc97"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.quam-oblationem",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "quam-oblationem"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-quam-oblationem",
+      "text_sha256": "d31ddf69a87498ca97b4a60c5718d130f2906515a300aca77470e5d1f49aae20"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.qui-pridie",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "qui-pridie"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-qui-pridie",
+      "text_sha256": "ee792baeb7a8ca7b90233c5661c4984d9a72fef737d77ae4c37327ca6ac54aa2"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.simili-modo",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "simili-modo"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "institution-narrative-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-simili-modo",
+      "text_sha256": "a53e3780bdbc1ec32172b5b12070ad34edd403d298ef6eb3c96ee83801bf1266"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.unde-et-memores",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "unde-et-memores"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          2,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-unde-et-memores",
+      "text_sha256": "0ef04d828dce71d23e35f1638d14ca9f9d56b3ba336b2d9ca73e56fc050c7ae6"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.supra-quae",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "supra-quae"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-supra-quae",
+      "text_sha256": "e47b704b4db0b93f62af084a6526a64d015ef9608525b4df572a99b3d74a051d"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.supplices",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "supplices"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-supplices",
+      "text_sha256": "dae5d67c5de4040aca94b050fb708239fefff18a162ed0da6728c79ca368f55f"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.memento-defunctorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "memento-defunctorum"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-memento-defunctorum",
+      "text_sha256": "c3d935e0a1294c90ecfd2966738031487bb807cb0fc8aee01f4361e24223e4bd"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.nobis-quoque",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "nobis-quoque"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-nobis-quoque",
+      "text_sha256": "bd626225857b8de4a78d65d9fa11b32d1f60f9d04d441f07531a01a56c9e716c"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.per-quem",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "per-quem"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          3,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-per-quem",
+      "text_sha256": "2189af01f661605be10e010185657ea825f552b41cec2715c30f10ce4f803a59"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.per-ipsum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "per-ipsum"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "doxology-with-rubrics",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-per-ipsum",
+      "text_sha256": "122e2243798dced7c880f359cb00898df51591fdc3a381eb411cea8e1a1b83ba"
+    },
+    {
+      "unit_id": "unit.tournai-1498.canon.concluding-response",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "concluding-response"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "notated-dialogue",
+      "witness_id": "tournai-1498-ghent-canon",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-concluding-response",
+      "text_sha256": "b67f702704eb41cafd50f540871b5948bec657cfc331f453369eaca6a566a831"
+    }
+  ]
+}

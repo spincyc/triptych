@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-extent",
+  "title": "Extent of the 1483 Glagolitic formula over the bread",
+  "book_id": "glagolitic-1483-host-formula",
+  "status": "complete",
+  "unresolved": [],
+  "omitted": [],
+  "expected_unit_ids": [
+    "unit.glagolitic-1483-host-formula.consecration-of-the-bread"
+  ],
+  "pages": [
+    {
+      "witness_id": "glagolitic-1483-canon",
+      "ranges": [
+        [
+          6,
+          6
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.glagolitic-1483-host-formula.consecration-of-the-bread"
+      ],
+      "description": "NSK RI-4°-62 a, canvas 246, part 241–320, p. 6, left column, lines 5–6. The five words of consecration over the bread in the Roman Canon. The enlarged initial follows the point after the invitation on line 5. The formula ends at the point on line 6 just before the red direction."
+    },
+    {
+      "witness_id": "glagolitic-1483-canon",
+      "ranges": [
+        [
+          1,
+          5
+        ],
+        [
+          7,
+          80
+        ]
+      ],
+      "role": "outside-constituent",
+      "unit_ids": [],
+      "description": "Pages 1–5 and 7–80 in the same part lie outside the formula. This part follows the bound sequence even where the copy is out of order."
+    }
+  ],
+  "normalization": "Unicode Glagolitic in NFC. The larger initial is capitalized. The upright stroke after the third word’s final consonant is represented by štapić (U+2C5C). It is a short plain stroke here. The joined m and o in the final word are represented separately. The printed line break within the third word is joined, spaces mark word divisions and the final point is a middle dot. No vowel is supplied for the upright stroke."
+}

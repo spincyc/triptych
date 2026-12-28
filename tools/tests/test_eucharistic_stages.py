@@ -216,6 +216,24 @@ class EucharisticStagesTests(unittest.TestCase):
         self.data["stages"][0]["evidence"][0]["source_id"] = "missing"
         self.reject("unresolved evidence")
 
+    def test_bound_endpoints_need_relevant_links_or_an_explicit_limit(self):
+        row = self.data["transitions"][0]
+        endpoints = {stage["id"]: stage for stage in self.data["stages"]}
+        endpoints["fixture.first"]["text_binding"] = "native-book:one"
+        endpoints["fixture.second"]["text_bindings"] = ["native-book:two"]
+        with self.assertRaisesRegex(stages.StageError, "comparison_limit"):
+            stages.comparison_links(row, endpoints)
+        row["comparison_limit"] = "Both texts cover the Canon. The change concerns the opening rubric."
+        self.assertEqual([], stages.comparison_links(row, endpoints))
+        self.assertTrue(row["limitations"].endswith(row["comparison_limit"]))
+        row["comparison_ids"] = ["fixture-comparison"]
+        with self.assertRaisesRegex(stages.StageError, "comparison_limit"):
+            stages.comparison_links(row, endpoints)
+        row["comparison_ids"] = []
+        del endpoints["fixture.second"]["text_bindings"]
+        with self.assertRaisesRegex(stages.StageError, "comparison_limit"):
+            stages.comparison_links(row, endpoints)
+
     def test_comparison_requires_exact_witnesses_in_either_orientation(self):
         self.data["transitions"][0]["comparison_ids"] = ["fixture-comparison"]
         self.assertEqual(["fixture-comparison"], self.project()["transitions"][0]["comparison_ids"])

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-extent",
+  "book_id": "tournai-1498-canon-missae",
+  "title": "Page account for the Canon of the 1498 Tournai missal",
+  "status": "complete",
+  "unresolved": [],
+  "omitted": [],
+  "expected_unit_ids": [
+    "unit.tournai-1498.canon.opening-rubric",
+    "unit.tournai-1498.canon.te-igitur",
+    "unit.tournai-1498.canon.memento-vivorum",
+    "unit.tournai-1498.canon.communicantes",
+    "unit.tournai-1498.canon.hanc-igitur",
+    "unit.tournai-1498.canon.quam-oblationem",
+    "unit.tournai-1498.canon.qui-pridie",
+    "unit.tournai-1498.canon.simili-modo",
+    "unit.tournai-1498.canon.unde-et-memores",
+    "unit.tournai-1498.canon.supra-quae",
+    "unit.tournai-1498.canon.supplices",
+    "unit.tournai-1498.canon.memento-defunctorum",
+    "unit.tournai-1498.canon.nobis-quoque",
+    "unit.tournai-1498.canon.per-quem",
+    "unit.tournai-1498.canon.per-ipsum",
+    "unit.tournai-1498.canon.concluding-response"
+  ],
+  "scope": "The Latin Canon of the 1498 Tournai missal in Ghent University Library, BHSL.RES.1379. The text runs from Iunctis manibus before Te igitur on PP 307 to the sung Amen before Oremus on PP 310. It includes the directions and 26 crosses. The running title Canon continues over later rites through PP 312.",
+  "pages": [
+    {
+      "witness_id": "tournai-1498-ghent-canon",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.tournai-1498.canon.opening-rubric",
+        "unit.tournai-1498.canon.te-igitur",
+        "unit.tournai-1498.canon.memento-vivorum",
+        "unit.tournai-1498.canon.communicantes",
+        "unit.tournai-1498.canon.hanc-igitur"
+      ],
+      "description": "PP 307. Opening rubric, Te igitur, Memento for the living and Communicantes. The bow before Hanc igitur begins at the foot of the right column."
+    },
+    {
+      "witness_id": "tournai-1498-ghent-canon",
+      "ranges": [
+        [
+          2,
+          2
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.tournai-1498.canon.hanc-igitur",
+        "unit.tournai-1498.canon.quam-oblationem",
+        "unit.tournai-1498.canon.qui-pridie",
+        "unit.tournai-1498.canon.simili-modo",
+        "unit.tournai-1498.canon.unde-et-memores"
+      ],
+      "description": "PP 308. Hanc igitur, Quam oblationem and both parts of the institution narrative. Unde et memores breaks across the page after the first syllable of sanctam."
+    },
+    {
+      "witness_id": "tournai-1498-ghent-canon",
+      "ranges": [
+        [
+          3,
+          3
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.tournai-1498.canon.unde-et-memores",
+        "unit.tournai-1498.canon.supra-quae",
+        "unit.tournai-1498.canon.supplices",
+        "unit.tournai-1498.canon.memento-defunctorum",
+        "unit.tournai-1498.canon.nobis-quoque",
+        "unit.tournai-1498.canon.per-quem"
+      ],
+      "description": "PP 309. End of Unde et memores, then Supra que, Supplices, the Memento for the dead and Nobis quoque. Per quem begins in the last two lines."
+    },
+    {
+      "witness_id": "tournai-1498-ghent-canon",
+      "ranges": [
+        [
+          4,
+          4
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.tournai-1498.canon.per-quem",
+        "unit.tournai-1498.canon.per-ipsum",
+        "unit.tournai-1498.canon.concluding-response"
+      ],
+      "description": "PP 310. Per quem continues at the top left. Per ipsum follows with directions for the chalice and host. The first staff carries Per omnia and Amen. The next begins Oremus, outside the Canon proper."
+    }
+  ]
+}

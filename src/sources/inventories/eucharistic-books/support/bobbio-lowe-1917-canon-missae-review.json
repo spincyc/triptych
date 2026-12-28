@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "bobbio-lowe-1917-canon-missae",
+  "title": "Independent collation of the daily Mass Canon in the Bobbio Missal, ff. 11v–16r",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "OpenAI Codex, independent AI reader for the Bobbio Canon",
+  "checked_on": "2026-12-27",
+  "binding_sha256": "5072d122b1def85a9273766d1f6eaa8b4f5c46164aa0b271214414212dfdf114",
+  "extent_sha256": "1aac2177ffc9e121d4d1f272c36d2dea1bf7942201aefd210a544ccf48c263bb",
+  "witness_sha256": {
+    "bobbio-lowe-1917-facsimile": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023"
+  },
+  "unit_sha256": {
+    "unit.bobbio-lowe-1917.canon.te-igitur": "87964b889835bd9bc93f82fd1658df61ddd789f72936e39dfccb8690e5798fb8",
+    "unit.bobbio-lowe-1917.canon.in-primis": "39c8f994800efdc03f865506cce17d87a1a07026c0cf5565f274a0338b4a0696",
+    "unit.bobbio-lowe-1917.canon.memento-vivorum": "fbf387925b198b079a8e270fca5a9fc18d966af612db98207776a3f7f7c5512f",
+    "unit.bobbio-lowe-1917.canon.communicantes": "e916eec60406bd49f3feb8862b9044d3e0dc3f70371ef4d1c003d7667aa0ee5b",
+    "unit.bobbio-lowe-1917.canon.hanc-igitur": "4ad6c13836db73249dc254998d3dbc6a320bed1918463c790f16c58566cb8c9a",
+    "unit.bobbio-lowe-1917.canon.quam-oblationem": "6ba986e90227aa0c55664e2743e09bc909478a6d3b4e87048bbfbe2cd791bf98",
+    "unit.bobbio-lowe-1917.canon.qui-pridie": "885ebb71677af8d9399e076ab5365a9c58e0fa5e9d989cb1bf952b0ecc8f2235",
+    "unit.bobbio-lowe-1917.canon.simili-modo": "ba50bad5a2d13d5c43653beaa84eb3da25f7be62e77c0f691fb795d11a0126d8",
+    "unit.bobbio-lowe-1917.canon.unde-et-memores": "e178eece4bcc15a6ee2e9dc63944d33e3da66cbe466ea3665de327d87a9b4778",
+    "unit.bobbio-lowe-1917.canon.supra-quae": "49a6ee33164b17c9580caef78c39bf7879319c72897bb4151efca25d319eee65",
+    "unit.bobbio-lowe-1917.canon.supplices": "bd923f7723af1416ac64ebfc2dc1f8aa6589c3cacc73e4ea6ec2dc17a3fa862b",
+    "unit.bobbio-lowe-1917.canon.memento-defunctorum": "bc30793db8637a6b024638c109004a645e5d6de6df2bf8b57beb4cf74bf34789",
+    "unit.bobbio-lowe-1917.canon.commemoratio-defunctorum": "b8c872b785d7490fc1f889b87f204c4ada1c05d75da43e879bba61cd27dfdd38",
+    "unit.bobbio-lowe-1917.canon.ipsis-et-omnibus": "2d87e4538dd28f11310ba555ce03d6fbe939b7d39f76e7f88430b59cc76079f2",
+    "unit.bobbio-lowe-1917.canon.nobis-quoque": "d1205e2478ee8875b8b0da24ec7ef19b977cf35761fa9bb13b5aa4f2d62fac08",
+    "unit.bobbio-lowe-1917.canon.per-quem": "c7b0faa675663e1369a45cc6d601840f8ea3200e0cc0fbce70b31fc2df18f619",
+    "unit.bobbio-lowe-1917.canon.per-ipsum": "2471f022f886491902bb30c29c33fd11ea3e1a7bea7afc536855b73f3096560e"
+  },
+  "scope": "Paris, BnF lat. 13246, from the decorated T of Te igetur on f. 11v through the doxology on f. 16r, line 8. The Sanctus ends on f. 11r. The Oremus that follows the doxology begins Lowe’s §20. There is no separate Amen between the two.",
+  "method": "I verified the PDF hashes and page counts, checked both title leaves and matched the page images to fresh renders. I compared the 21 lines with Lowe’s Text (1920), pp. 10–13, §§9–19, using his conventions on p. 8 and checking the start of this Mass on p. 9. I checked the sequence, page turns and corrections against the 1917 Facsimile, PDF pp. 33–43. I also consulted the colour images of the same folios in World Digital Library 20010, PDF pp. 26–35, to see faint rubrication. I checked the 17 units, passage ranges and hashes against the reading text and the page accounts against all 616 page numbers. The ten pages in scope are PDF pp. 34–43.",
+  "normalization_limit": "Lowe’s main text controls abbreviations and obscured letters. The reading retains petem⟨us⟩, the two spaces for names as dashes, the Christmas and Easter clauses, 14 printed crosses (✠) and the separate + after anastasia. The isolated point beside the section number [17] is excluded with the number. On f. 15r the heading follows pacis on the same line. The text preserves both the interlinear suis on f. 13v and the added and cancelled names on f. 15v, including both occurrences of felicitate and agathe.",
+  "review_limit": "Complete only for the stated Canon in Lowe’s edited reading. The facsimile has faded and cropped letters. The flattened typography and retained corrections cannot establish a single scribal layer or which variants a celebrant used. The rest of the missal remains outside this review."
+}

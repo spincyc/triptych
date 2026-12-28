@@ -2472,7 +2472,7 @@
         {
           "component": "rubrics",
           "before": "The Order of Mass printed at Milan in 1474 has nothing of this.",
-          "after": "At a read Mass those present kneel from the beginning to the blessing and stand for the Gospel. They are to say no other prayers, even if they do not understand the priest or Latin, but to follow what he says and does and offer with him in spirit.",
+          "after": "At a read Mass those present kneel from the beginning to the blessing and stand for the Gospel. Even those who do not understand the priest or Latin are to follow what he says and does and offer with him in spirit. They may pray privately at the adoration of the sacrament and during the priest’s silent prayer in the Canon.",
           "locus_before": "the Order of Mass, read in Lippe’s edition of 1899",
           "locus_after": "Legg 1904, pp. 134–135",
           "evidence": [
@@ -2485,11 +2485,16 @@
         },
         {
           "component": "ordinary",
-          "before": "The Order of Mass printed at Milan in 1474 has nothing of this.",
+          "before": "The priest kisses the altar and says “Pax tecum”. The response is “Et cum spiritu tuo”. There is no direction here to carry an instrument of peace to those present.",
           "after": "The server carries the instrument of peace to those present to be kissed, to the more honoured first, then to the others, last to the women, and says to each “Pax tecum”.",
-          "locus_before": "the Order of Mass, read in Lippe’s edition of 1899",
+          "locus_before": "Lippe 1899, p. 210, lines 22–23",
           "locus_after": "Legg 1904, p. 162",
           "evidence": [
+            {
+              "source_id": "roman-stages-source-lippe",
+              "locus": "p. 210, lines 22–23",
+              "claim": "The kiss of the altar and exchange of peace are printed together."
+            },
             {
               "source_id": "roman-stages-source-legg",
               "locus": "p. 162",
@@ -2552,8 +2557,10 @@
           "claim": "Has the prayers with short directions."
         }
       ],
-      "limitations": "Two books laid side by side. It is not said that Burchard worked from the book of 1474, or that these customs were new in 1502. Some already stood in the shorter text of 1501. Both are read in later editions.",
-      "comparison_ids": [],
+      "limitations": "Two books laid side by side. It is not said that Burchard worked from the book of 1474, or that these customs were new in 1502. Some already stood in the shorter text of 1501. Both are read in later editions. The linked text comparison covers the exchange of peace alone.",
+      "comparison_ids": [
+        "milan-1474-burchard-1502-pax-tecum"
+      ],
       "historical_parentage": "unestablished"
     },
     {

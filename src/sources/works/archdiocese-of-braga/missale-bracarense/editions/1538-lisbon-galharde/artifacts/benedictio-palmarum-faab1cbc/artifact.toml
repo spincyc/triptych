@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-faab1cbc"
+edition_id = "edition.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The Latin prayers and directions printed at Lisbon in 1538 are in the United States public domain by expiry of term. The transcription comes directly from Biblioteca Nacional de Portugal, RES-1633-A, fol. 42r–v, https://purl.pt/14877. It contains no modern translation or editorial apparatus. This historical wording is excluded from Triptych’s CC BY 4.0 licence."
+derived_from = "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.folium-042-d3c11e38"
+transformation = "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem. Twelve semantic lines in UTF-8, each ending in LF. Indicate the opening direction, heading and invitation separately. Keep the dialogue in source order without supplying speakers. Retain lowercase names and fold the second display capital to lowercase. Spacing is regularized. Ink colour is not encoded separately."
+provenance = "Read by an AI transcriber from the two page images of the 1538 Missale Bracarense, with the original JPEG streams and enlarged views checked against the registered page derivatives. No wording is supplied from 1558, 1924 or a Roman missal."
+retrieved = "2026-12-27"
+sha256 = "faab1cbc8519f8b4bbbce172cdbb6f7e2f0d6c3cc1a3ccfde2fb21cff1131148"
+byte_size = 5336
+path = "src/sources/works/archdiocese-of-braga/missale-bracarense/editions/1538-lisbon-galharde/artifacts/benedictio-palmarum-faab1cbc/benedictio-palmarum.txt"
+encoding = "utf-8"
+indexable = true
+notes = "Only the prayer sequence of the Palm Sunday blessing, from Finito itaque sermone through the final Per. before Deinde aspergatur. The registered Braga editions are Latin. A web search on 2026-12-27 for «\"Missale Bracarense\" 1538 blessing of palms translation English Braga Missal» found the Alma Bracarense material for 1924 but no English version identified with this 1538 passage."

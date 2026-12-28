@@ -3,10 +3,10 @@
   "record_type": "eucharistic-native-book",
   "id": "maronite-1908-anaphora",
   "title": "Ketābā de-qurbānā (Beirut Maronite Press, 1908 second printing of Dibs 1888) — Anaphora of the Twelve Apostles Core",
-  "scope": "Bounded constituent of the exact same five aligned core units of the Anaphora of the Twelve Apostles (printed inline in the Ordo Communis under running head 'ܡܢ ܢܐܦܘܪ ܐܠܬܠܡܝܕܗ ܐܠܬܢܐܥܫܪܝܗ') in Classical Syriac (syr), located in retained Part 2 (pages-0224-0447-5b0fbb00, PDF 127, 125-122; reversed RTL scan order), enabling a direct 1594 vs 1908 Maronite visual diff.",
-  "transcribed_by": "lane-t2-syriac",
+  "scope": "Five selections in Classical Syriac from the Anaphora of the Twelve Apostles in the Beirut printing of 1908. The heading is on Bonn PDF 318. Read pages 317–314 in descending order (Part 2, pages 94–91) for the opening cues, the words over the bread and cup with their responses, the invocation and the two petitions with their responses. The first and fourth selections retain printed abbreviations.",
+  "transcribed_by": "Codex, Eastern witness research",
   "stage_ids": [
-    "maronite-dibs1888"
+    "maronite-dibs1908-twelve-apostles"
   ],
   "catalogue_witness_ids": [
     "eastern:mar-dibs-1908"
@@ -19,10 +19,10 @@
   ],
   "extent_kind": "constituent",
   "excluded_book_divisions": [
-    "Companion split PDF pages-0001-0223-07f785ad (223 pp.: Good Friday Presanctified, back anaphoras, calendar/computus table at whole-PDF 8)",
-    "Remainder of Part 2 after Twelve Apostles Epiclesis (Part 2 PDF 1-121: diptychs, fraction, communion, Roman Church and subsequent anaphoras)",
-    "Intervening Preface/Post-Sanctus (Part 2 PDF 126), intervening rubricated Trinitarian cross-blessing on PDF 127, red Garshuni rubrics, parallel Garshuni columns, Anamnesis (Part 2 PDF 123), secret Epiclesis preamble and closing fruits paragraph (Part 2 PDF 123 bottom, 122 top/bottom)",
-    "Pre-anaphoral Ordo Communis and native Syriac/Arabic title leaf at Part 2 PDF 218 / whole-PDF 441 (Part 2 PDF 128-224)"
+    "The first part of the Bonn scan, whole PDF pages 1–223.",
+    "Part 2, pages 95–224, including the title, common order, Roman Church and Peter anaphoras, and the heading and initial prayers of the Twelve Apostles.",
+    "Within Part 2, pages 94–91, the preceding peace, preface, Sanctus, prayer after the Sanctus, anamnesis, silent prayer before the invocation and petitions following the second Amen. Rubrics, speaker labels and parallel Garshuni are excluded.",
+    "Part 2, pages 1–90, including the remaining intercessions and later anaphoras."
   ],
   "date": {
     "kind": "publication",
@@ -45,18 +45,14 @@
       "artifact_id": "artifact.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.pages-0224-0447-5b0fbb00",
       "scope_pages": [
         [
-          122,
-          125
-        ],
-        [
-          127,
-          127
+          91,
+          94
         ]
       ],
       "completeness_evidence": [
         {
           "source_id": "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-facsimile",
-          "locus": "PDF pages 122–125, 127 of 224; complete bounded constituent scope."
+          "locus": "Bonn Part 2, PDF pages 94–91 of 224, following the heading on page 95. These correspond to pages 317–314 and 318 in the full scan."
         }
       ]
     }
@@ -76,12 +72,12 @@
       "witness_id": "maronite-1908-beirut-bonn-part2-pdf",
       "witness_pages": [
         [
-          127,
-          127
+          94,
+          94
         ]
       ],
       "passage_id": "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-01-opening-dialogue",
-      "text_sha256": "a3eefa34e66a16a44be5df44bc3d47d0863856c6d2297bdeb46996df45bd7406"
+      "text_sha256": "46fec1aa7f402afbb72034e196f00b117b64045f10e978740933b69d5dbec691"
     },
     {
       "unit_id": "maronite-1908-anaphora.02-institution-bread",
@@ -97,8 +93,8 @@
       "witness_id": "maronite-1908-beirut-bonn-part2-pdf",
       "witness_pages": [
         [
-          125,
-          125
+          93,
+          93
         ]
       ],
       "passage_id": "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-02-institution-bread",
@@ -118,12 +114,8 @@
       "witness_id": "maronite-1908-beirut-bonn-part2-pdf",
       "witness_pages": [
         [
-          123,
-          123
-        ],
-        [
-          124,
-          124
+          92,
+          93
         ]
       ],
       "passage_id": "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-03-institution-chalice",
@@ -143,12 +135,12 @@
       "witness_id": "maronite-1908-beirut-bonn-part2-pdf",
       "witness_pages": [
         [
-          122,
-          122
+          92,
+          92
         ]
       ],
       "passage_id": "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-04-epiclesis-call",
-      "text_sha256": "daaf866467483faa9c73d17ab41717f8c8f6032bba0d88d0249a974083fbd78d"
+      "text_sha256": "7162dafe508c19b91c84b72225ca3957993c086426a9bbdb5d3894ed114bf26e"
     },
     {
       "unit_id": "maronite-1908-anaphora.05-epiclesis-consecration",
@@ -164,8 +156,8 @@
       "witness_id": "maronite-1908-beirut-bonn-part2-pdf",
       "witness_pages": [
         [
-          122,
-          122
+          91,
+          91
         ]
       ],
       "passage_id": "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-05-epiclesis-consecration",

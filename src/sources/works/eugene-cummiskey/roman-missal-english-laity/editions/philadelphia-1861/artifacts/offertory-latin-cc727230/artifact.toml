@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-cc727230"
+edition_id = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1861 Philadelphia printing is in the United States public domain by publication date. The extract preserves only the historical Latin wording. No digitizer material or modern translation enters the transcription. This text is excluded from Triptych’s CC BY 4.0 grant."
+retrieved = "2026-12-27"
+sha256 = "cc72723072bfaf19ed7d11546924fd62665d50261fbca640a78c5d5bb118727c"
+byte_size = 3047
+path = "src/sources/works/eugene-cummiskey/roman-missal-english-laity/editions/philadelphia-1861/artifacts/offertory-latin-cc727230/text.txt"
+indexable = true
+derived_from = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-la-turn-divided-complete-2026-10-20"
+transformation = "Copy field 6 (latin) of physical lines 10–33 of the parent TSV, one LF-terminated line per printed block or dialogue turn. The transcription joins words divided across lines and pages, closes spaces before punctuation and omits changes of typeface. It preserves spelling, ligatures, capitals, pointing, abbreviations and P. and R. marks. On p. xxiv the u in tuam is read through damaged type. The printing has nodie. On p. xxvii a point follows sæcula."
+provenance = "The source is the retained transcription of the 1861 lay missal. Compared every selected turn and prayer against the corresponding images on pp. 2–7 of the separate facsimile selection artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e."
+encoding = "utf-8"
+notes = "The Latin column gives no wording for the return of the censer or the second Secret printed in English. No Latin is supplied for either. This lay witness identifies no altar exemplar."

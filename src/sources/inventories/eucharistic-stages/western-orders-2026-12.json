@@ -13,7 +13,7 @@
       "inspection": "Opened: pp. 197–198 (the bull of 7 July 1267, translated whole), 289–295 (Castrucci's missal: 1595 in the colophon, 1596 on the title page) and 300–303 (the revision after the chapter of 1601), in the text layer.",
       "checked_on": "2026-12-23",
       "status": "inspected",
-      "limitations": "A Dominican historian's account. The missals of 1551 and 1595/1596 were not seen."
+      "limitations": "This is a historical account of the reform. The Vienna copy of the 1595/1596 missal is now cited separately."
     },
     {
       "id": "western-orders-2026-12:src-king1955",
@@ -90,10 +90,10 @@
       "title": "Missale ad usum sacri Ordinis Cisterciensis (Paris, 1617), Internet Archive bub_gb_MUSVRjksEEkC",
       "url": "https://archive.org/download/bub_gb_MUSVRjksEEkC/bub_gb_MUSVRjksEEkC.pdf",
       "kind": "primary-book",
-      "inspection": "Read earlier for this site: primary facsimile: 465-page PDF with title page at PDF p. 5 directly inspected: Paris 1617, declaring General Chapter decrees, Roman conformity, and newly accented and augmented contents.",
-      "checked_on": "2026-12-08",
+      "inspection": "Read the title on PDF 5 and Boucherat’s act on PDF 7–8. Compared the offertory on p. 179, prefaces on pp. 180–182 and Canon on pp. 188–189 (PDF 262–265 and 271–272). Complete PDF of 465 pages, SHA-256 1e546964e6482f0b701a95d741d5d1f99313703f9299b16f3e10568c86bef1a1.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
-      "limitations": "The title page was seen. The decrees of the chapter, and what changed in the text from 1606 or up to 1657, were not compared."
+      "limitations": "A damaged area in the lower left column on p. 179 obscures some words of the answer to Orate fratres. Its opening is legible. Only the indicated passages have been checked for this comparison."
     },
     {
       "id": "western-orders-2026-12:src-cistercian-1951-study",
@@ -274,6 +274,36 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The editor transcribes the Roman prototype and presents the appendix separately. The approval concerns this edition. It does not make the appendix evidence for what friars did in 1921."
+    },
+    {
+      "id": "western-orders-2026-12:src-dominican-1596-onb",
+      "title": "Missale iuxta ritum fratrum ordinis Praedicatorum, Venice, Sessa and Baretio, 1596. Vienna, Österreichische Nationalbibliothek, 22.B.8 ALT PRUNK",
+      "url": "https://data.onb.ac.at/rep/10885EE6",
+      "kind": "primary-book",
+      "inspection": "ÖNB IIIF manifest 10885EE6, 604 images. Two readers checked the title (5), Beccaria’s letter and the booksellers’ address (10–12), colophon (598), ff. 84r–85v (247–250) and ff. 110r–v (299–300). Also inspected the preliminary rubrics (33, 38, 48) and the end of Sunday VIII on f. 111r (301).",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The title and colophon give different dates. Selected pages were compared. The anticipated second edition is a separate question."
+    },
+    {
+      "id": "western-orders-2026-12:src-amiet-missels",
+      "title": "Robert Amiet, Missels et bréviaires imprimés, 1990, Dominican entries",
+      "url": "https://media.churchmusicassociation.org/dominican/Studies/amiet-missels_et_breviaires_imprimes-1990.pdf",
+      "kind": "scholarship",
+      "inspection": "Read p. 119, entries for 1551–1604, especially no. 1857 B for the Colmar copy of Venice 1600.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "This bibliography identifies copies. The Colmar missal itself has yet to be compared."
+    },
+    {
+      "id": "western-orders-2026-12:src-genoa-music",
+      "title": "Biblioteca Universitaria di Genova, Manoscritti e edizioni musicali, no. 301",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/Manoscritti_musicali.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the entry at p. 112 for the Dominican missal of Venice, Sessa, 1600, 1.C.VIII.5.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "The description gives 40 preliminary leaves. Amiet records 36 for the copy in Colmar. The cause of the difference is unknown."
     }
   ],
   "stages": [
@@ -323,21 +353,55 @@
         "ordinary",
         "rubrics",
         "propers",
-        "calendar"
+        "calendar",
+        "lectionary",
+        "anaphoras"
       ],
-      "witness_ids": [],
-      "witness_label": "Missale iuxta ritum Ordinis Praedicatorum, rev. Paolo Castrucci (Venice: Giovanni Bernardo Sessa & Baretio Baretio, colophon 1595, title 1596)",
-      "summary": "Prepared by Paolo Castrucci of Mondovì under Master General Beccaria following the 1589 and 1592 General Chapters and approved by Clement VIII, this Venice edition (colophon 1595, title 1596) introduced for the first time in a Dominican missal a Roman-style treatise De defectibus, standardized preliminary rubrics, and the Roman rubric extending palms downward over host and chalice at Hanc igitur.",
+      "witness_ids": [
+        "western:dominican-1596-venice-sessa"
+      ],
+      "witness_label": "Venice, Sessa and Baretio, 1596. Vienna, Österreichische Nationalbibliothek, 22.B.8 ALT PRUNK.",
+      "summary": "Beccaria entrusted the revision to Paolo Castrucci. The Venice book gives a treatise on defects and illustrated directions for Mass. Suscepimus Deus still stands on Sunday VII after the octave of Trinity with Deus cuius providentia and Matthew 7. Largire nobis and Luke 16 belong to the next Sunday.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "western-orders-2026-12:src-bonniwell1945",
           "locus": "pp. 289–295",
           "claim": "Documents Castrucci's 1595/1596 Venice Sessa & Baretio missal, its Romanizing rubrical insertions (De defectibus, preliminary rubrics, Hanc igitur palm-extension), and the Order's cold internal reception."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Title, ÖNB image 5, and colophon, image 598.",
+          "claim": "The title dates the reform to 1595 and the Venice imprint to 1596. The colophon names the same printers and gives 1595."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Beccaria’s letter of 1 July 1595 and the booksellers’ address, ÖNB images 10–12.",
+          "claim": "Beccaria recalls the earlier reform under Romeo and names Paolo Castrucci for the new work. The booksellers refer to the revised Vulgate and better exemplars, inviting corrections for a second edition. They do not identify the Giunta printing of 1553."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Preliminaries, ÖNB images 33, 38 and 48.",
+          "claim": "The treatise on defects and illustrated rubrics appear before the Masses. The illustration and direction at Hanc igitur show the priest extending his hands."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+          "claim": "Sunday VII has Suscepimus Deus, Deus cuius providentia, Romans 8 and Matthew 7, with Deus qui legalium and Tua nos Domine medicinalis. Sunday VIII has Ecce Deus, Largire nobis and Luke 16, with Suscipe munera and Sit nobis Domine reparatio."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 84r–85v, ÖNB images 247–250.",
+          "claim": "Libera still has et beatis apostolis and cum omnibus sanctis. Domine Iesu Christe has obedire mandatis and numquam in perpetuum separari, with cum eodem Patre in the conclusion. Placeat has hoc sacrificium and Qui vivis."
+        },
+        {
+          "source_id": "latin-uses:bonniwell",
+          "locus": "Second edition, pp. 310–311.",
+          "claim": "Bonniwell distinguishes the colophon and title dates and identifies Venice 1600 as a second printing. He discusses the reception of the new rubrics."
         }
       ],
-      "limitations": "Known from Bonniwell's study. The surviving copy of Sessa & Baretio 1596 (B3Kat) is still to be read, to see whether the Suscepimus Deus already moved in 1596.",
-      "reception": "Met with widespread internal resistance and silence in subsequent General Chapters, prompting the formal 1601 Rome chapter and 1602–1604 Xavierre/Malvenda settlement."
+      "limitations": "The Vienna pages establish the arrangement in this impression. The edition of 1600 has yet to be compared. Agreement in prayer openings does not prove that the Canon or Order of Mass was copied from a particular edition.",
+      "reception": "Beccaria prescribed the authorized printing. Bonniwell reports that the new rubrics were widely resisted and that the chapters of 1596 and 1600 were silent about the missal."
     },
     {
       "id": "western-orders-2026-12:dominican-1968-1969-roman-adoption",
@@ -595,22 +659,38 @@
         "ordinary",
         "propers",
         "rubrics",
-        "calendar"
+        "calendar",
+        "anaphoras"
       ],
       "witness_ids": [
         "western:monastic-cistercian-1617"
       ],
       "witness_label": "Missale ad usum sacri Ordinis Cisterciensis (Paris, 1617), Archive.org bub_gb_MUSVRjksEEkC",
-      "summary": "The title page of Paris 1617 says that the missal was issued according to decrees of the General Chapter, conformed to Roman usage, and newly provided with accents and enlarged. The book stands between the Paris printing of 1606 and the reforms toward the Roman use of 1618/1651–1657.",
+      "summary": "The 1617 Paris missal cites the General Chapter and claims conformity to Rome. It still has one offering of paten and chalice. The seasonal forms of Communicantes stand with the prefaces and are no longer repeated in the Canon.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
           "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
           "locus": "Title page, PDF p. 5",
           "claim": "The imprint of Paris 1617 appeals to decrees of the General Chapter and conformity to Rome, and says that the contents are newly provided with accents and enlarged."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Nicolas Boucherat, act of 15 June 1613 (PDF 7–8), especially the grant on PDF 8.",
+          "claim": "The abbot authorizes Sébastien Cramoisy to print the order’s books after reviewed older exemplars. He does not name a particular printing of the missal."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Paris 1617, p. 179, left column (PDF 262).",
+          "claim": "The priest raises the paten with the bread and the chalice together for Suscipe sancta Trinitas unus Deus. The prayer ends with Per omnia saecula saeculorum. Amen. In spiritu follows, then Orate fratres pro me peccatore and an answer beginning Dominus sit in corde tuo."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Paris 1617, pp. 180–182 and 188–189 (PDF 263–265 and 271–272).",
+          "claim": "The five forms stand with the prefaces for Christmas, Epiphany, Easter, Ascension and Pentecost. The Epiphany form reads in veritate carnis nostrae on p. 180. At Easter and Pentecost each preface also gives the proper Hanc igitur. The Canon runs from Communicantes straight to et memoriam and from the ordinary Hanc igitur to Quam oblationem."
         }
       ],
-      "limitations": "The title page was seen. The Order of Mass and the communion rite (pp. 177-179, 194-196) agree with those of 1606. The decrees of the chapter and the missal of 1657 were not compared.",
+      "limitations": "Boucherat’s act is dated 1613. It does not identify the edition used to set the text in 1617. The damage on p. 179 prevents checking every word of the response to Orate fratres.",
       "reception": "Shows the early seventeenth century, when the Cistercian General Chapter moved toward the Roman use, before Claude Vaussin's edition of 1655–1657."
     },
     {
@@ -1175,21 +1255,63 @@
       "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "Paolo Castrucci's 1595/1596 Venice missal succeeded the 1551/1553 Salamanca/Bettini reform as an intermediate post-Tridentine Dominican printing introducing Romanizing rubrical matter (De defectibus and Hanc igitur palm-extension).",
+      "evidence_level": "text-collated",
+      "summary": "Both Venice printings put Suscepimus Deus on Sunday VII with the same collect and Gospel. The conclusion of Domine Iesu Christe differs by one word.",
       "components": [
         "propers",
-        "calendar"
+        "calendar",
+        "ordinary",
+        "lectionary"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The conclusion reads cum eodem Deo Patre.",
+          "after": "The conclusion reads cum eodem Patre.",
+          "locus_before": "Venice 1553, f. numbered 92r, BSB image 223, right column.",
+          "locus_after": "Venice 1596, f. 85r, ÖNB image 249, left column.",
+          "evidence": [
+            {
+              "source_id": "latin-uses:dom1553",
+              "locus": "Venice 1553, f. numbered 92r, BSB image 223, right column.",
+              "claim": "The conclusion of Domine Iesu Christe reads cum eodem Deo Patre."
+            },
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, f. 85r, ÖNB image 249, left column.",
+              "claim": "The prayer retains obedire mandatis and in perpetuum. The conclusion reads cum eodem Patre."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "western-orders-2026-12:src-bonniwell1945",
           "locus": "pp. 289–295",
           "claim": "Traces the Dominican printed sequence from the 1551 Salamanca/Bettini reform through Castrucci's 1595/1596 Venice edition."
+        },
+        {
+          "source_id": "latin-uses:dom1553",
+          "locus": "Venice 1553, address of Francesco Romeo and brief of Julius III of 3 May 1552, BSB image 6.",
+          "claim": "Romeo recalls the Salamanca decision and the work of Angelo Bettini. The brief confirms the correction and arrangements for printing by the Giunta heirs. Neither document names Venice 1550 as the exemplar."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Beccaria’s letter of 1 July 1595 and the booksellers’ address, ÖNB images 10–12.",
+          "claim": "Beccaria recalls the earlier reform under Romeo and names Paolo Castrucci for the new work. The booksellers refer to the revised Vulgate and better exemplars, inviting corrections for a second edition. They do not identify the Giunta printing of 1553."
+        },
+        {
+          "source_id": "latin-uses:dom1553",
+          "locus": "Venice 1553, BSB images 276–277.",
+          "claim": "The printed heading is Dominica septima, with Deus cuius providentia and Matthew 7."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+          "claim": "Sunday VII has Suscepimus Deus, Deus cuius providentia, Romans 8 and Matthew 7, with Deus qui legalium and Tua nos Domine medicinalis. Sunday VIII has Ecce Deus, Largire nobis and Luke 16, with Suscipe munera and Sit nobis Domine reparatio."
         }
       ],
-      "limitations": "Shown only as one book after the other. The entry for the missal of 1553 covers the propers, lectionary, calendar and anaphoras but not the rubrics, and the pages of the Venice copy of 1596 have not been compared.",
+      "limitations": "Beccaria names Romeo’s work. The earlier printing used for any particular prayer remains unidentified. The missing word could be a printing variant.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -1199,13 +1321,54 @@
       "to_stage": "latin-uses:dominican-1603",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "Internal dissatisfaction with Paolo Castrucci's 1595/1596 edition led to the 1601 Rome General Chapter, Clement VIII's 2 April 1602 brief, and Master General Xavierre's 1603 Rome edition adopting the Pian Epistles and Gospels while safeguarding the Dominican rite.",
+      "evidence_level": "text-collated",
+      "summary": "In 1603 the collect, Gospel, Secret and prayer after Communion paired with Suscepimus Deus correspond to those of Ecce Deus on Sunday VIII in 1596. Romans 8 stays with Suscepimus Deus. The Communion Gustate et videte stays there too. The word order changes in the Secret.",
       "components": [
         "propers",
-        "calendar"
+        "calendar",
+        "ordinary",
+        "lectionary"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "propers",
+          "before": "The Secret for Suscepimus Deus begins Deus qui legalium. The following Sunday has Suscipe munera quaesumus Domine.",
+          "after": "The Secret for Suscepimus Deus begins Suscipe quaesumus Domine munera. Deus qui legalium now precedes this Mass.",
+          "locus_before": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+          "locus_after": "Rome 1603, pp. 263–264, BSB images 333–334.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+              "claim": "Sunday VII has Suscepimus Deus, Deus cuius providentia, Romans 8 and Matthew 7, with Deus qui legalium and Tua nos Domine medicinalis. Sunday VIII has Ecce Deus, Largire nobis and Luke 16, with Suscipe munera and Sit nobis Domine reparatio."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, pp. 263–264, BSB images 333–334.",
+              "claim": "Deus qui legalium and Tua nos Domine medicinalis close the preceding Mass on p. 263. Suscepimus Deus on Sunday VI now has Largire nobis, Romans 8, Luke 16, Suscipe quaesumus Domine munera and Sit nobis Domine reparatio."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The prayer after Communion begins Tua nos Domine medicinalis. Sit nobis Domine reparatio belongs to the following Sunday.",
+          "after": "Sit nobis Domine reparatio now closes Suscepimus Deus. Tua nos Domine medicinalis closes the preceding Mass.",
+          "locus_before": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+          "locus_after": "Rome 1603, pp. 263–264, BSB images 333–334.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+              "claim": "Sunday VII has Suscepimus Deus, Deus cuius providentia, Romans 8 and Matthew 7, with Deus qui legalium and Tua nos Domine medicinalis. Sunday VIII has Ecce Deus, Largire nobis and Luke 16, with Suscipe munera and Sit nobis Domine reparatio."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, pp. 263–264, BSB images 333–334.",
+              "claim": "Deus qui legalium and Tua nos Domine medicinalis close the preceding Mass on p. 263. Suscepimus Deus on Sunday VI now has Largire nobis, Romans 8, Luke 16, Suscipe quaesumus Domine munera and Sit nobis Domine reparatio."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "western-orders-2026-12:src-bonniwell1945",
@@ -1216,9 +1379,59 @@
           "source_id": "latin-uses:dom1603",
           "locus": "Title canvas 7; Clement VIII brief & Xavierre letter canvases 9–11",
           "claim": "The Rome book of 1603, with the brief of 1602 and Xavierre's letter."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Beccaria’s letter of 1 July 1595 and the booksellers’ address, ÖNB images 10–12.",
+          "claim": "Beccaria recalls the earlier reform under Romeo and names Paolo Castrucci for the new work. The booksellers refer to the revised Vulgate and better exemplars, inviting corrections for a second edition. They do not identify the Giunta printing of 1553."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, Xavierre’s letter of 18 February 1603, BSB image 11.",
+          "claim": "Xavierre describes consulting old and reliable exemplars and the provinces. He singles out conformity to the Roman Epistles and Gospels and requires the new Roman printing by Ciacconi. He names neither the Giunta missal of 1553 nor a Sessa impression as the exemplar."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 110r–111r, ÖNB images 299–301.",
+          "claim": "Sunday VII has Suscepimus Deus, Deus cuius providentia, Romans 8 and Matthew 7, with Deus qui legalium and Tua nos Domine medicinalis. Sunday VIII has Ecce Deus, Largire nobis and Luke 16, with Suscipe munera and Sit nobis Domine reparatio."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, pp. 263–264, BSB images 333–334.",
+          "claim": "Deus qui legalium and Tua nos Domine medicinalis close the preceding Mass on p. 263. Suscepimus Deus on Sunday VI now has Largire nobis, Romans 8, Luke 16, Suscipe quaesumus Domine munera and Sit nobis Domine reparatio."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 84r–85v, ÖNB images 247–250.",
+          "claim": "Libera still has et beatis apostolis and cum omnibus sanctis. Domine Iesu Christe has obedire mandatis and numquam in perpetuum separari, with cum eodem Patre in the conclusion. Placeat has hoc sacrificium and Qui vivis."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, pp. 200–201, BSB images 270–271.",
+          "claim": "Libera has cum beatis Apostolis and et omnibus Sanctis. Domine Iesu Christe has inhaerere mandatis and numquam separari. Placeat closes with Per Christum Dominum nostrum."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-amiet-missels",
+          "locus": "P. 119, no. 1857 B.",
+          "claim": "The Venice 1600 Sessa missal is listed in Colmar, VIII/246, with 36 preliminary and 300 numbered leaves."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-genoa-music",
+          "locus": "P. 112, no. 301.",
+          "claim": "Genoa lists the Venice 1600 Sessa missal under Beccaria at 1.C.VIII.5, with 40 preliminary and 300 numbered leaves."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 110v–111r, ÖNB images 300–301.",
+          "claim": "The Communion of Sunday VII begins Gustate et videte. Sunday VIII has Primum quaerite."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, p. 264, BSB image 334, right column.",
+          "claim": "Gustate et videte remains with Suscepimus Deus between the new Secret and prayer after Communion."
         }
       ],
-      "limitations": "The books of 1596 and 1603 have still to be compared directly. For Suscepimus Deus a comparison of 1553 with 1603 already exists on this page.",
+      "limitations": "The exact first printing of this combination is unknown. The comparison of 1553 and 1603 also covers the heading, collect, Gospel and three prayers in the Order of Mass. The 1596 witness narrows the interval for these changes without identifying the source of the 1603 text.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -1809,15 +2022,36 @@
       "to_stage": "western-orders-2026-12:cistercian-1617-paris",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "primary-description",
-      "summary": "The 1617 Paris Missale ad usum sacri Ordinis Cisterciensis succeeds the 1606 Paris edition within the same General-Chapter Roman-conformity printing sequence.",
+      "evidence_level": "text-collated",
+      "summary": "The printer of 1617 gives the seasonal forms with the prefaces. The second set of variants in the Canon of 1606 disappears. The paten and chalice are still offered together.",
       "components": [
         "ordinary",
         "propers",
         "rubrics",
-        "calendar"
+        "calendar",
+        "anaphoras"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "The Canon includes seasonal additions to Communicantes. At Epiphany these differ from the wording printed with the preface. A star marks the Easter and Pentecost insertion at Hanc igitur.",
+          "after": "The Canon gives only the ordinary forms here. The seasonal forms of both prayers are printed with the appropriate prefaces.",
+          "locus_before": "Annotanda, BSB image 27. Prefaces, images 236–239, especially 237 and 239. Canon, pp. 191–192, images 245–246.",
+          "locus_after": "Paris 1617, pp. 180–182 and 188–189 (PDF 263–265 and 271–272).",
+          "evidence": [
+            {
+              "source_id": "cistercian-1606-1657-1606-book",
+              "locus": "Annotanda, BSB image 27. Prefaces, images 236–239, especially 237 and 239. Canon, pp. 191–192, images 245–246.",
+              "claim": "The five seasonal forms of Communicantes stand with the prefaces and also within the Canon, with differences in wording. At Epiphany the preface section reads in veritate carnis nostrae (p. 183), the Canon in substantia nostrae carnis (p. 191). For Easter and Pentecost the prefaces direct the priest to the insertion marked with a star at Hanc igitur on p. 192."
+            },
+            {
+              "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+              "locus": "Paris 1617, pp. 180–182 and 188–189 (PDF 263–265 and 271–272).",
+              "claim": "The five forms stand with the prefaces for Christmas, Epiphany, Easter, Ascension and Pentecost. The Epiphany form reads in veritate carnis nostrae on p. 180. At Easter and Pentecost each preface also gives the proper Hanc igitur. The Canon runs from Communicantes straight to et memoriam and from the ordinary Hanc igitur to Quam oblationem."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "cistercian-1606-1657-1606-book",
@@ -1828,9 +2062,34 @@
           "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
           "locus": "Title page, PDF p. 5",
           "claim": "1617 Paris Cistercian missal invoking General Chapter decrees and Roman conformity."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Nicolas Boucherat, act of 15 June 1613 (PDF 7–8), especially the grant on PDF 8.",
+          "claim": "The abbot authorizes Sébastien Cramoisy to print the order’s books after reviewed older exemplars. He does not name a particular printing of the missal."
+        },
+        {
+          "source_id": "cistercian-1606-1657-1606-book",
+          "locus": "Annotanda, BSB image 27. Prefaces, images 236–239, especially 237 and 239. Canon, pp. 191–192, images 245–246.",
+          "claim": "The five seasonal forms of Communicantes stand with the prefaces and also within the Canon, with differences in wording. At Epiphany the preface section reads in veritate carnis nostrae (p. 183), the Canon in substantia nostrae carnis (p. 191). For Easter and Pentecost the prefaces direct the priest to the insertion marked with a star at Hanc igitur on p. 192."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Paris 1617, pp. 180–182 and 188–189 (PDF 263–265 and 271–272).",
+          "claim": "The five forms stand with the prefaces for Christmas, Epiphany, Easter, Ascension and Pentecost. The Epiphany form reads in veritate carnis nostrae on p. 180. At Easter and Pentecost each preface also gives the proper Hanc igitur. The Canon runs from Communicantes straight to et memoriam and from the ordinary Hanc igitur to Quam oblationem."
+        },
+        {
+          "source_id": "cistercian-1606-1657-1606-book",
+          "locus": "Paris 1606, p. 181, BSB image 235.",
+          "claim": "Paten and chalice are raised together for Suscipe sancta Trinitas unus Deus. The printed prayer ends with Per omnia saecula."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Paris 1617, p. 179, left column (PDF 262).",
+          "claim": "The priest raises the paten with the bread and the chalice together for Suscipe sancta Trinitas unus Deus. The prayer ends with Per omnia saecula saeculorum. Amen. In spiritu follows, then Orate fratres pro me peccatore and an answer beginning Dominus sit in corde tuo."
         }
       ],
-      "limitations": "The Confiteor, the prayers and rubric of the offertory, the Libera and the communion prayers have the same wording in both books. The rest was not compared.",
+      "limitations": "This comparison establishes a change in the arrangement of the pages. It cannot date a change in worship or show which older copy the printer used. The earlier comparison of the Confiteor, Libera and Communion prayers on pp. 177–179 and 194–196 of the 1617 book found agreement with the 1606 missal.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -1840,15 +2099,35 @@
       "to_stage": "cistercian-1606-1657-1657",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "primary-description",
-      "summary": "The reformed Cistercian missal of Abbot General Claude Vaussin of 1655/1657 followed earlier Paris printings ordered by the General Chapter, such as that of 1617. Six changes between 1606 and 1657 are compared elsewhere on this page.",
+      "evidence_level": "text-collated",
+      "summary": "The 1617 missal retains the joint offering of paten and chalice. The 1657 missal gives separate offerings and a different response to Orate fratres.",
       "components": [
         "ordinary",
         "propers",
         "rubrics",
         "calendar"
       ],
-      "changes": [],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "Suscipe sancta Trinitas accompanies the joint offering. The answer to Orate fratres begins Dominus sit in corde tuo.",
+          "after": "Suscipe sancta Trinitas follows separate offerings and the washing of hands. The answer begins Suscipiat Dominus.",
+          "locus_before": "Paris 1617, p. 179, left column (PDF 262).",
+          "locus_after": "Paris 1657, pp. 172–174 (FIDES images 0234–0236).",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+              "locus": "Paris 1617, p. 179, left column (PDF 262).",
+              "claim": "The priest raises the paten with the bread and the chalice together for Suscipe sancta Trinitas unus Deus. The prayer ends with Per omnia saecula saeculorum. Amen. In spiritu follows, then Orate fratres pro me peccatore and an answer beginning Dominus sit in corde tuo."
+            },
+            {
+              "source_id": "cistercian-1606-1657-1657-book",
+              "locus": "Paris 1657, pp. 172–174 (FIDES images 0234–0236).",
+              "claim": "The host and chalice are offered separately. Suscipe sancta Trinitas follows the washing of hands. The answer to Orate fratres begins Suscipiat Dominus."
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
@@ -1859,9 +2138,24 @@
           "source_id": "cistercian-1606-1657-1657-book",
           "locus": "Vaussin mandate (3 July 1655), FIDES page-files 0007–0008",
           "claim": "1655/1657 Claude Vaussin reformed Cistercian missal."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-cistercian-1617-paris",
+          "locus": "Paris 1617, p. 179, left column (PDF 262).",
+          "claim": "The priest raises the paten with the bread and the chalice together for Suscipe sancta Trinitas unus Deus. The prayer ends with Per omnia saecula saeculorum. Amen. In spiritu follows, then Orate fratres pro me peccatore and an answer beginning Dominus sit in corde tuo."
+        },
+        {
+          "source_id": "cistercian-1606-1657-1657-book",
+          "locus": "Paris 1657, pp. 172–174 (FIDES images 0234–0236).",
+          "claim": "The host and chalice are offered separately. Suscipe sancta Trinitas follows the washing of hands. The answer to Orate fratres begins Suscipiat Dominus."
+        },
+        {
+          "source_id": "cistercian-1606-1657-1657-book",
+          "locus": "Vaussin’s mandate of 3 July 1655, FIDES images 0007–0008, and Monitum, image 0009.",
+          "claim": "The mandate describes the commission of three appointed in 1651. The Monitum recalls the earlier chapter decisions and explains the renewed effort to conform to Roman use, with exceptions for the graduals. Neither identifies the edition used for the offertory or the Canon."
         }
       ],
-      "limitations": "The missals of 1617 and 1657 have still to be compared directly; those of 1606 and 1657 already have been.",
+      "limitations": "Only the beginning of the damaged answer in 1617 is compared. The revision commission did not name the specific earlier printing it used in the mandate or Monitum examined here.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -2920,9 +3214,9 @@
       "id": "western-orders-2026-12:gap-dominican-1596-primary",
       "tradition_id": "dominican",
       "period": "1553–1969",
-      "missing": "The Venice Missal of Paolo Castrucci, 1595/1596, to determine whether Suscepimus Deus had moved before Xavierre’s Rome printing of 1603. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
-      "next_source": "B3Kat, Venice 1596, Sessa and Baretio. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
-      "consequence": "Prevents assigning the exact first printing of the Suscepimus Deus collect/Gospel change between 1553 and 1603."
+      "missing": "The pages for Suscepimus Deus in the Venice impression of 1600. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
+      "next_source": "Compare Colmar VIII/246 and Genoa 1.C.VIII.5, especially the preliminary leaves, Communion prayers and Sundays after Trinity. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
+      "consequence": "The earlier arrangement is now attested in 1596 and the new combination in 1603. The intervening Venetian impression may narrow this interval further."
     },
     {
       "id": "western-orders-2026-12:gap-cistercian-1618-1951",

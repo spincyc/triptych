@@ -44,7 +44,7 @@
       "label": "Roman Latin Ordinary in identified lay books",
       "family": "latin",
       "scope": "The Latin columns in Cummiskey's missal for lay people of 1861, used only for comparison with the Roman text.",
-      "coverage_note": "Four passages were checked against Pustet’s altar edition of 1862. The Latin exemplar behind the lay edition remains unidentified."
+      "coverage_note": "The Latin offertory in the 1861 lay missal is transcribed from the greeting after the Creed through the Amen before the Preface. Comparison with Cummiskey’s 1843 printing and Pustet’s 1862 altar edition leaves the Latin exemplar unidentified."
     },
     {
       "id": "residual-western-round3:buzuku-control",
@@ -190,8 +190,8 @@
       "title": "The Roman Missal translated for the use of the laity, Philadelphia, Eugene Cummiskey, 1861, first revised edition",
       "url": "https://archive.org/details/romanmissaltran00churgoog",
       "kind": "primary-book",
-      "inspection": "Read PDF 12–17, 37–39, 51–52 and 55–56. The prefatory approval describes a diocesan clergyman’s revision. The preface bears the feast of the Immaculate Conception 1860.",
-      "checked_on": "2026-12-26",
+      "inspection": "The 26 December 2026 inspection covered the title, approval, preface and introduction (PDF 12–17) and passages on PDF 37–39, 51–52 and 55–56. The prefatory approval describes a diocesan clergyman’s revision. The preface bears the feast of the Immaculate Conception 1860. On 27 December 2026, checked the title and dismissal again and compared the complete Latin offertory on PDF 33–38 against the retained transcription, from the greeting after the Creed to the Amen before the Preface. The seven-page facsimile selection preserves PDF 12 and 33–38 in order.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The introduction names Challoner in relation to Scripture. These pages give no named exemplar for the Latin Ordinary."
     },
@@ -200,8 +200,8 @@
       "title": "Missale Romanum, Ratisbon, Friedrich Pustet, 1862, altar edition",
       "url": "https://archive.org/details/missale-romanum-1862",
       "kind": "primary-book",
-      "inspection": "Read title PDF 8 and printed pp. 218–219, 253, 263–264 and 266–267 (PDF 307–308, 342, 352–353 and 355–356).",
-      "checked_on": "2026-12-26",
+      "inspection": "The 26 December 2026 inspection covered the title on PDF 8 and printed pp. 218–219, 253, 263–264 and 266–267 (PDF 307–308, 342, 352–353 and 355–356). Rechecked the title, offertory and dismissal on PDF 8, 307–308 and 355–356 in the 927-page Missale_romanum_1862.pdf, SHA-256 be449e6900b6584a17b070eced3cba1535649ec8850659f05ba1a136c8d42745.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "A later altar edition provides a comparison. It postdates the Philadelphia lay book."
     },
@@ -260,7 +260,7 @@
       "title": "The Roman Missal translated for the use of the laity, Philadelphia, Eugene Cummiskey, 1843",
       "url": "https://archive.org/download/TheRomanMissal1843/TheRomanMissal1843.pdf",
       "kind": "primary-book",
-      "inspection": "Compared the title and both Latin passages line by line with the 1861 lay missal, PDF 38 and 55.",
+      "inspection": "Inspected the title and compared the Latin offertory and the dismissal for the dead (PDF 8, 137–142 and 159) with the corresponding 1861 pages. The complete 841-page PDF has SHA-256 0ed7f95f78f332844fa29eb994d0b8de4be6fd03c4e5b6e535e7693c53b8f364.",
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "A lay edition from the same publisher. The identity of the Roman altar edition remains open."
@@ -852,7 +852,7 @@
       "end_year": 1861,
       "date_kind": "publication",
       "status": "documented",
-      "scope": "Only the book's own Latin Ordinary, Canon and preface columns, retained as partial Roman Latin comparison material.",
+      "scope": "The Latin Ordinary, Canon and prefaces in the Philadelphia lay missal. The complete transcription here covers the Latin offertory on pp. xxii–xxvii.",
       "components": [
         "ordinary",
         "anaphoras"
@@ -861,7 +861,7 @@
         "western:cummiskey-1861-latin-ordinary"
       ],
       "witness_label": "Cummiskey 1861 Philadelphia first revised lay missal",
-      "summary": "The Latin column in the Philadelphia lay missal abbreviates the offertory reply and the directions after Communion compared with the Pustet altar edition of 1862. The books agree on the order of the prayers examined. Both features already appear on the corresponding pages in Cummiskey’s 1843 edition.",
+      "summary": "Cummiskey’s 1843 and 1861 lay missals print de manibus tuis in the response to Orate Fratres, with no alternative for the priest. Pustet’s 1862 altar edition also gives the priest’s alternative meis and directs him to say Amen quietly. Both lay books shorten the doxology after the Lavabo and the conclusion of Suscipe sancta Trinitas.",
       "text_coverage": "partial",
       "evidence": [
         {
@@ -881,13 +881,28 @@
         },
         {
           "source_id": "residual-western-round3:cummiskey-facsimile",
-          "locus": "Suscipe sancta Trinitas and Suscipiat, xxvi–xxvii, PDF 37–38",
-          "claim": "The list includes John the Baptist, Peter and Paul and the local saints. The conclusion is abbreviated at Per eumdem, &c. Amen. After Orate fratres the reply uses de manibus tuis alone and the text moves to the Secret."
+          "locus": "Offertory, pp. xxii–xxvii, PDF 33–38, selection pp. 2–7",
+          "claim": "The greeting follows the Creed. Oremus leads to a direction to find the proper Offertory elsewhere. The Latin prayers for the host, mixing of water and wine, chalice and incense precede the Lavabo. The prayer on returning the censer occupies both columns in English. The reply Amen after Per omnia immediately precedes the heading The Preface."
+        },
+        {
+          "source_id": "residual-western-round3:cummiskey-facsimile",
+          "locus": "Oblation of the chalice and In spiritu humilitatis, p. xxiv, PDF 35",
+          "claim": "In tuam the u is damaged. The next prayer has nodie, with no ascender on the first letter. The transcription preserves that reading."
+        },
+        {
+          "source_id": "residual-western-round3:cummiskey-facsimile",
+          "locus": "Lavabo, Suscipe sancta Trinitas and Suscipiat, pp. xxv–xxvii, PDF 36–38",
+          "claim": "In the Lavabo, animam meam follows impiis directly. The doxology stops at Gloria Patri, et Filio, &c. Suscipe sancta Trinitas names John the Baptist, Peter and Paul and includes et istorum. It ends Per eumdem, &c. Amen. After Orate Fratres the reply passes directly from de manibus tuis to ad laudem. Directions for the Secret follow without a separate Amen for the priest."
+        },
+        {
+          "source_id": "residual-western-round3:pustet-1862",
+          "locus": "In spiritu humilitatis, return of the censer and Lavabo, pp. 218–219, PDF 307–308",
+          "claim": "Pustet reads hodie and gives Accendat in nobis in Latin. In the Lavabo, Deus stands between impiis and animam meam. The doxology includes Sicut erat and runs through Amen, followed by directions for its omission at specified Masses."
         },
         {
           "source_id": "residual-western-round3:pustet-1862",
           "locus": "Suscipe sancta Trinitas and Suscipiat, p. 219, PDF 308",
-          "claim": "The same named saints and the local saints are present, with the conclusion through Christum Dominum nostrum. The minister or bystanders answer, otherwise the priest himself. The text gives tuis (vel meis), then a quiet Amen for the priest."
+          "claim": "The prayer includes the same named saints and et istorum, with the conclusion through Christum Dominum nostrum. The minister or bystanders answer, otherwise the priest himself. The text gives tuis (vel meis), then a quiet Amen for the priest."
         },
         {
           "source_id": "residual-western-round3:cummiskey-facsimile",
@@ -921,12 +936,18 @@
         },
         {
           "source_id": "residual-western-round3:cummiskey1843",
+          "locus": "Latin offertory, pp. xxii–xxvii, PDF 137–142",
+          "claim": "The 1843 lay missal already gives the prayer on returning the censer in English alone. As in 1861, animam meam follows impiis directly in the Lavabo. It uses &c. after et Filio and Per eumdem, and prints a point after sæcula before sæculorum. On p. xxiv it reads tuam clearly and has hodie where the 1861 copy shows nodie."
+        },
+        {
+          "source_id": "residual-western-round3:cummiskey1843",
           "locus": "Title and pp. xxvii, xliv, PDF 8, 142 and 159",
           "claim": "The 1843 Philadelphia lay book gives de manibus tuis alone and proceeds to the Secret. Requiescant and the reply Amen precede the bow and Placeat. The next blessing is printed in English without a separate instruction here to omit it at a Mass for the dead."
         }
       ],
-      "limitations": "The 1862 book is later and cannot be the exemplar. Differences in what the lay edition prints do not establish a change in the rite. Only selected Latin passages have been checked.",
-      "reception": "The title reports a Philadelphia bishop's approbation of a lay book; it does not grant authorization to celebrate from this edition."
+      "limitations": "The 1862 altar edition postdates both lay books. These differences in what the books print do not establish a change in the rite. The transcription covers the Latin column alone. The prayer when returning the censer and the second Secret are printed only in English here.",
+      "reception": "The title reports a Philadelphia bishop's approbation of a lay book; it does not grant authorization to celebrate from this edition.",
+      "text_binding": "native-book:cummiskey-1861-latin-offertory"
     }
   ],
   "transitions": [
@@ -1664,9 +1685,9 @@
       "id": "residual-western-round3:cummiskey-gaps",
       "tradition_id": "residual-western-round3:roman-latin-lay",
       "period": "1861 comparison horizon",
-      "missing": "The Roman altar exemplar behind the 1861 Latin columns and the remaining unverified lines.",
-      "next_source": "Check the remaining Latin lines against the Philadelphia 1843 and 1861 impressions and compare contemporary altar editions predating 1843. Seek a statement naming the exemplar used by Cummiskey.",
-      "consequence": "The wording at Suscipiat and the sequence Requiescant, Amen, Placeat are already present in the 1843 lay edition. The 1862 altar edition still supplies only a later comparison."
+      "missing": "The altar exemplar behind the Philadelphia Latin columns and a complete comparison of the Ordinary outside the offertory.",
+      "next_source": "Compare the remaining Latin Ordinary and Canon in the 1843 and 1861 impressions with altar editions predating 1843. Seek a statement naming the exemplar used by Cummiskey.",
+      "consequence": "The abbreviated endings at the Lavabo and Suscipe sancta Trinitas, the single form of Suscipiat and the sequence Requiescant, Amen, Placeat already occur in 1843. Agreement does not identify a particular source edition."
     },
     {
       "id": "residual-western-round3:buzuku-deferred",

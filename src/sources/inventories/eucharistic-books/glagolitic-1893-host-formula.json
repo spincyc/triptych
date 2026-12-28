@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "glagolitic-1893-host-formula",
+  "title": "Words of consecration over the bread in the 1893 Glagolitic Roman Missal",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The invitation to eat, the rubrics on either side of the formula, the words over the cup and all other parts of the Canon",
+    "The rest of the Order of Mass, the propers, calendar, supplementary rites and front matter"
+  ],
+  "scope": "The five words of consecration over the bread in the Roman Canon. The two red directions in the right column delimit the complete black display line, including its final point. The page also bears part of the narrative over the cup. The words of consecration over the cup occur on the next page.",
+  "transcribed_by": "AI transcriber of the Roman Glagolitic missals",
+  "stage_ids": [
+    "slavonic-roman:1893-witness"
+  ],
+  "catalogue_witness_ids": [
+    "western:slavonic-roman-1893"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "cu"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Rome, Polyglot Press of Propaganda Fide, 1893",
+    "start_year": 1893,
+    "end_year": 1893,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.title-imprint",
+        "locus": "Original PDF p. 7, retained front matter p. 1, title and imprint"
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "glagolitic-1893-canon",
+      "edition_id": "edition.catholic-church.missale-romanum.1893-rome-slavonic-parcic",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1893-rome-slavonic-parcic.canon-p242-189ef5f2",
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.host-formula-extent",
+          "locus": "Rome 1893, Roman Canon, printed p. 242, original PDF p. 308, right column, isolated line in large black type"
+        }
+      ],
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1893-host-formula-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1893-host-formula-review.json",
+  "units": [
+    {
+      "unit_id": "unit.glagolitic-1893-host-formula.consecration-of-the-bread",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-bread"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1893-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.host-formula",
+      "text_sha256": "bd47e5f863401d34171fcae39c5eff46eb9786a91b6dfb57ba6a2338f1cd21f0"
+    }
+  ]
+}

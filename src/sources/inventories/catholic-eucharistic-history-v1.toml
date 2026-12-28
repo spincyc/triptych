@@ -1799,7 +1799,7 @@ stage_source_ids = ["byzantine-stages:greek-book-1754", "byzantine-stages:greek-
 source_urls = ["https://books.google.com/books?id=B9BRAAAAcAAJ", "https://books.google.com/books?id=m2TsEVn4SzcC"]
 locus = "Printed p. 53, PDF p. 69; Printed pp. 65–66, PDF pp. 72–73"
 limitations = "Revision means added printed content at this bounded locus. The 1754 omission does not establish absence in performance, and 1873 does not date introduction of the hymn. No assertion that the acquired 1754 copy was the direct exemplar; no whole-anaphora or whole-book identity claimed."
-source_inspection_dates = ["byzantine-stages:greek-book-1754 = 2026-10-17", "byzantine-stages:greek-book-1873 = 2026-10-17"]
+source_inspection_dates = ["byzantine-stages:greek-book-1754 = 2026-12-27", "byzantine-stages:greek-book-1873 = 2026-12-27"]
 
 [[classifications]]
 id = "eastern:byz-lviv1899-chrysostom-extract"
@@ -1934,7 +1934,7 @@ stage_source_ids = ["latin-uses:dom1550", "latin-uses:dom1604"]
 source_urls = ["https://archive.org/details/bub_gb_FqVWqqFkUDsC", "https://archive.org/details/bub_gb_lefoIUlq2sgC"]
 locus = "1550 fols 125r–125v (PDF 289–290), Suscepimus Deus; 1604 pp. 238–239 (PDF 314–315), Suscepimus Deus"
 limitations = "This pairs the Suscepimus formulary, not an asserted identical modern Sunday. Introit, Debitores sumus epistle, Esto mihi gradual, Populum humilem offertory and Gustate communion persist in the inspected pair; secret and postcommunion also differ but are not encoded here. Intermediate Bettini and Castrucci revisions prevent an unsupported immediate 1550→1604 printing genealogy."
-source_inspection_dates = ["latin-uses:dom1550 = 2026-10-16", "latin-uses:dom1604 = 2026-10-16"]
+source_inspection_dates = ["latin-uses:dom1550 = 2026-12-27", "latin-uses:dom1604 = 2026-12-27"]
 
 [[classifications]]
 id = "latin-missal:carmelitarum-capitulum-1621"
@@ -1964,7 +1964,7 @@ stage_source_ids = ["latin-uses:carvalho", "latin-uses:braga1538-primary"]
 source_urls = ["https://ciencia.ucp.pt/ws/files/43665339/1852_article_3991_1_10_20191019.pdf", "https://purl.pt/14877"]
 locus = "p. 164; p. 164, note 141; Fol. 42r–v, PDF 97–98"
 limitations = "The earlier Palm blessing count now has direct primary-page verification. The 1558 comparison remains a scholarly description; exact source-text ancestry is unestablished. No direct dependence on a Carmelite missal is asserted."
-source_inspection_dates = ["latin-uses:carvalho = 2026-10-16", "latin-uses:braga1538-primary = 2026-10-21"]
+source_inspection_dates = ["latin-uses:carvalho = 2026-10-16", "latin-uses:braga1538-primary = 2026-12-27"]
 
 [[classifications]]
 id = "western:esztergom-1484"
@@ -3009,7 +3009,7 @@ unit_ids = ["unit.tarazona-1500.canon.te-igitur", "unit.tarazona-1500.canon.meme
 id = "chaldean-1767-to-1901-addai-mari"
 kind = "same-prayer-witness-comparison"
 membership_status = "established"
-basis = "Complete core Classical Syriac (syr) Anaphora of Addai and Mari in the Rome 1767 Propaganda Fide Missale Chaldaicum (8 units) compared with the Mosul 1901 Dominican Press Chaldean Missal (8 units). Directly exposes the structural relocation of the Institution Narrative from the Fraction (1767) to immediately after the Sanctus (1901) with a Theodore-derived Christological prologue, the 1901 removal of the 1767 Marian clause in Gehanta 3, the presence of 'in his life-giving Gospel' (ܒܣܒܪܬܗ ܡܚܝܢܝܬܐ) in 1901 vs its omission in 1767, and exact wording changes across Preface, Sanctus, Anamnesis, and Epiclesis."
+basis = "In the eight selected Syriac units of Addai and Mari the institution narrative occurs at the fraction in Rome 1767 and within the post-Sanctus in Mosul 1901, after opening thanks and a Christological introduction. The Mosul text omits the earlier Marian clause in the third Gehanta and includes “in his life-giving Gospel” (ܒܣܒܪܬܗ ܡܚܝܢܝܬܐ). The two printings also differ in the preface, Sanctus, anamnesis and epiclesis."
 apparatus_caveat = "Bounded 8-unit consonantal Classical Syriac core Anaphora constituent only (vowel points, seyame, rubrics, private Kushapa prayers, and non-anaphoral divisions excluded). Both versions remain parentless in Git with no claimed copy-to-copy descent; Mosul 1901's unit list preserves its actual printed source order (Institution Narrative at position 4) while Git native_path slugs align each prayer directly."
 source_refs = ["passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-01-opening-dialogue", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-02-preface-gehanta-1", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-03-sanctus", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-04-post-sanctus-gehanta-2", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-05-intercession-gehanta-3", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-06-anamnesis-oblation", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-07-epiclesis-and-qanona", "passage.chaldean-catholic-church.missale.1767-rome-propaganda.addai-mari-08-institution-narrative", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-01-opening-dialogue", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-02-preface-gehanta-1", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-03-sanctus", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-08-institution-narrative", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-04-post-sanctus-gehanta-2", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-05-intercession-gehanta-3", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-06-anamnesis-oblation", "passage.chaldean-catholic-church.missale.1901-mosul-dominican.addai-mari-07-epiclesis-and-qanona"]
 [comparisons.left]
@@ -3057,8 +3057,8 @@ unit_ids = ["syro-malabar-1906-addai-mari.01-opening-dialogue", "syro-malabar-19
 id = "maronite-1594-to-1908-twelve-apostles"
 kind = "same-prayer-witness-comparison"
 membership_status = "established"
-basis = "Five aligned core Classical Syriac (syr) units of the Maronite Anaphora of the Twelve Apostles in the Rome 1594 Medici press printing compared with the Beirut 1908 Maronite Press printing (second printing of Dibs 1888). Directly verifies 314-year consonant-for-consonant continuity of the Romanized Epiclesis consecration/salvation petition and the Romanized 'mysterium fidei' Institution Narrative, alongside concrete differences including 1908's expansion of abbreviated 1594 Dialogue and Epiclesis calls, addition of 'and sanctified' (ܘܩܕܫ) in Bread and Chalice, and spelling shift ܐܪܙܐ → ܪܐܙܐ."
-apparatus_caveat = "Bounded 5-unit consonantal Classical Syriac constituent only (excluding vowel points, rubrics, parallel Garshuni columns, Preface/Post-Sanctus, Anamnesis, and all other book divisions). Both versions remain parentless in Git; 314-year textual continuity does not prove an unmediated 1594→1908 copy chain."
+basis = "Rome 1594, PDF 127–130, and Beirut 1908, Bonn Part 2, PDF 94–91, each give the Twelve Apostles in abbreviated form at the opening. Beirut prints ܘܩܕܫ over both bread and cup, an Amen after the bread and ܪܐܙܐ where Rome has ܐܪܙܐ. Beirut abbreviates the response to the invocation as ܩܘܪ. The two petitions agree in this consonantal reading."
+apparatus_caveat = "The Beirut heading is on Part 2 p. 95. The earlier selection from pp. 127 and 125–122 belongs to the Roman Church anaphora under the heading on p. 129 and has been replaced. These five selections exclude intervening prayers, rubrics and vocalization. They cannot date the changes or establish a chain of copying."
 source_refs = ["passage.maronite-church.qurbono.1594-rome-medici.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1594-rome-medici.anaphora-05-epiclesis-consecration", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-01-opening-dialogue", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-02-institution-bread", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-03-institution-chalice", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-04-epiclesis-call", "passage.maronite-church.qurbono.1908-beirut-maronite-press-second-printing.anaphora-05-epiclesis-consecration"]
 [comparisons.left]
 text_set = "maronite-1594-anaphora"
@@ -3315,7 +3315,7 @@ unit_ids = ["unit.byz-1873.chrysostom.01-opening-dialogue", "unit.byz-1873.chrys
 id = "armenian-1642-to-1677-badarak"
 kind = "same-prayer-witness-comparison"
 membership_status = "established"
-basis = "Complete strict Classical Armenian (hy) Badarak Anaphora in the Rome 1642 Propaganda Fide Ordo (6 units) compared with the Rome 1677 Propaganda Fide Lyturgia Armena (6 units). Pinpoints the exact historical moment of the Armenian Catholic Epiclesis mood shift from 1642 optative արասցես to 1677 triple past-tense արարեր + Փոխարկելով, alongside Post-Sanctus rubric and wording revisions."
+basis = "Complete strict Classical Armenian (hy) Badarak Anaphora in the Rome 1642 Propaganda Fide Ordo (6 units) compared with the Rome 1677 Propaganda Fide Lyturgia Armena (6 units). The 1642 text uses the optative արասցես and the 1677 text has the past tense արարեր three times with Փոխարկելով. The post-Sanctus rubric and wording also differ. These two printings do not date the origin of the change."
 apparatus_caveat = "Complete strict 6-unit Classical Armenian Anaphora constituents aligned on shared canonical native_path slugs. Both versions remain parentless in Git (1642->1677 historical parentage remains unestablished in armenian.json)."
 source_refs = ["passage.armenian-church.ordo-divinae-missae-armenorum.1642-rome-propaganda.badarak-anaphora-01-opening-dialogue", "passage.armenian-church.ordo-divinae-missae-armenorum.1642-rome-propaganda.badarak-anaphora-02-preface-thanksgiving", "passage.armenian-church.ordo-divinae-missae-armenorum.1642-rome-propaganda.badarak-anaphora-03-sanctus", "passage.armenian-church.ordo-divinae-missae-armenorum.1642-rome-propaganda.badarak-anaphora-04-post-sanctus-institution", "passage.armenian-church.ordo-divinae-missae-armenorum.1642-rome-propaganda.badarak-anaphora-05-anamnesis-oblation", "passage.armenian-church.ordo-divinae-missae-armenorum.1642-rome-propaganda.badarak-anaphora-06-epiclesis", "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-01-opening-dialogue", "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-02-preface-thanksgiving", "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-03-sanctus", "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-04-post-sanctus-institution", "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-05-anamnesis-oblation", "passage.armenian-church.lyturgia-armena.1677-rome-propaganda-armenian.badarak-anaphora-06-epiclesis"]
 [comparisons.left]
@@ -7716,3 +7716,91 @@ unit_ids = ["ordo.conclusio.placeat-tibi"]
 text_set = "ambrosian-1640-ordo-missae"
 record_id = "western:ambrosian-1640-print"
 unit_ids = ["ordo.conclusio.placeat-tibi"]
+
+[[text_sets]]
+id = "bobbio-lowe-1917-canon-missae"
+adapter = "native-book:bobbio-lowe-1917-canon-missae"
+
+[[text_versions]]
+id = "bobbio-lowe-1917-canon-missae"
+text_set = "bobbio-lowe-1917-canon-missae"
+parents = []
+
+[[text_sets]]
+id = "tournai-1498-canon-missae"
+adapter = "native-book:tournai-1498-canon-missae"
+
+[[text_versions]]
+id = "tournai-1498-canon-missae"
+text_set = "tournai-1498-canon-missae"
+parents = []
+
+[[text_sets]]
+id = "braga-1538-benedictio-palmarum"
+adapter = "native-book:braga-1538-benedictio-palmarum"
+
+[[text_versions]]
+id = "braga-1538-benedictio-palmarum"
+text_set = "braga-1538-benedictio-palmarum"
+parents = []
+
+[[text_sets]]
+id = "cummiskey-1861-latin-offertory"
+adapter = "native-book:cummiskey-1861-latin-offertory"
+
+[[text_versions]]
+id = "cummiskey-1861-latin-offertory"
+text_set = "cummiskey-1861-latin-offertory"
+parents = []
+
+[[text_sets]]
+id = "glagolitic-1483-host-formula"
+adapter = "native-book:glagolitic-1483-host-formula"
+
+[[text_versions]]
+id = "glagolitic-1483-host-formula"
+text_set = "glagolitic-1483-host-formula"
+parents = []
+
+[[text_sets]]
+id = "glagolitic-1893-host-formula"
+adapter = "native-book:glagolitic-1893-host-formula"
+
+[[text_versions]]
+id = "glagolitic-1893-host-formula"
+text_set = "glagolitic-1893-host-formula"
+parents = []
+
+[[comparisons]]
+id = "tournai-1498-to-liege-1499-canon-missae"
+label = "Canon of the Mass in Tournai 1498 and Liège 1499"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "The sixteen units follow the same order in Tournai (Ghent BHSL.RES.1379, PP 307–310) and Liège (BSB 2 Inc.c.a. 3785, canvases 361–364). The Communicantes reads semperque virginis in Tournai and semper virginis in Liège. Tournai places the direction to raise the chalice after the sentence beginning Hec quotienscumque. Liège puts it before that sentence. Both Canons have 26 crosses. The last two fall within honor and gloria in Tournai and after deo and sancti in Liège."
+apparatus_caveat = "The comparison runs from the direction before Te igitur through the Amen before Oremus. It includes the adjoining rubrics, whose placement across prayer boundaries varies. Each transcription expands abbreviations and follows its own punctuation conventions. A paper repair obscures the bracketed letters in Liège’s c[un]cte. Musical notation, seasonal variants and the rest of each missal are outside the comparison. The alignment establishes neither textual descent nor local practice."
+source_refs = ["passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-opening-rubric", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-te-igitur", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-memento-vivorum", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-communicantes", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-hanc-igitur", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-quam-oblationem", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-qui-pridie", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-simili-modo", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-unde-et-memores", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-supra-quae", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-supplices", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-memento-defunctorum", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-nobis-quoque", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-per-quem", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-per-ipsum", "passage.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-concluding-response", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-opening-rubric", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-te-igitur", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-memento-vivorum", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-communicantes", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-hanc-igitur", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-quam-oblationem", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-qui-pridie", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-simili-modo", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-unde-et-memores", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-supra-quae", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-supplices", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-memento-defunctorum", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-nobis-quoque", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-per-quem", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-per-ipsum", "passage.diocese-of-liege.missale-leodiense.1499-paris-higman-bsb00075725.canon-missae-concluding-response"]
+[comparisons.left]
+text_set = "tournai-1498-canon-missae"
+record_id = "western:tournai-1498-ghent-higman"
+unit_ids = ["unit.tournai-1498.canon.opening-rubric", "unit.tournai-1498.canon.te-igitur", "unit.tournai-1498.canon.memento-vivorum", "unit.tournai-1498.canon.communicantes", "unit.tournai-1498.canon.hanc-igitur", "unit.tournai-1498.canon.quam-oblationem", "unit.tournai-1498.canon.qui-pridie", "unit.tournai-1498.canon.simili-modo", "unit.tournai-1498.canon.unde-et-memores", "unit.tournai-1498.canon.supra-quae", "unit.tournai-1498.canon.supplices", "unit.tournai-1498.canon.memento-defunctorum", "unit.tournai-1498.canon.nobis-quoque", "unit.tournai-1498.canon.per-quem", "unit.tournai-1498.canon.per-ipsum", "unit.tournai-1498.canon.concluding-response"]
+[comparisons.right]
+text_set = "liege-1499-canon-missae"
+record_id = "western:amiet-nonfrance-liege-1499-7214"
+unit_ids = ["unit.liege-1499.canon.opening-rubric", "unit.liege-1499.canon.te-igitur", "unit.liege-1499.canon.memento-vivorum", "unit.liege-1499.canon.communicantes", "unit.liege-1499.canon.hanc-igitur", "unit.liege-1499.canon.quam-oblationem", "unit.liege-1499.canon.qui-pridie", "unit.liege-1499.canon.simili-modo", "unit.liege-1499.canon.unde-et-memores", "unit.liege-1499.canon.supra-quae", "unit.liege-1499.canon.supplices", "unit.liege-1499.canon.memento-defunctorum", "unit.liege-1499.canon.nobis-quoque", "unit.liege-1499.canon.per-quem", "unit.liege-1499.canon.per-ipsum", "unit.liege-1499.canon.concluding-response"]
+
+[[comparisons]]
+id = "glagolitic-host-formula-1483-and-1893"
+label = "Words over the bread in the Glagolitic Roman Missals of 1483 and 1893"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both print the same five Church Slavonic words in the Roman Canon after the invitation to eat. In the Zagreb copy of 1483 the formula crosses two lines on canvas 246. Parčić’s edition sets it on a separate line on p. 242."
+apparatus_caveat = "The readings mark enlarged initials and distinguish the middle point of 1483 from the full stop of 1893. Both render the upright stroke after the third word’s last consonant as štapić. The invitation, rubrics and words over the cup lie outside the comparison. Agreement here cannot identify the exemplar of either book."
+source_refs = ["passage.catholic-church.missale-romanum.1483-glagolitic-nsk.host-formula-extent", "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.host-formula-extent"]
+[comparisons.left]
+text_set = "glagolitic-1483-host-formula"
+record_id = "western:slavonic-roman-1483"
+unit_ids = ["unit.glagolitic-1483-host-formula.consecration-of-the-bread"]
+[comparisons.right]
+text_set = "glagolitic-1893-host-formula"
+record_id = "western:slavonic-roman-1893"
+unit_ids = ["unit.glagolitic-1893-host-formula.consecration-of-the-bread"]

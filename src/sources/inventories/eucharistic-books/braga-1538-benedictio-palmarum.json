@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "braga-1538-benedictio-palmarum",
+  "title": "Braga Missal, 1538, prayers for the blessing of palms",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The preceding Gospel and instruction for the sermon on fol. 42r",
+    "The sprinkling and incense directions, antiphons and remaining Palm Sunday rites beginning with Deinde aspergatur on fol. 42v",
+    "All other parts of the missal, including leaves missing from this copy",
+    "Running heads, foliation and signature"
+  ],
+  "scope": "On Palm Sunday the bishop turns east to bless the branches. The complete sequence of blessing prayers begins with Finito itaque sermone on fol. 42r and ends with Per. immediately before Deinde aspergatur on fol. 42v. Three prayers precede the dialogue and preface, and four follow. Only this sequence and its opening direction are transcribed.",
+  "transcribed_by": "AI source transcriber for the Braga 1538 Palm Sunday prayers",
+  "stage_ids": [
+    "latin-uses:braga-1538"
+  ],
+  "catalogue_witness_ids": [
+    "western:braga-1538"
+  ],
+  "components": [
+    "propers",
+    "rubrics"
+  ],
+  "languages": [
+    "la"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "16 July 1538",
+    "start_year": 1538,
+    "end_year": 1538,
+    "evidence": [
+      {
+        "source_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-364",
+        "locus": "Lisbon colophon, fol. 184v, final two lines, decimo septimo kalendas Augusti 1538"
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "bnp-res-1633-a",
+      "edition_id": "edition.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde",
+      "artifact_id": "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.folium-042-d3c11e38",
+      "scope_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-097",
+          "locus": "Fol. 42r, columns 1–2. The red direction Finito itaque sermone follows the sermon rubric. Three prayers and the dialogue lead to Vere dignum. The last line ends in victo."
+        },
+        {
+          "source_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-098",
+          "locus": "Fol. 42v, columns 1–2. The preface resumes with riam reportantes. Four further prayers end with Per. before the red direction Deinde aspergatur."
+        }
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/braga-1538-benedictio-palmarum-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/braga-1538-benedictio-palmarum-review.json",
+  "units": [
+    {
+      "unit_id": "braga.1538.palmarum.opening-rubric",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "opening-rubric"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "rubric",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-opening-rubric",
+      "text_sha256": "e76c1853874f73861af2a5c30371272cef4af6f975ec7f5cd05158c16bfd15cc",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.oratio",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "oratio"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "rubrics",
+      "kind": "heading",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-oratio",
+      "text_sha256": "964c85864818cd38bee9d472e939fefb258a7f138adada2a932f08f6cb7404c3",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.oremus",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "oremus"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "propers",
+      "kind": "invitation",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-oremus",
+      "text_sha256": "66d3311b2e59168707c3d39f8668d9d5b6270645db109f3d5327ad1a02627190",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.omnipotens-sempiterne-deus",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "omnipotens-sempiterne-deus"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-omnipotens-sempiterne-deus",
+      "text_sha256": "4b06df49bd9c66b131b8cc7c95958e57f350b968e44338ba489b86b077704672",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.petimus-te",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "petimus-te"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-petimus-te",
+      "text_sha256": "ad3687e8b00bad774e2092454c63be0f8684cd2271684c5da11b69ba027ba253",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.deus-cuius-filius",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "deus-cuius-filius"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-deus-cuius-filius",
+      "text_sha256": "d651b8f6cb62080c77f4f87b674be7dfe0ee0dfdcdbfed9f11ccfdc098f466d3",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.sursum-corda",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "sursum-corda"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "propers",
+      "kind": "dialogue",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-sursum-corda",
+      "text_sha256": "71d8d1a074019df8b62a735c5f1a47bffe5b5d2d1c3e06d0c69f2d412a2d5877",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.vere-dignum",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "vere-dignum"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "propers",
+      "kind": "preface",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          1,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-vere-dignum",
+      "text_sha256": "528d177d14776db1c2dde3600d3ee613c4f34e02d96c73ed8d8caa2b5ed6a531",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.deus-qui-dispersa",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "deus-qui-dispersa"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-deus-qui-dispersa",
+      "text_sha256": "0e2749985c2e8e20062cb8d76f1ac782f351dfe53b7874bf92985768f0414986",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.domine-iesu-christe",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "domine-iesu-christe"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-domine-iesu-christe",
+      "text_sha256": "15ddf10c7872862d97a3424d3777fac2ac45c35ea672b760b187bd2b09441aae",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.benedic-domine",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "benedic-domine"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-benedic-domine",
+      "text_sha256": "620c7a401ce2a7e8563b2d9d9a7f2583da13006d0258dbe4ec07c01e69522fbd",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    },
+    {
+      "unit_id": "braga.1538.palmarum.omnipotens-iesu-christe",
+      "native_path": [
+        "dominica-in-ramis-palmarum",
+        "benedictio",
+        "omnipotens-iesu-christe"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "propers",
+      "kind": "prayer",
+      "witness_id": "bnp-res-1633-a",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-omnipotens-iesu-christe",
+      "text_sha256": "816635485e3a33c2c7a21f2c251ac60b4da670338677513880188fe5396beef3",
+      "normalization": "Expand contractions, nasal bars and the sign for et. Use s for long s, i for i/j and u or v by sound. Join display initials and line divisions, including victo / riam at the turn. Keep e spellings, short conclusions and the printed stops. Each ✠ marks a red cross. Join ceterarum ve as ceterarumve and read solēnitatē as solemnitatem."
+    }
+  ]
+}

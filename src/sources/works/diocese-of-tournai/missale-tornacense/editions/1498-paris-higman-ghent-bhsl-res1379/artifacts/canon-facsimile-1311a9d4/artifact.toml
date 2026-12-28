@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-facsimile-1311a9d4"
+edition_id = "edition.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379"
+artifact_type = "facsimile-pdf-derivative"
+media_type = "application/pdf"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The Tournai missal printed in Paris in 1498 is in the public domain in the United States by publication date. These four interior pages reproduce printed matter mechanically, as in the existing fourteen-page selection (U.S. Copyright Office Compendium §313.4(A)). Google attribution remains intact and excluded from Triptych’s CC BY 4.0 offer. The same 17 U.S.C. §107 rationale recorded for the selection applies to incidental marks retained for noncommercial source verification. Neither exterior binding view is included. No general Google licence or endorsement is claimed."
+retrieved = "2026-12-27"
+sha256 = "1311a9d47df77dae490bd7ed913a49858de180426594adbb497665bb3737a5a4"
+byte_size = 508106
+path = "src/sources/works/diocese-of-tournai/missale-tornacense/editions/1498-paris-higman-ghent-bhsl-res1379/artifacts/canon-facsimile-1311a9d4/tournai-1498-canon.pdf"
+indexable = false
+provenance = "Ghent University Library, BHSL.RES.1379, digitized by Google (HldPAAAAcAAJ). Project selection made from the complete offered image archive acquired 2026-10-21 (SHA-256 1c403b1cf1e0ca3c9d69c63f2f9bdb190e342cfa342358a9fb5624831ce40332). The earlier fourteen-page selection includes PP 307 and 310 but skips PP 308–309."
+source_url = "https://books.google.com/books?id=HldPAAAAcAAJ"
+page_count = 4
+derived_from = "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.google-images-1c403b1c"
+transformation = "Use artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-rebuild-12ba41a6 on the parent ZIP. Embed ordinals 304–307 of sequence.json in that order, one complete JPEG per PDF page, using DCTDecode and one point per source pixel. No cropping, resampling, text layer or overlays. All four images extracted with pdfimages -j match the originals byte for byte."
+notes = "PDF 1 = PP307 (pages/0304-PP307.jpg, SHA-256 fa777c1b808228a029c8c4219efcd1e941484f90fe238c49d28029fdff8d1a88). PDF 2 = PP308 (pages/0305-PP308.jpg, SHA-256 1f4d14ec2d7970a2bded9162cc3ad02efb3404def35e974d6978208d150db4d7). PDF 3 = PP309 (pages/0306-PP309.jpg, SHA-256 b708b7de3b0996511388f77259e726bd45a32b1edc759dea1cc2006620773e1b). PDF 4 = PP310 (pages/0307-PP310.jpg, SHA-256 f922417a27075da325856365e7557c27d149a2c059e4063568cb50a71408c57b)."

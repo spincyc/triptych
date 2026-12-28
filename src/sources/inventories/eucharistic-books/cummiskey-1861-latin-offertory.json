@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "cummiskey-1861-latin-offertory",
+  "title": "The Latin offertory in Cummiskey’s Philadelphia lay missal of 1861",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "Title, preliminary material, calendar and all Ordinary text through the Creed on p. xxii",
+    "All English, including the directions, the prayer when returning the censer on p. xxv and the Secrets on p. xxvii",
+    "Preface dialogue and prefaces, Canon and the remainder of the Ordinary",
+    "All proper formularies, Commons, votive Masses and other material beyond the Ordinary"
+  ],
+  "scope": "All Latin in the left column of the Philadelphia lay missal from the greeting after the Creed on p. xxii through the Amen immediately above The Preface on p. xxvii. The English directions refer the reader elsewhere for the proper Offertory and Secret. The Latin column gives the fixed prayers and responses in the form printed for lay readers.",
+  "transcribed_by": "AI source transcriber using the retained Philadelphia 1861 Latin Ordinary transcription",
+  "stage_ids": [
+    "residual-western-round3:cummiskey1861"
+  ],
+  "catalogue_witness_ids": [
+    "western:cummiskey-1861-latin-ordinary"
+  ],
+  "components": [
+    "ordinary"
+  ],
+  "languages": [
+    "la"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Philadelphia, 1861, first revised edition for the laity",
+    "start_year": 1861,
+    "end_year": 1861,
+    "evidence": [
+      {
+        "source_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-title-and-imprint",
+        "locus": "Title page and imprint, selection p. 1, original PDF p. 12"
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "cummiskey-1861-latin-offertory-pages",
+      "edition_id": "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861",
+      "artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "completeness_evidence": [
+        {
+          "source_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-extent",
+          "locus": "Printed pp. xxii–xxvii, selection pp. 2–7, original PDF pp. 33–38"
+        }
+      ],
+      "scope_pages": [
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/cummiskey-1861-latin-offertory-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/cummiskey-1861-latin-offertory-review.json",
+  "units": [
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.dominus-vobiscum-ante-offertorium",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "dominus-vobiscum-ante-offertorium"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "versicle",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-dominus-vobiscum-ante-offertorium",
+      "text_sha256": "a1ae869bc063b12f91a7e48ff3c57582719320051bad69441633d176938df8fd",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.et-cum-spiritu-tuo",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "et-cum-spiritu-tuo"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "response",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          2,
+          2
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-et-cum-spiritu-tuo",
+      "text_sha256": "5b4dfa89c1ac134b6f0155fbe58e7998865d99ec5cad6e7d3321a940d2a1a223",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.oremus-ante-offertorium",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "oremus-ante-offertorium"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "invitation",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-oremus-ante-offertorium",
+      "text_sha256": "66d3311b2e59168707c3d39f8668d9d5b6270645db109f3d5327ad1a02627190",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.suscipe-sancte-pater",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "suscipe-sancte-pater"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-suscipe-sancte-pater",
+      "text_sha256": "cfc55f48c3b1655e74ff748775b32a2bad18f4a72dc7009018ea612f993f94c8",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.deus-qui-humanae-substantiae",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "deus-qui-humanae-substantiae"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          3,
+          3
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-deus-qui-humanae-substantiae",
+      "text_sha256": "063c25aeaaa6026ef9db15f46c3408fe730392745afd8655835acac760a75e7e",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.offerimus-tibi-domine",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "offerimus-tibi-domine"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-offerimus-tibi-domine",
+      "text_sha256": "7a772eae459ea3043be4ed2c00161fc4913d2f8adacd67f1421c9dd7d659091f",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.in-spiritu-humilitatis",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "in-spiritu-humilitatis"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-in-spiritu-humilitatis",
+      "text_sha256": "03bde9df0f0c8d5c25f05b0c7001b59d7e954224eac4d0c576b85ff19589c31d",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.veni-sanctificator",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "veni-sanctificator"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-veni-sanctificator",
+      "text_sha256": "1117c94fe7073b5b8dac504b47eab00b723860c75e25b75564d873fff376e619",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.per-intercessionem",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "per-intercessionem"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          4,
+          4
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-per-intercessionem",
+      "text_sha256": "898d76d799f9ee07d8151714222f6c337c19c5664756f8d3dec99913541dba92",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.incensum-istud",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "incensum-istud"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-incensum-istud",
+      "text_sha256": "442eaa9da8b46ff7387c4d736132c3681da4e29a32da68a787faf41e092d7afe",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.dirigatur-domine",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "dirigatur-domine"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-dirigatur-domine",
+      "text_sha256": "8ba47164013633bf98409e88efe66dbad2059e7c809399fa4ba68a22da997919",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.lavabo-inter-innocentes",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "lavabo-inter-innocentes"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-lavabo-inter-innocentes",
+      "text_sha256": "1202c96998ccf4d5067320f49903479d1e40017656cbbe3ee7928f10dd5ea8a6",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.ut-audiam-vocem-laudis",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "ut-audiam-vocem-laudis"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-ut-audiam-vocem-laudis",
+      "text_sha256": "eedfcec0a14a455e10996c0154f4012fe36a1220fb95f11107e12d6adaf9bf99",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.domine-dilexi-decorem",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "domine-dilexi-decorem"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          5,
+          5
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-domine-dilexi-decorem",
+      "text_sha256": "f379ecb81d65300b9346bce1e765066f19953a7e9eebad49797549e5be783fd1",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.ne-perdas-cum-impiis",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "ne-perdas-cum-impiis"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          5,
+          6
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-ne-perdas-cum-impiis",
+      "text_sha256": "da8cc775f09237dccfa3128f19c966ab8bebcedc5b4e0b77232eedeb68356add",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.in-quorum-manibus",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "in-quorum-manibus"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-in-quorum-manibus",
+      "text_sha256": "4df76a1ee421ed3df9b5e564e206998a13507e42660980d45e49cda12a93b2e3",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.ego-autem-in-innocentia",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "ego-autem-in-innocentia"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-ego-autem-in-innocentia",
+      "text_sha256": "49acf5dcd24e34e8e4b8ca08238c4d50e3a27053a91f14110a926e66da388f41",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.pes-meus-stetit",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "pes-meus-stetit"
+      ],
+      "source_order": 18,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "psalm-verse",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-pes-meus-stetit",
+      "text_sha256": "de6bff23754c1c8cfeae3093f147c2ca2af4038b9058ab22cf63f68fb9b23998",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.gloria-patri",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "gloria-patri"
+      ],
+      "source_order": 19,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "doxology",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-gloria-patri",
+      "text_sha256": "17fe837df48e3911d6e6379877dd20d815698459abc980a233646eb46ece5b50",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.suscipe-sancta-trinitas",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "suscipe-sancta-trinitas"
+      ],
+      "source_order": 20,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "prayer",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-suscipe-sancta-trinitas",
+      "text_sha256": "4a41485b00af8124361bc6eefeea8d166b42dd241979ceb0631ebd0c1cb981f6",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.orate-fratres",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "orate-fratres"
+      ],
+      "source_order": 21,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "invitation",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-orate-fratres",
+      "text_sha256": "cc34761b11e8205703a0970d593b902334c5a4275e19746e0dccbf8f67100f07",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.suscipiat-dominus",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "suscipiat-dominus"
+      ],
+      "source_order": 22,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "response",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-suscipiat-dominus",
+      "text_sha256": "17c54e4dc8570ab91042136fae676b41e8a322277ff2c34d1ccb8839d2e32bf1",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.per-omnia-saecula",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "per-omnia-saecula"
+      ],
+      "source_order": 23,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "versicle",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-per-omnia-saecula",
+      "text_sha256": "a87078110e61c2f1c3831be210ad91436f13b6477d143db5f2d61b748da419d7",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    },
+    {
+      "unit_id": "unit.cummiskey-1861.offertory.amen",
+      "native_path": [
+        "ordinary",
+        "offertory",
+        "amen"
+      ],
+      "source_order": 24,
+      "language": "la",
+      "component": "ordinary",
+      "kind": "response",
+      "witness_id": "cummiskey-1861-latin-offertory-pages",
+      "witness_pages": [
+        [
+          7,
+          7
+        ]
+      ],
+      "passage_id": "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-latin-amen",
+      "text_sha256": "b24925c98229f04723e1cb4a5d6d191f4bacddbac98ab1c3bfcb5c5590d21e2d",
+      "verified_against_artifact_id": "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.offertory-facsimile-33d8563e",
+      "verified_against_artifact_sha256": "33d8563ec2f567efbbab8b7c15e01f797bc4a172a944463b97e3ac6937b3609c"
+    }
+  ]
+}

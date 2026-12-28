@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "parentage-east-2026-12-27",
+  "title": "Sources of the printed Maronite, Greek, Armenian and Chaldean anaphoras",
+  "lane": "parentage-east",
+  "side": "eastern",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "maronite",
+    "greek",
+    "armenian",
+    "chaldean"
+  ],
+  "scope": "Four questions about the books used by later editors. The decisions distinguish stated models, scholarly attributions and agreements between selected prayers. They concern the editions and passages named here.",
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/maronite.json": "5cb88e1513b767dd9a0dac046621e3885f59ca43bf733635c34428325203e1f7",
+    "src/sources/inventories/eucharistic-stages/byzantine.json": "db09438a0ca552d02e3c2e54c92c0319b447bb2b01dd984350cee9f89de69e3d",
+    "src/sources/inventories/eucharistic-stages/armenian.json": "564c980abb08b9a1ee19b6abfd102eb42d9ab9500ba1d7a0cc505fe6ec4f3a72",
+    "src/sources/inventories/eucharistic-stages/chaldean.json": "ecdfebf8c1d2d0ae3491fc5968df7e08446950b8e3bc068b3baaf44e608c40be",
+    "independent_review_sha256": "0ea82ecd259d397a6336cf9406a513a91cde8552dd004e337c1aac14cee96b2c"
+  },
+  "uses": [
+    {
+      "id": "maronite",
+      "inventory": "src/sources/inventories/eucharistic-stages/maronite.json",
+      "gap": "maronite-lebanese-printings",
+      "transitions": [
+        "maronite-1594-to-1908-twelve-apostles"
+      ],
+      "evidence": [
+        {
+          "source_id": "maronite-1594-book",
+          "locus": "PDF 126–130 for the heading and five selections, 121 line 8 for the parallel Kyrie."
+        },
+        {
+          "source_id": "maronite-1908-book",
+          "locus": "Bonn PDF 436–435 for the preface, 352 and 318 for the headings, 317–314 for the selections. In Part 2 these are pp. 213–212, 129, 95 and 94–91."
+        }
+      ],
+      "finding": "The heading of the Roman Church on Bonn p. 352 belongs to a different anaphora. In the Twelve Apostles the two petitions agree in the normalized text. Beirut has shorter cues, ܘܩܕܫ over both gifts and an Amen after the bread. Rome prints ܩܘܪܝܐ ܐܠܝܣܘܢ across a line break where Beirut has ܩܘܪ. The Beirut preface counts eight anaphoras in both the Qozhaya printing and its own.",
+      "disposition": "Direct descent from Rome 1594 remains unproven. The 1888 stage records the order attributed to Dibs. Only the 1908 stage supplies the five Beirut readings. The wording in 1888 and the source of the shared petitions remain open.",
+      "next_source": "Check the Twelve Apostles in the intervening Roman and Qozhaya books and Beirut 1888 from the heading in each copy."
+    },
+    {
+      "id": "greek",
+      "inventory": "src/sources/inventories/eucharistic-stages/byzantine.json",
+      "gap": "byzantine-stages:greek-original",
+      "transitions": [
+        "byzantine-stages:greek1738-to-greek1754-chrysostom",
+        "byzantine-stages:greek1754-to-1873-choir-printing"
+      ],
+      "evidence": [
+        {
+          "source_id": "byzantine-stages:greek-book-1738",
+          "locus": "Title, PDF 5. The place of printing is absent."
+        },
+        {
+          "source_id": "byzantine-stages:charon1908",
+          "locus": "P. 560, second paragraph and p. 591, table of editions."
+        },
+        {
+          "source_id": "byzantine-stages:ex-quo",
+          "locus": "Ex quo primum §§4, 6–7 and 75."
+        },
+        {
+          "source_id": "byzantine-stages:de-meester1950",
+          "locus": "Eucologio, end of col. 785 and start of col. 786."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1754",
+          "locus": "Printed pp. 52–53, PDF 68–69."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1872",
+          "locus": "Printed pp. 40–42, PDF 45–47."
+        },
+        {
+          "source_id": "byzantine-stages:greek-book-1873",
+          "locus": "Printed pp. 64–66, PDF 71–73."
+        }
+      ],
+      "finding": "Charon derives 1738 and 1754 separately from Venice 1727. Benedict XIV describes manuscript collation and prescribes conformity to the 1754 edition. De Meester calls the 1873 Great Euchologion a reprint of 1754. The smaller book of 1872 already gives the two choir hymns and the full Third Hour prayer. Its page breaks after the bread petition and within the Marian hymn recur in 1873.",
+      "disposition": "The 1738 book remains unconfirmed as a source for 1754. Retain De Meester’s attribution for 1873. The pages do not show which Polyglot Press book was set first or where the fuller choir texts came from.",
+      "next_source": "Compare Venice 1727 with the commission papers and seek proofs of both Polyglot Press books."
+    },
+    {
+      "id": "armenian",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "gap": "armenian-eucharistic-stages:gap-1642-ancestry",
+      "transitions": [
+        "armenian-eucharistic-stages:anaphora1642-1677",
+        "armenian-eucharistic-stages:anaphora1677-1823"
+      ],
+      "evidence": [
+        {
+          "source_id": "armenian-eucharistic-stages:ordo1642",
+          "locus": "PDF 7–9, Riccardus, Molino and the two imprimaturs."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:brightman1896",
+          "locus": "Introduction, p. xcviii, §2, first paragraph."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:krol-mazur2016",
+          "locus": "P. 39 n. 144 on the commission of 1673."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:rome1677",
+          "locus": "PDF 41, 64 and 67, Lyturgia title and close and Ministerium title."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:venice1823",
+          "locus": "Title, PDF 5, line naming Rome 1677."
+        }
+      ],
+      "finding": "Molino certifies agreement between Latin and Armenian in the 1642 volume. Brightman lists an intervening bilingual Ordo in 1670. Król-Mazur reports the standard adopted by a commission in 1673. Neither the certificates nor the 1677 title leaves link those editors to a specified earlier printing.",
+      "disposition": "The source of the 1677 text remains open. Venice 1823 explicitly names Rome 1677 as its model.",
+      "next_source": "Find a dated 1670 copy and compare the commission’s correction copies with the 1677 Lyturgia and Ministerium."
+    },
+    {
+      "id": "chaldean",
+      "inventory": "src/sources/inventories/eucharistic-stages/chaldean.json",
+      "gap": "chaldean-east-syriac:gap-1767-full-collation",
+      "transitions": [
+        "chaldean-east-syriac:rome-mosul-prayers"
+      ],
+      "evidence": [
+        {
+          "source_id": "chaldean-east-syriac:rome1767-original",
+          "locus": "Latin title, PDF 630."
+        },
+        {
+          "source_id": "chaldean-east-syriac:source-mosul1901",
+          "locus": "Imprimatur and Dominican imprint, PDF 102–103."
+        },
+        {
+          "source_id": "chaldean-east-syriac:delly1957",
+          "locus": "Pp. 159–160, letter 3245, pp. 167–169, letters 13043 and 13043/16, and p. 170, letter 14168 and the Urmia preface."
+        }
+      ],
+      "finding": "Delly describes work on the Egyptian lithograph and a proposal to take preparation and thanksgiving prayers from a Roman printing whose year the proposal does not give. Rome left the choice of text to the patriarch in agreement with the delegation. The imprint and imprimatur are dated 1901. Publication was announced in March 1902. The explicit reference to 1767 on p. 170 concerns the Ordinary at Urmia in 1906.",
+      "disposition": "Neither the permission to print nor the proposal identifies which version of the forty pages went to press. Direct descent of the Mosul anaphora from Rome 1767 remains unproven.",
+      "next_source": "Compare the two proposed versions of the Apostles’ canon with the copy sent in 1902 and check the proposed borrowing separately."
+    }
+  ],
+  "independent_review": {
+    "reviewer": "OpenAI Codex, independent AI reader for the four Eastern dossiers",
+    "checked_on": "2026-12-27",
+    "scope": "I compared the revised claims with the cited pages of the books, scholarship and papal text. The references point to the source lists in each dossier. The Maronite comparison covers the five selections under the Twelve Apostles heading. The other checks concern evidence for the source of an edition and selected readings."
+  },
+  "versions": [
+    {
+      "id": "maronite-rome1592-1594",
+      "date_label": "1594 completed publication (Syriac title 1592)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:mar-1592-94"
+      ]
+    },
+    {
+      "id": "maronite-dibs1888",
+      "date_label": "1888, revision reported in later sources",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:mar-dibs-1888"
+      ]
+    },
+    {
+      "id": "maronite-dibs1908-twelve-apostles",
+      "date_label": "Beirut, 1908, second printing",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ]
+    },
+    {
+      "id": "byzantine-stages:greek1754",
+      "date_label": "1754 publication, described in 1756 act",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:byz-greek-1754"
+      ]
+    },
+    {
+      "id": "byzantine-stages:greek1738",
+      "date_label": "April 1738 printing; Roman imprint attributed by catalogue",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:byz-greek-1738"
+      ]
+    },
+    {
+      "id": "byzantine-stages:greek1873",
+      "date_label": "1873 publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:byz-greek-1873"
+      ]
+    },
+    {
+      "id": "armenian-eucharistic-stages:ordo1642-state",
+      "date_label": "Rome, 1642",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1642-ordo"
+      ]
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1677-state",
+      "date_label": "Rome, 1677",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1677-liturgia",
+        "eastern:arm-1677-ministerium"
+      ]
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice1823-state",
+      "date_label": "Venice, 1823: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1823"
+      ]
+    },
+    {
+      "id": "chaldean-east-syriac:rome1767",
+      "date_label": "1767 printing",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:chald-1767"
+      ]
+    },
+    {
+      "id": "chaldean-east-syriac:mosul1901",
+      "date_label": "1901 imprint, issued in 1902 according to Delly",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:chald-1901",
+        "eastern:chald-proper-1901"
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "use": "maronite",
+      "sources": [
+        "maronite-1594-book",
+        "maronite-1908-book"
+      ],
+      "remaining": "Check the Twelve Apostles in the intervening Roman and Qozhaya books and Beirut 1888 from the heading in each copy."
+    },
+    {
+      "use": "greek",
+      "sources": [
+        "byzantine-stages:greek-book-1738",
+        "byzantine-stages:charon1908",
+        "byzantine-stages:ex-quo",
+        "byzantine-stages:de-meester1950",
+        "byzantine-stages:greek-book-1754",
+        "byzantine-stages:greek-book-1872",
+        "byzantine-stages:greek-book-1873"
+      ],
+      "remaining": "Compare Venice 1727 with the commission papers and seek proofs of both Polyglot Press books."
+    },
+    {
+      "use": "armenian",
+      "sources": [
+        "armenian-eucharistic-stages:ordo1642",
+        "armenian-eucharistic-stages:brightman1896",
+        "armenian-eucharistic-stages:krol-mazur2016",
+        "armenian-eucharistic-stages:rome1677",
+        "armenian-eucharistic-stages:venice1823"
+      ],
+      "remaining": "Find a dated 1670 copy and compare the commission’s correction copies with the 1677 Lyturgia and Ministerium."
+    },
+    {
+      "use": "chaldean",
+      "sources": [
+        "chaldean-east-syriac:rome1767-original",
+        "chaldean-east-syriac:source-mosul1901",
+        "chaldean-east-syriac:delly1957"
+      ],
+      "remaining": "Compare the two proposed versions of the Apostles’ canon with the copy sent in 1902 and check the proposed borrowing separately."
+    }
+  ],
+  "acquisitions": [
+    {
+      "source_id": "maronite-1594-book",
+      "locus": "PDF 126–130 for the heading and five selections, 121 line 8 for the parallel Kyrie.",
+      "url": "https://archive.org/details/bub_gb_5Eqy8WGF9aQC",
+      "sha256": "dbab3b5b32f51018a1b6bcaf2674e1ffe4958ac151ed12fe746c44b1184d83b1",
+      "bytes": 16323194
+    },
+    {
+      "source_id": "maronite-1908-book",
+      "locus": "Bonn PDF 436–435 for the preface, 352 and 318 for the headings, 317–314 for the selections. In Part 2 these are pp. 213–212, 129, 95 and 94–91.",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "sha256": "5b0fbb003b4e8deb29c7f2a785a51494a7afd83135e25537f942595ec26f1594",
+      "bytes": 67659959
+    },
+    {
+      "source_id": "byzantine-stages:greek-book-1738",
+      "locus": "Title, PDF 5. The place of printing is absent.",
+      "url": "https://books.google.com/books?id=9M7HYcUH61oC",
+      "sha256": "eeef890f56167d39bc77604028f2f5032048aa75c2d0c69a083a0548fd705bab",
+      "bytes": 23898038
+    },
+    {
+      "source_id": "byzantine-stages:charon1908",
+      "locus": "P. 560, second paragraph and p. 591, table of editions.",
+      "url": "https://archive.org/details/chrysostomikastu00roma",
+      "sha256": "9a0396bf2815d9faf47be459e99c0647de4339523355f59bb71cfbb0f9067566",
+      "bytes": 46556705
+    },
+    {
+      "source_id": "byzantine-stages:ex-quo",
+      "locus": "Ex quo primum §§4, 6–7 and 75.",
+      "url": "https://www.vatican.va/content/benedictus-xiv/es/documents/enciclica--i-ex-quo-primum--i---1-marzo-1756--il-pontefice-invit.html",
+      "sha256": "1c8d760c2601dcb69058ad9598460f5076bfa44e765cafa628109524f8c2f9de",
+      "bytes": 100027
+    },
+    {
+      "source_id": "byzantine-stages:greek-book-1754",
+      "locus": "Printed pp. 52–53, PDF 68–69.",
+      "url": "https://books.google.com/books?id=B9BRAAAAcAAJ",
+      "sha256": "32071a7ac54a13a1ac24a0c6c101b5b523dbd0fe0ef5511649916c260038340d",
+      "bytes": 54654891
+    },
+    {
+      "source_id": "byzantine-stages:greek-book-1872",
+      "locus": "Printed pp. 40–42, PDF 45–47.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Mikron_Euchologion.pdf",
+      "sha256": "11bb55b595fd594acd494c524f9d56e9363fccf86d5ba8c2df20fd14b104bf3a",
+      "bytes": 18646936
+    },
+    {
+      "source_id": "byzantine-stages:greek-book-1873",
+      "locus": "Printed pp. 64–66, PDF 71–73.",
+      "url": "https://books.google.com/books?id=m2TsEVn4SzcC",
+      "sha256": "50c485b5fd723a0bdc894dcfb8e587cab666bd8724f51b0c0ae3f57cd33b2323",
+      "bytes": 33184757
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:ordo1642",
+      "locus": "PDF 7–9, Riccardus, Molino and the two imprimaturs.",
+      "url": "https://books.google.com/books?id=ct5lAAAAcAAJ",
+      "sha256": "9faf9690874ce2797d0cf1e7344711dbf2e76da33082488e0685e881e2d5a8bc",
+      "bytes": 13691171
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:krol-mazur2016",
+      "locus": "P. 39 n. 144 on the commission of 1673.",
+      "url": "https://journals.akademicka.pl/kpk/article/download/107/80/5643",
+      "sha256": "35c3c60d0fa8472a8cb4c57ae58818ae9cc555450b197cb1321de5c7369259a3",
+      "bytes": 564697
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:rome1677",
+      "locus": "PDF 41, 64 and 67, Lyturgia title and close and Ministerium title.",
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc",
+      "bytes": 11414434
+    },
+    {
+      "source_id": "chaldean-east-syriac:rome1767-original",
+      "locus": "Latin title, PDF 630.",
+      "url": "https://archive.org/download/bub_gb_PSttGL9Rf08C_2/bub_gb_PSttGL9Rf08C.pdf",
+      "sha256": "4d048b311c7f585e3824061d2d00727ad2e6e236f86ae6a876e4c36036348b5e",
+      "bytes": 37928725
+    },
+    {
+      "source_id": "chaldean-east-syriac:source-mosul1901",
+      "locus": "Imprimatur and Dominican imprint, PDF 102–103.",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3058397",
+      "sha256": "dbc2a822e960ec581479e864968f6a4441dcf7ccf78fddd3fa28e89ef6a8abca",
+      "bytes": 25095094
+    }
+  ],
+  "storage": "Digests identify the copies used for research, including page selections. The canonical edition records govern retained evidence. This review distributes no scans."
+}

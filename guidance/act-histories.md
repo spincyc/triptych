@@ -1548,7 +1548,10 @@ transition kinds. Documented revisions and recension branches require concrete
 component-level before/after claims with cited loci. Evidence levels distinguish
 checked text, primary descriptions, scholarly descriptions and bibliography.
 Mixed claims cannot borrow a stronger evidence level from one checked passage.
-Comparison links must match the two stages' exact catalogue witnesses. Historical
+Comparison links must match the two stages' exact catalogue witnesses. When
+both stages carry native text, link the comparisons that bear on the change.
+Where none applies, supply a `comparison_limit` naming the mismatch in scope.
+The stage projection includes this explanation in its limitations. Historical
 parentage is declared separately; every projected transition explicitly grants
 neither Git ancestry nor text inheritance. Sorting dates never supplies an edge.
 

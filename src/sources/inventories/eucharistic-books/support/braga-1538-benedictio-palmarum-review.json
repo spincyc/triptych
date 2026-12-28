@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-collation",
+  "book_id": "braga-1538-benedictio-palmarum",
+  "title": "Independent collation of the Palm Sunday blessing prayers in the 1538 Braga Missal",
+  "status": "verified",
+  "independent": true,
+  "complete_extent_verified": true,
+  "reviewer": "Independent AI reviewer of the 1538 Braga Palm Sunday blessing prayers",
+  "checked_on": "2026-12-27",
+  "binding_sha256": "bff833b5259e3d382c02256d1b9ec99ccbafec44000440ae4f5b46ab27ad611c",
+  "extent_sha256": "d4026f565ff75f69f0f089bfe01de8160adc6e8fdf0c4d4da370c4cc617bb9f7",
+  "witness_sha256": {
+    "bnp-res-1633-a": "d3c11e38daff1de27f6301bcedb7cdb9578074b2b82cca51aedde4846c57722d"
+  },
+  "unit_sha256": {
+    "braga.1538.palmarum.opening-rubric": "e76c1853874f73861af2a5c30371272cef4af6f975ec7f5cd05158c16bfd15cc",
+    "braga.1538.palmarum.oratio": "964c85864818cd38bee9d472e939fefb258a7f138adada2a932f08f6cb7404c3",
+    "braga.1538.palmarum.oremus": "66d3311b2e59168707c3d39f8668d9d5b6270645db109f3d5327ad1a02627190",
+    "braga.1538.palmarum.omnipotens-sempiterne-deus": "4b06df49bd9c66b131b8cc7c95958e57f350b968e44338ba489b86b077704672",
+    "braga.1538.palmarum.petimus-te": "ad3687e8b00bad774e2092454c63be0f8684cd2271684c5da11b69ba027ba253",
+    "braga.1538.palmarum.deus-cuius-filius": "d651b8f6cb62080c77f4f87b674be7dfe0ee0dfdcdbfed9f11ccfdc098f466d3",
+    "braga.1538.palmarum.sursum-corda": "71d8d1a074019df8b62a735c5f1a47bffe5b5d2d1c3e06d0c69f2d412a2d5877",
+    "braga.1538.palmarum.vere-dignum": "528d177d14776db1c2dde3600d3ee613c4f34e02d96c73ed8d8caa2b5ed6a531",
+    "braga.1538.palmarum.deus-qui-dispersa": "0e2749985c2e8e20062cb8d76f1ac782f351dfe53b7874bf92985768f0414986",
+    "braga.1538.palmarum.domine-iesu-christe": "15ddf10c7872862d97a3424d3777fac2ac45c35ea672b760b187bd2b09441aae",
+    "braga.1538.palmarum.benedic-domine": "620c7a401ce2a7e8563b2d9d9a7f2583da13006d0258dbe4ec07c01e69522fbd",
+    "braga.1538.palmarum.omnipotens-iesu-christe": "816635485e3a33c2c7a21f2c251ac60b4da670338677513880188fe5396beef3"
+  },
+  "expected_unit_ids": [
+    "braga.1538.palmarum.opening-rubric",
+    "braga.1538.palmarum.oratio",
+    "braga.1538.palmarum.oremus",
+    "braga.1538.palmarum.omnipotens-sempiterne-deus",
+    "braga.1538.palmarum.petimus-te",
+    "braga.1538.palmarum.deus-cuius-filius",
+    "braga.1538.palmarum.sursum-corda",
+    "braga.1538.palmarum.vere-dignum",
+    "braga.1538.palmarum.deus-qui-dispersa",
+    "braga.1538.palmarum.domine-iesu-christe",
+    "braga.1538.palmarum.benedic-domine",
+    "braga.1538.palmarum.omnipotens-iesu-christe"
+  ],
+  "scope": "Fol. 42r, first column, from the red Finito itaque sermone after the sermon direction through fol. 42v, second column, ending with Per. on the same line as the following red Deinde aspergatur. The preceding Gospel and sermon direction, the sprinkling and incense instructions, antiphons and subsequent rites fall outside this prayer sequence.",
+  "extent_kind": "constituent",
+  "whole_book_complete": false,
+  "method": "I read both columns on each side of fol. 42 against all twelve lines, checking the page images and enlargements. I extracted the original JPEGs from BNP RES-1633-A PDF pages 97–98 and from both pages of the retained PDF. The streams agree byte for byte in order. I also checked the registered page renderings, the date in the Lisbon colophon on fol. 184v, each passage range and line digest, and both page lists in the census.",
+  "findings": [
+    "The direction, Oratio. and Oremus. precede three prayers. The six turns from Dominus vobiscum. through Dignum et iustum est. form one dialogue. The preface alone spans both pages, with victo and riam joining as victoriam. Four further prayers follow on the verso.",
+    "The right column of fol. 42r reads dispensationis and then dispensationem. The transcription keeps triumphos aspectant and magnificatum. The preface ends with Qui tecum vivit et regnat without an added stop or acclamation.",
+    "The seven prayers have two, two, one, one, two, one and three red crosses respectively. The short endings retain their printed extent. The second prayer ends in lowercase per. The text keeps the opening extensam de super tenentem manu. and the unpunctuated junction repleas Corpora on the verso."
+  ],
+  "normalization_limit": "I verified a normalized Latin reading, including expansion of contractions, nasal bars and the sign for et, regularized letter forms, joined initials and divided words, and ✠ for each red cross. This includes ceterarum ve joined as ceterarumve and solēnitatē expanded as solemnitatem. The text does not encode type, colour or physical lineation.",
+  "review_limit": "The review covers the blessing prayers and their opening direction only. Other divisions of Palm Sunday and leaves missing from this copy remain outside the claim.",
+  "literal_artifact_sha256": {
+    "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-faab1cbc": "faab1cbc8519f8b4bbbce172cdbb6f7e2f0d6c3cc1a3ccfde2fb21cff1131148"
+  },
+  "source_package_sha256": "cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d",
+  "jpeg_stream_sha256": {
+    "pdf-page-097": "32b36af39e46d76523f626f182c2dc5f90c4e07b04513fa9d00efc68b0c75120",
+    "pdf-page-098": "f48798869ffd77083380502586531f2858cb690046fcaa407aec7ec4436c759d"
+  },
+  "unresolved": [],
+  "omitted_within_declared_extent": [],
+  "historical_parentage_authorized": false,
+  "text_inheritance": false
+}

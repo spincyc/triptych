@@ -22,8 +22,8 @@
       "id": "historic-tournai-use",
       "label": "Missals of Tournai",
       "family": "latin",
-      "scope": "The Ghent copy of a 1498 Paris missal expressly naming the Tournai church’s use; no separate diocesan reform is identified.",
-      "coverage_note": "One publication is attested. The complete text, a comparison with the book before it and its actual use have still to be studied."
+      "scope": "The Paris printing of 1498 in Ghent and the Antwerp issue of 1540 in Prague, both expressly for Tournai. The synod of 1600 addresses ceremonies at high Mass.",
+      "coverage_note": "The 1498 Canon is transcribed. Comparison with the 1540 printing covers selected prayers, directions and marks in the Canon, the Lord’s Prayer and the blessing. The intervening books and the use of these copies by particular churches remain open."
     },
     {
       "id": "historic-liege-use",
@@ -80,8 +80,8 @@
       "title": "Missale Tornacense (Paris, Johannes Higman, 1498), Ghent BHSL.RES.1379",
       "url": "https://books.google.com/books?id=HldPAAAAcAAJ",
       "kind": "primary-book",
-      "inspection": "Original title source PP 5, temporal incipit PP 21 and colophon PP 582 directly inspected; selected calendar PP 7/18, Accidentia PP 19, Order of Mass, prefaces, Creed and whole Canon PP 295–313, Sanctoral PP 351 and preparation material at the back of the volume PP 578–582 also directly inspected (updated 2026-12-26). All 580 offered images acquired unchanged.",
-      "checked_on": "2026-12-26",
+      "inspection": "Inspected the title on PP 5, calendar on PP 7 and 18, Accidentia on PP 19, opening of the Temporal on PP 21, Order of Mass, prefaces, Creed and Canon on PP 295–313, Sanctoral on PP 351, preparation and colophon on PP 578–582. All 580 offered images were acquired unchanged. The four consecutive images PP 307–310 in the full archive supply the reading text of the Canon, including the two pages absent from the earlier selection.",
+      "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "Selected places, the Order of Mass and Canon (PP 295–313), and the preparation at the back (PP 578–582) were read; no complete transcription or collation of all gatherings. The 580 images offered do not show that all gatherings survive. The modern PP numbers identify Google Books images, not printed leaf numbers, and the volume’s sequence of prayers differs from the order in which the priest says them."
     },
@@ -244,6 +244,16 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The bishop does not identify the particular older printings being withdrawn. The letter concerns this new Besançon book."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1540-prague",
+      "title": "Missale ad usum insignis ecclesie Tornacensis (1540), National Library of the Czech Republic, Prague, 65 C 001101",
+      "url": "https://www.manuscriptorium.com/hub/catalog/default/detail/single/manuscriptorium%7CNKCR__-NKCR__65_C_001101_0710OS0-cs?lang=cs",
+      "kind": "primary-book",
+      "inspection": "The Manuscriptorium manifest lists 554 canvases. Inspected the title on 7, opening of the Temporal on 23, folio numbers on 67 and 69, Crucifixion on 292, Canon on 293–299, Lord’s Prayer and fraction on 299–301, blessing and prayers after Mass on 304–305 and colophon on 553. The numbers identify digital images. The research download covered canvases 1–423 and 552–554 of 554. These counts describe retrieval only. The two readers counted 26 crosses in the 1498 Canon and 27 in 1540, excluding the later Pax Domini.",
+      "checked_on": "2026-12-27",
+      "status": "inspected",
+      "limitations": "Selected readings of the Prague copy. The image count cannot establish that every gathering survives. The provider marks the images NoC-NC. The comparison publishes no images or musical notation."
     }
   ],
   "stages": [
@@ -355,7 +365,7 @@
       ],
       "witness_label": "Missale Tornacense (Paris, Johannes Higman, 1498), Ghent BHSL.RES.1379",
       "summary": "The title and the opening words of the Masses of the seasons name the use of Tournai, completed at Paris by Johannes Higman on 20 October 1498 at the expense of Wilhelm Houtmart. In the Order of Mass the priest prepares the chalice before vesting, raises chalice, paten and host together at the offertory with a single Suscipe sancta Trinitas, names the king in the Canon, and gives the blessing before saying Placeat.",
-      "text_coverage": "not-transcribed",
+      "text_coverage": "partial",
       "evidence": [
         {
           "source_id": "western-originals-batch3:tournai-source",
@@ -394,8 +404,13 @@
         },
         {
           "source_id": "western-originals-batch3:tournai-source",
-          "locus": "PP 307–310, Communicantes to Per ipsum",
-          "claim": "The priest shows first the Body and then the chalice to the people. After Supplices he remembers deceased friends. The Canon proper ends with the sung conclusion and Amen before the introduction to the Lord’s Prayer."
+          "locus": "PP 308–309, Qui pridie to Supplices",
+          "claim": "The priest shows first the Body and then the chalice to the people. He puts the chalice back and covers it with the corporal, then extends his arms in the form of a cross for Unde et memores. Before Supplices he crosses his hands and bows his whole body."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-source",
+          "locus": "PP 309–310, second Memento through the first staff on PP 310",
+          "claim": "The priest remembers deceased friends and strikes his breast once before Nobis quoque. After Per ipsum he lays the host in front of the foot of the chalice and covers the chalice. The sung Per omnia secula seculorum and Amen precede Oremus on the next staff."
         },
         {
           "source_id": "western-originals-batch3:tournai-source",
@@ -413,8 +428,9 @@
           "claim": "The dismissal varies with the Gloria and the kind of Mass. For the dead the book gives Requiescant in pace. After the blessing the priest bows for Placeat. The cue for the Song of the Three Children and further prayers follow before the Common of Apostles."
         }
       ],
-      "limitations": "These are the directions and prayers of a single printing; the full text was not transcribed. Whether the copy is complete, which book came before, and when churches adopted or ended each local practice remain unestablished (the later synod of 1600 prescribes Roman ceremonies without dating the end of every local custom).",
-      "reception": "The title and opening words of the book say that it is for the use of Tournai. That any particular church received or used this printing is not confirmed."
+      "limitations": "The transcription covers the Canon from Iunctis manibus through the sung Amen. It excludes the seasonal variants on PP 305, the notation and the later rites under the heading Canon. The completeness of this copy, its predecessor and the dates when churches adopted or ended each local practice remain uncertain. The synod of 1600 prescribes Roman ceremonies without dating the end of every local custom.",
+      "reception": "The title and opening words of the book say that it is for the use of Tournai. That any particular church received or used this printing is not confirmed.",
+      "text_binding": "native-book:tournai-1498-canon-missae"
     },
     {
       "id": "western-originals-batch3:liege-1499",
@@ -881,6 +897,67 @@
       ],
       "limitations": "The 1589 letter supplies no independent date for the act behind the printing of 1485. No intermediate edition has been collated.",
       "reception": "The order names priests, deacons and subdeacons of his diocese. The day when each church changed books is unknown."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1540",
+      "tradition_id": "historic-tournai-use",
+      "label": "The 1540 Tournai missal sold in Antwerp",
+      "date_label": "24 March 1540, date printed in the colophon",
+      "start_year": 1540,
+      "end_year": 1540,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The Prague copy, with particular attention to the Canon, the Lord’s Prayer and the blessing.",
+      "components": [
+        "ordinary",
+        "anaphoras",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1540-7575"
+      ],
+      "witness_label": "National Library of the Czech Republic, Prague, 65 C 001101",
+      "summary": "The title promises a clearer setting of the Canon. The book still names the king after the bishop. The priest shows the Body and the chalice to the people and extends his arms in the form of a cross. The book prints a second setting of the Lord’s Prayer for the dead.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvas 7, title and foot of page, and canvas 23, f. i recto",
+          "claim": "The title and the first Sunday of Advent identify the use of Tournai. The title gives 1540, offers the book for sale in Antwerp by Michael Hillenius and contrasts the new setting of the Canon with the cramped type of an unnamed exemplar."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvas 553, f. xlii recto, end of right column. Compare the numerals at the heads of canvases 67 and 69.",
+          "claim": "The colophon describes revision and the filling of gaps in an exemplar. It names Michael Hillenius as paying for the printing. The printed day is xxiiij of March 1540."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvases 292–294, Crucifixion, Te igitur and Communicantes",
+          "claim": "The direction to bow with joined hands opens the Canon. The pope, bishop and king each have a place for a name. The priest remembers living friends and bows slightly before Communicantes."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvases 295–297, Qui pridie through Supplices",
+          "claim": "After showing the Body and then the chalice, the priest puts the chalice back, covers it and stretches out his arms to form a cross. Six printed crosses occur in Unde et memores. The priest crosses his hands and bows before Supplices."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvases 297–299, second Memento through the first staff on 299",
+          "claim": "The priest remembers deceased friends and strikes his breast once. After Per ipsum he lays the host before the foot of the chalice. The sung conclusion and Amen precede Oremus."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvases 299–301, Pro defunctis, Libera nos and Pax Domini",
+          "claim": "A second notated Lord’s Prayer for the dead precedes Libera nos. The paten is brought to the mouth and eyes and the host is broken in three. The Agnus Dei precedes the commingling."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvas 304, right column, and canvas 305, left column",
+          "claim": "The priest blesses the people before bowing for Placeat. The prayers after Mass include Sed libera nos a malo."
+        }
+      ],
+      "limitations": "The title and colophon leave the exemplar and the places supplied by the editors unnamed. The comparison does not settle the readings of the 1509 and 1527 printings or identify a distinct recension.",
+      "reception": "The book names the use of Tournai. Its sale in Antwerp and the presence of this copy in Prague do not establish adoption by any particular church."
     }
   ],
   "transitions": [
@@ -1354,6 +1431,172 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:tournai-1498-1540",
+      "from_stage": "western-originals-batch3:tournai-1498",
+      "to_stage": "western-originals-batch3:tournai-1540",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Both books name the king and give the same directions for showing the Body and chalice. The later printing moves several crosses, adds one in Unde et memores and gives a second setting of the Lord’s Prayer for the dead.",
+      "components": [
+        "anaphoras",
+        "rubrics",
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "Three crosses fall within dona, before munera and before sacrificia. The king follows the pope and bishop.",
+          "after": "Three red crosses precede dona, munera and sancta. The king again follows the pope and bishop.",
+          "locus_before": "Ghent PP 307, left column, Te igitur",
+          "locus_after": "Prague canvas 293, both columns, Te igitur",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 307, left column, Te igitur",
+              "claim": "Three crosses fall within dona, before munera and before sacrificia. The king follows the pope and bishop."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvas 293, both columns, Te igitur",
+              "claim": "Three red crosses precede dona, munera and sancta. The king again follows the pope and bishop."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest shows the Body and then the chalice to the people. After replacing and covering the chalice he extends his arms in the form of a cross.",
+          "after": "The later directions retain both showings and the same posture before Unde et memores.",
+          "locus_before": "Ghent PP 308, Qui pridie and Simili modo",
+          "locus_after": "Prague canvases 295–296, Qui pridie and Simili modo",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 308, Qui pridie and Simili modo",
+              "claim": "The priest shows the Body and then the chalice to the people. After replacing and covering the chalice he extends his arms in the form of a cross."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvases 295–296, Qui pridie and Simili modo",
+              "claim": "The later directions retain both showings and the same posture before Unde et memores."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Five crosses mark the three offerings beginning hostiam, the bread and the chalice. The words sanctum vite run together without a cross between them.",
+          "after": "Six crosses appear in this passage. A further cross stands between sanctum and vite.",
+          "locus_before": "Ghent PP 308–309, Unde et memores",
+          "locus_after": "Prague canvas 296, right column, Unde et memores",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 308–309, Unde et memores",
+              "claim": "Five crosses mark the three offerings beginning hostiam, the bread and the chalice. The words sanctum vite run together without a cross between them."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvas 296, right column, Unde et memores",
+              "claim": "Six crosses appear in this passage. A further cross stands between sanctum and vite."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The directions to sign oneself, uncover the chalice and lay down the host leave the subject understood. Before Nobis quoque the priest strikes his breast once.",
+          "after": "Each of the three directions names the priest, first in abbreviation and then twice in full. The single stroke of the breast remains.",
+          "locus_before": "Ghent PP 309–310, Supplices to the close of Per ipsum",
+          "locus_after": "Prague canvases 297–299, Supplices to the close of Per ipsum",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 309–310, Supplices to the close of Per ipsum",
+              "claim": "The directions to sign oneself, uncover the chalice and lay down the host leave the subject understood. Before Nobis quoque the priest strikes his breast once."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvases 297–299, Supplices to the close of Per ipsum",
+              "claim": "Each of the three directions names the priest, first in abbreviation and then twice in full. The single stroke of the breast remains."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The list ends with Anastasia followed by cum omnibus sanctis tuis.",
+          "after": "Anastasia is followed by Et cum omnibus sanctis tuis.",
+          "locus_before": "Ghent PP 309, right column, Nobis quoque",
+          "locus_after": "Prague canvas 298, right column, Nobis quoque",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 309, right column, Nobis quoque",
+              "claim": "The list ends with Anastasia followed by cum omnibus sanctis tuis."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvas 298, right column, Nobis quoque",
+              "claim": "Anastasia is followed by Et cum omnibus sanctis tuis."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "A single notated Lord’s Prayer ends with Sed libera nos a malo and Amen before the rubric for the paten.",
+          "after": "The book gives two settings here, the second for the dead. Both end at tentationem. The response occurs separately in the prayers after Mass on canvas 305.",
+          "locus_before": "Ghent PP 310, both columns, between Per ipsum and Libera nos",
+          "locus_after": "Prague canvases 299–300, between Per ipsum and Libera nos",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 310, both columns, between Per ipsum and Libera nos",
+              "claim": "A single notated Lord’s Prayer ends with Sed libera nos a malo and Amen before the rubric for the paten."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvases 299–300, between Per ipsum and Libera nos",
+              "claim": "The book gives two settings here, the second for the dead. Both end at tentationem. The response occurs separately in the prayers after Mass on canvas 305."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "After the dismissal the priest blesses the people and then bows to say Placeat.",
+          "after": "The blessing of the people still precedes the bow and Placeat.",
+          "locus_before": "Ghent PP 312, right column, end of Mass",
+          "locus_after": "Prague canvas 304, right column, end of Mass",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-source",
+              "locus": "Ghent PP 312, right column, end of Mass",
+              "claim": "After the dismissal the priest blesses the people and then bows to say Placeat."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1540-prague",
+              "locus": "Prague canvas 304, right column, end of Mass",
+              "claim": "The blessing of the people still precedes the bow and Placeat."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-source",
+          "locus": "PP 307–312",
+          "claim": "The Ghent printing supplies the earlier signs, words and sequence of actions."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1540-prague",
+          "locus": "Canvases 293–301 and 304–305",
+          "claim": "The Prague printing supplies the later signs, wording and sequence of actions."
+        }
+      ],
+      "limitations": "This comparison concerns the printed words, signs and arrangement at these passages. An extra printed cross alone cannot establish an extra gesture in practice. The musical notes were not collated. The source of the 1540 revisions, any direct dependence on 1498 and the dates of local adoption remain open.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -1376,10 +1619,10 @@
     {
       "id": "western-originals-batch3:tournai-text-and-reception",
       "tradition_id": "historic-tournai-use",
-      "period": "Before and after 1498",
-      "missing": "A check of all the gatherings against other copies, the complete text, a comparison with the book before or after, the acts that ordered it and its actual local use.",
-      "next_source": "Compare Ghent BHSL.RES.1379 with other copies and with earlier and later Tournai books; read the records of the local chapter or diocese and any acts that ordered the book. The BnF records printings of 1509 Du Rieu (ed. Charles du Hautbois) and 1540 Antwerp Hillenius, which are the books that USUARIUM lists as 7573 and 7575. The Ghent catalogue could not be reached on 21 October 2026. For 1509 check BnF VELINS-785 and Austin GZZ 264.025 C2861M 1509. For 1527 check USTC 437374. For 1540 compare BnF VELINS-236 and Prague 65 C 001101. These are the leads in USUARIUM 7573–7575.",
-      "consequence": "A dated printing for the use of Tournai can be shown, but no reform, no complete book and no unbroken time of use."
+      "period": "Before 1498, between the two printings and after 1540",
+      "missing": "Other copies and complete gatherings, the 1509 and 1527 texts, the exemplar behind the 1540 corrections, the authority for each edition and evidence of actual use.",
+      "next_source": "Compare Ghent BHSL.RES.1379 and Prague 65 C 001101 with other copies, including BnF VELINS-236 for 1540. For 1509, BnF BP16_101371 lists Ghent BHSL.RES.1197, BnF VELINS-785 and Austin Q- GZZ 264.025 C2861M 1509. Its title attributes corrections to delegates of the bishop, dean and chapter. Check the statutes read at the synod of 15 December 1509 (BP16_101638, Brussels III 68.813 A R.) for any directions about the missal. For 1527 consult the Leuven, Cambrai and Douai copies listed in USTC 437374. Check chapter records and parish inventories against the provincial council at Mons in 1586 and the synod of Tournai in 1600.",
+      "consequence": "The two printings can be compared at particular passages. Their differences cannot date the first appearance of a reading or the end of a local practice."
     },
     {
       "id": "western-originals-batch3:liege-text-and-reception",

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "parentage-west-independent-2026-12-27",
+  "title": "Independent review of Cistercian, Hispano-Mozarabic and Dominican exemplars",
+  "lane": "strict-native-text-ancestry",
+  "side": "western",
+  "checked_on": "2026-12-27",
+  "reviewed_on": "2026-12-27",
+  "reviewer": "Independent Codex reader of the cited pages, separate from the researcher and coordinator",
+  "target_inventory": "src/sources/inventories/eucharistic-stages/cistercian.json",
+  "coverage_rows": [
+    "cistercian",
+    "hispano-mozarabic",
+    "dominican"
+  ],
+  "baseline": "4b766f4057",
+  "assessment": {
+    "narrowed": 3
+  },
+  "scope": "Independent checks of the selected passages and the revised findings on their sources. All three questions remain open. This review authorizes no new parent for a native text.",
+  "uses": [
+    {
+      "use": "Cistercian corrected missals: 1487, 1606 and 1657 witnesses",
+      "inventory": "src/sources/inventories/eucharistic-stages/cistercian.json",
+      "dispositions": [
+        {
+          "gap": "cistercian-1606-1657-exemplars",
+          "period": "1606–1657",
+          "question": "Which printing supplied the offertory and the seasonal forms of the Canon?",
+          "status": "narrowed",
+          "finding": "At Epiphany the 1606 book itself varies between in veritate carnis nostrae by the preface and in substantia nostrae carnis in the Canon. In 1617 the preface has the first reading and the Canon omits the second set of seasonal forms. Both earlier books direct the priest to raise paten and chalice together, though the printed ending of Suscipe is longer in 1617. The 1657 book separates the offerings. Boucherat’s grant and Vaussin’s account of the three unnamed revisers leave the working copies unidentified.",
+          "checked": [
+            "cistercian-1606-1657-1606-book BSB images 27, 235–239, 245–246, especially pp. 183 and 191",
+            "western-orders-2026-12:src-cistercian-1617-paris PDF 5, 7–8, 262–265, 271–272",
+            "cistercian-1606-1657-1657-book FIDES images 0007–0009, 0234–0236"
+          ],
+          "decision": "Retain witness succession. The change in placement does not establish a direct textual parent or a change in practice.",
+          "next": "Look for corrected exemplars and the instructions given to the revisers."
+        }
+      ]
+    },
+    {
+      "use": "Hispano-Mozarabic manuscript witnesses, printed transmission and modern critical reform",
+      "inventory": "src/sources/inventories/eucharistic-stages/mozarabic.json",
+      "dispositions": [
+        {
+          "gap": "hispano-mozarabic-gap-1804-complete",
+          "period": "1755–1804",
+          "question": "Do the notes of 1804 identify a printed source for the complete bread blessing or for Adesto through Liberati?",
+          "status": "narrowed",
+          "finding": "The note in col. 1210 about p. XVI locates the blessing in the first edition and cites a partial parallel. The sprinkling direction on p. XVI distinguishes it from the shorter form in the preparation for Mass. The Creed notes describe an apparent correction to Confitemur in the Altieri copy. The seven circles with Gloria and Regnum outside agree with the report about Martène and Lesley, but Quia Deus es differs from the reading attributed to Lesley.",
+          "checked": [
+            "hispano-mozarabic-1804-book BSB images 22, 29–30, 321, 699 and 701, p. XVI and cols. 13–16, 529–530, 1210 and 1214"
+          ],
+          "decision": "Retain the edition-level relationship. The notes alone do not establish direct copying of either complete constituent. This check leaves the 1500 to 1755 judgment unchanged.",
+          "next": "Examine the corrections in the Altieri copy and seek working copies or directions to the printer."
+        }
+      ]
+    },
+    {
+      "use": "Bounded Western local and monastic Eucharistic book states",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "dispositions": [
+        {
+          "gap": "latin-uses:dominican-intermediates",
+          "period": "1553–1604",
+          "question": "Do the revised Dominican missals identify the printing used for each prayer?",
+          "status": "narrowed",
+          "finding": "The 1553 and 1596 printings both pair Suscepimus Deus with Matthew 7. The conclusion of Domine Iesu Christe reads cum eodem Deo Patre in 1553 and cum eodem Patre in 1596. In 1603 Suscepimus retains Romans 8 and Gustate et videte but combines them with Largire nobis and Luke 16, found with Ecce Deus in 1596. Xavierre mandates the Roman printing and describes consultation of older exemplars. Three copies of his letter give 18 February 1603. BSB bsb10164238 and the copy without a title page print .DCIII. The 1604 reprint gives MDCIII.",
+          "checked": [
+            "latin-uses:dom1553 BSB images 6, 223 and 276–277",
+            "western-orders-2026-12:src-dominican-1596-onb ÖNB images 5, 10–12, 247–250, 299–301 and 598",
+            "latin-uses:dom1603 BSB images 11, 270–271 and 333–334",
+            "western-collations-2026-12:ordo-dominican-1603 PDF 8, date line",
+            "latin-uses:dom1604 PDF 6–7, especially the date line on p. 7"
+          ],
+          "decision": "Retain the attributed succession of revisions. The letters and selected variants leave direct descent between particular printings unproved.",
+          "next": "Check the 1600 Sessa missal for the Sunday pair and the Communion prayers."
+        }
+      ]
+    }
+  ],
+  "review_files": {
+    "src/sources/inventories/eucharistic-stages/cistercian.json": "fb52180afafd08089f41c4f948e98d95215c04e62b95af108efeeffa6d57c7e6",
+    "src/sources/inventories/eucharistic-stages/mozarabic.json": "3414852542228c1d152cd20224f1e9c885b2be5921143636fb3b1c57a3d0dfad",
+    "src/sources/inventories/eucharistic-stages/latin-uses.json": "54656b93614f3650b9ea95aacce910e5c3b1558e4f6cc25e9773012765546834",
+    "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json": "ac1a6f546a2fe043ca769a35748e27756a7506cf0caa628ea804913ed498b54d",
+    "src/sources/inventories/eucharistic-stages/western-collations-2026-12.json": "f2bbf709e806c6521323af301d7afd963940459491d744dbf366281d8198678d"
+  },
+  "versions": [],
+  "searches": [],
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/bub_gb_jC65fvjqLnwC/bub_gb_jC65fvjqLnwC.pdf",
+      "sha256": "bbf1900ff011a9a98420c76268a341471cdaafc5550590b955c6e9383d60f97a",
+      "locus": "PDF 8, final line above the signature of Xavierre."
+    }
+  ]
+}

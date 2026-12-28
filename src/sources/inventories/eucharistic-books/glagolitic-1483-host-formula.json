@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "glagolitic-1483-host-formula",
+  "title": "Words of consecration over the bread in the 1483 Glagolitic Roman Missal",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The invitation to eat, the following red rubric, the words over the cup and all other parts of the Canon",
+    "The rest of the Order of Mass, the propers, calendar, supplementary rites and front matter"
+  ],
+  "scope": "The five words of consecration over the bread in the Roman Canon. The enlarged initial follows the point after the invitation on line 5. The formula ends at the point on line 6 just before the red direction. NSK delivered 432 canvases. This copy has 211 of 220 leaves, with misbinding. No missing or displaced leaf is supplied.",
+  "transcribed_by": "AI transcriber of the Roman Glagolitic missals",
+  "stage_ids": [
+    "slavonic-roman:1483-editio-princeps"
+  ],
+  "catalogue_witness_ids": [
+    "western:slavonic-roman-1483"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "cu"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "22 February 1483, completion of printing according to the NSK colophon reading",
+    "start_year": 1483,
+    "end_year": 1483,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.1483-glagolitic-nsk.colophon-date",
+        "locus": "NSK RI-4°-62 a, canvas 428, part 401–432, p. 28, lower right, colophon on Č5v"
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "glagolitic-1483-canon",
+      "edition_id": "edition.catholic-church.missale-romanum.1483-glagolitic-nsk",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1483-glagolitic-nsk.nsk-canvases-0241-0320",
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1483-glagolitic-nsk.host-formula-extent",
+          "locus": "NSK RI-4°-62 a, canvas 246, part 241–320, p. 6, left column, lines 5–6"
+        }
+      ],
+      "scope_pages": [
+        [
+          6,
+          6
+        ]
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1483-host-formula-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1483-host-formula-review.json",
+  "units": [
+    {
+      "unit_id": "unit.glagolitic-1483-host-formula.consecration-of-the-bread",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-bread"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1483-canon",
+      "witness_pages": [
+        [
+          6,
+          6
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1483-glagolitic-nsk.host-formula",
+      "text_sha256": "a7726a41847187a8e78a6bb8543f7691ed56e1eb334775afee7eca54ca1bd723"
+    }
+  ]
+}

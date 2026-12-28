@@ -105,6 +105,18 @@ def text_binding_ids(row: dict, context: str) -> list[str]:
     return [string(row, "text_binding", context)] if "text_binding" in row else []
 
 
+def comparison_links(row: dict, stages: dict) -> list[str]:
+    """Distinguish reviewed differences of scope from unexamined pairs."""
+    context = row["id"]
+    links = strings(row, "comparison_ids", context)
+    if not links and all(text_binding_ids(stages[row[key]], context) for key in ("from_stage", "to_stage")):
+        limit = string(row, "comparison_limit", context)
+        row["limitations"] += " " + limit
+    elif "comparison_limit" in row:
+        raise StageError(f"{context}: comparison_limit requires two bound stages and no comparison links")
+    return links
+
+
 def _object(pairs: list[tuple]) -> dict:
     result = {}
     for key, value in pairs:
@@ -234,7 +246,7 @@ def load(root: Path, *, catalogue_ids: set[str], comparisons: dict[str, dict], f
                 raise StageError(f"{owner}: {table} must be an array")
             for row in values:
                 fields(row, FIELDS[table], f"{owner} {table}",
-                       "git_ancestry text_inheritance" if table == "transitions" else
+                       "git_ancestry text_inheritance comparison_limit" if table == "transitions" else
                        "text_binding text_bindings" if table == "stages" else "")
                 key = string(row, "id", owner)
                 if not IDENTIFIER.fullmatch(key) or key in seen_ids:
@@ -363,7 +375,7 @@ def load(root: Path, *, catalogue_ids: set[str], comparisons: dict[str, dict], f
         cited = evidence(row, sources, context, inspected=status == "documented" or level == "text-collated")
         if level == "primary-description" and not any(sources[item["source_id"]]["kind"] in PRIMARY_KINDS for item in cited):
             raise StageError(f"{context}: primary-description requires primary source evidence")
-        for identifier in strings(row, "comparison_ids", context):
+        for identifier in comparison_links(row, stages):
             if identifier not in comparisons:
                 raise StageError(f"{context}: unresolved comparison_id {identifier}")
             comparison = comparisons[identifier]

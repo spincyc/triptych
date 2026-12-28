@@ -743,6 +743,12 @@ In particular:
   prior Git objects are not offered under CC BY 4.0 merely because the retained
   historical wording has a recorded U.S. public-domain basis.
 
+  The 1861 Philadelphia title page and Latin offertory are preserved in a
+  seven-page selection from Internet Archive’s `romanmissaltran00churgoog`
+  (PDF pp. 12 and 33–38). The separately reviewed 24-unit transcription
+  covers the Latin column on printed pp. xxii–xxvii. The historic wording,
+  page images and digitizer marks remain outside the CC BY 4.0 licence.
+
   These are historical lay-book and hymn translations, not approved liturgical
   translations. Triptych claims no exclusive right in their wording, does not
   offer the wording under CC BY 4.0, and does not authorize any of it for
@@ -1178,6 +1184,13 @@ wrapper and library notices, whose exact parent remains separately identified.
 These historical editions and their scholarly apparatus have recorded U.S.
 public-domain bases; they are not relicensed under CC BY 4.0. The OCR and PDF
 extractions remain uncorrected source evidence, not checked liturgical text.
+The separate Latin transcription of the daily Canon in the *Bobbio Missal*
+(Paris, BnF lat. 13246, ff. 11v–16r) follows E. A. Lowe’s 1920 *Text*
+(HBS 58, §§9–19), checked against the 1917 *Facsimile* (HBS 53). It retains
+additions and cancelled readings printed together by Lowe. The 1920 volume
+is registered remotely. This historical text is in the U.S. public domain
+and excluded from CC BY 4.0.
+
 One separately registered 46-word *Memento* transcription from Wilson's 1915
 main text was checked against the retained page image by two reviewers. It
 retains the historical text's public-domain basis and the same CC BY exclusion;
@@ -1352,8 +1365,10 @@ recorded provider notice imposes no noncommercial condition. The complete
 page images remain available for offline inspection. The Braga 1538 pages
 derive from Biblioteca Nacional de Portugal, RES-1633-A, whose public-copy
 terms identify public-domain works with Public Domain Mark 1.0. Its complete
-422,386,823-byte PDF is likewise remote, with the retained page derivatives
-and their bounds separately manifested. These historical texts and mechanical
+422,386,823-byte PDF is likewise remote. A two-page selection preserves the
+original images of f. 42r–v. The checked Latin transcription covers the
+opening direction and prayers of the Palm Sunday blessing on that leaf.
+These historical texts and mechanical
 facsimiles are not relicensed under Triptych's CC BY 4.0 licence.
 
 The Bremen 1511 missal is supplied by Staats- und Universitätsbibliothek
@@ -1424,9 +1439,10 @@ The Rome 1893 Slavonic *Missale Romanum*, edited by Dragutin Antun Parčić,
 is represented by its hash-identified complete 792-page scan and a retained
 lossless derivative of source pages 7–13. Its historical printing and mechanical
 facsimile have a recorded U.S. public-domain basis. The original exceeds
-1.3 GB and remains remote; the retained seven pages include the title and
-approval matter, without supplying the other 785 pages or a complete native
-transcription. The complete provider OCR is separately retained unchanged;
+1.3 GB and remains remote. In addition to the seven preliminary pages,
+the original JPEG from PDF p. 308 (printed p. 242) preserves the words over
+the bread. The remaining 784 pages are outside the selection.
+The complete provider OCR is separately retained unchanged;
 its poor Glagolitic recognition is not a checked reading text and supplies
 no verified textual coverage. Their historical wording and images are not
 offered under Triptych's CC BY 4.0 licence.
@@ -1440,6 +1456,10 @@ remain separately identified. These mechanical facsimiles have a recorded
 U.S. public-domain basis. Complete delivery does not restore missing leaves:
 NSK describes 211 of 220 leaves and misbinding. The retained colophon image
 is not an independently verified native transcription.
+The separate readings of the five Church Slavonic words over the bread
+from NSK canvas 246 and Parčić’s p. 242 follow the images. The source text
+and both Glagolitic transcriptions are excluded from CC BY 4.0.
+
 Lucas Jelić's *Fontes historici liturgiae glagolito-romanae*
 (Veglae, 1906) is retained as a complete 544-page scan of the historical
 documentary collection, under its own U.S. public-domain basis. Its edited
@@ -1701,6 +1721,11 @@ The complete higher-resolution single-title provider ZIP is separately retained 
 ### Batch 3: Tournai 1498 source facsimiles and rights references (2026-10-20)
 
 The 1498 Tournai missal is represented by Ghent University Library BHSL.RES.1379, digitized by Google(HldPAAAAcAAJ). Its historical Latin text and typography are public domain in the United States. Exact mechanical facsimiles remain excluded from Triptych CC BY 4.0. The archive preserves all 580 offered source images with Google attribution and incidental library labels/stamps unchanged. PP 1 andPP 586 are undated exterior-binding views with photographic rights unestablished; they are retained under a separately reviewed 17 U.S.C.107 noncommercial physical-copy-identification basis, not cleared by 1498 publication or the subject alone. Both whole views are preserved; no public-domain cover/photo or general Google licence is asserted. The 14-page evidence PDF contains no exterior covers and embeds original JPEGs unchanged. Physical completeness, official approval, actual reception and a checked full text remain unestablished. The full 1,396-page Compendium, separately offered 39-page Chapter 300, official Compendium landing page and complete statutory Chapter 1 HTML each have their own federal-source public-domain basis.
+
+The four images of the Canon (PP 307–310) are preserved without resampling
+in a separate PDF from the same Ghent copy. These images and the checked
+Latin Canon, including its directions and crosses, remain outside CC BY 4.0.
+The reading omits musical pitches.
 
 ### Batch 3: Beauvais and Amiens original-source research (2026-10-20)
 
@@ -2146,7 +2171,7 @@ Seventeen additional independently pixel-collated, bounded original-language lit
 - **Alexandrian (`cop`, `gez`)**: Core Bohairic Coptic Anaphora of St. Basil (8 units) from Tuki's Rome 1736 *Missale copto-arabicum* (`coptic-1736-basil-anaphora`) and Core Classical Ethiopic Anaphora of the Apostles (6 units) from the Asmara 1914/15 Ethiopian Catholic Missal (`geez-1914-apostles-anaphora`), independently collated by `independent-collator-v3-alex-west`.
 - **Western Latin (`la`)**: Complete strict *Canon Missae* constituents from Wilson's 1915 *Gregorian Sacramentary* Hadrianum (14 units, `gregorian-wilson-1915-canon-missae`), Warner's 1915 *Stowe Missal* (16 units, `stowe-warner-1915-canon-missae`), the 1481 *Missale Parisiense* (16 units, `paris-1481-canon-missae`), and the 1500 *Missale Tirasonense* (15 units, `tarazona-1500-canon-missae`), independently collated by `independent-collator-v3-alex-west`.
 - **East Syriac (`syr`)**: Eight-unit consonantal Classical Syriac core Anaphora of Addai and Mari from the Rome 1767 Propaganda Fide *Missale Chaldaicum* (`chaldean-1767-addai-mari`), Mosul 1901 Dominican Press Chaldean Missal (`chaldean-1901-addai-mari`), and Puttenpalli 1906 Syro-Malabar *Ordo Chaldaicus* (`syro-malabar-1906-addai-mari`), independently collated by `independent-collator-v2-syriac`.
-- **West Syriac (`syr`)**: Five-unit consonantal Classical Syriac core Anaphora of the Twelve Apostles from the Rome 1594 Medici *Missale Chaldaicum Maronitarum* (`maronite-1594-anaphora`) and Beirut 1908 Maronite Press *Qurbono* (`maronite-1908-anaphora`), plus six-unit consonantal Classical Syriac core Anaphora of St. James from the Rome 1843 Propaganda Fide *Missale Syriacum* (`syriac-1843-anaphora`) and Patriarch Rahmani's Sharfeh 1922 *Missale Syriacum* (`syriac-1922-anaphora`), independently collated by `independent-collator-v2-syriac`.
+- **West Syriac (`syr`)**. Five selections from the Twelve Apostles in the Rome 1594 Medici *Missale Chaldaicum Maronitarum* (`maronite-1594-anaphora`, PDF pp. 127–130) and Beirut 1908 Maronite Press *Qurbono* (`maronite-1908-anaphora`, Bonn Part 2, PDF pp. 94–91) were independently rechecked in December 2026. The six-unit consonantal readings of St. James from the Rome 1843 Propaganda Fide *Missale Syriacum* (`syriac-1843-anaphora`) and Patriarch Rahmani's Sharfeh 1922 *Missale Syriacum* (`syriac-1922-anaphora`) retain the review of `independent-collator-v2-syriac`.
 
 Each normalized text artifact and passage manifest declares its exact source facsimile hash, bounded page scope, excluded book divisions, normalization policy (including omission of Syriac vocalization/cantillation marks for scan-safe cross-edition diffing), and independent collation receipt. All seventeen underlying historical printings are public domain in the United States by publication date. These historical liturgical texts are not offered under Triptych's CC BY 4.0 license, do not constitute whole-book transcriptions or glyph-diplomatic critical editions, and are not authorized for contemporary liturgical recitation. Holding-library and scan-provider notices recorded above for the parent facsimiles remain intact and separate; users remain responsible for confirming legal status outside the United States.
 

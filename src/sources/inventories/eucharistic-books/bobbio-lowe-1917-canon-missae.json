@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "bobbio-lowe-1917-canon-missae",
+  "title": "The Canon of the daily Mass in the Bobbio Missal (Paris, BnF lat. 13246)",
+  "scope": "From Te igetur after the Sanctus to per omnia saecula saeculorum before Oremus, ff. 11v–16r. The reading follows the main text of E. A. Lowe, The Bobbio Missal, Text (London, 1920), §§9–19, checked against the 1917 facsimile. Lowe prints some additions and cancelled readings together, particularly in the lists of saints. The text represents his edition and does not establish which words a priest used.",
+  "transcribed_by": "AI transcriber of the Bobbio Canon from Lowe’s facsimile and edited text",
+  "stage_ids": [
+    "early-western-round2-bobbio"
+  ],
+  "catalogue_witness_ids": [
+    "western:bobbio-bnf13246"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "la"
+  ],
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The preliminary gathering, readings and daily Mass through the preface and Sanctus on f. 11r.",
+    "The invitations to the Lord’s Prayer beginning on f. 16r, the rest of the daily Mass and all subsequent formularies and additions, including the inserted Mass for a ruler.",
+    "Printed front matter, running heads, folio and line references, notes and indices."
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "1917 facsimile of the Bobbio Missal, with readings from the 1920 text volume",
+    "start_year": 1917,
+    "end_year": 1917,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-title",
+        "locus": "The Bobbio Missal, Facsimile, title leaf (PDF 7)"
+      }
+    ]
+  },
+  "extent_path": "src/sources/inventories/eucharistic-books/support/bobbio-lowe-1917-canon-missae-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/bobbio-lowe-1917-canon-missae-review.json",
+  "witnesses": [
+    {
+      "id": "bobbio-lowe-1917-facsimile",
+      "edition_id": "edition.catholic-church.missale-bobbiense.lowe-1917",
+      "artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "scope_pages": [
+        [
+          34,
+          43
+        ]
+      ],
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-facsimile",
+          "locus": "Paris, BnF lat. 13246, ff. 11v–16r (1917 facsimile, PDF 34–43)"
+        },
+        {
+          "source_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-lowe-text",
+          "locus": "Lowe, Text (1920), pp. 10–13, §§9–19 (PDF 26–29)"
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.te-igitur",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "te-igitur"
+      ],
+      "source_order": 1,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-te-igitur",
+      "text_sha256": "87964b889835bd9bc93f82fd1658df61ddd789f72936e39dfccb8690e5798fb8"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.in-primis",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "in-primis"
+      ],
+      "source_order": 2,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          34,
+          34
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-in-primis",
+      "text_sha256": "39c8f994800efdc03f865506cce17d87a1a07026c0cf5565f274a0338b4a0696"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.memento-vivorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "memento-vivorum"
+      ],
+      "source_order": 3,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          34,
+          35
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-memento-vivorum",
+      "text_sha256": "fbf387925b198b079a8e270fca5a9fc18d966af612db98207776a3f7f7c5512f"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.communicantes",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "communicantes"
+      ],
+      "source_order": 4,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer-with-rubrics",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          35,
+          37
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-communicantes",
+      "text_sha256": "e916eec60406bd49f3feb8862b9044d3e0dc3f70371ef4d1c003d7667aa0ee5b"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.hanc-igitur",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "hanc-igitur"
+      ],
+      "source_order": 5,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          37,
+          37
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-hanc-igitur",
+      "text_sha256": "4ad6c13836db73249dc254998d3dbc6a320bed1918463c790f16c58566cb8c9a"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.quam-oblationem",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "quam-oblationem"
+      ],
+      "source_order": 6,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          37,
+          38
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-quam-oblationem",
+      "text_sha256": "6ba986e90227aa0c55664e2743e09bc909478a6d3b4e87048bbfbe2cd791bf98"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.qui-pridie",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "qui-pridie"
+      ],
+      "source_order": 7,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          38,
+          38
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-qui-pridie",
+      "text_sha256": "885ebb71677af8d9399e076ab5365a9c58e0fa5e9d989cb1bf952b0ecc8f2235"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.simili-modo",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "simili-modo"
+      ],
+      "source_order": 8,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          38,
+          39
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-simili-modo",
+      "text_sha256": "ba50bad5a2d13d5c43653beaa84eb3da25f7be62e77c0f691fb795d11a0126d8"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.unde-et-memores",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "unde-et-memores"
+      ],
+      "source_order": 9,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          39,
+          40
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-unde-et-memores",
+      "text_sha256": "e178eece4bcc15a6ee2e9dc63944d33e3da66cbe466ea3665de327d87a9b4778"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.supra-quae",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "supra-quae"
+      ],
+      "source_order": 10,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          40,
+          40
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-supra-quae",
+      "text_sha256": "49a6ee33164b17c9580caef78c39bf7879319c72897bb4151efca25d319eee65"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.supplices",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "supplices"
+      ],
+      "source_order": 11,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          40,
+          41
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-supplices",
+      "text_sha256": "bd923f7723af1416ac64ebfc2dc1f8aa6589c3cacc73e4ea6ec2dc17a3fa862b"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.memento-defunctorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "memento-defunctorum"
+      ],
+      "source_order": 12,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-memento-defunctorum",
+      "text_sha256": "bc30793db8637a6b024638c109004a645e5d6de6df2bf8b57beb4cf74bf34789"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.commemoratio-defunctorum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "commemoratio-defunctorum"
+      ],
+      "source_order": 13,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "heading",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-commemoratio-defunctorum",
+      "text_sha256": "b8c872b785d7490fc1f889b87f204c4ada1c05d75da43e879bba61cd27dfdd38"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.ipsis-et-omnibus",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "ipsis-et-omnibus"
+      ],
+      "source_order": 14,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          41,
+          41
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-ipsis-et-omnibus",
+      "text_sha256": "2d87e4538dd28f11310ba555ce03d6fbe939b7d39f76e7f88430b59cc76079f2"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.nobis-quoque",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "nobis-quoque"
+      ],
+      "source_order": 15,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          41,
+          42
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-nobis-quoque",
+      "text_sha256": "d1205e2478ee8875b8b0da24ec7ef19b977cf35761fa9bb13b5aa4f2d62fac08"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.per-quem",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "per-quem"
+      ],
+      "source_order": 16,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          42,
+          43
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-per-quem",
+      "text_sha256": "c7b0faa675663e1369a45cc6d601840f8ea3200e0cc0fbce70b31fc2df18f619"
+    },
+    {
+      "unit_id": "unit.bobbio-lowe-1917.canon.per-ipsum",
+      "native_path": [
+        "anaphoras",
+        "canon-missae",
+        "per-ipsum"
+      ],
+      "source_order": 17,
+      "language": "la",
+      "component": "anaphoras",
+      "kind": "prayer",
+      "witness_id": "bobbio-lowe-1917-facsimile",
+      "witness_pages": [
+        [
+          43,
+          43
+        ]
+      ],
+      "verified_against_artifact_id": "artifact.catholic-church.missale-bobbiense.lowe-1917.ia-facsimile-vol-1-697f4c50",
+      "verified_against_artifact_sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "passage_id": "passage.catholic-church.missale-bobbiense.lowe-1917.canon-missae-per-ipsum",
+      "text_sha256": "2471f022f886491902bb30c29c33fd11ea3e1a7bea7afc536855b73f3096560e"
+    }
+  ]
+}
