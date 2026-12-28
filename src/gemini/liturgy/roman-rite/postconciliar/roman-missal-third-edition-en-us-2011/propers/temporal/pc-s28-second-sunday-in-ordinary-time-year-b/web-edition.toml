@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-28"
+inspected = "2026-12-28"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers post-remediation verification"
+inspection = "Canonical tools/web-edition conversion using pinned Python Markdown 3.11.4 (exit 0) audited against TeX sources and compiled 33-page PDF (0 undefined references, 0 overfulls, max 0.00pt; 13,422 plain body words, 14,540 incl. references, 18,394 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero raw TeX macros, zero empty table headers, 59/59 fragment links resolved. 18,228 rendered Markdown words; SHA-256 c5bd14918c54d724c0f723ef86be2f8e6db1e61158dc6ab7ed8ce38bb49151a0."
+
+[companions.synthesis]
+inspected = "2026-12-28"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers post-remediation verification"
+inspection = "Canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 10-page PDF (0 undefined references, 0 overfulls, max 0.00pt; exact interpretive-pagination-v1 placement verified in synthesis.aux and full visual inspection of all 10 rendered PNG pages syn-01..syn-10: p. 1 inventory+overview+all 4 senses, p. 2 chronology alone, pp. 3-4 themes, p. 5 commentary start, p. 10 substantive references + colophon with zero rights-only spill; 3,804 plain body words, 4,761 incl. apparatus/refs, 5,621 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero raw TeX macros, zero empty table headers, 2/2 footnote fragment links resolved. 5,794 rendered Markdown words; SHA-256 80842a9209a22dd3d03ab4271b9b6bcc32043a2441fdf3d5a94335c1b668bf34."
+
+[companions.homily]
+inspected = "2026-12-28"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers post-remediation verification"
+inspection = "Canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 4-page PDF (1,442 spoken words across 14 paragraphs seated cleanly on pp. 1-2 with zero orphan spill, Note & References + colophon on pp. 3-4, verified across all 4 rendered PNG pages hom-1..hom-4; 0 undefined references, 0 overfulls, max 0.00pt; 2,329 plain words incl. note/refs, 2,591 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero raw TeX macros, zero empty table headers, 0 unresolved links. 2,587 rendered Markdown words; SHA-256 b85540db5f126983aaaeb2490a8a497ae8d1184d0fd065be5d3b2f841a7164a7."

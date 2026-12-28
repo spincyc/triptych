@@ -1,0 +1,451 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/10-opening.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/20-appointed-texts.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/30-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+depends_on = ["appointed-text"]
+
+[[components]]
+key = "lane-listening-obedience"
+kind = "interpretive-lane"
+path = "sections/40-lane-listening-obedience.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-abiding-temple"
+kind = "interpretive-lane"
+path = "sections/50-lane-abiding-temple.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-witness-and-rock"
+kind = "interpretive-lane"
+path = "sections/60-lane-witness-and-rock.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/70-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+depends_on = [
+  "lane-listening-obedience",
+  "lane-abiding-temple",
+  "lane-witness-and-rock",
+]
+
+[[components]]
+key = "chronology-appendix"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/80-liturgical-resolution.tex"
+modes = ["research"]
+
+[[components]]
+key = "scope-qualifications"
+kind = "terminal-apparatus"
+path = "sections/90-scope.tex"
+modes = ["research"]
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-references.tex"
+modes = ["research"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/synthesis/10-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/synthesis/20-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/synthesis/30-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/synthesis/40-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/synthesis/90-apparatus.tex"
+modes = ["synthesis"]
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[lanes]]
+key = "listening-obedience-and-the-body-prepared"
+authors = [
+  "Bede",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+  "Rabanus Maurus",
+  "Thomas Aquinas",
+  "Theodoret of Cyrus",
+  "Ildefonso Schuster",
+]
+carrying_authors = [
+  "Bede",
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+  "Rabanus Maurus",
+  "Thomas Aquinas",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+component_keys = ["lane-listening-obedience"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "abiding-in-christ-the-temple-of-the-spirit"
+authors = [
+  "Cyril of Alexandria",
+  "Augustine of Hippo",
+  "John Chrysostom",
+  "Bede",
+  "Ambrose of Milan",
+  "Thomas Aquinas",
+  "Ambrosiaster",
+]
+carrying_authors = [
+  "Cyril of Alexandria",
+  "Augustine of Hippo",
+  "John Chrysostom",
+  "Bede",
+  "Ambrose of Milan",
+  "Thomas Aquinas",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+component_keys = ["lane-abiding-temple"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "prophetic-witness-apostolic-mediation-and-the-rock"
+authors = [
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Cyril of Alexandria",
+  "Hilary of Poitiers",
+  "Bede",
+  "Thomas Aquinas",
+  "Theodoret of Cyrus",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Cyril of Alexandria",
+  "Hilary of Poitiers",
+  "Bede",
+  "Thomas Aquinas",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-23",
+  "communion-antiphon-1-john-4",
+  "prayer-after-communion",
+]
+component_keys = ["lane-witness-and-rock"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]

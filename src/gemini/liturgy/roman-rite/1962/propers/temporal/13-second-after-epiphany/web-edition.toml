@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/13-second-after-epiphany"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-28"
+inspected = "2026-12-28"
+inspected_by = "Gemini, Second Sunday after the Epiphany (1962) post-cold-review verification"
+inspection = "Official tools/web-edition build executed under pinned workspace venv (Markdown 3.11.4, deflate 0.9.0; exit 0) and audited against TeX sources and locally compiled 37-page PDF (0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 71 internal fragment links resolved. Zero raw TeX macros, zero empty table headers. 23091 Markdown words / 23739 rendered HTML words (23241 pdftotext words). Canonical tools/web-edition Markdown SHA-256 a3921deece0a94ab2498ed16ce12eb4ddeef448d12a828e2c8a0ffb57e847397."
+
+[companions.synthesis]
+inspected = "2026-12-28"
+inspected_by = "Gemini, Second Sunday after the Epiphany (1962) post-cold-review verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited against TeX sources and locally compiled 10-page PDF verified by check-proper-components --edition synthesis --phase artifacts --aux (Page 1 inventory+4-sense overview, Page 2 chronology only, Pages 3-4 Themes and Movement, Page 5+ Comparative Commentary; 0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 17 internal fragment links resolved. Zero raw TeX macros, zero empty table headers. 6039 Markdown words / 6189 rendered HTML words (5943 pdftotext words). Canonical tools/web-edition Markdown SHA-256 cca3013dd66f739a92a3de46689db33600a276eee0985a09453c15dc387bfbe1."
+
+[companions.homily]
+inspected = "2026-12-28"
+inspected_by = "Gemini, Second Sunday after the Epiphany (1962) post-cold-review verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited against TeX sources and locally compiled 4-page PDF verified by check-proper-components --edition homily --phase artifacts --aux (0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 3 internal fragment links resolved. Zero raw TeX macros, zero empty table headers. 2839 Markdown words / 2879 rendered HTML words (2828 pdftotext words; 1547 spoken homily words). Canonical tools/web-edition Markdown SHA-256 09d6c4b952dede37d860f655e6d4d3e3739b02e217163c884d80f15351cfd609."

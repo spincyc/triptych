@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Second Sunday after the Epiphany (1962)"
+
+[document.main]
+pdftitle = "Second Sunday after the Epiphany: 1962 Roman Missal Study"
+pdfsubject = "Expansive source-first proper study for Dominica II post Epiphaniam in the 1962 Missale Romanum (Sunday, 17 January 2027)"
+title = "Second Sunday after the Epiphany"
+subtitle = "Expansive Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Dominica II post Epiphaniam}, II classis"
+occasion-line = "Sunday, 17 January 2027 --- Universal General Roman Calendar (Trinity Preface; Common \\textit{Communicantes})"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-creator-word-in-flesh-and-first-miracle" },
+  { component = "lane-six-waterpots-from-letter-to-gospel-wine" },
+  { component = "lane-maternal-intercession-obedience-and-forensic-sign" },
+  { component = "lane-one-body-diverse-gifts-and-catholic-jubilation" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Second Sunday after the Epiphany: 1962 Roman Missal Concise Study"
+pdfsubject = "Concise comparative proper study for Dominica II post Epiphaniam in the 1962 Missale Romanum (Sunday, 17 January 2027)"
+title = "Second Sunday after the Epiphany"
+subtitle = "Concise Comparative Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Dominica II post Epiphaniam}, II classis"
+occasion-line = "Sunday, 17 January 2027 --- Universal General Roman Calendar (Trinity Preface; Common \\textit{Communicantes})"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Second Sunday after the Epiphany: Homily (1962 Roman Missal)"
+pdfsubject = "Spoken homily and source note for Dominica II post Epiphaniam in the 1962 Missale Romanum (Sunday, 17 January 2027)"
+title = "Second Sunday after the Epiphany"
+subtitle = "Homily for an Adult Parish Assembly"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Dominica II post Epiphaniam}, II classis"
+occasion-line = "Sunday, 17 January 2027 --- Universal General Roman Calendar (Trinity Preface; Common \\textit{Communicantes})"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]
