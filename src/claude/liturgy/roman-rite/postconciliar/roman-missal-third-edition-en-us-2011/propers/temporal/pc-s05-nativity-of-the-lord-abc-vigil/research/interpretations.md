@@ -639,7 +639,7 @@ person, God and man, to join the Church to himself.
   propter delicta nostra et resurrexit propter iustificationem nostram*;
   **Rabanus** repeats the question. **Hilary** (*Tract. myst.* I.38–39) reads
   the morning manna as the test of who is worthy of the true bread from heaven.
-- *Supporting.* **Eusebius** (*In Isaiam* on 62:1–7, English): the Church is *a
+- *Supporting.* **Eusebius** (*In Isaiam* §62.1 on 62:4–5, English): the Church is *a
   bride of the bridegroom, the Word*, who came down from heaven to make her
   fruitful; he takes v. 5's young man and virgin first of the people of
   Christ's new age, living chastely, and then of the disciples. In the lines

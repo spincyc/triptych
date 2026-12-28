@@ -48,6 +48,23 @@ from Gaspar Sánchez. The Antwerp volume of 1624 contains
 Sánchez’s commentary on Kings and Paralipomenon. His Lyon commentary
 on Ruth and other historical books is a different work.
 
+[Eusebius on Isaiah](src/sources/commentary/acquisitions/2026-12-28-eusebius-isaiah.json)
+explains the year and the consolation of Zion’s mourners (61:2–3)
+in 34.2. The glosses on the garment, the crown and the fruit (61:10–11)
+survive in 60.4 and 62.1. Florence, Plut. 11.4, f. 169r places them
+before Isaiah 62. Vatican, Ott. gr. 452, f. 134r names Eusebius.
+The printed unit 61.1 gives only an abbreviated quotation. More of
+the chapter survives in the Florence margins and awaits transcription.
+The held text quotes 60:19–22 and 62:6–7 without explaining them.
+Those six verses lose this work. Both digital witnesses break off
+in the last paragraph at 66:24. The audit locates the continuation.
+
+The Isaiah changes preserve the text of all 209 Greek and 209 English
+records. Four studies pin the affected records. A fifth lists the Greek
+as a lead. The three affected publications pass their content checks.
+The separate research handoff check still finds the same 30 unrelated
+binding mismatches in four Claude studies as before this change.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

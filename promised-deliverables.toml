@@ -15,8 +15,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "eusebius"
   criterion = "Investigate Eusebius on Isaiah 61, distinguishing its own exposition, parallels and missing text."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-eusebius-isaiah.json",
+    "src/sources/commentary/fragment-loci/Is.yaml",
+    "src/sources/commentary/held-passage-review.yaml",
+    "src/sources/inventories/catena-whole-work-reviews-v1.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "haydock"

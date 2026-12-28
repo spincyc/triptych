@@ -56,7 +56,7 @@
 # this project: chapters and verses are the Clementine Vulgate's, which is what
 # `_projection.CANONICAL` projects into.
 schema: triptych-commentary-work-extents/v1
-updated: '2026-12-26'
+updated: '2026-12-28'
 numbering: vulgate
 extents:
 - work_id: work.rabanus-maurus.commentaria-in-exodum
@@ -2322,13 +2322,13 @@ extents:
   last_chapter: 66
   last_verse: 24
   within: continuous
-  basis: In PG 24 cols. 77–524 (after B. de Montfaucon 1706; 209 digital units 1.1–66.4), Eusebius of Caesarea comments
-    continuously across Isaiah from the superscription (Is 1:1) through the final verse (Is 66:24), with a manuscript lacuna
-    at chapter 61 in Montfaucon/Migne (unit 61.1 prints only the bare opening lemma of Is 61:1 and is held as non-exegetical)
-    and occasional manuscript abridgements (notably ending ch. 3 at 3:17, ch. 4 at 4:4, ch. 15 at 15:3, ch. 47 at 47:6,
-    and ch. 57 at 57:19) plus Septuagint omissions at Vulgate Is 2:22 and 56:12. All 208 exegetical units are mapped onto
-    canonical Clementine Vulgate coordinates (adjusting LXX divisions at Is 8:21–9:21, 45:23–25, 46:12–13, and 64:1–12).
-    https://sophiascriptura.com/fathers/eusebius-commentarius-isaiam/read/
+  basis: The Greek text held from PG 24, cols. 77–524 (after Montfaucon, 1706), runs from Is 1:1 to 66:24 with gaps.
+    Its last unit breaks off in the final paragraph, which continues in col. 525.
+    The 209 Sophia Scriptura units include 208 with exposition. Unit 61.1 contains only an abbreviated Is 61:1.
+    See 34.2 on Is 61:2–3 and the displaced glosses in 60.4 and 62.1 on Is 61:10–11 (Florence, Plut. 11.4, f. 169r,
+    and Vatican, Ott. gr. 452, f. 134r). In the held text Is 60:19–22 and 62:6–7 appear as lemmata only.
+    Other gaps include the endings of chapters 3, 4, 15, 47 and 57 and the Septuagint omissions at Is 2:22 and 56:12.
+    The verse references follow the Clementine Vulgate. https://sophiascriptura.com/fathers/eusebius-commentarius-isaiam/read/
 - work_id: work.eusebius-of-caesarea.commentaria-in-psalmos
   token: Ps
   first_chapter: 1

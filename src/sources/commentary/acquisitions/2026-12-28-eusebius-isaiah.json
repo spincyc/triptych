@@ -1,0 +1,187 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Eusebius of Caesarea on Isaiah 61 (CPG 3468)",
+  "work_id": "work.eusebius-of-caesarea.commentarius-in-isaiam",
+  "finding": "The printed heading for Isaiah 61 has an abbreviated lemma only. Three units elsewhere in the same commentary explain Is 61:2–3 and 61:10–11. A fuller exposition survives in the margins of the Florence manuscript. The held Greek and English texts still lack a consecutive commentary under this heading.",
+  "scope": {
+    "baseline": "At a37ce2bed3, tools/tpt commentary-work-index discover --passage \"Isaiah 61\" --numbering vulgate --max-results 0 identified this work by title and fragment links. Three editions, five artifacts and 418 passages were on record. None of its fragments reached chapter 61.",
+    "text": "Sophia Scriptura, 20 November 2026, Greek and the published English translation by Claude. Checked all 209 paired unit identifiers, normalized lines and passage texts against their respective JSON fields. Read the candidate passages and adjoining sections in both languages. Compared the Septuagint reading with Brenton and the addresses with the Clementine Vulgate.",
+    "url": "https://sophiascriptura.com/fathers/eusebius-commentarius-isaiam/read/",
+    "artifacts": [
+      {
+        "id": "artifact.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.complete-normalized-f2c75007",
+        "sha256": "f2c75007e0a0713d17ac5a9e76ccf2ba5b028e08be1acbfb9a58390d066b65b5",
+        "derived_from": "artifact.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.complete-english-json-249e7d5b"
+      },
+      {
+        "id": "artifact.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.complete-normalized-7ff39632",
+        "sha256": "7ff39632e1a49c9f16b71349bf26c4562e44bf2ae7e56b1f367b1f61b5f1c81c",
+        "derived_from": "artifact.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.complete-greek-json-4eeef0eb"
+      }
+    ],
+    "limit": "The 209 sections define each digital expression. For example, the last Greek unit, 66.4, breaks within a word at PG 24, col. 524. The print continues in cols. 525–526A before the fragments on Daniel. No supplement to 66.4 or change to any source text was made.",
+    "access": "The printed volume and the publisher’s separate preview were retrieved as complete PDFs. The manuscript services deliver individual folios. Both full IIIF manifests and the full images cited below were consulted. This was a comparison of selected folios. No manuscript images, critical text, new manuscript transcription or new translation are distributed. The indexed wording comes entirely from the registered Sophia Scriptura artifacts.",
+    "follow_up_66_4": "For a separate print transcription, use the complete PG 24 scan cited below, PDF pp. 276–277. Collate the Greek on Is 66:24 from col. 524D, joining ἄσβε- to στον across the page break, through Ἀμήν in col. 525A before Fragmenta in Danielem. Check against the parallel Latin in 523D and 526A. The existing Greek artifact records the 1857 print as public domain in the United States. Record the scan’s own rights separately. Preserve Sophia Scriptura’s Greek and English line 209 as published. Both stop within the word."
+  },
+  "witnesses": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Patrologia_Graeca_Vol._024.pdf",
+      "bytes": 75472185,
+      "sha256": "176bfe92e5ad9af5c3baae655b69052013175b8dd48f8cefba311f6fbae17070",
+      "witness": "J.-P. Migne, Patrologia Graeca 24, Paris, 1857",
+      "extent": "648 PDF pages. Checked title on p. 7, pp. 174, 181–182, 262–264 and 276–277.",
+      "finding": "The Greek and Latin columns on PDF p. 263 (497–498B) give the opening of Is 61:1, dots and the heading for 62. No cause for the omission is inferred. Montfaucon’s 1706 printing was not independently collated."
+    },
+    {
+      "url": "https://api.pageplace.de/preview/DT0400.9783110279245_A21339920/preview-9783110279245_A21339920.pdf",
+      "bytes": 3055984,
+      "sha256": "1ed33db96f57c5786fe04736254ed0c04d68dc5884ff74c790b98362cf61e831",
+      "witness": "Joseph Ziegler, ed., Eusebius Werke IX, Der Jesajakommentar, GCS, Berlin, 1975",
+      "catalogue": "https://www.degruyterbrill.com/document/doi/10.1515/9783110279245/html",
+      "extent": "Preview through the introduction and the title leaf of the text. The part containing Isaiah 61 was outside the public preview. No direct reading of the critical text or apparatus for that chapter is claimed.",
+      "evidence": [
+        "Introduction, pp. X–XVII and XXII. Migne reprints Bernard de Montfaucon, Collectio nova Patrum et Scriptorum Graecorum II, Paris, 1706, pp. 347–593. Montfaucon drew scholia from Paris manuscripts. The printed arrangement alone cannot establish original order or authorship.",
+        "Pp. XVIII–XXIII. F has a fuller, incomplete commentary in its margins. The numbering restarts at Isaiah 31. Ziegler identifies intrusions at 14:28–32 and 51:6–7. The witnesses of the catena of John include C². On p. XXIII a variant in the closing argument of unit 34.2 anchors Migne 336A in the commentary at 224, lines 6–7.",
+        "Pp. XXX–XXXI. The margins of Marchalianus (Q) and the Syrohexapla (Syh) can transmit readings from this commentary. The cited Syh example concerns Is 5:1. The material checked supplies no specific Syriac text for this chapter.",
+        "Pp. XXXV–XXXVI. Ziegler distinguishes the Hexaplaric Bible used by Eusebius from the Roman Sixtine text that Montfaucon prefixed to the comments. The printed heading at 61 cannot by itself establish what Eusebius quoted or omitted."
+      ]
+    },
+    {
+      "url": "https://tecabml.contentdm.oclc.org/iiif/2/plutei:198986/manifest.json",
+      "bytes": 1033811,
+      "sha256": "f8a57a39e7f05cbcea5c94f1a576dfc643639d46e1bf829e43dc03b4390d7a41",
+      "witness": "F, Florence, Biblioteca Medicea Laurenziana, Plut. 11.4, Rahlfs 49, eleventh century",
+      "canvases": 906,
+      "catalogues": [
+        "https://pinakes.irht.cnrs.fr/notices/cote/16158/",
+        "https://septuaginta.uni-goettingen.de/catalogue/Ra_49/"
+      ],
+      "identification": "Pinakes assigns the commentary to ff. 91–175v. The large script is the biblical text. Read the smaller marginal commentary. A section number identifies a position in the second series of sections, without naming an author.",
+      "images": [
+        {
+          "url": "https://tecabml.contentdm.oclc.org/iiif/2/plutei:198408/full/full/0/default.jpg",
+          "bytes": 2098000,
+          "sha256": "66829e04ce11dc1f8cadaeaf852a12fafb626fbfc211fcf3fef0466b45803cdf",
+          "folio": "168r",
+          "observed": "Section να (51) in the lower margin begins the discussion of Is 61:1."
+        },
+        {
+          "url": "https://tecabml.contentdm.oclc.org/iiif/2/plutei:198409/full/3664,4656/0/default.jpg",
+          "bytes": 2290728,
+          "sha256": "cbbc749d67cfe5507da7d5f3269dd968c6ceb844d3f446d115700a524f80d87d",
+          "folio": "168v",
+          "observed": "Upper and outer margins develop the reading in the synagogue, the anointing, the poor and the beatitudes, the acceptable year and recompense. This is exposition beyond the abbreviated lemma in Migne."
+        },
+        {
+          "url": "https://tecabml.contentdm.oclc.org/iiif/2/plutei:198410/full/full/0/default.jpg",
+          "bytes": 1856916,
+          "sha256": "88e16a8e45bbf3294deab933e2c64c5d3c0d69848fded81673999de5fabd387f",
+          "folio": "169r",
+          "observed": "The upper margin concerns the covenant and the blessed seed (61:8–9) before section νβ (52). The comments on 61:10–11 extend from the upper into the outer margin. The garment of salvation, resurrection body, Romans 7:24 and righteous adornment precede the crown and the bride of the Word. She receives seed and bears flowers. The quotation of 61:11 about the earth and the garden follows that explanation before 62:1."
+        }
+      ]
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Ott.gr.452/manifest.json",
+      "bytes": 663243,
+      "sha256": "eb1b0faf7b427421d45db1d914267117fcd1791300d4f02d77c93c3a12de5636",
+      "witness": "C², Vatican, Biblioteca Apostolica Vaticana, Ott. gr. 452, Rahlfs 91, eleventh century",
+      "canvases": 556,
+      "identification": "Catena of John. The attribution must be read afresh at each scholion.",
+      "images": [
+        {
+          "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.452/Ott.gr.452_0290_fa_0133v.jp2/full/full/0/default.jpg",
+          "bytes": 1206152,
+          "sha256": "1ca99fde1c947555d296bad2cc0613b2a7e1bd360cf51a27d4e0929bf8eeeb06",
+          "folio": "133v",
+          "observed": "The central biblical text includes Is 61:1–8. The commentary belongs to several authors. No continuous attribution to Eusebius is assumed."
+        },
+        {
+          "url": "https://digi.vatlib.it/iiifimage/MSS_Ott.gr.452/Ott.gr.452_0291_fa_0134r.jp2/full/full/0/default.jpg",
+          "bytes": 1250539,
+          "sha256": "5841a6bf189ed3dc36113407b2ea7299f68333c50d6d79c576cc4ae6aab29ea8",
+          "folio": "134r",
+          "observed": "Two separate scholia in the upper margin carry abbreviated attributions to Eusebius of Caesarea. The first explains the garment, resurrection body and righteous adornment. The second explains the crown, bride, seeds and flowering fruit. Other authors intervene. The correspondences with F establish which portions of PG 24 belong together."
+        }
+      ]
+    }
+  ],
+  "attribution": "The agreement of the two named excerpts in C² with the order and wording in F supports attribution of these two glosses to Eusebius of Caesarea. F has no author heading here. The identification of its longer exposition rests on its transmission within the commentary. The comparison does not establish every word or the authorship of every neighbouring scholion. C² is a witness to the text, without a claim that Montfaucon copied this codex.",
+  "revisions": [
+    {
+      "unit": "34.2",
+      "line": 115,
+      "columns": "333–336",
+      "extent": [
+        "Is 34:4–8",
+        "Is 63:1",
+        "Is 32:9–10",
+        "Is 61:2–3"
+      ],
+      "assessment": "The opening continues the explanation of the falling stars begun in 34.1. The red garments from Bosor signify the coming in the flesh. Eusebius explicitly equates the year of lament and the year and day of recompense, placing the comfort of Zion’s mourners at Christ’s coming. The reference to good news for the poor does not separately explain 61:1. The next unit resumes the application before 34:9. The Greek OCR disrupts the opening comparison with Satan and the transition to verse 8. English bracketed supplies were checked against the print. The closing comparison is legible in both."
+    },
+    {
+      "unit": "60.4",
+      "line": 194,
+      "columns": "496B–497A",
+      "extent": [
+        "Is 60:13–18",
+        "Is 61:10"
+      ],
+      "assessment": "The opening finishes the explanation of 60:13 from 60.3. The teaching on the walls called Salvation ends at 60:18. Migne places the resurrection gloss between quotations of 60:19 and 60:20–22. F and C² locate it at 61:10. The English brackets the gloss and begins with a robe where the print has Στήλη and Latin columna. The subsequent explicit identification of the garment with the resurrection body secures the connection independently of that difference."
+    },
+    {
+      "unit": "61.1",
+      "line": 195,
+      "columns": "497–498B",
+      "extent": [],
+      "assessment": "Keep the non-exegetical disposition in both languages. It applies only to the text in this digital unit."
+    },
+    {
+      "unit": "62.1",
+      "line": 196,
+      "columns": "497B–500B",
+      "extent": [
+        "Is 62:1–5",
+        "Is 61:10–11"
+      ],
+      "assessment": "After the lemma of 62:1–3 the first gloss concerns a crown received by the bride and her fruit from the seeds of the Word. F places these images together with the bride of 61:10 and the earth and garden of 61:11. C² attributes that short passage to Eusebius. The next explanation is distinct, with the martyrs as the crown of Christ. The closing watchmen passage is only a quotation. Unit 62.2 begins with the oath of 62:8 and interprets the fruits of labour, leaving 62:6–7 without an explanation in these units."
+    }
+  ],
+  "effect": "Six existing fragment assignments changed, three in each language. Whole-unit English links remain paired. The work gains Is 61:2–3 and 61:10–11. It loses Is 60:19–22 and 62:6–7. The other revised verses already had coverage in the same work. Is 61:1 and 61:4–9 remain unindexed for this work. Acquisition of a verified transcription of the fuller marginal exposition is outstanding. Two further descriptions flag the break in 66.4. Its verse assignment and source wording are unchanged.",
+  "other_evidence": [
+    "In the English artifact, lines 98 and 109 use the acceptable year to support explanations of Isaiah 29 and 32. Line 109 cites the opening of Isaiah 61 in support of the year of preaching. The explicit comparison and explanation of the comfort of Zion’s mourners on line 115 warrants its own links.",
+    "Separate works include the held Eclogae propheticae IV.31–32 (Is 61:1–3 and 61:10–11), Demonstratio evangelica IX.10 (https://sophiascriptura.com/fathers/eusebius-demonstratio/9-7-1/) and Historia ecclesiastica X.4 (https://www.newadvent.org/fathers/250110.htm). None supplies text for the commentary.",
+    "El Testigo Fiel entry 250 is a Spanish selection on Isaiah 40 (https://www.eltestigofiel.org/index.php?idu=pl_250). The IVP catalogue lists Jonathan J. Armstrong’s English translation, edited by Joel C. Elowsky (2013, https://www.ivpress.com/commentary-on-isaiah-2013). The listing supplies neither a verified text of this section nor permission to reproduce it. The complete published Sophia Scriptura English expression is already held under CC0."
+  ],
+  "search_bound": "Selected public web results and the manuscript and publication endpoints above, checked on 2026-12-28. The queries below record routes to the witnesses and unresolved leads. A failed query or inaccessible image does not establish absence.",
+  "searches": [
+    {
+      "queries": [
+        "\"Commentarius in Isaiam\" \"Eusebius\" \"61\"",
+        "\"Commentaria in Isaiam\" \"Eusebius\" PG 24",
+        "\"Ὑπομνήματα εἰς τὸν Ἠσαΐαν\" \"Εὐσεβίου\"",
+        "\"Collectio nova patrum\" \"Montfaucon\" tomus II 1706 Eusebii Isaiam archive.org 1706 II"
+      ],
+      "result": "Sophia Scriptura and the preview of Ziegler. The Migne reprint is the print control here."
+    },
+    {
+      "queries": [
+        "Eusebius der Jesajakommentar 1932 Handschrift Jesaia Isaias 61 März 1932",
+        "\"Commentarii in Isaiam\" \"Eusebius\" \"Plut.\" site:pinakes.irht.cnrs.fr",
+        "\"Plut.11.4\" Laurenziana Firenze Isaiah teca Laurenziana Eusebius",
+        "\"Eusebius\" \"Isaiah\" \"Ott.gr.452\" site:digi.vatlib.it"
+      ],
+      "result": "Pinakes and the Florentine shelfmark. The title search at the Vatican returned no results. The shelfmark worked through the IIIF manifest. The C³ endpoint https://digi.vatlib.it/iiif/MSS_Vat.gr.755/manifest.json returned HTTP 404."
+    },
+    {
+      "queries": [
+        "\"Eusebius\" \"Commentary on Isaiah\" \"61\" lacuna Procopius syriac",
+        "\"Eusebius of Caesarea\" Commentary on Isaiah \"Syriac\" MS 3468 Syriaca.org",
+        "\"Eusebius of Caesarea\" Isaiah Commentary Armstrong 61:1 61:10 site:ivpress.com"
+      ],
+      "result": "No attributable additional Syriac text or redistributable English supplement identified within this search."
+    }
+  ]
+}
