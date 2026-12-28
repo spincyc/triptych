@@ -217,3 +217,26 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/fe46aaa70accbea0/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## Expansive study, author submission 3
+
+After integration I checked the eleven appointments against the Missal
+images, pp. 118–119 and 287, the Latin and historical English against
+the collation, and all 35 biblical verses against Challoner. The new
+holding of Nicholas of Lyra supplies no indexed passage for this Mass.
+Schuster’s London title page confirms Arthur Levelis-Marke as translator
+from Italian. Pages 146–148 support the citations, including the
+Offertory discussion of Psalm 118 alone. A checked transcription of
+those pages remains outstanding.
+
+The two interpretations still distinguish Augustine’s explanation of
+judgment in *Tractates on John* XLIII, 9 from Chrysostom’s account of
+the will in *Homilies on Hebrews* XVI, 1. Thomas distinguishes covenant
+and will in his lecture on 1 Corinthians 11:25. The study retains 8,088
+substantive words by the count above.
+
+All seven source roles, live assembly, research components, content
+preflight, generation metadata, web declaration and the three-output
+content schema passed. The author conversion matched the earlier
+study digest above, including all eleven targets and 72 notes.
+Independent review remains separate. No print edition was built.

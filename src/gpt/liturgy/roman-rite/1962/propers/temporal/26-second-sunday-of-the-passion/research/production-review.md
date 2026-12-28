@@ -243,3 +243,34 @@ integration with the main branch. The [first publication check](../evaluations/p
 found changes to shared files used in the research and web reviews.
 The [run record](../evaluations/proper-study-results/c09f4ccd48ec78ec/record.md) preserves the original
 findings, repairs and subsequent decisions.
+
+## English expansive study, author submission 2
+
+I rechecked the March 21 study after integration. The changes in the
+author register, commentary indexes and source inventory leave both
+arguments intact. In Philippians VII Chrysostom's king can put aside
+the purple because his title is secure. Thomas, Philippians II,
+lecture 2, explains what the Son assumed in becoming a servant.
+On Psalm 21 Augustine's petitioner wants prosperity to continue or
+return. Bellarmine's Christ prays at night and by day for deliverance
+while desiring our redemption. I checked both explanations against
+Augustine, Expositions XXII, 1–3 and Bellarmine, explanations 1–2.
+The applications remain the study's own.
+
+The manuscript still has 8,188 substantive words by the original
+count. I compared the appointments with the Missal on pp. [130]–141
+and 287 and checked the 176 Challoner excerpts again. The three
+qualified Latin quotations and their adjacent notices at 827, 838
+and 843 agree with the adopted records in the collation, TeX and
+converted study, allowing the typographic apostrophe in Markdown.
+The limits on the five other Latin forms are unchanged.
+
+Live assembly, the seven required source roles, the three-output
+content schema, research components, provenance, generation metadata,
+web eligibility and research preflight passed. The checks covered
+73 bindings, ten restricted sources, 114 chronology assertions,
+48 orientation rows and twelve references. The isolated conversion
+with Pandoc 3.11 and Python Markdown 3.11.4 kept all 32 anchors in
+order and 74 footnotes. Its SHA-256 is
+`a224f7edc9634d67d249c8a7bea85d4d37a858c8967f61caa7e00528b8f61118`.
+Fresh independent reviews remain open. No print proof was made.

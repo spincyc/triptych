@@ -66,3 +66,32 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/e
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/e2d5b1863f91430c/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Comprobación del estudio tras la integración · author-study-0002
+
+El 28 de diciembre de 2026 se compararon los cambios de los seis registros
+compartidos con las fuentes del estudio. Las nuevas referencias a Jn 12, 2
+y Lc 19, 10 no modifican la explicación de Jn 12, 12-13 ni de Lc 19, 37-38.
+En el fragmento 19.36 de san Cirilo la paz se anuncia en el cielo.
+La cuarta antífona de la procesión dice que hay paz en la tierra.
+Se cotejaron de nuevo las pp. [130]–141 del Misal, incluidas las dos
+formas del Evangelio de la Misa y las condiciones para leer el Último
+Evangelio. Se conservan los límites de reproducción de los nn. 829, 831,
+836, 839 y 849.
+
+Se comprobaron los 164 versículos de Torres Amat que figuran en el
+cotejo, incluido Jn 12, 13. Se revisaron las ocho traducciones propias
+y los argumentos sobre la obediencia entre amigos, la petición de
+resucitar sin demora y la diferencia entre entristecerse por Cristo y
+entristecerse con él. El recuento de la exposición, con el criterio
+inicial, sigue dando 7743 palabras (327, 2909, 2073, 2200 y 234).
+Se mantienen la redacción y los créditos.
+
+Pasaron las pruebas de estructura, componentes, procedencia y contenido,
+incluidas las cuatro de español, las 31 citas, las 101 vinculaciones y
+las 48 filas de la cronología. La conversión de prueba con pandoc 3.11 y
+Markdown 3.11.4 conservó los 32 destinos y ambos avisos junto a cada uno
+de los textos 827, 838 y 843. Su SHA-256 es
+`745e979a4689f8937bc17d5a6ba0fec56a4eaed353ae70439df8ad538c492b86`.
+Esta comprobación de autor no incluye revisión independiente ni prueba
+impresa.
