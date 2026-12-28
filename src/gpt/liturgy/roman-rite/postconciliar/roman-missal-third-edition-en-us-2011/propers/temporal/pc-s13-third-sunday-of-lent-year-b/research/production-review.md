@@ -367,3 +367,29 @@ at 125 words per minute. There was no timed human delivery.
 The entrypoint remained current. Content schema, components, metadata,
 provenance, web declaration and homily preflight passed with 134
 bindings and six references. The speech and note are unchanged.
+
+## Reviews after integration, 28 December 2026
+
+In run `d6100a5bd1df3d59`, research review 5, study review 3,
+synthesis review 3 and homily review 2 passed. The inputs matched
+each review, including the 437 research files and 72 commentary
+links. The limits on direct collation of the printed books still
+apply. Two advisories remain. The study reviewer suggested explaining
+the optional procession at the first mention of a Lenten station
+(`STU-STATION-001`). The homily reviewer pointed to Augustine on
+John X.7 as a parallel to the example of Paul (`HOM-001`).
+
+In web review 2, GPT-6 Codex compared the study in Markdown and
+rendered HTML with the TeX. The reviewer checked all 39 appointed
+headings, three tables, both interpretations and their four senses,
+16 Challoner quotations and 83 linked notes. The review passed.
+A fresh conversion reproduced all 116,007 bytes of the study, SHA-256
+`b0db56ca7a96613357f5a0dbf7652a70616968bcfab5298eb9587b47518ac072`.
+
+The source and conversion checks passed for all three editions.
+The U.S. English catalog has one marker and the study, synthesis and
+homily links in order under Year B in the ChatGPT column. The three
+local alpha records match the declared outputs and the standing
+authorization `perpetual-public-repository-2026`. The synthesis and
+homily still need independent web inspection. This review covered
+no browser, live site or print edition.

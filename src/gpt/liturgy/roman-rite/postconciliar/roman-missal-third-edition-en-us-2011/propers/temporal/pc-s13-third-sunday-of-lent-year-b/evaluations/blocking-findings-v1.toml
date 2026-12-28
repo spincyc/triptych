@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -132,11 +132,3 @@ severity = "advisory"
 location = "sections/30-sign.tex:29, sections/40-trust.tex:23 and sections/90-apparatus.tex:14,21"
 problem = "The first use of ‘At a station’ leaves the reader to infer what sort of gathering is meant. The appendix mentions the procession and leaves the local choice open, but the Missal’s Lent no. 1 makes the separate gathering prayer and litany conditional on holding that procession."
 required_result = "Introduce the optional procession at first use, for example ‘When the people gather for a Lenten station and walk in procession to the church, the priest first prays at the gathering place.’ The appendix could label the choice ‘If a procession precedes Mass’ to make clear when the directions apply."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-002"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md line 772 (source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-apparatus.tex line 12)"
-problem = "The sunday-b row in Appendix: Liturgical Resolution names 'the Communion from Psalm 83' without a parenthetical Hebrew number or local numbering cue, whereas The Mass on the Third Sunday of Lent (line 41) labels the same Communion 'Psalm 84' (Hebrew numbering) and The Scripture passages and the prayers (line 269) prints 'Psalm 83 (84):4–5'. A reader comparing the two tables sees two different psalm numbers without an inline cross-reference in the branch table."
-required_result = "Update the sunday-b row in src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-apparatus.tex to read 'Psalm 83 (84)' so the branch table matches the dual psalm numbering used in The Scripture passages and the prayers and Scriptural Date and Location."

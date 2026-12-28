@@ -170,3 +170,33 @@ Pasaron las comprobaciones de archivos generados, componentes, metadatos,
 procedencia y contenido de la homilía, junto con la del esquema de los
 tres documentos. Se conservan el texto, la nota y los créditos. No se
 hizo prueba impresa.
+
+## Revisiones y edición local tras la integración, 28 de diciembre de 2026
+
+En la ejecución `0e0ccfc9973a3339` pasaron las revisiones independientes
+de la investigación (4), el estudio (3), la síntesis (3) y la homilía (2).
+Los archivos y las fuentes actuales coinciden con los de esas revisiones.
+Pasaron también las comprobaciones de los tres originales en TeX
+(`artifact-gates-0002`).
+
+La revisión de la síntesis dejó una observación bibliográfica
+(`SYN-ES-PS18-CREDIT`). En los encabezamientos de la primera exposición
+de san Agustín sobre el Sal 18 y de su exposición sobre el Sal 24,
+Augustinus.it acredita en ambos casos la traducción a José Cosgaya García
+y la revisión a Pío de Luis Vizcaíno. Se comprobaron las líneas 20–22 de
+las dos páginas (SHA-256 que comienzan por `9d885645` y `82576268`).
+Esta precisión corrige lo indicado en las entradas anteriores. Las
+referencias del estudio y de la síntesis aún mencionan al revisor
+solo en el Sal 24.
+
+GPT-6 (Codex) aprobó la edición web del estudio en `web-review-0002`
+tras cotejar el Markdown y el HTML con el original y las fuentes.
+La nueva conversión coincide byte por byte con la revisada. Su SHA-256
+es `eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8`.
+Se verificaron los tres registros locales de la edición alfa y los
+enlaces del año B en `es/library/novus-ordo-liturgy.md`.
+
+Las tres conversiones pasaron las pruebas de fidelidad. La síntesis
+y la homilía siguen pendientes de inspección web independiente.
+En esta etapa no se examinó la presentación en navegador, no se
+generaron archivos para imprimir ni se desplegó el sitio.
