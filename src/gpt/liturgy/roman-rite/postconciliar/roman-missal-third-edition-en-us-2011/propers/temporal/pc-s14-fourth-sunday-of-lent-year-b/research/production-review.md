@@ -348,3 +348,35 @@ Markdown 3.11.4 retained all 37 anchors in order. Its Markdown SHA-256
 was `b05254a11a9cd750893cbeae29bd7db169cdf0c439529742f2f7ec27d3e653c0`.
 Independent study and web reviews remain separate. No print export
 was made.
+
+## Reviews after integration · 28 December 2026
+
+In run `346f44981d8d4b52`, research review 4, study review 3,
+synthesis review 3 and homily review 2 passed. The research review
+covered 182 bindings and 101 admitted passages. The limits on the
+printed U.S. Exodus option and the use of the Sunday blessing at the
+ritual Mass remain. The study reviewer suggested spelling out ICEL at
+first use (`STU-ICEL-001`). The homily reviewer observed that “change of
+heart” could imply that Cyrus reversed an earlier decision. The reading
+says that the Lord stirred his heart (`HOM-CYRUS-001`).
+
+Web review 2 passed for the study. GPT-6 Codex compared the rendered
+HTML with the TeX, including the 37 appointments, both interpretations,
+51 chronology rows, 20 branch rows and 59 notes. The reviewer checked
+the 14 source links against saved copies. This review covered neither
+live responses nor browser layout. The fresh Markdown conversion matched
+the reviewed study byte for byte at SHA-256
+`b05254a11a9cd750893cbeae29bd7db169cdf0c439529742f2f7ec27d3e653c0`.
+
+The date evidence for 2 Paralipomenon 36:19 quotes two summaries from
+`src/sources/chronology/events.yaml` beginning “Nabuzardan arrived”.
+Both Douay verses put “came Nabuzardan” after the date. The reviewer
+recommended quoting the exact phrases and placing the references outside
+the quotation marks (`WEB-CHRONO-001`). The dates of his arrival remain
+distinct, the seventh day in 4 Kings 25:8 and the tenth in Jeremias 52:12.
+The shared labels and the reviewed manuscripts remain unchanged.
+
+The five reviews still match their inputs. The Year B catalog links
+and three local alpha records were verified. Separate inspection of
+the companion readers, the publication gate and site checks remain
+outstanding. No print edition or deployment was made here.

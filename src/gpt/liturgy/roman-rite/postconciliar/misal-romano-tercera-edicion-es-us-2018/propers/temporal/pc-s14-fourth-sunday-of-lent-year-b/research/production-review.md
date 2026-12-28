@@ -83,3 +83,32 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/1
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/1fdbc82b052351d6/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## 28 de diciembre de 2026 · Revisión después de la integración
+
+En la ejecución `1fdbc82b052351d6` se aprobaron de nuevo la investigación
+(3), el estudio (2), la síntesis (2) y la homilía (1). Los archivos
+actuales coinciden con los de esas revisiones. Se mantienen las salvedades
+sobre el Misal de altar y el Leccionario impreso. La revisión del estudio
+recomendó desarrollar las siglas USCCB y PL al primer uso (STU-001).
+
+La revisión web 1 detectó que los intervalos de versículos de la cronología
+ya se componían con semirrayas y que la copia examinada aún llevaba guiones
+(WEB-RANGES). Se repitió la conversión. La revisión independiente web 2
+aprobó el Markdown del estudio y su presentación local tras cotejarlos con
+las ocho secciones en TeX. Se comprobaron, entre otros datos, las 51 filas
+de la cronología. Una nueva conversión reprodujo los mismos bytes
+(SHA-256 `9eb0040676447ddd2c1047f171aa2e8262ddfe13e4e2cd59d5c4f5039bd77e5c`).
+
+La clave inicial explica B, A y R, pero omite la S que figura en la
+cronología junto a la antífona de entrada (WEB-ABBREVIATIONS-001).
+Según el [registro de la celebración](../instance/manifest.md), **S**
+designa el formulario dominical, común a la serie del año B (n.º 32) y
+a la opción del año A (n.º 31). El segundo escrutinio tiene su propio
+formulario ritual (R).
+
+Se verificaron las tres conversiones, los tres registros locales de la
+edición alfa y los enlaces del año B en el catálogo en español. Para la
+síntesis y la homilía solo consta la comprobación automática de las
+conversiones. Esta revisión no incluyó el navegador, el sitio publicado
+ni una edición impresa.
