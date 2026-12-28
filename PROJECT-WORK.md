@@ -13803,6 +13803,23 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
+**Missal research, 28 December 2026.** The [six follow-up investigations](docs/catholic-rites-deep-research-plan.md#six-follow-up-investigations-on-28-december-2026)
+cover Braga, Tournai, Bobbio, the Glagolitic Canon, Dominican and Maronite
+printings and six partial stages that had no link to a checked selection.
+All 70 partial stages now link to reviewed texts. The 84 selections contain
+2,530 units, including five matched passages in each of three Maronite
+printings and five speeches in each of two Glagolitic missals. The three
+Syriac cup narratives agree on the reading “pure”. The new comparison also
+corrects the 1594 spelling of “mystery”. The 1762 title and 1763 approbation
+describe one copy.
+
+The catalogue includes the 1600 printing at Venice. Tournai 1509 and 1527
+remain provisional. The [history](docs/catholic-rites-history.md) distinguishes
+direct readings from reports and records why the 1858 Armenian exemplar
+remains unidentified. The 519 open questions include the missing leaves
+and intermediate printings. Two local delivery archives hold 15 additional
+facsimile files. No publication was requested.
+
 **Batch 6 continuation, 27 December 2026.** The first six research tasks
 following the Phase 2 review cover the geography and permission registers,
 comparison links, the Bobbio and Tournai Canons, Glagolitic Roman books of

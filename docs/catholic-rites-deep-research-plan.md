@@ -1,6 +1,6 @@
 # Catholic Liturgical Rites & Eucharistic Books: Deep-Research Master Plan & Cross-Reconciliation Program
 
-**Status:** Active Master Research Plan (baseline audited `2026-12-03`; reconciled after December 2026 deep research, cold-review remediation, and Phase 2 audit on `2026-12-27`)
+**Status:** Active Master Research Plan (baseline audited `2026-12-03`; reconciled after December 2026 deep research, cold-review remediation, and Phase 2 audit on `2026-12-27`, updated `2026-12-28`)
 **Scope:** All six Catholic liturgical traditions (Latin, Byzantine, Alexandrian, West Syriac, East Syriac, Armenian), all 23 Eastern *sui iuris* Churches plus the Latin Church (Roman, non-Roman, regional uses, religious orders, and missionary/personal adaptations), from Patristic foundations (100–600) through contemporary postconciliar and synodal revisions (1962–2026).
 **Governing Authorities:** [`guidance/editorial.md`](../guidance/editorial.md), [`guidance/sources.md`](../guidance/sources.md), [`guidance/time-machine.md`](../guidance/time-machine.md), [`guidance/act-histories.md`](../guidance/act-histories.md), [`guidance/missals.md`](../guidance/missals.md), [`guidance/liturgical-text-publication-policy.md`](../guidance/liturgical-text-publication-policy.md), and [`docs/acta-missalis-publication.md`](acta-missalis-publication.md).
 **Prior Checkpoints:** [`workflows/reviews/missal-batch5-2026-10-22/REPORT.md`](../workflows/reviews/missal-batch5-2026-10-22/REPORT.md) and [`workflows/reviews/missal-cold-review-2026-11-25/REPORT.md`](../workflows/reviews/missal-cold-review-2026-11-25/REPORT.md).
@@ -15,11 +15,34 @@ The baseline figures below come from an audit executed on `2026-12-03` across Tr
 
 ---
 
+## Six follow-up investigations on 28 December 2026
+
+All **70 stages with partial text** now link to independently checked passages. The last six without a link were the White Monastery, Vienna 1858, two Carmelite calendars and two Carthusian offertories. Rome 1762 adds a seventh new selection. The two Glagolitic comparisons now cover five speeches apiece. Together these changes add **113 units**. Each [review](../src/sources/inventories/eucharistic-books/support/) specifies the pages and the limits of the reading.
+
+The [70 dossiers](../src/sources/inventories/eucharistic-stages/) have 2,029 stages (1,926 documented and 103 provisional), 1,704 transitions (1,657 documented and 47 provisional), 2,319 source entries and 519 questions. The transitions include 147 text collations, 802 primary descriptions, 721 scholarly descriptions and 34 bibliographic descriptions. The western catalogue has 1,540 candidates and 1,498 sources. The eastern catalogue has 458 records and 456 sources. With 133 legacy witnesses this gives 2,131 catalogue entries. The reader projects 2,452 entries.
+
+### Next research in priority order
+
+The first four tasks would narrow the dates of changes already visible between two editions. The last two require longer comparisons or manuscript work.
+
+| Order | Evidence in hand | Next source and question |
+| ---: | --- | --- |
+| 1 | [Braga 1558](../src/sources/inventories/eucharistic-research-reviews/braga-1558-2026-12-28.json). Photographs show the confession, the opening of the Canon and the shorter Palm Sunday ceremony at the door. | Read ff. 1r–v and 72r with adjoining leaves. Check the opening Hail Mary and blessing of branches against the published extracts and the 1538 book. |
+| 2 | [Dominican Venice 1600](../src/sources/inventories/eucharistic-research-reviews/dominican-1600-2026-12-28.json). The Florence images show the imprint and part of Advent I. The [1589 chapter](../src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json) orders the Last Gospel in Reichert V, p. 281. | Obtain the interior leaves of Sessa’s printing. Compare the Canon and the Masses beginning *Suscepimus Deus* and *Ecce Deus* with Venice 1596 and Rome 1603. |
+| 3 | [Maronite books](../src/sources/inventories/eucharistic-research-reviews/maronite-witnesses-2026-12-28.json). The short cues, Amen after the bread and abbreviated response are present by 1762. The words “and sanctified” over both gifts occur in 1908. | Start with Braidense GERLI. 0740 for 1716. Check the five Twelve Apostles passages in the Qozhaya editions and Beirut 1888. Date each change separately. |
+| 4 | [Tournai 1509 and 1527](../src/sources/inventories/eucharistic-research-reviews/tournai-intermediate-2026-12-28.json). Both stages remain provisional. The 1498 and 1540 Sunday headings differ, with the same limits for two Romans readings. | Confirm the Leuven shelfmark and identify copies of both editions. Compare the elevation, the crosses in *Unde et memores*, the Sunday headings and the eighth Sunday’s collect. |
+| 5 | [Western texts](../src/sources/inventories/eucharistic-research-reviews/western-constituents-2026-12-28.json). The 1483 and 1893 readings agree over the bread but differ in both invitations, the cup formula and the command. The two Carmelite calendars and Carthusian offertories also have checked limits. | Extend the Glagolitic reading to the intervening narrative and directions in the 1494, 1528 and 1531 books. Check the Carthusian changes against the 1582 *Ordinarium* and the 1603 missal. |
+| 6 | [Bobbio additions](../src/sources/inventories/eucharistic-research-reviews/bobbio-additions-2026-12-28.json) and [Eastern fragments and editions](../src/sources/inventories/eucharistic-research-reviews/eastern-fragments-2026-12-28.json). The bread blessings on f. 295v remain fragmentary. The Gregory fragment is checked from Lietzmann’s edition. Vienna 1858 names a Roman exemplar without its year. | Compare Bobbio’s hands and damaged lines with the manuscript and Gerbert I, p. 308b. Check the Sahidic passage against the manuscript leaf and seek the Roman exemplar of the Armenian edition. |
+
+The dated reports below preserve earlier totals. Section 2.0 gives the current figures.
+
+---
+
 ## Batch 6 continuation on 27 December 2026
 
-The [70 dossiers](../src/sources/inventories/eucharistic-stages/) now contain 2,026 stages (1,925 documented and 101 provisional), 1,696 transitions (1,651 documented and 45 provisional), 2,292 source entries and 519 questions. Of the 69 stages with partial text, 63 explicitly link to checked constituents. The six others concern the White Monastery, Vienna 1858, two Carmelite books and two Carthusian books. The western catalogue has 1,539 candidates and 1,483 sources. The eastern catalogue has 458 records and 453 sources. Together with the 133 legacy witnesses they give 2,130 catalogue entries. The generated reader catalogue contains 2,451 entries.
+The [70 dossiers](../src/sources/inventories/eucharistic-stages/) then contained 2,026 stages (1,925 documented and 101 provisional), 1,696 transitions (1,651 documented and 45 provisional), 2,292 source entries and 519 questions. Of the 69 stages with partial text, 63 explicitly linked to checked constituents. The six others concerned the White Monastery, Vienna 1858, two Carmelite books and two Carthusian books. The western catalogue has 1,539 candidates and 1,483 sources. The eastern catalogue has 458 records and 453 sources. Together with the 133 legacy witnesses they give 2,130 catalogue entries. The generated reader catalogue contains 2,451 entries.
 
-The six new selections add 71 units. The [text inventory](../src/sources/inventories/catholic-eucharistic-history-v1.toml) now has 77 checked constituents, 2,417 units, 295 comparisons and eight verified edition-parentage records. The transitions include 141 text collations, 801 primary descriptions, 720 scholarly descriptions and 34 bibliographic descriptions.
+The six new selections add 71 units. The [text inventory](../src/sources/inventories/catholic-eucharistic-history-v1.toml) then had 77 checked constituents, 2,417 units, 295 comparisons and eight verified edition-parentage records. The transitions include 141 text collations, 801 primary descriptions, 720 scholarly descriptions and 34 bibliographic descriptions.
 
 | Order | Evidence checked | Finding and next question |
 | ---: | --- | --- |
@@ -334,25 +357,25 @@ After every research or extraction wave, all new and modified records must pass 
 
 All numbers below were computed programmatically on `2026-12-03` across the live canonical tree (incorporating Batch 5, the `2026-11-25` multi-rite expansion, and the `2026-12-03` Wave-2 native-text/parentage additions).
 
-### 2.0 State on 2026-12-27 (Progression from 2026-12-03 and 2026-12-24)
+### 2.0 State on 2026-12-28 (Progression from 2026-12-03 and 2026-12-24)
 
-The detailed tables from 2.1 onward preserve the baseline audit of `2026-12-03` as it was taken. The summary table below tracks progression through the `2026-12-24` checkpoint ([report](../workflows/reviews/missal-preeminence-2026-12-23/REPORT.md)) to the live post-remediation state on **`2026-12-27`**:
+The detailed tables from 2.1 onward preserve the baseline audit of `2026-12-03` as it was taken. The summary table below tracks progression through the `2026-12-24` checkpoint ([report](../workflows/reviews/missal-preeminence-2026-12-23/REPORT.md)) to the live post-remediation state on **`2026-12-28`**:
 
-| What is counted | 2026-12-03 | 2026-12-24 | **2026-12-27** |
+| What is counted | 2026-12-03 | 2026-12-24 | **2026-12-28** |
 | --- | ---: | ---: | ---: |
 | Stage dossiers | 42 | 70 | **70** |
 | Traditions in the taxonomy | 278 | 370 | **375** |
-| Book stages | 569 | 1,736 (79 provisional) | **2,026 (101 provisional, 69 partial, 63 explicitly linked)** |
-| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) | **1,696 (573 revisions, 720 later witnesses, 372 receptions, 31 branches)** |
-| Transitions with texts compared (`text-collated`) | 38 | 68 | **141** (`30` transitions linking `146` comparison IDs, 7 explicit limits) |
+| Book stages | 569 | 1,736 (79 provisional) | **2,029 (103 provisional, 70 partial, all 70 linked)** |
+| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) | **1,704 (574 revisions, 727 later witnesses, 372 receptions, 31 branches)** |
+| Transitions with texts compared (`text-collated`) | 38 | 68 | **147** (`36` transitions linking `152` comparison IDs, 8 explicit limits) |
 | Declared gaps | 318 | 551 | **519** |
 | Relationships between rites | 92 | 287 (225 entities) | **307 (229 entities; 303 sources)** |
-| Source-hashed witness comparisons | 61 | 218 | **295** |
+| Source-hashed witness comparisons | 61 | 218 | **300** |
 | Cross-rite connection chains / parallels | 0 | 60 / 32 | **64 / 32** (`2` families) |
 | Latin acts | 59 | 219 | **219** (`216` Missal, `13` Holy Week, `10` shared) |
 | Eastern acts | not counted | 235 | **235** (`25` lines) |
-| Checked texts in the timeline (`text_versions` / files) | 47 | 71 / 74 | **77 / 77** (`2,417` units; `la` 51, `syr` 10, `grc` 4, `cu` 6, `hy` 3, `ar` 1, `cop` 1, `gez` 1) |
-| Mass-part change entries (`mass-parts-v1.toml`) | 0 | 2,467 on 66 pages | **3,437 on 66 uses** (`171` `set_aside`, `1,239` declared events, `0` unplaced) |
+| Checked texts in the timeline (`text_versions` / files) | 47 | 71 / 74 | **84 / 84** (`2,530` units; `la` 55, `syr` 11, `grc` 4, `cu` 6, `hy` 4, `ar` 1, `cop` 2, `gez` 1) |
+| Mass-part change entries (`mass-parts-v1.toml`) | 0 | 2,467 on 66 pages | **3,465 on 66 uses** (`171` `set_aside`, `1,240` declared events, `0` unplaced) |
 | Stories across rites | 0 | 100 | **100** (`17` themes, `24` churches, `107` connections) |
 
 ### 2.1 Corpus Baseline Totals
