@@ -269,8 +269,15 @@ does not transfer intact to the English readings.
   moves before others free him. Hidden grace enables confession,
   servants loosen bonds. Many of the Jewish witnesses believe.
   Chrysostom LXIV on 11:41–42 (I.14, 23380–23405) explains audible
-  thanks by the hearers' need to recognize the sender. Thomas 11
-  lect. 4 [87492] distinguishes Martha's last-day faith from the
+  thanks by the hearers' need to recognize the sender.
+- Thomas, *Super Ioannem* 11 lect. 1 [87489], on Jn 11:3 in both
+  Gospel forms, asks why the sisters report the illness without asking
+  Jesus to come and heal Lazarus. A friend seeks the other's good as
+  his own, so the sisters need only tell him of their brother's need.
+  Against Eliphaz (Job 4:7), Thomas insists that bodily suffering can
+  befall a friend of God. I compared the Latin selection with line 178
+  of the complete Corpus Thomisticum response for chapters 7–11.
+  Lect. 4 [87492] distinguishes Martha's last-day faith from the
   difficulty of the four days. Lect. 6 [87494] hears in the cry a
   foretaste of the last summons. Those unbinding Lazarus can touch
   him and recognize him. Thomas also develops Augustine's account of
@@ -325,8 +332,9 @@ both responses, distinguish broad inherited claims from the occasions.
   1048–1015 BC in that reckoning. The attribution row attaches to the
   opening group, the occasion also to 12–15 and R. 12a. The broad
   pre-Maccabean bound (before about 165 BC) is no individual date.
-  Ps 129's Clementine ascent title names nobody. Haydock's proposal
-  after David's sin is disputed. No particular composition sites or
+  Ps 129's Clementine ascent title names nobody. The Haydock edition
+  (p. 790, note on v. 1) credits Berthier with the disputed proposal
+  that David wrote it after his sin. No particular composition sites or
   new event dates follow from those headings.
 - Jer 31 has no local dateline. Egypt belongs to the remembered exodus.
   The enlargement after the first scroll about 604 BC is a book-level

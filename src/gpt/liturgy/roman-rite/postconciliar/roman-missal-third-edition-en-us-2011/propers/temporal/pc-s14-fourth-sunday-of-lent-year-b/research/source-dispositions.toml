@@ -529,7 +529,7 @@ source_fingerprint = "sha256:7b5b6f9f1453131e99da7e9b398ba8542e9acf2826f42d82f0c
 locus = "Super Io. 9, lect. 1 [87479]"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Blindness from birth and the washing. The electronic transcription and editorial revisions are reserved. No independent collation of a reusable printing was made for these words."
+reason = "The checked Latin selection under binding 182 covers John 9:1 alone. The full lecture through the washing at Siloam in verse 7 remains a restricted electronic witness. No reusable text of the full discussion has been collated."
 missing_criteria = ["redistributable Latin wording", "line or page collation of the selected argument"]
 scripture_extents = [{ token = "John", first_chapter = 9, first_verse = 1, last_chapter = 9, last_verse = 7 }]
 
@@ -2314,3 +2314,15 @@ relationship = "direct-exegesis"
 disposition = "admitted"
 reason = "The facsimile controls the three sentences on the pillar at 63 C–D. The other columns locate the five selections transcribed separately under the 1864 edition."
 passage_ids = ["passage.rabanus-maurus.commentaria-in-exodum.migne-google-work-facsimile.2-2-pillar"]
+
+[[sources]]
+id = "aquinas-ct-87479-blindness"
+binding_index = 182
+binding_sha256 = "390c8c9bd2018d6eb880bca1c8d913ac922aa053612ec4ac5d86be971033900c"
+source_id = "passage.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum.9.1-blindness"
+source_fingerprint = "sha256:8a15b8234421ebe682ff492b1ee6e3705be69a409abafb4aa0228c8e336fb3c4"
+locus = "Super Io. 9, lect. 1 [87479], from Sciendum est circa primum to filii irae"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin excerpt on blindness from birth agrees with the text at [87479] in the two identical HTML responses. It ends before Thomas addresses the disciples’ question and the washing at Siloam."
+passage_ids = ["passage.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-26-corpus-thomisticum.9.1-blindness"]
