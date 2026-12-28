@@ -63,3 +63,26 @@ long choices in the selector were shortened but the full titles remained
 visible on the page. The two Spanish chronology tables use English
 headings and descriptions. At 320 pixels each scrolled 304 pixels
 inside a 256-pixel column, bringing the last column into view.
+
+## Assembled site on 28 December
+
+The local site at `4aae214ddb` passed verification for GitHub Pages.
+All 64 readers and the four catalogs matched their site checksums. Each
+catalog linked to the intended language and edition. Every reader had
+a title, one main element and the alternate link for its own language.
+All 64 Markdown texts in the site data matched the review copies byte
+for byte. For Palm Sunday in 1962 the notices for 827, 838 and 843
+appeared next to their texts in both languages.
+
+Chromium opened all 64 installed pages at 320, 390 and 1280 pixels,
+192 checks in all. Every reader had a single revision time. All 5,730
+links within pages had destinations, including the 1,700 footnote
+returns. There were no duplicate identifiers or page overflows. The
+112 tables had the same distribution of widths as in the previews.
+All 82 wide tables at 390 pixels took focus and scrolled by keyboard.
+
+The corpus refresh and independent check of the reader indexes
+agreed on 263,204 files and 208,127 records. No release binding was
+stale. The [site measurements](compression.md) and the [native print
+comparison](print.md#native-compilation-on-28-december) refer to
+the same local revision. Live publication remains with the maintainer.

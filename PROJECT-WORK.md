@@ -32,8 +32,9 @@ The accompanying work covers the previous deployment at `352ee86a4a`,
 compressed site size, the qualification on the date of Revelation and
 initial independent print inspection of the twelve winter handbooks.
 
-Work is open on the assigned branch. Reserve the site build and deployment
-checks until after editorial work. No new publication is requested.
+Local work is complete. All 29 requirements passed. The maintainer
+will push the branch to main for publication. The entries below follow
+the work in order, ending with the verified local site.
 
 The [first Pages attempt](workflows/reviews/gpt-lent-to-palm-2027/deployment.md)
 for the winter publications failed during checkout of print partition 5.
@@ -318,6 +319,23 @@ research and web review inputs. The other 66 matched in full. The
 original decisions and all twenty study conversions remain unchanged.
 The site checks and the corpus index need a fresh run using the
 corrected sources.
+
+At `4aae214ddb` the corrected sources passed the source, chronology
+and deployment checks. The [assembled site](workflows/reviews/gpt-lent-to-palm-2027/readers.md#assembled-site-on-28-december)
+passed verification for GitHub Pages. All 64 readers matched their
+review copies across four catalogs. The corpus and reader index
+checks agreed. The [site budget](workflows/reviews/gpt-lent-to-palm-2027/compression.md#whole-site-on-28-december)
+passed at 850,883,180 bytes on disk and 573,251,582 bytes compressed.
+The four advisory warnings remain. All 384 local links checked in
+the reviews and audits resolved.
+
+All [eight print partitions](workflows/reviews/gpt-lent-to-palm-2027/print.md#native-compilation-on-28-december)
+ran again at the same revision. The verifier matched all 1,398
+editions to the local site. The print pagination findings and
+[limits of the Spanish witnesses](workflows/reviews/gpt-lent-to-palm-2027/witnesses.md)
+still apply. The separate historical source-family ledger carries
+368 unscreened units, including the 22 additions. No new push or
+deployment was made.
 
 ## Winter handbooks, guide corrections and maintenance
 

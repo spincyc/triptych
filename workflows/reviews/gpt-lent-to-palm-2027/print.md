@@ -185,3 +185,38 @@ times. Neither reader found clipped text or overlapping lines. In
 both languages pp. 1, 3 and 5 identify the centurion’s confession at
 Mark 15:39 as the end of the short Passion. Only the long reading
 continues to the burial at 15:47.
+
+## Native compilation on 28 December
+
+At `c294405406` eight local partitions of `tools/tpt native-print-compile`
+covered 1,398 different outputs and 31,036 pages. The first six
+partitions had 175 outputs each and the last two had 174 each. All
+1,048 pdfTeX and 350 XeTeX compilations passed. Each interrupted
+partition ran again to completion.
+
+The host lacked Latin hyphenation patterns. A private TeX tree used
+the Latin language definition from the runtime and the TeX Live
+[Latin patterns](https://ctan.math.illinois.edu/systems/texlive/tlnet/archive/hyphen-latin.tar.xz)
+(SHA-256 `86a7c4156d7ff06791c841bbc794732536d445eacb783742e6728eed5d16f04c`).
+The host rebuilt its XeLaTeX format there. A trial opened the host’s
+optional `texfonts.map` outside the declared files. The private
+configuration restricted font map lookup to the pdftex, dvips,
+dvipdfmx and xetex directories and the working directory. The
+check on files opened remained in force. All partitions reported
+different host bytes for `kanjix.map` and `pdftex.map` and located all
+29 runtime fonts.
+
+After the source corrections all eight partitions ran again at
+`4aae214ddb`, the revision of the local Pages build. The repository’s
+[print verifier](../../../.github/scripts/verify-native-print.py)
+matched the 1,398 receipts to the complete set of outputs and their
+render identities in the assembled site. The site key was
+`cf0034e68264c0a0e0025ddfa66b761c0d182aca14a40acedf0640ba4500aeb7`.
+There were 1,323 two-pass and 75 three-pass compilations.
+
+The two builds have different source dates. Every render identity
+and page count agreed. The 1,048 pdfTeX PDFs matched byte for byte.
+The 350 XeTeX PDFs differed in their file digests. Their extracted
+text with layout and the 96 dpi color renderings of all 1,912 pages
+agreed exactly. These comparisons leave the four pagination findings
+above open.

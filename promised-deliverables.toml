@@ -4,7 +4,7 @@ schema_version = 1
 id = "gpt-lent-to-palm-2027"
 owner = "PROJECT-WORK.md"
 promise = "Prepare 62 GPT readers from Lent II through Palm Sunday in English and U.S. Spanish, with source, deployment, size and print review."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "t22en"
@@ -282,7 +282,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "compression"
   criterion = "Reduce compressed site size without weakening the delivery checks. Record comparable measurements."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "workflows/reviews/gpt-lent-to-palm-2027/compression.md",
@@ -338,8 +338,16 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "integration"
   criterion = "Integrate the catalogs, source records, release bindings and 62 web editions. Check the local site, readers, indexes and deployment budgets after editorial work."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "workflows/reviews/gpt-lent-to-palm-2027/CYCLES.md",
+    "workflows/reviews/gpt-lent-to-palm-2027/readers.md",
+    "workflows/reviews/gpt-lent-to-palm-2027/containment.md",
+    "workflows/reviews/gpt-lent-to-palm-2027/print.md",
+    "workflows/reviews/gpt-lent-to-palm-2027/compression.md",
+    "PROJECT-WORK.md",
+  ]
 
 [[deliverables]]
 id = "gpt-winter-handbooks-and-maintenance-2026-12-26"

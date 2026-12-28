@@ -35,4 +35,25 @@ or engine at a time, at most 28,566,176 bytes in this sample.
 The focused checks passed 76 Python tests and 57 JavaScript tests.
 They include reconstruction, damaged or missing package data and the
 [existing rule for delivery of raw files](../../../guidance/web-data.md#native-print-pages-and-source-bundles).
-The complete site measurement belongs to the final publication check.
+
+## Whole site on 28 December
+
+The local Pages artifact at `4aae214ddb` includes the new publications
+and the work integrated from the main branch. The [previous local
+site](../gpt-winter-handbooks-2026-12-26/maintenance.md) was built
+at `8346b4ae31`. The two sites differ in content. The comparison of
+the same 955 editions above isolates the effect of the packaging change.
+
+| Measure | Previous site | Current site | Hard limit | Remaining |
+| --- | ---: | ---: | ---: | ---: |
+| Uncompressed bytes | 840,950,015 | 850,883,180 | 900,000,000 | 49,116,820 |
+| Compressed archive in bytes | 570,328,053 | 573,251,582 | 600,000,000 | 26,748,418 |
+| Files | 13,716 | 14,052 | 20,000 | 5,948 |
+| Largest file in bytes | 11,344,835 | 10,689,968 | 20,000,000 | 9,310,032 |
+
+The [Pages budget check](../../../.github/scripts/check-pages-artifact-budget.py)
+passed with four warnings. All four measures exceed the advisory
+thresholds. The largest file is a native TeX transport. The manifest
+and checksum file occupy 1,890,836 and 1,962,638 bytes respectively,
+each below five million bytes. The 14,051 entries in `SHA256SUMS`
+matched the files on disk. No threshold changed for this comparison.
