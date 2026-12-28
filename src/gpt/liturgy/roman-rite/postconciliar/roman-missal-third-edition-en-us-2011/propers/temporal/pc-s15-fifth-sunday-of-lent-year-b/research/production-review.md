@@ -331,3 +331,35 @@ Markdown SHA-256
 The printed-book limits and uncertainty about the Prayer over the
 People at the Ritual Mass remain. This check included no independent
 reader inspection or print export.
+
+## Homily · 28 December 2026 · derive-homily 2
+
+I read both studies and silently rehearsed *The tears of Jesus* for
+an adult U.S. parish assembly on 14 March 2027. The 30 paragraphs
+contain 1,367 words, an estimated 10 minutes 56 seconds at 125 words
+per minute. I compared the openings and invitations for Lent I–IV.
+Here the listener who wants reassurance at a hospital bed can hear
+faith in a frightened request to pray. In John 12:26–27 Jesus speaks
+of his own distress immediately after promising his
+servant a place with him. The closing assurance concerns the Son's prayer for believers
+in Chrysostom's account, without predicting recovery.
+
+I rechecked Lectionary 35, Challoner at John 12:27, the Sunday
+Collect and Prayer after Communion in the Latin Missal (2002,
+pp. 255–256), Augustine LI.9–11 and LII.1–3, Chrysostom on John LXVI
+and Hebrews VIII.3, and Thomas on Hebrews 5, lectures 1–2, and
+John 12, lecture 5. The argument follows the interpretation on
+obedience, with the visitors and harvest from the one on gathering.
+The added selection on John 11:3 concerns the Year A Gospel. Berthier's
+conditional attribution of Psalm 129 and Witham's dates for Romans
+and Hebrews (Haydock edition, pp. 790, 1478, 1581) affect no claim
+in the speech. The text and authorship record stand unchanged.
+
+Assembly, content schema, component, generation metadata, web
+declaration and homily preflight checks passed. The 60 bindings
+include 38 restricted sources. All six references are used.
+The isolated conversion preserved the spoken text and differed
+from the first conversion only in its revision line. Markdown SHA-256
+`c585219e24d8dfbb9d511bc40d0960a5d7ec85881bef009cf40777df96a4afef`.
+Printed-book limits remain. This check included no timed human
+delivery, independent reader inspection or print export.

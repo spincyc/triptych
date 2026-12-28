@@ -221,3 +221,30 @@ para las tres ediciones. La conversión a Markdown solo difiere de la
 prueba anterior en la línea de última revisión. Su huella SHA-256 es
 `e7bc5d941794a376a399dfa97acd7b07dc4dd4f51cf11554519245c11b20e640`.
 Queda pendiente la revisión independiente. No se preparó prueba impresa.
+
+## Homilía en español después de la integración · derive-homily-0001
+
+Se releyeron los dos estudios y la homilía para la asamblea parroquial
+hispana de adultos. La lectura de prueba fue silenciosa. Las 1425
+palabras, a 130–140 por minuto, dan una duración estimada de 10 min
+11 s a 10 min 58 s. Se comparó la invitación con las de los cuatro
+domingos anteriores. Aquí se pide rezar con el enfermo que vuelve a
+pedir alivio. Según Mc 14, 36-39, Jesús ya había aceptado la voluntad
+del Padre cuando repitió su súplica. De ahí que la insistencia del
+enfermo sea compatible con la aceptación de la voluntad de Dios.
+
+En las dos formas de la Pasión de la página española de la USCCB del
+21 de marzo se comprobó la pausa entre Mc 15, 37 y 38. El relato del
+huerto solo se proclama en la forma larga. Se cotejaron las diferencias
+señaladas en la nota con Torres Amat, IV, cols. 73–76. Se comprobó
+además la segunda oración de Jesús en Mt 26, 42 (col. 42) y su uso
+en la Comunión (Misal latino, n. 25). La explicación de la ofrenda
+del Rey y de su angustia concuerda con Beda, sobre Mc 15, 26. 31-32
+y Mc 14, 33-36. La petición de resucitar pronto procede de Agustín,
+primera exposición del salmo 21, 20.
+
+Pasaron las 17 comprobaciones de contenido de la homilía, las de
+componentes, generación y procedencia, la validación del manifiesto y
+la conversión de prueba de las tres ediciones. Se conservan el texto
+y las atribuciones. Siguen pendientes los cotejos impresos indicados
+en la nota y la nueva revisión independiente.
