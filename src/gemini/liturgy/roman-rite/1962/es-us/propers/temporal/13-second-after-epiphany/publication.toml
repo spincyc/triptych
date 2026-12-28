@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Segundo Domingo después de Epifanía (1962)"
+
+[document.main]
+pdftitle = "Segundo Domingo después de Epifanía: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para Dominica II post Epiphaniam en el Missale Romanum de 1962 (domingo 17 de enero de 2027)"
+title = "Segundo Domingo después de Epifanía"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica II post Epiphaniam})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica II post Epiphaniam}, II clase"
+occasion-line = "Domingo 17 de enero de 2027 --- Calendario Romano General universal (Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-creator-word-in-flesh-and-first-miracle" },
+  { component = "lane-six-waterpots-from-letter-to-gospel-wine" },
+  { component = "lane-maternal-intercession-obedience-and-forensic-sign" },
+  { component = "lane-one-body-diverse-gifts-and-catholic-jubilation" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Segundo Domingo después de Epifanía: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para Dominica II post Epiphaniam en el Missale Romanum de 1962 (domingo 17 de enero de 2027)"
+title = "Segundo Domingo después de Epifanía"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica II post Epiphaniam})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica II post Epiphaniam}, II clase"
+occasion-line = "Domingo 17 de enero de 2027 --- Calendario Romano General universal (Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Segundo Domingo después de Epifanía: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para Dominica II post Epiphaniam en el Missale Romanum de 1962 (domingo 17 de enero de 2027)"
+title = "Segundo Domingo después de Epifanía"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica II post Epiphaniam})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica II post Epiphaniam}, II clase"
+occasion-line = "Domingo 17 de enero de 2027 --- Calendario Romano General universal (Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

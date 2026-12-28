@@ -1,0 +1,506 @@
+# Vínculos de fuentes para el Segundo Domingo después de Epifanía (Missale Romanum de 1962, es-US).
+# Todos los source_id y source_fingerprint fueron verificados mecánicamente contra src/sources/ el 2026-12-28.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/13-second-after-epiphany"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "lead"
+states = ["cataloged"]
+loci = ["Proprium de tempore, Dominica II post Epiphaniam, pp. impresas 43-45 (PDF pp. 124-126, unidades 296-305); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"]
+context = "Facsímil PDF remoto de la edición típica vaticana de 1962 (storage=remote, rights=unresolved); consultado mediante los pasajes colacionados de imágenes de página registrados para las tres oraciones, la Epístola, los cinco propios cantados, las Rubricae generales Missalis y el Canon Communicantes."
+notes = "Control facsimilar remoto; los cuerpos latinos preexistentes viajan lícitamente bajo 17 U.S.C. 103(b) junto con los misales en dominio público anteriores a 1931 (Pustet 1862, Tours Mame 1922)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-2-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada sobre imagen de página de la edición típica de 1962 verificando la Colecta (Omnipotens sempiterne Deus, qui caelestia, p. 44, n. 297), la Secreta (Oblata, Domine, munera, p. 45, n. 303) y la Poscomunión (Augeatur in nobis, p. 45, n. 305)."
+source_fingerprint = "sha256:07bb7b324d7a61282e1707308102900ccba56554c30bb413f99b61caf8acdbea"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.primary-epiphany-2-epistle-word-collation-2026-10-20"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada sobre imagen de página de 1962 verificando palabra por palabra la Epístola adaptada Rom 12, 6-16 (p. 44, n. 298), concluida a mitad del v. 16 en humilibus consentientes."
+source_fingerprint = "sha256:c51681feebeb0809aa05f84cbb438e0616200e5b4d352483a47a0cc733fbec22"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada sobre imagen de página de 1962 verificando los cinco propios cantados de Dominica II post Epiphaniam (Introito, Gradual, Aleluya, Ofertorio y Comunión, pp. 43-45, PDF pp. 124-126)."
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Rubricae generales Missalis Romani de 1962 nn. 427-434 (Gloria Patri, Gloria in excelsis, límite de conmemoraciones en domingo), 471 (Aleluya), 475 (Credo en domingo), 480-499 (Secreta y Prefacio de la Santísima Trinidad), 501 (Communicantes común) y 507-510 (Ite missa est, Último Evangelio)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación visual registrada del Canon de 1962 (p. 302, n. 1090), confirmando el Communicantes común con la inserción de san José del 13 de noviembre de 1962."
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-72"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 72 y 72 b (AAS 52, p. 607): cierra el Tempus Epiphaniae el 13 de enero inclusive y sitúa el 17 de enero de 2027 en el Tempus per annum post Epiphaniam."
+source_fingerprint = "sha256:37abf048c30660e7045a5e45dcfc5787d6ef86bb888e769b8aa66fcc73cb54db"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Tabla de precedencia (AAS 52, pp. 610-612): coloca los domingos de II clase en la fila 15 por encima de las fiestas de santos de III clase (san Antonio, abad, 17 de enero) en la fila 24."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 109 (AAS 52, p. 615): distingue conmemoraciones privilegiadas y ordinarias; confirma la omisión total sin conmemoración de san Antonio, abad (III clase), bajo RG 111 b en domingo de II clase."
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616): norma de conclusiones de las oraciones (Per Dominum nostrum Jesum Christum en Colecta, Secreta y Poscomunión dirigidas al Padre)."
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica II post Epiphaniam, fols. impresos 37-39, líneas 17405-17590"]
+context = "Misal latino en dominio público anterior a 1931 (Pustet Ratisbona 1862) que corrobora íntegramente el formulario de Dominica II post Epiphaniam y documenta variantes ortográficas y de puntuación frente a 1962."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.adapted-primary-readings-la-checked-e3a67098"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica II post Epiphaniam, Lectio Epistolae ad Romanos (Rom 12, 6-16), p. impresa 53, PDF p. 167, líneas 125-135"]
+context = "Testigo latino en dominio público anterior a 1931 (Tours Mame 1922) que corrobora independientemente la Epístola adaptada Rom 12, 6-16 concluida en humilibus consentientes."
+source_fingerprint = "sha256:73b8db18243b8ce0fa2442202f4639612183e4288252f83d9dc54ce15876a5e6"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo latino en dominio público (Tours Mame 1922, pp. 335-336, PDF pp. 449-450) que verifica palabra por palabra la Praefatio de Ssma Trinitate contra 1962 n. 1082 (p. 293)."
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo latino en dominio público (Tours Mame 1922, p. 341) que verifica el cuerpo histórico del Communicantes común (grafía Per eumdem frente a Per eundem en 1962)."
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.epiphany-2-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que concilia Pustet 1862 con la colación de imagen de 1962 para la Colecta Omnipotens sempiterne Deus, qui caelestia."
+source_fingerprint = "sha256:eafb1bd6d465999294468ce52d5fe55a2390b67a9d116d427807b2a806a60a9f"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.epiphany-2-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que concilia Pustet 1862 con la colación de imagen de 1962 para la Secreta Oblata, Domine, munera."
+source_fingerprint = "sha256:74fe50ecd7386355a114be40920db303cef5d5430855812635e4703282c89689"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.epiphany-2-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que concilia Pustet 1862 con la colación de imagen de 1962 para la Poscomunión Augeatur in nobis."
+source_fingerprint = "sha256:826f0288b8024e9d321c00c59e8b287374f76cd225607c244a020cf2f511afde"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.primary-epiphany-2-epistle"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que concilia Tours Mame 1922 con la colación de imagen de 1962 para la Epístola adaptada Rom 12, 6-16."
+source_fingerprint = "sha256:cf13c394d6168d9b09d63eb2406ea3e5ec52de7a9a0266af60da723eaa14ee73"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial que concilia los misales anteriores a 1931 con la colación de imagen de 1962 para los cinco propios cantados de Dominica II post Epiphaniam."
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Suplemento del Hadrianum (tras el prefacio Hucusque), VIIII. Dominica II post Theophania, p. impresa 164, fol. 160r (líneas 10488-10501)",
+  "Hadrianum papal propio, In Natale Domini ad Sanctum Petrum, Super oblata, p. impresa 11, fol. 15r (líneas 2834-2836)",
+]
+context = "Sacramentario Gregoriano Hadrianum (ed. H. A. Wilson, 1915): el Suplemento tras Hucusque atestigua las tres oraciones dominicales bajo Dominica II post Theophania (p. 164, fol. 160r) y el Hadrianum papal propio atestigua la Secreta gemela del día de Navidad (p. 11, fol. 15r)."
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Apéndice gelasiano del siglo VIII, p. impresa 321 (Gerbert p. 19), Dominica II post Theophaniam, líneas 27399-27406"]
+context = "Apéndice del siglo VIII del Sacramentario Gelasiano antiguo (ed. H. A. Wilson, 1894, p. 321, Gerbert p. 19) que atestigua por sus íncipits las tres oraciones para Dominica II post Theophaniam."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Ps.65.1-5",
+  "Ps.65.16-20",
+  "Ps.106.17-22",
+  "Ps.148.1-5",
+]
+context = "Base de la Vulgata Clementina para los Salmos 65 (66), 106 (107) y 148, estableciendo las adaptaciones litúrgicas exactas del Introito, Gradual, Aleluya y Ofertorio."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Rom.12.6-16"]
+context = "Base de la Vulgata Clementina para Rom 12, 6-16, verificando el íncipit litúrgico Fratres, la supresión de autem y el corte exacto en humilibus consentientes."
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["John.2.1-11"]
+context = "Base de la Vulgata Clementina para Jn 2, 1-11, verificando el íncipit In illo tempore en reemplazo de Et die tertia y la condensación litúrgica de la antífona de Comunión (vv. 7-11)."
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Ps.65.1-4",
+  "Ps.65.16",
+  "Ps.106.18-21",
+  "Ps.148.1-2",
+]
+context = "Texto bíblico de estudio en dominio público en español (Félix Torres Amat, Barcelona 1883-1884, transcripción Emendatio CC0 1.0) para los Salmos 65 (66), 106 (107) y 148."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Rom.12.6-16"]
+context = "Texto bíblico de estudio en dominio público en español (Félix Torres Amat, 1883-1884, CC0 1.0) para Rom 12, 6-16, respetando el corte litúrgico del Misal de 1962."
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["John.2.1-11"]
+context = "Texto bíblico de estudio en dominio público en español (Félix Torres Amat, 1883-1884, CC0 1.0) para Jn 2, 1-11 (Evangelio y Comunión)."
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "8.1",
+  "9.1",
+]
+context = "San Agustín de Hipona, In Iohannis Evangelium Tractatus VIII y IX (PL 35, latín, CC BY-SA 4.0): lluvia mudada en vino cada año, refutación de maniqueos y astrólogos, dos naturalezas en Jn 2, 4, seis edades de la profecía y medidas binas vel ternas (Trinidad y catolicidad)."
+source_fingerprint = "sha256:e9fa51e69d508ddf56c998e057b5bd066f03e9e6a36ff8e0221db5ffb457971d"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.print-checked-chapters-3a3c339a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["6.14"]
+context = "San Agustín de Hipona, De Genesi ad litteram VI, 14 (CSEL 28.1, latín, CC BY-SA 4.0): las razones causales creadas son aptas tanto para el curso temporal ordinario como para la abreviación súbita del agua en vino."
+source_fingerprint = "sha256:4282332df6e41bb465522db7393de5322f660a7d89c36332c64183931a70e504"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-7-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["65.1-3,9,21"]
+context = "San Agustín de Hipona, Enarrationes in Psalmos, Sal 65 (66), §§ 1-3, 9 y 21 (PL 36, latín): cántico de resurrección para los gentiles, júbilo sin palabras de la Iglesia católica frente al aullido cismático, paso de humildísimo a Altísimo y temor de Dios que abre los oídos."
+source_fingerprint = "sha256:7289d79f8428d23775869d315a8ae28bd3ef0462eb7dff0a8cf2185380c6c43c"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["106.11"]
+context = "San Agustín de Hipona, Enarrationes in Psalmos, Sal 106 (107), § 11 (PL 37, latín): el hastío espiritual (fastidium) como corrupción del ánimo sanada cuando Dios envía su Palabra."
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.1857-oxford-vi.psalm-148-4-de2b7973"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["148.4"]
+context = "San Agustín de Hipona, Enarratio in Psalmum 148, § 4 (ed. Oxford 1857 en dominio público, expuesto estrictamente en prosa indirecta sin cita en bloque): el peregrino que gime en el destierro de esta vida suspirando por la Jerusalén celeste."
+source_fingerprint = "sha256:d5a1c003090220d690d7f10627b107a2566df326c88fb1390f28795154884878"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.complete-normalized-f4947432"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "21",
+  "22",
+]
+context = "San Juan Crisóstomo, Homiliae in Ioannem XXI y XXII (PG 59, griego, CC0 1.0): respuesta pedagógica en Jn 2, 4 evitando sospecha de componenda doméstica, soberanía sobre la hora, verificación mediante tinajas de purificación, sirvientes testigos y maestresala sobrio, y conversión de voluntades frías como agua."
+source_fingerprint = "sha256:1507868dba127b794a6514f0003f8bade5b565092aa495ed08a9a0c04d18fbcc"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.complete-normalized-71d37424"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "21",
+  "22",
+]
+context = "San Juan Crisóstomo, Homiliae in Epistolam ad Romanos XXI y XXII (PG 60, griego, CC0 1.0): dones diferentes (no mayores ni menores), vaso de la fe, misericordia alegre que quita la vergüenza al pobre, bendecir al perseguidor como obra angélica, alegrarse con el que se alegra contra la envidia y condescender personalmente con los humildes."
+source_fingerprint = "sha256:ccf48aafab5a87b7d96fdcdd43f9b97809aa4afa03938c25903f3b98600cad6f"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["148.1-4"]
+context = "San Juan Crisóstomo, Expositio in Psalmos, Sal 148, 1-4 (PG 55, griego, CC0 1.0): un solo coro de la creación sensible e inteligible que refuta la hipótesis de dos creadores e identifica las virtudes celestes con Querubines y Serafines."
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.complete-normalized-793d5bb5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2"]
+context = "San Cirilo de Alejandría, Commentarius in Ioannem II, 1 (PG 73, griego, CC0 1.0): santificación de la generación humana y revocación de Gn 3, 16, suave dilación y reverencia filial hacia su Madre, Galilea de los gentiles acogiendo al Esposo y obispos figurados en el maestresala."
+source_fingerprint = "sha256:ed47893fcd541d408ec40e673768035afa2fc4d89d9c3e5fa2545f83fece336a"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.spanish-6d4d4642"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "3.11.5",
+  "3.16.7",
+]
+context = "San Ireneo de Lyon, Adversus Haereses III, 11, 5 y III, 16, 7 (traducción española publicada de Sabbatismus, CC BY-SA 4.0): Cristo hace el mejor vino del agua creada refutando a los gnósticos (III, 11, 5) y frena la prisa intempestiva de María mirando hacia la hora de la Pasión preconocida por el Padre (III, 16, 7)."
+source_fingerprint = "sha256:87065e071fc60e8eb1e8b7e6975955bf10682d47523568babbd62253ce711e19"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.collated-latin-fd81c9d6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "8",
+  "9",
+]
+context = "San Gaudencio de Brescia, Tractatus VIII-IX (PL 20, latín, CC BY-SA 4.0): el Médico celeste entra en una casa de bodas para atestiguar contra los maniqueos que el mismo Dios instituyó el matrimonio y honró la virginidad en María; simbolismo del tercer día y de Caná de Galilea."
+source_fingerprint = "sha256:27c00d6b5d14d80efc2fbafa705acde5445d40cfe17888f3b7e37c97a639c126"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.spanish-paragraphs-31d83f98"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "65.1-20",
+  "148.1-14",
+]
+context = "San Hilario de Poitiers, Tractatus super Psalmos, Sal 65 y Sal 148 (traducción española publicada de Sabbatismus, CC BY-SA 4.0): contraste entre el iubilum pastoril latino y el grito militar griego alalagmos (Sal 65), y alabanza cósmica refutando el azar, el panteísmo y el culto a los elementos (Sal 148)."
+source_fingerprint = "sha256:c80f1c436336a41b50a7f7537a5c248a1af9cbefb735f419121000b920ec34e3"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "65.1-20",
+  "148.1-14",
+]
+context = "San Hilario de Poitiers, Tractatus super Psalmos (CSEL 22, latín, CC BY-SA 4.0): control latino paralelo del contraste iubilum/alalagmos, de la lectura vetus latina Altissime en Sal 65, 4 y del himno de creación liberada en Sal 148."
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "65",
+  "106",
+]
+context = "San Atanasio de Alejandría, Expositiones in Psalmos (PG 27, griego): el alalagmos del Sal 65 como himno epinicio sobre los príncipes derrotados de este mundo, y los vv. 1-19 y 22 del Sal 106 sobre las naciones reunidas desde los cuatro confines (con resultado negativo documentado: omite el v. 20)."
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek.complete-normalized-263b5738"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1.5"]
+context = "San Gregorio de Nisa, In Inscriptiones Psalmorum I, 5 (PG 44, cols. 449-452, griego, CC0 1.0): división quíntuple del Salterio como ascenso que culmina en el quinto libro con la doxología universal de todo aliento."
+source_fingerprint = "sha256:1805078bdf157eb4c5e0ec19a85fd5f32d2891891a87feeb6bcfee212f54dccf"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Homilia XIII (In Dominica II post Epiphaniam, Migne PL 94, cols. 68-74; CCSL 122 Hom. I, 14)"]
+context = "San Beda el Venerable, Homilia XIII (PL 94 cols. 68-74 = CCSL 122 Hom. I, 14; texto OCR sin colación facsimilar directa, expuesto en prosa indirecta): refutación de Taciano y Marción, los tres grados de castidad, el Esposo saliendo del tálamo virginal (Sal 18, 6), las seis edades y el architriclinus como perito en la Ley (Nicodemo, Gamaliel o Pablo)."
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-15-corpus-thomisticum.john-2-lectio-1-79df5eb2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2.1"]
+context = "Santo Tomás de Aquino, Super Evangelium Ioannis Lectura, cap. 2, lect. 1 (Corpus Thomisticum, latín): triple Epifanía, triple vino faltante (justicia, sabiduría y caridad), refutación de maniqueos, valentinianos, helvidianos y priscilianistas, Agustín frente a Crisóstomo en Jn 2, 4, tres razones del agua preexistente y legisperitus (Nicodemo, Gamaliel, Pablo)."
+source_fingerprint = "sha256:bde110fb315ad9fa10fc4609ba95cd99272a1cf048a8870f3fa13fab5576441c"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4040-text-22082723"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "III.43.3.corpus",
+  "III.43.3.reply-1",
+  "III.44.4.corpus",
+]
+context = "Santo Tomás de Aquino, Summa Theologiae III, q. 43, a. 3 y q. 44, a. 4 (ed. leonina / Corpus Thomisticum, latín): conveniencia de comenzar los milagros en la edad perfecta en Caná y de obrar prodigios sobre criaturas irracionales para manifestar el dominio divino universal."
+source_fingerprint = "sha256:90468a8a923c37ce9269639d216633e12f5fb3a7c60468cdffb545bf7b32405b"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-checked-psalms-9d4c0839"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Explanatio in Psalmos, t. I (París: Vivès, 1874), pp. 416-419: Sal 65 (66), titulus y explicationes 1, 3-4, 5 y 15-16"]
+context = "San Roberto Belarmino, Explanatio in Psalmos, t. I (París: Vivès, 1874, latín verificado contra facsímil, dominio público): Sal 65 (66), tres modos de alabanza (júbilo interior, salterio y voz humana) y el temor de Dios que suelta los pies y abre los oídos (v. 16, explicatio 15)."
+source_fingerprint = "sha256:8667d04435f0d3a444d79227787e618783305ebc503ea61dc3598c933ea0706e"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-checked-psalms-b61ccb30"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Explanatio in Psalmos, t. II (París: Vivès, 1874), pp. 235-236: Sal 106 (107), explicatio 17-22",
+  "Explanatio in Psalmos, t. II (París: Vivès, 1874), p. 470: Sal 148, explicatio 1-2",
+]
+context = "San Roberto Belarmino, Explanatio in Psalmos, t. II (París: Vivès, 1874, latín verificado contra facsímil, dominio público): Sal 106 (107), 20 (curación por la sola palabra soberana, Sab 16, 12, misión del Verbo encarnado y hastío del alma; citado en traducción propia directa del latín) y Sal 148, 1-2 (invitación afectuosa a las milicias angélicas, citando a Crisóstomo y Lc 2, 13)."
+source_fingerprint = "sha256:fa54fa3eb870817ddea820a7a048d28e07480f7dce352205691f15a64e4bf6d6"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-ad-romanos.2026-sophia-scriptura-pg82-greek.complete-normalized-44e3165d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Chapter 12"]
+context = "Teodoreto de Ciro (escritor eclesiástico de apoyo; censura de los Tres Capítulos en Constantinopla II [553] declarada en el alcance), Interpretatio Epistolae ad Romanos cap. 12 (PG 82, griego): adhesión a las buenas obras con el afecto como cola y fervor diligente que alimenta como leña el fuego del carisma."
+source_fingerprint = "sha256:02c8de2d072fc78e0221ee2fabc7730fc556ee59c4d55e9bbc9b35322960080f"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.complete-reading-text-54010a96"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Ioannem, cap. 2, v. 4 (latín, CC0 1.0)"]
+context = "Cornelio a Lápide (escritor eclesiástico de apoyo), Commentarius in Ioannem 2, 4 (latín): pondera a san Cirilo y san Bernardo frente a san Juan Crisóstomo y distingue la libertad de las obras teándricas respecto del afecto terreno."
+source_fingerprint = "sha256:ea0f0e995476d4ede035c5e8986a2dd3788705a8205612fcf5abc2ad30a1ce8b"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-epistolam-ad-romanos.lapide-org-latin.complete-reading-text-0bde5c7c"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Romanos, cap. 12, v. 6 (latín, CC0 1.0)"]
+context = "Cornelio a Lápide (escritor eclesiástico de apoyo), Commentarius in Romanos 12, 6 (latín): señala el hebraísmo participial de Habentes y el ordenamiento de los oficios eclesiales y dones comunes."
+source_fingerprint = "sha256:965f09e349c389dd03397273cd51e3015e976be01136ba47c1d65d372cd5619a"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Liber Sacramentorum (ed. inglesa The Sacramentary, vol. 1, Londres 1924, prosa indirecta), pp. 409-411 (Segundo Domingo después de Epifanía)"]
+context = "Beato Alfredo Ildefonso Schuster, O.S.B., Liber Sacramentorum vol. 1, pp. 409-411 (expuesto en prosa indirecta sin citas en bloque): historia estacional de san Eusebio, sentido comprensivo de Jn 2, 4 mirando a la Eucaristía tres años después y enlace de la antífona de Comunión con la Sangre eucarística."
+source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
+verified_on = "2026-12-28"
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-djvu-text-9996de6d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["vol-iii-p-256"]
+context = "Dom Próspero Guéranger, O.S.B. (siervo de Dios, testigo de apoyo; expuesto en prosa indirecta sin citas en bloque), El Año Litúrgico vol. 3, pp. 256-263: Caná como tercer misterio de la Epifanía que completa la fe (Estrella) y la pureza (Jordán) con la unión nupcial en la caridad."
+source_fingerprint = "sha256:e36ea495e4314c86beee45f0cec38a335f90d8508a424bfa57d0527d7c5a4b7f"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Mitrale, libro V, cap. 10 (Migne PL 213, cols. 240-241, Dominica secunda post Epiphaniam)"]
+context = "Sicardo de Cremona (escritor eclesiástico de apoyo; OCR latino PL 213 sin colación facsimilar directa, expuesto en prosa indirecta), Mitrale V, cap. 10: solo Dios puede cambiar la naturaleza y reparar nuestra corrupción en gloria, reuniendo los cantos, la Epístola de carismas y la Comunión."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"

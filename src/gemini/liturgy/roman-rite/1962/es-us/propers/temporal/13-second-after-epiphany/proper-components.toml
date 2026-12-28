@@ -1,0 +1,536 @@
+schema = 2
+appointed_text_completeness = "complete"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/01-opening.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/02-appointed-text.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/03-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "lane-creator-word-in-flesh-and-first-miracle"
+kind = "interpretive-lane"
+path = "sections/04-lane-creator-word-in-flesh-and-first-miracle.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-six-waterpots-from-letter-to-gospel-wine"
+kind = "interpretive-lane"
+path = "sections/05-lane-six-waterpots-from-letter-to-gospel-wine.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-maternal-intercession-obedience-and-forensic-sign"
+kind = "interpretive-lane"
+path = "sections/06-lane-maternal-intercession-obedience-and-forensic-sign.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-one-body-diverse-gifts-and-catholic-jubilation"
+kind = "interpretive-lane"
+path = "sections/07-lane-one-body-diverse-gifts-and-catholic-jubilation.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "comparison"
+kind = "terminal-apparatus"
+path = "sections/08-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = [
+  "lane-creator-word-in-flesh-and-first-miracle",
+  "lane-six-waterpots-from-letter-to-gospel-wine",
+  "lane-maternal-intercession-obedience-and-forensic-sign",
+  "lane-one-body-diverse-gifts-and-catholic-jubilation",
+]
+references = []
+
+[[components]]
+key = "study-chronology"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "study-scope"
+kind = "terminal-apparatus"
+path = "sections/09-scope.tex"
+modes = ["research"]
+element_keys = []
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "study-references"
+kind = "terminal-apparatus"
+path = "sections/10-references.tex"
+modes = ["research"]
+element_keys = []
+depends_on = [
+  "proper-treatment",
+  "lane-creator-word-in-flesh-and-first-miracle",
+  "lane-six-waterpots-from-letter-to-gospel-wine",
+  "lane-maternal-intercession-obedience-and-forensic-sign",
+  "lane-one-body-diverse-gifts-and-catholic-jubilation",
+  "comparison",
+  "study-scope",
+]
+references = []
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/11-concise-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/12-concise-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory"]
+references = []
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/13-concise-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory", "concise-overview"]
+references = []
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/14-concise-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-themes"]
+references = []
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/15-concise-apparatus.tex"
+modes = ["synthesis"]
+element_keys = []
+depends_on = ["concise-commentary"]
+references = []
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/20-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/21-homily-note.tex"
+modes = ["homily"]
+element_keys = []
+depends_on = ["homily-spoken"]
+references = []
+
+[[lanes]]
+key = "creator-word-in-flesh-and-first-miracle"
+authors = [
+  "Augustine of Hippo",
+  "Cyril of Alexandria",
+  "Irenaeus of Lyons",
+  "Gaudentius of Brescia",
+  "Thomas Aquinas",
+  "John Chrysostom",
+  "Hilary of Poitiers",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Cyril of Alexandria",
+  "Irenaeus of Lyons",
+  "Gaudentius of Brescia",
+  "Thomas Aquinas",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-creator-word-in-flesh-and-first-miracle"]
+
+[[lanes]]
+key = "six-waterpots-from-letter-to-gospel-wine"
+authors = [
+  "Augustine of Hippo",
+  "Bede",
+  "Cyril of Alexandria",
+  "Gaudentius of Brescia",
+  "Thomas Aquinas",
+  "Alfredo Ildefonso Schuster",
+  "Prosper Guéranger",
+  "Sicard of Cremona",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Bede",
+  "Cyril of Alexandria",
+  "Gaudentius of Brescia",
+  "Thomas Aquinas",
+  "Alfredo Ildefonso Schuster",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-six-waterpots-from-letter-to-gospel-wine"]
+
+[[lanes]]
+key = "maternal-intercession-obedience-and-forensic-sign"
+authors = [
+  "John Chrysostom",
+  "Cyril of Alexandria",
+  "Augustine of Hippo",
+  "Bede",
+  "Irenaeus of Lyons",
+  "Thomas Aquinas",
+  "Robert Bellarmine",
+  "Alfredo Ildefonso Schuster",
+  "Cornelius a Lapide",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Cyril of Alexandria",
+  "Augustine of Hippo",
+  "Bede",
+  "Irenaeus of Lyons",
+  "Thomas Aquinas",
+  "Robert Bellarmine",
+  "Alfredo Ildefonso Schuster",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-maternal-intercession-obedience-and-forensic-sign"]
+
+[[lanes]]
+key = "one-body-diverse-gifts-and-catholic-jubilation"
+authors = [
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Robert Bellarmine",
+  "Athanasius of Alexandria",
+  "Gregory of Nyssa",
+  "Theodoret of Cyrus",
+  "Cornelius a Lapide",
+  "Prosper Guéranger",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Robert Bellarmine",
+  "Athanasius of Alexandria",
+  "Gregory of Nyssa",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "alleluia",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-one-body-diverse-gifts-and-catholic-jubilation"]
