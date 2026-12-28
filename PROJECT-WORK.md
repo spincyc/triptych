@@ -84,7 +84,55 @@ explains how Tobias follows the command in 11:7. The intervening verses
 fall outside that comparison. The target counts for Fillion and Calmet
 overlap with one another and with the Latin readings.
 
-The comparison with the reader is open.
+All 71 verses gained at least one independent commentary. The figures
+count verses by the number of distinct works, regardless of the
+number of excerpts or translations of a work.
+
+| Book | One work before | Two works now | Three or more now |
+| --- | ---: | ---: | ---: |
+| 2 Kings | 20 | 4 | 16 |
+| Tobit | 20 | 2 | 18 |
+| Judith | 18 | 6 | 12 |
+| Joshua | 13 | 2 | 11 |
+| **Total** | **71** | **14** | **57** |
+
+The [collection](docs/catena-collection.md) now holds 120,711 fragments
+from 410 works. Of the 35,809 printed Clementine verses, 82 have one work,
+8,034 have two and 27,693 have three or more. The additions give 541 new
+links between works and verses across 424 verses. Every previous link
+remains. The coverage check found no chapter gaps within recorded extents.
+Many works still lack an extent record.
+
+The six newly catalogued downloads and 24 transcription files match
+their sizes and checksums. Each of the 289 selections matches its source
+line. All 349 placements across 155 chapters in 14 books match the
+recorded work, locator, text, grounds and verse ranges. Counting the
+works in all 1,334 chapter files reproduced all 162,322 links. The
+discovery tool agrees on all 317 links at the 153 verses that originally
+had a single work.
+
+The Catena, coverage and source checks passed. A fresh build matched
+all 3,288 reader files. The 65 tests of author standing, collection
+priorities, rights and undated works passed. The separate discovery
+test class `HeldFragmentTests` still has the five failures previously
+recorded for Genesis 1 and Matthew 9. Translation type remains
+unclassified for 3,260 passages in 47 earlier editions.
+
+Lapide stands alone at the remaining 82 verses across 16 books. In
+[collection order](docs/catena-collection.md#verse-counts-by-number-of-works),
+the first eight books account for 68 of them. Suggested starting points
+from discovery are leads to check against the text.
+
+| Order | Book | Verses | First comparison |
+| ---: | --- | ---: | --- |
+| 1 | Numbers | 11 | Compare the commands with their execution in 8:20, 22. Check the retrospective account of Aaron’s sons in 26:60–61. |
+| 2 | Revelation | 11 | Check Lyra and Rupert of Deutz on the recurring injunction to hear in 3:6, 13. Compare 2:29. |
+| 3 | 2 Samuel (Vulgate 2 Kings) | 11 | Start with Denis and Hugh on David’s prayer at 7:28. Read Joab’s protest about Abner in 3:24 alongside 3:36–37. |
+| 4 | Sirach | 10 | Check the numbering of the four verses in chapter 1. Compare Lyra and Rabanus at 35:3. |
+| 5 | Esther | 8 | Distinguish the Greek additions in 10:9, 13 and 12:4 from the earlier narrative. |
+| 6 | 2 Chronicles | 6 | Compare the bronze sea at 4:15 and the five verses in chapter 10 with the parallel accounts in 1 Kings. |
+| 7 | 2 Maccabees | 6 | Try Calmet and Menochio on the prayer in 1:24–30. Check Nicanor’s account of divine protection at 8:36 separately. |
+| 8 | Jeremiah | 5 | Compare Lyra and Rabanus on the shepherds in 33:12–13, then check the oracles in chapters 48, 50 and 51. |
 
 ## Catena Omnia, Aquinas on Job and the five books with the most single-work verses
 
