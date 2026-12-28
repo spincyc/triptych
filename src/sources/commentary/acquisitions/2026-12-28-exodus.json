@@ -1,0 +1,416 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "The construction of the tabernacle in Bede, Nicholas of Lyra and Augustin Calmet",
+  "bound": "At a37ce2bed3 only Cornelius a Lapide had an indexed work on these 58 Exodus verses. They are the outstanding verses in 2026-12-27-exodus-latin.json. Of these, 51 are in chapters 36–39. The previous review had already examined Hugh of Saint-Cher, the literal postil of Lyra and Denis the Carthusian. This search distinguishes the later moral postil of Lyra.",
+  "method": "Compare each selected explanation with the Clementine chapter text and the specific clause cited by the author. A comment on the instructions may reach the construction narrative when the author himself appeals to it and explains a feature there. A repeated command, a reference back to an entire chapter or an analogous spiritual meaning does not by itself supply a second locus. Count independent works once across languages.",
+  "discovery": [
+    "The local commentary-work-index discovery query for Exodus 36:9 in Vulgate numbering returned Lapide at that verse. The comparison with origin/main at e4db50ae58 found additional Exodus fragment addresses in chapters 7, 13, 14 and 20 only. None of the three works selected here was already indexed there for the target verses.",
+    "Web searches included “Beda de tabernaculo et vasis eius ac vestibus sacerdotum libri tres Bede Latin Exodus 36 XXXVI fecit descriptionem Exodus 39”, “Beda De Tabernaculo site:la.wikisource.org”, “Nicolaus de Lyra moralis postilla Exodus Nicolaus de lyra moraliter biblia sacra 1603 1634 tome premier archive.org sacrorum” and “Exode chap 36 XXXVI Calmet Exode Bibliothèque commentaire littéral exode Lévitique PDF 1708 Calmet gallica”. Printed pages control the new French and Lyra transcriptions."
+  ],
+  "checked_texts": [
+    "artifact.nicholas-of-lyra.postilla-moralis-super-totam-bibliam.1603-venice-iuntas-1.exodus-checked-9a4238ba",
+    "artifact.bede.de-tabernaculo.2026-12-28-migne-pl91-wikisource.exodus-selected-dd62dd75",
+    "artifact.bede.de-tabernaculo.hcf-chatgpt-pl91.exodus-selected-94d6214e",
+    "artifact.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1.exodus-checked-cd5791e4"
+  ],
+  "reviews": [
+    {
+      "work_id": "work.bede.de-tabernaculo",
+      "latin_witness": "https://la.wikisource.org/w/index.php?title=De_tabernaculo_et_vestibus_sacerdotum&oldid=223608&action=raw",
+      "print": "artifact.jacques-paul-migne.patrologia-latina-volume-91.1850-paris.ia-pdf-ca912e45",
+      "print_sha256": "ca912e459ffe75b283e6992501bcc67958357730df6ef1bab9aad675f06eccb9",
+      "english_witness": "https://raw.githubusercontent.com/HistoricalChristianFaith/Writings-Database/200dfd0cb6103ebb1c1edbced0aeaa425727ac6a/Bede/On%20the%20Tabernacle.html",
+      "english_rights_readme_sha256": "44c44149b92c67056348ea4190130ec67eda1ba3b80cba15b162816b01abf024",
+      "procedure": "Read the three-book Latin text for references to the later account, including in sequentibus and in posterioribus. Checked the seven selections against Migne, PL 91, Paris 1850, and the corresponding paragraphs of Historical Christian Faith’s machine English. The passage contexts identify the boundaries within each paragraph. The sentence following the III.7 selection includes the Hebrew divine name in the scan. Both digital witnesses omit those letters.",
+      "comparisons": [
+        {
+          "section": "II.2",
+          "columns": "429D–430A",
+          "pdf_page": 217,
+          "wikitext_line": 129,
+          "english_html_line": 125,
+          "addresses": [
+            "26:6",
+            "36:13"
+          ],
+          "basis": "Bede explicitly turns to the later account for the rings biting into the loops. He explains how the fifty rings make the curtains one tent and reads their grip as the bond joining the faithful in one Church."
+        },
+        {
+          "section": "III.4",
+          "columns": "468B",
+          "pdf_page": 236,
+          "wikitext_line": 254,
+          "english_html_line": 249,
+          "addresses": [
+            "28:7",
+            "39:4"
+          ],
+          "basis": "Bede uses the later description of joining the edges to reconstruct the fold of the ephod. Half the garment showed on the outside while the other half lay hidden. The quotation of 39:2 identifies the garment. He explains the join in verse 4."
+        },
+        {
+          "section": "III.4",
+          "columns": "469D–470A",
+          "pdf_page": 237,
+          "wikitext_line": 262,
+          "english_html_line": 257,
+          "addresses": [
+            "28:13–14",
+            "39:15–17"
+          ],
+          "basis": "Bede uses the later account to distinguish the hooks on the ephod from the chains hanging by rings at the upper corners of the breastpiece. He explains how the two garments hold together."
+        },
+        {
+          "section": "III.6",
+          "columns": "476B–D",
+          "pdf_page": 240,
+          "wikitext_line": 288,
+          "english_html_line": 282,
+          "addresses": [
+            "28:33",
+            "39:22"
+          ],
+          "basis": "Bede points out the twisted linen added in the later description of the pomegranates and relates the four colours to the variety of virtues. The bells already occur in the earlier instruction. His explicit comparison stops short of Exodus 39:23."
+        },
+        {
+          "section": "III.7",
+          "columns": "478A–C",
+          "pdf_page": 241,
+          "wikitext_line": 295,
+          "english_html_line": 288,
+          "addresses": [
+            "28:36",
+            "39:29"
+          ],
+          "basis": "Bede expressly distinguishes Sanctum Domino in the instruction from Sanctum Domini in the later account. The plate on the forehead signifies the profession of faith and the gold signifies purity of heart or body."
+        },
+        {
+          "section": "III.8",
+          "columns": "481D–482B",
+          "pdf_page": 243,
+          "wikitext_line": 304,
+          "english_html_line": 303,
+          "addresses": [
+            "28:39",
+            "39:26"
+          ],
+          "basis": "In explaining the priestly headdress Bede examines whether the linen specified later also describes the little crowns. He weighs Josephus’s account and interprets both gold and linen. The tunics in 39:25 are only part of the quotation."
+        },
+        {
+          "section": "III.8",
+          "columns": "482C–D",
+          "pdf_page": 243,
+          "wikitext_line": 306,
+          "english_html_line": 305,
+          "addresses": [
+            "28:39",
+            "39:18–19",
+            "39:28"
+          ],
+          "basis": "Bede twice appeals to the later account. He explains the embroidered belt’s weave and shows how the fastening of the breastpiece to the ephod also holds the blue tunic."
+        }
+      ],
+      "exclusions": "The bar cited under Exodus XXXVI in II.10 concerns 36:33. The hollow altar in II.12 is already in the instructions at 27:8. The stones, bells and priestly headgear in III do not license transfer of the earlier exposition to all of 39. The later coronulae in III.8 belong to 39:26. The catalogue at https://utpdistribution.com/9780853233787/bede-on-the-tabernacle/ identifies Arthur G. Holder’s 1994 English translation. No redistribution permission was established for it. The published ChatGPT translation here has no confirmed human review."
+    },
+    {
+      "work_id": "work.nicholas-of-lyra.postilla-moralis-super-totam-bibliam",
+      "print": "https://archive.org/download/bibliorumsacroru01strauoft/bibliorumsacroru01strauoft.pdf",
+      "record": "https://archive.org/metadata/bibliorumsacroru01strauoft",
+      "guide": "https://gloss-e.irht.cnrs.fr/php/page.php?id=87",
+      "discovery_chapters": [
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_34&id=lyr&numLivre=04",
+          "sha256": "fc3c6894c640c611b32b7e4301a61162c235eea325ecff0cfeaacdb78c669b84"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_35&id=lyr&numLivre=04",
+          "sha256": "df9c6eca045ac008896f0fdab62e0e746c7f112da9378093dba21bd9980e5164"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_36&id=lyr&numLivre=04",
+          "sha256": "3ceadcde09f7cd0a44567f8b6cc458e268a495bd4de18a0c70a479d1ad700153"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_37&id=lyr&numLivre=04",
+          "sha256": "772b9e4983ac2380c317f46e802187ae2c4fb70c211ed58d316d1b9898f68d0f"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_38&id=lyr&numLivre=04",
+          "sha256": "69ada096a4fa4fa97b092c967fa3c8f6bc5b5dd8e08466ac68ae4a643a1d66fd"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_39&id=lyr&numLivre=04",
+          "sha256": "32b77b11096111d6612e98929df5f6372551e8388844b6fb2ab6aa92a3fee93f"
+        },
+        {
+          "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_40&id=lyr&numLivre=04",
+          "sha256": "1eeb936421efa9aa0de13b59a37cd105e9b6e9dccc514daee1f8eb42ea1a1a5e"
+        }
+      ],
+      "procedure": "Read the sections marked moraliter in the chapter views of Gloss-e, Martin Morard, Sacra Pagina, IRHT-CNRS, consulted 28 December 2026. Checked the printed layout in Venice 1603, vol. I, University of Toronto, Kelly Library BS75 1603. PDF p. 493, cols. 895–896 has a separate heading Moraliter below the literal note. The electronic reading helps resolve faint letters at the left gutter. The comparison is with the same edition.",
+      "selection": "From the lemma at 39:8 Lyra takes each of the four rows in 39:10–13 separately and gives three aspects of a virtue to each row. The dimensions and tribal inscriptions receive no such explanation. The literal postil, which the harvest also calls postilla moralis in one alias, is a different work. Morard §§51 and 179 distinguish the chronology and Repertorium numbers.",
+      "exclusions": "In 34 the tablets and veil receive moral treatment, and 35–36 discuss offerings and the order to stop bringing them. In 37 Lyra passes from the opening words to the mercy seat. In 38 he expressly passes over a previous mystical exposition and reaches the laver. In 40 he takes the erection of the tabernacle as a whole. The adjacent ordinary gloss and the biblical column are outside the moral postil."
+    },
+    {
+      "work_id": "work.augustin-calmet.commentaire-litteral-sur-tous-les-livres",
+      "print": "https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Genese_Exode.pdf",
+      "separate_extract": "https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Exode.pdf",
+      "extract_sha256": "9df1a23ba07b4cc302a0f69bccde37324bb8ef10399c05673e856f69073d5482",
+      "procedure": "Compared the 247 extracted pages of the separate Exodus file with PDF pp. 471–717 in the complete 1724 volume. They have matching text layers. Checked the title and imprint on the opening pages of the complete volume, then the actual type of the notes on pp. 640–642, 658–659, 704, 707 and 711–713. Scanned the notes on 34–40 and followed references to the construction narrative in the earlier instructions.",
+      "selection": [
+        "On 26:36, pp. 550–551, note (a) identifies 36:37–38. The embroidery and five bronze-footed supports distinguish the entrance screen from the inner veil. At 27:4, p. 552, notes (p) and (q) identify 38:5 and 38:6–7. Calmet distinguishes the fittings of the grate from the poles inserted in the altar. The second half of 38:7 is outside that comparison.",
+        "On 28:36, pp. 568–569, note (p) gives 39:30, mitra. Calmet explains the comparison to a crown by the tie behind the head. The separate treatment of the inscription has no link to 39:30.",
+        "At 36:17 and 18 Calmet explains the loop and the upper covering. At 37:26 he rejects the grille and describes the flat top. At 38:28 he cites both sets of gilded capitals in 36:36 and 38 to delimit the silver ones. The quantities in his note on 38:29 differ from the French text above it. The transcription retains the discrepancy, including mille in the Hexapla reading.",
+        "The note spanning pp. 622–623 compares the fastening in 39:18–19 with the longer Hebrew text. Its lemma has fortibus where the Clementine text has fortius."
+      ],
+      "exclusions": "At 36:4 Calmet discusses repetition in the account and declines to repeat his explanations. His note supplies no separate exposition of each component. A count of silver bases in chapter 38 does not itself refer the reader to the individual boards in 36. The French translation printed beside the biblical text supplies no independent commentary."
+    }
+  ],
+  "other_checks": [
+    {
+      "witness": "Isidore of Seville, Quaestiones in Vetus Testamentum",
+      "source_url": "https://la.wikisource.org/wiki/Quaestiones_in_Vetus_Testamentum",
+      "raw_sha256": "2bfa6c9210fa318f5ea35f43a355403e4c1eedddc23cd42661a74a773f4f22b4",
+      "finding": "A marginal gloss near the ark on PDF p. 489 of the Venice Bible prompted a check of the ark passage in Isidore. His jubentur adjungi treats the command. The association of the four rings with the Gospels does not establish an exposition of 37:2–5."
+    },
+    {
+      "witness": "Peter Comestor, Historia scholastica, Exodus",
+      "source_url": "https://la.wikisource.org/wiki/Historia_Scholastica/Exodus",
+      "raw_sha256": "c3db634bdfccdd5ade0d98e9ad01ba0b2626be63cc3b5c5cf7c7c5502cde2964",
+      "finding": "The concluding paragraph Egressa omnis multitudo recounts the bronze total and the erection of the tent. The number is repeated without an interpretation of the problem at 38:29. Earlier descriptions stand under the instructions."
+    },
+    {
+      "witness": "Antonio Martini, notes on Exodus 34–40",
+      "pages": [
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/34",
+          "sha256": "849756904d70d04f2581eefb5098b995226cccf83e1ff3459f1b846dc178a653"
+        },
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/35",
+          "sha256": "a8efca3e722a61554a3f908eb3419eb9a00c0270574cfc728ee17053d601f27f"
+        },
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/36",
+          "sha256": "51270f6e69f45ee95d941115badbb48797c329db50af76b00288e05dfdeceda0"
+        },
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/37",
+          "sha256": "860eda18a166134e62f42cc0830e300252f7265cc6b5f15d33bde40350d66b9f"
+        },
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/38",
+          "sha256": "fc5a685dd8238772d23008ecbeca772203bc51655f00c66335f69286220d44cc"
+        },
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/39",
+          "sha256": "af8bf8e087c1da402dc8228f016fb808eb96c8e1d64c6d2857b880e94c0723fc"
+        },
+        {
+          "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/2/40",
+          "sha256": "04d1a73cad7e3007f4e17a845aed0b0cc3e8cda7b167dda30b67fc63eb3e857e"
+        }
+      ],
+      "finding": "In the displayed notes 34:22 is followed by 28, and 35:11 by 22. Chapter 36 has a note at 33, chapter 37 none, chapter 38 at 8 and 24, and chapter 39 at 3 and 43. The notes at 40:18 and 24 do not establish comment on 19 or 23."
+    },
+    {
+      "witness": "Unretrieved chapter views",
+      "finding": "https://scriptura.fsspx.org/fr/fillion/ex/36 returned a browser challenge and https://edicionescatolicas.org/biblia/exodo/36/ returned HTTP 403. These responses provide no evidence about the contents of the printed works."
+    }
+  ],
+  "selected_passages": 24,
+  "languages": {
+    "la": 8,
+    "en": 7,
+    "fr": 9
+  },
+  "distinct_new_explanations": 17,
+  "formerly_single_work_by_chapter": {
+    "34": [
+      23
+    ],
+    "35": [
+      12,
+      13,
+      16,
+      18
+    ],
+    "36": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      32,
+      34,
+      36,
+      37
+    ],
+    "37": [
+      2,
+      3,
+      4,
+      5,
+      15,
+      22,
+      26,
+      27,
+      28
+    ],
+    "38": [
+      2,
+      6,
+      7,
+      20,
+      29,
+      30,
+      31
+    ],
+    "39": [
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      23,
+      28,
+      30
+    ],
+    "40": [
+      19,
+      23
+    ]
+  },
+  "improved_by_work": {
+    "work.augustin-calmet.commentaire-litteral-sur-tous-les-livres": [
+      "36:17",
+      "36:18",
+      "36:36",
+      "36:37",
+      "37:26",
+      "38:6",
+      "38:7",
+      "38:29",
+      "39:18",
+      "39:30"
+    ],
+    "work.nicholas-of-lyra.postilla-moralis-super-totam-bibliam": [
+      "39:10",
+      "39:11",
+      "39:12",
+      "39:13"
+    ],
+    "work.bede.de-tabernaculo": [
+      "36:13",
+      "39:15",
+      "39:16",
+      "39:17",
+      "39:18",
+      "39:22",
+      "39:28"
+    ]
+  },
+  "improved_single_work_by_chapter": {
+    "36": [
+      13,
+      17,
+      18,
+      36,
+      37
+    ],
+    "37": [
+      26
+    ],
+    "38": [
+      6,
+      7,
+      29
+    ],
+    "39": [
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      22,
+      28,
+      30
+    ]
+  },
+  "remaining_single_work_by_chapter": {
+    "34": [
+      23
+    ],
+    "35": [
+      12,
+      13,
+      16,
+      18
+    ],
+    "36": [
+      9,
+      10,
+      11,
+      12,
+      15,
+      16,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      29,
+      30,
+      32,
+      34
+    ],
+    "37": [
+      2,
+      3,
+      4,
+      5,
+      15,
+      22,
+      27,
+      28
+    ],
+    "38": [
+      2,
+      20,
+      30,
+      31
+    ],
+    "39": [
+      6,
+      14,
+      23
+    ],
+    "40": [
+      19,
+      23
+    ]
+  },
+  "limit": "Twenty of 58 target verses gain an independent work. Bede and Calmet overlap at 39:18. The seven English passages are counterparts of the Latin Bede and count once with it. Thirty-eight verses remain with Lapide alone in this review. The selections establish neither complete coverage of the works nor a universal absence of further explanations."
+}

@@ -82,6 +82,22 @@ supply no explanation of the verse itself. Both remain open. Where
 the type is faint in Sánchez XII §6, the biblical column on p. 507a
 confirms the verse number. The transcript flags two uncertain words.
 
+The [Genesis review](src/sources/commentary/acquisitions/2026-12-28-genesis-latin.json)
+adds 63 selections from Denis the Carthusian, Hugh, Lyra and Augustin
+Calmet. With Haydock they reach 76 of the 80 targets. Four remain
+open (28:7, 36:28, 41:24, 41:53). Lyra explains Jacob’s departure
+at 28:10. His reference to obedience does not explain Esau’s
+observation in 28:7.
+
+The [Exodus review](src/sources/commentary/acquisitions/2026-12-28-exodus.json)
+adds 17 explanations and seven published machine translations of
+Bede’s Latin. Bede, Lyra’s moral postil and Calmet give another work
+at 20 of the 58 targets. The remaining 38 include repeated construction
+details for which the commentary on the earlier instructions does
+not explain the later account. Calmet’s Paris volume of 1724 contains
+both Genesis and Exodus. Recording his standing brings 68 previously
+unreviewed leads into the Mass commentary search.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

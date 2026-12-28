@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.de-tabernaculo.2026-12-28-migne-pl91-wikisource.exodus-selected-dd62dd75"
+edition_id = "edition.bede.de-tabernaculo.2026-12-28-migne-pl91-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The eighth-century Latin in Migne’s Paris printing of 1850 is in the US public domain by age. The selections retain the historical text and omit modern markup."
+provenance = "Compared each selection in Latin Wikisource revision 223608 with the 1850 PL 91 facsimile, PDF pp. 217, 236–237, 240–241 and 243. Preserved the wording of the digital Latin, including the irregular veram … regimen in II.2."
+retrieved = "2026-12-28"
+sha256 = "dd62dd75e1b92219e53155829e882953136d1480f905a444adf7a802285dddbf"
+byte_size = 7539
+indexable = true
+derived_from = "artifact.bede.de-tabernaculo.2026-12-28-migne-pl91-wikisource.exodus-wikitext-e257a9d5"
+transformation = "Take lines 129, 254, 262, 288, 295, 304 and 306. Remove parenthesized column markers. In order, retain the whole paragraph, through descenderent, the whole paragraph, before Unde pulchre additur, through resurrexisse fateamur, from Haec quidem de secundo through et durum, and before Dehinc consequenter. One selection per line."
+path = "src/sources/works/bede/de-tabernaculo/editions/2026-12-28-migne-pl91-wikisource/artifacts/exodus-selected-dd62dd75/exodus.txt"
+encoding = "utf-8"

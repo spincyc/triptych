@@ -2863,3 +2863,20 @@ The surviving fragments of Book VII appear in P. E. Pusey’s [Greek edition, vo
 The checked selections include Randell’s translation of a quotation from Syriac at John 11:41–42.
 [Roger Pearse’s public-domain transcription](https://www.tertullian.org/fathers/cyril_on_john_07_book7.htm)
 assisted comparison with the London print. The scans remain with their hosts.
+
+### Bede, Lyra and Calmet on the Pentateuch
+
+The Exodus selections from Bede’s *De tabernaculo* follow the Latin of
+*Migne, PL* 91 (1850), checked against the printed columns. [Latin
+Wikisource](https://la.wikisource.org/w/index.php?oldid=223608) supplies
+the digital witness. Its contributors' markup is under [CC BY-SA
+4.0](https://creativecommons.org/licenses/by-sa/4.0/) and stays remote.
+The English is [Historical Christian Faith’s machine translation](https://github.com/HistoricalChristianFaith/Writings-Database/blob/200dfd0cb6103ebb1c1edbced0aeaa425727ac6a/Bede/On%20the%20Tabernacle.html).
+The [publisher](https://github.com/HistoricalChristianFaith/Writings-Database/blob/200dfd0cb6103ebb1c1edbced0aeaa425727ac6a/README.md)
+places its collection in the public domain and credits ChatGPT for the Migne translations.
+
+Nicholas of Lyra’s moral postil is transcribed from [Venice, 1603,
+volume I](https://archive.org/details/bibliorumsacroru01strauoft), University
+of Toronto, Kelly Library. Augustin Calmet’s Genesis and Exodus notes
+come from [Paris, 1724, volume I, part 1](https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Genese_Exode.pdf).
+The historical printings are in the US public domain. Their facsimiles stay remote.

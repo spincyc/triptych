@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1.exodus-checked-cd5791e4"
+edition_id = "edition.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The French text of the 1724 Paris printing is in the US public domain by age. The scan stays remote. Selections retain the historical text without modern digitization material."
+provenance = "Read the commentary in the complete Paris volume, PDF pp. 640–642, 658–659, 704, 707 and 711–713. Used the searchable layer to locate likely comments, checking each transcription on the printed page. The separately posted Exodus extract has the same text on the corresponding pages."
+retrieved = "2026-12-28"
+sha256 = "cd5791e43ea25748709c9aba2e662bdaebab8406bc5282e2a6511b36da11ca17"
+byte_size = 4834
+indexable = true
+derived_from = "artifact.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1.exodus-genesis-scan-c722fe45"
+transformation = "One selection per line. Join words broken at line and page ends, normalize long s, ligatures, case, spacing, punctuation and verse markers. Omit page furniture, catchwords, footnote calls and notes. Where a footnote identifies the verse discussed, the passage context records it. Keep historical spelling, Latin lemmata and numerical discrepancies. Expand faint letters in two words on p. 621 as described in the passage."
+path = "src/sources/works/augustin-calmet/commentaire-litteral-sur-tous-les-livres/editions/1724-paris-1-1/artifacts/exodus-checked-cd5791e4/exodus.txt"
+encoding = "utf-8"

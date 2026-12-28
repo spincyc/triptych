@@ -47,8 +47,13 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "genesis"
   criterion = "Check for a second work at the 80 original Genesis targets and document admitted explanations and outstanding verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-genesis-latin.json",
+    "src/sources/commentary/fragment-loci/Gen.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "job"
@@ -83,8 +88,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "exodus"
   criterion = "Check for a second work at the 58 original Exodus targets and document admitted explanations and outstanding verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-exodus.json",
+    "src/sources/commentary/fragment-loci/Ex.yaml",
+    "src/sources/inventories/author-standing-v1.toml",
+  ]
 
   [[deliverables.requirements]]
   id = "maccabees"

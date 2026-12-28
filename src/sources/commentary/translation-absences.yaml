@@ -484,18 +484,22 @@ absences:
 - work_id: work.denis-the-carthusian.enarrationes-in-universam-bibliam
   language: en
   finding: no-verified-translation
-  checked_on: '2026-12-27'
+  checked_on: '2026-12-28'
   aliases_searched:
   - '"Denis the Carthusian" "Exodus" "English" bible commentary enarrationes translation tabernacle'
   - '"Dionysius Carthusianus" "Exodus" translation English commentary biblical Dionysius the Carthusian'
   - '"Denis the Carthusian" Deuteronomy "English translation" Enarratio Deuteronomium translation commentary'
   - '"Dionysius the Carthusian" Deuteronomy commentary English translation Pentateuch'
-  reason: No redistributable English counterpart was verified for the selected articles in the second volume of
-    the 1897 Montreuil edition.
+  - "\"Denis the Carthusian\" Genesis \"English\" commentary Genesis translation enarratio"
+  - "\"Dionysius Carthusianus\" \"Enarratio in Genesim\" \"English translation\" Genesis"
+  reason: No redistributable English counterpart was verified for the selected articles in the first two volumes of
+    the Montreuil edition.
   evidence: The translation catalogue at https://denisthecarthusian.org/ lists the expositions of Exodus,
     Leviticus, Numbers and Deuteronomy as future translations. The English account at
     https://mindofthechurch.com/works/bibliotheca-sancta-iii/027-the-twenty-third-method-the-scholastic-method/
     mentions Exodus 3 in a discussion of meditations. It does not supply the selected articles.
+    The Genesis translation in progress at https://denisthecarthusian.org/genesis reaches the heading of article 3.
+    Its preface and two introductory articles precede the selections in volume I.
   overturned_by: A redistributable English edition that includes the selected articles.
 - work_id: work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
   language: en
@@ -517,7 +521,9 @@ absences:
   - '"Nicholas of Lyra" "2 Chronicles" postilla litteralis English translation Ezra 1489'
   - "\"Nicholas of Lyra\" postilla litteralis on Proverbs commentary English translation collected works Postilla super Bibliam"
   - "\"Nicholas of Lyra\" \"2 Kings\" English translation Postilla litteralis regum Elisha translated"
-  reason: No redistributable English counterpart was identified for the selected notes on Exodus, Numbers,
+  - "\"Nicholas of Lyra\" \"Genesis\" Postilla litteralis English translation Genesis Joseph"
+  - "\"Nicolaus de Lyra\" in Genesim \"English Translation\" postils 36 Esau"
+  reason: No redistributable English counterpart was identified for the selected notes on Genesis, Exodus, Numbers,
     Deuteronomy, Josue, Judges, 2–4 Kings, 2 Paralipomenon, Ezra, Nehemiah and Proverbs.
   evidence: Web searches and the Text Manuscripts catalogues (https://www.textmanuscripts.com/medieval/nicolas-of-lira-105322
     and https://www.textmanuscripts.com/medieval/nicholaus-lyra-postillus-60715) identify Krey’s 1997 English Apocalypse
@@ -541,6 +547,9 @@ absences:
     https://www.marquette.edu/mupress/Lyra.shtml
     The further inquiry for 4 Kings returned a Latin manuscript description and a leaf concerning the sundial in
     chapter 20 (https://www.metmuseum.org/art/collection/search/853644).
+    The Genesis search turned up a draft on 1:1 at https://bereshit.wrootpress.com/witnesses/lyra-gen-1-1/ and the
+    Latin manuscript catalogue at https://reed.dur.ac.uk/xtf/view?docId=ark%2F32150_s28p58pc942.xml. Neither
+    provides the selected notes in English.
   overturned_by: An identified public-domain or authorized English translation covering any of these passages.
 - work_id: work.rupert-of-deutz.de-victoria-verbi-dei
   language: en
@@ -615,9 +624,11 @@ absences:
   - "Hugo de Sancto Caro Opera omnia Proverbia tomus tertius 1703 3 bsb10634913"
   - "\"Hugh of Saint-Cher\" \"Postilla\" \"2 Kings\" Latin English translation \"Fourth Kings\" Elisha"
   - "\"Hugo de Sancto Caro\" Postillae Regum IV commentary English translation 2 Kings"
-  reason: No published English version of these notes on Exodus, Numbers, Deuteronomy, Josue, Judges, 2–4 Kings, 1
-    and 2 Paralipomenon, Ezra, Nehemiah, Tobias, Judith, Esther, Proverbs or Maccabees was identified in the
-    sources checked.
+  - "\"Hugh of Saint-Cher\" \"Genesis\" Postillae English translation Genesis postil"
+  - "\"Hugo de Sancto Caro\" Postilla super Genesim English translation 36 English"
+  reason: No published English version of these notes on Genesis, Exodus, Numbers, Deuteronomy, Josue, Judges, 2–4
+    Kings, 1 and 2 Paralipomenon, Ezra, Nehemiah, Tobias, Judith, Esther, Proverbs or Maccabees was identified
+    in the sources checked.
   evidence: The registered Gloss-e holdings are Latin psalm chapters. Web searches led to the Latin editions in
     Conroy’s bibliography (https://www.cjconroy.net/bib/comm-gen.htm), the 1703 volume (https://books.google.com/books?id=u_hJAAAAcAAJ)
     and the manuscript description at https://iris.unicas.it/retrieve/5e11c82c-1128-4d5c-8fa3-233d9386fa78/BIS_MS_16.pdf.
@@ -637,6 +648,10 @@ absences:
     manuscript BnF Latin 459 and a Latin prologue in Gloss-e. No published English counterpart to the selected
     comments was identified in these results. https://www.digitale-sammlungen.de/en/details/bsb10634913
     A search for the fourth book of Kings led to the Latin postils described at https://bibale.irht.cnrs.fr/34052.
+    The Genesis search led to a description of the whole postil at
+    https://www.ewtn.com/catholicism/library/preacher-hugh-of-saint-cher-scripture-study-and-the-salvation-of-souls-10823
+    and Latin chapters such as
+    https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?affichage=&chapitre=03_37&id=hug&numLivre=03.
   overturned_by: A published English witness covering any of these notes, with a basis for redistribution.
 - work_id: work.albert-the-great.super-threnos
   language: en
@@ -686,6 +701,41 @@ absences:
     include material from I Kings 17 and 22 and II Kings 11. Those chapters are in the books of Samuel.
     The registered commentary on Ruth and other historical books is a separate work.
   overturned_by: An identified English version with permission for these passages or a public-domain basis for them.
+- work_id: work.nicholas-of-lyra.postilla-moralis-super-totam-bibliam
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - '"Nicholas of Lyra" "Postilla moralis" Exodus English translation commentary tabernacle 39 four cardinal virtues Hugh'
+  - 'Nicholas de Lyra "Moral Postil" Exodus Latin English translation breastpiece Exodus 39'
+  - '(creator:("Nicholas of Lyra") OR creator:("Nicolaus de Lyra") OR creator:("Nicholas, of Lyra") OR title:("Moral postil") OR title:("Postilla moralis")) AND language:(eng)'
+  reason: No English text of Lyra’s interpretation of the four rows of stones in Exodus 39 was verified.
+  evidence: >-
+    The Internet Archive search with the English language filter returned no records. The chapter
+    at https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=04_39&id=lyr&numLivre=04
+    has the moral postil in Latin. The historical discussion at
+    https://dbc.library.uu.nl/bitstream/handle/1874/407997/den_Haan_2020_Sources_Pools_and_Runnels.pdf
+    distinguishes the postils without furnishing this text in English.
+  overturned_by: A redistributable English translation of the moral postil on the breastpiece.
+- work_id: work.augustin-calmet.commentaire-litteral-sur-tous-les-livres
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-28'
+  aliases_searched:
+  - 'Augustin Calmet literal commentary Exodus English translation Old Testament Tabernacle English edition Commentary books "Exodus" translated'
+  - 'Calmet translations "Literal commentary" Bible "translated" English Exodus 36 notes Calmet commentary Old Testament'
+  - 'Calmet "English translation" Bible Genesis Abraham Genesis 23 31 41 46 commentary "literal commentary" Calmet'
+  - '"Augustin Calmet" "Genesis 12" "Genesis 16" commentary English translation Abraham Genesis 12:6 Genesis 16:16 commentary literal'
+  - 'Calmet "Genesis 36" "English translation" commentary Calmet Genesis xxxvi Esau 23 31 41 46'
+  - '(creator:("Augustin Calmet") OR creator:("Calmet, Augustin") OR creator:("Augustine Calmet")) AND language:(eng)'
+  reason: No English translation of the selected Genesis and Exodus notes in the first part of volume I was verified.
+  evidence: >-
+    The bibliography at https://www.cjconroy.net/bib/comm-gen.htm lists French editions and Mansi’s Latin
+    translation. The English-language Internet Archive search returned 20 records for other titles, including
+    the Bible dictionary and The Phantom World. Web results include titles of English translations of other books,
+    for instance https://www.academia.edu/181416762/Calmets_Literal_Commentary_on_the_Book_of_Wisdom_An_English_Translation.
+    A note attributed to Calmet in another commentator’s compilation does not establish a complete translation.
+  overturned_by: A redistributable English rendering corresponding to any of the selected notes.
 
 also_found:
 - work_id: work.rabanus-maurus.expositio-in-librum-esther

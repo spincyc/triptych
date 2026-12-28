@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.de-tabernaculo.hcf-chatgpt-pl91.exodus-selected-94d6214e"
+edition_id = "edition.bede.de-tabernaculo.hcf-chatgpt-pl91"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Historical Christian Faith places its collection in the public domain and names ChatGPT as translator of texts from Migne. This file’s heading identifies Migne’s PL 91. https://github.com/HistoricalChristianFaith/Writings-Database/blob/200dfd0cb6103ebb1c1edbced0aeaa425727ac6a/README.md"
+provenance = "Compared the seven English passages to the corresponding Latin in books II and III. No human review of the translation is established."
+retrieved = "2026-12-28"
+sha256 = "94d6214e758c4bf76c162c0dd37218901910e908be40f845606e47cec53d1104"
+byte_size = 8338
+indexable = true
+derived_from = "artifact.bede.de-tabernaculo.hcf-chatgpt-pl91.exodus-hcf-bbe95679"
+transformation = "Take HTML lines 125, 249, 257, 282, 288, 303 and 305. Strip tags, decode entities, omit the chapter heading and match the Latin selection boundaries as described in the passage records. One selection per line."
+path = "src/sources/works/bede/de-tabernaculo/editions/hcf-chatgpt-pl91/artifacts/exodus-selected-94d6214e/exodus.txt"
+encoding = "utf-8"

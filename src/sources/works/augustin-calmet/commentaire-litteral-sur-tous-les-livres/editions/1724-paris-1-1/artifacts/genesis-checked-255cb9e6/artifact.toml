@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1.genesis-checked-255cb9e6"
+edition_id = "edition.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The United States publication term for the French and Latin printed at Paris in 1724 has expired. The transcription contains the historical text only. It excludes page images, notices and digital text layers."
+retrieved = "2026-12-28"
+sha256 = "255cb9e68bcef8dd101454ac5a42ec7789a1a8fbb2f89c11534b22aa07f8a18c"
+byte_size = 7508
+path = "src/sources/works/augustin-calmet/commentaire-litteral-sur-tous-les-livres/editions/1724-paris-1-1/artifacts/genesis-checked-255cb9e6/genesis.txt"
+derived_from = "artifact.augustin-calmet.commentaire-litteral-sur-tous-les-livres.1724-paris-1-1.exodus-genesis-scan-c722fe45"
+encoding = "utf-8"
+indexable = true
+provenance = "Located chapters in the PDF text layer, then read the notes under Commentaire on the printed pages given in the passages. Exclude the parallel Scripture text at the top of the pages. Compared the objects of explanation with the Clementine Vulgate."
+transformation = "One selection per line. Join divided words and print lines, normalize spacing and omit type changes. Resolve long s, render small capitals in ordinary case, retain the Latin lemmata, French orthography and brackets, omit verse labels, footnote calls and bottom apparatus."

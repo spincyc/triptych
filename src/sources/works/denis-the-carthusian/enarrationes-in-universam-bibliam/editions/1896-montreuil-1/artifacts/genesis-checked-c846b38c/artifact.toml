@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1896-montreuil-1.genesis-checked-c846b38c"
+edition_id = "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1896-montreuil-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The United States publication term for the Latin printed at Montreuil in 1896 has expired. The transcription contains the historical text only. It excludes page images, notices and digital text layers."
+retrieved = "2026-12-28"
+sha256 = "c846b38cda9fbdd5875ca051b0a9bd0ad08e56310623f3fa683e4a641d55d03c"
+byte_size = 19246
+path = "src/sources/works/denis-the-carthusian/enarrationes-in-universam-bibliam/editions/1896-montreuil-1/artifacts/genesis-checked-c846b38c/genesis.txt"
+derived_from = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1896-montreuil-1.genesis-ia-scan-1cd07ba2"
+encoding = "utf-8"
+indexable = true
+provenance = "Located articles in volume I using the contents and text layer, then collated the selections on the scan images at the printed pages and PDF positions recorded in the passage notes. Compared the objects of explanation with the Clementine Vulgate."
+transformation = "One selection per line. Join divided words and print lines, normalize spacing and omit type changes. Retain the lemmata and variant readings of the running text. Exclude references and editorial matter outside the columns."

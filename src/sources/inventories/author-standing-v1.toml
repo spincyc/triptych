@@ -61,7 +61,7 @@
 
 schema = "triptych-author-standing/v1"
 record_type = "author-standing"
-audited_on = "2026-09-23"
+audited_on = "2026-12-28"
 
 # ---------------------------------------------------------------------------
 # Fathers, Doctors and saints named as lane authors by published proper studies
@@ -1398,6 +1398,20 @@ died = "29 November 1849"
 standing = "ecclesiastical-writer"
 standing_basis = "A. Maas, The Catholic Encyclopedia (1910), records Haydock’s priestly ordination in 1798, restoration of faculties in 1839 and death at Penrith in 1849. Maas distinguishes his own notes from his selections and assigns the New Testament compilation to others. Both electronic presentations of the 1859 edition identify Haydock as compiler of the Old Testament commentary."
 basis_sources = ["https://www.newadvent.org/cathen/07160a.htm", "https://www.ecatholic2000.com/haydock/title.shtml", "https://johnblood.gitlab.io/haydock/id1.html"]
+confession = "Catholic"
+
+[[persons]]
+id = "augustin-calmet"
+namespaces = ["augustin-calmet"]
+name = "Augustin Calmet"
+names = ["Augustin Calmet", "Dom Augustin Calmet", "Antoine Augustin Calmet"]
+died = "25 October 1757"
+standing = "ecclesiastical-writer"
+standing_basis = "Florentine Bechtel, Catholic Encyclopedia, ‘Dom Augustin Calmet’, records his Benedictine profession at St-Mansuy in 1689, ordination in 1696, biblical commentary and election as abbot of Senones in 1729. The title page of the 1724 folio identifies the author as a Benedictine of the Congregation of St Vanne and St Hydulphe."
+basis_sources = [
+  "https://www.newadvent.org/cathen/03189a.htm",
+  "https://lafeuilledolivier.com/Bibliotheque-biblique/Calmet/Calmet_Genese_Exode.pdf",
+]
 confession = "Catholic"
 
 # Corporate attribution, 2026-12-17. The conference's page names no
