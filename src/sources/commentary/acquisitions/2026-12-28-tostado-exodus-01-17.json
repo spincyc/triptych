@@ -1,0 +1,635 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Alonso Tostado on Exodus 1–17 and his comparison of Moses’ basket with Noah’s ark",
+  "bound": "At 1b5c946f19 the checked selections from this Venice edition covered portions of Exodus 34–40. This review selects explanations in each of the first seventeen chapters. Addresses refer to the Clementine text of Exodus unless marked Gen.",
+  "method": "Compare the explanation with each clause in 02-exodus.tsv and 01-genesis.tsv. Retain a continuous passage for each argument. Give a separate address when the argument itself explains a second text. Distinguish an explanation of a command from a treatment of its execution. Exclude biblical text blocks, incidental citations and unsupported extensions to intervening verses.",
+  "discovery": [
+    "Reopened the 1596 printing in the existing work and edition. An uncapped commentary-work-index discovery for Exodus 2:3 gave no Tostado passage. Located candidate pages by heading and topic, including the midwives, the basket, the plagues, the blood on the doorposts, the crossing, manna and Moses’ hands. The optical text confuses letters and interleaves the columns. The printed images control all readings."
+  ],
+  "checked_texts": [
+    "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-01-17-checked-4b8f14a5"
+  ],
+  "reviews": [
+    {
+      "work_id": "work.alonso-tostado.commentaria-in-exodum",
+      "edition_id": "edition.alonso-tostado.commentaria-in-exodum.1596-venice-sessa",
+      "print": "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-scan-532b4748",
+      "print_url": "https://archive.org/download/ARes06105/ARes06105.pdf",
+      "print_sha256": "532b4748974a16b34e178038c094c322576b0579cbed09fbc309f9c0ef85cb30",
+      "print_bytes": 247755760,
+      "print_pages": 1049,
+      "print_sha1": "c9d4b06f4d2fa419b9c3556001247030c2eb170f",
+      "print_md5": "b9c284f81ec43eff3406ffa8141a28fc",
+      "catalogue": "https://fama.us.es/permalink/34CBUA_US/18mroog/alma991005045999704987",
+      "item": "https://archive.org/details/ARes06105",
+      "metadata": "https://archive.org/metadata/ARes06105",
+      "latin": "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-01-17-checked-4b8f14a5",
+      "latin_sha256": "4b8f14a53bba42dfe5cb938df1f9cfae50371b82e81af2f113753ab693d9927b",
+      "source_check": "The title, imprint and chapter survey are recorded in 2026-12-28-exodus-further-latin.json. All the passages here are in part I. PDF pages count from one and include the preliminaries. Read the numbered recto for each verso. The number 91 occurs twice, on PDF pp. 189 and 191. The Exodus 12:28 selection comes from p. 190.",
+      "procedure": "Checked the complete PDF against its registered byte size and digests. Used the Internet Archive search text and page index to locate candidates and read the selected columns on rendered PDF pages. The archive flags invalid JP2 headers in the PDF derivative. The selected pages rendered successfully. Compared the page images and recto headings with the corresponding JPEGs served from the same item’s JP2 archive, including a visual check of difficult readings. Leaf numbers in that archive start at zero. The JPEG hashes identify the responses before any resizing or cropping.",
+      "transformation": "One selection per line, in order of the principal passage. Join line and page breaks, omit running heads, marginalia, signatures and catchwords, expand scribal and typographic contractions including final barred t and the ampersand. Normalize long s, ligatures, e caudata, u and v, i and j, accents, capitalization, spacing and punctuation. Retain short chapter citations and printed discrepancies. The contexts and acquisition identify unusual readings.",
+      "image_route": "https://archive.org/download/ARes06105/ARes06105_jp2.zip/ARes06105_jp2%2FARes06105_{leaf:04d}.jp2&ext=jpg",
+      "page_images": [
+        {
+          "pdf_page": 19,
+          "leaf": 18,
+          "jpeg_sha256": "3e8d22ba49c7b98aa7d36da44aca3e607e9912f8b91137e85d242b8e1ff10583"
+        },
+        {
+          "pdf_page": 20,
+          "leaf": 19,
+          "jpeg_sha256": "7dd28fe82140250587c5ad221cdce92893478efdf103dc080f66f92c14b6a27c"
+        },
+        {
+          "pdf_page": 27,
+          "leaf": 26,
+          "jpeg_sha256": "2c42eb56be2503a35cf24acdccf21ecbe1b56c0a494c5d5afc2e8eefe79e1da5"
+        },
+        {
+          "pdf_page": 43,
+          "leaf": 42,
+          "jpeg_sha256": "5c34b431d1db5dacef90d1130f3b906f7f7da429c3f478443fa3780886321417"
+        },
+        {
+          "pdf_page": 53,
+          "leaf": 52,
+          "jpeg_sha256": "6fba97db1586ed421a59f8a500281f4b775ff9b8336a8d4a833d2eac1632747f"
+        },
+        {
+          "pdf_page": 75,
+          "leaf": 74,
+          "jpeg_sha256": "a373a035de484364ea8f73e9523db16ed99cbd296ec55ad9e9571e3de10dfb53"
+        },
+        {
+          "pdf_page": 79,
+          "leaf": 78,
+          "jpeg_sha256": "a4c895462b063e32692dafdf90b817222ca4f9fd9cceb4fa1a29e998102d6336"
+        },
+        {
+          "pdf_page": 91,
+          "leaf": 90,
+          "jpeg_sha256": "e8ced0a9ab1db76e810b2bafb57da5818f8d369bcc8fb2865e2a7007c83ebb07"
+        },
+        {
+          "pdf_page": 92,
+          "leaf": 91,
+          "jpeg_sha256": "e00b7603e4e7bc7cdcf0579a320eebce632a8f27b6887893a37d9f04ddbda9c0"
+        },
+        {
+          "pdf_page": 113,
+          "leaf": 112,
+          "jpeg_sha256": "f652f1471da6fcb06a3af14ec34a474fffcefd799f2eddc8415a051c03dc42b8"
+        },
+        {
+          "pdf_page": 114,
+          "leaf": 113,
+          "jpeg_sha256": "9d789be15c9f5f37b49e4e097bb0bae9e4c0635a99de798785ab7dde8a449f99"
+        },
+        {
+          "pdf_page": 127,
+          "leaf": 126,
+          "jpeg_sha256": "0be1f606b774978fca3ffafae67507407c047a2fb0b053b5d4a2f8cc438088e5"
+        },
+        {
+          "pdf_page": 128,
+          "leaf": 127,
+          "jpeg_sha256": "a4a74c590082b597b00b39b9622b447c03a0c8791fe9949b85aa3a9d07e1c3b1"
+        },
+        {
+          "pdf_page": 137,
+          "leaf": 136,
+          "jpeg_sha256": "e81e90b13bff66c19f5be201591a059e51db3c870b88fa5a87542e524c3ca2e3"
+        },
+        {
+          "pdf_page": 138,
+          "leaf": 137,
+          "jpeg_sha256": "ff7838d8bf752387a54aab68bb65b09afd3a128b7197b2f85d4ad31335d157c0"
+        },
+        {
+          "pdf_page": 143,
+          "leaf": 142,
+          "jpeg_sha256": "c233fe91742d25a5e804ab66004b3dc1d3c023d6fe24e8626018c8e45371c1de"
+        },
+        {
+          "pdf_page": 144,
+          "leaf": 143,
+          "jpeg_sha256": "611a993de3dc17d6a1ca27ad1b8aa9c8606bfaca1402baaf34e2f90c48293b39"
+        },
+        {
+          "pdf_page": 157,
+          "leaf": 156,
+          "jpeg_sha256": "174ec01fd14928eee8344cf475f3708054ee82aa026a6afea5f240a453d5ccd0"
+        },
+        {
+          "pdf_page": 158,
+          "leaf": 157,
+          "jpeg_sha256": "4c9866cddd09c5fede3ce95e4f11b3d39e41eb505659b0c622143e6a2fbc624e"
+        },
+        {
+          "pdf_page": 165,
+          "leaf": 164,
+          "jpeg_sha256": "3347744d4735b1f6e58ff050afcb927948e618a6b12ece75f4fdd2352e2210b6"
+        },
+        {
+          "pdf_page": 166,
+          "leaf": 165,
+          "jpeg_sha256": "8cda4a4a298dbd1803a3025c15df93a2bc1c4da40f5ff53c5e0a29412094b170"
+        },
+        {
+          "pdf_page": 185,
+          "leaf": 184,
+          "jpeg_sha256": "c164c68a2eaead0257a326855be087a93221a02b4f3d2614de7ab9b852f930a2"
+        },
+        {
+          "pdf_page": 186,
+          "leaf": 185,
+          "jpeg_sha256": "69742327f0b174badf0e90314d6618c58d9875ad89b98cc5247a42dddf596551"
+        },
+        {
+          "pdf_page": 187,
+          "leaf": 186,
+          "jpeg_sha256": "d32a28aa2292ccd6b3c50a5bec5736f4997b079762a9cabf37914578ac9ff9f9"
+        },
+        {
+          "pdf_page": 189,
+          "leaf": 188,
+          "jpeg_sha256": "93c4925d0e381c55145ac884bd03440d3f76466cef916d8bb832cfa2aa81dafa"
+        },
+        {
+          "pdf_page": 190,
+          "leaf": 189,
+          "jpeg_sha256": "01b8ec05ad1c4b74e6b7f70fcdb4238181ecc35c1507e7687fbb631e15aba7e4"
+        },
+        {
+          "pdf_page": 191,
+          "leaf": 190,
+          "jpeg_sha256": "259ffc694ca5f283a2d9c873a016a5b5562a330b3a398bd16a93d951185b56fa"
+        },
+        {
+          "pdf_page": 193,
+          "leaf": 192,
+          "jpeg_sha256": "15be0fc1955d48b27a4daf5583b17db116dff4d626e22b391e9747e2354a1168"
+        },
+        {
+          "pdf_page": 223,
+          "leaf": 222,
+          "jpeg_sha256": "3f287ae2db9f75f58308c76280dfeadcc76bc5a15e3cdd188f3bb299139e2f84"
+        },
+        {
+          "pdf_page": 224,
+          "leaf": 223,
+          "jpeg_sha256": "770880ae79a4c31f8eb9424aab196090658dbce4f2f286b1fd9dec13808b3a86"
+        },
+        {
+          "pdf_page": 235,
+          "leaf": 234,
+          "jpeg_sha256": "15fd4f4fb94867e43e5af0e1b059d8a56c03fdc021ecc311d414380b1422ef03"
+        },
+        {
+          "pdf_page": 251,
+          "leaf": 250,
+          "jpeg_sha256": "cc608a07f065930054542721c81102007fdb692b5c790e10ad3c4fa6911d2d7e"
+        },
+        {
+          "pdf_page": 252,
+          "leaf": 251,
+          "jpeg_sha256": "33f3ad9dcac980c5b35a37c08793045f088fa1828aa520a9b57cc9ee4df3c4fe"
+        },
+        {
+          "pdf_page": 257,
+          "leaf": 256,
+          "jpeg_sha256": "1862d2131036041b59526fdddd7e87e6bcb84a4f148c0bc0133fc6d5c80eea4d"
+        },
+        {
+          "pdf_page": 261,
+          "leaf": 260,
+          "jpeg_sha256": "15f79939b7ddc8939d8cbed93fd0d60eb867fd1fde95e7132d78e2a0a9ab5a35"
+        },
+        {
+          "pdf_page": 271,
+          "leaf": 270,
+          "jpeg_sha256": "e1296933a5c984d64210123ae27ab38c6d90af38de67dbe9e1732ddf12cf0ba2"
+        },
+        {
+          "pdf_page": 289,
+          "leaf": 288,
+          "jpeg_sha256": "8b759d1c1320080a1f222094e70ede78016d2925d9bea7668e599004981e5d35"
+        },
+        {
+          "pdf_page": 290,
+          "leaf": 289,
+          "jpeg_sha256": "c24f2a732f28e718baf6e130c6b959fb8e125eb6005cd18a7f0b3b27c1e09426"
+        }
+      ],
+      "comparisons": [
+        {
+          "line": 1,
+          "addresses": [
+            "1:15",
+            "1:19"
+          ],
+          "part": "I",
+          "location": "f. 5v, left column, q. 5",
+          "pdf_pages": [
+            20
+          ],
+          "explanation": "Tostado takes the designation of the midwives to identify the women they attended. His argument against Hebrew ancestry draws on Pharaoh’s choice and on what he infers from their reply about the Hebrew women in verse 19.",
+          "reading": "The first arguments in q. 5 interpret the midwives’ designation and their defense in verse 19."
+        },
+        {
+          "line": 2,
+          "addresses": [
+            "2:3",
+            "Gen 6:14"
+          ],
+          "part": "I",
+          "location": "f. 9r, left column, C–E",
+          "pdf_pages": [
+            27
+          ],
+          "explanation": "The coating keeps water out of the gaps between the reeds. Tostado explains why Noah’s ark in Genesis 6:14 needed coating on both surfaces during a long voyage and why pitch inside the basket could harm an infant. He infers a broad base from the need for stability.",
+          "reading": "The printing has “Est est duplex causa”. The doubled verb is retained. Tostado refers to Genesis 6 when contrasting the two coatings of Noah’s ark with the coating on the basket."
+        },
+        {
+          "line": 3,
+          "addresses": [
+            "3:2"
+          ],
+          "part": "I",
+          "location": "f. 17r, lower left to upper right",
+          "pdf_pages": [
+            43
+          ],
+          "explanation": "Tostado interprets the preservation of the bush in the fire as a sign of Israel’s deliverance. He explains how the people could leave Egypt strong enough for the journey.",
+          "reading": "The selection crosses the column break after “in igne”. The words from Psalm 104 support the application to Israel."
+        },
+        {
+          "line": 4,
+          "addresses": [
+            "3:3"
+          ],
+          "part": "I",
+          "location": "f. 17r, right column, C",
+          "pdf_pages": [
+            43
+          ],
+          "explanation": "Tostado asks what Moses might have hoped to learn by approaching the bush. He suggests two tests for whether the flame was real."
+        },
+        {
+          "line": 5,
+          "addresses": [
+            "4:1-2"
+          ],
+          "part": "I",
+          "location": "f. 22r, right column, C–D",
+          "pdf_pages": [
+            53
+          ],
+          "explanation": "Tostado spells out the charge Moses feared the people would make. The question about the staff elicits an answer that introduces the sign. The staff belongs to Moses’ work as a shepherd.",
+          "reading": "The selection ends at “oves per pascua”, before the command to cast down the rod in verse 3."
+        },
+        {
+          "line": 6,
+          "addresses": [
+            "5:7"
+          ],
+          "part": "I",
+          "location": "f. 33r, left column, B–C",
+          "pdf_pages": [
+            75
+          ],
+          "explanation": "Tostado explains how the workers could mix straw with clay. He weighs the evidence for firing the bricks and considers why the clay might need reinforcement.",
+          "reading": "The lemma has the singular “stipulam” where the Clementine has “stipulas”."
+        },
+        {
+          "line": 7,
+          "addresses": [
+            "5:12"
+          ],
+          "part": "I",
+          "location": "f. 33r, right column, C–D",
+          "pdf_pages": [
+            75
+          ],
+          "explanation": "Tostado interprets the dispersal as a division of labor under a daily quota. He explains the need to range through Egypt by the exhaustion of local supplies."
+        },
+        {
+          "line": 8,
+          "addresses": [
+            "6:3"
+          ],
+          "part": "I",
+          "location": "f. 35r, right column, q. 1, B–C",
+          "pdf_pages": [
+            79
+          ],
+          "explanation": "Tostado first reports an interpretation of Adonay as universal dominion. He then objects that the term can also be used of a human master, as in the servant’s speech about Abraham.",
+          "reading": "This selection from q. 1 includes the reported view and Tostado’s first objection. The servant’s use of a title for Abraham illustrates the objection."
+        },
+        {
+          "line": 9,
+          "addresses": [
+            "7:10",
+            "7:12"
+          ],
+          "part": "I",
+          "location": "f. 41v, upper left, F–G",
+          "pdf_pages": [
+            92
+          ],
+          "explanation": "Tostado emphasizes the public test before Pharaoh and his servants. He places the change after the casting down of the staff and contrasts the real transformation with the apparent change of the magicians’ rods in verse 12.",
+          "reading": "The printing reads “ut Aaron coepit eam”. The final contrast concerns the apparent change of the magicians’ rods in verse 12."
+        },
+        {
+          "line": 10,
+          "addresses": [
+            "8:18-19"
+          ],
+          "part": "I",
+          "location": "f. 52v, left column, G–I",
+          "pdf_pages": [
+            114
+          ],
+          "explanation": "Tostado disputes an explanation based on the size of the insects. He interprets the magicians’ inability to produce them and the words “Digitus Dei est hic” as evidence of God’s intervention on Aaron’s behalf.",
+          "reading": "Tostado calls the insects “muscas” here. The lemma in verse 18 of the Clementine reads “sciniphes”. The extract ends before the alternative account in q. 10."
+        },
+        {
+          "line": 11,
+          "addresses": [
+            "9:24-25",
+            "12:29"
+          ],
+          "part": "I",
+          "location": "f. 59v, left column, F–H",
+          "pdf_pages": [
+            128
+          ],
+          "explanation": "Tostado dates the comparison to the settlement of Egypt, connects the ruined crops to the earlier demand for straw, and distinguishes the senses of striking people and plants. He also glosses the verb in the account of the firstborn in Exodus 12:29.",
+          "reading": "The second gloss on “Percussit grando” concerns plants. Earlier Tostado also glosses “Percussit dominus” from Exodus 12:29 as “occidit”."
+        },
+        {
+          "line": 12,
+          "addresses": [
+            "10:21",
+            "10:23"
+          ],
+          "part": "I",
+          "location": "f. 64v, right column, G–I",
+          "pdf_pages": [
+            138
+          ],
+          "explanation": "Tostado distinguishes the absence of light from the dense vapor that could be felt. He compares sea fog with the plague and explains how the Hebrews could see while neighboring Egyptians were in darkness.",
+          "reading": "The printing has “metaphorice pro quadam metaphorica impressione”. The selection reaches the distinction between light for the Hebrews and darkness for the Egyptians in verse 23."
+        },
+        {
+          "line": 13,
+          "addresses": [
+            "11:4",
+            "12:29"
+          ],
+          "part": "I",
+          "location": "f. 67v, left column, q. 4",
+          "pdf_pages": [
+            144
+          ],
+          "explanation": "Tostado reports Rabbi Solomon’s account of the approximate wording of the warning. He asks how strictly to take midnight in the account of the firstborn in Exodus 12:29 and distinguishes the duration of divine, angelic and human action.",
+          "reading": "Includes the heading of q. 4 and its opening discussion. “Quasi media” represents Tostado’s reading of the Hebrew. His argument about the instant of midnight continues."
+        },
+        {
+          "line": 14,
+          "addresses": [
+            "12:7",
+            "12:4"
+          ],
+          "part": "I",
+          "location": "f. 74v, right column, F–H",
+          "pdf_pages": [
+            158
+          ],
+          "explanation": "Tostado asks what became of the unmarked homes when small households shared a lamb under the rule in verse 4. He infers that the guests slept where they ate, in the house marked with blood.",
+          "reading": "The solution concerns the small households of verse 4 sharing the meal in the house specified in verse 7."
+        },
+        {
+          "line": 15,
+          "addresses": [
+            "12:13"
+          ],
+          "part": "I",
+          "location": "f. 78v, right column, F–H",
+          "pdf_pages": [
+            166
+          ],
+          "explanation": "Tostado explains to whom the blood is a sign and why the appointed sign is fitting. Smoke indicates fire by nature, whereas he attributes the protection of these houses to God’s will and reads the blood as a profession of deliverance through the Messiah.",
+          "reading": "The extract takes the positive explanation of the sign as far as the example of a stone, before the comparison with the rainbow."
+        },
+        {
+          "line": 16,
+          "addresses": [
+            "12:22-23"
+          ],
+          "part": "I",
+          "location": "f. 88v, left column, H, before q. 47",
+          "pdf_pages": [
+            186
+          ],
+          "explanation": "Tostado reads the command to mark the posts and lintel in light of the next verse about seeing the blood. He proposes a practical reason why the mark belongs on the fixed frame and remains visible with the doors open.",
+          "reading": "The abbreviated form printed “qūocunque” is read as “quomodocunque” in the description of the position of the doors."
+        },
+        {
+          "line": 17,
+          "addresses": [
+            "12:28",
+            "2:1"
+          ],
+          "part": "I",
+          "location": "f. 91v (first leaf numbered 91), left column, H–I, before q. 50",
+          "pdf_pages": [
+            190
+          ],
+          "explanation": "Tostado offers two readings of the departure and explains what the people did to fulfill the command and why both Moses and Aaron are named. He explains the same verb in Exodus 2:1 as a resumption of conjugal life.",
+          "reading": "The rectos on PDF pp. 187, 189, 191 and 193 read 89, 91, 91 and 92. This is the verso of the first leaf printed 91, in the position of 90. The explanation of “egressi” includes a direct comparison with Exodus 2:1."
+        },
+        {
+          "line": 18,
+          "addresses": [
+            "13:21"
+          ],
+          "part": "I",
+          "location": "f. 107v, left column, q. 13, G–I",
+          "pdf_pages": [
+            224
+          ],
+          "explanation": "Tostado explains the shape of the pillar by comparing an ordinary cloud and an architectural column. Its height and density made it visible as a guide by daylight."
+        },
+        {
+          "line": 19,
+          "addresses": [
+            "14:20"
+          ],
+          "part": "I",
+          "location": "f. 113r, upper left, q. 5, A–B",
+          "pdf_pages": [
+            235
+          ],
+          "explanation": "Tostado explains how the cloud’s darkness might have kept the Egyptians from approaching the Hebrews. He compares the ninth plague, then considers what the pursuers might fear or fail to see.",
+          "reading": "The ninth plague supplies a parallel. Tostado’s explanation here concerns the separation of the camps."
+        },
+        {
+          "line": 20,
+          "addresses": [
+            "14:21"
+          ],
+          "part": "I",
+          "location": "f. 113r, upper right, A–B, before q. 6",
+          "pdf_pages": [
+            235
+          ],
+          "explanation": "Tostado connects the ablative “vento urenti” with the drying of the seabed. He ascribes the division of the water to God working through angels and gives the wind a separate role.",
+          "reading": "The faint long s before t in “instrumentalis” is visible on the JP2 image. The selection ends before q. 6 on the direction of the wind."
+        },
+        {
+          "line": 21,
+          "addresses": [
+            "15:10",
+            "14:21"
+          ],
+          "part": "I",
+          "location": "f. 121v, left column, H–K",
+          "pdf_pages": [
+            252
+          ],
+          "explanation": "Tostado takes “spiritus” as a wind sent by God. He contrasts the east wind that dried the passage in Exodus 14:21 with the south wind he thinks drove the water back over the Egyptians.",
+          "reading": "Tostado compares “urens” with the direction of the wind in his account of the Hebrew of Exodus 14:21."
+        },
+        {
+          "line": 22,
+          "addresses": [
+            "15:20"
+          ],
+          "part": "I",
+          "location": "f. 124r, right column, E",
+          "pdf_pages": [
+            257
+          ],
+          "explanation": "Tostado describes how Miriam’s timbrel might have been built and how the stretched skin and small bells would sound together with the women’s singing.",
+          "reading": "A mark extends below the t in “intra”. The following phrase “tintinabulorum interiorum” supports that reading."
+        },
+        {
+          "line": 23,
+          "addresses": [
+            "15:25"
+          ],
+          "part": "I",
+          "location": "f. 126r, right column, B–C, before q. 9",
+          "pdf_pages": [
+            261
+          ],
+          "explanation": "Tostado argues that the wood might itself have been bitter. He appeals to the quantity of water and the speed of the change to explain why even sweet wood could not account for the result at Mara.",
+          "reading": "The analogy with the salt used by Eliseus introduces the explanation of the change in the water at Mara."
+        },
+        {
+          "line": 24,
+          "addresses": [
+            "16:15"
+          ],
+          "part": "I",
+          "location": "f. 131r, right column, A–D",
+          "pdf_pages": [
+            271
+          ],
+          "explanation": "Tostado examines two readings of “Man hu”. He prefers a question to an assertion that the substance was food. He tests the alternatives against the people’s ignorance, Moses’ answer and the explanatory clause he attributes to Jerome.",
+          "reading": "“Man hu” is set as two words. The selection includes Tostado’s own account of the Hebrew and of Jerome’s explanatory wording."
+        },
+        {
+          "line": 25,
+          "addresses": [
+            "17:11"
+          ],
+          "part": "I",
+          "location": "f. 140v, left column, F–H, before q. 6",
+          "pdf_pages": [
+            290
+          ],
+          "explanation": "Tostado relates Moses’ raised hands to fervent prayer. He considers why the course of battle changed with the position of the hands and stresses the inexperience and fear of Joshua’s men.",
+          "reading": "The commentary reads “Vincebat Amalech” in the second clause. The Clementine has “superabat Amalec”."
+        },
+        {
+          "line": 26,
+          "addresses": [
+            "17:12"
+          ],
+          "part": "I",
+          "location": "f. 140v, right column, q. 6, F–H",
+          "pdf_pages": [
+            290
+          ],
+          "explanation": "Tostado finds two ordinary sources of fatigue, standing and holding up the hands. He explains the separate remedies, the stone available outside the camp and the two men supporting the hands on either side.",
+          "reading": "This takes the conclusion of q. 6 through the explanation of the support given by Aaron and Hur, before the gloss on sunset."
+        }
+      ]
+    }
+  ],
+  "selected_passages": 26,
+  "verses": [
+    "1:15",
+    "1:19",
+    "2:1",
+    "2:3",
+    "3:2",
+    "3:3",
+    "4:1",
+    "4:2",
+    "5:7",
+    "5:12",
+    "6:3",
+    "7:10",
+    "7:12",
+    "8:18",
+    "8:19",
+    "9:24",
+    "9:25",
+    "10:21",
+    "10:23",
+    "11:4",
+    "12:4",
+    "12:7",
+    "12:13",
+    "12:22",
+    "12:23",
+    "12:28",
+    "12:29",
+    "13:21",
+    "14:20",
+    "14:21",
+    "15:10",
+    "15:20",
+    "15:25",
+    "16:15",
+    "17:11",
+    "17:12"
+  ],
+  "other_references": [
+    "Gen 6:14"
+  ],
+  "boundaries": [
+    "The application to Israel at the burning bush uses Psalm 104 in support. The title used by Abraham’s servant illustrates Adonay in Exodus 6:3. Neither supporting citation receives a separate address.",
+    "The separate notes on 5:7 and 5:12 address the manufacture of the bricks and the division of labor. The plague of hail recalls the demand for straw. The lexical explanation of “percussit” in that same passage reaches 12:29, where the note on midnight in 11:4 also applies.",
+    "The Passover selections treat the command concerning the house, its relation to the shared meal, the meaning and visibility of the sign, and the people’s compliance. The explanation of 12:28 also explains the sense of “egressus” in 2:1.",
+    "The darkness of the ninth plague appears as an analogy in the note on 14:20. In the song at 15:10 Tostado returns expressly to the distinct function and direction of the wind in 14:21."
+  ],
+  "english_search": {
+    "queries": [
+      "\"Tostatus\" \"Exodus\" \"English translation\" Tostado bishop Avila Egypt Passover Moses midwives commentary on Exodus",
+      "\"Commentaria in primam partem Exodi\" \"translated\" \"Tostati\" English Exodus madrigal commentary passover exodus 12 15 17",
+      "\"Alfonso de Madrigal\" \"Exodus\" translation English Moses Exodus 3 Moses commentary Tostado Latin Exodus Pharaoh Hebrew"
+    ],
+    "examples": [
+      "https://monadica.org/t/6502-de-salvatione-gentium-a-iv-5-n",
+      "https://buscador.adabi.org.mx/vufind/Search/Results?filter%5B%5D=~topic_facet%3A%22Biblia%22&lookfor=%22Universidad%22&page=9&type=AllFields",
+      "https://www.academia.edu/114900586/Alonso_de_Madrigal_on_Torah_Oaths_Who_is_a_Judaizer_in_the_Early_Fifteenth_Century"
+    ],
+    "result": "Results included a citation to the Genesis commentary, a catalogue of Latin editions, and an English study of Torah oaths. No verified English translation of these selections surfaced."
+  },
+  "limit": "These selections represent each chapter of Exodus 1–17. They leave many explanations and comparisons untranscribed. The notes on Hebrew report the commentator’s analysis. No separate Hebrew witness was collated."
+}

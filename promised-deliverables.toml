@@ -9,14 +9,25 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "exodus"
   criterion = "Review Tostado in Exodus 1–33 against the Venice printing and link explanatory units to the verses they treat."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-tostado-exodus-01-17.json",
+    "src/sources/commentary/acquisitions/2026-12-28-tostado-exodus-18-33.json",
+    "src/sources/commentary/fragment-loci/Ex.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "deut"
   criterion = "Review the 27 outstanding chapters in Trochon, separating his commentary from the translation."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-trochon-deuteronomy-chapters.json",
+    "src/sources/commentary/fragment-loci/Deut.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "kings"

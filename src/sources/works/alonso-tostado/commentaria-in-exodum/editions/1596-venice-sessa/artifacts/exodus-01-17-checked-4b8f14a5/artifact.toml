@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-01-17-checked-4b8f14a5"
+edition_id = "edition.alonso-tostado.commentaria-in-exodum.1596-venice-sessa"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The historical Latin of the 1596 Venice printing is in the US public domain by age. The University of Seville copy at https://archive.org/details/ARes06105 carries the Public Domain Mark 1.0. The facsimile stays remote and the selections omit modern material."
+provenance = "Transcribed the printed columns of part I on Exodus 1–17 from the University of Seville copy. The optical text served to locate passages. Read the page images in the registered PDF and checked them against the corresponding leaves in the Internet Archive JP2 archive. The acquisition 2026-12-28-tostado-exodus-01-17.json records page numbers, image identifiers, checksums and readings."
+retrieved = "2026-12-28"
+sha256 = "4b8f14a53bba42dfe5cb938df1f9cfae50371b82e81af2f113753ab693d9927b"
+byte_size = 25363
+indexable = true
+derived_from = "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-scan-532b4748"
+transformation = "One selection per line, in order of the principal passage. Join line and page breaks, omit running heads, marginalia, signatures and catchwords, expand scribal and typographic contractions including final barred t and the ampersand. Normalize long s, ligatures, e caudata, u and v, i and j, accents, capitalization, spacing and punctuation. Retain short chapter citations and printed discrepancies. The contexts and acquisition identify unusual readings."
+path = "src/sources/works/alonso-tostado/commentaria-in-exodum/editions/1596-venice-sessa/artifacts/exodus-01-17-checked-4b8f14a5/exodus.txt"
+encoding = "utf-8"

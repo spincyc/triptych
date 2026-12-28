@@ -1,0 +1,522 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Charles Trochon on Deuteronomy in the 27 chapters without a selection at 1b5c946f19",
+  "work_id": "work.charles-trochon.le-deuteronome",
+  "edition_id": "edition.charles-trochon.le-deuteronome.1895-paris",
+  "source": "artifact.charles-trochon.le-deuteronome.1895-paris.deuteronome-scan-49276d61",
+  "source_url": "https://liberius.net/livres/La_Sainte_Bible_-_Le_Deuteronome_000000950.pdf",
+  "source_sha256": "49276d61b5f80002efb890ee33df8dbc88c55323f362b55251068cd2a082a801",
+  "source_byte_size": 10349499,
+  "source_page_count": 228,
+  "checked_texts": [
+    "artifact.charles-trochon.le-deuteronome.1895-paris.deuteronome-chapters-ba46371b"
+  ],
+  "transcription_sha256": "ba46371b61c105fb92f2533968fdc0bddd98aaaf5850e912a0f1aaa6dc728889",
+  "bound": "The earlier acquisition registered nine passages in chapters 2, 5, 6, 10, 15, 30 and 31. This selection supplies at least one explanation in each of the other 27 chapters. It does not exhaust Trochon’s commentary.",
+  "chapters": [
+    1,
+    3,
+    4,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    32,
+    33,
+    34
+  ],
+  "new_passages": 58,
+  "new_verses": 91,
+  "distinct_pdf_pages_with_selected_notes": 36,
+  "edition_check": "The title page on PDF p. 1 assigns the introduction and commentary to Trochon and the French translation to Bayle. It gives Paris, P. Lethielleux, 1895. The Paris imprimatur of 9 November 1887 and the Soissons approval of 18 October 1887 on PDF p. 7 do not establish when Trochon composed individual notes. The table appears on PDF pp. 227–228.",
+  "method": "Checked the PDF byte count, SHA-256 and page count against the registered scan. Used the embedded text for navigation and read the numbered notes below the rule from page images. Matched the headings and clauses to the Clementine Deuteronomy addresses. The selected printed pages are eight below their PDF page numbers. The Vulgate and Bayle columns above the rule are excluded.",
+  "boundaries": [
+    "Trochon groups 3:18–20 and 8:19–20 in the print. The note on 4:3 explicitly contrasts the following verse. The assertion at 21:7 refers to the sign described at 21:6. Each pair is preserved together in order.",
+    "The notes at 19:3, 22:7 and 34:9 continue across page breaks. On printed p. 217 the running head reads XXXIX. The text continues chapter XXXIV and closes Deuteronomy.",
+    "The 27 chapters are the locations of the printed notes. Their passage IDs and loci retain the headings in the edition. Where a note explains adjacent verses, printed_note distinguishes its heading from the range treated. Additional addresses record separated passages Trochon explains or compares directly.",
+    "In the note under 28:3 the six occurrences of blessed span 28:3–6, twice in verse 3, once in verse 4, twice in verse 5 and once in verse 6. Both the note at 28:2 and the note at 28:9 discuss verse 9. The verse totals count it once.",
+    "Supporting references alone receive no link. Authors cited by Trochon supply no separate work here. The comments at 20:7–8 report Josephus and the rabbis. At 33:22 Trochon rejects Calmet’s proposal and cites Keil.",
+    "The text retains the unusual wording dégénère faiblesse at 25:17, the abbreviated Erigentes... lapides at 27:2, Gen. XXX, 15 at 33:24 and Nombr. XXVI, 6, 8 at 34:10. These readings follow the printed notes.",
+    "No bare lists of parallels were added. The selection omits 4:12 because of uncertain wording, the material credited to Calmet under 18:22 and the faint ending of the note on 29:9. The separately legible note on 29:10 explains the covenant assembly."
+  ],
+  "units": [
+    {
+      "line": 1,
+      "deuteronomy": "1:16",
+      "printed_pages": "20",
+      "pdf_pages": "28",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-1-16"
+    },
+    {
+      "line": 2,
+      "deuteronomy": "1:21-22",
+      "printed_pages": "21",
+      "pdf_pages": "29",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-1-21",
+      "printed_note": "1:21"
+    },
+    {
+      "line": 3,
+      "deuteronomy": "1:27",
+      "printed_pages": "21",
+      "pdf_pages": "29",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-1-27"
+    },
+    {
+      "line": 4,
+      "deuteronomy": "3:18-20",
+      "printed_pages": "36",
+      "pdf_pages": "44",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-3-18-20"
+    },
+    {
+      "line": 5,
+      "deuteronomy": "3:21",
+      "printed_pages": "36",
+      "pdf_pages": "44",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-3-21"
+    },
+    {
+      "line": 6,
+      "deuteronomy": "3:24",
+      "printed_pages": "36",
+      "pdf_pages": "44",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-3-24"
+    },
+    {
+      "line": 7,
+      "deuteronomy": "4:3-4",
+      "printed_pages": "39",
+      "pdf_pages": "47",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-4-3-4"
+    },
+    {
+      "line": 8,
+      "deuteronomy": "4:5",
+      "printed_pages": "39",
+      "pdf_pages": "47",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-4-5"
+    },
+    {
+      "line": 9,
+      "deuteronomy": "4:15",
+      "printed_pages": "41",
+      "pdf_pages": "49",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-4-15"
+    },
+    {
+      "line": 10,
+      "deuteronomy": "7:7",
+      "printed_pages": "59",
+      "pdf_pages": "67",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-7-7",
+      "additional_addresses": [
+        "Deut 1:10",
+        "Deut 10:22"
+      ]
+    },
+    {
+      "line": 11,
+      "deuteronomy": "7:8",
+      "printed_pages": "59",
+      "pdf_pages": "67",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-7-8"
+    },
+    {
+      "line": 12,
+      "deuteronomy": "8:1",
+      "printed_pages": "63",
+      "pdf_pages": "71",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-8-1"
+    },
+    {
+      "line": 13,
+      "deuteronomy": "8:16",
+      "printed_pages": "67",
+      "pdf_pages": "75",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-8-16"
+    },
+    {
+      "line": 14,
+      "deuteronomy": "8:19-20",
+      "printed_pages": "67",
+      "pdf_pages": "75",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-8-19-20"
+    },
+    {
+      "line": 15,
+      "deuteronomy": "9:5",
+      "printed_pages": "69",
+      "pdf_pages": "77",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-9-5"
+    },
+    {
+      "line": 16,
+      "deuteronomy": "11:7",
+      "printed_pages": "79",
+      "pdf_pages": "87",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-11-7",
+      "additional_addresses": [
+        "Deut 11:2"
+      ]
+    },
+    {
+      "line": 17,
+      "deuteronomy": "12:9",
+      "printed_pages": "86",
+      "pdf_pages": "94",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-12-9"
+    },
+    {
+      "line": 18,
+      "deuteronomy": "13:1-2",
+      "printed_pages": "91",
+      "pdf_pages": "99",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-13-2",
+      "printed_note": "13:2"
+    },
+    {
+      "line": 19,
+      "deuteronomy": "14:22-23",
+      "printed_pages": "98",
+      "pdf_pages": "106",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-14-22",
+      "printed_note": "14:22",
+      "additional_addresses": [
+        "Deut 12:6-7"
+      ]
+    },
+    {
+      "line": 20,
+      "deuteronomy": "16:3",
+      "printed_pages": "106",
+      "pdf_pages": "114",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-16-3"
+    },
+    {
+      "line": 21,
+      "deuteronomy": "16:4",
+      "printed_pages": "106",
+      "pdf_pages": "114",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-16-4"
+    },
+    {
+      "line": 22,
+      "deuteronomy": "17:15",
+      "printed_pages": "114",
+      "pdf_pages": "122",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-17-15"
+    },
+    {
+      "line": 23,
+      "deuteronomy": "18:15-16",
+      "printed_pages": "120",
+      "pdf_pages": "128",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-18-16",
+      "printed_note": "18:16"
+    },
+    {
+      "line": 24,
+      "deuteronomy": "18:19",
+      "printed_pages": "120",
+      "pdf_pages": "128",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-18-19"
+    },
+    {
+      "line": 25,
+      "deuteronomy": "19:2",
+      "printed_pages": "121",
+      "pdf_pages": "129",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-19-2"
+    },
+    {
+      "line": 26,
+      "deuteronomy": "19:3",
+      "printed_pages": "121–122",
+      "pdf_pages": "129–130",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-19-3",
+      "additional_addresses": [
+        "Is 40:3-4"
+      ]
+    },
+    {
+      "line": 27,
+      "deuteronomy": "19:10",
+      "printed_pages": "123",
+      "pdf_pages": "131",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-19-10"
+    },
+    {
+      "line": 28,
+      "deuteronomy": "19:12",
+      "printed_pages": "123",
+      "pdf_pages": "131",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-19-12"
+    },
+    {
+      "line": 29,
+      "deuteronomy": "20:7",
+      "printed_pages": "126",
+      "pdf_pages": "134",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-20-7",
+      "additional_addresses": [
+        "Deut 24:5"
+      ]
+    },
+    {
+      "line": 30,
+      "deuteronomy": "20:8",
+      "printed_pages": "126",
+      "pdf_pages": "134",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-20-8"
+    },
+    {
+      "line": 31,
+      "deuteronomy": "21:5",
+      "printed_pages": "130",
+      "pdf_pages": "138",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-21-5"
+    },
+    {
+      "line": 32,
+      "deuteronomy": "21:6-7",
+      "printed_pages": "130",
+      "pdf_pages": "138",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-21-6-7"
+    },
+    {
+      "line": 33,
+      "deuteronomy": "21:8",
+      "printed_pages": "130",
+      "pdf_pages": "138",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-21-8"
+    },
+    {
+      "line": 34,
+      "deuteronomy": "22:7",
+      "printed_pages": "135–136",
+      "pdf_pages": "143–144",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-22-7"
+    },
+    {
+      "line": 35,
+      "deuteronomy": "22:8",
+      "printed_pages": "136",
+      "pdf_pages": "144",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-22-8"
+    },
+    {
+      "line": 36,
+      "deuteronomy": "22:10",
+      "printed_pages": "136",
+      "pdf_pages": "144",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-22-10"
+    },
+    {
+      "line": 37,
+      "deuteronomy": "23:7",
+      "printed_pages": "141",
+      "pdf_pages": "149",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-23-7"
+    },
+    {
+      "line": 38,
+      "deuteronomy": "24:9",
+      "printed_pages": "147",
+      "pdf_pages": "155",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-24-9",
+      "additional_addresses": [
+        "Num 12:10"
+      ]
+    },
+    {
+      "line": 39,
+      "deuteronomy": "24:10-11",
+      "printed_pages": "147",
+      "pdf_pages": "155",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-24-10",
+      "printed_note": "24:10"
+    },
+    {
+      "line": 40,
+      "deuteronomy": "25:17",
+      "printed_pages": "152",
+      "pdf_pages": "160",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-25-17"
+    },
+    {
+      "line": 41,
+      "deuteronomy": "25:19",
+      "printed_pages": "152",
+      "pdf_pages": "160",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-25-19"
+    },
+    {
+      "line": 42,
+      "deuteronomy": "26:10",
+      "printed_pages": "155",
+      "pdf_pages": "163",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-26-10",
+      "additional_addresses": [
+        "Deut 26:4-5"
+      ]
+    },
+    {
+      "line": 43,
+      "deuteronomy": "26:16",
+      "printed_pages": "156",
+      "pdf_pages": "164",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-26-16"
+    },
+    {
+      "line": 44,
+      "deuteronomy": "27:2-3",
+      "printed_pages": "158",
+      "pdf_pages": "166",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-27-2",
+      "printed_note": "27:2"
+    },
+    {
+      "line": 45,
+      "deuteronomy": "27:13",
+      "printed_pages": "160",
+      "pdf_pages": "168",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-27-13"
+    },
+    {
+      "line": 46,
+      "deuteronomy": "27:14",
+      "printed_pages": "160",
+      "pdf_pages": "168",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-27-14",
+      "additional_addresses": [
+        "Jos 8:33"
+      ]
+    },
+    {
+      "line": 47,
+      "deuteronomy": "28:2",
+      "printed_pages": "163",
+      "pdf_pages": "171",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-28-2",
+      "additional_addresses": [
+        "Deut 28:9",
+        "Deut 28:13-14"
+      ]
+    },
+    {
+      "line": 48,
+      "deuteronomy": "28:3-6",
+      "printed_pages": "163",
+      "pdf_pages": "171",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-28-3",
+      "printed_note": "28:3"
+    },
+    {
+      "line": 49,
+      "deuteronomy": "28:9",
+      "printed_pages": "163",
+      "pdf_pages": "171",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-28-9",
+      "additional_addresses": [
+        "Gen 22:16"
+      ]
+    },
+    {
+      "line": 50,
+      "deuteronomy": "29:10",
+      "printed_pages": "175",
+      "pdf_pages": "183",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-29-10"
+    },
+    {
+      "line": 51,
+      "deuteronomy": "29:14-15",
+      "printed_pages": "175",
+      "pdf_pages": "183",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-29-14",
+      "printed_note": "29:14"
+    },
+    {
+      "line": 52,
+      "deuteronomy": "32:6",
+      "printed_pages": "192",
+      "pdf_pages": "200",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-32-6"
+    },
+    {
+      "line": 53,
+      "deuteronomy": "33:22",
+      "printed_pages": "212",
+      "pdf_pages": "220",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-33-22",
+      "additional_addresses": [
+        "Gen 49:17"
+      ]
+    },
+    {
+      "line": 54,
+      "deuteronomy": "33:24",
+      "printed_pages": "212",
+      "pdf_pages": "220",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-33-24",
+      "additional_addresses": [
+        "Gen 49:20"
+      ]
+    },
+    {
+      "line": 55,
+      "deuteronomy": "34:7",
+      "printed_pages": "216",
+      "pdf_pages": "224",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-34-7"
+    },
+    {
+      "line": 56,
+      "deuteronomy": "34:9",
+      "printed_pages": "216–217",
+      "pdf_pages": "224–225",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-34-9"
+    },
+    {
+      "line": 57,
+      "deuteronomy": "34:10-11",
+      "printed_pages": "217",
+      "pdf_pages": "225",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-34-10",
+      "printed_note": "34:10"
+    },
+    {
+      "line": 58,
+      "deuteronomy": "34:12",
+      "printed_pages": "217",
+      "pdf_pages": "225",
+      "passage_id": "passage.charles-trochon.le-deuteronome.1895-paris.deut-34-12"
+    }
+  ],
+  "distinct_verses_by_book": {
+    "Deut": 84,
+    "Gen": 3,
+    "Is": 2,
+    "Jos": 1,
+    "Num": 1
+  }
+}

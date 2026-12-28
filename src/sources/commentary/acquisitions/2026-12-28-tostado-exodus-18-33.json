@@ -1,0 +1,655 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Alonso Tostado on Exodus 18–33 and his comparisons with the work of building the tabernacle",
+  "bound": "At 1b5c946f19 the checked selections from this edition covered portions of Exodus 34–40. This review selects explanations from part I on chapters 18–23 and part II on chapters 24–33. Unqualified addresses refer to Exodus in the Clementine Vulgate.",
+  "method": "Check the argument against the verse text in 02-exodus.tsv. Add separate addresses where the author explains another clause in the course of that argument. A similar list of materials or the mere repetition of a command does not establish an explanation of its execution.",
+  "discovery": [
+    "Reopened the Venice 1596 witness identified in 2026-12-28-exodus-further-latin.json. Searched both parts, including the instructions in chapters 25–31, for explicit chapter referrals such as infra 35 and trigesimooctavo. The search layer often garbles numerals, abbreviations and the two columns. The page images control the readings and the bounds."
+  ],
+  "checked_texts": [
+    "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-18-33-checked-bad24016"
+  ],
+  "reviews": [
+    {
+      "work_id": "work.alonso-tostado.commentaria-in-exodum",
+      "edition_id": "edition.alonso-tostado.commentaria-in-exodum.1596-venice-sessa",
+      "print": "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-scan-532b4748",
+      "print_url": "https://archive.org/download/ARes06105/ARes06105.pdf",
+      "print_sha256": "532b4748974a16b34e178038c094c322576b0579cbed09fbc309f9c0ef85cb30",
+      "print_bytes": 247755760,
+      "print_pages": 1049,
+      "print_sha1": "c9d4b06f4d2fa419b9c3556001247030c2eb170f",
+      "print_md5": "b9c284f81ec43eff3406ffa8141a28fc",
+      "catalogue": "https://fama.us.es/permalink/34CBUA_US/18mroog/alma991005045999704987",
+      "item": "https://archive.org/details/ARes06105",
+      "metadata": "https://archive.org/metadata/ARes06105",
+      "latin": "artifact.alonso-tostado.commentaria-in-exodum.1596-venice-sessa.exodus-18-33-checked-bad24016",
+      "latin_sha256": "bad240164ce020e939a520dab29d2dfa819bfbbe909a523280d313848f9b6d54",
+      "source_check": "The two parts have separate foliation. See 2026-12-28-exodus-further-latin.json for the title pages, colophon, and chapter survey. Here PDF p. 509 is part I, f. 250r, while p. 620 is part II, f. 8v. For each verso used here the images include the preceding numbered recto. Consecutive rectos on PDF pp. 887, 889, 891 and 893 read 142, 143, 145 and 146. The rectos on pp. 917, 919 and 921 read 158, 159 and 160. Do not derive the chapter 33 folio number by extrapolation from the start of part II.",
+      "procedure": "Checked the complete PDF against its recorded file size and digests. Located passages by chapter, lemma and references to later chapters in the searchable text. Read the Latin on the images served from the same item’s JP2 archive because the PDF derivative carries a warning about JP2 headers. Leaf numbers start at zero. The hashes below identify the JPEG responses before any display cropping.",
+      "transformation": "One selection per line, in order of the principal passage. Join line and page breaks, omit running heads, marginalia, signatures and catchwords, expand scribal and typographic contractions including final barred t and the ampersand. Normalize long s, ligatures, e caudata, u and v, i and j, accents, capitalization, spacing and punctuation. Retain short chapter citations and printed discrepancies. The contexts and acquisition identify unusual readings.",
+      "image_route": "https://archive.org/download/ARes06105/ARes06105_jp2.zip/ARes06105_jp2%2FARes06105_{leaf:04d}.jp2&ext=jpg",
+      "page_images": [
+        {
+          "pdf_page": 305,
+          "leaf": 304,
+          "jpeg_sha256": "cc10488689cd7923fdc9baeb125df3748d2996d0c2a782b3800238c7fba848f8"
+        },
+        {
+          "pdf_page": 317,
+          "leaf": 316,
+          "jpeg_sha256": "08d985b6685f8b81bad7c400712f369351c0ecdd6e3b6c58c1a7bc5e90599116"
+        },
+        {
+          "pdf_page": 318,
+          "leaf": 317,
+          "jpeg_sha256": "1dd3d28df5df74ceb8f47b1277793ebca3471ee3a0fb1dbad08323b9469c60cf"
+        },
+        {
+          "pdf_page": 355,
+          "leaf": 354,
+          "jpeg_sha256": "9defe0ba7275e9144cd5cdfc35f2d52ce7a8ce7dde54858f54b359dc83fedba5"
+        },
+        {
+          "pdf_page": 433,
+          "leaf": 432,
+          "jpeg_sha256": "371e751a5ec6caaddf92039931524b39e121ab569a9f6f46b5f2f73dcc1157e7"
+        },
+        {
+          "pdf_page": 434,
+          "leaf": 433,
+          "jpeg_sha256": "acb4173304ae06faef86dcd9543859c7f1fec169235627abb4ea074b6610fbb1"
+        },
+        {
+          "pdf_page": 477,
+          "leaf": 476,
+          "jpeg_sha256": "3bbbae171dc11e50af69f1dbce329af083c3eac4687f282075c0a42f4665199f"
+        },
+        {
+          "pdf_page": 478,
+          "leaf": 477,
+          "jpeg_sha256": "6e8fd8de6b31b78d30067afe004caf0467b89aa1b226a7a3dfe4d9371532e296"
+        },
+        {
+          "pdf_page": 509,
+          "leaf": 508,
+          "jpeg_sha256": "43e704be0b24082f246e25b6a8539f315fab5f0aca9264c46e2b6f51820ae597"
+        },
+        {
+          "pdf_page": 619,
+          "leaf": 618,
+          "jpeg_sha256": "8dd0cfb7b133e192c63835076713fcb0ed4e9e9a9cdf56be5fa8843ff0d5af29"
+        },
+        {
+          "pdf_page": 620,
+          "leaf": 619,
+          "jpeg_sha256": "d3a166abfc6fc7e69405c823e5e6b4a0b5b56ccf8e05acdc4689be7e9aaeea1f"
+        },
+        {
+          "pdf_page": 623,
+          "leaf": 622,
+          "jpeg_sha256": "d192717f40ed924031523cb1546c09dcdf271758fe40ceab4ffb148e2ea5684b"
+        },
+        {
+          "pdf_page": 624,
+          "leaf": 623,
+          "jpeg_sha256": "e894761268e1ec81fa0336e1179a6c4f90a332fbfe7cf6740a3aafd036661292"
+        },
+        {
+          "pdf_page": 631,
+          "leaf": 630,
+          "jpeg_sha256": "5e305b7219fdbd4106cc3b72f294b20039954b62ddeb7b0baf0e7e8179ed47e5"
+        },
+        {
+          "pdf_page": 632,
+          "leaf": 631,
+          "jpeg_sha256": "5333d0287820f4ac8498de0dc9936ab7013c0dd259c6eb2880b7c9adf1a34248"
+        },
+        {
+          "pdf_page": 635,
+          "leaf": 634,
+          "jpeg_sha256": "7e6422859e8eedf26fafcdb986d04f9d6971bf5819641cc169fb1f3f1f2aeb9f"
+        },
+        {
+          "pdf_page": 673,
+          "leaf": 672,
+          "jpeg_sha256": "b1f1b53501c1d148d10b29887de1e979f1ff8c5747e7cce87c712f24f66b7f81"
+        },
+        {
+          "pdf_page": 674,
+          "leaf": 673,
+          "jpeg_sha256": "0a28ef3423501da47ea818a0c9a904eb51bc6a212cd5eaf1b989764439a3d394"
+        },
+        {
+          "pdf_page": 699,
+          "leaf": 698,
+          "jpeg_sha256": "6dbe5329942df5d69954c422f159f88d2aee187e63eb25d1f6684f86ee01f767"
+        },
+        {
+          "pdf_page": 703,
+          "leaf": 702,
+          "jpeg_sha256": "e60c8e1e293e74da15d5e3ec188a739e5ce0236b9841aa4a29e590056e2bfa0b"
+        },
+        {
+          "pdf_page": 705,
+          "leaf": 704,
+          "jpeg_sha256": "712bf1f0f8a3ab47e71dbc62548fbf5ce04ac2599d0465cbc98b97e82f65632c"
+        },
+        {
+          "pdf_page": 706,
+          "leaf": 705,
+          "jpeg_sha256": "8c42bf460157f690d1b40c461ce12328a1cbd6ae2ffe54a1cdbc7074c0d961e6"
+        },
+        {
+          "pdf_page": 723,
+          "leaf": 722,
+          "jpeg_sha256": "e2f189bbc64c04ddc52fbfb1962c12cd8f0b92f1df6db8ae1b2c249e037a4282"
+        },
+        {
+          "pdf_page": 775,
+          "leaf": 774,
+          "jpeg_sha256": "7bdc9863662afe04382cc702ec0ebfc980fc617f4bde0bca3d4562d95bbd6f6e"
+        },
+        {
+          "pdf_page": 791,
+          "leaf": 790,
+          "jpeg_sha256": "ec09552707763da1c61a214932e81f28ecd014c1b9c0cee0d61c03c59716e228"
+        },
+        {
+          "pdf_page": 821,
+          "leaf": 820,
+          "jpeg_sha256": "9f8adef677973e5b079d7d94df2eede2c29966169e80bdb4e1cdbfc46d14ad3a"
+        },
+        {
+          "pdf_page": 822,
+          "leaf": 821,
+          "jpeg_sha256": "6b86afdce4a3cbad49acf1c390f14965ce8e468aa0e718ae8934b11aaa28d7d9"
+        },
+        {
+          "pdf_page": 843,
+          "leaf": 842,
+          "jpeg_sha256": "61ac16843908040360b881c67331bec2b4d954e562216c2ab03c0ccbf1a7126b"
+        },
+        {
+          "pdf_page": 844,
+          "leaf": 843,
+          "jpeg_sha256": "01d57dbabd5232e04d8ad2f2c02bdfb2b2c0c335bc5e7f6ae714a360f24fdf99"
+        },
+        {
+          "pdf_page": 887,
+          "leaf": 886,
+          "jpeg_sha256": "384ca2ee5cf439766a6af64f9c49ecf9f39b30e9c1f2416ea9ab8ef12444b19f"
+        },
+        {
+          "pdf_page": 889,
+          "leaf": 888,
+          "jpeg_sha256": "57a8c7d9e4dc67edb55a4077d1c4a5baea837213ebdd38f55eb710424497f58b"
+        },
+        {
+          "pdf_page": 891,
+          "leaf": 890,
+          "jpeg_sha256": "8d1ecfaa35b161880a993226c2a8618d5615f55710424146fa0f781d219e138c"
+        },
+        {
+          "pdf_page": 893,
+          "leaf": 892,
+          "jpeg_sha256": "a1551dbb6d9543c654c8f6a0ce48fa93f94e9255d3c449b405ef5a6d5a0e42b9"
+        },
+        {
+          "pdf_page": 917,
+          "leaf": 916,
+          "jpeg_sha256": "a3d75f36ae589528b096ca0a8c899a19273380e85d19d64d7806cdd1c68f2f04"
+        },
+        {
+          "pdf_page": 919,
+          "leaf": 918,
+          "jpeg_sha256": "b7d03aaa018e6f17ae976d39462be1f711afa292ee4939ed8ec72017fc6fe9ec"
+        },
+        {
+          "pdf_page": 921,
+          "leaf": 920,
+          "jpeg_sha256": "b6fc0246e25d792b9bce434f7eadfc26b531c2bc415787886cbe34b9694faed6"
+        }
+      ],
+      "comparisons": [
+        {
+          "line": 1,
+          "addresses": [
+            "18:21"
+          ],
+          "part": "I",
+          "location": "f. 148r, right column, A–B",
+          "pdf_pages": [
+            305
+          ],
+          "explanation": "Tostado compares the qualifications of judges with Moses’ account in Deuteronomy. He explains why Jethro pairs power with fear of God in men who might have little fear of others."
+        },
+        {
+          "line": 2,
+          "addresses": [
+            "19:4",
+            "12:37-38",
+            "12:41",
+            "19:1"
+          ],
+          "part": "I",
+          "location": "f. 154v, right column, q. III, G–H",
+          "pdf_pages": [
+            318
+          ],
+          "explanation": "Tostado explains the flight of the eagle as speed. He contrasts the time taken to reach Sinai with the departure of such a large company on a single day, using the numbers and timing in chapter 12.",
+          "reading": "This is the first explanation in q. III. A second reading of the metaphor follows."
+        },
+        {
+          "line": 3,
+          "addresses": [
+            "20:10"
+          ],
+          "part": "I",
+          "location": "f. 173r, right column, around C",
+          "pdf_pages": [
+            355
+          ],
+          "explanation": "Tostado takes the stranger under the Sabbath command to be a convert. He compares the gates in the Latin text with cities in his account of the Hebrew and explains why the singular address applies to the people as a whole.",
+          "reading": "Report the Hebrew comparison as Tostado gives it. The selection stops before his explanation of the six days."
+        },
+        {
+          "line": 4,
+          "addresses": [
+            "21:10"
+          ],
+          "part": "I",
+          "location": "f. 212v, right column, H",
+          "pdf_pages": [
+            434
+          ],
+          "explanation": "Tostado enumerates the duties owed to a woman formerly a slave when her husband takes another wife. He includes shoes under clothing and understands the third duty as a marital obligation.",
+          "reading": "The three duties are Tostado’s interpretation. The Clementine has nuptias, vestimenta and pretium pudicitiae."
+        },
+        {
+          "line": 5,
+          "addresses": [
+            "22:15"
+          ],
+          "part": "I",
+          "location": "f. 234v, upper left column",
+          "pdf_pages": [
+            478
+          ],
+          "explanation": "Tostado explains why a borrower may owe no restitution if the owner was present. He distinguishes hiring an animal for pay from borrowing it and specifies the degree of fault that makes the hirer liable."
+        },
+        {
+          "line": 6,
+          "addresses": [
+            "23:8"
+          ],
+          "part": "I",
+          "location": "f. 250r, upper left column, A–B",
+          "pdf_pages": [
+            509
+          ],
+          "explanation": "Tostado reads the relative clause either as distinguishing gifts that blind a judge from other gifts or as giving the reason to refuse gifts. He advises a judge to decline even a permitted gift to keep the scales even.",
+          "reading": "The lemma here reads quae excaecant oculos. The next lemma, outside the selection, concerns the prudent."
+        },
+        {
+          "line": 7,
+          "addresses": [
+            "24:8"
+          ],
+          "part": "II",
+          "location": "f. 8v, left column, q. XIII",
+          "pdf_pages": [
+            620
+          ],
+          "explanation": "Tostado considers how Moses could sprinkle the whole assembly. He explains the use of wool and water from Hebrews 9 and considers it likelier that people came in groups to Moses at the altar."
+        },
+        {
+          "line": 8,
+          "addresses": [
+            "24:10",
+            "24:15",
+            "24:17",
+            "40:36"
+          ],
+          "part": "II",
+          "location": "f. 10v, upper left column, F–G",
+          "pdf_pages": [
+            624
+          ],
+          "explanation": "Tostado argues that the sapphire-like vision was brief. He contrasts it with the dark cloud on the mountain and explains why the appearance of fire would already have been familiar from the nightly column described in chapter 40.",
+          "reading": "Tostado calls the fire in 40:36 a column. The verse itself says ignis in nocte."
+        },
+        {
+          "line": 9,
+          "addresses": [
+            "25:2",
+            "35:20-21",
+            "36:3-6"
+          ],
+          "part": "II",
+          "location": "f. 14r, right column, B–C, before q. III",
+          "pdf_pages": [
+            631
+          ],
+          "explanation": "Tostado names the recipients of the offerings. He reads the eager giving after the assembly and the artisans’ report of a surplus as evidence that the command to receive gifts required no compulsion.",
+          "reading": "Preserve the singular obtulit and the order nec mulier, nec vir in Tostado’s quotations."
+        },
+        {
+          "line": 10,
+          "addresses": [
+            "25:2-3",
+            "35:22",
+            "38:24-25"
+          ],
+          "part": "II",
+          "location": "f. 14v, right column, G–H",
+          "pdf_pages": [
+            632
+          ],
+          "explanation": "Tostado argues that the gift of a gold vessel in chapter 35 could not count as a uniform half-shekel payment. He explains the amount of gold and the census in chapter 38 by distinguishing the payments of those counted from subsequent voluntary gifts.",
+          "reading": "Keep the printed plural continerent. The identification of the gold total with half-shekel payments is Tostado’s interpretation in q. III on voluntary offerings."
+        },
+        {
+          "line": 11,
+          "addresses": [
+            "25:4-5",
+            "35:23",
+            "35:25-26"
+          ],
+          "part": "II",
+          "location": "f. 16r, left column, A–B",
+          "pdf_pages": [
+            635
+          ],
+          "explanation": "Tostado takes the dyed hides to be prepared oxhides. He compares the contributors in chapter 35, distinguishing the goods offered by men and women alike from the spinning and dyeing he associates especially with the women.",
+          "reading": "Printed hyacinthinas corresponds to Clementine janthinas. The account passes over the metal and wood donations in 35:24."
+        },
+        {
+          "line": 12,
+          "addresses": [
+            "25:33",
+            "37:19"
+          ],
+          "part": "II",
+          "location": "f. 35r, right column, A–B",
+          "pdf_pages": [
+            673
+          ],
+          "explanation": "Tostado counts three cups, three knobs and three lilies on each branch of the lampstand. He explains the equality of the six branches reported in chapter 37 as equality of these counts and describes hammering the branches out of the shaft."
+        },
+        {
+          "line": 13,
+          "addresses": [
+            "25:37",
+            "25:18",
+            "37:7-8"
+          ],
+          "part": "II",
+          "location": "f. 35v, left column, H–I",
+          "pdf_pages": [
+            674
+          ],
+          "explanation": "Tostado argues that placing the lamps on the stand need not mean making them separately. He compares the cherubim, described as hammered out at the ends of the cover and also as placed there.",
+          "reading": "The explicit chapter 37 comparison concerns the cherubim in verses 7–8. It does not cite the making of the lamps in verse 23."
+        },
+        {
+          "line": 14,
+          "addresses": [
+            "26:37"
+          ],
+          "part": "II",
+          "location": "f. 48r, left column, D",
+          "pdf_pages": [
+            699
+          ],
+          "explanation": "Tostado offers two readings of how the curtain hangs before the columns. Hooks could support it, or rings on a rod or cord could let it slide like a bed curtain.",
+          "reading": "The running head reads XXVII. The lemma comes from the end of chapter 26, before the altar command. The subsequent reference to the total gold in chapter 38 falls outside this explanation."
+        },
+        {
+          "line": 15,
+          "addresses": [
+            "27:4-7",
+            "38:5"
+          ],
+          "part": "II",
+          "location": "f. 50r, right column, above and at E",
+          "pdf_pages": [
+            703
+          ],
+          "explanation": "Tostado rejects a second set of rings on the altar. He identifies the grating with the network of chapter 38 and uses the account of casting its rings to explain where the poles went."
+        },
+        {
+          "line": 16,
+          "addresses": [
+            "27:9",
+            "40:8",
+            "40:31"
+          ],
+          "part": "II",
+          "location": "f. 51v, right column, I–K",
+          "pdf_pages": [
+            706
+          ],
+          "explanation": "Tostado reads the command to surround the court with hangings against the account of its erection around both tabernacle and altar. He explains why heat and smoke kept the altar outside the tent and why the enclosure still had to protect it from unrestricted access.",
+          "reading": "The extract takes the determination and the argument for enclosing the altar. It stops before the concluding Decuit ergo and the second reason."
+        },
+        {
+          "line": 17,
+          "addresses": [
+            "28:5",
+            "39:3"
+          ],
+          "part": "II",
+          "location": "f. 60r, right column, around C",
+          "pdf_pages": [
+            723
+          ],
+          "explanation": "Tostado distinguishes solid fittings from gold thread in the priestly garments. He cites chapter 39 to explain how the workers drew the thread from the gold they received."
+        },
+        {
+          "line": 18,
+          "addresses": [
+            "29:29-30"
+          ],
+          "part": "II",
+          "location": "f. 86r, lower left at E to upper right at A",
+          "pdf_pages": [
+            775
+          ],
+          "explanation": "Tostado argues that Aaron’s successor ordinarily required seven days in the sacred garments for consecration as high priest. He identifies Eleazar’s succession on Mount Hor as an exception and explains why the rule chiefly concerns later successors."
+        },
+        {
+          "line": 19,
+          "addresses": [
+            "30:6",
+            "40:19-20",
+            "40:22",
+            "40:24"
+          ],
+          "part": "II",
+          "location": "f. 94r, right column, A–B",
+          "pdf_pages": [
+            791
+          ],
+          "explanation": "Tostado locates the incense altar outside the veil. He explains the order of installation in chapter 40, with the veil hung before the ark and the table, lampstand and altar placed afterward.",
+          "reading": "Retain the unexpected altare holocaustorum in the first argument and thimiamatis in the second. The sequence skips the bread and the placing of the lamps in 40:21 and 40:23."
+        },
+        {
+          "line": 20,
+          "addresses": [
+            "31:11",
+            "25:6",
+            "30:34",
+            "35:8",
+            "35:28"
+          ],
+          "part": "II",
+          "location": "f. 109v, lower left at K to upper right, F–H",
+          "pdf_pages": [
+            822
+          ],
+          "explanation": "Tostado distinguishes the aromatics contributed by the people from the incense made by the artisans. He reconciles the offering list in chapter 25 with the two accounts of the materials in chapter 35 and explains why the recipe says to take the aromatics.",
+          "reading": "Retain both the quotation Aromata, et unguentum and the repeat oleum ad praeparandum oleum. They differ from the Clementine wording."
+        },
+        {
+          "line": 21,
+          "addresses": [
+            "32:7",
+            "24:18",
+            "32:17-18"
+          ],
+          "part": "II",
+          "location": "f. 120v, right column, H–I",
+          "pdf_pages": [
+            844
+          ],
+          "explanation": "Tostado uses the duration of the stay on the mountain to date the warning to the fortieth day. He contrasts Moses’ knowledge by revelation with Joshua’s mistaken inference of a battle from the noise."
+        },
+        {
+          "line": 22,
+          "addresses": [
+            "33:20",
+            "33:22-23"
+          ],
+          "part": "II",
+          "location": "f. 159r, right column, A–B",
+          "pdf_pages": [
+            919
+          ],
+          "explanation": "Tostado distinguishes light too intense to survive from the light Moses could bear. He interprets the protecting hand as a thick cloud screening the opening in the rock until the figure has passed.",
+          "reading": "The quotation has transierit where the Clementine reads transibit. The explanation does not treat the separate direction to stand on the rock in 33:21."
+        }
+      ]
+    }
+  ],
+  "selected_passages": 22,
+  "verses": [
+    "12:37",
+    "12:38",
+    "12:41",
+    "18:21",
+    "19:1",
+    "19:4",
+    "20:10",
+    "21:10",
+    "22:15",
+    "23:8",
+    "24:8",
+    "24:10",
+    "24:15",
+    "24:17",
+    "24:18",
+    "25:2",
+    "25:3",
+    "25:4",
+    "25:5",
+    "25:6",
+    "25:18",
+    "25:33",
+    "25:37",
+    "26:37",
+    "27:4",
+    "27:5",
+    "27:6",
+    "27:7",
+    "27:9",
+    "28:5",
+    "29:29",
+    "29:30",
+    "30:6",
+    "30:34",
+    "31:11",
+    "32:7",
+    "32:17",
+    "32:18",
+    "33:20",
+    "33:22",
+    "33:23",
+    "35:8",
+    "35:20",
+    "35:21",
+    "35:22",
+    "35:23",
+    "35:25",
+    "35:26",
+    "35:28",
+    "36:3",
+    "36:4",
+    "36:5",
+    "36:6",
+    "37:7",
+    "37:8",
+    "37:19",
+    "38:5",
+    "38:24",
+    "38:25",
+    "39:3",
+    "40:8",
+    "40:19",
+    "40:20",
+    "40:22",
+    "40:24",
+    "40:31",
+    "40:36"
+  ],
+  "earlier_references": [
+    "12:37",
+    "12:38",
+    "12:41"
+  ],
+  "later_references": [
+    "35:8",
+    "35:20",
+    "35:21",
+    "35:22",
+    "35:23",
+    "35:25",
+    "35:26",
+    "35:28",
+    "36:3",
+    "36:4",
+    "36:5",
+    "36:6",
+    "37:7",
+    "37:8",
+    "37:19",
+    "38:5",
+    "38:24",
+    "38:25",
+    "39:3",
+    "40:8",
+    "40:19",
+    "40:20",
+    "40:22",
+    "40:24",
+    "40:31",
+    "40:36"
+  ],
+  "limit": "The sample represents each chapter in the stated range. It does not collect the whole commentary or identify every comparison. The later addresses include the nightly fire at 40:36 and the command at 40:8 as well as accounts of execution. In particular the reference on PDF p. 674 concerns the making of the cherubim, and the gold total mentioned after the discussion of the curtain on p. 699 supplies no additional address there. The selection on p. 791 gives no explanation of the bread at 40:21 or the lamps at 40:23.",
+  "other_books": [
+    {
+      "line": 1,
+      "verses": [
+        "Deut 1:13",
+        "Deut 1:15"
+      ],
+      "basis": "Tostado combines gnaros in verse 13 and nobiles in verse 15. He explains why the altered list of qualifications preserves the sense of Jethro’s counsel."
+    },
+    {
+      "line": 7,
+      "verses": [
+        "Heb 9:19"
+      ],
+      "basis": "Tostado explains how the wool could hold blood and why the water would help Moses sprinkle the whole assembly."
+    },
+    {
+      "line": 18,
+      "verses": [
+        "Num 20:28",
+        "Num 20:29"
+      ],
+      "basis": "Tostado uses the change of garments followed by the immediate descent to distinguish Eleazar’s succession from the usual seven days of consecration."
+    }
+  ]
+}

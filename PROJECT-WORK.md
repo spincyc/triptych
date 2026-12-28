@@ -23,7 +23,22 @@ in the four historical books under review. They were in 2 Kings (20),
 Tobit (20), Judith (18) and Joshua (13). The review seeks independent
 interpretations at these verses, following the printed Clementine text.
 
-The six source reviews and the comparison with the reader are open.
+[Tostado on Exodus 1–17](src/sources/commentary/acquisitions/2026-12-28-tostado-exodus-01-17.json)
+adds 26 selections. His discussion of the infant Moses’ basket in
+2:3 also explains why the ark in Genesis 6:14 needed a second coating.
+[His treatment of Exodus 18–33](src/sources/commentary/acquisitions/2026-12-28-tostado-exodus-18-33.json)
+adds 22 selections. In explaining the instructions for the tabernacle
+he refers to particular details of the work in chapters 35–40. The
+comparison reaches 26 verses there. His Exodus commentary now has 83
+selections on 142 Exodus verses across all 40 chapters.
+
+[The Trochon review](src/sources/commentary/acquisitions/2026-12-28-trochon-deuteronomy-chapters.json)
+adds 58 passages from the French commentary, separate from Bayle’s
+translation. The note headed 28:3 counts six blessings, which requires
+reading through verse 6. With the nine earlier passages, Trochon now
+reaches 95 verses in Deuteronomy across all 34 chapters.
+
+The comparison with the reader is open.
 
 ## Catena Omnia, Aquinas on Job and the five books with the most single-work verses
 
