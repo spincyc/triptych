@@ -49,13 +49,13 @@ provider = "gpt"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
-observation_count = 1
+advisory_count = 3
+observation_count = 0
 
 [[stages]]
 stage = "homily-review"
@@ -107,15 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 1
+advisory_count = 0
+observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
@@ -140,16 +140,3 @@ severity = "advisory"
 location = "sections/40-prayer.tex:9"
 problem = "Al oír «respondemos todos» seguido de «un hosanna a solas», se puede entender que canta una sola persona. El Misal (n. 833) habla de muchas voces y la brevedad se refiere a la aclamación."
 required_result = "Se puede precisar el final del canto con «La primera antífona de la marcha termina con una sola palabra, hosanna» o «Las voces de la primera antífona aclaman al Señor con una sola palabra, hosanna»."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-001"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion.md:86,182,216 (src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/sections/10-appointed-text.tex:27,149,196)"
-problem = "The three required verbatim English qualified-rights notices under Bendición de los ramos · 827 (line 86), Antífona 5 y alabanza de Jerusalén · 838 y 839 (line 182), and Oración al concluir la procesión · 843 (line 216) are wrapped in \\texttt{...} inside \\properlocus{Aviso original en inglés. «\\texttt{...}»} in canonical TeX. In the web conversion, those 311-, 311-, and 522-character prose notices become inline Markdown code spans (`...`) and render as multi-line monospace <code> elements with shaded accent pill styling under release/public-alpha/assets/site.css rather than subordinate prose (and line 216 also receives a smart apostrophe in project’s inside the code span). Because all three notices remain complete, legible, and clearly introduced in Spanish, this is a minor visual presentation blemish rather than a blocking defect."
-required_result = "When next revising the canonical study, remove \\texttt{...} around the three verbatim English qualified-rights notices in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/sections/10-appointed-text.tex (lines 27, 149, and 196), keeping each notice in plain guillemets inside \\properlocus{...} (verified not to trigger house-voice, english-leakage, or citation-format screens), and regenerate the web edition so they render as subordinate prose rather than shaded monospace inline code elements."
-
-[[observations]]
-stage = "web-review"
-location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion.md:702-908"
-note = "The generated Scriptural Date and Location table (#sec:date-location, 48 rows) and its evidence notes (#sec:date-location-evidence, 48 items) match research/chronology-table.tex, research/chronology-annotations.tex, and generated/scriptural-date-location.tex without loss. Their English body text is emitted by the shared chronology pipeline under an explicit Spanish notice ('Por ahora, tanto la tabla como las notas se presentan en inglés.') rather than being an omitted translation in this leaf."

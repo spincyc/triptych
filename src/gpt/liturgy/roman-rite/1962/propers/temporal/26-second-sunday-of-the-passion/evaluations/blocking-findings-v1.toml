@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
 
 [[advisories]]
@@ -127,16 +127,8 @@ required_result = "Delete ‘in the margin’ or say that the Missal places the 
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-001"
+id = "WEB-851-LOW-MASS"
 severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion.md lines 208-230 (from src/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion/sections/10-appointed-text.tex lines 308-330)"
-problem = "In Hymn to Christ the King (no. 837), the Latin text sets each of the six couplets (refrain plus five stanzas) as one paragraph, matching the prose direction above it, whereas the Lasance and Walsh English immediately below separates every individual verse line with a blank line, rendering twelve equally spaced paragraphs inside one blockquote and obscuring the couplet/stanza boundaries on the web page."
-required_result = "In sections/10-appointed-text.tex (and consequently in the regenerated Markdown), group the twelve English lines of no. 837 into six couplets matching the Latin refrain and five stanzas (either as two-line paragraphs using hard line breaks within each couplet or matching the Latin couplet punctuation), keeping blank lines only between couplets."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-002"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion.md line 318 vs lines 142, 270, and 330 (from src/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion/sections/10-appointed-text.tex)"
-problem = "Liturgical versicle notation switches between the Unicode versicle glyph '℣.' in the Gradual (no. 847, line 318) and plain ASCII 'V.' in the Departure (line 142), Antiphon 8 English (line 270), and the Tract immediately following the Gradual (no. 848, line 330). While U+2123 renders cleanly as UTF-8 in HTML, mixing the two notations in adjacent chants is visually inconsistent."
-required_result = "Standardize versicle notation in sections/10-appointed-text.tex across the Gradual, Tract, and other chants (either plain 'V.' throughout or '℣.' consistently where Latin versicle signs appear) so the rendered web edition displays uniform liturgical notation."
+location = "Canonical Markdown lines 49 and 430, from sections/00-opening.tex:54 and sections/10-appointed-text.tex:1019–1020"
+problem = "At 851 the phrase “second or third Low Mass” follows the source closely but could lead a reader to count only the priest’s Low Masses when an earlier Mass was sung. The 1962 Missal, p. 140, rubric 11, gives the ordinal and the form of the celebration together."
+required_result = "Consider separating the conditions in the study. The table could read “Only at the priest’s second or third Mass of the day, if it is a Low Mass.” The appointment could read “At his second or third Mass that day, a priest celebrating Low Mass may read this Gospel instead of repeating the Passion.”"

@@ -334,3 +334,33 @@ normalizing spaces and apostrophes. Only the revision line differs
 from the first conversion. SHA-256
 `6ba2a4537a8789531063f9d779ed23d2e668bad90979b25a90ecac76ff63dc14`.
 The manuscript and credits are unchanged. Independent review remains open.
+
+## Reviews after integration, 28 December 2026
+
+Run `c09f4ccd48ec78ec` passed independent research review 4, study
+review 2, synthesis review 2, homily review 1 and web review 1.
+The current sources and evidence matched all five reviews. The
+three entrypoints passed the content schema check. The [catalog](../../../../../../../../../library/traditional-latin-mass.md)
+lists the study, synthesis and homily in that order at no. 26.
+All three local alpha records use `perpetual-public-repository-2026`.
+
+Two advisories remain in the reviewed text. I checked both against
+the 1962 Missal.
+
+- `STU-SPEAKER-CUE`. On p. 137, no. 850, the Missal prints “S.”
+  inline before Judas’s greeting. The study describes the letter
+  as appearing in the margin.
+- `WEB-851-LOW-MASS`. On p. 140, rubric 11 permits the priest to read
+  Matthew 27:45–52 in place of repeating the Passion at his second or
+  third Mass of the day if that celebration is a Low Mass. An earlier
+  sung Mass counts toward the day’s total.
+
+The independent web reviewer compared the study in Markdown and
+in HTML rendered in memory with the TeX, including the notices at
+827, 838 and 843. A fresh conversion matched all 144,676 reviewed
+bytes and the [recorded digest](web-artifact.json), SHA-256
+`a224f7edc9634d67d249c8a7bea85d4d37a858c8967f61caa7e00528b8f61118`.
+All three readers passed the conversion checks. The synthesis and
+homily have converter verification only. This inspection covered
+neither browser layout nor print. The terminal publication check
+and site checks remain separate.

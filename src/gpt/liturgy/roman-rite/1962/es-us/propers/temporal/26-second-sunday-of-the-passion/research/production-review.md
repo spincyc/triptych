@@ -129,3 +129,28 @@ Se verificaron los 16 archivos de la síntesis. La conversión de prueba
 solo cambió en la frase corregida y la fecha de revisión provisional.
 Esta comprobación de autor no comprende la revisión independiente, la
 inspección de la edición web definitiva ni una prueba impresa.
+
+## Revisiones independientes tras la integración, 28 de diciembre de 2026
+
+En la ejecución `e2d5b1863f91430c` se aprobaron la investigación
+(`research-review-0004`), el estudio (`study-review-0002`), la síntesis
+(`synthesis-review-0002`) y la homilía (`homily-review-0001`). Los archivos
+y las fuentes actuales coinciden con los de cada revisión. La síntesis
+revisada admite que en la Misa rezada se oiga la antífona de la Comunión
+recitada. Quedaron tres sugerencias sobre la condición del Último
+Evangelio en Pustet (1862), las voces del hosanna en el n. 833 y el
+modo de dirigirse a quienes están de duelo en la homilía.
+
+En la nueva inspección del estudio (`web-review-0001`), GPT-6 Codex
+cotejó el Markdown y el HTML generado localmente con el original en TeX.
+Comprobó los 32 destinos de los propios, las 72 notas, las 48 filas de
+la cronología y los avisos en ambos idiomas junto a 827, 838 y 843.
+El [registro de la conversión](web-artifact.json) conserva el mismo
+SHA-256 que en la primera inspección,
+`745e979a4689f8937bc17d5a6ba0fec56a4eaed353ae70439df8ad538c492b86`.
+
+Pasaron las comprobaciones de los tres originales y de sus conversiones.
+Se confirmaron los tres registros locales de la edición alfa y los enlaces
+de la fila 26 del catálogo en español. Las conversiones de la síntesis y
+la homilía solo pasaron la verificación automática. Esta revisión no abarcó
+la presentación en el navegador, el sitio público ni la edición impresa.
