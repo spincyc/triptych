@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 1
+stage = "homily-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
-accepted_count = 1
+accepted_count = 0
 advisory_count = 3
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
@@ -71,7 +71,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 4
+iteration = 5
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
@@ -95,13 +95,13 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "d6100a5bd1df3d59"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
-accepted_count = 1
+accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
@@ -117,30 +117,21 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[accepted]]
-stage = "synthesis-review"
-id = "SYN-003"
-severity = "accepted"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/synthesis-01-inventory.tex:4"
-problem = "The Entrance Antiphon row introduces parenthetical abbreviations 'Sunday (S)' and 'First Scrutiny Ritual Mass (R)', which are never used again anywhere in the concise study now that the regenerated Scriptural Date and Location table (research/chronology-annotations.tex) uses plain labels ('Sunday', 'First Scrutiny') instead of single-letter prefixes."
-required_result = "Remove the unused '(S)' and '(R)' parenthetical tags from the Entrance Antiphon row so it reads 'Sunday, cf.~Ps 25:15--16 or cf.~Ezek 36:23--26. First Scrutiny Ritual Mass, Ezek 36:23--26 or cf.~Is 55:1.' if this settled inventory file is ever reopened."
-accepted_because = "Both letters are defined inline beside their plain names ('Sunday (S)', 'First Scrutiny Ritual Mass (R)'), mislead no reader, and sit inside settled Page 1 inventory prose outside REVIEW_SCOPE; reopening synthesis authoring solely to drop six benign characters costs a repair round and risks shifting Page 1 table wrapping for no reader benefit."
-
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex:1-3"
-problem = "The opening states that some Corinthians claimed Saint Paul for their side in the first sentence, then repeats in the fourth sentence that some claimed to belong to Paul before introducing Paul's question from 1 Corinthians 1:13."
-required_result = "State the Corinthian faction once in the second paragraph so the first paragraph reads without repeating the claim to belong to Paul (for example: 'When a quarrel broke out among the Christians in Corinth, Saint Paul wrote to ask them to stop.')."
+location = "sections/homily-90-notes.tex:5,12 and sections/homily-10-spoken.tex:29–31"
+problem = "The note stops at Augustine's sellers of doves in X.6 and misses a close precedent for the comparison with Paul. In the next paragraph, on the oxen, Augustine quotes 1 Cor 1:13 to explain Paul's fear that people would put their confidence in him and recalls the dove given freely (Gibb, Tractates on John X.7, lines 5489–5498 in the cited volume). The note accurately describes what the homily does and makes no claim of novelty."
+required_result = "If expanding the source note, verify and record X.7 alongside X.6 in the research records before citing the parallel. Distinguish Augustine's example of Paul from the homily's imagined rent payment. The spoken argument needs no change."
 
 [[advisories]]
 stage = "study-review"
-id = "STU-001"
+id = "STU-STATION-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/40-trust.tex:55 (with src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/10-texts.tex:144-149)"
-problem = "The phrase \"the title itself\" can be mistaken for the Davidic superscription of Psalm 94 rather than the divine title \"our Maker\" from which Augustine draws confidence in Expositions on the Psalms 94.8; in addition, Augustine and the printed Challoner stanza invite weeping/mourning while the U.S. Year A Lectionary at Psalm 95:6 invites bowing and kneeling."
-required_result = "Clarify that Augustine draws confidence to confess from calling God \"our Maker\" and note the difference between kneeling in the Lectionary and weeping in Challoner and Augustine, for example: \"Where we hear a call to kneel at Mass, Augustine and the Douay Bible speak of weeping. Augustine finds courage to confess in the words 'our Maker.' The one who made us can restore his own work.\""
+location = "sections/30-sign.tex:29, sections/40-trust.tex:23 and sections/90-apparatus.tex:14,21"
+problem = "The first use of ‘At a station’ leaves the reader to infer what sort of gathering is meant. The appendix mentions the procession and leaves the local choice open, but the Missal’s Lent no. 1 makes the separate gathering prayer and litany conditional on holding that procession."
+required_result = "Introduce the optional procession at first use, for example ‘When the people gather for a Lenten station and walk in procession to the church, the priest first prays at the gathering place.’ The appendix could label the choice ‘If a procession precedes Mass’ to make clear when the directions apply."
 
 [[advisories]]
 stage = "web-review"

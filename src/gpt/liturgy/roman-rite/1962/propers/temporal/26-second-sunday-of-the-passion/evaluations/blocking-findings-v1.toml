@@ -49,29 +49,29 @@ provider = "gpt"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 3
+iteration = 4
 disposition = "PASS"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
@@ -83,19 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
-disposition = "PASS"
-run_id = "c09f4ccd48ec78ec"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "c09f4ccd48ec78ec"
 workflow = "proper-study"
@@ -103,6 +91,18 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "c09f4ccd48ec78ec"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -118,20 +118,12 @@ advisory_count = 2
 observation_count = 0
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-001"
+stage = "study-review"
+id = "STU-SPEAKER-CUE"
 severity = "advisory"
-location = "sections/homily/10-body.tex:114–116"
-problem = "The words “with which to offer it” place a sound application inside the priest’s petition. The Secret at no. 853 asks that the gift obtain the grace of devotion for us and leaves its exercise open."
-required_result = "Let the petition end at devotion, for example “In the Secret today the priest will ask that the gift he offers at the altar may obtain for us the grace of devotion.” The next paragraph already explains how we can offer ourselves with Christ."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-CREED-001"
-severity = "advisory"
-location = "sections/concise/04-themes.tex, lines 87–91"
-problem = "The sentence correctly places the Creed after any homily. Its note stops at Palm Sunday Mass rubric 12 on p. 140, which simply directs that the Creed be said. The homily’s place is specified in the General Rubrics of the Roman Missal on p. XXXIII."
-required_result = "Add General Rubrics of the Roman Missal, nos. 474–475, to this note so the reader can verify the sequence directly."
+location = "sections/20-commentary.tex lines 262–266"
+problem = "The speakers are correctly identified, but the phrase ‘in the margin’ directs readers to the wrong place. The cited 1962 Missal prints S. inline before the words, as in Judas’s greeting on page 137, no. 850, right column."
+required_result = "Delete ‘in the margin’ or say that the Missal places the same letter before each speaker’s words."
 
 [[advisories]]
 stage = "web-review"

@@ -49,52 +49,16 @@ provider = "gpt"
 run_id = "e25d6bf25b38cfb4"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 1
-advisory_count = 4
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
-disposition = "PASS"
-run_id = "e25d6bf25b38cfb4"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-run_id = "e25d6bf25b38cfb4"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-run_id = "e25d6bf25b38cfb4"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 2
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 run_id = "e25d6bf25b38cfb4"
@@ -103,6 +67,42 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "e25d6bf25b38cfb4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "e25d6bf25b38cfb4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "e25d6bf25b38cfb4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -127,33 +127,9 @@ required_result = "Attach \\footnote{...} directly to the preceding period witho
 accepted_because = "All 46 footnote references, definitions, and backlinks resolve cleanly in the locked Python-Markdown HTML output; repairing three whitespace characters would touch already-reviewed study TeX sources and force downstream regeneration without preventing any reader confusion or content loss."
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-001"
+stage = "synthesis-review"
+id = "SYN-SAL-001"
 severity = "advisory"
-location = "sections/homily/10-homilia.tex, líneas 15 y 19"
-problem = "«Han recibido el alivio» recoge el momento de la aclamación, pero deja casi inaudible el reproche de Crisóstomo al apetito que influye en su juicio (homilía XLII sobre Jn 6, 14-15). La compasión por quien necesita pan en la línea 19 es legítima y la línea 21 ya explica el intento de imponerse a Jesús."
-required_result = "Para que se distingan mejor las dos voces, en la línea 15 se podría decir «Crisóstomo les reprocha que solo después de comer hasta saciarse aclamen como Profeta a quien ya habían visto curar a los enfermos». En la línea 19 se podría precisar qué deseo comprende el predicador con «Si alguna vez han tenido ustedes que pedirle al Señor el pan de mañana sin saber de dónde va a venir, comprenderán cuánto deseaba aquella gente tener asegurado el sustento»."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-CRISOSTOMO-001"
-severity = "advisory"
-location = "research/interpretations.md:236-239"
-problem = "La expresión «dinero destinado a conquistar aplausos» funde la crítica general al afán de honores con el ejemplo del teatro. En la homilía XLII sobre Juan (PG 59, transcripción, línea 112, y Ramírez Torres, líneas 56-58), el espectador que gasta es quien aplaude al bailarín."
-required_result = "Al redactar, atribuir a Crisóstomo la petición de que el espectador socorra al necesitado con lo que gasta en el teatro. Conservar la pregunta sobre la aprobación que esperamos recibir como aplicación del estudio."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-004"
-severity = "advisory"
-location = "sections/20-comentario.tex:227-235"
-problem = "The opening reference to the Vulgate can leave the impression that all three referents of «suave» are available in Latin. Bellarmine on Ps 134 (135), 3 (II, p. 393) gives the three possibilities for Hebrew. The Greek and Latin neuter leave two. His preference for the singing itself and the contrast with the Missal’s «suavis» are conveyed correctly."
-required_result = "Identify the language of each alternative before explaining the Missal’s form. For example, «Al leer el salmo en hebreo, Belarmino considera que pueden ser dulces el Señor, su nombre o el canto. En la Vulgata Clementina, el neutro “suave” solo admite las dos últimas posibilidades. Belarmino prefiere la del canto»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-005"
-severity = "advisory"
-location = "sections/00-entrada.tex:18-19 and sections/40-rey.tex:155-163, 229, 252-254"
-problem = "Locating the meal «en el monte» can puzzle readers after the accurate account of Augustine’s inference in Tractate 25, 1 on John that Jesus descended to feed the crowd. John 6, 3. 10-11. 15 gives the initial ascent and the return without specifying how far down the crowd sat. The broader mountain setting is compatible with Augustine’s account."
-required_result = "Keep Augustine’s inference and leave the precise site open. The introduction could read «Al final del Evangelio, Jesús se retira solo al monte. La gente ha comido hasta saciarse». In the later comparisons use «Antes de repartir los panes, Jesús dio gracias» and «Los hombres que acaban de comer quieren llevarse a Jesús»."
+location = "sections/concise/04-temas.tex:39-41"
+problem = "Al comentar el Sal 121 (122), 7, Crisóstomo pregunta de qué sirve la paz a quienes viven en la pobreza y pasan hambre (PG 55, texto griego de Sophia Scriptura, línea 150). La familia sin pan ilustra bien su argumento, pero la síntesis le atribuye ese ejemplo concreto que aporta el estudio extenso (sections/20-comentario.tex:130-134)."
+required_result = "Distinguir el ejemplo familiar de la pregunta del predicador o conservar las dos preguntas en estilo indirecto con esta formulación «San Juan Crisóstomo pregunta de qué les sirve la paz a quienes pasan hambre. También pregunta de qué les sirve la abundancia cuando los amenaza la guerra»."

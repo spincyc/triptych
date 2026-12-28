@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "e5ff89fea7db00e0"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "e5ff89fea7db00e0"
 workflow = "proper-study"
@@ -71,18 +71,6 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "PASS"
-run_id = "e5ff89fea7db00e0"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 2
-observation_count = 0
-
-[[stages]]
-stage = "study-review"
 iteration = 1
 disposition = "PASS"
 run_id = "e5ff89fea7db00e0"
@@ -94,8 +82,20 @@ advisory_count = 0
 observation_count = 0
 
 [[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "e5ff89fea7db00e0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
 stage = "synthesis-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "e5ff89fea7db00e0"
 workflow = "proper-study"
@@ -119,32 +119,16 @@ observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-CAD-001"
 severity = "advisory"
-location = "sections/homily/10-body.tex:17"
-problem = "En un mismo párrafo se cuenta dos veces que Jesús ofrece la vida a quienes lo insultaron. La última frase añade el nombre de san Agustín cuando el oyente ya ha entendido la observación del Tratado 43, 10."
-required_result = "Se puede reunir la atribución con el relato en dos frases. «Acababan de decirle a Jesús que tenía un demonio. Como observa san Agustín, a los mismos que lo insultaban les ofreció la vida si guardaban su palabra». Otra posibilidad es conservar la respuesta de Jesús. «Jesús les había dicho que lo deshonraban. Y, como observa san Agustín, enseguida les ofreció la vida si guardaban su palabra»."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-001"
-severity = "advisory"
-location = "research/interpretations.md:143-147"
-problem = "Se advierte contra la oposición de voluntades sin exponer qué suscita la cautela. En la homilía XVI, 1 sobre Hebreos (PG 63, línea 17, cotejada con Merino, p. 308, § 6), Crisóstomo habla de la negativa del Padre ofendido y dice que el mediador lo persuadió. El límite de la comparación lo formula el estudio."
-required_result = "Al desarrollar la comparación, explicar en voz propia que el predicador representa al Padre ofendido y al Hijo que lo persuade. Mostrar cómo el mismo pasaje remonta la herencia a la iniciativa paterna y explica que la muerte del Hijo hace dignos de ella a los culpables. Distinguir de esta explicación la cautela teológica del estudio."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-002"
-severity = "advisory"
-location = "research/scope.md:361 y research/interpretations.md:149-153"
-problem = "La referencia a [87607] identifica la página correcta, pero deja implícito que el comentario al cáliz procede de los apuntes de Reginaldo de Piperno. El capítulo 11 también se conserva en otra redacción, la reportatio vulgata."
-required_result = "Identificar en la referencia a 1 Cor 11, 25 la transmisión consultada, por ejemplo «Santo Tomás de Aquino, Super I ad Corinthios 11, [87607], según los apuntes de Reginaldo de Piperno»."
+location = "sections/homily/10-body.tex:13-17"
+problem = "Dos párrafos seguidos empiezan con «San Agustín». Al cerrar el tercero, la atribución vuelve a contar que Jesús ofrece la vida a quienes lo insultan, justo después de haberlo dicho. Es una repetición breve que se oye al pasar de la resurrección a la esperanza del pecador."
+required_result = "Conservar la atribución y variar la entrada del segundo párrafo, por ejemplo «Para explicar de qué muerte nos libra Jesús, Agustín recuerda lo que el Señor enseñó en otra ocasión acerca de la resurrección». En la línea 17 se pueden reunir las dos últimas frases en una sola, «Como observa san Agustín, a los mismos que lo insultaban Jesús les ofreció la vida si guardaban su palabra»."
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-001"
+id = "SYN-ES-REFERENCIAS-001"
 severity = "advisory"
-location = "sections/concise/10-commentary.tex:18"
-problem = "Al oír «dos ladrones» después de la escena de los presos, cuesta saber a quién designan «el primer ladrón» y «el otro delincuente». San Agustín, al comentar el Sal 128 (129), 8, compara por separado a los dos presos y a los dos ladrones. El párrafo siguiente aclara que se puede soportar el pecado ajeno sin consentir en él."
-required_result = "Conservar las dos primeras oraciones y distinguir los dos ejemplos al cerrar el párrafo. Una posibilidad sería «Aunque los une la cadena, los separa la distancia que hay entre el delito de uno y la inocencia del otro. En cambio, un ladrón en España y otro en África están cerca el uno del otro porque ambos consienten en robar»."
+location = "sections/concise/90-apparatus.tex:5,14,16-17"
+problem = "El alcance y los cuatro rótulos identifican las traducciones propias. En Referencias falta esa indicación junto a los originales, sobre todo en la entrada de Hebreos, donde también se cita la versión de Marcelo Merino que sirvió para la comparación."
+required_result = "Para que las atribuciones se entiendan también al consultar la bibliografía por separado, pasar la indicación del alcance a las entradas correspondientes. En Belarmino, «Traducciones propias del latín en las citas de los salmos 42 (43) y 128 (129)». En Hebreos, «Traducción propia del griego en la cita sobre el mediador. Para la comparación, traducción de Marcelo Merino Rodríguez». En Corintios, «Traducción propia del griego en la cita sobre el pan»."

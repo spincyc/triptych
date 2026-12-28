@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 1
+stage = "homily-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 6
+advisory_count = 5
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
@@ -71,6 +71,18 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
+iteration = 4
+disposition = "PASS"
+run_id = "346f44981d8d4b52"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
 iteration = 3
 disposition = "PASS"
 run_id = "346f44981d8d4b52"
@@ -82,8 +94,8 @@ advisory_count = 1
 observation_count = 0
 
 [[stages]]
-stage = "study-review"
-iteration = 2
+stage = "synthesis-review"
+iteration = 3
 disposition = "PASS"
 run_id = "346f44981d8d4b52"
 workflow = "proper-study"
@@ -91,18 +103,6 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
-iteration = 2
-disposition = "PASS"
-run_id = "346f44981d8d4b52"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -119,27 +119,19 @@ observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-CYRUS-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/sections/homily-10-spoken.tex:49, compared with src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-10-spoken.tex:47 and src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex:51"
-problem = "The closing pastoral appeal opens with 'If you've' for a third consecutive Sunday in the Year B Lenten series and repeats the Third Sunday's 'go back to' cadence, even though the concrete repair requested here (correcting public mockery before those who laughed) is distinct and earned by 2 Chronicles 36 and John 3:21."
-required_result = "If revised in a future pass, vary the opening cadence of the appeal so the listeners who laughed shape the sentence directly (for example, 'Tell the people who laughed with you why you were wrong') while retaining the following sentence protecting the bass singer's privacy."
+location = "sections/homily-10-spoken.tex:13–15"
+problem = "The phrase “change of heart” can suggest that Cyrus reversed an earlier decision or repented like the mocker in the next paragraph. In 2 Chronicles 36:22 the Lord inspires the proclamation, and Challoner says he stirred up the king’s heart. Neither gives an earlier position for Cyrus. The following sentence about the proclamation helps narrow the sense."
+required_result = "Keep the difference between the captives and the king clear without implying a reversal in Cyrus. For instance, “At the end of the reading the Lord stirs the heart of Cyrus, king of Persia, to make that proclamation.”"
 
 [[advisories]]
-stage = "research-review"
-id = "RES-PREFACE-VOICE"
+stage = "study-review"
+id = "STU-ICEL-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/research/interpretations.md lines 284-285 (second interpretation, Gifts and thanksgiving)"
-problem = "The research proposal states that Preface II of Lent asks how attachment to passing goods distorts judgment, whereas Missale Romanum 2002, no. 40 (as summarized accurately in the shared Sunday owner and at lines 130-131 of research/interpretations.md) gives thanks for a season of purification and freedom from disordered attachments; the question about distorted judgment is the study's own application."
-required_result = "Keep the Preface's own thanksgiving for purification and freedom from disordered attachments distinct from the study's application to distorted judgment whenever prose draws on this line."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-001"
-severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/generation-metadata.tex L7"
-problem = "The iteration-2 concise-study alignment updated four footnotes in sections/synthesis-05-commentary.tex and the scope note and References items 5 and 8 in sections/synthesis-90-apparatus.tex, and recorded the pass in research/production-review.md (without restating the unchanged substantive word count), but did not update generation-metadata.tex, whose line 7 contribution entry mentions only the canonical study footnotes and references."
-required_result = "Update generation-metadata.tex to record the iteration-2 concise-study psalm-numbering alignment (either extending the line 7 WEB-002 contribution description or adding a contribution entry for the concise study) and record the unchanged substantive word count under the derive-synthesis 2 entry in research/production-review.md."
+location = "sections/10-texts.tex:277, footnote to the Sunday Communion Antiphon with John 3"
+problem = "The first and only abbreviation ICEL precedes the full name in References, so a reader has to turn to the end to identify the English source."
+required_result = "Give International Commission on English in the Liturgy in the footnote before the Antiphonary title, retaining page 27."
 
 [[advisories]]
 stage = "web-review"

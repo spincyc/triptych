@@ -49,40 +49,52 @@ provider = "gpt"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 1
-advisory_count = 7
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "30fc2257f40b0fbd"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "30fc2257f40b0fbd"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
 iteration = 1
 disposition = "PASS"
 run_id = "30fc2257f40b0fbd"
@@ -90,19 +102,7 @@ workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 3
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
-iteration = 0
-disposition = "PASS"
-run_id = "30fc2257f40b0fbd"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -125,59 +125,3 @@ location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-
 problem = "Footnote 30 (San Beda, Exposición del Evangelio de Marcos, III, sobre Mc 9, 8 de Torres Amat) is placed at the end of a five-sentence paragraph whose final two sentences summarize the post-Easter horizon and the disciples' questioning in Mc 9, 8–9, whereas Bede's tracked commentary (L255–L256) comments only on Mc 9, 8 (the scandal of the cross) and skips Mc 9, 9."
 required_result = "Move footnote 30 to the end of the third sentence ('...podría hacerle perder la fe.[^30]') so the citation scope visually closes right after Bede's remark rather than after the study's summary of Mc 9, 8–9."
 accepted_because = "The final two sentences do not attribute the Mc 9, 9 discussion to Bede, footnote 30 accurately names Mc 9, 8 alone, no reader is misled, and moving the marker would reopen settled study prose and require rebuilding the web conversion for zero substantive change."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "advisory"
-location = "sections/homily-10-spoken.tex, línea 15, «a quienes les creyeran les habría costado»"
-problem = "En una sola frase, el primer «les» remite a los discípulos y el segundo a quienes creerían su relato. Al oírla una sola vez cuesta distinguir a quién le habría resultado tan difícil ver morir a Jesús."
-required_result = "Distinguir a los oyentes de los discípulos con frases breves. Cabe recuperar también el primer peligro que señala Beda al comentar Mc 9, 8 de Torres Amat. Por ejemplo, «San Beda explica por qué convenía esperar. A unos les habría parecido increíble lo que contaban los tres. Otros tal vez les habrían creído. Después de oír hablar de tanta gloria, ver morir a Jesús en la cruz habría podido hacerles perder la fe»."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-ES-LECTURA-001"
-severity = "advisory"
-location = "research/interpretations.md:181"
-problem = "«Decisiva para la segunda lectura» designa aquí la interpretación sobre la escucha, pero en la Misa la segunda lectura es Rm 8, 31b-34. La ambigüedad aparece una sola vez en la comparación interna."
-required_result = "Al desarrollar el argumento, nombrar la interpretación o explicar qué se pierde. Por ejemplo, «La segunda interpretación depende de la corrección que recibe Pedro» o «Sin las tres tiendas, ¿cómo se entendería lo que el Padre corrige en la propuesta de Pedro?»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-ES-JURAMENTO"
-severity = "advisory"
-location = "sections/30-don.tex:37"
-problem = "«Tiene en cuenta la debilidad» deja implícita la fuerza de la segunda explicación que da Agustín al final de La ciudad de Dios XVI, 32. El juramento confirma la promesa y reprende nuestra incredulidad."
-required_result = "Expresar ambos motivos con la misma sencillez. «Según Agustín, al confirmar con juramento su promesa, Dios también nos reprende por haber dudado de su palabra»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-ES-SILENCIO"
-severity = "advisory"
-location = "sections/40-escucha.tex:75"
-problem = "Aunque se acaba de explicar que los discípulos deberán esperar hasta la Pascua, «ha puesto término a su silencio» puede sonar a que ya se les ha permitido hablar."
-required_result = "Conservar la pregunta de los discípulos y dejar claro que siguen guardando silencio ante los demás. «Por ahora guardan el secreto y se preguntan entre ellos qué significa resucitar de entre los muertos»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-ES-ASPERSION"
-severity = "advisory"
-location = "sections/90-fuentes.tex:11"
-problem = "«La posible adición de sal bendita» deja sin precisar cuándo se contempla esa opción según el apéndice II, n.º 3 del Misal latino."
-required_result = "Nombrar la condición de la rúbrica. «Para la Cuaresma, el apéndice II del Misal latino ofrece dos bendiciones del agua. Si lo aconsejan las circunstancias del lugar o la costumbre del pueblo, el sacerdote puede bendecir sal y añadirla al agua»."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-SALMO-001"
-severity = "advisory"
-location = "sections/synthesis-05-commentary.tex, líneas 88 y 90"
-problem = "La explicación del silencio de los tres discípulos pasa a la relación entre creer y hablar en Sal 115 (116), 10 sin identificar en ese punto la versión bíblica. La distinción está implícita en las citas y en la explicación anterior de la respuesta. En la página española del domingo la estrofa habla de confianza en la desgracia, mientras que Torres Amat, tomo III, col. 84, y el salmo que comentan Agustín y Belarmino expresan la relación entre creer y hablar."
-required_result = "Hacer explícito el cambio de versión en el pasaje donde importa. En la línea 88 cabría «En la Biblia de Torres Amat, en cambio, el hombre abatido del Sal 115 (116), 10 habla porque cree». En la línea 90, «Belarmino lee esas palabras a continuación del Sal 114 (116), 9, donde el orante espera agradar al Señor en la tierra de los vivos»."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-ENTRADA-001"
-severity = "advisory"
-location = "sections/synthesis-90-fuentes.tex, líneas 7 y 9"
-problem = "Al abreviar las indicaciones sobre la entrada se pierde el motivo de distinguir la entrada ordinaria y se presenta la recitación sin canto junto con la de la Comunión. La norma general está bien resumida, pero en la entrada el sacerdote también puede adaptar la antífona como monición, según la Instrucción General del Misal Romano, n.º 48. El estudio explica además el caso de la procesión estacional descrito en el Misal latino, Tiempo de Cuaresma, n.º 1."
-required_result = "Si se retoca el alcance, distinguir brevemente ambos casos. «Si hay procesión estacional, después de venerar el altar se omiten los ritos iniciales y se mantiene la colecta del domingo». «Si no hay canto, se recitan las antífonas del Misal. El sacerdote puede adaptar la de entrada como monición inicial»."

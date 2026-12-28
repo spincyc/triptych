@@ -49,29 +49,29 @@ provider = "gpt"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
-disposition = "PASS"
-standing = 0
-accepted_count = 0
-advisory_count = 5
-observation_count = 0
-
-[[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-run_id = "047d629e28c0351b"
-workflow = "proper-study"
-workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "047d629e28c0351b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
@@ -83,26 +83,26 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "047d629e28c0351b"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -118,41 +118,9 @@ advisory_count = 0
 observation_count = 0
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-OFERTORIO-001"
-severity = "advisory"
-location = "sections/homily/10-body.tex, línea 33"
-problem = "«En el Ofertorio vamos a cantar» presupone una Misa cantada. Las rúbricas del Misal de 1962 distinguen la Misa cantada de la rezada (n.º 271) y prevén la misma antífona en ambas (n.º 477). La homilía se dirige a una asamblea parroquial sin precisar esa circunstancia."
-required_result = "Para que la frase se pueda decir también en una Misa rezada, bastaría «La antífona del Ofertorio dice que los juicios de Dios son más dulces que la miel» o «En el Ofertorio, el salmista dice que los juicios de Dios son más dulces que la miel»."
-
-[[advisories]]
 stage = "research-review"
-id = "RES-BEDA-480C"
+id = "RES-BEDE-001"
 severity = "advisory"
-location = "research/scope.md, líneas 78 y 141, y research/source-dispositions.toml, línea 466"
-problem = "La referencia a la unidad de Beda sobre Lc 11, 14-28 llega hasta 480D. En el testimonio latino, la explicación del v. 28 termina en 480C, línea 1087. La marca 480D aparece en la línea siguiente, al tratar ya del signo de Jonás. Los números de línea, la traducción y la referencia del estudio delimitan bien el pasaje."
-required_result = "Acotar las tres referencias a PL 92, 475D–480C y mantener las líneas 1065–1087 del testimonio latino."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-005"
-severity = "advisory"
-location = "sections/20-commentary.tex:47, contexto de Lc 11, 14"
-problem = "«Poco antes de expulsar al demonio» puede leerse como una indicación del tiempo transcurrido. Lucas coloca los episodios uno tras otro sin precisar el intervalo. «Otro dia» en el v. 14 es una aclaración de Torres Amat. Además, en el v. 13 esta edición dice «el espíritu bueno», que el comentario identifica con el Espíritu Santo."
-required_result = "Precisar que se trata del orden del relato y dejar clara la identificación que hace el estudio. Una formulación posible es «En los versículos anteriores, Jesús enseña a sus discípulos a pedir. Si un padre sabe dar de comer a su hijo, ¡cuánto más dará el Padre del cielo a quienes le piden! En ese don, que Torres Amat llama “el espíritu bueno”, reconocemos al Espíritu Santo (Lc 11, 1-13)»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-006"
-severity = "advisory"
-location = "sections/30-stronger.tex:73, en relación con las líneas 17 y 82"
-problem = "«El hombre que retuvo el dinero de otro puede haber dejado de hacerlo» sugiere que ya lo devolvió, aunque en la frase siguiente el perjudicado sigue esperando. La distinción entre interrumpir una injusticia y reparar el daño se entiende al final, pero el ejemplo deja en duda qué cambió."
-required_result = "Precisar qué conducta cesó y qué deuda quedó pendiente. Por ejemplo, «El hombre que disponía del dinero ajeno como si fuera suyo ya no lo gasta. Sus vecinos pueden elogiar su honradez mientras el dueño sigue esperando que le devuelva lo que le debe»."
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-AMBROSIO-FUENTE"
-severity = "advisory"
-location = "sections/concise/10-commentary.tex:52"
-problem = "«Los que rechazaron el bautismo» explicita una intención que el estudio extenso deja abierta. Ambrosio habla de la negación de Cristo en VII, 91 y, en VII, 95, contrapone la apariencia exterior a la falta del lavado en la fuente bautismal. El sentido de la comparación se conserva, pero el segundo pasaje permite expresarlo con mayor precisión."
-required_result = "Conservar la atribución a Ambrosio y la referencia al perdón en el signo de Jonás. Las dos primeras frases pueden decir «En el hombre al que vuelve el espíritu inmundo, Ambrosio ve al pueblo de Israel, del que el espíritu había salido cuando recibió la Ley. A su juicio, quienes se contentaron con una limpieza exterior no habían acudido a la fuente del bautismo»."
+location = "research/scope.md:78,141 and research/source-dispositions.toml:466"
+problem = "The wider Bede reference pairs PL 92, 475D–480D with HTML lines 1065–1087. Line 1087 ends the comment on Luke 11:28 in 480C. The 480D marker occurs on line 1088 during the discussion of Jonah at Luke 11:29. The admitted excerpt already ends correctly at 480C."
+required_result = "Give PL 92, 475D–480C for lines 1065–1087 in the two scope references and the wider disposition’s locus. Preserve the stable disposition ID and the admitted excerpt."

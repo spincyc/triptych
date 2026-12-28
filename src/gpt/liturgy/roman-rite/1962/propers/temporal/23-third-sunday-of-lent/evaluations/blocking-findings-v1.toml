@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 5
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
@@ -71,7 +71,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
@@ -83,7 +83,7 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
@@ -95,14 +95,14 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "6297285331d7df01"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -119,35 +119,27 @@ observation_count = 0
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-ORDER-001"
 severity = "advisory"
 location = "sections/homily/90-apparatus.tex:8–11, compared with sections/homily/10-body.tex:1–18"
-problem = "The note says the homily begins with the freed man's voice. The first voice is the woman's. The homily goes back to the man in the second paragraph."
-required_result = "Describe the actual opening, for example, “The homily begins with the woman who spoke up for Jesus, recalls the man he had freed and follows the second interpretation on sharing Mary's blessing.”"
+problem = "The note says the homily begins with the freed man's voice. The woman speaks first, and only then does the preacher go back to the man who can speak again. The spoken sequence is clear."
+required_result = "Describe that order in the note. For example, “The homily opens with the woman in the crowd, recalls the man Jesus freed and follows the second interpretation on sharing Mary's blessing.”"
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-002"
+id = "HOM-CLOSE-001"
 severity = "advisory"
 location = "sections/homily/10-body.tex:153–157"
-problem = "This is the fifth consecutive closing paragraph in the English 1962 series to use “you can hope” for company in heaven (no. 19 line 139, no. 20 lines 140–141, no. 21 lines 156–158 and no. 22 lines 146–147). Here the loaf and the undivided inheritance earn the conclusion, but the familiar sentence weakens its effect."
-required_result = "Let the loaf and Augustine's reading of the Communion psalm supply the last words. For example, after the sentence on the heavenly Jerusalem, “No one in our Father's house will have to wait to see whether there's enough bread to go around. We'll have all eternity to praise him together.”"
+problem = "The final invitation repeats the ‘you can hope’ cadence of Quinquagesima (lines 140–141), Lent I (156–158) and Lent II (146–147), each ending with the prospect of heaven together. The loaf and the end of hunger make this conclusion specific to Augustine and today's Communion, so the echo is local to the phrasing."
+required_result = "Let the contrast between shares of bread and the undivided house conclude the homily directly. For example, “In our Father's house the mother and her children will never have to divide a loaf again. There we can join them in praising God forever.”"
 
 [[advisories]]
 stage = "study-review"
-id = "STU-007"
+id = "STU-CROWD-ATTRIBUTION"
 severity = "advisory"
-location = "sections/40-keepers.tex:47–50"
-problem = "The phrase about a mother who fed her child and was herself nourished makes the parallel sound like Schuster’s. The woman in Luke 11:27 speaks of nursing, and Bede develops that detail. Schuster, The Sacramentary II, pp. 95–96, pairs Mary’s giving the Son his humanity with her own spiritual nourishment by the Word. His discussion on p. 97 does not specify nursing."
-required_result = "Keep the image of nursing with Luke and Bede and state Schuster’s own comparison directly. For example, “Schuster recalls that Mary gave the Son his human flesh and was herself nourished by the word of God.”"
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-001"
-severity = "advisory"
-location = "sections/concise/10-commentary.tex:240–250, especially line 242"
-problem = "The gloss of Mammon as “the wealth he loves” can obscure Chrysostom’s own identification of Mammon with covetousness in Homily XVIII on Ephesians (Copeland, lines 12874–12891). He pictures a man enslaved to a passion. The comparison with Thomas on the miser’s intention remains clear."
-required_result = "Let the reader hear Chrysostom’s identification in the objection, for example, “The miser protests that he has never bowed to Mammon. For Chrysostom, the master he obeys is his own greed.” Keep Thomas’s explanation of trust in wealth distinct."
+location = "sections/00-opening.tex:9–10"
+problem = "The context identifies the accusation as a bystander’s explanation, but read aloud, ‘The prince of devils has helped Jesus’ can briefly sound like the narrator’s assertion."
+required_result = "Keep the accusation and its speakers together, for example ‘Some in the crowd say the prince of devils has helped Jesus. Others ask for a sign from heaven.’"
 
 [[advisories]]
 stage = "web-review"

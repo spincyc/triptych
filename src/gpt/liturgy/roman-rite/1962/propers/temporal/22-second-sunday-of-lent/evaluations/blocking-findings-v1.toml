@@ -49,8 +49,8 @@ provider = "gpt"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
@@ -59,18 +59,6 @@ observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
-disposition = "PASS"
-run_id = "1a89b7e467e30160"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 2
-observation_count = 0
-
-[[stages]]
-stage = "research-review"
 iteration = 1
 disposition = "PASS"
 run_id = "1a89b7e467e30160"
@@ -78,12 +66,24 @@ workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "1a89b7e467e30160"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
@@ -95,7 +95,7 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "1a89b7e467e30160"
 workflow = "proper-study"
@@ -122,29 +122,29 @@ stage = "homily-review"
 id = "HOM-001"
 severity = "advisory"
 location = "sections/homily/10-body.tex:146–147"
-problem = "The last sentence repeats the ‘you can hope’ close about being together in heaven used in the preceding three homilies (Sexagesima 138–139, Quinquagesima 139–141 and Lent I 156–158). This Sunday earns the hope through the sight of Christ’s face and the wronged brother, but the familiar cadence obscures the particular promise of Matthew 13:43 recalled at lines 76–82."
-required_result = "Let the final sentence recall what the just will look like. Either ‘Christ can bring you both into his glory, where the face of the brother you wronged will shine like the sun’ or ‘You may one day see your brother beside you, his face shining like the sun, as Jesus promised the just’ would keep this Sunday’s grounds for hope audible."
+problem = "The last sentence repeats the closing cadence “you can hope” followed by the prospect of being with someone in heaven from the three preceding English 1962 homilies (19, line 139, 20, lines 140–141, and 21, lines 156–158). The corrected bill is a distinct invitation and Christ’s healing of the disciples’ weakness earns the hope here. Only the final phrasing sounds familiar."
+required_result = "If revisiting the ending, let the particular brother or the promise in Matthew 13:43 complete it. For example, “The man whose eyes you dread meeting when you give the money back may one day be looking on the face of Christ beside you.” Another possibility is “One day you may see that very brother shining like the sun in the kingdom of our Father.”"
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-002"
+stage = "research-review"
+id = "RES-001"
 severity = "advisory"
-location = "sections/homily/90-apparatus.tex:10–17"
-problem = "‘The homily follows St. Thomas on this point’ immediately follows the cost of returning money. In his lecture on 1 Thessalonians 4:6, Thomas identifies greed and distinguishes force from deceit. The cost to a man’s reputation is the application, as the speech and the rest of this note make clear."
-required_result = "Give ‘this point’ an explicit referent, for example ‘The homily follows St. Thomas in reading 1 Thessalonians 4:6 as a warning against greed. St. John Chrysostom understands the wrong as adultery.’ Keep the sentence identifying the application."
+location = "research/scope.md:66–71"
+problem = "The personal phrasing about Haydock blurs the compiler’s role. The note on Psalm 118:1, printed p. 781 (facsimile p. 817), credits several authorities for the proposed occasions. The chronology correctly leaves the occasion unresolved."
+required_result = "Attribute the report to the note in Haydock’s commentary. Preserve the alternatives and the unresolved occasion."
 
 [[advisories]]
 stage = "study-review"
 id = "STU-001"
 severity = "advisory"
-location = "sections/00-opening.tex:22–25"
-problem = "‘Now Paul asks what our brother has to fear from us’ attributes the study’s question to Paul. The question arises when we hear his prohibition of wronging a brother in 1 Thessalonians 4:6 after praying for our own protection in the Introit."
-required_result = "Keep the question in the reader’s voice and the command in Paul’s. For example, ‘Paul warns us on the authority of the Lord Jesus against wronging a brother. Having prayed for protection ourselves, we can ask what our brother has to fear from us.’"
+location = "sections/00-opening.tex:11–13,20–26"
+problem = "The opening briefly extends Peter’s delight in Leo’s reading to all three disciples and puts the study’s question about the brother’s fear into Paul’s mouth. Matthew 17:4 gives Peter’s words and 1 Thessalonians 4:6 gives Paul’s prohibition. The later arguments distinguish these voices carefully."
+required_result = "Keep the wish to stay with Peter and let the reader hear the question as our own. For example, “Peter wanted to stay, but Jesus takes all three back down the mountain.” Then, “Paul forbids us to wrong our brother. What might our brother have to fear from us?”"
 
 [[advisories]]
 stage = "study-review"
 id = "STU-002"
 severity = "advisory"
 location = "sections/10-appointed-text.tex:118 and propers/verified.md:138"
-problem = "The Lasance and Walsh Gospel excerpt carries an extra comma after ‘Peter’ in both transcriptions. Page 266 reads ‘Peter and James, and John his brother’. The words and meaning are intact."
-required_result = "Match page 266 in both copies of the English excerpt by removing the comma after ‘Peter’ and keeping the one after ‘James’. Leave the Latin punctuation intact."
+problem = "Both copies of the Gospel excerpt add a comma after Peter. Lasance and Walsh, page 266, prints “Jesus took Peter and James, and John his brother”. The words and sense are intact."
+required_result = "Remove the comma after Peter in the Lasance and Walsh excerpt and its collation, retaining the comma after James."

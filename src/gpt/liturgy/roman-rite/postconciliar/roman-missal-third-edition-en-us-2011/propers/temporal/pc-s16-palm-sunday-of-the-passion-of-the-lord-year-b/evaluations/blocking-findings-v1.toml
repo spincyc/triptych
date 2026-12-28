@@ -49,40 +49,16 @@ provider = "gpt"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 1
+stage = "homily-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 5
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
-disposition = "PASS"
-run_id = "b677a64a3a297e36"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-run_id = "b677a64a3a297e36"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 1
-observation_count = 0
-
-[[stages]]
-stage = "study-review"
 iteration = 2
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
@@ -94,8 +70,32 @@ advisory_count = 0
 observation_count = 0
 
 [[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "b677a64a3a297e36"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "b677a64a3a297e36"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "b677a64a3a297e36"
 workflow = "proper-study"
@@ -118,36 +118,28 @@ advisory_count = 1
 observation_count = 0
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-001"
+stage = "study-review"
+id = "STU-CROWN-ROBE"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/homily-10-spoken.tex:13"
-problem = "Although the following sentence notes that the chief priests and scribes were making fun of Jesus and line 35 calls them mockers, opening paragraph 7 with 'talking among themselves about what it would take to convince them that Jesus was the King of Israel' momentarily makes Mark 15:31-32's scoffing taunt sound like a sincere discussion of terms; Bede on Mark 15:32 explicitly identifies their promise to believe as fraudulent."
-required_result = "State the condition from the outset as mockery rather than a candid inquiry, for example: 'By then the chief priests and the scribes were mocking him among themselves. Even as they made fun of him they admitted he'd saved others, and they taunted him to come down from the cross so they might see and believe.'"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-ISAIAH-ORDER"
-severity = "advisory"
-location = "research/interpretations.md:271, Is 50:4–7, reading II"
-problem = "“The open ear comes before the supporting word” can sound like a description of verse order. Isaiah 50:4 names the tongue and its service to the weary before describing the awakened ear. The open ear follows in v. 5 and the blows in v. 6."
-required_result = "When developing this inference, make the connection explicit. For example, “Isaiah first tells us how the servant helps the weary. The morning lesson that follows shows how he learns what to say.”"
+location = "sections/30-crown.tex:35–37"
+problem = "After Pilate’s unanswered charges, “The answer the soldiers want” leaves the reader to guess which question the soldiers want answered. Mark 15:16–20 shows them saluting Jesus in mockery."
+required_result = "Make the connection to the royal charge explicit, for example “The soldiers make a game of Pilate’s question about kingship. They put the prisoner in purple and salute him as king.”"
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-001"
+id = "SYN-ARRIVAL-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-04-themes.tex:27-29"
-problem = "The preceding paragraph ends with the Roman officer confessing the Son of God, so at the preparation of the gifts the pronouns in 'In the Prayer over the Offerings he asks for our reconciliation with God. In the Preface he thanks the Father...' lack an explicit nearby antecedent and require the reader to supply 'the priest'."
-required_result = "Name the priest explicitly when the liturgical action shifts to the altar prayers, for example: 'In the Prayer over the Offerings the priest asks for our reconciliation with God. In the Preface he thanks the Father for what the innocent Christ has done for us sinners.'"
+location = "sections/synthesis-01-inventory.tex:10, Arrival"
+problem = "The shared phrase “another suitable chant in either form” leaves the reader to infer a distinction visible in The Lord’s Entrance, nos. 10 and 14. At the arrival of the Procession the alternative should concern the Lord’s entrance. The Solemn Entrance allows another appropriate chant."
+required_result = "Keep the two choices in one row and specify the subject for the Procession. For example, “Responsory or, at the Procession, another chant about the Lord’s entrance. At the Solemn Entrance another suitable chant may replace the responsory.”"
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-002"
+id = "SYN-PRIEST-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-01-inventory.tex:10"
-problem = "The Arrival row reads '10, 14. Responsory or another suitable chant in either form,' which leaves implicit that Palm Sunday no. 10 (Procession) specifies another chant about the Lord's entrance whereas no. 14 (Solemn Entrance) uses the broader 'another suitable chant' direction."
-required_result = "Distinguish the two rubric directions in the Arrival row, for example: '10. Responsory or another chant about the Lord's entrance. 14. At the Solemn Entrance, the same responsory or another suitable chant.'"
+location = "sections/synthesis-04-themes.tex:29, first two sentences about the prayers at the altar"
+problem = "After the account of the Roman officer, the first “he” in the paragraph on the gifts has no clear antecedent. The priest was last named in line 8. The following sentence uses “he” again for the same speaker."
+required_result = "Name the priest at the first petition, as in “In the Prayer over the Offerings the priest asks for our reconciliation with God.” The next sentence can then keep “he.”"
 
 [[advisories]]
 stage = "web-review"

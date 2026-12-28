@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 1
+stage = "homily-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
 advisory_count = 2
-observation_count = 1
+observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
@@ -71,6 +71,18 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
+iteration = 4
+disposition = "PASS"
+run_id = "0e0ccfc9973a3339"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
 iteration = 3
 disposition = "PASS"
 run_id = "0e0ccfc9973a3339"
@@ -79,23 +91,11 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
-
-[[stages]]
-stage = "study-review"
-iteration = 2
-disposition = "PASS"
-run_id = "0e0ccfc9973a3339"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
@@ -119,11 +119,11 @@ observation_count = 0
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-AUDIT-001"
+id = "SYN-ES-PS18-CREDIT"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/generation-metadata.tex (line 7) and src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/production-review.md (lines 77-79)"
-problem = "Both files preserve prior iteration labels and recorded word counts, and check-generation-metadata passes, but the derive-synthesis iteration 2 revision to sections/synthesis-05-commentary.tex (+20 exposition words) and sections/synthesis-90-fuentes.tex did not record its own stage contribution in generation-metadata.tex (line 7 still mentions only the WEB-001 through WEB-004 canonical study and chronology repairs) and omitted the recalculated concise exposition word count and completed verification checks in the derive-synthesis 2 entry of research/production-review.md."
-required_result = "In the next authoring pass on this leaf, add or update the tracked \\AIModelContribution record in generation-metadata.tex to cover derive-synthesis-0002 with its actual model and qualifiers (preserving all prior entries) and record the recalculated concise exposition word count (3,839 prose words excluding headings, footnotes, parentheticals, and block quotations; +20 words over derive-synthesis-0001) and completed synthesis checks under the derive-synthesis 2 entry in research/production-review.md."
+location = "sections/synthesis-90-fuentes.tex:20, sections/90-fuentes.tex:40, research/production-review.md:71,79"
+problem = "Se menciona a Pío de Luis Vizcaíno como revisor solo del Sal 24. Los encabezamientos originales de las dos versiones de Augustinus.it (Sal 18, exposición primera, SHA-256 9d885645, y Sal 24, 82576268, líneas 20-22 de ambos archivos) acreditan a José Cosgaya García por la traducción y a Pío de Luis Vizcaíno por la revisión. La nota de registro del Sal 18 solo menciona al traductor. El crédito de traducción y la interpretación de los dos salmos son correctos."
+required_result = "En ambas listas de referencias se podría reunir el crédito así «Sal 18, exposición primera, y Sal 24, versión de José Cosgaya García, revisada por Pío de Luis Vizcaíno». En el registro de producción convendría añadir una precisión sin borrar el historial «Los encabezamientos de las dos exposiciones, Sal 18 y Sal 24, acreditan la revisión a Pío de Luis Vizcaíno»."
 
 [[advisories]]
 stage = "web-review"
@@ -132,8 +132,3 @@ severity = "advisory"
 location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 454, 923, 925); sources: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/30-signo.tex (line 3) and sections/90-fuentes.tex (lines 41-42)"
 problem = "Minor bibliographic and typographical inconsistencies remain on the web surface: (1) sections/30-signo.tex line 3 (web Markdown line 454) leaves '(Tratado X sobre san Juan, 4)' in roman type whereas all footnote citations italicize the work title; and (2) Referencias lines 923 and 925 omit the Migne volume numbers (Patrología latina 25 and 24) and source URLs for Jerome's Sophia Scriptura Latin texts and the Leipzig CSEL source URL for Augustine's Cuestiones (both licensed under CC BY-SA 4.0, though paraphrased rather than quoted verbatim)."
 required_result = "If revising sections/30-signo.tex and sections/90-fuentes.tex, italicize the work title in line 3 ('(*Tratados sobre el Evangelio de san Juan* X, 4)') and add Patrología latina 25 / 24 plus clickable source URLs for Jerome (Sophia Scriptura) and Augustine's Cuestiones (OpenGreekAndLatin CSEL 28.2) in Referencias."
-
-[[observations]]
-stage = "research-review"
-location = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/renderings.toml"
-note = "Entry bellarmine-today cites locus/original_locus as \"Explicatio Ps. 94, 8, II, 146b\"; the registered work title in the Vivès 1874 edition is Explanatio in Psalmos (the source_id and II, 146b column locator are exact, so this is non-blocking)."

@@ -259,6 +259,19 @@ On 28 December all twenty expansive studies passed the renewed author
 checks and content preflights without a change to the reader text.
 The independent readings of these versions follow separately.
 
+The new review of the twenty studies, twenty syntheses and twenty
+homilies passed. With the twenty research decisions that gives eighty
+independent approvals of the sources after integration. The four stages
+recorded 32 advisories. The earlier web judgments still refer to the
+first conversions and need their own successors.
+
+For the 1962 Palm Sunday synthesis in Spanish, the short Gospel can
+be used at the priest’s second or third Mass if it is a Low Mass.
+The revised sentence in `1bac471028` relates Christ’s prayer to the
+Communion antiphon without implying that it is sung in that case.
+The corrected U.S. Spanish Lent III count in `b5d3f69429` is 3,794
+words. That recount left the synthesis unchanged.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

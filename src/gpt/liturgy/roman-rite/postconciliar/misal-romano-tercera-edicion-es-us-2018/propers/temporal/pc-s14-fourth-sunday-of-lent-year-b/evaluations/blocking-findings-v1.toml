@@ -49,29 +49,29 @@ provider = "gpt"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 2
-advisory_count = 4
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
@@ -83,19 +83,19 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 2
 disposition = "PASS"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
@@ -136,28 +136,12 @@ required_result = "Replace the S · prefix in research/chronology-inputs.toml fo
 accepted_because = "The prefix appears on only one passage in the generated English-content chronology appendix, immediately followed by Antífona de entrada, cf. Is 66, 10-11, which the body and map table repeatedly identify as the Sunday Entrance Antiphon in contrast to R · Antífona de entrada, Sal 24 (25), 15-16. No reader is misled, and modifying research/chronology-inputs.toml would force a full upstream research-to-web cycle for one single-letter label."
 
 [[advisories]]
-stage = "homily-review"
-id = "HOM-NUM-001"
-severity = "advisory"
-location = "sections/homilia-10-homilia.tex, líneas 1 y 5"
-problem = "Al volver a la escena del desierto se repite cómo Moisés puso en alto la serpiente y cómo vivía quien la miraba. En Nm 21, 7, antes de recibir el remedio, los israelitas reconocen ante Moisés que han pecado contra Dios y contra él. Ese detalle anticiparía la distinción entre reconocer el pecado y reparar el daño al prójimo."
-required_result = "Se podría abreviar el comienzo de la línea 5 para dar lugar al v. 7 sin atribuirlo al Evangelio proclamado. Por ejemplo, «Los israelitas reconocieron ante Moisés que habían pecado al hablar contra Dios y contra él. Moisés rogó por ellos y el Señor le mandó hacer la serpiente de bronce». Conservar después el paso de mirar a creer."
-
-[[advisories]]
 stage = "study-review"
-id = "STU-008"
+id = "STU-001"
 severity = "advisory"
-location = "sections/30-edificar.tex, línea 9. San Rabano Mauro, Comentario a los Paralipómenos, IV, PL 109, 537 D-538 B."
-problem = "La pregunta sobre cómo puede Dios estar en Jerusalén y acompañar a cada viajero da paso enseguida a otra sobre el penitente. Queda implícita la respuesta de Rabano, que deduce de las palabras de Ciro lo que el rey creía acerca de la presencia de Dios."
-required_result = "Explicitar la respuesta antes de hablar del penitente. «Para Rabano, las palabras de Ciro muestran que el rey reconoce que Dios está presente en todas partes. Por eso puede habitar en Jerusalén y acompañar desde Babilonia a cada uno de los que suben»."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-009"
-severity = "advisory"
-location = "sections/40-luz.tex, línea 65. Jn 9, 16 en ambas formas del Evangelio."
-problem = "«Su propio juicio sobre el sábado» puede sugerir que los mismos fariseos que acusaron a Jesús cambiaron de parecer. La línea 61 aclara el argumento de quienes preguntan por el signo, pero el versículo distingue a dos grupos sin afirmar que alguno se retractara."
-required_result = "Conservar la distinción al explicar qué se oye en la forma breve. «Todavía se oye a unos fariseos acusar a Jesús de quebrantar el descanso del sábado. Otros se preguntan cómo podría un pecador hacer semejante milagro»."
+location = "sections/10-textos.tex:36, sections/30-edificar.tex:13, sections/90-fuentes.tex:35,42"
+problem = "El lector encuentra las siglas USCCB y PL en una nota sobre la primera lectura y en el encabezamiento de una cita. Solo al final, en las fuentes, se explican ambas."
+required_result = "Desarrollar cada sigla la primera vez que aparece. En 10-textos puede decirse «En la página en español de la Conferencia de Obispos Católicos de los Estados Unidos (USCCB), el paso del v. 16 al 19 incluye una frase del comienzo del 17». En 30-edificar puede figurar «San Rabano Mauro, Comentario a los Paralipómenos, IV, Patrología latina (PL) 109, 538 C, traducción propia del latín»."
 
 [[advisories]]
 stage = "web-review"

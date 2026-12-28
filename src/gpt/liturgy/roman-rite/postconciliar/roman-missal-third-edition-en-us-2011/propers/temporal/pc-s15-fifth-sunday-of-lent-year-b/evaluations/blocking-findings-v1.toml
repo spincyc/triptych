@@ -49,8 +49,8 @@ provider = "gpt"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 1
+stage = "homily-review"
+iteration = 2
 disposition = "PASS"
 standing = 0
 accepted_count = 0
@@ -59,18 +59,6 @@ observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
-disposition = "PASS"
-run_id = "4e6e8b7aed71795b"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "research-review"
 iteration = 2
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
@@ -82,8 +70,20 @@ advisory_count = 1
 observation_count = 0
 
 [[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "4e6e8b7aed71795b"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
 stage = "study-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
@@ -95,7 +95,7 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "4e6e8b7aed71795b"
 workflow = "proper-study"
@@ -118,28 +118,28 @@ advisory_count = 2
 observation_count = 0
 
 [[advisories]]
-stage = "research-review"
-id = "RES-EXORCISM-CALL"
+stage = "homily-review"
+id = "HOM-HEB-001"
 severity = "advisory"
-location = "research/interpretations.md:117"
-problem = "In the Gathering column, ‘A invokes the Lord who called his friend’ can make the command at the tomb sound distinctive to A. In the Owensboro Third Scrutiny witness, no. 175, pp. 5–7, A presents the raising as a sign of life and B explicitly recalls Christ’s command to Lazarus."
-required_result = "Distinguish the two appeals when drafting. A asks that the elect bear witness to the new life signified by Lazarus’s raising. B recalls Christ’s command at the tomb and prays for those approaching the font and banquet."
+location = "sections/homily-10-spoken.tex:3"
+problem = "The phrase “tell us what he suffered” can sound as if Hebrews 5:8 describes the sufferings. In both Lectionary 35 and Challoner the verse tells us what the Son learned through them. Line 39 states that accurately."
+required_result = "Keep the surprise at the sequence with “The very next verse tells us he suffered.” The explanation of obedience can stay at line 39."
 
 [[advisories]]
 stage = "study-review"
-id = "STU-005"
+id = "STU-RAIN-001"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/20-treatment.tex:29-32"
-problem = "Standing advisory carried forward from iteration 1 (body prose unchanged by the iteration-2 heading repair): the wording 'God can distinguish the cause for which a man suffers even when his penalty looks exactly like another's' on Thomas Aquinas, Commentary on the Psalms, Psalm 42, no. 1, can suggest that Thomas is explaining why each person incurred a judicial penalty rather than contrasting how people bear a common adversity (patience vs. impatience, as recorded in the prior study review and synthesis check of [87219]; the restricted Latin web text was not re-fetched in this offline pass). Neither interpretation turns on the narrower phrasing."
-required_result = "If revised in a future pass, state Thomas's contrast directly in terms of shared hardship rather than a judicial penalty (for example, that two people may endure the same hardship while God distinguishes the patience of one from the impatience of the other)."
+location = "sections/20-treatment.tex:17–23"
+problem = "The hypothetical question of whose plants should get rain interrupts Augustine’s comparison. In Expositions on the Psalms XLIII.2 he addresses God and contrasts a shared place, rain and light with differences of conscience and desire. The farmer’s hypothetical separation comes from the study."
+required_result = "Omit the counterfactual at lines 18–19. The paragraph could read “St. Augustine pictures wheat and weeds growing in the same field until harvest. The same rain falls on both. The singer asks God to distinguish his cause.” Keep the explanation of suffering, desire and mercy that follows."
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-PS42-ADVERSITY"
+id = "SYN-STATION-LOCATION"
 severity = "advisory"
-location = "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/synthesis-04-themes.tex:20-22"
-problem = "Standing advisory carried forward from iteration 1 (unchanged outside REVIEW_SCOPE): 'even when both suffer the same penalty' on St. Thomas Aquinas, Commentary on the Psalms, Psalm 42, no. 1, can suggest a judicial sentence rather than shared adversity borne with patience or impatience. The developed commentary at sections/synthesis-05-commentary.tex:6-10 states the broader sense clearly ('The good and the wicked can suffer the same misfortune')."
-required_result = "If revised in a future pass, replace 'the same penalty' with 'the same misfortune' or 'the same hardship' so the wording reflects shared adversity rather than a judicial sentence."
+location = "sections/synthesis-90-apparatus.tex:11–13 and sections/synthesis-04-themes.tex:26–28, following sections/90-apparatus.tex:26"
+problem = "The phrase “at the altar” can sound like a direction about where the priest stands for the Collect. Missale Romanum, Lent 1, p. 196 places the Collect after veneration and optional incensation of the altar without assigning a place for its recitation. The ordinary sequence in the General Instruction 123–127 includes moving to the chair. The Mass and the prayer are correctly identified."
+required_result = "Use the sequence already given in sections/10-texts.tex:19–22. The appendix could say “After venerating the altar and incensing it if appropriate, the priest says the Collect of the Mass, omitting the introductory rites and, as appropriate, the Kyrie.” In Themes, “We pray the same Sunday Collect with either Gospel” suffices."
 
 [[advisories]]
 stage = "web-review"

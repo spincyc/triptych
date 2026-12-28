@@ -49,17 +49,17 @@ provider = "gpt"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
 workflow_version = 26
-stage = "web-review"
-iteration = 0
+stage = "homily-review"
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 1
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
@@ -71,31 +71,7 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 3
-disposition = "PASS"
-run_id = "e2d5b1863f91430c"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-run_id = "e2d5b1863f91430c"
-workflow = "proper-study"
-workflow_version = 26
-standing = 0
-accepted_count = 0
-advisory_count = 0
-observation_count = 0
-
-[[stages]]
-stage = "synthesis-review"
-iteration = 1
+iteration = 4
 disposition = "PASS"
 run_id = "e2d5b1863f91430c"
 workflow = "proper-study"
@@ -103,6 +79,30 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "e2d5b1863f91430c"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "e2d5b1863f91430c"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -119,19 +119,27 @@ observation_count = 1
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-001"
+id = "HOM-DUELO-001"
 severity = "advisory"
-location = "sections/homily/10-body.tex, líneas 29, 31 y 35"
-problem = "La primera petición termina en el relato oral con el deseo de que pase el cáliz. Al oír después «Entre esas dos visitas […] Jesús aceptó morir por ellos», alguien podría situar el consentimiento de Jesús solo en la segunda oración. La línea 27 ya habla de su voluntad de morir por Pedro. Mt 26, 39 y santo Tomás, Sobre Mateo 26, lección 5, permiten hacerla oír también en la primera oración."
-required_result = "En la línea 29 se podría añadir «Ya en esa primera oración, Jesús se puso en manos del Padre y aceptó su voluntad». En la línea 35 se podría decir «Mientras sus amigos dormían, Jesús volvió a decirle al Padre que estaba dispuesto a morir por ellos». Así se oye qué cambia en Mt 26, 42 y qué se mantiene desde el v. 39."
+location = "sections/homily/10-body.tex:37"
+problem = "Al pasar del sueño de los discípulos al duelo de la asamblea, «aquella vez que nos pidió compañía y la dejamos sola» da por supuesto un recuerdo de abandono. Puede sonar a reproche a quien quiso estar presente y no pudo. La invitación posterior a acompañar al enfermo se entiende por sí sola."
+required_result = "Dejar abierta la circunstancia de la ausencia y conservar la invitación a la Comunión. Por ejemplo, «A veces, después de perder a un ser querido, nos duele recordar que nos pidió compañía y lo dejamos solo. También esa pena podemos llevarla al acercarnos a comulgar»."
 
 [[advisories]]
-stage = "synthesis-review"
-id = "SYN-COM-001"
+stage = "research-review"
+id = "RES-PUSTET-856"
 severity = "advisory"
-location = "sections/concise/10-commentary.tex:76, en relación con la línea 70 y sections/concise/01-inventory.tex:26"
-problem = "El inventario explica bien que el Evangelio más breve solo cabe en una segunda o tercera Misa rezada. Al referirse a esa Misa en particular, «la Iglesia canta al comulgar» puede hacer esperar que se cante allí la antífona. El Misal indica que el celebrante la lee en voz alta (p. 140, rúbrica 11, rúbricas generales 511 i y Ritus servandus XI, 1). La mención del canto en la línea 70 es general y la relación con la oración del huerto se entiende en ambas formas."
-required_result = "Precisar la acción en la línea 76, por ejemplo «Aun cuando el Evangelio empezó con las tinieblas del Calvario, en la antífona de la Comunión oímos la oración que Jesús hizo mientras dormían sus amigos». Si se unifica también la línea 70, puede decirse «Al explicar la segunda petición, la de la antífona de la Comunión, se pregunta de quién ha de pasar el cáliz»."
+location = "research/scope.md:15, comparación de 856 con P, página 144"
+problem = "La frase «donde aquella falte» atribuye al antecedente de 1862 la condición de 1962. Pustet, página 144, columna izquierda, especifica «In Missis privatis». La tabla de la investigación distingue correctamente la autoridad de M para 856 y la pauta de 1962 está bien documentada."
+required_result = "En la comparación histórica, precisar que Pustet prescribe ese Evangelio final en las misas privadas. Conservar la condición de la bendición previa para el Misal de 1962, página 141, rúbrica 18."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-HOSANNA-001"
+severity = "advisory"
+location = "sections/40-prayer.tex:9"
+problem = "Al oír «respondemos todos» seguido de «un hosanna a solas», se puede entender que canta una sola persona. El Misal (n. 833) habla de muchas voces y la brevedad se refiere a la aclamación."
+required_result = "Se puede precisar el final del canto con «La primera antífona de la marcha termina con una sola palabra, hosanna» o «Las voces de la primera antífona aclaman al Señor con una sola palabra, hosanna»."
 
 [[advisories]]
 stage = "web-review"
