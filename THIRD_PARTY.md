@@ -2845,13 +2845,13 @@ distinguishes checked references from provisional heading matches.
 
 **Cornelius a Lapide, *Commentaria in Scripturam Sacram*.** The selected Latin expositions follow Vivès in Paris, volume IV on Esther (1891), volume V on Proverbs (1877) and volume IX on Ecclesiasticus (1891, compared with 1874). The printed words are in the public domain in the United States. The source records identify the Universidad Autónoma de Nuevo León and Canadien français facsimiles by page and checksum. The scans remain with their hosts. The new English of Proverbs 8:32–36 and 15:33 is Triptych’s machine translation from the print, credited in its edition and released under CC BY 4.0. The separate Lapide.org versions retain their original CC0 dedication.
 
-**Latin postils on the Old Testament.** The selections from Hugh of Saint-Cher (Pezzana, Venice, 1703), Nicholas of Lyra (Locatellus, Venice, 1489) and Denis the Carthusian (*Opera omnia*, II, Montreuil, 1897) reproduce public-domain printed commentary. The records identify the Bayerische Staatsbibliothek, Wellcome and [Internet Archive](https://archive.org/details/dionysii-enarr.-genesis-exodus-1-19) witnesses. Only the transcribed historical words and their apparatus of locations are included. The hosts’ digital images are not redistributed.
+**Latin postils on the Old Testament.** The selections from Hugh of Saint-Cher (Pezzana, Venice, 1703), Nicholas of Lyra (Locatellus, Venice, 1489) and Denis the Carthusian (*Opera omnia*, I–V, Montreuil, 1896–1898) reproduce public-domain printed commentary. The records identify the Bayerische Staatsbibliothek, Wellcome and [Internet Archive](https://archive.org/details/dionysii-enarr.-genesis-exodus-1-19) witnesses. Only the transcribed historical words and their apparatus of locations are included. The hosts’ digital images are not redistributed.
 
-**Gaspar Sánchez, *In libros Ruth usque ad Machabaeos* (Lyon, 1627).** The selections on Ezra, Judith and Esther reproduce the public-domain Latin commentary. The acquisition records identify the edition, facsimile, pages and section divisions. The facsimile and the host’s presentation are excluded.
+**Gaspar Sánchez, *In libros Ruth usque ad Machabaeos* (Lyon, 1627).** The selections on Ezra, Nehemiah, Judith and Esther reproduce the public-domain Latin commentary. The acquisition records identify the edition, facsimile, pages and section divisions. The facsimile and the host’s presentation are excluded.
 
 **Albert the Great, *Super Baruch* and *Super Threnos*.** The Latin follows *Opera omnia*, ed. Auguste Borgnet, XVIII (Paris, Vivès, 1893), pp. 243–353 and 355–445, in the public domain in the United States. The Toronto and [Waterloo](https://www.arts.uwaterloo.ca/~albertus/Downloading.html) scans remain with the repositories. The acquisition records identify the electronic texts used to locate or compare readings. Only the historical commentary is transcribed here. The edition’s notes and the modern electronic presentations are excluded.
 
-The selections from Gaspar Sánchez on 4 Kings reproduce public-domain Latin
+The selections from Gaspar Sánchez on 3 and 4 Kings reproduce public-domain Latin
 from the Antwerp printing of 1624, [Zentralbibliothek Zürich, e-rara](https://doi.org/10.3931/e-rara-133874).
 The scanned pages and modern additions are excluded.
 
@@ -2902,3 +2902,11 @@ Library](https://archive.org/metadata/jbc.bj.uj.edu.pl.NDIGDRUK082327) describes
 public domain. Redistribution of the [Munich](https://archive.org/metadata/10327451bsb) and
 [California](https://archive.org/metadata/commentariusind00hummgoog) digital images remains
 unresolved. All four complete scans remain remote.
+
+### Claude Clair on the historical books
+
+The Lethielleux volumes credit Claude Clair with the French commentary on
+[Chronicles](https://www.liberius.net/livres/La_Sainte_Bible_-_Les_Paralipomenes_000001038.pdf)
+and [Esdras and Nehemiah](https://www.liberius.net/livres/La_Sainte_Bible_-_Esdras_et_Nehemias_000001049.pdf). The printed texts are in the US
+public domain by age. The scans, including the modern material supplied
+by Bibliothèque Saint Libère, stay with the hosts.

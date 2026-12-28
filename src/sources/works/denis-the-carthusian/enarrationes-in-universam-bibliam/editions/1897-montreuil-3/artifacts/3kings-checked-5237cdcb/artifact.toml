@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.3kings-checked-5237cdcb"
+edition_id = "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The publication term of the Latin printed at Montreuil in 1897 has expired in the United States. The transcription contains the historical Latin alone, excluding the images and modern notices."
+retrieved = "2026-12-28"
+sha256 = "5237cdcb7f3b0513e2ca3276345b343591eafa731fe1e1ce0c011bd4a2913639"
+byte_size = 8140
+path = "src/sources/works/denis-the-carthusian/enarrationes-in-universam-bibliam/editions/1897-montreuil-3/artifacts/3kings-checked-5237cdcb/3kings.txt"
+derived_from = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.3kings-ia-scan-01fa8f84"
+encoding = "utf-8"
+indexable = true
+provenance = "Compared the text layer to the Latin printed in the Montreuil volume III scan, including lemmata, paragraph breaks and continuation across columns. Each locator gives both the printed column and the PDF page. Compared the explained text to the Clementine Vulgate."
+transformation = "One complete explanation per line. Corrected text-layer readings from the page images, joined divided words, removed type changes and normalized spacing and punctuation. Omitted running titles, marginal letters, marginal citations, footnote markers and editorial notes. Retained the commentary’s Latin lemmata even when they differ from the Clementine text."

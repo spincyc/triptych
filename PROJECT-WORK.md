@@ -41,6 +41,20 @@ adds 25 passages by Menochio, Hummelauer and Tostado. They reach 21 of
 22 targets. Tostado discusses the verses beside 6:23 without explaining
 the promise of entry into the land at that verse.
 
+[The Latin Nehemiah review](src/sources/commentary/acquisitions/2026-12-28-nehemiah-latin.json)
+found explanations at 25 of 27 targets. Three commentators explain the
+signers as representatives. Baana ends the list at 10:27. [Clair](src/sources/commentary/acquisitions/2026-12-28-nehemiah-french.json)
+reads 9:11 as an answer to the cry in 9:9. His treatment of 9:12 is
+literary. He places it in the first stanza of the prayer, verses 9–15,
+without a separate gloss on the pillars of cloud and fire.
+
+[The 1 Chronicles review](src/sources/commentary/acquisitions/2026-12-28-first-chronicles.json)
+reaches 24 of the 25 targets. Clair’s explanation of the line of Micha
+reaches the sons of Esec in 8:39. The parallel register in chapter 9
+stops one verse earlier. [The Latin 1 Kings review](src/sources/commentary/acquisitions/2026-12-28-third-kings-latin.json)
+reaches 18 of 23. Denis explains the prediction in 14:12–13. The later
+quotation of the burial in 14:18 supplies no further explanation by him.
+
 The six investigations and the checks on the integrated collection are open.
 
 ## Catena Omnia, surviving fragments and single-work verses, 28 December 2026

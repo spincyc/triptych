@@ -33,8 +33,14 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "nehemiah"
   criterion = "Check the 27 Nehemiah verses, including the sealed list."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-nehemiah-latin.json",
+    "src/sources/commentary/acquisitions/2026-12-28-nehemiah-french.json",
+    "src/sources/commentary/fragment-loci/2Esd.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "chronicles"

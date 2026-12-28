@@ -1,0 +1,159 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Gaspar Sánchez, Nicholas of Lyra and Denis the Carthusian on Nehemiah (2 Esdras)",
+  "bound": "The initial list comprises all 27 Clementine verses served only by Lapide at 25f1d4c7d7. Count a verse on this list once if an extract here explains it. The wider total includes adjacent verses in the same interpretation. Other acquisitions in this phase are outside these figures.",
+  "results": {
+    "2Esd": {
+      "initial_single_work_verses": 27,
+      "initial_work_id": "work.cornelius-a-lapide.commentarius-in-secundum-librum-esdrae",
+      "latin_passages": {
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": 14,
+        "work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam": 2,
+        "work.denis-the-carthusian.enarrationes-in-universam-bibliam": 7
+      },
+      "distinct_verses_in_these_selections": 47,
+      "initial_verses_reached_by_these_latin_selections": 25,
+      "initial_verses_reached": [
+        "2:9",
+        "4:19",
+        "5:6",
+        "5:15",
+        "6:4",
+        "8:6",
+        "8:11",
+        "9:19",
+        "9:31",
+        "10:15",
+        "10:16",
+        "10:17",
+        "10:18",
+        "10:19",
+        "10:20",
+        "10:21",
+        "10:22",
+        "10:23",
+        "10:24",
+        "10:25",
+        "10:26",
+        "10:27",
+        "13:13",
+        "13:20",
+        "13:29"
+      ],
+      "initial_verses_outside_these_latin_selections": [
+        "9:11",
+        "9:12"
+      ]
+    }
+  },
+  "witnesses": [
+    {
+      "edition_id": "edition.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat",
+      "source_url": "https://archive.org/download/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf",
+      "sha256": "9df7823e1be2d14edb8c1ab339669b40e79788a2406ad78744eaaf27fb56daad",
+      "byte_size": 90125984,
+      "selected_pdf_pages": [
+        104,
+        114,
+        122,
+        124,
+        131,
+        132,
+        139,
+        140,
+        141,
+        142,
+        154,
+        155,
+        157
+      ],
+      "transcription": "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.2esd-checked-b3d6132c",
+      "review": "Checked the Rome PDF from the Internet Archive mirror https://dn760100.eu.archive.org/0/items/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf against the registered size and SHA-256. The marginal section numbers and printed columns control the readings. At the end of XIII, p. 139b, Sánchez dates completion to 29 December 1623.",
+      "additional_pdf_pages_checked": [
+        119,
+        138
+      ]
+    },
+    {
+      "edition_id": "edition.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus",
+      "source_url": "https://archive.org/download/biblialatinacump02jero/biblialatinacump02jero.pdf",
+      "sha256": "4a77b000e2bad40198e76d6e435e3bf548ff19325ef9ae20d8078c77fb36c5de",
+      "byte_size": 112916946,
+      "selected_pdf_pages": [
+        88,
+        89
+      ],
+      "transcription": "artifact.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.2esd-checked-9d573eed",
+      "review": "Checked the Boston PDF against the registered size and SHA-256 and followed the lettered postils on the right side of the biblical text. The earlier selections on 9:9 and 9:10 come from the bottom left of the same page as 9:19. In the note on 9:19 the Venice print cites Exodus 14. The comparison text at https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=19&chapitre=19_9 cites Exodus 13. The transcription follows the print."
+    },
+    {
+      "edition_id": "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1898-montreuil-5",
+      "source_url": "https://archive.org/download/dionysii-enarr.-genesis-exodus-1-19/Dionysii%20Enarr.%20Job%2038-42%2C%20Tobias%2C%20Judith%2C%20Esther%2C%20Esdrae%2C%20Machabeorum%2C%20Psalmos%201-43.pdf",
+      "sha256": "00586c06ddfc78d2bff53f513c47e1db7c0b0b6982cab9e641883be4670c356e",
+      "byte_size": 38748437,
+      "selected_pdf_pages": [
+        252,
+        256,
+        257,
+        266,
+        267,
+        268,
+        274,
+        275
+      ],
+      "transcription": "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1898-montreuil-5.2esd-checked-8f57b289",
+      "review": "The Internet Archive file list under volume I includes the original PDF of volume V. Matched size and SHA-1 with https://archive.org/metadata/dionysii-enarr.-genesis-exodus-1-19 and inspected the Harvard bookplate, the Montreuil title page of 1898 and the start and end of the Enarratio in librum Nehemiæ. The article numbers follow the chapters. Only the historical Latin selections are transcribed.",
+      "additional_pdf_pages_checked": [
+        3,
+        8,
+        248,
+        265
+      ]
+    },
+    {
+      "edition_id": "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1",
+      "source_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634911/manifest",
+      "sha256": "4a049774a410449d6dc57d4b9bd6a25dd0f784c02caa1c5f46ce04b78b270244",
+      "byte_size": 898542,
+      "review": "Compared the postils at the crossing and the column with the Scripture text on f. 355v. No independent explanation of those clauses was established.",
+      "checks": [
+        {
+          "address": "9:11–12",
+          "folio": "355v",
+          "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634911/canvas/742",
+          "source_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634911_00742/full/full/0/default.jpg",
+          "sha256": "81f8829ce4cb9b661f009cc67b0a46a7db902f81298ca66fd21e531c8d9d44a3"
+        }
+      ]
+    }
+  ],
+  "scope_of_links": [
+    "The 2026-12-27-chronicles-ezra-latin review covers 1 Esdras and 2 Paralipomenon. The 2026-12-27-haydock-old-testament review includes all thirteen chapters of Nehemiah. Its twenty deferred notes among the 196 reviewed for this book include none of these 27 addresses.",
+    "At 2:9 Denis supplements the account of the escort with an account attributed to Josephus. At 5:6–7 he distinguishes zeal against the mistreatment of the poor from the deliberation that preceded the rebuke. The reading of Sánchez on p. 101b (PDF 119) is too faint for inclusion here.",
+    "Sánchez VIII §14 explicitly connects the intervention of the Levites in verse 11 with that of the two leaders in verse 9. The intervening verse has a separate comment. At 9:19–20 Denis offers two explanations of guidance, including an angel moving the column. His text reads duceret at verse 20, with the Clementine reading doceret in the margin.",
+    "The register at 10:1–27 ends with Baana. The Capita populi heading in 10:14 governs the names continuing in 15–27. Lyra explains that the named representatives sealed for themselves and the whole people. Denis identifies the priests, Levites and leaders as signatories. Sánchez explains representation and the primacy of Nehemiah. These are collective explanations of the signatories’ role. They supply no biographies of individual signers.",
+    "Sánchez X §1 prints 22 as the limit of the register. The next paragraph gives the same number to Et reliqui de populo, which it expressly distinguishes from those who signed. The printed Scripture column at pp. 123b–124a combines Clementine 10:20–21 under 20, sets Baana at 26 and Et reliqui de populo at 27. The join follows the words, with Baana at Clementine 10:27 and the next group at 10:28.",
+    "Sánchez XIII §31 heads the paragraph with verses 29 and 30. The selection stops with the explanation of the violation of priestly and Levitical rights and reaches verse 29 alone."
+  ],
+  "unresolved": [
+    {
+      "address": "9:11",
+      "review": "Sánchez, Lyon 1627, p. 120a (PDF 138), groups 9–12 and refers to Exodus beginning at chapter 3. His later account of ingratitude in §22 recalls the crossing. Lyra, Venice 1489, PDF 88, lower left m–q, explains the cries, signs and portents of 9–10 by reference to the same event. Neither provides a separate explanation of the clause at 11. Denis, Montreuil 1898, p. 252b (PDF 265), passes from 9 to 13."
+    },
+    {
+      "address": "9:12",
+      "review": "Lyra, PDF 88, lower left r, refers the column to Exodus 14. Sánchez and Denis pass over this verse in the places noted for 9:11. The comments on 9:19–20 discuss continued guidance after the people’s disobedience and the identity of the guiding spirit. No further link has been inferred for the earlier verse."
+    }
+  ],
+  "translation_search": {
+    "queries": [
+      "\"Denis the Carthusian\" \"Nehemiah\" commentary English translation 2 Esdras Dionysius Carthusianus Enarratio in librum Nehemiæ montrolii 1898",
+      "\"Gaspar Sánchez\" Nehemiah \"In libros Ruth\" commentary translated Nehemias English Gaspar Sanctius Esdrae commentarii",
+      "\"Gaspar Sanctius\" \"Nehemiah\" translated Ezra 2 Esdras commentary Latin English verses",
+      "\"Nicholas of Lyra\" \"Nehemiah\" postilla english translations Ezra books 1-2 commentaries"
+    ],
+    "finding": "No English counterpart to these selections was verified. The translation catalogue at https://denisthecarthusian.org/ lists Nehemiah or Second Esdras as a future translation. The quotation attributed to Gaspar Sanctius at https://www.naphtali.com/articles/george-gillespie/holy-days/unlawful-because-superstitious/ concerns dedication in the sense of beginning to use a place or thing. None of the selected Nehemiah passages appears there."
+  },
+  "limits": "Checked selections from historical printings. Optical text helped locate passages and enlarged page images governed the readings. Each passage records its physical line, printed location and PDF page. The historical authors’ citations and attributions have not been independently authenticated. Further expositions in these and other witnesses remain possible."
+}

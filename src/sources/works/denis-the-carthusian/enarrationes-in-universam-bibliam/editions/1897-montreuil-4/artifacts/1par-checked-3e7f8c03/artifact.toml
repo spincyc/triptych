@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-4.1par-checked-3e7f8c03"
+edition_id = "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-4"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The US publication term has expired for the Latin text printed in Montreuil 1897, vol. IV. Only the historical text is reproduced. Page images and modern digital material are excluded."
+retrieved = "2026-12-28"
+sha256 = "3e7f8c031348f6ea1a2f5c7c627226963cfc07f8508a6ef1fe46113dc79fd93a"
+byte_size = 3479
+path = "src/sources/works/denis-the-carthusian/enarrationes-in-universam-bibliam/editions/1897-montreuil-4/artifacts/1par-checked-3e7f8c03/text.txt"
+derived_from = "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-4.1par-ia-scan-f4813e1f"
+encoding = "utf-8"
+indexable = true
+provenance = "Checked the selections in the chapter articles on the Harvard copy against the PDF images cited in each passage. Compared the running lemmata and commentary with the Clementine Vulgate."
+transformation = "One selection per line. Join divided words and lines, normalize spacing and omit type changes. Keep the printed lemmata and readings within the selections. Omit marginal and editorial matter."

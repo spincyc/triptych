@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.claude-clair.esdras-et-nehemias.1895-paris.nehemiah-checked-da5724d5"
+edition_id = "edition.claude-clair.esdras-et-nehemias.1895-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The United States publication term for the French commentary printed at Paris in 1895 has expired. The 2012 facsimile bears a notice on PDF p. 3 and stays at Bibliothèque Saint Libère. Only the historical notes are transcribed."
+provenance = "Located the prayer in the searchable text and read the commentary below the rule on printed pp. 109–110. Checked the verse limits and the Latin lemmata against the Clementine text. Excluded the biblical columns and the reference lists under 9:11 and 9:12."
+retrieved = "2026-12-28"
+sha256 = "da5724d5893b4b4cb4becc529783dcbe1d48609d9a35e4cced1ae8f8606b999c"
+byte_size = 785
+indexable = true
+derived_from = "artifact.claude-clair.esdras-et-nehemias.1895-paris.nehemiah-scan-175ab4ff"
+transformation = "One selection per line. Join divided words and normalize spacing, apostrophes, small capitals, superscripts and verse signs. Omit the initial heading numbers. The first selection ends at the printed boundary before the second strophe. The second preserves the complete note on verse 9."
+path = "src/sources/works/claude-clair/esdras-et-nehemias/editions/1895-paris/artifacts/nehemiah-checked-da5724d5/nehemiah.txt"
+encoding = "utf-8"
