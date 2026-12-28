@@ -100,3 +100,11 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/c
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/ce0723e62d49a038/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## author-study-0004
+
+Tras la integración se contaron de nuevo 6705 palabras de exposición con el criterio inicial. Los cambios en los registros de autores, comentarios y obras reunidas no alteran los pasajes en que se apoyan las dos interpretaciones. Se conservaron el estudio y los créditos.
+
+Se cotejaron las once piezas latinas con el texto verificado y se consultaron las pp. 79, 80 y 286 del Misal de 1962. Se comprobaron los ocho pasajes de Torres Amat y las seis aclaraciones en cursiva, las tres citas de san León en la versión de Sabbatismus y las traducciones propias de san Agustín y san Juan Crisóstomo. En 1 Ts 4, 6 se mantiene la diferencia entre el adulterio en Crisóstomo y la avaricia en santo Tomás. Para Schuster se consultó la edición inglesa, II, pp. 78–79. La explicación de Belarmino sobre Sal 105 (106), 3 se encuentra en Vivès, II, p. 221.
+
+Pasaron las comprobaciones de estructura, procedencia, componentes, castellano y contenido. Siguen vigentes los 63 vínculos, con 24 fuentes restringidas sin reproducción. La conversión de prueba conserva las once anclas y las catorce citas en bloque. El SHA-256 del archivo Markdown es `fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7`. Queda pendiente la nueva revisión independiente. No se hizo una exportación impresa.

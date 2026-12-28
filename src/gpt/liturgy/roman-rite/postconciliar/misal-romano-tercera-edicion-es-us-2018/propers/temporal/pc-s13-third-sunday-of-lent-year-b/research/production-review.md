@@ -102,3 +102,28 @@ conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
 En la iteración 2 de la síntesis pasaron las 17 comprobaciones
 de contenido, la de documentos generados y la de componentes. Se
 confirmaron 127 vínculos y 46 filas de la tabla cronológica.
+
+## author-study-0003 · Comprobación tras la integración
+
+El nuevo recuento confirmó las 8 766 palabras de exposición del estudio.
+Los cambios en siete archivos comunes dejaron intactas las 16 fichas
+de comentario admitidas y la condición de los autores de ambas
+interpretaciones. Para el testimonio de la samaritana se cotejó de nuevo
+la lección completa de santo Tomás sobre Jn 4, 39-42 (IV, 5, n.º 87448).
+El pasaje sobre el mayor número de creyentes incorporado al índice
+no contiene por sí solo la explicación sobre la franqueza de la mujer.
+
+Se cotejaron las 21 citas bíblicas con Torres Amat y las seis traducciones
+propias con sus originales. Se confirmaron las diferencias de los dos
+salmos en las páginas españolas del día y la distinción entre los
+nn. 29, 28 y 745 del orden latino y los ritos del primer escrutinio
+(RICA, pp. 107–115). Se mantienen los límites del cotejo del Misal en
+español, de la reimpresión latina enmendada y del Leccionario mexicano
+impreso.
+
+Pasaron las comprobaciones de fuentes, estructura, metadatos y contenido
+del estudio, incluidas las cuatro de español. La conversión de prueba
+conservó los 39 destinos y las dos series de cuatro sentidos. Su SHA-256
+es `eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8`.
+No se modificaron el estudio ni los créditos. Quedan pendientes la
+revisión independiente y la nueva inspección web. No se hizo prueba impresa.
