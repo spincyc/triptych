@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "fe46aaa70accbea0"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "fe46aaa70accbea0"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[advisories]]
@@ -132,19 +132,3 @@ severity = "advisory"
 location = "sections/concise/90-apparatus.tex:7–11"
 problem = "The statement that the Gloria is omitted is correct. Its footnote skips the governing rubric for violet vestments. The direction on Missal page 118 concerns the Gloria Patri at the Introit and Lavabo."
 required_result = "Include 432b before 434a in the list of General Rubrics of the Roman Missal, as in the expansive study. The rule for the Gloria in excelsis is on printed page XXXI."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-001"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion.md line 380 (from src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/40-mediator.tex line 302)"
-problem = "A stray space before \\footnote{...} leaves a visible gap before footnote marker 70 ('wait for one another.' [^70] in Markdown and before <sup id=\"fnref:70\"> in rendered HTML), whereas the other 71 note markers sit flush against closing punctuation."
-required_result = "Remove the space before \\footnote in src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/40-mediator.tex line 302 and regenerate the web edition so footnote 70 sits flush against the closing quotation mark."
-
-[[advisories]]
-stage = "web-review"
-id = "WEB-002"
-severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion.md line 23 (from src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/00-opening.tex line 30)"
-problem = "The H3 heading 'The station at St. Peter’s' sits directly over the eleven-row overview map table of the Mass propers with no prose about St. Peter’s basilica; in the web reader’s sidebar outline, the heading does not tell a scanning reader that it opens the propers map table."
-required_result = "Update the H3 heading in src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/00-opening.tex line 30 (and regenerate the web edition) to name the map of the Mass clearly, such as 'The Mass at St. Peter’s' or 'Map of the Mass'."

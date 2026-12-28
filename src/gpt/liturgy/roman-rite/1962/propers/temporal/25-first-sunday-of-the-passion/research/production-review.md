@@ -240,3 +240,27 @@ preflight, generation metadata, web declaration and the three-output
 content schema passed. The author conversion matched the earlier
 study digest above, including all eleven targets and 72 notes.
 Independent review remains separate. No print edition was built.
+
+## Reviews after integration, 28 December 2026
+
+In run `fe46aaa70accbea0`, research review 2, study review 3,
+synthesis review 1, homily review 1 and web review 1 passed.
+All five sets of reviewed inputs match the current files. Two
+advisories remain. Eight Schuster entries still list a language
+check already completed (RES-SCHUSTER-001). The synthesis correctly
+states that the Gloria is omitted. Its note lacks General Rubrics of the Roman
+Missal 432b (SYN-GLORIA-001).
+
+The independent web reviewer compared the full study in Markdown and
+locally rendered HTML with the TeX. The comparison included 26
+quotations, 99 table cells, the eleven proper anchors, both sets of
+four senses, nine contents links, 72 linked notes and the colophon.
+A fresh conversion matched the reviewed Markdown byte for byte,
+SHA-256 `f9f80d5a7591b8b2460f7899f628e0ec4fceb2e8841cfc4ea90e53e0d569a1f8`.
+
+The content schema and its validators passed for all three outputs.
+The web declaration and all three conversions passed their checks.
+The companion readers have converter checks only. The three local
+alpha records match the standing authorization and the links in
+row 25 of the Traditional Latin Mass catalog. This review covers
+no browser, deployment or print inspection.

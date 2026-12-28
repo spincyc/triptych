@@ -56,3 +56,28 @@ La [primera comprobación de publicación](../evaluations/proper-study-results/e
 detectó cambios en los archivos compartidos que sustentan la investigación
 y la edición web. El [expediente](../evaluations/proper-study-results/e5ff89fea7db00e0/record.md)
 conserva las observaciones iniciales, sus correcciones y las nuevas revisiones.
+
+## Revisiones posteriores a la integración, 28 de diciembre de 2026
+
+En la ejecución `e5ff89fea7db00e0` se aprobaron de nuevo la investigación
+(`research-review-0001`), el estudio (`study-review-0002`), la síntesis
+(`synthesis-review-0001`) y la homilía (`homily-review-0001`). Sus archivos
+y fuentes coinciden con los que examinaron los revisores. Quedan dos
+sugerencias en el registro de evaluación. Una pide identificar las
+traducciones propias también en las referencias de la síntesis. La otra
+señala la repetición de «San Agustín» en la homilía.
+
+La revisión independiente `web-review-0001` aprobó el estudio extenso.
+Aunque cambió el conjunto de fuentes compartidas, al convertir de nuevo
+el estudio desde TeX se obtuvieron los mismos 92 275 bytes de Markdown
+que en ambas revisiones. El SHA-256 es
+`9647face3fed71b744dda949edac66046dd6e744e3a1adf254489b1fcba759cb`.
+El revisor comprobó en el HTML local los once propios, las dos tablas,
+las 97 notas y los 203 enlaces internos.
+
+Se comprobaron las tres entradas de la publicación, sus registros alfa
+y los enlaces de la fila 25 del catálogo en español. Las tres conversiones
+pasaron los controles de fidelidad. La síntesis y la homilía todavía
+requieren una inspección independiente de sus ediciones web. Quedan
+pendientes la comprobación final de publicación y las pruebas del sitio.
+Esta revisión no incluyó navegador, impresión ni despliegue.
