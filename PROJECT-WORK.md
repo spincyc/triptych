@@ -13820,6 +13820,24 @@ remains unidentified. The 519 open questions include the missing leaves
 and intermediate printings. Two local delivery archives hold 15 additional
 facsimile files. No publication was requested.
 
+**Local verification after rebasing onto `e4db50ae58`.** The combined
+source ledger retained the decisions on main. The source library, delivery
+archives, release bindings and promised deliverables passed their checks.
+Coverage reconciliation returned no findings. All 346 focused tests
+passed. History replay matched 1,618 files across 526 stations. Three
+local builds of the parallel repository agreed, with 719 commits, all
+84 editions on the atlas and clean integrity checks before and after
+garbage collection.
+
+All 13 browser data families built or were current. All 70 partial stages
+resolve to checked texts in the local site. Its 84 text files and 300
+comparisons matched the reader data byte for byte. The GitHub Pages
+verifier passed with warnings for total size (851.31 MB), file count
+(14,072) and largest file (10.69 MB, a TeX transport). The two new archive
+names and full digests are in the [delivery index](src/sources/artifact-delivery.json),
+entries 0037 and 0038. Their offline copies remain in disposable workspace
+storage.
+
 **Batch 6 continuation, 27 December 2026.** The first six research tasks
 following the Phase 2 review cover the geography and permission registers,
 comparison links, the Bobbio and Tournai Canons, Glagolitic Roman books of
