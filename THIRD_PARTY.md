@@ -2953,3 +2953,20 @@ son in Fulcran Vigouroux’s [Dictionnaire de la Bible, volume I, part 1,
 column 44](https://archive.org/download/dictionnairedela11vigo/dictionnairedela11vigo.pdf#page=92).
 The French text of the 1912 Paris printing is in the US public domain.
 The facsimile and its modern text layer remain at Internet Archive.
+
+### Alonso Tostado on Joshua and Fourth Kings
+
+The Latin selections from Tostado’s [Joshua](https://archive.org/details/ARes06103)
+and [Fourth Kings](https://archive.org/details/ARes062012) follow the University
+of Seville copies of the 1596 Venice printings. The Joshua copy lacks its first
+title page. Although the catalogue title for the other volume says III Regum,
+the title page reads IIII and the preface and text identify Fourth Kings.
+The historical texts are in the US public domain by age. Both scans remain
+remote.
+
+### Diego de Celada on Tobit
+
+The Latin selections from [Celada’s 1650 Venice commentary](https://archive.org/details/bub_gb_ZYUbeWLOLA8C)
+are in the US public domain by age. The Google Books images of the National
+Central Library of Rome copy remain at Internet Archive, where the item
+carries the Public Domain Mark. The selections exclude modern notices.

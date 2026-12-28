@@ -32,26 +32,47 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "kings"
   criterion = "Review the remaining 20 verses in 2 Kings, numbered 4 Kings in the Vulgate."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-fourth-kings-further-latin.json",
+    "src/sources/commentary/fragment-loci/4Kings.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "tobit"
   criterion = "Compare the 20 outstanding verses of Tobit with commentary on the Vulgate account."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-tobit-latin.json",
+    "src/sources/commentary/acquisitions/2026-12-28-celada-tobit.json",
+    "src/sources/commentary/fragment-loci/Tob.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "judith"
   criterion = "Check the 18 verses of Judith, including the speech in chapter 8."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-judith-latin.json",
+    "src/sources/commentary/fragment-loci/Jdt.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "joshua"
   criterion = "Investigate the 13 verses of Joshua in the land grants and closing chapters."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-joshua-latin.json",
+    "src/sources/commentary/fragment-loci/Jos.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "verification"

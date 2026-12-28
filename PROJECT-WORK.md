@@ -38,6 +38,39 @@ translation. The note headed 28:3 counts six blessings, which requires
 reading through verse 6. With the nine earlier passages, Trochon now
 reaches 95 verses in Deuteronomy across all 34 chapters.
 
+The search for a second work at each of the 71 verses led to three
+further commentaries. The review took at least one passage in every
+chapter of those works, including chapters outside the initial list.
+
+[Fourth Kings](src/sources/commentary/acquisitions/2026-12-28-fourth-kings-further-latin.json)
+has 33 new readings from Tostado across 25 chapters. They reach all
+20 targets. Denis the Carthusian also explains 18:6. The catalogue
+describes the Seville volume as Third Kings. The title page, preface
+and text identify Fourth Kings.
+
+[The first Tobit review](src/sources/commentary/acquisitions/2026-12-28-tobit-latin.json)
+adds 21 selections from Sánchez, Lyra and Denis at 19 of the 20
+targets. Sánchez explains the choice of lodging in the question at
+6:10. Denis quotes the question, then interprets the reply in 6:11–12.
+The catalogue labels [Celada’s 1650 commentary](src/sources/commentary/acquisitions/2026-12-28-celada-tobit.json)
+as Greek. The page images show the Latin text. On p. 271 he explains
+why Raphael repeats his promise in 5:20. The father needs reassurance
+about his only son. This reaches the last target. The 22 selections
+from Celada reach 31 verses across all 14 chapters.
+
+[The 19 Latin selections on Judith](src/sources/commentary/acquisitions/2026-12-28-judith-latin.json)
+reach all 18 targets. In 8:14–15 Denis interprets divine patience as
+a delay of punishment. At 8:16 the selection retains his main text
+and records the different marginal reading. At 12:8 Sánchez explains
+Judith’s petition where Denis supplies a detail about the ascent.
+
+[The 38 Latin selections on Joshua](src/sources/commentary/acquisitions/2026-12-28-joshua-latin.json)
+reach all 13 targets. Tostado’s 29 selections represent all 24 chapters.
+The Seville scan lacks the first title page. The second title page and
+colophon identify the edition. At 13:16 Tostado puts Aroer inside Ruben’s
+inheritance. Menochio takes the town as an external boundary and assigns
+it to Gad. The reader preserves both judgments.
+
 The comparison with the reader is open.
 
 ## Catena Omnia, Aquinas on Job and the five books with the most single-work verses

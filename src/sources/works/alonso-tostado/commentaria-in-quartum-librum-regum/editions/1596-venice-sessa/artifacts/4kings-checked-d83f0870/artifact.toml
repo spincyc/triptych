@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.alonso-tostado.commentaria-in-quartum-librum-regum.1596-venice-sessa.4kings-checked-d83f0870"
+edition_id = "edition.alonso-tostado.commentaria-in-quartum-librum-regum.1596-venice-sessa"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The Latin text printed in Venice in 1596 is in the US public domain by age. The University of Seville copy at https://archive.org/details/ARes062012 carries the Public Domain Mark 1.0. The scan remains remote. Only historical text is reproduced."
+provenance = "Read the 1596 Venice text in the columns of the Seville scan. Compared the printed lemmata with the Clementine Vulgate. The corresponding passages and 2026-12-28-fourth-kings-further-latin.json identify each leaf and column."
+retrieved = "2026-12-28"
+sha256 = "d83f0870481ee438a181d9dcfe9a5d3d48f72568e828191182dea77612c384c8"
+byte_size = 23597
+indexable = true
+derived_from = "artifact.alonso-tostado.commentaria-in-quartum-librum-regum.1596-venice-sessa.4kings-scan-ca37d78d"
+transformation = "One selection per line in page order. Join divided words, omit marginal letters, running heads, signatures and catchwords, expand contractions and the ampersand. Normalize long s, u and v, i and j, accents, ligatures, spacing, capitalization and punctuation. Keep short references, forms of names and differences from the Clementine lemmata."
+path = "src/sources/works/alonso-tostado/commentaria-in-quartum-librum-regum/editions/1596-venice-sessa/artifacts/4kings-checked-d83f0870/4kings.txt"
+encoding = "utf-8"

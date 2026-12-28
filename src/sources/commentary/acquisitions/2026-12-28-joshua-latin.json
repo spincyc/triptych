@@ -1,0 +1,207 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Latin explanations of Joshua’s allotments and closing speeches, with a chapter survey of Alonso Tostado",
+  "bound": "At 1b5c946f19 the thirteen Joshua verses listed below each had only work.cornelius-a-lapide.commentarius-in-librum-iosue. These counts cover the Latin selections here, independently of French witness reviews. The Tostado survey adds one checked selection in each of the other twenty-one chapters.",
+  "method": "Compare the running words and lemmata in the printed columns with the Clementine Vulgate. Admit an explanation of a clause, including a reasoned alternative or a mystical interpretation. Exclude a retelling, simple referral, repeated place name or support cited without exposition. Preserve each comparison in one passage with its separate addresses. Use OCR only to locate the printed text.",
+  "discovery": [
+    "The work index discovery for Joshua 13:16 and 23:10 supplied no mapped lead. The chapter matches at 24:24 include Denis, Hugh and Lyra. Existing Joshua holdings include 75 fragments of Hugh and 45 of Lyra. The earlier Haydock review is in 2026-12-27-haydock-historical-books.json. This review adds other witnesses.",
+    "The Internet Archive query (creator:(Tostado) OR creator:(Tostati) OR creator:(Tostatus)) AND mediatype:(texts) found 66 records, including the two parts bound together in ARes06103. The Seville imprint and the in-volume title distinguish the Joshua commentary from Tostado’s Pentateuch works. Menochio, Denis and Tirinus use existing editions and scans."
+  ],
+  "reviews": [
+    {
+      "work_id": "work.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae",
+      "edition_id": "edition.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1",
+      "source_artifact": "artifact.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.krakow-pdf-01afbe4c",
+      "source_url": "https://archive.org/download/jbc.bj.uj.edu.pl.NDIGDRUK082327/NDIGDRUK082327.pdf",
+      "sha256": "01afbe4c87506188e05bfc8eacab3270f14a4820a1217f12c443fbf735078941",
+      "byte_size": 80196727,
+      "checked_artifact": "artifact.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-checked-c1848b28",
+      "passages": 6,
+      "on_targets": [
+        "13:16",
+        "13:19",
+        "13:20",
+        "13:22",
+        "13:26",
+        "13:32"
+      ],
+      "checked_sha256": "c1848b28e5638c410203d3bf78ea33dde8794af3de8122a86b2026f46b0c9c88",
+      "selection": "The six notes in chapter XIII on PDF pp. 473–475 explain Ruben’s boundary and towns, Balaam’s death, the name Ramoth Masphe and the plains of Moab. At 13:19 join the note on Cariathaim across the page break. The Greek in 13:26 keeps the printed acute on κατά and the grave on Μασφὰ.",
+      "limits": "The pointer at 13:10 directs readers to 17. The note on 17 concerns Hesebon and its capture from Moab. It leaves the extent of Sehon’s cities in verse 10 unresolved. No independent gloss was found on 13:15 or 28 in this run or on 23:9–11 or 24:24 on PDF pp. 493–495.",
+      "locator": {
+        "url": "https://archive.org/download/jbc.bj.uj.edu.pl.NDIGDRUK082327/NDIGDRUK082327_text.pdf",
+        "sha256": "5f49562472e2006e03baa281afe81d95ba980ddb2879e3d22bedb3a3bf430abc",
+        "byte_size": 18394934
+      }
+    },
+    {
+      "work_id": "work.denis-the-carthusian.enarrationes-in-universam-bibliam",
+      "edition_id": "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3",
+      "source_artifact": "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.3kings-ia-scan-01fa8f84",
+      "source_url": "https://archive.org/download/dionysii-enarr.-genesis-exodus-1-19/Dionysii%20Enarr.%20Josue%2C%20Judices%2C%20Ruth%2C%201-3%20Regum.pdf",
+      "sha256": "01fa8f84e5bafeaf04053479b6d9d6b5213ddb8e632130fd4a59b9cf44398bab",
+      "byte_size": 43066186,
+      "checked_artifact": "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.jos-checked-ccd88b68",
+      "passages": 3,
+      "on_targets": [
+        "13:32",
+        "23:11",
+        "24:24"
+      ],
+      "checked_sha256": "ccd88b68aa9482c40e62e35a7b4fb67c046119f40b185c722896c538de9bbaf9",
+      "selection": "At 13:7–8 and 32 the mystical reading on PDF p. 97 contrasts the two divisions by Moses and Joshua. The explanation concerns the assignments to the two groups as a whole. It supplies no separate authority for any individual town. Article XXXI on p. 122 interprets the injunction to love God. Article XXXII on p. 127 weighs the people’s confidence in grace against presumption.",
+      "limits": "On PDF pp. 96–97 the abbreviated land list passes over the cities of 13:10. The notice of Ruben serves to introduce the treatment of Sehon. No separate explanation of the division by family in 13:15 or 28 was established. The abridged speech before the gloss at 23:11 offers no separate explanation of the resistance or pursuit in 9–10. Romans 10:3 illustrates the rejected alternative at 24:24."
+    },
+    {
+      "work_id": "work.alonso-tostado.commentaria-in-iosue",
+      "edition_id": "edition.alonso-tostado.commentaria-in-iosue.1596-venice-sessa",
+      "source_artifact": "artifact.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-seville-pdf-020697ce",
+      "source_url": "https://archive.org/download/ARes06103/ARes06103.pdf",
+      "sha256": "020697ce3c09c7317f90c6f42a8fb4bfabe86737fc9d9fa54479a055b9f7f4ca",
+      "byte_size": 195478583,
+      "checked_artifact": "artifact.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-checked-ae819759",
+      "passages": 29,
+      "on_targets": [
+        "13:10",
+        "13:15",
+        "13:16",
+        "13:28",
+        "23:9",
+        "23:10",
+        "23:11",
+        "24:24"
+      ],
+      "checked_sha256": "ae819759fcc77322641de6bd1fbb46f1b6c00c621e7a8d7180d2811ac1a0fb43",
+      "item": "https://archive.org/details/ARes06103",
+      "catalogue": "https://fama.us.es/permalink/34CBUA_US/18mroog/alma991005045919704987",
+      "metadata": "https://archive.org/metadata/ARes06103",
+      "locator": {
+        "url": "https://archive.org/download/ARes06103/ARes06103_djvu.txt",
+        "sha256": "0ef15480e980ab72dc167f1382e2317930df613af81e802469c5e13700d2c897",
+        "byte_size": 5624517
+      },
+      "extent_check": "The Seville copy lacks opening leaves. Part I, fol. 12r (PDF p. 25) opens the commentary on chapter I with the death of Moses. The title of part II is on PDF p. 423. Chapter XI on Jabin starts on p. 425. Chapter XXIIII ends with the death and burial of Eleazar and the site in Ephraim at 24:33 on p. 805, followed by the explicit and colophon on p. 806. A visual sample of the running heads follows in chapter order. These internal pages help establish the sequence. Passage addresses come from the actual words in the columns.",
+      "pdf_running_head_by_chapter": {
+        "1": 35,
+        "2": 101,
+        "3": 125,
+        "4": 148,
+        "5": 177,
+        "6": 211,
+        "7": 257,
+        "8": 309,
+        "9": 335,
+        "10": 401,
+        "11": 475,
+        "12": 539,
+        "13": 563,
+        "14": 588,
+        "15": 609,
+        "16": 632,
+        "17": 643,
+        "18": 659,
+        "19": 683,
+        "20": 697,
+        "21": 723,
+        "22": 749,
+        "23": 771,
+        "24": 805
+      },
+      "selection": "Part II explains why Hesebon names the king’s residence, the four families of Ruben and the seven families of Gad, the ownership of Aroer, the promise of victory, the force of loving God and the pledge to serve and obey. The other twenty-one selections each preserve one explanation elsewhere in the running commentary. Chapter coverage records the structure of this work. Only the selected clauses receive fragment addresses.",
+      "readings": [
+        "The comparison at 1:3–4 limits every footstep by the boundaries and contrasts passage through Seir without possession. Deuteronomy 11:24 and 2:4–5 receive separate addresses. The 1596 quotation on PDF p. 35 reads fratres vestrorum in place of the Clementine fratrum vestrorum.",
+        "At 4:19 and 5:9 retain circuncisio and related spellings. At 8:27 the contraction after asini et equi is expanded as qui with those nouns. At 11:13 the lemma adds suis. At 15:11 Acharon corresponds to Accaron. At 17:7 the italic lemma has respicit and the explanation reads respecit. At 19:29 the lemma reads usque mare for in mare.",
+        "The four names cited from Numbers 26 in the gloss on 13:15 support the count of families. Tostado interprets the resulting subdivision of Ruben’s allotment. The gloss at 13:16 puts Aroer within Ruben, in contrast to Menochio. The next question on PDF p. 563 distinguishes temporary construction by Gad from permanent title. The fragment ends before that question.",
+        "At 23:10 the comparison of the pursuit ratios explicitly includes Leviticus 26:8 and Deuteronomy 32:30. Preserve Tostado’s quinque millia in his reckoning and his persequebatur and fugarent in quoting Deuteronomy. At 23:11 his lemma reads diligenter. His argument for the dependence of the Law and Prophets on the two commands addresses Matthew 22:40. Deuteronomy 6 supplies supporting language.",
+        "At 24:24 Exodus 32 and Deuteronomy 10 supply examples of stiff-necked behavior. The object of the explanation is the later pledge. The quoted rebukes receive no separate address."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "source_artifact": "artifact.jacobus-tirinus.commentarius-in-sacram-scripturam.1645-antwerp-aertssens-1.munich-pdf-a0c5d7e6",
+      "source_url": "https://archive.org/download/10327451bsb/10327451bsb_text.pdf",
+      "sha256": "a0c5d7e6fb10d7983b6133500a6ee10e374772fa15a438f241118614c4045f55",
+      "byte_size": 164483072,
+      "finding": "Jacobus Tirinus, Antwerp 1645, vol. I, p. 196 (PDF p. 230) on 13:5 concerns territory still to be apportioned. The notes on p. 200 (PDF p. 234) discuss forbidden oaths and direct the reader to Deuteronomy for blessings and curses. Notes on 24:19 and 26 flank the pledge. No direct explanation of a target was established in those notes."
+    }
+  ],
+  "english_search": {
+    "queries": [
+      "\"Alonso Tostado\" \"Joshua\" English translation Commentaria in Iosue \"Abulensis\" commentary translated",
+      "\"Giovanni Stefano Menochio\" \"Joshua\" English translation Brevis explicatio Menochius Josue 13 Aroer",
+      "\"Denis the Carthusian\" \"Joshua\" English translation Josue Enarratio third volume exposition",
+      "\"Tostatus\" \"Joshua\" \"English translation\" Tostado Josue biblical commentary 13 and 23",
+      "\"John Stephen Menochius\" \"English\" Joshua commentary Brevis Explicatio translated Josue",
+      "site:mindofthechurch.com Tostado commentary on Joshua",
+      "site:mindofthechurch.com Menochio Joshua 13 Aroer Gad Menochius",
+      "\"Tostado\" \"Commentaria in Iosue\" English translation all chapters \"Joshua\" Abulensis Alonso Tostatus commentary Galgala"
+    ],
+    "archive_query": "(creator:(Tostado) OR creator:(Tostati) OR creator:(Tostatus) OR creator:(Menochio) OR creator:(Menochius) OR creator:(\"Denis the Carthusian\") OR creator:(\"Dionysius Carthusianus\")) AND language:(eng) AND mediatype:(texts)",
+    "archive_url": "https://archive.org/advancedsearch.php?q=%28creator%3A%28Tostado%29+OR+creator%3A%28Tostati%29+OR+creator%3A%28Tostatus%29+OR+creator%3A%28Menochio%29+OR+creator%3A%28Menochius%29+OR+creator%3A%28%22Denis+the+Carthusian%22%29+OR+creator%3A%28%22Dionysius+Carthusianus%22%29%29+AND+language%3A%28eng%29+AND+mediatype%3A%28texts%29&rows=500&output=json",
+    "archive_results": [
+      "irishinfluenceat0000pere",
+      "bim_early-english-books-1475-1640_the-mirroure-of-golde-fo_dionysius-carthusianus_1526",
+      "omniaultimatasto0000jerr",
+      "pubmed-PMC3362267",
+      "bim_early-english-books-1475-1640_the-mirroure-of-golde-fo_dionysius-carthusianus",
+      "refutation-of-the-quran-by-denis-the-carthusian"
+    ]
+  },
+  "english_finding": "No matching English translation of these passages was verified. The English project at https://denisthecarthusian.org/ lists Joshua as a future translation. The English Joshua commentary at https://mindofthechurch.com/works/serarius-joshua-1/ is by Nicolaus Serarius. None of the six English-language archive results is an exposition of Joshua.",
+  "passages_by_target": {
+    "13:10": [
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-13-10"
+    ],
+    "13:15": [
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-13-15"
+    ],
+    "13:16": [
+      "passage.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-13-16",
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-13-16"
+    ],
+    "13:19": [
+      "passage.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-13-19"
+    ],
+    "13:20": [
+      "passage.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-13-20"
+    ],
+    "13:22": [
+      "passage.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-13-22"
+    ],
+    "13:26": [
+      "passage.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-13-26"
+    ],
+    "13:28": [
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-13-28"
+    ],
+    "13:32": [
+      "passage.giovanni-stefano-menochio.brevis-explicatio-sensus-litteralis-totius-sacrae-scripturae.1825-lyon-paris-rusand-1.jos-13-32",
+      "passage.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.jos-13-07"
+    ],
+    "23:9": [
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-23-09"
+    ],
+    "23:10": [
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-23-10"
+    ],
+    "23:11": [
+      "passage.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.jos-23-11",
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-23-11"
+    ],
+    "24:24": [
+      "passage.denis-the-carthusian.enarrationes-in-universam-bibliam.1897-montreuil-3.jos-24-24",
+      "passage.alonso-tostado.commentaria-in-iosue.1596-venice-sessa.jos-24-24"
+    ]
+  },
+  "summary": {
+    "targets": 13,
+    "addressed": 13,
+    "unaddressed": [],
+    "passages": 38,
+    "works": 3,
+    "tostado_chapters": 24,
+    "additional_chapter_selections": 21
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Gaspar Sánchez, Nicholas of Lyra and Denis the Carthusian on Tobit",
+  "bound": "The starting list comprises the twenty verses of Tobit with only Cornelius a Lapide at 1b5c946f19. Counts include just the three authors selected here. The distinct verse total includes adjacent text explained in the same passage. The joins follow the words of the Clementine Vulgate in 17-tobias.tsv.",
+  "results": {
+    "Tob": {
+      "initial_single_work_verses": 20,
+      "initial_work_id": "work.cornelius-a-lapide.commentarius-in-librum-tobiae",
+      "latin_passages": {
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": 5,
+        "work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam": 1,
+        "work.denis-the-carthusian.enarrationes-in-universam-bibliam": 15
+      },
+      "distinct_verses_in_these_selections": 51,
+      "initial_verses_reached_by_these_latin_selections": 19,
+      "initial_verses_reached": [
+        "4:4",
+        "5:4",
+        "5:9",
+        "5:21",
+        "5:24",
+        "5:25",
+        "6:7",
+        "6:10",
+        "6:16",
+        "7:7",
+        "7:17",
+        "8:8",
+        "8:24",
+        "9:9",
+        "9:10",
+        "11:2",
+        "11:8",
+        "11:12",
+        "14:4"
+      ],
+      "initial_verses_reached_by_work": {
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": [
+          "5:4",
+          "5:9",
+          "5:21",
+          "5:24",
+          "5:25",
+          "6:10"
+        ],
+        "work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam": [
+          "5:24",
+          "5:25"
+        ],
+        "work.denis-the-carthusian.enarrationes-in-universam-bibliam": [
+          "4:4",
+          "5:21",
+          "5:24",
+          "5:25",
+          "6:7",
+          "6:16",
+          "7:7",
+          "7:17",
+          "8:8",
+          "8:24",
+          "9:9",
+          "9:10",
+          "11:2",
+          "11:8",
+          "11:12",
+          "14:4"
+        ]
+      },
+      "initial_verses_outside_these_latin_selections": [
+        "5:20"
+      ]
+    }
+  },
+  "witnesses": [
+    {
+      "edition_id": "edition.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat",
+      "source_url": "https://archive.org/download/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf",
+      "sha256": "9df7823e1be2d14edb8c1ab339669b40e79788a2406ad78744eaaf27fb56daad",
+      "byte_size": 90125984,
+      "selected_pdf_pages": [
+        198,
+        199,
+        200,
+        209
+      ],
+      "transcription": "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.tob-checked-bd50d952",
+      "review": "The Rome PDF from the Internet Archive mirror https://dn760100.eu.archive.org/0/items/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf matches the registered digest. The sections follow the marginal numbers. The closing paragraph on p. 226b dates completion to 23 March 1624.",
+      "additional_pdf_pages_checked": [
+        244
+      ]
+    },
+    {
+      "edition_id": "edition.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus",
+      "source_url": "https://archive.org/download/biblialatinacump02jero/biblialatinacump02jero.pdf",
+      "sha256": "4a77b000e2bad40198e76d6e435e3bf548ff19325ef9ae20d8078c77fb36c5de",
+      "byte_size": 112916946,
+      "selected_pdf_pages": [
+        111
+      ],
+      "transcription": "artifact.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.tob-checked-5fdc8c5b",
+      "review": "Checked the Boston PDF against its registered digest. Read successive postils a–e at the right of the biblical text. Compared the contractions with https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=22&chapitre=22_5. The transcription follows the Venice text, including pecunia ista at c."
+    },
+    {
+      "edition_id": "edition.denis-the-carthusian.enarrationes-in-universam-bibliam.1898-montreuil-5",
+      "source_url": "https://archive.org/download/dionysii-enarr.-genesis-exodus-1-19/Dionysii%20Enarr.%20Job%2038-42%2C%20Tobias%2C%20Judith%2C%20Esther%2C%20Esdrae%2C%20Machabeorum%2C%20Psalmos%201-43.pdf",
+      "sha256": "00586c06ddfc78d2bff53f513c47e1db7c0b0b6982cab9e641883be4670c356e",
+      "byte_size": 38748437,
+      "selected_pdf_pages": [
+        112,
+        116,
+        117,
+        118,
+        119,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        128,
+        137,
+        138
+      ],
+      "transcription": "artifact.denis-the-carthusian.enarrationes-in-universam-bibliam.1898-montreuil-5.tob-checked-32af2cd6",
+      "review": "The Harvard volume V in the Internet Archive file list for volume I matches the registered digest. Read the exposition in the two printed columns. The articles correspond to the chapters. Some running heads name the article that begins partway down the page.",
+      "additional_pdf_pages_checked": [
+        115
+      ]
+    },
+    {
+      "edition_id": "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-1",
+      "review": "The marker at the first promise in verse 15 does not extend to the second promise in verse 20.",
+      "checks": [
+        {
+          "address": "5:15–22",
+          "folio": "377r",
+          "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634911/canvas/785",
+          "source_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634911_00785/full/full/0/default.jpg",
+          "sha256": "760e59ae6c311d70fbe3c71aae0f1ccd10f74387812e9c49328e6fed62da3844",
+          "byte_size": 1537693
+        }
+      ]
+    },
+    {
+      "edition_id": "edition.jacobus-tirinus.commentarius-in-sacram-scripturam.1645-antwerp-aertssens-1",
+      "source_url": "https://archive.org/download/10327451bsb/10327451bsb_text.pdf",
+      "sha256": "a0c5d7e6fb10d7983b6133500a6ee10e374772fa15a438f241118614c4045f55",
+      "byte_size": 164483072,
+      "additional_pdf_pages_checked": [
+        361
+      ],
+      "review": "On printed p. 327 Tirinus comments on verses 19 and 21. No separate explanation of verse 20 was located there."
+    }
+  ],
+  "scope_of_links": [
+    "Denis IV treats the duty of burial, the dangers of childbirth and the parents’ common grave together at 4:3–5.",
+    "At 5:4 Sánchez V §1 explains hiring a guide if necessary. At 5:9 §2 explains why Tobias asks the stranger to wait. The next section begins with the report to his father at verse 10. Denis goes from verse 3 to verse 5 and repeats the request at verse 9 without further explanation.",
+    "At 5:21 Denis reads Dominus where the Clementine has Deus. Sánchez V §§11–12 treats the blessing and an ecclesiastical prayer before travel. References to Israel in the desert and to Raguel’s parting blessing remain comparisons within the comment on 5:21.",
+    "At 5:22–25 Lyra and Denis explain the farewell and how the blind father could share in seeing his son. Sánchez V §13 begins at 5:23 with the mother’s grief and explains why she preferred poverty with her son to riches without him.",
+    "Denis identifies the fish parts in the question at 6:7 before explaining the smoke and the gall. Sánchez VI §46 explains the choice of lodging at 6:10 and compares the Roman custom of mutual hospitality. The selection stops before Ad quem Raphael. Denis quotes the question at 6:10. His gloss of hic in the reply and his explanations of kinship and inheritance support 6:11–12. The passage stops before the command at 6:13. His comment on 6:16–17 distinguishes two ways of excluding God.",
+    "Denis VII explains Raguel’s embrace and praise of the father and the tears of Anna and Sara. At 7:16–17 he distinguishes the record of the marriage from the blessing and thanksgiving at the meal.",
+    "The prayer at 8:7–9 draws together creation, Adam and Eve, and the desire for children. At 8:24 Denis considers the property that Raguel could have owned as a foreigner. The separate blessing at 9:8–11 starts with Gabelus’s tears in the latter part of verse 8 and stops before the company answers Amen.",
+    "In chapter 11 the first selection ends with the gall at verse 4. The second treats the instructions in verses 7–8. The later half hour helps explain mox and is not separately linked. The dog in verse 9 receives no comment there. The welcome at verses 10–12 includes an explanation of cum uxore sua although Denis does not quote the Clementine clause about both parents weeping.",
+    "At 14:1–4 Denis questions the account that assigns 52 years after healing and 112 in all. The selection ends before the summons to the son and grandsons."
+  ],
+  "unresolved": [
+    {
+      "address": "5:20",
+      "review": "Among these five witnesses, Denis V, p. 103b (PDF 116), gives the words of the angel without explaining the repeated assurance. Sánchez V §10 ends with the Greek account of the wage and §11 begins at verse 21. Lyra, PDF 111, ends the preceding discussion with Cetera patent in littera. Hugh, f. 377r, attaches r to Ego ducam, et reducam at 5:15. The markers pass from the question of lineage to the departure without distinguishing the renewed promise Ego sanum ducam at 5:20. Tirinus passes from 19 to 21. This finding concerns only these witnesses."
+    }
+  ],
+  "translation_search": {
+    "queries": [
+      "\"Denis the Carthusian\" \"Tobit\" commentary English translation Enarratio in librum Tobiae",
+      "\"Nicholas of Lyra\" \"Tobit\" Postilla English translation commentary Tobias",
+      "\"Nicholas of Lyra\" postilla Tobias 5 commentary Tobit 5 translation English",
+      "\"Gaspar Sanctius\" \"Tobit\" Tobias translation commentary Tobit 5",
+      "\"Gaspar Sanctius\" \"Tobit 6\" hospitality translation commentary English",
+      "\"Gaspar Sanchez\" \"Tobit\" lodging Rages Tobit 6:10 translation English commentary"
+    ],
+    "finding": "No English counterpart to these passages was verified. The catalogue at https://denisthecarthusian.org/ lists the exposition of Tobit as a future translation. The Lyra comparison text is Latin."
+  },
+  "limits": "The selections transcribe historical Latin text only. Page images govern the readings. The optical text helped locate and compare passages. The citations and historical attributions within these interpretations have not been independently verified. The selected passages do not exhaust the three works."
+}

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.tob-checked-bd50d952"
+edition_id = "edition.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "Latin commentary printed in 1627. The transcription reproduces the historical text only."
+source_url = "https://archive.org/download/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf"
+provenance = "National Central Library of Rome copy, Internet Archive bub_gb_R1c6hlp9ZFkC. Checked the complete PDF by SHA-256 and transcribed selected passages from the printed columns. See the passage records for PDF pages and limits."
+retrieved = "2026-12-28"
+sha256 = "bd50d952ea891097105bf4f99035b5e99817698d0cddec328ab32831dafe7329"
+byte_size = 6145
+path = "src/sources/works/gaspar-sanchez/in-libros-ruth-usque-ad-machabaeos/editions/1627-lyon-cardon-cavellat/artifacts/tob-checked-bd50d952/comments.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.rome-pdf-9df7823e"
+transformation = "Transcribe one continuous selection per line. Omit running heads, join split words and regularize spacing, punctuation and accents. Keep the lemma and closing bracket where included. Expand nasal bars and common abbreviations, render long s as s and omit catchwords and marginal numbers."
+notes = "Tobiae V, §§1–2 and 11–13, and VI, §46 through hospitij mutui consuetudo. Columns a and b denote left and right. Keep the printed references in §§11–12, including Psal. 50. The catchword filius on p. 180b is repeated at the top of p. 181a."
