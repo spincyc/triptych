@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 1
 disposition = "PASS"
-standing = 4
+standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 1
@@ -107,51 +107,15 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0e0ccfc9973a3339"
 workflow = "proper-study"
 workflow_version = 26
-standing = 4
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/interpretations.md (line 127), propers/verified.md (line 26), research/context.md (line 111), and research/scope.md (line 44)"
-problem = "research/interpretations.md (line 127) states 'En voice se pide poder escuchar hoy', and propers/verified.md, research/context.md, and research/scope.md omit any textual discrepancy on Sal 94 (95), 8 between Torres Amat / Vulgate ('Hoy mismo...') and the USCCB Spanish page for n. 28 (022827-yearA.cfm, artifact lectionary-28-html-83431208). However, research/production-review.md (line 49) documents after checking the USCCB Spanish page and Torres Amat (vol. III, col. 69) that 'hoy' appears in Torres Amat and is absent from both the response and the stanzas of the USCCB Spanish page for n. 28. Describing proclaimed Spanish Leccionario wording by importing 'hoy' from Latin or Torres Amat contradicts the USCCB Spanish witness and feeds directly into the canonical study."
-required_result = "Record the absence of 'hoy' in both the response and stanzas of Sal 94 (95) on the USCCB Spanish page for n. 28 (contrasted with Torres Amat and the Vulgate) in propers/verified.md, research/context.md, and research/scope.md, and revise research/interpretations.md line 127 so that 'voice' is not described as asking to hear 'hoy' (distinguishing the proclaimed Spanish petition from Torres Amat's 'Hoy mismo' and Bellarmine's Latin lemma 'hodie')."
-repair_target = "research"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-002"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 688-873, 'Fecha y lugar de los textos bíblicos' and 'Fundamento de cada fecha'); source: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml"
-problem = "Sixteen of the twenty-one passage groups in the reader-facing chronology table and its evidence notes (32 rendered headings and rows) carry unexplained internal shorthand prefixes 'S ·', 'R ·', and 'A/R ·' (e.g., 'S · Antífona de entrada', 'R · Antífona de entrada', 'A/R · Primera lectura', 'R · Antífona de la Comunión'). Neither 'S' (an English initial for 'Sunday' carried over from internal research notes) nor 'R' nor 'A/R' is defined anywhere in the canonical study, whereas the opening table (sections/01-orden.tex) explicitly uses plain Spanish labels ('domingo', 'escrutinio', 'A y escrutinio'). Unexplained English/internal codes violate readable notation, abbreviation expansion, and zero English-leakage rules."
-required_result = "Replace the internal/English prefixes 'S ·', 'R ·', and 'A/R ·' in research/chronology-inputs.toml [[elements]].name with plain Spanish labels matching sections/01-orden.tex (for example: 'Domingo · Antífona de entrada', 'Escrutinio · Antífona de entrada', 'A y escrutinio · Primera lectura', 'A y escrutinio · Salmo responsorial', 'A y escrutinio · Respuesta', 'A y escrutinio · Evangelio, forma larga', 'Escrutinio · Antífona de la Comunión'), and regenerate research/chronology.toml, research/chronology-table.tex, research/chronology-annotations.tex, and generated/scriptural-date-location*.tex."
-repair_target = "research"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-003"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 171-178, 418, 522, 618); sources: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/10-textos.tex, sections/20-comentario.tex, sections/30-signo.tex (line 79), and sections/40-confianza.tex (line 67)"
-problem = "In sections/30-signo.tex line 79 (web Markdown line 522), the canonical study writes 'Cuando pedimos en el salmo que sepamos escuchar hoy al Señor', attributing 'hoy' to the assembly's proclaimed Spanish responsorial psalm petition for Year A / First Scrutiny even though 'hoy' is absent from both the response and the stanzas of the USCCB Spanish page for n. 28 (as documented in research/production-review.md line 49) and belongs to Torres Amat / the Vulgate. In sections/40-confianza.tex line 67 (web Markdown line 618), the study similarly writes 'San Roberto Belarmino se pregunta cuánto dura ese hoy en que se nos exhorta a escuchar' without notifying the reader in sections/10-textos.tex, sections/20-comentario.tex, or sections/40-confianza.tex that 'hoy' comes from Torres Amat and the Latin text rather than from the USCCB Spanish page (unlike the explicit witness distinctions the study properly supplies for Sal 18 (19), 10 and 15, Ex 20, 14, and Jn 4, 39a)."
-required_result = "Once research records the Sal 94 (95), 8 witness difference (WEB-001), remove the attribution of 'hoy' to the proclaimed Spanish psalm petition and distinguish Torres Amat / Latin 'hoy' from the USCCB Spanish page. Plain Spanish rewrites for the two main instances: (1) sections/30-signo.tex line 79: 'Cuando pedimos en la respuesta del salmo escuchar la voz del Señor, también nosotros podemos pasar de exigirle una prueba a pedirle un don.'; (2) sections/40-confianza.tex line 67: 'Sobre el «hoy» que conservan el texto latino y Torres Amat en el v. 8 —ausente en la página española del día—, san Roberto Belarmino se pregunta cuánto dura ese plazo para escuchar.' Add a matching one-sentence note beside proper-voice in sections/10-textos.tex or sections/20-comentario.tex."
-repair_target = "study"
-
-[[findings]]
-stage = "web-review"
-id = "WEB-004"
-severity = "blocking"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 919, 921, 929, 'Referencias'); source: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-fuentes.tex (lines 39, 40, 44)"
-problem = "Three source-reference and link defects appear in Referencias: (1) line 921 ('Sal 18, exposición primera, y Sal 24, versión de José Cosgaya García, revisión de Pío de Luis Vizcaíno') extends Pio de Luis Vizcaino's reviser credit to Sal 18 I, whereas the registered artifact esposizione-salmo-018-testo-9d885645 credits Jose Cosgaya Garcia alone and only Sal 24 (esposizione-salmo-026-82576268) credits Pio de Luis Vizcaino as reviser; (2) both Spanish Augustine translation entries (lines 919 and 921) omit the edition/publisher and digital source (Obras completas de San Agustin, Biblioteca de Autores Cristianos, consultada en Augustinus.it), leaving only translator names so a reader cannot identify the edition; and (3) line 929 attaches single-chapter Corpus Thomisticum URLs (cih02.html, chapter II only; cps11.html, Psalms 11-20 only) to the whole-work titles 'Comentario a san Juan' and 'Comentario a los salmos' even though the same sentence cites chapters III, IV, and VI (cih03.html, cih06.html) and Sal 24 (cps21.html), misdirecting web readers clicking for those loci."
-required_result = "Update sections/90-fuentes.tex lines 39, 40, and 44 to: (1) identify the Spanish Augustine edition in both bullets ('Obras completas de San Agustín, Biblioteca de Autores Cristianos, versión digital en Augustinus.it') and restrict Pio de Luis Vizcaino's revision credit to Sal 24 ('Sal 18, exposición primera, versión de José Cosgaya García; Sal 24, versión de José Cosgaya García, revisión de Pío de Luis Vizcaíno; Sal 83 y Sal 94, versión de Miguel Fuertes Lanero'); and (2) scope each Corpus Thomisticum link to its actual chapter/psalm page (e.g., linking 'II, lección 3' to cih02.html, 'III, lecciones 2-3, IV, lección 5' to cih03.html, 'VI, lección 8' to cih06.html, 'Sal 18, n.º 9' to cps11.html, and 'Sal 24, n.º 11' to cps21.html)."
-repair_target = "study"
 
 [[advisories]]
 stage = "synthesis-review"
@@ -165,9 +129,9 @@ required_result = "In the next authoring pass on this leaf, add or update the tr
 stage = "web-review"
 id = "WEB-005"
 severity = "advisory"
-location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 452, 923, 925); sources: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/30-signo.tex (line 3) and sections/90-fuentes.tex (lines 41-42)"
-problem = "Minor bibliographic and typographical inconsistencies remain on the web surface: (1) sections/30-signo.tex line 3 (web Markdown line 452) leaves '(Tratado X sobre san Juan, 4)' in roman type whereas all footnote citations italicize the work title; and (2) Referencias lines 923 and 925 omit the Migne volume numbers (Patrologia latina 25 and 24) and source URLs for Jerome's Sophia Scriptura Latin texts and the Leipzig CSEL source URL for Augustine's Cuestiones (both cited under CC BY-SA 4.0, though paraphrased rather than quoted verbatim)."
-required_result = "If revising sections/30-signo.tex and sections/90-fuentes.tex, italicize the work title in line 3 ('(*Tratados sobre el Evangelio de san Juan* X, 4)') and add Patrologia latina 25 / 24 plus clickable source URLs for Jerome (Sophia Scriptura) and Augustine's Cuestiones (OpenGreekAndLatin CSEL 28.2) in Referencias."
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 454, 923, 925); sources: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/30-signo.tex (line 3) and sections/90-fuentes.tex (lines 41-42)"
+problem = "Minor bibliographic and typographical inconsistencies remain on the web surface: (1) sections/30-signo.tex line 3 (web Markdown line 454) leaves '(Tratado X sobre san Juan, 4)' in roman type whereas all footnote citations italicize the work title; and (2) Referencias lines 923 and 925 omit the Migne volume numbers (Patrología latina 25 and 24) and source URLs for Jerome's Sophia Scriptura Latin texts and the Leipzig CSEL source URL for Augustine's Cuestiones (both licensed under CC BY-SA 4.0, though paraphrased rather than quoted verbatim)."
+required_result = "If revising sections/30-signo.tex and sections/90-fuentes.tex, italicize the work title in line 3 ('(*Tratados sobre el Evangelio de san Juan* X, 4)') and add Patrología latina 25 / 24 plus clickable source URLs for Jerome (Sophia Scriptura) and Augustine's Cuestiones (OpenGreekAndLatin CSEL 28.2) in Referencias."
 
 [[observations]]
 stage = "research-review"

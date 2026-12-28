@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "1fdbc82b052351d6"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
-accepted_count = 0
-advisory_count = 3
+accepted_count = 2
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,36 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "1fdbc82b052351d6"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 2
+advisory_count = 1
+observation_count = 0
+
+[[accepted]]
+stage = "web-review"
+id = "WEB-001"
+severity = "accepted"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md L79, L429, L871-L881, L901 (sources: sections/10-textos.tex, sections/30-edificar.tex, sections/90-fuentes.tex)"
+problem = "Four abbreviations appear before their expansion on the web page or without expansion: USCCB appears nine times in body prose (L79, L97, L199, L353, L365, L371, L373, L379, L887) before being expanded in Referencias (L893); PL appears in two body quotation labels (L429, L473) and six endnotes before being expanded in Referencias (L907); IGMR is expanded in footnote 10 (sections/20-comentario.tex), which renders as a terminal endnote at L939 below its four body occurrences in La celebración y sus opciones (L871, L875, L877, L881); and publisher acronym LTP in Referencias (L901) is not expanded."
+required_result = "Expand Conferencia de Obispos Católicos de los Estados Unidos (USCCB) on first use at L79, Patrología latina (PL) on first use at L429, Instrucción General del Misal Romano (IGMR) at first body use in La celebración y sus opciones (L871), and Liturgy Training Publications (LTP) at L901."
+accepted_because = "USCCB, PL, and IGMR are all expanded within the same web page (Referencias L893 and L907; endnote 10 at L939 linked from the earlier homily section, with USCCB also linked directly to bible.usccb.org/es in body prose), and LTP stands beside the linked 2024 Spanish RICA edition. No reader is misled on doctrine, liturgy, or source identity, and repairing four parenthetical expansions would reopen settled canonical study sections without substantive gain."
+
+[[accepted]]
+stage = "web-review"
+id = "WEB-002"
+severity = "accepted"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md L690, L807 (source: research/chronology-inputs.toml L11)"
+problem = "In the generated Fecha y lugar de los textos bíblicos table (L690) and evidence heading (L807), the Sunday Entrance Antiphon is prefixed with S · (S · Antífona de entrada, cf. Is 66, 10-11: Cf. Is. 66:10–11), an internal shorthand from research/chronology-inputs.toml and instance/manifest.md. The study's notation key (L27) and branch table (L865-L869) define only B, A, and R, and Table 1 labels this unit Domingo (L31), leaving S undefined on the page."
+required_result = "Replace the S · prefix in research/chronology-inputs.toml for the entrance element with a label already defined for Spanish readers (such as Domingo · or B/A ·) and regenerate the chronology projection."
+accepted_because = "The prefix appears on only one passage in the generated English-content chronology appendix, immediately followed by Antífona de entrada, cf. Is 66, 10-11, which the body and map table repeatedly identify as the Sunday Entrance Antiphon in contrast to R · Antífona de entrada, Sal 24 (25), 15-16. No reader is misled, and modifying research/chronology-inputs.toml would force a full upstream research-to-web cycle for one single-letter label."
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-NUM-001"
@@ -128,3 +158,11 @@ severity = "advisory"
 location = "sections/40-luz.tex, línea 65. Jn 9, 16 en ambas formas del Evangelio."
 problem = "«Su propio juicio sobre el sábado» puede sugerir que los mismos fariseos que acusaron a Jesús cambiaron de parecer. La línea 61 aclara el argumento de quienes preguntan por el signo, pero el versículo distingue a dos grupos sin afirmar que alguno se retractara."
 required_result = "Conservar la distinción al explicar qué se oye en la forma breve. «Todavía se oye a unos fariseos acusar a Jesús de quebrantar el descanso del sábado. Otros se preguntan cómo podría un pecador hacer semejante milagro»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b.md L901-L913 (source: sections/90-fuentes.tex L39-L45)"
+problem = "In Referencias, linked work titles omit italic markup (e.g., Ritual de la Iniciación cristiana de adultos at L901; Tratados sobre el Evangelio de san Juan and Comentario a Isaías at L907; Homilías sobre san Juan and Homilías sobre la carta a los Efesios at L909; Exposición alegórica de Samuel and Comentario a los Paralipómenos at L911; Comentario a Isaías, Comentario a los salmos, and Comentario a la carta a los Efesios at L913), while unlinked titles and the linked Missale Romanum (L899) are italicized."
+required_result = "Wrap linked book titles in \\emph{...} inside \\href{...}{...} in sections/90-fuentes.tex so linked and unlinked work titles render with consistent italics in Referencias."
