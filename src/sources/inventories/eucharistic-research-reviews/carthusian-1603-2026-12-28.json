@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "carthusian-1603-2026-12-28",
+  "title": "Carthusian missals and the Paris Ordinarium, with the intervening Paris missal of 1603",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "carthusian"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Carthusian pages",
+  "scope": "Direct readings of the cited prayers, Creed exceptions and gestures in five witnesses. No new transcription, collation of music, date of first introduction or textual descent.",
+  "review_files": {
+    "research_packet_sha256": "490574d102112855363bac3760e8d390ea976a368de38aed7715347e09a5b191",
+    "independent_review_sha256": "299e7e28833d198e3694935e4d0601a5d30bc4b4b43a13bafe7806b7591da714"
+  },
+  "review_method": "I examined all 29 cited page images, the Pavia and Lyon title evidence and the corresponding registered offertory texts and images. I checked the cited discussion of Lavabo, compared all four draft dossiers and verified the lengths and SHA-256 digests of the 35 acquisition records, their 19 viewer pages, ten additional results, ten registered artifacts and four drafts.",
+  "reconciliation": [
+    "Pałęcki p. 118 omits in before animo in the passage associated with note 48. The Paris missal image PA92-IA3, top left, clearly has in. I retain the primary reading and use the article for the supplied folio reference.",
+    "I matched the five expected witnesses to their catalogue and stage identifiers. The approximate date of the earliest book remains separate from the dates printed in the later books.",
+    "The Paris ordinal and the Paris missal have different functions. I checked the title, the ordinances in chapters XXV–XXVII and both sides of the missal leaf conventionally called [92a]. The preceding numbered recto is 92. The Canon starts on 93. Viewer PA94 carries the printed number 72.",
+    "The 1582 directions distinguish washing hands and later washing fingers. I compared the conflicting note in Pałęcki with ff. 80r and 81v. The two or three further verses are printed in the 1603 and 1627 missals.",
+    "I matched the Lyon images to the corresponding pages in the registered set. Fresh deliveries of pp. 203–205 have different digests. The words checked agree. The registered files retain their earlier identifiers.",
+    "Two endpoint offertories remain separately transcribed. The ordinal, the Paris missal and the other cited leaves contribute selected observations alone."
+  ],
+  "uses": [
+    {
+      "id": "carthusian",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "transitions": [
+        "latin-uses:carthusian-1582-1603-witnesses",
+        "latin-uses:carthusian-1603-1627-witnesses",
+        "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision",
+        "orders-lyon:pavia-to-ordinary-1582",
+        "western-uses-orders-2026-11:carthusian-1496-to-1582"
+      ],
+      "gaps": [
+        "latin-uses:carthusian-revisions"
+      ],
+      "finding": "The 1582 ordinal documents directions for the washing, water and offering. The 1603 missal already has the selected wording and verse directions found at Lyon in 1627.",
+      "disposition": "Accept the five bounded comparisons across the four dossiers. Keep the ordinal distinct from a missal and the two existing offertories distinct from readings of other pages.",
+      "next_source": "Compare the earlier Paris and Lyon printings and check the chapter enactments."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:carthusian-1496",
+      "date_label": "[not after 1496] (GW M24135); [1496] (BSB-Ink M-423); no printed date in copy",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1496-speyer",
+        "latin-missal:cartusiense-spirae-1496"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The year is a catalogue attribution. The oblation on f. xxix provides an early control for the word order."
+    },
+    {
+      "id": "latin-uses:carthusian-1561",
+      "date_label": "28 September 1561 (colophon); licence 28 August 1560",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1561-pavia"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The colophon gives the printing date. The existing constituent covers the offering on f. 107v. The Creed and opening of the Canon were read separately."
+    },
+    {
+      "id": "latin-uses:carthusian-1582",
+      "date_label": "1582",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-ordinarium-1582"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "A complementary book of ceremonies. Selected directions and prayer cues were checked in the Paris printing."
+    },
+    {
+      "id": "latin-uses:carthusian-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-missale-1603"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The missal records the chapter of 1602. Its imprint supplies 1603. The leaf between the Creed opening and the Canon bears no printed number."
+    },
+    {
+      "id": "latin-uses:carthusian-1627",
+      "date_label": "1627",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1627",
+        "latin-missal:cartusiense-1620"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The title records the chapter of 1622 and the printing of 1627. The catalogue alias containing 1620 points to the same witness. The existing constituent covers the offertory."
+    }
+  ],
+  "observations": [
+    {
+      "component": "ordinary",
+      "before": "The undated book, BSB 231, f. xxix, upper right, has et animo contrito and a te Domine. Pavia f. 107v, BSB 256, inserts in before animo and reads domine a te.",
+      "after": "The ordinal, f. 81r, agrees with the undated reading in both particulars. Paris [92a]v and Lyon p. 204 have et in animo contrito with a te Domine.",
+      "limit": "Word order and the presence of in vary independently. The earlier order cannot first be assigned to the ordinal."
+    },
+    {
+      "component": "rubrics",
+      "before": "Pavia f. 107v goes directly from De latere ending at peccatorum to offering the chalice. Its later In nomine is said while making the cross with the chalice.",
+      "after": "The ordinal f. 81r has the deacon pour water and the priest add In nomine and sign the offering. Paris [92a]r and Lyon p. 204 also continue De latere with In nomine. The cross with the chalice still has a separate formula.",
+      "limit": "The ordinal identifies the actors. The headings in the missals alone cannot settle the deacon’s part."
+    },
+    {
+      "component": "rubrics",
+      "before": "The Pavia offertory has no Lavabo here. In 1582, ch. XXVI §§18 and 20, ff. 80r–81r, the priest washes after Et homo factus est, or after Dominus vobiscum in the absence of the Creed. The priest washes at the Epistle side if still necessary. The cue directs one or two following verses.",
+      "after": "Paris [92a]r and Lyon p. 204 print through Ut audiam vocem laudis tuae and add two or three more verses. The washing cue falls between the prayer over the water and the offering rubric.",
+      "limit": "The text does not determine a change in timing or a fixed total. In 1582, f. 81v, returning the censer precedes a distinct washing and drying of fingers. Pałęcki p. 119 n. 61 cites this latter leaf for a verse count it does not give."
+    },
+    {
+      "component": "ordinary",
+      "before": "Pavia f. 106v, BSB 254, right column, prescribes the Creed on Sundays and names Bruno among the exceptions to the rule for solemnities with candles. Joseph and Anne are absent from that list.",
+      "after": "The ordinal f. 80v §19, Paris [92a]r and Lyon p. 204 prescribe the Creed for Bruno and except Joseph and Anne unless their feast falls on Sunday.",
+      "limit": "The general Sunday rule remains material to the Pavia reading. The exception list cannot establish the rank or observance of every feast."
+    },
+    {
+      "component": "anaphoras",
+      "before": "Pavia BSB 259, right column, has Alia intra Canonem above Hanc igitur. No gesture appears in that heading.",
+      "after": "The ordinal f. 83v §4 directs open palms over chalice and host through quaesumus in Quam oblationem. Paris f. 93v and Lyon p. 210 direct extended hands over the offerings at Hanc igitur.",
+      "limit": "The two later missals give a shorter rubric than the ordinal. No first performance date follows."
+    },
+    {
+      "component": "ordinary",
+      "before": "In 1582, f. 74v §13, the conventual confession begins by the Gospel lectern. After Pone Domine the confession includes omissione. Three breast strikes accompany cogitatione, loquutione and opere et omissione.",
+      "after": "The ordinal at f. 81v directs Orate fratres to the choir after the incensation ceremonies. The two missal passages at Paris [92a]v and Lyon p. 205 direct the turn to the people.",
+      "limit": "The ordinal also provides for absence of incense at f. 82v §24. The selected missal leaves do not establish the whole sequence of the confession."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Existing Carthusian dossier and western inventory",
+      "url": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+      "checked": "The five expected witnesses and existing partial offertories, including ten registered artifacts.",
+      "remaining": "Other orders and manuscripts fall outside this review."
+    },
+    {
+      "repository": "Google Books, Paris Ordinarium of 1582",
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&printsec=frontcover",
+      "checked": "Title, ff. 74r–v and 80r–83v. The relevant chapters are XXV–XXVII.",
+      "remaining": "Earlier ordinances, the rest of this book and local observance."
+    },
+    {
+      "repository": "Google Books, Paris missal of 1603",
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&printsec=frontcover",
+      "checked": "Title, ff. 92r–v, [92a]r–v and 93r–v. USUARIUM 8356 locates the volume. The accessible pages suffice for these observations.",
+      "remaining": "Further leaves, variant copies and acts of the 1602 chapter. The 1641 results fall outside the interval."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek, Munich",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030081_00231/full/1800,/0/default.jpg",
+      "checked": "Selected images of bsb00030081, bsb10197405 and bsb10496380. Separate title and colophon checks for Pavia and the Lyon title distinguish the printing dates.",
+      "remaining": "Other rubrics and the rest of each Canon. The Pavia licence is outside this set of images."
+    },
+    {
+      "repository": "Pałęcki, 2015, publisher and repository",
+      "url": "https://czasopisma.tnkul.pl/index.php/rt/article/download/3568/2960",
+      "checked": "Notes 47–48 and 61 and the associated discussion, compared with the images.",
+      "remaining": "The article’s broader historical claims and comparisons with Rome remain outside this review."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://repozytorium.kul.pl/bitstream/20.500.12153/3452/4/Palecki_Waldemar_Celebracja_Eucharystii_w_zakonie_kartuzow.pdf",
+      "status": "HTTP 403 reported by the researcher. The publisher’s PDF supplied the cited article."
+    }
+  ],
+  "unresolved_leads": [
+    "Kerver’s Paris editions and the early Lyon books named in the Pavia licence",
+    "Earlier ordinances and acts of the Carthusian General Chapters, especially 1602",
+    "The full 1677 ordinance as printed in 1679"
+  ],
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA1",
+      "sha256": "cd4f6bed3103d18e325a04875d46b83b4f311c8b48ee2c80b4fe565a2d4db07e",
+      "bytes": 112489,
+      "locus": "Title, Paris, Henricus Theodericus, M.D.LXXXII.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "13bfdba8a436fe68ccbe559e43fe30c1cf05df60e3788e1b33550dfc28e0bc8a",
+        "bytes": 53002
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA74",
+      "sha256": "a8b2d9d39b6a855c85d467a4948ee43ec4e0d48a1c9c024f6d89a05a4ebde343",
+      "bytes": 130052,
+      "locus": "f. 74r, ch. XXV §10, Pone Domine custodiam cue on fasts and vigils.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "060ffee29746f5097c6fd44b0449b6a5211945b2517e8f18660695bbdf43e2fb",
+        "bytes": 53020
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA74-IA1",
+      "sha256": "7b708979a8573f40325c415cdf2ddffb42646438ed89fac4d2b4f8c22e9400be",
+      "bytes": 109815,
+      "locus": "f. 74v, ch. XXV §13, conventual Mass. Pone Domine, omissione and three strikes of the breast.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "4aebe48c5e9bdf6379d490c930dcd452aef78a1ba0dfb32a88ddc0d135de56b4",
+        "bytes": 53044
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA80",
+      "sha256": "1b9f839969868234b12a9d89069eccb3998d63a2348ab882423db8915e015ee4",
+      "bytes": 132205,
+      "locus": "f. 80r, ch. XXVI §18. After Et homo factus est, Lavabo inter innocentes manus with cum uno aut duobus sequentibus. Water supplied by the deacon. The corporal follows.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "5bfcfe6e2686805b79811c1b7dd93167cf021e11f5e78616fc52373d20abaa5d",
+        "bytes": 53020
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA80-IA1",
+      "sha256": "5c90514a04f628c05b4dc654d675df918e3df02b1831798c3eec09594f1d85e6",
+      "bytes": 111414,
+      "locus": "f. 80v, ch. XXVI §§18–20. Without the Creed after Dominus vobiscum. §19 includes Bruno, excepts Joseph and Anne unless on Sunday. §20 begins the offertory.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "b7073876def9d21e4515d440cc57be52a5af9e8f7f4d6f49d0ddeb6e85c74966",
+        "bytes": 53044
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA81",
+      "sha256": "dfb8dcde6499153b5f6885af085c083a3efd63f02fc3512746dfcc16414c6e78",
+      "bytes": 128195,
+      "locus": "f. 81r, ch. XXVI §20. Wash at the Epistle side if not already done. Deacon pours, priest adds In nomine after De latere and signs the whole offering. In spiritu humilitatis et animo contrito suscipiamur a te Domine. Distinguish the subsequent cross with the chalice and separate In nomine.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "97c7a34b5a09423cc1a0ba651b0fdef396f496e3158b475fa4105ffd557396db",
+        "bytes": 53020
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA81-IA1",
+      "sha256": "42ce56f1d71149484ed3a5343cd0f479a6877e3dc734e92050aed54d5124a9e5",
+      "bytes": 106960,
+      "locus": "f. 81v, ch. XXVI §21. After returning the censer the priest washes and dries his fingers without a psalm specified here. Orate fratres pro me peccatore follows after the diaconal ceremonies.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "47f027435d6aa80b483587f0f2aaf26c7409f0df57cb9fc80b2d2c1e8b5822f0",
+        "bytes": 53044
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA82",
+      "sha256": "e94f08fddfc4fd02df6719693437ae557b7985d2f42b86d99e0d0c3173709fa2",
+      "bytes": 134532,
+      "locus": "f. 82r, ch. XXVI §§22–23, profession and first Mass conditions, outside the comparison.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "9f3c4e7a04b76fb4202c2800686cbf06b008bb823d70975d2f7b9fc31b1436c9",
+        "bytes": 53020
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA82-IA1",
+      "sha256": "5712a8159184b83f90aaaac510fdec228759f14f5d46209cda68ff7bd429a7a2",
+      "bytes": 109369,
+      "locus": "f. 82v, ch. XXVI §24, branch without incense proceeds from Orate to the secrets. Outside the comparison.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "6158c7cb68571ae1af92756f41bee179e16d68fcae29124816d62dcadd02548d",
+        "bytes": 53044
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA83",
+      "sha256": "f2d852f7e64876a87d15b3b5f28dea8e7833832f8c1338fd28432fdd7473da4a",
+      "bytes": 126905,
+      "locus": "f. 83r, ch. XXVII starts at the Canon. §2 begins instructions on the arms in the form of a cross.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "3a3ccd947cf378a73ac3ec4d035c7a3932c0b5bd9e722fb7ffb9f6169e781333",
+        "bytes": 53020
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA83-IA1",
+      "sha256": "400c897828cf70ffa454f2018440fc7f933232471b90c76275fb4a28b1a50313",
+      "bytes": 108498,
+      "locus": "f. 83v, ch. XXVII §4. At Hanc igitur extend the hands over chalice and host with palms open through Quam oblationem tu Deus in omnibus quaesumus inclusive.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "9444514d2959a1d2e4a6de969aaaf5434a2e32299e922d3f7a981098695c3072",
+        "bytes": 53044
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP5",
+      "sha256": "3fcd9097b0664aee1c72b27cce88ade6c7dccd3090156b450255bbafda7b003e",
+      "bytes": 107326,
+      "locus": "Title. Chapter M.DCII under Bruno Daffringues, Paris printing by Jamet Mettayer M.DCIII.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "4217d76ea83a96331a4edda13181a15a429f9bd67911b547ad4cbd5d2b332de5",
+        "bytes": 50333
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA92",
+      "sha256": "b5ba6e0667b1772a5c8e4acbabd788886845a7f05c59d9eaf4552652734ce3f0",
+      "bytes": 149496,
+      "locus": "f. 92r, numbered, prefaces. Locates following unnumbered leaf.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "217901080cfc88e546ab9132e0707dc6aee84b75e103927421627e8a559ba62f",
+        "bytes": 50360
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA92-IA1",
+      "sha256": "15bd42c4c55959ec7e1564f4b21b65067568e1dd412112f3b77cafa20bc64518",
+      "bytes": 142482,
+      "locus": "f. 92v, right column Gloria propter gloriam tuam magnam, beginning of Creed.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "2620ae7f25b73b90af28a8fc04605719d4c4f8b0e3885ea93116453a2f8eab6c",
+        "bytes": 50392
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA92-IA2",
+      "sha256": "b3774d4249d075097c4c56d55459be608703213a6c7f643e3c95f50aca38e82a",
+      "bytes": 140585,
+      "locus": "First unnumbered recto after 92, [92a]r, Symbolum. Creed exceptions include Joseph and Anne unless Sunday and separate positive prescription for Bruno. De latere, In nomine through Amen, Lavabo through Ut audiam vocem laudis tuae, Et duos aut tres versus sequentes. The offering rubric follows.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "183fece8cd4babf9e136418c29e8e23e41b62838e4834eaf1c190398a2302b60",
+        "bytes": 50396
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA92-IA3",
+      "sha256": "440d8df92bd3054e2496cf2e08dbfd0ee613436f98035346a7e846989ea0969f",
+      "bytes": 121715,
+      "locus": "[92a]v, Documenta quaedam, left column. In spiritu humilitatis et in animo contrito suscipiamur a te Domine. Rubric for cross with chalice, second In nomine, incensation and Orate to the people.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "ba88d202850d83338643fe70703c30e2684b3864f44ccb3cc358e903aaa6653e",
+        "bytes": 50396
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA93",
+      "sha256": "3a58b3138cc994634712efda5f30203186abae36342786c153636a35f2a4bce7",
+      "bytes": 135327,
+      "locus": "f. 93r, numbered, Canon begins and prescribes extending arms like the cross at In primis.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "da8fca8d97268f9258b59e484916cbbcba7a0244fd1ca97b9c2b48f99ff1d779",
+        "bytes": 50360
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA93-IA1",
+      "sha256": "0b89a7105f1aebbdb0a4df4254f3d81cb201b95b542b52bee70cf2b1d7cace87",
+      "bytes": 133392,
+      "locus": "f. 93v, right column above Hanc igitur reads Tenens manus extensas super oblata, dicit.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "99e1c436fa23498e2e48a417d914bb4de515cb20f4b28a6a95509810ae43b795",
+        "bytes": 50384
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA94",
+      "sha256": "a1bb6cd1b5a102e87bf8a56be9308e985903320213c4a2e3a284f2a86e2c456d",
+      "bytes": 133365,
+      "locus": "Adjacent page after f. 93v, printed number 72 despite viewer PA94. Not evidence for foliation.",
+      "retention": "Research only. No image or article republication.",
+      "landing_page": {
+        "sha256": "0b93cecc2dc66ed92270862ec9fc21b10a298539b19700b8315ad05adde69cc9",
+        "bytes": 50360
+      }
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00030081_00231/full/1800,/0/default.jpg",
+      "sha256": "251d9cc485c07ea49988a061690637dd6214c5ec73d0c654811e9d2a85cd5d77",
+      "bytes": 1010262,
+      "locus": "About 1496, printed f. xxix, upper right. Et animo contrito suscipiamur a te Domine predates Pavia as a reading. This is a catalogue attribution. Different delivery digest from October.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00254/full/1800,/0/default.jpg",
+      "sha256": "7d37de57bcd3f7c50a61ac975fa86becb291866c5394786d9558ce2cb47d3cc4",
+      "bytes": 881475,
+      "locus": "Pavia 1561 f. 106v, right column. Sunday rule and list of exceptions including Bruno, no Joseph or Anne there.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00255/full/1800,/0/default.jpg",
+      "sha256": "dac0fc833ba83cb8d6831587bc2f21f19295d06fd9b4648542d63a68115c25fc",
+      "bytes": 808435,
+      "locus": "Pavia 1561, f. 107r, numbered, Creed conclusion, locates verso.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00256/full/1800,/0/default.jpg",
+      "sha256": "3dfd9393d38cda58eeb6d76d73139c9fb3d3aaf0c2a619fa9c7295cdb91c8870",
+      "bytes": 828860,
+      "locus": "Pavia 1561 f. 107v. De latere ends at peccatorum, followed by the chalice offering et in animo contrito suscipiamur domine a te. Later In nomine belongs to the cross with the chalice. No Lavabo in this sequence.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00259/full/1800,/0/default.jpg",
+      "sha256": "e9fb95940119f595e352f471c065e0bad9fdf4d99b113236551ef7b742ca78ab",
+      "bytes": 1098908,
+      "locus": "Pavia 1561, In Canone, right column, Alia intra Canonem immediately before Hanc igitur. No instruction there to spread the hands.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00229/full/1800,/0/default.jpg",
+      "sha256": "4338238ba52ac91517ef97235f2f7ccbaed7c522c4f45e37668a3c3ead12d293",
+      "bytes": 898927,
+      "locus": "Lyon 1627 p. 203. Gloria propter gloriam tuam magnam.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00230/full/1800,/0/default.jpg",
+      "sha256": "10b4c49f430eec5e2bea035f4f16a01c92e5f89ca56e2b0c1bd8ed58b69096b8",
+      "bytes": 812469,
+      "locus": "Lyon 1627 p. 204. Creed and exceptions, De latere plus In nomine, Lavabo through laudis tuae then two or three further verses, et in animo contrito suscipiamur a te Domine.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00231/full/1800,/0/default.jpg",
+      "sha256": "6972495719708859aea7df4ee140046caa70acef4c3d11c62b4bd1eba1a8626b",
+      "bytes": 769009,
+      "locus": "Lyon 1627 p. 205. Incensation continues to Orate fratres.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00235/full/1800,/0/default.jpg",
+      "sha256": "fc527a24118d2e09d7526e218fb7901593cf3e739712ae536055b4b001b35b25",
+      "bytes": 947097,
+      "locus": "Lyon 1627 p. 209. Opening of Canon, arms in form of cross at In primis.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00236/full/1800,/0/default.jpg",
+      "sha256": "e111a5996641723e77539ce5c90584ce7af602f68b384fed54e8000a1e32585f",
+      "bytes": 811861,
+      "locus": "Lyon 1627 p. 210, right column. Tenens manus extensas super oblata, dicit before Hanc igitur.",
+      "retention": "Research delivery only. Respect BSB conditions. Existing Pavia and Lyon records retain their own image digests and NoC-NC restrictions."
+    },
+    {
+      "url": "https://czasopisma.tnkul.pl/index.php/rt/article/download/3568/2960",
+      "sha256": "fc35106d5395233383f382980d759ddc452663f139145a0ad74af5f8ca32d03b",
+      "bytes": 319392,
+      "locus": "2015 article matches previously recorded SHA-256. Consulted text layer pp. 114–115 and 117–119, page image p. 119. In note 61 the citation to f. 81v cannot verify the specified verse count in the 1582 copy. Retain no article text.",
+      "retention": "Research only. No image or article republication."
+    },
+    {
+      "url": "https://czasopisma.tnkul.pl/index.php/rt/article/view/3568",
+      "sha256": "c1e93d2320ffcafb74cd2687d54d02a1f354cb721ba91331786d9338acca3c62",
+      "bytes": 76233,
+      "locus": "Publisher metadata with new PDF download route.",
+      "retention": "Research only. No image or article republication."
+    },
+    {
+      "url": "https://ojs.tnkul.pl/index.php/rt/article/download/8689/8368",
+      "sha256": "806ea5442c3e6e095bb04d95550bc743c8d69b411f0853f9ece7b8c84f208da4",
+      "bytes": 13395,
+      "locus": "Older PDF route served HTML. No evidence drawn from this response.",
+      "retention": "Research only. No image or article republication."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/8356/view",
+      "sha256": "e1a026ba150b66d7becfd0048af948cfd556f506f256019aee26abf22bbfe002",
+      "bytes": 16560,
+      "locus": "USUARIUM 8356 identifies missal and Google Books UxFlAAAAcAAJ.",
+      "retention": "Research only. No image or article republication."
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&printsec=frontcover",
+      "sha256": "7df89e6754c983e04827aefe0ab1948b7f0d5fdf441451512e71d6eba7be6196",
+      "bytes": 50385,
+      "locus": "Google Books full-view public landing, 1603 publisher, numbered and intercalary page IDs.",
+      "retention": "Research only. No image or article republication."
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&printsec=frontcover",
+      "sha256": "d3e1b67fc6a51dd1b82a946b87e5ab650927bb848ff18011d1abef27dc5d0460",
+      "bytes": 53054,
+      "locus": "Google Books full-view public landing, 1582 publisher and paired page IDs.",
+      "retention": "Research only. No image or article republication."
+    }
+  ],
+  "additional_results": [
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA92-IA4",
+      "sha256": "1d4e332541f0f28de19236dd0d73a8c916e0cda6b5279285d7dc3e6560750cfe",
+      "bytes": 125578,
+      "locus": "Neighbouring image fetched to locate the passage, unused as evidence.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA92-IA5",
+      "sha256": "0c26579a0e37e69098b76f3181dd55fbde56b7337361ebc62eca619253dd9d40",
+      "bytes": 104906,
+      "locus": "Neighbouring image fetched to locate the passage, unused as evidence.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=TfRStkAGFa4C&printsec=frontcover",
+      "sha256": "622d8ca37cd1efd9f1df0e577138e10a5a1ef8e433c1a63c32e435860d039dc6",
+      "bytes": 66652,
+      "locus": "Google Books metadata for the 1641 printing by Claudius Cayne. Outside the 1561–1627 interval. No pages used.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00258/full/1800,/0/default.jpg",
+      "sha256": "3cf58df28ac8f2f259fd31cc7bb0cb79d88e1cc672d7124a838ce9edb4241f91",
+      "bytes": 1285800,
+      "locus": "Neighbouring image fetched to locate the passage, unused as evidence.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00260/full/1800,/0/default.jpg",
+      "sha256": "e221f1504d27cb66b947910bb9d26800a1f925771e0ff67f2a43c31654749a92",
+      "bytes": 904039,
+      "locus": "Neighbouring image fetched to locate the passage, unused as evidence.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00234/full/1800,/0/default.jpg",
+      "sha256": "32cc0635bb6efd9e68d922d28154257c17566cb35e5415dc9563898137a5aeea",
+      "bytes": 996744,
+      "locus": "Neighbouring image fetched to locate the passage, unused as evidence.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=hGlkAAAAcAAJ&printsec=frontcover",
+      "sha256": "f5a9f423fa9afef0a78cff162db928025b6641b1386d054e7b349b4272f1b9a7",
+      "bytes": 66943,
+      "locus": "Google Books metadata for the 1641 printing by Claudius Cayne. Outside the 1561–1627 interval. No pages used.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=NzMK6AoEmgwC&printsec=frontcover",
+      "sha256": "98e301d536e9b83cc5d4be0f4c026f22bf1becafb8cd3c7729582ca357687f06",
+      "bytes": 64264,
+      "locus": "Google Books metadata for the 1641 printing by Claudius Cayne. Outside the 1561–1627 interval. No pages used.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=hGooMjE5cP4C&printsec=frontcover",
+      "sha256": "63f7517fe68b17b4d0e21f1c8f3d856e789a42c1af76137a1885b8f76e100561",
+      "bytes": 67915,
+      "locus": "Google Books metadata for the 1641 printing by Claudius Cayne. Outside the 1561–1627 interval. No pages used.",
+      "retention": "Research only. Excluded from the comparison."
+    },
+    {
+      "url": "https://books.google.com/books?id=xUfWEXDgdgQC&printsec=frontcover",
+      "sha256": "e684dd7617fd3402ab2d6bc7dc2402380600236c3bc5e7ee3deecd626ee6e80b",
+      "bytes": 67234,
+      "locus": "Google Books metadata for the 1641 printing by Claudius Cayne. Outside the 1561–1627 interval. No pages used.",
+      "retention": "Research only. Excluded from the comparison."
+    }
+  ],
+  "registered_controls": [
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00007-0c6af930",
+      "sha256": "0c6af9309d2ceb7f14c0abc25b219fb34223f992e2ac1e3cd6cf1a2a10fec6a7",
+      "bytes": 1112944,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1561-pavia/artifacts/bsb-canvas-00007-0c6af930/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00256-3dfd9393",
+      "sha256": "3dfd9393d38cda58eeb6d76d73139c9fb3d3aaf0c2a619fa9c7295cdb91c8870",
+      "bytes": 828860,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1561-pavia/artifacts/bsb-canvas-00256-3dfd9393/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.bsb-canvas-00498-6b6c4a64",
+      "sha256": "6b6c4a640162b4709f0d26866d2c37c1d3c737573a964d240879e9229b457797",
+      "bytes": 722781,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1561-pavia/artifacts/bsb-canvas-00498-6b6c4a64/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1561-pavia.offertory-latin-be13763c",
+      "sha256": "be13763c6136ac76feb0b923077b3e20c2417c2d6c51f4048325035549ba2f9e",
+      "bytes": 940,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1561-pavia/artifacts/offertory-latin-be13763c/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00007-a28debe6",
+      "sha256": "a28debe62a639c19c9abbd4210853db306a222835a5c87e2eb698ff6e7737d04",
+      "bytes": 844637,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/bsb-canvas-00007-a28debe6/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00229-56e46a83",
+      "sha256": "56e46a83e437e686785f6d28507cdcd310141c009383bf7ac7bb4b5a71eb4bdd",
+      "bytes": 899117,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/bsb-canvas-00229-56e46a83/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00230-24435bff",
+      "sha256": "24435bff3951330039591e8df9e1adb8a188227038fa2acacd56c587c7aba0cc",
+      "bytes": 812659,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/bsb-canvas-00230-24435bff/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.bsb-canvas-00231-249f27c4",
+      "sha256": "249f27c4ad9e61df890014bdb2b9ee3c0661021c0c8b4c466020cf8e1a1e9767",
+      "bytes": 769199,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/bsb-canvas-00231-249f27c4/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-p204-latin-2022262d",
+      "sha256": "2022262d4e56fe78300bceb40073ea78f9d91a1ca63e8464df373c2db01ff46e",
+      "bytes": 865,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/offertory-p204-latin-2022262d/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    },
+    {
+      "id": "artifact.carthusian-order.missale-cartusiense.1627-lyon-pillehotte.offertory-p205-latin-3caf0532",
+      "sha256": "3caf0532991de22208eab641f0f89009e0d731ddc10b58129101d8205a967118",
+      "bytes": 335,
+      "manifest": "src/sources/works/carthusian-order/missale-cartusiense/editions/1627-lyon-pillehotte/artifacts/offertory-p205-latin-3caf0532/artifact.toml",
+      "retention": "Existing registered artifact. No change."
+    }
+  ]
+}

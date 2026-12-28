@@ -1804,35 +1804,127 @@
       "to_stage": "latin-uses:carthusian-1582",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "scholarly-description",
-      "summary": "The Ordinary of 1582 has the hands spread over the gifts.",
+      "evidence_level": "primary-description",
+      "summary": "The 1582 Ordinarium specifies the sign over the offering after De latere, handwashing with Lavabo and the gesture at Hanc igitur. The offering prayer puts a te before Domine. The list of feasts with the Creed also differs from Pavia.",
       "components": [
+        "ordinary",
         "rubrics"
       ],
       "changes": [
         {
-          "component": "rubrics",
-          "before": "No direction to spread the hands is known from the earlier texts read here.",
-          "after": "At “Hanc igitur” the priest spreads both hands over the bread and the cup.",
-          "locus_before": "statutes of 1259, chapter 43, sections 34–41",
-          "locus_after": "Ordinary of 1582, as quoted by King",
+          "component": "ordinary",
+          "before": "De latere ends at in remissionem peccatorum. The next rubric concerns offering the chalice.",
+          "after": "As the deacon pours the water the priest says De latere. He adds In nomine Patris and signs the whole offering before returning to the middle of the altar.",
+          "locus_before": "Pavia, f. 107v, BSB canvas 256, top right",
+          "locus_after": "Paris, Ordinarium, f. 81r, ch. XXVI §20 (PA81)",
           "evidence": [
             {
-              "source_id": "orders-lyon:king",
-              "locus": "p. 49",
-              "claim": "Quotes the direction of 1582 and says that the Missal of 1603 has it too."
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, f. 107v, BSB canvas 256, top right",
+              "claim": "De latere ends at in remissionem peccatorum. The next rubric concerns offering the chalice."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris, Ordinarium, f. 81r, ch. XXVI §20 (PA81)",
+              "claim": "As the deacon pours the water the priest says De latere. He adds In nomine Patris and signs the whole offering before returning to the middle of the altar."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "This offertory has no handwashing rubric or Lavabo verse.",
+          "after": "After Et homo factus est the priest washes his hands with Lavabo and one or two following verses. Without the Creed the directions apply after Dominus vobiscum. At the Epistle side he washes before receiving the chalice if he has yet to do so.",
+          "locus_before": "Pavia, f. 107v, BSB canvas 256, water through Orate fratres",
+          "locus_after": "Paris, Ordinarium, ff. 80r–v and 81r, ch. XXVI §§18, 20 (PA80, PA80-IA1, PA81)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, f. 107v, BSB canvas 256, water through Orate fratres",
+              "claim": "This offertory has no handwashing rubric or Lavabo verse."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris, Ordinarium, ff. 80r–v and 81r, ch. XXVI §§18, 20 (PA80, PA80-IA1, PA81)",
+              "claim": "After Et homo factus est the priest washes his hands with Lavabo and one or two following verses. Without the Creed the directions apply after Dominus vobiscum. At the Epistle side he washes before receiving the chalice if he has yet to do so."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "In spiritu reads et in animo contrito suscipiamur domine a te.",
+          "after": "The priest offers the raised chalice with et animo contrito suscipiamur a te Domine. A separate In nomine accompanies the cross made with the chalice.",
+          "locus_before": "Pavia, f. 107v, BSB canvas 256, right column",
+          "locus_after": "Paris, Ordinarium, f. 81r, ch. XXVI §20 (PA81)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, f. 107v, BSB canvas 256, right column",
+              "claim": "In spiritu reads et in animo contrito suscipiamur domine a te."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris, Ordinarium, f. 81r, ch. XXVI §20 (PA81)",
+              "claim": "The priest offers the raised chalice with et animo contrito suscipiamur a te Domine. A separate In nomine accompanies the cross made with the chalice."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Creed is said on Sundays. Bruno is among the exceptions to the rule for solemnities with candles. Joseph and Anne are absent from that list.",
+          "after": "The Creed is prescribed for Bruno. Joseph and Anne are among the exceptions unless the feast falls on Sunday.",
+          "locus_before": "Pavia, f. 106v, BSB canvas 254, right column",
+          "locus_after": "Paris, Ordinarium, f. 80v, ch. XXVI §19 (PA80-IA1)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, f. 106v, BSB canvas 254, right column",
+              "claim": "The Creed is said on Sundays. Bruno is among the exceptions to the rule for solemnities with candles. Joseph and Anne are absent from that list."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris, Ordinarium, f. 80v, ch. XXVI §19 (PA80-IA1)",
+              "claim": "The Creed is prescribed for Bruno. Joseph and Anne are among the exceptions unless the feast falls on Sunday."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Alia intra Canonem introduces Hanc igitur without a direction there to spread the hands.",
+          "after": "At Hanc igitur the priest extends both hands with open palms over the chalice and host through the opening petition of Quam oblationem.",
+          "locus_before": "Pavia, BSB canvas 259, In Canone, right column",
+          "locus_after": "Paris, Ordinarium, f. 83v, ch. XXVII §4 (PA83-IA1)",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, BSB canvas 259, In Canone, right column",
+              "claim": "Alia intra Canonem introduces Hanc igitur without a direction there to spread the hands."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris, Ordinarium, f. 83v, ch. XXVII §4 (PA83-IA1)",
+              "claim": "At Hanc igitur the priest extends both hands with open palms over the chalice and host through the opening petition of Quam oblationem."
             }
           ]
         }
       ],
       "evidence": [
         {
-          "source_id": "orders-lyon:king",
-          "locus": "p. 49",
-          "claim": "Quotes the direction of 1582 and says that the Missal of 1603 has it too."
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia, ff. 106v–107v and In Canone, BSB canvases 254–256 and 259",
+          "claim": "The missal gives the Creed exceptions and the water and offering prayers. Hanc igitur follows the heading Alia intra Canonem."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris, Ordinarium, ch. XXVI §§18–21, ff. 80r–81v and ch. XXVII §4, f. 83v",
+          "claim": "The ordinal specifies the words, washing and gestures in their ceremonial context."
+        },
+        {
+          "source_id": "latin-uses:carthusian1496",
+          "locus": "BSB bsb00030081, canvas 231, printed f. xxix, right column",
+          "claim": "The oblation has et animo contrito suscipiamur a te Domine. In nomine Patris follows the oblation."
         }
       ],
-      "limitations": "The Missal of 1561 was not checked for this act.",
+      "limitations": "A missal and an ordinal serve different purposes. A missing rubric in the Pavia passages cannot date the introduction of an action. The order a te Domine is also found in the earlier undated missal catalogued about 1496.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,

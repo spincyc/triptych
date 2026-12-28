@@ -12425,6 +12425,32 @@ pin = "4708df26dbe3"
 transition = "maronite-gospels1816"
 change = 1
 
+# ---- Maronite, 1855
+
+[[events]]
+use = "maronite"
+id = "1855"
+title = "The prayer of John in the Qozhaya printing"
+stages = ["maronite-qozhaya1855-john"]
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "In the prayer of John the priest says that Christ blessed and sanctified the bread before breaking it. Rome 1762 has the blessing alone at this point."
+pin = "aa0be89694b7"
+transition = "maronite-1762-to-1855-john"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "In John the priest also says that Christ sanctified the cup before giving it. Three crosses mark the verbs as in 1762."
+pin = "ce581df97702"
+transition = "maronite-1762-to-1855-john"
+change = 1
+
 # ---- Maronite, 1888
 
 [[events]]
@@ -14641,6 +14667,42 @@ transition = "armenian-eucharistic-stages:lviv-before-to-theatine"
 change = 0
 names = "Psalms and antiphons removed; hymns corrected"
 
+# ---- Armenian, 1777
+
+[[events]]
+use = "armenian"
+id = "1777"
+title = "Books for the priest and ministers at Rome"
+acts = ["eastern-liturgies/armenian-rome-khorhrdatetr-1777"]
+stages = ["armenian-eucharistic-stages:rome1777-khorhrdatetr", "armenian-eucharistic-stages:rome1777-deacons-choir"]
+
+[[changes]]
+use = "armenian"
+part = "creed"
+state = "reworded"
+says = "In the book for deacons and singers, “that is, from the substance of the Father” follows “Only-begotten”. The 1677 book for ministers has “before all ages” here."
+pin = "3de31ccc42d5"
+transition = "armenian-eucharistic-stages:rome1677-1777-ministers"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "added"
+says = "The priest’s book prints more of the dismissal of the catechumens and the chant “Body of the Lord” than the 1677 priest’s book."
+pin = "ef5d8415da5a"
+transition = "armenian-eucharistic-stages:rome1677-1777-priest"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "rubric"
+says = "The rubric names John Chrysostom before the prayer beginning “No one is worthy”."
+pin = "460ebea35419"
+transition = "armenian-eucharistic-stages:rome1677-1777-priest"
+change = 1
+
 # ---- Armenian, 1823
 
 [[events]]
@@ -14722,6 +14784,24 @@ id = "1858"
 title = "The Mekhitarists of Vienna"
 acts = ["eastern-liturgies/armenian-vienna-1858"]
 stages = ["armenian-eucharistic-stages:vienna1858-state"]
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "rubric"
+says = "Vienna gives just the opening words of the dismissal and chant, as in the priest’s books of 1677 and 1823."
+pin = "44f317bcb21b"
+transition = "armenian-eucharistic-stages:rome1777-vienna1858-priest"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "directions"
+state = "removed"
+says = "Vienna gives no author for “No one is worthy”. The priest’s book printed at Rome in 1777 names John Chrysostom."
+pin = "08e29dd22944"
+transition = "armenian-eucharistic-stages:rome1777-vienna1858-priest"
+change = 1
 
 [[changes]]
 use = "armenian"
@@ -19781,6 +19861,33 @@ texts = ["dominican/1603"]
 
 [[changes]]
 use = "dominican"
+part = "canon"
+state = "added"
+says = "The commemoration of the dead has two places for names, N. & N., where the 1596 book has one."
+pin = "50c9adadc340"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 6
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "removed"
+says = "In Nobis quoque the phrase et omnibus Sanctis tuis loses cum. The prayer runs straight into Per quem without Amen."
+pin = "022ba69a4baf"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 7
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "moved"
+says = "The Sunday beginning Ecce Deus takes the prayers Concede nobis and Tui nobis from the following Sunday, with changes to the wording."
+pin = "d45cf9c6d6bc"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 8
+
+[[changes]]
+use = "dominican"
 part = "prayers"
 state = "removed"
 says = "The same third prayer on Advent Sunday closes in print with “Per.”"
@@ -20927,6 +21034,32 @@ id = "book"
 name = "The altar book"
 group = "The whole book"
 
+# ---- Carthusian, 1603
+
+[[events]]
+use = "carthusian"
+id = "1603"
+title = "The Paris Missal"
+stages = ["latin-uses:carthusian-1603"]
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "rubric"
+says = "Paris prints the Lavabo through Ut audiam vocem laudis tuae and directs two or three more verses. The Ordinary of 1582 directs one or two."
+pin = "336f2dbf1013"
+transition = "latin-uses:carthusian-1582-1603-witnesses"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "reworded"
+says = "In the offering of the chalice the words et animo contrito become et in animo contrito."
+pin = "8c7aa84b190b"
+transition = "latin-uses:carthusian-1582-1603-witnesses"
+change = 1
+
 # ---- Carthusian, 1627
 
 [[events]]
@@ -20938,9 +21071,18 @@ stages = ["latin-uses:carthusian-1627"]
 [[changes]]
 use = "carthusian"
 part = "offertory"
+state = "rubric"
+says = "As in Paris in 1603, the priest continues for two or three verses after the printed Lavabo. The Pavia offertory of 1561 gives no direction for washing the hands."
+pin = "5dc115d0d5d7"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 1
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
 state = "reworded"
 says = "In offering the chalice the priest says “suscipiamur a te Domine” where the Pavia printing has “suscipiamur domine a te”."
-pin = "bde60508fe43"
+pin = "484d1502df81"
 transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
 change = 2
 
@@ -20948,17 +21090,17 @@ change = 2
 use = "carthusian"
 part = "creed"
 state = "rubric"
-says = "The Creed is now said on Saint Bruno’s day. Saint Joseph and Saint Anne join the days without it."
-pin = "ce97820fc804"
+says = "As in 1582 and 1603, the Creed is said on Saint Bruno’s day. On the feasts of Saint Joseph and Saint Anne it is said only on Sunday."
+pin = "09c2861c1acb"
 transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
-change = 1
+change = 3
 
 [[changes]]
 use = "carthusian"
 part = "offertory"
 state = "added"
-says = "“In the name of the Father” follows the words over the water, and the washing of hands is printed with its direction."
-pin = "7a45e2e65c3d"
+says = "“In the name of the Father” follows the prayer over the water, as in 1582 and 1603."
+pin = "7540c98edc12"
 transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
 change = 0
 
@@ -21032,6 +21174,42 @@ use = "carthusian"
 id = "1582"
 title = "The Ordinary of 1582"
 stages = ["latin-uses:carthusian-1582"]
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "added"
+says = "As the deacon pours the water the priest says De latere, adds In nomine Patris and signs the offering."
+pin = "53fb2b6142e5"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "rubric"
+says = "The priest washes his hands at the Lavabo and says one or two more verses. The direction follows Et homo factus est or, without the Creed, Dominus vobiscum."
+pin = "003459340ab6"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 1
+
+[[changes]]
+use = "carthusian"
+part = "offertory"
+state = "reworded"
+says = "The offering reads et animo contrito suscipiamur a te Domine. The priest says In nomine as he makes the cross with the chalice."
+pin = "692ac13ab3e1"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 2
+
+[[changes]]
+use = "carthusian"
+part = "creed"
+state = "rubric"
+says = "The Creed is prescribed for Saint Bruno. Saint Joseph and Saint Anne are exceptions unless their feasts fall on Sunday."
+pin = "3fcf87b9b21b"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 3
 
 # ---- Carthusian, 1687
 
@@ -21180,9 +21358,9 @@ use = "carthusian"
 part = "canon"
 state = "first"
 says = "The priest spreads both hands over the bread and the cup at the words “This offering, therefore”."
-pin = "85e1894d0e7d"
+pin = "d48954dd74bd"
 transition = "orders-lyon:pavia-to-ordinary-1582"
-change = 0
+change = 4
 
 [[changes]]
 use = "carthusian"
@@ -24216,6 +24394,51 @@ stages = ["latin-uses:braga-1558"]
 [[changes]]
 use = "braga"
 part = "opening"
+state = "moved"
+says = "Pinheiro places three exchanges beginning with Ostende after the absolution. In 1538 they come before the psalm."
+pin = "ef4996a858af"
+transition = "latin-uses:braga-limpo-ordo"
+change = 4
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "moved"
+says = "Pinheiro gives Omnipotens Iesu Christe second instead of last. The prayer asks for blessing on palms, other foliage or flowers."
+pin = "926eeb76a0be"
+transition = "latin-uses:braga-limpo-ordo"
+change = 5
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "moved"
+says = "In Pinheiro’s account Deus qui dispersa comes fifth, before the preface. In 1538 it comes just after the preface."
+pin = "8035c5c1f446"
+transition = "latin-uses:braga-limpo-ordo"
+change = 6
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "rubric"
+says = "Two priests take branches to people in their places. The corresponding antiphon reads portantes where the earlier book reads tollentes."
+pin = "1daa22fbc553"
+transition = "latin-uses:braga-limpo-ordo"
+change = 7
+
+[[changes]]
+use = "braga"
+part = "holyweek"
+state = "reworded"
+says = "The photographed Palm preface has Qui gloriaris in consilio sanctorum tuorum. The Sanctus includes the Benedictus and both Hosannas. In 1538 the preface leads directly to a prayer."
+pin = "1823a84c9434"
+transition = "latin-uses:braga-1538-1558-opening-canon-procession"
+change = 3
+
+[[changes]]
+use = "braga"
+part = "opening"
 state = "added"
 says = "After the answer to “Introibo” come “Our help” and its response. The priest bows before the confession."
 pin = "47ba6425e5ca"
@@ -24274,8 +24497,8 @@ names = "Salve Regina at the end"
 use = "braga"
 part = "holyweek"
 state = "reworded"
-says = "The palms are blessed with six prayers and a preface. There were seven."
-pin = "c9f4d1640306"
+says = "Bragança counts six prayers for the palms in 1558, down from seven in 1538. Both books have a preface."
+pin = "dc92dccce551"
 transition = "latin-uses:braga-limpo-ordo"
 change = 1
 
@@ -24284,7 +24507,7 @@ use = "braga"
 part = "holyweek"
 state = "rubric"
 says = "In 1538 the bishop turns east after the sermon and says “Let us pray”. Pinheiro’s account of 1558 allows a priest to give the blessing too. Three exchanges with the people come before the invitation to pray."
-pin = "ebbbdde7da6b"
+pin = "3285e270867b"
 transition = "latin-uses:braga-limpo-ordo"
 change = 2
 
@@ -25206,6 +25429,24 @@ stages = ["slavonic-roman:1494-senj"]
 use = "glagolitic"
 part = "canon"
 state = "reworded"
+says = "Senj adds prěe before neže in the account of the night before the Passion. It spells the words for bread and hands hlibь and ruci."
+pin = "ec4a4d1b704c"
+transition = "slavonic-roman:1483-to-1494"
+change = 2
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The invitation to drink begins with govore in abbreviated form. The invitation to eat retains glagole."
+pin = "ffd0273ed77d"
+transition = "slavonic-roman:1483-to-1494"
+change = 3
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
 says = "Senj prints vasь in the words over the cup and adds ubo after Siě in the command of remembrance."
 pin = "d3c9cec3ed8e"
 transition = "slavonic-roman:1483-to-1494"
@@ -25227,6 +25468,24 @@ use = "glagolitic"
 id = "1528"
 title = "Modrušanin’s Venice Missal"
 stages = ["slavonic-roman:1528-venice-modrusanin"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "As in 1483, the narrative goes straight from the word for day to neže. The spellings hlěbь and rucě return."
+pin = "076882f25ba8"
+transition = "slavonic-roman:1494-to-1528"
+change = 2
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Both invitations begin with the same abbreviation for glagole. Senj had govore for the cup."
+pin = "553ce6c835fe"
+transition = "slavonic-roman:1494-to-1528"
+change = 3
 
 [[changes]]
 use = "glagolitic"
@@ -25254,6 +25513,60 @@ id = "1531"
 title = "Bishop Kožičić’s Missal, Rijeka"
 acts = ["latin-missal/slavonico-fluminis-1531"]
 stages = ["slavonic-roman:1531-rijeka-kozicic"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The Rijeka account of the Passion, the taking of the bread and the lifting of the eyes uses the forms trpilь, vaze and vzdvigь."
+pin = "376324bf2b4b"
+transition = "slavonic-roman:1528-to-1531"
+change = 3
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Prelomi follows the blessing without the conjunction i. Reki introduces the invitation to eat."
+pin = "11085a816670"
+transition = "slavonic-roman:1528-to-1531"
+change = 4
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The account of the cup begins činomь pokle večera. Reki introduces the invitation to drink as well."
+pin = "aeacce6080e7"
+transition = "slavonic-roman:1528-to-1531"
+change = 5
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The command of remembrance uses kolikogodi and repeats stvorite."
+pin = "f7db29c02113"
+transition = "slavonic-roman:1528-to-1531"
+change = 6
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "moved"
+says = "The crosses over the bread and the cup stand inside the word for blessing, between blagos and lovi. In Venice they follow the word."
+pin = "1e94184d0220"
+transition = "slavonic-roman:1528-to-1531"
+change = 7
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "After the command one red line directs the priest to set down the chalice and speak. The earlier direction to raise it at this point is absent."
+pin = "44f200995b62"
+transition = "slavonic-roman:1528-to-1531"
+change = 8
 
 [[changes]]
 use = "glagolitic"
@@ -25326,6 +25639,42 @@ id = "1893"
 title = "Parčić’s Missal"
 acts = ["latin-missal/slavonico-1893"]
 stages = ["slavonic-roman:1893-witness"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The account of the cup says po večeri where the 1483 printing has po tomь ěko večera."
+pin = "a6f893e5e679"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 4
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "A red direction precedes the blessing of the bread. The cross falls within the word. Seven lines of directions stand between the invitation and the words over the bread."
+pin = "21ff97a959e6"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 5
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "A direction to take the chalice in both hands interrupts the narrative. Another precedes the blessing, with a cross inside the word."
+pin = "36f851c71dfb"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 6
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "Four lines of directions separate the invitation to drink from the words over the cup. In 1483 both begin on the same line."
+pin = "3071fffda3df"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 7
 
 [[changes]]
 use = "glagolitic"
@@ -39477,6 +39826,33 @@ stages = ["western-originals-batch3:tournai-1540"]
 
 [[changes]]
 use = "low-countries"
+part = "canon"
+state = "reworded"
+says = "In Quam oblationem the book reads inscri✠ptam where the 1498 copy reads ascri✠ptam. A cross also moves from benedi✠ctam to bene✠dictam."
+pin = "81af866586b4"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 9
+
+[[changes]]
+use = "low-countries"
+part = "readings"
+state = "rubric"
+says = "The Gospels on Sundays IV and VIII retain the same passages from Luke 6 and Matthew 7 and the direction to say the Creed."
+pin = "687414af354c"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 10
+
+[[changes]]
+use = "low-countries"
+part = "pray"
+state = "rubric"
+says = "Each Sunday keeps its pair of prayers over the offerings and after Communion. On both Sundays the prayer after Communion leads to Ite missa est."
+pin = "390aa9225c17"
+transition = "western-originals-batch3:tournai-1498-1540"
+change = 11
+
+[[changes]]
+use = "low-countries"
 part = "readings"
 state = "rubric"
 says = "Sundays IV and VIII are counted after Trinity. Both Epistles retain their passages from Romans 8. The printer gives the chapter number only on Sunday IV."
@@ -49143,7 +49519,7 @@ lang = "la"
 [[shelves]]
 id = "armenian"
 title = "The Armenian anaphora"
-about = "The Eucharistic Prayer in three printed Catholic books."
+about = "The Eucharistic Prayer in four printed Catholic books."
 base = "armenian/1642"
 lang = "hy"
 

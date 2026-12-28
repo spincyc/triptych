@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "bobbio-hands-2026-12-28",
+  "title": "Bobbio, the last gatherings and the parallels for the blessings of bread",
+  "lane": "bobbio-hands",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "reviewer": "OpenAI Codex, a separate reader from the researcher who assembled the Bobbio packet",
+  "independent": true,
+  "target_inventory": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
+  "coverage_rows": [
+    "gallican-insular"
+  ],
+  "scope": "Bobbio additions, the join of MM and NN, and independent checks of the references for §587. Existing partial Canon binding retained. No newly bound text, stage, inheritance or dated revision.",
+  "review_files": {
+    "research_packet_sha256": "c6c7c683444bc0abaebf60f5852af14f47c0275c89aab78cf329c13c29d05f9e",
+    "dossier_proposal_sha256": "5dc6d61d7d7ec29fb4f05904d8c831e5a7c06a7bac10ba9864daa9e1480918f0",
+    "independent_review_sha256": "1ed293cb90c4892a02d1d97861479a3cbb364a956a021d0610b90046fd8e6977"
+  },
+  "uses": [
+    {
+      "use": "early-western-bobbio",
+      "inventory": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
+      "stage_id": "early-western-round2-bobbio",
+      "coverage": "gallican-insular",
+      "dispositions": [
+        {
+          "gap": "early-western-round2-gap-bobbio",
+          "status": "narrowed",
+          "period": "Core around 700 and additions of uncertain date",
+          "finding": "The position of the final line supports continuity across MM and NN without dating their assembly. The Rheinau and Leofric parallels help identify the first blessing. Neither supplies lost Bobbio text. The two prefaces remain distinct and the insert has no separate revision date.",
+          "decision": "Keep the single stage and the existing partial Canon binding. Leave the additions undated and grant no text inheritance.",
+          "next": "Consult McKitterick, The scripts of the Bobbio Missal (2004), pp. 19–52, especially pp. 44, 49 and 50. Check folds and sewing in GG, MM and NN against the original. Compare t and di across the changes on ff. 7r and 294v, test the inks on ff. 253v and 295v, and seek multispectral images of ff. 295v–296r."
+        }
+      ]
+    }
+  ],
+  "reviewed_findings": [
+    {
+      "topic": "Number of scribes",
+      "finding": "Wilmart, pp. 2–4, especially p. 3 n. 1, proposes three cursive annotators, placing the blessings with b². His b² and b³ are difficult to separate except by ink. The changes in shade on f. 294v and variation in di on the comparison leaves do not resolve this. Ganz, pp. 14–15, distinguishes corrections in the main hand from letters in the additions. That distinction cannot by itself count the hands here."
+    },
+    {
+      "topic": "Order of the gatherings",
+      "finding": "The first scan repeats p. 9 in place of the table. The second, PDF 21, places 296r and 296v in columns two and three of older leaf B. The missing half falls after 300. Lowe, p. 66, refers the reader to Wilmart. His description provides no independent inspection of the sewing."
+    },
+    {
+      "topic": "Where the blessing ends",
+      "finding": "There is faint writing under the account of Peter’s denial on f. 296r. The next page has pro and hoc cantatur. The words printed between the two passages by Mabillon, p. 395b, belong with the blessing on the preceding leaf in Lowe’s reading. This supports a relative order across the join. It does not date the addition or settle the division into two or three blessings."
+    },
+    {
+      "topic": "Controls for §587",
+      "finding": "Rheinau 30, f. 141r, retains qui where Gerbert I, p. 308b, marks it for deletion. The Alia on Bodl. 579 f. 291v adds the five thousand and reads dominis as in Warren p. 224. These differences rule out using either parallel to fill the faded lines verbatim."
+    }
+  ],
+  "independent_review": {
+    "reviewer": "OpenAI Codex, a separate reader from the researcher who assembled the Bobbio packet",
+    "expected": [
+      "One manuscript with undated additions",
+      "Two accounts of the scribal hands to test against the leaves",
+      "The join between MM and NN",
+      "The two manuscript parallels to Lowe §587 and their editions"
+    ],
+    "reconciliation": [
+      "Wilmart, pp. 2–4, especially p. 3 n. 1, proposes three cursive annotators, placing the blessings with b². His b² and b³ are difficult to separate except by ink. The changes in shade on f. 294v and variation in di on the comparison leaves do not resolve this. Ganz, pp. 14–15, distinguishes corrections in the main hand from letters in the additions. That distinction cannot by itself count the hands here.",
+      "The first scan repeats p. 9 in place of the table. The second, PDF 21, places 296r and 296v in columns two and three of older leaf B. The missing half falls after 300. Lowe, p. 66, refers the reader to Wilmart. His description provides no independent inspection of the sewing.",
+      "There is faint writing under the account of Peter’s denial on f. 296r. The next page has pro and hoc cantatur. The words printed between the two passages by Mabillon, p. 395b, belong with the blessing on the preceding leaf in Lowe’s reading. This supports a relative order across the join. It does not date the addition or settle the division into two or three blessings.",
+      "Rheinau 30, f. 141r, retains qui where Gerbert I, p. 308b, marks it for deletion. The Alia on Bodl. 579 f. 291v adds the five thousand and reads dominis as in Warren p. 224. These differences rule out using either parallel to fill the faded lines verbatim."
+    ],
+    "limits": "The timing of the cursive additions and the insertion in GG remains uncertain. The crossed di occurs in all three groups proposed by Wilmart. Ink colour alone cannot decide between his division and Lowe’s single annotator. Fading on f. 295v leaves both the wording and the number of separate blessings uncertain."
+  },
+  "versions": [
+    {
+      "id": "early-western-round2-bobbio",
+      "label": "Bobbio manuscript sacramentary core",
+      "date_label": "copied in the late seventh or early eighth century; the manuscript catalogue says eighth century",
+      "date_kind": "attestation",
+      "witness_ids": [
+        "western:bobbio-bnf13246"
+      ],
+      "text_binding": "native-book:bobbio-lowe-1917-canon-missae",
+      "disposition": "One manuscript state retained. The Mass for a ruler, the surrounding cursive additions and the longer parallel preface remain within the single witness. No separate dated version is established."
+    }
+  ],
+  "searches": [
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "Wilmart on Bobbio palimpsest, early printed edition and Lowe collation",
+      "result": "Two scans of the same 1921 article, the first edition of 1687 and the 1920 and 1924 HBS volumes. No inspection of the sewing or independent multispectral record."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "David Ganz on scribal practice, McKitterick on the Bobbio scripts",
+      "result": "Read the accessible 2008 article. The separate 2004 studies by McKitterick pp. 19–52 and Ganz pp. 53–59 remain unavailable."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "Gerbert p. 308 and the Leofric reference in Lowe’s footnotes",
+      "result": "Two directly checked manuscripts and their printed comparanda. No stemmatic claim. No wider survey of bread blessings."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "Gallica, Paris lat. 12048, f. 237r",
+      "result": "HTTP 403. Unverified lead only.",
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b60000317/manifest.json"
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "Earlier Latin Manuscripts, CLA V 654, Paris lat. 13246 ff. 296–300",
+      "result": "Web page consulted for Ambrose on Luke. No retrievable file by direct request. Date of underlying script excluded from chronology of the blessing.",
+      "url": "https://elmss.universityofgalway.ie/catalogue/1035"
+    }
+  ],
+  "acquisitions": [
+    {
+      "sha256": "94ef8fca7d98c0e13358c8120efff473ff9436b7e5b210c5cacc2704f29e95d3",
+      "source_id": "early-western-round2-bobbio-lowe-1920",
+      "url": "https://archive.org/download/bobbiomissalgall0058cath/bobbiomissalgall0058cath.pdf",
+      "locus": "pp. 180–181, PDF 196–197",
+      "bytes": 10034779
+    },
+    {
+      "sha256": "095d83050b5c17c71b7cbbb1a2710a167d03950c47f585843db1dd5b159537b7",
+      "source_id": "early-western-round2-bobbio-lowe-1924",
+      "url": "https://archive.org/download/bobbiomissalgall0000cath/bobbiomissalgall0000cath.pdf",
+      "locus": "pp. 11, 66, 71–73, PDF 27, 82, 87–89",
+      "bytes": 10772480
+    },
+    {
+      "sha256": "088757b4713b2db040a73d7ae781b1c8c89c03d47a528f55f5fab74829d48796",
+      "source_id": "early-western-round2-bobbio-gerbert-1777",
+      "url": "https://archive.org/download/monumentaveteri00gerbgoog/monumentaveteri00gerbgoog.pdf",
+      "locus": "p. 308b, PDF 357",
+      "bytes": 35325627
+    },
+    {
+      "sha256": "9e81c378e3e0c04fd8e61ea8a1c8423d4308eadc3a249dd61bb1cb73e00b472a",
+      "source_id": "early-western-round2-bobbio-gerbert-1779",
+      "url": "https://archive.org/download/monumentaveteri01gerbgoog/monumentaveteri01gerbgoog.pdf",
+      "locus": "p. 308, PDF 323, prior negative check",
+      "bytes": 25739404
+    },
+    {
+      "sha256": "404f7df5d06059676cacccaca05f997ca59407d0bff74b6a867c509eeefac72b",
+      "source_id": "early-western-round2-wilson-1894",
+      "url": "https://archive.org/download/gelasiansacrame00wilsgoog/gelasiansacrame00wilsgoog.pdf",
+      "locus": "Rheinau appendix, pp. 369–370, PDF 462–463",
+      "bytes": 14980268
+    },
+    {
+      "sha256": "b5c41efa664612dba45f3eaa9144915158c167d53212aec6e4b14eecee6b07d2",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000018/full/pct:100/0/default.jpg",
+      "locus": "f. 7v, comparison retained from previous packet",
+      "bytes": 678710
+    },
+    {
+      "sha256": "c718bc38beb41bdd22eb8b496b7303e2ad171deef4973e8b0f536aad56f46405",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000510/full/pct:100/0/default.jpg",
+      "locus": "f. 253v, comparison retained from previous packet",
+      "bytes": 739960
+    },
+    {
+      "sha256": "fb5cdaa42f021603337153c974ef8718b9775774387318f7a3c5b3c2b42ccd26",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000589/full/pct:100/0/default.jpg",
+      "locus": "f. 293r, comparison retained from previous packet",
+      "bytes": 627372
+    },
+    {
+      "sha256": "e13ed3ba9380c236a800558a7b72de5bd2fbe9fd1c678a556e524c613f7faad8",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000592/full/pct:100/0/default.jpg",
+      "locus": "f. 294v",
+      "bytes": 658502
+    },
+    {
+      "sha256": "b5aa783227c8a0967ca4366f1e6e252e955932ec4d387c088d055b4ed8db66b5",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000593/full/pct:100/0/default.jpg",
+      "locus": "f. 295r",
+      "bytes": 699699
+    },
+    {
+      "sha256": "042d093f7d4aab8dcfcb76946acf92263dd64c9cca5d1645e592bc10a334b715",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000594/full/pct:100/0/default.jpg",
+      "locus": "f. 295v",
+      "bytes": 655319
+    },
+    {
+      "sha256": "b89039895f2b30ab25386845df6257696b81275ba74374031aaac543280c7816",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000595/full/pct:100/0/default.jpg",
+      "locus": "f. 296r",
+      "bytes": 671422
+    },
+    {
+      "sha256": "56f580677e64407faf3b8735efd54249802573d9843d1ea3e6f678f4594549ab",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000596/full/pct:100/0/default.jpg",
+      "locus": "f. 296v",
+      "bytes": 740827
+    },
+    {
+      "sha256": "105c13289893a6b50ca4c49e32722abda42e81d631b3be80c763c2f5c4a8faad",
+      "source_id": "early-western-round2-bobbio-wilmart-1921",
+      "url": "https://archive.org/download/revuebenedictineabbmared33/revuebenedictineabbmared33.pdf",
+      "locus": "Issue title PDF 11. Printed pp. 1–4, 10, 12 and 14, PDF 15–18, 24, 26 and 28. This scan repeats p. 9 where p. 11 should be.",
+      "bytes": 16014547
+    },
+    {
+      "sha256": "4c6434b5cb3c24252035e75fff44c7cefd647388cc87c3cc9b145c3f30709a78",
+      "source_id": "early-western-round2-bobbio-wilmart-1921",
+      "url": "https://archive.org/download/revue-benedictine_1921_33/revue-benedictine_1921_33.pdf",
+      "locus": "Printed pp. 1–4 and 11, PDF 11–14 and 21. The diagram on p. 11 was inspected here.",
+      "bytes": 19443668
+    },
+    {
+      "sha256": "077715e3078a1a5de978742ae65f8e612b5d2677bfd78e169aaef3ef9cb26991",
+      "source_id": "early-western-round2-bobbio-ganz-2008",
+      "url": "https://austriaca.at/0xc1aa5572%200x001b1e94.pdf",
+      "locus": "pp. 13–15, PDF 1–3, section I",
+      "bytes": 291138
+    },
+    {
+      "sha256": "4be37b3a16e1962a4a3243b47434444f3caa04aa9eb2b78b21ea98392feb7c88",
+      "source_id": "early-western-round2-bobbio-mabillon-1687",
+      "url": "https://archive.org/download/museumitalicumse01mabi_0/museumitalicumse01mabi_0.pdf",
+      "locus": "Title and p. 395b, PDF 5 and 685",
+      "bytes": 66204969
+    },
+    {
+      "sha256": "e9a4ab89b1250d896691e66b3b849474578c9cea72bd0cab371f1667071bd5e6",
+      "source_id": "early-western-round2-bobbio-warren-1883",
+      "url": "https://archive.org/download/theleofricmissal00unknuoft/theleofricmissal00unknuoft.pdf",
+      "locus": "Title and p. 224, PDF 11 and 298",
+      "bytes": 37385915
+    },
+    {
+      "sha256": "c18fbb3ce0db6a5ccc078866419cda589e2fe91bfa8c5b218380a68d59dea351",
+      "source_id": "early-western-round2-bobbio-rheinau-30",
+      "url": "https://www.e-manuscripta.ch/i3f/v20/6034129/manifest",
+      "locus": "IIIF manifest, shelfmark and canvas labels",
+      "bytes": 254105
+    },
+    {
+      "sha256": "776f1230093e60bd99bb5e51a8cfdb3aab053b8c2235d48f5e3229f1c0d0a85e",
+      "source_id": "early-western-round2-bobbio-leofric-579",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/97b5f725-af6d-4934-ad75-575eb081838f.json",
+      "locus": "IIIF manifest, shelfmark and canvas labels",
+      "bytes": 681327
+    },
+    {
+      "sha256": "84f440476beff88f686503c40a33ac23469c78a29c20dcea0ca882adfe9ed874",
+      "source_id": "early-western-round2-bobbio-rheinau-30",
+      "url": "https://www.e-manuscripta.ch/i3f/v20/6034410/full/1200,/0/default.jpg",
+      "locus": "140v",
+      "bytes": 321296
+    },
+    {
+      "sha256": "f432f180ba6e17dc15d8e6017f3a8f3d9d2364fbfff0756afe9d4e8dede86f6f",
+      "source_id": "early-western-round2-bobbio-rheinau-30",
+      "url": "https://www.e-manuscripta.ch/i3f/v20/6034411/full/1200,/0/default.jpg",
+      "locus": "141r",
+      "bytes": 341712
+    },
+    {
+      "sha256": "ee28eb010683e5e02b290d7a8019ae16f926b175a91429a6d3aebea6b99a6d5a",
+      "source_id": "early-western-round2-bobbio-leofric-579",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1b593294-990c-4e89-9f6e-cfb33614171b/full/1800,/0/default.jpg",
+      "locus": "fol. 291r",
+      "bytes": 998936
+    },
+    {
+      "sha256": "829bb46aa761e5942d2e143326c13fea2dbd877823710e28155d88f6526388a1",
+      "source_id": "early-western-round2-bobbio-leofric-579",
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c63c6e7a-eb2d-4563-b7d2-c0d2b39b559d/full/1800,/0/default.jpg",
+      "locus": "fol. 291v",
+      "bytes": 1073578
+    }
+  ],
+  "storage": "Retain the locators and checksums for research. No additional images or texts proposed for distribution."
+}

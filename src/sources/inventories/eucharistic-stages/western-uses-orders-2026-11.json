@@ -2145,8 +2145,8 @@
       "to_stage": "latin-uses:carthusian-1582",
       "kind": "witness-succession",
       "status": "documented",
-      "evidence_level": "bibliographic-only",
-      "summary": "The Carthusian Ordinarium of 1582, after the Council of Trent, follows earlier printed Carthusian books, among them Speyer 1496.",
+      "evidence_level": "primary-description",
+      "summary": "Both the undated missal catalogued about 1496 and the 1582 Ordinarium have et animo contrito suscipiamur a te Domine. The 1561 missal has et in animo contrito suscipiamur domine a te.",
       "components": [
         "ordinary",
         "rubrics"
@@ -2154,12 +2154,22 @@
       "changes": [],
       "evidence": [
         {
-          "source_id": "western-uses-orders-2026-11:src-carthusian-1496-bsb",
-          "locus": "BSB bsb00030081 manifest",
-          "claim": "Verifies the 1496 Speyer printing preceding 1582."
+          "source_id": "latin-uses:carthusian1496",
+          "locus": "BSB bsb00030081, canvas 231, printed f. xxix, right column",
+          "claim": "The oblation has et animo contrito suscipiamur a te Domine. In nomine Patris follows the oblation."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia, f. 107v, BSB canvas 256, right column",
+          "claim": "In spiritu reads et in animo contrito suscipiamur domine a te."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris, Ordinarium, f. 81r, ch. XXVI §20 (PA81)",
+          "claim": "The priest offers the raised chalice with et animo contrito suscipiamur a te Domine. A separate In nomine accompanies the cross made with the chalice."
         }
       ],
-      "limitations": "The editions between, of the early 16th century (e.g., 1509, 1517 Lyon, 1561), are still to be read.",
+      "limitations": "The earlier date rests on catalogue attributions. Agreement at this locus does not prove continuous use or transmission from a particular copy. The intervening Lyon and Paris printings remain uncollated.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,

@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "maronite-qozhaya-1855-2026-12-28",
+  "title": "Qozhaya 1855 and the blessings in John the Apostle",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "maronite"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Syriac and Garshuni images",
+  "scope": "Two blessings in John the Apostle at Rome and Qozhaya, checked against the earlier Roman and later Beirut printings. The photographs leave the Twelve Apostles and the rest of John unresolved.",
+  "review_files": {
+    "research_packet_sha256": "b8b26538a8e9e37e27366ea3141a06e90f8dc2bc388aca0612ba62ba6acbe174",
+    "independent_review_sha256": "3d17e24246d87c4cb3c75642869ff36ecf8ed8e66bbe0b30e5bd000a8d6aa508",
+    "dossier_patch_sha256": "f92cb65ca91d41b02760011fbf13c7cea1a7a3308294f92d37c4885e04423cd4",
+    "inventory_patch_sha256": "e21d7bc6ffe3ee7c23cb3f0ccced9b22b5d4bf18eef9fea0edde3730b4b517f2"
+  },
+  "review_method": "Checked all 40 file sizes and digests in the packet, both sets of proposed records against the inventories, and the eight Vienna image URLs against the manifest. Independently retrieved the three photographs, rendered the Roman and Beirut controls from the registered files, read the Vienna images and verified Dib p. 38 against a fresh page image.",
+  "reconciliation": [
+    "The Maronite coverage row has eleven printed candidates. The research covered nine of them. The remaining two are the ministers’ book and the reissue. Neither adds a reading here.",
+    "The frozen packet corrects the position of the 1594 cup blessing after independent inspection. It falls on the second black line beneath the top direction on printed p. 81.",
+    "The first large line on photograph 2 begins ܟܬܒܐ ܕܩܘܪܒܢܐ. Photograph 3 identifies the monastery of St Anthony at Qozhaya in line 7 and spells out 1855 in line 14, counting from below the page number.",
+    "The photographed title and the Syriac entry in Ellis support Book. Dib p. 38 and Brightman p. lvii report Order. The discrepancy does not establish a second issue.",
+    "The running head naming John on the left and the continuation from the right identify the prayer independently of the small page numerals. The comparison leaves the positions of the crosses as observations in print. No practice or transmission is inferred.",
+    "The added verb occurs over both gifts in this photographed John. Neither a first appearance in the Qozhaya series nor a date for this reading in the Twelve Apostles follows. The existing five-unit comparisons remain separate."
+  ],
+  "uses": [
+    {
+      "id": "maronite",
+      "inventory": "src/sources/inventories/eucharistic-stages/maronite.json",
+      "transitions": [
+        "maronite-1762-to-1855-john"
+      ],
+      "gaps": [
+        "maronite-1716-primary",
+        "maronite-lebanese-printings"
+      ],
+      "finding": "The Rome text passes from blessing to breaking the bread or giving the cup. Qozhaya includes ܘܩܕܫ in each sequence. Three crosses remain in each, with different placement.",
+      "disposition": "Accept one documented historical stage and a two-passage witness succession for John. No new transcription, direct parent or inherited text. Preserve the incomplete coverage row.",
+      "next_source": "Inspect Braidense GERLI. 0740 and locate the Twelve Apostles under its own heading in each Qozhaya printing and in Beirut 1888. Check the British Museum shelfmark against the original behind CLIO 13580045."
+    }
+  ],
+  "versions": [
+    {
+      "id": "maronite-rome1592-1594",
+      "date_label": "Rome 1592–94",
+      "witness_ids": [
+        "eastern:mar-1592-94"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Use the John pages as the early check. The existing five selections belong to the Twelve Apostles."
+    },
+    {
+      "id": "eastern:maronite-liber-ministri-1596",
+      "date_label": "Rome 1596",
+      "witness_ids": [
+        "eastern:maronite-liber-ministri-1596"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The ministers’ book belongs to the wider inventory. No new page comparison here."
+    },
+    {
+      "id": "eastern:maronite-rome1608-reissue-cold",
+      "date_label": "Rome 1608",
+      "witness_ids": [
+        "eastern:maronite-rome1608-reissue-cold"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Retain the reissue with its separate dating evidence. No second John comparison attributed to this issue."
+    },
+    {
+      "id": "maronite-rome1716",
+      "date_label": "Rome 1716",
+      "witness_ids": [
+        "eastern:mar-1716"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Milan and Münster identify copies. The two prayers are listed but no printed passage was verified in this pass."
+    },
+    {
+      "id": "maronite-rome1762-1763",
+      "date_label": "Rome 1762–63",
+      "witness_ids": [
+        "eastern:mar-1763"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Compare the two blessings in John from the Vienna copy. The title and approbation dates apply to the same copy. The five bound selections remain in the Twelve Apostles."
+    },
+    {
+      "id": "maronite-qozhaya1816",
+      "date_label": "Qozhaya 1816",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1816"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Keep the group description. No leaf inspected."
+    },
+    {
+      "id": "eastern:maronite-qozhaya-1838",
+      "date_label": "Qozhaya 1838",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1838"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Keep the date within the Qozhaya group. The actual text of both prayers is unresolved."
+    },
+    {
+      "id": "maronite-qozhaya1855-john",
+      "date_label": "Qozhaya 1855",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1855"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The photographed opening supports a separate historical stage for John. The title and colophon are separate plates in the same listing. The Twelve Apostles lies outside the views."
+    },
+    {
+      "id": "eastern:maronite-qozhaya-1872",
+      "date_label": "Qozhaya 1872",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1872"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Keep the group description. No leaf inspected."
+    },
+    {
+      "id": "maronite-dibs1888",
+      "date_label": "Beirut 1888",
+      "witness_ids": [
+        "eastern:mar-dibs-1888"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of the Dibs printing verified. A manuscript and an Arabic commentary of the same year are separate works."
+    },
+    {
+      "id": "maronite-dibs1908-twelve-apostles",
+      "date_label": "Beirut 1908",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Use John as a later check. The five bound selections remain in the Twelve Apostles."
+    }
+  ],
+  "observations": [
+    {
+      "printing": "Rome 1592–94",
+      "locus": "PDF 105, 108–109, printed pp. 77, 80–81",
+      "reading": "John the Evangelist. In the third black line below the engraving on p. 80 and the second black line below the red rubric on p. 81, crosses follow the initial waw, the resh and the final kaph of ܘܒܪܟ. The next verb is ܘܩܨܐ over the bread and ܘܝܗܒ over the cup."
+    },
+    {
+      "printing": "Rome 1762–63",
+      "locus": "Vienna canvases 156, 152, 151, printed pp. 209, 213, 214",
+      "reading": "John the Apostle and Evangelist. On the third black line under the engraving on p. 213 and the second black line on p. 214 the crosses stand before the waw, after it and after the kaph. The next verbs agree with Rome 1592–94."
+    },
+    {
+      "printing": "Qozhaya 1855",
+      "locus": "Folios 30253403147, photograph 1, right page, third black line below the first red direction and second black line after the two red lines under the large bread formula",
+      "reading": "The left running head names John the Apostle. On the right a red cross precedes each of ܘܒܪܟ and ܘܩܕܫ. The third immediately precedes ܘܩܨܐ in the first account and ܘܝܗܒ in the second. The right page ends within the prayer continued on the left."
+    },
+    {
+      "printing": "Beirut 1908",
+      "locus": "Bonn, second PDF pp. 69 and 66, whole-volume images 292 and 289",
+      "reading": "The red heading on local p. 69 and running head on p. 66 identify John. On p. 66 the third line of the first account and second line of the next have the same three verbs and distribution of crosses as on the Qozhaya opening."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Biblioteca Nazionale Braidense",
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "checked": "MILE040858, GERLI. 0740, inventory 7 070018302, final signature 3Q⁶.",
+      "remaining": "Obtain images of the Twelve Apostles and John, especially pp. 169–181 and 208–227."
+    },
+    {
+      "repository": "Münster, Kaufhold digest",
+      "url": "https://syriac-anaphoras.org/catalogue/html/kaufhold_2.html",
+      "checked": "Ms. orient. 6 has only p. 181 of the printed Twelve Apostles. Eight manuscript leaves differ from the printed text. John occupies pp. 208–227.",
+      "remaining": "Inspect p. 181 and the surviving printed John. The added manuscript leaves cannot supply the earlier printed pages."
+    },
+    {
+      "repository": "Folios Limited",
+      "url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30253403147",
+      "checked": "The three gallery entries of 30253403147 correspond to the opening, title and colophon. Each freshly acquired image matched the supplied digest.",
+      "remaining": "Check a full copy for pagination, both prayer headings, the Gospel appendix and calendar. The listing alone associates all three photographs."
+    },
+    {
+      "repository": "British Museum, Ellis",
+      "url": "https://archive.org/download/catalogueofarabi01brit/catalogueofarabi01brit.pdf",
+      "checked": "Volume I, PDF 492 and 412, cols. 960 and 799. The Syriac title begins with Book. Shelfmark 14501.e.16, third edition, 328 pages with Gospel readings.",
+      "remaining": "No text attributed to this copy. Verify the identity of the later reproduction separately."
+    },
+    {
+      "repository": "Columbia Libraries",
+      "url": "https://clio.columbia.edu/catalog/13580045",
+      "checked": "CLIO 13580045 describes the third edition and an electronic reproduction from a British Library original.",
+      "remaining": "The 361 licensed images were unavailable. A count of images cannot establish the original pagination."
+    },
+    {
+      "repository": "Brightman",
+      "url": "https://archive.org/download/b29353233/b29353233.pdf",
+      "checked": "PDF 59, p. lvii, Ordo communis. The label Order for 1855 contrasts with Book for 1816, 1838 and 1888.",
+      "remaining": "Compare more title pages before separating issues."
+    },
+    {
+      "repository": "Klampfl after Brock",
+      "url": "https://syriac-anaphoras.org/catalogue/pdf/brock_4.pdf",
+      "checked": "Pages 3–4 group Qozhaya and Beirut under MQ. John the Evangelist and XII Apostles II have marks in MQ and M1716.",
+      "remaining": "No individual page or reading follows from a collective mark."
+    },
+    {
+      "repository": "Klampfl after Feulner",
+      "url": "https://syriac-anaphoras.org/catalogue/pdf/feulner_1.pdf",
+      "checked": "The Maronite list places John under no. 5. Page 21, no. 17 calls the Twelve Apostles I and cites Rome pp. 98–105 and Beirut pp. 63–70.",
+      "remaining": "Verify headings and passages before identifying prayers by a numeral."
+    },
+    {
+      "repository": "Beirut leads",
+      "url": "https://www.loc.gov/resource/gdcwdl.wdl_04087/?fo=json",
+      "checked": "The Festive Maronite is a manuscript. The separate 1888 Manāra is a commentary. The research also checked Arabic and Syriac title variants, bookseller records and catalogue searches.",
+      "remaining": "The Dibs printing remains unavailable for direct comparison."
+    },
+    {
+      "repository": "Vienna, Austrian National Library",
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/ABO_+Z221480402",
+      "checked": "The IIIF manifest and eight retained download records agree. The sequence runs in descending canvas order.",
+      "remaining": "No complete comparison of John, the other anaphoras or the directions."
+    },
+    {
+      "repository": "Bonn, University and State Library",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "checked": "The second part has 224 PDF pages. Local pages 69 and 66 agree with the registered whole-volume positions after adding 223.",
+      "remaining": "Only the two sequences in John serve as the later control."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://opac.braidense.it/bid/MILE040858",
+      "status": "TLS hostname mismatch. The alternative Braidense catalogue supplied the record."
+    },
+    {
+      "url": "https://foliosltd.com/wp-content/uploads/2020/11/Folios-Catalogue-Winter-2020.pdf",
+      "status": "HTTP 404"
+    },
+    {
+      "url": "https://www.columbia.edu/cgi-bin/cul/resolve?clio13580045",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://digital.soas.ac.uk/content/LO/AD/I1/05/07/00001/PDF_Google.pdf",
+      "status": "HTTP 403"
+    }
+  ],
+  "unresolved_leads": [
+    "Dib p. 38 note 1 reports 1759 and 1763 for a third Roman printing he had yet to locate. The Vienna title and approval provide the dating evidence for the inspected copy. No separate 1759 witness admitted.",
+    "The combined MQ table cannot supply uninspected 1816, 1838, 1872 or 1888 leaves. The divergent numbers in the bibliographies also require the printed titles and actual wording.",
+    "No complete 1855 copy was inspected. The exact page numbers of the opening, the contents of the appendix and the first appearance of the wording in John remain unresolved."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://syriac-anaphoras.org/catalogue/pdf/brock_4.pdf",
+      "sha256": "23fa7ec037821b6e5748b152dfc4b9a0769fb75ff601fdc05e825d3313e6807a",
+      "bytes": 65486,
+      "locus": "PDF pp. 3–4. XII Apostles II and John the Evangelist. MQ covers six imprints.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://syriac-anaphoras.org/catalogue/pdf/liste_anaphoren_1.pdf",
+      "sha256": "f739d9fe2858448b40921e332812fb27cba7b339ac0e57d8cb1a3976fa1c6a51",
+      "bytes": 310645,
+      "locus": "PDF pp. 44–46, §§4.21–4.22. The separate Maronite entry on p. 46 gives manuscript references without an edition under that heading.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://syriac-anaphoras.org/catalogue/pdf/feulner_1.pdf",
+      "sha256": "98df38704beca55e46baa4a251790382b2a71f2f1fc153dfb7c832ab91006585",
+      "bytes": 135903,
+      "locus": "PDF pp. 18–19, 21. John and XII Apostles I. Text layer only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://openlibrary.org/works/OL32439264W/editions.json",
+      "sha256": "c1a9a8fed112d22cfedcf7e9480d37024de35fb9e1c7b216178f1739093053e6",
+      "bytes": 2098,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://books.google.com/books?id=XqtPzQEACAAJ",
+      "sha256": "0f76a831820253e3a2f900122c003068a6e9dfe2c7a3c9f86bcd3b4e3fc7124a",
+      "bytes": 19791,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://syriac-anaphoras.org/catalogue/html/kaufhold_2.html",
+      "sha256": "c8d699d12e7edb59e68bc3f2f0dd0277b5782b2a79296678f307ea87e7488c41",
+      "bytes": 5881,
+      "locus": "Ms. orient. 6 description, pp. 108–110 in the cited article.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28catalogue%20arabic%20books%20British%20museum%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=100&output=json",
+      "sha256": "601e891a95d2975fe648cb82713b855a093e6a7a6f8e8f6bf3c9ff25aa4efaee",
+      "bytes": 819,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/catalogueofarabi01brit/catalogueofarabi01brit_djvu.txt",
+      "sha256": "51daaa563713a80a01c945bbb6326e55420724a85f2b014134140cd3485199ca",
+      "bytes": 2084096,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/catalogueofarabi02brit/catalogueofarabi02brit_djvu.txt",
+      "sha256": "f2f5fa00dc9f82bd7b3f0ce436d764176dc3826f4a6728e7305f9ba061cf658a",
+      "bytes": 1832718,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/catalogueofarabi03brit/catalogueofarabi03brit_djvu.txt",
+      "sha256": "05756dc5c43ab1a84b32f7502074f14a96b8ea60386d41d4e1e15bde2de1bd41",
+      "bytes": 1123364,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://clio.columbia.edu/catalog/13580045",
+      "sha256": "a5795965867dc272d78e1af1064d81fab88105ff87d7f85edaa1b214eaade769",
+      "bytes": 27741,
+      "locus": "Title, summary, edition and reproduction notes, restricted access to 361 images.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "sha256": "3faa41e25ee1694095aec781632c3744aa0ea58461bc2919497c6fa513a12f06",
+      "bytes": 34178,
+      "locus": "Braidense MILE040858 description, fingerprint, signatures, copy notes and consultation conditions.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://www.loc.gov/resource/gdcwdl.wdl_04087/?fo=json",
+      "sha256": "22938154df7840dceb0afdad1f2ed3255876a21cf0cbc991633d2a59e7e23994",
+      "bytes": 50025,
+      "locus": "Item title and summary. A manuscript copied by Yūsuf Dib in 1888. Excluded from the printed sequence.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://books.google.com/books?id=XqtPzQEACAAJ&printsec=frontcover",
+      "sha256": "fe4a1ee1c7809856b050a4f10de86d3dc47d40c9955cdd279c80d1acd63a69f3",
+      "bytes": 19863,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/metadata/catalogueofarabi01brit",
+      "sha256": "739162331b7f1c0fba8e3654010c42639ff27b746f7ea07a4e5005f1324a0feb",
+      "bytes": 97396,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/catalogueofarabi01brit/catalogueofarabi01brit.pdf",
+      "sha256": "4e90daf625f1ef3a0a88efcf04fcbc3e6a90923708d37d2c59bbe1d796703dab",
+      "bytes": 37478595,
+      "locus": "A. G. Ellis vol. I, PDF 492 col. 960, PDF 412 col. 799. Catalogue description only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://clio.columbia.edu/catalog/13580045/marc_view",
+      "sha256": "8e3ac6545d0c09cfce5dcf0cf0f1997eee10f0140855deece6e7fce95ac2c5a6",
+      "bytes": 12478,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://openlibrary.org/books/OL44216393M.json",
+      "sha256": "6508bded2df895b847fd74bc164026b75229414727fe001dcb398edd0140d1f3",
+      "bytes": 2331,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28catalogue%20syriac%20books%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=100&output=json",
+      "sha256": "16f51b509b408528efd47f2b2e33315bedc5a20f0735db0f5ab52e3607bb20c4",
+      "bytes": 245,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/AAlexandrina-142162/142162_%D9%83%D8%AA%D8%A7%D8%A8_%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A3%D9%82%D8%AF%D8%A7%D8%B3_%D9%81%D9%8A_%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3_text.pdf",
+      "sha256": "2f5c2a40eaaf5ad2d3e34dd73cd183275ee60c51778ebfa8101ee59aec00ec7d",
+      "bytes": 9146730,
+      "locus": "Title and imprint, PDF 1. Beirut commentary by Yuwākīm Maṭrān, 1888. Excluded from the printed sequence.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/AAlexandrina-142162/142162_%D9%83%D8%AA%D8%A7%D8%A8_%D9%85%D9%86%D8%A7%D8%B1%D8%A9_%D8%A7%D9%84%D8%A3%D9%82%D8%AF%D8%A7%D8%B3_%D9%81%D9%8A_%D8%AA%D9%81%D8%B3%D9%8A%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D8%A7%D8%B3_djvu.txt",
+      "sha256": "ceb5ea51e4dcfd46a6fe9c9b298ac07d2c8881907e1676c1e41f36ce73c1cd4f",
+      "bytes": 627600,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://www.liturgia.it/content/addaicongress/studi/4Raes_fr.pdf",
+      "sha256": "9935772a92675918006640565971df15fc48c3393f81ac38cdbeee65057d57ea",
+      "bytes": 1077879,
+      "locus": "PDF 1, printed pp. 486–487. Manuscript examples of sanctificavit on p. 487 concern Thomas. They supply no readings for John or the Twelve Apostles at Qozhaya.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://www.abebooks.co.uk/Maronite-Liturgy-KTOBO-D-QURBONO-AYK-YODO/30253403147/bd",
+      "sha256": "29af5c907776ef45a01c2a682705096bda07346e8e92bd4ad555c17378ca35fd",
+      "bytes": 288472,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30253403147",
+      "sha256": "a06dc4262fbdc058dd5bb495d63890a364c3ed48f70b3a804959a6e66acc8b26",
+      "bytes": 281195,
+      "locus": "Item 30253403147. Publication and seller description, three image URLs. Only the photographs support Syriac readings.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://www.zvab.com/servlet/BookDetailsPL?bi=30253403147",
+      "sha256": "6d6a4ab1db90855085c24f9eb77caddbf9fc146a40557f0bd278f9a809561630",
+      "bytes": 290092,
+      "locus": "Catalogue or search control only.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147.jpg",
+      "sha256": "6ab588f7cc28ccb5e294f2f48bd41e7bf2febee38aa9aae2d90cf52c13600cee",
+      "bytes": 1912534,
+      "locus": "John, running heads and both institution narratives. See observations.",
+      "retention": "Inspection only. Keep the photograph with the disposable research material. No redistribution proposed."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147_2.jpg",
+      "sha256": "56ce920a6f8daee47df4ca1c7ee4cce1fd54f05bf6e32ceac392aee889aeb9ac",
+      "bytes": 2003318,
+      "locus": "Two-line title. No visible printed date.",
+      "retention": "Inspection only. Keep the photograph with the disposable research material. No redistribution proposed."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147_3.jpg",
+      "sha256": "bc7489227e3fef1b77f5bc4d96eec820fc9e53a197b7da695a6340a70f80a891",
+      "bytes": 1937793,
+      "locus": "Colophon ll. 7 and 14. Place and date, counted from first full line beneath the page number.",
+      "retention": "Inspection only. Keep the photograph with the disposable research material. No redistribution proposed."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neGV7eQ5f/full/max/0/default.jpg",
+      "sha256": "99b122951f638405ecc8ae7e736cf1844d4f26bc5c5bbed16c4236b4532bc3aa",
+      "bytes": 1262313,
+      "locus": "Vienna canvas 156, p. 209, red heading of John.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neGG2ajo7/full/max/0/default.jpg",
+      "sha256": "6bc4b59b1c2d04cd6f5ca8525343a6092ee5a04a4e83317373cda1911f8d62f9",
+      "bytes": 1194953,
+      "locus": "Neighbouring page for orientation in the John sequence. No further textual claim.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neG9V3ueq/full/max/0/default.jpg",
+      "sha256": "7cbd059008da9852a7bc6f46361dba0f8051d9f30c6a94194463afbe29726299",
+      "bytes": 1331256,
+      "locus": "Neighbouring page for orientation in the John sequence. No further textual claim.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neG2wX5WZ/full/max/0/default.jpg",
+      "sha256": "5c2607c94da416608d643bf009ec12c7bbf1b951b22805a00403f4ebb44cfc6c",
+      "bytes": 1438095,
+      "locus": "Vienna canvas 152, p. 213, third black line below engraving.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neFvPzFNH/full/max/0/default.jpg",
+      "sha256": "096c667cbd11c47bf98dbf6e9a1ceedb5363921e0538e86cbac2c760b73feea4",
+      "bytes": 1344350,
+      "locus": "Vienna canvas 151, p. 214, second black line and post-cup continuation.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neForTRE1/full/max/0/default.jpg",
+      "sha256": "f98ca1779c35f085a9d1ec9674d6b50892c025b7ea6f4ba38aea99bec48f92b8",
+      "bytes": 1238102,
+      "locus": "Neighbouring page for orientation in the John sequence. No further textual claim.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndmwaAPys/full/max/0/default.jpg",
+      "sha256": "69c50a883b96ef1623b4d33e1584af9dce30d82dccb4b9ee8e0764a4e0c2ddba",
+      "bytes": 1386937,
+      "locus": "Neighbouring page for orientation in the John sequence. No further textual claim.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndmq2dZqb/full/max/0/default.jpg",
+      "sha256": "565dd17f4811567455bd3c59908ce077db66c88a2700482b5112b60ff559d725",
+      "bytes": 1243039,
+      "locus": "Neighbouring page for orientation in the John sequence. No further textual claim.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/b29353233/b29353233.pdf",
+      "sha256": "254f7d21b44436bdbac565b6f932d9e38d6ef8a062d9a8d944957e1a5d607ef0",
+      "bytes": 46643304,
+      "locus": "P. lvii (PDF 59), (3) Maronite, Ordo communis. Verified title attribution.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_5Eqy8WGF9aQC/bub_gb_5Eqy8WGF9aQC.pdf",
+      "sha256": "dbab3b5b32f51018a1b6bcaf2674e1ffe4958ac151ed12fe746c44b1184d83b1",
+      "bytes": 16323194,
+      "locus": "John, PDF 105 and 108–109 (printed 77 and 80–81). PDF 127 used as a check on pagination only.",
+      "retention": "Use the existing acquisition. No additional images proposed for release."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/ABO_+Z221480402",
+      "sha256": "4a6c3c9a869a6af572aa32e6411fd8acae2769a4db066a4ff3e8a4fa18489838",
+      "bytes": 798433,
+      "locus": "IIIF manifest for the canvases listed separately. Descending reading order.",
+      "retention": "Use the existing acquisition. No additional images proposed for release."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "sha256": "5b0fbb003b4e8deb29c7f2a785a51494a7afd83135e25537f942595ec26f1594",
+      "bytes": 67659959,
+      "locus": "Retained Bonn Part 2 only. Read John on local 69, 66 and 65 (whole PDF 292, 289 and 288). Link to record for the divided file.",
+      "retention": "Use the existing acquisition. No additional images proposed for release."
+    },
+    {
+      "url": "https://books.google.com/books?id=P0k8AQAAMAAJ&pg=PA38",
+      "sha256": "ca7f8d66265712c33bd2be6284d8eac43c5b23629873e5057792c1d55a15c5e2",
+      "bytes": 38267,
+      "locus": "Dib, Étude sur la liturgie maronite, p. 38. Public viewer record.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    },
+    {
+      "url": "https://books.google.com/books?id=P0k8AQAAMAAJ&pg=PA38",
+      "sha256": "2c6a20e135ce779d181209ed41a2633b332474983cd7d218169306c31a4eb741",
+      "bytes": 61785,
+      "locus": "Dib, printed p. 38, paragraph on the four Qozhaya editions and note 1. Page image linked from the viewer.",
+      "retention": "Disposable research copy. Retain the digest and locator for verification only."
+    }
+  ]
+}

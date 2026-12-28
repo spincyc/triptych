@@ -280,7 +280,7 @@
       "title": "Missale iuxta ritum fratrum ordinis Praedicatorum, Venice, Sessa and Baretio, 1596. Vienna, Österreichische Nationalbibliothek, 22.B.8 ALT PRUNK",
       "url": "https://data.onb.ac.at/rep/10885EE6",
       "kind": "primary-book",
-      "inspection": "ÖNB IIIF manifest 10885EE6, 604 images. Two readers checked the title (5), Beccaria’s letter and the booksellers’ address (10–12), colophon (598), ff. 84r–85v (247–250) and ff. 110r–v (299–300). Also inspected the preliminary rubrics (33, 38, 48) and the end of Sunday VIII on f. 111r (301). On 28 December 2026 checked also the ablutions on image 55, Advent I on image 77 and the Canon at Simili modo and Unde et memores on image 241. Compared the adjacent Sundays on ff. 109v–111v, images 298–302.",
+      "inspection": "ÖNB IIIF manifest 10885EE6, 604 images. Two readers checked the title (5), Beccaria’s letter and the booksellers’ address (10–12), colophon (598), ff. 84r–85v (247–250) and ff. 110r–v (299–300). Also inspected the preliminary rubrics (33, 38, 48) and the end of Sunday VIII on f. 111r (301). On 28 December 2026 checked also the ablutions on image 55, Advent I on image 77 and the Canon at Simili modo and Unde et memores on image 241. Compared the adjacent Sundays on ff. 109v–111v, images 298–302. Checked the two Mementos and the close of Nobis quoque on ff. 79v and 82r–v, images 238 and 243–244.",
       "checked_on": "2026-12-28",
       "status": "inspected",
       "limitations": "The title and colophon give different dates. The selected passages leave the full relationship of the 1596 and 1600 settings open."
@@ -310,7 +310,7 @@
       "title": "Biblioteca Universitaria di Napoli, CFIE000180, Dominican missal, Venice, 1600",
       "url": "https://polosbn.bnnonline.it/SebinaOpac/Opac.do?q=BID:CFIE000180",
       "kind": "institutional-catalogue",
-      "inspection": "Checked the local record, shelfmark SALA 12 171 7, inventory SI 39526.",
+      "inspection": "Checked the local record, shelfmark SALA 12 171 7, inventory SI 39526, including its note on the binding and edges.",
       "checked_on": "2026-12-28",
       "status": "inspected",
       "limitations": "A location for further comparison. The catalogue supplies no reading of the Canon or the Sunday formularies."
@@ -364,6 +364,26 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The description gives 40 preliminary leaves. Amiet records 36 for the copy in Colmar. The cause of the difference is unknown."
+    },
+    {
+      "id": "western-orders-2026-12:src-dominican-1600-sbn",
+      "title": "Servizio bibliotecario nazionale, CFIE000180, Dominican missal, Venice, 1600",
+      "url": "https://opac.sbn.it/bid/CFIE000180",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the national record, digital links and copy notes for Florence, Naples and Palermo.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "The Florence scan is partial. The note for Palermo describes missing leaves. It supplies no readings."
+    },
+    {
+      "id": "western-orders-2026-12:src-dominican-1600-genoa",
+      "title": "Biblioteca Universitaria di Genova, Legature, 1.C.VIII.5",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/legature.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the entry for 1.C.VIII.5 on PDF page 30 and checked its shelfmark against the music catalogue, no. 301.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "The catalogue describes the binding and condition of the copy. It does not show the Canon or Sundays after Trinity."
     }
   ],
   "stages": [
@@ -421,7 +441,7 @@
         "western:dominican-1596-venice-sessa"
       ],
       "witness_label": "Venice, Sessa and Baretio, 1596. Vienna, Österreichische Nationalbibliothek, 22.B.8 ALT PRUNK.",
-      "summary": "Beccaria entrusted the revision to Paolo Castrucci. The Venice book gives a treatise on defects and illustrated directions for Mass. Suscepimus Deus still stands on Sunday VII after the octave of Trinity with Deus cuius providentia and Matthew 7. Largire nobis and Luke 16 belong to the next Sunday. The Canon already has deditque in the chalice narrative alongside the earlier postea quam.",
+      "summary": "Beccaria entrusted the revision to Paolo Castrucci. The Venice book gives a treatise on defects and illustrated directions for Mass. Suscepimus Deus still stands on Sunday VII after the octave of Trinity with Deus cuius providentia and Matthew 7. Largire nobis and Luke 16 belong to the next Sunday. The Canon already has deditque in the chalice narrative alongside the earlier postea quam. The Canon prints two places for names in the Memento for the living and one in the Memento for the dead.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -488,6 +508,16 @@
           "source_id": "western-orders-2026-12:src-dominican-1596-onb",
           "locus": "Venice 1596, f. 81r, ÖNB image 241.",
           "claim": "The chalice narrative retains postea quam and has deditque. Unde et memores still reads nos tui servi."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 110v–111v, ÖNB images 300–302.",
+          "claim": "Ecce Deus on VIII has Iustitiae Domini and Primum quaerite with Suscipe munera and Sit nobis. Dum clamarem on IX has Concede nobis haec quaesumus Domine frequentare and Tui nobis Domine."
         }
       ],
       "limitations": "The Florence images of the 1600 printing allow a comparison at Advent I. They do not show how that printing arranged the Sundays after Trinity or set the Canon.",
@@ -548,7 +578,7 @@
         {
           "source_id": "western-orders-2026-12:src-dominican-1600-naples",
           "locus": "CFIE000180, Biblioteca Universitaria di Napoli, inventory SI 39526.",
-          "claim": "The Naples catalogue locates a copy at SALA 12 171 7. It reports 18 preliminary and 300 numbered leaves. Its signature formula appears corrupt."
+          "claim": "The Naples catalogue locates a copy at SALA 12 171 7. The volume has a parchment binding and red edges. The record reports 18 preliminary and 300 numbered leaves. Its signature formula appears corrupt."
         },
         {
           "source_id": "western-orders-2026-12:src-amiet-missels",
@@ -564,6 +594,16 @@
           "source_id": "western-orders-2026-12:src-dominican-acts-v",
           "locus": "Naples 1600, p. 393, Admonitiones 3.",
           "claim": "The chapter requires two ablutions after Communion, citing Genoa 1513 and rubrics recently printed at the beginning of missals. It gives no printer or year for these books."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1600-sbn",
+          "locus": "CFIE000180, copy note for Palermo, Biblioteca centrale della Regione siciliana Alberto Bombace.",
+          "claim": "The Palermo copy lacks the title and leaves c8 and Ll7. The national record links the partial Florence scan."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1600-genoa",
+          "locus": "PDF p. 30, 1.C.VIII.5.",
+          "claim": "The Genoa binding catalogue describes the restored copy in dark morocco with a Crucifixion on the front cover. It also gives 40 preliminary and 300 numbered leaves."
         }
       ],
       "limitations": "The selection omits the rest of Beccaria’s letter, the Canon and the Sundays after Trinity. The preliminary leaf counts of 18 in the Naples record, 36 for Colmar, 38 in EDIT16 and 40 for Genoa require physical verification before distinguishing issues.",
@@ -1653,7 +1693,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "In 1603 the collect, Gospel, Secret and prayer after Communion paired with Suscepimus Deus correspond to those of Ecce Deus on Sunday VIII in 1596. Romans 8 stays with Suscepimus Deus. The Communion Gustate et videte stays there too. The word order changes in the Secret. The Canon retains deditque but shortens postea quam and changes the word order in Unde et memores. On either side of Suscepimus Deus, Omnes gentes and Ecce Deus also keep their Epistles and take the collect and Gospel found one Mass later in the Venetian sequence.",
+      "summary": "In 1603 the collect, Gospel, Secret and prayer after Communion paired with Suscepimus Deus correspond to those of Ecce Deus on Sunday VIII in 1596. Romans 8 stays with Suscepimus Deus. The Communion Gustate et videte stays there too. The word order changes in the Secret. The Canon retains deditque but shortens postea quam and changes the word order in Unde et memores. On either side of Suscepimus Deus, Omnes gentes and Ecce Deus also keep their Epistles and take the collect and Gospel found one Mass later in the Venetian sequence. At Ecce Deus the Secret and prayer after Communion also correspond to those of the next Venetian Mass, with changes in wording. Both 1603 settings print two places for names in the Memento for the dead and omit the Amen before Per quem.",
       "components": [
         "propers",
         "calendar",
@@ -1775,6 +1815,63 @@
               "claim": "Sunday V pairs Omnes gentes and Romans 6 with Deus cuius providentia and Matthew 7. VI has Largire nobis and Luke 16. VII pairs Ecce Deus and 1 Corinthians 10 with Pateant aures and Luke 19."
             }
           ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The Memento for the dead prints N. after in somno pacis.",
+          "after": "The Memento for the dead prints N. & N. there, as already found for the living in 1596.",
+          "locus_before": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "locus_after": "Rome 1603, Munich, pp. 195 and 198, BSB images 265 and 268.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+              "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich, pp. 195 and 198, BSB images 265 and 268.",
+              "claim": "The book prints N. & N. in both Mementos. Nobis quoque has et omnibus Sanctis tuis and passes from Per Christum Dominum nostrum to Per quem without Amen."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Nobis quoque has et cum omnibus Sanctis tuis and closes with Amen.",
+          "after": "Nobis quoque has et omnibus Sanctis tuis and passes to Per quem without Amen.",
+          "locus_before": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "locus_after": "Rome 1603, Munich, pp. 195 and 198, BSB images 265 and 268.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+              "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich, pp. 195 and 198, BSB images 265 and 268.",
+              "claim": "The book prints N. & N. in both Mementos. Nobis quoque has et omnibus Sanctis tuis and passes from Per Christum Dominum nostrum to Per quem without Amen."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "Ecce Deus has Suscipe munera and Sit nobis. The next Sunday has Concede nobis haec quaesumus Domine frequentare and Tui nobis Domine.",
+          "after": "Ecce Deus now has Concede nobis quaesumus Domine haec digne frequentare and Tui nobis quaesumus Domine. Its offertory Iustitiae Domini and Communion Primum quaerite stay in place.",
+          "locus_before": "Venice 1596, ff. 110v–111v, ÖNB images 300–302.",
+          "locus_after": "Rome 1603, Munich, pp. 264–266, BSB images 334–336.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 110v–111v, ÖNB images 300–302.",
+              "claim": "Ecce Deus on VIII has Iustitiae Domini and Primum quaerite with Suscipe munera and Sit nobis. Dum clamarem on IX has Concede nobis haec quaesumus Domine frequentare and Tui nobis Domine."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich, pp. 264–266, BSB images 334–336.",
+              "claim": "Ecce Deus on VII retains Iustitiae Domini and Primum quaerite. Its Secret reads Concede nobis quaesumus Domine haec digne frequentare. The prayer after Communion opens Tui nobis quaesumus Domine."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1867,9 +1964,39 @@
           "source_id": "latin-uses:dom1603",
           "locus": "Rome 1603, pp. 262–266, BSB images 332–336.",
           "claim": "Sunday V pairs Omnes gentes and Romans 6 with Deus cuius providentia and Matthew 7. VI has Largire nobis and Luke 16. VII pairs Ecce Deus and 1 Corinthians 10 with Pateant aures and Luke 19."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, Munich, pp. 195 and 198, BSB images 265 and 268.",
+          "claim": "The book prints N. & N. in both Mementos. Nobis quoque has et omnibus Sanctis tuis and passes from Per Christum Dominum nostrum to Per quem without Amen."
+        },
+        {
+          "source_id": "latin-uses:dom1603-regensburg",
+          "locus": "Regensburg, pp. 173–176 and 179, images 233–236 and 239.",
+          "claim": "Both Mementos print N. & N. The chalice narrative has post quam and deditque. Unde et memores reads nos servi tui. Nobis quoque has et omnibus Sanctis tuis and no Amen before Per quem. Domine Iesu Christe reads a cunctis iniquitatibus."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 110v–111v, ÖNB images 300–302.",
+          "claim": "Ecce Deus on VIII has Iustitiae Domini and Primum quaerite with Suscipe munera and Sit nobis. Dum clamarem on IX has Concede nobis haec quaesumus Domine frequentare and Tui nobis Domine."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, Munich, pp. 264–266, BSB images 334–336.",
+          "claim": "Ecce Deus on VII retains Iustitiae Domini and Primum quaerite. Its Secret reads Concede nobis quaesumus Domine haec digne frequentare. The prayer after Communion opens Tui nobis quaesumus Domine."
+        },
+        {
+          "source_id": "latin-uses:dom1603-regensburg",
+          "locus": "Regensburg, pp. 227–229, images 287–289.",
+          "claim": "Sunday VI pairs Suscepimus Deus and Romans 8 with Largire nobis and Luke 16. The Secret and prayer after Communion end in print with Per. and Per Dominum. Sunday VII pairs Ecce Deus and 1 Corinthians 10 with Pateant aures and Luke 19. Its prayers include haec digne frequentare and Tui nobis quaesumus Domine."
         }
       ],
-      "limitations": "The exact first printing of this combination is unknown. The comparison of 1553 and 1603 also covers the heading, collect, Gospel and three prayers in the Order of Mass. The 1596 witness narrows the interval for these changes without identifying the source of the 1603 text. The four Florence images of Venice 1600 do not show these passages. The commission of 1601 calls for Gospel changes without specifying these Sundays.",
+      "limitations": "The exact first printing of this combination is unknown. The comparison of 1553 and 1603 also covers the heading, collect, Gospel and three prayers in the Order of Mass. The 1596 witness narrows the interval for these changes without identifying the source of the 1603 text. The four Florence images of Venice 1600 do not show these passages. The commission of 1601 calls for Gospel changes without specifying these Sundays. The number of printed initials does not determine how many names a priest commemorated.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -1980,7 +2107,7 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "In 1627 the water prayer has a longer ending and the handwashing has a rubric and the start of the psalm. The offering prayer changes word order. The list of days with a Creed also differs.",
+      "summary": "Where Pavia moves from De latere straight to the chalice offering, Lyon prints In nomine and Lavabo with a direction for two or three more verses. Lyon also places a te before Domine and prescribes the Creed for Bruno. All these readings appear in the Paris missal by 1603.",
       "components": [
         "ordinary",
         "rubrics"
@@ -1988,58 +2115,77 @@
       "changes": [
         {
           "component": "ordinary",
-          "before": "1561 Pavia Ordinary prints De latere for the water without a following In nomine Patris and omits a Lavabo prayer/rubric in the part that was read.",
-          "after": "1627 Lyon Ordinary adds In nomine Patris after the water formula and inserts a Lavabo with its accompanying rubric.",
-          "locus_before": "Pavia 1561, fols. 106v–107v (BSB bsb10197405 canvases 254–256)",
-          "locus_after": "Lyon 1627, printed pp. 203–205 (BSB bsb10496380 canvases 229–231)",
+          "before": "De latere ends at in remissionem peccatorum. The next rubric concerns offering the chalice.",
+          "after": "De latere continues with In nomine Patris through Amen before the washing rubric.",
+          "locus_before": "Pavia, f. 107v, BSB canvas 256, top right",
+          "locus_after": "Lyon, p. 204, BSB canvas 230, Quando mittit aquam",
           "evidence": [
             {
               "source_id": "latin-uses:carthusian1561",
-              "locus": "BSB bsb10197405 canvases 254–256 (fols. 106v–107v)",
-              "claim": "Inspected Ordinary sequence prints De latere without following In nomine Patris and without Lavabo."
+              "locus": "Pavia, f. 107v, BSB canvas 256, top right",
+              "claim": "De latere ends at in remissionem peccatorum. The next rubric concerns offering the chalice."
             },
             {
               "source_id": "latin-uses:carthusian1627",
-              "locus": "BSB bsb10496380 canvases 229–231 (printed pp. 203–205)",
-              "claim": "Inspected Ordinary sequence adds In nomine Patris after the water formula and prints Lavabo with rubric."
+              "locus": "Lyon, p. 204, BSB canvas 230, Quando mittit aquam",
+              "claim": "De latere continues with In nomine Patris through Amen before the washing rubric."
             }
           ]
         },
         {
           "component": "rubrics",
-          "before": "1561 Pavia Credo-day rubric excludes St. Bruno (alongside Stephen, Innocents, Benedict, Mary Magdalene, and Hugh) from feasts taking the Creed.",
-          "after": "1627 Lyon Credo-day rubric prescribes the Creed for St. Bruno and adds St. Joseph and St. Anne to the listed exceptions.",
-          "locus_before": "Pavia 1561, fols. 106v–107v (BSB bsb10197405 canvases 254–256)",
-          "locus_after": "Lyon 1627, printed pp. 203–205 (BSB bsb10496380 canvases 229–231)",
+          "before": "This offertory has no handwashing rubric or Lavabo verse.",
+          "after": "Lavabo runs through Ut audiam vocem laudis tuae. The rubric adds two or three further verses before the chalice offering.",
+          "locus_before": "Pavia, f. 107v, BSB canvas 256, water through Orate fratres",
+          "locus_after": "Lyon, p. 204, BSB canvas 230, Quando lavat manus",
           "evidence": [
             {
               "source_id": "latin-uses:carthusian1561",
-              "locus": "BSB bsb10197405 canvases 254–256",
-              "claim": "Credo rubric excludes St. Bruno."
+              "locus": "Pavia, f. 107v, BSB canvas 256, water through Orate fratres",
+              "claim": "This offertory has no handwashing rubric or Lavabo verse."
             },
             {
               "source_id": "latin-uses:carthusian1627",
-              "locus": "BSB bsb10496380 canvases 229–231",
-              "claim": "Credo rubric includes St. Bruno and adds St. Joseph and St. Anne to the exceptions."
+              "locus": "Lyon, p. 204, BSB canvas 230, Quando lavat manus",
+              "claim": "Lavabo runs through Ut audiam vocem laudis tuae. The rubric adds two or three further verses before the chalice offering."
             }
           ]
         },
         {
           "component": "ordinary",
-          "before": "In spiritu humilitatis has suscipiamur domine a te.",
-          "after": "The same petition reads suscipiamur a te Domine.",
-          "locus_before": "Pavia 1561, f. 107v, canvas 256",
-          "locus_after": "Lyon 1627, p. 204, canvas 230",
+          "before": "In spiritu reads et in animo contrito suscipiamur domine a te.",
+          "after": "The priest offers the chalice with et in animo contrito suscipiamur a te Domine. The cross with the chalice has a separate In nomine. Orate fratres pro me peccatore follows the incensation.",
+          "locus_before": "Pavia, f. 107v, BSB canvas 256, right column",
+          "locus_after": "Lyon, pp. 204–205, BSB canvases 230–231",
           "evidence": [
             {
               "source_id": "latin-uses:carthusian1561",
-              "locus": "Canvas 256, offering the chalice",
-              "claim": "The address to the Lord precedes a te."
+              "locus": "Pavia, f. 107v, BSB canvas 256, right column",
+              "claim": "In spiritu reads et in animo contrito suscipiamur domine a te."
             },
             {
               "source_id": "latin-uses:carthusian1627",
-              "locus": "Canvas 230, offering the chalice",
-              "claim": "The address to the Lord follows a te."
+              "locus": "Lyon, pp. 204–205, BSB canvases 230–231",
+              "claim": "The priest offers the chalice with et in animo contrito suscipiamur a te Domine. The cross with the chalice has a separate In nomine. Orate fratres pro me peccatore follows the incensation."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The Creed is said on Sundays. Bruno is among the exceptions to the rule for solemnities with candles. Joseph and Anne are absent from that list.",
+          "after": "Bruno takes the Creed. Joseph and Anne are among the exceptions unless the feast falls on Sunday.",
+          "locus_before": "Pavia, f. 106v, BSB canvas 254, right column",
+          "locus_after": "Lyon, p. 204, BSB canvas 230, left column",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, f. 106v, BSB canvas 254, right column",
+              "claim": "The Creed is said on Sundays. Bruno is among the exceptions to the rule for solemnities with candles. Joseph and Anne are absent from that list."
+            },
+            {
+              "source_id": "latin-uses:carthusian1627",
+              "locus": "Lyon, p. 204, BSB canvas 230, left column",
+              "claim": "Bruno takes the Creed. Joseph and Anne are among the exceptions unless the feast falls on Sunday."
             }
           ]
         }
@@ -2047,16 +2193,26 @@
       "evidence": [
         {
           "source_id": "latin-uses:carthusian1561",
-          "locus": "BSB bsb10197405 canvases 254–256",
-          "claim": "The Ordinary of 1561 and the rubric of the Credo, read on the image."
+          "locus": "Pavia, ff. 106v–107v, BSB canvases 254–256",
+          "claim": "Bruno is among the Creed exceptions. De latere ends at peccatorum and the offering has Domine a te."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris, Ordinarium, ch. XXVI §§18–21, ff. 80r–81v",
+          "claim": "The ordinal prescribes the Creed for Bruno, In nomine after the water and a te Domine at the offering. It calls for one or two verses after the Lavabo cue."
+        },
+        {
+          "source_id": "latin-uses:carthusian1603",
+          "locus": "Paris, missal, f. [92a]r–v, PA92-IA2 and PA92-IA3",
+          "claim": "The missal already has the later Creed exceptions, In nomine after De latere, the Lavabo text and direction for two or three further verses, and a te Domine."
         },
         {
           "source_id": "latin-uses:carthusian1627",
-          "locus": "BSB bsb10496380 canvases 229–231",
-          "claim": "The Ordinary and the rubric on the Credo of 1627 were read from images (seen again on 21 October 2026)."
+          "locus": "Lyon, pp. 204–205, BSB canvases 230–231",
+          "claim": "Lyon repeats those readings and directions."
         }
       ],
-      "limitations": "Only the pages of the Ordinary and the rubric on the Credo were read. The Ordinarium of 1582 and the Paris missal of 1603 lie between, and one or more of these changes may have come in before 1627. The checked offertories exclude the separate rubric on the Creed.",
+      "limitations": "The checked comparison covers only the two endpoint offertories. The Creed rubric and the two intervening books were read separately. These are dates of attestation. Neither the date of introduction nor an exemplar follows from the sequence.",
       "comparison_ids": [
         "carthusian-1561-1627-offertory"
       ],
@@ -3673,9 +3829,9 @@
       "id": "western-orders-2026-12:gap-dominican-1596-primary",
       "tradition_id": "dominican",
       "period": "1553–1969",
-      "missing": "The Canon, Communion prayers and pages for Suscepimus Deus in the Venice impression of 1600. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
-      "next_source": "Compare complete copies at Naples SALA 12 171 7, Genoa 1.C.VIII.5 or Colmar VIII/246. Check the preliminary gatherings, the Canon at Simili modo and Unde et memores, the Communion prayers and the Sundays after Trinity. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
-      "consequence": "The earlier arrangement is now attested in 1596 and the new combination in 1603. The intervening Venetian impression may narrow this interval further."
+      "missing": "The Canon, Communion prayers and pages for Suscepimus Deus and Ecce Deus in the Venice impression of 1600. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
+      "next_source": "Check Genoa 1.C.VIII.5 or Naples SALA 12 171 7 for the preliminary gatherings and the readings at both Mementos, Simili modo, Unde et memores, Nobis quoque and the Communion prayers. Compare the Gospels, Secrets and prayers after Communion beside Suscepimus Deus and Ecce Deus. Other leads are Colmar VIII/246 and the incomplete Palermo copy in SBN CFIE000180. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
+      "consequence": "Both checked Roman settings of 1603 agree on these Sunday pairings and the selected Canon readings. The placing of Venice 1600 between the earlier and later readings still depends on inspection of those leaves."
     },
     {
       "id": "western-orders-2026-12:gap-cistercian-1618-1951",

@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "dominican-1603-2026-12-28",
+  "title": "Two Roman settings of the Dominican Missal in 1603 and the missing Venetian readings of 1600",
+  "lane": "dominican-1603",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "dominican"
+  ],
+  "scope": "Selected Canon and Communion prayers and two Sundays after the octave of Trinity, from Venice 1596 to Rome 1604. The four Florence images define the limits of the intermediate evidence for Venice 1600. The search extends the earlier Dominican review of that book.",
+  "review_files": {
+    "research_packet_sha256": "14be94e3779f61ab43044bb9b47915611c6d9440903566b01747a507c1bf7c40",
+    "independent_review_sha256": "69857444ee91884290ea5ca87d0d1fb3e533686f51b51a0350a23ed9bc8ae833",
+    "prior_packet_sha256": "6c73da283c4fc8aa3ff5f9e45d2380cdca93e288cefbe6938fdfb32d7e38cffb",
+    "draft_sha256": {
+      "western-orders-2026-12.json": "ad650b9a1b3fc430fb3cfe6f9a7008e3cc96e8ebf5a83684453adc2bb315cd3b",
+      "latin-uses.json": "2ab66fce7fc8d6f25a7f40be6542f29d092f358162b26841972d1b458b99d7a2",
+      "western-collations-2026-12.json": "768875e5c188b41d3e88b65fee5a30dd0e39fbd6d8a2fec09587c1da3d183b53",
+      "timeline-suggestions.json": "927f337cb7a3eda6e02fa50edd61d7d6c3d1ecc1a23ebbee3d2a991800b8301a"
+    },
+    "array_hash_method": "SHA-256 of each proposed array, with UTF-8 JSON, sorted object keys, original array order, unescaped Unicode and no extra whitespace. The catalogue suggestions are hashed together as one object.",
+    "array_sha256": {
+      "western-orders-2026-12.json": {
+        "sources": "2c86ad1d2f6f2669d5c368ca196b3481606559fed31f614477eba53cdb847b54",
+        "stages": "9f7ba7cdfa938ed61b108d1d0938ecf2711a93d418f4691db759ecc832b07b18",
+        "gaps": "cb0b1e25b4607d8de4c579ade4481f071bf882e89c921b7af482649ba142a800",
+        "transitions": "fcfceb9ce10ec81398f55add8b52b9e11296ce9f450d2e4d258182aa6f877141"
+      },
+      "latin-uses.json": {
+        "sources": "bbe9cfc683f4ca1a454b6a37ae55e6cfa71a681b9699050814804453d2ea323a",
+        "stages": "64c2a96f0387d4530e9b3942fad4156b11c3f0328c26c464fbaaefb12865ffa1",
+        "transitions": "9281c18bc34aec68a87e903236c4d06cd7844fef1cb70d8db224d257e02ab76c",
+        "gaps": "25179449e9d990e1daf1d2cd2e3e98621e8583086e6b01dd197f3ff6651e2c4f"
+      },
+      "western-collations-2026-12.json": {
+        "sources": "70c0bcc6eb4bb4d8fb3308759653470db1341cb285109637c581693af13147e7"
+      },
+      "timeline-suggestions.json": {
+        "candidates": "d0b1ee0e070f5d0c938866e50cbdb12a1ba55e5c0a61db5cd7a459b6a75b1554"
+      }
+    }
+  },
+  "uses": [
+    {
+      "id": "dominican",
+      "candidate_id": "dominican-1603-rome-ciacconi",
+      "stage_id": "latin-uses:dominican-1603",
+      "finding": "Both dated settings of 1603 have the same selections in the Canon and Communion prayer and the same Sunday pairings at the checked places. Their printed prayer conclusions differ. Venice 1600 still lacks the necessary interior images.",
+      "disposition": "Add Regensburg as evidence for the existing Roman stage. Keep Munich as the source of its two registered texts. Retain the limited coverage of Venice 1600 and the qualified succession comparisons across it and from 1603 to 1604.",
+      "next_source": "Compare the Canon, Communion and Sunday formularies in Genoa 1.C.VIII.5 and Naples SALA 12 171 7. Check the remaining 1603 copies and evidence of priority between the two settings."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Web index, EDIT16, SBN, Italian holdings and BNCF",
+      "url": "https://opac.sbn.it/o/opac-api/title?id=CFIE000180&core=sbn",
+      "terms": [
+        "\"CFIE000180\" \"Missale\"",
+        "\"CNCE 38926\" \"Missale\"",
+        "\"Missale\" \"Beccaria\" \"1600\" \"Sessas\"",
+        "\"Missale\" \"Monteregali\" \"1600\" Sessa",
+        "site:books.google.it \"Missale\" \"Monteregali\" 1600 venetiis \"Sessas\""
+      ],
+      "outcome": "Catalogues and the four BNCF images. The national catalogue’s title photograph overlaps EDIT16. No scan of the target leaves located.",
+      "unexamined": "Physical copies and unindexed images. PAL local catalogue shell loaded. Its holding and digital resource requests returned 401. No authenticated requests made. Google Books API search did not return usable data."
+    },
+    {
+      "repository": "ARCA, BnF SRU and web discovery for Colmar, Spain and digitized collections",
+      "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.title%20all%20%22Missale%22%20and%20bib.date%20any%20%221600%22&maximumRecords=50",
+      "terms": [
+        "Colmar VIII/246",
+        "bib.title all \"Missale\" and bib.date any \"1600\"",
+        "\"Missale\" \"praedicatorum\" \"1600\" Beccaria banco de datos libro antiguo digitalizado España biblioteca valenciana",
+        "site:numeristral.fr \"Missale\" \"Venetiis\" praedicatorum"
+      ],
+      "outcome": "Colmar shelfmark attested by Amiet. No accessible interior located. BnF SRU returned Orléans only.",
+      "unexamined": "Variant identifiers and local uncatalogued holdings."
+    },
+    {
+      "repository": "Internet Archive advanced search, MDZ and ÖNB",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28missale%20OR%20missal%2A%20OR%20misale%29%20AND%20%28predicatorum%20OR%20praedicatorum%20OR%20domenicani%20OR%20beccaria%20OR%20Sessa%20OR%20Sessas%29%20AND%20year%3A%5B1590%20TO%201604%5D&fl[]=identifier&fl[]=title&fl[]=year&rows=100&output=json",
+      "terms": [
+        "title:(missale OR missal* OR misale) AND (predicatorum OR praedicatorum OR domenicani OR beccaria OR Sessa OR Sessas) AND year:[1590 TO 1604]",
+        "bsb11057591",
+        "bsb10164238",
+        "10885EE6"
+      ],
+      "outcome": "The IA response contained the Roman books of 1603 and 1604. The Munich and Regensburg digitizations cover two 1603 settings.",
+      "unexamined": "Other copies, non-matching titles and uninspected pages."
+    },
+    {
+      "repository": "Reichert, Acta, volumes V and VI",
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20XI%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20VI%29.pdf",
+      "terms": [
+        "Naples 1600, Admonitiones 3",
+        "Rome 1601, Commissiones 1"
+      ],
+      "outcome": "Neither provision assigns the Sunday pericopes nor specifies the Mementos.",
+      "unexamined": "Other chapter records, local directions, lost correspondence and printing contracts."
+    },
+    {
+      "repository": "Biblioteca Universitaria di Genova",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/legature.pdf",
+      "terms": [
+        "1.C.VIII.5",
+        "Missale",
+        "Sessa"
+      ],
+      "outcome": "The binding and music catalogues identify the same shelfmark. The music catalogue gives the Dominican entry as no. 301.",
+      "unexamined": "The volume itself, including its preliminary gatherings and the text of the Mass."
+    }
+  ],
+  "unavailable_urls": [
+    "https://api.cloud.sbn.it/gateway/opac-ws/risorse-digitali?bid=CFIE000180&cdPolo=PAL",
+    "https://api.cloud.sbn.it/gateway/opac-ws/posseduto?bid=CFIE000180&isil=IT-PA0064&withFascicoli=true&note=true&sedi=true&codPolo=PAL",
+    "https://www.googleapis.com/books/v1/volumes?q=intitle%3A%22Missale%22%20intitle%3A%22predicatorum%22%20%22Beccaria%22&maxResults=40"
+  ],
+  "versions": [
+    {
+      "id": "western-orders-2026-12:dominican-1596-castrucci",
+      "date_label": "1595 colophon; 1596 title page (Venice: Sessa & Baretio)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1596-venice-sessa"
+      ]
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1600-sessa",
+      "date_label": "1600, Venice, Giovanni Bernardo Sessa",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1600-venice-sessa"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1603-rome-ciacconi"
+      ]
+    },
+    {
+      "id": "latin-uses:dominican-1604",
+      "date_label": "1604",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:praedicatorum-xavierre-1604"
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "stage_id": "latin-uses:dominican-1603",
+      "source_id": "latin-uses:dom1603",
+      "copy": "Munich bsb10164238, 1603",
+      "coverage": "Registered Canon and Order of Mass. Selected propers checked on the images."
+    },
+    {
+      "stage_id": "latin-uses:dominican-1603",
+      "source_id": "latin-uses:dom1603-regensburg",
+      "copy": "Regensburg 999/2Liturg.22, bsb11057591, 1603",
+      "coverage": "Separate setting of the selected passages. The National Central Library of Rome scan bub_gb_jC65fvjqLnwC lacks a visible title and agrees in setting at the checked places. Its identity with the copy cited by Amiet remains open."
+    }
+  ],
+  "chapter_controls": [
+    {
+      "date_label": "Naples 1600",
+      "source_id": "western-orders-2026-12:src-dominican-acts-v",
+      "locus": "Reichert V p. 393, Admonitiones 3"
+    },
+    {
+      "date_label": "Rome 1601",
+      "source_id": "western-orders-2026-12:src-dominican-acts-vi",
+      "locus": "Reichert VI p. 30, Commissiones 1"
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "use": "dominican",
+      "dates": [
+        "1551 (Grenoble)",
+        "1562 (Bloomington, Munich and Paris)",
+        "1575 (Paris)",
+        "1579 (Lisbon)",
+        "1587 (Lyon)",
+        "1590 (Chicago and Rome)"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-amiet-missels"
+      ],
+      "finding": "Amiet p. 119 supplies earlier leads carried forward for the interval before 1596. Their readings remain unchecked here."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1600, Genoa 1.C.VIII.5",
+        "1600, Naples SALA 12 171 7, SI 39526",
+        "1600, Colmar VIII/246",
+        "1600, Palermo IT-PA0064"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-dominican-1600-genoa",
+        "western-orders-2026-12:src-genoa-music",
+        "western-orders-2026-12:src-dominican-1600-naples",
+        "western-orders-2026-12:src-amiet-missels",
+        "western-orders-2026-12:src-dominican-1600-sbn",
+        "western-orders-2026-12:src-dominican-1600-edit16"
+      ],
+      "finding": "No target leaves were located. The physical copies need comparison before differences in reported leaf counts can support a distinction between issues."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1603, Florence 10.P.2.12",
+        "1603, Paris B 860",
+        "1603, Rome 8.38.N.15"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-amiet-missels"
+      ],
+      "finding": "Amiet p. 119 provides further copy leads. Verify the setting and the exact provenance of the Rome scan. Neither chronological priority nor direct copying follows from the sample."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1921 Ordinarium",
+        "1923 altar missal",
+        "1969 Analecta Sacri Ordinis Fratrum Praedicatorum 39, pp. 250–251"
+      ],
+      "finding": "Later evidence remains outside this review. The historical Ordinarium and the altar missal require separate treatment."
+    }
+  ],
+  "placements": [
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed",
+      "comparison_ids": []
+    },
+    {
+      "transition": "latin-uses:dominican-1603-1604-witnesses",
+      "from_stage": "latin-uses:dominican-1603",
+      "to_stage": "latin-uses:dominican-1604",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": [
+        "dominican-1603-to-1604-canon",
+        "dominican-1603-1604-ordo-missae-praeparatio",
+        "dominican-1603-1604-ordo-missae-evangelium",
+        "dominican-1603-1604-ordo-missae-offertorium",
+        "dominican-1603-1604-ordo-missae-praefatio",
+        "dominican-1603-1604-ordo-missae-communio",
+        "dominican-1603-1604-ordo-missae-conclusio"
+      ]
+    }
+  ],
+  "proposed_records": {
+    "western-orders-2026-12.json": {
+      "sources": [
+        "western-orders-2026-12:src-dominican-1596-onb",
+        "western-orders-2026-12:src-dominican-1600-sbn",
+        "western-orders-2026-12:src-dominican-1600-genoa",
+        "western-orders-2026-12:src-dominican-1600-naples"
+      ],
+      "stages": [
+        "western-orders-2026-12:dominican-1600-sessa",
+        "western-orders-2026-12:dominican-1596-castrucci"
+      ],
+      "gaps": [
+        "western-orders-2026-12:gap-dominican-1596-primary"
+      ],
+      "transitions": [
+        "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+      ]
+    },
+    "latin-uses.json": {
+      "sources": [
+        "latin-uses:dom1603",
+        "latin-uses:dom1603-regensburg",
+        "latin-uses:dom1604"
+      ],
+      "stages": [
+        "latin-uses:dominican-1603",
+        "latin-uses:dominican-1604"
+      ],
+      "transitions": [
+        "latin-uses:dominican-1603-1604-witnesses"
+      ],
+      "gaps": [
+        "latin-uses:dominican-intermediates"
+      ]
+    },
+    "western-collations-2026-12.json": {
+      "sources": [
+        "western-collations-2026-12:ordo-dominican-1603"
+      ]
+    },
+    "timeline-suggestions.json": [
+      "dominican-1596-venice-sessa",
+      "dominican-1603-rome-ciacconi"
+    ]
+  },
+  "storage": "Keep the public routes, loci and digests in the receipt. The working scans, catalogue responses, drafts, research packet and independent review remain disposable. This review adds no distributed scan or native transcription.",
+  "acquisitions": [
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490&azione=readBook",
+      "locus": "BNCF0003289490, image list, sequences 1–4",
+      "sha256": "cb07b18b6716a2ca022caaf2e2234189c36dec201b44a2a83b197665456cce88",
+      "byte_size": 1167
+    },
+    {
+      "url": "https://public-api.prod.os01.ocp.cineca.it/api/v1/apipublic/resource/9E5C7CD2A3AB4AEFB670F9A59AB5EDDC/manifest/087B91EB9B534CB2BA9CB5B0E7E056B3",
+      "locus": "CFIE000180, ICCU photograph manifest",
+      "sha256": "6bac2c1581b9684f9183b240bb730346b8f01a67fc7e13a15a42fd8997a2614d",
+      "byte_size": 3374
+    },
+    {
+      "url": "https://opac.sbn.it/o/opac-api/title?id=CFIE000180&core=sbn",
+      "locus": "CFIE000180, description, digital links and holdings",
+      "sha256": "b06dceaf07ad44e3c266da91940d75ba7d62430fbf93d167291a7c97389e4637",
+      "byte_size": 14128
+    },
+    {
+      "url": "https://polosbn.bnnonline.it/SebinaOpac/Opac.do?q=BID:CFIE000180",
+      "locus": "Biblioteca Universitaria di Napoli, SI 39526, SALA 12 171 7",
+      "sha256": "e20d0652b638a2c2a94f06fa203f9fe96be88cdbe4cb9d89654dd54153f76376",
+      "byte_size": 158693
+    },
+    {
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/legature.pdf",
+      "locus": "Genoa binding catalogue, PDF 30, entry 1.C.VIII.5",
+      "sha256": "4bfc7cf6dfcd6510afb3b07025cc7040f49ed49c01415a2baa164a4d5f806c2a",
+      "byte_size": 4654683
+    },
+    {
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/Manoscritti_musicali.pdf",
+      "locus": "Genoa music catalogue, PDF 112, no. 301, 1.C.VIII.5",
+      "sha256": "8472e19163e40277d69a6c7dea453008bc1a2d7af048e98d3ff456dd86c7a07d",
+      "byte_size": 782572
+    },
+    {
+      "url": "https://media.churchmusicassociation.org/dominican/Studies/amiet-missels_et_breviaires_imprimes-1990.pdf",
+      "locus": "Amiet, PDF 4, p. 119, nos. 1857 B and 1859",
+      "sha256": "b288cfc32be336c8eb47db084e06177bdadd9a4c1dd09ccaf4a635c0862abdfe",
+      "byte_size": 9136029
+    },
+    {
+      "url": "https://arca.irht.cnrs.fr/search?search%5Binput%5D=Colmar%20VIII%2F246&search%5Btype%5D=manuscripts",
+      "locus": "ARCA free search for Colmar VIII/246",
+      "sha256": "b556588b49c9648b45b79f3c3f07f9612695cf5c63b3d365e2092d28bade379d",
+      "byte_size": 23307
+    },
+    {
+      "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.title%20all%20%22Missale%22%20and%20bib.date%20any%20%221600%22&maximumRecords=50",
+      "locus": "Catalogue général, SRU query, title Missale and date 1600",
+      "sha256": "3593793f88bf1272bdf69567a2148e259f3e306fe19666f18c93075775beeac5",
+      "byte_size": 6389
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28missale%20OR%20missal%2A%20OR%20misale%29%20AND%20%28predicatorum%20OR%20praedicatorum%20OR%20domenicani%20OR%20beccaria%20OR%20Sessa%20OR%20Sessas%29%20AND%20year%3A%5B1590%20TO%201604%5D&fl[]=identifier&fl[]=title&fl[]=year&rows=100&output=json",
+      "locus": "Internet Archive advanced search, title and name variants, 1590–1604",
+      "sha256": "0a93ca17ab6dfecefb0f9fb4d043773aa7dd9c7f66f3b41e95ad89612621567a",
+      "byte_size": 1192
+    },
+    {
+      "url": "https://archive.org/metadata/bub_gb_jC65fvjqLnwC",
+      "locus": "bub_gb_jC65fvjqLnwC, metadata, contributor and extent",
+      "sha256": "7334b3cf764f972854c0c64a1eacfb6c90ea4dbf95a1faeb8b757528514efa32",
+      "byte_size": 113976
+    },
+    {
+      "url": "https://cloud.sbn.it/opac/PAL/dettaglio/documento/CFIE000180",
+      "locus": "SBNCloud, PAL/CFIE000180",
+      "sha256": "917c0c221ec48964fad0ec0cc3405e4702e5f2acd69ff5404901a33036711ae3",
+      "byte_size": 1610
+    },
+    {
+      "url": "https://www.bibliotecauniversitaria.ge.it/collezioni/raccolte/materiali-speciali/manoscritti-edizioni-musicali.html",
+      "locus": "Manoscritti e edizioni musicali, collection overview",
+      "sha256": "29ab30755838a2c4e43d8ca01ca57273030d3b6e8a4b527bde96a0669ebbd439",
+      "byte_size": 55841
+    },
+    {
+      "url": "https://dominicains.colmar.fr/collections/",
+      "locus": "Bibliothèque des Dominicains de Colmar, Les collections",
+      "sha256": "7b422d4894277f5c31b7e9f8a6daa2ac29279c70f5b2a0b18c1a572b3fc3aa67",
+      "byte_size": 60804
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289491&azione=showImg&sequence=1",
+      "locus": "Title, BNCF0003289491",
+      "sha256": "86a8d0b1819e92b9004c6b52a0b87c0306430cde089647f4d03cc8a4155b29a7",
+      "byte_size": 410087
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289492&azione=showImg&sequence=2",
+      "locus": "Signature ✠2, BNCF0003289492",
+      "sha256": "205534d77896264a371e10842aca75f9e4650e6807e476880d30c481d2eff8e9",
+      "byte_size": 313532
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289493&azione=showImg&sequence=3",
+      "locus": "Signature A, BNCF0003289493",
+      "sha256": "3411bea7276c690b882298263c9df250a4564e503388b5ad8b7168ea79741913",
+      "byte_size": 258761
+    },
+    {
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289494&azione=showImg&sequence=4",
+      "locus": "Colophon after Good Friday Passion, BNCF0003289494",
+      "sha256": "848c67e79289cc0911ee6067bba91b80d6ce81e93b150d6e836d05e757500c82",
+      "byte_size": 223220
+    },
+    {
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/title?id=CNCE038926",
+      "locus": "EDIT16 CNCE 38926",
+      "sha256": "7c63ede806b30718b3cfc25b2c07778fc621765b72360a1e949e65b2078d5310",
+      "byte_size": 8549
+    },
+    {
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/detail-search-biblios?id=CNCE038926&bib_stato=ITALIANA&detail=full",
+      "locus": "EDIT16 holdings",
+      "sha256": "e15234a6b4573a2e2e9e846f33478fb02f35d3c261cd00a27d81e0518d49fd7f",
+      "byte_size": 1451
+    },
+    {
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20X%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20V%29.pdf",
+      "locus": "Reichert, vol. V, p. 393, PDF 407, Naples 1600, Admonitiones 3",
+      "sha256": "38a8fbf95a827e9d63e7612e3cc27eac3cfc1467c22215e7b26236a49b96cc50",
+      "byte_size": 26962771
+    },
+    {
+      "url": "https://www.traditio-op.org/Historica/Monumenta%20Ordinis%20Fratrum%20Praedicatorum%20Historica%2C%20Tomus%20XI%2C%20Reichert.%20%28Acta%20Capitulorum%20Generalium%2C%20Vol%20VI%29.pdf",
+      "locus": "Reichert, vol. VI, p. 30, PDF 44, Rome 1601, Commissiones 1",
+      "sha256": "02ef9b8348fc77979fc79b979dbd0ef9e430b475acabfb2a9a489c1f83a65f84",
+      "byte_size": 25091452
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6",
+      "locus": "ÖNB manifest 10885EE6",
+      "sha256": "fbf244a979590a705796278f41be6f4fa39e9a15118d1302ef5471b8d5896be6",
+      "byte_size": 1109412
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4ppkpLNzTs/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 238",
+      "sha256": "711cd72ab8b2eeb49ceedf1540ea508df687e49db4c08738c0357f0d359f1ec8",
+      "byte_size": 529264
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqEuhjfzZ/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 241",
+      "sha256": "b4d44b5e256634dc022721e2d545bc854b8b3f4f6487fd8bc931810d38756bb1",
+      "byte_size": 535801
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqF8noLH7/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 243",
+      "sha256": "de45c6b991f3807b85a9e0ed2ed692b1a7d7dcbb4fcdb8879c6b4c2a65c1a3b1",
+      "byte_size": 529865
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqFFLLARP/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 244",
+      "sha256": "825c25d64db07c95a29ffcdb8d9b3fd3df24ca0bf98ce0bfffc8e1c914bc9112",
+      "byte_size": 529797
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pskDvNmms/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 299",
+      "sha256": "77f257a0caf1cb9e95a6139524099b1b052d76a0dc5b5605a0d07a159a9e4358",
+      "byte_size": 660309
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzj8winth/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 300",
+      "sha256": "3ec7df3657e0ee6aa1095c8968e922040e505bc350a8a26f2a96a43a0ae384db",
+      "byte_size": 655822
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzjFVFd2y/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 301",
+      "sha256": "0b0af780ea2441ad6912d0ceb415b7f99ca5a712b3c53bdfbe43cfb7192987b1",
+      "byte_size": 666847
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzjN2nTBF/full/1250,/0/default.jpg",
+      "locus": "Venice 1596, ÖNB image 302",
+      "sha256": "bc648ecd518825241a6ce2dcb31567869a86ee231463a71dfaefc9b5b1241740",
+      "byte_size": 652746
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00265/full/1750,/0/default.jpg",
+      "locus": "Munich 1603, image 265",
+      "sha256": "4dc87c7266e59a3d9129f7a44cb6fa8ec575aee910374dfe71776387bd8a5d36",
+      "byte_size": 707003
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00266/full/1750,/0/default.jpg",
+      "locus": "Munich 1603, image 266",
+      "sha256": "3a18f47cafcced8312e8bd1d16178b06a9a70bc9a16dcc3a2d2494afb11250b3",
+      "byte_size": 703732
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00267/full/1750,/0/default.jpg",
+      "locus": "Munich 1603, image 267",
+      "sha256": "d04de1f5ca84c4e4d6e9689a4fb7fe9fe8b9b667b5c6dcf1168fd8f8ef9e38f4",
+      "byte_size": 745297
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00268/full/1750,/0/default.jpg",
+      "locus": "Munich 1603, image 268",
+      "sha256": "ce691c2d9038b5698a2dd7848e9a74e987952cf0142118f53a41de6c67d294a0",
+      "byte_size": 753204
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00271/full/1200,/0/default.jpg",
+      "locus": "Munich 1603, image 271",
+      "sha256": "5fcec8d4a9feba9b1c3d07b94579ece6743aa349974137e804eff81577e0f0ef",
+      "byte_size": 463599
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00333/full/1500,/0/default.jpg",
+      "locus": "Munich 1603, image 333",
+      "sha256": "e2a71147fe8a7fb9c9c093f0ba666f5ce566c8907ec7c381612bf5b8bcbdc723",
+      "byte_size": 649770
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00334/full/1500,/0/default.jpg",
+      "locus": "Munich 1603, image 334",
+      "sha256": "38d034dedd1feda5a721b1169f63f81113e9fcf4468b43c0fd392494690c8e30",
+      "byte_size": 654268
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00335/full/1500,/0/default.jpg",
+      "locus": "Munich 1603, image 335",
+      "sha256": "be91574fd1ba5841071522134f58de7ab0cfac41e268c844d4369012adcda029",
+      "byte_size": 675520
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00336/full/1500,/0/default.jpg",
+      "locus": "Munich 1603, image 336",
+      "sha256": "d080b08c90f2e04f2cf081d8c4ede679ecaf9602cacf3459eba4bad186f2f4ff",
+      "byte_size": 664831
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11057591/manifest",
+      "locus": "BSB bsb11057591, metadata and canvas labels",
+      "sha256": "f26d4bf258f8502b12bd79db006c8dd3d50cda4249716c53cf0f918194ad6957",
+      "byte_size": 599732
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00003/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 3",
+      "sha256": "fc031ff6fb14d371a5f212025dfbad34a76d967b0bc8e9645d7be8d13a3abb9f",
+      "byte_size": 784019
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00007/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 7",
+      "sha256": "2dc2d964d94b80a03a14c6b0518df41ed682d5fa6b496185e393b0a342cf71a2",
+      "byte_size": 802737
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00233/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 233",
+      "sha256": "c8d8da255b491ba64675cfb6159c4f4e16201df3d595c086158a6f535d3ce7a5",
+      "byte_size": 713330
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00234/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 234",
+      "sha256": "3af29c3fc0af21c33c8f6b5997e0ff80146728069676cab807bf2fce48f9adf3",
+      "byte_size": 753478
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00235/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 235",
+      "sha256": "3221c4fa27af54061c3e8ed20b40166d5ec5e0641f98cacb3739243abf02faaf",
+      "byte_size": 751512
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00236/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 236",
+      "sha256": "45f534160414e2209be2414882ff0c1baea53b4a6d1b86ff348ce83d2fdb07f9",
+      "byte_size": 759199
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00238/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 238",
+      "sha256": "c00bdc20332fcbe141bc22c6e985e8f9e43fddff3a06b3d1d3f8f0d995365705",
+      "byte_size": 783926
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00239/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 239",
+      "sha256": "1896d613c7508335513029597128c8dcfa7b5e9dcfa5a8f23daf95a6f73e1cc9",
+      "byte_size": 794153
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00286/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 286",
+      "sha256": "db8ba5f2f6e8b5825ecefbca4c36be79639169f78a0e36d5dd079ba2f24f570c",
+      "byte_size": 788389
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00287/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 287",
+      "sha256": "d9e8797ec160571fd8306c521d7ed818f74f64db7ac086c2b4d946aef3395be2",
+      "byte_size": 785551
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00288/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 288",
+      "sha256": "1e303677d1fd242f93e481ed61ed1bbe87995c39acd6c807c813db93e45901cd",
+      "byte_size": 809662
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00289/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 289",
+      "sha256": "8df530bb712ca068cd83d283d981567944bec1cf9a42ffd18366bc62e620e654",
+      "byte_size": 794099
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00290/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 290",
+      "sha256": "448dface00cc0e815492e137fee5965e695d718a95f4c90bd280dc495af582f6",
+      "byte_size": 832837
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00322/full/1650,/0/default.jpg",
+      "locus": "Regensburg 1603, MDZ image 322",
+      "sha256": "c8359c11ce2b9f633f609adb6407b6369d131be05e3a5804badcc6bc9e35b1c1",
+      "byte_size": 577555
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_jC65fvjqLnwC/bub_gb_jC65fvjqLnwC.pdf",
+      "locus": "PDF 242–245, 247–248 and 295–299. Printed pp. 173–176, 178–179 and 226–230.",
+      "sha256": "bbf1900ff011a9a98420c76268a341471cdaafc5550590b955c6e9383d60f97a",
+      "byte_size": 63889040
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_lefoIUlq2sgC/bub_gb_lefoIUlq2sgC.pdf",
+      "locus": "PDF 247–249, 253 and 314–316. Printed pp. 183–185, 189 and 238–240.",
+      "sha256": "7e7d61dbc7b45a53d7c16cd1e86d3a8f301dba8158e0c8441b00e69a5ff01eaf",
+      "byte_size": 66629552
+    }
+  ],
+  "independent_review": {
+    "reviewer": "Independent AI reader of the Dominican printed witnesses, catalogues and chapter acts",
+    "checked_on": "2026-12-28",
+    "verdict_sha256": "69857444ee91884290ea5ca87d0d1fb3e533686f51b51a0350a23ed9bc8ae833",
+    "scope": "Independent reading of the four Florence frames, selected Vienna, Munich and Regensburg plates, both Rome scans at the specified passages and the two chapter acts. Checked the copy descriptions and image lists, all 57 acquisition sizes and hashes, and the four drafts against the proposed placements. Checked the draft fields, cited sources, progression, comparison IDs and text bindings. All nine proposed arrays and both catalogue fields match the integrated records. Earlier inspections outside these passages remain with the previous reviews.",
+    "reconciliation": "My expected list was four existing publications in the Dominican row, with two Roman settings to distinguish at 1603 and the 1600 interior still unlocated. The three dossiers supply eight sources, four stages, two succession comparisons and two gaps. Three sources add direct routes to SBN, Genoa and Regensburg. The two catalogue suggestions refine existing descriptions. The selected pages support the three additional changes between 1596 and 1603. The later transition retains one Communion variant and seven existing comparison links. The evidence warrants no new stage, text binding or increase in the certainty of parentage. I corrected the Florence shelfmark for an unresolved 1603 lead in this receipt.",
+    "findings": {
+      "venice_1600": "The Florence list contains four frames. I find the 1595 reform date on the title, MDC on both title and colophon, the opening of Beccaria’s address through Pauli with Castrucij as catchword, and Advent I through the opening of Romans 13. None shows the Canon, Communion prayers or the two Sundays at issue. The title photograph linked by SBN supplies no further interior text.",
+      "copies": "The Naples catalogue identifies a parchment binding with red edges. The Genoa description records restored dark morocco and a gilt Crucifixion. At shelfmark 1.C.VIII.5 the binding catalogue on PDF p. 30 refers to no. 302. I find this Dominican book at no. 301 on PDF p. 112 of the music catalogue. No. 302 describes a Mozarabic book. The shelfmark resolves the discrepancy. The reported preliminary counts of 18 at Naples, 36 for Colmar in Amiet, 38 in EDIT16 and 40 for Genoa require inspection of the gatherings. SBN describes the Palermo copy as lacking its title, c8 and Ll7.",
+      "canon": "ÖNB 10885EE6 images 238, 241 and 243–244 show two name prompts for the living and one for the dead. At the chalice I read postea quam and deditque. Unde et memores has nos tui servi. Nobis quoque includes cum before omnibus Sanctis tuis and ends in Amen. Munich pp. 195–198 and Regensburg pp. 173–176 print two prompts in both Mementos, shorten postea to post, keep deditque and have nos servi tui. Both omit cum in this clause and pass directly to Per quem. Rome 1604 pp. 184–185 confirms the paired prompts for the dead and the absence of an intervening Amen. The type gives no count of persons actually remembered.",
+      "settings": "The Regensburg imprint on image 3 gives Rome, Ciacconi and Vulliettum, MDCIII. Xavierre’s date on image 7 and the Rome scan at PDF p. 8 reads 18 February with the year printed .DCIII. The checks on printed pp. 173–176, 178–179 and 226–230 agree in line breaks between Regensburg and the Rome scan catalogued as 1603. Signatures M2, P2 and P3 on pp. 179, 227 and 229 support the match. The Munich setting has the Communion prayer on p. 201 and the Sundays on pp. 263–266. Regensburg p. 262 is in the dedication material. The order of printing of the two settings remains unresolved.",
+      "communion": "The prayer Domine Iesu Christe on Munich p. 201 and Regensburg p. 179 gives a cunctis iniquitatibus. Rome 1604 p. 189 has ab omnibus iniquitatibus. The evidence for the registered 1603 Canon and Order remains the Munich copy.",
+      "sundays": "I compared ÖNB ff. 110r–111v with Munich pp. 263–266, Regensburg pp. 227–229 and Rome 1604 pp. 238–240. Suscepimus Deus retains Romans 8 and Gustate et videte while moving from VII to VI. Largire nobis and Luke 16 replace Deus cuius providentia and Matthew 7. Ecce Deus retains 1 Corinthians 10, Iustitiae Domini and Primum quaerite while moving from VIII to VII. It takes Pateant aures and Luke 19. Its new Secret and Postcommunion correspond to Dum clamarem in Venice, with haec displaced and digne added in the Secret and quaesumus added after Tui nobis in the Postcommunion.",
+      "conclusions": "At Suscepimus Deus the Munich Secret ends with Per Dominum nostrum Iesum and the Postcommunion continues through Christum Filium tuum on p. 264. Regensburg p. 228 gives Per. and Per Dominum. respectively. Rome 1604 p. 239 gives Per Dominum. for both. The length of these printed cues cannot establish a difference in recitation.",
+      "amiet": "On Amiet p. 119, no. 1859, I read 10.P.2.12 for the Florence copy of 1603. The research packet records 10.I.2.12. The P is clear on the enlarged page. This correction concerns an unexamined copy lead only.",
+      "chapters": "Reichert V p. 393, Naples 1600, Admonitiones 3, concerns two ablutions. Reichert VI p. 30, Rome 1601, Commissiones 1, calls for changing the Gospels. Neither passage assigns these readings to particular Sundays or prescribes the number of printed initials in a Memento. Xavierre’s letter supplies context for the change in readings without fixing its first appearance."
+    }
+  }
+}

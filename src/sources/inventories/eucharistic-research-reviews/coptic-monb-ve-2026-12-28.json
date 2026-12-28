@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "coptic-monb-ve-2026-12-28",
+  "title": "The Gregory Sanctus in White Monastery MONB.VE and the evidence for its date",
+  "lane": "coptic-monb-ve",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "coptic"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the manuscript images and reviewer of the earlier Lietzmann selection.",
+  "scope": "A second comparison of the 69-word passage with one recto of MONB.VE and a check of the dated subscription in another codex. The checked text continues to follow Lietzmann’s 1920 edition. The manuscript photographs supply comparison evidence only.",
+  "review_files": {
+    "research_packet_sha256": "03ea9ae3204646973308319ace5c50300dadc381cae0b8363f2303fdf98a1c6a",
+    "dossier_patch_sha256": "6911058156b5bec0b8e86a630a07cd1b31dfa18d3532ecfb3a83f3cc050be074",
+    "independent_review_sha256": "ecf665fc39a619aebac5feda5f2c7345f59cb00b0c3a0ed8f0d88ddd513d0989",
+    "src/sources/inventories/eucharistic-books/coptic-monb-ve-lietzmann-1920-gregory-sanctus.json": "197fc520f9d10d8fe9e057baad9b1582dcbc08f29a1b7f0821c13736f97c7463",
+    "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-extent.json": "7082218dbc4904a0d32591756ad49ce12b20de9a08222c11f680e03aece2774f",
+    "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-review.json": "9f6b26162ce1e7cbe7746bc1a9508151a4b86a3b9728cdd282ada5b335b0d24b"
+  },
+  "review_method": "I checked the page numbers on both faces, the quire reconstruction, the manuscript image links and the old and current numbering of the dating witness. I read the passage on the recto and compared its letters in line order to the published selection and the 1920 page. I then checked the project transcription separately. All 22 files retained or reused for the research packet matched their recorded sizes and digests.",
+  "reconciliation": [
+    "The initial check required a Gregory leaf, its reverse, the printed edition and a distinct dated comparator. Göttingen identifies the Vatican leaf as MONB.VE. The quire chart gives regular positions 29–30 and surviving pages 27–28. Kappa-zeta on the recto and kappa-eta on the verso agree with the surviving numbering.",
+    "The 13 line portions match all 335 base letters, including phi in line 3. Words 31 and 38 cross manuscript lines. The three instances of Agios in reddish ink close line 11. A decorated kappa in the margin begins line 12. The selection stops within line 13, before the next word. Neither colour nor initial size alone determines a speaker.",
+    "Points, marks and spacing differ. For example, a point on line 4 follows word 14 and the edition places a stop after word 17. The final printed period has no clear equivalent on the recto. The count of 69 words uses the edition’s divisions.",
+    "The control transcription returned different raw digests on repeat requests. Two fresh responses had the same length and were identical after replacing generated UUIDs. Both gave one match in the same 13 line portions. The initial raw response was never stored and could not be checked byte for byte.",
+    "The first fascicle of Vat. copt. 111 has eight original rectos, now ff. 21r–28r. Its eighth recto has the dated subscription. The present f. 8r contains modern notes. Suciu ascribes the two books to one scribe. His conversion of 30 Tobe in year 706 of the Martyrs gives 25 January 990 for the homily, with a discrepancy of one year in the Hijri reckoning.",
+    "The October 2026 Coptic receipt records 75 images, 109 transcriptions and 87 unavailable slots across the four codices. Its explicit image check concerned MONB.VE f. 1r. I used those figures only as historical acquisition information."
+  ],
+  "uses": [
+    {
+      "id": "coptic",
+      "inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+      "stages": [
+        "alexandrian-stages-white-monastery-monbve"
+      ],
+      "witness_ids": [
+        "eastern:coptic-ms-monb-ve",
+        "eastern:coptic-ms-monb-vd",
+        "eastern:coptic-ms-monb-vf",
+        "eastern:coptic-ms-monb-vg"
+      ],
+      "components": [
+        "anaphoras"
+      ],
+      "finding": "The extant leaf preserves the passage with the same sequence of letters as the checked selection from Gregory. The lower edge of the separate dating witness preserves a subscription.",
+      "disposition": "Retain partial coverage on MONB.VE only. Neither the manuscript photograph nor the other codex adds a native text, permission to carry text, a new version or a transition.",
+      "next_source": "Examine the rest of f. 2r and f. 2v and the leaves assigned to the continuation. Check the neighbouring losses against the quire reconstruction and the disputed boundary at p. 81 against the Paris fragment."
+    }
+  ],
+  "versions": [
+    {
+      "id": "eastern:coptic-ms-monb-ve",
+      "label": "MONB.VE, the Great Euchologion",
+      "date_label": "Late tenth century, palaeographic attribution",
+      "text_coverage": "partial",
+      "disposition": "Sahidic anaphora of Gregory, manuscript p. 27. The interval 975–1000 expresses dating uncertainty."
+    },
+    {
+      "id": "eastern:coptic-ms-monb-vd",
+      "label": "MONB.VD",
+      "date_label": "Tenth to eleventh century in the catalogue",
+      "text_coverage": "not-transcribed",
+      "disposition": "Companion codex. No passage checked here."
+    },
+    {
+      "id": "eastern:coptic-ms-monb-vf",
+      "label": "MONB.VF",
+      "date_label": "Ninth to eleventh century across the reported estimates",
+      "text_coverage": "not-transcribed",
+      "disposition": "Companion codex. The dating disagreement remains open."
+    },
+    {
+      "id": "eastern:coptic-ms-monb-vg",
+      "label": "MONB.VG",
+      "date_label": "Seventh to eighth century or tenth century",
+      "text_coverage": "not-transcribed",
+      "disposition": "Companion codex. The dating disagreement remains open."
+    },
+    {
+      "id": "native-book:coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+      "label": "Hans Lietzmann, Sahidische Bruchstücke",
+      "date_label": "1920, publication",
+      "text_coverage": "partial",
+      "disposition": "The already checked constituent controls word division, punctuation and limits. It is a printed edition of an earlier witness."
+    },
+    {
+      "id": "alexandrian-stages-vat-copt-111-subscription",
+      "label": "Vat. copt. 111, first fascicle, eighth original recto",
+      "date_label": "25 January 990 in Suciu’s reading, with a second reckoning pointing to 989",
+      "text_coverage": "not-transcribed",
+      "disposition": "A comparison hand at the end of a homily. No separate eucharistic version."
+    }
+  ],
+  "observations": [
+    {
+      "component": "anaphoras",
+      "locus": "Borg. copt. 109, cass. XXIV, fasc. 100, f. 2r, lines 1–13, and Lietzmann p. 4, first ten Coptic rows",
+      "unit_id": "unit.monb-ve-lietzmann-1920.gregory.sanctus",
+      "unit_sha256": "534613bd6d16872716f5726b3d918ff141542f14d8ec8a27b47dedd373dd492a",
+      "literal_artifact_sha256": "35ae57a79d6f033d1392ea4df45f6d78787144ec7901ee78b494c519985b5ae0",
+      "words": 69,
+      "base_letters": 335,
+      "letters_by_line": [
+        4,
+        29,
+        30,
+        27,
+        28,
+        28,
+        30,
+        27,
+        27,
+        29,
+        36,
+        27,
+        13
+      ],
+      "ordered_letters_sha256": "d2c447e11f079e583749ce9ec0cc3615ac04c34196df2033af2f27134eefbca0",
+      "normalization": "Read base letters in lowercase without supralinear marks, points, word spacing or line separators. No gaps filled. The letters in each line portion agree with the printed selection."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Göttingen VMR and Sahidic Euchologia Project",
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/projects/coptot/mssview/?docID=690021",
+      "checked": "Metadata for document 690021, second quire and the two images for f. 2. The modern transcription provided a control after visual inspection.",
+      "remaining": "Only the bounded selection was compared. The surrounding leaves and the companion codices remain outside this collation."
+    },
+    {
+      "repository": "IGNCA 31490, Oriens Christianus",
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "checked": "Lietzmann’s printed p. 4, PDF 11. The earlier binding review covers the edition, page extraction and text boundaries.",
+      "remaining": "No extension into the rest of Gregory, the parallel reconstruction or Cyril."
+    },
+    {
+      "repository": "Published reconstructions of the White Monastery book",
+      "url": "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-",
+      "checked": "Atanassova counts thirteen anaphoras. Mihálykó proposes twelve with a possible range of eleven to fifteen and locates Gregory on pp. 27–28.",
+      "remaining": "No count can be settled by the one leaf. The missing preceding pages and the division around p. 81 remain unresolved."
+    },
+    {
+      "repository": "Biblioteca Apostolica Vaticana, Vat. copt. 111",
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.copt.111/manifest.json",
+      "checked": "Fascicle notes, online foliation, first and last original rectos, and Suciu’s dating discussion.",
+      "remaining": "No separate attribution of the hand or resolution of the two calendar readings. The other fascicles were outside the review."
+    }
+  ],
+  "unresolved_leads": [
+    "Lost pages 23–26 and the continuation assigned to subsequent leaves.",
+    "The number of anaphoras, the relationship between companion codices and the frequency of actual celebration.",
+    "Exact date of copying of MONB.VE. The subscription belongs to another manuscript."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/projects/coptot/mssview/?docID=690021",
+      "sha256": "c7d4b311f285302797054afacf2bf82af281030ad71614d0ee8ef7bf1980bf62",
+      "bytes": 49132,
+      "locus": "Göttingen VMR, docID 690021, second quire, seventh position. The regular and surviving numbers differ.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/metadata/manuscript/get/?docID=690021&detail=10&format=xml",
+      "sha256": "0c5c7811b9ae98f742b3029658774265533db54f1dd506a8810fefa03ac0853f",
+      "bytes": 98210,
+      "locus": "VMR 690021, shelf 1514, page IDs 270 and 280. Verified f. 2 and both image links.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/images/webfriendly/Rome_BAV/Borg.copt.109.cass.XXIV.fasc.100/RBV_Borg.copt.109.cass.XXIV.fasc.100.f.002r_lib.jpg",
+      "sha256": "c250dd212c46a123be0f28d72d97da914eb15f8237267fc446af43ed532f1518",
+      "bytes": 1822412,
+      "locus": "Borg. copt. 109, cass. XXIV, fasc. 100, f. 2r, p. 27. Checked from the final word of line 1 through the second word of line 13.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/images/webfriendly/Rome_BAV/Borg.copt.109.cass.XXIV.fasc.100/RBV_Borg.copt.109.cass.XXIV.fasc.100.f.002v_lib.jpg",
+      "sha256": "28639a1b44503af3610959fdaf13dbece754b5acdfa1ee46334107c415476d27",
+      "bytes": 1798193,
+      "locus": "Borg. copt. 109, cass. XXIV, fasc. 100, f. 2v. Page number 28 at upper left. Identification only.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/transcript/get/?docid=690021&pageID=270&format=xhtml",
+      "sha256": "801859c85d8259b5e648b1851b8db008cdb1fda41071d308779ca726b0e2686d",
+      "bytes": 31661,
+      "locus": "Göttingen VMR, page 270. The project transcription permits an independent check of the 335 base letters. Its page markup includes generated identifiers.",
+      "retention": "Response processed in memory. The digest records the initial retrieval. No diplomatic text retained here."
+    },
+    {
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "sha256": "a1ac56dc97da8843df26624426f50fa28100325c9b0701683cd35a780c7d98c9",
+      "bytes": 49357893,
+      "locus": "IGNCA 31490, PDF 11, printed p. 4 of Lietzmann. Compared ten rows of the Sahidic column.",
+      "retention": "Retain the established 26-page extract. No new copy of the whole journal."
+    },
+    {
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "sha256": "9c13593a235dc1f74bf77a0eb6445b2d108a80dc2eae95f7de80b90f703ec4e1",
+      "bytes": 5344545,
+      "locus": "PDF 1–26 of IGNCA 31490. Existing bound witness containing the title, contents and Lietzmann’s article. Page numbers match the full issue.",
+      "retention": "Existing edition and journal extract. The 1920 printing remains the source of the checked Sahidic text."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/home",
+      "sha256": "525cb7533a9cd37b51da3804b1c0a6fd91f5645f3458e05e7bd7e0dc4b5fd11d",
+      "bytes": 30790,
+      "locus": "Sahidic Euchologia Project introduction. Four codices of the White Monastery and the account of the later three anaphoras.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/monb.ve",
+      "sha256": "b15c4586a7cd0799f0c93182d7351d41cc7f038091cad11db8ab2b1bb865d81d",
+      "bytes": 29004,
+      "locus": "Project codex description, quire reconstruction and surviving material of MONB.VE.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://copt-ot.adw-goe.de/documents/16029/0/Atanassova%2C%2BPrimary%2BSources.pdf/ab513d70-ca67-4297-819a-b23f6bb3eef3?version=1.0",
+      "sha256": "2900403aaa40d45fed9e87d9039dac528184c28943cf7d5bd4b8d12bfee9e481",
+      "bytes": 1090655,
+      "locus": "Atanassova, pp. 68 and 73, PDF 26 and 31. Count, dating and attribution of Borg. copt. 109, fasc. 100, ff. 1–11.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-",
+      "sha256": "346d5c55cd2e15117319d65a117ed50de9baa275c95664b64b08cf1220a5a57f",
+      "bytes": 71491,
+      "locus": "Mihálykó, discussion of reconstruction, n. 5 and entries for pages 23–30 and 81–82. The counts depend on decisions about fragment boundaries and losses.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://alinsuciu.com/2011/01/21/a-propos-de-la-datation-du-manuscrit-contenant-le-grand-euchologe-du-monastere-blanc-forthcoming-in-vigiliae-christianae-2011/",
+      "sha256": "26768586ded356ba3aad1889b8599bdf30c8267b27c22da50cabd648b9f962d8",
+      "bytes": 143903,
+      "locus": "Publication link to Suciu’s study of the dating of the Great Euchologion.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://alinsuciu.com/wp-content/uploads/2011/01/vc_065_02_189-198.pdf",
+      "sha256": "16327bd980da1f0927a14e78941144be8eb88e8d1b3bd012b9d940e05c71d5c3",
+      "bytes": 378659,
+      "locus": "Vigiliae Christianae 65 (2011), pp. 193 and 195–198. Assignment to the same scribe and reading of the seven-line subscription, especially p. 197 n. 35.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://digi.vatlib.it/mss/Vat.copt",
+      "sha256": "a0314389c94f01936db866c176156f0893febe0a8ea7d4010344e88b15270acf",
+      "bytes": 262596,
+      "locus": "Biblioteca Apostolica Vaticana, Vat. copt. shelf listing, entry for 111.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.copt.111/manifest.json",
+      "sha256": "a464af8fb905eb8ddf0a0d10ced65f535e1bdd2f3c314c51f5abd1f30a5eb1d3",
+      "bytes": 311880,
+      "locus": "Vatican IIIF manifest, Vat. copt. 111. Verified canvas labels and service identifiers against the cited plates.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://digi.vatlib.it/view/MSS_Vat.copt.111/0057",
+      "sha256": "da21433f6da594227f88bf7b086ebf5b49387b6b79993ef2a569e8c2b4d63219",
+      "bytes": 18170,
+      "locus": "DigiVatLib viewer for Vat. copt. 111, canvas 57.",
+      "retention": "Research and citation only. Keep the locator and digest."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0001_fa_0001r.jp2/full/full/0/default.jpg",
+      "sha256": "5adbad1f14271cd79c9350c3e23d3923f508e21eb77e8334e06338349a591c40",
+      "bytes": 450279,
+      "locus": "Vat. copt. 111, canvas 1. First fascicle, eight folios, earlier pagination 129–144.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0003_fa_0001r.%5B02.fn.0000%5D.jp2/full/full/0/default.jpg",
+      "sha256": "b5347c5f84ea635491ebdf6b5d5997e787be4b25ec65771f70c9971a9b3bc80e",
+      "bytes": 497847,
+      "locus": "Canvas 3, modern contents note. The first homily ends on p. 143 in the first column.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0005_fa_0002r.jp2/full/full/0/default.jpg",
+      "sha256": "bf72590cfe5b05c315fe22ba4a20644c9da46c87b9a78b87e002329ee3e546bf",
+      "bytes": 571937,
+      "locus": "Canvas 5, modern description of eight consecutive folios and their arrangement.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0017_fa_0008r.jp2/full/full/0/default.jpg",
+      "sha256": "f145ae9cdb78040973307f7de49725589f3982a3a93699028ea35ad0c8063cf8",
+      "bytes": 571065,
+      "locus": "Canvas 17, present f. 8r. Modern notes.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0018_fa_0008v.jp2/full/full/0/default.jpg",
+      "sha256": "1dd552cfd16fd357e7d5f9dc18e1372fe90640829bc45439338057742deeac4a",
+      "bytes": 603545,
+      "locus": "Canvas 18, present f. 8v. Reverse of the notes.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0043_fa_0021r.jp2/full/full/0/default.jpg",
+      "sha256": "bd67a637fa40681240b373b4651dd452f30b6679c485d76f93ad2d31304e1206",
+      "bytes": 784041,
+      "locus": "Canvas 43, present f. 21r, the first original recto in the run of eight.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0057_fa_0028r.jp2/full/full/0/default.jpg",
+      "sha256": "646813fd2c379c7a2cafeba4f7008014923f34d8935e27f74bf71308ca475fb8",
+      "bytes": 768469,
+      "locus": "Canvas 57, present f. 28r, old p. 143. End of the homily and subscription below the decorated panel in column one. The lower left margin is damaged.",
+      "retention": "Research image in disposable storage only. The holding library retains image rights."
+    }
+  ],
+  "independent_control": {
+    "url": "https://coptot.manuscriptroom.com/community/vmr/api/transcript/get/?docid=690021&pageID=270&format=xhtml",
+    "retrievals": [
+      {
+        "sha256": "cad41507b4135b79ca766210864867e69622e0c38972f137cde3a4c0af0e36f7",
+        "bytes": 31661,
+        "neutralized": "3ca30c4e224f9cc72b1ac509a4ac0836e71ac7eb59853477fc59b3abeab11068"
+      },
+      {
+        "sha256": "21db85dc525811cf64e8160d3a5e7d0cb54e87edaf2b9e67fa77c0e01cff09a2",
+        "bytes": 31661,
+        "neutralized": "3ca30c4e224f9cc72b1ac509a4ac0836e71ac7eb59853477fc59b3abeab11068"
+      }
+    ],
+    "normalization": "In the raw XHTML replace every hexadecimal 8-4-4-4-12 UUID by the ASCII string UUID before calculating the neutralized SHA-256. The separate letter comparison removes markup and marks and folds the Coptic letters to lowercase. No transcription retained."
+  }
+}

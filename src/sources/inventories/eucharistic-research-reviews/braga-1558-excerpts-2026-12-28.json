@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "braga-1558-excerpts-2026-12-28",
+  "title": "Braga 1558 Palm Sunday excerpts and opening prayers compared with 1538 and 1924",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "braga"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the printed pages, reproduced excerpts and index entries",
+  "scope": "Further checks of the Palm blessing, directions before the confession and alternatives at the offering. The review distinguishes printed words, transcriptions, catalogue entries and scholarly reports. No whole-book collation or musical comparison.",
+  "review_files": {
+    "research_packet_sha256": "91256f436476db102b108f3154499804f7d88e5ef11eb61f7331565b85857f09",
+    "latin_uses_patch_sha256": "d4727c6b9781e9ac41c61927b9264164b9360575c5ad1848f8f581110f7c4990",
+    "independent_review_sha256": "c43efd2cc0bf6ccef0b4752bb5fec0fdffec896310708c789ea21402b9583f47"
+  },
+  "review_method": "Compared the reproduced figures with the ledger, the 1538 and 1924 printed pages, Pinheiro’s tables, Bragança and both USUARIUM sequences. Independently rendered the disputed turn on pp. 250–251 and the 1538 opening. Verified lengths and SHA-256 digests for six reused files, 21 saved responses, 49 inspection images and the proposed comparison records. Denial pages supply no liturgical evidence.",
+  "reconciliation": [
+    "The four expected records match the existing witness assignments. The three comparison records and the gap braga-primary-pairs retain their identities. No new text binding or historical parent is warranted.",
+    "Pinheiro p. 104 n. 492 defines MB 1558 for figures and tables. The Gothic words in the left-hand figures on pp. 138–140 support the limited direct comparison. The attribution stops at the edition. No shelfmark or printed folio is visible.",
+    "The first column of Pinheiro’s table on p. 250 ends with the response to Deus tu conversus. The three versicles occur on p. 251. Page 279 breaks off during the direction for sprinkling. Incensentur rami and Haec tibi are on p. 280. The revised packet and comparison cite both continuations.",
+    "The BnF record identifies Pierre Fradin and names Joannis a Burgundia in the imprint. It links B-1478 to the digitization. Neither that metadata nor the USUARIUM image numbers identify the photographed private copy or the source of the strips.",
+    "Bragança p. 199 reports a possible second impression. No collated variants establish two textual versions. His reports on 1498 and 1512 have not been independently tested here."
+  ],
+  "uses": [
+    {
+      "id": "braga",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "transitions": [
+        "latin-uses:braga-1538-1558-opening-canon-procession",
+        "latin-uses:braga-limpo-ordo",
+        "latin-uses:braga-1558-1924-succession"
+      ],
+      "gaps": [
+        "latin-uses:braga-primary-pairs"
+      ],
+      "finding": "The reproduced preface and Sanctus support an additional direct comparison of selected Palm Sunday words. Both sets of indexed 1558 directions agree on the later placement of the three versicles.",
+      "disposition": "Retain the separate direct and indirect comparisons. Preserve partial 1538 coverage and the existing untranscribed status for the later witnesses.",
+      "next_source": "Compare complete 1558 fols. 1r–v and following, 72r and following and 106r–107v at Paris or Coimbra. Obtain another 1538 copy preserving fol. 112."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:braga-1538",
+      "date_label": "16 July 1538",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1538"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Lisbon RES-1633-A. The existing constituent on fol. 42r–v remains partial. The comparison also uses fols. 43r and 111v."
+    },
+    {
+      "id": "latin-uses:braga-1558",
+      "date_label": "1558",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1558"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Lyon. Short printed extracts, an Ordo photograph, transcribed excerpts and index entries. The suggestion of two print runs remains unverified. No additional version or transcription."
+    },
+    {
+      "id": "latin-uses:braga-1924",
+      "date_label": "1924",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:inter-multiplices-gravesque-curas-1924",
+        "latin-missal:decretum-missalis-bracarensis-1924"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The base text on pp. 148–149 supplies the later reading of the Palm preface and Sanctus."
+    },
+    {
+      "id": "latin-uses:braga-1924-supplemented",
+      "date_label": "Bound supplements through 21 November 1961 (1924 body)",
+      "date_kind": "attestation",
+      "witness_ids": [
+        "western:braga-1924-supplemented-altar-copy"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The supplemented altar copy supplies the photographed base pages. Its inserts and marginal additions are outside this review."
+    }
+  ],
+  "observations": [
+    {
+      "component": "propers",
+      "before": "1538, fol. 42r right to 42v left, PDF 97–98. The preface with Qui miro dispensationis ordine ends in Qui tecum vivit et regnat immediately before Deus qui dispersa.",
+      "after": "1558, Pinheiro pp. 138–139. The left column gives Per omnia and the dialogue. The last Gothic strip names the council of the saints in Qui gloriaris in consilio sanctorum tuorum.",
+      "limit": "The line immediately following Vere on p. 139 has Roman type and a four-line staff. Exclude it. The strips end before the conclusion."
+    },
+    {
+      "component": "propers",
+      "before": "1558, Pinheiro p. 140, left. The three Sanctus are followed by Dominus Deus Sabbaoth. The Benedictus lies between the two Hosannas.",
+      "after": "1924, pp. 148–149, PDF 241–242. Qui gloriaris occurs in the preface. The choir is directed to sing the Sanctus in the ferial tone. Sabaoth has one b. The two Hosannas again frame the Benedictus.",
+      "limit": "This is the blessing of branches. The 1558 figures show neither the transition into the Sanctus nor the surrounding directions. No music was transcribed."
+    },
+    {
+      "component": "ordinary",
+      "before": "1538, fol. 111v right, PDF 236. The response to Sancti Spiritus leads to Ostende, Domine exaudi and Dominus vobiscum before Omnipotens sempiterne Deus and the psalm. The page ends with Confiteor Deo.",
+      "after": "Pinheiro pp. 247–251, left, and USUARIUM items 899081–899102 and 899258–899275. The three versicles follow Indulgentiam and Deus tu conversus before Aufer a nobis. The early instructions return to the lowest step. The later Order begins at the sacristy.",
+      "limit": "The photograph shows the second Introibo with one ad, then Adiutorium and the confession. It leaves the earlier Ave Maria and the later versicles unseen. Pinheiro p. 247 has adsit against assit in both index entries. Fol. 112 is missing in the 1538 copy."
+    },
+    {
+      "component": "ordinary",
+      "before": "1558 opening directions, USUARIUM items 899124–899126. The priest lifts the paten with both hands to chest height and looks up.",
+      "after": "1558 Order, items 899303–899305 and Pinheiro p. 260. Both sequences offer the choice of Acceptabilis and Suscipe sancte Pater before Offerimus tibi.",
+      "limit": "Two locations in the same printed book. Check the directives on images 27 and 236 when available."
+    },
+    {
+      "component": "rubrics",
+      "before": "1538, fols. 42r–43r. A conditional sermon and a turn east precede the blessing. One Oremus introduces three prayers before the preface. The sixth prayer ends valeat apparere, distinct from the third prayer’s plural valeant. The first Pueri has tollentes. Ministers receive branches before the community approaches in pairs.",
+      "after": "Pinheiro pp. 276–280, left. An unqualified fiat sermo and three exchanges precede five prayers, each with Oremus. The first, second, third and fifth correspond to the older prayers 3, 7, 1 and 4. Bone redemptor is fourth. Haec tibi follows the aspersion and incensation. Two priests distribute in place. The first Pueri has portantes.",
+      "limit": "Bragança p. 197 identifies Benedic Domine hos ramos among the omissions. The six prayers and their order rely on scholarship and excerpts. The separate photograph of the procession at the door cannot verify this part of the rite."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Sérgio Miguel Mota Pinheiro, Universidade Católica Portuguesa",
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "checked": "P. 104 n. 492, pp. 138–140 and the first columns on pp. 247–251, 260 and 274–280.",
+      "remaining": "The renewed handle request returned a challenge page. A saved copy provided the figures. Full leaves and the identity of the exemplar remain outstanding."
+    },
+    {
+      "repository": "Biblioteca Nacional de Portugal, RES-1633-A",
+      "url": "https://purl.pt/14877",
+      "checked": "Fols. 42r–43r and 111v.",
+      "remaining": "The next leaf after 111v in this copy is 113. A second witness is needed."
+    },
+    {
+      "repository": "Digitized altar copy of the 1924 Braga missal",
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "checked": "Printed pp. 148–149.",
+      "remaining": "Only these body pages were compared anew. The supplement census was outside scope."
+    },
+    {
+      "repository": "Joaquim O. Bragança, A reforma litúrgica de D. Frei Baltasar Limpo",
+      "url": "https://chi.guimaraes.pt/actas/3CH/2sec/3ch-2sec-011.pdf",
+      "checked": "Pp. 197 and 199 on the number of prayers and possible print runs.",
+      "remaining": "The comparative table cited at p. 197 n. 3, A Liturgia de Braga (1966), pp. 273–274, remains unchecked."
+    },
+    {
+      "repository": "Bibliothèque nationale de France, SRU record FRBNF368173860000002",
+      "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.title%20all%20%22Bracarensis%22%20and%20bib.publicationdate%20all%20%221558%22",
+      "checked": "Lyon imprint, foliation, holdings and digital identifier.",
+      "remaining": "Gallica denied requests for the target leaves. No 1558 reading assigned to the Paris copy on this basis."
+    },
+    {
+      "repository": "USUARIUM, Eötvös Loránd University, Budapest, Miklós István Földváry and collaborators",
+      "url": "https://usuarium.elte.hu/book/5767/conspectus/69",
+      "checked": "Book 5767, images 24, 27, 233–234 and 236. Checked both runs of Mass entries and their rubric attributes. The Palm conspectus provided only a heading.",
+      "remaining": "The page links required sign-in. The leaf images are outstanding."
+    },
+    {
+      "repository": "Private copy photographed by Peter Kwasniewski",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfdwRPmBdHLJPUX-7tWj7t4JhGPejpX5gh6YUfEDSuBcJmPVDUPg5xrc7RzzuiuGud5-aWYph4O13FlOh2ngSUU6sHGMcmtcfy3fAMq7HXBu987DZ12eAd6vNB1fvP56DYMElVNOd-yGwGxyhbTUwEvH-caWk0Nyhtv66Y9jv7wpBM_YGASIkJ/s4000/9.jpg",
+      "checked": "Photograph 9.jpg, left column, from Totum cum ministris to Misereatur tui.",
+      "remaining": "The image crops the start and continuation. Its assignment to fol. 106v remains provisional."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f23.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k993722f/f24/full/full/0/native.jpg",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f165.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f166.highres",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/Pagination?ark=bpt6k993722f",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/pagelink?digital_page_number=24",
+      "status": "HTTP 401"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/pagelink?digital_page_number=165",
+      "status": "HTTP 401"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/pagelink?digital_page_number=166",
+      "status": "HTTP 401"
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/pagelink?digital_page_number=233",
+      "status": "HTTP 401"
+    }
+  ],
+  "unresolved_leads": [
+    "Separate impressions of 1558 reported by Bragança.",
+    "The date and exact wording of the changes in the Noah and Passion petitions.",
+    "Determine which 1558 copy supplied the illustrated strips and check the spelling of assit or adsit.",
+    "The packet records further searches in Alma Bracarense, Europeana, Internet Archive, Google Books and bookseller listings. No complete opening was obtained from them. Manchester R55398, Milan Gerli 411 and the extent of losses in Trento FSM 44 remain unexamined."
+  ],
+  "next_copies": [
+    "Paris BnF B-1478, Gallica bpt6k993722f",
+    "Coimbra, Biblioteca Geral, Cofre 29",
+    "Lisbon, BNP Res. 1309 A. and Res. 1932–1934 A.",
+    "Braga, Res. 70 P. and Res. 71 P.",
+    "Évora, Séc. XVI-1803, XVI-1804 and XVI-1808."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "sha256": "3f1d117b3dc83a2a434feef5172e0ba41c2b03d19887741d5b4ee458499f268f",
+      "bytes": 7077105,
+      "locus": "Pinheiro, p. 104 n. 492, pp. 138–140, 247–251, 260 and 274–280. Figures and comparative tables distinguished.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    },
+    {
+      "url": "https://purl.pt/14877",
+      "sha256": "cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d",
+      "bytes": 422386823,
+      "locus": "Lisbon RES-1633-A, fols. 42r–43r and 111v, PDF 97–99 and 236.",
+      "retention": "Reuse the existing acquisition for inspection only. No new redistribution."
+    },
+    {
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "sha256": "2be6474d75f495f79a74eac962355aa880d08b326915c3a3547ae7be82930841",
+      "bytes": 176021172,
+      "locus": "1924 working copy, pp. 148–149, PDF 241–242.",
+      "retention": "Reuse the existing acquisition for inspection only. No new redistribution."
+    },
+    {
+      "url": "https://chi.guimaraes.pt/actas/3CH/2sec/3ch-2sec-011.pdf",
+      "sha256": "7c86298f89bc9a4dc447009508056976ae26e3fb4236f02c5d187666e4c49e39",
+      "bytes": 587148,
+      "locus": "Bragança, pp. 197 and 199, PDF 5 and 7.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    },
+    {
+      "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.title%20all%20%22Bracarensis%22%20and%20bib.publicationdate%20all%20%221558%22",
+      "sha256": "1dcb36c929f5fdf39e38c1e122d50f0404142c9586fc293f55cadb78d0d69399",
+      "bytes": 6893,
+      "locus": "BnF SRU record FRBNF368173860000002, imprint and shelfmarks.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/view",
+      "sha256": "5a7bcef384869083f23b5674f63e79d9cf8184a36ca21e6b7b11a6c4f50150fc",
+      "bytes": 57123,
+      "locus": "USUARIUM 5767, index locators 23, 165 and 233.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectus/69",
+      "sha256": "0ec1747ea7be1476c6e0600b701c756ed7b63aeaadacc0dfd42d18a2fbdefec6",
+      "bytes": 132681,
+      "locus": "USUARIUM 5767, items 899081–899102, 899124–899126, 899258–899275 and 899303–899305.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectus/79",
+      "sha256": "0288a04a98e7dadaf7a5d6ce115d5df8fd4dd644a2ea76113e3ce37d209ae2b0",
+      "bytes": 15152,
+      "locus": "USUARIUM 5767, Palm Sunday heading only.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfdwRPmBdHLJPUX-7tWj7t4JhGPejpX5gh6YUfEDSuBcJmPVDUPg5xrc7RzzuiuGud5-aWYph4O13FlOh2ngSUU6sHGMcmtcfy3fAMq7HXBu987DZ12eAd6vNB1fvP56DYMElVNOd-yGwGxyhbTUwEvH-caWk0Nyhtv66Y9jv7wpBM_YGASIkJ/s4000/9.jpg",
+      "sha256": "f1f689951edebbdff4c52301390241a953bdaac20a182ce92c2683bdf0341838",
+      "bytes": 671238,
+      "locus": "Photograph 9.jpg, cropped Ordo, left column.",
+      "retention": "Disposable research copy only. Retain the citation and digest."
+    }
+  ]
+}

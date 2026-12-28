@@ -167,7 +167,7 @@ note = "Honest multi-root shape: Rome 1548 (Tasfa Ṣeyon) stands as an isolated
 id = "armenian-catholic"
 label = "Armenian Catholic liturgical line: Rome 1642 to Zmmar 2007"
 family = ""
-note = "Preserves honest roots where whole-book descent is unproven (Rome 1642, Rome 1677, San Lazzaro 1717, Cilician Patriarchate 1742, Rome 1777) and draws book-states-it edges only where title pages explicitly declare conformity (Venice 1823 and Vienna 1858 following Rome 1677) and act-states-it edges where an instrument names its predecessor (1903 permission no. 1093 reprinting 1879)."
+note = "The title at Venice in 1823 explicitly identifies Rome 1677. Vienna 1858 names Rome without a year, so the printing remains a separate root. The 1903 permission no. 1093 specifies the reprinting of the 1879 book. Rome 1642, Rome 1677, San Lazzaro 1717, the Cilician Patriarchate in 1742 and Rome 1777 also have separate roots."
 
 [[lines]]
 id = "armenian-lviv"
@@ -852,10 +852,10 @@ catalogue_id = "eastern:arm-1677-liturgia"
 id = "1777-armenian-rome-khorhrdatetr"
 label = "Rome prints a 35-page celebrant's Khorhrdatetr paired with the 1777 Čašoc‘ lectionary"
 language = "Classical Armenian (xcl)"
-printed = "Rome: Propaganda Fide, 1777"
+printed = "Rome, 1777"
 attests = "armenian-rome-khorhrdatetr-1777"
-attests_basis = "Distinct 35-page two-column Rome 1777 Khorhrdatetr bound after p. 416 of the Rome 1777 Čašoc‘ (Bibliography 1512–1800 entries 677–678; NLA Koha record)."
-read_from = "not-read"
+attests_basis = "Distinct 35-page two-column Rome 1777 Khorhrdatetr bound after p. 416 of the Rome 1777 Čašoc‘ (Bibliography 1512–1800 entries 677–678; NLA Koha record). Vermot, lot 238, photographs 2–3, title and pp. 16–17 confirm the title, year and two-column setting."
+read_from = "page-image"
 rights = "public-domain"
 rights_basis = "Published 1777; pre-1929 United States public domain."
 catalogue_id = "eastern:armenian-rome1777-khorhrdatetr"
@@ -3354,13 +3354,13 @@ date = "1777"
 printing = "1777-armenian-rome-khorhrdatetr"
 title = "Rome prints a 35-page celebrant's Khorhrdatetr paired with the 1777 Čašoc‘ lectionary"
 parents = []
-root_basis = "Issued 'by command of the superiors' without an inspected exemplar declaration naming 1677; kept as an honest root until textually collated."
+root_basis = "The photographed title names the superiors without identifying an exemplar. The length of the ministers’ parts on pp. 16–17 cannot establish descent."
 act_citation = "none-claimed"
 distinct_edition_basis = "Distinct 35-page two-column Rome 1777 Khorhrdatetr bound after p. 416 of the Rome 1777 Čašoc‘ (Bibliography 1512–1800 entries 677–678; NLA Koha record)."
-citation = "Voskanian et al. (1988), https://arar.sci.am/Content/263047/matenaget%2040.pdf, entries 677–678; NLA Koha an=40092."
+citation = "Voskanian et al. (1988), https://arar.sci.am/Content/263047/matenaget%2040.pdf, entries 677–678; NLA Koha an=40092. Vermot, lot 238, photographs 2–3, title and pp. 16–17, https://www.vermotetassocies.com/lot/171319/31676071."
 attested_in = ["1777-armenian-rome-khorhrdatetr"]
-read_from = "not-read"
-effect = "Source-reported liturgical act or printed book milestone; no encoded unit departures in this slice."
+read_from = "page-image"
+effect = "The 1777 celebrant’s book includes the dismissal and chant on pp. 16–17. No decree prescribing the book or changes to a base text is inferred."
 effect_established = false
 
 [[acts]]

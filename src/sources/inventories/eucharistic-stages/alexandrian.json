@@ -424,10 +424,10 @@
       "title": "Sahidic Euchologia Project, Göttingen Coptic Old Testament Virtual Manuscript Room (MONB.VD, MONB.VE, MONB.VF, MONB.VG)",
       "url": "https://coptot.manuscriptroom.com/web/sahidic-euchologia/home",
       "kind": "critical-edition",
-      "inspection": "Read earlier for this site: project metadata, 75 images, and 109 diplomatic transcriptions (checked 2026-10-19). Confirms MONB.VE (Lanne's Grand Euchologe, late 10th c., hand matched to colophon of 25 January 990, fragments including the anaphora of Thomas), MONB.VG (7th–8th c. VMR / 10th c. Atanassova), MONB.VF (10th–11th c.), and MONB.VD (11th c.), all predating Gabriel II ibn Turaik's 1131–1145 reform. Home page opened again on 2026-12-23: its introduction says that the reform of Gabriel II reduced the readings, shortened and standardised the formularies, and left three of the many anaphoras: Basil, Gregory and Cyril.",
-      "checked_on": "2026-12-23",
+      "inspection": "The project introduces four White Monastery euchologia and describes the later restriction to Basil, Gregory and Cyril. The October 2026 acquisition record reports 75 images and 109 diplomatic transcriptions across the four books. It records inspection of the image of MONB.VE f. 1r. The present comparison concerns f. 2r and checks the page numbering against f. 2v.",
+      "checked_on": "2026-12-28",
       "status": "inspected",
-      "limitations": "Codices of the White Monastery that survive in fragments; 87 places have no leaf or no open image. The images belong to several libraries with different rights, so they are not reprinted here."
+      "limitations": "Acquisition counts are distinct from the number of leaves checked. The older record lists 87 missing or protected slots. The holding libraries retain their image rights."
     },
     {
       "id": "alexandrian-stages-atanassova2014",
@@ -698,6 +698,46 @@
       "checked_on": "2026-12-28",
       "status": "inspected",
       "limitations": "The alternatives depend on the boundaries of prayers on missing leaves. No precise total can be established from the surviving pages."
+    },
+    {
+      "id": "alexandrian-stages-monbve-quire-2",
+      "title": "Göttingen Virtual Manuscript Room, MONB.VE, second quire",
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/projects/coptot/mssview/?docID=690021",
+      "kind": "institutional-catalogue",
+      "inspection": "The reconstruction pairs regular positions 29–30 with numbered pages 27–28 on Vatican Borg. copt. 109, cass. XXIV, fasc. 100, f. 2. It identifies the passage from the introduction of the Sanctus through the account of the Incarnation as part of Gregory. The catalogue lists f. 2r and f. 2v under page IDs 270 and 280 of document 690021.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "Regular positions and manuscript pagination differ. The reconstruction does not supply the words lost on earlier leaves."
+    },
+    {
+      "id": "alexandrian-stages-monbve-gregory-27",
+      "title": "Biblioteca Apostolica Vaticana, Borg. copt. 109, cass. XXIV, fasc. 100, f. 2r, MONB.VE p. 27",
+      "url": "https://coptot.manuscriptroom.com/images/webfriendly/Rome_BAV/Borg.copt.109.cass.XXIV.fasc.100/RBV_Borg.copt.109.cass.XXIV.fasc.100.f.002r_lib.jpg",
+      "kind": "primary-book",
+      "inspection": "Checked the recto against the verso numbered 28 and compared lines 1–13 with the 69 words selected from Lietzmann p. 4. All 335 base letters agree. The three red repetitions of Agios end line 11. A large decorated kappa begins line 12. The selection ends within line 13.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "A photograph of one leaf. The word division and punctuation of the edition are editorial. The photograph and the Göttingen diplomatic text are not reproduced."
+    },
+    {
+      "id": "alexandrian-stages-suciu2011",
+      "title": "Alin Suciu, À propos de la datation du manuscrit contenant le Grand Euchologe du Monastère Blanc, Vigiliae Christianae 65 (2011), pp. 189–198",
+      "url": "https://alinsuciu.com/wp-content/uploads/2011/01/vc_065_02_189-198.pdf",
+      "kind": "scholarship",
+      "inspection": "On pp. 193–198 Suciu attributes the Great Euchologion and the first fascicle of Vat. copt. 111 to the same scribe. He dates the completion of a homily in the second book to 25 January 990 from 30 Tobe, year 706 of the Martyrs. On p. 197, note 35, he reports that the Hijri year points instead to 989.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "The date concerns a different manuscript. The link between the two books depends on the attribution of their handwriting."
+    },
+    {
+      "id": "alexandrian-stages-vat-copt-111-subscription",
+      "title": "Biblioteca Apostolica Vaticana, Vat. copt. 111, fasc. I, eighth leaf, current f. 28r, manuscript p. 143",
+      "url": "https://digi.vatlib.it/view/MSS_Vat.copt.111/0057",
+      "kind": "primary-book",
+      "inspection": "The subscription occupies seven lines under the decorated panel at the foot of the first column. Compared the photograph on canvas 57 with Suciu p. 197. The old foliation in that study counts within fascicle I. The viewer gives the eight original rectos as ff. 21r–28r.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "The lower left edge is damaged. The conversion of the date and attribution of the hand follow Suciu. This leaf is separate from the Gregory text."
     }
   ],
   "stages": [
@@ -1474,7 +1514,7 @@
       "id": "alexandrian-stages-white-monastery-monbve",
       "tradition_id": "coptic-sahidic-manuscripts",
       "label": "White Monastery Great Euchologion (MONB.VE and Sahidic companions)",
-      "date_label": "Late tenth century, by comparison of the hand with a separate colophon of 25 January 990",
+      "date_label": "Late tenth century, by comparison with the hand of a dated subscription in another book",
       "start_year": 975,
       "end_year": 1000,
       "date_kind": "attestation",
@@ -1492,7 +1532,7 @@
         "eastern:coptic-ms-monb-vg"
       ],
       "witness_label": "White Monastery Codex MONB.VE (Lanne's Grand Euchologe, c. 990) with MONB.VG, MONB.VF, MONB.VD",
-      "summary": "The surviving leaves preserve several Sahidic anaphoras, among them Gregory and Thomas. Atanassova counted thirteen. Mihálykó shows how different divisions of the fragments could yield eleven to fifteen. The exact number and frequency of use remain uncertain.",
+      "summary": "A surviving Vatican leaf preserves part of the anaphora of Gregory. Its text agrees with the 69 words selected from Lietzmann’s edition. Other fragments include Thomas. Atanassova counted thirteen anaphoras. Mihálykó proposes twelve and allows eleven to fifteen, depending on how the fragments are grouped.",
       "text_coverage": "partial",
       "evidence": [
         {
@@ -1514,9 +1554,29 @@
           "source_id": "alexandrian-stages-mihalyko2026",
           "locus": "Discussion of the missing pages, note 5 and reconstruction of pp. 27–28",
           "claim": "The author places the Sanctus of Gregory here. She proposes twelve anaphoras but allows eleven to fifteen, depending in part on whether the line on p. 81 closes an earlier prayer."
+        },
+        {
+          "source_id": "alexandrian-stages-monbve-quire-2",
+          "locus": "Second quire, regular positions 29–30, actual pages 27–28, f. 2",
+          "claim": "The reconstruction identifies the Vatican leaf with the Sanctus of Gregory."
+        },
+        {
+          "source_id": "alexandrian-stages-monbve-gregory-27",
+          "locus": "F. 2r, p. 27, from the last word of line 1 to the second word of line 13. Compare Lietzmann p. 4, Coptic rows 1–10.",
+          "claim": "All 335 letters of the selected words can be read in order. Red lettering distinguishes the threefold Agios. The next line begins with a decorated initial."
+        },
+        {
+          "source_id": "alexandrian-stages-suciu2011",
+          "locus": "Pp. 193, 195–198, especially p. 197, note 35",
+          "claim": "Suciu assigns both manuscripts to one scribe and prefers 25 January 990 for the dated subscription, while noting the discrepancy with 989."
+        },
+        {
+          "source_id": "alexandrian-stages-vat-copt-111-subscription",
+          "locus": "Vat. copt. 111, canvas 57, current f. 28r, column 1 below the panel. Suciu cites fascicle I, f. 8r.",
+          "claim": "The date appears at the close of a homily in a different manuscript."
         }
       ],
-      "limitations": "The date rests on the handwriting in a separate fragment. The checked passage follows Lietzmann’s 1920 edition of Vatican Borg. copt. 109 (100). The dispersed manuscript, the other anaphoras and modern diplomatic transcriptions remain outside that selection.",
+      "limitations": "The letter comparison covers part of one recto. It supplies no words for the preceding missing pages. Spacing and punctuation follow the edition of 1920. The approximate date of the manuscript rests on Suciu’s comparison of hands. The 990 date belongs to the other book. The photographs and modern diplomatic transcription remain outside the published text.",
       "reception": "The collection attests the range of prayers known in Upper Egypt. The fragments cannot tell how often each was celebrated.",
       "text_binding": "native-book:coptic-monb-ve-lietzmann-1920-gregory-sanctus"
     },

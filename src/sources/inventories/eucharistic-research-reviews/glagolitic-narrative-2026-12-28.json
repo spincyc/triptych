@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "glagolitic-narrative-2026-12-28",
+  "title": "Glagolitic Roman missals, institution narratives and directions in five printings from 1483 to 1893",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "slavonic-roman"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Glagolitic page images and selected apparatus entries",
+  "scope": "Selected narrative, speech and adjacent directions within the Roman Canon in five Glagolitic printings. No new text binding, complete collation of the Canon, conclusion on gestures or claim about an intervening edition.",
+  "review_files": {
+    "research_packet_sha256": "ef0d9fc76566c0c1d4f08ebb62a880cc3c0284cc02961db4a8b7086b2c9f8e35",
+    "draft_dossier_patch_sha256": "191f810db90d8edad0b68043024fa913942346789b60704a877628e9e79c2a9a",
+    "independent_review_sha256": "e736c80b5e5c8a317afe6ef21bf0f877cadc9afe18c11f63c1524ad6e9473866",
+    "src/sources/inventories/eucharistic-stages/slavonic-roman.json": "5f1194213e6d267da0ec44c3a2ad230b97a981e5a656b509eb03937371449019"
+  },
+  "review_method": "I compared the printed columns and the locations of the red type with the proposed descriptions, checked the verbal variants against Mihaljević and compared the draft with the integrated dossier. I matched the eight NSK image URLs to the four IIIF manifests and verified the byte counts and SHA-256 digests of all 21 acquisitions, including the Washington and Rome PDFs and three derivatives. I checked the five western candidate IDs and the four existing transitions.",
+  "reconciliation": [
+    "I expected five dated printings, with two copies for 1483. All five map to the western candidates and the Slavonic Roman coverage row. The four comparison pairs contain 4, 4, 9 and 8 observations respectively. None requires a new book or a claim of descent.",
+    "The upper left column of the Washington page supplies the reading missing under wear in Zagreb. The Cres and Venice selections preserve the account before each invitation. The opening cue before the Venice account remains incomplete.",
+    "I checked Mihaljević’s statement of scope on p. 158, his assessment of starago on p. 166, the sigla on p. 167, the Rijeka wording on pp. 169–170 and the apparatus on pp. 175–176. Notes 194, 196, 198, 211, 214, 223, 236 and 240–242 support the distinctions in the four early printings. Red signs and directions were checked on the page images.",
+    "The draft cited only the bread lines in the two principal locators of the eighth Venice to Rijeka change. Its supporting evidence included both blessings. The integrated record adds Venice 260 left 12–18 and Rijeka 221 left 28–33. I verified both additional references against the images.",
+    "The revision at Rijeka is supported by the changed wording and the published comparison. The other three pairs record witness succession. The historical parent remains unestablished for all four. The narrative and directions add no new bound units."
+  ],
+  "uses": [
+    {
+      "id": "slavonic-roman",
+      "inventory": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
+      "transitions": [
+        "slavonic-roman:1483-to-1494",
+        "slavonic-roman:1494-to-1528",
+        "slavonic-roman:1528-to-1531",
+        "slavonic-roman:1483-to-1893-institution"
+      ],
+      "gaps": [
+        "slavonic-roman:1483-to-1531-full-collation"
+      ],
+      "finding": "The Senj setting differs from both 1483 and Venice in the opening narrative and the introduction to the cup invitation. Rijeka has new wording, different positions for both crosses and a shorter direction after the command. In 1893 directions interrupt the narratives and precede both formulas.",
+      "disposition": "Retain the existing comparison of five spoken units in 1483 and 1893. Report the additional readings and directions as observations. There is no claim about what gestures were performed.",
+      "next_source": "Compare the rest of the Canon in NSK RI-4°-62 a, Library of Congress rbc0001.2022vollb14164 and records 22254, 15228 and 15235. Check another Venice copy for the text lost at the foot of canvas 259. Check the missing leaves and the words over the cup on fol. 101v of the Rijeka missal against other copies."
+    }
+  ],
+  "versions": [
+    {
+      "id": "slavonic-roman:1483-editio-princeps",
+      "date_label": "1483-02-22",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1483"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Zagreb supplies the opening narrative and the bread. Washington supplies the cup and command where the Zagreb printing is worn. The two copies represent one printing."
+    },
+    {
+      "id": "slavonic-roman:1494-senj",
+      "date_label": "1494-08-07",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1494"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The Cres copy preserves the passage across two pages. The catalogue supplies the date and the colophon text. This copy lacks the colophon."
+    },
+    {
+      "id": "slavonic-roman:1528-venice-modrusanin",
+      "date_label": "1528",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1528"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The readable comparison begins at Iže. Damage on the preceding page prevents a complete comparison of the preceding directions."
+    },
+    {
+      "id": "slavonic-roman:1531-rijeka-kozicic",
+      "date_label": "1531-04-28",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1531"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The two columns of fol. 101v supply the changed narrative, the positions of the red crosses and the shorter direction following the command."
+    },
+    {
+      "id": "slavonic-roman:1893-witness",
+      "date_label": "1893",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1893"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The Canon on pp. 242–243 supplies a comparison with 1483. The five existing spoken units retain their separate coverage."
+    }
+  ],
+  "observations": [
+    {
+      "witness": "Zagreb 1483",
+      "locus": "NSK 681720, canvas 245 right 32–36 and canvas 246 left 1–9 and 19",
+      "finding": "The cue to take the host precedes Iže. The narrative goes directly from the word for day to neže. There is a red cross after the contracted blessing on line 3. The words over the bread begin on the same line as the end of the invitation. The red direction begins immediately after the formula.",
+      "limit": "Line 19 is worn. This copy alone does not suffice for the cup comparison."
+    },
+    {
+      "witness": "Washington 1483",
+      "locus": "Library of Congress rbc0001.2022vollb14164, PDF 248 left 9–24",
+      "finding": "The words after supper include po tomь ěko večera. The blessing ends with a cross, followed on line 14 by the lead-in to the invitation. Primite and the start of the formula share line 15. The command follows the point on line 20, with the red direction on lines 22–24.",
+      "limit": "The line endings and type agree with the Zagreb setting here. The initials differ. No missing leaf is restored."
+    },
+    {
+      "witness": "Senj 1494",
+      "locus": "Cres, NSK 22254, canvas 217 right 33–37 and 218 left 1–24",
+      "finding": "Prěe precedes neže. Hlibь and ruci occur on line 36. The two invitations have distinct lead-ins. The second is the contraction of govore on 218 left 14. In the bread formula the verb precedes ubo. In the cup formula the pronoun is vasь. In the command ubo follows Siě.",
+      "limit": "Mihaljević supplies the expansion of the contracted speech cues. The article omits the red directions."
+    },
+    {
+      "witness": "Venice 1528",
+      "locus": "NSK 15228, canvas 259 lower right and 260 left 1–26",
+      "finding": "Iže opens the left column of 260. Hlěbь and rucě have yat. The abbreviated introductions agree. The crosses follow the blessings on lines 6 and 16. A conjunction precedes the breaking. The command uses eliko and repeats tvorite. The direction on lines 24–26 includes raising and setting down the chalice.",
+      "limit": "The loss at the foot of 259 affects the lead-in. The close agreements with 1483 do not establish an exemplar."
+    },
+    {
+      "witness": "Rijeka 1531",
+      "locus": "NSK 15235, canvas 221, fol. 101v, left 12–33 and right 1–13",
+      "finding": "The narrative has trpilь, vaze and vzdvigь. The second begins Podobnimь činomь pokle večera. The crosses divide blagos and lovi on left lines 19 and 32. Both introductions use reki. The eight large lines on the right include starago. The command occupies two lines and repeats stvorite. The one red line before Otkudu says to set the chalice down and speak.",
+      "limit": "Starago is a reading of this copy. Mihaljević regards the adjective as an error. The lack of a lifting instruction at this point cannot establish how the priest acted."
+    },
+    {
+      "witness": "Rome 1893",
+      "locus": "Printed pp. 242–243, PDF 308 right and PDF 309 left",
+      "finding": "After the invitation to eat, seven red lines precede the isolated large formula. The second narrative uses po večeri. The instruction to take the chalice in both hands interrupts it. A red cross occurs within each blessing. Page 243 opens with four lines in red, six in black, three in red, two in black and five in red. The command therefore follows a direction to set down the chalice.",
+      "limit": "Count the running heads separately. The existing native comparison covers the five spoken units. The directions and the surrounding narrative remain observations on the printed pages."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "NSK 1483",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=681720",
+      "checked": "RI-4-62a, canvases 245–246, both sides of the opening of the institution narrative.",
+      "remaining": "Nine leaves missing, quire order disturbed. Use Washington at the worn cup verb."
+    },
+    {
+      "repository": "NSK 1494",
+      "url": "https://glagolitic.eu/?books=i&id=22254",
+      "checked": "Cres Franciscan copy, catalogue and canvases 217–218.",
+      "remaining": "Opening and colophon missing. Other copies and the remainder of the Canon need inspection."
+    },
+    {
+      "repository": "NSK 1528",
+      "url": "https://glagolitic.eu/?books=i&id=15228",
+      "checked": "RIIA-8°-9 b, catalogue and canvases 259–260.",
+      "remaining": "The foot of the right column on 259 is damaged. Other copies need checking for the lead-in."
+    },
+    {
+      "repository": "NSK 1531",
+      "url": "https://glagolitic.eu/?books=i&id=15235",
+      "checked": "RIIA-8°-8, catalogue, canvases 220–221 and fol. 101v.",
+      "remaining": "A copy check of starago and collation outside the institution passage remain. The online transcription viewer did not provide the initial page text."
+    },
+    {
+      "repository": "Hrčak, Mihaljević",
+      "url": "https://hrcak.srce.hr/87676",
+      "checked": "Scope on p. 158, assessment on p. 166, sigla on p. 167, text and apparatus on pp. 169–170 and 175–176.",
+      "remaining": "The apparatus omits rubrics. Manuscripts and the full comparison of 22 books fall outside the present collation."
+    },
+    {
+      "repository": "Misal po zakonu rimskoga dvora, Library of Congress copy, rbc0001.2022vollb14164",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "checked": "Washington PDF p. 248, left 9–24",
+      "remaining": "No new readings outside the named passage. Other early and modern editions remain outside this comparison."
+    },
+    {
+      "repository": "Missale Romanum Slavonico idiomate (Rome: Typographia Polyglotta S. Congregationis de Propaganda Fide, 1893)",
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "checked": "Rome printed pp. 242–243, PDF 308–309",
+      "remaining": "No new readings outside the named passage. Other early and modern editions remain outside this comparison."
+    }
+  ],
+  "unresolved_leads": [
+    "A further Venice copy preserving the foot of the right column corresponding to canvas 259.",
+    "Additional copies of Rijeka fol. 101v for the adjective starago.",
+    "The missing leaves in the Zagreb and Cres copies, the other sections of the Canon and the intervening Propaganda editions.",
+    "Independent records of gestures and liturgical practice."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=681720",
+      "bytes": 391897,
+      "sha256": "a7287f99de4dd48fc5b75db1d2b054dd2f04f61378c042308f4f9aaca62d2ff1",
+      "locus": "NSK 1483, IIIF manifest, 432 canvases",
+      "retention": "Disposable locator. Preserve canvas ordinals and image IDs."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5118778",
+      "bytes": 991986,
+      "sha256": "fcc778c5a022afb7b7eb875af2b2108eef79c16b653c6b3269248e463699b9ab",
+      "locus": "NSK 1483, canvas 245, RI-4-62a, right 32–36",
+      "retention": "Images already retained in the lossless 241–320 part."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5118779",
+      "bytes": 1067246,
+      "sha256": "dca36d9dfc220f5dd6ce6feef4096f03c1eda6d030227960c2e1c64120b9246b",
+      "locus": "NSK 1483, canvas 246, RI-4-62a, left 1–9 and 19",
+      "retention": "Images already retained in the lossless 241–320 part."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=22254",
+      "bytes": 20959,
+      "sha256": "332393a44894da299ee714c970ed472d44522fca3362a35b66300aa2a41f1c27",
+      "locus": "[Senjski glagoljski misal] (Senj, Blaž Baromić, Silvestar Bedričić and Gašpar Turčić, 7 August 1494, copy of the Franciscan convent, Cres)",
+      "retention": "Bibliographic identification and use terms only."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=22254",
+      "bytes": 291731,
+      "sha256": "0d05f90c1b78c94554bb2fe030b173b70dbb81200cbc48a8784c5b6d82e768b1",
+      "locus": "NSK 1494, IIIF manifest, 314 canvases",
+      "retention": "Disposable locator. Preserve canvas ordinals and image IDs."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1907722",
+      "bytes": 442655,
+      "sha256": "5f9364ea0ce4516d73102a040195a8160f6d0935acb0ac2d72bc9cc6f6b4a3d5",
+      "locus": "NSK 1494, canvas 217, Senjski_misal_1494_0107_2R, right 33–37",
+      "retention": "Inspection only. Direct reproduction requests to the owner."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1907723",
+      "bytes": 466127,
+      "sha256": "f00745c55e7bf8881dd69abd2792f32a147ed11c28ce1398b23d52dc94e9bfa4",
+      "locus": "NSK 1494, canvas 218, Senjski_misal_1494_0108_1L, left 1–24",
+      "retention": "Inspection only. Direct reproduction requests to the owner."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=15228",
+      "bytes": 19375,
+      "sha256": "d2524a5e0ee004940c3eef076b2633440e89d987f33ab466c2d19a15de639acc",
+      "locus": "Misal Pavla Modrušanina (Venice, Francesco Bindoni & Maffeo Pasini, 1528, NSK 15228)",
+      "retention": "Bibliographic identification and use terms only."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15228",
+      "bytes": 419114,
+      "sha256": "f3a7f5a656c04ffb7fcdaab60ac201be6cf4b1c7949d985cdd4fb683bdb01c02",
+      "locus": "NSK 1528, IIIF manifest, 460 canvases",
+      "retention": "Disposable locator. Preserve canvas ordinals and image IDs."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920709",
+      "bytes": 426100,
+      "sha256": "04d99225851229263b887788af7965887d1f25e58edf7e376c80261b73dd6ddf",
+      "locus": "NSK 1528, canvas 259, RIIA-8-9b_0130_R, foot of right column",
+      "retention": "Disposable research copy. Javno dobro. Check terms again before future source delivery."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920710",
+      "bytes": 458540,
+      "sha256": "3db7fde7734bc8edb0b58b5858eeb99aab5a8ae564fb7844ebfcd03ac27b1049",
+      "locus": "NSK 1528, canvas 260, RIIA-8-9b_0131_L, left 1–26",
+      "retention": "Disposable research copy. Javno dobro. Check terms again before future source delivery."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=15235",
+      "bytes": 21730,
+      "sha256": "411ab61dfb818f026d832ab6aba67ca5102793d83dc42594a5030e9e14882068",
+      "locus": "Misal hruacki (Rijeka, Bishop Šimun Kožičić Benja, 28 April 1531, NSK 15235)",
+      "retention": "Bibliographic identification and use terms only."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15235",
+      "bytes": 474543,
+      "sha256": "d30fc4dbb6ec4a219c61c64d98eb317b51b6ab6842d467f593d8bfd2d13fca7d",
+      "locus": "NSK 1531, IIIF manifest, 519 canvases",
+      "retention": "Disposable locator. Preserve canvas ordinals and image IDs."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927634",
+      "bytes": 471616,
+      "sha256": "2ecc22ffd7f418578eb8e2355d8d65b08124a6fd044edfb350c676e2583f3dd4",
+      "locus": "NSK 1531, canvas 220, RIIA-8-8_0111_2R, preceding leaf for context",
+      "retention": "Disposable research copy. Javno dobro. Check terms again before future source delivery."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927635",
+      "bytes": 436601,
+      "sha256": "86fd31c2165581822f7944b6a0f413ac7939002fe6888e0db0efa79d6eff7649",
+      "locus": "NSK 1531, canvas 221, RIIA-8-8_0112_1L, left 12–33 and right 1–13",
+      "retention": "Disposable research copy. Javno dobro. Check terms again before future source delivery."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/130388",
+      "bytes": 1178447,
+      "sha256": "8726e979f0018d56d035156048a1b1edca18697ee6ec61ab3065f529719e5db9",
+      "locus": "M. Mihaljević, Fluminensia 24/1 (2012), pp. 158, 166–167, 169–170 and 175–176.",
+      "retention": "Research and citation only."
+    },
+    {
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "bytes": 81490454,
+      "sha256": "507491347f40a20757edcffe9bf636b2fb3f7d09b9d3db43f52f8067ef1ff43c",
+      "locus": "Washington PDF p. 248, left 9–24",
+      "retention": "Previously retrieved complete PDF rehashed for this comparison. Only the already retained source selections are proposed for reuse."
+    },
+    {
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "bytes": 268648,
+      "sha256": "e9e2e0d19e027462dc8fbfc21bbed023dc73edc685226af5e9af6ec9397d44ee",
+      "locus": "Single-page derivative of the Washington PDF, p. 248, left lines 9–24.",
+      "retention": "Existing source selection. No additional delivery required."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "bytes": 1323591298,
+      "sha256": "d613911749c4a72ed6cc33093997795d6a01955a4d18cc9776a24dacafb1a8f4",
+      "locus": "Rome printed pp. 242–243, PDF 308–309",
+      "retention": "Previously retrieved complete PDF rehashed for this comparison. Only the already retained source selections are proposed for reuse."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "bytes": 1764927,
+      "sha256": "189ef5f26d21cacb8f731f27a9b7a69324ac5bdc0d1b276ee67e754545bc8544",
+      "locus": "Printed p. 242, original JPEG of PDF page 308",
+      "retention": "Existing source selection. No additional delivery required."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "bytes": 1728610,
+      "sha256": "3d1f6e0fd60cf700126de41cddda5095d1148e3bf00028e7a6a6056aaa5e4781",
+      "locus": "Printed p. 243, original JPEG of PDF page 309",
+      "retention": "Existing source selection. No additional delivery required."
+    }
+  ]
+}

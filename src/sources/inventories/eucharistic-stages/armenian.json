@@ -527,6 +527,26 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "The two books have separate dates and places of copying. The sequence of the bound parts reverses their chronology. The parallel passages do not establish descent, the history of the binding or actual use by Catholics."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vermot1777-priest",
+      "title": "Խորհրդատետր սրբազան Պատարագի (Rome, 1777)",
+      "url": "https://www.vermotetassocies.com/lot/171319/31676071",
+      "kind": "primary-book",
+      "inspection": "Vermot, lot 238, photographs 2–3, title and pp. 16–17. The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "Only the title and one opening were available for reading. The sale description cannot establish the press, exemplar or subsequent use."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vermot1777-ministers",
+      "title": "Գիրք սարկաւագութեան եւ դպրութեան Պատարագի (Rome, 1777)",
+      "url": "https://www.vermotetassocies.com/lot/171319/31676072",
+      "kind": "primary-book",
+      "inspection": "Vermot, lot 239, photographs 2–3, title and pp. 14–15. Immediately after “Only-begotten” comes այսինքն յէութենէ Հօր (“that is, from the substance of the Father”). The Creed retains “consubstantial with the Father” and the procession from Father and Son. The anathema follows.",
+      "checked_on": "2026-12-28",
+      "status": "inspected",
+      "limitations": "Only the title and one opening were available for reading. The sale description cannot establish the press, exemplar or subsequent use."
     }
   ],
   "stages": [
@@ -1524,14 +1544,15 @@
       "components": [
         "ordinary",
         "anaphoras",
-        "lectionary"
+        "lectionary",
+        "rubrics"
       ],
       "witness_ids": [
         "eastern:armenian-rome1777-khorhrdatetr",
         "eastern:armenian-rome1777-chashots"
       ],
       "witness_label": "Խորհրդատետր սրբազան Պատարագի (Rome, 1777; 35 pp.) with Ճաշոց (Rome, 1777)",
-      "summary": "Bridges the 146-year bibliographic interval between Rome 1677 and Venice 1823 with an explicit Roman Armenian Catholic printing pairing the celebrant's Mass order with a full lectionary.",
+      "summary": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words. The priest’s prayer Ոչ ոք արժանի է follows.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -1543,10 +1564,50 @@
           "source_id": "armenian-eucharistic-stages:nla-koha-1777",
           "locus": "NLA Koha record",
           "claim": "Corroborates Rome 1777 imprint and 35-page two-column format."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+          "locus": "Vermot, lot 238, photographs 2–3, title and pp. 16–17",
+          "claim": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words. The priest’s prayer Ոչ ոք արժանի է follows."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+          "locus": "Lot 238, photograph 3, p. 17a",
+          "claim": "The red rubric before Ոչ ոք արժանի է names John Chrysostom."
         }
       ],
-      "limitations": "The copy was not seen or compared with Rome 1677. The catalogue entry does not name the printer.",
+      "limitations": "The bibliography supplies the full pagination and place in the lectionary. Only the title and one opening were available for reading. The sale description cannot establish the press, exemplar or subsequent use. The celebrant’s Creed is outside the photograph.",
       "reception": "Printed at Rome for Armenian Catholics. How far it was adopted is not confirmed."
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1777-deacons-choir",
+      "tradition_id": "armenian-eucharistic-stages:catholic",
+      "label": "Rome 1777 book for deacons and singers",
+      "date_label": "Rome, 1777: publication",
+      "start_year": 1777,
+      "end_year": 1777,
+      "date_kind": "publication",
+      "status": "documented",
+      "scope": "The parts of the deacons and singers at Mass in one separately titled volume.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "witness_ids": [
+        "eastern:armenian-rome1777-deacons-choir"
+      ],
+      "witness_label": "Գիրք սարկաւագութեան եւ դպրութեան Պատարագի (Rome, 1777)",
+      "summary": "Immediately after “Only-begotten” comes այսինքն յէութենէ Հօր (“that is, from the substance of the Father”). The Creed retains “consubstantial with the Father” and the procession from Father and Son. The anathema follows.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-ministers",
+          "locus": "Vermot, lot 239, photographs 2–3, title and pp. 14–15",
+          "claim": "The title names the two roles. Immediately after “Only-begotten” comes այսինքն յէութենէ Հօր (“that is, from the substance of the Father”). The Creed retains “consubstantial with the Father” and the procession from Father and Son. The anathema follows."
+        }
+      ],
+      "limitations": "Only the title and one opening were available for reading. The sale description cannot establish the press, exemplar or subsequent use. This Creed belongs to the ministers’ volume. Its wording in the accompanying celebrant’s book is unknown.",
+      "reception": "The printed title specifies the roles. No particular community’s use is established."
     },
     {
       "id": "armenian-eucharistic-stages:vienna1858-state",
@@ -5410,6 +5471,236 @@
         }
       ],
       "limitations": "This comparison joins a manuscript from Metsop to a Catholic printing at Rome. It does not identify a source used in Rome, a date of introduction or an effect of a council.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1677-1777-ministers",
+      "from_stage": "armenian-eucharistic-stages:rome1677-state",
+      "to_stage": "armenian-eucharistic-stages:rome1777-deacons-choir",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The two Roman books for ministers differ at “Only-begotten” in the Creed.",
+      "components": [
+        "ordinary"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The ministers’ Creed gives “before all ages” after “Only-begotten”.",
+          "after": "Immediately after “Only-begotten” comes այսինքն յէութենէ Հօր (“that is, from the substance of the Father”). The Creed retains “consubstantial with the Father” and the procession from Father and Son. The anathema follows.",
+          "locus_before": "Ministerium p. 7b, PDF 73",
+          "locus_after": "Lot 239, photograph 3, pp. 14b–15b",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:rome1677",
+              "locus": "Ministerium p. 7b, PDF 73",
+              "claim": "The ministers’ Creed gives “before all ages” after “Only-begotten”."
+            },
+            {
+              "source_id": "armenian-eucharistic-stages:vermot1777-ministers",
+              "locus": "Lot 239, photograph 3, pp. 14b–15b",
+              "claim": "Immediately after “Only-begotten” comes այսինքն յէութենէ Հօր (“that is, from the substance of the Father”). The Creed retains “consubstantial with the Father” and the procession from Father and Son. The anathema follows."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "armenian-eucharistic-stages:rome1677",
+          "locus": "Ministerium p. 7b, PDF 73",
+          "claim": "The ministers’ Creed gives “before all ages” after “Only-begotten”."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-ministers",
+          "locus": "Lot 239, photograph 3, pp. 14b–15b",
+          "claim": "Immediately after “Only-begotten” comes այսինքն յէութենէ Հօր (“that is, from the substance of the Father”). The Creed retains “consubstantial with the Father” and the procession from Father and Son. The anathema follows."
+        }
+      ],
+      "limitations": "The 1677 Lyturgia p. 8, Venice 1823 p. 40 and Vienna 1858 p. 31 also have “before all ages”. The corresponding leaf of the 1777 celebrant’s book remains unseen. These words do not identify the exemplar of any of the books.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1677-1777-priest",
+      "from_stage": "armenian-eucharistic-stages:rome1677-state",
+      "to_stage": "armenian-eucharistic-stages:rome1777-khorhrdatetr",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Rome 1777 gives more of the ministers’ parts in the priest’s book.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական.",
+          "after": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words.",
+          "locus_before": "Lyturgia p. 9a–b, PDF 53",
+          "locus_after": "Lot 238, photograph 3, pp. 16b–17a",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:rome1677",
+              "locus": "Lyturgia p. 9a–b, PDF 53",
+              "claim": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական."
+            },
+            {
+              "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+              "locus": "Lot 238, photograph 3, pp. 16b–17a",
+              "claim": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The rubric before Ոչ ոք արժանի է gives no author.",
+          "after": "The red rubric before Ոչ ոք արժանի է names John Chrysostom.",
+          "locus_before": "Lyturgia p. 9b, PDF 53",
+          "locus_after": "Lot 238, photograph 3, p. 17a",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:rome1677",
+              "locus": "Lyturgia p. 9b, PDF 53",
+              "claim": "The rubric before Ոչ ոք արժանի է gives no author."
+            },
+            {
+              "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+              "locus": "Lot 238, photograph 3, p. 17a",
+              "claim": "The red rubric before Ոչ ոք արժանի է names John Chrysostom."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "armenian-eucharistic-stages:rome1677",
+          "locus": "Lyturgia p. 9a–b, PDF 53",
+          "claim": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+          "locus": "Lot 238, photograph 3, pp. 16b–17a",
+          "claim": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:rome1677",
+          "locus": "Lyturgia p. 9b, PDF 53",
+          "claim": "The rubric before Ոչ ոք արժանի է gives no author."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+          "locus": "Lot 238, photograph 3, p. 17a",
+          "claim": "The red rubric before Ոչ ոք արժանի է names John Chrysostom."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:venice1823",
+          "locus": "p. 43, PDF 47",
+          "claim": "The rubric before Ոչ ոք արժանի է gives no author."
+        }
+      ],
+      "limitations": "The separate 1677 Ministerium p. 8b already prints longer texts. Differences in the allocation of words to each book do not date a change in the service. The attribution in a rubric does not establish authorship.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1777-vienna1858-priest",
+      "from_stage": "armenian-eucharistic-stages:rome1777-khorhrdatetr",
+      "to_stage": "armenian-eucharistic-stages:vienna1858-state",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "Vienna prints short cues for the dismissal and chant before the priest’s prayer.",
+      "components": [
+        "ordinary",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "ordinary",
+          "before": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words.",
+          "after": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական.",
+          "locus_before": "Lot 238, photograph 3, pp. 16b–17a",
+          "locus_after": "pp. 33–34, PDF 35–36",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+              "locus": "Lot 238, photograph 3, pp. 16b–17a",
+              "claim": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words."
+            },
+            {
+              "source_id": "armenian-eucharistic-stages:vienna1858-scan",
+              "locus": "pp. 33–34, PDF 35–36",
+              "claim": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական."
+            },
+            {
+              "source_id": "armenian-eucharistic-stages:venice1823",
+              "locus": "p. 43, PDF 47",
+              "claim": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The red rubric before Ոչ ոք արժանի է names John Chrysostom.",
+          "after": "The rubric before Ոչ ոք արժանի է gives no author.",
+          "locus_before": "Lot 238, photograph 3, p. 17a",
+          "locus_after": "p. 34, PDF 36",
+          "evidence": [
+            {
+              "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+              "locus": "Lot 238, photograph 3, p. 17a",
+              "claim": "The red rubric before Ոչ ոք արժանի է names John Chrysostom."
+            },
+            {
+              "source_id": "armenian-eucharistic-stages:vienna1858-scan",
+              "locus": "p. 34, PDF 36",
+              "claim": "The rubric before Ոչ ոք արժանի է gives no author."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+          "locus": "Lot 238, photograph 3, pp. 16b–17a",
+          "claim": "The priest’s book prints a longer dismissal beginning Մի ոք յերախայից and continues the chant Մարմին տէրունական beyond its opening words."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vienna1858-scan",
+          "locus": "pp. 33–34, PDF 35–36",
+          "claim": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:venice1823",
+          "locus": "p. 43, PDF 47",
+          "claim": "The priest’s book gives the opening words of the dismissal of the catechumens and of the chant Մարմին տէրունական."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vermot1777-priest",
+          "locus": "Lot 238, photograph 3, p. 17a",
+          "claim": "The red rubric before Ոչ ոք արժանի է names John Chrysostom."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:vienna1858-scan",
+          "locus": "p. 34, PDF 36",
+          "claim": "The rubric before Ոչ ոք արժանի է gives no author."
+        },
+        {
+          "source_id": "armenian-eucharistic-stages:venice1823",
+          "locus": "p. 43, PDF 47",
+          "claim": "The rubric before Ոչ ոք արժանի է gives no author."
+        }
+      ],
+      "limitations": "Venice 1823 p. 43 also gives short cues. Vienna’s title identifies Rome without a year. A resemblance in the layout of the parts cannot identify the Roman exemplar or establish how much the ministers sang. The attribution in a rubric does not establish authorship.",
       "comparison_ids": [],
       "historical_parentage": "unestablished",
       "git_ancestry": false,

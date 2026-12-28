@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "armenian-rome-books-2026-12-28",
+  "title": "Rome 1777 Armenian books for the celebrant and for deacons and singers",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "armenian"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Armenian page images",
+  "scope": "Two title pages and one opening from each of two books. The Creed is visible in the ministers’ book. The dismissal, chant and priestly prayer are visible in the celebrant’s book. The Armenian readings expand abbreviations and join divided words.",
+  "review_files": {
+    "research_packet_sha256": "fcd2a4db4f3ec7cdcb5e6ba3203b05ef0c3811808aff312a207d495aa5ce4386",
+    "independent_review_sha256": "24a45a15e58bdd3c9fe84fe9bb363a059216384c40bbe2ff6f3e501b0ea0bb37"
+  },
+  "review_method": "I checked the original lot pages and the four photographs, then compared the dated printings on the indicated pages. The four images match the links in the two saved sale pages. The three PDFs agree with the artifact records. All nine sizes and hashes match. Poppler rerendered all eleven comparison images byte for byte.",
+  "reconciliation": [
+    "I expected two distinct titles, a Creed comparison between books for the same roles and three comparisons with celebrants’ books. All are present. The 1677 bound copy supplies two separately paginated texts.",
+    "Each photographed title gives Rome, 1777 and a formula of authorization by the superiors. Neither identifies a press. The Armenian title of lot 239 reads կարգեալ where the catalogue gives կագեալ.",
+    "The ministers’ title covers both deacons and singers. One additional witness belongs in Armenian Catholic coverage. The independently documented lectionary remains a separate item. Its contents and position in a bound volume were outside this review.",
+    "The three transitions compare printed witnesses. The evidence establishes neither the date of a ritual change nor a line of descent."
+  ],
+  "uses": [
+    {
+      "id": "armenian",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "transitions": [
+        "armenian-eucharistic-stages:rome1677-1777-ministers",
+        "armenian-eucharistic-stages:rome1677-1777-priest",
+        "armenian-eucharistic-stages:rome1777-vienna1858-priest"
+      ],
+      "gaps": [
+        "armenian-eucharistic-stages:gap-1823"
+      ],
+      "finding": "The two Roman ministers’ books differ in the Creed. The 1777 priest’s book prints more of the dismissal and chant than the other three priestly witnesses at these places.",
+      "disposition": "Retain separate 1777 states under the Armenian Catholic tradition. The two openings support comparisons only. Both 1777 books remain untranscribed.",
+      "next_source": "Find the 1777 celebrant’s Creed and the corresponding dismissal in the ministers’ book. Check both books through their final leaves and seek an explicit identification of the Roman printing used in Vienna."
+    }
+  ],
+  "versions": [
+    {
+      "id": "armenian-eucharistic-stages:rome1677-state",
+      "date_label": "Rome, 1677",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1677-liturgia",
+        "eastern:arm-1677-ministerium"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The Lyturgia and Ministerium share a binding and restart pagination. The two Creed columns were checked separately. The longer dismissal and chant are in the Ministerium."
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1777-khorhrdatetr",
+      "date_label": "Rome, 1777: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-rome1777-khorhrdatetr",
+        "eastern:armenian-rome1777-chashots"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Lot 238 supplies the priest’s title and pp. 16–17. The lectionary remains a separate bibliographic witness. No photograph here verifies its collation or the binding of this copy."
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1777-deacons-choir",
+      "date_label": "Rome, 1777: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-rome1777-deacons-choir"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Lot 239 supplies one separately titled volume for both roles and pp. 14–15. Place this new witness in Armenian Catholic coverage alongside the priest’s book."
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice1823-state",
+      "date_label": "Venice, 1823: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1823"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The title identifies Rome 1677. The Michigan copy supplies two comparison passages."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vienna1858-state",
+      "date_label": "Vienna, 1858: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1858"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The title identifies a Roman exemplar without dating it. The two comparisons do not settle its identity."
+    }
+  ],
+  "observations": [
+    {
+      "component": "ordinary",
+      "before": "Rome 1677, Ministerium p. 7b, PDF 73. Before all ages follows Only-begotten. The anathema crosses into p. 8a, PDF 74.",
+      "after": "Rome 1777, lot 239, photograph 3, p. 14b, penultimate line. Immediately after միածին is այսինքն յէութենէ Հօր, meaning “that is, from the substance of the Father”. The next line begins God from God. Page 15a has consubstantial with the Father and procession from Father and Son. The anathema opens at the foot of 15a and continues on 15b.",
+      "limit": "The Lyturgia p. 8a, PDF 52, Venice p. 40, PDF 44 and Vienna p. 31, PDF 33 also read before all ages. The 1777 celebrant’s Creed remains unseen."
+    },
+    {
+      "component": "ordinary",
+      "before": "Rome 1677, Lyturgia p. 9a, PDF 53. The priest has brief cues for the dismissal and Մարմին տէրունական. The companion Ministerium p. 8b, PDF 74, gives longer forms of both.",
+      "after": "Rome 1777, lot 238, photograph 3, p. 16b. The dismissal names catechumens, those weak in faith, penitents and the unclean. The chant continues through the saving blood and the threefold Holy. Short cues recur on p. 17a.",
+      "limit": "Venice p. 43, PDF 47 and Vienna p. 33, PDF 35 use short cues here. The length of a printed cue cannot determine the words actually performed."
+    },
+    {
+      "component": "rubrics",
+      "before": "Rome 1677, Lyturgia p. 9a–b. The Cherubic cue opens Որք ըստ … and the direction before Ոչ ոք արժանի է gives no author’s name.",
+      "after": "Rome 1777, lot 238, p. 17a. The cue begins Որք զքերով- at the line break and continues with խորհրդաբար. The red rubric before the prayer names John Chrysostom.",
+      "limit": "Venice p. 43 and Vienna p. 34, PDF 36 have Որք ըստ … and no author’s name in this rubric. The attribution is local to the printed direction. Historical authorship and the complete chant remain outside this comparison."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Vermot et Associés, sale 171319, lot 238",
+      "url": "https://www.vermotetassocies.com/lot/171319/31676071",
+      "checked": "Description, priest’s title and pp. 16–17.",
+      "remaining": "The celebrant’s Creed and the remainder of the volume. The listing names San Lazzaro and the Propaganda Fide library as leads."
+    },
+    {
+      "repository": "Vermot et Associés, sale 171319, lot 239",
+      "url": "https://www.vermotetassocies.com/lot/171319/31676072",
+      "checked": "Description, ministers’ title and pp. 14–15.",
+      "remaining": "The opening with the dismissal and chant, the festal section and hymns reported in the listing, and any colophon."
+    },
+    {
+      "repository": "Biblioteca Angelica, Rome, Google Books",
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "checked": "Lyturgia pp. 8–9 and Ministerium pp. 7–8, with the numbering restarted.",
+      "remaining": "Other parts of the bound volume were outside the comparison."
+    },
+    {
+      "repository": "University of Michigan, Google Books",
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "checked": "Venice 1823 title identifying Rome 1677, together with pp. 40 and 43.",
+      "remaining": "Other copies and the complete relation to Rome remain open."
+    },
+    {
+      "repository": "Pan-Armenian Digital Library",
+      "url": "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf",
+      "checked": "Vienna 1858 title and pp. 31, 33–34. The title names Rome without a year.",
+      "remaining": "The immediate Roman exemplar and any intervening source remain unidentified."
+    }
+  ],
+  "unresolved_leads": [
+    "The unphotographed Creed in the 1777 celebrant’s book.",
+    "The rest of the combined 1777 book for ministers, including its treatment of the entry.",
+    "The year and particular copy of the Roman exemplar invoked at Vienna in 1858."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://www.vermotetassocies.com/lot/171319/31676071",
+      "sha256": "b945f194998b8ed8c4b45cb18d4f8090a297508051545f28ecdde73c74d9bd0d",
+      "bytes": 72679,
+      "locus": "Vermot 238, lot description and bibliography. No named press on the photographed title.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://cdn.drouot.com/d/lot/fullHD/351/171319/976b0c033eabe55b25d3de531a5cfd44",
+      "sha256": "327b9736e2d5c0bf2c17d4e9139e1420d8a2ad6aa3c081cfd64e82f4d4887a31",
+      "bytes": 488489,
+      "locus": "238 plate 2, Rome 1777 celebrant title and imprint.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://cdn.drouot.com/d/lot/fullHD/351/171319/2624df34999a67f66f164f9a3dd0ffec",
+      "sha256": "ecb743476a4af90c471fd4637edf4a75014e8cb1942e309667349071407ad4ad",
+      "bytes": 289372,
+      "locus": "238 plate 3, pp. 16–17. Longer dismissal and Body of the Lord chant than the cue texts in other celebrant books. Priest’s prayer present.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://www.vermotetassocies.com/lot/171319/31676072",
+      "sha256": "4a52255baab3376e1ad6bbe9cba945aa0c0c0162efa29f7bb3c309fde34c7a88",
+      "bytes": 72874,
+      "locus": "Vermot 239, description of separate 1777 volume for deacons and singers.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://cdn.drouot.com/d/lot/fullHD/351/171319/3743ba4ee2c81f4c2f211d4dc5afca77",
+      "sha256": "624ec3de3ad76cbc43c229a38583ad160c57f2b36cc8f6b8b327dc04b27abda9",
+      "bytes": 425414,
+      "locus": "239 plate 2, title for deacons and singers, Rome 1777.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://cdn.drouot.com/d/lot/fullHD/351/171319/d756d5d1699ba61907a4ad3f8b4bbd49",
+      "sha256": "5314d0570b88909d52b37adb481fdd22cc6e5e1bca22d433cc70ccf87a63e896",
+      "bytes": 320266,
+      "locus": "239 plate 3, pp. 14b–15b. Only-begotten leads directly to the essence clause. Consubstantial and procession from Father and Son on 15a. Anathema crosses the columns.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc",
+      "bytes": 11414434,
+      "locus": "1677 Lyturgia pp. 8–9, PDF 52–53. Before all ages in Creed and abbreviated cues. Ministerium p. 7b (PDF 73) also has before all ages. Its p. 8b has a longer dismissal.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "sha256": "81812bd4c2895111788582de47144fabb2500f9f923b22bb441274cbee7a8bb6",
+      "bytes": 6288302,
+      "locus": "Venice 1823 pp. 40, 43 (PDF 44, 47). Before all ages and abbreviated cues. Title cites Rome 1677.",
+      "retention": "Citation and collation only. No redistribution of images."
+    },
+    {
+      "url": "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf",
+      "sha256": "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53",
+      "bytes": 68775752,
+      "locus": "Vienna 1858 title (PDF 3) names Rome without a year. pp. 31, 33–34 (PDF 33, 35–36) retain before all ages and abbreviated cues.",
+      "retention": "Citation and collation only. No redistribution of images."
+    }
+  ]
+}
