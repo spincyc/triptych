@@ -6,7 +6,9 @@ is whether a reader can reach the corresponding text, follow its notes
 and use the tables on a narrow screen. These checks include the shorter
 companions. The companion inspections here are functional and sampled
 visual checks. The individual study records reserve the declaration of
-independent web review for the canonical edition.
+independent web review for the canonical edition. The [review of the
+volume inventory](containment.md) accounts for the later correction
+to the evidence used by seventeen studies.
 
 ## Scope
 

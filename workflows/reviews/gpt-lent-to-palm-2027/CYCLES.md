@@ -789,7 +789,7 @@ those runs at the same gate with no new result. Each unfinished
 check ran again in full. The separate print checks covered eight
 partitions. Each interrupted partition also restarted in full.
 
-The final twenty publication checks passed. The five current
+The final twenty publication checks passed. At acceptance, the five
 approvals for each study matched the exact inputs in the corresponding
 review. The links above lead to all the packets and results, including
 the earlier requests for changes, the accepted limitations and the
@@ -797,3 +797,8 @@ the earlier requests for changes, the accepted limitations and the
 and the [print observations](print.md) record the scope of the
 inspections. Final acceptance here is local to the source and HTML
 editions. A deployment has its own checks.
+
+The source check then identified an omission in the inventory of
+*Nicene and Post-Nicene Fathers*. The [supplemental review](containment.md)
+accounts for the change to the research and web evidence in seventeen
+sets. The original records above retain their dates and checksums.

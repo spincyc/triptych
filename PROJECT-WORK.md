@@ -308,6 +308,17 @@ to 347. The source library checked 30,741 bindings. The eight local
 print partitions compiled 1,398 distinct editions, 31,036 pages in
 all. The separate print findings still apply.
 
+The source checks found two omissions after integration. The Septuagint
+index in `3e005bfdd3` counts 119,284 distinct fragments, up by 268.
+The [volume inventory review](workflows/reviews/gpt-lent-to-palm-2027/containment.md)
+records the addition of Augustine’s *On the Spirit and the Letter* in
+`d12fb21b1f`. Seventeen independent readers checked the studies that
+use the inventory. The addition accounts for every difference in 34
+research and web review inputs. The other 66 matched in full. The
+original decisions and all twenty study conversions remain unchanged.
+The site checks and the corpus index need a fresh run using the
+corrected sources.
+
 ## Winter handbooks, guide corrections and maintenance
 
 <!-- promised-deliverable: gpt-winter-handbooks-and-maintenance-2026-12-26 -->

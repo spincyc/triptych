@@ -25,9 +25,10 @@ first series, volume V (bf3dd167, lines 12045–15502). Chapters 35, 36
 and 39 have separately verified passages.
 
 The volume's entry in the [containment inventory](../../../src/sources/inventories/source-containment-v1.toml)
-is partial. Include this constituent when completing that volume's
-inventory. The segment already identifies the entire text. The three
+now lists this constituent. The inventory remains partial. The three
 admissions rest on the individual passages and their Scripture links.
+The [second reading](containment.md) covers the correction and the
+seventeen studies that depend on the file.
 
 ## Schuster in English
 
