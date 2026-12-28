@@ -25,6 +25,14 @@ from 389 works. Recheck the selected verses against independent
 commentary. Preserve a gap where there is no established explanation.
 Record sources, exclusions and the verified changes in depth.
 
+The [Haydock review](src/sources/commentary/acquisitions/2026-12-28-haydock-genesis-job-proverbs.json)
+compared 100 numbered notes in 63 chapters against the expanded EPUB.
+Seventeen notes on Genesis, 28 on Job and 32 on Proverbs explain the
+verses at which they stand. The other 23 remain outside this selection.
+At Proverbs 15:33, for example, Calmet reads humility as readiness to
+learn from a master. The two electronic witnesses differ at “be wise”
+and “become wise.” The transcription follows the unexpanded text.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 

@@ -21,8 +21,15 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "haydock"
   criterion = "Compare the available historical English notes at the Genesis, Job and Proverbs targets with another witness and document selection."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-haydock-genesis-job-proverbs.json",
+    "src/sources/commentary/fragment-loci/Gen.yaml",
+    "src/sources/commentary/fragment-loci/Job.yaml",
+    "src/sources/commentary/fragment-loci/Prov.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "genesis"
