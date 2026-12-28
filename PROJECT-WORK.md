@@ -71,6 +71,19 @@ colophon identify the edition. At 13:16 Tostado puts Aroer inside Ruben’s
 inheritance. Menochio takes the town as an external boundary and assigns
 it to Gad. The reader preserves both judgments.
 
+[Calmet’s 29 French selections](src/sources/commentary/acquisitions/2026-12-28-calmet-four-histories.json)
+reach 39 of the 71 targets. His preface to Chronicles distinguishes the
+annals of Israel and Judah from canonical Chronicles. The question he
+quotes occurs 31 times in the Clementine text, nine in 1 Kings and 22 in
+2 Kings. The links identify this reference alone. They count as one
+passage, with the list of occurrences supplied by this review.
+
+[Fillion’s 20 notes](src/sources/commentary/acquisitions/2026-12-28-fillion-four-histories.json)
+reach 26 of the targets. His account of the prayer in Tobit 11:12
+explains how Tobias follows the command in 11:7. The intervening verses
+fall outside that comparison. The target counts for Fillion and Calmet
+overlap with one another and with the Latin readings.
+
 The comparison with the reader is open.
 
 ## Catena Omnia, Aquinas on Job and the five books with the most single-work verses

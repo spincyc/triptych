@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-checked-23a10cd1"
+edition_id = "edition.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_jurisdiction = "United States"
+rights_basis = "The 1922 French edition is in the US public domain by age. Only the historical text is transcribed. The facsimile stays at Internet Archive."
+provenance = "Compared the notes below the rule with the page images of the 1922 Paris printing. Only the commentary is transcribed. The acquisition 2026-12-28-fillion-four-histories.json records the limits of the readings."
+retrieved = "2026-12-28"
+sha256 = "23a10cd1e61a4db49054922777244ef6301a984fcf3452635b778e8903832e3e"
+byte_size = 1954
+indexable = true
+derived_from = "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.volume-2-scan-5bbe4769"
+transformation = "One selection per line. Omit initial note numbers, join broken words and normalize spacing, apostrophes, small capitals and ellipses. Keep printed references even when the verse number differs from the Clementine text."
+path = "src/sources/works/louis-claude-fillion/la-sainte-bible-commentee/editions/1922-paris-2/artifacts/joshua-checked-23a10cd1/joshua.txt"
+encoding = "utf-8"

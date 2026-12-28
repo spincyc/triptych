@@ -1,0 +1,62 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Louis-Claude Fillion on Joshua, 4 Kings, Tobit and Judith",
+  "bound": "Additional commentary at the single-work verses of the four books at 1b5c946f19. The discovery check on these 71 verses returned a Lapide as the only work held at each verse, sometimes in several versions.",
+  "sources": [
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.volume-2-scan-5bbe4769",
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.volume-3-scan-6ac6e793"
+  ],
+  "checked_texts": [
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-checked-23a10cd1",
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.fourth-kings-checked-c4a04a12",
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-checked-1fd5256c",
+    "artifact.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.judith-checked-1de95507"
+  ],
+  "admitted": [
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-13-15",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-13-19",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-13-22",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-13-26",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-13-32",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-23-9",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.joshua-24-21",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.fourth-kings-7-16",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.fourth-kings-10-34",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.fourth-kings-14-24",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.fourth-kings-15-21",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-2.fourth-kings-21-7",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-5-9",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-5-23",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-6-10",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-8-8",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-8-24",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.tobit-11-7",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.judith-11-1",
+    "passage.louis-claude-fillion.la-sainte-bible-commentee.1922-paris-3.judith-12-7"
+  ],
+  "decisions": {
+    "Jos 13": "The plate facing p. 56 intervenes in the description of Ruben’s land. The words about the other towns do not explain all their individual names. Keep the reading qôsen as printed at 13:22.",
+    "Jos 23:9–11 and 24:21–24": "The first note interprets the promise conditionally and the second the exchange of vows as a unit. The note on p. 94 precedes the text of verse 24 on p. 96.",
+    "4Kings 2:18": "The comment on the unsuccessful search explains why Eliseus first objected and then acquiesced. It does not explain his reproach on the party’s return.",
+    "4Kings 7:16–20": "Retain the printed singular semblable after accidents. Fillion explicitly treats the account as fulfilment in every detail. The earlier prediction is a parallel.",
+    "4Kings 10:34–36": "The Assyrian comparison at Reliqua autem interprets the annalistic reference. The statement of the length of the reign merely repeats verse 36.",
+    "4Kings 15:21–22": "The complete short comment identifies the two statements together as a customary formula. Omit the isolated heading Conclusion du règne at verse 31.",
+    "Tob 5:20": "The summary under 10–21 restates the promise. In the notes that follow, Fillion discusses the arrangements, identity and wages of the guide and the father’s blessing. No separate link to verse 20.",
+    "Tob 11:7,12": "The reception of the command to pray is discussed at its fulfilment in verse 12. The intervening verses are outside that comparison.",
+    "Jdt 11:1–3": "Retain nunquam in the printed lemma. The commentary gives distinct roles to the greeting and the question, then compares the Greek account."
+  },
+  "other_witnesses": [
+    {
+      "work": "Gillet, Tobie, Judith et Esther",
+      "url": "https://www.liberius.net/livres/La_Sainte_Bible_-_Tobie,_Judith_et_Esther_000001050.pdf",
+      "pdf_sha256": "90395c21009af0e495e2a4c95e1e03545395d9079b2ac77cb883bb16e7f63afe",
+      "review": "On pp. 36–37 (PDF pp. 42–43) the text and translation give both promises in Tobit 5:15 and 20. The notes supply no further explanation of the repetition. See 2026-12-28-celada-tobit.json for an explicit reading."
+    },
+    {
+      "work": "Antonio Martini, annotations as displayed by Scrutatio",
+      "url": "https://www.scrutatio.it/bibbia/lettura/it/martini/18/9",
+      "review": "Compared note headings at the 71 addresses across 31 chapters. Only Judith 9:11 matched a heading exactly. The displayed lemma begins with a damaged tag. No text taken from this site here. A heading search cannot rule out a discussion under another verse."
+    }
+  ]
+}
