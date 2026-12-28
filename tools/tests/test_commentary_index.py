@@ -805,9 +805,14 @@ class TruncationTests(unittest.TestCase):
 SERMO_50_ENGLISH = "passage.peter-chrysologus.sermones.1879-bute-summer.sermon-50"
 CATENA_MATTHEW_9 = "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.09-01-08"
 SERMO_50 = "passage.peter-chrysologus.sermones.1894-garnier-migne-pl-52.sermo-50"
+SERMO_50_SPANISH = "passage.peter-chrysologus.sermones.2026-sabbatismus-spanish.50"
 BASIL_1 = (
     "passage.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895."
     "basil-hexaemeron-1"
+)
+BASIL_2 = (
+    "passage.nicene-and-post-nicene-fathers.series-2-volume-8.new-york-1895."
+    "basil-hexaemeron-2"
 )
 AD_LITTERAM_4 = "passage.augustine.de-genesi-ad-litteram.migne-pl-34.liber-4"
 
@@ -874,26 +879,19 @@ class HeldFragmentTests(unittest.TestCase):
         # The harvest's claim is left as it was: it learned the chapter only.
         self.assertEqual(chrysologus["matched"], "chapter")
         self.assertEqual(chrysologus["matched_loci"], ["Matthew 9"])
-        self.assertEqual(
-            chrysologus["held_fragments"],
-            [{
-                "passage_id": SERMO_50_ENGLISH,
-                "work_id": "work.peter-chrysologus.sermones",
-                "extent": "Matthew 9:1",
-                "numbering": "vulgate",
-                "matched": "verses",
-                "passage": "partial",
-            }, {
-                "passage_id": SERMO_50,
-                "work_id": "work.peter-chrysologus.sermones",
-                "extent": "Matthew 9:1-9:7",
-                "numbering": "vulgate",
-                "matched": "verses",
-                # 9:8 is the crowds' glorifying of God, which the sermon never
-                # reaches; the fragment covers some of the verses cited.
-                "passage": "partial",
-            }],
-        )
+        # Bute translates only the opening. The Latin and Spanish both stop
+        # before the crowds glorify God in 9:8.
+        match = {
+            "work_id": "work.peter-chrysologus.sermones",
+            "numbering": "vulgate",
+            "matched": "verses",
+            "passage": "partial",
+        }
+        self.assertEqual(chrysologus["held_fragments"], [
+            {**match, "passage_id": SERMO_50_ENGLISH, "extent": "Matthew 9:1"},
+            {**match, "passage_id": SERMO_50, "extent": "Matthew 9:1-9:7"},
+            {**match, "passage_id": SERMO_50_SPANISH, "extent": "Matthew 9:1-9:7"},
+        ])
 
     def test_the_text_and_yaml_carry_the_same_verse_match(self) -> None:
         import re
@@ -904,18 +902,24 @@ class HeldFragmentTests(unittest.TestCase):
         # The lead's own lines: from its heading to the next numbered lead.
         block = re.split(r"\n +\d+\. ", text.split("Peter Chrysologus -- Sermones", 1)[1])[0]
         self.assertIn("matched on the chapter, not the verses cited: Matthew 9\n", block)
-        self.assertIn(
-            "held fragment overlapping the verses cited: Matthew 9:1-9:7, "
-            f"covering some of them; {SERMO_50}\n",
-            block,
-        )
+        expected = [
+            (SERMO_50_ENGLISH, "Matthew 9:1", "verses"),
+            (SERMO_50, "Matthew 9:1-9:7", "verses"),
+            (SERMO_50_SPANISH, "Matthew 9:1-9:7", "verses"),
+        ]
+        for passage_id, extent, _ in expected:
+            self.assertIn(
+                f"held fragment overlapping the verses cited: {extent}, "
+                f"covering some of them; {passage_id}\n",
+                block,
+            )
         document = yaml.safe_load(
             discover("--passage", "Matthew 9:1-8", "--max-results", "0", "--yaml")
         )
         chrysologus = lead(document["discoveries"][0], "Peter Chrysologus", "Sermones")
         self.assertEqual(
             [(row["passage_id"], row["extent"], row["matched"]) for row in chrysologus["held_fragments"]],
-            [(SERMO_50_ENGLISH, "Matthew 9:1", "verses"), (SERMO_50, "Matthew 9:1-9:7", "verses")],
+            expected,
         )
 
     def test_basils_first_homily_is_reported_at_genesis_1_1(self) -> None:
@@ -927,8 +931,16 @@ class HeldFragmentTests(unittest.TestCase):
             rows = {row["passage_id"]: row for row in basil["held_fragments"]}
             self.assertEqual(rows[BASIL_1]["extent"], "Genesis 1:1")
             self.assertEqual(rows[BASIL_1]["passage"], "inside")
-            # Homily II begins at 1:2 and must not ride along on the chapter.
-            self.assertTrue(all(row["extent"] == "Genesis 1:1" for row in rows.values()))
+            # I.3 compares Matthew. The whole NPNF Homily II starts at 1:2,
+            # but the separately indexed section II.3 also expounds 1:1.
+            greek = "passage.basil-of-caesarea.homiliae-in-hexaemeron.migne-pg-29-1857"
+            self.assertEqual(rows[f"{greek}.1-3"]["extent"], "Genesis 1:1; Matthew 24:35")
+            self.assertEqual(rows[f"{greek}.2-3"]["extent"], "Genesis 1:1-1:2")
+            self.assertNotIn(BASIL_2, rows)
+            for passage_id, row in rows.items():
+                genesis = [part for part in row["extent"].split("; ") if part.startswith("Genesis ")]
+                self.assertIn(genesis, (["Genesis 1:1"], ["Genesis 1:1-1:2"]), passage_id)
+                self.assertEqual(row["passage"], "inside", passage_id)
         self.assertIn(
             f"held fragment overlapping the verses cited: Genesis 1:1, covering all of them; {BASIL_1}",
             discover("--passage", "Genesis 1:1", "--max-results", "0", "--plain"),
@@ -940,12 +952,13 @@ class HeldFragmentTests(unittest.TestCase):
         chrysologus = lead(short, "Peter Chrysologus", "Sermones")
         self.assertEqual(chrysologus["matched"], "chapter")
         self.assertNotIn("held_fragments", chrysologus)
-        self.assertNotIn(
-            SERMO_50, [row["passage_id"] for row in short.get("fragments_without_lead", [])]
-        )
+        unplaced = {row["passage_id"] for row in short.get("fragments_without_lead", [])}
+        for passage_id in (SERMO_50_ENGLISH, SERMO_50, SERMO_50_SPANISH):
+            self.assertNotIn(passage_id, unplaced)
         # One verse back, the boundary is inside the extent and is claimed.
         seam = lead(discovered("Matthew 9:7-8"), "Peter Chrysologus", "Sermones")
-        self.assertEqual([row["passage_id"] for row in seam["held_fragments"]], [SERMO_50])
+        self.assertEqual([row["passage_id"] for row in seam["held_fragments"]],
+                         [SERMO_50, SERMO_50_SPANISH])
 
     def test_an_extent_across_a_chapter_is_found_from_either_side_and_shown_whole(self) -> None:
         """Rule 6: De Genesi ad litteram IV runs 1:5-2:3 and is never cut at the seam."""
@@ -987,9 +1000,21 @@ class HeldFragmentTests(unittest.TestCase):
             "--passage", "Matthew 9:1-8", "--max-results", "1", "--json"
         ))["discoveries"][0]
         self.assertNotIn("Peter Chrysologus", [work["author"] for work in entry["works"]])
+        unplaced = [(row["passage_id"], row["lead"]) for row in entry["fragments_without_lead"]]
+        witnesses = [SERMO_50_ENGLISH, SERMO_50, SERMO_50_SPANISH, CATENA_MATTHEW_9]
         self.assertEqual(
-            [(row["passage_id"], row["lead"]) for row in entry["fragments_without_lead"]],
-            [(SERMO_50_ENGLISH, "below-cap"), (SERMO_50, "below-cap"), (CATENA_MATTHEW_9, "below-cap")],
+            [(key, reason) for key, reason in unplaced if key in witnesses],
+            [(key, "below-cap") for key in witnesses],
+        )
+        # Account for the other works too, including fragments with no lead
+        # even when every lead is shown. A fragment can join several leads.
+        full = discovered("Matthew 9:1-8")
+        joined = {row["passage_id"] for work in full["works"] for row in work.get("held_fragments", [])}
+        shown = {row["passage_id"] for work in entry["works"] for row in work.get("held_fragments", [])}
+        self.assertCountEqual(
+            unplaced,
+            [(key, "below-cap") for key in joined - shown]
+            + [(row["passage_id"], "none") for row in full.get("fragments_without_lead", [])],
         )
 
 
