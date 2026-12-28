@@ -1,6 +1,54 @@
 schema_version = 1
 
 [[deliverables]]
+id = "catena-exodus-deuteronomy-four-histories-2026-12-28"
+owner = "src/sources/commentary/README.md"
+promise = "Review 60 unrepresented chapters of Tostado and Trochon and seek independent commentary for 71 verses in four historical books."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "exodus"
+  criterion = "Review Tostado in Exodus 1–33 against the Venice printing and link explanatory units to the verses they treat."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "deut"
+  criterion = "Review the 27 outstanding chapters in Trochon, separating his commentary from the translation."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "kings"
+  criterion = "Review the remaining 20 verses in 2 Kings, numbered 4 Kings in the Vulgate."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "tobit"
+  criterion = "Compare the 20 outstanding verses of Tobit with commentary on the Vulgate account."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "judith"
+  criterion = "Check the 18 verses of Judith, including the speech in chapter 8."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "joshua"
+  criterion = "Investigate the 13 verses of Joshua in the land grants and closing chapters."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "verification"
+  criterion = "Compare all new texts, verse links, work counts and the reader against the revised source records."
+  status = "open"
+  evidence = ["PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "catena-job-and-five-books-2026-12-28"
 owner = "src/sources/commentary/README.md"
 promise = "Investigate the sixteen chapters of Job outstanding in Aquinas and seek additional works at the 135 single-work verses in the next five books."

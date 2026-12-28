@@ -7,6 +7,24 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Catena Omnia, Tostado, Trochon and four historical books
+
+<!-- promised-deliverable: catena-exodus-deuteronomy-four-histories-2026-12-28 -->
+
+At `1b5c946f19`, [the previous review](#catena-omnia-aquinas-on-job-and-the-five-books-with-the-most-single-work-verses)
+identified two commentaries with gaps inside their [recorded extents](src/sources/commentary/work-extents.yaml).
+Tostado lacked a selection in Exodus 1–33. Trochon lacked one in
+Deuteronomy 1, 3–4, 7–9, 11–14, 16–29 and 32–34. A selection can
+represent a chapter without exhausting the author’s treatment of it.
+
+The [collection](docs/catena-collection.md) had 120,422 fragments from
+407 works. Of the 153 verses with only one work, 71 had only Cornelius a Lapide
+in the four historical books under review. They were in 2 Kings (20),
+Tobit (20), Judith (18) and Joshua (13). The review seeks independent
+interpretations at these verses, following the printed Clementine text.
+
+The six source reviews and the comparison with the reader are open.
+
 ## Catena Omnia, Aquinas on Job and the five books with the most single-work verses
 
 <!-- promised-deliverable: catena-job-and-five-books-2026-12-28 -->
