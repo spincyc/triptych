@@ -784,6 +784,62 @@ sections:
         with self.assertRaisesRegex(texts.AdapterError, "differs from owning projection"):
             self.load()
 
+    def test_calendar_uses_only_the_cited_lines_inside_a_shared_passage(self):
+        self.proper_fixture()
+        artifact = self.artifact("artifact.batch", "Aliud.\nIdem\ntextus.\nIdem textus.\n",
+                                 edition_id="edition.projection", rights_status="project-created")
+        self.record("passage.projection.1", "passage", edition_id="edition.projection",
+                    artifact_id=artifact["id"], artifact_sha256=artifact["sha256"],
+                    physical_line_ranges=[[1, 3]])
+        for suffix, error in (("lines 2-3", None), ("line 1", "differs from owning projection"),
+                              ("line 4", "outside passage"), ("lines 3-2", "outside passage"),
+                              ("lines 2-3x", "Invalid projection line locator")):
+            with self.subTest(locator=suffix):
+                self.entries[0]["locator"] = f"editorial-projection artifact physical {suffix}; other citation"
+                self.write_ledger()
+                if error:
+                    with self.assertRaisesRegex(texts.AdapterError, error):
+                        self.load()
+                else:
+                    self.assertEqual(self.load()["units"][0]["text"], "Idem textus.")
+
+    def test_projection_labels_and_language_must_match_before_reading_the_text(self):
+        key = texts._proper_latin.LatinKey("synthetic", "", "Collect", occurrence=1)
+        passage = {"id": "passage.fixture"}
+        artifact = {"id": "artifact.fixture.marian-ancient-chants-20261029", "path": "latin-only.txt"}
+        heading = "synthetic | main | Collect | all | 1"
+        self.assertEqual(["Text."], texts._proper_body_lines(key, passage, artifact, [], [heading, "Text."]))
+        with self.assertRaisesRegex(texts.AdapterError, "heading"):
+            texts._proper_body_lines(key, passage, artifact, [], [heading[:-1] + "2", "Text."])
+        artifact = {"id": "artifact.fixture", "path": "latin.tsv"}
+        for identifier, row, wrong in (
+                ("passage.fixture", "Collect\tText.", "Gradual\tText."),
+                ("passage.editorial-projection-2026-11-24-four-esdras-chants.requiem-gradual-la",
+                 "requiem-gradual\tla\tText.", "requiem-gradual\ten\tText."),
+                ("passage.editorial-projection-2026-11-24-maundy-evening.maundy-evening-hanc-igitur",
+                 "hanc-igitur\tText.", "agnus-dei\tText.")):
+            with self.subTest(row=row):
+                lines = ["proper\ttext"] if identifier == "passage.fixture" else [row]
+                passage = {"id": identifier}
+                self.assertEqual(["Text."], texts._proper_body_lines(key, passage, artifact, lines, [row]))
+                with self.assertRaisesRegex(texts.AdapterError, "mismatched projection row"):
+                    texts._proper_body_lines(key, passage, artifact, lines, [wrong])
+
+    def test_only_a_wholly_nonspoken_editorial_direction_is_recorded_as_omitted(self):
+        self.proper_fixture()
+        self.entries[0].update(relationship="project-authored", provenance_status="identified",
+                               publication_basis="project-created", publication_source_ids=["artifact.projection"])
+        self.write_ledger()
+        with self.assertRaisesRegex(texts.AdapterError, "Unsupported provenance relationship"):
+            self.load()
+        structure = {"text_sha256": sha("Idem textus."),
+                     "actions": [{"kind": "rubric", "offset": 0, "text": "Idem textus."}]}
+        self.path.write_text(self.path.read_text().replace(
+            "source: composed", "source: composed\n            text_structure: " + json.dumps(structure), 1))
+        payload = self.load()
+        self.assertEqual([2], [unit["identity"]["occurrence"] for unit in payload["units"]])
+        self.assertEqual([1], [row["identity"]["occurrence"] for row in payload["omitted_body_owners"]])
+
     def test_web_permission_does_not_authorize_git_export(self):
         self.proper_fixture()
         self.entries[0]["surfaces"] = ["web"]

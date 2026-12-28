@@ -1680,7 +1680,11 @@ between witnesses. The configured adapter families are:
   selection retains its per-unit transformations, evidence and nonexact-target
   qualifications; it is not promoted to `editorial-projection-exact-to-target`.
   Both relationships still require the exact owning projection and identified
-  1962 verification target.
+  1962 verification target. For passages covering several chants, use the
+  ledger's physical lines within the registered passage. For labelled rows,
+  verify the heading or column identity before comparing the Latin. Record a
+  wholly nonspoken project-authored direction among the omissions only after
+  checking its source, permission and full rubric span.
 - `cummiskey-1861-latin-ordinary`: the held facing-language Ordinary columns of
   that identified lay witness, including its bounded Canon division. This is
   not an altar book, complete missal, or established 1920/1962 Ordinary.

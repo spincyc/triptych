@@ -851,7 +851,8 @@ class _Sources:
             raise AdapterError(f"Artifact hash mismatch: {artifact['id']}")
         return blob
 
-    def verify_projection(self, passage: dict, text: str) -> None:
+    def verify_projection(self, passage: dict, text: str, *,
+                          key: _proper_latin.LatinKey | None = None, locator: str = "") -> None:
         """Compare with the owning projection, allowing its printed line wraps."""
         artifact = self.use(passage.get("artifact_id", ""))
         if passage.get("artifact_sha256") != artifact.get("sha256"):
@@ -860,11 +861,23 @@ class _Sources:
         if not ranges:
             raise AdapterError(f"Projection has no bounded text: {passage['id']}")
         lines = self.payload(artifact).decode("utf-8").splitlines()
-        selected = []
         for start, end in ranges:
             if not 1 <= start <= end <= len(lines):
                 raise AdapterError(f"Projection range outside artifact: {passage['id']}")
-            selected.extend(lines[start - 1:end])
+        # A single registered passage can own a collection of chants. The
+        # ledger gives each body its own inclusive range in the same file.
+        if locator.startswith("editorial-projection artifact physical"):
+            match = re.fullmatch(r"editorial-projection artifact physical lines? ([1-9][0-9]*)(?:-([1-9][0-9]*))?",
+                                 locator.partition(";")[0])
+            if not match:
+                raise AdapterError(f"Invalid projection line locator: {passage['id']}")
+            first, last = int(match[1]), int(match[2] or match[1])
+            if not any(start <= first <= last <= end for start, end in ranges):
+                raise AdapterError(f"Projection locator outside passage: {passage['id']}")
+            ranges = [(first, last)]
+        selected = [line for start, end in ranges for line in lines[start - 1:end]]
+        if key is not None:
+            selected = _proper_body_lines(key, passage, artifact, lines, selected)
         if " ".join("\n".join(selected).split()) != " ".join(text.split()):
             raise AdapterError(f"Calendar text differs from owning projection: {passage['id']}")
 
@@ -873,6 +886,30 @@ class _Sources:
                  "manifest_sha256": self.inputs[self.library.records[key].path.relative_to(self.root).as_posix()]["sha256"],
                  **{field: value for field, value in self.records[key].items() if field in SOURCE_FIELDS}}
                 for key in sorted(self.used)]
+
+
+def _proper_body_lines(key: _proper_latin.LatinKey, passage: dict, artifact: dict,
+                       lines: list[str], selected: list[str]) -> list[str]:
+    """Check the row identity before separating labels from Latin wording."""
+    identifier = passage["id"]
+    label = identifier.rsplit(".", 1)[-1]
+    if artifact["id"].endswith(".marian-ancient-chants-20261029"):
+        heading = f"{key.mass} | {key.form or 'main'} | {key.proper} | all | {key.occurrence}"
+        if key.course or key.cycle or len(selected) != 2 or selected[0] != heading:
+            raise AdapterError(f"Projection heading differs from calendar key: {identifier}")
+        return selected[1:]
+    if not artifact["path"].endswith(".tsv"):
+        return selected
+    columns = selected[0].split("\t") if len(selected) == 1 else []
+    if lines[0] == "proper\ttext" and len(columns) == 2 and columns[0] == key.proper:
+        return columns[1:]
+    if ".editorial-projection-2026-11-24-four-esdras-chants." in identifier:
+        if len(columns) == 3 and columns[1] == "la" and label == columns[0] + "-la":
+            return columns[2:]
+    if ".editorial-projection-2026-11-24-maundy-evening." in identifier:
+        if len(columns) == 2 and label in {"maundy-" + columns[0], "maundy-evening-" + columns[0]}:
+            return columns[1:]
+    raise AdapterError(f"Unrecognized or mismatched projection row: {identifier}")
 
 
 def _proper_units(sources: _Sources) -> dict:
@@ -888,8 +925,20 @@ def _proper_units(sources: _Sources) -> dict:
     if problems:
         raise AdapterError("Latin publication gate: " + "; ".join(problems))
     masses = {}
+    directions = set()
     for section_key, section in document["sections"].items():
         for order, mass in enumerate(section.get("masses", []), 1):
+            occurrences = Counter()
+            for proper in mass.get("propers") or []:
+                body = proper.get("text")
+                occurrences[proper.get("name")] += 1
+                structure = proper.get("text_structure") or {}
+                if (proper.get("source") == "composed" and isinstance(body, str)
+                        and structure.get("text_sha256") == _proper_latin.text_sha256(body)
+                        and structure.get("actions") == [{"kind": "rubric", "offset": 0, "text": body.strip()}]):
+                    identity = _proper_latin.LatinKey(mass["key"], "", proper["name"],
+                                                       occurrence=occurrences[proper["name"]])
+                    directions.add((identity, body))
             masses[mass["key"]] = {
                 "section": section_key, "section_kind": section["kind"], "source_mass_order": order,
                 **{field: mass[field] for field in ("key", "name", "registry", "date", "season", "rank") if field in mass},
@@ -903,17 +952,26 @@ def _proper_units(sources: _Sources) -> dict:
         permission = decision.projection({"public-git", "corpus-data"})
         if not decision.permits({"public-git", "corpus-data"}):
             raise AdapterError(f"Present body lacks export permission: {key.label()}: {permission['reason']}")
-        if decision.provenance_status != "collated" or decision.relationship not in {
-                "editorial-projection-exact-to-target", "collated-exact"}:
+        editorial_direction = (
+            decision.relationship == "project-authored" and decision.provenance_status == "identified"
+            and decision.publication_basis == "project-created" and (key, text) in directions
+        )
+        collated = decision.provenance_status == "collated" and decision.relationship in {
+            "editorial-projection-exact-to-target", "collated-exact"}
+        if not (editorial_direction or collated):
             raise AdapterError(f"Unsupported provenance relationship: {key.label()}")
         source = sources.use(decision.source_id)
         target = sources.use(decision.verification_source_id)
         if target.get("edition_id") != PROPER_TARGET_EDITION:
             raise AdapterError(f"Verification target edition mismatch: {key.label()}: "
                                f"expected {PROPER_TARGET_EDITION}, got {target.get('edition_id')!r}")
-        sources.verify_projection(source, text)
+        sources.verify_projection(source, text, key=key, locator=decision.locator)
         for source_id in decision.publication_source_ids:
             sources.use(source_id)
+        if editorial_direction:
+            omitted.append({"identity": key.as_dict(), "source_id": decision.source_id,
+                            "body_status": "project-authored", "reason": "Nonspoken editorial direction"})
+            continue
         identity = {"calendar": "roman-1962", **key.as_dict()}
         identity_hash = _sha(json.dumps(identity, ensure_ascii=False, sort_keys=True).encode("utf-8"))
         units.append({
