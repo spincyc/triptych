@@ -1,0 +1,182 @@
+{
+  "schema": "triptych-commentary-acquisition/v1",
+  "audited_on": "2026-12-28",
+  "subject": "Gaspar Sánchez and Hugh of Saint-Cher on First Maccabees",
+  "bound": "The 40 Clementine addresses served by Lapide alone at a37ce2bed3 form the initial list. This audit counts only the distinct addresses touched by the new Latin selections. It excludes the separate Haydock review. The extents in fragment-loci/1Mach.yaml also include adjacent verses explained in the same extracts.",
+  "results": {
+    "1Mach": {
+      "initial_single_work_verses": 40,
+      "initial_work_id": "work.cornelius-a-lapide.commentarius-in-primum-librum-machabaeorum",
+      "latin_passages": {
+        "work.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos": 30,
+        "work.hugh-of-saint-cher.postilla-in-totam-bibliam": 15
+      },
+      "distinct_verses_in_these_selections": 52,
+      "initial_verses_reached_by_these_latin_selections": 38,
+      "initial_verses_reached": [
+        "1:13",
+        "1:14",
+        "1:29",
+        "1:37",
+        "1:44",
+        "1:54",
+        "1:55",
+        "1:56",
+        "3:34",
+        "3:45",
+        "3:51",
+        "3:53",
+        "3:59",
+        "5:35",
+        "6:15",
+        "6:33",
+        "6:41",
+        "6:50",
+        "6:52",
+        "6:53",
+        "7:44",
+        "9:21",
+        "9:51",
+        "9:67",
+        "9:68",
+        "11:36",
+        "11:37",
+        "11:56",
+        "12:10",
+        "12:12",
+        "12:14",
+        "12:15",
+        "12:16",
+        "12:18",
+        "13:25",
+        "13:26",
+        "13:33",
+        "13:40"
+      ],
+      "initial_verses_outside_these_latin_selections": [
+        "3:52",
+        "10:35"
+      ],
+      "initial_verses_reached_by_both": [
+        "1:14",
+        "1:29",
+        "1:37",
+        "1:54",
+        "3:34",
+        "3:45",
+        "3:51",
+        "3:59",
+        "5:35",
+        "6:15",
+        "6:41",
+        "6:50",
+        "6:52",
+        "6:53"
+      ]
+    }
+  },
+  "witnesses": [
+    {
+      "artifact_id": "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.rome-pdf-9df7823e",
+      "source_url": "https://archive.org/download/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf",
+      "retrieval_url": "https://dn760100.eu.archive.org/0/items/bub_gb_R1c6hlp9ZFkC/bub_gb_R1c6hlp9ZFkC.pdf",
+      "sha256": "9df7823e1be2d14edb8c1ab339669b40e79788a2406ad78744eaaf27fb56daad",
+      "byte_size": 90125984,
+      "selected_pdf_pages": [
+        415,
+        424,
+        425,
+        426,
+        427,
+        452,
+        453,
+        456,
+        457,
+        476,
+        484,
+        486,
+        489,
+        490,
+        491,
+        498,
+        517,
+        519,
+        520,
+        536,
+        538,
+        542,
+        547,
+        549,
+        551
+      ],
+      "further_pages_checked": [
+        275,
+        513,
+        527,
+        528,
+        540
+      ],
+      "transcription": "artifact.gaspar-sanchez.in-libros-ruth-usque-ad-machabaeos.1627-lyon-cardon-cavellat.1mach-selections-80c57f86",
+      "review": "The download URL returned HTTP 500. The Internet Archive metadata for bub_gb_R1c6hlp9ZFkC supplied a mirror. The full Rome PDF matched the registered file. The embedded text helped locate sections. The readings follow the printed columns in rendered and enlarged images with contrast adjustments for faint impressions. Passage identifiers end with chapter and marginal paragraph. Each record gives the boundaries of its selection."
+    },
+    {
+      "edition_id": "edition.hugh-of-saint-cher.postilla-in-totam-bibliam.1703-venice-pezzana-5",
+      "source_url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634915/manifest",
+      "sha256": "97894ce6ad19da581c2cbbbdd7f4bc73672c34065d6b9bbf60cacba7e5cbad74",
+      "byte_size": 507742,
+      "review": "Checked the keys in the scriptural columns against the corresponding postils. The 1703 edition attributes the postil to Hugh. The date and authorship of each printed note remain unestablished. Only the historical text is reproduced. The BSB images remain remote.",
+      "checks": [
+        {
+          "address": "3:52",
+          "folio": "234v",
+          "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634915/canvas/480",
+          "source_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634915_00480/full/full/0/default.jpg",
+          "sha256": "c57453db800e94d1ef13ba8b71589b5606fd3abedb58684f75f769ffc489bf2d"
+        },
+        {
+          "address": "10:35",
+          "folio": "243v",
+          "canvas": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10634915/canvas/498",
+          "source_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634915_00498/full/full/0/default.jpg",
+          "sha256": "d6e482e20e10d022313f48478eb27350d8ef1db351e11f9ed5793ef7948fc1a6"
+        }
+      ],
+      "selected_canvases": [
+        472,
+        473,
+        474,
+        479,
+        480,
+        486,
+        487,
+        489
+      ]
+    }
+  ],
+  "scope_of_links": [
+    "I §75 explains the deposit of the plunder at 1:37 in the enlarged stronghold. In III §30 the estimate of the force given to Lysias at 3:34 draws on the later detachment mentioned at 3:39. The latter serves as evidence within the argument.",
+    "At 6:49–50 and 6:52–54 Sánchez explains the surrender and the garrison, identifies the defender who used the siege engines and compares the effects of hunger at Bethsura and Jerusalem. The comparison in VI §51 reaches back to 6:49.",
+    "At 9:51 IX §25 construes the action of the guards as continuous warfare. At 11:36–37 XI §17 explains both perpetuity and public display of the grant. At 13:40 XIII §27 explains the significance of enrolment and the duration of the peace.",
+    "The lemma or a reference in a heading alone supplies no extent. The selections preserve printed cross-references as part of the historical text. Neither those references nor the sources quoted by Sánchez have been independently authenticated.",
+    "Contiguous short glosses are kept together when they explain a single expression or connected clauses. At 6:52 two notes marked z have different functions. One explains machina from Papias and the other interprets the engines as spiritual remedies. Only the latter belongs to the mystical exposition. The variant at 1:44 in Hugh, f. 231v, f, concerns the presence or absence of ei. It supplies no further exposition here."
+  ],
+  "unresolved": [
+    {
+      "address": "3:52",
+      "review": "Lyon 1627, p. 432b (PDF 456), III §55 heads the comment with 51–53. The argument explains the desecration and interruption of worship and the need for divine help. It passes over the gathering and designs of the nations in 52. The links to 51 and 53 are separate. Hugh’s notes on f. 234v move from the lament in 51 to the appointment of officers in 55."
+    },
+    {
+      "address": "10:35",
+      "review": "Lyon 1627, pp. 494b–495a (PDF 527–528), X §24 groups 34 and 35. The discussion of immunity from exactions does not separately explain the bar on proceedings against the Jews in 35. Hugh’s notes on f. 243v move from immunity to the enrolment in 36."
+    }
+  ],
+  "translation_search": {
+    "queries": [
+      "\"Gaspar Sanctius\" \"comments\" Maccabees translation English In libros Ruth Gaspar Sánchez 1627 Jesuit commentaries Maccabees",
+      "\"Hugh of Saint-Cher\" \"Maccabees\" postilla commentary English translation Opera omnia",
+      "Nicholas of Lyra \"Maccabees\" postilla translated commentary English translation Latin volumes digitized"
+    ],
+    "finding": "These web searches yielded no verified English translation of the selected comments. The existing English search record for Sánchez in translation-absences.yaml also includes Maccabees."
+  },
+  "limits": "Selected comments only. Several pages have weak impressions, especially the verb after Lysiæ in III §30 and the pronoun after Gaudent in XII §6. The transcript flags both readings. The length and the surviving ascenders on p. 428a support tradiderit. Compare Judith V §27 on p. 255a (PDF 275) with the shorter tradidit on p. 428a. The parallel hi and illi on p. 480a (PDF 513) cannot settle the damaged pronoun. In XII §6 the second verse number is faint. The Scripture column on p. 507a (PDF 540) numbers the quoted clause about the many tribulations as 13. The two unresolved addresses remain open to further review in these and other witnesses."
+}

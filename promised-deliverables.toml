@@ -89,8 +89,13 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "maccabees"
   criterion = "Check for a second work at the 40 original 1 Maccabees targets and document admitted explanations and outstanding verses."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-28-first-maccabees-latin.json",
+    "src/sources/commentary/fragment-loci/1Mach.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "verification"

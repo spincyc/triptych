@@ -75,6 +75,13 @@ The first scholion at verse 40 has a competing attribution to Cyril
 of Jerusalem and is excluded. The notes on verse 54 identify the
 closing words that Corderius attributes to Origen.
 
+[1 Maccabees](src/sources/commentary/acquisitions/2026-12-28-first-maccabees-latin.json)
+gains a second work at 38 of 40 targets. Fourteen have readings
+from both Sánchez and Hugh. The grouped headings at 3:52 and 10:35
+supply no explanation of the verse itself. Both remain open. Where
+the type is faint in Sánchez XII §6, the biblical column on p. 507a
+confirms the verse number. The transcript flags two uncertain words.
+
 The chapter investigations, the six book reviews and integration checks
 are open. The whole-work collection continues separately.
 
