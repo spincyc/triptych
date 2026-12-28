@@ -33,8 +33,16 @@ presume una elección de la parroquia.
   amparo y salvación. Es el ámbito de Sal 18 (19), 15, con elaboración
   propia. En la tercera aparece la voluntad divina donde la Vulgata
   habla del temor. El oro y la miel del 11, cuarta estrofa en OLM 29,
-  solo sirven aquí de contraste. En A se distingue el 39a del localizador
-  del testimonio más extenso en la página española. La respuesta de B
+  solo sirven aquí de contraste. En A, la página española de la USCCB
+  para el n.º 28 (líneas 688–710) omite «hoy» tanto en la respuesta del
+  Sal 94 (95), 8 —formulada como súplica de escuchar la voz del Señor—
+  como en las tres estrofas, mientras que la Vulgata (*Hodie si vocem
+  ejus audieritis*) y Torres Amat («Hoy mismo, si oyereis su voz...»,
+  AI158_0054) abren el v. 8 con esa palabra; por ello no se atribuye
+  «hoy» a la proclamación española y se distingue expresamente cuando se
+  comenta Torres Amat o el término latino *hodie* en Belarmino. En la
+  misma serie A se distingue el 39a del localizador del testimonio más
+  extenso en la página española. La respuesta de B
   pertenece al discurso del pan de vida, en boca de Pedro. Para Rm 5
   se comprobó la frase entera a ambos lados de la división entre 8 y 9.
 - Del Misal estadounidense en español se vio el índice del editor,
@@ -102,7 +110,7 @@ latinos de santo Tomás por capítulo y lección.
 | Ex 17, 3-7 | 15 | Agustín II, 64 sobre el v. 5. Tomás, III, 39, 6 ad 2, analogía sacramental. |
 | Sal 18, 8-10. 15, luego 11 y 15 por separado | 14 cada una | Agustín, primera exposición 8–11 y 15. Tomás 18, 5–9 sobre la conciencia. |
 | Jn 6, 69 y 68c | 16 cada una | Agustín XXVII, 9 y Tomás VI, 8. La última cláusula en la profesión de Pedro. |
-| Sal 94, 1-2. 6-9 y 8 aparte | 13 cada una | Agustín 8, 10–13 y Belarmino sobre el 8. Alcance del aviso y duración del hoy. |
+| Sal 94, 1-2. 6-9 y 8 aparte | 13 cada una | Agustín 8, 10–13 y Belarmino sobre el 8. Alcance del aviso y duración del *hodie* latino. |
 | 1 Cor 1, 22-25 | 13 | Crisóstomo IV y Tomás I, 3. Persuasión y modo de salvar. |
 | Rm 5, 1-2. 5-8 y hasta 9a | 15 cada una | Crisóstomo IX y Tomás V, 1–2. La conclusión del argumento de Pablo rebasa el corte. |
 | Jn 3, 16 | 15 | Crisóstomo XXVII y Tomás III, 2–3. Encarnación y pasión. |

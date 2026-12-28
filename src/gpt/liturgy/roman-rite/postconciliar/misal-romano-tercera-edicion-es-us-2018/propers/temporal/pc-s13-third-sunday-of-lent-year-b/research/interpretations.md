@@ -128,7 +128,11 @@ suponer que se ha leído la expulsión de los vendedores.
    III, 39, 6 ad 2, usa la acción de la piedra como figura de Cristo
    al tratar su bautismo. Es un paralelo tipológico. En `today` se
    canta al Dios del rebaño y se recuerda que sus obras fueron vistas
-   aun por quienes lo tentaban. En `voice` se pide poder escuchar hoy.
+   aun por quienes lo tentaban. En `voice` la asamblea suplica al Señor la
+   docilidad para escuchar su voz —la página española del n.º 28 omite
+   «hoy» tanto en la respuesta como en las estrofas, a diferencia del
+   «Hoy mismo» de Torres Amat y del término latino *hodie* en la Vulgata y
+   en Belarmino—.
    El sediento puede suplicar sin exigir a Dios que se someta a prueba.
 2. En `peace` la muerte de Cristo por pecadores precede a toda
    satisfacción que estos pudieran alegar. Tomás en sus dos primeras lecciones sobre Rm 5
@@ -303,9 +307,12 @@ si está con él. La respuesta llega en presencia de los ancianos.
 En `today` se empieza cantando y se termina escuchando el aviso a los
 padres. Agustín sobre Sal 94, 8 y 12–13, imagina dos muros que llegan
 a una misma esquina. A judíos y gentiles alcanza la advertencia y
-a ninguno se invita a desesperar. Belarmino, sobre el 8, extiende
-el hoy al tiempo de esta vida. En `voice` el cantor pide para sí la
-docilidad que pudo echar de menos en sus antepasados.
+a ninguno se invita a desesperar. Belarmino, sobre el término latino
+*hodie* del v. 8 —correspondiente al «Hoy mismo» de Torres Amat, ausente
+tanto en la respuesta como en las estrofas de la página española del
+n.º 28—, extiende ese hoy al tiempo de esta vida. En `voice` el cantor
+pide para sí la docilidad para escuchar la voz del Señor que pudo echar
+de menos en sus antepasados.
 
 En `peace` la esperanza tiene fundamento aun cuando el examen del
 corazón descubre pecado. Tomás, en las dos primeras lecciones sobre Rm 5, distingue el amor con
@@ -400,9 +407,9 @@ Los samaritanos llegan a oírlo en persona (Jn 4, 39-42). En sentido
 alegórico los creyentes de Jerusalén figuran para Agustín a los
 catecúmenos y la mujer a la Iglesia que convoca. En sentido moral se
 aprende a reconocer el propio deseo sin usurpar el juicio de Cristo
-sobre el corazón ajeno. En sentido anagógico, la urgencia del hoy
-mientras dura esta vida y la promesa de vida eterna dan su medida
-a la espera.
+sobre el corazón ajeno. En sentido anagógico, la urgencia del «hoy» que Belarmino comenta en el
+texto latino del salmo (y que conserva Torres Amat) mientras dura esta
+vida, junto con la promesa de vida eterna, dan su medida a la espera.
 
 Si el relato terminara en Jn 2, 22 podría sostenerse el primer
 argumento por la explicación del templo y la memoria pascual.

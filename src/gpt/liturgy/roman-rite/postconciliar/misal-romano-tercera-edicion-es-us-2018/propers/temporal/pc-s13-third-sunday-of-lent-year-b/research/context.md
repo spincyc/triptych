@@ -126,12 +126,12 @@ de IGMR 357, 360–362. La elección de longitud no cambia el prefacio.
 | Lugar | B · 29 | A · 28 y R · 745 → 28 |
 | --- | --- | --- |
 | Primera lectura | Ex 20, 1-17 (`exodus-long`) o Ex 20, 1-3. 7-8. 12-17 (`exodus-short`), 681–686. | Ex 17, 3-7 (`rock`), 681–687. |
-| Salmo responsorial | Sal 18 (19), 8. 9. 10. 15 por el contenido de la página (`law`), respuesta Jn 6, 68c (`peter`), 688–693. | Sal 94 (95), 1-2. 6-7. 8-9 (`today`), respuesta indicada en el v. 8 (`voice`), 688–710. |
+| Salmo responsorial | Sal 18 (19), 8. 9. 10. 15 por el contenido de la página (`law`), respuesta Jn 6, 68c (`peter`), 688–693. | Sal 94 (95), 1-2. 6-7. 8-9 (`today`), respuesta indicada en el v. 8 (`voice`), 688–710; sin «hoy» en la respuesta ni en las estrofas. |
 | Segunda lectura | 1 Cor 1, 22-25 (`crucified`), 695–700. | Rm 5, 1-2. 5-8 (`peace`), 711–721. |
 | Aclamación antes del Evangelio | Jn 3, 16 (`world`), 702–707. | Cf. Jn 4, 42. 15, en ese orden (`saviour`), 722–731. |
 | Evangelio | Jn 2, 13-25 (`gospel`), 709–714. | Jn 4, 5-42 (`gospel-long`) o Jn 4, 5-15. 19b-26. 39a. 40-42 (`gospel-short`), 732–753 y 755–770. |
 
-Dos diferencias documentales requieren conservar la distinción entre
+Tres diferencias documentales requieren conservar la distinción entre
 cita y texto.
 
 - En B el encabezado solo identifica el Sal 18. La cuarta estrofa de
@@ -139,6 +139,13 @@ cita y texto.
   el v. 11, el oro y la miel, después de los mismos vv. 8, 9 y 10.
   Son dos testimonios distintos de la última estrofa. No hay en la
   página una quinta estrofa ni una opción entre ambas.
+- En A, la página española del n.º 28 (líneas 688–710) omite «hoy»
+  tanto en la respuesta indicada en el v. 8 —que pide al Señor la
+  docilidad para escuchar su voz— como en las tres estrofas del
+  Sal 94 (95), mientras que la Vulgata (*Hodie si vocem ejus
+  audieritis*) y Torres Amat («Hoy mismo, si oyereis su voz...») abren
+  el versículo con ese adverbio temporal. Conservar esta diferencia y
+  no atribuir «hoy» a la proclamación española.
 - En A el calendario, el OLM 28 y la línea 756 de la forma breve
   indican 39a. Sin embargo, la línea 770 repite el párrafo final de
   la 753, incluida la declaración de la mujer en estilo directo
@@ -225,7 +232,7 @@ se han delimitado dentro de cada versículo.
 | --- | --- |
 | Entradas | Sal 24 (25), 15-16 y Ez 36, 23-26 en S. Ez 36, 23-26 e Is 55, 1 en R. Una adaptación no equivale al pasaje completo. |
 | Serie B | Ex 20, 1-17 con el corte breve indicado. Sal 18 (19), 8-11 y 15 disponibles por separado. Jn 6, 68c corresponde a la última cláusula de Jn 6, 69. 1 Cor 1, 22-25, Jn 3, 16 y Jn 2, 13-25 conservan sus números. |
-| Serie A y escrutinio | Ex 17, 3-7. Sal 94 (95), 1-2. 6-7. 8-9, con título al comienzo de 1 y la llamada a escuchar en 8. Rm 5, 1-2. 5-8 requiere llegar hasta el primer miembro de 9 en Torres Amat, donde concluye la frase sobre la muerte de Cristo por nosotros. Jn 4, 5-42 incluye el versículo de aclamación en sus dos lugares y ambos cortes del Evangelio. |
+| Serie A y escrutinio | Ex 17, 3-7. Sal 94 (95), 1-2. 6-7. 8-9, con título al comienzo de 1 y «Hoy mismo» al comienzo de 8 (presente en la Vulgata y en Torres Amat, ausente tanto en la respuesta como en las estrofas de la página española del n.º 28). Rm 5, 1-2. 5-8 requiere llegar hasta el primer miembro de 9 en Torres Amat, donde concluye la frase sobre la muerte de Cristo por nosotros. Jn 4, 5-42 incluye el versículo de aclamación en sus dos lugares y ambos cortes del Evangelio. |
 | Comunión | Sal 83 (84), 4-5 y Jn 4, 13-14. En Torres Amat el ofrecimiento del agua empieza al final del v. 13 y el manantial está en el 14. Distinguir la referencia de R, cf. Jn 4, 14. |
 | Aspersión facultativa | También se hallan Sal 50 (51), 9, Ez 36, 25-26 y 1 Pe 1, 3-5. |
 

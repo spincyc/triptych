@@ -50,16 +50,16 @@ run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
-standing = 0
+standing = 2
 accepted_count = 0
-advisory_count = 1
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
@@ -71,19 +71,19 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
@@ -95,20 +95,74 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
+iteration = 3
 disposition = "PASS"
 run_id = "ce0723e62d49a038"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "ce0723e62d49a038"
+workflow = "proper-study"
+workflow_version = 26
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "web-review"
+id = "WEB-001"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md line 599 ([^37]) and line 595 ([^35]); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/40-brother.tex lines 39 and 33"
+problem = "Footnote 37 cites St. Robert Bellarmine's closing distinction on Ps 105:3 as 'San Roberto Belarmino, Explanatio in Psalmos, II, Sal 105, final del comentario al v. 3, pp. 220-221.' However, the verified registered passage record src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-105-explanation-3.toml establishes that the entire commentary on v. 3 stands on p. 221 (Vivès, II, 221a–b), not across pp. 220–221. Research/production-review.md (under derive-synthesis-0001) confirms the synthesis companion already corrected this same locus to p. 221, leaving the canonical study disagreeing with both the verified source record and its companion synthesis. In addition, footnotes 35 and 37 in sections/40-brother.tex use ASCII hyphens ('pp. 78-79', 'pp. 220-221') rather than the TeX en-dash ('--' / '–') used for page ranges in sections/20-commentary.tex and sections/90-apparatus.tex."
+required_result = "Update footnote 37 in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/40-brother.tex (line 39) from 'pp.~220-221' to 'p.~221' so that it matches the verified passage locus (Vivès, II, 221a–b), normalize page-range dashes in sections/40-brother.tex to TeX en-dashes ('--') wherever multi-page ranges remain, and regenerate the canonical web conversion."
+repair_target = "study"
+
+[[findings]]
+stage = "web-review"
+id = "WEB-002"
+severity = "blocking"
+location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md lines 521 (Referencias), 535 ([^5]), 545 ([^10]), and 595 ([^35]); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/scope.md line 39, sections/90-apparatus.tex line 34, sections/20-commentary.tex lines 21 and 51, and sections/40-brother.tex line 33"
+problem = "Referencias and footnotes 5, 10, and 35 direct Spanish readers to the 1925 London English translation of Bl. Ildefonso Schuster ('Edición de Londres, Burns Oates & Washbourne, 1925, traducción de Arthur Levelis-Marke', vol. II, pp. 78–79) without any recorded search in research/scope.md for the original Italian Liber Sacramentorum (Marietti, vol. III for Lent; note that Italian vol. II is already registered in src/sources/works/ildefonso-schuster/the-sacramentary/editions/1933-marietti-volume-2-italian) or a published Spanish edition, contrary to the Spanish review rule forbidding English-language books directed to Spanish readers where Spanish or original-language primary sources exist. Compounding this, the canonical study cites the English volume solely under the Italian/Latin title 'Liber sacramentorum, tomo II' (omitting its English title, The Sacramentary) even though src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-burns-oates-washbourne-volume-2-english/edition.toml explicitly warns that the contents of the English and Italian second volumes differ (Italian vol. II ends at Septuagesima and does not contain the Second Sunday of Lent)."
+required_result = "Conduct and record in research/scope.md a proportionate search for the original Italian Liber Sacramentorum (vol. III covering Lent) or a published Spanish edition. If an original Italian or Spanish witness is lawfully accessible, register and verify the Second Sunday of Lent entry there and update the canonical study's Referencias and footnotes 5, 10, and 35 to cite that witness. If a documented bounded search establishes that neither Italian nor Spanish is lawfully accessible, record that bound in research/scope.md and update Referencias and footnotes 5, 10, and 35 so that the study either cites the consulted 1925 London edition accurately by its English title (The Sacramentary (Liber Sacramentorum), vol. II, explicitly noting the English volume numbering so Spanish readers are not misdirected to Italian/Spanish vol. II) or relies on the primary Latin, Greek, and Spanish witnesses already verified."
+repair_target = "research"
 
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
 severity = "advisory"
-location = "sections/homily/90-apparatus.tex:6"
-problem = "La nota dice «en el mismo versículo» antes de indicar cuál es. El lector tiene que buscar en las referencias qué pasaje entienden de distinto modo santo Tomás y san Juan Crisóstomo."
-required_result = "Precisar la cita al presentar las dos explicaciones. Una redacción posible sería «El ejemplo del sueldo sigue la interpretación de santo Tomás, para quien san Pablo reprende la avaricia en 1 Ts 4, 6. San Juan Crisóstomo ve en ese mismo versículo una prohibición del adulterio»."
+location = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/homily/90-apparatus.tex:6"
+problem = "En la Nota para la predicación (línea 6), la frase «San Juan Crisóstomo ve en el mismo versículo una prohibición del adulterio» remite a «el mismo versículo» antes de identificar explícitamente 1 Ts 4, 6 en esa nota, por lo que el lector debe bajar a Referencias para identificar el versículo exacto."
+required_result = "Nombrar expresamente 1 Ts 4, 6 al presentar la interpretación de santo Tomás sobre la avaricia antes de remitir a «ese mismo versículo» para san Juan Crisóstomo."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-001"
+severity = "advisory"
+location = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/scope.md (sección «Investigación del formulario», viñeta sobre la búsqueda del original italiano y de la edición española de Schuster)"
+problem = "The bounded negative search for the Italian original of Blessed Ildefonso Schuster's Liber Sacramentorum, vol. III (Il Testamento Nuovo nel Sangue del Redentore: La Sacra Liturgia dalla Settuagesima a Pasqua, Marietti), checked Internet Archive, Google Books, and open bibliographic catalogs, but did not check the host already named in the cited metadata of src/sources/works/ildefonso-schuster/the-sacramentary/editions/1933-marietti-volume-2-italian/artifacts/facsimile-9f16b6b5/artifact.toml (gianfrancobertagni.it/Discipline/cristianesimo.htm), which lists a Vol. 3 (Dalla Settuagesima a Pasqua) PDF. Because Marietti vol. II from that host is a 1933 impression with unresolved rights and restricted storage, and Schuster is used only in indirect exposition without quotations and does not carry either interpretive lane, this does not invalidate the 1925 public-domain English witness or block study drafting, but the impression date and rights status of that Italian vol. III PDF remain unverified."
+required_result = "In a future research refresh (or before relying directly on Schuster's Italian wording), inspect the edition date and rights notice of the Vol. 3 PDF listed at gianfrancobertagni.it/Discipline/cristianesimo.htm and record in research/scope.md either a registered pre-1931 public-domain Italian witness or its explicit unresolved/restricted status alongside the bounded negative search for open Italian and Spanish editions."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/90-apparatus.tex (lines 11, 19, 23) and src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/10-commentary.tex (line 39, fn. 11)"
+problem = "In Referencias (src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/90-apparatus.tex, line 19), the entry for St. Thomas Aquinas's Suma de teología (Biblioteca de Autores Cristianos) cites page ranges ('pp. 429-430' for II-II q. 147 a. 1 and 'pp. 386-391' for III q. 45 aa. 1-4; also referenced at sections/concise/10-commentary.tex line 39, fn. 11 as 'p. 390, nota 19') without naming the BAC imprint and volumes ('Madrid, tomos IV y V, 1994', per src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-16-bac-composite-es/edition.toml) needed to resolve those page numbers, and leaves Corpus Thomisticum unlinked rather than linking the registered URL (https://www.corpusthomisticum.org/sth4040.html) as the preceding entries link cps21.html and c1t.html. In addition, sections/concise/90-apparatus.tex mixes a TeX en-dash ('pp.~78--79' at line 23) with ASCII hyphens for multi-page ranges ('pp.~79-80', 'pp.~74-75', '247-248' at line 11; 'pp.~429-430', 'pp.~386-391' at line 19)."
+required_result = "Add the BAC imprint and volume details ('Madrid, tomos IV y V, 1994') beside the page ranges in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/90-apparatus.tex line 19, hyperlink Corpus Thomisticum to https://www.corpusthomisticum.org/sth4040.html, and normalize multi-page ranges across sections/concise/90-apparatus.tex to TeX en-dashes ('--') consistently with line 23."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md line 517 (Referencias); source: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/90-apparatus.tex line 30"
+problem = "The Referencias entry for St. Thomas Aquinas's Suma de teología (Biblioteca de Autores Cristianos) gives page ranges ('pp. 429–430' for II-II q. 147 a. 1 and 'pp. 386–391' for III q. 45 aa. 1-4) without naming the BAC volume numbers (tomos IV y V, Madrid, 1994) needed to resolve those page numbers, and mentions Corpus Thomisticum for III q. 45 a. 4 ad 3 without linking the registered Corpus Thomisticum URL (https://www.corpusthomisticum.org/sth4040.html) as the preceding entry does for Super Psalmos and Super I Thess."
+required_result = "Add the BAC volume/imprint details (Madrid, tomos IV y V, 1994) beside the page numbers in sections/90-apparatus.tex line 30 and hyperlink Corpus Thomisticum to https://www.corpusthomisticum.org/sth4040.html."

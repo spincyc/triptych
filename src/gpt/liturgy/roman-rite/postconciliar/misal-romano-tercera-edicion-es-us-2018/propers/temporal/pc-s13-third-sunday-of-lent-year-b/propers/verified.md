@@ -25,7 +25,7 @@ siguen la Vulgata y entre paréntesis el hebreo.
 | Pieza | [B · 29](https://bible.usccb.org/es/bible/lecturas/022827-YearB.cfm) | [A · 28, también en R · 745](https://bible.usccb.org/es/bible/lecturas/022827-yearA.cfm) |
 | --- | --- | --- |
 | Primera lectura | 681–686, Ex 20, 1-17 o 1-3. 7-8. 12-17. El corte conserva el sábado y quita su desarrollo y la prohibición de imágenes. | 681–687, Ex 17, 3-7, de la sed del pueblo a la pregunta por la presencia del Señor. |
-| Salmo y respuesta | 688–693, Sal 18 (19), 8. 9. 10. 15 según las cuatro estrofas. Jn 6, 68c, última cláusula del 69 en Torres Amat. | 688–710, Sal 94 (95), 1-2. 6-7. 8-9. La respuesta remite al 8 y convierte la advertencia en petición. |
+| Salmo y respuesta | 688–693, Sal 18 (19), 8. 9. 10. 15 según las cuatro estrofas. Jn 6, 68c, última cláusula del 69 en Torres Amat. | 688–710, Sal 94 (95), 1-2. 6-7. 8-9. La respuesta remite al 8 y convierte la advertencia en petición de escuchar la voz del Señor; la página española omite «hoy» tanto en la respuesta como en las estrofas, a diferencia de Torres Amat y la Vulgata. |
 | Segunda lectura | 695–700, 1 Cor 1, 22-25. La palabra a ambos grupos de llamados es indispensable para el sentido. | 711–721, Rm 5, 1-2. 5-8. Se salta el paso por la tribulación y la constancia. La prueba del amor llega hasta la muerte de Cristo por nosotros, 9a en Torres Amat. |
 | Versículo antes del Evangelio | 702–707, Jn 3, 16. El versículo cantado pasa del don del Hijo a la vida del creyente sin la cláusula negativa intermedia. | 722–731, cf. Jn 4, 42. 15. A la confesión del pueblo sigue la petición de la mujer. |
 | Evangelio | 709–714, Jn 2, 13-25. Se incluye la reserva final de Jesús. | 732–753, Jn 4, 5-42, o 755–770, 5-15. 19b-26. 39a. 40-42. Faltan en la breve los maridos, el cántaro abandonado y la conversación sobre el alimento y la cosecha. |
@@ -40,7 +40,17 @@ española no ofrecen escoger entre 11 y 15. La tercera estrofa habla de
 la voluntad santa de Dios donde Torres Amat traduce el temor del Señor.
 La respuesta a este salmo procede del Evangelio de Juan.
 
-En A, el n.º 28 y la página indican 39a en la forma breve. El texto
+En A, el Sal 94 (95), 8 presenta otra diferencia textual: la Vulgata
+(*Hodie si vocem ejus audieritis*) y Torres Amat («Hoy mismo, si oyereis
+su voz...», AI158_0054) abren el versículo con el adverbio temporal,
+mientras que la página española de la USCCB para el n.º 28 (líneas
+688–710) omite «hoy» tanto en la respuesta —formulada como súplica de
+escuchar la voz del Señor— como en las tres estrofas. Por ello no se
+atribuye «hoy» a la proclamación española; cuando se comenta ese plazo
+temporal (o el término latino *hodie* en Belarmino), debe distinguirse
+como propio de Torres Amat y del texto latino.
+
+En la misma serie A, el n.º 28 y la página indican 39a en la forma breve. El texto
 español de la línea 770 conserva además la declaración de la mujer en
 estilo directo, igual que en la línea 753. El localizador de la forma
 breve se conserva. La forma larga permite examinar el v. 39 entero.

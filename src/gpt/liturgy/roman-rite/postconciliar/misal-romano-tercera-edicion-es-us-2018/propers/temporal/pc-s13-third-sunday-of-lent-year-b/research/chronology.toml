@@ -62,11 +62,11 @@ sha256 = "4a14c7582d7983056ccd4f7080ad722dc0289dac55102598b8f7d763d38b63d1"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/propers/verified.md"
-sha256 = "5d24f5d690d7a1eff8514ebbbdd1282ffb79178faab78eb06156a1309603b059"
+sha256 = "da3eabfb643eaa0969a4e8cfcec4ec2c6a48dfddc4407faabc5c03d1d0730401"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml"
-sha256 = "f7c70a4a074effbc03a8e0d2574f4b0e05cf93563b78f80d4311d2be81326924"
+sha256 = "11c96e9c295d8837aab8cea8f642656a27e9392ae13f1d4f4770cba2babf37c7"
 
 [[appointment_dependencies]]
 path = "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s13-third-sunday-of-lent/propers/verified.md"
@@ -74,7 +74,7 @@ sha256 = "cf0ec43db7293946d465f9015ba10f3e1c92f3eb359fd38eb5362454affab612"
 
 [[elements]]
 key = "entrance-eyes"
-name = "S · Antífona de entrada"
+name = "Domingo · Antífona de entrada"
 refs = ["Psalm 24:15-16"]
 loci = ["Ps.24.15", "Ps.24.16"]
 status = "composition-only"
@@ -176,7 +176,7 @@ scope = "Ps.24"
 
 [[elements]]
 key = "entrance-spirit"
-name = "S · Antífona de entrada"
+name = "Domingo · Antífona de entrada"
 refs = ["Cf. Ezekiel 36:23-26"]
 loci = ["Ezech.36.23", "Ezech.36.24", "Ezech.36.25", "Ezech.36.26"]
 status = "dated"
@@ -516,7 +516,7 @@ scope = "Ezech"
 
 [[elements]]
 key = "ritual-spirit"
-name = "R · Antífona de entrada"
+name = "Primer escrutinio · Antífona de entrada"
 refs = ["Ezekiel 36:23-26"]
 loci = ["Ezech.36.23", "Ezech.36.24", "Ezech.36.25", "Ezech.36.26"]
 status = "dated"
@@ -856,7 +856,7 @@ scope = "Ezech"
 
 [[elements]]
 key = "ritual-thirst"
-name = "R · Antífona de entrada"
+name = "Primer escrutinio · Antífona de entrada"
 refs = ["Cf. Isaiah 55:1"]
 loci = ["Is.55.1"]
 status = "dated"
@@ -938,7 +938,7 @@ scope = "Is"
 
 [[elements]]
 key = "collect"
-name = "S · Oración colecta"
+name = "Domingo · Oración colecta"
 refs = []
 loci = []
 status = ""
@@ -948,7 +948,7 @@ publication_reason = ""
 
 [[elements]]
 key = "ritual-collect"
-name = "R · Oración colecta"
+name = "Primer escrutinio · Oración colecta"
 refs = []
 loci = []
 status = ""
@@ -958,7 +958,7 @@ publication_reason = ""
 
 [[elements]]
 key = "exodus-long"
-name = "B · Primera lectura, forma larga"
+name = "Año B · Primera lectura, forma larga"
 refs = ["Exodus 20:1-17"]
 loci = ["Ex.20.1", "Ex.20.2", "Ex.20.3", "Ex.20.4", "Ex.20.5", "Ex.20.6", "Ex.20.7", "Ex.20.8", "Ex.20.9", "Ex.20.10", "Ex.20.11", "Ex.20.12", "Ex.20.13", "Ex.20.14", "Ex.20.15", "Ex.20.16", "Ex.20.17"]
 status = "dated"
@@ -1360,7 +1360,7 @@ scope = "Ex.20.1-17 Ex.20.22- Ex.21 Ex.22 Ex.23.1-33"
 
 [[elements]]
 key = "exodus-short"
-name = "B · Primera lectura, forma breve"
+name = "Año B · Primera lectura, forma breve"
 refs = ["Exodus 20:1-3,7-8,12-17"]
 loci = ["Ex.20.1", "Ex.20.2", "Ex.20.3", "Ex.20.7", "Ex.20.8", "Ex.20.12", "Ex.20.13", "Ex.20.14", "Ex.20.15", "Ex.20.16", "Ex.20.17"]
 status = "dated"
@@ -1642,7 +1642,7 @@ scope = "Ex.20.1-17 Ex.20.22- Ex.21 Ex.22 Ex.23.1-33"
 
 [[elements]]
 key = "rock"
-name = "A/R · Primera lectura"
+name = "Año A y primer escrutinio · Primera lectura"
 refs = ["Exodus 17:3-7"]
 loci = ["Ex.17.3", "Ex.17.4", "Ex.17.5", "Ex.17.6", "Ex.17.7"]
 status = "dated"
@@ -1728,7 +1728,7 @@ scope = "Ex.17.1-16"
 
 [[elements]]
 key = "law"
-name = "B · Salmo responsorial"
+name = "Año B · Salmo responsorial"
 refs = ["Psalm 18:8,9,10,15"]
 loci = ["Ps.18.8", "Ps.18.9", "Ps.18.10", "Ps.18.15"]
 status = "composition-only"
@@ -1870,7 +1870,7 @@ scope = "Ps.18.1 Ps.18.8-15"
 
 [[elements]]
 key = "peter"
-name = "B · Respuesta, cláusula final"
+name = "Año B · Respuesta, cláusula final"
 refs = ["John 6:69"]
 loci = ["John.6.69"]
 status = "composition-only"
@@ -1988,7 +1988,7 @@ scope = "John"
 
 [[elements]]
 key = "today"
-name = "A/R · Salmo responsorial"
+name = "Año A y primer escrutinio · Salmo responsorial"
 refs = ["Psalm 94:1-2,6-7,8-9"]
 loci = ["Ps.94.1", "Ps.94.2", "Ps.94.6", "Ps.94.7", "Ps.94.8", "Ps.94.9"]
 status = "dated"
@@ -2188,7 +2188,7 @@ scope = "Ps.33 Ps.39 Ps.70 Ps.85 Ps.94 Ps.97"
 
 [[elements]]
 key = "voice"
-name = "A/R · Respuesta"
+name = "Año A y primer escrutinio · Respuesta"
 refs = ["Psalm 94:8"]
 loci = ["Ps.94.8"]
 status = "composition-only"
@@ -2270,7 +2270,7 @@ scope = "Ps.33 Ps.39 Ps.70 Ps.85 Ps.94 Ps.97"
 
 [[elements]]
 key = "crucified"
-name = "B · Segunda lectura"
+name = "Año B · Segunda lectura"
 refs = ["1 Corinthians 1:22-25"]
 loci = ["1Cor.1.22", "1Cor.1.23", "1Cor.1.24", "1Cor.1.25"]
 status = "composition-only"
@@ -2412,7 +2412,7 @@ scope = "1Cor"
 
 [[elements]]
 key = "peace"
-name = "A/R · Segunda lectura"
+name = "Año A y primer escrutinio · Segunda lectura"
 refs = ["Romans 5:1-2,5-9a"]
 loci = ["Rom.5.1", "Rom.5.2", "Rom.5.5", "Rom.5.6", "Rom.5.7", "Rom.5.8", "Rom.5.9"]
 status = "composition-only"
@@ -3094,7 +3094,7 @@ scope = "Rom"
 
 [[elements]]
 key = "world"
-name = "B · Aclamación antes del Evangelio"
+name = "Año B · Aclamación antes del Evangelio"
 refs = ["John 3:16"]
 loci = ["John.3.16"]
 status = "composition-only"
@@ -3212,7 +3212,7 @@ scope = "John"
 
 [[elements]]
 key = "saviour"
-name = "A/R · Aclamación antes del Evangelio"
+name = "Año A y primer escrutinio · Aclamación antes del Evangelio"
 refs = ["Cf. John 4:42,15"]
 loci = ["John.4.42", "John.4.15"]
 status = "composition-only"
@@ -3360,7 +3360,7 @@ scope = "John"
 
 [[elements]]
 key = "gospel"
-name = "B · Evangelio"
+name = "Año B · Evangelio"
 refs = ["John 2:13-25"]
 loci = ["John.2.13", "John.2.14", "John.2.15", "John.2.16", "John.2.17", "John.2.18", "John.2.19", "John.2.20", "John.2.21", "John.2.22", "John.2.23", "John.2.24", "John.2.25"]
 status = "composition-only"
@@ -3838,7 +3838,7 @@ scope = "John"
 
 [[elements]]
 key = "gospel-long"
-name = "A/R · Evangelio, forma larga"
+name = "Año A y primer escrutinio · Evangelio, forma larga"
 refs = ["John 4:5-42"]
 loci = ["John.4.5", "John.4.6", "John.4.7", "John.4.8", "John.4.9", "John.4.10", "John.4.11", "John.4.12", "John.4.13", "John.4.14", "John.4.15", "John.4.16", "John.4.17", "John.4.18", "John.4.19", "John.4.20", "John.4.21", "John.4.22", "John.4.23", "John.4.24", "John.4.25", "John.4.26", "John.4.27", "John.4.28", "John.4.29", "John.4.30", "John.4.31", "John.4.32", "John.4.33", "John.4.34", "John.4.35", "John.4.36", "John.4.37", "John.4.38", "John.4.39", "John.4.40", "John.4.41", "John.4.42"]
 status = "composition-only"
@@ -5066,7 +5066,7 @@ scope = "John"
 
 [[elements]]
 key = "gospel-short"
-name = "A/R · Evangelio, forma breve"
+name = "Año A y primer escrutinio · Evangelio, forma breve"
 refs = ["John 4:5-15,19b-26,39a,40-42"]
 loci = ["John.4.5", "John.4.6", "John.4.7", "John.4.8", "John.4.9", "John.4.10", "John.4.11", "John.4.12", "John.4.13", "John.4.14", "John.4.15", "John.4.19", "John.4.20", "John.4.21", "John.4.22", "John.4.23", "John.4.24", "John.4.25", "John.4.26", "John.4.39", "John.4.40", "John.4.41", "John.4.42"]
 status = "composition-only"
@@ -5844,7 +5844,7 @@ scope = "John"
 
 [[elements]]
 key = "silence"
-name = "R · Invitaciones a la oración en silencio, RICA 152"
+name = "Primer escrutinio · Invitaciones a la oración en silencio, RICA 152"
 refs = []
 loci = []
 status = ""
@@ -5854,7 +5854,7 @@ publication_reason = ""
 
 [[elements]]
 key = "intercessions"
-name = "R · Intercesiones por los elegidos, RICA 153 A o B"
+name = "Primer escrutinio · Intercesiones por los elegidos, RICA 153 A o B"
 refs = []
 loci = []
 status = ""
@@ -5864,7 +5864,7 @@ publication_reason = ""
 
 [[elements]]
 key = "exorcism"
-name = "R · Exorcismo, RICA 154 A o B"
+name = "Primer escrutinio · Exorcismo, RICA 154 A o B"
 refs = []
 loci = []
 status = ""
@@ -5874,7 +5874,7 @@ publication_reason = ""
 
 [[elements]]
 key = "dismissal"
-name = "R · Despedida o permanencia, RICA 155 A, B o C"
+name = "Primer escrutinio · Despedida o permanencia, RICA 155 A, B o C"
 refs = []
 loci = []
 status = ""
@@ -5884,7 +5884,7 @@ publication_reason = ""
 
 [[elements]]
 key = "offerings"
-name = "S · Oración sobre las ofrendas"
+name = "Domingo · Oración sobre las ofrendas"
 refs = []
 loci = []
 status = ""
@@ -5894,7 +5894,7 @@ publication_reason = ""
 
 [[elements]]
 key = "ritual-offerings"
-name = "R · Oración sobre las ofrendas"
+name = "Primer escrutinio · Oración sobre las ofrendas"
 refs = []
 loci = []
 status = ""
@@ -5904,7 +5904,7 @@ publication_reason = ""
 
 [[elements]]
 key = "lent-i"
-name = "B · Prefacio I de Cuaresma"
+name = "Año B · Prefacio I de Cuaresma"
 refs = []
 loci = []
 status = ""
@@ -5914,7 +5914,7 @@ publication_reason = ""
 
 [[elements]]
 key = "lent-ii"
-name = "B · Prefacio II de Cuaresma"
+name = "Año B · Prefacio II de Cuaresma"
 refs = []
 loci = []
 status = ""
@@ -5924,7 +5924,7 @@ publication_reason = ""
 
 [[elements]]
 key = "samaritan"
-name = "A/R · Prefacio de la samaritana"
+name = "Año A y primer escrutinio · Prefacio de la samaritana"
 refs = []
 loci = []
 status = ""
@@ -5934,7 +5934,7 @@ publication_reason = ""
 
 [[elements]]
 key = "memento"
-name = "R · Canon romano, conmemoración de los vivos"
+name = "Primer escrutinio · Canon romano, conmemoración de los vivos"
 refs = []
 loci = []
 status = ""
@@ -5944,7 +5944,7 @@ publication_reason = ""
 
 [[elements]]
 key = "hanc-igitur"
-name = "R · Canon romano, ofrenda por los elegidos"
+name = "Primer escrutinio · Canon romano, ofrenda por los elegidos"
 refs = []
 loci = []
 status = ""
@@ -5954,7 +5954,7 @@ publication_reason = ""
 
 [[elements]]
 key = "remembrance-ii"
-name = "R · Plegaria eucarística II, mención propia"
+name = "Primer escrutinio · Plegaria eucarística II, mención propia"
 refs = []
 loci = []
 status = ""
@@ -5964,7 +5964,7 @@ publication_reason = ""
 
 [[elements]]
 key = "remembrance-iii"
-name = "R · Plegaria eucarística III, mención propia"
+name = "Primer escrutinio · Plegaria eucarística III, mención propia"
 refs = []
 loci = []
 status = ""
@@ -5974,7 +5974,7 @@ publication_reason = ""
 
 [[elements]]
 key = "birds"
-name = "B · Antífona de la Comunión"
+name = "Año B · Antífona de la Comunión"
 refs = ["Cf. Psalm 83:4-5"]
 loci = ["Ps.83.4", "Ps.83.5"]
 status = "composition-only"
@@ -6030,7 +6030,7 @@ scope = "Ps.41 Ps.42 Ps.43 Ps.44 Ps.45 Ps.46 Ps.47 Ps.48 Ps.83 Ps.84 Ps.86 Ps.87
 
 [[elements]]
 key = "spring"
-name = "A · Antífona de la Comunión"
+name = "Año A · Antífona de la Comunión"
 refs = ["John 4:13-14"]
 loci = ["John.4.13", "John.4.14"]
 status = "composition-only"
@@ -6178,7 +6178,7 @@ scope = "John"
 
 [[elements]]
 key = "ritual-spring"
-name = "R · Antífona de la Comunión"
+name = "Primer escrutinio · Antífona de la Comunión"
 refs = ["Cf. John 4:14"]
 loci = ["John.4.14"]
 status = "composition-only"
@@ -6296,7 +6296,7 @@ scope = "John"
 
 [[elements]]
 key = "after-communion"
-name = "S · Oración después de la Comunión"
+name = "Domingo · Oración después de la Comunión"
 refs = []
 loci = []
 status = ""
@@ -6306,7 +6306,7 @@ publication_reason = ""
 
 [[elements]]
 key = "ritual-after"
-name = "R · Oración después de la Comunión"
+name = "Primer escrutinio · Oración después de la Comunión"
 refs = []
 loci = []
 status = ""
@@ -6316,7 +6316,7 @@ publication_reason = ""
 
 [[elements]]
 key = "people"
-name = "S · Oración sobre el pueblo"
+name = "Domingo · Oración sobre el pueblo"
 refs = []
 loci = []
 status = ""
