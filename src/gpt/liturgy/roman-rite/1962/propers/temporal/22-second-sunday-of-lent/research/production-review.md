@@ -177,3 +177,15 @@ author conversion to Markdown (SHA-256
 retained the spoken text in order, the separate note and references,
 the revision and the rights notice. No independent homily review,
 site build or print inspection is claimed here.
+
+## Independent reviews, 27 December 2026
+
+In GPT proper-study run `1a89b7e467e30160`, research review 1 passed after 1 prior revision round(s); study review 0 passed (advisory STU-001, STU-002); synthesis review 1 passed after 1 prior revision round(s); homily review 0 passed (advisory HOM-001, HOM-002). Standing advisories and accepted dispositions remain recorded in [the blocking-findings ledger](../evaluations/blocking-findings-v1.toml).
+
+An independent Gemini cold web review 0 passed for the canonical study (`build/web/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent.md`, SHA-256 `ffe9bfc8a5c575f04bc224f267ba8ccfef8b3b991cd48404da2f9d8c753e9779`). The reviewer compared the generated Markdown and statically rendered article HTML (`scripts/_markdown_render.py`) against the canonical TeX sections, anchors, tables, four-sense lists, chronology, footnotes, links, derived revision timestamp, and rights colophon. The inspection excluded a live browser viewport session, both companions, and print.
+
+## Local publication records, 27 December 2026
+
+All 27 packet hashes and 26 prior result hashes matched the run record. Current canonical sources matched the accepted research, study, synthesis, homily, and web reviews. Artifact gates 0 passed, and `tools/tpt web-edition check --leaf gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent` passed for the canonical study and both companions. The [web declaration](../web-edition.toml) records the independent study web inspection against [the web artifact receipt](web-artifact.json) (SHA-256 `ffe9bfc8a5c575f04bc224f267ba8ccfef8b3b991cd48404da2f9d8c753e9779`); the synthesis and homily readers remain converter-verified only.
+
+Under `release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/`, separate `alpha` records for `22-second-sunday-of-lent`, `22-second-sunday-of-lent-synthesis`, and `22-second-sunday-of-lent-homily` carry standing authorization `perpetual-public-repository-2026`. The ChatGPT cell in `library/traditional-latin-mass.md` links the readers for `main.tex`, `synthesis.tex`, and `homily.tex` in manifest order alongside one canonical publication marker. The terminal publication gate, `make prepare-browser-data`, `make check-sources`, and corpus-wide deployment gates remain owed by the coordinator. No print export or deployment took place.

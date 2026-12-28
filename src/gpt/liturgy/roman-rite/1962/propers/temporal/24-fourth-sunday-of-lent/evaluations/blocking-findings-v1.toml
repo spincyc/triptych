@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "c0a295272e3b9c00"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 4
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
@@ -105,6 +105,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "c0a295272e3b9c00"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "homily-review"
 id = "HOM-001"
@@ -136,3 +148,19 @@ severity = "advisory"
 location = "sections/concise/90-apparatus.tex:6–8, 27–32 and sections/concise/04-themes.tex:88–91"
 problem = "The Missal references omit the most direct support for two accurate statements. General Rubrics of the Roman Missal 432 mentions violet and the Office's omission of the Te Deum. The rubric after no. 346 explicitly covers the whole period, including a Sunday in rose. No. 684 prints the Secret, while rubrics 480–481 explain its quiet recitation and audible ending."
 required_result = "Add the 1962 Missal, p. 50, rubric following no. 346, and General Rubrics of the Roman Missal, nos. 480–481, to the existing Missal reference."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent.md:481 (src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/40-king.tex:209-210)"
+problem = "Footnote reference 67 is preceded by a space ('belong to it? [^67]' in Markdown and 'belong to it? <sup id=\"fnref:67\">' in rendered HTML) because '\\footnote{Augustine, ...}' begins on a new line after 'belong to it?' in sections/40-king.tex. The other 74 footnote markers attach directly to punctuation without an intervening space."
+required_result = "If sections/40-king.tex is revised in a future pass, place '\\footnote{Augustine, \\emph{Tractates on the Gospel of John}, XXV, 3.}' directly after 'belong to it?' on line 209 so the footnote marker renders without a preceding space."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "build/web/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent.md:599 (src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/90-apparatus.tex:31-33)"
+problem = "In Appendix: Scope and Qualifications, the sentence 'The accompanying records of the texts compared and the scope of the research give the editions and limits of the comparison.' refers to tracked repository records (propers/verified.md and research/scope.md) that do not accompany the standalone web reader page, which may momentarily puzzle a web reader looking for linked records."
+required_result = "If sections/90-apparatus.tex is revised in a future pass, phrase the sentence for a standalone reader (for example, pointing to the source records 'in the source', matching the rights colophon, or to References for the editions used)."
