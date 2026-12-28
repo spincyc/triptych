@@ -127,18 +127,19 @@ transcriptions, Chrysostom in NPNF English from Greek, and Ambrose
 in NPNF English. The later witnesses are Latin Rabanus, Thomas in
 Corpus Thomisticum Latin and the English Dominican Summa, and Bellarmine
 in O'Sullivan's English with the indicated Latin supplements. No claim
-of original Greek collation. For John 4, Ezekiel and the Gospel verses,
-Thomas's indirect comparisons are limited to the precise citations
-noted below. A search of the registered John commentary for the Latin
-chapter 4 web response did not turn up that artifact. The direct
-patristic comparisons and the separate Isaiah lecture carry the argument.
+of original Greek collation. The original search found no Latin
+response for John 4. The register now supplies a checked selection
+from Thomas IV.5 [87448] on the Samaritans. Inspection of this
+lecture was limited to that selection.
+The study uses the patristic comparisons and Thomas on Isaiah 55 for
+the gift of living water.
 
 | Element | Queries and work counts | Inspected reception and limits |
 | --- | --- | --- |
 | S eyes | Ps 24:15–16 (25) | Augustine, exposition 15–16, rescue and the unity of the humble Church. Bellarmine 15–16, silent petition and the returned gaze. He considers loneliness but prefers attachment to God alone. |
 | S and R new spirit | Ez 36:23–26 (9) | Jerome on 36:16ff., XI, PL 25, 356c–361c, and Thomas on Is 55:1, [85015], a cross-reference to cleansing. Both English antiphons mention a new spirit. The exchange of hearts in v. 26 belongs to the biblical context, as does the obedience in v. 27 that Jerome relates to it. |
 | R thirst | Is 55:1 (11) | Jerome XV, PL 24, 547d–549d, Spirit and Christ's invitation. Thomas [85015] moves from material provision to instruction, cleansing and satisfaction, citing both Ezekiel and John. The electronic Jerome witnesses suffice for argument, with corruptions that preclude confident quotation. |
-| B Law | Ex 20:1–17 (16), 1–3,7–8,12–17 (16) | Augustine, Questions on the Heptateuch II.71, and Thomas, Summa I–II 100.4 body and reply 3. Rabanus, PL 108, II.12 and II.13, distinguishes two kinds of coveting at Ex 20:17. See the separate limits of the Latin selections below. |
+| B Law | Ex 20:1–17 (16), 1–3,7–8,12–17 (16) | Augustine, Questions on the Heptateuch II.71, and Thomas, Summa I–II 100.4 body and reply 3. Thomas II–II 108.4 reply 1 on Ex 20:5 applies only to the long form. Rabanus, PL 108, II.12 and II.13, distinguishes two kinds of coveting at Ex 20:17. See the separate limits of the Latin selections below. |
 | A/R rock | Ex 17:3–7 (15) | Augustine II.64 on agency at v. 5. Rabanus II.7 gives an itinerary and lemma, too little for a developed reading. A second search for rock typology found Thomas III 39.6 reply 2 on 1 Cor 10:4. Ambrose, On the Decease of His Brother II.74, argues for resurrection from nature's obedience. The edition's note 1550 identifies Num 20:11, a different occasion with two blows. Both analogies have bounds. |
 | B strophes and refrain | Ps 18:8–11 (14), Jn 6:69 (16), control 6:68c (16) | Augustine on Ps 18, 8–11 and John XXVII.9. Bellarmine on the corresponding law strophes, explanations 7–10. Thomas on John VI.8 [87465]. The refrain quotes only part of Peter's answer. |
 | A/R strophes and refrain | Ps 94:1–2,6–9 (13), v. 8 (13) | Augustine on Ps 94, 1–2, 8–11 and Bellarmine on 1, 6–7, 8–9, supplemented by the Latin on 8, Vivès II, 146b. Keep the response distinct from the retrospective v. 9. |
@@ -147,9 +148,25 @@ patristic comparisons and the separate Isaiah lecture carry the argument.
 | B Gospel verse | Jn 3:16 (15) | Chrysostom on John XXVII, Thomas on Rom 5 citing John. Augustine XII.3, 11–12 on the adjacent new birth, serpent and saving mission. Do not cite the surrounding argument as a separate gloss on every word of v. 16. |
 | A/R Gospel verse | Jn 4:42,15 (16) | Augustine XV.12–17, 33 and Chrysostom XXXII on the request and its context. The liturgical reversal is editorial evidence distinct from either commentary. |
 | B Gospel | Jn 2:13–25 (17) | Augustine X.6, 9–10, XI.2–4, Chrysostom XXIII–XXIV.1, Thomas II.3 [87437]. Preserve the last three verses and the connection to Nicodemus. |
-| A/R Gospel | Jn 4:5–42 (16), 5–15,19b–26,39a,40–42 (16) | Augustine XV.10–17, 21–26, 30–31, 33, Chrysostom XXXII–XXXIII. The later comparison is Thomas on Is 55 invoking living water. Keep the missing exchange, jar, mission, food and harvest out of claims about the short form. |
+| A/R Gospel | Jn 4:5–42 (16), 5–15,19b–26,39a,40–42 (16) | Augustine XV.10–17, 21–26, 30–31, 33, Chrysostom XXXII–XXXIII. Thomas on Is 55 invokes living water. His John IV.5 [87448] compares vv. 39 and 41. Keep the missing exchange, jar, mission, food and harvest out of claims about the short form. |
 | B Communion | Ps 83:4–5 (12) | Augustine 7–8 and Bellarmine 4 plus Latin 5, Vivès II, 57b–58a, temporal shelter and lasting praise. |
 | A Communion and R Communion | Jn 4:13–14 (16), v. 14 (16) | Augustine XV.11–14 and Chrysostom XXXII on the two waters, Thomas on Is 55 for the figure. Both Gospel forms mention renewed thirst. Both Communion antiphons speak only of the spring and eternal life. S cites Jn 4:13–14 and R gives *cf.* Jn 4:14. Their words agree in English (ICEL, pp. 25, 178) and in Latin (Missal, PDF pp. 143, 596). |
+
+In the longer Exodus reading, 20:5 raises the question of children
+suffering for their parents' sins. In the English Dominican Summa
+II–II 108.4, objection 1 and reply 1, Thomas distinguishes temporal
+suffering shared by a community from spiritual punishment for a sin
+of one's own. He sees mercy in the delay over several generations
+because the descendants have time to change their ways. The shorter
+reading omits vv. 4–6.
+
+In the Latin selection from John IV.5 Thomas compares the many who
+believe through the woman's testimony (4:39) with the greater number
+who believe through Christ's own word (4:41). He sees in this increase
+a parallel to the growth of faith when Christ came after the prophets.
+The shorter Gospel retains the increase but omits the explanation
+in v. 39 of how the first group came to believe. In both forms the
+townspeople tell the woman in v. 42 that they have heard for themselves.
 
 The English Dominican Summa I–II 100.4, lines 43383–43389, prints
 “Seraphim” and adds “Cherubim” in a bracketed Vulgate correction.
@@ -247,7 +264,7 @@ Scriptura already holds machine translations at XI.36.16 and XV.55.1.
 Bute's winter selection from Jerome on Isaiah concerns chapter 11.
 No separate English translation is being linked to these Latin readings.
 
-The two English Dominican volumes supply the Summa passages. A Latin
+The three English Dominican volumes supply the Summa passages. A Latin
 holding for III.39 is catalogued with questions 27–39. For the biblical
 lectures the local English search reached the Weisheipl and Larcher
 John translation record, the 2012 Larcher Romans catalogue and the
