@@ -88,6 +88,63 @@ The Spanish quotation translates the Latin directly. The separate English
 research file retains the abridged English alongside the complete §16.
 The three sets of source bindings and dispositions were checked again.
 
+After these six reviews, the [Catena register](docs/catena-collection.md)
+and a comparison of the distinct work IDs at every printed Clementine
+verse agree. Of 35,809 verses, 600 have one work, 8,051 have two and
+27,158 have at least three. No verse lost a work. The [biblical index](docs/septuagint-index.md)
+counts 119,770 linked fragments, a net gain of 754. A separate record
+holds Albert’s discussion of literary form outside the verse index.
+
+| Book | One work before | Gained another work | One work after |
+| --- | ---: | ---: | ---: |
+| Baruch | 4 | 4 | 0 |
+| Esther | 105 | 97 | 8 |
+| Judith | 93 | 75 | 18 |
+| Exodus | 96 | 38 | 58 |
+| Deuteronomy | 96 | 74 | 22 |
+| 2 Chronicles | 72 | 66 | 6 |
+| Ezra | 54 | 53 | 1 |
+| Other books | 487 | 0 | 487 |
+| All books | 1,007 | 407 | 600 |
+
+All 204 single-work verses in the priority chapters of Esther, Judith,
+2 Chronicles and Ezra gained another work. In the priority chapters of
+Exodus and Deuteronomy, 55 of 115 gained another work. The remaining
+60 include 51 in Exodus 36–39 and nine in Deuteronomy 6, 11 and 28–31.
+
+Both Holy Family studies passed their content schemas and the generation,
+component and content checks. The English and Spanish studies and their
+syntheses were inspected in Pandoc Markdown and site-renderer HTML.
+The inspection covered the changed passages and citations. It did not
+include print layout or viewport review.
+
+The [recorded extents](src/sources/commentary/work-extents.yaml) show
+no missing chapters for Albert on either book. The two remaining gaps
+in continuous works are Cyril of Alexandria on John 11, where the
+intervening books survive in fragments, and Eusebius on Isaiah 61,
+where the Montfaucon and Migne text gives a lemma without exposition.
+
+The 28 December reconciliation checked all 95 changed local artifact
+hashes and sizes and the 25 changed publication inventory entries.
+The held corpus audit found no invalid manifests. In the generated
+reader, 756 new passages matched their work IDs and chapter locations
+in 86 chapter files. Both previous English Proverbs links led to the
+replacement passages. The remaining new passage is the preface record
+without an exegetical link.
+
+Five of 77 tests in the commentary index and Catena audit suites
+failed both at the main baseline and after this work. The five
+`HeldFragmentTests` expect earlier results for Genesis 1 and Matthew 9.
+The other 72 passed. The Catena check still reports 3,260 passages in
+47 editions whose translation method is unclassified.
+
+The Catena fragment, coverage and reader checks passed. All 3,285
+reader files matched a fresh build. The combined source check passed
+every target except the catalog ledger check, which started before the
+catalog refresh finished. A separate run of
+`make check-source-family-migration` passed on the refreshed ledger.
+The catalog update leaves all 346 family review units pending.
+
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies

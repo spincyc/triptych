@@ -4,7 +4,7 @@ schema_version = 1
 id = "catena-evidence-and-depth-2026-12-27"
 owner = "src/sources/commentary/README.md"
 promise = "Repair the Holy Family evidence, collate the vulnerable Lapide readings, supply Albert's missing chapters and research the three groups of single-work verses in the agreed order."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "holy-family"
@@ -88,8 +88,18 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "verification"
   criterion = "Reconcile the source inventories and derived coverage, check fragment and publication bindings and verify the recorded depth changes."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "docs/catena-collection.md",
+    "docs/septuagint-index.md",
+    "src/sources/inventories/source-family-migration-v1.toml",
+    "src/sources/inventories/claude-publications-v1.toml",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
+  ]
 
 [[deliverables]]
 id = "gemini-winter-handbooks-and-jan17-propers-2026-12-28"
