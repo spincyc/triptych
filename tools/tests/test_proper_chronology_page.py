@@ -483,6 +483,18 @@ class ReaderFormV4Tests(unittest.TestCase):
                          wiring.ORIENTATION_V4)
         self.assertEqual(wiring.ORIENTATION_PRESENTATION, wiring.ORIENTATION_V4)
 
+    def test_range_in_a_passage_label_changes_only_on_display(self):
+        row = self.v3.orientation_rows[0]
+        label = "Antífona de los ramos y Sal 23 (24), 1-10"
+        passage = row.passages[0]._replace(name=label)
+        source = row._replace(passages=(passage,), passage_display=label + ": Ps. 23:1–10")
+        reader = wiring._reader_row(source)
+        self.assertEqual(wiring.orientation_passage(reader),
+                         "Antífona de los ramos y Sal 23 (24), 1–10: Ps. 23:1–10")
+        self.assertEqual(reader.passages, source.passages)
+        self.assertEqual(reader.key, source.key)
+        self.assertEqual(wiring.orientation_passage(source), label + ": Ps. 23:1–10")
+
     def test_a_whole_word_douay_book_name_takes_no_period(self):
         # 2 Samuel is the Douay "2 Kings": in a 1962 table "Kings" is a word of
         # the book's own title and takes no period.

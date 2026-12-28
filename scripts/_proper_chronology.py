@@ -2405,6 +2405,8 @@ def _reader_row(row: OrientationRow) -> OrientationRow:
                                      qualification=reader_text(estimate.qualification))
     return row._replace(
         group=group._replace(claims=claims),
+        # A liturgical label may itself cite verses, even in a shared cell.
+        passage_display=_dash_ranges(row.passage_display),
         context_label=reader_text(row.context_label),
         subject_label=reader_text(row.subject_label),
         setting_label=reader_text(row.setting_label),
