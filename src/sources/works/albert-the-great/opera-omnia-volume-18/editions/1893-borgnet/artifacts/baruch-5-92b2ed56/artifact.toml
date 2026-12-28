@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.baruch-5-92b2ed56"
+edition_id = "edition.albert-the-great.opera-omnia-volume-18.1893-borgnet"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Latin works were printed in Paris in 1893, before 1931, and are in the public domain in the United States. The University of Waterloo also identifies Borgnet’s printing as freely redistributable at https://www.arts.uwaterloo.ca/~albertus/Downloading.html. The plain transcription reproduces historical wording alone."
+rights_jurisdiction = "United States"
+provenance = "Checked on 27 December 2026 against artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8, PDF pp. 414–417. The print governs all readings. The electronic In Baruch at https://summa.fwoar.co/albert/in-baruch/in-Baruch.html assisted collation. See src/sources/commentary/acquisitions/2026-12-27-albert-baruch.json."
+retrieved = "2026-12-27"
+sha256 = "92b2ed56fe9d1d352b0a5c19e25362dc0d8fc44a0d9e5581d9d6405becd16199"
+byte_size = 9555
+derived_from = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8"
+transformation = "Transcribe the commentary in column order with a line for each expository unit. Join line-end divisions and normalize spacing, displaying small capitals in uppercase and verse signs as ℣. Omit headings, sidenotes, marginal numbering, redundant quotation marks at line starts, reference marks and footnotes. Retain the printed wording and references, including apparent errors."
+path = "src/sources/works/albert-the-great/opera-omnia-volume-18/editions/1893-borgnet/artifacts/baruch-5-92b2ed56/readings.txt"
+encoding = "utf-8"
+indexable = true
+notes = "Baruch 5, printed pp. 406–409. The biblical text preceding the commentary is omitted. The first explanation begins halfway down p. 406b, absent from the electronic aid. The last ends before Explicit prophetia Baruch on p. 409b."

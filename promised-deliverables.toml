@@ -27,8 +27,16 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "albert"
   criterion = "Verify and index commentary in all nine missing chapters of Baruch and Lamentations from Borgnet XVIII with explicit limits on completeness."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "PROJECT-WORK.md",
+    "src/sources/commentary/acquisitions/2026-12-27-albert-baruch.json",
+    "src/sources/commentary/acquisitions/2026-12-27-albert-threnos.json",
+    "src/sources/commentary/fragment-loci/Bar.yaml",
+    "src/sources/commentary/fragment-loci/Lam.yaml",
+    "src/sources/commentary/fragment-loci/Is.yaml",
+  ]
 
   [[deliverables.requirements]]
   id = "esther-judith"

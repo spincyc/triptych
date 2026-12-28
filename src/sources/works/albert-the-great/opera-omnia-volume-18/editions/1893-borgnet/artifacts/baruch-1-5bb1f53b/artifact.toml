@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.baruch-1-5bb1f53b"
+edition_id = "edition.albert-the-great.opera-omnia-volume-18.1893-borgnet"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Latin works were printed in Paris in 1893, before 1931, and are in the public domain in the United States. The University of Waterloo also identifies Borgnet’s printing as freely redistributable at https://www.arts.uwaterloo.ca/~albertus/Downloading.html. The plain transcription reproduces historical wording alone."
+rights_jurisdiction = "United States"
+provenance = "Checked on 27 December 2026 against artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8, PDF pp. 368–378. The print governs all readings. The electronic In Baruch at https://summa.fwoar.co/albert/in-baruch/in-Baruch.html assisted collation. See src/sources/commentary/acquisitions/2026-12-27-albert-baruch.json."
+retrieved = "2026-12-27"
+sha256 = "5bb1f53b0fc8b2fb4f47563a491c5cfb9d5ffd758ad9f0f52702b1f55abf7bfa"
+byte_size = 34133
+derived_from = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8"
+transformation = "Transcribe the commentary in column order with a line for each expository unit. Join line-end divisions and normalize spacing, displaying small capitals in uppercase and verse signs as ℣. Omit headings, sidenotes, marginal numbering, redundant quotation marks at line starts, reference marks and footnotes. Retain the printed wording and references, including apparent errors."
+path = "src/sources/works/albert-the-great/opera-omnia-volume-18/editions/1893-borgnet/artifacts/baruch-1-5bb1f53b/readings.txt"
+encoding = "utf-8"
+indexable = true
+notes = "Baruch 1, printed pp. 360–370. The biblical text preceding the commentary is omitted. The opening division precedes the explanations. Printed p. 369, missing in the electronic aid, was transcribed from the facsimile. The damaged letter in offerte on p. 366a was compared with the Waterloo facsimile, PDF p. 370."

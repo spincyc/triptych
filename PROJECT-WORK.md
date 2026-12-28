@@ -72,6 +72,18 @@ the 126 initial targets. Lyra explains the divisions of Solomon’s prayer.
 Sánchez treats the list in Ezra 10 collectively. His references back
 to Kings do not add an exposition of the corresponding Chronicles text.
 
+
+Albert the Great now has commentary in every chapter of
+[Baruch](src/sources/commentary/acquisitions/2026-12-27-albert-baruch.json)
+and [Lamentations](src/sources/commentary/acquisitions/2026-12-27-albert-threnos.json).
+The new transcriptions include 141 numbered explanations for Baruch 1–5
+and 132 for Lamentations 1–4. The prefaces also explain Psalm 117:26–27
+and Isaiah 33:7. The discussion of literary form has its own disposition
+without a verse link. The second reading of selected pages confirmed
+Baruch 4:36–37 under chapter V, the opening word of 2:29 under 2:28
+and the duplicate number 13 at Lamentations 2:12–13. The chapter count
+does not establish a complete English version or cover the printed indexes.
+
 Whole-work collection continues separately.
 
 ## Gemini Winter 2027 seasonal handbooks and 17 January 2027 proper studies

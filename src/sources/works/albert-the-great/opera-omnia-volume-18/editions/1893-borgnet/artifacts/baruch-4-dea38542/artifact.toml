@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.baruch-4-dea38542"
+edition_id = "edition.albert-the-great.opera-omnia-volume-18.1893-borgnet"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Latin works were printed in Paris in 1893, before 1931, and are in the public domain in the United States. The University of Waterloo also identifies Borgnet’s printing as freely redistributable at https://www.arts.uwaterloo.ca/~albertus/Downloading.html. The plain transcription reproduces historical wording alone."
+rights_jurisdiction = "United States"
+provenance = "Checked on 27 December 2026 against artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8, PDF pp. 405–414. The print governs all readings. The electronic In Baruch at https://summa.fwoar.co/albert/in-baruch/in-Baruch.html assisted collation. See src/sources/commentary/acquisitions/2026-12-27-albert-baruch.json."
+retrieved = "2026-12-27"
+sha256 = "dea385424dc3c754ea9fe5022e79da05d38dc4092292e320615bfb8c11e8a6ba"
+byte_size = 28212
+derived_from = "artifact.albert-the-great.opera-omnia-volume-18.1893-borgnet.toronto-bd523cd8"
+transformation = "Transcribe the commentary in column order with a line for each expository unit. Join line-end divisions and normalize spacing, displaying small capitals in uppercase and verse signs as ℣. Omit headings, sidenotes, marginal numbering, redundant quotation marks at line starts, reference marks and footnotes. Retain the printed wording and references, including apparent errors."
+path = "src/sources/works/albert-the-great/opera-omnia-volume-18/editions/1893-borgnet/artifacts/baruch-4-dea38542/readings.txt"
+encoding = "utf-8"
+indexable = true
+notes = "Baruch 4, printed pp. 397–406. The biblical text preceding the commentary is omitted. Printed pp. 400 and 406 are absent from the electronic aid. The final two explanations occur under In caput V Baruch, assigned to Vulgate 4:36–37 in the footnotes on pp. 404–405."
