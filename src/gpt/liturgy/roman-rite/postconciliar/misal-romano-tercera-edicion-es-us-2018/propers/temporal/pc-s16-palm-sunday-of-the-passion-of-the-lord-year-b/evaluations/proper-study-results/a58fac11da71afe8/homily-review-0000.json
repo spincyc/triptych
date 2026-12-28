@@ -1,0 +1,264 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:53-54",
+      "problem": "\u00abEn el patio del sumo sacerdote\u00bb describe el comienzo de las negaciones, pero la frase sit\u00faa all\u00ed precisamente el juramento. En la forma larga de la USCCB y en Torres Amat, IV, cols. 74\u201375, Pedro sale hacia el zagu\u00e1n tras la primera negaci\u00f3n (Mc 14, 66-68) y jura despu\u00e9s (v. 71). No se cuenta que haya vuelto al patio.",
+      "required_result": "Basta nombrar la casa para conservar la secuencia y la comparaci\u00f3n con la promesa. \u00abA las pocas horas, en casa del sumo sacerdote, Pedro lleg\u00f3 a jurar que ni siquiera conoc\u00eda a Jes\u00fas\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+      "element_keys": [
+        "hosanna",
+        "address",
+        "blessing-jerusalem",
+        "blessing-faith",
+        "entrance-mark",
+        "entrance-john",
+        "invitation",
+        "invitation-short",
+        "branches",
+        "garments",
+        "hymn",
+        "responsory",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "passion-long",
+        "passion-short",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "crown"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "crown",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Rey ofrece su vida por su pueblo"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo de Dios hace suyo nuestro clamor"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/homily.tex": "4a98522d3b4f62b0f94d47edabb4e56b4aa34facfb7b83577b25526c7704a62c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/interpretations.md": "93b3b9125ffdfe9947fe602ecfebf1cd11c8f91c3d4dc3b5fa10a6f44e2e176c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/renderings.toml": "114c6c569a300ae354934996c9b3eab33162c58f80a63ae5cc11b654c2ee58a9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/homily-10-spoken.tex": "e9e704f56deed0d215fa83beaaa310bdc34962ebb646f6e371e8ac14d0f3819d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/homily-90-notes.tex": "93246a6ac7ee938121fc597c561ce184089fc862412a9f95ee4b1e28ef802c66"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "a58fac11da71afe8",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo la homil\u00eda de PC-S16-B con una precisi\u00f3n menor tras cotejar el estudio y la nota con las dos formas de la Pasi\u00f3n, el salmo y Flp 2 de la USCCB, las im\u00e1genes de Torres Amat, Beda IV, Agust\u00edn sobre el Sal 21 (22) y el Misal latino, nn. 20\u201323 y 25\u201326. La s\u00faplica repetida despu\u00e9s del consentimiento (Mc 14, 36-39) da raz\u00f3n de la invitaci\u00f3n a rezar junto al enfermo en las l\u00edneas 108\u2013112 de estas 1425 palabras, de duraci\u00f3n estimada en 10 min 11 s a 10 min 58 s, sin ensayo cronometrado ni cotejo del Misal y el Leccionario impresos en espa\u00f1ol."
+}

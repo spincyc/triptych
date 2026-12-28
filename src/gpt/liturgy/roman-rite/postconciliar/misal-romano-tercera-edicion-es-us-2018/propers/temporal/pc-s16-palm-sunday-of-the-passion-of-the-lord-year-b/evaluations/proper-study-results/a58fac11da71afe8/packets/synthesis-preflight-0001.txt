@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: a58fac11da71afe8
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-SALMO-001","location":"sections/synthesis-04-themes.tex:33-34 y sections/synthesis-05-commentary.tex:72-74","problem":"El conjunto del Sal 46 (47) invita a cantar, pero el v. 2 y la Exposici\u00f3n de san Agust\u00edn, \u00a73, unen las palmadas a la aclamaci\u00f3n jubilosa. La invitaci\u00f3n expresa al canto llega en el v. 7, como muestran Torres Amat, tomo III, col. 33, y el Misal latino, p. 170 del archivo.","required_result":"Ajustar el verbo a la referencia. Por ejemplo, \u00abCon la de los mantos invitamos a todos los pueblos a aplaudir y a aclamar a Dios (Sal 46 (47), 2)\u00bb y \u00abSan Agust\u00edn se fija en que el salmista nos pide a la vez que aplaudamos y que aclamemos a Dios\u00bb.","severity":"advisory"},{"id":"SYN-INVOCACION-001","location":"sections/synthesis-05-commentary.tex:178-180","problem":"\u00abAtribuye la repetici\u00f3n\u00bb omite el matiz de preferencia entre explicaciones en Torres Amat, tomo IV, col. 73, nota 4, que el estudio conserva en sections/40-voice.tex:152-153. La frase siguiente sobre lo que se oye este domingo se entiende por el contexto de Mc 14, 36, pero all\u00ed mismo se puede precisar que el pasaje pertenece a la forma larga.","required_result":"Por ejemplo, \u00abTorres Amat repite la invocaci\u00f3n en espa\u00f1ol. En su nota cuarta considera m\u00e1s probable que la repetici\u00f3n exprese la intensidad del afecto del que ruega. En la forma larga de la Pasi\u00f3n que se proclama en espa\u00f1ol, Jes\u00fas invoca al Padre una sola vez en este vers\u00edculo\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

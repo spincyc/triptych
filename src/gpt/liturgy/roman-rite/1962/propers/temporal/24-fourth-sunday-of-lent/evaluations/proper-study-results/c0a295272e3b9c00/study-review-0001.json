@@ -1,0 +1,349 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-POSTCOMMUNION-001",
+      "location": "sections/20-commentary.tex:346\u2013352",
+      "problem": "The phrase \u201cIn the prayer itself\u201d blurs the distinction drawn in the preceding paragraph. In no. 686, quibus incessanter explemur tells us what constantly fills us. Schuster (The Sacramentary, II, p. 116) draws the further inference that frequent reception itself helps confer the dispositions we ask for.",
+      "required_result": "Keep the last inference with Schuster. One possible closing sentence is \u201cSchuster sees in frequent Communion itself a way God gives us the reverence and faith we ask for here.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "kind": "interpretive-lane",
+          "path": "sections/30-mother.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "kind": "interpretive-lane",
+          "path": "sections/40-king.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Jerome",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generated/scriptural-date-location.tex": "20c891f00a00794e80ecb0ad8f01f83fcb9ffdd644b6cedf6c852e5cef260324",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/main.tex": "29d4925ed7be29553889b1f6c1998b94430dd42747ac1c2a52e6e347034904d7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/propers/verified.md": "f1a95cea3e87060919a037049926265243c7de15910c56cdca0b28c96071719a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology-annotations.tex": "8f67e2f5b0fec28e8f52341e2a3bdc6fae5a5a2a1e236ab3b99e5febfd4cebdd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology-table.tex": "9b996dfa4b37e45cb98fef2edc0f93ef8ca163edaf799046893904fd27f1fa4c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology.toml": "26dc98d046510adf74852bc990530afe0a65b6bd599db11cd5c64362c53d201f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/interpretations.md": "66c4a72d1247689537541dc0a71ddaee6a7ab22a0c9e17a9a4fec3d49e58c6d7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/scope.md": "ce6bcc687fe49d6c297b74b0fd8fcfd657f8227bf191e165bd88ff432f8001fb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/source-bindings.toml": "f4c14f5d32e692d1b249dd719eed4c2f65cf65d56a9b8e32f30b1c18029b0544",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/00-opening.tex": "fe5c5e93fca2459071ed730d6ab607107b512dda6c73aad932edfbff7cf91afa",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/10-appointed-text.tex": "a26d2de5b305c38cd096125e54db45cfb33c62a8982eb55df3228be353dfa14d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/20-commentary.tex": "ff3d866192c4ce1bf4c0a4e47fc4912d78dadc25f6d9882573ce69185079e39c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/30-mother.tex": "8ee09b6e5ee02184f019f8f4cef573c2138508347210134dcdd1b416fb8eb25a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/40-king.tex": "704341d095526ed978b8636f91f8c7bb22d482733a7a9bcba7d2cab3160ebdd5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/50-comparison.tex": "b6ee355b625373e41414b2dd6b79392221f0b1789b2e2746661a719f2349e583",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/90-apparatus.tex": "43b6e9c5e611e161ee2672acb5d9c3a1144e68cbe8a784d55157d34403c8bc07"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c0a295272e3b9c00",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The English expansive study for the 1962 Fourth Sunday of Lent passes source review after checking all eleven appointments against the Missal and Lasance, both readings and their four senses, the comparison, notes and references against Scripture and the cited commentators (generated chronology and rendered editions excluded). At Galatians 4:29\u201330 the study explains how Sarah\u2019s concern for the inheritance leads Jerome to conjecture a quarrel over the birthright while preserving Thomas\u2019s alternatives (Galatians IV, lecture 9), and at John 6:14\u201315 it explains why the reigning King flees by joining Thomas\u2019s account of coercion and timing (John VI, lecture 2) to Augustine\u2019s distinction between Christ\u2019s eternal rule and the future manifestation of his kingdom (Tractate XXV, 2\u20133)."
+}

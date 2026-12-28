@@ -1,0 +1,1403 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/interpretations.md:90\u201396",
+      "problem": "The first reading attributes an appeal by the already \u2018condemned Christ\u2019 to Schuster. In The Sacramentary II, p. 146, his enemies are still plotting the death sentence against which he appeals. The Gradual on p. 147 likewise places the Passion ahead. The wording changes the point at which Christ seeks the Father\u2019s judgment in this account.",
+      "repair_target": "research",
+      "required_result": "Keep Schuster\u2019s sequence explicit. For example, \u2018Schuster hears Christ appeal to the Father against the death sentence his enemies are plotting. At the resurrection the Father will vindicate him.\u2019 Retain the separate point about the Collect.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/interpretations.md:208\u2013215",
+      "problem": "\u2018Before sight\u2019 and \u2018after sight\u2019 reproduce the two verbal orders Aquinas notices in John 8:56 but can suggest only one act of seeing. Super Ioannem 8 lect. 8 [87478] explicitly places joy between two visions.",
+      "required_result": "Distinguish the two objects of joy in the account of Thomas. Abraham first saw Christ\u2019s day by faith and rejoiced. That joy made him long to see Christ openly.",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/scope.md:93,126\u2013127",
+      "problem": "The Communion row ends the NPNF I.12 range at line 14318, mid-sentence. The stated extent through Chrysostom\u2019s comment on 1 Corinthians 11:26 and the admitted excerpt both reach line 14324. Verse 27 begins at 14326.",
+      "required_result": "Change the Communion row\u2019s locator to 14222\u201314324, retaining the qualification that only the opening of \u00a76 is included.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "admitted_catena_edges": [
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm XVIII, \u00a748. Expounds Clementine Psalm 17:48. The verse number printed in the text follows the English count and is converted here.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 48,
+          "last_chapter": 17,
+          "last_verse": 48,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-17-coxe-48",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm XVIII, \u00a749. Expounds Clementine Psalm 17:49. The verse number printed in the text follows the English count and is converted here.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 49,
+          "last_chapter": 17,
+          "last_verse": 49,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-english-npnf-anonymous-first-thirty.psalm-17-coxe-49",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXXIX, \u00a72. Expounds Clementine Psalm 128:1. The verse number printed in the text follows the English count and is converted here.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 128,
+          "first_verse": 1,
+          "last_chapter": 128,
+          "last_verse": 1,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-128-coxe-2",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXXIX, \u00a77. Expounds Clementine Psalm 128:4. The verse number printed in the text follows the English count and is converted here.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 128,
+          "first_verse": 4,
+          "last_chapter": 128,
+          "last_verse": 4,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-128-coxe-7",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Psalm CXLIII \u00a711 in the condensed Oxford translation, flanked by the prayers to know the way and to do God\u2019s will. The speaker reverses Adam\u2019s flight and seeks refuge in the Lord.",
+        "composition_date_unestablished": "The Augustinus.it chronology table at Psalm 142 reports Zarb\u2019s 414\u2013415 and Lauras\u2013Rondet\u2019s date after 415. An individual year cannot be established between these proposals.",
+        "extent": {
+          "first_chapter": 142,
+          "first_verse": 9,
+          "last_chapter": 142,
+          "last_verse": 9,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-142-coxe-11",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXLIII, \u00a712. Expounds Clementine Psalm 142:10. The verse number printed in the text follows the English count and is converted here.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 142,
+          "first_verse": 10,
+          "last_chapter": 142,
+          "last_verse": 10,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-142-coxe-12",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm XLIII, \u00a72. Expounds Clementine Psalm 42:1. The verse number printed in the text follows the English count and is converted here.",
+        "extent": {
+          "first_chapter": 42,
+          "first_verse": 1,
+          "last_chapter": 42,
+          "last_verse": 1,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-2",
+        "text_date": 403,
+        "text_date_basis": "The Augustinus.it Tavola cronologica (artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d, lines 258\u2013268) reports that Zarb assigns Psalm 42 to Hippo, 25 August 403. These proposals come from the table. The underlying studies were not consulted.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm XLIII, \u00a73. Expounds Clementine Psalm 42:2. The verse number printed in the text follows the English count and is converted here.",
+        "extent": {
+          "first_chapter": 42,
+          "first_verse": 2,
+          "last_chapter": 42,
+          "last_verse": 2,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-3",
+        "text_date": 403,
+        "text_date_basis": "The Augustinus.it Tavola cronologica (artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d, lines 258\u2013268) reports that Zarb assigns Psalm 42 to Hippo, 25 August 403. These proposals come from the table. The underlying studies were not consulted.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm XLIII, \u00a74. Expounds Clementine Psalm 42:3. The verse number printed in the text follows the English count and is converted here.",
+        "extent": {
+          "first_chapter": 42,
+          "first_verse": 3,
+          "last_chapter": 42,
+          "last_verse": 3,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-4",
+        "text_date": 403,
+        "text_date_basis": "The Augustinus.it Tavola cronologica (artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d, lines 258\u2013268) reports that Zarb assigns Psalm 42 to Hippo, 25 August 403. These proposals come from the table. The underlying studies were not consulted.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXI, \u00a71. Introduces the psalm as a whole: \u201cHe representeth in this Psalm some one exulting in happy joyfulness\u201d. It speaks of the season of Alleluia and names the speaker of the psalm. The section expounds no single verse, so the link covers the whole psalm, Clementine 110:1\u201310.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 110,
+          "first_verse": 1,
+          "last_chapter": 110,
+          "last_verse": 10,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-110-coxe-1",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXI, \u00a72. Expounds Clementine Psalm 110:1\u20132. The verse numbers printed in the text follow the English count and are converted here.",
+        "composition_date_unestablished": "The CCEL NPNF text and its prefatory matter do not date this individual sermon. The Oxford translation and Coxe\u2019s condensation postdate Augustine.",
+        "extent": {
+          "first_chapter": 110,
+          "first_verse": 1,
+          "last_chapter": 110,
+          "last_verse": 2,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-110-coxe-2",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXIX, \u00a7106. Expounds Clementine Psalm 118:106\u2013107. The verse numbers printed in the text follow the English count and are converted here.",
+        "extent": {
+          "first_chapter": 118,
+          "first_verse": 106,
+          "last_chapter": 118,
+          "last_verse": 107,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118-coxe-106",
+        "text_date": 418,
+        "text_date_basis": "Augustinus.it, Tavola cronologica, row 118, lines 930\u2013940. The ordering follows Zarb\u2019s 418. La Bonnardi\u00e8re proposes 422 or later.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXIX, \u00a715. Expounds Clementine Psalm 118:17. The verse number printed in the text follows the English count and is converted here.",
+        "extent": {
+          "first_chapter": 118,
+          "first_verse": 17,
+          "last_chapter": 118,
+          "last_verse": 17,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118-coxe-15",
+        "text_date": 418,
+        "text_date_basis": "Augustinus.it, Tavola cronologica, row 118, lines 930\u2013940. The ordering follows Zarb\u2019s 418. La Bonnardi\u00e8re proposes 422 or later.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Coxe\u2019s abridged Oxford English, NPNF I.8, Psalm CXIX, \u00a716. Continues \u00a715 on Clementine Psalm 118:17: \u201cGod giveth good rewards unto His own gifts\u201d.",
+        "extent": {
+          "first_chapter": 118,
+          "first_verse": 17,
+          "last_chapter": 118,
+          "last_verse": 17,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118-coxe-16",
+        "text_date": 418,
+        "text_date_basis": "Augustinus.it, Tavola cronologica, row 118, lines 930\u2013940. The ordering follows Zarb\u2019s 418. La Bonnardi\u00e8re proposes 422 or later.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "Enarrationes in Psalmos"
+        },
+        "work_id": "work.augustine.enarrationes-in-psalmos"
+      },
+      {
+        "basis": "Augustine distinguishes the devil as father of the lie from the Father whose eternal Word speaks truth.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 44,
+          "last_chapter": 8,
+          "last_verse": 46,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.42.14",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 8,
+            "first_verse": 37,
+            "last_chapter": 8,
+            "last_verse": 37,
+            "token": "John"
+          },
+          {
+            "first_chapter": 8,
+            "first_verse": 39,
+            "last_chapter": 8,
+            "last_verse": 41,
+            "token": "John"
+          }
+        ],
+        "basis": "Augustine explains how those who refuse God\u2019s words still owe their nature to God. He compares descent from Abraham with doing Abraham\u2019s deeds.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 47,
+          "last_chapter": 8,
+          "last_verse": 47,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.42.15",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 10,
+            "first_verse": 30,
+            "last_chapter": 10,
+            "last_verse": 34,
+            "token": "Luke"
+          }
+        ],
+        "basis": "Augustine sees patience in Christ\u2019s answer to the two insults. He identifies the Samaritan who cares for the wounded traveller with Christ the keeper.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 48,
+          "last_chapter": 8,
+          "last_verse": 49,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.1-2",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 12,
+            "first_verse": 4,
+            "last_chapter": 12,
+            "last_verse": 5,
+            "token": "Luke"
+          },
+          {
+            "first_chapter": 10,
+            "first_verse": 28,
+            "last_chapter": 10,
+            "last_verse": 28,
+            "token": "Matt"
+          }
+        ],
+        "basis": "Augustine explains seeing and tasting death, distinguishes eternal death from bodily death and asks why those who die for the faith need not fear their killers. Abraham and the prophets live before God.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 51,
+          "last_chapter": 8,
+          "last_verse": 53,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.10-13",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 17,
+            "first_verse": 4,
+            "last_chapter": 17,
+            "last_verse": 4,
+            "token": "John"
+          }
+        ],
+        "basis": "Augustine reads the Father\u2019s glorification of the Son beside the Son\u2019s glorification of the Father and explains why the Son cannot deny his knowledge of the Father.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 53,
+          "last_chapter": 8,
+          "last_verse": 55,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.14-15",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 24,
+            "first_verse": 2,
+            "last_chapter": 24,
+            "last_verse": 4,
+            "token": "Gen"
+          }
+        ],
+        "basis": "Augustine distinguishes Abraham\u2019s hope from the joy of seeing. He reads the oath under Abraham\u2019s thigh as a prophecy that the God of heaven would come in the flesh from Abraham\u2019s line.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 56,
+          "last_chapter": 8,
+          "last_verse": 56,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.16",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "basis": "Augustine distinguishes the making of Abraham from the being of his Creator. He sees Christ\u2019s patience in his hiding from those who take up stones.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 57,
+          "last_chapter": 8,
+          "last_verse": 59,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.17-18",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "basis": "Augustine contrasts the honor Jesus gives his Father with the dishonor he receives.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 49,
+          "last_chapter": 8,
+          "last_verse": 49,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.3",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 5,
+            "first_verse": 22,
+            "last_chapter": 5,
+            "last_verse": 22,
+            "token": "John"
+          },
+          {
+            "first_chapter": 1,
+            "first_verse": 13,
+            "last_chapter": 1,
+            "last_verse": 13,
+            "token": "James"
+          },
+          {
+            "first_chapter": 13,
+            "first_verse": 3,
+            "last_chapter": 13,
+            "last_verse": 3,
+            "token": "Deut"
+          },
+          {
+            "first_chapter": 4,
+            "first_verse": 18,
+            "last_chapter": 4,
+            "last_verse": 18,
+            "token": "1John"
+          },
+          {
+            "first_chapter": 18,
+            "first_verse": 10,
+            "last_chapter": 18,
+            "last_verse": 10,
+            "token": "Ps"
+          },
+          {
+            "first_chapter": 3,
+            "first_verse": 18,
+            "last_chapter": 3,
+            "last_verse": 18,
+            "token": "John"
+          },
+          {
+            "first_chapter": 5,
+            "first_verse": 28,
+            "last_chapter": 5,
+            "last_verse": 29,
+            "token": "John"
+          },
+          {
+            "first_chapter": 42,
+            "first_verse": 1,
+            "last_chapter": 42,
+            "last_verse": 1,
+            "token": "Ps"
+          }
+        ],
+        "basis": "To reconcile the Father\u2019s judgment here with John 5:22, Augustine compares testing with deception, and fear of loss with fear of punishment. He distinguishes judgment as condemnation in John from discernment in the opening petition of Psalm 42.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 50,
+          "last_chapter": 8,
+          "last_verse": 50,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-innes-npnf-tractates-38-124.43.4-9",
+        "text_date": 406,
+        "text_date_basis": "The PL 35 Catena record places Tractates I\u2013LIV around 406\u2013407. Schaff (NPNF I.7, lines 82\u201385) gives the series a later date, about 416 or after. The year of this sermon is uncertain.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "basis": "Expounds canonical Clementine Vulgate John 8:48\u201359 across Tractate 43 (18 sections, 43.1\u201343.18; PL 35:1705\u20131713). Christ, though all-powerful, patiently bore being told he had a demon; we must imitate his patience to come to his power. https://sophiascriptura.com/p/augustine-tractatus-ioannem/43-1",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 48,
+          "last_chapter": 8,
+          "last_verse": 59,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-043",
+        "text_date": 406,
+        "text_date_basis": "Augustine's In Iohannis evangelium tractatus CXXIV were composed ca. 406\u2013420 at Hippo Regius; scholarly estimates usually date Tractates 1\u201354 to ca. 406\u2013407 and Tractates 55\u2013124 to ca. 419\u2013420 (Sophia Scriptura; CPL 278; PL 35:1379\u20131976). Carried on fragments without altering the pinned work.augustine.in-iohannis-evangelium-tractatus record. https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "basis": "Expounds canonical Clementine Vulgate John 8:48\u201359 across Tractate 43 (18 sections, 43.1\u201343.18; PL 35:1705\u20131713). Christ, though all-powerful, patiently bore being told he had a demon; we must imitate his patience to come to his power. https://sophiascriptura.com/p/augustine-tractatus-ioannem/43-1",
+        "english_versions": [
+          {
+            "basis": "The Sophia Scriptura Claude English translation of Tractate 43 (43.1\u201343.18; PL 35:1705\u20131713) follows all 18 published Latin sections one-to-one and expounds the same canonical locus (John 8:48\u201359). https://sophiascriptura.com/p/augustine-tractatus-ioannem/43-1",
+            "coverage": "whole",
+            "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-claude.tractate-043"
+          }
+        ],
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 48,
+          "last_chapter": 8,
+          "last_verse": 59,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-043",
+        "text_date": 406,
+        "text_date_basis": "Augustine's In Iohannis evangelium tractatus CXXIV were composed ca. 406\u2013420 at Hippo Regius; scholarly estimates usually date Tractates 1\u201354 to ca. 406\u2013407 and Tractates 55\u2013124 to ca. 419\u2013420 (Sophia Scriptura; CPL 278; PL 35:1379\u20131976). Carried on fragments without altering the pinned work.augustine.in-iohannis-evangelium-tractatus record. https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "In Iohannis evangelium tractatus CXXIV"
+        },
+        "work_id": "work.augustine.in-iohannis-evangelium-tractatus"
+      },
+      {
+        "basis": "The betrayal and Christ\u2019s equal gift to all at his table rebuke those who let a brother go hungry. Chrysostom compares the cup with the blood of the old sacrifices.",
+        "composition_date_unestablished": "The Oxford preface in NPNF I.12, lines 153\u2013169, places these homilies at Antioch and leaves their date uncertain.",
+        "extent": {
+          "first_chapter": 11,
+          "first_verse": 23,
+          "last_chapter": 11,
+          "last_verse": 25,
+          "token": "1Cor"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.27.5",
+        "work_alias": {
+          "author": "John Chrysostom",
+          "work": "Homiliae in epistulam i ad Corinthios"
+        },
+        "work_id": "work.john-chrysostom.homilies-on-first-corinthians"
+      },
+      {
+        "basis": "Chrysostom explains how the proclamation of Christ\u2019s death at the table continues until he comes.",
+        "composition_date_unestablished": "The Oxford preface in NPNF I.12, lines 153\u2013169, places these homilies at Antioch and leaves their date uncertain.",
+        "extent": {
+          "first_chapter": 11,
+          "first_verse": 26,
+          "last_chapter": 11,
+          "last_verse": 26,
+          "token": "1Cor"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.27.6",
+        "work_alias": {
+          "author": "John Chrysostom",
+          "work": "Homiliae in epistulam i ad Corinthios"
+        },
+        "work_id": "work.john-chrysostom.homilies-on-first-corinthians"
+      },
+      {
+        "basis": "Explains the two tabernacles and rites of purification, then the blood and redemptive work of Christ.",
+        "english_versions": [
+          {
+            "basis": "The complete Keble translation as revised by Gardiner has the same native opening, continuous exposition and conclusion as the checked Greek unit. The 1877 Oxford printing independently confirms the boundaries.",
+            "coverage": "whole",
+            "passage_id": "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-15"
+          },
+          {
+            "basis": "Sophia retains the Argument and all 34 homilies in its edition. The English of this unit marks omissions. The supplied Greek omits or contracts the following words of Migne, given without accents: \u03bc\u03b1\u03c4\u03b1\u03b9\u03bf\u03c4\u03b7\u03c4\u03c9\u03bd \u03c4\u03b1 \u03c0\u03b1\u03bd\u03c4\u03b1 \u03bc\u03b1\u03c4\u03b1\u03b9\u03bf\u03c4\u03b7\u03c3 \u03c0\u03b5\u03bd\u03b8\u03b7\u03c3\u03c9\u03bc\u03b5\u03bd \u03c4\u03bf\u03b9\u03bd\u03c5\u03bd \u03b1\u03b3\u03b1\u03c0\u03b7\u03c4\u03bf\u03b9 \u03c0\u03b5\u03bd\u03b8\u03b7\u03c3\u03c9\u03bc\u03b5\u03bd \u03b9\u03bd\u03b1 \u03bf\u03bd\u03c4\u03c9\u03c3 \u03b3\u03b5\u03bb\u03b1\u03c3\u03c9\u03bc\u03b5\u03bd.",
+            "coverage": "excerpt",
+            "passage_id": "passage.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.homily-15"
+          }
+        ],
+        "extent": {
+          "first_chapter": 9,
+          "first_verse": 1,
+          "last_chapter": 9,
+          "last_verse": 14,
+          "token": "Heb"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-15",
+        "work_alias": {
+          "author": "John Chrysostom",
+          "work": "Homiliae in epistulam ad Hebraeos"
+        },
+        "work_id": "work.john-chrysostom.homilies-on-hebrews"
+      },
+      {
+        "basis": "Treats the mediator\u2019s death, the testament, blood and the dedication of the sanctuary and its vessels.",
+        "english_versions": [
+          {
+            "basis": "The complete Keble translation as revised by Gardiner has the same native opening, continuous exposition and conclusion as the checked Greek unit. The 1877 Oxford printing independently confirms the boundaries.",
+            "coverage": "whole",
+            "passage_id": "passage.john-chrysostom.homilies-on-hebrews.1889-gardiner-ccel.homily-16"
+          },
+          {
+            "basis": "Sophia retains the Argument and all 34 homilies in its edition. The English of this unit marks omissions. The supplied Greek omits or contracts the following words of Migne, given without accents: \u03c4\u03bf\u03c5\u03c3 \u03bc\u03b5\u03bd \u03ba\u03bb\u03b7\u03c1\u03b1\u03bd\u03bf\u03bc\u03bf\u03c5\u03c3 \u03b5\u03c7\u03b5\u03b9 \u03c4\u03bf\u03c5\u03c3 \u03b4\u03b5 \u03b1\u03c0\u03bf\u03ba\u03bb\u03b7\u03c1\u03bf\u03bd\u03bf\u03bc\u03bf\u03c5\u03c3.",
+            "coverage": "excerpt",
+            "passage_id": "passage.john-chrysostom.homilies-on-hebrews.sophia-scriptura-claude.homily-16"
+          }
+        ],
+        "extent": {
+          "first_chapter": 9,
+          "first_verse": 15,
+          "last_chapter": 9,
+          "last_verse": 23,
+          "token": "Heb"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-16",
+        "work_alias": {
+          "author": "John Chrysostom",
+          "work": "Homiliae in epistulam ad Hebraeos"
+        },
+        "work_id": "work.john-chrysostom.homilies-on-hebrews"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 4,
+            "first_verse": 12,
+            "last_chapter": 4,
+            "last_verse": 12,
+            "token": "John"
+          }
+        ],
+        "basis": "Chrysostom contrasts the question about Abraham with the Samaritan woman\u2019s question about Jacob. He sees the day of the cross foreshadowed in the offering of Isaac and the ram. He reads \u201cI Am\u201d as continuous being beyond time.",
+        "composition_date_unestablished": "The NPNF I.14 preface, lines 94\u2013105, identifies the Oxford edition but gives no year for this homily.",
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 48,
+          "last_chapter": 8,
+          "last_verse": 59,
+          "token": "John"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.john-chrysostom.homilies-on-john.ccel-web-2026-12-03.55.abraham",
+        "work_alias": {
+          "author": "John Chrysostom",
+          "work": "Homiliae in Ioannem"
+        },
+        "work_id": "work.john-chrysostom.homilies-on-john"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 110, explanation 1, Duffy, pp. 355\u2013356. Expounds Clementine v. 1. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 110,
+          "first_verse": 1,
+          "last_chapter": 110,
+          "last_verse": 1,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-110-explanation-1",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 118, explanation 107, Duffy, p. 388. Expounds Clementine v. 107. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 118,
+          "first_verse": 107,
+          "last_chapter": 118,
+          "last_verse": 107,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-118-explanation-107",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 118, explanation 17, Duffy, p. 380. Expounds Clementine v. 17. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 118,
+          "first_verse": 17,
+          "last_chapter": 118,
+          "last_verse": 17,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-118-explanation-17",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 128, explanation 1, Duffy, p. 412. Expounds Clementine v. 1. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 128,
+          "first_verse": 1,
+          "last_chapter": 128,
+          "last_verse": 1,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-1",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 128, explanation 2, Duffy, p. 412. Expounds Clementine v. 2. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 128,
+          "first_verse": 2,
+          "last_chapter": 128,
+          "last_verse": 2,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-2",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 128, explanation 3, Duffy, p. 412. Expounds Clementine v. 3. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 128,
+          "first_verse": 3,
+          "last_chapter": 128,
+          "last_verse": 3,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-3",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 128, explanation 4\u20135, Duffy, p. 412. Expounds Clementine vv. 4\u20135. Duffy prints the same verses at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 128,
+          "first_verse": 4,
+          "last_chapter": 128,
+          "last_verse": 5,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-128-explanation-4-5",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "Psalm 142, explanation 9\u201311 in O\u2019Sullivan\u2019s abridgment. One paragraph asks for deliverance from temptation, for guidance and for life. Compared the numbered lemmata, argument and boundaries in Duffy 1866, printed pp. 447. The wording and punctuation transcribed here are those of the registered historical-text derivative.",
+        "composition_date_unestablished": "In the dedication to Paul V reproduced by O\u2019Sullivan, Bellarmine describes beginning the work after being made cardinal and interruptions at Capua and Rome. The dedication gives no date for this individual explanation.",
+        "extent": {
+          "first_chapter": 142,
+          "first_verse": 9,
+          "last_chapter": 142,
+          "last_verse": 11,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-142-verses-9-11",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 17, explanation 47, Duffy, p. 42. Expounds Clementine v. 48. The printing leaves the title out of its count. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 48,
+          "last_chapter": 17,
+          "last_verse": 48,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-47",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 17, explanation 48, Duffy, p. 42. Expounds Clementine v. 49. The printing leaves the title out of its count. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 49,
+          "last_chapter": 17,
+          "last_verse": 49,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-17-explanation-48",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 42, explanation 1, Duffy, p. 129. Expounds Clementine v. 1. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 42,
+          "first_verse": 1,
+          "last_chapter": 42,
+          "last_verse": 1,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-1",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "O\u2019Sullivan\u2019s abridged English, Psalm 42, explanation 2, Duffy, p. 129. Expounds Clementine v. 2. Duffy prints the same verse at the head of the explanation.",
+        "composition_date_unestablished": "The dedication to Paul V mentions Rome and Capua without dating this individual explanation. The work record supplies no composition year.",
+        "extent": {
+          "first_chapter": 42,
+          "first_verse": 2,
+          "last_chapter": 42,
+          "last_verse": 2,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-2",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "Psalm 42, explanation 3 in O\u2019Sullivan\u2019s translation. David asks for light and truth to guide him to the holy hill.",
+        "composition_date_unestablished": "Bellarmine\u2019s dedication describes beginning the work as a cardinal and interrupting it. It gives no year of composition for this explanation.",
+        "extent": {
+          "first_chapter": 42,
+          "first_verse": 3,
+          "last_chapter": 42,
+          "last_verse": 3,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-42-explanation-3",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "Expounds Ps 118:105\u2013112 (Hebrew Ps 119): Nun stanza (vv. 105\u2013112): the law as lamp and light, voluntary praise, and inclining the heart toward eternal reward. PG 80 cols. 1853\u20131855 (Sophia Scriptura sections 118.105\u2013118.112). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/118-103/#p-118-105",
+        "english_versions": [
+          {
+            "basis": "Complete one-to-one CC0 1.0 Claude English translation of Psalm 118 (Nun, vv. 105\u2013112) (Sophia Scriptura sections 118.105\u2013118.112, 6 November 2026). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/118-103/#p-118-105",
+            "coverage": "whole",
+            "passage_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.psalm-118-14-nun"
+          }
+        ],
+        "extent": {
+          "first_chapter": 118,
+          "first_verse": 105,
+          "last_chapter": 118,
+          "last_verse": 112,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-118-14-nun",
+        "text_date": 436,
+        "text_date_basis": "Approximate composition at Cyrrhus, Syria, ca. 436\u2013448 (usually placed in the first half of Theodoret of Cyrus's episcopate after his commentaries on Song of Songs, Daniel, Ezekiel, and the Twelve Prophets, as noted in the Prologue; CPG 6202; PG 80 cols. 857\u20131997). Recorded at fragment level because the pinned existing work.toml for work.theodoret-of-cyrus.interpretatio-in-psalmos carries no composed field. https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/",
+        "work_alias": {
+          "author": "Theodoret of Cyrus",
+          "work": "Interpretatio in Psalmos"
+        },
+        "work_id": "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+      },
+      {
+        "basis": "Expounds Ps 142:1\u201312 (Hebrew Ps 143): The added title about Absalom, though not in the Hebrew, fits; David, punished for his sin, still asks God to judge justly between him and the wicked Absalom; Remembering how God rescued the patriarchs comforted David; David asks for life for God's name's sake, lest his fall bring blasphemy; destroying the oppressor is mercy to the oppressed, as a farmer uproots thorns. PG 80 cols. 1953\u20131957 (Sophia Scriptura sections 142.1\u2013142.11). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/142-1/#p-142-1",
+        "english_versions": [
+          {
+            "basis": "Complete one-to-one CC0 1.0 Claude English translation of Psalm 142 (Sophia Scriptura sections 142.1\u2013142.11, 6 November 2026). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/142-1/#p-142-1",
+            "coverage": "whole",
+            "passage_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.psalm-142"
+          }
+        ],
+        "extent": {
+          "first_chapter": 142,
+          "first_verse": 1,
+          "last_chapter": 142,
+          "last_verse": 12,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-142",
+        "text_date": 436,
+        "text_date_basis": "Approximate composition at Cyrrhus, Syria, ca. 436\u2013448 (usually placed in the first half of Theodoret of Cyrus's episcopate after his commentaries on Song of Songs, Daniel, Ezekiel, and the Twelve Prophets, as noted in the Prologue; CPG 6202; PG 80 cols. 857\u20131997). Recorded at fragment level because the pinned existing work.toml for work.theodoret-of-cyrus.interpretatio-in-psalmos carries no composed field. https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/",
+        "work_alias": {
+          "author": "Theodoret of Cyrus",
+          "work": "Interpretatio in Psalmos"
+        },
+        "work_id": "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+      },
+      {
+        "basis": "Expounds Ps 17:37\u201351 (Hebrew Ps 18): Victory over enemies, Gentile nations brought under Christ the living Lord, universal ecclesial psalmody, and the eternal king of David's seed. PG 80 cols. 983\u2013989 (Sophia Scriptura sections 17.37\u201317.51). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/17-1/#p-17-37",
+        "english_versions": [
+          {
+            "basis": "Complete one-to-one CC0 1.0 Claude English translation of Psalm 17 (vv. 37\u201351) (Sophia Scriptura sections 17.37\u201317.51, 6 November 2026). https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/17-1/#p-17-37",
+            "coverage": "whole",
+            "passage_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.psalm-17-vv-37-51"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 37,
+          "last_chapter": 17,
+          "last_verse": 51,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-17-vv-37-51",
+        "text_date": 436,
+        "text_date_basis": "Approximate composition at Cyrrhus, Syria, ca. 436\u2013448 (usually placed in the first half of Theodoret of Cyrus's episcopate after his commentaries on Song of Songs, Daniel, Ezekiel, and the Twelve Prophets, as noted in the Prologue; CPG 6202; PG 80 cols. 857\u20131997). Recorded at fragment level because the pinned existing work.toml for work.theodoret-of-cyrus.interpretatio-in-psalmos carries no composed field. https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/",
+        "work_alias": {
+          "author": "Theodoret of Cyrus",
+          "work": "Interpretatio in Psalmos"
+        },
+        "work_id": "work.theodoret-of-cyrus.interpretatio-in-psalmos"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 3,
+            "first_verse": 6,
+            "last_chapter": 3,
+            "last_verse": 6,
+            "token": "Gen"
+          }
+        ],
+        "basis": "Thomas reads the psalmist\u2019s payment of what he did not take as Christ restoring on the cross what Adam took from the forbidden tree in Genesis 3:6.",
+        "composition_date_unestablished": "Neither the work record nor the article dates the composition of this argument.",
+        "extent": {
+          "first_chapter": 68,
+          "first_verse": 5,
+          "last_chapter": 68,
+          "last_verse": 5,
+          "token": "Ps"
+        },
+        "no_harvest_alias": "The Aquinas groups in the harvest do not include the Summa theologiae under either spelling of its title.",
+        "numbering": "vulgate",
+        "passage_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-46-4-second-reason",
+        "work_id": "work.thomas-aquinas.summa-theologiae"
+      }
+    ],
+    "chronology_cited_sources": [
+      "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8",
+      "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25",
+      "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c",
+      "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04",
+      "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b",
+      "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04364a-2b6b401d",
+      "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text",
+      "artifact.catholic-encyclopedia.volume-7.new-york-1910.newadvent-07181a-f2f73f92",
+      "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08438a-7620a92c",
+      "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2",
+      "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-16-usccb-web.john-introduction-numbered-613511e2",
+      "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology",
+      "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo",
+      "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-catalogue",
+      "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-chronological-index",
+      "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.hebrews-introduction",
+      "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+    ],
+    "document": "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion",
+    "files": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/propers/retrieved.txt": "f00e369d61be22d6ef60bbb4b5b46c060df0394ca828c8627217065bd3bf5273",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/propers/verified.md": "199608e3f77607fb4ce698e13345629d34d334d5c67ea0027116bc9869a88943",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology-annotations.tex": "fabfbcc7071d3dbb679517ba871c5dd4adc61541c1259b01d2ccdbdb39b618d1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology-table.tex": "66f4351b93d6770bd2d603dffb5ae567999ecb01e0e519f63a60aadc1e4e1162",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology.toml": "4c924394f7d3ec12a72690a4213f75645fd800ecf97e47c076cddee8f17ca62e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/context.md": "6431495669e67c6f80818991653b7933ace7910bf339a8f16f55b3e7ab930101",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/interpretations.md": "c32ac2b7fe80089b8f72b39cfbc52ab227d1399d19bd47d4111fd6a67face6ed",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/review-dependencies.toml": "8f214664a4676d902f6fd9147d1e07777122b0d337779f20d3df8d45aae4524d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/scope.md": "6b8ff0ab44f8cf456283b652f07894349a68d62ca3ceff8be64fdaa68ad4e0de",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/source-bindings.toml": "c8978a6cb446fa6b4e8f7c443f56e29e7e3c9ecc5f0d8b4c114dfb73ff1532aa",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/source-dispositions.toml": "78f1961719376c2e559e7461a2de7b9c620f6ccc62c78af2aad3a7808c8b2c58",
+      "src/sources/bibles/clementine-vulgate/chapters/Ps/42.json": "5a32c3527818f5e6228cbfe718e3fe50915a09448a55a4ada92c1e94ae091000",
+      "src/sources/bibles/douay-rheims/chapters/1Cor/11.json": "2ad47a0bddbce3137adea56ac3fd81e896e63f6868675ce51ddbc662f2b53c8b",
+      "src/sources/bibles/douay-rheims/chapters/1Kings/13.json": "3d153212dafaf553b560e85c5be4e8388b31e34585f73030df447a25784a324f",
+      "src/sources/bibles/douay-rheims/chapters/2Kings/22.json": "96fd78dcce230cb980fcf75052e255bcfa85b643bf659b275727cf171e191d6e",
+      "src/sources/bibles/douay-rheims/chapters/2Kings/5.json": "5f0d30b4b18289ef76cc55097fb25a72963748d8be367fa4967b6efa722fda9e",
+      "src/sources/bibles/douay-rheims/chapters/Heb/9.json": "a77a2d3f451bbe07abd7aa400b7abd4678afb83f658d9ec2eb6e614a46c9bdbe",
+      "src/sources/bibles/douay-rheims/chapters/John/8.json": "2b0f4ea544d509792f098b290536cc2cb7cf252c37fcaace03e640053b471692",
+      "src/sources/bibles/douay-rheims/chapters/Matt/2.json": "cdced2f3a6843100bdd310e5fab387b09d6fa954be3b7904e568c64070d5dcaa",
+      "src/sources/bibles/douay-rheims/chapters/Ps/110.json": "10683fcc7c555c21ee0dfe554927642271963fd36e6b9a3bbd3a2c75058271b9",
+      "src/sources/bibles/douay-rheims/chapters/Ps/118.json": "d4476347cb641f1ec1f73cefae2ad39328545087bc5083e5b350ea224d7d8d22",
+      "src/sources/bibles/douay-rheims/chapters/Ps/128.json": "5dcb26c7e0f4893e318e2e8fb15ebe1c04ab77632876edd5bc879eacc6518f65",
+      "src/sources/bibles/douay-rheims/chapters/Ps/142.json": "85a3c00a36d06df99f9ba82322bceaa422b97b267ff084fe9a24d28ac93b730b",
+      "src/sources/bibles/douay-rheims/chapters/Ps/17.json": "b5dc0a47e7f1b9ef29349f0b3d358d3aa0425fa5d827cac5b0a28cb46c36889e",
+      "src/sources/bibles/douay-rheims/chapters/Ps/3.json": "fedb45b3f19def022426a688b18882fcf75e0eb00d1ce488b7538ddd8aa80f7d",
+      "src/sources/bibles/douay-rheims/chapters/Ps/42.json": "1a492ffa7825f1ecd4021da95d6c6c7c8a579c04778681da720cab6bed3b36f4",
+      "src/sources/bibles/douay-rheims/chapters/Ps/7.json": "7c99670418f9a44d434fa25f9cc0a63fad7d572969f9fc6ee98524f2fe7a0809",
+      "src/sources/bibles/douay-rheims/projection.tsv": "6c560360da1004f5c14838bea6d3c8240d3a8359076b51531ecbe3efe8aaece2",
+      "src/sources/calendars/roman-1962/propers.yaml": "10dc39872f50f252a2308ae086b7055b2d3c77b3b6ce3c369cc14a4096ca4a58",
+      "src/sources/calendars/roman-1962/rubrics.yaml": "f387d1c0ea6d9f0248e19da1bd00c33470c769e7399774a84332fb8c383b88c0",
+      "src/sources/calendars/roman-1962/titles.yaml": "5a0a0607acdf11374f251304094480704da9a3b0d8083171aa5ce010c26d1bfd",
+      "src/sources/commentary/formulary-loci.yaml": "ea0055280e0946a3a469aadc94e97d7a764d6d40da0df19d3db2fecc1ea3fb54",
+      "src/sources/commentary/fragment-loci.yaml": "c9eb056b8f6f003a582bad1665f83317a15afe30d1912dc89d1ab12e1ff9afb6",
+      "src/sources/commentary/passage-commentary-index.yaml": "1499697970f1dd7f9eaad42dd5b6a08bb67c6e3399bcaaed91cae5c0aece357e",
+      "src/sources/commentary/work-aliases.yaml": "e12b281f1395686ec2d441fed097ce4c43d47e42db59d73353d3fb8d2626157a",
+      "src/sources/commentary/work-extents.yaml": "f9bb7a39094ae40c9f2d88dc037accca7c03ff42f7142ab9fe23a6e7fe20cbee",
+      "src/sources/inventories/author-standing-v1.toml": "97ac547b252cd5d366a0ecfd07804df95dcff7f2367113cc7d39ce6bc7fe75f7",
+      "src/sources/inventories/catholic-encyclopedia-rights-v1.toml": "23fd15c63922894067c75f9650c2c4ed0c7388c22148339becd2073143c4171a",
+      "src/sources/inventories/google-usage-guidelines-rights-v1.toml": "721d78d00a6d07a7562f6ea8d2c629d6e9fdbbdf14f4247e3a29af022ee5fd6f",
+      "src/sources/inventories/holy-see-twenty-year-term-rights-v1.toml": "84584e54a9c5e6f6892c71eddc2fedce47dbb37c7e0df8bf968fb130b7f6673c",
+      "src/sources/inventories/lasance-new-roman-missal-rights-v1.toml": "2125b5c00cfec520ec15ccb50d6935375c5180df20f64cac22a478ec411154b1",
+      "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml": "0d03eb3916d11acdbec035d10eeab6e3327347f2eab6497b27bd7aae96d7bdb2",
+      "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml": "49aca4e609b52eea539242dade74d080b33fb6deac20c0f81b149f39a05293e5",
+      "src/sources/inventories/roman-1962-proper-translations-v1.toml": "74a5f418fd036321611ea16a78b4192a615226c135ca18abc8298885beaef42a",
+      "src/sources/inventories/source-containment-v1.toml": "7b76ac8a4fe0d3ef4e86bdcd7d6037479b4578070225354a00ba93a2fdc2f54c",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/edition.toml": "1b41051b07ad5b3afbc899d3caaf1be7e70ae83c51c8b918bd249ffbeedfafec",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/passages/psalm-17-coxe-48.toml": "aced063e1495bd85f6b9c236b331cacf010250c49fa7bc7a0157ca3185ec1185",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/passages/psalm-17-coxe-49.toml": "4fe449457784eeb51a9a309b9af298612bfb5f92347a0f1411f6c867dec7efaf",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-english-npnf-anonymous-first-thirty/segments/psalm-18.toml": "695a9cbc1f07070695dd50a84cd10bcb8b98d1129daf44b85d7bfb8bc51b6990",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/edition.toml": "916202013e701236ab18bd1ded5b816f146f09d5a1763df263b8b0905335af1d",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-128-coxe-2.toml": "c38cb98259c84babd082ef7d7219a3ce015160dcff5897e79fb843b5b5c92c2a",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-128-coxe-7.toml": "162ecee0361194084413c5a840d167655959a2c5212f989e8acb7f91b40f9a5a",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-142-coxe-11.toml": "0a3994cfdac5a546faae61ac2b1566f3a0de023984e2f8f36e0d22db3c29985e",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-142-coxe-12.toml": "0d236f5c1a3b5497c03f8c6da234e860be725160c2b7d57ae393d0f0d8455bdf",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-42-coxe-2.toml": "db9ed142a30cf172fa797de9eb38b5a6f35b89b0ca8ea2c9cac9051680c3832c",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-42-coxe-3.toml": "3614858cf757769a122161f79d23f031bd862e8bc77e10774ba4c423bed71ca8",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/passages/psalm-42-coxe-4.toml": "2d9f5fe1519e04b0d369c952b04886de8075e837b66947ec06da311581de422e",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-cxliii.toml": "ff49bc6004f2569f68dcb0f0fecd016a10d96aa71c07841e7dc1bb6d628e1379",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-cxxix.toml": "69ae9c698ce2bce842f0506d69e82f08342334fb79e0c5d114ad2e8a8031e7a6",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-oxford-coxe/segments/psalm-xliii.toml": "62c46da97337dc01dfa846b5586ce942f07a6cbc54c640aae7b9aaacde082855",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/edition.toml": "3901aad1c921fcf8e570b6468011371c9c4de38a95bbf020f82c59466a598ac8",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/passages/psalm-110-coxe-1.toml": "a7dddb5955bb7358dcf1b5428ba9d677b8360d6c52e2a180839aeb235d61c1d1",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/passages/psalm-110-coxe-2.toml": "fa2d829936ca02cddea5c95f72822cc0c3578961338ee9079d77ba7154c3bc66",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/passages/psalm-118-coxe-106.toml": "31df88e1136f9907265d3dd4df6d3b8dc5958c5d6809c8293f228222de6e6f83",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/passages/psalm-118-coxe-15.toml": "ef332d277fde201f68a7418fa04bbdfaa5dcc8382e18ec7b730381221d11d774",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/passages/psalm-118-coxe-16.toml": "44604cc59dba4e0852af4e57652cdd72a9edde2668495961c6d47afce17b7450",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/segments/psalm-cxi.toml": "45a06aabe46bc1d6e4bce1a8138f8ff987fd0d770ed7195f29ab37f9a732ed0e",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/1888-wilkins-coxe/segments/psalm-cxix.toml": "e842b744d1e856009ceae289071be88bc7a94e458159af22e01b983ffe74570b",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-09-05-english-npnf8-ccel-web-2026-09-05/artifacts/ccel-npnf108-text-d6841950/artifact.toml": "6bee6f13dd757842ceeb86ef5fd06b6fb0251a5ab75590fa793f324aef07b79f",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-09-05-english-npnf8-ccel-web-2026-09-05/edition.toml": "ca66a1598f692914e7c16f7a3200ed3be8f03c4e08246b87055c4d83929e2ab4",
+      "src/sources/works/augustine/enarrationes-in-psalmos/work.toml": "a3fa6fbac8db1820c20de67f21b12da3e0feb0aa18751b0fc0288223904992d4",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/edition.toml": "d37917f834b70395ef455648522923b2bf051d3fd3efa78080cf11f646387456",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/42.14.toml": "d833d204e88cbc5255191f1cb01835aa68d80907d2db45616a135d87434ecaf4",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/42.15.toml": "247425bcb8762140c71f5e737c3f54fd16e374455504091b266c33fbd8e7c770",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.1-2.toml": "6e5b99934a7a6afbb894831e3f8c22e4f3b034b1d9f633077a9328c066dfb3e6",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.10-13.toml": "3b785e0a3a5a09ebc0a4a0fe255aba0d23a2b77be422278c18b5e85f53a221a7",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.14-15.toml": "449866c3142f1066de673291d33ecd4577db2009da2d8f43afea3fecc6b233e1",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.16.toml": "4d751cbc6ff611e24eae221ec190ba5710bf7e21f6eac43d2047c59796cb8f3d",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.17-18.toml": "747d23ff912569e510561dfa74fbdfd3d837614f288f009225b497282b1dc529",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.3.toml": "85bc6a053be3ba519056f59886023bc98a37058f7834dcf0b92deddd87b6dfe9",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/passages/43.4-9.toml": "8ae28922487750b6b99c0887631ae45bbc1d7f273a6fba6b73e049101b844761",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/segments/tractate-42.toml": "bf0f7476bae32f252c5a6c8ac08c977bcb37a749e2e84dfdea6e4dcd29e07e20",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/1888-innes-npnf-tractates-38-124/segments/tractate-43.toml": "740e69645f6ec92a57eb996807cd0948f63027b9294f3f9c0a069defa2d3a7d8",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-claude/artifacts/complete-english-json-e9769a1d/artifact.toml": "a6e57582b1aaaaeeda78a7ad7b989f676de1c6b3b69445645298a5cdd79cfa1b",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-claude/artifacts/complete-normalized-51f21d5d/artifact.toml": "4a6f7845ca703608cda6f6ee0f27092f765996ff10248db46a2761d2429998f6",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-claude/edition.toml": "c778f913f65419ef66d82334f41d2174a44ca6d9881ab97ff3011fcd3f8316f1",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-claude/passages/tractate-043.toml": "c39a32e7fe6660bf2f9a2675c77d0f66c3bc183c0a4c35110fe733af8e273afc",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-claude/segments/complete-work.toml": "1e41823fddc467d735d6b8dfa573f7fe904576ce0a925a128dd0e9ff51310cab",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-pl35-latin/artifacts/complete-latin-json-d40a0446/artifact.toml": "a5056299c108ffb78b95c1bad62b530a2bc40e56fe9fc713677ef6cf9971d6f2",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-pl35-latin/artifacts/complete-normalized-7305191e/artifact.toml": "424761de608cafdd4b50356ed1e70ec88457bb1c550a0020a6cf3b04a48a5433",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-pl35-latin/edition.toml": "1c7e4945aafbcd1f349c4839e7d213c6aaa9db8f491bbcfbe4be9c00acfee711",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-pl35-latin/passages/tractate-043.toml": "1a014ca4d284f8a5c6371def18b4765b0b7174494756aac55c544b4ce4da722b",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/editions/2026-sophia-scriptura-pl35-latin/segments/complete-work.toml": "0c63e8b561573cda520f54e80d8c1c6d0051f020d95b70a59f3984f70c0bd067",
+      "src/sources/works/augustine/in-iohannis-evangelium-tractatus/work.toml": "9e7192c8c78eab8a524049aac7d531ae576e448cad210002aecd4ea39d00a6a6",
+      "src/sources/works/catholic-church/missale-romanum/editions/pustet-ratisbon-1862/artifacts/ia-facsimile-pdf-363d6fc3/artifact.toml": "50af0360ef7cee43b0be7a77f211e8c63dc57f7db868a0a4f103f2e3b6056fc8",
+      "src/sources/works/catholic-church/missale-romanum/editions/pustet-ratisbon-1862/edition.toml": "fa9da57d68f8c80a51376a87dbeed3b19c1d1d0043a4a9b202a3c8de9e1dd7ad",
+      "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/artifacts/cmaa-facsimile-pdf/artifact.toml": "9e2440cfcf8fd3a0bc86dfc57bd9871992b9bca4fd5baced4ce07c7c06c48fbf",
+      "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/edition.toml": "2d629ce174b247c8d624b41f9061efe8c7bdf9ea29fcee0a2aec18db2d78bd10",
+      "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/temporal-passion-sunday-orations.toml": "0e9c8aa38b304c52c051496caa04d208066c538b3a28a0456399cc5dfbe575a4",
+      "src/sources/works/catholic-church/missale-romanum/work.toml": "ae029277a68493ed903cd608cd7abdb91797aaff614ab5646f7c6a2dbeaa2ffd",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/ebible-usfm-d8c02326/artifact.toml": "605060fd8b84818820d55be0c504ac5c13fcde3e2b3ac2a10bae87e3dc46f42e",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-21-psalms-d20e21f8/artifact.toml": "fdf862fb41e39494db223f347e1a037cd5de999fd5d3cfa942bae9b264c44cdb",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-50-john-1542486b/artifact.toml": "907b74669e63754083dc726440be37920934603e47897d6bc5bbc7d7342bd057",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-53-1-corinthians-82f86d50/artifact.toml": "758a016c8bb64915fb25566c4984d49b2cc984fa73211f60751ca124112031ab",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/verse-text-65-hebrews-86bab25c/artifact.toml": "0d8811deb91ead003ed3bea18bfc11d2a2c74c4388996ae79c16b6994853c9f5",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/edition.toml": "4fba8707a8922c1d1226c4b9b076d3937b81e36b3fd9e0a7d6c085221089cc59",
+      "src/sources/works/catholic-church/vulgata-clementina/work.toml": "812c4059be07acb00464b01181b4a892b805771018d075503a1ec06a5c8507a8",
+      "src/sources/works/catholic-encyclopedia/volume-11/editions/new-york-1911/artifacts/newadvent-11567b-bff0dda8-article-text/artifact.toml": "fc12981c91a7aba5778225195ca29ed3888bd75d2e4320025778228977cbeec7",
+      "src/sources/works/catholic-encyclopedia/volume-11/editions/new-york-1911/artifacts/newadvent-11567b-bff0dda8/artifact.toml": "b2d6bd1eaeea0fb45d04520f3c9b4ed00a134b2f68e5e1192c3b54302f981b9b",
+      "src/sources/works/catholic-encyclopedia/volume-11/editions/new-york-1911/edition.toml": "a853c22a9912eca40252c6e83a5771bcbc3e4d280c93c1fa0576d5ec3e0f1c46",
+      "src/sources/works/catholic-encyclopedia/volume-11/work.toml": "89c729d48c4ee457f1897e72956c99a0965d697e412655bf38e1022f580bc0f3",
+      "src/sources/works/catholic-encyclopedia/volume-12/editions/new-york-1911/artifacts/newadvent-12533a-cb9d9a25-article-text/artifact.toml": "98c99ee3901da131066dd7e0fdc1a9f3f6ecdcbfd74ab9d9f8eee4c41d89db88",
+      "src/sources/works/catholic-encyclopedia/volume-12/editions/new-york-1911/artifacts/newadvent-12533a-cb9d9a25/artifact.toml": "2f758821c1947f2d188e31ea25af2fe9f813a1df59ef83f857eafeb50b4fd80f",
+      "src/sources/works/catholic-encyclopedia/volume-12/editions/new-york-1911/edition.toml": "438082c3ee4c3703219b9ff2d84f126f5dd3555d7fea32ecaaeffb6b2f12af04",
+      "src/sources/works/catholic-encyclopedia/volume-12/work.toml": "33c38def3e0a3deb9c0cc9dbf59f2286684ada7a066ae09ceab6729212b9dfa2",
+      "src/sources/works/catholic-encyclopedia/volume-14/editions/new-york-1912/artifacts/newadvent-14530a-0a19aa2c-article-text/artifact.toml": "257dd7abc12662c518c7717dc472a969e2198bf8c9776affb75674ac739520ce",
+      "src/sources/works/catholic-encyclopedia/volume-14/editions/new-york-1912/artifacts/newadvent-14530a-0a19aa2c/artifact.toml": "021921a3f483d209307f6dbf91db6b9ad97f7eea4951d9407dc90799b054af45",
+      "src/sources/works/catholic-encyclopedia/volume-14/editions/new-york-1912/edition.toml": "9af0369eec24106ce972b11e835ee2021e60ee3c7472ed329806c5287e3d158f",
+      "src/sources/works/catholic-encyclopedia/volume-14/work.toml": "a4f100c2a3bcd0d13f19ba481c850b59c7ee572f31cead4e9450e21c95c4f153",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/artifacts/newadvent-03315a-9cb437e2-article-text/artifact.toml": "02e18fdb98a14663d779fc5ede8adc2852a572b9b3a319f63f4361d0fbd0ae86",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/artifacts/newadvent-03315a-9cb437e2/artifact.toml": "6824b7ff0b1daba51398a8ce31617498efc3817f0aba1a06a14061f649d55460",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/artifacts/newadvent-03731a-f5f96f04-article-text/artifact.toml": "a52ff6cf523ffa747a4235633caf3a79634e66f9e630b99b9c977dd4604e7973",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/artifacts/newadvent-03731a-f5f96f04/artifact.toml": "fc77c6e59c43e7c194e33daec6742f2b534aafa9b473d58ba19d1620f57e3af8",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/artifacts/newadvent-03738a-5eb03e5b-article-text/artifact.toml": "ba9171a145f46a612fc347693aa8a95c3976736b7947928482ebe35c234a9dd7",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/artifacts/newadvent-03738a-5eb03e5b/artifact.toml": "95397273e0b69d3237b952133d14434f87ee2f22877635e29c30aa3ecc49a0df",
+      "src/sources/works/catholic-encyclopedia/volume-3/editions/new-york-1908/edition.toml": "815d2d0c0352228e1e51bfd8e92c0951e54cf7494cd775b9a74778731173bebc",
+      "src/sources/works/catholic-encyclopedia/volume-3/work.toml": "776a3788103c1eb9d04658885e5fa9ffe518a2c9e07b84cfb484455a43c1e0f6",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/ia-facsimile-pdf-d1b059b1/artifact.toml": "b15be97d18218dbbac35b801510cc37920f418e0d868dbce79727f74b1f1a684",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/newadvent-04364a-2b6b401d-article-text/artifact.toml": "9bbd4b977d46b94ecfdabde0c28a1be132b496739053038f9fd790eeb229e80c",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/newadvent-04364a-2b6b401d/artifact.toml": "53e685e3f5979bf55a6f4a5ddea5463f67df5b1810bd77c90258724bfe3a1d25",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/newadvent-04642b-f1c0bed3-article-text/artifact.toml": "e7b4a6bf0c06e4542abd0e42e7b144156efbc00f5d9f0d4e3eed61c93ea4044d",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/newadvent-04642b-f1c0bed3/artifact.toml": "043a0d63c5f0d3db3daa784df959b4e7296896c7e888c5e18fef32518034ce61",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/edition.toml": "fd1a1b32d1d43c755a95f87c01057aef8f0ac88b2d3296a2b57094063a86310c",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml": "9120f1d23eb8b2c214dd3bc029de92ff01d00984c8c8b05a55e878cbaf73d010",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/segments/david-king-john-corbett.toml": "dc28875d9e34f4cda172c9662e8d2fc361c761146161a81c3b3e340c77e09e9a",
+      "src/sources/works/catholic-encyclopedia/volume-4/work.toml": "1eaeeaff9bdf1d453027d504dc0cc7d3644ab146cf045495011fd36e7e81c963",
+      "src/sources/works/catholic-encyclopedia/volume-7/editions/new-york-1910/artifacts/newadvent-07181a-f2f73f92-article-text/artifact.toml": "40c2e2c10c9feeb1736050acf28a1b09b4c3d3b83ea05fb64ad50017ba3693d5",
+      "src/sources/works/catholic-encyclopedia/volume-7/editions/new-york-1910/artifacts/newadvent-07181a-f2f73f92/artifact.toml": "60a47c85893a24e0d0f146cb2f8fbd3f310289b6ac06e5c81f5f1e91511eb5a4",
+      "src/sources/works/catholic-encyclopedia/volume-7/editions/new-york-1910/edition.toml": "6993744eb003ba889a435fc54c5bb66deca9e107cd1dc07e486ed28cd879ac82",
+      "src/sources/works/catholic-encyclopedia/volume-7/work.toml": "48e648fb87e628e8275b464618a9cc82ff056108525500c1bb5610df338b8146",
+      "src/sources/works/catholic-encyclopedia/volume-8/editions/new-york-1910/artifacts/newadvent-08179b-d4ee13fd-article-text/artifact.toml": "6266a727a25824b814441cba55222609035b076ee11bccbff3e45376ec0dd1cf",
+      "src/sources/works/catholic-encyclopedia/volume-8/editions/new-york-1910/artifacts/newadvent-08179b-d4ee13fd/artifact.toml": "1fcf8441e31d51911508c3c592c406bb360d017b4b964310b75ab1e4e66404de",
+      "src/sources/works/catholic-encyclopedia/volume-8/editions/new-york-1910/artifacts/newadvent-08438a-7620a92c-article-text/artifact.toml": "64f40ae9455a4739d12d6a01f7ffdf9e373190ef5643f192ba192e7ba20a2703",
+      "src/sources/works/catholic-encyclopedia/volume-8/editions/new-york-1910/artifacts/newadvent-08438a-7620a92c/artifact.toml": "f352cf2255f632e2284df8aaebb7e501f8858caf73ff59b3f08a5448ef25c6a3",
+      "src/sources/works/catholic-encyclopedia/volume-8/editions/new-york-1910/edition.toml": "4c9b3e71d9fc425625469a8f15fef14db202ca8817d5533b8311fca0ae983dff",
+      "src/sources/works/catholic-encyclopedia/volume-8/work.toml": "a973b779e74b08dda53bd4abc84267babe2f8ac1be8341f0a764b12914afcade",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/artifacts/internet-archive-google-facsimile-pdf-6a83dd45/artifact.toml": "fe52569daad76c5a05ec07fc926cbfbab6aa1d114bd058e00f6a9f24a460c724",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/edition.toml": "72b5fe1b5ec5dda295bc44573f016da901d845bc2b238028b92c014fa35cfa3b",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/passages/argumentum-in-epistolas-nota-septimo.toml": "17cf72756588941ef37d34fd1ae561481633514fae129a185336b970d59c2dfe",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/work.toml": "cb1bbdaba453ccbec6b83a2997bdbe8063c7f95a46b03ed2953ce5a2d2061464",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/gutenberg-text-7d10da78/artifact.toml": "95f90fbf4f45166a6448ce2847cb7c8d07291827da871c522abc85b4df31b0ba",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-01-genesis-4f9a0975/artifact.toml": "c62426f9b1f15608c635502f61297b72c2982afcb6ec4ee09cfb61dd60dc753d",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-05-deuteronomy-c99711de/artifact.toml": "75a3ec1289d671af5d49be1de68341926872072486a3cc409a3ee6d52316a0d3",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-09-1-kings-7f8a0c63/artifact.toml": "efa378ae20a05e32e244453e2d606578f9865c4b1b5421ec3cdaa3d248eedc68",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-10-2-kings-43e91e43/artifact.toml": "249b0774d672b6c4780c3763e595fa2d69d1032b81e654c91ac819f147b4b8a7",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-21-psalms-578f023d/artifact.toml": "869bea970a8bbf13c4cad3b260301e6fd80300c18d340e98aa6e1e4aeefa1fa9",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-47-matthew-dd0ba183/artifact.toml": "e9acb7563a1596a6a003fd955ec6566a443971d4024e760c95b34e98d329ea9c",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-50-john-27b8f3ed/artifact.toml": "278a8bcf517106e02e4d172dfaabeb464c100f636eb36b95bfce998694680d9c",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-53-1-corinthians-ffc4f260/artifact.toml": "ddb42591ba94c5230c80dff2e03a94920fb79edd70822e0832041ed28ed22478",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts/verse-text-65-hebrews-78520956/artifact.toml": "73cd82e45338aacf4f4ba105891a4e2fb0c4d582553b21036b21992e7bbd6152",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/edition.toml": "40ff35d8b45e3395a1b7ab5532e4a94c66dba693c828642d122d942048f3707a",
+      "src/sources/works/english-college-of-douay/douay-rheims-bible/work.toml": "33a0a06dd333ec0a2105e8904a7383b02cfeddcd7c3149f102704a6b95fa0dbc",
+      "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/benziger-revised-1945/artifacts/internet-archive-facsimile-pdf-6cf3c3d0/artifact.toml": "268c53acbfcfe0d272929d70c64f7343f171116bcb5e2595b645bed42527dbdd",
+      "src/sources/works/francis-xavier-lasance/the-new-roman-missal/editions/benziger-revised-1945/edition.toml": "061025437feaa2dda34bf03c55921d6389e399c3a58d73f2457e3990f41f4eb7",
+      "src/sources/works/francis-xavier-lasance/the-new-roman-missal/work.toml": "c40e462e77cb754586a920072d53280e7a39f4c9090d12e8a92de31fa33d5a05",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/artifacts/ia-facsimile-pdf-9d2dd602/artifact.toml": "eda34a7ee9784f63538a265675695ac81b71fe1fe4399791b392f2a2969f5742",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/edition.toml": "201a0dbc0ded5974513527e82bd0cfb57bda4ff3ada96724eb9a081fc72a2bbe",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/hebrews-catalogue.toml": "c4180f3f5a51703ce9d0515cf2f8b6836595f1d2593b72b5145423c0be47a512",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/hebrews-chronological-index.toml": "18ef2f392e7cf4fc173f7639f1ac0dbbf00d8996c10f238fd39c2630e1173626",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/hebrews-composition-chronology.toml": "7748aa999e8b5341989d7f9e45140225f883df9eaa9e0d6adeb8b6a3d8b012b5",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/hebrews-introduction.toml": "7defbc2b5bc553951fea3a7d5ce8619cbb5317b7e9c1de7fdc302f1ef439598a",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/psalm-118-attribution-and-occasions.toml": "819d607ff011c46832fbe338c52f1e51841f2075a551fa8b41e54b53d135dabd",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/psalm-70-captivities-usher-chronology.toml": "019b0ed1fed5145f9d467f8e3b57d85500bd7188c094cc51aef00cd42c4cf43e",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/second-kings-14-16-absalom-markers.toml": "658255fa007620d849e1e4bce92c3c9d51aa261c87f0383b8ded604c48a4657e",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/work.toml": "4471b8c5d177c1e32fcd88aef1c547b950cf540fca4edfab70f603fd828cb1b7",
+      "src/sources/works/icrsp-france/ordo/editions/2026-12-27-web/artifacts/html-af6a59af/artifact.toml": "2950249a894cab35506b81c79f4facbb8ba331c23952493ae21c6f948c24dd95",
+      "src/sources/works/icrsp-france/ordo/editions/2026-12-27-web/edition.toml": "bd45d5863df6490fb5c52984198cc6530462cf50750e3e0e0e475eff73513947",
+      "src/sources/works/icrsp-france/ordo/work.toml": "02983304fdcbf6777e8cbb85685e839233f808c1bcd2efffb73059a0133898f9",
+      "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-benziger-volume-2-english/artifacts/isidore-machine-text-4f45cab9/artifact.toml": "81014d3466ad067350dd4c1b56b369f5373c5b36c80c99e3844b419e861a4593",
+      "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-benziger-volume-2-english/artifacts/isidore-ocr-only-b4bce010/artifact.toml": "0ce3b0784f7a32fb41b9d55ffcbc7ea1f6a821ac6dccfcaa8cefebc8bf004c46",
+      "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-benziger-volume-2-english/edition.toml": "752ce5752252351d683c2eafde46e4d046ce451861fd26b59f5dd841d6b5d141",
+      "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-burns-oates-washbourne-volume-2-english/artifacts/ia-volume-2-pdf-c17c9a9e/artifact.toml": "c9615fffca12bb7c8696571b1476e113cacec813a4845cbab13dddd462ece32a",
+      "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1925-burns-oates-washbourne-volume-2-english/edition.toml": "c6d8e66fc0166b00afd3df48aee29bc3c27d416c121b2fce08adcb32051883e7",
+      "src/sources/works/ildefonso-schuster/the-sacramentary/work.toml": "011e75fdae9b57974cf4b7fe4d9e62e5dcbf08a20f71a536d61a38cbdb8acc91",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art11-html-8248ba23/artifact.toml": "5b7cbaf20436291e8ea0f71448eb2e349eb9f7fc8008ee204b550c0be88d17f2",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art199-html-b631bf66/artifact.toml": "779cfa59808e2ea97a9a85026efec26dcf3de5b39b9354a51cfea3cc38193614",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art26-html-6e035b2a/artifact.toml": "2167dbc738f6e930368192447c82b33dcbc843ea17fbdd1a973869d0869f1b10",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art27-html-0d77ed5b/artifact.toml": "4641ea40987ccbae94e67c3e87275c0fb115b54c29790a08716a662b40156b40",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art29-html-80a01836/artifact.toml": "5daedc735dbbf73e3c01c615fe6b5c9b79d32cefe6ea05ca65c2ab83a4ad328a",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art30-html-5f3fa5d8/artifact.toml": "112ef5f312e490a138327ec39990d762d365d5dc3bd63c33f2b3a9dc4d39f981",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/artifacts/normattiva-art5-html-59b548ad/artifact.toml": "5e73e39f61bb302d0101a6a86133dbfbe9a583c7c075617c005712f33245ebc7",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/edition.toml": "73d7a8cd51b242443dc634b573a50e9c9fbdde6ad12e3cfd01f200c6f4dd64e7",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-11.toml": "0668864c01344bddf1d7c89dcc7b1ccf85adfefe102860405060c7199840ecee",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-199.toml": "f135636c09a6f3c5b7c4aa661599dfb13d6df8f99219328aa9d157da516a049b",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-26.toml": "f267602740dc26a96c7476e400bc76bfec16baa67b7a4729a1e0375ea7828c3a",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-27.toml": "4a2b573b2b95f62c9e3509cea8897ca85220bdfb1e4299b3a076473732555c13",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-29.toml": "e55e2e960b836984fdffb018eb96e4db0e792ebd969da8f03608465d0b4b6858",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-30.toml": "aab7a9a592a2bfd905f2990206d3d5d2932735f7ea3955bf7a51da47a123b8be",
+      "src/sources/works/italy/law-633-1941-copyright/editions/2026-11-14-normattiva-vigente-1996-01-01/passages/art-5.toml": "82022eb1dbbf69206b5ecc762ec0d11aa4757242382185d5d673da03becfa6fb",
+      "src/sources/works/italy/law-633-1941-copyright/work.toml": "5a46a0baf6a8c74e8e1f675d63ece9ad2dbebfc723accfa972812d0662d6dfdc",
+      "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2026-09-28-ccel-web/edition.toml": "6d0c688d8b5c616ee458cbdbc403e987ac61dd8579286dd31400c6811681a164",
+      "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2026-09-28-ccel-web/passages/27.5.toml": "30e471e9c240b13b5e04375b9049aff7909c7a7868728dcb33ed421fa4855f61",
+      "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2026-09-28-ccel-web/passages/27.6.toml": "63994cfca426606ec059d6f6824abd0a474cae50b6f93a23460dbe6fb016add0",
+      "src/sources/works/john-chrysostom/homilies-on-first-corinthians/editions/2026-09-28-ccel-web/segments/complete-first-corinthians.toml": "bb3d5ecc7608f99a73f983d509f885f170070b29e0f93cf4a803cb12a118870e",
+      "src/sources/works/john-chrysostom/homilies-on-first-corinthians/work.toml": "b6166555ef78853e738bf6a910efd7e6a5371c559653432c8da92fde74e3bdd2",
+      "src/sources/works/john-chrysostom/homilies-on-hebrews/editions/1862-migne-pg63/artifacts/complete-discourses-e39141b2/artifact.toml": "f03fe63c73fb15fb6aaf6b13d633ce23454b26b56fd4f00a99a1193000eec44d",
+      "src/sources/works/john-chrysostom/homilies-on-hebrews/editions/1862-migne-pg63/artifacts/historical-print-readings-23ceddcc/artifact.toml": "752d8ae289c5a50db34d1134ed24fa98f30acea6c2ceebeba1d785749c306b43",
+      "src/sources/works/john-chrysostom/homilies-on-hebrews/editions/1862-migne-pg63/edition.toml": "b4a15fb4ef1ac05800693fd92827ce976963d82d8d91b8c9614f02fb7fa55dd7",
+      "src/sources/works/john-chrysostom/homilies-on-hebrews/editions/1862-migne-pg63/passages/homily-15.toml": "c4142524ae9dd3ab853090ac85a9306f038e1acba86212884187f10111d31b0f",
+      "src/sources/works/john-chrysostom/homilies-on-hebrews/editions/1862-migne-pg63/passages/homily-16.toml": "bf4ed517510f6e2a20df07586b7eb3564c13f4f03ef2613515337073ba3e0103",
+      "src/sources/works/john-chrysostom/homilies-on-hebrews/work.toml": "65912d720bce698afdf6a4a2ff428140f99f535bfdd9c91895e40c221de51bfe",
+      "src/sources/works/john-chrysostom/homilies-on-john/editions/2026-12-03-ccel-web/edition.toml": "acb22b735954d9a755843e4f59ba00fa282876a4015ebd5555602c585c06744d",
+      "src/sources/works/john-chrysostom/homilies-on-john/editions/2026-12-03-ccel-web/passages/55.abraham.toml": "4adb03c7b236bd3308d3e48222273d601297bc5583dbe0b39509e88d3d80a0fc",
+      "src/sources/works/john-chrysostom/homilies-on-john/editions/2026-12-03-ccel-web/segments/homily-55.toml": "a1b0585de78f09e10a40585b343fdfdc55d27b1216ae23e7eea7ac32fbdba406",
+      "src/sources/works/john-chrysostom/homilies-on-john/work.toml": "76024c8f0566e223a25e8b1369c04ca0952d06e35cb9bf4dd374e510116c1a2d",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-12/editions/2026-09-28-ccel-web/artifacts/ccel-text-10a3454d/artifact.toml": "1e1a61d837eefe66882907c7167818fc3cc90e6d88d7b053ff2c3fa66feb8507",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-12/editions/2026-09-28-ccel-web/edition.toml": "a1921f7ae7a04f66b355f7d1f571a341a84aa969a2c2fc4c97866bb3818c75ec",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-12/work.toml": "10ee0df8995c966dc9d56091590d01816de94ac23991bd43d6a0caaa7be985e1",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-14/editions/2026-12-03-ccel-web/artifacts/ccel-text-e26f55f8/artifact.toml": "32a3874e959b7e2c2f878a69236f8aeec3a5853ce5d29427007329db45c631ed",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-14/editions/2026-12-03-ccel-web/edition.toml": "1827a4214548499d030b139635607eab3784744e3a27ff1f914136beb9b9f9a8",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-14/work.toml": "29a4a0d6468299c49caf59dd5eea98361264648645b72c2f81cea9acee76ffb4",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-7/editions/2026-09-17-ccel-web/artifacts/ccel-text-266502c9/artifact.toml": "15f5be8a03711aa84997af8e4e7eb4dba121ef3d83886374fb7df87ce8053e6b",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-7/editions/2026-09-17-ccel-web/edition.toml": "faafb7e51384f9c9b8f190f75593df035d34d976c61353210286ac7e8f394286",
+      "src/sources/works/nicene-and-post-nicene-fathers/series-1-volume-7/work.toml": "756544b91a7d04ab1a360b6f35f8b28eeedf776c0bdc1dbb03ac2878e8cb91dd",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/artifacts/checked-psalms-87737858/artifact.toml": "0c9fbb200f3d721b7406400ee6aa72d17524dca6482460f7e04d1b380235adb5",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/artifacts/full-text-html-c74854f0/artifact.toml": "24ce30309f919925cc65c4df4116e8c261dee33feacce2952113fdb83370f76f",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/artifacts/historical-text-357551e1/artifact.toml": "6037444f771d285ced965d5688431d57056d1bf8242000de588ba556205a406c",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/edition.toml": "91147082b1ba6f4478082eb6fc533efca88cd151335a478b648a83211e025328",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-110-explanation-1.toml": "e4ea677e848480754ab580cc0d52c25fcfba8c2117135269dd87de4771107e91",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-118-explanation-107.toml": "df192d27ff99169a05b51415e2f70c287a82228450f8061b8730ad5f8bedb399",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-118-explanation-17.toml": "b28fbd843d38a0a4c76f13197a8be72bf7687731cbdaf7307b1656ab139d215c",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-128-explanation-1.toml": "729fbc7428e399ee8fac7f6c1f0ecf965efd7c7cd5fdaf72b1bd95167d7e0fbd",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-128-explanation-2.toml": "405cea2b08192b3022dd394365459da2bbcd592f15200ba03ab59bd5842c65a6",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-128-explanation-3.toml": "3f723debd886b808d664f26db7e9afb4ead2a0f10513a5ac1f0eb86ba09d9ac3",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-128-explanation-4-5.toml": "fc2919b13698b346af747c9d2903a7a4c05b2accf7f3dc37fda72db3733e4cad",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-142-verses-9-11.toml": "6c605d8a8a6d1f280720bb1ee2a58f5de4ab431bbeea149571c13147d2f32d4b",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-17-explanation-47.toml": "707f4acaf56122e39bb3648654d711373b993390b6a6714ca6867d352beb3339",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-17-explanation-48.toml": "ef750da5ce52436c9341e62c6475ab70611c555883e2435ab331a11694f568e4",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-42-explanation-1.toml": "990633e4d8ca258f0c84c46912933b42936e7a3e98252f6633cf05ad8306f215",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-42-explanation-2.toml": "c84f785132aba9bb1978179430f8f8a17daf3c0cf61475f9d0b6bb9c26951702",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/2026-09-05-osullivan-ecatholic2000/passages/psalm-42-explanation-3.toml": "39042b345b58ce69aeb5bbe8f08d2814e4d7c2a0400868d28001ded99d366ae3",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/work.toml": "18e7b82e6690e2dcca16267372957474d58097a6650793f71b42b17f003a8009",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/artifacts/complete-greek-json-8926c735/artifact.toml": "2962b600b0f14014d3eb70bd7a4809647f80e48de085039a4c021aab16bc0efd",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/artifacts/complete-normalized-41352a32/artifact.toml": "ab50d4f99c8fbebd9a24e0269aecc91c07085c628d53a668bd4565ac8e661c70",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/edition.toml": "828b8bf28a4016ec1512c5b30fcbb5e723218be6d8c04614362f45f97953587e",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/passages/psalm-118-14-nun.toml": "8282888426409215157dad53a9b0c36c65aed34a7649257506b03fee5403f20f",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/passages/psalm-142.toml": "8c1f7c896dcf21962d750a9c0e82dd28a047236a590c8f8c5340cd3f4177c205",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/passages/psalm-17-vv-37-51.toml": "43760cd0a376be07adb39b383d22700ff738a680ac281fe0860c5bec7592f1af",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/editions/2026-sophia-scriptura-pg80-greek/segments/complete-work.toml": "4f748a71293f7ae4aaa8aa99496ce6b35b9f65345cf4e905bb2a8dbe7d3e5369",
+      "src/sources/works/theodoret-of-cyrus/interpretatio-in-psalmos/work.toml": "ce23774863fcb22798456a3dc57f2faf16ce0245b0740ccc941b569898073422",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/artifacts/pg19950-body-4597132e/artifact.toml": "6154e86711081c51cdd680d9d97378f69958f5e2b06a237c600ff1371ea13efe",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/artifacts/pg19950-raw-4adb238f/artifact.toml": "c3bc07fb6e32ab3b831b22869b09fc0dd8912ddfcb94b186bbedf87569b7defa",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/edition.toml": "6f40b2cb777a069da39170772ba21fb55606c47c2ed971d5ed82c7dc85d6f38b",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2006-english-dominicans-gutenberg-tertia/passages/iii-46-4-second-reason.toml": "1e728c989855280f9783b2b0126b472f0af96bd099165b37fef3c2abfb44d20b",
+      "src/sources/works/thomas-aquinas/summa-theologiae/work.toml": "99bf96a21399140542fd6e02b51ace8f3b312ba3b0ad30446f8ceb46f18e70ab",
+      "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-27-corpus-thomisticum/artifacts/chapters-7-11-dcc9a13a/artifact.toml": "5984b8df16dffbc8ad819765ec12fee8408380a50658bf63fc81a1291a88aac1",
+      "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/2026-12-27-corpus-thomisticum/edition.toml": "334d257b4045ff96a7f63b05e092ea75b1adb319e873b063fc1ff1fb391def8f",
+      "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/work.toml": "d8fb1f85e5cb1342b85daa095d246f96b20c93a6c609f427c51b334f02ddd453",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/2026-08-21-latin-corpusthomisticum-web-capita-7-10/artifacts/che07-html-bb2f5c97/artifact.toml": "e247f3303642ba292983aa664da8f26fad0b0b36e88dec2d2a64b04f1c3848d8",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/2026-08-21-latin-corpusthomisticum-web-capita-7-10/edition.toml": "d6ac8a36a83df1214d56bae1c8ed3bb5f6707503aad5cdc7882f628c6493314a",
+      "src/sources/works/thomas-aquinas/super-hebraeos/work.toml": "a77c32726ef00be0df109836f0d22f113b7786173b1a9e1a43c0f483a7a54ef8",
+      "src/sources/works/thomas-aquinas/super-i-ad-corinthios/editions/latin-corpusthomisticum-web-2026-07-26/artifacts/c1r-html-69b559c1/artifact.toml": "653809c145f59077d0679340557b43e3a09b9cf1969fc2813a489ec0a9a37aa9",
+      "src/sources/works/thomas-aquinas/super-i-ad-corinthios/editions/latin-corpusthomisticum-web-2026-07-26/edition.toml": "246a94494bbfc433e89e39b0efe56cff29d7eea13b68383c0e018b82e96c488a",
+      "src/sources/works/thomas-aquinas/super-i-ad-corinthios/work.toml": "411d111844d3e8a6df4668c69602d977c8684197a951d31f4883b8b5e4288900",
+      "src/sources/works/united-states-code/copyright-chapter-1/editions/2026-10-21-official-web/artifacts/official-html-97999d67/artifact.toml": "a08b90ed1478fb3632f172a3cc1aa05e233b42145e76ceacf65b479fd7e400d4",
+      "src/sources/works/united-states-code/copyright-chapter-1/editions/2026-10-21-official-web/edition.toml": "d9935bfdebc978e0665daf6e4f582eb22a24e5116ce42ca8cfc2267b495280f0",
+      "src/sources/works/united-states-code/copyright-chapter-1/editions/2026-10-21-official-web/passages/section-104a-h-2-6-8.toml": "d04adfe3d0a59ab2bbcea8b3f6c912036ed26e5daffced744f32877588104721",
+      "src/sources/works/united-states-code/copyright-chapter-1/work.toml": "86745b8ab4f2f4dfe1550fd1b75b7e39efa7e79993285bb853519c26df1d24ee",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-11-usccb-web/artifacts/psalms-reader-fb2773a2/artifact.toml": "9ac9a6ee5d9991014c7a301e27282ca2a5d918ea9b611f565fd99c981f6f00ff",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-11-usccb-web/edition.toml": "e5595a0821dba2a4a6c3e5f32e33eb30f802369d4566d8b076e92d048f4e3380",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-16-usccb-web/artifacts/john-introduction-numbered-613511e2/artifact.toml": "893a6e63194d2bf35ba6513b2c3374ee08bdab566baeaf5912df97d05daab4a0",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-16-usccb-web/edition.toml": "0cda31659cb73667c4b7ed36798e23233173a06c799977d35a19489104130911",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-26-usccb-web/artifacts/psalms-introduction-0940c05d/artifact.toml": "038428e529fa1eca15e4cd8204fbad4066206b003816b469548b0baab3caf5ff",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-26-usccb-web/edition.toml": "e948f8af5c0c7418d93a4dc0d0b54df141e0a4d3315b660695cd10cd2c3eaed8",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-27-usccb-web/artifacts/john-introduction-html-05da16d9/artifact.toml": "16f776486c3133c71b50543bb5bb13231052fef5d32f25a3e9084bf82b17f638",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-27-usccb-web/edition.toml": "13dd6b1f800ca4b4353a6ca355e08dfab262b14ecd2740ffb45ce3d32fc261bf",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/english-usccb-web-2026-07-28/artifacts/psalms-intro-edaba4b4/artifact.toml": "bd76b681bf40186921543612ed33f3524727a0125f93425813bd38929704bee1",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/english-usccb-web-2026-07-28/edition.toml": "55b87d56f86112c9ab81ca97e80f7be8a409e882052d5104fba335b717df2266",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/english-usccb-web-2026-07-28/passages/psalms-introduction.toml": "3876fad73ca545b915301d41402cd35cb705069b97b895c7830aa216bf5e1563",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/work.toml": "62b31b36e33acc0bbf10eff575b99a734a8d7092ffc29e6e781f79272b4d07ac",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/editions/2011-tipografia-vaticana-printing/artifacts/wipo-lex-scan-pdf-7534b64b/artifact.toml": "08f3361db5e6da8ebc672a13dbe8b71faf28a530fb45d5529b3e761c69144cd8",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/editions/2011-tipografia-vaticana-printing/edition.toml": "1c2dd21ed8d88a23b002c61908ebeae2b1c550673cd42b488175f93737554599",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/editions/2011-tipografia-vaticana-printing/passages/art-1.toml": "2bd8b2ea13cc5a7e98b0e1b4d41c0f2f6c155bf6703705116eaec091681836fe",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/editions/2011-tipografia-vaticana-printing/passages/art-2.toml": "75a72eb5243a9cbd12fa73853dc51c561369bf89b92033622cde87a7e420469a",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/editions/2011-tipografia-vaticana-printing/passages/art-5.toml": "51ea35167186027c95c2dce879874c93ae9adc2b907d3b9ea568aeff61518921",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/editions/2011-tipografia-vaticana-printing/passages/art-8.toml": "60ff3ddc131f891d524ccbc70f2a936cdab526a8c83dd7bc77473759f5706dda",
+      "src/sources/works/vatican-city-state/law-cxxxii-2011-copyright-and-related-rights/work.toml": "44f47451ab38fb041a7bb6b6644d40821871cdf448bd242e6fbb39742312cbab",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/editions/1960-printed-italian-text/artifacts/wipo-lex-scan-pdf-06bc81ab/artifact.toml": "0569a4bf0e199b00b7113c6c16288e3b268058bc4f4e7eb40fc273de14853f21",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/editions/1960-printed-italian-text/edition.toml": "2ad885b7c628e89f49356c8d9ed55956cf17d44e892f810983598dda54e2fb75",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/editions/1960-printed-italian-text/passages/art-1.toml": "aad4cc31411f8d463a552888e5dc6ebeae79c9f02fe72610c80fafa50c5682f8",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/editions/1960-printed-italian-text/passages/art-2.toml": "d1a9ffed49cbd2ea8630a3c5c50905c9c857b91cc80e30d2dde282fd3afbd938",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/editions/1960-printed-italian-text/passages/art-3.toml": "be95e5cf3b321a07fd7bbe5a6f3acd15782f7fe83b40d3e86a58bf80794555bf",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/editions/1960-printed-italian-text/passages/art-4.toml": "f0fee30f32c621f4f2e5907aaabd2a6fa720caa376d9339bec40041d9ba5a8af",
+      "src/sources/works/vatican-city-state/law-xii-1960-copyright/work.toml": "442e54f377f0696eed82c99ed8bd69a152219c7438adc4cfd0a77b23157c6985"
+    },
+    "provider": "gpt",
+    "publication_mode": "source",
+    "review": "research",
+    "review_contract": "proper-study-v6",
+    "schema": 1
+  },
+  "stage": "research-review",
+  "summary": "The English 1962 Passion Sunday research needs one correction to Schuster\u2019s Introit after checks of the 14 March 2027 occurrence, all eleven appointments against the Missal, Pustet and Lasance, rights inventories, 47 admitted passages, dispositions and 22 chronology rows within the documented search. Both arguments hold because Augustine\u2019s Tractate 43.4\u20139 uses Psalm 42:1 to distinguish the Father\u2019s judgment in John 8:50 from condemnation, while Chrysostom\u2019s Hebrews XVI.1 follows 9:15 into the unappointed verses 16\u201317 to show why the testator\u2019s death enables the inheritance, as Aquinas also argues from the chalice in Super I Cor. [87607]."
+}

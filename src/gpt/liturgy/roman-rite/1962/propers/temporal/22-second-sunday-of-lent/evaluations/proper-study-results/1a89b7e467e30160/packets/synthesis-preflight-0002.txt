@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1a89b7e467e30160
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-21","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/web-edition.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "The coordinator supplied the missing web-editions data with make prepare-browser-data. I verified all three prepared products and reran tools/tpt public-alpha check --provider gpt --document liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b against that browser data. It exited 0 for the three Spanish outputs and validated source, release and authorization records across 1,033 publications. No wiring changes were needed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "install-publication",
+  "summary": "Verified the manifest and main.tex, synthesis.tex and homily.tex in src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b against the passing research 4, study 3, synthesis 3, homily 2 and web 2 reviews, confirmed all three alpha records in release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b{,-synthesis,-homily}.json and the A\u00f1o B links and marker in es/library/novus-ordo-liturgy.md, and reproduced build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md byte for byte (SHA-256 eec58f4527dc2fab8da3a5058229022bad085ab676e9a329615e44b30eebc7f8). All three readers passed web-edition check, so I preserved the study-only inspection in web-edition.toml and research/production-review.md unchanged, including the Psalm 18 credit advisory, with the terminal gate, make check-sources, site and deployment checks left to the coordinator."
+}

@@ -1,0 +1,318 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-TRACTO-001",
+      "location": "sections/concise/10-commentary.tex:34, desde \u00abEntre lo que podemos esperar de aquella mano\u00bb hasta \u00abal cantar el Tracto\u00bb",
+      "problem": "La s\u00edntesis atribuye a san Agust\u00edn la espera de la correcci\u00f3n y presenta la amonestaci\u00f3n del amigo como el bien que pide el deudor al cantar el Tracto. En la exposici\u00f3n del Sal 122, apartados 6\u20137, el siervo ya est\u00e1 sufriendo el castigo. Mira la mano del amo en espera de la se\u00f1al de que cese, y por eso pide misericordia. El estudio conserva ese orden en sections/20-commentary.tex:41. Al condensarlo se ha cambiado la raz\u00f3n por la que el siervo levanta la vista.",
+      "repair_target": "synthesis",
+      "required_result": "Restituir lo que se espera de la mano y distinguir la aplicaci\u00f3n al deudor. Por ejemplo, \u00abAgust\u00edn se imagina a un siervo que ya est\u00e1 recibiendo el castigo. Mira la mano de su se\u00f1or en espera de que lo haga cesar. Tambi\u00e9n nosotros, cuando Dios nos corrige, seguimos pidi\u00e9ndole misericordia\u00bb. Si se mantiene el ejemplo, puede seguir as\u00ed \u00abPodemos pensar en el deudor que canta el Tracto. Quiz\u00e1 empiece a reconocer la misericordia de Dios cuando un amigo lo ayude a devolver lo ajeno\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-AMBROSIO-002",
+      "location": "sections/concise/10-commentary.tex:50, \u00abAmbrosio ve en ella a Israel\u00bb",
+      "problem": "Despu\u00e9s de la pregunta \u00ab\u00bfQui\u00e9n corre peligro de recibir de nuevo al esp\u00edritu?\u00bb, el pronombre \u00abella\u00bb obliga a buscar la casa dos p\u00e1rrafos atr\u00e1s, despu\u00e9s de hablar de la tierra y de la sequedad. En VII, 95, Ambrosio identifica expresamente al hombre de la par\u00e1bola como figura del pueblo.",
+      "required_result": "Nombrar al hombre al presentar la explicaci\u00f3n de Ambrosio. Por ejemplo, \u00abEn el hombre a quien vuelve el esp\u00edritu, Ambrosio reconoce a Israel, que hab\u00eda recibido la Ley\u00bb. Tambi\u00e9n se puede unir la pregunta y la respuesta con \u00ab\u00bfA qui\u00e9n representa el hombre de la par\u00e1bola? Para Ambrosio, representa a Israel, que hab\u00eda recibido la Ley\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "stronger"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "keepers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/generated/scriptural-date-location-page.tex": "8d0790f02ce33b337a6ee247e29d36b2e7f8eeca6b0aeb9154699774055f9f6a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology-annotations.tex": "3289f62625e7a158b83b0c342af53135e6c21833b33bc0d1fd86c5486510116c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology-table.tex": "7d260dd3b01d2405379c1cbf6802ee6bc8e68660901080934fbb887f7bda0dbf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology.toml": "c5061d22f06fe7dfa0dc3ef1a4543a41cbb3e6bb5c3eceae5326c61ba3af319e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/interpretations.md": "bc6c6a73e441f7793cfebcb1c5f28a4d0cf04302a74ab75ded374765a37d4f48",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/scope.md": "41590a100e4a8581fb038be18614cd3c63b26306e580816a57a07855be8018a0",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/source-bindings.toml": "28f547373794cd40239ee67991a19908f50a05e6ecddf2049e631d1e87f53caf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/concise/01-inventory.tex": "f75584bb7815c6b11e41d7a4e32f88ca044738ead25b2868e36883de936e1608",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/concise/02-overview.tex": "316f51231d52dfc34d70d5647d94b780ae2f156170c670ec36e025a07681c98b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/concise/04-themes.tex": "7b6d6b0d42bf5188dc88d5df89c920115835ffbd1097f734a64a013cfc0587c9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/concise/10-commentary.tex": "6c2931bbf335fd1e3d2246305c32c626e4384a2d5c14545944c1e14ecc49900c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/concise/90-apparatus.tex": "e0553077f38ceb25fbb2c04b959e4534f383b62869c3562cec2b4cb1d6f3b117",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/synthesis.tex": "d2c471bc4cc607eb3c2542cbb39c2eebb69507ebb0b8734757c0a65c02206b56"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "047d629e28c0351b",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "En \u00ab\u00bfQu\u00e9 guarda el que ha quedado libre?\u00bb se distinguen desde la primera lectura el servicio que Cristo conf\u00eda a los rescatados (l\u00edneas 58\u201360) y la dicha de Mar\u00eda que comparte quien cuida la palabra en el pr\u00f3jimo (62\u201372 y 86\u201388), y la tabla separa la liberaci\u00f3n del mudo (Lc 11, 14-28, lugar sin nombre y fecha indeterminada) de la composici\u00f3n del Evangelio. Revis\u00e9 solo las fuentes, sin sitio ni paginaci\u00f3n, y pido corregir el Tracto (l\u00ednea 34) tras cotejar las 3577 palabras, once propios, cuatro sentidos y cinco citas con el estudio, el Misal de 1962, Torres Amat, los originales latinos, Agust\u00edn, la homil\u00eda XVIII en griego y Schuster."
+}

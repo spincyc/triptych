@@ -1,0 +1,299 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex, l\u00edneas 29, 31 y 35",
+      "problem": "La primera petici\u00f3n termina en el relato oral con el deseo de que pase el c\u00e1liz. Al o\u00edr despu\u00e9s \u00abEntre esas dos visitas [\u2026] Jes\u00fas acept\u00f3 morir por ellos\u00bb, alguien podr\u00eda situar el consentimiento de Jes\u00fas solo en la segunda oraci\u00f3n. La l\u00ednea 27 ya habla de su voluntad de morir por Pedro. Mt 26, 39 y santo Tom\u00e1s, Sobre Mateo 26, lecci\u00f3n 5, permiten hacerla o\u00edr tambi\u00e9n en la primera oraci\u00f3n.",
+      "required_result": "En la l\u00ednea 29 se podr\u00eda a\u00f1adir \u00abYa en esa primera oraci\u00f3n, Jes\u00fas se puso en manos del Padre y acept\u00f3 su voluntad\u00bb. En la l\u00ednea 35 se podr\u00eda decir \u00abMientras sus amigos dorm\u00edan, Jes\u00fas volvi\u00f3 a decirle al Padre que estaba dispuesto a morir por ellos\u00bb. As\u00ed se oye qu\u00e9 cambia en Mt 26, 42 y qu\u00e9 se mantiene desde el v. 39.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "antiphon-at-the-blessing-of-palms",
+            "blessing-of-the-palms",
+            "first-antiphon-at-the-distribution-of-palms",
+            "second-antiphon-at-the-distribution-of-palms",
+            "gospel-of-the-blessing-of-palms",
+            "versicle-at-the-beginning-of-the-procession",
+            "procession-antiphon-1",
+            "procession-antiphon-2",
+            "procession-antiphon-3",
+            "procession-antiphon-4",
+            "hymn-to-christ-the-king",
+            "procession-antiphon-5",
+            "procession-antiphon-6",
+            "procession-antiphon-7",
+            "other-royal-song",
+            "responsory-at-the-entrance-into-the-church",
+            "oration-to-conclude-the-procession",
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "passion-blessing",
+            "passion-according-to-matthew",
+            "gospel-vel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "last-gospel"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion",
+      "element_keys": [
+        "antiphon-at-the-blessing-of-palms",
+        "blessing-of-the-palms",
+        "first-antiphon-at-the-distribution-of-palms",
+        "second-antiphon-at-the-distribution-of-palms",
+        "gospel-of-the-blessing-of-palms",
+        "versicle-at-the-beginning-of-the-procession",
+        "procession-antiphon-1",
+        "procession-antiphon-2",
+        "procession-antiphon-3",
+        "procession-antiphon-4",
+        "hymn-to-christ-the-king",
+        "procession-antiphon-5",
+        "procession-antiphon-6",
+        "procession-antiphon-7",
+        "other-royal-song",
+        "responsory-at-the-entrance-into-the-church",
+        "oration-to-conclude-the-procession",
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "passion-blessing",
+        "passion-according-to-matthew",
+        "gospel-vel",
+        "creed",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion",
+        "last-gospel"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "antiphon-at-the-blessing-of-palms",
+            "blessing-of-the-palms",
+            "first-antiphon-at-the-distribution-of-palms",
+            "second-antiphon-at-the-distribution-of-palms",
+            "gospel-of-the-blessing-of-palms",
+            "versicle-at-the-beginning-of-the-procession",
+            "procession-antiphon-1",
+            "procession-antiphon-2",
+            "procession-antiphon-3",
+            "procession-antiphon-4",
+            "hymn-to-christ-the-king",
+            "procession-antiphon-5",
+            "procession-antiphon-6",
+            "procession-antiphon-7",
+            "other-royal-song",
+            "responsory-at-the-entrance-into-the-church",
+            "oration-to-conclude-the-procession",
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "passion-blessing",
+            "passion-according-to-matthew",
+            "gospel-vel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "last-gospel"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "prayer"
+          ],
+          "element_keys": [
+            "antiphon-at-the-blessing-of-palms",
+            "blessing-of-the-palms",
+            "first-antiphon-at-the-distribution-of-palms",
+            "second-antiphon-at-the-distribution-of-palms",
+            "gospel-of-the-blessing-of-palms",
+            "versicle-at-the-beginning-of-the-procession",
+            "procession-antiphon-1",
+            "procession-antiphon-2",
+            "procession-antiphon-3",
+            "procession-antiphon-4",
+            "hymn-to-christ-the-king",
+            "procession-antiphon-5",
+            "procession-antiphon-6",
+            "procession-antiphon-7",
+            "other-royal-song",
+            "responsory-at-the-entrance-into-the-church",
+            "oration-to-conclude-the-procession",
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "passion-blessing",
+            "passion-according-to-matthew",
+            "gospel-vel",
+            "creed",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion",
+            "last-gospel"
+          ],
+          "key": "prayer",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/homily.tex": "c9d04acb0432faaa1c8390a62e9af1dbcc13c4b6cb29d66fdecaeff4652d16e5",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/propers/verified.md": "45bf3ea5ef0afe927660f7279326d87d48165c5b6180e79a06bf3b75a1cb2384",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/research/context.md": "0d9f52f0013b57c41507ed24517ae65381ba399b13a070bc35781022ea9c3cfa",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/research/interpretations.md": "8da6bce9e508693d5f3f0b6b21426dc1378c41e6043b663f9ce74bae37f19507",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/research/renderings.toml": "19d1b2b427b599ff6a612873d0c880cea8102a986cb71fc1781a87c2dde9a0c4",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/research/scope.md": "02753721baa552d6d007fe36049fcdec5921af8644baaaf84d56891db2ddfe87",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/research/source-bindings.toml": "af55cc15de397e656c316ce405eedbc77594a1f4d5cf74b45dd656ee7e5d3f8f",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/sections/homily/10-body.tex": "8286cc4140b94b6951362d47ea44903659a001e7c647d6928c792d2f397fe4fb",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/sections/homily/90-apparatus.tex": "e5b15590d8376f3f8b9937117ffdcb195f4efcd9a677a35215cbaa30bae2ae4d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "e2d5b1863f91430c",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Pasan la homil\u00eda del Domingo de Ramos de 1962 en espa\u00f1ol y su nota tras el cotejo con la segunda interpretaci\u00f3n, el Misal (pp. 135\u2013141), Torres Amat (Mt 27, 46, col. 46), Agust\u00edn (Sal 68, II, 5) y Tom\u00e1s (Sobre Mateo 26, 5 y 27, 2). En las l\u00edneas 21 y 41 el \u00abconmigo\u00bb del Ofertorio explica por qu\u00e9 escuchar al padre afligido por el hijo que lo dej\u00f3 solo, invitaci\u00f3n distinta de las cuatro anteriores (1405 palabras, unos 10 minutos y 24 segundos a 135 por minuto, sin cronometraje humano ni examen web o impreso)."
+}

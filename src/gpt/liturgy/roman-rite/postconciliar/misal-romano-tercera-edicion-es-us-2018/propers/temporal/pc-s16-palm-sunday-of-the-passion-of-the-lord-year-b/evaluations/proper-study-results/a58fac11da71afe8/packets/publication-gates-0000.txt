@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: a58fac11da71afe8
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: publication-gates
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b
+REPAIR_TARGETS: ["research","study","synthesis","homily","artifacts","publication"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

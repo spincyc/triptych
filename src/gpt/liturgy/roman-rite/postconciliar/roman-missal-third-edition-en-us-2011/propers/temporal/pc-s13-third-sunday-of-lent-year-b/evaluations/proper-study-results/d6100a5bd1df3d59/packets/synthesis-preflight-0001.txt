@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: d6100a5bd1df3d59
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/synthesis-05-commentary.tex:98","problem":"The first sentence attributes the brevity of a bird's rest to Bellarmine. In Psalm 83, explanation 4 in O'Sullivan and 5 in the Latin, the pilgrim describes his own temporary rest in the nest. The following sentence recovers the psalmist's experience and the right contrast with eternity.","required_result":"Make the pilgrim the subject from the start. For example, \u201cFor Bellarmine the psalmist has found a nest of his own at God's altars. His brief rest there lets him imagine the happiness of dwelling in God's house forever.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

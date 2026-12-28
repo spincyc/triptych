@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "stage": "author-study",
+  "summary": "Repaired carried finding WEB-001 in sections/40-brother.tex (Bellarmine Ps 105:3 footnote 37 updated from pp.~220-221 to p.~221 matching Viv\u00e8s II, 221a-b; page-range hyphen in footnote 35 normalized to pp.~78--79) and aligned canonical study Schuster citations with the WEB-002 bounded research record in sections/90-apparatus.tex and footnotes 5, 10, and 35 (citing The Sacramentary (Liber Sacramentorum), tomo II de la edici\u00f3n inglesa, Londres, Burns Oates & Washbourne, 1925, trad. de Arthur Levelis-Marke, with explicit correspondence to Italian Marietti vol. III for Lent). Appended Gemini Neon (XHigh) provenance in generation-metadata.tex, logged the repair in research/production-review.md, and passed document-types refresh --check, check-generation-metadata, check-content-preflight, _proper_study.py check, and the web-edition probe. Read-only companion check: sections/concise/04-themes.tex (line 11), sections/concise/10-commentary.tex (line 60), and sections/concise/90-apparatus.tex (line 23) still carry the old Schuster citation for update in the next derive-synthesis stage; sections/homily/ does not cite Schuster."
+}

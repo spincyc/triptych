@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-004",
+      "outcome": "repaired",
+      "reason": "Appended a contiguous Gemini Neon (XHigh) AIModelContribution declaration to generation-metadata.tex covering derive-synthesis-0002 and derive-synthesis-0003 while preserving all eight prior entries, and recorded the re-confirmed exposition word count (3,294 words: 665 themes + 2,629 commentary), full synthesis preflight/metadata/component verification results, and isolated Markdown probe SHA-256 in research/production-review.md."
+    }
+  ],
+  "iteration": 3,
+  "stage": "derive-synthesis",
+  "summary": "Repaired SYN-004 by recording the derive-synthesis-0002/0003 contribution in generation-metadata.tex and the confirmed 3,294-word exposition count, full synthesis preflight/component/metadata checks, and isolated Markdown probe SHA-256 518995aacab8d38d72c7709bc2a55d1be246e580c2200f520e69e2a8fae5fbd1 in research/production-review.md; all concise prose remains aligned with the repaired canonical study."
+}

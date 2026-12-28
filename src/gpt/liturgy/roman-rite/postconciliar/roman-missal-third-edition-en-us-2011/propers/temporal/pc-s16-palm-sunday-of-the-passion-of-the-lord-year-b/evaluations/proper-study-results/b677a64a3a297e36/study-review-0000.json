@@ -1,0 +1,557 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-crown.tex:17\u201321",
+      "problem": "The paragraph makes the king\u2019s gentleness the cause of the disciples\u2019 failure to understand. In Chrysostom, Homilies on John 66.1\u20132 (Oxford, lines 24186\u201324216, also Greek 179\u2013180), the gentle rider reassures Zion. The disciples knew the prophecy but had yet to recognize its subject. Christ withheld that recognition because the betrayal and suffering of a king would scandalize men expecting earthly rule. The subsequent question about betrayal is apt, but the added cause obscures his explanation of John 12:16.",
+      "repair_target": "study",
+      "required_result": "Keep Chrysostom\u2019s two explanations distinct. For example, \u201cThe disciples knew the prophecy. What the Lord kept from them for a time, Chrysostom says, was that it spoke of him. Expecting an earthly kingdom, how could they bear to see that very king betrayed?\u201d Retain the contrast with Augustine on recognition after the Resurrection.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/40-voice.tex:45\u201347",
+      "problem": "The question about the third prayer receives Chrysostom\u2019s conclusion but loses his reason. The final sentence about how long anguish lasts suggests an explanation from duration. In Homilies on Matthew 83.1 (Prevost\u2013Riddle, lines 45925\u201345938) he explains why repetition can confirm truth in Scripture by recalling Joseph\u2019s explanation of Pharaoh\u2019s repeated dream. This is the missing step between the third petition and the reality of the Incarnation.",
+      "repair_target": "study",
+      "required_result": "Teach that inference from the cited homily. For example, \u201cChrysostom remembers how Joseph explained to Pharaoh why the dream came twice. Its repetition confirmed the truth of what God had shown him. In Jesus\u2019 repeated prayer Chrysostom finds the same assurance that the Son really became man.\u201d Keep the second petition\u2019s consent distinct from the third repetition and from the study\u2019s application at Communion.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/01-map.tex:17 and sections/20-treatment.tex:25, alongside sections/10-texts.tex:104\u2013115",
+      "problem": "The map lists Bethany under what the Simple Entrance says, and the commentary says the hearer hears two occasions recalled together. Missal no. 18 (Latin PDF p. 172 and ICEL Antiphonary p. 36) names Jerusalem and attaches the six days to the entry there. Bethany belongs to John 12:1. The difference matters because the biblical study texts printed in place of the chant tell of two occasions.",
+      "repair_target": "study",
+      "required_result": "In the map identify the welcome in Jerusalem and the question at the gates. In the commentary say plainly that the chant applies the six days to the welcome in Jerusalem, whereas John dates the arrival at Bethany and places the welcome on the following day. Keep the biblical excerpts distinct from the chant.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/30-crown.tex:65 and sections/40-voice.tex:83",
+      "problem": "Both interpretations finish the argument with a succession of one-sentence reminders of the prayers just before the four senses. The first begins well with Joseph\u2019s standing and the sacrifice, then runs through the Preface, Communion, Collect, prayer after Communion and blessing. The second interrupts the connection between the psalm and God\u2019s regard for his family with a shorter version of the same list. The shared treatment already tells the reader what these prayers ask.",
+      "repair_target": "study",
+      "required_result": "Keep the distinctive conclusions and move the remaining links to the arguments they illuminate. For the crown, near the mock homage one could write, \u201cIn the Collect we ask to learn patience from the king who let Pilate\u2019s soldiers kneel before him in mockery.\u201d For the voice, beside Augustine on speedy help one could write, \u201cAugustine hears Jesus asking to rise at once. After Communion we ask to share the life his Resurrection has opened to us.\u201d Let Joseph\u2019s access to Pilate and the final appeal for God to look upon his family do their different work at the close. Preserve the contribution of each prayer.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-treatment.tex:15",
+      "problem": "\u201cCannot take a step along any one of them\u201d describes the tethered colt vividly but transfers immobility to Bede\u2019s people. On Mark 11:4 (Latin line 322) he describes their wandering along several uncertain paths.",
+      "required_result": "Keep the tether for the animal and the bonds of sin for the people. Let the crossroads explain how they wander among uncertain paths, unable to find the way of life.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/40-voice.tex:21, 73",
+      "problem": "Two concrete details drift from the passages printed above. Psalm 46:2 calls for clapping, where the study says hands are lifted. Mark 15:38 specifies that the veil tears from top to bottom, where the study says down the middle.",
+      "required_result": "Use \u201cthe hands clapping for joy in Psalm 46\u201d and \u201cthe veil tearing in two from top to bottom.\u201d The latter also prepares Bede\u2019s explanation of the opening from above.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-007",
+      "location": "sections/40-voice.tex:43 and sections/90-apparatus.tex:33",
+      "problem": "The first sentence assumes Philippians was read even where the priest retained only Isaiah before the Passion. The appendix says \u201cIf the Communion antiphon is unsung,\u201d which can include a Mass with a different sung chant. The table at lines 15\u201322 states the alternatives more precisely.",
+      "required_result": "Specify the full sequence for the double hearing of Philippians. At Communion repeat the condition in General Instruction 87, \u201cIf there is no singing,\u201d so choosing another chant cannot suggest an additional recitation.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "crown",
+          "kind": "interpretive-lane",
+          "path": "sections/30-crown.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "voice",
+          "kind": "interpretive-lane",
+          "path": "sections/40-voice.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+      "element_keys": [
+        "hosanna",
+        "address",
+        "blessing-jerusalem",
+        "blessing-faith",
+        "entrance-mark",
+        "entrance-john",
+        "invitation",
+        "invitation-short",
+        "branches",
+        "garments",
+        "hymn",
+        "responsory",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "passion-long",
+        "passion-short",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "crown"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "crown",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the king stays on the cross"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the Son prays for us in his distress"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generated/scriptural-date-location.tex": "830d863d801dbd9118c66ee14d26a142fed45d6cd7e2518672132f6ca7ae80fc",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/main.tex": "fc78c2caf5f7a735bcc267f1063c9c8b72e9b9ba310431fa6c141c551c7453f9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/chronology-annotations.tex": "244b07f6b7884fe08535e7e10027c771e864c06b02a495a1af9260435b2f9327",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/chronology-table.tex": "c8d5a3a3a0805e7a39470333ee281614651821263403d5b38831963bb90b8784",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/interpretations.md": "4367b5465d81ebfc60a5988d5efa93cb9cb3a9aaa9647074f574cbed73eb27b1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/scope.md": "8dc7fcd6b1d08f50b24102eed71f1945abeeb3b93264dd3011d0f5bdd5735eb6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/source-bindings.toml": "d344e554f879b66741ea42f044c47fffa9dedaaccd74ded7ea0c6945c1a3ea5d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/00-opening.tex": "9a7a87954121168ca3b8d14575e591d36b2675ec0bdd7c4ad5a07e405101c658",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/01-map.tex": "60ac0d9cb80a56aba2042e2d28e524e90a01023726c4c7eefaabe393425da0b6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex": "460da6bf4d98551252ba3424af5a2571aec768869ce1a524bcba041c35e7fce2",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/20-treatment.tex": "5723fbc2f69ec88bc6a72281007b385144bce79078daf4a226d6689d31f417b8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/30-crown.tex": "d00647fabe6c4dd9ba7851c75a2f885de249c866af786126700fc6a63d4651e0",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/40-voice.tex": "936b748bdacbeb371b00602a176b0e5ce4e1df5226e2edf4fc6939f2c2374c2b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/50-comparison.tex": "dd91c614b2e1007099f733f1aaa7fea7cb0d1ca713046913d6e8aa2356238dff",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/90-apparatus.tex": "54afffa5edbc5aa38cc6cf69e4de4787c307a9c9bdd95a1cdaf148400fb241e1"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "b677a64a3a297e36",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "I reviewed the U.S. English Palm Sunday B study through the references, checking 25 appointments, 21 Challoner excerpts, dated U.S. and Latin liturgical evidence and both interpretations against the commentators, within the stated limits on the U.S. books and Graduals and excluding rendered editions and generated chronology. The two sets of senses differ, and Bede on Mark 15:31\u201332 and Aquinas III.46.2 ad 2 support the arguments about the cross and the cup, but the account of Chrysostom, the Simple Entrance and both closing paragraphs require revision."
+}

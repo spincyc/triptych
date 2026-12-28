@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: ec3072df4b913207
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-14","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-COMUNION-001","location":"sections/synthesis-01-inventory.tex:22 y sections/synthesis-05-commentary.tex:32-38","problem":"La referencia de la Comuni\u00f3n del a\u00f1o B, Jn 12, 24-25, reproduce bien la del Misal latino, p. 256. Al buscarla en Torres Amat, el lector puede incluir tambi\u00e9n la sentencia sobre el amor a la propia vida, que all\u00ed empieza en el v. 25. El comentario y la tabla de fechas s\u00ed identifican el grano con el v. 24, pero falta el breve deslinde de sections/10-texts.tex:341-343.","required_result":"Precisar la diferencia al indicar el final de la ant\u00edfona. Por ejemplo, \u00abB, Jn 12, 24-25 en el Misal latino, hasta el fruto del grano (v. 24 en Torres Amat)\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

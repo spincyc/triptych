@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1fdbc82b052351d6
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-RICA-001","location":"research/interpretations.md:138-140, 295-296","problem":"En el RICA 168 A (p. 130), la comparaci\u00f3n con el hombre curado se refiere a la vista que recobr\u00f3. La firmeza en el testimonio se pide para los elegidos. En 168 B (p. 131), \u00abde la duda a la esperanza\u00bb puede hacer pensar que se da por supuesta la duda de los elegidos, cuando la oraci\u00f3n pide que queden a salvo de ella.","required_result":"Precisar las dos peticiones al desarrollar las propuestas. Para 168 A, \u00abLa Iglesia pide que los elegidos vean como el hombre curado y den testimonio de su fe con valor\u00bb. Para 168 B, \u00abLa Iglesia pide a Cristo que les d\u00e9 su Esp\u00edritu, los preserve de la duda y les conceda contemplarlo cara a cara\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

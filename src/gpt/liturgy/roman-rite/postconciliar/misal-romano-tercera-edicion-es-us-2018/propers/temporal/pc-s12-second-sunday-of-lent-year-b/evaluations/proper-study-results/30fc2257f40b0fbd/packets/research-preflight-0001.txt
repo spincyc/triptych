@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 30fc2257f40b0fbd
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-21","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/scope.md:61\u201366 y research/interpretations.md:142, segunda ant\u00edfona de entrada","problem":"El cotejo se\u00f1ala el cambio de vers\u00edculo y de destinatario en el \u00faltimo ruego. Queda impl\u00edcito otro cambio que afecta al argumento sobre la escucha. La burla contra el salmista procede de Sal 24 (25), 3a y del comentario de Agust\u00edn. En la p\u00e1gina 135 del Misal latino, la asamblea pide que sus enemigos nunca la dominen.","required_result":"Al explicar la esperanza ante los enemigos, distinguir la burla que teme el salmista del dominio del que pide verse libre la comunidad. Conservar la referencia del Misal al v. 2 y la de la Biblia de estudio al v. 3a.","severity":"advisory"},{"id":"RES-003","location":"research/scope.md:327\u2013334, b\u00fasqueda de una traducci\u00f3n de la homil\u00eda XV de Cris\u00f3stomo","problem":"La nota agrupa como pistas los tomos de Bejarano y L\u00f3pez y la muestra de Ciudad Nueva. No especifica de d\u00f3nde procede el l\u00edmite de la homil\u00eda XII ni si la identificaci\u00f3n del traductor y del \u00edndice procede solo de noticias bibliogr\u00e1ficas. Ninguno de estos materiales aporta texto al argumento.","required_result":"Precisar qu\u00e9 datos aport\u00f3 la b\u00fasqueda bibliogr\u00e1fica y qu\u00e9 qued\u00f3 sin cotejar. Si se consult\u00f3 directamente alg\u00fan ejemplar, muestra o \u00edndice, identificarlo y registrar el alcance real de esa consulta en los v\u00ednculos y las decisiones de admisi\u00f3n. Para una pista sin inspecci\u00f3n basta explicitar ese l\u00edmite.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

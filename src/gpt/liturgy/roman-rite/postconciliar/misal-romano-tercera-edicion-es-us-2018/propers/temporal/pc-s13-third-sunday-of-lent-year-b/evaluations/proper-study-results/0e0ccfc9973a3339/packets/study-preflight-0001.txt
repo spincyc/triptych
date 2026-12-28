@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 0e0ccfc9973a3339
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-CRISOSTOMO-001","location":"sections/40-confianza.tex:21-23","problem":"El p\u00e1rrafo explica la mayor firmeza de quien ha recibido ense\u00f1anza, pero pasa enseguida a lo que Jes\u00fas s\u00ed conf\u00eda a Nicodemo. Queda impl\u00edcita la raz\u00f3n que da Cris\u00f3stomo para la reserva de Jes\u00fas ante los muchos de Jn 2, 23-25. Al comienzo de la homil\u00eda XXIV compara su fervor pasajero con la semilla de ra\u00edces superficiales. El riesgo de que pierdan la fe ayuda a distinguir su argumento del de Agust\u00edn sobre la espera de los sacramentos.","required_result":"Antes de pasar a Nicodemo se podr\u00eda precisar el razonamiento con dos frases. \u00abCris\u00f3stomo compara a estos creyentes con la semilla que apenas echa ra\u00edces. Jes\u00fas sabe lo poco que puede durar su fervor y por eso todav\u00eda no les conf\u00eda toda su ense\u00f1anza\u00bb. Evitar atribuirles hipocres\u00eda.","severity":"advisory"},{"id":"STU-SENTIDOS-001","location":"sections/40-confianza.tex:107-109","problem":"En el resumen final, al o\u00edr \u00abla mujer que invita a los suyos a la Iglesia\u00bb se puede tomar a la Iglesia por el lugar de la invitaci\u00f3n y perder la identificaci\u00f3n de la mujer con la Iglesia. El \u00faltimo rengl\u00f3n expresa la vida eterna mediante una comparaci\u00f3n de duraciones que deja poco clara la promesa de Jn 4, 14.","required_result":"En el sentido aleg\u00f3rico se puede decir \u00abAgust\u00edn ve en los creyentes de Jerusal\u00e9n una figura de los catec\u00famenos. La samaritana que llama a sus vecinos representa a la Iglesia que nos conduce a Cristo\u00bb. Conservar la frase del mar y el man\u00e1. En el sentido anag\u00f3gico se puede decir \u00abMientras vivimos podemos responder a la llamada de Dios. El agua que Jes\u00fas nos ofrece se convierte en nosotros en un manantial que brota para la vida eterna\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

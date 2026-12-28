@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/production-review.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "The coordinator's make prepare-browser-data supplied all three missing web-editions products. The scoped tools/tpt public-alpha check --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent then exited 0 for all three outputs and validated global source, release and authorization records for 1,033 publications.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "install-publication",
+  "summary": "Matched research, study and synthesis reviews 4 and homily and web reviews 2 to current inputs, validated src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/publication.toml and main.tex, synthesis.tex and homily.tex, and confirmed all three web conversions with the study SHA-256 fdbb1d2a1c707dd7518fa01992b138cd941cdd4951e80ce0c0f88e8310d222d7 matching build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent.md, the prepared reader, research/web-artifact.json and the study-only inspection in web-edition.toml. The three alpha records at release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent{,-synthesis,-homily}.json, row 22 and its single marker in es/library/traditional-latin-mass.md and the production audit needed no edits, and the coordinator still owes the terminal gate, make check-sources and broader site and deployment checks, with no separate companion review, browser, print or deployment claim here."
+}

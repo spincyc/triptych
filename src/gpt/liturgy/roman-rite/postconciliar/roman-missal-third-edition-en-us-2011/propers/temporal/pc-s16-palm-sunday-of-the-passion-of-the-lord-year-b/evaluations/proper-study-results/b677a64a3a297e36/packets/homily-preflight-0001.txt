@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: b677a64a3a297e36
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b.md line 275 (rendered as <h4 id=\"the-burial-154047-long-form-only\"> under <h3 id=\"proper-passion-short\">); canonical source src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex line 284","problem":"In the rendered HTML heading hierarchy, 'The burial, 15:40-47, long form only' is an h4 (\\subsubsection) structurally nested inside <h3 id=\"proper-passion-short\">The Passion according to Mark, short form</h3>, even though Mark 15:40-47 belongs exclusively to the long form and the preceding line states 'The short account ends here.' Because the prose and heading wording prevent confusion for readers, this does not block on its own, but it produces an inaccurate document outline.","required_result":"Promote \\subsubsection{The burial, 15:40--47, long form only} in sections/10-texts.tex line 284 to an unlabelled \\subsection (for example, \\subsection{Conclusion of the long Passion: the burial, 15:40--47}) so the HTML heading hierarchy closes #proper-passion-short before Mark 15:40-47 while leaving all 25 declared proper-* anchors unchanged.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

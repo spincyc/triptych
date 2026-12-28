@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: d6100a5bd1df3d59
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-PS24-UNITY","location":"research/interpretations.md:212\u2013214","problem":"\u201cThe solitary Church\u201d can obscure Augustine\u2019s point in Psalm 24 \u00a716. He hears one lowly people, undivided by schism. Bellarmine \u00a7\u00a715\u201316 considers loneliness, prefers attachment to God alone and illustrates silent petition with a handmaid looking to her mistress.","required_result":"Distinguish the two readings when drafting. For example, \u201cBellarmine hears a poor petitioner silently asking God to return his gaze. Augustine hears the prayer of the Church, one people in its lowliness.\u201d","severity":"advisory"},{"id":"RES-EX20-IMAGES","location":"research/interpretations.md:68\u201369","problem":"\u201cCommanded cherubim\u201d correctly identifies the figures in Exodus 25:18 but silently adopts the bracketed Vulgate correction in the retained English Summa I\u2013II, q. 100, a. 4, body. The running text reads \u201cSeraphim.\u201d","required_result":"Keep Thomas\u2019s argument clear without implying that the corrected name is his wording. For example, \u201cThomas recalls that God himself commanded images for the tabernacle. The prohibition concerns worshipping such images as gods.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

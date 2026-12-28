@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 047d629e28c0351b
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/scope.md:53, Belarmino sobre el Sal 83, explicaci\u00f3n 1","problem":"Belarmino hace suyo el argumento sobre el plural de las moradas y se\u00f1ala expresamente su procedencia con \u00abRecte notat hoc loco Theodoretus\u00bb. El resumen recoge su asentimiento pero deja impl\u00edcita la mediaci\u00f3n de Teodoreto de Ciro.","required_result":"Si se conserva este detalle, indicar que Belarmino acoge una observaci\u00f3n de Teodoreto conocida aqu\u00ed por su cita. Precisar en la investigaci\u00f3n que Constantinopla II (553) censur\u00f3 sus escritos contra san Cirilo y el Concilio de \u00c9feso. Esa censura no alcanza esta explicaci\u00f3n del salmo. Evitar presentar a Teodoreto como testimonio cotejado directamente.","severity":"advisory"},{"id":"RES-005","location":"propers/verified.md:5, identificaci\u00f3n del facs\u00edmil M","problem":"La ficha identifica la edici\u00f3n y las hojas, pero quien quiera reconstruir el cotejo debe localizar sin remisi\u00f3n el identificador de la fuente en research/context.md y la URL, las fechas, la suma de comprobaci\u00f3n y el resultado final en research/scope.md.","required_result":"A\u00f1adir una remisi\u00f3n precisa desde la ficha de M a la identificaci\u00f3n del facs\u00edmil en context.md y al primer testimonio de la tabla y el resultado del cotejo en scope.md. Distinguir el ingreso del ejemplar el 20 de julio de 2026 de la verificaci\u00f3n del 27 de diciembre.","severity":"advisory"},{"id":"RES-006","location":"research/renderings.toml, cinco entradas own-rendering y research/scope.md:69","problem":"Las cinco propuestas identifican el original latino, pero las instrucciones para traducirlas omiten la indicaci\u00f3n de usar \u00abustedes\u00bb si se dirige la palabra a los lectores. Las frases escogidas no contienen por s\u00ed mismas una segunda persona plural.","required_result":"A\u00f1adir una indicaci\u00f3n com\u00fan para usar \u00abustedes\u00bb cuando corresponda en las traducciones propias. Conservar intactas las formas de tratamiento del texto publicado de Torres Amat.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

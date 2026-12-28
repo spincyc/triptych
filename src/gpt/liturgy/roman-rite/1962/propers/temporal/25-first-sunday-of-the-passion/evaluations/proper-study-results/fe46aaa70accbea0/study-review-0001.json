@@ -1,0 +1,349 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-003",
+      "location": "sections/90-apparatus.tex:80\u201384",
+      "problem": "The references credit John Gibb with the translation of Augustine\u2019s Tractates on John XLII, 14\u201315 and XLIII, 1\u201318. The General Editor\u2019s Preface to the cited NPNF first series, volume VII (CCEL text, lines 89\u201393), assigns I\u2013XXXVII to Gibb and XXXVIII\u2013CXXIV to James Innes. Both cited tractates fall in Innes\u2019s portion, as research/source-dispositions.toml lines 341\u2013362 also record.",
+      "repair_target": "study",
+      "required_result": "Credit James Innes for both tractates in the Augustine entry. Retain the passage references, volume and link.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "kind": "interpretive-lane",
+          "path": "sections/30-judgment.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mediator",
+          "kind": "interpretive-lane",
+          "path": "sections/40-mediator.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "judgment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mediator"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mediator",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/generated/scriptural-date-location.tex": "bfd7e6ae279bad393f48227f97996f7f8f47151c46cc3b79a866a1d1ed833e59",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/main.tex": "31c86b43b4dc3f8c868b580607d6787747eec71815e933b2273d97d90f885714",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/propers/verified.md": "199608e3f77607fb4ce698e13345629d34d334d5c67ea0027116bc9869a88943",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology-annotations.tex": "fabfbcc7071d3dbb679517ba871c5dd4adc61541c1259b01d2ccdbdb39b618d1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology-table.tex": "66f4351b93d6770bd2d603dffb5ae567999ecb01e0e519f63a60aadc1e4e1162",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology.toml": "4c924394f7d3ec12a72690a4213f75645fd800ecf97e47c076cddee8f17ca62e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/interpretations.md": "170244b269736a2489ea20ae2ff7ff57de274b4a931becf8f63d5af788e7b12c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/scope.md": "af63bf6dc1a05749a3fd19f6fa3a8d57c713cc9d4ec55face63acaf181d00eb1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/source-bindings.toml": "37e9b959538a17ac628bf9d4cf94c4d37bda762e3af39f48c41fd11157b40a60",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/00-opening.tex": "05358c1a4187c0204eb953b4be7a3cccd1bb7f9f5418a94e122f3f365d9b412b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/10-appointed-text.tex": "572b35ee4aac23a26e487af5cb572f5252a9310e78a278dd30894c102a7e812b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/20-commentary.tex": "e6eb257f2236c0d73637f717311043ab3c0e3d8a78b776da467eded2a29d8506",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/30-judgment.tex": "10f814d7e0f7c711b59db978e20756a959556f279efe4aee0dd29336bec0bea6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/40-mediator.tex": "84f5bbf175346b5bf8282f8a9e4c78f9be16fc0500bffa51131dacc93f4308e1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/50-comparison.tex": "6435649ae3d29cc9fbf0b33586c35cf891c7c98a96ee543058a6b486d85049a4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/90-apparatus.tex": "8a57026c83a0411acad920560c1079a71a4442f904e0a39670bc9b010e4d5635"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "fe46aaa70accbea0",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The English 1962 First Sunday of the Passion study needs a translator correction after checks of all eleven appointments against the Missal and historical witnesses, the biblical texts, the cited commentaries and both unchanged evidence seals, excluding print and web presentation. Both four-sense readings succeed at their central difficulties as Judgment (lines 29\u201356) follows Augustine\u2019s Tractate XLIII, 8\u20139 through Psalm 42\u2019s request to distinguish the singer\u2019s cause, explaining how judgment can be desired or feared, and Mediator (lines 19\u201338) follows Chrysostom\u2019s Homily XVI, 1 on Hebrews in showing why the death that puts the will into effect must also redeem the guilty heirs."
+}

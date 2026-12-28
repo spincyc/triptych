@@ -1,0 +1,354 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "kind": "interpretive-lane",
+          "path": "sections/30-stronger.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "kind": "interpretive-lane",
+          "path": "sections/40-keepers.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "stronger"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "keepers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/generated/scriptural-date-location.tex": "f00a83a538c8883c11b8bc32ac968dda9e1d36c04d6141635c30c6e8c62b6826",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/main.tex": "8148b851f94b0474576b1cee5cc6cf927bd3cf4ab903d4c9908fbfb318feb866",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/propers/verified.md": "c5f8a70eeb93e10b69049d1c58cbd796bf6b00d43c804a0214c0b37a6417d3a1",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology-annotations.tex": "3289f62625e7a158b83b0c342af53135e6c21833b33bc0d1fd86c5486510116c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology-table.tex": "7d260dd3b01d2405379c1cbf6802ee6bc8e68660901080934fbb887f7bda0dbf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology.toml": "c5061d22f06fe7dfa0dc3ef1a4543a41cbb3e6bb5c3eceae5326c61ba3af319e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/interpretations.md": "bc6c6a73e441f7793cfebcb1c5f28a4d0cf04302a74ab75ded374765a37d4f48",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/scope.md": "e6cad36b6c2345634112c4cc6277fcf8cec2110b4c2844cecf3319c6c0da5636",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/source-bindings.toml": "143e02d18073f3832e09a1836831354e5976aa520fb5e715c6aeb7f0f8998045",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/00-opening.tex": "d5911e66eada1f8046008c2046f37f439b135f04aa4b81ace4edf73870604ef7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/10-appointed-text.tex": "7a8c9f7eefac497d7f7b8230089573b156490987614d7551a2ff38191ece2c32",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/20-commentary.tex": "869a262170a494f49363145dd9d760b7753251a04dd9d46ccc9b401c38a8346c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/30-stronger.tex": "619158abc99537d9d58a6fff894ae583e159a791f6180e3e208f8b63b3e1c161",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/40-keepers.tex": "5c5aed2db29dbabb60b79bfe62a8aec8864a9e7658ee5d0ab8040f0584f68dbb",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/50-comparison.tex": "a64ba7117a8c294f74d23f47257e75e7727144a995334a7fee9da17cc826f211",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/90-apparatus.tex": "191bcb5b2ac79ffe5958943da1e674fe673da17077eac1a6e990cacae6488366"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "047d629e28c0351b",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The Spanish 1962 Third Sunday of Lent study (main.tex, 28 February 2027) passes editorial review of all eleven elements, both interpretations and their four senses against the Missal, Torres Amat scans and commentary sources, with all 21 study and 248 research inputs unchanged and web and print review outside scope. In sections/30-stronger.tex:55, Bede IV 477D\u2013478B and Eph 4, 8-11 explain how Christ distributes the spoils by entrusting former captives with ministries, while sections/40-keepers.tex:17 follows Bede IV 480B\u2013C in showing how Jesus extends Mary\u2019s blessedness to hearers who keep his word without diminishing her unique motherhood."
+}

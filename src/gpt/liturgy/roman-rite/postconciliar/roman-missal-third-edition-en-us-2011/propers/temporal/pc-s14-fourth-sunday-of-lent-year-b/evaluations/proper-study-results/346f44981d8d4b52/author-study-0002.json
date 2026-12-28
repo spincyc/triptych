@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-002",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "author-study",
+  "summary": "Repaired carried web-review finding WEB-002 across sections/20-treatment.tex, sections/30-rebuilding.tex, sections/40-light.tex, and sections/90-apparatus.tex by aligning all Augustine Expositions on the Psalms footnotes to Hebrew-first dual numbering matching NPNF I.8 (Psalm 25 (Vg. 24), Psalm 23 (Vg. 22), Psalm 122 (Vg. 121), Psalm 137 (Vg. 136)), aligning all Bellarmine Commentary on the Book of Psalms footnotes to Vulgate-first dual numbering matching O'Sullivan 1866 (Psalm 136 (Heb. 137), Psalm 24 (Heb. 25), Psalm 22 (Heb. 23), Psalm 121 (Heb. 122)), explicitly noting the numbering systems in References items 8 and 14, appending the Gemini Neon (XHigh) contribution line to generation-metadata.tex, and recording the disposition in research/production-review.md. All required research-mode checks and the isolated web-edition probe passed (Markdown SHA-256 c7422abe31efe679217f76b4a8ea1dc329db846318da00a045b32483f0a91d6e; 37 unique anchors). Read-only companion audit: sections/synthesis-05-commentary.tex (lines 44, 88, 100, 104) retains bare Vulgate Bellarmine numbers and sections/synthesis-90-apparatus.tex (line 9, item 8) does not specify Vulgate numbering for O'Sullivan, while homily files carry no bare Vulgate Augustine/Bellarmine psalm numbers."
+}

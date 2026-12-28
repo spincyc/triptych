@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/review-dependencies.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-005",
+      "note": "Checked every chronology source_files entry against the regenerated proper-study-v6 research seal and verified all 252 file digests. The research preflight, chronology record and orientation-v4 annotation checks passed. No new external materials were needed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "research",
+  "summary": "Kept the 20 existing research dependencies and added all 12 Bible chapters cited by the chronology. The regenerated research seal includes each chapter, and all 361 verses match the bound Clementine Vulgate and Douay\u2013Rheims source files."
+}

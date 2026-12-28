@@ -1,0 +1,211 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:17",
+      "problem": "En un mismo p\u00e1rrafo se cuenta dos veces que Jes\u00fas ofrece la vida a quienes lo insultaron. La \u00faltima frase a\u00f1ade el nombre de san Agust\u00edn cuando el oyente ya ha entendido la observaci\u00f3n del Tratado 43, 10.",
+      "required_result": "Se puede reunir la atribuci\u00f3n con el relato en dos frases. \u00abAcababan de decirle a Jes\u00fas que ten\u00eda un demonio. Como observa san Agust\u00edn, a los mismos que lo insultaban les ofreci\u00f3 la vida si guardaban su palabra\u00bb. Otra posibilidad es conservar la respuesta de Jes\u00fas. \u00abJes\u00fas les hab\u00eda dicho que lo deshonraban. Y, como observa san Agust\u00edn, enseguida les ofreci\u00f3 la vida si guardaban su palabra\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "judgment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mediator"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mediator",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/homily.tex": "89cd7a5c4a62a93edba058ac58747dceccf320a408e9bc73a72f5a03c0308423",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/propers/verified.md": "b264f99ed1a4f13bebebb7a1c9f7adfd275ee2483a087b42be1121f32de8c4cd",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/research/interpretations.md": "a8c10328df5e5f172a1ffcd67877df66a1e89328ecaab3278184cb85201cdc38",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/research/renderings.toml": "7470c335d9faaceccc30b345b5acc8328d2322ca0eb84655dc81851afff343f5",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/research/scope.md": "71a5f0cc171bd9adca25960b8e99374309983340281b5cacc7e07ed3cbd40f1a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/research/source-bindings.toml": "4e39638d8c7fe61ae754b8da6bbcdaf10e4f1413a163a43d139ac225d76ca710",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/sections/homily/10-body.tex": "7024cd878fc993b499319d027e9bb19f2822ca99daa57bb248223bd0f5b4182a",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/sections/homily/90-apparatus.tex": "e0e571ef5680a604aa0f4fc4e6e935b501c3f314df25c63a5affae427cd4b6b1"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "e5ff89fea7db00e0",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo la homil\u00eda y la nota del Primer Domingo de Pasi\u00f3n tras la lectura seguida y el cotejo con el estudio, el Misal de 1962 (pp. 118-119), las tres citas impresas de Torres Amat, san Agust\u00edn (Tratado 43 y comentarios a los Salmos 110 y 118) y santo Tom\u00e1s ([87959] y [87478]). En las l\u00edneas 29-37 el siervo pide vida para guardar la palabra, lo que permite reconocer en el deseo de volver a confesarse un primer don de Dios y distingue la invitaci\u00f3n de las de los tres domingos anteriores (1447 palabras, unos 10 minutos y 43 segundos a 135 por minuto, sin cronometraje humano ni revisi\u00f3n web o impresa)."
+}

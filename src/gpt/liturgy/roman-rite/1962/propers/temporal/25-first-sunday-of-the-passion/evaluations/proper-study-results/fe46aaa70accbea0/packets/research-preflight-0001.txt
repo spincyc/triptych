@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: fe46aaa70accbea0
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-14","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/interpretations.md:208\u2013215","problem":"\u2018Before sight\u2019 and \u2018after sight\u2019 reproduce the two verbal orders Aquinas notices in John 8:56 but can suggest only one act of seeing. Super Ioannem 8 lect. 8 [87478] explicitly places joy between two visions.","required_result":"Distinguish the two objects of joy in the account of Thomas. Abraham first saw Christ\u2019s day by faith and rejoiced. That joy made him long to see Christ openly.","severity":"advisory"},{"id":"RES-003","location":"research/scope.md:93,126\u2013127","problem":"The Communion row ends the NPNF I.12 range at line 14318, mid-sentence. The stated extent through Chrysostom\u2019s comment on 1 Corinthians 11:26 and the admitted excerpt both reach line 14324. Verse 27 begins at 14326.","required_result":"Change the Communion row\u2019s locator to 14222\u201314324, retaining the qualification that only the opening of \u00a76 is included.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

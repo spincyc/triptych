@@ -1,0 +1,296 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-GLORIA-001",
+      "location": "sections/concise/90-apparatus.tex:7\u201311",
+      "problem": "The statement that the Gloria is omitted is correct. Its footnote skips the governing rubric for violet vestments. The direction on Missal page 118 concerns the Gloria Patri at the Introit and Lavabo.",
+      "required_result": "Include 432b before 434a in the list of General Rubrics of the Roman Missal, as in the expansive study. The rule for the Gloria in excelsis is on printed page XXXI.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "judgment"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "judgment",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mediator"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mediator",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/generated/scriptural-date-location-page.tex": "9fd4fdeecf39d91436a9680e9db79eca60cbb00b2a711ea2bacbfbb73f44585c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology-annotations.tex": "fabfbcc7071d3dbb679517ba871c5dd4adc61541c1259b01d2ccdbdb39b618d1",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology-table.tex": "66f4351b93d6770bd2d603dffb5ae567999ecb01e0e519f63a60aadc1e4e1162",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/chronology.toml": "4c924394f7d3ec12a72690a4213f75645fd800ecf97e47c076cddee8f17ca62e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/interpretations.md": "170244b269736a2489ea20ae2ff7ff57de274b4a931becf8f63d5af788e7b12c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/scope.md": "be5b4bcb90ceb937f1781d8972f5ffb18a42adb2bd73afc3e93a7244799d5838",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/research/source-bindings.toml": "37e9b959538a17ac628bf9d4cf94c4d37bda762e3af39f48c41fd11157b40a60",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/concise/01-inventory.tex": "01832014785e92449cb4bfff87095667850705d6ee784b6764c85ca8be7e960b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/concise/02-overview.tex": "dc28f9fbf56a88b6704983b697951ae84274d58edd1e77617d3dc97090bb437d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/concise/04-themes.tex": "e8c31c1d837f7c952630a86d48cdc774465a606c1e67678f5e618e486e6f838e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/concise/10-commentary.tex": "c8b9708c17aee0a4d93ac8b454f00923578262c5c7f7a8f05390ae886ed57e49",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/sections/concise/90-apparatus.tex": "26b90185aac1aa139469841602d0795b8e1120155d097b32ed19484b0928485c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/synthesis.tex": "8edbd249cab33fc7948a35127159c6988f478454d25c49b2a17cd05333c72c6d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "fe46aaa70accbea0",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "The Accused and His Heirs passes source review with one citation advisory after comparison with the full study, the eleven Missal appointments, Scripture and the commentaries of Augustine, Bellarmine, Chrysostom, Aquinas and Schuster. The contrast between retracting a lie and feeding a fellow heir stands on its own at commentary lines 320\u2013325, and the John 8:46\u201359 table lookup distinguishes Jesus leaving the temple under threat of stoning (date unresolved) from composition traditionally at Ephesus around AD 90\u2013100 (no browser or print review)."
+}

@@ -1,0 +1,327 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/30-witness.tex:49, nota al final del p\u00e1rrafo \u00abHay una diferencia entre ver el rostro de alguien\u2026\u00bb",
+      "problem": "La nota atribuye a san Jer\u00f3nimo el peligro de que el pueblo impidiera la Pasi\u00f3n y la conveniencia de esperar a que los testigos estuvieran llenos del Esp\u00edritu Santo. El comentario de Jer\u00f3nimo a Mt 17, 9 (libro III, PL 26, col. 128) termina con los dos motivos que s\u00ed expone el p\u00e1rrafo, la dificultad de creer la noticia y el esc\u00e1ndalo de la cruz. La edici\u00f3n citada de la Suma, III, cuesti\u00f3n 45, art\u00edculo 3, respuesta cuarta (BAC, p. 390, notas 19-21, p\u00e1gina 3798 del PDF), distingue esa cita de los otros dos motivos y remite para estos a Beda y a Hilario, respectivamente. El \u00faltimo se lee en Hilario, Comentario a Mateo, cap. 17.",
+      "repair_target": "study",
+      "required_result": "Conservar los dos motivos del p\u00e1rrafo y ce\u00f1ir la nota a lo que recoge santo Tom\u00e1s, por ejemplo \u00abSanto Tom\u00e1s menciona tambi\u00e9n el peligro de que el pueblo impidiera la Pasi\u00f3n y la conveniencia de que los testigos hablaran llenos del Esp\u00edritu Santo\u00bb. Tambi\u00e9n bastar\u00eda cerrar la nota tras \u00abrespuesta a la cuarta objeci\u00f3n\u00bb. La fuente ya citada permite ambas soluciones.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:38, \u00abEntre las razones de san Jer\u00f3nimo que recoge santo Tom\u00e1s\u2026\u00bb",
+      "problem": "Las dos razones que se exponen s\u00ed son de san Jer\u00f3nimo. \u00abEntre las razones de san Jer\u00f3nimo\u00bb sugiere que tambi\u00e9n proceden de \u00e9l otras de las que se leen en la respuesta de santo Tom\u00e1s.",
+      "required_result": "Al volver a derivar la s\u00edntesis, precisar el alcance de la atribuci\u00f3n. Puede decirse \u00abSanto Tom\u00e1s recoge dos razones de san Jer\u00f3nimo que ata\u00f1en a quien oye la noticia\u00bb o \u00abAl explicar la orden de callar, santo Tom\u00e1s recuerda dos peligros que san Jer\u00f3nimo vio para los oyentes\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/10-commentary.tex:72 y sections/concise/90-apparatus.tex:21",
+      "problem": "La referencia a las p\u00e1ginas 220-221 incluye la explicaci\u00f3n del vers\u00edculo 3 del Sal 105 (106), pero en la edici\u00f3n de Viv\u00e8s de 1874 el comentario entero de ese vers\u00edculo figura en la p. 221 (p\u00e1gina 224 del PDF). La p. 220 contiene el t\u00edtulo y el comienzo del comentario al vers\u00edculo 1, que s\u00ed usa el estudio largo.",
+      "required_result": "En la nota de la s\u00edntesis puede precisarse \u00abSal 105 (106), v. 3, p. 221\u00bb y en Referencias \u00abSal 105 (106), final del comentario al v. 3, p. 221\u00bb. Conservar la p. 317 para el Sal 118 (119).",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "brother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "brother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/generated/scriptural-date-location-page.tex": "04b3011b5a38dacc1732bf73d5e28a01061948bc2e9731681b5c666a92d58bcf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/chronology-annotations.tex": "ffeb021a63f3a023e3a27f50b39e538cb0990a6424b83ffc3ed7ecaf78a9333e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/chronology-table.tex": "aa36ab598bc103aa4d8fdee4e4ea6a81ed0131de8bd12d2858fdea3fd6ccc695",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/chronology.toml": "876f4049a85e10ddff3e991d7e8bb0fefbf05375cb0d01d38bbb5cacee9a607c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/interpretations.md": "ee72655a76d13b96cc459c8cf16781418955fd1d16aefca9cdcd391dc057bdc3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/renderings.toml": "53e135a5dc22d9703fa61feb1c7d768ed2f86169765e9d92dcd6fdc3c84e09bc",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/scope.md": "f8383d19fac1082d587f1e87d672dbcc182693eb6f2a2ab88207d67e9b623423",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/source-bindings.toml": "84541147e5ae29a5638b83f257c949ab7d43786705bde5199940c9c38f070113",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/01-inventory.tex": "9df3c12ad1a175f1d413a2234c5e63128e7ed813369bc910fa1bf6503ebd04a9",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/02-overview.tex": "4899f610f82e31aaf9b39697cb36356e5a47fe9f03ec81e7ae621f584a46fa74",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/04-themes.tex": "5b31a27ad3e1e5f8fe364fcb2b59621c5dedd71b5cd92466fe5d8851993a0631",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/10-commentary.tex": "6345221098e2c851f3febb0ada6aab2de91fa4f04893623026693d17d55b8100",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/concise/90-apparatus.tex": "4757e0641cb6851b6947d8a270b1748d62858fa026322a1b5ee02fc8228aa587",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/synthesis.tex": "a2edd4c7132b318ded1e93c5f805d69cf7b75e234e400334cbc82a9cbadef47c"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "ce0723e62d49a038",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis espa\u00f1ola del Segundo Domingo de Cuaresma de 1962 (3292 palabras) distingue la espera hasta la Pascua y la urgencia de reparar el da\u00f1o, y su tabla permite localizar la exhortaci\u00f3n de 1 Ts 4, 1-7, de Corinto a Tesal\u00f3nica, con fechas propuestas entre los a\u00f1os 52 y 54 de nuestra era. Al cotejar las once piezas, los cuatro sentidos y las dos interpretaciones con el estudio extenso, el Misal, Torres Amat, Le\u00f3n, Cris\u00f3stomo, Tom\u00e1s, Agust\u00edn, Belarmino y Schuster, sin evaluar la presentaci\u00f3n web ni impresa, encontr\u00e9 en el estudio extenso dos motivos para callar indebidamente atribuidos a san Jer\u00f3nimo que requieren correcci\u00f3n."
+}

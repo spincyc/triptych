@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: d6100a5bd1df3d59
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-006","location":"research/interpretations.md:125\u2013127,286\u2013287","problem":"Augustine XV.12 (NPNF I.7, lines 7963\u20137981) identifies the gift as the Holy Spirit before explaining the everyday distinction between running and stored water. The gradual disclosure concerns the woman. The first argument reverses the commentator\u2019s sequence.","required_result":"Distinguish Augustine\u2019s order from the woman\u2019s progress. For example, \u2018Augustine names the gift as the Holy Spirit, then explains why the woman thinks of flowing water.\u2019","severity":"advisory"},{"id":"RES-007","location":"research/interpretations.md:96\u201399,347\u2013349","problem":"Augustine X.9 (NPNF I.7, lines 5519\u20135564) counsels endurance when correction is impossible, but his examples also allow coercion and corporal punishment within a household. Calling the safeguard against abuse of power \u2018Augustine\u2019s limit on zeal\u2019 could attribute the study\u2019s pastoral judgment to him.","required_result":"Specify the limit he supplies, the duty to grieve and endure what one cannot correct. Mark the caution about the scourge as the study\u2019s own conclusion and preserve the historical qualification in research.","severity":"advisory"},{"id":"RES-008","location":"research/source-dispositions.toml:346,359,372,385","problem":"Four deferred Thomas loci stop at \u2018lect\u2019 before the lecture number. The exact numbers survive in the reasons and bindings.","required_result":"Complete the locus fields with Super Ioannem II.3 [87437], VI.8 [87465], Super Romanos V.1\u20132 [86185\u201386186] and Super I ad Corinthios I.3 [86236] respectively.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

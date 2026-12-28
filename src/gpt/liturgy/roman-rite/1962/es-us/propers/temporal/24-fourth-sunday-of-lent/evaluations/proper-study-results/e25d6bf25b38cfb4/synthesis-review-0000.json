@@ -1,0 +1,338 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-comentario.tex, l\u00edneas 275-277",
+      "problem": "La frase \u00abAgust\u00edn ve las dos unciones\u00bb cambia lo que significan los peces. En los Tratados sobre el Evangelio de Juan 24, 5, el lat\u00edn dice \u00abduas ... personas, qu\u00e6 ungebantur\u00bb y luego \u00abutramque personam\u00bb. El sacerdote y el rey reciben la unci\u00f3n. Agust\u00edn reconoce a los dos en Cristo, como explica el estudio en sections/40-rey.tex, l\u00edneas 232-235. La distinci\u00f3n importa para entender por qu\u00e9 pasa del gobierno al sacrificio.",
+      "repair_target": "synthesis",
+      "required_result": "Restituir a las dos personas ungidas como figuras del \u00fanico Cristo. Por ejemplo, \u00abEn los dos peces san Agust\u00edn reconoce al sacerdote y al rey, que en Israel recib\u00edan la unci\u00f3n. Cristo es a la vez el rey que nos gobierna y el sacerdote que se ofreci\u00f3 por nosotros\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-comentario.tex, l\u00edneas 286-293",
+      "problem": "Al pasar de \u00aben el sentido de\u00bb en sections/30-madre.tex, l\u00edneas 253-255, a \u00absignifica literalmente\u00bb, la s\u00edntesis presenta \u00abtener algo en com\u00fan\u00bb como traducci\u00f3n literal de in idipsum. En el Sal 121 (122), 3, Belarmino reserva expresamente el sentido literal de esas palabras a \u00absimul, vel conjunctim\u00bb (Viv\u00e8s, II, p. 344, columna izquierda). Tener algo en com\u00fan explica la participaci\u00f3n de los habitantes en el conjunto del vers\u00edculo. La precisi\u00f3n permite apreciar qu\u00e9 a\u00f1ade Agust\u00edn al hablar del que permanece siempre el mismo.",
+      "repair_target": "synthesis",
+      "required_result": "Distinguir la uni\u00f3n de los habitantes de la identificaci\u00f3n del bien que comparten. Se puede evitar una nueva traducci\u00f3n literal con \u00abPara Belarmino, al decir in idipsum el salmista habla de lo que comparten los habitantes de Jerusal\u00e9n. Agust\u00edn se pregunta qu\u00e9 bien pueden compartir todos sin temor de perderlo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/10-comentario.tex, l\u00edneas 243-249",
+      "problem": "La s\u00edntesis a\u00f1ade una comparaci\u00f3n gramatical entre el hebreo y el griego de Sal 134 (135), 3, incluida la exclusi\u00f3n de una de las tres posibilidades en griego. Belarmino s\u00ed la expone en Viv\u00e8s, II, p. 393, columna derecha. Sin embargo, el estudio en sections/20-comentario.tex, l\u00edneas 227-235, se limita a las posibilidades consideradas por Belarmino y a la diferencia entre los dos textos latinos. La s\u00edntesis introduce as\u00ed afirmaciones sobre dos lenguas que el estudio no desarrolla.",
+      "repair_target": "synthesis",
+      "required_result": "Conservar el contraste latino que explica el canto, sin ampliar el estudio a otros idiomas. Por ejemplo, \u00abEn el Sal 134 (135), 3 de la Vulgata Clementina, el adjetivo suave es neutro. Belarmino prefiere entender que es grato cantar al Se\u00f1or, aunque tambi\u00e9n podr\u00eda ser grato su nombre. En el Ofertorio o\u00edmos suavis, en masculino. All\u00ed se dice que el Se\u00f1or es dulce\u00bb.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventario.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-sentidos.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-temas.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-comentario.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-fuentes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/generated/scriptural-date-location-page.tex": "acdd117b084a834c974694293db83ceeed764fd78887284c49d0f39086088e4c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/propers/verified.md": "04e8e4c2219829a6e47aa536ec0570f5f0848aeee42858a906e0adaf82838cad",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/chronology-annotations.tex": "930156dc4cb4744427c8156e91362ed618641bf99c7c4257f263e15491d1e7bf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/chronology-table.tex": "9b996dfa4b37e45cb98fef2edc0f93ef8ca163edaf799046893904fd27f1fa4c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/chronology.toml": "7cd0617d0e7a5f5922fcce7b0871db367540910fd389594974b2d1604182c8b7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/interpretations.md": "7d6a0a44015b77a7d7d7cbb5e9161c9b3c63e1b71fbbe5b6d7c5ef0582d9a629",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/renderings.toml": "c1f1c037de6ab57c3ef8fba2c790401814c8b1678e84bc981e770aa1b08a7cd3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/scope.md": "4f2d9aca9aa078ca10d2417f6f9e8fd448179cf14fc8864a58476cd9c216c155",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/source-bindings.toml": "030ce6f28da05db6fe3d31663295ffce31524d2807d6ffd4820d3a53055a7bc3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/concise/01-inventario.tex": "20cdd65788c67847d860ae2574837ac92adb5182994d5fe4e0441e8f38726a39",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/concise/02-sentidos.tex": "f8ee47ad4284bbcf016ae86f382a6aedd1e17d16b68a09a01a65275c08c14c26",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/concise/04-temas.tex": "fee1e9844c3a6e3666f37a7bca79aa6505c104a82ec12044a99592669745f335",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/concise/10-comentario.tex": "5b0077f924ab9b83a26c4b67529cf900bd68c8ff56516b9726459f51d4e59111",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/concise/90-fuentes.tex": "b04ab1dea9f528484af345c402ea8908e7b515d661707d271ccab26118f0253b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/synthesis.tex": "6a27a16f88980d1afd84769a7e52d8dd3b62e09d195d0f6d85be9f42fd23509e"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "e25d6bf25b38cfb4",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "En la s\u00edntesis espa\u00f1ola del Cuarto Domingo de Cuaresma de 1962, los cestos distinguen la herencia del hijo y la libertad del Rey (comentario, l\u00edneas 173-186), y la tabla separa la comida de los cinco mil junto al mar de Galilea, cerca de Pascua y sin fecha resuelta (Jn 6, 1-15), de la composici\u00f3n del Evangelio. El cotejo del inventario, los cuatro sentidos, las cinco citas y el comentario con el estudio, el Misal, Torres Amat y los comentaristas exige corregir dos atribuciones y limitar la comparaci\u00f3n de Belarmino al alcance del estudio, sin que esta revisi\u00f3n de fuentes juzgue la edici\u00f3n web ni la paginaci\u00f3n."
+}

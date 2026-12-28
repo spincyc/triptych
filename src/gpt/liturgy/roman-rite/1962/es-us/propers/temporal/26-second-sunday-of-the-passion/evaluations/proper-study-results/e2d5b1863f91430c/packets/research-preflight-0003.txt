@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: e2d5b1863f91430c
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-ELIAS","location":"sections/40-prayer.tex:33","problem":"\u00abLos que est\u00e1n all\u00ed oyen el nombre de El\u00edas y esperan a ver si viene\u00bb generaliza la reacci\u00f3n de algunos y hace dif\u00edcil distinguir el grito de Jes\u00fas de la interpretaci\u00f3n de los presentes. Mt 27, 46-49 distingue entre algunos, uno que corre y los dem\u00e1s. Las l\u00edneas 69 de 20-commentary.tex y 80 de 40-prayer.tex conservan mejor esa distinci\u00f3n.","required_result":"Precisar lo que creen o\u00edr. Por ejemplo, \u00abAlgunos de los presentes creen que llama a El\u00edas. Uno corre a darle vinagre y los dem\u00e1s esperan a ver si viene El\u00edas\u00bb.","severity":"advisory"},{"id":"STU-CALIZ","location":"sections/40-prayer.tex:67","problem":"Despu\u00e9s de mencionar \u00abotros dos modos\u00bb y de nombrar a san Jer\u00f3nimo y san Hilario, \u00abEn la primera\u00bb puede hacer que el lector atribuya a san Jer\u00f3nimo el razonamiento de santo Tom\u00e1s sobre Cristo y sus miembros. El comentario a Mt 26, 42 distingue las tres explicaciones.","required_result":"Nombrar de nuevo el sujeto de la primera explicaci\u00f3n al retomarla. Por ejemplo, \u00abCuando santo Tom\u00e1s habla de Cristo y de sus miembros, nos muestra c\u00f3mo el Se\u00f1or libra a los suyos de lo que los retendr\u00eda en la muerte\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

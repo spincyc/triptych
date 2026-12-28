@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 0e0ccfc9973a3339
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: homily-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-005","location":"build/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md (lines 452, 923, 925); sources: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/30-signo.tex (line 3) and sections/90-fuentes.tex (lines 41-42)","problem":"Minor bibliographic and typographical inconsistencies remain on the web surface: (1) sections/30-signo.tex line 3 (web Markdown line 452) leaves '(Tratado X sobre san Juan, 4)' in roman type whereas all footnote citations italicize the work title; and (2) Referencias lines 923 and 925 omit the Migne volume numbers (Patrologia latina 25 and 24) and source URLs for Jerome's Sophia Scriptura Latin texts and the Leipzig CSEL source URL for Augustine's Cuestiones (both cited under CC BY-SA 4.0, though paraphrased rather than quoted verbatim).","required_result":"If revising sections/30-signo.tex and sections/90-fuentes.tex, italicize the work title in line 3 ('(*Tratados sobre el Evangelio de san Juan* X, 4)') and add Patrologia latina 25 / 24 plus clickable source URLs for Jerome (Sophia Scriptura) and Augustine's Cuestiones (OpenGreekAndLatin CSEL 28.2) in Referencias.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 346f44981d8d4b52
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/synthesis-05-commentary.tex:20, 28","problem":"\u201cHe wants others to see\u201d makes the public example just proposed sound like a condition of coming to the light in John 3:21. The verse leaves the audience unspecified. Thomas, Commentary on John 3, lecture 3, distinguishes manifestation before God, in conscience and to other people for God\u2019s honor. Line 28 already handles the last possibility accurately.","required_result":"Keep the question of publicity for line 28. At line 20 say, for example, \u201cHe comes to the light so that it may be clear that God was at work in his deeds.\u201d","severity":"advisory"},{"id":"SYN-003","location":"sections/synthesis-04-themes.tex:14","problem":"The U.S. response to Psalm 137, verse 6ab, already pledges the singer\u2019s tongue to silence. Saying we learn in the last stanza that the singer risks the use of his tongue repeats what we heard in the response and leaves out the new image.","required_result":"Give the detail the final stanza adds, for example, \u201cIn the last stanza the singer pictures his tongue sticking to the roof of his mouth.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

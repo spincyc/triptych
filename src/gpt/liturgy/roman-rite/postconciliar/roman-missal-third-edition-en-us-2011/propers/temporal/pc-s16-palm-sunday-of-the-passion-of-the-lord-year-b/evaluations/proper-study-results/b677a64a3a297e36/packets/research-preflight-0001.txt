@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: b677a64a3a297e36
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-006","location":"research/interpretations.md:6\u20137, 33\u201334 and 55\u201356, and research/scope.md:204\u2013223","problem":"A few references make independent checking harder. Challoner Phil 2:9 begins \u2018For which cause\u2019, whereas \u2018Wherefore\u2019 occurs in the English homily. Innes\u2019s Tractate 51 \u00a7\u00a72\u20136 occupies lines 22971\u201323058 and the Latin 736\u2013740. The most direct statements for Mark\u2019s Roman composition and Maas\u2019s date for the Supper are 09674b line 61 and 08377a line 31, outside the cited local line lists.","required_result":"Use the declared Challoner cue or credit the other translation. Give the exact Tractate spans and include the two direct chronology loci in the local audit, bindings and dispositions when relying on those claims.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

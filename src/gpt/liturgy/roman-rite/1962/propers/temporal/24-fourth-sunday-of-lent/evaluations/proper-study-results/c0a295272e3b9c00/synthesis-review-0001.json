@@ -1,0 +1,297 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-RUB-001",
+      "location": "sections/concise/04-themes.tex:88\u201391 and sections/concise/90-apparatus.tex:30\u201332",
+      "problem": "The priest\u2019s quiet recitation of the Secret is accurate. The note directs the reader to the text of no. 684, while the reference list skips from rubric 477 to 486a, leaving the instruction about the voice difficult to find.",
+      "required_result": "Include General Rubrics of the Roman Missal 480\u2013481 in the existing Missal reference or the note on the Secret. They specify the quiet recitation and the audible ending.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Jerome",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generated/scriptural-date-location-page.tex": "6df236753377e45f764460a7c96b94a2d6a77d5dceaa0415f0cf48d3b8c14c3e",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology-annotations.tex": "8f67e2f5b0fec28e8f52341e2a3bdc6fae5a5a2a1e236ab3b99e5febfd4cebdd",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology-table.tex": "9b996dfa4b37e45cb98fef2edc0f93ef8ca163edaf799046893904fd27f1fa4c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology.toml": "26dc98d046510adf74852bc990530afe0a65b6bd599db11cd5c64362c53d201f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/interpretations.md": "66c4a72d1247689537541dc0a71ddaee6a7ab22a0c9e17a9a4fec3d49e58c6d7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/scope.md": "ce6bcc687fe49d6c297b74b0fd8fcfd657f8227bf191e165bd88ff432f8001fb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/source-bindings.toml": "f4c14f5d32e692d1b249dd719eed4c2f65cf65d56a9b8e32f30b1c18029b0544",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/concise/01-inventory.tex": "4cd9c0e6b8dd9ddf6f5df57d74068e94fb411c31ff9d615e29a8409c33293db0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/concise/02-overview.tex": "bd25c54fa08d7c6ccb7647c6e7470a053651612d6f9f87a34dbfdf034e0aeb21",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/concise/04-themes.tex": "8eb94d03ae6536216285a6745064369864a84406fad89d51468f6f3c5ca504cf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/concise/10-commentary.tex": "a4becddb12b3e0f2760cdaa7aa156c4a2bcfe417bbb4eb6656eba50c11a1d305",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/concise/90-apparatus.tex": "470dabb5937c66f39fd3b86b8136f5f05a62eb41978568f76ee99f567ad4898d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/synthesis.tex": "a4942ffcd1d97a1435ad5e02702411783ee10611bb6e73da628b6e50756cc49f"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c0a295272e3b9c00",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "PASS with one advisory for the English 1962 Lent IV synthesis.tex (source only), which distinguishes heirs by promise from the King the crowd cannot appoint, checked against the expansive study, all eleven Missal appointments, Galatians 4, Chrysostom on John XLII and Augustine\u2019s Tractates XXIV\u2013XXV (especially the two uses of the baskets at commentary lines 174\u2013192). The John 6:1\u201315 table lookup separated the feeding near Passover by the Sea of Galilee (date unresolved) from composition at Ephesus by tradition (proposals around AD 90\u2013100)."
+}

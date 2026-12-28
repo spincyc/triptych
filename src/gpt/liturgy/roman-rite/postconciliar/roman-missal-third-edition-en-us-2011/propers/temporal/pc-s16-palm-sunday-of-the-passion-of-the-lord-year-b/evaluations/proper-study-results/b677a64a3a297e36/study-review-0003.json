@@ -1,0 +1,511 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-CROWN-ROBE",
+      "location": "sections/30-crown.tex:35\u201337",
+      "problem": "After Pilate\u2019s unanswered charges, \u201cThe answer the soldiers want\u201d leaves the reader to guess which question the soldiers want answered. Mark 15:16\u201320 shows them saluting Jesus in mockery.",
+      "required_result": "Make the connection to the royal charge explicit, for example \u201cThe soldiers make a game of Pilate\u2019s question about kingship. They put the prisoner in purple and salute him as king.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 3,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "crown",
+          "kind": "interpretive-lane",
+          "path": "sections/30-crown.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "voice",
+          "kind": "interpretive-lane",
+          "path": "sections/40-voice.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+      "element_keys": [
+        "hosanna",
+        "address",
+        "blessing-jerusalem",
+        "blessing-faith",
+        "entrance-mark",
+        "entrance-john",
+        "invitation",
+        "invitation-short",
+        "branches",
+        "garments",
+        "hymn",
+        "responsory",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "passion-long",
+        "passion-short",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "crown"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "crown",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the king stays on the cross"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the Son prays for us in his distress"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generated/scriptural-date-location.tex": "830d863d801dbd9118c66ee14d26a142fed45d6cd7e2518672132f6ca7ae80fc",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/main.tex": "fc78c2caf5f7a735bcc267f1063c9c8b72e9b9ba310431fa6c141c551c7453f9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/chronology-annotations.tex": "244b07f6b7884fe08535e7e10027c771e864c06b02a495a1af9260435b2f9327",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/chronology-table.tex": "c8d5a3a3a0805e7a39470333ee281614651821263403d5b38831963bb90b8784",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/interpretations.md": "4367b5465d81ebfc60a5988d5efa93cb9cb3a9aaa9647074f574cbed73eb27b1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/scope.md": "d1e4b30ae5ee2809c51d307b823f13560230013948312d5424363d531963e0cb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/source-bindings.toml": "d344e554f879b66741ea42f044c47fffa9dedaaccd74ded7ea0c6945c1a3ea5d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/00-opening.tex": "9a7a87954121168ca3b8d14575e591d36b2675ec0bdd7c4ad5a07e405101c658",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/01-map.tex": "cd0706238fc399091e59e01a70454a32ddae1f3d7afac4634acee6d2c57812d6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/10-texts.tex": "460da6bf4d98551252ba3424af5a2571aec768869ce1a524bcba041c35e7fce2",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/20-treatment.tex": "9539722a1b25c0c18ecf2b72d5ce6746aea925bf06b9656eca423fb2398f498e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/30-crown.tex": "48a8df98c83296c704ddfd83ed01aef9d2a7ba7bd552bff11c0cd96c75155a36",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/40-voice.tex": "96432c1057bad8126ce9625d35748c7590b673fb748bcb1d2bc01a6ae9b3ebf4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/50-comparison.tex": "dd91c614b2e1007099f733f1aaa7fea7cb0d1ca713046913d6e8aa2356238dff",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/90-apparatus.tex": "1e745a100ccf216024c5ae114afd4e61b73da0ff422ea096e7ad99889da03c33"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "b677a64a3a297e36",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "PASS for the rights-limited U.S. English Palm Sunday study (PC-S16-B, main.tex), including the apparatus, all 25 appointments and their alternatives against the dated U.S. readings, calendar, Latin books, English excerpts and Challoner, with both seals unchanged (19 study files, 363 research files, 58 commentary links) and the stated limits on the U.S. books, emended Latin reprint and Graduals preserved. Each interpretation earns its own four senses and pastoral consequence through sustained exegesis, especially where sections/30-crown.tex:51\u201357 follows Bede on Mark 15:26, 31\u201332 and 39 from the priestly offering to the greater sign of rising from the grave, and sections/40-voice.tex:63\u201373 distinguishes Augustine\u2019s old man and plea for immediate resurrection (Psalm XXII \u00a7\u00a71\u20132, 7, 20, 23) from Thomas\u2019s account of exposure to suffering without loss of personal union (Summa III.50.2, reply 1)."
+}

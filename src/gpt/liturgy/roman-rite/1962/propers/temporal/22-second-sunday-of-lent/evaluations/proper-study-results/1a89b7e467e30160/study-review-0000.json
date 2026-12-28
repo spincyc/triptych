@@ -1,0 +1,357 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/00-opening.tex:22\u201325",
+      "problem": "\u2018Now Paul asks what our brother has to fear from us\u2019 attributes the study\u2019s question to Paul. The question arises when we hear his prohibition of wronging a brother in 1 Thessalonians 4:6 after praying for our own protection in the Introit.",
+      "required_result": "Keep the question in the reader\u2019s voice and the command in Paul\u2019s. For example, \u2018Paul warns us on the authority of the Lord Jesus against wronging a brother. Having prayed for protection ourselves, we can ask what our brother has to fear from us.\u2019",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/10-appointed-text.tex:118 and propers/verified.md:138",
+      "problem": "The Lasance and Walsh Gospel excerpt carries an extra comma after \u2018Peter\u2019 in both transcriptions. Page 266 reads \u2018Peter and James, and John his brother\u2019. The words and meaning are intact.",
+      "required_result": "Match page 266 in both copies of the English excerpt by removing the comma after \u2018Peter\u2019 and keeping the one after \u2018James\u2019. Leave the Latin punctuation intact.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "witness",
+          "kind": "interpretive-lane",
+          "path": "sections/30-witness.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "brother",
+          "kind": "interpretive-lane",
+          "path": "sections/40-brother.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "brother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "brother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/generated/scriptural-date-location.tex": "f1ed4ab66c3eaffced76a37c61f2e5bf808f10f196554e22b32df33175f5a1b3",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/main.tex": "d071410fc54fab5cf127567394de392460db48252e5aabf690334c11e6d3a421",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/propers/verified.md": "37365deea5bfdb9beaa209302a6c2738fd4d2df4abf9deec9342f9338d250fd7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/chronology-annotations.tex": "ffa6b9d11cb76add41389e514dd046aa1cd694aaa1a1ca629873a7371767ef76",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/chronology-table.tex": "aa36ab598bc103aa4d8fdee4e4ea6a81ed0131de8bd12d2858fdea3fd6ccc695",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/chronology.toml": "4d01aea27a4768e5fc61b62dc2f0fd45e3959a2721936e2329b90a4bcf448f24",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/interpretations.md": "865e54261667dff8dcf24797b3b3b212b2fc0fac41ce80cbcf444d4d6c883676",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/scope.md": "63800492defbb0590d8b0d7d5a0bac268dce882048de1ce3f9a5309e1a641c09",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/source-bindings.toml": "c01aac7edc08cf59fab30608f361dd28518ddf3e551db7a7f0a1d5329c404944",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/00-opening.tex": "f2f4f3fde6f9c05cf3b18722b735d89e321e01af40c13bc2352a3492a645eddb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/10-appointed-text.tex": "f64a65bf6bc14da4b78c9e927ba475d582edb2a326a41a5445ff0414203fabf2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/20-commentary.tex": "bfb249487678b118bf1b60971e975251340f36f8798ed6780aa93a75beca259f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/30-witness.tex": "56883b8713aa69adecd52881ee5dee89cdecf1314683e1ef293b7c4a0f9b3fee",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/40-brother.tex": "31acae285797d01975474b8ff05aad347f0fad8c1f2be475a3f3fc404edf5f19",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/50-comparison.tex": "be0f9d8b4b417478293abad1fd74033cacc448b0b61a72c25415f8470bb8cfda",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/90-apparatus.tex": "38a0ab7219e6d763bb8ea05033cda706b12b593f063a23b9e6807789a1ddcc95"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "1a89b7e467e30160",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The English Lent II study When Jesus Touched Them passes review of all eleven appointed texts and both interpretations in all four senses against the 1962 Missal, Lasance and Walsh, Scripture and the cited commentators, with rendered editions and generated dates outside this review. In sections/40-brother.tex lines 102\u2013154 the author accurately explains why the meaning of \u2018vessel\u2019 in 1 Thessalonians 4:4 leaves verse 6 open, since Aquinas (chapter 4, lecture 1) and Schuster (The Sacramentary II, pp. 78\u201379) both understand a wife but differ over whether Paul turns to avarice or continues to speak of marital fidelity."
+}

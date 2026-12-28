@@ -1,0 +1,184 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Jerome",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/homily.tex": "a646932b01bcd5095ec4e712ad44bf03f00d19f02858205eb469215f8e449c3f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/interpretations.md": "66c4a72d1247689537541dc0a71ddaee6a7ab22a0c9e17a9a4fec3d49e58c6d7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/scope.md": "ce6bcc687fe49d6c297b74b0fd8fcfd657f8227bf191e165bd88ff432f8001fb",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/source-bindings.toml": "f4c14f5d32e692d1b249dd719eed4c2f65cf65d56a9b8e32f30b1c18029b0544",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/homily/10-body.tex": "401076f29d5df28bb53bad352505e4c8c84b1ffef42f06925025fbc3325ec4a5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/homily/90-apparatus.tex": "79154cff124bfade5309f3c5ad8afc80c48b833255900e1c789b4868355aaca4"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c0a295272e3b9c00",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Honor Jesus Refused passes a continuous parish reading and comparison with both studies and Lent I\u2013III because the crowd\u2019s bid to force a crown on Jesus in sections/homily/10-body.tex lines 66\u201373 leads to a distinct test of generosity in lines 123\u2013173, where a friend must be free to disagree without losing his groceries and to praise God alongside his benefactor. I verified the sealed files, 1962 Missal pp. 104\u2013106, the cited Douay\u2013Rheims passages including John 6:10 and Galatians 4:31, Chrysostom XLII \u00a7\u00a72\u20133, Augustine XXV \u00a7\u00a72\u20133, Aquinas on John 6 lecture 2 and Galatians 4 lecture 8 and Summa III.79.1, and the separate note identifying the illustration and estimating 11 minutes 55 seconds for 1,489 words at 125 words per minute, with no timed performance or rendering assessed."
+}

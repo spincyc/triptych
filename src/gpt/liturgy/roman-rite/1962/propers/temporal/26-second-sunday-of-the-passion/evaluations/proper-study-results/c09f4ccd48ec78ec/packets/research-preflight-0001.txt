@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: c09f4ccd48ec78ec
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/interpretations.md:65","problem":"The division of labour between Augustine and Thomas can suggest that Thomas first supplies the suppliant. In Tractate LI \u00a72 Innes renders the people as worshipping, but his note 1028 gives Augustine\u2019s obsecrantis as suppliant. Thomas, Super Ioannem XII.3 [87499], expressly attributes the interjection of a petitioner to Augustine.","required_result":"Distinguish the shared recognition of supplication from the lexical explanation salva obsecro in Thomas. Keep the translator\u2019s view in notes 1028\u201329 distinct from Augustine\u2019s own account and align the checked locus with any notes cited.","severity":"advisory"},{"id":"RES-005","location":"research/source-dispositions.toml:715\u2013718,757\u2013764","problem":"The Schuster procession entry puts the page citation under reason and the classification rationale under locus. The Gradual entry identifies only the right hand and glory in Psalm 72:24, leaving the following paragraph about zeal used in the study hard to locate.","required_result":"Put The Sacramentary II, Palm Sunday, p. 179 and the procession items in locus, and the explanation of the ritual comment in reason. Identify the following paragraph on p. 181 in the Gradual entry and distinguish its treatment of zeal from the direct quotation of v. 24 when recording the candidate extent.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

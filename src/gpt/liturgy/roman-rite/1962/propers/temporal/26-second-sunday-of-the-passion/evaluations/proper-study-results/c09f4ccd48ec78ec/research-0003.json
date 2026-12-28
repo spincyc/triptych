@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion/propers/verified.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "note": "The verbatim public_notice immediately follows both no. 827 and no. 838. The notice immediately after no. 843 is unchanged. The scope now requires local placement for each use.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-002",
+      "note": "The scope names the digest-verified v6 authority and both palm-sunday entries. Blessing of the Palms occurrence 1 is 800c4d2c. Procession Antiphon occurrence 4 is 0749a65a, the fifth procession antiphon in the Missal. The Holy See record governs 45e33842 separately.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Changed propers/verified.md, research/scope.md and research/review-dependencies.toml. Verified both adopted rows, source records, carrier bytes, selected readings and notice placement with the finite Latin module. The third text and notice match the provenance and Holy See inventories. The research input comparison retained all 310 prior files, added nine controller records and preserved 50 admitted Catena links and all chronology citations. No orientation dependency was missing. All 71 leaf bindings validated. Receipts are indexed in receipts.json beside this result. No new external witness or change to interpretation, chronology or publication mode. The complete 1862 Pustet PDF hash matched. The separate stored page extract was unavailable locally and a fresh PDF extraction had a different file digest, so no identity of those extracts is claimed. Study and synthesis revisions remain with their authors.",
+  "stage": "research",
+  "summary": "Placed the complete qualification directly after each Latin adaptation in the Palm Sunday collation and corrected the authority in the research record. Verified the separate no. 843 notice and added nine underlying records to the review dependencies."
+}

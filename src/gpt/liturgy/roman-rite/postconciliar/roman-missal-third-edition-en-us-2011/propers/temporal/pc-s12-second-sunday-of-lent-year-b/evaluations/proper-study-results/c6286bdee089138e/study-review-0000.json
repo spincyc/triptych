@@ -1,0 +1,400 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-treatment.tex:9, on the two kinds of fear",
+      "problem": "Bellarmine does give the comparison of servants, but O\u2019Sullivan on Psalm 26:8\u20139 expressly credits Augustine with the distinction between servile and holy fear. The transition from the preceding paragraph can make this sound like Bellarmine\u2019s independent discovery.",
+      "required_result": "Identify the debt through the source actually cited. For example, \u201cBellarmine credits Augustine with a way to tell these two fears apart. What does the servant want his master to do?\u201d Keep the contrast that follows and the reference to Bellarmine.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-gift.tex:35, on the purpose of the oath",
+      "problem": "\u201cThe oath is for the sake of those who doubt him\u201d loses the corrective force of Augustine\u2019s conclusion in City of God XVI.32. He calls the oath both confirmation of the promise and a rebuke to unbelief.",
+      "required_result": "Retain both parts of Augustine\u2019s thought, for example, \u201cFor Augustine the oath confirms what God has promised and rebukes those who will not believe him.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/40-listening.tex:63, final sentence",
+      "problem": "The warning about concealing an injury arrives without a case or question about concealment. It interrupts the comparison between two commands with precise limits just before the discussion of public testimony.",
+      "required_result": "Keep the boundary explicit through the particular event and time Jesus specifies. For example, \u201cJesus tells the three to keep silent about what they saw on the mountain until he has risen.\u201d End the paragraph there.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-map.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-texts.tex",
+          "references": [
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-treatment.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "kind": "interpretive-lane",
+          "path": "sections/30-gift.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "kind": "interpretive-lane",
+          "path": "sections/40-listening.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance-face",
+        "entrance-mercy",
+        "collect",
+        "first-reading",
+        "psalm-response",
+        "psalm-stanzas",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gift"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the Father keeps his promise"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "listening"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the disciples must come down"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generated/scriptural-date-location.tex": "1582b15954a9011967660ae7b577d34792a46734ebb7ed5bd4809988b3eac20c",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/main.tex": "b4a01714a1d54fb85627f67b3e411dbf0a4d33e75bbb78befa7d879296f7ccb8",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-annotations.tex": "5f6b31c2db97e4adebf1c1f98e94b9f66a9c579dbcccfc4f9a085d8cb0999b99",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-table.tex": "af25529e05bca1f0a1dc267eb13d2d4497a9dff3ff7b7459efe4b2e74d5c6466",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/interpretations.md": "e2764b0f748a4e8921bd762d8b5eab9592d14e0393585cf4fac04b70815fa2c4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/scope.md": "c811b6edf822e193435de889ae21efe214ba3dd790a66ef3f76dca45987581d6",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/source-bindings.toml": "b9f5284062bf5d0e525e3be72a9d605a2ec75c3bfa1bd2bbf5e50aa4aca2425f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/00-opening.tex": "b55d5c4b8122c89877f380eb7ba6709fe27498720f260772e3d0323d53c43d7e",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/01-map.tex": "cff5f2e59a34e830b2e29a7a332fabb11e7893c8c81aeaa7ad71bbb9b1a109b4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/10-texts.tex": "1962d2a4ac9e22f8caa974ee48b830b658159bbccbe66b4dbb1c3b35ce8318b5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/20-treatment.tex": "a3a092e8f6d7dd41d36b57833287d83a3c579c5501202ffffa26050fe5ea326d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/30-gift.tex": "515045c8dcd7022dd0e3eb9157a5a349cbf5d625e44e56b5f1babc31da1e9273",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/40-listening.tex": "55e20329cadeeadd4d86f06ffabb2ec48588fb230ce7bc07b18a426273d56a77",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/50-comparison.tex": "7aa5f3088560516ead500924550ab48005f5cba1a31e18bbe7b0ef0401d0b2b7",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/90-apparatus.tex": "87d6a80835553ee955ec1ebe781d24d044d9e3961f24bb821c977f4e88df1cf7"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c6286bdee089138e",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "The English PC-S12-B expansive study passes review of its fourteen appointments, two interpretations and four senses against U.S. no. 26, Ordo 25\u201326, the available Missal evidence, Challoner and the cited authors. Gift lines 11\u201317 explain how Isaac\u2019s birth grounds trust in resurrection (Chrysostom, Hebrews 25.2\u20133), and Listening lines 31\u201333 show why shelters cannot give mortals lasting glory (Bede on Mark 9:4\u20135), with direct checks of the full U.S. books, Graduals and rendered editions outside this review."
+}

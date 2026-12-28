@@ -1,0 +1,17 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-003",
+      "outcome": "repaired"
+    },
+    {
+      "id": "WEB-004",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "author-study",
+  "summary": "Repaired carried blocking findings WEB-003 and WEB-004 in the canonical Spanish study without modifying synthesis, homily, or approved research files. For WEB-003, added a one-sentence witness note beside proper-voice in sections/10-textos.tex, removed the attribution of 'hoy' to the proclaimed Spanish psalm petition in sections/30-signo.tex, and distinguished Bellarmine's commentary on Latin 'hodie' / Torres Amat 'hoy' from the USCCB Spanish page in sections/40-confianza.tex. For WEB-004, updated sections/90-fuentes.tex to identify the Spanish Augustine BAC/Augustinus.it edition in both bullets, restrict Pio de Luis Vizcaino's reviser credit to Sal 24, and scope each Corpus Thomisticum URL to its exact registered chapter or psalm page (cih02.html, cih03.html, cih06.html, cps11.html, cps21.html). Appended the Gemini Neon (XHigh) contribution line to generation-metadata.tex, recorded the repair and updated word count (8,766 words) in research/production-review.md, and verified document-types refresh --check, check-generation-metadata, check-content-preflight --edition research, scripts/_proper_study.py check --phase content --edition research, and the web-edition probe (39 unique anchors, 2 four-senses blocks, SHA-256 047548013464ab326accb20aac25944f828c64ea4b10bade7728dc5855b6c0c1). Read-only companion check: sections/synthesis-05-commentary.tex (line 66) repeats 'ese hoy' on Sal 94 (95), 8 without witness distinction and sections/synthesis-90-fuentes.tex (lines 20-21) omits BAC/Augustinus.it and extends Pio de Luis Vizcaino's credit to Sal 18 (no misscoped Corpus Thomisticum links); sections/homily-10-spoken.tex does not treat Sal 94 (95) and sections/homily-90-notes.tex correctly scopes cih02.html to II, leccion 3 (only omitting the explicit BAC edition title on its Augustinus.it link)."
+}

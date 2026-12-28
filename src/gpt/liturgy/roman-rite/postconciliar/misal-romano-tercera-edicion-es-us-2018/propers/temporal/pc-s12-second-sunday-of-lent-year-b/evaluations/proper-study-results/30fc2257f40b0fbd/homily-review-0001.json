@@ -1,0 +1,209 @@
+{
+  "disposition": "PASS",
+  "findings": [],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance-face",
+        "entrance-mercy",
+        "collect",
+        "first-reading",
+        "psalm-response",
+        "psalm-stanzas",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gift"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Isaac vive y el Padre nos entrega a su Hijo"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "listening"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "A qui\u00e9n escuchar al bajar del monte"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/homily.tex": "47aa783646314e469e67837db21f80db88646aed3fcb3de12199589c78c64b79",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/interpretations.md": "d27ef0c605a7ff0737f941a7c71b02a32424870354e7b76dcdf04a603287331b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/renderings.toml": "addf55821a1758c19df6a06a6645923f4652ba15332d62b4314fecc3a53bb82b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "75bd8c56f31b93e0dae7cc858f4dfc8e4c794242117c6990d71e0d95fa29aad7",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-90-notes.tex": "f8826c320716f17eaef8933e40201eef177da2bf2e9d247751126b910245d733"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "30fc2257f40b0fbd",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo \u00abDe qu\u00e9 hablaban al bajar del monte\u00bb y su nota del II Domingo de Cuaresma, a\u00f1o B, pues la dificultad de Pedro para escuchar a Jes\u00fas da sentido al consejo de dejar que los padres en duelo terminen su relato (l\u00edneas 13 y 35\u201343). Cotej\u00e9 ambas interpretaciones, las invitaciones de cinco homil\u00edas anteriores, la p\u00e1gina en espa\u00f1ol de la USCCB del 21 de febrero de 2027 (n.\u00ba 26, con Gn 22, 9 entero y sin los vv. 6-8), Torres Amat I, cols. 30\u201331 y IV, cols. 62\u201363 y 226, Beda sobre Mc 9, 1-8, Tom\u00e1s sobre Rm 8, lecciones 6\u20137, el Misal latino, pp. 135\u2013136 del archivo, y la estimaci\u00f3n de 10 min 11 s a 10 min 58 s para 1426 palabras a 130\u2013140 por minuto, sin cronometraje humano ni acceso a la p\u00e1gina 88 del Misal en espa\u00f1ol o al Leccionario impreso."
+}

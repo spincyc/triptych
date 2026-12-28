@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/chronology-inputs.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "stage": "research",
+  "summary": "Repaired WEB-001 in research/chronology-inputs.toml by replacing all unexplained single-letter shorthand prefixes (S, R, A/R, bare A/B) across all 39 element names and non-scriptural reasons with plain reader-facing English labels matching the study's map and text headings, removing the duplicated 6:69 on peter (Year B response (Lectionary John 6:68c)), and replacing raw ASCII verse-range hyphens with en dashes on peace (Year A and First Scrutiny second reading (Lectionary Rom. 5:1\u20132, 5\u20138)). Regenerated research/chronology.toml, research/chronology-annotations.tex, research/chronology-table.tex, generated/scriptural-date-location.tex, and generated/scriptural-date-location-page.tex; updated research/production-review.md; and verified proper-study research check, document-types refresh --check, research/synthesis chronology preflight checks, orientation-v4 reader-form checks, and an isolated Markdown conversion probe."
+}

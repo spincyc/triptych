@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/production-review.md",
+  "disposition": "PASS",
+  "iteration": 1,
+  "stage": "install-publication",
+  "summary": "Verified all 55 packet and 54 result hashes, the five current passing review inputs (research 3, study 2, synthesis 2, homily 1 and web 1), src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/publication.toml, all three entrypoints and conversion checks, and a byte-identical regeneration of build/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent.md (SHA-256 d1fdcc5f983c6b7dde74d769d429f0160d879b1ecdd2a930c42bf79807538f59) despite the global render hash change from 477500b65b. Recorded the study inspection only in src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/web-edition.toml and both Bede advisories in the audit (deferred wider locator to end at 480C), confirmed release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent{,-synthesis,-homily}.json and es/library/traditional-latin-mass.md row 23 unchanged, and left companion inspections, the terminal publication gate, make prepare-browser-data, make check-sources, site and deployment gates outstanding without print or live publication."
+}

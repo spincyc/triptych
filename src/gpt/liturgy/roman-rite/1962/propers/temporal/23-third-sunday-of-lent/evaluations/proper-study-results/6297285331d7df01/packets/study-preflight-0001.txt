@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 6297285331d7df01
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/30-stronger.tex:235\u2013240","problem":"\u201cThe Gradual begins with one enemy\u201d misplaces the change of number. As the earlier commentary correctly explains, the chant opens with the plea for judgment of the nations in Psalm 9:20. The singular and plural that Bellarmine explains both occur in the following verse of the chant, Psalm 9:4.","required_result":"Locate the observation within the Gradual. For example, \u201cIn the second part of the Gradual one enemy turns back and many lose their strength.\u201d","severity":"advisory"},{"id":"STU-005","location":"sections/20-commentary.tex:67\u201368","problem":"\u201cThe priest begins the lesson\u201d assumes a particular manner of celebrating Mass. The 1962 General Rubrics, no. 473, provide for another minister to proclaim the lesson, which the celebrant then omits. The study applies to the Sunday generally.","required_result":"Keep the focus on the addition to the lesson. For example, \u201cAt Mass the Epistle opens with an address to the brethren.\u201d","severity":"advisory"},{"id":"STU-006","location":"sections/20-commentary.tex:57\u201359","problem":"\u201cWe shall have to consider\u201d announces a later discussion where the reader could already grasp the difficulty in Schuster\u2019s account of help for Lawrence.","required_result":"Put the question directly. For example, \u201cLawrence died at his persecutors\u2019 hands. How did God come to his help?\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

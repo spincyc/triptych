@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 4e6e8b7aed71795b
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-14","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/90-apparatus.tex:127\u2013128","problem":"The ICEL Antiphonary reference gives pages 29 and 179. The Third Scrutiny Entrance is on printed page 178, with Communion on 179. The underlying source binding already supplies the full range.","required_result":"Give the Antiphonary pages as 29 and 178\u2013179 so that the reader can find both Scrutiny antiphons.","severity":"advisory"},{"id":"STU-004","location":"sections/20-treatment.tex:219\u2013225, 231\u2013232, compared with sections/10-texts.tex:171\u2013173","problem":"The question about the first line read aloud can make the reader expect to hear the command to prophesy at Mass. The command opens the full verse in Challoner. The U.S. proclamation in no. 34 starts with the oracle itself, as does the incipit in the Ordo lectionum Missae.","required_result":"Identify the command as the opening of the full biblical verse before asking how Ezekiel can preach to the dead. For example, \u201cChalloner begins Ezekiel 37:12 with God's command to prophesy. At Mass we hear the words God tells him to speak.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

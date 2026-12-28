@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 4e6e8b7aed71795b
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-14","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-GATHERING-001","location":"research/interpretations.md:71\u201375 and research/scope.md:205\u2013216","problem":"The word \u201cinstead\u201d in the account of Lazarus risks suggesting that Thomas offers historical identification in place of Augustine\u2019s spiritual application. In Super Ioannem 11, lecture 6 [87494], Thomas takes up both questions. He also develops the connection between confession, the power of the keys and absolution.","required_result":"Present the two readings as compatible. For example, \u201cThomas also asks how the bystanders could recognize Lazarus. They touched him as they freed him. Thomas then develops Augustine\u2019s account of confession and the ministry of absolution.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

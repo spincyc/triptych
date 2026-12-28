@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: a58fac11da71afe8
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/testigos.md:53 y ss., tabla de objetos conservados en la biblioteca","problem":"El texto griego de las homil\u00edas 66 y 83 de san Juan Cris\u00f3stomo sobre Mateo es el \u00fanico objeto consultado cuya huella falta en las dos tablas. Los v\u00ednculos 23 y 24 y las fichas crisostomo-mateo-66 y crisostomo-mateo-83 s\u00ed permiten identificarlo y comprobarlo.","required_result":"A\u00f1adir a la tabla el objeto de Field conservado en Sophia Scriptura, complete-normalized-582e48e9, con su v\u00ednculo, fecha de registro del 9 de diciembre de 2026, 3940442 bytes, SHA-256 del registro y licencia CC0-1.0.","severity":"advisory"},{"id":"RES-003","location":"propers/verified.md:37\u201340 y research/context.md:132\u2013135, vers\u00edculo antes de la Pasi\u00f3n","problem":"Al colocar \u00abSi no se canta puede omitirse\u00bb tras la hip\u00f3tesis de la Pasi\u00f3n sin lectura previa, el texto permite atribuir esa facultad para ese caso a la IGMR 63c. El encabezamiento del n.\u00ba 63 habla expresamente de una sola lectura antes del Evangelio. La propia ficha reconoce que el OLM 38 no da una regla aparte para el vers\u00edculo en la Pasi\u00f3n sola.","required_result":"Vincular la regla de 63b\u2013c a la frase sobre una sola lectura previa y dejar aparte el caso de la Pasi\u00f3n sola. Si se afirma una norma espec\u00edfica para este \u00faltimo caso, indicar el testigo que la establece.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

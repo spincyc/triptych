@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 047d629e28c0351b
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/20-commentary.tex:27, Ef 5, 6","problem":"La interpretaci\u00f3n en presente es s\u00f3lida, pero al lector que compara \u00abdescarg\u00f3\u00bb con el lat\u00edn del Misal le falta una pista. La graf\u00eda venit, sin indicaci\u00f3n de cantidad voc\u00e1lica, puede corresponder al presente o al perfecto. El texto griego que comenta el Cris\u00f3stomo en la homil\u00eda XVIII, primera parte, l\u00ednea 4051 de la edici\u00f3n consultada, lleva el presente \u1f14\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9.","required_result":"Dar al lector la raz\u00f3n para entender el verbo en presente. Por ejemplo, \u00abEn el texto griego que comenta san Juan Cris\u00f3stomo, san Pablo habla en presente. As\u00ed podemos entender tambi\u00e9n el lat\u00edn de la Ep\u00edstola. La ira de Dios viene sobre los desobedientes\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

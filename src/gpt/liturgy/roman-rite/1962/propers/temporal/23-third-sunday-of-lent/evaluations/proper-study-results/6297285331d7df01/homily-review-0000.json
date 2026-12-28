@@ -1,0 +1,202 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/90-apparatus.tex:8\u201311, compared with sections/homily/10-body.tex:1\u201318",
+      "problem": "The note says the homily begins with the freed man's voice. The first voice is the woman's. The homily goes back to the man in the second paragraph.",
+      "required_result": "Describe the actual opening, for example, \u201cThe homily begins with the woman who spoke up for Jesus, recalls the man he had freed and follows the second interpretation on sharing Mary's blessing.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/10-body.tex:153\u2013157",
+      "problem": "This is the fifth consecutive closing paragraph in the English 1962 series to use \u201cyou can hope\u201d for company in heaven (no. 19 line 139, no. 20 lines 140\u2013141, no. 21 lines 156\u2013158 and no. 22 lines 146\u2013147). Here the loaf and the undivided inheritance earn the conclusion, but the familiar sentence weakens its effect.",
+      "required_result": "Let the loaf and Augustine's reading of the Communion psalm supply the last words. For example, after the sentence on the heavenly Jerusalem, \u201cNo one in our Father's house will have to wait to see whether there's enough bread to go around. We'll have all eternity to praise him together.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "stronger"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "keepers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/homily.tex": "ddbd0c098b069b4ba91f170ce8d5743b1749fd66361e01d58799083cd2ded27b",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/interpretations.md": "4dd603c1b7e96498b0e1629e087a2c90a78f35b43a64b8d271561d3adefb3e9a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/scope.md": "368edcd9ea7b87b7dfec3a95f9ad2f384bae7fe4d0527073be2a144e9483b350",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/source-bindings.toml": "88a1b842c4242b861a70ef7c054effc9a8b2ab9e2b676fb4a409eea2e1cd6095",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/homily/10-body.tex": "b701ab3195ce790f7938269755f7e68cd6cb3f6f4d62eb1e7e703b9106ea2254",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/homily/90-apparatus.tex": "68ac0b978fd37ddaa1f937228bf27ab257962b2091b9acf169b274365719f765"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "6297285331d7df01",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "A Share in Mary's Joy passes the one-hearing and substitution tests because at lines 55\u201360 and 111\u2013114, Bede's reading of Luke 11 explains how a hungry man can learn that God loves him through the former thief's gift. I checked the relevant passages in both studies, Missal pp. 91\u201392, the dated Ordo, Challoner's Luke 1, 8 and 11, Ephesians 4\u20135 and Psalm 83, Bede IV cols. 477\u2013480, Chrysostom XVIII and Augustine LXXXIV \u00a7\u00a77\u20138, and confirmed the delivery estimate of 11 minutes 23 seconds for 1,422 words at 125 words per minute without timing a performance or assessing a rendered edition."
+}

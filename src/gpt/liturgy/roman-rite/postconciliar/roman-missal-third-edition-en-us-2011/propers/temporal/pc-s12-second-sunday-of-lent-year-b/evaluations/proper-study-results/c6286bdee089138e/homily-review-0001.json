@@ -1,0 +1,203 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-90-notes.tex:10",
+      "problem": "Reference 2 lists Romans 8:22--25, 29 as biblical context in Douay--Rheims Challoner, but sections/homily-10-spoken.tex draws explicitly only on Romans 8:23 (within 8:22--25, waiting and groaning for the redemption of the body at line 29) and on Philippians 3:21 via St. Thomas Aquinas, Summa theologiae III, q. 45, a. 1, corpus (bodies made like Christ's glorious body at lines 17 and 51), without specifically citing or paraphrasing Romans 8:29.",
+      "required_result": "If sections/homily-90-notes.tex is revised in a future pass, either remove the unused ', 29' from Reference 2 (leaving 'Romans 8:22--25') or note that St. Thomas's bodily-conformity promise in Reference 5 cites Philippians 3:21.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance-face",
+        "entrance-mercy",
+        "collect",
+        "first-reading",
+        "psalm-response",
+        "psalm-stanzas",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gift"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the Father keeps his promise"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "listening"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the disciples must come down"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/homily.tex": "bcc4e19a846505983a1ace7ab21166e9fcf180f02d499a7054a31ac0ea8cc748",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/interpretations.md": "e2764b0f748a4e8921bd762d8b5eab9592d14e0393585cf4fac04b70815fa2c4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "67eb31d824f41069becf8719f5c89d71d7155f399be43f2894b3f3769c17bf66",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-90-notes.tex": "8455d87f196ebc40fefe56b6e6187e73beb30c57363e1ddd43aa3a90b26fee34"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c6286bdee089138e",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS on the homily deliverable (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/homily.tex, sections/homily-10-spoken.tex, and sections/homily-90-notes.tex) and its alignment with REVIEW_SCOPE changes. Independent inspection of the six REVIEW_SCOPE files confirms that the WEB-001 and WEB-002 repairs in sections/30-gift.tex, sections/40-listening.tex, and sections/synthesis-05-commentary.tex concern Augustine's City of God XVI.32, Chrysostom's Homilies on Hebrews 25.1-3, and Aquinas's Summa theologiae III, q. 45, a. 4\u2014none of which appear in the homily\u2014and that generation-metadata.tex and research/production-review.md accurately record the run provenance and derive-homily 1 alignment check. Continuous oral reading confirms a clear, text-specific exegetical movement (passing the text-substitution test) rooted in Mark 8:31-35 and 9:2-10, Romans 8:22-25 and 8:31b-34, Psalm 116:16-19, and four Sunday Missal prayers (Prayer over the Offerings, Preface of the Transfiguration, Prayer after Communion, and Prayer over the People), in plain adult-parish speech (1,341 spoken words verified, average 14.0 words per sentence, estimated 10 minutes 44 seconds at 125 wpm without claiming timed human delivery), free of banned homiletic devices, editorial leakage, invented personal anecdotes, clerical identity, hidden disagreement, or newly composed vocal prayer. Primary loci were verified directly against bound witnesses in src/sources/ (Bede, In Marci evangelium expositio PL 92 transcription lines 241-249; Aquinas, Summa theologiae III, q. 45, a. 1, corpus lines 22407-22428; Augustine, Enarrationes in Psalmos Ps 116 sections 11-14 lines 56292-56333; Douay-Rheims Challoner Mark 8:31-39 and 9:1-9, Romans 8:22-35, Psalms 114:8-9 and 115:10-19; shared Missal audit and Paul Turner, Religions 16 [2025], 777, sections 11-15), and mechanical gates passed (check-content-preflight --edition homily, check-proper-components --edition homily --phase content, check-generation-metadata, document-types refresh --check, document-schema check --phase content). Recorded limits remain honest: no timed human delivery took place, and direct collation of the printed U.S. altar Missal, 2008 emended Latin pages, and printed U.S. Lectionary remains open as stated in the study and notes. One minor non-blocking advisory (HOM-001) notes the unused Romans 8:29 contextual verse in Reference 2."
+}

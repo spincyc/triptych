@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 047d629e28c0351b
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-AMBROSIO-002","location":"sections/concise/10-commentary.tex:50, \u00abAmbrosio ve en ella a Israel\u00bb","problem":"Despu\u00e9s de la pregunta \u00ab\u00bfQui\u00e9n corre peligro de recibir de nuevo al esp\u00edritu?\u00bb, el pronombre \u00abella\u00bb obliga a buscar la casa dos p\u00e1rrafos atr\u00e1s, despu\u00e9s de hablar de la tierra y de la sequedad. En VII, 95, Ambrosio identifica expresamente al hombre de la par\u00e1bola como figura del pueblo.","required_result":"Nombrar al hombre al presentar la explicaci\u00f3n de Ambrosio. Por ejemplo, \u00abEn el hombre a quien vuelve el esp\u00edritu, Ambrosio reconoce a Israel, que hab\u00eda recibido la Ley\u00bb. Tambi\u00e9n se puede unir la pregunta y la respuesta con \u00ab\u00bfA qui\u00e9n representa el hombre de la par\u00e1bola? Para Ambrosio, representa a Israel, que hab\u00eda recibido la Ley\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

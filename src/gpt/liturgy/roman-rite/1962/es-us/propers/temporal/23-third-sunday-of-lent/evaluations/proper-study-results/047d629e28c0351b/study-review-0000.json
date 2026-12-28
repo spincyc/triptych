@@ -1,0 +1,386 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "research/review-dependencies.toml:22, research/scope.md:33\u201335, research/source-bindings.toml:346\u2013352 y research/source-dispositions.toml:534\u2013545",
+      "problem": "Al cotejar los 246 archivos de REVIEW_INPUTS de research-review, iteraci\u00f3n 1, encontr\u00e9 tres cambios. El SHA-256 de src/sources/commentary/fragment-loci/Ps.yaml pas\u00f3 de 2e04ad60fd6b\u2026 a a7c05a1de9fe\u2026 y el registro de las consultas a\u00fan corresponde al primero. El cambio b9646e7388 corrige \u00fanicamente tres pasajes de Agust\u00edn en Coxe, Sal 50, \u00a7 17, y 129, \u00a7\u00a7 7\u20138, ajenos a esta Misa. Tambi\u00e9n cambiaron source-bindings.toml y source-dispositions.toml. La ficha 44 y su disposici\u00f3n concuerdan ahora entre s\u00ed. Cotej\u00e9 la secci\u00f3n 31 de J. I. M. (1978), l\u00edneas 35\u201336, con el lat\u00edn de Tom\u00e1s, Super Ephesios V, lecci\u00f3n 3, \u00a7 87818. El estudio sigue el lat\u00edn al tratar la idolatr\u00eda y la herencia y respeta la reserva de la versi\u00f3n espa\u00f1ola. Los tres archivos actuales quedan fuera de la revisi\u00f3n anterior.",
+      "repair_target": "research",
+      "required_result": "Conservar la dependencia completa de Ps.yaml y el uso de la ficha 44 como contexto de comparaci\u00f3n, con su exclusi\u00f3n de la Catena. Repetir con el \u00edndice vigente las nueve consultas sin l\u00edmite y la consulta de formulario de roman-1962 lent-3, documentar la versi\u00f3n y el resultado efectivo en scope.md y comprobar las disposiciones afectadas. Someter la investigaci\u00f3n con los tres archivos vigentes a una nueva revisi\u00f3n independiente.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-commentary.tex:35, en relaci\u00f3n con sections/30-stronger.tex:39\u201343 y research/scope.md:52",
+      "problem": "El comentario del Gradual hace depender el posible discipulado de que Agust\u00edn distinga al cabecilla de sus seguidores. En la Exposici\u00f3n del Sal 9, \u00a7 4, Agust\u00edn ensaya dos sentidos del mismo singular. Prefiere ver en el enemigo al diablo, pero, si se trata del pecador, el retroceso puede ser un bien para ese mismo hombre. Solo despu\u00e9s, en el \u00a7 5, explica el plural por los imp\u00edos y evoca a Pablo en Ga 2, 20. La primera explicaci\u00f3n cambia el razonamiento que el estudio s\u00ed presenta fielmente m\u00e1s adelante.",
+      "repair_target": "study",
+      "required_result": "Distinguir las dos posibilidades del singular de la explicaci\u00f3n del plural al presentar el Gradual y remitir a los \u00a7\u00a7 4\u20135. Puede decirse \u00abSan Agust\u00edn ve ante todo en ese enemigo al diablo. Si se trata de un pecador, ir detr\u00e1s de Cristo puede ser para \u00e9l la dicha de empezar a seguirlo. Al pasar al plural, Agust\u00edn piensa en los imp\u00edos y en lo que sucede cuando uno de ellos se convierte\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-commentary.tex:49, sections/30-stronger.tex:5 y sections/40-keepers.tex:31, 55, 61",
+      "problem": "Varias frases ponen en boca del comentarista un paso que da el estudio. En Lc 11, 14 es la nota 2 de Torres Amat (AI159, hoja 0088) la que explica el nombre del demonio por el efecto en el poseso. Beda compara la curaci\u00f3n con Mt 12, 22 y enumera los tres prodigios (PL 92, 475D\u2013476A). Al identificar al fuerte con el diablo explica su dominio sin resistencia (477C\u2013478A). La invitaci\u00f3n a volver a la multitud para o\u00edr el fin de esa paz es del estudio. Asimismo, \u00abAgust\u00edn encuentra en el Tracto\u00bb, \u00abEn el Gradual, Agust\u00edn\u00bb y \u00abAgust\u00edn se pregunta por qu\u00e9 en la Comuni\u00f3n\u00bb sit\u00faan la reflexi\u00f3n de Agust\u00edn en los cantos de esta Misa. Sus exposiciones tratan los Sal 122, 9 y 83, respectivamente.",
+      "repair_target": "study",
+      "required_result": "Atribuir la aclaraci\u00f3n sobre el mudo a la nota de Torres Amat y distinguir las aplicaciones a la escena y a la Misa de lo que ense\u00f1an los Padres en sus comentarios. Por ejemplo, \u00abTorres Amat explica en una nota que el demonio imped\u00eda hablar al hombre. Al comparar este pasaje con el de san Mateo, Beda distingue tres prodigios\u00bb. En la primera interpretaci\u00f3n, \u00abSan Beda reconoce en el hombre armado al diablo, que dominaba sin encontrar resistencia. Volvamos ahora a la multitud. La voz del hombre libre nos deja o\u00edr lo que el diablo ha perdido\u00bb. En la segunda, indicar qu\u00e9 salmo comenta Agust\u00edn en cada caso, como en \u00abEn la Comuni\u00f3n cantamos el salmo del gorri\u00f3n y la t\u00f3rtola. Al comentar el salmo, Agust\u00edn se fija en que solo de la t\u00f3rtola se mencionan las cr\u00edas\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-commentary.tex:27, Ef 5, 6",
+      "problem": "La interpretaci\u00f3n en presente es s\u00f3lida, pero al lector que compara \u00abdescarg\u00f3\u00bb con el lat\u00edn del Misal le falta una pista. La graf\u00eda venit, sin indicaci\u00f3n de cantidad voc\u00e1lica, puede corresponder al presente o al perfecto. El texto griego que comenta el Cris\u00f3stomo en la homil\u00eda XVIII, primera parte, l\u00ednea 4051 de la edici\u00f3n consultada, lleva el presente \u1f14\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9.",
+      "required_result": "Dar al lector la raz\u00f3n para entender el verbo en presente. Por ejemplo, \u00abEn el texto griego que comenta san Juan Cris\u00f3stomo, san Pablo habla en presente. As\u00ed podemos entender tambi\u00e9n el lat\u00edn de la Ep\u00edstola. La ira de Dios viene sobre los desobedientes\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "kind": "interpretive-lane",
+          "path": "sections/30-stronger.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "kind": "interpretive-lane",
+          "path": "sections/40-keepers.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "stronger"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "keepers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/generated/scriptural-date-location.tex": "f00a83a538c8883c11b8bc32ac968dda9e1d36c04d6141635c30c6e8c62b6826",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/main.tex": "8148b851f94b0474576b1cee5cc6cf927bd3cf4ab903d4c9908fbfb318feb866",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/propers/verified.md": "c5f8a70eeb93e10b69049d1c58cbd796bf6b00d43c804a0214c0b37a6417d3a1",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology-annotations.tex": "3289f62625e7a158b83b0c342af53135e6c21833b33bc0d1fd86c5486510116c",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology-table.tex": "7d260dd3b01d2405379c1cbf6802ee6bc8e68660901080934fbb887f7bda0dbf",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/chronology.toml": "c5061d22f06fe7dfa0dc3ef1a4543a41cbb3e6bb5c3eceae5326c61ba3af319e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/interpretations.md": "bc6c6a73e441f7793cfebcb1c5f28a4d0cf04302a74ab75ded374765a37d4f48",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/scope.md": "600d2b409c4e2ce2e38e95532df238337b752a0a42a0ca778a4caceacac4e55d",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/research/source-bindings.toml": "7008267f7f281f61c044d4399245b7de50a07deeed246b82004b65175286d43b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/00-opening.tex": "d5911e66eada1f8046008c2046f37f439b135f04aa4b81ace4edf73870604ef7",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/10-appointed-text.tex": "7a8c9f7eefac497d7f7b8230089573b156490987614d7551a2ff38191ece2c32",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/20-commentary.tex": "9d29d1751cb68b4fac3844e5e456a8b6bbb1d7c4b13c7a85e00358a8c4a50a12",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/30-stronger.tex": "caeb7f4e96d9e80483418c20a580a85d660b84d2e36cd279e2ad2545e724ed75",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/40-keepers.tex": "81574687bb1acde26cbf2ecebb325a5b0c200d8b69eed436582b0f4f279d5772",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/50-comparison.tex": "a64ba7117a8c294f74d23f47257e75e7727144a995334a7fee9da17cc826f211",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/sections/90-apparatus.tex": "191bcb5b2ac79ffe5958943da1e674fe673da17077eac1a6e990cacae6488366"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/23-third-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "047d629e28c0351b",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Revis\u00e9 el estudio extenso en espa\u00f1ol del Tercer Domingo de Cuaresma de 1962 en sus fuentes, sin evaluar la presentaci\u00f3n web ni impresa, y cotej\u00e9 los once propios, los siete pasajes de Torres Amat, las cinco traducciones del lat\u00edn y los argumentos de ambas interpretaciones. En 30-stronger, l\u00edneas 49\u201355, se entiende por qu\u00e9 Beda pasa del bot\u00edn de Lc 11, 22 a los ministerios de Ef 4, 8-11 (PL 92, 477D\u2013478A), pero hacen falta una nueva revisi\u00f3n de la investigaci\u00f3n y correcciones en la atribuci\u00f3n de otros razonamientos."
+}

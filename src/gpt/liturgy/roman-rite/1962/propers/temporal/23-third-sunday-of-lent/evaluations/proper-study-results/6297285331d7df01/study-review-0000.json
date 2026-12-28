@@ -1,0 +1,390 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-stronger.tex:138\u2013143",
+      "problem": "The study says Thomas asks how Paul can call Christians light after their former darkness. In his Commentary on Ephesians, chapter 5, lecture 4, \u00a787819, Thomas has already explained that darkness when he raises a different objection. John the Baptist himself was said not to be the light. How can other believers be called light? The existing question obscures why Thomas distinguishes light by essence from light by participation.",
+      "repair_target": "study",
+      "required_result": "Restore the Baptist as the point of comparison in Thomas\u2019s question. Explain in ordinary language why believers can be called light in the Lord. They shine because they share the light they receive from Christ.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/40-keepers.tex:205\u2013215",
+      "problem": "\u201cThe miser has no sheep to offer\u201d makes the objection turn on what he owns. In Homilies on Ephesians XVIII, at the altar of covetousness, Chrysostom asks whether the miser slaughters sheep. He grants the absence of animal sacrifice and shows what the miser\u2019s deeds cost human beings. The source says nothing about his lacking sheep.",
+      "repair_target": "study",
+      "required_result": "Keep the contrast between the act the miser disclaims and the real cost of serving Mammon. For example, \u201cThe miser may protest that he has never slaughtered a sheep for Mammon. Chrysostom points to the people who die of hunger through his greed.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/00-opening.tex:17\u201320 and sections/30-stronger.tex:112\u2013118",
+      "problem": "Twice the study presents an inferred motive or imagined scene as something Scripture reports. The opening makes the attractive house induce the spirit to return, though in Luke 11:24\u201326 it resolves to return before seeing the house. The first reading says a man in the Epistle offers to soothe Christians\u2019 anxiety about their inheritance. Ephesians 5:5\u20137 warns against deceit without reporting such an encounter or the hearers\u2019 anxiety.",
+      "repair_target": "study",
+      "required_result": "Preserve Luke\u2019s order and identify the possible deception as an application of Paul\u2019s warning. The opening could say, \u201cAn unclean spirit decides to return to its old house. Finding it swept and decorated, it goes to fetch seven spirits worse than itself.\u201d In the reading, \u201cPaul warns us against empty words. Someone might try to persuade us that we can live in these sins and still inherit the kingdom.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/30-stronger.tex:235\u2013240",
+      "problem": "\u201cThe Gradual begins with one enemy\u201d misplaces the change of number. As the earlier commentary correctly explains, the chant opens with the plea for judgment of the nations in Psalm 9:20. The singular and plural that Bellarmine explains both occur in the following verse of the chant, Psalm 9:4.",
+      "required_result": "Locate the observation within the Gradual. For example, \u201cIn the second part of the Gradual one enemy turns back and many lose their strength.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-commentary.tex:67\u201368",
+      "problem": "\u201cThe priest begins the lesson\u201d assumes a particular manner of celebrating Mass. The 1962 General Rubrics, no. 473, provide for another minister to proclaim the lesson, which the celebrant then omits. The study applies to the Sunday generally.",
+      "required_result": "Keep the focus on the addition to the lesson. For example, \u201cAt Mass the Epistle opens with an address to the brethren.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/20-commentary.tex:57\u201359",
+      "problem": "\u201cWe shall have to consider\u201d announces a later discussion where the reader could already grasp the difficulty in Schuster\u2019s account of help for Lawrence.",
+      "required_result": "Put the question directly. For example, \u201cLawrence died at his persecutors\u2019 hands. How did God come to his help?\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "kind": "interpretive-lane",
+          "path": "sections/30-stronger.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "kind": "interpretive-lane",
+          "path": "sections/40-keepers.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "stronger"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "stronger",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "keepers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "keepers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/generated/scriptural-date-location.tex": "da3dc61cbd8dd9e5a5418b48e9818b30561fd61b2f72d4407a4f2903e9694924",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/main.tex": "9f20b1dec6b9df5e09bbfd51a5dff31dbc2382d7ae207f59ec0658f8885991c5",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/propers/verified.md": "0edb27cbb08c343e407da03d562b4a2072b0a58eaeabc52e34a1ae2149af640c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/chronology-annotations.tex": "c3e44a77a8de0ee96b9631bcd9b72df3185b776a1a8e702ecbb320e7318ff207",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/chronology-table.tex": "7d260dd3b01d2405379c1cbf6802ee6bc8e68660901080934fbb887f7bda0dbf",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/chronology.toml": "26c42fc9dc38f1b26b432f64b7c76498a8984a8bcaf92da882825ac9aab5457a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/interpretations.md": "4dd603c1b7e96498b0e1629e087a2c90a78f35b43a64b8d271561d3adefb3e9a",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/scope.md": "368edcd9ea7b87b7dfec3a95f9ad2f384bae7fe4d0527073be2a144e9483b350",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/research/source-bindings.toml": "88a1b842c4242b861a70ef7c054effc9a8b2ab9e2b676fb4a409eea2e1cd6095",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/00-opening.tex": "3feb30cb681fef32759c4f79c7b8b6dc4bc800d0dfa967cc0abea54736e08c27",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/10-appointed-text.tex": "91edaadbeb6458c0793380c38d472051f7442fc7da3a91d09c59626b5731724c",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/20-commentary.tex": "3374d0acb6b5c0060bc9ee4071f9cd7419a4edc444820603c59de4f4967b37e0",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/30-stronger.tex": "9492f31a2cc04ac4a981e4c5660d4b2f8e022a97a27088da672f455674583b14",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/40-keepers.tex": "962bd5fb2cf53a60121799cc4ff19fffabe3f3adccb02b24dd21bf1a20e1bdba",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/50-comparison.tex": "2ea211e3ad85fbb2c37849e4af32df2b291e26819c5bcd01e0f80aaddd3cf0a6",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/sections/90-apparatus.tex": "b4ffb44b40dbd3b8f4e672d8c08ba71c30b7e119a129b7bf9b05a9f42f453fa3"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/23-third-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "6297285331d7df01",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "I checked the complete English 1962 Third Sunday of Lent study against the Missals, both Lasance and Walsh printings, Scripture and the cited commentaries, excluding print layout, web rendering and the generated chronology. Both readings develop all eleven elements and their own four senses, and 30-stronger.tex lines 193\u2013204 clearly traces Bede\u2019s inference from Matthew\u2019s added detail of vacancy to neglect after baptism (Commentary on Luke IV, cols. 478\u2013479), but the study needs corrections to its accounts of Aquinas, Chrysostom and two scriptural passages."
+}

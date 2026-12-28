@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 0e0ccfc9973a3339
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-JER-055","location":"research/interpretations.md, l\u00edneas 159\u2013161, \u00abLa Misa por los elegidos\u00bb","problem":"\u00abEl agua del pozo\u00bb puede sugerir la que la samaritana saca del pozo de Jacob. Jer\u00f3nimo, Sobre Isa\u00edas XV, 55, 1, enlaza el agua que Jes\u00fas promete dar a la mujer en Jn 4 con el Esp\u00edritu en Jn 7. La misma propuesta distingue bien las dos aguas en las l\u00edneas 142\u2013144.","required_result":"Al redactar, precisar que Jer\u00f3nimo relaciona con el Esp\u00edritu el agua viva que Jes\u00fas ofrece a la samaritana junto al pozo.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

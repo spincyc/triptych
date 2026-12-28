@@ -1,0 +1,13 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "author-study",
+  "summary": "Repaired blocking finding WEB-001 in sections/90-apparatus.tex (References, item 8) by replacing the normalized-file line numbers pp.~181--182, 266--268 with the verified CSEL 43 printed page ranges pp.~228--231, 341--344 from the bound passage records for Augustine's De consensu evangelistarum (2.127-128 and 3.54-56), appended the contribution record to generation-metadata.tex, and recorded the disposition in research/production-review.md. Verified that sections/synthesis-90-apparatus.tex and sections/homily-90-notes.tex do not cite Harmony of the Gospels or repeat 181--182/266--268 (no companion files edited); document-types refresh --check, check-content-preflight --edition research, check-generation-metadata, check-proper-components, check-web-edition, document-schema check, and the isolated web-edition probe all passed."
+}

@@ -1,0 +1,432 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-ENTRADA-001",
+      "location": "sections/synthesis-04-themes.tex:41-45",
+      "problem": "\u00abLa ant\u00edfona recuerda a Jes\u00fas en Betania y a la multitud que sale a recibirlo despu\u00e9s\u00bb traslada a la ant\u00edfona la secuencia de dos episodios de Juan. El Misal latino de 2002, Domingo de Ramos, n. 18, pp. 172\u2013173 del archivo, re\u00fane la indicaci\u00f3n de los seis d\u00edas con la llegada a Jerusal\u00e9n y los ni\u00f1os que salen al encuentro del Se\u00f1or. Betania es el lugar de Jn 12, 1. El estudio distingue la alusi\u00f3n de la escena cantada en sections/10-texts.tex:164-167 y sections/20-treatment.tex:59-65.",
+      "repair_target": "synthesis",
+      "required_result": "Distinguir lo que canta la Iglesia de lo que cuenta Juan. Por ejemplo, \u00abEn la entrada sencilla, sin bendici\u00f3n de ramos ni Evangelio de entrada, la ant\u00edfona recuerda a los ni\u00f1os que reciben a Jes\u00fas en Jerusal\u00e9n. Los seis d\u00edas antes de la Pascua evocan la llegada a Betania en Jn 12, 1. Juan cuenta despu\u00e9s la salida de la multitud con las palmas (vv. 12-13)\u00bb. Conservar el segundo di\u00e1logo del salmo.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-AGUSTIN-001",
+      "location": "sections/synthesis-05-commentary.tex:79-90",
+      "problem": "\u00abLas naciones que los persiguieron los honran ahora\u00bb identifica a los perseguidores con quienes honran a los ap\u00f3stoles. Agust\u00edn, Exposici\u00f3n del salmo 46, \u00a75, distingue a sus conciudadanos de las naciones, tanto en la versi\u00f3n de Lanero y Aguiarte como en el lat\u00edn \u00abut hodie honorentur in gentibus, qui a suis civibus occidi meruerunt\u00bb. El estudio conserva la distinci\u00f3n en sections/30-crown.tex:108-111. Tambi\u00e9n conviene conservar el distinto sentido de sus dos preguntas. Agust\u00edn expresa duda sobre la voz de los ap\u00f3stoles y propone el caso de los que piden auxilio mediante una pregunta que invita al asentimiento (\u00abnonne\u00bb). \u00abDeja la pregunta abierta\u00bb va m\u00e1s all\u00e1 de lo que dice el estudio en la l\u00ednea 123.",
+      "repair_target": "synthesis",
+      "required_result": "Restituir los sujetos y el car\u00e1cter de propuesta de la segunda explicaci\u00f3n. Por ejemplo, \u00abAgust\u00edn piensa primero en los ap\u00f3stoles. Despu\u00e9s de sufrir el martirio a manos de sus propios conciudadanos, reciben ahora el homenaje de las naciones\u00bb. Tras la objeci\u00f3n de Pablo, \u00abAl ver que hasta quienes a\u00fan no pertenecen a la Iglesia acuden a ella en busca de socorro, Agust\u00edn pregunta si as\u00ed se cumple lo que canta el salmo\u00bb. Mantener como aplicaci\u00f3n propia la acogida en la parroquia.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-SALMO-001",
+      "location": "sections/synthesis-04-themes.tex:33-34 y sections/synthesis-05-commentary.tex:72-74",
+      "problem": "El conjunto del Sal 46 (47) invita a cantar, pero el v. 2 y la Exposici\u00f3n de san Agust\u00edn, \u00a73, unen las palmadas a la aclamaci\u00f3n jubilosa. La invitaci\u00f3n expresa al canto llega en el v. 7, como muestran Torres Amat, tomo III, col. 33, y el Misal latino, p. 170 del archivo.",
+      "required_result": "Ajustar el verbo a la referencia. Por ejemplo, \u00abCon la de los mantos invitamos a todos los pueblos a aplaudir y a aclamar a Dios (Sal 46 (47), 2)\u00bb y \u00abSan Agust\u00edn se fija en que el salmista nos pide a la vez que aplaudamos y que aclamemos a Dios\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-INVOCACION-001",
+      "location": "sections/synthesis-05-commentary.tex:178-180",
+      "problem": "\u00abAtribuye la repetici\u00f3n\u00bb omite el matiz de preferencia entre explicaciones en Torres Amat, tomo IV, col. 73, nota 4, que el estudio conserva en sections/40-voice.tex:152-153. La frase siguiente sobre lo que se oye este domingo se entiende por el contexto de Mc 14, 36, pero all\u00ed mismo se puede precisar que el pasaje pertenece a la forma larga.",
+      "required_result": "Por ejemplo, \u00abTorres Amat repite la invocaci\u00f3n en espa\u00f1ol. En su nota cuarta considera m\u00e1s probable que la repetici\u00f3n exprese la intensidad del afecto del que ruega. En la forma larga de la Pasi\u00f3n que se proclama en espa\u00f1ol, Jes\u00fas invoca al Padre una sola vez en este vers\u00edculo\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+      "element_keys": [
+        "hosanna",
+        "address",
+        "blessing-jerusalem",
+        "blessing-faith",
+        "entrance-mark",
+        "entrance-john",
+        "invitation",
+        "invitation-short",
+        "branches",
+        "garments",
+        "hymn",
+        "responsory",
+        "simple-entrance",
+        "collect",
+        "first-reading",
+        "psalm",
+        "second-reading",
+        "acclamation",
+        "passion-long",
+        "passion-short",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "crown"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "crown",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Rey ofrece su vida por su pueblo"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "voice"
+          ],
+          "element_keys": [
+            "hosanna",
+            "address",
+            "blessing-jerusalem",
+            "blessing-faith",
+            "entrance-mark",
+            "entrance-john",
+            "invitation",
+            "invitation-short",
+            "branches",
+            "garments",
+            "hymn",
+            "responsory",
+            "simple-entrance",
+            "collect",
+            "first-reading",
+            "psalm",
+            "second-reading",
+            "acclamation",
+            "passion-long",
+            "passion-short",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "voice",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo de Dios hace suyo nuestro clamor"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+    "files": {
+      "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generated/scriptural-date-location-page.tex": "3c4a81cafca59866eb65b2ec97347cf38b40d9ed865c93fac35b50a25e5ecd98",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/chronology-annotations.tex": "de0c707d30ecf6353f008dfa78133038793b06b4017abc554d71500c548c5103",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/chronology-table.tex": "c8d5a3a3a0805e7a39470333ee281614651821263403d5b38831963bb90b8784",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/interpretations.md": "93b3b9125ffdfe9947fe602ecfebf1cd11c8f91c3d4dc3b5fa10a6f44e2e176c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/research/renderings.toml": "114c6c569a300ae354934996c9b3eab33162c58f80a63ae5cc11b654c2ee58a9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-01-inventory.tex": "cc03b503a5d4c4886f725d0c1305e228be8ce5084f423baf5af6272c43bc3c6e",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-02-overview.tex": "5a430a151a886b18a512ccea9a98fdfa1bf7e2dc7879ae54a0482b1ece981896",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-04-themes.tex": "79dec8cdf5c12779572c7dbe9fb4cb7208503d8ad6bb6d74d6ea8e597aa63adb",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-05-commentary.tex": "13951709d53facb67a2513c743797049cc6a3d1af6ccfd77d893f79224bbdde6",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/sections/synthesis-90-apparatus.tex": "3e8255043595d944ea0d9a65d16e63fb58fac13f8159da5976fad5c083b176e1",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/synthesis.tex": "9a9fe0a7b27b9657b54edc73fac23dc525c48c6e14e2bc84174a8db00a944b60"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "a58fac11da71afe8",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Antes del cotejo reconoc\u00ed en Mc 15, 26-39 y Mt 26, 42 la ofrenda libre del Rey sacerdote y el clamor del Hijo por s\u00ed y por los pecadores, y en la tabla localic\u00e9 Jn 12, 12-16, la acogida con palmas en Jerusal\u00e9n sin fecha resuelta y la redacci\u00f3n final probable entre los a\u00f1os 90 y 100. El cotejo de la s\u00edntesis espa\u00f1ola de PC-S16-B (3639 palabras de exposici\u00f3n, opciones, citas y referencias) con el estudio, el Misal latino, el orden de las lecturas, la USCCB en espa\u00f1ol, Torres Amat y los comentaristas exige corregir dos atribuciones, sin evaluar la paginaci\u00f3n, la edici\u00f3n web ni las p\u00e1ginas no disponibles del Misal de altar estadounidense en espa\u00f1ol."
+}

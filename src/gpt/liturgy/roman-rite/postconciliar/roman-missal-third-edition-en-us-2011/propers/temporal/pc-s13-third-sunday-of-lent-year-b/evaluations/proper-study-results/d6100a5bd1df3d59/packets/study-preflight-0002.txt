@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: d6100a5bd1df3d59
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-28","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b.md line 772 (source: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-apparatus.tex line 12)","problem":"The sunday-b row in Appendix: Liturgical Resolution names 'the Communion from Psalm 83' without a parenthetical Hebrew number or local numbering cue, whereas The Mass on the Third Sunday of Lent (line 41) labels the same Communion 'Psalm 84' (Hebrew numbering) and The Scripture passages and the prayers (line 269) prints 'Psalm 83 (84):4\u20135'. A reader comparing the two tables sees two different psalm numbers without an inline cross-reference in the branch table.","required_result":"Update the sunday-b row in src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/90-apparatus.tex to read 'Psalm 83 (84)' so the branch table matches the dual psalm numbering used in The Scripture passages and the prayers and Scriptural Date and Location.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

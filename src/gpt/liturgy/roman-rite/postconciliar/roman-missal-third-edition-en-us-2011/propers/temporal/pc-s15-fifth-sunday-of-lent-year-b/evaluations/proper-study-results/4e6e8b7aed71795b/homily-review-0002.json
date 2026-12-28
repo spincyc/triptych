@@ -1,0 +1,291 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-HEB-001",
+      "location": "sections/homily-10-spoken.tex:3",
+      "problem": "The phrase \u201ctell us what he suffered\u201d can sound as if Hebrews 5:8 describes the sufferings. In both Lectionary 35 and Challoner the verse tells us what the Son learned through them. Line 39 states that accurately.",
+      "required_result": "Keep the surprise at the sequence with \u201cThe very next verse tells us he suffered.\u201d The explanation of obedience can stay at line 39.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "station",
+            "entrance",
+            "scrutiny-entrance",
+            "collect",
+            "scrutiny-collect",
+            "first-reading",
+            "first-reading-a",
+            "psalm",
+            "response",
+            "psalm-a",
+            "response-a",
+            "second-reading",
+            "second-reading-a",
+            "acclamation",
+            "acclamation-a",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "invitation",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "scrutiny-offerings",
+            "lent-i",
+            "lent-ii",
+            "lazarus-preface",
+            "canon",
+            "prayer-ii",
+            "prayer-iii",
+            "communion",
+            "lazarus-communion",
+            "scrutiny-communion",
+            "after-communion",
+            "scrutiny-after-communion",
+            "people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b",
+      "element_keys": [
+        "station",
+        "entrance",
+        "scrutiny-entrance",
+        "collect",
+        "scrutiny-collect",
+        "first-reading",
+        "first-reading-a",
+        "psalm",
+        "response",
+        "psalm-a",
+        "response-a",
+        "second-reading",
+        "second-reading-a",
+        "acclamation",
+        "acclamation-a",
+        "gospel",
+        "gospel-long",
+        "gospel-short",
+        "invitation",
+        "intercessions",
+        "exorcism",
+        "dismissal",
+        "offerings",
+        "scrutiny-offerings",
+        "lent-i",
+        "lent-ii",
+        "lazarus-preface",
+        "canon",
+        "prayer-ii",
+        "prayer-iii",
+        "communion",
+        "lazarus-communion",
+        "scrutiny-communion",
+        "after-communion",
+        "scrutiny-after-communion",
+        "people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "station",
+            "entrance",
+            "scrutiny-entrance",
+            "collect",
+            "scrutiny-collect",
+            "first-reading",
+            "first-reading-a",
+            "psalm",
+            "response",
+            "psalm-a",
+            "response-a",
+            "second-reading",
+            "second-reading-a",
+            "acclamation",
+            "acclamation-a",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "invitation",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "scrutiny-offerings",
+            "lent-i",
+            "lent-ii",
+            "lazarus-preface",
+            "canon",
+            "prayer-ii",
+            "prayer-iii",
+            "communion",
+            "lazarus-communion",
+            "scrutiny-communion",
+            "after-communion",
+            "scrutiny-after-communion",
+            "people"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The Son who was heard and still suffered"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Irenaeus of Lyons"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gathering"
+          ],
+          "element_keys": [
+            "station",
+            "entrance",
+            "scrutiny-entrance",
+            "collect",
+            "scrutiny-collect",
+            "first-reading",
+            "first-reading-a",
+            "psalm",
+            "response",
+            "psalm-a",
+            "response-a",
+            "second-reading",
+            "second-reading-a",
+            "acclamation",
+            "acclamation-a",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "invitation",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "scrutiny-offerings",
+            "lent-i",
+            "lent-ii",
+            "lazarus-preface",
+            "canon",
+            "prayer-ii",
+            "prayer-iii",
+            "communion",
+            "lazarus-communion",
+            "scrutiny-communion",
+            "after-communion",
+            "scrutiny-after-communion",
+            "people"
+          ],
+          "key": "gathering",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How one grain becomes a people"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/homily.tex": "79a40aaba4be027ce0722326bd4458bc0683f142b4ed055fa8b1ad488bcc556d",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/research/interpretations.md": "fa54a56120a82f54022a4f89a95b4110ab34d1975f3a8e42446f2406be3f6da1",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "1d8fbbab8f2d0be6fcd68e705f5b71c19bfaf1883e690a8266318bb02210e2ac",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/homily-90-notes.tex": "47656e43fc3443e068b37b376f0440ba5d9977c048c0c7460d3474794afa50e6"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "4e6e8b7aed71795b",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The tears of Jesus passes for Lectionary 35 after comparison with both studies, Lent I\u2013IV, Challoner, the Latin Missal (255\u2013256), Augustine on John LI\u2013LII, Chrysostom on John LXVI and Hebrews VIII.3, and Thomas on Hebrews 5 and John 12. The promise followed by distress in John 12:26\u201327 earns the bedside invitation at line 53, and the 1,367 words yield an estimated 10:56 at 125 wpm without a timed delivery or full U.S. print collation."
+}

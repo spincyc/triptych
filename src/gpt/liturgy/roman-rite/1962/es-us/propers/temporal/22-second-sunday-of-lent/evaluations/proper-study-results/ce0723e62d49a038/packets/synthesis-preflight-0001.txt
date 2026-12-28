@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: ce0723e62d49a038
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-21","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/concise/10-commentary.tex:38, \u00abEntre las razones de san Jer\u00f3nimo que recoge santo Tom\u00e1s\u2026\u00bb","problem":"Las dos razones que se exponen s\u00ed son de san Jer\u00f3nimo. \u00abEntre las razones de san Jer\u00f3nimo\u00bb sugiere que tambi\u00e9n proceden de \u00e9l otras de las que se leen en la respuesta de santo Tom\u00e1s.","required_result":"Al volver a derivar la s\u00edntesis, precisar el alcance de la atribuci\u00f3n. Puede decirse \u00abSanto Tom\u00e1s recoge dos razones de san Jer\u00f3nimo que ata\u00f1en a quien oye la noticia\u00bb o \u00abAl explicar la orden de callar, santo Tom\u00e1s recuerda dos peligros que san Jer\u00f3nimo vio para los oyentes\u00bb.","severity":"advisory"},{"id":"SYN-003","location":"sections/concise/10-commentary.tex:72 y sections/concise/90-apparatus.tex:21","problem":"La referencia a las p\u00e1ginas 220-221 incluye la explicaci\u00f3n del vers\u00edculo 3 del Sal 105 (106), pero en la edici\u00f3n de Viv\u00e8s de 1874 el comentario entero de ese vers\u00edculo figura en la p. 221 (p\u00e1gina 224 del PDF). La p. 220 contiene el t\u00edtulo y el comienzo del comentario al vers\u00edculo 1, que s\u00ed usa el estudio largo.","required_result":"En la nota de la s\u00edntesis puede precisarse \u00abSal 105 (106), v. 3, p. 221\u00bb y en Referencias \u00abSal 105 (106), final del comentario al v. 3, p. 221\u00bb. Conservar la p. 317 para el Sal 118 (119).","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

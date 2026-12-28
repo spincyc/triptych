@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: ce0723e62d49a038
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-21","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-PS24-001","location":"research/scope.md:34 and research/interpretations.md:19","problem":"The statement about waiting and apparent forgetfulness cites Augustine on Sal 24, \u00a7\u00a76-7. The waiting occurs in \u00a75, the supposition of divine forgetfulness in \u00a76, and the plea concerning youthful sins in \u00a77. Aquinas on Sal 24 n. 5 explicitly relates delay to apparent forgetfulness.","required_result":"Cite Augustine \u00a7\u00a75-6 for the two observations and identify the connection as the study\u2019s inference or credit Aquinas n. 5 for the explicit link. The existing Spanish binding already covers \u00a75.","severity":"advisory"},{"id":"RES-SEARCH-001","location":"research/scope.md:43,47","problem":"The named Ciudad Nueva preview and Garrido Bona\u00f1o selection are traceable. The additional next-chapter homilies and liturgical extracts are unnamed, so the record leaves it unclear whether they were search leads or inspected texts. For Leo, the reason given concerns the whole argument, although the planned quotations are three short passages.","required_result":"Name the leads briefly, distinguish search results from inspected witnesses and state whether any identified Spanish version covers the intended clauses in Leo \u00a7\u00a73 and 5. Bind any further text actually inspected. A documented gap allows direct use of the registered originals.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

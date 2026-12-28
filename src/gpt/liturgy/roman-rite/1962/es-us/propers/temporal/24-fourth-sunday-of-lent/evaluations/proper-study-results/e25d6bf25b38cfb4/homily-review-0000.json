@@ -1,0 +1,213 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-homilia.tex, l\u00edneas 15 y 19",
+      "problem": "\u00abHan recibido el alivio\u00bb recoge el momento de la aclamaci\u00f3n, pero deja casi inaudible el reproche de Cris\u00f3stomo al apetito que influye en su juicio (homil\u00eda XLII sobre Jn 6, 14-15). La compasi\u00f3n por quien necesita pan en la l\u00ednea 19 es leg\u00edtima y la l\u00ednea 21 ya explica el intento de imponerse a Jes\u00fas.",
+      "required_result": "Para que se distingan mejor las dos voces, en la l\u00ednea 15 se podr\u00eda decir \u00abCris\u00f3stomo les reprocha que solo despu\u00e9s de comer hasta saciarse aclamen como Profeta a quien ya hab\u00edan visto curar a los enfermos\u00bb. En la l\u00ednea 19 se podr\u00eda precisar qu\u00e9 deseo comprende el predicador con \u00abSi alguna vez han tenido ustedes que pedirle al Se\u00f1or el pan de ma\u00f1ana sin saber de d\u00f3nde va a venir, comprender\u00e1n cu\u00e1nto deseaba aquella gente tener asegurado el sustento\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homilia.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-nota.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml",
+            "propers/verified.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/homily.tex": "041564fd8e640572b3b88acca2d070436341042efbf15bde81584f89bb2690f0",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/propers/verified.md": "04e8e4c2219829a6e47aa536ec0570f5f0848aeee42858a906e0adaf82838cad",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/interpretations.md": "7d6a0a44015b77a7d7d7cbb5e9161c9b3c63e1b71fbbe5b6d7c5ef0582d9a629",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/renderings.toml": "c1f1c037de6ab57c3ef8fba2c790401814c8b1678e84bc981e770aa1b08a7cd3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/scope.md": "4f2d9aca9aa078ca10d2417f6f9e8fd448179cf14fc8864a58476cd9c216c155",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/research/source-bindings.toml": "030ce6f28da05db6fe3d31663295ffce31524d2807d6ffd4820d3a53055a7bc3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/homily/10-homilia.tex": "0563cb602004a587e426f5b5d7e167e340f7d03ed442a9cd750f37780288910e",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/sections/homily/90-nota.tex": "7e551d5cbe70fb41992b361ba31ea30439d3e5a7441c260a048ad918f8001482"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "e25d6bf25b38cfb4",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo \u00abEl primero en dar gracias\u00bb tras leerla de corrido, comparar su invitaci\u00f3n con las de los tres domingos anteriores y cotejar la segunda interpretaci\u00f3n, la nota, el Misal de 1962 (pp. 104-106 y 286), Torres Amat (en particular Jn 6, 12, tomo IV, col. 139), Cris\u00f3stomo sobre Juan XLII y Agust\u00edn, tratado 25, 1-3. En las l\u00edneas 21-33, Jes\u00fas reh\u00fasa que lo hagan rey por la fuerza y se entrega libremente, y G\u00e1l 4, 31 y 5, 13 explican por qu\u00e9 podemos volver a llevar la comida aun sin recibir las gracias, una aplicaci\u00f3n propia que el Prefacio lleva al examen de conciencia (1441 palabras, unos 10 minutos y 40 segundos a 135 por minuto, sin cronometrar una predicaci\u00f3n ni revisar la presentaci\u00f3n web o impresa)."
+}

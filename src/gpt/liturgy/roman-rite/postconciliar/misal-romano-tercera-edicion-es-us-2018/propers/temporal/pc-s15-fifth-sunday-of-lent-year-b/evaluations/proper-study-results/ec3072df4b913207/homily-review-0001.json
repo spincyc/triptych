@@ -1,0 +1,301 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily-10-spoken.tex:25, dos primeras frases",
+      "problem": "\u00abLa carta dice algo sorprendente\u00bb anuncia al oyente c\u00f3mo recibir el pasaje y obliga a repetir \u00abDice\u00bb enseguida. Es un caso aislado. La dificultad se entiende al o\u00edr que el Hijo aprendi\u00f3 a obedecer.",
+      "required_result": "Conservar el orden de las dos referencias a la obediencia y dejar que el oyente perciba la dificultad. Las dos frases pueden decirse de una vez con \u00abAntes de hablarnos de nuestra obediencia, la carta dice que el Hijo de Dios aprendi\u00f3 a obedecer\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "station",
+            "entrance",
+            "scrutiny-entrance",
+            "collect",
+            "scrutiny-collect",
+            "first-reading",
+            "first-reading-a",
+            "psalm",
+            "response",
+            "psalm-a",
+            "response-a",
+            "second-reading",
+            "second-reading-a",
+            "acclamation",
+            "acclamation-a",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "invitation",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "scrutiny-offerings",
+            "lent-i",
+            "lent-ii",
+            "lazarus-preface",
+            "canon",
+            "prayer-ii",
+            "prayer-iii",
+            "communion",
+            "lazarus-communion",
+            "scrutiny-communion",
+            "after-communion",
+            "scrutiny-after-communion",
+            "people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b",
+      "element_keys": [
+        "station",
+        "entrance",
+        "scrutiny-entrance",
+        "collect",
+        "scrutiny-collect",
+        "first-reading",
+        "first-reading-a",
+        "psalm",
+        "response",
+        "psalm-a",
+        "response-a",
+        "second-reading",
+        "second-reading-a",
+        "acclamation",
+        "acclamation-a",
+        "gospel",
+        "gospel-long",
+        "gospel-short",
+        "invitation",
+        "intercessions",
+        "exorcism",
+        "dismissal",
+        "offerings",
+        "scrutiny-offerings",
+        "lent-i",
+        "lent-ii",
+        "lazarus-preface",
+        "canon",
+        "prayer-ii",
+        "prayer-iii",
+        "communion",
+        "lazarus-communion",
+        "scrutiny-communion",
+        "after-communion",
+        "scrutiny-after-communion",
+        "people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "obedience"
+          ],
+          "element_keys": [
+            "station",
+            "entrance",
+            "scrutiny-entrance",
+            "collect",
+            "scrutiny-collect",
+            "first-reading",
+            "first-reading-a",
+            "psalm",
+            "response",
+            "psalm-a",
+            "response-a",
+            "second-reading",
+            "second-reading-a",
+            "acclamation",
+            "acclamation-a",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "invitation",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "scrutiny-offerings",
+            "lent-i",
+            "lent-ii",
+            "lazarus-preface",
+            "canon",
+            "prayer-ii",
+            "prayer-iii",
+            "communion",
+            "lazarus-communion",
+            "scrutiny-communion",
+            "after-communion",
+            "scrutiny-after-communion",
+            "people"
+          ],
+          "key": "obedience",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "El Hijo aprende lo que cuesta obedecer"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome",
+            "Irenaeus of Lyons"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gathering"
+          ],
+          "element_keys": [
+            "station",
+            "entrance",
+            "scrutiny-entrance",
+            "collect",
+            "scrutiny-collect",
+            "first-reading",
+            "first-reading-a",
+            "psalm",
+            "response",
+            "psalm-a",
+            "response-a",
+            "second-reading",
+            "second-reading-a",
+            "acclamation",
+            "acclamation-a",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "invitation",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "scrutiny-offerings",
+            "lent-i",
+            "lent-ii",
+            "lazarus-preface",
+            "canon",
+            "prayer-ii",
+            "prayer-iii",
+            "communion",
+            "lazarus-communion",
+            "scrutiny-communion",
+            "after-communion",
+            "scrutiny-after-communion",
+            "people"
+          ],
+          "key": "gathering",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Los que piden ver a Jes\u00fas y el fruto del grano"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/homily.tex": "838124d1fdb7c2137ac0089fdb020698a49082815ea62de2c1908827f0913da3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/research/interpretations.md": "5e33d42e3a91f540477056bcbbf5c4e550856778bb0a287a997b1e5564bb4fd3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "47bfe6195b055eff7b2fb9e69914e7d2493fe375f4c18bf25c40e92128dbf02d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/sections/homily-90-notes.tex": "ba7dbf70f65a3fac071160750211633e1e50aeff1f9fd615841b1694f10b7990"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "ec3072df4b913207",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s15-fifth-sunday-of-lent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Apruebo \u00abSeguir a Jes\u00fas aun con miedo\u00bb y su nota para el V Domingo de Cuaresma, a\u00f1o B, tras verificar las diez huellas y cotejar el estudio, el n.\u00ba 35 de la USCCB en espa\u00f1ol, los facs\u00edmiles de Torres Amat, Agust\u00edn sobre Juan LII, 1-3, Tom\u00e1s sobre Hb 5 (lecciones 1-2), Jn 12 (lecci\u00f3n 5) y Jr 31 (lecci\u00f3n 10), el Misal latino de 2002, pp. 255-256, y la colecta de Charlotte, p. 6. En las l\u00edneas 25-35 el miedo de Jn 12, 26-27 y la obediencia aprendida en Hb 5, 7-9 explican por qu\u00e9 el encargado ha de presentar \u00e9l mismo las horas aunque le tiemble la voz, aplicaci\u00f3n distinta de las de los domingos I a IV (1425 palabras, 10 min 11 s a 10 min 58 s a 130-140 por minuto, sin cronometraje humano ni cotejo de los libros lit\u00fargicos impresos en espa\u00f1ol)."
+}

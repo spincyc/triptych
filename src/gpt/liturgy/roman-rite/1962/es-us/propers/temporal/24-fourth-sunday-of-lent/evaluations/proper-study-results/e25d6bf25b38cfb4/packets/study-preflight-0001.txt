@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: e25d6bf25b38cfb4
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/24-fourth-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/20-comentario.tex:254-263","problem":"\u00abQuien se acerca a comulgar vive ya de la gracia\u00bb suena a afirmaci\u00f3n sobre todo el que se acerca. La dificultad de la Suma III, cuesti\u00f3n 79, art\u00edculo 1, objeci\u00f3n 1 y respuesta, presupone el caso de quien ya vive en gracia y pregunta qu\u00e9 recibe a\u00fan. La explicaci\u00f3n del crecimiento en la gracia es fiel.","required_result":"Hacer expl\u00edcita la condici\u00f3n al formular la pregunta. \u00abSi quien se acerca a comulgar ya vive en gracia de Dios, \u00bfqu\u00e9 espera recibir?\u00bb Tambi\u00e9n cabe \u00ab\u00bfQu\u00e9 recibe en la Comuni\u00f3n quien ya vive en gracia de Dios?\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

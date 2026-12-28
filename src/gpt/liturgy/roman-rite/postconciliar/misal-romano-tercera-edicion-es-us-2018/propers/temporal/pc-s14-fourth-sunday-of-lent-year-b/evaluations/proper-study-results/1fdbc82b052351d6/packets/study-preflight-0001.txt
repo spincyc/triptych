@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1fdbc82b052351d6
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/40-luz.tex, l\u00ednea 15. San Agust\u00edn, Tratados sobre el Evangelio de san Juan XII, 12.","problem":"La casa en que entra el m\u00e9dico aparece como detalle de la imagen de Agust\u00edn. El pasaje solo dice que el m\u00e9dico viene a curar y que el enfermo se pierde al rechazar sus indicaciones.","required_result":"Prescindir de la casa y evitar reiterar la visita. \u00abAgust\u00edn piensa en el m\u00e9dico que viene a curar al enfermo. Si este se pierde por deso\u00edr sus indicaciones, \u00bfpara qu\u00e9 hab\u00eda venido el m\u00e9dico?\u00bb.","severity":"advisory"},{"id":"STU-006","location":"sections/30-edificar.tex, l\u00ednea 81. RICA 167 B, s\u00faplicas cuarta y sexta.","problem":"La frase sobre quienes han recibido la curaci\u00f3n y pueden comunicar el Evangelio re\u00fane dos s\u00faplicas y deja fuera el motivo de cada una. La cuarta pide que los curados no cedan a la incredulidad. La sexta vincula la comunicaci\u00f3n del Evangelio con la luz que reciben del Esp\u00edritu.","required_result":"Distinguir los dos pasos en la explicaci\u00f3n del auxilio que pide la comunidad para los elegidos. \u00abEn la f\u00f3rmula B pedimos que quienes han recibido la curaci\u00f3n resistan a la incredulidad. M\u00e1s adelante pedimos que, iluminados por el Esp\u00edritu, puedan comunicar a otros el Evangelio\u00bb.","severity":"advisory"},{"id":"STU-007","location":"sections/90-fuentes.tex, l\u00ednea 4. Misal latino, IV Domingo de Cuaresma, r\u00fabrica inicial, e IGMR 305.","problem":"\u00abLas flores en el altar\u00bb podr\u00eda entenderse como permiso para colocarlas sobre la mesa. La r\u00fabrica permite adornar el altar este domingo y la IGMR 305 indica que se dispongan preferentemente a su alrededor.","required_result":"Enunciar la excepci\u00f3n sin sugerir esa colocaci\u00f3n, por ejemplo \u00abEn la Misa dominical pueden usarse el morado o el rosado y los instrumentos musicales. Tambi\u00e9n se puede adornar el altar con flores\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

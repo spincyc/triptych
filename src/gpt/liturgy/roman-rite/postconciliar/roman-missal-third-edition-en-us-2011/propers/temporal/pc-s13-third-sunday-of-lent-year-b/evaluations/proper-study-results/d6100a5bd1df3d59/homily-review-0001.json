@@ -1,0 +1,304 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex:1-3",
+      "problem": "The opening states that some Corinthians claimed Saint Paul for their side in the first sentence, then repeats in the fourth sentence that some claimed to belong to Paul before introducing Paul's question from 1 Corinthians 1:13.",
+      "required_result": "State the Corinthian faction once in the second paragraph so the first paragraph reads without repeating the claim to belong to Paul (for example: 'When a quarrel broke out among the Christians in Corinth, Saint Paul wrote to ask them to stop.').",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-eyes",
+            "entrance-spirit",
+            "ritual-spirit",
+            "ritual-thirst",
+            "collect",
+            "ritual-collect",
+            "exodus-long",
+            "exodus-short",
+            "rock",
+            "law",
+            "peter",
+            "today",
+            "voice",
+            "crucified",
+            "peace",
+            "world",
+            "saviour",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "silence",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "ritual-offerings",
+            "lent-i",
+            "lent-ii",
+            "samaritan",
+            "memento",
+            "hanc-igitur",
+            "remembrance-ii",
+            "remembrance-iii",
+            "birds",
+            "spring",
+            "ritual-spring",
+            "after-communion",
+            "ritual-after",
+            "people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance-eyes",
+        "entrance-spirit",
+        "ritual-spirit",
+        "ritual-thirst",
+        "collect",
+        "ritual-collect",
+        "exodus-long",
+        "exodus-short",
+        "rock",
+        "law",
+        "peter",
+        "today",
+        "voice",
+        "crucified",
+        "peace",
+        "world",
+        "saviour",
+        "gospel",
+        "gospel-long",
+        "gospel-short",
+        "silence",
+        "intercessions",
+        "exorcism",
+        "dismissal",
+        "offerings",
+        "ritual-offerings",
+        "lent-i",
+        "lent-ii",
+        "samaritan",
+        "memento",
+        "hanc-igitur",
+        "remembrance-ii",
+        "remembrance-iii",
+        "birds",
+        "spring",
+        "ritual-spring",
+        "after-communion",
+        "ritual-after",
+        "people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "sign"
+          ],
+          "element_keys": [
+            "entrance-eyes",
+            "entrance-spirit",
+            "ritual-spirit",
+            "ritual-thirst",
+            "collect",
+            "ritual-collect",
+            "exodus-long",
+            "exodus-short",
+            "rock",
+            "law",
+            "peter",
+            "today",
+            "voice",
+            "crucified",
+            "peace",
+            "world",
+            "saviour",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "silence",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "ritual-offerings",
+            "lent-i",
+            "lent-ii",
+            "samaritan",
+            "memento",
+            "hanc-igitur",
+            "remembrance-ii",
+            "remembrance-iii",
+            "birds",
+            "spring",
+            "ritual-spring",
+            "after-communion",
+            "ritual-after",
+            "people"
+          ],
+          "key": "sign",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "The sign Jesus gives in his own body"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Jerome",
+            "Rabanus Maurus"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "trust"
+          ],
+          "element_keys": [
+            "entrance-eyes",
+            "entrance-spirit",
+            "ritual-spirit",
+            "ritual-thirst",
+            "collect",
+            "ritual-collect",
+            "exodus-long",
+            "exodus-short",
+            "rock",
+            "law",
+            "peter",
+            "today",
+            "voice",
+            "crucified",
+            "peace",
+            "world",
+            "saviour",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "silence",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "ritual-offerings",
+            "lent-i",
+            "lent-ii",
+            "samaritan",
+            "memento",
+            "hanc-igitur",
+            "remembrance-ii",
+            "remembrance-iii",
+            "birds",
+            "spring",
+            "ritual-spring",
+            "after-communion",
+            "ritual-after",
+            "people"
+          ],
+          "key": "trust",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "What the people who believe still need"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/homily.tex": "6708316785e4675e4547d0c4c4b347c7eecf9e269bf47112ac042b847b857880",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/research/interpretations.md": "b676b557c2776fa2a7fe3a9dc9ae68162361aa6a0640ea09e5df69d6c726f51b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "1fa7a01acc1aadf4ee9bd3412889b04b73916435e3ab39fbbaac94b3057b899b",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-90-notes.tex": "5e0b19433881878042f6d4c8e53022c6e860b909051bd2b8ddf984aa0a8f41fa"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "d6100a5bd1df3d59",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS for src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/homily.tex (with sections/homily-10-spoken.tex, sections/homily-90-notes.tex, and generation-metadata.tex). Inspected all REVIEW_SCOPE changes (WEB-001 chronology label repair in research/chronology-inputs.toml, research/chronology.toml, research/chronology-annotations.tex, and generated/scriptural-date-location.tex; research/web-artifact.json; research/production-review.md; and the added model-contribution entry in generation-metadata.tex) and confirmed none alter, contradict, or invalidate the homily's exegetical argument, spoken text, or source-and-delivery note. Independently verified the spoken body continuously as speech and exegesis (1,390 whitespace words, 29 paragraphs, 96 sentences averaging 14.5 words with a 26-word maximum, zero TeX markup, estimated 11 minutes 7 seconds at 125 wpm with no timed human rehearsal claimed); it passes the text-substitution test for Year B no. 29 (with either length of Exodus 20) and the four Sunday orations, keeps plain adult-parish Catholic prose free of forbidden homiletic devices, AI jargon, clerical-identity claims, and protected-text reconstruction, and aligns faithfully with the reviewed interpretation (sections/30-sign.tex, research/interpretations.md). Checked primary tracked witnesses directly: Challoner Douay-Rheims (1 Cor 1:10-13, 22-25; John 2:13-25; Ex 20:1-17, matching all three verbatim quotations), St. Augustine Tractates on John X.6 (NPNF I.7, Gibb translation), and St. John Chrysostom Homilies on First Corinthians IV.5 (NPNF I.12, Cornish/Medley revised by Chambers), plus deterministic checks (tools/tpt check-content-preflight --edition homily, tools/tpt check-proper-components --phase content --edition homily, tools/tpt document-types refresh --check, and scripts/_proper_study.py check --phase content --edition homily --mode source). Meaningful limits: restricted witnesses not retained in Git (Corpus Thomisticum Latin for Aquinas on John 2, lect. 3 and 1 Cor 1, lect. 3; Latin Missale Romanum 2002 pp. 227 and 229; USCCB Lectionary no. 29 HTML; and unexamined printed U.S. altar and Lectionary volumes) were checked through the reviewed leaf and Sunday-owner audit records rather than re-fetched, and delivery length remains a written estimate. No blocking defects remain; standing advisory HOM-001 is retained on the unchanged opening lines."
+}

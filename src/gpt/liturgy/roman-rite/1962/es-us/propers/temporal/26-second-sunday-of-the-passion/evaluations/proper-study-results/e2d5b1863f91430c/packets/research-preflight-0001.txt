@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: e2d5b1863f91430c
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-LOCUS-001","location":"research/interpretations.md line 11, research/scope.md lines 39 and 295, research/source-bindings.toml lines 503\u2013506 and research/source-dispositions.toml lines 774\u2013784","problem":"The account of Aquinas on Matthew 21 places \u00abdispone de lo ajeno\u00bb inside a paragraph attributed to verses 5\u20139. His explanation of the owners releasing the animals occurs under verse 3, where he describes Christ changing their hearts. Verse 5 explains whom the King benefits, and verse 7 explains the garments.","required_result":"Identify the connection with the borrowed animals as the study\u2019s inference, or verify and include verse 3 in the stated scope and disposition. A tighter rendering of the verified point would be \u00abPara Tom\u00e1s, el Rey viene para bien de la hija de Sion. El tirano busca su propio provecho\u00bb.","severity":"advisory"},{"id":"RES-ES-001","location":"research/interpretations.md lines 1, 81, 83, 86, 88 and 91","problem":"The internal proposals repeatedly call the two arguments \u00ablecturas\u00bb. In published Spanish, \u00abla primera lectura\u00bb and \u00abla segunda lectura\u00bb would suggest appointed biblical readings.","required_result":"Keep the distinction clear when drafting. Possible revisions include \u00abDos interpretaciones del Domingo de Ramos\u00bb at line 1 and \u00abLa primera interpretaci\u00f3n pregunta a qui\u00e9n beneficia la llegada. La segunda descubre una petici\u00f3n dentro de la fiesta\u00bb at line 83.","severity":"advisory"},{"id":"RES-RECEPTION-002","location":"research/interpretations.md line 7, research/scope.md lines 48 and 298 and research/source-bindings.toml lines 511\u2013514","problem":"The Matthew 27 commentary is bounded to verses 46\u201355. The same lesson, Aquinas [87410], offers a direct test of the opening argument just before that span. On verse 40 he invokes Philippians 2:8. On verse 42 he distinguishes temporal from eternal salvation and explains why the King ascends by the cross.","required_result":"Consider checking and recording the earlier section separately to strengthen the first proposal. Keep the current bounds if the opening remains the study\u2019s own synthesis.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

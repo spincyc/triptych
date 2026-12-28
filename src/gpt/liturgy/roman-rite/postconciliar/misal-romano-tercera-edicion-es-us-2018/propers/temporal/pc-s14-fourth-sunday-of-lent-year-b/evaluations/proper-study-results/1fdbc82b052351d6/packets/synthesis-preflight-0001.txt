@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1fdbc82b052351d6
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-CLA-001","location":"sections/sintesis-04-temas.tex:14","problem":"\u00abEn la \u00faltima\u00bb ha perdido su antecedente al abreviar el comentario. La \u00fanica expresi\u00f3n femenina inmediatamente anterior es \u00abla versi\u00f3n mexicana\u00bb. Queda borroso el cambio entre la respuesta al Se\u00f1or y la estrofa dirigida a Jerusal\u00e9n.","required_result":"Nombrar las dos intervenciones. Por ejemplo, \u00abEn la respuesta del salmo mexicano le decimos al Se\u00f1or que nos alegra recordarlo, aun despu\u00e9s de cantar nuestro llanto. En la \u00faltima estrofa, el cantor se dirige a Jerusal\u00e9n y acepta perder la voz si la olvida\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

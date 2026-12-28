@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 346f44981d8d4b52
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/40-light.tex line 5, compared with sections/01-map.tex line 5 and sections/10-texts.tex line 168","problem":"The opening quotation of John 3:21 uses 'doeth' as in Gibb's translation of Augustine XII.13. The study's notice identifies Challoner as the source of biblical quotations, and its own John 3:21 has 'doth'. The adjacent footnote cites both works without indicating whose wording opens the paragraph.","required_result":"Use Challoner's 'doth' in the opening quotation, or introduce it as the verse in Gibb's translation of Augustine. The later direct quotation from Gibb at line 9 is exact.","severity":"advisory"},{"id":"STU-005","location":"sections/20-treatment.tex line 11, final sentence","problem":"The stational rubric in the Latin Missal, Lent no. 1, p. 196, specifies veneration and possible incensation of the altar, then the omissions and the Collect of Mass. It does not specify that the priest stands at the altar for that Collect. The prose turns the sequence into a place of recitation.","required_result":"State the sequence without fixing a place. For example, after the procession and the veneration of the altar, the priest still says the Sunday Collect.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

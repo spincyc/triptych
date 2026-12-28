@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: c6286bdee089138e
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-21","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/source-bindings.toml, lines 37\u201343 and 69\u201375, and research/source-dispositions.toml, missale-typical and icel-antiphons","problem":"The shared verified formulary gives exact locations for the supplementary choices, including the heart and spirit variant in conditional sprinkling. The local records list ICEL p. 23 only and refer generally to the Latin Order and appendices. The shared record preserves the evidence, but the local lists alone cannot identify which of these passages were checked directly.","required_result":"Distinguish direct local inspections from reliance on the shared owner. Where directly checked, align the loci in both records with ICEL pp. iv\u2013v and 232, Order of Mass 19 (Latin PDF p. 308), the rubric before Reconciliation I (p. 390), Appendix II 1\u20136 (pp. 777\u2013781) and Appendix V 5\u20136 (pp. 787\u2013788). Refresh affected binding digests.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

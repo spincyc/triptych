@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 30fc2257f40b0fbd
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-02-21","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-ALCANCE-004","location":"sections/20-comentario.tex:25,53\u201355,67","problem":"En tres transiciones el lector tiene que suplir el pasaje de referencia. La prueba de Abrah\u00e1n abre Gn 22, no el libro del G\u00e9nesis. El lavandero est\u00e1 en el Marcos de Torres Amat y en el comentario de Jer\u00f3nimo, mientras que la p\u00e1gina espa\u00f1ola del domingo expresa el l\u00edmite humano sin nombrar ese oficio. La frase \u00absin o\u00edr antes la propuesta de Pedro\u00bb se entiende dentro de la ant\u00edfona, pero la asamblea ya oy\u00f3 esa propuesta en el Evangelio.","required_result":"Precisar el punto de partida en cada caso. \u00abDesde el comienzo de Gn 22 sabemos que Dios pone a prueba a Abrah\u00e1n\u00bb. \u00abEn la versi\u00f3n de Marcos que leemos en Torres Amat, ni el mejor lavandero conseguir\u00eda semejante blancura\u00bb. \u00abEn el Evangelio o\u00edmos la propuesta de Pedro antes de que hablara el Padre. La ant\u00edfona de la Comuni\u00f3n recoge solo las palabras del Padre\u00bb.","severity":"advisory"},{"id":"STU-RUBRICA-005","location":"sections/90-fuentes.tex:13","problem":"La frase \u00abcuando se celebran los escrutinios\u00bb puede hacer depender de esa celebraci\u00f3n la opci\u00f3n de proclamar las lecturas del a\u00f1o A. El n.\u00ba 97 de la introducci\u00f3n del Ordo lectionum Missae admite esa opci\u00f3n en los a\u00f1os B y C y destaca su conveniencia cuando hay catec\u00famenos. El expediente distingue esa opci\u00f3n de las Misas rituales de los escrutinios. La conclusi\u00f3n sobre el II Domingo es correcta.","required_result":"Separar las dos disposiciones. \u00abEn los domingos III, IV y V de Cuaresma se pueden proclamar las lecturas del a\u00f1o A tambi\u00e9n en los a\u00f1os B y C. Las Misas de los escrutinios tienen sus propias disposiciones. Ninguna de esas normas afecta al II Domingo\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

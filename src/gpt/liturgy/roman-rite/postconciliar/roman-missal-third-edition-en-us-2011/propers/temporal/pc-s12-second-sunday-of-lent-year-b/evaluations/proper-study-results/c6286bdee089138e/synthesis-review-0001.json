@@ -1,0 +1,318 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "accepted_because": "The sentence accurately reports what Bellarmine says in the very passage the expansive study uses, marks the attribution to Augustine as indirect, and adds no independent appeal to Augustine. Removing the credit would trade a true, more precise attribution for a less informative one.",
+      "id": "SYN-001",
+      "location": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-04-themes.tex:8 (compared with sections/20-treatment.tex:9)",
+      "problem": "The concise thematic opening states that St. Robert Bellarmine credits St. Augustine with the distinction between servile and holy fear, whereas the expansive study introduces the same distinction under Bellarmine alone. Direct inspection of O'Sullivan's Bellarmine on Psalm 26:8-9 (line 941) confirms that Bellarmine explicitly attributes this distinction to Augustine, while the cited condensed NPNF Augustine on Psalm 27 \u00a7\u00a78-9 does not spell it out.",
+      "required_result": "For strict verbal alignment with the expansive study, introduce the example with 'St. Robert Bellarmine distinguishes two kinds of fear.'",
+      "severity": "accepted"
+    },
+    {
+      "id": "SYN-002",
+      "location": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex:5",
+      "problem": "After derive-synthesis 1 modified sections/synthesis-05-commentary.tex to align with the repaired canonical study, generation-metadata.tex records only the author-study 1 repair of WEB-001 and WEB-002 in the canonical study and does not record the derive-synthesis 1 concise-study alignment contribution (or a separate model contribution entry if another model or runtime performed derive-synthesis 1).",
+      "required_result": "Update generation-metadata.tex to reflect the actual model contribution for the derive-synthesis 1 alignment of sections/synthesis-05-commentary.tex (appending a separate entry if model, qualifiers, or runtime differed, or noting the synthesis alignment on the matching contribution).",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-003",
+      "location": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/production-review.md:156-158",
+      "problem": "The derive-synthesis 1 entry records the citation and attribution alignment cleanly but omits the updated substantive word count of the concise study (now 3,396 substantive words: 720 in sections/synthesis-04-themes.tex and 2,676 in sections/synthesis-05-commentary.tex, up from 3,375 in derive-synthesis 0).",
+      "required_result": "Record the updated concise-study substantive word count (3,396 words: 720 in thematic pages and 2,676 in developed commentary) in the derive-synthesis 1 section of research/production-review.md.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/synthesis-01-inventory.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/synthesis-02-overview.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-chronology",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/synthesis-04-themes.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/synthesis-05-commentary.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/synthesis-90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance-face",
+        "entrance-mercy",
+        "collect",
+        "first-reading",
+        "psalm-response",
+        "psalm-stanzas",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gift"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "How the Father keeps his promise"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Thomas Aquinas",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "listening"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Why the disciples must come down"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generated/scriptural-date-location-page.tex": "2cce51b60288661caa74b6f7c9ac099daa2ea1e3011269186b09c8669d81dec0",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-annotations.tex": "5f6b31c2db97e4adebf1c1f98e94b9f66a9c579dbcccfc4f9a085d8cb0999b99",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-table.tex": "af25529e05bca1f0a1dc267eb13d2d4497a9dff3ff7b7459efe4b2e74d5c6466",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/interpretations.md": "e2764b0f748a4e8921bd762d8b5eab9592d14e0393585cf4fac04b70815fa2c4",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-01-inventory.tex": "e63dd5630466bf291f4e9a531224c4e21753dca07a5eaa0a171356f5287ee73f",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-02-overview.tex": "5cdc4578e5cb85862c3912ec689de6c60e170ccff09f95c895b9e3554c32d575",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-04-themes.tex": "617a95772aa7e89362437121d4869789940701a66b41dbbaf3258d67ce787d58",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-05-commentary.tex": "6812fdffe10382eb67471862207a089d60920fdbda1ea61b733e48e03b0c2722",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/synthesis-90-apparatus.tex": "e3487d2cdd6510ef2f6577e396aa11dbf2b83b08b05d4f5549a07a3d09a54ed5",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/synthesis.tex": "c8bf2c77254c8aaba34e1ece32d4752030dadef5ed9ce889f258eea7a5da64b7"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c6286bdee089138e",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Independent cold review of the concise study (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/synthesis.tex and its six components) passes with no blocking findings. The revision in sections/synthesis-05-commentary.tex cleanly aligns with the repaired expansive study (sections/30-gift.tex and sections/40-listening.tex) and exact bound witnesses: Augustine (The City of God XVI.32, Dods vol. II, lines 5884-5896) is accurately credited with reconciling Genesis 21:12-13 through Romans 9:7-8, John Chrysostom (Homilies on Hebrews 25.1-3, NPNF I vol. 14, lines 45952-46057) is accurately credited with the 'only-begotten'/Ishmael question and Abraham's faith against despair, and Thomas Aquinas (Summa theologiae III, q. 45, a. 4, English Dominicans Gutenberg tertia, lines 22693-22740) is accurately cited as main reply and replies to objections 3 and 4 (removing the erroneous reply to objection 2). Standalone reading recovers both interpretations' distinct answers interleaved across six cross-proper questions without theatrical conflict or new source-dependent claims, deepens patristic and Thomistic reasoning beyond the two thematic pages (720 + 2,676 = 3,396 substantive words), preserves omissions and rights limits, and satisfies plain Catholic register throughout. All mechanical synthesis gates pass (document-types refresh --check, check-generation-metadata, check-content-preflight --edition synthesis, check-proper-components --phase content --edition synthesis, check-web-edition, and isolated synthesis Markdown conversion). Direct lookup on the rendered Scriptural Date and Location table confirms usability: for example, First reading (Gen. 22:1-2,9a,10-13,15-18) pairs episode and 1598 Clementine Vulgate attestation directly with A.D. 1598; Gospel (Douay Mark 9:1b-9, U.S. Mark 9:2-10) separates narrated event (Date unresolved) from composition (Rome traditionally, Proposals span A.D. 38-70); Second reading (Rom. 8:31b-34) distinguishes writer location (Corinth or Cenchreae) from recipients (Rome) paired with Proposals span c. A.D. 57-58; and all psalm rows display explicit Hebrew/Vulgate numbering. Meaningful limits: no print PDF was requested or exported (so physical page-break verification was not performed), and restricted witnesses without locally retained bytes (including Corpus Thomisticum Super Romanos HTML, FDLC reflections, and the 2002/2008/2011 Missal texts) were checked against the reviewed research records and bindings rather than fresh external fetches. Prior accepted finding SYN-001 is retained after re-verifying O'Sullivan's Bellarmine on Psalm 26:8-9 (line 941); two minor audit-record advisories (SYN-002, SYN-003) are noted."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: c09f4ccd48ec78ec
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/26-second-sunday-of-the-passion
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-005","location":"sections/concise/10-commentary.tex:368\u2013375, closing footnote.","problem":"The closing comparison concerns what Jesus told two disciples to fetch. The note correctly cites Missal no. 856, but the additional reference to Matthew 21:9 points to the crowd\u2019s acclamation. The instruction and its execution occur in verses 1\u20137.","required_result":"Cite Matthew 21:1\u20137 in that note alongside the present Matthew 26:38\u201342 and Missal references.","severity":"advisory"},{"id":"SYN-006","location":"sections/concise/01-inventory.tex:13 and sections/concise/04-themes.tex:50\u201351.","problem":"The optional song and its subject are clear, but the generic description in both places loses the hymn expressly named in procession rubric 20 on Missal p. 135. The expansive study identifies it at sections/10-appointed-text.tex:383.","required_result":"Identify the named option once, for instance \u201cThe people may sing Christus vincit, acclaiming Christ as victor, or another song in honor of Christ the King.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

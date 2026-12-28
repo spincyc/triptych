@@ -1,0 +1,885 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/chronology-inputs.toml:34\u201343, research/context.md:172\u2013178, research/scope.md:68\u201374 y research/chronology-annotations.tex:108,114",
+      "problem": "La p\u00e1gina de la USCCB en espa\u00f1ol del 21 de febrero, l\u00edneas 677\u2013682, cita Sal 114, 9 para la respuesta y Sal 115, 10 y 15. 16-17. 18-19 para las estrofas. As\u00ed consta tambi\u00e9n en propers/verified.md:24\u201325. Al declarar ambas citas como hebreas, la tabla presenta Sal 116 como referencia principal en las dos filas. La equivalencia y los vers\u00edculos consultados son correctos, pero se invierte la numeraci\u00f3n del testigo que debe conservarse seg\u00fan guidance/scripture-chronology.md \u00a714.1.",
+      "repair_target": "research",
+      "required_result": "Declarar las dos citas en el sistema vulgate. Conservar Psalm 114:9 como respuesta separada sin division y Psalm 115:10,15-19 como estrofas con division = \"clementine-restart\", seg\u00fan la numeraci\u00f3n continua del impreso AI158, columnas 84\u201385. Actualizar la explicaci\u00f3n de la consulta y regenerar la cronolog\u00eda, las anotaciones y la tabla. Comprobar que 116 figure como equivalencia hebrea y que la consulta digital siga abarcando Ps.114.9 y Ps.115.1,6\u201310.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/scope.md:61\u201366 y research/interpretations.md:142, segunda ant\u00edfona de entrada",
+      "problem": "El cotejo se\u00f1ala el cambio de vers\u00edculo y de destinatario en el \u00faltimo ruego. Queda impl\u00edcito otro cambio que afecta al argumento sobre la escucha. La burla contra el salmista procede de Sal 24 (25), 3a y del comentario de Agust\u00edn. En la p\u00e1gina 135 del Misal latino, la asamblea pide que sus enemigos nunca la dominen.",
+      "required_result": "Al explicar la esperanza ante los enemigos, distinguir la burla que teme el salmista del dominio del que pide verse libre la comunidad. Conservar la referencia del Misal al v. 2 y la de la Biblia de estudio al v. 3a.",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/scope.md:327\u2013334, b\u00fasqueda de una traducci\u00f3n de la homil\u00eda XV de Cris\u00f3stomo",
+      "problem": "La nota agrupa como pistas los tomos de Bejarano y L\u00f3pez y la muestra de Ciudad Nueva. No especifica de d\u00f3nde procede el l\u00edmite de la homil\u00eda XII ni si la identificaci\u00f3n del traductor y del \u00edndice procede solo de noticias bibliogr\u00e1ficas. Ninguno de estos materiales aporta texto al argumento.",
+      "required_result": "Precisar qu\u00e9 datos aport\u00f3 la b\u00fasqueda bibliogr\u00e1fica y qu\u00e9 qued\u00f3 sin cotejar. Si se consult\u00f3 directamente alg\u00fan ejemplar, muestra o \u00edndice, identificarlo y registrar el alcance real de esa consulta en los v\u00ednculos y las decisiones de admisi\u00f3n. Para una pista sin inspecci\u00f3n basta explicitar ese l\u00edmite.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "admitted_catena_edges": [
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 21,
+            "first_verse": 12,
+            "last_chapter": 21,
+            "last_verse": 13,
+            "token": "Gen"
+          },
+          {
+            "first_chapter": 9,
+            "first_verse": 7,
+            "last_chapter": 9,
+            "last_verse": 8,
+            "token": "Rom"
+          },
+          {
+            "first_chapter": 11,
+            "first_verse": 17,
+            "last_chapter": 11,
+            "last_verse": 19,
+            "token": "Heb"
+          }
+        ],
+        "basis": "Augustine asks how the promise through Isaac can hold if he dies. He distinguishes descent by promise and by flesh and interprets the figurative recovery of Isaac. The header of the Spanish book credits Jos\u00e9 Cayetano D\u00edaz de Beyral.",
+        "english_versions": [
+          {
+            "basis": "Both selections begin with the trial of Abraham and end with the ram\u2019s horns and Christ\u2019s crown of thorns.",
+            "coverage": "whole",
+            "passage_id": "passage.augustine.de-civitate-dei.dods-1871.16.32"
+          }
+        ],
+        "extent": {
+          "first_chapter": 22,
+          "first_verse": 1,
+          "last_chapter": 22,
+          "last_verse": 13,
+          "token": "Gen"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource.16.32",
+        "passage_translators": [
+          "Jos\u00e9 Cayetano D\u00edaz de Beyral"
+        ],
+        "text_date": 413,
+        "text_date_basis": "The introduction to the 1871 Edinburgh edition, volume I, lines 239\u2013241 of pg45304-body-lf, dates composition to 413\u2013426. The first year orders the work.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "De civitate Dei"
+        },
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "basis": "Augustine explains the angel\u2019s words in light of the name of the place. He reads the oath as confirmation of the promise to the nations. The Book XVI Wikisource header credits Jos\u00e9 Cayetano D\u00edaz de Beyral.",
+        "extent": {
+          "first_chapter": 22,
+          "first_verse": 10,
+          "last_chapter": 22,
+          "last_verse": 18,
+          "token": "Gen"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.augustine.de-civitate-dei.2026-12-15-diaz-de-beyral-spanish-wikisource.16.32-angel-and-oath",
+        "passage_translators": [
+          "Jos\u00e9 Cayetano D\u00edaz de Beyral"
+        ],
+        "text_date": 413,
+        "text_date_basis": "The introduction to the Edinburgh edition of 1871, volume I, lines 239\u2013241 of pg45304-body-lf, dates the work to 413\u2013426. The opening year orders this excerpt.",
+        "work_alias": {
+          "author": "Augustine of Hippo",
+          "work": "De civitate Dei"
+        },
+        "work_id": "work.augustine.de-civitate-dei"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 17,
+            "first_verse": 1,
+            "last_chapter": 17,
+            "last_verse": 2,
+            "token": "Matt"
+          },
+          {
+            "first_chapter": 9,
+            "first_verse": 28,
+            "last_chapter": 9,
+            "last_verse": 29,
+            "token": "Luke"
+          }
+        ],
+        "basis": "Book III. The Transfiguration. Sabbatismus, OEBPS/ch011.xhtml \u00a72\u20138. The paired Latin agrees with the held Latin passage throughout after word normalization.",
+        "composition_date_unestablished": "Bede\u2019s letter to Acca names the earlier Luke exposition but gives no date for the Mark commentary. The reviewed texts do not establish the year.",
+        "english_versions": [
+          {
+            "basis": "The Spanish and English correspond through the same Latin unit at III.Mc.9.1-7. Both complete expressions follow the same exposition from the opening lemma through its conclusion before the next matched lemma. Compared SermonIndex volume 95 against the Latin in Migne PL 92, digital revision 263992.",
+            "coverage": "whole",
+            "passage_id": "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-1-7"
+          }
+        ],
+        "extent": {
+          "first_chapter": 9,
+          "first_verse": 1,
+          "last_chapter": 9,
+          "last_verse": 7,
+          "token": "Mark"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.mark-9-1-7",
+        "work_alias": {
+          "author": "Bede the Venerable",
+          "work": "In Marci evangelium expositio"
+        },
+        "work_id": "work.bede.in-marci-evangelium-expositio"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 9,
+            "first_verse": 10,
+            "last_chapter": 9,
+            "last_verse": 12,
+            "token": "Mark"
+          }
+        ],
+        "basis": "Book III. The descent from the mountain and Elijah. Sabbatismus, OEBPS/ch011.xhtml \u00a79\u201313. The paired Latin agrees with the held Latin passage throughout after word normalization.",
+        "composition_date_unestablished": "Bede\u2019s letter to Acca names the earlier Luke exposition but gives no date for the Mark commentary. The reviewed texts do not establish the year.",
+        "english_versions": [
+          {
+            "basis": "The Spanish and English correspond through the same Latin unit at III.Mc.9.8-12. Both complete expressions follow the same exposition from the opening lemma through its conclusion before the next matched lemma. Compared SermonIndex volume 95 against the Latin in Migne PL 92, digital revision 263992.",
+            "coverage": "whole",
+            "passage_id": "passage.bede.in-marci-evangelium-expositio.2026-sermonindex-ai.mark-9-8-12"
+          }
+        ],
+        "extent": {
+          "first_chapter": 9,
+          "first_verse": 8,
+          "last_chapter": 9,
+          "last_verse": 8,
+          "token": "Mark"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.bede.in-marci-evangelium-expositio.2026-sabbatismus-es.mark-9-8-12",
+        "work_alias": {
+          "author": "Bede the Venerable",
+          "work": "In Marci evangelium expositio"
+        },
+        "work_id": "work.bede.in-marci-evangelium-expositio"
+      },
+      {
+        "basis": "Sabbatismus, ch004.xhtml pair 15 through ch004.xhtml pair 27, Spanish translation of the corresponding Latin unit. Expounds canonical Vulgate Matt 17:1\u20139 (Matthew Book 3, Pericope 3 (Matt 17:1\u20139: The Transfiguration on the Mountain), PL 26:121c\u2013124a; Sophia Scriptura 3.17.1\u20133.17.9). The Transfiguration on the Mountain (9 continuous sections): Jerome reconciles Matthew's \u201cafter six days\u201d with Luke's eight days by counting the intervening days, and reads the ascent apart as a sign of the few chosen; Jerome explains that the Father answers for the Son, the bright cloud replaces Peter's fleshly tents, and the voice teaches that only the Son, not the servants Moses and Elijah, is to receive the tabernacle; concluding as Jesus forbids telling of the transfiguration before the resurrection, lest it seem incredible and the cross then scandalize simple minds. https://sophiascriptura.com/p/jerome-commentarii-matthaeum/3-17-1",
+        "english_versions": [
+          {
+            "basis": "Sophia Scriptura\u2019s paired Latin and English texts for units 3.17.1 through 3.17.9 reproduce the complete linked Latin and English passages after removing formatting and whitespace. The Spanish follows the corresponding Latin paragraphs in Sabbatismus.",
+            "coverage": "whole",
+            "passage_id": "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-3-3"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 1,
+          "last_chapter": 17,
+          "last_verse": 9,
+          "token": "Matt"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.liber-3-3",
+        "work_alias": {
+          "author": "Jerome",
+          "work": "Commentariorum in Matthaeum Libri IV"
+        },
+        "work_id": "work.jerome.commentariorum-in-evangelium-matthaei"
+      },
+      {
+        "basis": "Expounds Rom 8:28\u201339: all things working for good for those who love God, foreknowledge and predestination harmonized with free response, Christ's equality with the Father in intercession, daily martyrdom as victory, and nothing in creation separating believers from the love of Christ. PG 60 (Sophia sections 15.1\u201315.6). https://sophiascriptura.com/fathers/chrysostom-hom-romanos/14-9/#p-15-1",
+        "composition_date_unestablished": "Sophia Scriptura notes a disputed date of ca. 391\u2013400 (placed at Antioch before 398 by some scholars and at Constantinople by others), and neither the existing work record nor this PG 60/Sophia Scriptura edition establishes an exact composition year; no printing or electronic publication date is substituted. https://sophiascriptura.com/fathers/chrysostom-hom-romanos/",
+        "english_versions": [
+          {
+            "basis": "Complete one-to-one CC0 1.0 Claude English translation of Greek sections 15.1\u201315.6 (Homily 15) published by Sophia Scriptura (21 October 2026). https://sophiascriptura.com/fathers/chrysostom-hom-romanos/14-9/#p-15-1",
+            "coverage": "whole",
+            "passage_id": "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-claude.homily-15"
+          }
+        ],
+        "extent": {
+          "first_chapter": 8,
+          "first_verse": 28,
+          "last_chapter": 8,
+          "last_verse": 39,
+          "token": "Rom"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-15",
+        "work_alias": {
+          "author": "John Chrysostom",
+          "work": "Homiliae in epistulam ad Romanos"
+        },
+        "work_id": "work.john-chrysostom.homilies-on-romans"
+      },
+      {
+        "basis": "The close of the explanation compares walking before God in the Hebrew with pleasing the Lord in the Latin. Bellarmine gives examples of a just life.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 114,
+          "first_verse": 9,
+          "last_chapter": 114,
+          "last_verse": 9,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-114-explanation-9",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 114,
+            "first_verse": 9,
+            "last_chapter": 114,
+            "last_verse": 9,
+            "token": "Ps"
+          },
+          {
+            "first_chapter": 4,
+            "first_verse": 13,
+            "last_chapter": 4,
+            "last_verse": 14,
+            "token": "2Cor"
+          }
+        ],
+        "basis": "The opening of the explanation asks how the speaker knows the land of the living in Psalm 114:9. Bellarmine reads Paul\u2019s citation of Psalm 115:1 in 2 Corinthians 4:13\u201314 as teaching bodily resurrection through faith.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 1,
+          "last_chapter": 115,
+          "last_verse": 1,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-1",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "Of several explanations of the verse, Bellarmine prefers the one that contrasts human claims about happiness with the land of the living.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 2,
+          "last_chapter": 115,
+          "last_verse": 2,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-2",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "The opening sentence explains why the hope of entering the land of the living leads the psalmist to ask what he can give in return.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 3,
+          "last_chapter": 115,
+          "last_verse": 3,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-3",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "The closing application relates the cup to suffering and the invocation to the need for divine help. Bellarmine notes the use of the psalm at feasts of martyrs.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 4,
+          "last_chapter": 115,
+          "last_verse": 4,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-4",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "The first two sentences explain the public fulfilment of vows and the precious death of the saints under a single lemma.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 5,
+          "last_chapter": 115,
+          "last_verse": 6,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-5",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "The opening sentence explains the servant\u2019s acknowledgment of his duty in offering himself. The next lemma begins with the breaking of bonds.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 7,
+          "last_chapter": 115,
+          "last_verse": 7,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-6",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "The explanation runs from Dirupisti in the latter part of verse 7 through the sacrifice of praise and invocation of verse 8. Bellarmine contrasts two kinds of service.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 7,
+          "last_chapter": 115,
+          "last_verse": 8,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-7",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "After identifying Jerusalem with the Church, Bellarmine offers a possible further reading of the final two verses. The public thanksgiving of the redeemed takes place in the heavenly city.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 9,
+          "last_chapter": 115,
+          "last_verse": 10,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-explanation-8",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "basis": "Bellarmine follows the Greek division of the two psalms and reads the whole second psalm as thanksgiving for salvation already possessed in hope.",
+        "composition_date_unestablished": "The Viv\u00e8s text gives no date of composition. The 1611 date in the catalogue refers to first publication.",
+        "extent": {
+          "first_chapter": 115,
+          "first_verse": 1,
+          "last_chapter": 115,
+          "last_verse": 10,
+          "token": "Ps"
+        },
+        "numbering": "vulgate",
+        "passage_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-115-title",
+        "work_alias": {
+          "author": "Robert Bellarmine",
+          "work": "Explanatio in Psalmos"
+        },
+        "work_id": "work.robert-bellarmine.commentary-on-the-book-of-psalms"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 16,
+            "first_verse": 21,
+            "last_chapter": 16,
+            "last_verse": 21,
+            "token": "Matt"
+          },
+          {
+            "first_chapter": 16,
+            "first_verse": 24,
+            "last_chapter": 16,
+            "last_verse": 24,
+            "token": "Matt"
+          }
+        ],
+        "basis": "Aquinas explains why Christ showed the disciples his glory after announcing his Passion and calling them to follow him. The archer needs to see the target.",
+        "composition_date_unestablished": "The article and the work record give no year for the composition of this argument.",
+        "english_versions": [
+          {
+            "basis": "Both editions give the complete response at III.45.1.corpus. Aquinas explains why Christ showed the disciples his glory after announcing his Passion and calling them to follow him. The archer needs to see the target. The English repeats \u201cnot only of His soul\u201d where the Latin has the phrase once.",
+            "coverage": "whole",
+            "passage_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-45-1-corpus"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 2,
+          "last_chapter": 17,
+          "last_verse": 2,
+          "token": "Matt"
+        },
+        "no_harvest_alias": "The Thomas Aquinas groups in the harvest do not include the Summa theologiae or Summa theologica.",
+        "numbering": "vulgate",
+        "passage_id": "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-45-1-corpus",
+        "work_id": "work.thomas-aquinas.summa-theologiae"
+      },
+      {
+        "basis": "Aquinas explains the brightness of Christ\u2019s face as a passing manifestation of glory. He compares it with the sun lighting the air.",
+        "composition_date_unestablished": "The article and the work record give no year for the composition of this argument.",
+        "english_versions": [
+          {
+            "basis": "Both editions give the complete response at III.45.2.corpus. Aquinas explains the brightness of Christ\u2019s face as a passing manifestation of glory. He compares it with the sun lighting the air.",
+            "coverage": "whole",
+            "passage_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-45-2-corpus"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 2,
+          "last_chapter": 17,
+          "last_verse": 2,
+          "token": "Matt"
+        },
+        "no_harvest_alias": "The Thomas Aquinas groups in the harvest do not include the Summa theologiae or Summa theologica.",
+        "numbering": "vulgate",
+        "passage_id": "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-45-2-corpus",
+        "work_id": "work.thomas-aquinas.summa-theologiae"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 21,
+            "first_verse": 9,
+            "last_chapter": 21,
+            "last_verse": 9,
+            "token": "Matt"
+          }
+        ],
+        "basis": "Moses and Elias preceded Christ and the three disciples followed him. Aquinas compares them with the two groups who called for salvation as Christ entered Jerusalem.",
+        "composition_date_unestablished": "The article and the work record give no year for the composition of this argument.",
+        "english_versions": [
+          {
+            "basis": "Both editions give the complete response at III.45.3.corpus. Moses and Elias preceded Christ and the three disciples followed him. Aquinas compares them with the two groups who called for salvation as Christ entered Jerusalem.",
+            "coverage": "whole",
+            "passage_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-45-3-corpus"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 1,
+          "last_chapter": 17,
+          "last_verse": 3,
+          "token": "Matt"
+        },
+        "no_harvest_alias": "The Thomas Aquinas groups in the harvest do not include the Summa theologiae or Summa theologica.",
+        "numbering": "vulgate",
+        "passage_id": "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-45-3-corpus",
+        "work_id": "work.thomas-aquinas.summa-theologiae"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 3,
+            "first_verse": 17,
+            "last_chapter": 3,
+            "last_verse": 17,
+            "token": "Matt"
+          }
+        ],
+        "basis": "Aquinas compares the voice of the Father at the baptism and on the mountain. Our adoption resembles the sonship of Christ through grace here and perfectly in glory.",
+        "composition_date_unestablished": "The article and the work record give no year for the composition of this argument.",
+        "english_versions": [
+          {
+            "basis": "Both editions give the complete response at III.45.4.corpus. Aquinas compares the voice of the Father at the baptism and on the mountain. Our adoption resembles the sonship of Christ through grace here and perfectly in glory.",
+            "coverage": "whole",
+            "passage_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-45-4-corpus"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 5,
+          "last_chapter": 17,
+          "last_verse": 5,
+          "token": "Matt"
+        },
+        "no_harvest_alias": "The Thomas Aquinas groups in the harvest do not include the Summa theologiae or Summa theologica.",
+        "numbering": "vulgate",
+        "passage_id": "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-45-4-corpus",
+        "work_id": "work.thomas-aquinas.summa-theologiae"
+      },
+      {
+        "additional_extents": [
+          {
+            "first_chapter": 3,
+            "first_verse": 17,
+            "last_chapter": 3,
+            "last_verse": 17,
+            "token": "Matt"
+          }
+        ],
+        "basis": "Aquinas asks why the command to hear Christ occurs on the mountain and is absent from the Father\u2019s testimony at the baptism. Christ gives grace and promises glory.",
+        "composition_date_unestablished": "The article and the work record give no year for the composition of this argument.",
+        "english_versions": [
+          {
+            "basis": "Both editions give the complete response at III.45.4.reply-3. Aquinas asks why the command to hear Christ occurs on the mountain and is absent from the Father\u2019s testimony at the baptism. Christ gives grace and promises glory.",
+            "coverage": "whole",
+            "passage_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-45-4-reply-3"
+          }
+        ],
+        "extent": {
+          "first_chapter": 17,
+          "first_verse": 5,
+          "last_chapter": 17,
+          "last_verse": 5,
+          "token": "Matt"
+        },
+        "no_harvest_alias": "The Thomas Aquinas groups in the harvest do not include the Summa theologiae or Summa theologica.",
+        "numbering": "vulgate",
+        "passage_id": "passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-45-4-reply-3",
+        "work_id": "work.thomas-aquinas.summa-theologiae"
+      }
+    ],
+    "chronology_cited_sources": [
+      "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef",
+      "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8",
+      "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c",
+      "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text",
+      "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae",
+      "artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09674b-f5a5a8a9",
+      "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2",
+      "edition.catholic-church.vulgata-clementina.ebible-latvuc",
+      "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology",
+      "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo",
+      "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum",
+      "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-catalogue",
+      "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-chronological-index",
+      "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology",
+      "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix",
+      "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+    ],
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+    "files": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md": "f97e7b50e3f7606ed9467bea63f42d75cefaa99b6d0aa367b4659cfd859136b5",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md": "4a3e2835234d2135bd67f268b93a1eb39c4d0c569ab54863179b445996f3a455",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2027.md": "e73d279b8baef3a50b96833943804661fcbd3cf80d2e00bb3ff26f5ed1b0f127",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/instance/manifest.md": "5ad6aba444ad812bf142c85dadc05d17bf034814f0f003ee6f10be426b591ffd",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/propers/verified.md": "8fdddefd557cd646d7ddb6356a904af94ce37e45e6c315e29466faf6eaa78846",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/acquisitions.md": "a6874a83eca365895f7ab75c9a87c009c247344021133158339e6e4be9eed195",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-annotations.tex": "48a5d05dbb33381c15815ef94765eafab4018463e2fb1494d513da15f6f103d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-inputs.toml": "b02b7866ae1d9636ac5bf9fb97f2bd3a91b70b7c20eb979e208d78cb660025e5",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-table.tex": "729dec01c882ddb8c45ff66f821a065a3e71c2d8617d018f493a601b8fad41ae",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology.toml": "305edc7426a2dc201e90bc8aea3ac3ec19f9730b71f484f671d4635612098b8f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/context.md": "69a3154c2384d402cf50d98f2dd7800795f2e0b7d3062b951aa5631b83bba3e8",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/interpretations.md": "a69b67aeaea97e1cac862cbd3781c3233e8d005b27afacc0d77dd67694c0ee5c",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/renderings.toml": "addf55821a1758c19df6a06a6645923f4652ba15332d62b4314fecc3a53bb82b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/review-dependencies.toml": "0e5604bb3c3bdbf83194bce1e46cef1f842e128ad8194458f19d4b009c3b690f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/scope.md": "7514acd849cd3d1e6e3d3f8ee99d97759ebc14ea900057f12bdbca18c28145b9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/source-bindings.toml": "c90873f01a96d32a683c6c6f579372ed265af22e5e18f44ed65adbb65433a86d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/source-dispositions.toml": "96c27f71ac7cdf9f7b684f78858d21efa08d08931d97bf04a7a820010f3d070b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s12-second-sunday-of-lent/propers/verified.md": "f94237ee9d81072f5828eb52f31668a70fa3af70e2c2cb9e7ccf58c1e2971c79",
+      "src/sources/bibles/clementine-vulgate/chapters/Gen/22.json": "d1fdcc20155ce35f3ed2bee61e8ce0086b12bdad8a9dffb4b4ebe4fc3f569082",
+      "src/sources/bibles/clementine-vulgate/chapters/Mark/9.json": "ca7d88ce494a925a7cbca2f883c62a6a69aee540eb448be64d14defbb38e06bf",
+      "src/sources/bibles/clementine-vulgate/chapters/Matt/17.json": "e326142246e91cc98b17520097d065da333532ba974ec9d6198df5148b1c9e7d",
+      "src/sources/bibles/clementine-vulgate/chapters/Ps/114.json": "6546585247d48e307bed9533d101bfbc17eab3c5de39285cf8f6650354acb92e",
+      "src/sources/bibles/clementine-vulgate/chapters/Ps/115.json": "3e24e7a12a9aad21cb20ab3bd6c731feec5f04ccc993ee979eb0c9ce327bba18",
+      "src/sources/bibles/clementine-vulgate/chapters/Ps/24.json": "6b500e3341223ab6a3ed7f61f6942a54b375d6755fe3506fbad6f0170b3d9a6f",
+      "src/sources/bibles/clementine-vulgate/chapters/Ps/26.json": "be5d13cc52961019d126c318b77fab6d227be748f27e9526dc7405729edccafd",
+      "src/sources/bibles/clementine-vulgate/chapters/Rom/8.json": "b508e05ec4c7515488282a4f7acbc2db26c7aa4b31ca07ab4b2134b836bf1b0a",
+      "src/sources/bibles/douay-rheims/chapters/2Kings/5.json": "5f0d30b4b18289ef76cc55097fb25a72963748d8be367fa4967b6efa722fda9e",
+      "src/sources/bibles/douay-rheims/chapters/Gen/22.json": "b725b17334e62fa3af4167f8e5bbaa017a92a9fd07fd3fcfe5b3db656df3dc02",
+      "src/sources/bibles/douay-rheims/chapters/Mark/9.json": "1ea10fcbff07b30335529a993700a5a673295ef56ee75b0e620b3ec6473f3225",
+      "src/sources/bibles/douay-rheims/chapters/Matt/17.json": "daaeb99bc8851bb0cf770db2f5747aba5f7c06f4d656b4db73ca9e472292061b",
+      "src/sources/bibles/douay-rheims/chapters/Ps/114.json": "efa3b9136c192420fc8399124dbe2262461be00ac2e1d274b4a87e8843a05401",
+      "src/sources/bibles/douay-rheims/chapters/Ps/115.json": "2b1259bf3a57e6c3e71f0c8bfef05026d71d4fac4f0d2868b7b14c89ce7e1249",
+      "src/sources/bibles/douay-rheims/chapters/Ps/24.json": "6388b107945e3b55b89d227996cdea957b4b3513bf53ae66b87275a28e0b24c4",
+      "src/sources/bibles/douay-rheims/chapters/Ps/26.json": "ff1457dde0f4b38e76ff8c538ad00318147c0d2a84ce9e0f366963d4ad70e15d",
+      "src/sources/bibles/douay-rheims/chapters/Rom/1.json": "362b85cc2133218e418ef74e1b7d9ad71c111dcd5b1da370ec7989559f85ffdf",
+      "src/sources/bibles/douay-rheims/chapters/Rom/15.json": "982d6ee9afea2d22b961968fb800c681c9eee1187ae85750ed675bfcaa854dd7",
+      "src/sources/bibles/douay-rheims/chapters/Rom/8.json": "f208e85d7a7107ae3cd1549d239a472a2e97eb92640f72477327e136972f5c50",
+      "src/sources/calendars/postconciliar/propers.yaml": "abfc3af36c24c11630648cfc95dd198cca1424a3c9b5b84b785d6f94ddd9e3a0",
+      "src/sources/commentary/formulary-loci.yaml": "ea0055280e0946a3a469aadc94e97d7a764d6d40da0df19d3db2fecc1ea3fb54",
+      "src/sources/commentary/passage-commentary-index.yaml": "1499697970f1dd7f9eaad42dd5b6a08bb67c6e3399bcaaed91cae5c0aece357e",
+      "src/sources/commentary/work-extents.yaml": "f9bb7a39094ae40c9f2d88dc037accca7c03ff42f7142ab9fe23a6e7fe20cbee",
+      "src/sources/inventories/author-standing-v1.toml": "97ac547b252cd5d366a0ecfd07804df95dcff7f2367113cc7d39ce6bc7fe75f7",
+      "src/sources/inventories/canon-law-rights-v1.toml": "16a17b2a35cf788dd482ee366d0ce9048ccb2402fd61397a5aca44799cf6ad8c",
+      "src/sources/inventories/catholic-encyclopedia-rights-v1.toml": "23fd15c63922894067c75f9650c2c4ed0c7388c22148339becd2073143c4171a",
+      "src/sources/inventories/liturgical-spanish-us-rights-v1.toml": "a296ddbf2bf0086d150033a5e3a5940e3dcec289e9c2e88baeca737a891d70a9",
+      "src/sources/inventories/liturgical-terms-es-us-v1.toml": "86aae55ddc69c63be4bc46b29878a576d3d62d24873974da4a12deffe8af8a01",
+      "src/sources/inventories/postconciliar-latin-rights-v1.toml": "ba5a3ddd4237f9809d6ae274296c8969ffff6859ae3fdc03a57a9b0c035923c2",
+      "src/sources/inventories/source-containment-v1.toml": "7b76ac8a4fe0d3ef4e86bdcd7d6037479b4578070225354a00ba93a2fdc2f54c",
+      "src/sources/works/augustine/de-civitate-dei/editions/2026-12-15-diaz-de-beyral-spanish-wikisource/artifacts/book-16-text-216bea2e/artifact.toml": "b50c33686672cfbd68cce1d634863fdc69d6b23fe6b5fbcaa962d64dce0f5508",
+      "src/sources/works/augustine/de-civitate-dei/editions/2026-12-15-diaz-de-beyral-spanish-wikisource/artifacts/book-16-wikitext-527dcf57/artifact.toml": "0097ade0b7dde1549000a09af001b4d30da95db904c93961d17e8519ddb7e46e",
+      "src/sources/works/augustine/de-civitate-dei/editions/2026-12-15-diaz-de-beyral-spanish-wikisource/edition.toml": "d2ebff6ed0aa66f47a270d98e6254bf8f49ccedb68fcb2a1beab64764b4d0360",
+      "src/sources/works/augustine/de-civitate-dei/editions/2026-12-15-diaz-de-beyral-spanish-wikisource/passages/16.32-angel-and-oath.toml": "b8b04bdc1930e07b20139b6c7f1d3092249497ec141e1028dc4b3f6a1ca59294",
+      "src/sources/works/augustine/de-civitate-dei/editions/2026-12-15-diaz-de-beyral-spanish-wikisource/passages/16.32.toml": "1987c652d8b54d77d7e7a1e071a01b2add48aa46201709b3202ba8708723c19c",
+      "src/sources/works/augustine/de-civitate-dei/work.toml": "7a1f067e264d4ee0aef752441f41ecd482b524570356cec72554a1c90d2f9517",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-12-spanish-bac-augustinus-it/artifacts/esposizione-salmo-026-82576268/artifact.toml": "df802b5581be2ca5a52a601ee2d34781193b29613f7d4cad57cf8a27c3f2257f",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-12-spanish-bac-augustinus-it/edition.toml": "cd5f036b79c2038b386c5a98898d809ec03910159994d5f5ace494adc31240df",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-15-spanish-bac-augustinus-it/artifacts/esposizione-salmo-029-693a2d44/artifact.toml": "0712ae45398a4bc477b46dbb509c0cb825722b0ad15d89f39b5af33e6bf44008",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-15-spanish-bac-augustinus-it/edition.toml": "590ca85b1bbe6e631f0ea5610a6f48ee60aa306324c53a6716b6ff06408ffa3d",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-16-spanish-bac-augustinus-it/artifacts/esposizione-salmo-140-testo-9c86ef91/artifact.toml": "104fb18c4b5c8fb4d63b971d70cf690c5db2e71de116070f60314ec525efc7a1",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-16-spanish-bac-augustinus-it/artifacts/esposizione-salmo-141-testo-57f92fc8/artifact.toml": "dbd9dc8390a7c055f56208bf5e95a5f4e79352de2f0d5c5535c80eed373e19ed",
+      "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-16-spanish-bac-augustinus-it/edition.toml": "468689ddcc5d0f27b4a1d761b6fbfa7509d996341a30831aa2f715f929ac95a9",
+      "src/sources/works/augustine/enarrationes-in-psalmos/work.toml": "a3fa6fbac8db1820c20de67f21b12da3e0feb0aa18751b0fc0288223904992d4",
+      "src/sources/works/bede/in-marci-evangelium-expositio/editions/2026-sabbatismus-es/artifacts/bilingual-4d5ec430/artifact.toml": "5d037b7e6cbe2c961438f6062e16e75c2e25df487a3b816299c820490c578845",
+      "src/sources/works/bede/in-marci-evangelium-expositio/editions/2026-sabbatismus-es/artifacts/spanish-86d196df/artifact.toml": "05cd820c4d95e5fdc65c7c07f6154effd2da0a2c78192fb656f7da5805f12bb3",
+      "src/sources/works/bede/in-marci-evangelium-expositio/editions/2026-sabbatismus-es/edition.toml": "ea457b250e19bd7e67a74ad61869a216ce3a48b41f1f4ddc9f94b9ad5c991cad",
+      "src/sources/works/bede/in-marci-evangelium-expositio/editions/2026-sabbatismus-es/passages/mark-9-1-7.toml": "506bd07b0a79b31c206346960a859fbd474c6a520168f02bc6c5d30db5bc4389",
+      "src/sources/works/bede/in-marci-evangelium-expositio/editions/2026-sabbatismus-es/passages/mark-9-8-12.toml": "77409d75b2d436f3b5b7ef55caf1a28d93095ab399f6b5abec13a690e4d9a8de",
+      "src/sources/works/bede/in-marci-evangelium-expositio/work.toml": "daa06ac034436e4029c42a37b4e1408cc1bb994700c64e70ad5758f09914d71f",
+      "src/sources/works/catholic-church/institutio-generalis-missalis-romani/editions/2019-spanish-us-usccb-web/artifacts/wayback-2026-04-22-landing-637626d9/artifact.toml": "5d89eaf0c1ebb8309ade1f60eb10428dff3355df76935166f3f1088c018b712d",
+      "src/sources/works/catholic-church/institutio-generalis-missalis-romani/editions/2019-spanish-us-usccb-web/artifacts/wayback-2026-06-13-chapter-vii-fd465f07/artifact.toml": "dc31943bffcaa7966eef14720c532032a7aabd9ab760960fac90e7d29bd31cc0",
+      "src/sources/works/catholic-church/institutio-generalis-missalis-romani/editions/2019-spanish-us-usccb-web/artifacts/wayback-2026-10-07-chapter-ii-4bc66e8c/artifact.toml": "3f1de07c16db65dbbb9197fefb2a3b03aa2155d0a13fd2b8a17414316dba3c8b",
+      "src/sources/works/catholic-church/institutio-generalis-missalis-romani/editions/2019-spanish-us-usccb-web/edition.toml": "1f27ca0c31f21ecfa7db3df56540117dbb977115066fd03258cc890bfa3b1a81",
+      "src/sources/works/catholic-church/institutio-generalis-missalis-romani/work.toml": "ddff455b5c3c5c592d9d437d4c65d8c1d54ff454ab336499f38c19a3713e3255",
+      "src/sources/works/catholic-church/missale-romanum/editions/2018-spanish-us-catholic-book-publishing/artifacts/publisher-sample-pdf-778fcaf4/artifact.toml": "b99caafaed15f14d69fb9423aadf32699e08521a1bd2ecdcc7ba6c11771c3310",
+      "src/sources/works/catholic-church/missale-romanum/editions/2018-spanish-us-catholic-book-publishing/edition.toml": "c3659710e3afcadf5534bc05a9b594f48ad5662382c76d585e358c5a78cff987",
+      "src/sources/works/catholic-church/missale-romanum/editions/2018-spanish-us-liturgical-press/artifacts/publisher-sample-pdf-2579deae/artifact.toml": "014f3a49c161b91975b7357337a0d51f0279cdf9c3b5b7fd940bb5a196050535",
+      "src/sources/works/catholic-church/missale-romanum/editions/2018-spanish-us-liturgical-press/edition.toml": "fa13c77c9bdb1187a990fe1e1826457a322ea6784901ddedd9fbc6bbd1a2855a",
+      "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-tertia-2002/artifacts/secondary-digital-pdf-0b458944/artifact.toml": "e3219e5085493a3a38e9d77c1b9039c8d7d1dbdb8cebf848b4e237b081ffdb7f",
+      "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-tertia-2002/edition.toml": "5c6564d7db4b668729be36a92bcf07a29f932ad80e244f6bb0a04e08906443bf",
+      "src/sources/works/catholic-church/missale-romanum/work.toml": "ae029277a68493ed903cd608cd7abdb91797aaff614ab5646f7c6a2dbeaa2ffd",
+      "src/sources/works/catholic-church/ordo-lectionum-missae/editions/latin-editio-typica-altera-1981/artifacts/internet-archive-scan-pdf-ed4bc14e/artifact.toml": "6aed43b819e64d5a1fa8ba0356764210278fb0167e6eefaf1f80522c477ea51d",
+      "src/sources/works/catholic-church/ordo-lectionum-missae/editions/latin-editio-typica-altera-1981/edition.toml": "3d77f765f2e04d401ca08c923008186423e87656fdd071f875be4c53457dd526",
+      "src/sources/works/catholic-church/ordo-lectionum-missae/work.toml": "ad7180529504a200c4c6ed21c7666bef71f2ee530d5b2c91c914b76ca1995c36",
+      "src/sources/works/catholic-church/sacramentarium-gelasianum-vetus/editions/wilson-1894/artifacts/historical-book-ocr-e4500b54/artifact.toml": "544f418b08e643b657cd97c51f731ab5d5b9ad59d0a7ed798a4fee05af29cca3",
+      "src/sources/works/catholic-church/sacramentarium-gelasianum-vetus/editions/wilson-1894/artifacts/ia-djvu-ocr-gelasiansacrame00wilsgoog/artifact.toml": "da4c10d7a94d948537ce637b1edc7d6d15f36118e8a65aa2cfca4a52539901e3",
+      "src/sources/works/catholic-church/sacramentarium-gelasianum-vetus/editions/wilson-1894/edition.toml": "7bb097f4c19699a224a5bf589d039b7b39a3aad66d9db0e3d70845f353df5670",
+      "src/sources/works/catholic-church/sacramentarium-gelasianum-vetus/work.toml": "034be9e2898ee8994a5aa64c1d4316d18271274e68532d1e37b0ba576071a618",
+      "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/edition.toml": "4fba8707a8922c1d1226c4b9b076d3937b81e36b3fd9e0a7d6c085221089cc59",
+      "src/sources/works/catholic-church/vulgata-clementina/work.toml": "812c4059be07acb00464b01181b4a892b805771018d075503a1ec06a5c8507a8",
+      "src/sources/works/catholic-encyclopedia/volume-10/editions/new-york-1911/artifacts/newadvent-10057a-e7b6ccef-article-text/artifact.toml": "064cdf2fa4756bc1f4556b7a31a8e6a4614eb59d1edc3e5ee1c5b7549b16d8b8",
+      "src/sources/works/catholic-encyclopedia/volume-10/editions/new-york-1911/artifacts/newadvent-10057a-e7b6ccef/artifact.toml": "b294291e332e98d8f848eeb581c1c8790c50f443c1d620237f4314a673741f2d",
+      "src/sources/works/catholic-encyclopedia/volume-10/editions/new-york-1911/edition.toml": "927c6f8b34914a616a6ae8e7d529f2b744bf10811c87a9fc9b1f9613efc52a83",
+      "src/sources/works/catholic-encyclopedia/volume-10/work.toml": "35e69d1e21b0c1b474e7fdc146b5c77f772d02c1e7ca137b195215b7734ad90f",
+      "src/sources/works/catholic-encyclopedia/volume-11/editions/new-york-1911/artifacts/newadvent-11567b-bff0dda8/artifact.toml": "b2d6bd1eaeea0fb45d04520f3c9b4ed00a134b2f68e5e1192c3b54302f981b9b",
+      "src/sources/works/catholic-encyclopedia/volume-11/editions/new-york-1911/edition.toml": "a853c22a9912eca40252c6e83a5771bcbc3e4d280c93c1fa0576d5ec3e0f1c46",
+      "src/sources/works/catholic-encyclopedia/volume-11/work.toml": "89c729d48c4ee457f1897e72956c99a0965d697e412655bf38e1022f580bc0f3",
+      "src/sources/works/catholic-encyclopedia/volume-14/editions/new-york-1912/artifacts/newadvent-14530a-0a19aa2c/artifact.toml": "021921a3f483d209307f6dbf91db6b9ad97f7eea4951d9407dc90799b054af45",
+      "src/sources/works/catholic-encyclopedia/volume-14/editions/new-york-1912/edition.toml": "9af0369eec24106ce972b11e835ee2021e60ee3c7472ed329806c5287e3d158f",
+      "src/sources/works/catholic-encyclopedia/volume-14/work.toml": "a4f100c2a3bcd0d13f19ba481c850b59c7ee572f31cead4e9450e21c95c4f153",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/ia-facsimile-pdf-d1b059b1/artifact.toml": "b15be97d18218dbbac35b801510cc37920f418e0d868dbce79727f74b1f1a684",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/newadvent-04642b-f1c0bed3-article-text/artifact.toml": "e7b4a6bf0c06e4542abd0e42e7b144156efbc00f5d9f0d4e3eed61c93ea4044d",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/artifacts/newadvent-04642b-f1c0bed3/artifact.toml": "043a0d63c5f0d3db3daa784df959b4e7296896c7e888c5e18fef32518034ce61",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/edition.toml": "fd1a1b32d1d43c755a95f87c01057aef8f0ac88b2d3296a2b57094063a86310c",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/passages/corbett-david-usual-chronology.toml": "9120f1d23eb8b2c214dd3bc029de92ff01d00984c8c8b05a55e878cbaf73d010",
+      "src/sources/works/catholic-encyclopedia/volume-4/editions/new-york-1908/segments/david-king-john-corbett.toml": "dc28875d9e34f4cda172c9662e8d2fc361c761146161a81c3b3e340c77e09e9a",
+      "src/sources/works/catholic-encyclopedia/volume-4/work.toml": "1eaeeaff9bdf1d453027d504dc0cc7d3644ab146cf045495011fd36e7e81c963",
+      "src/sources/works/catholic-encyclopedia/volume-5/editions/new-york-1909/artifacts/newadvent-05485a-66d722ae/artifact.toml": "4b62ffca8a2ab3af2e5fc0dfeb62d2a0985edd98571623320dd3145b6d1b5db8",
+      "src/sources/works/catholic-encyclopedia/volume-5/editions/new-york-1909/edition.toml": "4cce479273bc4236d50e37d83b4af871f5acd25ad1ae8e51ddf2417f66cdbc48",
+      "src/sources/works/catholic-encyclopedia/volume-5/work.toml": "532b41fbee708c3f06c33374b4068bf12a68e99c681d9540f2f4245bcf463bc5",
+      "src/sources/works/catholic-encyclopedia/volume-9/editions/new-york-1910/artifacts/newadvent-09674b-f5a5a8a9-article-text/artifact.toml": "d29ecd71eee60ad5270b2e9fbcf83d204f113985a864bce9331cfb898d60df33",
+      "src/sources/works/catholic-encyclopedia/volume-9/editions/new-york-1910/artifacts/newadvent-09674b-f5a5a8a9/artifact.toml": "b7e9de3fe38aa95a8228364758e6b36a2a171cdc0a35db93701eeb31589cacea",
+      "src/sources/works/catholic-encyclopedia/volume-9/editions/new-york-1910/edition.toml": "b246d9128d926d229f9390733466d28992c50410e06fa59eeb3ccefad650eb03",
+      "src/sources/works/catholic-encyclopedia/volume-9/work.toml": "95499dfc911dcdcc2900178b0688129ca5671c8f524c19859516a28e9c4eba59",
+      "src/sources/works/church-music-association-of-america/propers-of-the-mass-for-the-church-year/editions/cmaa-pdf-2026-12-27/artifacts/table-1d5f6da6/artifact.toml": "921e81d8396cf468a1b7ccf80c2e8ebdd087691e20f54dd112e875450fc795a9",
+      "src/sources/works/church-music-association-of-america/propers-of-the-mass-for-the-church-year/editions/cmaa-pdf-2026-12-27/edition.toml": "562cbfda7bc18b31b5ef417a35eb436e44ff24d1ce5db65da5bdacd7f0694b65",
+      "src/sources/works/church-music-association-of-america/propers-of-the-mass-for-the-church-year/work.toml": "408933adc6b2446b053a1c1556d1d368b00c326c6c77735d54b946afcfa500d0",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/2021-english-press-office-bulletin/artifacts/press-office-pdf-9fd22cb8/artifact.toml": "c07ff14cafe93bfd5468e5dd461da96e6a51cac5f524eee4ef2a104fadd5217e",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/2021-english-press-office-bulletin/artifacts/press-office-pdf-a4bafa61/artifact.toml": "88a576fd48eaeffeef8ca0e58cacabf24168873f7721d89fd799a2cc173b8902",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/2021-english-press-office-bulletin/edition.toml": "16172c422dade5feee9880b53861cf26a44e386ef039f1ff8ec57c37234b0ffc",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/2021-english-press-office-bulletin/passages/2.toml": "e5fb6687d1109624fb1fa65718d7da48ed1133d6bc0c1e21b8df697a3d802033",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/2021-english-press-office-bulletin/passages/3.toml": "5be47ad1b2352f024bb9633d348fca90afb34635bd4575c38ac853d2fbe8c244",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/2021-english-press-office-bulletin/passages/40.toml": "7be1734df3a736a3de03f0824275d9a6d1e32d3899b3ca66ab7fee8892b0b6c6",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/english-vatican-web-2026-07-27/artifacts/vatican-html-33a453b8/artifact.toml": "bfa7e763d89aa9c11504364067616b0075e7dd79cb7e635bba34db6ca02f5165",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/english-vatican-web-2026-07-27/edition.toml": "c528e286c69e9d49700ba037d8b0b747e71b0d18bb816afe7cc6406f3fef7711",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/english-vatican-web-2026-07-27/passages/in-de-exorcismis-praenotanda-37.toml": "e2d8233356de6043c39dcf9716745edfb5f670c642c7230e3c6cea810f430285",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/latin-vatican-web-2026-07-27/artifacts/vatican-html-a2ecd15c/artifact.toml": "622e3c04524865cf1c63c6a3b8a9accc1718063329650a7df748093c73a6e17b",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/latin-vatican-web-2026-07-27/edition.toml": "8347601184151187d4d9319ca0a2d7f1ddfaad15b0334a9a9ace9c0edd92d9f9",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/editions/latin-vatican-web-2026-07-27/passages/in-de-exorcismis-praenotanda-37.toml": "3c5fdfbc8a51ddd654b08f805f0a3335cabbe52a6d2b605adbb151c68dd99bd7",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/decree-implementing-canon-838-2021/work.toml": "dbc80d47aca6ff0fc8d045a809528bb706b6955739f967e453931880c58d92dc",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/liturgiam-authenticam-2001/editions/english-vatican-web-2026-07-25/artifacts/vatican-html-01c63c12/artifact.toml": "713b27ae74a53699a0d1098dd003b1e93556f7592a4ec0aadcd9445480af6514",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/liturgiam-authenticam-2001/editions/english-vatican-web-2026-07-25/edition.toml": "1cbb637a092ccc47df5866624882f13d87ed0695d60dfe7b115fce89928e3f89",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/liturgiam-authenticam-2001/editions/english-vatican-web-2026-07-25/passages/111.toml": "88ca905bde727763245b2d6f295270daa2c9a97d5cda97008f537c4012f09a8d",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/liturgiam-authenticam-2001/editions/english-vatican-web-2026-07-25/passages/complete-text.toml": "9245b5a6113da14404a37b45bd63440f47e1b3a5f5ef03d08be9e9cccf2baf49",
+      "src/sources/works/congregation-for-divine-worship-and-the-discipline-of-the-sacraments/liturgiam-authenticam-2001/work.toml": "0dc137bf596b4b71b93afe3b069943be20b2b4b9ab9ae13592151d712d9e8f79",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/artifacts/internet-archive-google-facsimile-pdf-6a83dd45/artifact.toml": "fe52569daad76c5a05ec07fc926cbfbab6aa1d114bd058e00f6a9f24a460c724",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/edition.toml": "72b5fe1b5ec5dda295bc44573f016da901d845bc2b238028b92c014fa35cfa3b",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/passages/argumentum-in-epistolas-nota-septimo.toml": "17cf72756588941ef37d34fd1ae561481633514fae129a185336b970d59c2dfe",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/editions/antwerp-1614/passages/epistola-ad-romanos-argumentum.toml": "fd5236b7306c487a28d9dccb8b33c505869d92d523c0974d1e8c8636fdfb6611",
+      "src/sources/works/cornelius-a-lapide/commentaria-in-omnes-divi-pauli-epistolas/work.toml": "cb1bbdaba453ccbec6b83a2997bdbe8063c7f95a46b03ed2953ce5a2d2061464",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/emendatio-bible-pages-3eac55e2/artifact.toml": "179a3bd78e1c5856be89740eb831be1a42c0f0868ab4c3278781ef844d9a9a8b",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/emendatio-usfm-zip-d0fbee01/artifact.toml": "80998dce33b859148e70bb7fc1ba40d0a94813269269b33519f3a30bd2779452",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai156-leaf-0038-15045adb/artifact.toml": "95a0eaa6ddf23b9f6f595ba4a914cae275605ae6eba9f249d80bbcede01261e3",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai156-leaf-0039-610a88d9/artifact.toml": "7a1dda0ced6554f0cbad3e75a75f4a7884021efa14eae33dab4a78b6d39c81cf",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai158-leaf-0022-da42a3b8/artifact.toml": "b4ab25fc5cd9af1d1d098c3cab69215cfdb031c73869380dea3ceb4d051f6871",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai158-leaf-0063-09aaed97/artifact.toml": "b90fda1f46a8c7015e63cf78cc4d4a1ab570e616c008e7812dac6c82e51d48e1",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai158-leaf-0064-ce8287a6/artifact.toml": "03313e80989435f71561514f9d5561ace4e4921c20e07d21fd30f3d5ee78b4d3",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai159-leaf-0032-6f46a9f9/artifact.toml": "c167f4d4d74bc691279c393bd1a90db7225098e12d9f3330b3d880739ad1bee5",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai159-leaf-0058-5cd9e225/artifact.toml": "e78bfe8fff8e1975502225f51dc38ab230c4358fe4de8688d4491343ddbe1db4",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai159-leaf-0059-ffb3752a/artifact.toml": "2bc51df43003587986ab300cb406d65553e5fe04ff1fc70d9e47aaac2c6f29dd",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/ia-ai159-leaf-0196-33431868/artifact.toml": "09895db738a04176be223192b4564aa9e4146273e18d003a3d1bc2bd396e441b",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/scan-collation-6fcf70b4/artifact.toml": "3f06e2fabe8aaf8ab4e210a64c658a0ab4960ba37e91661195e0ab92288ef880",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/scan-collation-f5fb50f1/artifact.toml": "340f008814edb30915c3a5eabec5ca39ce2f11f0298136378222493381223253",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/scan-corrections-26102476/artifact.toml": "1c43a4518a76beaae261175ce2f58baa561a55682cefdbf3ac1d22bf252ab5dc",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/scan-corrections-713b360d/artifact.toml": "664ed3d51bfc0d1dd2fba0a9a246ffd739eb0f545510d9a1d159a795ef2b7e07",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-01-gen-b46421cf/artifact.toml": "66f7725882d7105f85e59d7e7a5cf99c7d8c47a311a1778761cae19c5fa657f1",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-21-psa-62452afc/artifact.toml": "d1657dbc75f22bb3f6f3515f85c647030525741d67deb13b4efebb13262301f7",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-31-ezk-7ee7dbbf/artifact.toml": "f582c1a2e9331139819a2718200fcfeb1227360a6d411f102270fc085eae531f",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-47-mat-4dde4885/artifact.toml": "ff9e3017c7d46168eb31b0d341e368888900832f4b2ad8d6a9c3a0f48a08a555",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-48-mrk-38719079/artifact.toml": "e7224395190774a92005548b4b7524b419ee84cf09bfc90ec8276c433c9773d1",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-52-rom-c3bd0037/artifact.toml": "6fefeca7d3db23f0572c1fff323ece5a87106afc29ad02f6518bb056d15e501a",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/usfm-67-1pe-fcbe6eb2/artifact.toml": "df1884daa9fe2e0ea18e253d4f7734c4f25babd225b5dfd78e8c21549b6dd796",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-aliases-9faa4ed4/artifact.toml": "edf892337b0f446b8cefdfc66a145e552a689595c700a3dea15c582b278e757d",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-aliases-d8a95b4d/artifact.toml": "4eb1d05f143956c333332161cbd5975b4a87d01797d19a0623387e4fcdee9e0c",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-aliases-fb680fb9/artifact.toml": "d26dd1ecff7e4323d0545f16f31acdd7ce520aaef17a0a5f9e5c27c2badd1d5f",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-01-genesis-52830a88/artifact.toml": "f3cdc99a6972dcca3e95f5b6f08db728fd5d7603fcd8e0421262032d18a4ba03",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-21-salmos-cf02dd5e/artifact.toml": "33359335381816af0e798cb9c9a577231f3829c82a45334409e4ca5a5a4eaf8e",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-31-ezequiel-d1f8ea0a/artifact.toml": "ae6bd535a0ca88d757a7f6d24c6a96f8ec50521ae1260ced016e34925382b40f",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-47-mateo-ffe80191/artifact.toml": "c3fa521d9867e2c59386313cec0f142361b0c11e709c7e24b524eea2a54cc854",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-48-marcos-2985cc80/artifact.toml": "8c47dd07799e5628f9fe7f04a61dac1f0926ea2cd5a96721e9888bff287b521d",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-52-romanos-873e1b3c/artifact.toml": "469925c4c7b3fd83e59917096e0615f3684f820b81b5321c107ce3c77a71aa35",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/verse-text-67-1-pedro-3d1458bc/artifact.toml": "440aac16366bebb41a643a08232a17e20757d270bcee064f505ebeacba714b61",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/edition.toml": "0892aca12a4e7bbd04b724973c30fbfcef66ecba71c709e40cd140b95bf87935",
+      "src/sources/works/felix-torres-amat/sagrada-biblia/work.toml": "475fb8f4fbe8e95173a531d05a43b919def7d2b83826e9229075f05a83709700",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/artifacts/ia-facsimile-pdf-9d2dd602/artifact.toml": "eda34a7ee9784f63538a265675695ac81b71fe1fe4399791b392f2a2969f5742",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/edition.toml": "201a0dbc0ded5974513527e82bd0cfb57bda4ff3ada96724eb9a081fc72a2bbe",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/romans-15-corinth-writing-site.toml": "0e7328646ccf4e37657c1d91f9833e06ccd7fe2b8b71aaff56104a291de5d9ce",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/romans-catalogue.toml": "fc2fd6da72fcf6670641738a2302d29df232ab1b276dfa2cab3cddb0c4199f7d",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/romans-chronological-index.toml": "b19fd196dab9033ed072ceb598f1fddf79c9a31ef3859bef434767bcdecb0fa0",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/editions/2014-loreto-feeney-memorial/passages/romans-composition-chronology.toml": "5d96264741f186624f41ab570d5ac0eb5c8b2dec10fa1ec4ce5cfcdbeba4e5d0",
+      "src/sources/works/george-leo-haydock/douay-rheims-with-haydock-commentary/work.toml": "4471b8c5d177c1e32fcd88aef1c547b950cf540fca4edfab70f603fd828cb1b7",
+      "src/sources/works/holy-see/acta-apostolicae-sedis/editions/volume-4-1912/artifacts/internet-archive-vatican-ocr-pdf-e071e825/artifact.toml": "96bd5eee764c4ee46e86c30bd0ae891da1d188e0c8d4f224190b582ad6adc668",
+      "src/sources/works/holy-see/acta-apostolicae-sedis/editions/volume-4-1912/edition.toml": "0099f2bc271183410cf6d41ab8915996c3ff54fd81d246e50c97aeb09cd54597",
+      "src/sources/works/holy-see/acta-apostolicae-sedis/work.toml": "dbd515d5261517853daef65aeb4db095e8e4140990356bd620bd06c98c98fc88",
+      "src/sources/works/holy-see/notitiae/editions/volume-44-numbers-503-504-2008/artifacts/official-pdf-74c8d174/artifact.toml": "527d1bc88436b492cc164c47f805e8cec51be9e4b7f30e852a8a6da571ab9892",
+      "src/sources/works/holy-see/notitiae/editions/volume-44-numbers-503-504-2008/edition.toml": "141bfdc2adc83f2faca91c846cd50c2473933f0a93e486376b2571816c33c06d",
+      "src/sources/works/holy-see/notitiae/work.toml": "a38c4a4885bf3c761bab70eea6fffccbf5c6d744a0d782ad014424850debe3fa",
+      "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/editions/2026-sabbatismus-spanish/artifacts/ebook-f3d5918c/artifact.toml": "81e5265f42a2004ae1bfc245f3067fe7633613d3d01602c4943aed55a4dae066",
+      "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/editions/2026-sabbatismus-spanish/artifacts/spanish-paragraphs-b68d2a40/artifact.toml": "5019eb0fabc5d86fa7cf3c20b2d0b98168725371ca12c8c7b2417ebaddfc5f9d",
+      "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/editions/2026-sabbatismus-spanish/edition.toml": "b5a1ea2764f21e4ace672c7fb54eafb160d8204f8eb7cfc582ae93d5efae48e3",
+      "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/editions/2026-sabbatismus-spanish/passages/liber-3-3.toml": "f2fec270a32984bd71840beb519612c5e7cc26cf4f90a09ab3bd118ffb023ebc",
+      "src/sources/works/jerome/commentariorum-in-evangelium-matthaei/work.toml": "4ddf6e4c408a193db3015619611c895eca52934ac36d3fd9612c11cc7cd5b3e3",
+      "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-pg60-greek/artifacts/complete-greek-json-2f308606/artifact.toml": "c7a8724880022a10bc346b20e17424defec05e362ca7d6323668d5b27d55ea30",
+      "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-pg60-greek/artifacts/complete-normalized-71d37424/artifact.toml": "cc16616ae738205e6536072cd05b0d7fad523a3d465f6c7f4a1981992755169e",
+      "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-pg60-greek/edition.toml": "301131dc77b5f5e93c75ba6c08432e14103b0753f33b466bc3a2bae18c9bdf6e",
+      "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-pg60-greek/passages/homily-15.toml": "2e4fb2bb276661a874a06d332befab99352afe0ec4418130f7ee6606b505b847",
+      "src/sources/works/john-chrysostom/homilies-on-romans/editions/2026-sophia-scriptura-pg60-greek/segments/complete-work.toml": "201781125240ab146e0e737c8e118a344e03751c5e39e182ef8d2a0d9a3c4d74",
+      "src/sources/works/john-chrysostom/homilies-on-romans/work.toml": "bc2143a1ac58bf611c83537cee8e4310622e355d94775daf53674d7c2b1801ed",
+      "src/sources/works/pontifical-biblical-commission/de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae/editions/latin-aas-4-1912/edition.toml": "edcb8b136215cd2894c693a58e3fa52d97be3419b92b3d162e5010a44d8aa0d9",
+      "src/sources/works/pontifical-biblical-commission/de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae/editions/latin-aas-4-1912/passages/responsa-i-ix.toml": "3e92ebd7d78165fcb1d9fc290070c1d9666e9b2b9f24cb85e6e8365945e47301",
+      "src/sources/works/pontifical-biblical-commission/de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae/editions/latin-aas-4-1912/segments/aas-4-1912-pages-463-465.toml": "7ae1edb19129bed9ea7ba575fa50feac2c428289a68ac5e4ba7f40562d89675b",
+      "src/sources/works/pontifical-biblical-commission/de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae/work.toml": "c4084aecdcebbd582536a4beda0647fa947035ee4ff1f074d30eb9b8eaec6ee2",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/vol-2-pdf-91c7c184/artifact.toml": "e2df3d78bff43b08323861547b1f8c9fb95df5f018ccfacbc164fd91e197a25b",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/vol-2-psalms-114-115-451b224d/artifact.toml": "b4e9311f9e6fe80fe2fb077b7deb700e7bad2ea00b4bb8ac19a47b8d32437b85",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/edition.toml": "3bffb5e7dc45bb374d7ab977565ad64fa5f1cf81fad2bf654a62f70853a7bddf",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-114-explanation-9.toml": "bbae985a37b400bc77ee3963da77290971b4c45beedfa87f8244285ec09b13da",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-1.toml": "a6c46faec375a165e26dfe7e063af493b8cdd8063f5060d19ea45e8aa1330788",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-2.toml": "70b785d6a4e30952e8c67319e9de729a47d23fe4c12263552600a9cbf1458e53",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-3.toml": "ebbd76cfae6abfd84bf6f77f46d28f9c532e12d9d1279f07ce0713e1b3355392",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-4.toml": "2bf7c964bea31a39b6462caac615720bb2f38bff36500b52db3f2882397d21b7",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-5.toml": "3a1266b87a0c8d56fc635a880d4eedb71a8bd270bd237438ae4bb3dae593fb7f",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-6.toml": "9a86abbe6255c4d6b9ea68cdb3e5be896095bb84ff0db6227125803696d4aef7",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-7.toml": "016a96a7e7c1f86d95f13c140439ecf7a52661f4fd612ffdca067bdf8a200044",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-explanation-8.toml": "2574d2244b1a9d344d91b779747f3d144576f45b18756dd04134651a510972cd",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/passages/psalm-115-title.toml": "2594722f2d7b1b1490c4522429392c2e41532b0544d2b3c03e5b1bb2b31e964b",
+      "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/work.toml": "18e7b82e6690e2dcca16267372957474d58097a6650793f71b42b17f003a8009",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/artifacts/sth4040-html-ce2b4b3c/artifact.toml": "23d4ecc1fe1512a808b54fa03f8716090abd4225c0d7067d0a22a173c4261635",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/artifacts/sth4040-text-22082723/artifact.toml": "b8265531c051794947bb2b12ee09075b31d77b8938c79f1311615cafa8cabd0a",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/edition.toml": "ee9d782fa4438a54635735028b70f7e7714489cbaadff8955c59517eb5593a9f",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-45-1-corpus.toml": "8cdb42fb91eee69f431f8cebb7f477e3c9ed130ba93914aa84650201867075df",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-45-2-corpus.toml": "04bcedf2724abd6189415ce6d282fd879c8fb897857ab5cb3e780a49e47d5ee9",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-45-3-corpus.toml": "8fd102622be1e78a52774b8a8c480c036779ca4d2f390eff3a5bd9c44e0793d7",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-45-4-corpus.toml": "aa6dc1e4ee815a80b6f69ba8f58034b61cd4528ac3c99ba5c7b04aac3495aa15",
+      "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45/passages/iii-45-4-reply-3.toml": "ee52510f0264d5f8f82feb726e5fc13303449c4f88f05952dae3ba4a0d7438cb",
+      "src/sources/works/thomas-aquinas/summa-theologiae/work.toml": "99bf96a21399140542fd6e02b51ace8f3b312ba3b0ad30446f8ceb46f18e70ab",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/1979-tradicion-es/artifacts/clerus-index-9fd6baf0/artifact.toml": "1658a8874938fa057808b1eebb3939f8dd86aefcbea87708feb705a21777780e",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/1979-tradicion-es/artifacts/clerus-part-01-80b9e30d/artifact.toml": "88cd382c4005a5fbff8112615b9bf0e07aba663cfa36af5944d6c2c665bd15a9",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/1979-tradicion-es/artifacts/clerus-part-14-0d7472cf/artifact.toml": "23ad6cd8b48ef1a15d3d333e26a6461076a2b5fda26b4faf365c5a748972f80a",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/1979-tradicion-es/artifacts/traditio-op-pdf-6beaa221/artifact.toml": "e092274fffa7c758c45485a9a5a6c8bac9d9706804ab92172b528c00a4c3f4ba",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/1979-tradicion-es/edition.toml": "befa06a85ab714646f54bb44b5341a41def4df97f8b20da983c8e382951d865a",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/2026-12-14-corpus-thomisticum/artifacts/che11-html-66e8bbc4/artifact.toml": "e33e0a3ea5b9da3c6a7a46e48cd3e46eff048f51256ca9444044a81a5e6f507d",
+      "src/sources/works/thomas-aquinas/super-hebraeos/editions/2026-12-14-corpus-thomisticum/edition.toml": "d0aecfa1f996a4f9c6d786c2ecb6dccef33faf20d671623df8c3bdb0473b1996",
+      "src/sources/works/thomas-aquinas/super-hebraeos/work.toml": "a77c32726ef00be0df109836f0d22f113b7786173b1a9e1a43c0f483a7a54ef8",
+      "src/sources/works/thomas-aquinas/super-psalmos/editions/latin-corpusthomisticum-web-2026-07-28/artifacts/cps21-html-5e8fdbbe/artifact.toml": "030d8a721b3041fc1226d48d5183aaf48ebcf7e2c46dbd25659ccc075aed1b04",
+      "src/sources/works/thomas-aquinas/super-psalmos/editions/latin-corpusthomisticum-web-2026-07-28/edition.toml": "29e4334a112761721ea4b4ea852f8543ebef6a220f0174ba02dc120d36a1e9e7",
+      "src/sources/works/thomas-aquinas/super-psalmos/work.toml": "c69ce822818e123b1f71fa616c0c19077511acc8baea891d5f0e1989bdb7dc0b",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/1982-tradicion-es/artifacts/clerus-index-ef525ebb/artifact.toml": "61a4ddb60ace9b0dd2a31bd2158426bbfec53e1a6053f1f0e6c2c9af6177e4b9",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/1982-tradicion-es/artifacts/clerus-part-01-568dcf0f/artifact.toml": "67e5ede81329e5b86524f325c42acac325c573aaa4cde25c5b7ea06645db52e9",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/1982-tradicion-es/artifacts/clerus-part-16-8ec441e0/artifact.toml": "57a0d353a00efbb48175f1e62ae72f4c1affbb536ab104b4aed6811c04cb52f5",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/1982-tradicion-es/artifacts/traditio-op-pdf-92364e39/artifact.toml": "2d7bef83e5fc00e190965a819df60dcd756b76b923e08e4caa364fcfcf781e86",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/1982-tradicion-es/edition.toml": "76fa9fb4347e84f6c06501828f1cafceb2b1b9371f2d6409ad1380fcadda348c",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/2026-12-03-corpus-thomisticum/artifacts/chapters-5-11-1e03c508/artifact.toml": "1605c65269654d2e5e9c6b9652824695719d96d91def37d4a88f9e71b64c5169",
+      "src/sources/works/thomas-aquinas/super-romanos/editions/2026-12-03-corpus-thomisticum/edition.toml": "b483b28868b17706681d79294447e956025fac0483b7775ed76dfc004ddd606c",
+      "src/sources/works/thomas-aquinas/super-romanos/work.toml": "483992f1d978a3f94696961dc2aaeca277ac9a88d341f27446edf764874f9ce0",
+      "src/sources/works/united-states-conference-of-catholic-bishops/divine-worship-newsletter-2018-01-02/editions/2018-january-february-official-pdf/artifacts/official-pdf-e0451452/artifact.toml": "4a37f4bb362e9083d402c764a0c69cb116b9e0cf7c4133dc823f4525c54cbc96",
+      "src/sources/works/united-states-conference-of-catholic-bishops/divine-worship-newsletter-2018-01-02/editions/2018-january-february-official-pdf/edition.toml": "39993159284ea8b6bec8ff086c93979adaa8496dd223349900e8fc675477b73b",
+      "src/sources/works/united-states-conference-of-catholic-bishops/divine-worship-newsletter-2018-01-02/work.toml": "fe3e95eceda5a1abfa6d944b0233f961790ccdaec7a34af865c8e57b1d281487",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/artifacts/usccb-pdf-daab2999/artifact.toml": "d4dc342a9b5beabda4ec70286bb08b094d8b577ad9e85da4b7271f2522828571",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/edition.toml": "2065e540d3cda6da0e59006ff781004c8b996ee6965d8ad1c7a4dbfde97d819f",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/passages/approval-effective-date.toml": "47e7edc1eeea539350e196051a557969e8c00a6eb27045331e85e1db6cca6802",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/passages/devotional-classification-and-ambiguity.toml": "13dec13ec57661dd711691e6898d3636b75fde3d3b2e52982ad71c7c3bdf360a",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/passages/non-liturgical-publications-that-quote.toml": "4d3601fcba0119c31934d3e5225746b3e57031368da361579515f176f05e4ce1",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/passages/participation-aids-and-digital-platforms.toml": "2a864959a3a66a4dbb56d4ca685ef770e9cc24f2e23f416b6cb7790107d28f0e",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/editions/2025-first-printing/passages/publication-scope-and-rightsholder-terms.toml": "70b1b004e5fb4147c197d22185192b8a03e8a38fa36232bd2899525f7ad62911",
+      "src/sources/works/united-states-conference-of-catholic-bishops/guidelines-publication-liturgical-books/work.toml": "245349438fefa4b82af4ff675d114427931443671f6ad3b406929d00dece4fc6",
+      "src/sources/works/united-states-conference-of-catholic-bishops/lecturas-del-dia/editions/2026-12-27-page-for-2027-02-21/artifacts/lectionary-26-html-f56154de/artifact.toml": "3ebee7a7891eb83557f174d6be8c3404aad19f4227c24d779df7fd9dde9ab98d",
+      "src/sources/works/united-states-conference-of-catholic-bishops/lecturas-del-dia/editions/2026-12-27-page-for-2027-02-21/edition.toml": "2ee83d26ae5e96c5637f445967580afa4f884d16b69df19af57faa8d99f7e0c5",
+      "src/sources/works/united-states-conference-of-catholic-bishops/lecturas-del-dia/work.toml": "1dafa04933ca9bd387041fe83db622cbf3df4a91b46a5175af505b54a5490850",
+      "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/editions/2027/artifacts/usccb-pdf-d7997b57/artifact.toml": "59b24ede1530443839d5027f82c1977b4a7bd2acb5ed4e1a9dee12a7a86b6cdb",
+      "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/editions/2027/edition.toml": "db6f86c8b9a14dad0ae7ba84d26b73bc81d826fe525d726bd3e51309c7d04813",
+      "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/editions/2027/passages/titulos-liturgicos-domingos-de-cuaresma-y-del-tiempo-ordinario.toml": "dc79097ab666fc085d6a77313889f327e4f0a0250b4179510b2c225d8cda728e",
+      "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/work.toml": "91e66dd4d714c988f27429c0025b778a59326a0b538f3fc622504795332ca573",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-11-usccb-web/artifacts/psalms-reader-fb2773a2/artifact.toml": "9ac9a6ee5d9991014c7a301e27282ca2a5d918ea9b611f565fd99c981f6f00ff",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/2026-12-11-usccb-web/edition.toml": "e5595a0821dba2a4a6c3e5f32e33eb30f802369d4566d8b076e92d048f4e3380",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/english-usccb-web-2026-07-28/artifacts/psalms-intro-edaba4b4/artifact.toml": "bd76b681bf40186921543612ed33f3524727a0125f93425813bd38929704bee1",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/english-usccb-web-2026-07-28/edition.toml": "55b87d56f86112c9ab81ca97e80f7be8a409e882052d5104fba335b717df2266",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/editions/english-usccb-web-2026-07-28/passages/psalms-introduction.toml": "3876fad73ca545b915301d41402cd35cb705069b97b895c7830aa216bf5e1563",
+      "src/sources/works/united-states-conference-of-catholic-bishops/new-american-bible-revised-edition/work.toml": "62b31b36e33acc0bbf10eff575b99a734a8d7092ffc29e6e781f79272b4d07ac",
+      "src/sources/works/united-states-copyright-office/37-cfr-202-1-material-not-subject-to-copyright/editions/2026-10-20-official-web/artifacts/official-html-77207e46/artifact.toml": "7922e40ebcf11a8ad19c3b54a5ee4b91f579ff318f124c1b8df97a98f0c5ce3f",
+      "src/sources/works/united-states-copyright-office/37-cfr-202-1-material-not-subject-to-copyright/editions/2026-10-20-official-web/edition.toml": "1d15e98c6859ab67fd5ad92c891c2039977e224fec34db5f6a457ef29cd76546",
+      "src/sources/works/united-states-copyright-office/37-cfr-202-1-material-not-subject-to-copyright/work.toml": "b197bf75b053224c1ffbf187fe37fff3416f3a9259c4f9609259ebe8fe23be8d"
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "publication_mode": "source",
+    "review": "research",
+    "review_contract": "proper-study-v6",
+    "schema": 1
+  },
+  "stage": "research-review",
+  "summary": "El cotejo del expediente PC-S12-B es-US del 21 de febrero de 2027 con la p\u00e1gina del d\u00eda, el OLM n.\u00ba 26, Torres Amat y los 21 pasajes admitidos exige corregir la numeraci\u00f3n del salmo en la cronolog\u00eda, sin dar por verificado el ejemplar mexicano. Agust\u00edn (Ciudad de Dios XVI, 32, l\u00edneas 326\u2013330) y Cris\u00f3stomo (Romanos XV, l\u00edneas 81\u201382) permiten distinguir la vida preservada de Isaac de la entrega del Hijo que intercede, y Beda (Marcos III, l\u00edneas 251\u2013255) y Jer\u00f3nimo (Mateo III, 3, l\u00edneas 387 y 392\u2013393) explican por qu\u00e9 las tres tiendas ceden ante la autoridad de un solo Hijo y el silencio dura hasta la resurrecci\u00f3n."
+}

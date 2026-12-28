@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: c0a295272e3b9c00
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-TXT-001","location":"propers/verified.md:81 and sections/10-appointed-text.tex:106\u2013107","problem":"The verification transcript omits the comma after \u201cbond-woman\u201d in the opening of the Epistle. The Lasance and Walsh page image (L, p. 327) and the study both include it.","required_result":"Restore the comma in the verification transcript, preserving the study\u2019s accurate reading.","severity":"advisory"},{"id":"STU-PED-001","location":"sections/40-king.tex:83\u201391","problem":"The sentence about Judas says Chrysostom considers what carrying a basket would mean for him, then moves on without telling the reader what he concludes. In Homily XLII on John, \u00a73, the evidence Judas carried in his own hands makes his later betrayal all the more culpable.","required_result":"Give the inference in place of the allusion, for example, \u201cFor Chrysostom, the very basket Judas carried made his betrayal graver. He had held the evidence of the miracle in his hands.\u201d Keep the distinction between Chrysostom\u2019s allocation of the baskets and John\u2019s account.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

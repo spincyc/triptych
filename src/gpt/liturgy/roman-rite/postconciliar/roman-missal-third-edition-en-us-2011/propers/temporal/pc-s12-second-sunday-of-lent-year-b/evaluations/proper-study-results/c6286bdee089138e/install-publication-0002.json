@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/web-edition.toml",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "GATE-PUBLIC-ALPHA",
+      "note": "After the coordinator ran make prepare-browser-data, tools/tpt public-alpha check --provider gpt --document liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b exited 0. All three alpha records under release/publications/gpt match the standing authorization and the single marker and ordered Year B links in library/novus-ordo-liturgy.md. No new companion inspection, browser, print or live publication is claimed. The terminal gate, make check-sources and deployment checks remain with the coordinator.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "install-publication",
+  "summary": "Validated src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/publication.toml, main.tex, synthesis.tex and homily.tex against all five iteration 2 reviews and confirmed the existing inspection and research/production-review.md without edits (STU-HEB-017 remains advisory). All three readers passed conversion checks and a fresh study conversion matched both the prepared reader and build/web/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b.md byte for byte (79,584 bytes, SHA-256 c884e7375780b967f3d461fa1ef395dd63d0c3bc87c0ee58a4d70325b32b3485)."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: b677a64a3a297e36
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-21","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s16-palm-sunday-of-the-passion-of-the-lord-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/20-treatment.tex:15","problem":"\u201cCannot take a step along any one of them\u201d describes the tethered colt vividly but transfers immobility to Bede\u2019s people. On Mark 11:4 (Latin line 322) he describes their wandering along several uncertain paths.","required_result":"Keep the tether for the animal and the bonds of sin for the people. Let the crossroads explain how they wander among uncertain paths, unable to find the way of life.","severity":"advisory"},{"id":"STU-006","location":"sections/40-voice.tex:21, 73","problem":"Two concrete details drift from the passages printed above. Psalm 46:2 calls for clapping, where the study says hands are lifted. Mark 15:38 specifies that the veil tears from top to bottom, where the study says down the middle.","required_result":"Use \u201cthe hands clapping for joy in Psalm 46\u201d and \u201cthe veil tearing in two from top to bottom.\u201d The latter also prepares Bede\u2019s explanation of the opening from above.","severity":"advisory"},{"id":"STU-007","location":"sections/40-voice.tex:43 and sections/90-apparatus.tex:33","problem":"The first sentence assumes Philippians was read even where the priest retained only Isaiah before the Passion. The appendix says \u201cIf the Communion antiphon is unsung,\u201d which can include a Mass with a different sung chant. The table at lines 15\u201322 states the alternatives more precisely.","required_result":"Specify the full sequence for the double hearing of Philippians. At Communion repeat the condition in General Instruction 87, \u201cIf there is no singing,\u201d so choosing another chant cannot suggest an additional recitation.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

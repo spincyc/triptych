@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: fe46aaa70accbea0
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-14","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/25-first-sunday-of-the-passion
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-002","location":"sections/20-commentary.tex:186\u2013191 and sections/90-apparatus.tex:21\u201329","problem":"The general account assumes a homily before the Creed and says both chants are sung. General Rubrics of the Roman Missal 474\u2013475 allow the Creed to follow the Gospel directly, and 469 and 511e provide for recitation of the Gradual and Tract at Low Mass.","required_result":"Distinguish the appointed texts from the circumstances of a particular celebration. For example, \u201cWe profess the Creed after the Gospel or, when there is a homily, after the homily.\u201d \u201cBoth the Gradual and the Tract follow the Epistle.\u201d","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

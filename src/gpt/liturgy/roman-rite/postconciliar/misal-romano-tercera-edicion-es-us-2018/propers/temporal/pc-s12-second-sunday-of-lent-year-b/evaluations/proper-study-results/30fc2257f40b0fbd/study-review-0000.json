@@ -1,0 +1,433 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-FUENTES-001",
+      "location": "sections/40-escucha.tex:57 y sections/30-don.tex:43,49,75,83",
+      "problem": "Varias explicaciones atribuyen al comentarista un paso que a\u00f1ade el estudio o cambian el alcance de sus palabras. En las Enarraciones sobre el Sal 24, nn. 2\u20133 y 6, el hombre se avergonz\u00f3 de su soberbia al confiar en s\u00ed mismo. Ahora conf\u00eda en Dios y pide que los aduladores no se r\u00edan de \u00e9l. El estudio da por hecha la burla presente y le atribuye verg\u00fcenza de salir de su situaci\u00f3n. En el Sal 114, n. 2, Agust\u00edn pregunta c\u00f3mo sabe el alma que Dios se inclin\u00f3 a escucharla. Preguntar qu\u00e9 mover\u00eda a Dios a escuchar una voz d\u00e9bil cambia lo que prueba Rm 8, 32. En la lecci\u00f3n 4 sobre Heb 11, Tom\u00e1s explica la figura de Heb 11, 19. La pregunta cristol\u00f3gica que abre la l\u00ednea 43 es una buena manera de introducir esa explicaci\u00f3n, pero la formula el estudio. En la homil\u00eda XV, 2, sobre Romanos, Cris\u00f3stomo explica c\u00f3mo el perseguidor procura sin quererlo la corona del martirio. El motivo concreto de acallar al cristiano es una conjetura. En el Sal 115, n. 8, p. 282, Belarmino explica primero la referencia a la Iglesia y propone con reserva la referencia a la Jerusal\u00e9n celestial.",
+      "repair_target": "study",
+      "required_result": "Mantener la sucesi\u00f3n de los hechos en Agust\u00edn y distinguir las preguntas y aplicaciones del estudio de las inferencias y el grado de certeza de cada autor. En 40-escucha, l\u00ednea 57, cabe decir \u00abEl hombre se avergonz\u00f3 de su soberbia al ver ad\u00f3nde lo hab\u00eda llevado la confianza en s\u00ed mismo. Ahora conf\u00eda en Dios y pide que no se burlen de \u00e9l quienes antes le susurraban elogios al o\u00eddo\u00bb. En 30-don, l\u00ednea 75, \u00abAgust\u00edn se pregunta c\u00f3mo sabe el alma que Dios se inclin\u00f3 a escucharla. Al recordar que el Padre nos am\u00f3 primero y nos entreg\u00f3 a su Hijo, el alma encuentra motivos para creer que Dios la escucha\u00bb. En la l\u00ednea 43, \u00ab\u00bfC\u00f3mo pudo morir de veras el Hijo de Dios si la divinidad no puede padecer? Al comentar Heb 11, 19, santo Tom\u00e1s contempla juntos a Isaac y al carnero\u00bb. En la l\u00ednea 49 basta explicar que al darle muerte el perseguidor contribuy\u00f3 sin quererlo a la coronaci\u00f3n del m\u00e1rtir. En la l\u00ednea 83, \u00abBelarmino ve en Jerusal\u00e9n a la Iglesia, en cuyo seno el fiel cumple sus votos. Sugiere que el vers\u00edculo tambi\u00e9n puede referirse a la Jerusal\u00e9n del cielo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-SALMO-002",
+      "location": "sections/40-escucha.tex:41, sections/30-don.tex:63 y sections/90-fuentes.tex:21",
+      "problem": "El enlace entre las ataduras de Isaac y las cadenas rotas del Sal 115 (116), 16 se presenta como algo que se puede cantar al responder a la primera lectura. La segunda estrofa de la p\u00e1gina espa\u00f1ola de los obispos para el 21 de febrero, n.\u00ba 26, agradece la liberaci\u00f3n de la muerte y omite la imagen de las cadenas. La imagen est\u00e1 en el v. 16 del impreso de Torres Amat. La afirmaci\u00f3n de que ambas expresiones pertenecen al mismo vers\u00edculo tambi\u00e9n es propia de ese impreso. La versi\u00f3n citada de las Enarraciones de Agust\u00edn, Sal 115, nn. 6 y 7, reparte el servicio y las ataduras entre los vv. 16 y 17. La nota de los obispos advierte adem\u00e1s que el salmo puede variar en la parroquia.",
+      "repair_target": "study",
+      "required_result": "Conservar el enlace con Isaac y precisar de d\u00f3nde viene cada detalle. En 40-escucha se puede decir \u00abAl cantar la segunda estrofa de la versi\u00f3n espa\u00f1ola del d\u00eda podemos recordar que Isaac se libr\u00f3 de la muerte. En la Biblia de Torres Amat, las cadenas que Dios le rompi\u00f3 al salmista nos recuerdan tambi\u00e9n las ataduras del muchacho\u00bb. En 30-don, \u00abEn el v. 16 de Torres Amat, el salmista se declara siervo de Dios y le agradece que le haya roto las cadenas\u00bb. Al precisar el alcance de la p\u00e1gina episcopal en 90-fuentes, a\u00f1adir \u00abEn su parroquia podr\u00edan escuchar otra versi\u00f3n del salmo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-VOZ-003",
+      "location": "sections/20-comentario.tex:39, sections/30-don.tex:57 y sections/40-escucha.tex:21,63",
+      "problem": "Se repite el recurso de separar la respuesta o la enumeraci\u00f3n para darle \u00e9nfasis. \u00abLo cree\u00bb anticipa el argumento de Belarmino, la pregunta sobre el precio recibe de inmediato la respuesta sin verbo \u00abEn la sangre\u2026\u00bb, \u00abUno para el Maestro\u2026\u00bb queda desligado de la frase que rige la enumeraci\u00f3n y \u00abIntercede\u00bb queda aislado tras una frase que solo anuncia lo que sigue. Al leer en voz alta se oye el mismo corte en los tres apartados.",
+      "repair_target": "study",
+      "required_result": "Integrar esas frases en el razonamiento, dejando que las preguntas que requieren desarrollo lo reciban. En 20-comentario, \u00abBelarmino busca la respuesta al comienzo del salmo siguiente, donde el salmista explica que la fe lo movi\u00f3 a hablar\u00bb. En 30-don, \u00abAl o\u00edr hablar de precio, Agust\u00edn piensa en la sangre que Cristo derram\u00f3 por los suyos antes de que los m\u00e1rtires derramaran la suya por \u00e9l\u00bb. En 40-escucha, \u00abJer\u00f3nimo se fija en que Pedro reserva una tienda para el Maestro, otra para Mois\u00e9s y otra para El\u00edas\u00bb y \u00abPablo nos dice que ese mismo juez intercede ahora por nosotros\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-ALCANCE-004",
+      "location": "sections/20-comentario.tex:25,53\u201355,67",
+      "problem": "En tres transiciones el lector tiene que suplir el pasaje de referencia. La prueba de Abrah\u00e1n abre Gn 22, no el libro del G\u00e9nesis. El lavandero est\u00e1 en el Marcos de Torres Amat y en el comentario de Jer\u00f3nimo, mientras que la p\u00e1gina espa\u00f1ola del domingo expresa el l\u00edmite humano sin nombrar ese oficio. La frase \u00absin o\u00edr antes la propuesta de Pedro\u00bb se entiende dentro de la ant\u00edfona, pero la asamblea ya oy\u00f3 esa propuesta en el Evangelio.",
+      "required_result": "Precisar el punto de partida en cada caso. \u00abDesde el comienzo de Gn 22 sabemos que Dios pone a prueba a Abrah\u00e1n\u00bb. \u00abEn la versi\u00f3n de Marcos que leemos en Torres Amat, ni el mejor lavandero conseguir\u00eda semejante blancura\u00bb. \u00abEn el Evangelio o\u00edmos la propuesta de Pedro antes de que hablara el Padre. La ant\u00edfona de la Comuni\u00f3n recoge solo las palabras del Padre\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-RUBRICA-005",
+      "location": "sections/90-fuentes.tex:13",
+      "problem": "La frase \u00abcuando se celebran los escrutinios\u00bb puede hacer depender de esa celebraci\u00f3n la opci\u00f3n de proclamar las lecturas del a\u00f1o A. El n.\u00ba 97 de la introducci\u00f3n del Ordo lectionum Missae admite esa opci\u00f3n en los a\u00f1os B y C y destaca su conveniencia cuando hay catec\u00famenos. El expediente distingue esa opci\u00f3n de las Misas rituales de los escrutinios. La conclusi\u00f3n sobre el II Domingo es correcta.",
+      "required_result": "Separar las dos disposiciones. \u00abEn los domingos III, IV y V de Cuaresma se pueden proclamar las lecturas del a\u00f1o A tambi\u00e9n en los a\u00f1os B y C. Las Misas de los escrutinios tienen sus propias disposiciones. Ninguna de esas normas afecta al II Domingo\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-inicio.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "study-map",
+          "kind": "front-matter",
+          "path": "sections/01-orden.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "texts",
+          "kind": "appointed-text",
+          "path": "sections/10-textos.tex",
+          "references": [
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "treatment",
+          "kind": "proper-treatment",
+          "path": "sections/20-comentario.tex",
+          "references": [
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "kind": "interpretive-lane",
+          "path": "sections/30-don.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "kind": "interpretive-lane",
+          "path": "sections/40-escucha.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparacion.tex",
+          "references": []
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "chronology",
+          "kind": "terminal-apparatus",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-fuentes.tex",
+          "references": [
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance-face",
+        "entrance-mercy",
+        "collect",
+        "first-reading",
+        "psalm-response",
+        "psalm-stanzas",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "offerings",
+        "preface",
+        "communion",
+        "after-communion",
+        "prayer-over-people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "gift"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "gift",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Isaac vive y el Padre nos entrega a su Hijo"
+        },
+        {
+          "authors": [
+            "Bede",
+            "Jerome",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "listening"
+          ],
+          "element_keys": [
+            "entrance-face",
+            "entrance-mercy",
+            "collect",
+            "first-reading",
+            "psalm-response",
+            "psalm-stanzas",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "offerings",
+            "preface",
+            "communion",
+            "after-communion",
+            "prayer-over-people"
+          ],
+          "key": "listening",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "A qui\u00e9n escuchar al bajar del monte"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generated/scriptural-date-location.tex": "85d148bcf35f0a5b0c47e4d613810c339e5469a72818cf462d96bf0e8e08bca5",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/main.tex": "6b3f243ca2fff1f2dac7835e480f8b0d980762d11c0cdbc4bacb70ce91909b56",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-annotations.tex": "4d8bc486efba6c3c3252e78cd5cfff50c863f354e62f574fd3477f6a72630cc9",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/chronology-table.tex": "4f767153617fc4826ba7ba0d7fdb13020d1204256de4ecd943624fd2380edb3a",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/interpretations.md": "d27ef0c605a7ff0737f941a7c71b02a32424870354e7b76dcdf04a603287331b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/renderings.toml": "addf55821a1758c19df6a06a6645923f4652ba15332d62b4314fecc3a53bb82b",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/scope.md": "a859a565f7f7e564b7da9d0a44458c4ffeaf10a794ae29709d9c45020e174357",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/research/source-bindings.toml": "c90873f01a96d32a683c6c6f579372ed265af22e5e18f44ed65adbb65433a86d",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/00-inicio.tex": "be0f19166abc5c7e4f6571f3a7f0d6aa9e092b40b9e77498d61a1f67b896bb38",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/01-orden.tex": "d4a9615b2c718df1c12c10baba9f63daa3930274bf996d00ff6ac83a676afec2",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/10-textos.tex": "dc54909124954f5014df23561cd512862f7f292cc1780a2b8db3a72033d7377f",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/20-comentario.tex": "c4e8bd9ef79355c30e1106cb1607dd2ded6647a9cfc1043632453c518b3623b8",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/30-don.tex": "df5be07ac4124d496adf61018d45274bfc8faa1c3034864e3dda2b9e6000a483",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/40-escucha.tex": "56b2d9f4f876ce8dc22faba26bac22f9aa0c47851d3070997fac4b8390a005a2",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/50-comparacion.tex": "186a18353e5673703b9620214bf2325acae1f94bfdfe938ca2bd10667f1632d6",
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/90-fuentes.tex": "8570b959c12f70192925e76497d64cd99c3b8f5f910c65c4bd2287966daf6f6d"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s12-second-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "30fc2257f40b0fbd",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "El estudio extenso en espa\u00f1ol del II Domingo de Cuaresma, a\u00f1o B, requiere correcciones de atribuci\u00f3n, de la distinci\u00f3n entre canto y texto de estudio y de estilo oral tras el cotejo de los catorce elementos, las dos interpretaciones y sus cuatro sentidos con el Misal latino, el orden de las lecturas, la p\u00e1gina episcopal del d\u00eda, los impresos de Torres Amat y los comentaristas citados, con los l\u00edmites declarados sobre los libros impresos de uso lit\u00fargico y sin evaluar maquetaci\u00f3n ni cronolog\u00eda generada. El argumento de 30-don, l\u00edneas 41\u201345, explica bien por qu\u00e9 Agust\u00edn reconoce al que lleva la cruz en Isaac y a la v\u00edctima en el carnero (La ciudad de Dios XVI, 32) y por qu\u00e9 Tom\u00e1s distingue la humanidad que padece de la divinidad impasible del mismo Cristo (Hebreos 11, lecci\u00f3n 4), mientras que 40-escucha, l\u00edneas 35\u201343, muestra c\u00f3mo la partida de Mois\u00e9s y El\u00edas identifica al Hijo se\u00f1alado por la voz en Jer\u00f3nimo (Mt 17, 8) y deja ver en Beda (Mc 9, 7 de Torres Amat) la uni\u00f3n de la cabeza con sus miembros."
+}

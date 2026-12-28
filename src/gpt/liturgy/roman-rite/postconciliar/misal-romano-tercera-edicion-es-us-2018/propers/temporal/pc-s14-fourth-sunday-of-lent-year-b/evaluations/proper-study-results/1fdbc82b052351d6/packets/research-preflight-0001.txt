@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1fdbc82b052351d6
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/interpretations.md, l\u00edneas 235\u2013238, segunda propuesta, Sal 136, 5","problem":"\u00abLa diferencia afecta al sujeto del verbo\u00bb puede sugerir un cambio de sujeto gramatical. En las dos lecturas comparadas por Belarmino, p. 406 a, dextera mea sigue siendo el sujeto. La explicaci\u00f3n anterior s\u00ed distingue correctamente lo que ocurre en cada lectura.","required_result":"Precisar el papel de la mano o suprimir la frase ambigua. Por ejemplo, \u00abEn Agust\u00edn la mano olvida al orante. En la lectura que prefiere Belarmino, la mano misma cae en el olvido\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

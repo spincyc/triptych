@@ -1,0 +1,14 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "public-alpha",
+      "id": "GATE-PUBLIC-ALPHA",
+      "problem": "command exited 1: browser data: missing browser data output: web-editions; run `make browser-data-web-editions` or `make prepare-browser-data`",
+      "required_result": "Every publication record and catalog link must satisfy the public release contract.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "stage": "publication-gates"
+}

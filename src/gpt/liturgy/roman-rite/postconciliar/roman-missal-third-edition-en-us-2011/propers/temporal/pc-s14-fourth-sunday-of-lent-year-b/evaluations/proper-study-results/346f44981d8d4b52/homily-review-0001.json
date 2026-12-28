@@ -1,0 +1,301 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/sections/homily-10-spoken.tex:49, compared with src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s12-second-sunday-of-lent-year-b/sections/homily-10-spoken.tex:47 and src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s13-third-sunday-of-lent-year-b/sections/homily-10-spoken.tex:51",
+      "problem": "The closing pastoral appeal opens with 'If you've' for a third consecutive Sunday in the Year B Lenten series and repeats the Third Sunday's 'go back to' cadence, even though the concrete repair requested here (correcting public mockery before those who laughed) is distinct and earned by 2 Chronicles 36 and John 3:21.",
+      "required_result": "If revised in a future pass, vary the opening cadence of the appeal so the listeners who laughed shape the sentence directly (for example, 'Tell the people who laughed with you why you were wrong') while retaining the following sentence protecting the bass singer's privacy.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance",
+            "ritual-entrance",
+            "collect",
+            "ritual-collect",
+            "cyrus",
+            "david",
+            "scrutiny-exodus",
+            "exile",
+            "remember",
+            "shepherd",
+            "trust",
+            "grace",
+            "awaken",
+            "world",
+            "light",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "silence",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "ritual-offerings",
+            "lent-i",
+            "lent-ii",
+            "born-blind",
+            "memento",
+            "hanc-igitur",
+            "remembrance-ii",
+            "remembrance-iii",
+            "city",
+            "belief",
+            "ritual-belief",
+            "after-communion",
+            "ritual-after",
+            "people"
+          ],
+          "key": "spoken",
+          "kind": "homily",
+          "path": "sections/homily-10-spoken.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-notes",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily-90-notes.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b",
+      "element_keys": [
+        "entrance",
+        "ritual-entrance",
+        "collect",
+        "ritual-collect",
+        "cyrus",
+        "david",
+        "scrutiny-exodus",
+        "exile",
+        "remember",
+        "shepherd",
+        "trust",
+        "grace",
+        "awaken",
+        "world",
+        "light",
+        "gospel",
+        "gospel-long",
+        "gospel-short",
+        "silence",
+        "intercessions",
+        "exorcism",
+        "dismissal",
+        "offerings",
+        "ritual-offerings",
+        "lent-i",
+        "lent-ii",
+        "born-blind",
+        "memento",
+        "hanc-igitur",
+        "remembrance-ii",
+        "remembrance-iii",
+        "city",
+        "belief",
+        "ritual-belief",
+        "after-communion",
+        "ritual-after",
+        "people"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bede",
+            "Rabanus Maurus",
+            "Jerome",
+            "Gregory of Nyssa"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "rebuilding"
+          ],
+          "element_keys": [
+            "entrance",
+            "ritual-entrance",
+            "collect",
+            "ritual-collect",
+            "cyrus",
+            "david",
+            "scrutiny-exodus",
+            "exile",
+            "remember",
+            "shepherd",
+            "trust",
+            "grace",
+            "awaken",
+            "world",
+            "light",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "silence",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "ritual-offerings",
+            "lent-i",
+            "lent-ii",
+            "born-blind",
+            "memento",
+            "hanc-igitur",
+            "remembrance-ii",
+            "remembrance-iii",
+            "city",
+            "belief",
+            "ritual-belief",
+            "after-communion",
+            "ritual-after",
+            "people"
+          ],
+          "key": "rebuilding",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Who can build after the house has burned?"
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bede",
+            "Rabanus Maurus",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "light"
+          ],
+          "element_keys": [
+            "entrance",
+            "ritual-entrance",
+            "collect",
+            "ritual-collect",
+            "cyrus",
+            "david",
+            "scrutiny-exodus",
+            "exile",
+            "remember",
+            "shepherd",
+            "trust",
+            "grace",
+            "awaken",
+            "world",
+            "light",
+            "gospel",
+            "gospel-long",
+            "gospel-short",
+            "silence",
+            "intercessions",
+            "exorcism",
+            "dismissal",
+            "offerings",
+            "ritual-offerings",
+            "lent-i",
+            "lent-ii",
+            "born-blind",
+            "memento",
+            "hanc-igitur",
+            "remembrance-ii",
+            "remembrance-iii",
+            "city",
+            "belief",
+            "ritual-belief",
+            "after-communion",
+            "ritual-after",
+            "people"
+          ],
+          "key": "light",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ],
+          "title": "Whose deeds can bear the light?"
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/homily.tex": "b3de6b9853b160c0c60b2999a758a6ea24d8ba58081064e4892540316b294358",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/research/interpretations.md": "d60b1341bfecc5bdd32cdc1853654f54fb5308edddc43cac7ad05f73f9354f24",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/sections/homily-10-spoken.tex": "85397ac5bcbdfa6d164013e5ef806b6a8147c74502ac73a3e3073b8b09839bcb",
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/sections/homily-90-notes.tex": "24191b221a7289fbcdb73db1e3f790eb7d3ef49fc99810b66fa9b73074f595e6"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "346f44981d8d4b52",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Independent cold review of the Year B homily (src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s14-fourth-sunday-of-lent-year-b/homily.tex, sections/homily-10-spoken.tex, and sections/homily-90-notes.tex) after upstream chronology-label (WEB-001) and psalm-numbering (WEB-002) repairs in REVIEW_SCOPE: PASS. The 1,408-word spoken body (estimated 11 min 16 sec at 125 wpm; no timed human delivery claimed) delivers one coherent, text-specific exegetical argument for an adult U.S. parish assembly on 7 March 2027, passes the text-substitution test across 2 Chr 36:14-16, 19-23, Ps 137 (136):1-6, Eph 2:4-10, Jn 3:14-21 (with Num 21:4-9), the Prayer over the Offerings, the Communion Antiphon from Ps 122 (121):3-4, and the Prayer after Communion, and speaks plainly without AI jargon, maxim closers, or prohibited devices. All cited scriptural, patristic (Augustine, Tractates on John XII.10-11, 13; Augustine, Expositions on the Psalms, Ps 122 (121) \u00a74 in NPNF I.8; Chrysostom, Homilies on John XXVII.2 in NPNF I.14), and Missal (Missale Romanum 2002, pp. 240, 242) loci were independently verified against registered witnesses and agree with the repaired study and concise study; none of the upstream REVIEW_SCOPE changes introduce any discrepancy into the homily, whose References already use Hebrew-first dual psalm numbering (Ps 137 (136), Ps 122 (121)) and cite no Bellarmine or chronology tables. Content preflight, proper-study content schema, document-types currency, and generation-metadata checks all pass. Known limits remain as audited (complete U.S. printed Missal/Lectionary/Gradual collation open; estimated delivery time unmeasured in live speech). One non-blocking advisory (HOM-001) notes the recurring 'If you've ... go back to' appeal cadence across Lent II-IV."
+}

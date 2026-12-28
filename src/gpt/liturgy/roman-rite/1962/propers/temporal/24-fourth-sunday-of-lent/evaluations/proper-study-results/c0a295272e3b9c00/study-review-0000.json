@@ -1,0 +1,372 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-CHR-001",
+      "location": "research/chronology-table.tex:10\u201311,13\u201314, research/chronology-annotations.tex:69\u201379, research/scope.md:35\u201343 and generated/scriptural-date-location.tex:29\u201337",
+      "problem": "The chronology record passes its corpus check, but proper-chronology annotations --check fails on the submitted table. Both stored descriptions combine the ascent of the tribes with a prayer for peace. The Gradual note refers readers back to the Communion note, whose supporting verses omit Psalm 121:7. The current corpus follows the actual passages in the Douay\u2013Rheims and Missal nos. 680 and 685. Verses 3\u20134 describe the united city and the tribes going up, while verse 7 asks for peace and abundance. The dates are unchanged.",
+      "repair_target": "research",
+      "required_result": "Regenerate the table, annotations and dependent location notes from the current corpus through the normal tooling. Verify the Communion against Psalm 121:3\u20134 and the Gradual versicle against 121:7, update the scope account of the two settings, and confirm that the record and annotations checks both pass.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-ATT-001",
+      "location": "sections/30-mother.tex:163\u2013175, especially lines 165\u2013166",
+      "problem": "\u201cThomas writes harshly of Jews as persecutors even in his own day\u201d turns a conditional charge into an apparent report of contemporary persecution. In Super Galatas 4, lecture 9 [87773], Aquinas cites Acts for early persecution, then says \u201cet facerent etiam nunc si possent\u201d (they would do so even now if they could). The persecution he next describes in the present tense is the conduct of worldly men inside the Church. Losing that qualification changes the nature of a grave accusation.",
+      "repair_target": "study",
+      "required_result": "Distinguish the account in Acts from Aquinas\u2019s own conditional conjecture. For example, \u201cThomas recalls the persecution described in Acts and adds a harsh conjecture about what Jews of his day would do if they could.\u201d Preserve the subsequent distinctions about Jewish and Gentile believers, judgment on Christians who cling to sin and slander within the Church.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-TXT-001",
+      "location": "propers/verified.md:81 and sections/10-appointed-text.tex:106\u2013107",
+      "problem": "The verification transcript omits the comma after \u201cbond-woman\u201d in the opening of the Epistle. The Lasance and Walsh page image (L, p. 327) and the study both include it.",
+      "required_result": "Restore the comma in the verification transcript, preserving the study\u2019s accurate reading.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-PED-001",
+      "location": "sections/40-king.tex:83\u201391",
+      "problem": "The sentence about Judas says Chrysostom considers what carrying a basket would mean for him, then moves on without telling the reader what he concludes. In Homily XLII on John, \u00a73, the evidence Judas carried in his own hands makes his later betrayal all the more culpable.",
+      "required_result": "Give the inference in place of the allusion, for example, \u201cFor Chrysostom, the very basket Judas carried made his betrayal graver. He had held the evidence of the miracle in his hands.\u201d Keep the distinction between Chrysostom\u2019s allocation of the baskets and John\u2019s account.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-text",
+          "kind": "appointed-text",
+          "path": "sections/10-appointed-text.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "commentary",
+          "kind": "proper-treatment",
+          "path": "sections/20-commentary.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "kind": "interpretive-lane",
+          "path": "sections/30-mother.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "kind": "interpretive-lane",
+          "path": "sections/40-king.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "historical-appendix",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/chronology.toml",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Jerome",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "mother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "mother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generated/scriptural-date-location.tex": "efa82038835fe92fde2e846f7a8faf6f0dcaa99d71017f0759d3ef5a5673b1c2",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/main.tex": "29d4925ed7be29553889b1f6c1998b94430dd42747ac1c2a52e6e347034904d7",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/propers/verified.md": "70b51b6122c6452f65f68f031327da36717177e31b7fe9c52157c9e2700c6ea8",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology-annotations.tex": "668b271d9301feb6854c37e15a7d7dd444432fbc91e64c51b53b67a11176b89f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology-table.tex": "e8389166d747f1a3e399f08baea87a18c5d8237e16622d6621e6c011130bd31f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/chronology.toml": "26dc98d046510adf74852bc990530afe0a65b6bd599db11cd5c64362c53d201f",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/interpretations.md": "246050797450af65f533e7757501cc59b822d359bc9d3ac86f90291593188344",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/scope.md": "e20582c1af7d4a8ed469f60f213b83274f3d596df2cdd2957a8a53ccd4a883c4",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/research/source-bindings.toml": "9c35cd9269c0ab6ef90937034cef850011d3ad4533ad75eb67ec4ef387286485",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/00-opening.tex": "fe5c5e93fca2459071ed730d6ab607107b512dda6c73aad932edfbff7cf91afa",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/10-appointed-text.tex": "a26d2de5b305c38cd096125e54db45cfb33c62a8982eb55df3228be353dfa14d",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/20-commentary.tex": "94492ed91a62bc361dc4dab93952ac5bf231aeb1e3f8fa025615af52a415c293",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/30-mother.tex": "da356028337c93a60ae2d3a3af17e20d126c64b07e5d55ff548bc3cc30e5f4dc",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/40-king.tex": "1e108aa9d31ea29e4431b3dc9411277762048a9c53b8e58943e439823fb2d738",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/50-comparison.tex": "b6ee355b625373e41414b2dd6b79392221f0b1789b2e2746661a719f2349e583",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/sections/90-apparatus.tex": "02b0e569804281b501b25502ad7037dc2b52a46fa8d5cf0c6f4547d9afc51702"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "c0a295272e3b9c00",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Changes are required in the 1962 Fourth Sunday of Lent expansive study and its chronology evidence after checking all eleven appointments, both four-sense readings, notes and references against the Missal, Lasance and Walsh, Scripture and the cited commentaries, without inspecting print or web output. The study clearly explains why persecution cannot decide inheritance in Chrysostom on Galatians 4:29\u201330 (30-mother, lines 140\u2013150) and why the crowd cannot choose the hour of Christ\u2019s kingship in Aquinas on John 6, lecture 2 and Augustine, Tractate XXV, 2\u20133 (40-king, lines 148\u2013168)."
+}

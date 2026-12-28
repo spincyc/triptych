@@ -1,0 +1,203 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/homily/90-apparatus.tex:6",
+      "problem": "En la Nota para la predicaci\u00f3n (l\u00ednea 6), la frase \u00abSan Juan Cris\u00f3stomo ve en el mismo vers\u00edculo una prohibici\u00f3n del adulterio\u00bb remite a \u00abel mismo vers\u00edculo\u00bb antes de identificar expl\u00edcitamente 1 Ts 4, 6 en esa nota, por lo que el lector debe bajar a Referencias para identificar el vers\u00edculo exacto.",
+      "required_result": "Nombrar expresamente 1 Ts 4, 6 al presentar la interpretaci\u00f3n de santo Tom\u00e1s sobre la avaricia antes de remitir a \u00abese mismo vers\u00edculo\u00bb para san Juan Cris\u00f3stomo.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "brother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "brother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/homily.tex": "0fafa84372a9ee83ace17873c24fc5ec831becf014d80ddc0def841ac5a30ed5",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/interpretations.md": "bc4f52341f670624fb0be03616d8e87304e17e7f39fa06714cc4ad81173860bb",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/renderings.toml": "53e135a5dc22d9703fa61feb1c7d768ed2f86169765e9d92dcd6fdc3c84e09bc",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/scope.md": "f58678e3c631d62dc73b5734ebd334523061b08c37f42f7c70fe45b7a9af011b",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/research/source-bindings.toml": "84541147e5ae29a5638b83f257c949ab7d43786705bde5199940c9c38f070113",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/homily/10-body.tex": "c61089f38ab1b30d2f74043f28ca52432a4982a8f18c597d745ed3b7fc824a97",
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/sections/homily/90-apparatus.tex": "10a6d976f298f53c8379cfaf9eaa52bfce6446e3e6a44be77bd73a1d8092b161"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "ce0723e62d49a038",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "PASS para la revisi\u00f3n fr\u00eda independiente (iteraci\u00f3n 1) de la homil\u00eda en espa\u00f1ol (es-US) de src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/22-second-sunday-of-lent (homily.tex, sections/homily/10-body.tex y sections/homily/90-apparatus.tex). Se verific\u00f3 el alcance m\u00f3vil de REVIEW_SCOPE: las correcciones recientes en investigaci\u00f3n, estudio extenso y estudio conciso sobre el beato Ildefonso Schuster y san Roberto Belarmino (Sal 105, 3) no afectan a la homil\u00eda, que no cita a ninguno de los dos autores ni al Tracto, y mantiene alineaci\u00f3n exacta con los t\u00edtulos de las dos interpretaciones del estudio can\u00f3nico, con generation-metadata.tex (que conserva la procedencia exacta de la ejecuci\u00f3n y las etiquetas de iteraci\u00f3n previas) y con research/production-review.md (que conserva el recuento de 1406 palabras habladas y la aclaraci\u00f3n de que no hubo ensayo cronometrado humano). En la lectura continua en voz alta, la homil\u00eda ofrece un argumento exeg\u00e9tico concreto y no sustituible anclado en Mt 17, 1-9, 1 Ts 4, 1-7, el paso del plural del Introito al singular del Gradual (Sal 24), la Colecta, la Comuni\u00f3n (Sal 5) y la Poscomuni\u00f3n del Misal Romano de 1962, en espa\u00f1ol hispano estadounidense natural con trato de ustedes, sin jerga de IA, sin apolog\u00e9tica secular, sin tono de conferencia, sin an\u00e9cdotas inventadas ni oraciones vocales compuestas, con 1406 palabras medidas (89 oraciones, media de 15.8 palabras, m\u00e1ximo 29; duraci\u00f3n estimada de 10 minutos y 25 segundos a 135 ppm) y una invitaci\u00f3n final concreta distinta de las homil\u00edas recientes de la serie. Pasaron document-types refresh --check, check-generation-metadata, check-proper-components --edition homily --phase content y los 18 controles de check-content-preflight --edition homily. Se cotejaron directamente los testigos locales registrados del Misal de 1962 (proyecciones y propers/verified.md), Torres Amat (1 Ts 4, 1-7; Mt 16, 21-23; Mt 17, 1-9; Sal 5 y 24), san Le\u00f3n Magno (Serm\u00f3n LI, nn. 2-4 en Sabbatismus, CC BY-SA 4.0 conservada), san Juan Cris\u00f3stomo (Homil\u00eda V sobre 1 Ts, n. 2 en griego, PG 62) y san Agust\u00edn (In Psalmum V, nn. 1-4 en lat\u00edn de Migne/Wikisource); l\u00edmite de verificaci\u00f3n: los testigos remotos con derechos restringidos de santo Tom\u00e1s (Super I Thess., cap. 4, l. 1 en Corpus Thomisticum y versi\u00f3n espa\u00f1ola de J. I. M., 1977) y de la traducci\u00f3n espa\u00f1ola BAC de san Agust\u00edn sobre el Sal 5 no conservan texto local en el repositorio, por lo que se comprobaron sus metadatos registrados, enlaces, huellas y el lat\u00edn subyacente de Agust\u00edn. No hay hallazgos bloqueantes; permanece el hallazgo menor no bloqueante HOM-001."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: c0a295272e3b9c00
+COMMIT: 06029438b229b8fe3cec36f0bbd16ac538381596
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-03-07","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent","provider":"gpt","research_handoff":"none"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/24-fourth-sunday-of-lent
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"propers/verified.md lines 122\u2013125, Gospel 682, John 6:10","problem":"The comparison notes two spelling differences in this verse but leaves a verb variant unexplained. The registered Clementine text at 50-john.tsv line 224 and the chapter file read Discumberunt. The 1962 Missal p. 105 and Pustet p. 102 read Discubuerunt, correctly retained in the collation.","required_result":"Add a brief note that C reads Discumberunt where M and P read Discubuerunt. Keep the Missal transcription unchanged.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

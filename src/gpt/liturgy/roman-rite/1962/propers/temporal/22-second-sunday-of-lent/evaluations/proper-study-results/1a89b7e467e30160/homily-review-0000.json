@@ -1,0 +1,200 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:146\u2013147",
+      "problem": "The last sentence repeats the \u2018you can hope\u2019 close about being together in heaven used in the preceding three homilies (Sexagesima 138\u2013139, Quinquagesima 139\u2013141 and Lent I 156\u2013158). This Sunday earns the hope through the sight of Christ\u2019s face and the wronged brother, but the familiar cadence obscures the particular promise of Matthew 13:43 recalled at lines 76\u201382.",
+      "required_result": "Let the final sentence recall what the just will look like. Either \u2018Christ can bring you both into his glory, where the face of the brother you wronged will shine like the sun\u2019 or \u2018You may one day see your brother beside you, his face shining like the sun, as Jesus promised the just\u2019 would keep this Sunday\u2019s grounds for hope audible.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/90-apparatus.tex:10\u201317",
+      "problem": "\u2018The homily follows St. Thomas on this point\u2019 immediately follows the cost of returning money. In his lecture on 1 Thessalonians 4:6, Thomas identifies greed and distinguishes force from deceit. The cost to a man\u2019s reputation is the application, as the speech and the rest of this note make clear.",
+      "required_result": "Give \u2018this point\u2019 an explicit referent, for example \u2018The homily follows St. Thomas in reading 1 Thessalonians 4:6 as a warning against greed. St. John Chrysostom understands the wrong as adultery.\u2019 Keep the sentence identifying the application.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-body.tex",
+          "references": [
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [],
+          "key": "homily-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-apparatus.tex",
+          "references": []
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "tract",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Leo the Great",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "witness"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "witness",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Alfredo Ildefonso Schuster",
+            "Augustine of Hippo",
+            "Robert Bellarmine",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "brother"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "tract",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "brother",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-chronology",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent",
+    "files": {
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/homily.tex": "2792df63ed3decba6603c1cd2d943335aac8221b09564e22ebe02f06bcbd0b36",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/interpretations.md": "865e54261667dff8dcf24797b3b3b212b2fc0fac41ce80cbcf444d4d6c883676",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/scope.md": "63800492defbb0590d8b0d7d5a0bac268dce882048de1ce3f9a5309e1a641c09",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/research/source-bindings.toml": "c01aac7edc08cf59fab30608f361dd28518ddf3e551db7a7f0a1d5329c404944",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/homily/10-body.tex": "d5098ff2516f5a60f6ac70a221e85af6570a567ab35d1fc038fd3c146e96faba",
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/sections/homily/90-apparatus.tex": "168b6d170a1d1f49aa9b3b26c92ed51afafc14bb5fa2ae5097d5066cda6e9ee2"
+    },
+    "generation_provenance": {
+      "src/gpt/liturgy/roman-rite/1962/propers/temporal/22-second-sunday-of-lent/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "1a89b7e467e30160",
+            "06029438b229b8fe3cec36f0bbd16ac538381596",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "gpt",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "The Three Shelters Peter Offered passes the continuous reading and substitution tests because at lines 105\u2013129 the Collect\u2019s plea for protection includes the brother we have cheated, and Leo\u2019s call to obey through hardship explains the cost of returning his money. I checked both studies, the 1962 Missal pp. 79\u201380, Challoner, Chrysostom on Matthew LVI and First Thessalonians V, Leo LI, Aquinas on First Thessalonians 4 and Summa III.45 and 79, and the estimate of 10:52 for 1,358 words at 125 per minute, without a timed human delivery or rendered inspection."
+}
