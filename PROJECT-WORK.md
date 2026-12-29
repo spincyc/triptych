@@ -13803,6 +13803,37 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
+**Four Glagolitic printings, 29 December 2026.** The
+[history](docs/catholic-rites-history.md) and
+[ranked research table](docs/catholic-rites-deep-research-plan.md#next-research-tasks-in-order)
+record the nine investigations reviewed on 28 December. Two independent
+readers checked the five speeches over the bread and cup in Venice 1528
+and Rijeka 1531. Three comparisons connect these pages with the printings
+of 1483 and 1893. The readings *starago* and *gregov* belong to the
+photographed Rijeka copy. Their extent across copies remains open.
+Archive 0039 in the [delivery index](src/sources/artifact-delivery.json)
+holds the four images of the Canon and colophons. Its offline copy remains
+in disposable workspace storage.
+
+Three new stages cover the Dominican missal of 1562, the Tournai parish
+manual of 1591 and John’s anaphora in Beirut 1908. The separately numbered
+order bound with Vienna 1879 preserves the celebrant’s Creed and prayers.
+Its own date remains uncertain. The 70 dossiers now cover 2,034 stages,
+1,715 transitions and 519 open questions. The 3,546 entries in the Mass
+ledger and 220 changes from text comparisons give 3,766 in the reader.
+
+**Local verification of `3ebc815158` and `69cf6598c3` after rebasing onto
+`1920767da9`.** Source, delivery and release checks passed. Coverage
+reconciliation found no discrepancies. All 346 focused tests passed.
+Three builds of the parallel repository agreed on every reference across
+723 commits. Git integrity checks passed before and after garbage collection.
+All 72 partially transcribed stages resolved to checked texts. The hashes
+matched for all 2,540 units across 86 selections. All 1,623 history files
+across 526 stations matched the local site byte for byte. GitHub Pages
+verification passed with warnings for site size (852.85 MB), file count
+(14,130) and largest file (10.69 MB, a TeX transport). The work remains
+local on `feature/missal-timeline`.
+
 **Intervening printings and manuscripts, 28 December 2026.** The
 [nine independent reviews and next searches](docs/catholic-rites-deep-research-plan.md#intervening-printings-and-manuscript-checks-on-28-december-2026)
 add two documented stages and five comparisons between witnesses. The
