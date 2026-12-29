@@ -1,0 +1,914 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "dominican-1590-2026-12-29",
+  "title": "The Dominican missal of Venice 1590 and the Rosary Mass through Rome 1603",
+  "lane": "dominican-1590",
+  "side": "western",
+  "checked_on": "2026-12-29",
+  "reviewed_on": "2026-12-29",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "dominican"
+  ],
+  "scope": "Venice 1600 interior search, new Giunta control for Advent, Canon, Communion and Sundays after Trinity, Rosary texts from 1590 to the two Rome settings of 1603.",
+  "review_files": {
+    "research_packet_sha256": "3c5fd062a66ee6ebb4b511a69e5d18c82c8109f70aa9de1237d20299535aba69",
+    "independent_review_sha256": "6a9fb63fbd47599443c2004abb57bdf285f28e8e4f2cf5b12207f211d49c03fe",
+    "prior_receipt_sha256": {
+      "dominican-1562-2026-12-28": "4520b3a0566a65ebd5cd885e2eedecfb4113356b102ff07d26c8eb310c233058",
+      "dominican-1600-2026-12-28": "6a0859fbdbff71a401a8f9247d0dd0ec4588042d1bff9989be0b5e91fb5ded8a",
+      "dominican-1603-2026-12-28": "0f8d9f60f99e33a64e212f96a22fa58aacf37e458f4a834e111c5265dc5b2be7"
+    },
+    "draft_sha256": {
+      "latin-uses.patch.json": "6d5289879d2b9aae9e696126a683ebe8e4532aed392f6b34aa74d273637d69a6",
+      "western-orders-2026-12.patch.json": "2d865d9b89248aca324dbb5ca34be28f105e1449e518ef70fe4877eef4516999",
+      "timeline.toml": "b5745fc2f59c3ae59fd982131ba9bf49c93d5bb9d4f4e2968905a5f8c288208e"
+    },
+    "array_hash_method": "SHA-256 of the proposed arrays as UTF-8 JSON with keys sorted, array order preserved, Unicode unescaped and no added whitespace. These hashes identify the proposals reviewed before integration.",
+    "array_sha256": {
+      "latin-uses.patch.json": {
+        "traditions": "07d2ea3f2d65053ed0e31e186843c2708a437dbd6b841f2b90915a0bff07c99c",
+        "sources": "df812daffb81b4469b7ce37f3ec2e6892d6803407f809e65a230bf7bbe824d63",
+        "stages": "78b3f20db101517a8ea252a6d91a4d851dcb1e61293bc889a9afac1d9aaaddcf",
+        "transitions": "f43292135dcb6a55df9bff96d3bb159f466261d9809d46dbd378bdfe71638283",
+        "gaps": "a2b1b53c44c8c334037722e3d94ec0bca855780affa1340c4dbaa3753f9ff70e"
+      },
+      "western-orders-2026-12.patch.json": {
+        "sources": "0ea9e1b023b71c32bdf338726d29737a28a5018fd52f86c186a2c376a31b73e6",
+        "stages": "16ceea5aea05c5aff3c5148bc19b72f368a8e367ec89359c865a157452690049",
+        "transitions": "a29935827bddd98ae7c72a6b9c0b664a9ee1e175b36cc3d22705781e4a16d9b5"
+      },
+      "timeline.toml": {
+        "sources": "062db30f93d86a297720cb0497047144489532c19a0381a166acba46d6f9908d",
+        "candidates": "915e355f576c2de68ba82366246e3bbefea68e8c01bb0e0203223fe26d387f10",
+        "coverage": "de0bc5ca6d68f8d21f6d010a43ef718baab82fb0d9d89a9808507a46347f5d50"
+      }
+    },
+    "duplicate_check_sha256": "6f92120d975af53e6b3d29fb5bf10f9de83d41907295f40a184f3b8647ddb595"
+  },
+  "uses": [
+    {
+      "id": "dominican",
+      "tradition_id": "dominican",
+      "inventory": [
+        "src/sources/inventories/eucharistic-stages/latin-uses.json",
+        "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json"
+      ],
+      "gaps": [
+        "latin-uses:dominican-intermediates"
+      ],
+      "transitions": [
+        "latin-uses:dominican-1562-to-1590-giunta",
+        "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1562-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1590-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1596-to-1600-sessa",
+        "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+      ],
+      "candidate_id": "dominican-1590-venice-giunta",
+      "stage_id": "latin-uses:dominican-1590",
+      "finding": "Venice 1590 has deditque at the chalice while retaining a single place for the living and no Amen before Per quem. Its Rosary Mass gives Luke 8. Venice 1596 gives Mark 3 for the October feast. Both settings of Rome 1603 direct the reader to the Nativity of Mary with Matthew 1.",
+      "disposition": "Document the Valencia printing as one witness. Keep the selected comparisons as witness succession. Preserve both Roman settings under a single date and the gap in 1600. No new parentage or text transfer follows.",
+      "next_source": "Read the Canon, later Sundays and both the October and supplementary Masses in Genoa 1.C.VIII.5, Naples SALA 12 171 7 or Colmar VIII/246. Compare Amiet’s two other 1590 holdings."
+    }
+  ],
+  "searches": [
+    {
+      "repertoire": "Genoa, Biblioteca Universitaria",
+      "url": "https://www.bibliotecauniversitaria.ge.it/collezioni/raccolte/teca-digitale.html",
+      "searched": "Checked shelfmark 1.C.VIII.5 in two library catalogues and searched the Teca digitale, Ligurian catalogue, library sites and indexed images by shelfmark and Sessa imprint. The OPAC shell gave no readable copy description.",
+      "unexamined": "No page images for this copy obtained. The catalogue evidence concerns the volume and its binding."
+    },
+    {
+      "repertoire": "Naples, Biblioteca Universitaria",
+      "url": "https://polosbn.bnnonline.it/SebinaOpac/resource/NAP2625678",
+      "searched": "Checked NAP2625678 for SALA 12 171 7 and SI 39526, on-site consultation. Inspected the library’s project page and Internet Culturale. Cinquecentine napoletane concerns printing in Naples.",
+      "unexamined": "No page images obtained for this Venetian imprint. The Naples project cannot settle availability elsewhere."
+    },
+    {
+      "repertoire": "Florence, BNCF, SBN and EDIT16",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490&azione=readBook",
+      "searched": "Checked CFIE000180, CNCE 38926 and holdings. The Florence viewer reports four images. Re-read the opening letter and signature A.",
+      "unexamined": "The letter mentions the Rosary and Hyacinth. It does not identify the prayers used. No Advent I Gospel, later Sundays, Canon, Communion or October proper is visible in the selection."
+    },
+    {
+      "repertoire": "USUARIUM, western catalogues and Amiet",
+      "url": "https://usuarium.elte.hu/origin/231/view",
+      "searched": "Searched the Dominican origin and indexed records for Beccaria, Sessas, Venetiis, Missale, 1600, and Latin title variants. Checked Amiet p. 119 for the other printings and Colmar VIII/246.",
+      "unexamined": "The targeted searches did not yield another 1600 interior. Treat failed or restricted routes as unexamined."
+    },
+    {
+      "repertoire": "Valencia, Somni and RODERIC",
+      "url": "https://roderic.uv.es/server/api/discover/search/objects?query=Missale%20secundum%20ordinem",
+      "searched": "Followed the digitized 1590 title through Spanish catalogues. Matched BH Z-01/124, b14499198 and Z_1_124 to 10550/52944 and 10550/6912. Compared the 524-image viewer and direct images. The Missale Beccaria query gave no 1600 witness.",
+      "unexamined": "Valencia represents a single copy. No separate 1590 edition can be inferred from two metadata records. The copies Amiet lists in Chicago and Rome remain unchecked."
+    },
+    {
+      "repertoire": "Salamanca, Gredos",
+      "url": "https://gredos.usal.es/handle/10366/19486",
+      "searched": "Read the 1576 Ordinarium title and Rosary passage at PDF 150–151 for observance of the first Sunday of October. The passage ties the feast to churches with a chapel or altar.",
+      "unexamined": "An Office provision does not supply a Mass text. No separate missal witness proposed."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:dominican-1553",
+      "date_label": "1553",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1553-venice-giunta"
+      ],
+      "source_id": "latin-uses:dom1553",
+      "finding": "The prior review documents Amen before Per quem in 1553. This witness remains the earlier endpoint of an existing comparison. Its pages were not sampled again."
+    },
+    {
+      "id": "latin-uses:dominican-1562",
+      "date_label": "1562, Venice",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:dominican-1562-venice-giunta"
+      ],
+      "text_coverage": "not-transcribed",
+      "finding": "Earlier control. One N. in each Memento, et dedit, et cum omnibus and no Amen before Per quem. Advent I prints the fuller close of Excita. The Sunday VII Epistle is Romans 8 under Ad Corinthios."
+    },
+    {
+      "id": "latin-uses:dominican-1590",
+      "date_label": "1590, Venice",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:dominican-1590-venice-giunta"
+      ],
+      "text_coverage": "not-transcribed",
+      "finding": "New intervening missal. The Giunta imprint on title and colophon reads MDXC. The chalice has deditque, the living one N., and Nobis quoque neither et before cum omnibus nor Amen before Per quem. The separate Rosary Mass at ff. 208v–209v has Luke 8."
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1596-castrucci",
+      "date_label": "1595 colophon; 1596 title page (Venice: Sessa & Baretio)",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:dominican-1596-venice-sessa"
+      ],
+      "text_coverage": "not-transcribed",
+      "finding": "Title year 1596 and colophon 1595 as already recorded. The Canon has deditque, two N. for the living and Amen before Per quem. The first Sunday in October has the Rosary feast with Mark 3."
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1600-sessa",
+      "date_label": "1600, Venice, Giovanni Bernardo Sessa",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:dominican-1600-venice-sessa"
+      ],
+      "text_coverage": "not-transcribed",
+      "finding": "Rechecked the opening letter and Advent I. Nothing in either of these pages determines the Rosary prayers, Canon or later Sunday readings."
+    },
+    {
+      "id": "latin-uses:dominican-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:dominican-1603-rome-ciacconi"
+      ],
+      "text_coverage": "partial",
+      "finding": "The two settings refer October to the Nativity of Mary and direct the substitution of Solemnitatis for Nativitatis. Both destinations print Matthew 1. The order of issue remains unknown."
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "use": "dominican",
+      "dates": [
+        "1551 Grenoble",
+        "1562 Bloomington and Paris",
+        "1575 Paris",
+        "1579 Lisbon",
+        "1587 Paris printing held in Lyon",
+        "1590 Chicago and Rome",
+        "1603 Florence, Paris and Rome",
+        "1604 Palau listing"
+      ],
+      "locus": "Amiet, Fratres Praedicatores, p. 119, PDF 4, nos. 1849–1859 B",
+      "disposition": "These listings are leads for further inspections. No edition identity or new chronology follows from a shared year. Check especially Chicago Case C.866.590 and Rome H.14.15 against Valencia before assigning a first appearance to the readings."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1576 Salamanca"
+      ],
+      "locus": "Ordinarium, BG/18743, title and Rosary Office, PDF 1 and 150–151",
+      "disposition": "The heading reports a first Sunday of October observance in churches with a Rosary altar or chapel and mentions the Barcelona chapter. The Office supplies no proof of the Mass used there."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1600 Venice"
+      ],
+      "locus": "Amiet no. 1857 B, SBN CFIE000180, EDIT16 CNCE 38926, Ligurian and Neapolitan holdings and BNCF0003289490",
+      "disposition": "Obtain the interior of Genoa 1.C.VIII.5, Naples SALA 12 171 7 or Colmar VIII/246, checking Advent I Gospel, later Advent Sundays, both Mementos, Nobis quoque, Communion, Suscepimus Deus and Ecce Deus. For October in 1600 distinguish a proper with Mark 3 from a September cross-reference or another formulary. Check for a separate votive Rosary Mass and compare both September and October leaves."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1590 Venice",
+        "1596 Venice",
+        "1603 Rome"
+      ],
+      "locus": "Valencia 415 and 454–456, Vienna 448–450, Munich 567 and Regensburg 487",
+      "disposition": "Determine the status of the parallel Rosary Masses and the first occurrence of the October reference to September. Neither priority within the two Roman settings nor displacement of an earlier votive formulary is established."
+    }
+  ],
+  "placements": [
+    {
+      "transition": "latin-uses:dominican-1562-to-1590-giunta",
+      "from_stage": "latin-uses:dominican-1562",
+      "to_stage": "latin-uses:dominican-1590",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1562-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1562",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1590-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1590",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1600-sessa",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "western-orders-2026-12:dominican-1600-sessa",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed",
+      "comparison_ids": []
+    }
+  ],
+  "proposed_records": {
+    "latin-uses.patch.json": {
+      "traditions": [
+        "dominican"
+      ],
+      "sources": [
+        "latin-uses:dom1590",
+        "latin-uses:dom1603",
+        "latin-uses:dom1603-regensburg"
+      ],
+      "stages": [
+        "latin-uses:dominican-1590",
+        "latin-uses:dominican-1603"
+      ],
+      "transitions": [
+        "latin-uses:dominican-1562-to-1590-giunta"
+      ],
+      "gaps": [
+        "latin-uses:dominican-intermediates"
+      ]
+    },
+    "western-orders-2026-12.patch.json": {
+      "sources": [
+        "western-orders-2026-12:src-dominican-1596-onb"
+      ],
+      "stages": [
+        "western-orders-2026-12:dominican-1596-castrucci",
+        "western-orders-2026-12:dominican-1600-sessa"
+      ],
+      "transitions": [
+        "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1562-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1590-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1596-to-1600-sessa",
+        "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+      ]
+    },
+    "timeline.toml": {
+      "sources": [
+        "western-dominican1590-valencia",
+        "western-dominican1596-onb",
+        "western-dominican1603-bsb",
+        "western-dom1603-regensburg"
+      ],
+      "candidates": [
+        "dominican-1590-venice-giunta",
+        "dominican-1596-venice-sessa",
+        "dominican-1603-rome-ciacconi"
+      ],
+      "coverage": [
+        "dominican"
+      ]
+    }
+  },
+  "storage": "All 91 acquisitions are disposable review material. Keep source URLs, loci, exact byte counts, hashes and findings. The manifest records no new library artifact, text binding or permission to redistribute images.",
+  "acquisitions": [
+    {
+      "locus": "SBN CFIE000180, imprint and descriptions",
+      "url": "https://opac.sbn.it/o/opac-api/title?id=CFIE000180&core=sbn",
+      "sha256": "b06dceaf07ad44e3c266da91940d75ba7d62430fbf93d167291a7c97389e4637",
+      "byte_size": 14128
+    },
+    {
+      "locus": "EDIT16 CNCE 38926, title and extent",
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/title?id=CNCE038926",
+      "sha256": "7c63ede806b30718b3cfc25b2c07778fc621765b72360a1e949e65b2078d5310",
+      "byte_size": 8549
+    },
+    {
+      "locus": "EDIT16 CNCE 38926, Italian holding libraries",
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/detail-search-biblios?id=CNCE038926&bib_stato=ITALIANA&detail=full",
+      "sha256": "e15234a6b4573a2e2e9e846f33478fb02f35d3c261cd00a27d81e0518d49fd7f",
+      "byte_size": 1451
+    },
+    {
+      "locus": "Genoa binding catalogue, PDF 30, 1.C.VIII.5",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/legature.pdf",
+      "sha256": "4bfc7cf6dfcd6510afb3b07025cc7040f49ed49c01415a2baa164a4d5f806c2a",
+      "byte_size": 4654683
+    },
+    {
+      "locus": "Genoa musical manuscripts, p. 112, no. 301, reused material on 1.C.VIII.5",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/Manoscritti_musicali.pdf",
+      "sha256": "8472e19163e40277d69a6c7dea453008bc1a2d7af048e98d3ff456dd86c7a07d",
+      "byte_size": 782572
+    },
+    {
+      "locus": "Genoa Teca digitale, links to digitized collections",
+      "url": "https://www.bibliotecauniversitaria.ge.it/collezioni/raccolte/teca-digitale.html",
+      "sha256": "82862e82cbdae991fb4b41c4d534265c404ad3ffe76279d88c887ad798247032",
+      "byte_size": 64580
+    },
+    {
+      "locus": "Ligurian OPAC CFIE000180, JavaScript shell only",
+      "url": "https://cloud.sbn.it/opac/LIG/dettaglio/documento/CFIE000180",
+      "sha256": "917c0c221ec48964fad0ec0cc3405e4702e5f2acd69ff5404901a33036711ae3",
+      "byte_size": 1610
+    },
+    {
+      "locus": "Naples NAP2625678, Biblioteca Universitaria SI 39526, SALA 12 171 7",
+      "url": "https://polosbn.bnnonline.it/SebinaOpac/resource/NAP2625678",
+      "sha256": "9e146351f8cda0d17090fb016aeb3ba3f2a4e0bf7d03eba5a3f78fddff4fb6a6",
+      "byte_size": 164157
+    },
+    {
+      "locus": "Naples Biblioteca Universitaria, online texts and documents",
+      "url": "https://bibliotecauniversitarianapoli.cultura.gov.it/biblioteca-digitale/testi-e-documenti/",
+      "sha256": "e234270233e1be31116cb2d391c4e857c343da3e5f524b9cbc1ee838c946ad4b",
+      "byte_size": 199964
+    },
+    {
+      "locus": "Biblioteca Universitaria di Napoli, Cinquecentine napoletane, project scope",
+      "url": "https://bibliotecauniversitarianapoli.cultura.gov.it/biblioteca-digitale/testi-e-documenti/cinquecentine-napoletane/",
+      "sha256": "3cf2a8716f519d06da8b42f4fb45d72ec0a6e47f57c6b9be2c66b1e33c7ae1ca",
+      "byte_size": 197435
+    },
+    {
+      "locus": "Internet Culturale, Cinquecentine napoletane, production in Naples",
+      "url": "https://www.internetculturale.it/it/41/collezioni-digitali/29810/cinquecentine-napoletane",
+      "sha256": "c67095e716b07e6f12a00e3fe9214e91d74ea85fd1bab0c496a88c0d25ce076a",
+      "byte_size": 29756
+    },
+    {
+      "locus": "BNCF0003289490, Florence selection of four pages",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490&azione=readBook",
+      "sha256": "cb07b18b6716a2ca022caaf2e2234189c36dec201b44a2a83b197665456cce88",
+      "byte_size": 1167
+    },
+    {
+      "locus": "Valencia discovery service, Missale Beccaria",
+      "url": "https://roderic.uv.es/server/api/discover/search/objects?query=Missale%20Beccaria",
+      "sha256": "5e96e1bda5194184be6243fa368167f2cca740c454545181ae5ff82bf3a6bedc",
+      "byte_size": 5129
+    },
+    {
+      "locus": "USUARIUM, origin 231, Dominican book list",
+      "url": "https://usuarium.elte.hu/origin/231/view",
+      "sha256": "c951ce4be55ff62a393bd0bc0bc7e5df320fff59d73cf0a489a13aa54aa1122c",
+      "byte_size": 99571
+    },
+    {
+      "locus": "Amiet, Fratres Praedicatores p. 119, PDF 4, listings 1849–1859 B",
+      "url": "https://media.churchmusicassociation.org/dominican/Studies/amiet-missels_et_breviaires_imprimes-1990.pdf",
+      "sha256": "b288cfc32be336c8eb47db084e06177bdadd9a4c1dd09ccaf4a635c0862abdfe",
+      "byte_size": 9136029
+    },
+    {
+      "locus": "Biblioteca Virtual Miguel de Cervantes, title metadata for the Valencia missal",
+      "url": "https://www.letrasmexicanas.mx/portales/academia_mexicana_de_la_lengua/obra/missale-secundum-ordinem-f-praedicatorum-iuxta-decreta-capituli-generalis-salmanticae-anno-domini-1551-celebrati-cum-kalendario-gregoriano-ac-sanctis-iussu-sixti-v-nuper-adiectis/",
+      "sha256": "b516d3afcd23bb4caf99d3523a42673562ffdd54a1fb9abc22c02e5d117b8067",
+      "byte_size": 37583
+    },
+    {
+      "locus": "RODERIC Missale secundum ordinem results, 10550/6912 and 10550/52944, the two records for Valencia BH Z-01/124",
+      "url": "https://roderic.uv.es/server/api/discover/search/objects?query=Missale%20secundum%20ordinem",
+      "sha256": "fcf29ebca70672f0c2c01a071df4cf0418f1c85a6c1d03846e0e36e2e4e33768",
+      "byte_size": 28756
+    },
+    {
+      "locus": "Somni 524-image viewer, uv_im_b14499198",
+      "url": "https://weblioteca.uv.es/cgi/view.pl?source=uv_im_b14499198",
+      "sha256": "14fd1ac01b301716fee86a34e74a17edb4e9bc8119c48862f47ef32ebb5073de",
+      "byte_size": 24154
+    },
+    {
+      "locus": "Somni, image 3, shelfmark BH Z-01/124, JP2 link",
+      "url": "https://weblioteca.uv.es/cgi/view.pl?source=uv_im_b14499198&div=3",
+      "sha256": "a7affdc3319269a9e70409806771e4600de3069fbaeced920d10b716ea9d375b",
+      "byte_size": 28410
+    },
+    {
+      "locus": "Salamanca BG/18743, bibliographic description of 1576 Ordinarium",
+      "url": "https://gredos.usal.es/handle/10366/19486",
+      "sha256": "6a01a0ee6da87befbeb511ce3e7b072e88054eb7562b74158fd1b1f52994716b",
+      "byte_size": 528587
+    },
+    {
+      "locus": "Salamanca Ordinarium, PDF 1 and 150–151, title and Rosary observance. Office control only.",
+      "url": "https://gredos.usal.es/bitstreams/a8ebcc02-d837-4397-a7c8-98f4a45b72b7/download",
+      "sha256": "86fc48642b62ba44ca63b4bcbab5b41077ed7045c25c4bdf061afaf53f2d9eb6",
+      "byte_size": 51954004
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 3, title MDXC",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0003.jp2&WID=1450&CVT=jpeg",
+      "sha256": "4402a4fafeeac2c31137d57667f92ffdebcedba1ed0b7a97655e27e3f4ac2e58",
+      "byte_size": 521848
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 4, brief of Julius III, 3 May 1552",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0004.jp2&WID=1450&CVT=jpeg",
+      "sha256": "f57d87548a8701d5f9c54f85a65966e8e79c6967bde4f2564c12e0af95df787f",
+      "byte_size": 864771
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 14, October calendar",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0014.jp2&WID=1450&CVT=jpeg",
+      "sha256": "60a457b7fcd5eb0f2569228811d193f82ebeb1a82082ea7f2f2a6ac6d288d69d",
+      "byte_size": 731695
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 41, 1r, Advent I heading and first collect",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0041.jp2&WID=1450&CVT=jpeg",
+      "sha256": "38054ba0a409f1420b075d829767aaf656d1a44c74d114cc36d0f2574acf179a",
+      "byte_size": 989475
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 42, 1v, Advent I collects and readings",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0042.jp2&WID=1450&CVT=jpeg",
+      "sha256": "72558d78544b61d9dfe27d1d1fe9131fb76a7b485ec669b534852e55c2adc557",
+      "byte_size": 935351
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 43, 2r, Advent II",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0043.jp2&WID=1450&CVT=jpeg",
+      "sha256": "97797bed85c33d58ec55f1bf0f9cca5c5d68bac3e4e564a62c6c933688f33625",
+      "byte_size": 897418
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 44, 2v, Advent II–III",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0044.jp2&WID=1450&CVT=jpeg",
+      "sha256": "49ece32478963723e4063226e4b02df362a2d8080e11979c515ae9d96f4bb483",
+      "byte_size": 915511
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 45, 3r, Advent III",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0045.jp2&WID=1450&CVT=jpeg",
+      "sha256": "165fcdf894849d94616dfba2612261f1dbd9fed4bab9090c743fec1bfaee4643",
+      "byte_size": 914324
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 51, 6r, Advent IV opens",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0051.jp2&WID=1450&CVT=jpeg",
+      "sha256": "7107aa95914c8cb0df69b203f03b9a3d877462c7bdfdf4d0fa8c7a4b36669110",
+      "byte_size": 928956
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 52, 6v, Advent IV readings",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0052.jp2&WID=1450&CVT=jpeg",
+      "sha256": "8118309b3d659ddad2ee67da96f62251fbfe76a2fc529adb6a0863fc6a85c028",
+      "byte_size": 905515
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 205, 83r, living Memento",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0205.jp2&WID=1450&CVT=jpeg",
+      "sha256": "5e5d6847e1e6b83f9ab779253bf6004a2f1adbf3d438f577e51cae2eb39aaf38",
+      "byte_size": 994727
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 206, 83v, Simili modo",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0206.jp2&WID=1450&CVT=jpeg",
+      "sha256": "9948ce742968701f5b871f097c841888dd051d9225f108a17270cb97ad331128",
+      "byte_size": 794519
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 207, 84r, Unde et memores and dead Memento",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0207.jp2&WID=1450&CVT=jpeg",
+      "sha256": "f81490ff97ed55fd8cd2c9799e13b4df0d93a3408dce26063a4b3f534f492051",
+      "byte_size": 812126
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 208, 84v, Nobis quoque conclusion and Per quem",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0208.jp2&WID=1450&CVT=jpeg",
+      "sha256": "ba0e30c4573c8eacd81a310481082d9c6cbdd58c30dccfed23a9787f2d6074c8",
+      "byte_size": 742941
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 210, 85v, Libera, Domine Iesu Christe and Placeat",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0210.jp2&WID=1450&CVT=jpeg",
+      "sha256": "1adc670fa9d2ea368278e6ca38ddf1e2c33ee69efb2101b53a6b103e9fdd7b22",
+      "byte_size": 852478
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 269, preceding Sunday, sequence control",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0269.jp2&WID=1450&CVT=jpeg",
+      "sha256": "c7e65ca229e01ad76b6a11112860e0c3265876ec1b5877537a434e6cd6b6d9f8",
+      "byte_size": 911027
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 270, 115v, Sunday VII, Suscepimus Deus through start of Matthew 7",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0270.jp2&WID=1450&CVT=jpeg",
+      "sha256": "ef4ce35222057b273dcd1da8d9517cd2053351ade582f7285d6b6fdd8cb4ab64",
+      "byte_size": 945225
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 271, 116r, Sunday VII prayers and Sunday VIII Ecce Deus",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0271.jp2&WID=1450&CVT=jpeg",
+      "sha256": "729371916e4901dd49c66feb8974e6ac733d5bad566a2c3a850e125507bffffa",
+      "byte_size": 934799
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 272, 116v, Luke 16, Sunday VIII prayers and beginning of IX",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0272.jp2&WID=1450&CVT=jpeg",
+      "sha256": "5ea75aaab42c3e6450336c410d0c3440ab7ac3c93ada635c58b6f53d88e26648",
+      "byte_size": 913652
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 415, 189r, Jerome and Francis",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0415.jp2&WID=1450&CVT=jpeg",
+      "sha256": "096d1dc4ef07ac9cffaed5cc856746951cd4a057b314761d115a9842d8cba585",
+      "byte_size": 920046
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 454, 208v, Salve Radix and Rosary collect",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0454.jp2&WID=1450&CVT=jpeg",
+      "sha256": "1cbe7fb078c51f28653cb957de6ced11009da9ebd092ca173eb3804ea339e3d8",
+      "byte_size": 884888
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 455, 209r, Luke 8, Secret, Communion and beginning of prayer after Communion",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0455.jp2&WID=1450&CVT=jpeg",
+      "sha256": "a7314d7d8a8a2573c1fa12526e874518f8157ad8517d0c6787f9a79aaceb2234",
+      "byte_size": 906172
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 456, 209v, end of Rosary Mass and Rorate",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0456.jp2&WID=1450&CVT=jpeg",
+      "sha256": "b0e9044becbbb20960d47b377b49bc41cc6df3bb19d1aa0d405091ede25b753a",
+      "byte_size": 877431
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 523, 244r, final recto",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0523.jp2&WID=1450&CVT=jpeg",
+      "sha256": "9c61ee4cb65bb7b018e33d7ab2dc080d08b5ed3b8f9db9518ad32676bbc1d628",
+      "byte_size": 670166
+    },
+    {
+      "locus": "Valencia, Venice 1590, BH Z-01/124, image 524, 244v, register and imprint MDXC",
+      "url": "https://weblioteca.uv.es/cgi-bin/iipsrv.fcgi?FIF=/bdigital/europeana/servicio/migracion/im/b14499198/uv_im_b14499198_0524.jp2&WID=1450&CVT=jpeg",
+      "sha256": "c441819c271c5ff298d96b760e8130084101667b1f966e2f3c8f61d0c5abbe80",
+      "byte_size": 427341
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 3, title MDXC",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000003.jpg",
+      "sha256": "7ce8382863d24dc71d0ace809b3dc64dda3d35717c9f828417ba24ebb13b7ba7",
+      "byte_size": 130869
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 206, 83v, Simili modo",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000206.jpg",
+      "sha256": "110e33a916f394e1a05ea25f959651efe27977a2da5ea6bcc76cc20650657e62",
+      "byte_size": 207891
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 207, 84r, Unde et memores and dead Memento",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000207.jpg",
+      "sha256": "526c098380f64296e5574c0942d67c07a1f8acaf3eacfcd9c96062d3b4baad0e",
+      "byte_size": 211842
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 208, 84v, Nobis quoque conclusion and Per quem",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000208.jpg",
+      "sha256": "ae55274c8f4dc79e3d4bc848299520b029068196ad216c1b79022a9ab9d52f3e",
+      "byte_size": 193171
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 210, 85v, Libera, Domine Iesu Christe and Placeat",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000210.jpg",
+      "sha256": "f79743bccda64ed6e3c966ecc125e17b5b9957e768629eed6b8cf1363b5b2259",
+      "byte_size": 223443
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 270, 115v, Sunday VII, Suscepimus Deus through start of Matthew 7",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000270.jpg",
+      "sha256": "90718a9d564a51e6b1e6ba7cf77dac9afe891ffedac62f94f064e33b6a113503",
+      "byte_size": 247358
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 454, 208v, Salve Radix and Rosary collect",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000454.jpg",
+      "sha256": "96811796110f9c6f56f12ba9d386ef1515b320f278c131eaddf8e30d40d7c3e7",
+      "byte_size": 232407
+    },
+    {
+      "locus": "Valencia, Venice 1590, lower resolution route to the same copy, image 455, 209r, Luke 8, Secret, Communion and beginning of prayer after Communion",
+      "url": "https://weblioteca.uv.es/bdigital/Z_1_124/00000455.jpg",
+      "sha256": "55226bd149141b4bdbf89d9518a6b2c3ea6f8377678e256d3d836dcb9003d0fb",
+      "byte_size": 239755
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 5, title",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00005/full/1550,/0/default.jpg",
+      "sha256": "39ebd6d798231900d3c7b75bc895f080e70f8e1d159af62f1e09323ef59cf775",
+      "byte_size": 626423
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 6, opening documents",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00006/full/1550,/0/default.jpg",
+      "sha256": "eca337c0a76c5a1f7d73f1b402bb7b586bf2f908afd3614e260a09d10cad4c0b",
+      "byte_size": 778281
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 37, 1r, Advent I collects",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00037/full/1550,/0/default.jpg",
+      "sha256": "8854cbf0f454656429415aef36f2c63de4b47ec1da914ee9d186edf514f43d9a",
+      "byte_size": 744611
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 38, 1v, Advent I Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00038/full/1550,/0/default.jpg",
+      "sha256": "c8d6e33ad6740064b9092284c4555e36fbe4cc2092c1bd7cf0da5d6c82e7c420",
+      "byte_size": 762443
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 203, 83r, living Memento and Simili modo",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00203/full/1550,/0/default.jpg",
+      "sha256": "54082c0bc7612d0ed22b11f6a3e176ea3ee8a14fccda62efe49932e7d229bfc9",
+      "byte_size": 781089
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 204, 83v, dead Memento and Nobis quoque",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00204/full/1550,/0/default.jpg",
+      "sha256": "4ac3d10099c27f8353ffab7f93e1d921c137b11d70be13765d85b2c10de3dfa9",
+      "byte_size": 742210
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 207, 85r, Domine Iesu Christe and Placeat",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00207/full/1550,/0/default.jpg",
+      "sha256": "6190cdf70a8827936c994a1e9acddabf8571c9ba782df50c16c1c9b302d8769b",
+      "byte_size": 755850
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 264, 110v, Sunday VII",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00264/full/1550,/0/default.jpg",
+      "sha256": "a6ef11cf6525a8369153f20864c5257c3e72676fc6ebd8e80cea11eca8b276bb",
+      "byte_size": 777823
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 265, 111r, VII–VIII",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00265/full/1550,/0/default.jpg",
+      "sha256": "cd4765ac2366dc92753fde4294daff11d0bf43da75d4a5e779d83f9e3be5ba46",
+      "byte_size": 796875
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 266, 111v, VIII",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00266/full/1550,/0/default.jpg",
+      "sha256": "87281b57bff259890d55705a822c2c877698603c3b7cff41313f91cdc125c54f",
+      "byte_size": 787380
+    },
+    {
+      "locus": "Munich, Venice 1562, bsb10164236, image 534, colophon",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00534/full/1550,/0/default.jpg",
+      "sha256": "965bc138a2efcfdcc048bef577537797de235a58db3b9f42aeca4bd047a50c01",
+      "byte_size": 652947
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 10, opening of Beccaria’s address",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kQnQgKXxd/full/1250,/0/default.jpg",
+      "sha256": "26f37ebb8865f660d06f124d5bbf74e0662cac3a2e4ec1e4f73b2fc3a72e9103",
+      "byte_size": 569628
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 77, 1r, Advent I",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnVXWJ8H/full/1250,/0/default.jpg",
+      "sha256": "428bd829b71628f0a211c928d86dceb8fef8d7bf4c9616e0ef78c321e467a13d",
+      "byte_size": 613371
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 78, f. 1v, end of Advent I, DO- catchword",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnc538GZ/full/1250,/0/default.jpg",
+      "sha256": "ece9b3b24009e05b8324220b41a96b80ddcd641bbdce945afffd7f7bca91074e",
+      "byte_size": 610137
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 79, f. 2r, Advent II through the offertory",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnicZxQq/full/1250,/0/default.jpg",
+      "sha256": "92dc94f5c27f1eb1c298bf865a723012e0a7f94e56c6ea781139c1e20779f42d",
+      "byte_size": 650864
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 80, f. 2v, Advent II Secret through Postcommunion, then Advent III",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kUGatryey/full/1250,/0/default.jpg",
+      "sha256": "0c1d01a84543294ac16702c5fb0948c1839eb86663570c40101dddff0bdc578e",
+      "byte_size": 625868
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 86, 5v, Ember Saturday",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kUHGA3xWd/full/1250,/0/default.jpg",
+      "sha256": "9d3c32b36841782cb128e1158ab970a17e42025528b77bdd85ce19f2a472fc88",
+      "byte_size": 588313
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 87, 6r, Advent IV",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kUHNhaneu/full/1250,/0/default.jpg",
+      "sha256": "9e6fa25554b7316f68bd3df9265aa1c2281e2c073c95d1d3405d08e7796c152e",
+      "byte_size": 624615
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 238, 79v, living Memento",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4ppkpLNzTs/full/1250,/0/default.jpg",
+      "sha256": "711cd72ab8b2eeb49ceedf1540ea508df687e49db4c08738c0357f0d359f1ec8",
+      "byte_size": 529264
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 241, 81r, Simili modo",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqEuhjfzZ/full/1250,/0/default.jpg",
+      "sha256": "b4d44b5e256634dc022721e2d545bc854b8b3f4f6487fd8bc931810d38756bb1",
+      "byte_size": 535801
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 243, 82r, dead Memento",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqF8noLH7/full/1250,/0/default.jpg",
+      "sha256": "de45c6b991f3807b85a9e0ed2ed692b1a7d7dcbb4fcdb8879c6b4c2a65c1a3b1",
+      "byte_size": 529865
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 244, 82v, Nobis quoque",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqFFLLARP/full/1250,/0/default.jpg",
+      "sha256": "825c25d64db07c95a29ffcdb8d9b3fd3df24ca0bf98ce0bfffc8e1c914bc9112",
+      "byte_size": 529797
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 249, 85r, Domine Iesu Christe",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqFp3zK8m/full/1250,/0/default.jpg",
+      "sha256": "3af4f4e674c901b68d938933512ca82fd998ec3402d5905f9d64123c11095e31",
+      "byte_size": 505349
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 299, 110r, Sunday VII",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pskDvNmms/full/1250,/0/default.jpg",
+      "sha256": "77f257a0caf1cb9e95a6139524099b1b052d76a0dc5b5605a0d07a159a9e4358",
+      "byte_size": 660309
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 300, 110v, VII–VIII",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzj8winth/full/1250,/0/default.jpg",
+      "sha256": "3ec7df3657e0ee6aa1095c8968e922040e505bc350a8a26f2a96a43a0ae384db",
+      "byte_size": 655822
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 301, 111r, VIII",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzjFVFd2y/full/1250,/0/default.jpg",
+      "sha256": "0b0af780ea2441ad6912d0ceb415b7f99ca5a712b3c53bdfbe43cfb7192987b1",
+      "byte_size": 666847
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 448, 184v, Jerome",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4uEDSU7KJH/full/1250,/0/default.jpg",
+      "sha256": "dc800dec5b44632261876155e7c65879fd636a78c22c18aebc704787db0632f4",
+      "byte_size": 634535
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 449, 185r, Rosary feast after Jerome",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4uEDZ1e9SZ/full/1250,/0/default.jpg",
+      "sha256": "f94f3a674196622189ef4f8c2a3f42763beba8c7206b6c3c50ce7cd7d611e996",
+      "byte_size": 660166
+    },
+    {
+      "locus": "Vienna, Venice 1596, 22.B.8 ALT PRUNK, image 450, 185v, Rosary prayers, then Francis",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4uEhRHwAgh/full/1250,/0/default.jpg",
+      "sha256": "7cda20489af91c1c9bf4c932ad464ba87063d10d9931a14ba1afe3826d03d7ec",
+      "byte_size": 637423
+    },
+    {
+      "locus": "Florence, Venice 1600, BNCF0003289490, image 2, signature ✠2, Beccaria’s address",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289492&azione=showImg&sequence=2",
+      "sha256": "205534d77896264a371e10842aca75f9e4650e6807e476880d30c481d2eff8e9",
+      "byte_size": 313532
+    },
+    {
+      "locus": "Florence, Venice 1600, BNCF0003289490, image 3, signature A, Advent I to responsory after Romans 13",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289493&azione=showImg&sequence=3",
+      "sha256": "3411bea7276c690b882298263c9df250a4564e503388b5ad8b7168ea79741913",
+      "byte_size": 258761
+    },
+    {
+      "locus": "Munich, Rome 1603, bsb10164238, proper of saints, image 567, p. 191, Rosary rubric",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00567/full/1050,/0/default.jpg",
+      "sha256": "7d19c776116b3a291b8eb0ad78bead6369cdfa82b59da14fd9ca2f35888c81c5",
+      "byte_size": 407369
+    },
+    {
+      "locus": "Munich, Rome 1603, bsb10164238, proper of saints, image 548, p. 172, Nativity of Mary",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00548/full/1200,/0/default.jpg",
+      "sha256": "d34d276fcbe83dcd27150466ebd0167736ffdfd32cb797bc3c0e14ecb86a50bb",
+      "byte_size": 474517
+    },
+    {
+      "locus": "Munich, Rome 1603, bsb10164238, proper of saints, image 549, p. 173, Matthew 1 and Mass prayers",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00549/full/1200,/0/default.jpg",
+      "sha256": "c52d1827ca812616c5fd609cdccb2d46b42bacba375ea58f8fb33c87dcfd2ef3",
+      "byte_size": 478764
+    },
+    {
+      "locus": "Regensburg, Rome 1603, bsb11057591, proper of saints, image 487, p. 163, Rosary rubric",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00487/full/1050,/0/default.jpg",
+      "sha256": "cea0cb3a313db71e91561156ce4a9844a52d7aa3267a6b4b76d36c10bbbc2d94",
+      "byte_size": 413233
+    },
+    {
+      "locus": "Regensburg, Rome 1603, bsb11057591, proper of saints, image 471, p. 147, Nativity of Mary",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00471/full/1200,/0/default.jpg",
+      "sha256": "a1020ace61b97b33899e7e3af1283c7e9d6c5baa2485acecde6afd326a8f82f0",
+      "byte_size": 499110
+    },
+    {
+      "locus": "Regensburg, Rome 1603, bsb11057591, proper of saints, image 472, p. 148, Matthew 1 and Mass prayers",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00472/full/1200,/0/default.jpg",
+      "sha256": "09125acea38bcb545c80a720bf4c6b7348cadf34795cef49861bf8ff9e96df34",
+      "byte_size": 517805
+    }
+  ],
+  "independent_review": {
+    "reviewer": "Independent AI reader of the Dominican page images and catalogue evidence",
+    "checked_on": "2026-12-29",
+    "verdict_sha256": "6a9fb63fbd47599443c2004abb57bdf285f28e8e4f2cf5b12207f211d49c03fe",
+    "scope": "Read the target pages independently from image identifiers before opening the proposals, with enlargements of the faint initials, readings and prayers. Compared 62 distinct page views and eight alternate deliveries, two source PDFs on the Dominican books and Office, and the catalogue and viewer evidence. Recalculated all 91 acquisition lengths and hashes, the duplicate-search report and three drafts. Checked the eleven proposed arrays, coverage links, stage and source references, both loci of 30 change pairs and progression on six transitions. The earlier reviews cover inherited comparisons outside these plates.",
+    "reconciliation": "I expected a 1590 printing between the 1562 and 1596 books, the 1600 sample and the two Roman settings. The five dates resolve to five witness stages. The inherited 1553 endpoint is separately disclosed. The two RODERIC records and two image routes point to one Valencia copy. The proposals add one candidate and one stage and connect them to 1562 and 1596. Four other comparisons retain their endpoints. The evidence supports these placements. I narrowed the individual Vienna labels for images 78–80 to the actual page breaks. The collective loci were sound. I describe the 1590 Rosary Mass by folio and its position outside the October sequence. The faint heading cannot establish its status.",
+    "findings": [
+      {
+        "locus": "Valencia BH Z-01/124, Somni 3–4, 523–524, RODERIC 10550/52944 and 10550/6912.",
+        "finding": "The title cites Salamanca 1551 and advertises the Crown of Thorns and Rosary Masses. The following brief names the Giunta heirs and is dated 3 May 1552. The title and the imprint below the register independently give Venice MDXC. The final recto is numbered 244."
+      },
+      {
+        "locus": "Venice 1562, BSB 37–38. Valencia 41–45 and 51–52. Vienna 77–80, 86–87. Florence 2–3.",
+        "finding": "The 1562 Excita has the longer conclusion. Valencia f. 1v ends it at Qui vivis et regnas. The third collect stops at Per in 1562 and 1590 and Per Dominum in 1596. Florence continues in vnitate eiusdem Spiritus. In 1590 and 1596 the Advent Sundays pair Romans 13 with Matthew 21, Romans 15 with Luke 21, 1 Corinthians 4 with Matthew 11 and Philippians 4 with John 1. In Vienna f. 1v ends Advent I, f. 2r has Advent II and f. 2v ends II and begins III. The Florence page breaks in the response after Romans 13."
+      },
+      {
+        "locus": "Munich 1562, BSB 203–204 and 207. Valencia 205–208 and 210. Vienna 238, 241, 243–244 and 249.",
+        "finding": "Valencia shows one N. after tuarum for the living. The mark after in somno pacis resembles one place for a name but is too pale to certify the letter. Posteaquam, deditque in the chalice narrative and nos tui servi are legible. After Anastasia the next words are cum omnibus, without et. Per quem follows without Amen. Munich has et dedit at the chalice and et cum omnibus, also without Amen. Vienna has deditque, N. & N. for the living, one N. for the dead and Amen before Per quem. All three have cum eodem Patre before Communion. In Valencia I also verified Amen directly before Placeat, hoc sacrificium and Qui vivis."
+      },
+      {
+        "locus": "Munich 1562, BSB 264–266. Valencia 269–272. Vienna 299–301.",
+        "finding": "At Suscepimus Deus the words Debitores sumus identify Romans 8. The 1562 heading Ad Corinthios conflicts with that reading. The pale Valencia heading appears to agree with 1562. Vienna prints Ad Romanos. Matthew 7 remains with this Mass. Ecce Deus keeps Largire nobis, 1 Corinthians 10 and Luke 16. The headings cannot date a change to the Epistle itself."
+      },
+      {
+        "locus": "Valencia 14, 415, 454–456. Vienna 10, 448–450. Florence 2.",
+        "finding": "The Valencia calendar mentions an October Sunday under Gregory XIII. Francis follows Jerome on f. 189r. Elsewhere Salve Radix and O quam speciosa frame a Rosary Mass with Luke 8 and prayers beginning Omnipotens et misericors Deus, Annue quaesumus and Veneranda sacratissimi Rosarii. Vienna puts the first Sunday feast between Jerome and Francis, with Mark 3, Solemnitatem Rosarii, Vivifica nos and Concede quaesumus. The shared address in Vienna and Florence names the Rosary and Hyacinth without deciding the 1600 formulary."
+      },
+      {
+        "locus": "Munich bsb10164238, proper of saints pp. 191, 172–173. Regensburg bsb11057591, pp. 163, 147–148.",
+        "finding": "Both October rubrics direct the reader to 8 September and change Nativitatis to Solemnitatis. Both destinations have Gaudeamus omnes, Supplicationem servorum, the genealogy in Matthew 1, Unigeniti tui, Beata viscera and Sumpsimus Domine. These are readings of the referenced Mass. They do not resolve every adaptation to October or the priority of either setting."
+      },
+      {
+        "locus": "Amiet p. 119, Genoa 1.C.VIII.5, Naples NAP2625678 and SI 39526, SBN CFIE000180, EDIT16 CNCE 38926, BNCF0003289490.",
+        "finding": "The Genoa catalogues concern the binding and reused material. Naples records local consultation for SALA 12 171 7. Amiet identifies Colmar VIII/246. The Florence viewer lists exactly four images. None of these records supplies the missing interior pages. The Salamanca 1576 Office is a separate observance control."
+      }
+    ]
+  }
+}

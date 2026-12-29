@@ -12280,8 +12280,8 @@ texts = ["maronite/1594"]
 use = "maronite"
 part = "institution"
 state = "replaced"
-says = "One form of the words of institution, drawn from the Roman one, is printed for all."
-pin = "22878dce4d65"
+says = "Christ’s words follow a common form. In John the narrative lacks “and sanctified”, which the manuscript and eight other prayers in this print have over both gifts."
+pin = "7974caa9647a"
 transition = "maronite-edit1594"
 change = 0
 
@@ -12289,8 +12289,8 @@ change = 0
 use = "maronite"
 part = "epiclesis"
 state = "reworded"
-says = "The prayer now asks for the good of those who receive. The older one asked that the gifts be made holy."
-pin = "7378ecb8d8e4"
+says = "In John both petitions now ask for salvation in the words found in the manuscript’s lower margin."
+pin = "69ba41ced0db"
 transition = "maronite-edit1594"
 change = 1
 
@@ -12398,6 +12398,33 @@ says = "The headings include James and Xystus. They omit Eustathius, Matthew the
 pin = "c17f428fd73b"
 transition = "maronite-reduction1763"
 change = 1
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "removed"
+says = "James and Mark pass straight from blessing to breaking or giving. Both prayers had “and sanctified” over both gifts in Rome 1594."
+pin = "18a0ff981a57"
+transition = "maronite-1594-to-1762-blessings"
+change = 0
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "James and Mark now print the people’s Amen after the bread as well as after the cup."
+pin = "fcc1b6363fb8"
+transition = "maronite-1594-to-1762-blessings"
+change = 1
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "In John the people’s Amen now precedes the direction for the cup. Rome 1594 prints it after the cup alone."
+pin = "ab08ed9d8087"
+transition = "maronite-1594-to-1762-blessings"
+change = 2
 
 # ---- Maronite, 1816
 
@@ -12557,6 +12584,15 @@ says = "After “Answer me, Lord” the 1594 book prints the words Kyrie eleison
 pin = "44181b4c5d55"
 transition = "maronite-1594-to-1908-twelve-apostles"
 change = 3
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "added"
+says = "In James and Mark the words “and sanctified” appear over both gifts, as in 1594. Both printed Amens remain."
+pin = "f41fddf928b3"
+transition = "maronite-1762-to-1908-james-mark"
+change = 0
 
 # ---- Maronite, 1959
 
@@ -14342,6 +14378,11 @@ group = "Eucharistic Prayer"
 units = ["anaphora/epiclesis"]
 
 [[uses.parts]]
+id = "intercession"
+name = "Commemoration of church leaders"
+group = "Eucharistic Prayer"
+
+[[uses.parts]]
 id = "communion"
 name = "Communion"
 group = "Communion"
@@ -14613,6 +14654,15 @@ pin = "70f9cfc389a9"
 transition = "armenian-eucharistic-stages:creed1642-1677"
 change = 0
 
+[[changes]]
+use = "armenian"
+part = "intercession"
+state = "reworded"
+says = "The earlier Armenian prayer names the king. In 1677 the priest names the pope and one of three local superiors, then passes to the petition for long life."
+pin = "5d8bfe57e682"
+transition = "armenian-eucharistic-stages:anaphora1642-1677"
+change = 14
+
 # ---- Armenian, lviv
 
 [[events]]
@@ -14857,6 +14907,15 @@ pin = "149282de35cc"
 transition = "armenian-eucharistic-stages:venice1823-to-vienna1858"
 change = 4
 
+[[changes]]
+use = "armenian"
+part = "intercession"
+state = "reworded"
+says = "Vienna shortens the instruction on whom to name and changes the title of honour for the patriarch. The priest still chooses among three local titles."
+pin = "c46ada6fa750"
+transition = "armenian-eucharistic-stages:venice1823-to-vienna1858"
+change = 5
+
 # ---- Armenian, 1879
 
 [[events]]
@@ -14909,6 +14968,15 @@ says = "The Low Mass order prints John 1 through verse 14, then gives four alter
 pin = "a9bb58bd0912"
 transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
 change = 4
+
+[[changes]]
+use = "armenian"
+part = "intercession"
+state = "reworded"
+says = "The patriarch has a place of his own after the pope, before the choice of local titles. The direction on page 7 limits the naming of the patriarch and diocesan bishop to their jurisdictions."
+pin = "6bbbe32539de"
+transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+change = 5
 
 [[events]]
 use = "armenian"
@@ -19912,6 +19980,41 @@ pin = "a99e651d5042"
 transition = "latin-uses:dominican-1553-to-1562-giunta"
 change = 3
 
+# ---- Dominican, 1590
+
+[[events]]
+use = "dominican"
+id = "1590"
+title = "The Giunta Missal printed in Venice"
+stages = ["latin-uses:dominican-1590"]
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "reworded"
+says = "The account of the chalice has “deditque” where the 1562 Missal reads “et dedit”. Both mean “and he gave”."
+pin = "06e4a1b7865d"
+transition = "latin-uses:dominican-1562-to-1590-giunta"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "removed"
+says = "In “Nobis quoque” the name of Anastasia leads directly to “cum omnibus sanctis tuis”. The 1562 Missal has “et” before “cum”."
+pin = "a48c1b94d2ab"
+transition = "latin-uses:dominican-1562-to-1590-giunta"
+change = 1
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "removed"
+says = "On the first Sunday of Advent the printer ends the first collect at “Qui vivis et regnas”. The 1562 book continues with “in saecula saeculorum”."
+pin = "01b7e0f5df77"
+transition = "latin-uses:dominican-1562-to-1590-giunta"
+change = 2
+
 # ---- Dominican, 1596
 
 [[events]]
@@ -19942,7 +20045,7 @@ change = 1
 use = "dominican"
 part = "canon"
 state = "reworded"
-says = "In the account of the cup deditque takes the place of et dedit in the 1562 printing."
+says = "The 1562 printing has “et dedit” over the chalice. Both 1590 and 1596 print “deditque”."
 pin = "f168e7372fc8"
 transition = "western-orders-2026-12:dominican-1562-to-1596-castrucci"
 change = 2
@@ -19960,7 +20063,7 @@ change = 3
 use = "dominican"
 part = "canon"
 state = "reworded"
-says = "Over the chalice “deditque” replaces “et dedit”."
+says = "Compared with 1553, the 1596 Missal reads “deditque” over the chalice. The 1590 printing already has this reading."
 pin = "f6cebe7c8620"
 transition = "western-orders-2026-12:dominican-1553-to-1596-castrucci"
 change = 1
@@ -19973,6 +20076,60 @@ says = "The prayer “Domine Iesu Christe” ends with “cum eodem Patre” whe
 pin = "a5a11384bbf5"
 transition = "western-orders-2026-12:dominican-1553-to-1596-castrucci"
 change = 0
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "added"
+says = "After “tuarum” in the prayer for the living, the 1590 Missal leaves one place for a name. The 1596 Missal prints “N. & N.”"
+pin = "76e6a6c1681c"
+transition = "western-orders-2026-12:dominican-1590-to-1596-castrucci"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "added"
+says = "“Nobis quoque” has “et cum omnibus” again after Anastasia. The prayer ends with “Amen” before “Per quem”."
+pin = "c6c9db6677ff"
+transition = "western-orders-2026-12:dominican-1590-to-1596-castrucci"
+change = 1
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "added"
+says = "The third collect on the first Sunday of Advent ends in print with “Per dominum”. The 1590 Missal gives only “Per”."
+pin = "2fbda7c88808"
+transition = "western-orders-2026-12:dominican-1590-to-1596-castrucci"
+change = 2
+
+[[changes]]
+use = "dominican"
+part = "calendar"
+state = "added"
+says = "The 1590 calendar already mentions the Rosary. In 1596 the proper of saints includes a Mass for the first Sunday of October between Saint Jerome and Saint Francis."
+pin = "7efbdc150fb8"
+transition = "western-orders-2026-12:dominican-1590-to-1596-castrucci"
+change = 3
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "replaced"
+says = "The October Mass of the Rosary gives “Loquente Iesu” from Mark 3. The Rosary Mass in the 1590 book has “Iter faciebat Iesus” from Luke 8."
+pin = "50ac61ecaf88"
+transition = "western-orders-2026-12:dominican-1590-to-1596-castrucci"
+change = 4
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "replaced"
+says = "In the October Mass of the Rosary the collect begins “Solemnitatem Rosarii”, the Secret “Vivifica nos” and the prayer after Communion “Concede quaesumus”. All three openings differ from those in 1590."
+pin = "8122a4366b15"
+transition = "western-orders-2026-12:dominican-1590-to-1596-castrucci"
+change = 5
 
 # ---- Dominican, 1600
 
@@ -20180,6 +20337,33 @@ says = "The prayer after Communion now begins “Sit nobis Domine reparatio”, 
 pin = "35910e9f7bc8"
 transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
 change = 1
+
+[[changes]]
+use = "dominican"
+part = "rubrics"
+state = "rubric"
+says = "For the Rosary on the first Sunday of October the Missal directs the priest to the Nativity of Mary on 8 September and tells him to change “Nativitatis” to “Solemnitatis”."
+pin = "4b6fea288234"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 11
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "replaced"
+says = "The September Mass prescribed for the Rosary gives the genealogy of Jesus from Matthew 1. The 1596 Rosary Gospel comes from Mark 3."
+pin = "50eaba2c79c4"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 12
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "replaced"
+says = "The September Mass prescribed for the Rosary opens with “Gaudeamus omnes”. Its prayers begin “Supplicationem servorum”, “Unigeniti tui” and “Sumpsimus Domine”. The Communion is “Beata viscera”."
+pin = "b147362f928a"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 13
 
 # ---- Dominican, 1604
 
@@ -21252,6 +21436,15 @@ pin = "8c7aa84b190b"
 transition = "latin-uses:carthusian-1582-1603-witnesses"
 change = 1
 
+[[changes]]
+use = "carthusian"
+part = "calendar"
+state = "added"
+says = "Joachim is absent from the three feast lists in the Ordinary. The Paris Missal assigns him a Mass on 20 March between the solemnities of Joseph and Benedict. For Joseph the priest omits the Creed."
+pin = "d43949398819"
+transition = "latin-uses:carthusian-1582-1603-witnesses"
+change = 3
+
 # ---- Carthusian, 1627
 
 [[events]]
@@ -21386,6 +21579,42 @@ pin = "7540c98edc12"
 transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
 change = 0
 
+[[changes]]
+use = "carthusian"
+part = "calendar"
+state = "added"
+says = "Where Paris leaves 27 June blank, Lyon gives Saint Anthelm twelve lessons. Both calendars name Leo, Irenaeus and companions on 28 June."
+pin = "bfcc0c3fff14"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 5
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "added"
+says = "Between John and Paul and the vigil of Peter and Paul, Lyon directs the priest to take the whole Mass of Anthelm from the Common of a bishop and confessor. It opens with “Statuit ei Dominus” and gives the Gospel of the talents from Matthew 25."
+pin = "6a2e33250f96"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 6
+
+[[changes]]
+use = "carthusian"
+part = "calendar"
+state = "added"
+says = "Pavia leaves 19 and 20 March blank. Lyon marks Joseph on the 19th and Benedict on the 21st as solemnities, with twelve lessons for Joachim on the 20th."
+pin = "17e0fefd9520"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 9
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "added"
+says = "Pavia passes straight from the Mass of John and Paul to the vigil of Peter and Paul. Lyon inserts Anthelm on 27 June. The Common leaves a space for his name in the collect and the prayer after Communion."
+pin = "6721c2afc352"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 10
+
 # ---- Carthusian, 1981
 
 [[events]]
@@ -21519,6 +21748,15 @@ says = "The Creed is prescribed for Saint Bruno. Saint Joseph and Saint Anne are
 pin = "3fcf87b9b21b"
 transition = "orders-lyon:pavia-to-ordinary-1582"
 change = 3
+
+[[changes]]
+use = "carthusian"
+part = "calendar"
+state = "added"
+says = "The Pavia calendar leaves 19 March blank. The Ordinary of 1582 lists Joseph alongside Benedict among the solemnities."
+pin = "33cc053b4443"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 8
 
 # ---- Carthusian, 1687
 
@@ -24691,6 +24929,41 @@ id = "book"
 name = "Which book is used"
 group = "The whole book"
 
+# ---- Braga, 1517
+
+[[events]]
+use = "braga"
+id = "1517"
+title = "Prayers for Mass in the Braga Manual of 1517"
+stages = ["latin-uses:braga-1517-manual"]
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "moved"
+says = "The Manual puts the prayer for mixing water before the Gospel blessing. Over the paten it has “et stabilitate” in place of “vel stabilitate”. The chalice prayer names the blood of Christ in place of the cup of salvation."
+pin = "4dc5651b479a"
+transition = "latin-uses:braga-1512-to-1517-manual"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "added"
+says = "In “Orate fratres” the priest calls himself a sinner, adding “peccatore” after “pro me”. The reply still asks forgiveness for him."
+pin = "48991a96d731"
+transition = "latin-uses:braga-1512-to-1517-manual"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "reworded"
+says = "The Manual gives one place for a name in the commemoration of the living. The priest says “we offer” where the 1512 Missal has “they offer”."
+pin = "8acff443db9e"
+transition = "latin-uses:braga-1512-to-1517-manual"
+change = 2
+
 # ---- Braga, 1538
 
 [[events]]
@@ -24707,6 +24980,33 @@ says = "Pro vivis heads the commemoration of the living. One N marks a place for
 pin = "230ec39238b1"
 transition = "latin-uses:braga-1512-to-1538"
 change = 0
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "Under “Pro vivis” the Missal keeps the Manual’s one place for a name. To “for whom we offer to you” it adds “or who offer to you”."
+pin = "2ac8b99a9601"
+transition = "latin-uses:braga-1517-manual-to-1538"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "The Manual passes straight from the space for a name to “Qui nos”. The Missal adds a heading for the dead and the words “and of all the faithful departed” after the name."
+pin = "3df670b5fe09"
+transition = "latin-uses:braga-1517-manual-to-1538"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "In 1512 the commemoration of the dead has one space for a name. In 1538 a heading introduces the prayer and “et omnium fidelium defunctorum” follows that space."
+pin = "28f5c4dfd530"
+transition = "latin-uses:braga-1512-to-1538"
+change = 1
 
 # ---- Braga, 1558
 
@@ -24882,6 +25182,32 @@ pin = "eefd6c6585c6"
 transition = "latin-uses:braga-limpo-ordo"
 change = 3
 
+[[changes]]
+use = "braga"
+part = "closing"
+state = "reworded"
+says = "Both verses now end with “benedicunt Domino”. “Verbum patris” may replace the dismissal from Christmas through the Circumcision and “Stella fulget” on Epiphany."
+pin = "9fc94b8568bd"
+transition = "latin-uses:braga-1538-1558-opening-canon-procession"
+change = 5
+
+# ---- Braga, 1562
+
+[[events]]
+use = "braga"
+id = "1562"
+title = "The Braga Manual printed by António de Mariz"
+stages = ["latin-uses:braga-1562-manual"]
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "removed"
+says = "Pinheiro records two prayers to choose from over the host in 1558. The Manual prints only “Acceptabilis” before the chalice prayer “Offerimus tibi Domine”."
+pin = "162658c281e4"
+transition = "latin-uses:braga-1558-to-1562-manual"
+change = 0
+
 # ---- Braga, 1924
 
 [[events]]
@@ -24953,6 +25279,42 @@ says = "The third prayer of 1538 opens the blessing. The words about the crowd p
 pin = "660ccd0ad57a"
 transition = "latin-uses:braga-1538-1924-palm-blessing"
 change = 4
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "rubric"
+says = "Where the Manual goes straight from “Veni sanctificator” to the washing of hands, the Missal gives directions for incense at solemn Mass."
+pin = "dfd9dc239e05"
+transition = "latin-uses:braga-1562-manual-to-1924"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "After the king the Missal gives the priest a place to name himself, “and me, your unworthy servant”. The Manual passes from the king to all the orthodox."
+pin = "99d0e80f745a"
+transition = "latin-uses:braga-1562-manual-to-1924"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "rubric"
+says = "The Manual has one place for a name among the dead. The Missal prints two and directs the priest to join his hands and look at the host before “Qui nos”."
+pin = "c5c58650ba09"
+transition = "latin-uses:braga-1562-manual-to-1924"
+change = 2
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "The index of the 1558 Missal shows one place for a name in the commemoration of the dead. The 1924 Missal prints “N. et N.”"
+pin = "b8fe35128492"
+transition = "latin-uses:braga-1558-1924-succession"
+change = 6
 
 # ---- Braga, 1961
 
@@ -25823,6 +26185,15 @@ pin = "242ed30ada45"
 transition = "slavonic-roman:1483-to-1494"
 change = 0
 
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "In the prayer after the command of remembrance, Senj keeps the five crosses but drops the instruction before them."
+pin = "1d2e2ea6d4ed"
+transition = "slavonic-roman:1483-to-1494"
+change = 4
+
 # ---- Glagolitic, 1528
 
 [[events]]
@@ -25866,6 +26237,15 @@ says = "Venice puts bo before the verb in the words over the bread. The o rises 
 pin = "c10ae41402e5"
 transition = "slavonic-roman:1494-to-1528"
 change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "Venice prints a direction in red before the five crosses in the offering. Senj has only initials and crosses in red here."
+pin = "aedd11f30a61"
+transition = "slavonic-roman:1494-to-1528"
+change = 4
 
 # ---- Glagolitic, 1531
 
@@ -25974,6 +26354,113 @@ says = "Over the cup the Venice book reads “new and eternal”. The Rijeka pri
 pin = "8706fbe7c221"
 transition = "slavonic-roman:1528-to-1531"
 change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Rijeka begins the next prayer with Otkudu and adds i before the word for remembering."
+pin = "537c1fcb6094"
+transition = "slavonic-roman:1528-to-1531"
+change = 11
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "At the third cross in the offering Rijeka calls the sacrifice neskvrnu where Venice has neporočnu."
+pin = "d5da12ee9e97"
+transition = "slavonic-roman:1528-to-1531"
+change = 12
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Rijeka uses a different word for life in the phrase about the bread of eternal life."
+pin = "0cbba6bcaf97"
+transition = "slavonic-roman:1528-to-1531"
+change = 13
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "At the cup in the offering Rijeka places the word for salvation before the adjective eternal."
+pin = "0e8f7d35d6ad"
+transition = "slavonic-roman:1528-to-1531"
+change = 14
+
+# ---- Glagolitic, 1631
+
+[[events]]
+use = "glagolitic"
+id = "1631"
+title = "Levaković’s Missal, Rome"
+stages = ["slavonic-roman:1631-calendar"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Over the cup Rome prints new and eternal where Rijeka has new and old."
+pin = "64e55168de94"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 0
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "For the mystery of faith Rome prints taina in place of taěnstvo."
+pin = "e1c4b7922278"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 1
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Rome has za vi where Rijeka has za vasь in the words over the cup."
+pin = "b01443f0c392"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 2
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The last word over the cup reads grehov in Rome. In the Rijeka copy it reads gregov."
+pin = "40c8fb98cb5c"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 3
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "A direction in red separates the words over the cup from the command of remembrance in Rome."
+pin = "f910befe2e54"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 4
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "In the offering Rome sets a further instruction before the bread and cup."
+pin = "13c84c1270da"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 5
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "Rome prints a direction on a line of its own between the end of the offering and the next prayer."
+pin = "298e06599e75"
+transition = "slavonic-roman:1531-to-1631-canon"
+change = 6
 
 # ---- Glagolitic, 1741
 
@@ -26109,6 +26596,33 @@ says = "Saint Sylvester the abbot stands first on 26 November."
 pin = "57524f4ceafa"
 transition = "slavonic-roman:1741-to-1893-calendar-additions"
 change = 1
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "Parčić adds i before the word for remembering at the opening of Unde et memores."
+pin = "872ae351e12b"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 8
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "In the offering Parčić prints a separate instruction between the first three crosses and the two at the bread and cup."
+pin = "e87e1f787c39"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 9
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "rubric"
+says = "After the fifth cross and the words about the cup Parčić adds a direction before the next prayer."
+pin = "b6bf1a5ce826"
+transition = "slavonic-roman:1483-to-1893-institution"
+change = 10
 
 # ---- Glagolitic, 1927
 
@@ -40180,6 +40694,23 @@ id = "1499"
 title = "The printed Missal of Liège"
 stages = ["western-originals-batch3:liege-1499"]
 
+# ---- The Low Countries, 1509
+
+[[events]]
+use = "low-countries"
+id = "1509"
+title = "Tournai revises the indulgences for the faithful"
+stages = ["western-originals-batch3:tournai-synod-1509"]
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "rubric"
+says = "For accompanying the priest to the sick at night, the indulgence falls from forty days to thirty. At Mass the grants remain twenty days for kneeling and praying the Our Father at the appointed words and forty for attending a priest’s first Mass."
+pin = "74c82f524b90"
+transition = "western-originals-batch3:tournai-synod-1481-to-tournai-synod-1509"
+change = 0
+
 # ---- The Low Countries, 1514
 
 [[events]]
@@ -40187,6 +40718,23 @@ use = "low-countries"
 id = "1514"
 title = "The printed Missal of Utrecht"
 stages = ["low-countries-2026-12:utrecht-1514"]
+
+# ---- The Low Countries, 1520
+
+[[events]]
+use = "low-countries"
+id = "1520"
+title = "Tournai sets rules for preparing the altar"
+stages = ["western-originals-batch3:tournai-synod-1520"]
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "rubric"
+says = "The earlier statutes require clean altar linen. The synod now specifies at least two blessed cloths on the altar and a vessel of gold, silver or tin."
+pin = "d90ef5cb5653"
+transition = "western-originals-batch3:tournai-synod-1481-to-tournai-synod-1520"
+change = 0
 
 # ---- The Low Countries, 1540
 
@@ -40344,6 +40892,41 @@ id = "1574"
 title = "The Roman Missal is printed at Liège"
 stages = ["low-countries-2026-12:liege-1574"]
 
+# ---- The Low Countries, 1574-tournai
+
+[[events]]
+use = "low-countries"
+id = "1574-tournai"
+title = "Tournai directs who sings at high Mass"
+stages = ["western-originals-batch3:tournai-synod-1574"]
+
+[[changes]]
+use = "low-countries"
+part = "communion"
+state = "rubric"
+says = "The priest still renews the hosts for the sick each month. He must take at least two with him so that people on his return will not adore an empty vessel."
+pin = "8e0c242dfc8a"
+transition = "western-originals-batch3:tournai-synod-1520-to-tournai-synod-1574"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "rubric"
+says = "Cambrai called for a simple Creed without organ or repetition. At high Mass in Tournai the celebrant must sing the Preface and Our Father, the clergy the Gloria and Creed. All four must be sung in full without the organ taking their place."
+pin = "3159f0b7969f"
+transition = "western-originals-batch3:cambrai-council-1565-to-tournai-synod-1574"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "rubric"
+says = "Tournai keeps Cambrai’s hours for parish Mass, nine in winter and eight in summer. It sets Vespers at two. Cambrai had set Vespers a little before three where there were sermons."
+pin = "ec609f25190e"
+transition = "western-originals-batch3:cambrai-council-1565-to-tournai-synod-1574"
+change = 1
+
 # ---- The Low Countries, 1583
 
 [[events]]
@@ -40368,7 +40951,24 @@ id = "1586"
 title = "The council of Mons"
 stages = ["low-countries-2026-12:mons-1586"]
 
-# ---- Low-countries, 1591
+# ---- The Low Countries, 1589
+
+[[events]]
+use = "low-countries"
+id = "1589"
+title = "Tournai schools must teach the Roman responses"
+stages = ["western-originals-batch3:tournai-synod-1589"]
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "rubric"
+says = "The council at Mons called for Sunday schools. The bishop of Tournai orders both day and Sunday schools to teach children the responses at Mass according to Roman use even before the short catechism."
+pin = "3f9b38fc453e"
+transition = "western-originals-batch3:mons-1586-to-tournai-synod-1589"
+change = 0
+
+# ---- The Low Countries, 1591
 
 [[events]]
 use = "low-countries"
@@ -40403,6 +41003,24 @@ pin = "016b7d72c5fe"
 transition = "western-originals-batch3:tournai-1540-1591"
 change = 2
 
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "In 1589 the bishop ordered schools to teach the Roman responses. In 1591 he reports that the Roman Missal and Breviary are already in use in the diocese."
+pin = "6d6b7939b2dc"
+transition = "western-originals-batch3:tournai-synod-1589-to-tournai-1591"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "rubric"
+says = "The synod announced a manual for parish priests. Bishop Jean de Vendeville now orders the clergy to obtain one or two copies for their churches and to use this manual alone for their pastoral duties."
+pin = "37a33be48ef8"
+transition = "western-originals-batch3:tournai-synod-1589-to-tournai-1591"
+change = 1
+
 # ---- The Low Countries, 1600
 
 [[events]]
@@ -40410,6 +41028,51 @@ use = "low-countries"
 id = "1600"
 title = "A synod at Tournai"
 stages = ["low-countries-2026-12:tournai-1600"]
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "reworded"
+says = "The synod calls the Creed “Symbolum Apostolorum” where the 1574 statutes have “Symbolum Apostolicum”. The singers’ duties stay the same and the organ still may not take their place."
+pin = "74d24d3a7624"
+transition = "low-countries-2026-12:tournai-synod-1574-to-tournai-1600"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "book"
+state = "rubric"
+says = "In 1574 the direction to follow Roman use concerned the Hours. The synod of 1600 also requires the celebrant at high Mass to follow only the ceremonies of the Roman Missal."
+pin = "7df2d9676f08"
+transition = "low-countries-2026-12:tournai-synod-1574-to-tournai-1600"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "rubric"
+says = "Before Mass the priest must now say at least the Hours preceding Prime, where the earlier rule specified the Hours up to Terce. Parishes are to replace tin chalices gradually with ones having at least a silver bowl and clean the tin ones monthly until then."
+pin = "d02b5c5d24d9"
+transition = "low-countries-2026-12:tournai-synod-1574-to-tournai-1600"
+change = 2
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "rubric"
+says = "Tournai follows the seasons set at Mons. It sets parish Mass at eight from Easter to the feast of Saint Remigius and at nine from then to Easter, with Vespers at two."
+pin = "bc8d2d44ae84"
+transition = "low-countries-2026-12:mons-1586-to-tournai-1600"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "people"
+state = "rubric"
+says = "Where there is only one Sunday Mass, members of a household still take turns if someone must stay home. The synod adds that anyone who leaves at the Our Father fails to fulfil the obligation to hear Mass."
+pin = "31809b395335"
+transition = "low-countries-2026-12:tournai-synod-1589-to-tournai-1600"
+change = 0
 
 # ---- The Low Countries, 1610
 
@@ -40994,17 +41657,17 @@ change = 2
 [[changes]]
 use = "low-countries"
 part = "people"
-state = "first"
-says = "All parishes of the church province of Cambrai are to have their Mass at the same hour: about eight o’clock from Easter to the feast of Saint Remigius, and about nine for the rest of the year. This is to end complaints."
-pin = "4c2f5bfccd28"
+state = "rubric"
+says = "Cambrai set parish Mass at nine in winter and eight in summer. The council at Mons specifies about eight from Easter to the feast of Saint Remigius and about nine from then to Easter, unless a visiting preacher prevents it."
+pin = "b161fcaec5db"
 transition = "low-countries-2026-12:cambrai-council-1565-to-mons-1586"
 change = 3
 
 [[changes]]
 use = "low-countries"
 part = "chant"
-state = "first"
-says = "At high Mass in the diocese of Tournai the priest is to sing the whole Preface and Our Father, and the clergy the whole “Glory to God” and Creed. The organ is not to swallow them up."
+state = "rubric"
+says = "Tournai repeats the rule that the priest must sing the whole Preface and Our Father and the clergy the whole Gloria and Creed. The organ may not drown them out."
 pin = "1b09346ec798"
 transition = "low-countries-2026-12:roman-stages-1570-to-tournai-1600"
 change = 0
@@ -55371,7 +56034,7 @@ theme = "gestures"
 steps = [
   { at = "armenian/latin.opening" },
   { at = "armenian/latin.last" },
-  { at = "maronite/1594.institution", says = "One form of the words" },
+  { at = "maronite/1594.institution", says = "Christ’s words follow a common form" },
   { at = "malabar/1599.anaphora", says = "The words of consecration" },
   { at = "melkite/saifi.communion", says = "Euthymios Saifi" },
   { at = "maronite/1736.communion", says = "Lay people receive" },
@@ -56481,13 +57144,14 @@ steps = [
 id = "roman-missal-in-the-low-countries"
 title = "Diocese by diocese to the Roman Missal"
 one_sentence = "No single day made the Low Countries Roman: Saint-Omer orders the new Missal in 1583, Arras leaves room for local custom, Mons lets old and Roman uses stand side by side, and Liège sees many different ceremonies as late as 1618."
-certainty = "All but the printing of 1574 were read in the printed acts of the synods. An order does not show that it was obeyed. No act of adoption was found for Liège or Utrecht."
+certainty = "The evidence comes from the printing of 1574, the printed synodal acts and the bishop’s letter in the Tournai manual of 1591. The bishop reports actual use but gives no starting date. No act of adoption was found for Liège or Utrecht."
 steps = [
   { at = "low-countries/1574.book" },
   { at = "low-countries/1583.book" },
   { at = "low-countries/1584.book" },
   { at = "low-countries/1586.book" },
-  { at = "low-countries/1600.book" },
+  { at = "low-countries/1591.book", says = "In 1589 the bishop" },
+  { at = "low-countries/1600.book", says = "The synod of Tournai" },
   { at = "low-countries/1612.book" },
   { at = "low-countries/1618.rules" },
   { at = "low-countries/1639.book" },

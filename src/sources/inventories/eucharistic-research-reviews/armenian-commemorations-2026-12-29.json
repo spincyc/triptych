@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "armenian-commemorations-2026-12-29",
+  "title": "Armenian commemorations of church leaders and the order for Low Mass bound with Vienna 1879",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "armenian"
+  ],
+  "checked_on": "2026-12-29",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of Armenian, Latin and Polish page images",
+  "scope": "The spoken list of church leaders, its local directions, signatures in the scanned Vienna copy, the binder’s stamp and the approach to Pentecost in two Vienna printings. Only the acquisitions and loci below received fresh examination.",
+  "review_files": {
+    "research_packet_sha256": "2bf4799738b562a95df085e90f4764c2aeff49de68b922fe4fccc68e6cb53a5b",
+    "independent_review_sha256": "9dd00a811f27cc6bf85c7596d1fba6b95419619a6e37b39d4d93930fcc325bb8"
+  },
+  "review_method": "I read the six prayer passages and the signatures, index, stamp and advertisements before comparing the proposal. I also located the shorter setting on p. 7. I rerendered the relevant pages, checked all sixteen sizes and hashes and verified the proposed row file against its digest in the research packet. I then read the holding codes, catalogue entries and four later page images. The review records corrections to the proposal.",
+  "reconciliation": [
+    "All six expected prayer witnesses are present. The Armenian prayer in 1642 has two name cues before the king. Latin adds the patriarch and gives a name cue for the king. Rome 1677 and Venice 1823 agree most closely in this passage.",
+    "The proposed count of three in the later order describes the roles after selecting among local titles. Five name cues appear in each setting. The direction on p. 7 qualifies the observation about p. 25. The same order of titles appears in the classical text of 2007.",
+    "The lectionary numbers 21, 22 and 22* appear on PDF 88, 92 and 93. The new series 1 to 5 with starred partners appears on PDF 95–96, 99–100, 103–104, 108–109 and 112–113. The readings resume at 23 and 23* on PDF 115–116, then 24 and 25 on PDF 119 and 123. The Crucifixion opposite [23] credits Pustet in Regensburg. The Pentecost plate faces the return to the readings. These observations leave the original assembly open.",
+    "The 1879 title, p. 174 before the break and the index ending at 388 agree with the library’s figures. The bibliography identifies holdings in the fourth paragraph under its convention on p. XXI. The printed pages for ՀԳ and Մ are XLIII and XLIV. They identify the National Library of Armenia and the Matenadaran. Entry 3385 gives 174 and 388, one illustrated leaf and both codes. It does not identify a separately issued 174-page Low Mass text.",
+    "The rear endpaper names the Lwów bindery of Władysław Jan Romanowski. The 1933 masthead spells the title Życie Technickie. The advertisement gives Władysław J. Romanowski, Sokoła 6 and 37-31. The 1937 advertisement gives his full name, Zimorowicza 10 and 237-31. The different contact details do not date the binding. The imprint at Vienna dates the book. The order is bound with this copy.",
+    "Retain the existing Armenian placements, comparisons and coverage with these qualifications. A date for the change in practice, the original assembly of the book and the application of canon 638 remain open."
+  ],
+  "uses": [
+    {
+      "id": "armenian",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "stages": [
+        "armenian-eucharistic-stages:ordo1642-state",
+        "armenian-eucharistic-stages:rome1677-state",
+        "armenian-eucharistic-stages:vienna1879",
+        "armenian-eucharistic-stages:zmmar2007-classical",
+        "armenian-eucharistic-stages:venice1823-state",
+        "armenian-eucharistic-stages:vienna1858-state"
+      ],
+      "transitions": [
+        "armenian-eucharistic-stages:anaphora1642-1677",
+        "armenian-eucharistic-stages:venice1823-to-vienna1858",
+        "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+      ],
+      "gaps": [
+        "armenian-eucharistic-stages:gap-1642-ancestry",
+        "armenian-eucharistic-stages:gap-1823",
+        "armenian-eucharistic-stages:gap-1879",
+        "armenian-eucharistic-stages:gap-1994"
+      ],
+      "finding": "The hierarchy of names and the directions for their use differ among the printed witnesses. A second setting in the bound order preserves local restrictions.",
+      "disposition": "Add evidence to the three comparisons and the existing dated stages. Keep the commemoration beyond the existing transcribed selections. No new binding, coverage count or historical parentage.",
+      "next_source": "Compare the two holdings at signatures 22 and 23 and Low Mass pp. 7 and 25. Inspect the 73-page printing and the original text of canon 638."
+    }
+  ],
+  "versions": [
+    {
+      "id": "armenian-eucharistic-stages:ordo1642-state",
+      "date_label": "Rome, 1642",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1642-ordo"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Read the two language columns separately. Keep the spoken commemoration distinct from the following thanksgiving."
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1677-state",
+      "date_label": "Rome, 1677",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1677-liturgia",
+        "eastern:arm-1677-ministerium"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Checked the celebrant’s Lyturgia in the Angelica set. No new comparison of the Ministerium or second format."
+    },
+    {
+      "id": "armenian-eucharistic-stages:rome1777-khorhrdatetr",
+      "date_label": "Rome, 1777: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-rome1777-khorhrdatetr",
+        "eastern:armenian-rome1777-chashots"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Open lead between Rome and the Mekhitarist printings. Neither this intercession nor the celebrant’s Creed was available here."
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice1823-state",
+      "date_label": "Venice, 1823: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1823"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Read the directions and spoken titles beyond the existing selection."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vienna1858-state",
+      "date_label": "Vienna, 1858: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1858"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The shorter rubric and different adjective are visible beyond the existing six passages."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vienna1879",
+      "date_label": "Vienna, 1879",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1879",
+        "eastern:armenian-vienna1904"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Treat the separately paginated order as evidence from this copy. The parallel in the 1904 readings concerns the Pentecost boundary."
+    },
+    {
+      "id": "eastern:armenian-vienna1904",
+      "label": "Vienna second printing, Google Books jJIwAQAAMAAJ",
+      "date_label": "Vienna, 1904",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1904"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Four images and the existing placement with 1879. The comparison does not establish the contents of other copies."
+    },
+    {
+      "id": "HS7gzQEACAAJ",
+      "label": "Armenian Mass book, 73 pages",
+      "date_label": "1904",
+      "date_kind": "publication",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "Catalogue length only. Seek the printed ordinary."
+    },
+    {
+      "id": "CsNyzgEACAAJ",
+      "label": "Armenian Mass book, 848 pages",
+      "date_label": "1904",
+      "date_kind": "publication",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "Catalogue length only. The sum of 775 and 73 does not establish the contents of this record."
+    },
+    {
+      "id": "armenian-eucharistic-stages:synod-rome-1911",
+      "date_label": "Papal mandate of 30 August 1911, synod recognised on 14 September 1913",
+      "date_kind": "approval",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "Placement only. The application of canon 638 awaits the original act. The printing of the act in 1914 remains a lead."
+    },
+    {
+      "id": "armenian-eucharistic-stages:revised1994",
+      "date_label": "Effective from Pentecost 1994",
+      "date_kind": "effective",
+      "witness_ids": [
+        "eastern:armenian-catholic-1994"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Placement only. No evidence here identifies its text with the classical column of 2007."
+    },
+    {
+      "id": "armenian-eucharistic-stages:zmmar2007-classical",
+      "date_label": "Zmmar, 2007 (decree 7 November 2006)",
+      "date_kind": "publication",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "The classical prayer agrees in its sequence of titles with the order in the 1879 copy. No new historical dependency."
+    }
+  ],
+  "observations": [
+    {
+      "component": "anaphoras",
+      "before": "Rome 1642, pp. 84–85. In Armenian the title of chief hierarch is followed by pope and one name cue, then our bishop and a second cue. The pious king follows without a further explicit Armenian name cue. Latin gives N for pope, patriarch, bishop of this place and king, the last N over the page.",
+      "after": "Rome 1677, p. 14. After the pope the priest names a single local superior. The four printed positions are pope and patriarch or archbishop or bishop. The prayer goes directly to the long-life petition.",
+      "limit": "The second prayer on p. 85 of 1642 mentions the Armenian patriarch and our bishop. Latin specifies the bishop of this place. Exclusion of the king in 1677 applies only to this spoken clause."
+    },
+    {
+      "component": "rubrics",
+      "before": "Rome 1677 p. 14 and Venice 1823 p. 55 both give the ranks in the local direction and refer to the Armenian catholicos or bishop. The rubric excludes one called heretical or schismatic everywhere and limits the orthodox superior to his own jurisdiction.",
+      "after": "Vienna 1858 pp. 43–44 retains the local qualification and exclusion. It omits the enumeration of ranks and the express reference to the Armenian catholicos in this direction.",
+      "limit": "These are instructions in the cited books. The comparison does not identify how a particular prelate was treated."
+    },
+    {
+      "component": "anaphoras",
+      "before": "Venice 1823 p. 55 has զերջանիկ for the patriarch. Vienna 1858 p. 44 has զպատուական. Both list the pope and one local superior, with կամ introducing the archbishop and the bishop as alternatives.",
+      "after": "Low Mass p. 7 and p. 25 give the pope, then եւ before the patriarch, then եւ before նախագահ Եպիսկոպոսապետ, then կամ before archbishop and again before bishop. The last three titles are alternatives. Five printed name cues cover three roles.",
+      "limit": "The classical Zmmar text p. 88 agrees with the fuller setting in the order of ranks, conjunctions and following response. The comparison cannot date this reading or prove transmission."
+    },
+    {
+      "component": "rubrics",
+      "before": "Low Mass p. 7, both columns. The cue for a quiet prayer leads to a spoken list with an abbreviated close. A parenthesis after it requires the pope always, the patriarch and diocesan bishop only in their own jurisdiction. It excludes a catholicos or bishop called heretical or schismatic anywhere.",
+      "after": "Low Mass p. 25, second column. The full prayer for orthodox bishops precedes the spoken list and the server’s reply follows it. This setting does not repeat the restriction.",
+      "limit": "The shorter and fuller settings occur in the same separately numbered order. The lack of a repeated direction on p. 25 cannot establish unrestricted commemoration."
+    },
+    {
+      "component": "lectionary",
+      "before": "Vienna 1879, p. 174 ends the reading from John 14. The separate order comes before Pentecost Sunday. The index p. 379, first column, goes from Saturday at 172 to Pentecost at 177. Monday follows at 178.",
+      "after": "Vienna 1904, PA348, PA348-IA2 and PA349 show the close of the reading from John 14, a Pentecost illustration and the same opening chant and beginning of Acts 2. The index p. 765, column two, points to 349 for Sunday and 351 for Monday.",
+      "limit": "There is no intervening ordinary in these four images. They do not establish that a complete ordinary was absent elsewhere."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Կարգեալ սուրբ խորհուրդ պատարագի հայոց / Ordo divinae missae Armenorum (Rome: Propaganda Fide, 1642)",
+      "url": "https://books.google.com/books?id=ct5lAAAAcAAJ",
+      "checked": "The Armenian and Latin passages at Clara voce.",
+      "remaining": "Other commemorations and the manuscript sources."
+    },
+    {
+      "repository": "Խորհրդատետր պատարագին հայոց / Lyturgia Armena; Սպասաւորութիւն պատարագի / Ministerium Missae (Rome, 1677), Biblioteca Angelica copy",
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "checked": "The Angelica Lyturgia p. 14.",
+      "remaining": "Other copies, the remaining intercessions and the 1777 celebrant’s text."
+    },
+    {
+      "repository": "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ համեմատ օրինակին տպելոյ ի Հռովմ 1677 (Venice: San Lazzaro, 1823), University of Michigan copy",
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "checked": "End of p. 54 and p. 55.",
+      "remaining": "Other formats and differences elsewhere in the intercessions."
+    },
+    {
+      "repository": "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ ըստ օրինակին տպելոյ ի Հռոմ (Vienna: Mekhitarist monastery, 1858), Pan-Armenian Digital Library copy",
+      "url": "https://arar.sci.am/dlibra/publication/292692/edition/268727",
+      "checked": "The local direction and prayer across pp. 43–44.",
+      "remaining": "The date of the Roman exemplar and unexamined prayers."
+    },
+    {
+      "repository": "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ (Vienna: Mekhitarist press, 1879), Pan-Armenian Digital Library copy",
+      "url": "https://arar.sci.am/dlibra/publication/292708/edition/268743",
+      "checked": "The two treatments of the spoken list, signature sequence, boundary, stamp and index.",
+      "remaining": "The rest of the lectionary, a second copy, records of assembly and corrections."
+    },
+    {
+      "repository": "Խորհրդատետր սրբոյ Պատարագին ըստ արարողութեան Հայաստանեայց եկեղեցւոյ (Vienna: Mekhitarist press, 1904), University of California copy, Google Books jJIwAQAAMAAJ",
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ",
+      "checked": "Four page images and two further catalogue lengths.",
+      "remaining": "Most readings, the separate order and the bibliographical basis of each length."
+    },
+    {
+      "repository": "Խորհրդատետր Սուրբ Պատարագի աշխարհաբար թարգմանութեամբ. Թիւ Սուրբ Պատարագ (Zmmar: Armenian Catholic Patriarchate, 2007), patriarchate PDF",
+      "url": "https://armeniancatholic.org/wp-content/uploads/2017/07/Khorhrtadedre-Sourp-Badaraki.pdf",
+      "checked": "Classical text p. 88.",
+      "remaining": "The translation and the exact relation to the effective text of 1994."
+    },
+    {
+      "repository": "Հայ գիրքը 1851–1900 թվականներին (Armenian National Bibliography 1851–1900, Yerevan, 1999)",
+      "url": "https://arar.sci.am/Content/263057/matenaget%2042.pdf",
+      "checked": "Holding conventions and no. 3385.",
+      "remaining": "Physical holdings and the sources behind the extent statement."
+    },
+    {
+      "repository": "Życie Technickie, nos. 8–9, May–June 1933",
+      "url": "https://bcpw.bg.pw.edu.pl/Content/2141/PDF/zt33_nr8_9.pdf",
+      "checked": "Workshop advertisement and masthead.",
+      "remaining": "Contracts or dated binding records."
+    },
+    {
+      "repository": "Dziennik Polski, no. 352 (23 December 1937), Romanowski bookbinding advertisement",
+      "url": "https://jbc.bj.uj.edu.pl/Content/900114/NDIGCZAS073455_1937_352.pdf",
+      "checked": "Advertisement 8144 and masthead.",
+      "remaining": "When the old stamp ceased to be used."
+    }
+  ],
+  "unresolved_leads": [
+    "The 1777 celebrant’s text and the dated introduction of the additional title.",
+    "The provenance, date and separate issue of the Low Mass order, the two 1904 catalogue records and the episcopal returns.",
+    "The 1914 Acta et decreta, canon 638, and the classical text in force from Pentecost 1994."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=ct5lAAAAcAAJ",
+      "bytes": 13691171,
+      "sha256": "9faf9690874ce2797d0cf1e7344711dbf2e76da33082488e0685e881e2d5a8bc",
+      "locus": "Ordo pp. 84–85, PDF 96–97. Quiet prayer, spoken clause, Amen and the separate thanksgiving in Armenian and Latin.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=ZYYB9ymm0iAC",
+      "bytes": 11414434,
+      "sha256": "5f0b9eb92edbc3b2028e72e5017158be1942d89603917e1c00feca490f4462bc",
+      "locus": "Lyturgia p. 14, PDF 58. Foot of first column and second column through the prayer after the red direction.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=r7gzAAAAMAAJ",
+      "bytes": 6288302,
+      "sha256": "81812bd4c2895111788582de47144fabb2500f9f923b22bb441274cbee7a8bb6",
+      "locus": "Venice pp. 54–55, PDF 58–59. End of private prayer, local directions and the prayer aloud.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf",
+      "bytes": 68775752,
+      "sha256": "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53",
+      "locus": "Vienna pp. 43–44, PDF 45–46. The direction crosses the page break.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://arar.sci.am/Content/268743/xorhrdatetr_srboy_1879.pdf",
+      "bytes": 281799510,
+      "sha256": "b57d49313c53c9909f4adb590abb5eae4ec0fc4955339c7a13a8f049b42facd3",
+      "locus": "Vienna title and preliminary opening, PDF 5–6. PDF 88, 92–96, 99–100, 103–104, 106–109, 112–116, 119, 123, 220 and 225–226 for signatures, plates, readings, index and stamp. Intervening headers used as pagination controls. Low Mass p. 7 both columns (PDF 98 right), p. 25 column two (PDF 108 right).",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://armeniancatholic.org/wp-content/uploads/2017/07/Khorhrtadedre-Sourp-Badaraki.pdf",
+      "bytes": 738154,
+      "sha256": "0ae51fefe1924c6e677cdb5a4d7c640840e887ada099b26c66032d9369f2b48b",
+      "locus": "Classical text p. 88, PDF 87, between the prayer for bishops and the server’s response",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://arar.sci.am/Content/263057/matenaget%2042.pdf",
+      "bytes": 113069810,
+      "sha256": "c52187145da54d99ae71dfb19307157677c52738d12496ffe7839b7bee38d38b",
+      "locus": "National bibliography, p. XXI §IV, p. XLIII column 2, p. XLIV column 1 and p. 262 column 2 no. 3385, PDF 25, 47–48 and 310.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://bcpw.bg.pw.edu.pl/Content/2141/PDF/zt33_nr8_9.pdf",
+      "bytes": 3979967,
+      "sha256": "c5afc3bc9a36b5418df37f9fc311723784c2fe56746796a606a76d3a04d59c13",
+      "locus": "Życie Technickie, May–June 1933 nos. 8–9. Cover, masthead and right middle advertisement, PDF 1, 3 and 34.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://jbc.bj.uj.edu.pl/Content/900114/NDIGCZAS073455_1937_352.pdf",
+      "bytes": 7190988,
+      "sha256": "3b53502e33d316c9b88c98dbe06337493236cd8258c7e6fd8d3d94703203b6fb",
+      "locus": "Dziennik Polski, 23 December 1937 no. 352, p. 12, masthead and lower left advertisement 8144.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://arar.sci.am/dlibra/publication/292708/edition/268743",
+      "bytes": 126336,
+      "sha256": "43f2b02f72c5eb63cc902a42c0c2cca857b60d69110bd946ddd6e124703b94e3",
+      "locus": "Extent field, 174 and 388",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=HS7gzQEACAAJ",
+      "bytes": 22279,
+      "sha256": "cbb55efea44d390cb885f65e5c3594bb87441f00f5f50f08dec55600b3bfc9de",
+      "locus": "73 pages, catalogue only",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=CsNyzgEACAAJ",
+      "bytes": 21634,
+      "sha256": "f3543888905957354418d8926a47c37a683a10b8a35c9c12769233c0b7fa188f",
+      "locus": "848 pages, catalogue only",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA348",
+      "bytes": 106057,
+      "sha256": "1708c6b3cb47bb8e4bf2828607129a63b6765f7eef9d9b93b63f04e1f88db49d",
+      "locus": "Vienna 1904 p. 348. End of the reading from John 14 and tailpiece.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA348-IA2",
+      "bytes": 91354,
+      "sha256": "e3915d094048498f669a04647affc8a42e65d7d3a38676464d54b171462e293a",
+      "locus": "Pentecost plate between pp. 348 and 349 in the supplied sequence.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA349",
+      "bytes": 31904,
+      "sha256": "934061fa6c8c9ce4a75558bc65b8feb7f3354cea58af9c5408168584785adef9",
+      "locus": "Pentecost Sunday [349]. Chant and opening of Acts 2.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA765",
+      "bytes": 48271,
+      "sha256": "50569d20ee4451c6a769d2b9abd33e4681f2363ead4a1ce6b2437eab1ec9100e",
+      "locus": "P. 765, second column, Pentecost entries for Sunday and Monday.",
+      "retention": "Citations and descriptions only. No new facsimile or native text."
+    }
+  ]
+}

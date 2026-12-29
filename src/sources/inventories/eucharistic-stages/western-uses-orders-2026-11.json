@@ -466,6 +466,36 @@
       "checked_on": "2026-12-27",
       "status": "inspected",
       "limitations": "Selected rectos. The Roman book of 1570 and the remainder of the Cassinese Masses have not been independently collated here."
+    },
+    {
+      "id": "western-uses-orders-2026-11:src-carthusian-rosenthal-1884",
+      "title": "Ludwig Rosenthal, Bibliotheca Carthusiana, Catalogue XL, Munich, 1884, pp. 60–61",
+      "url": "https://buxheimlibrary.org/wp-content/uploads/2020/09/Rosenthal-Catalog-40.1884-small.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the title and the descriptions of the missals in catalogue nos. 945–959 on PDF pages 1 and 32. No. 945 quotes the end of the 1517 book, including the printer, correction notice and date.",
+      "checked_on": "2026-12-29",
+      "status": "inspected",
+      "limitations": "A bookseller’s catalogue. Its quotation requires comparison with the original. It reports incomplete leaves for several copies. The descriptions of nos. 956–958 give no inventory of leaves following the colophon."
+    },
+    {
+      "id": "western-uses-orders-2026-11:src-carthusian-bnf-1517",
+      "title": "Bibliothèque nationale de France, Ordre des Chartreux, data.bnf.fr, cb118842047, pp. 5 and 27",
+      "url": "https://data.bnf.fr/fr/ark%3A/12148/cb118842047.pdf",
+      "kind": "institutional-catalogue",
+      "inspection": "Read the 1517 missal entry and the two associated names in the authority report. Both entries on p. 27 link to the same catalogue identifier, ark:/12148/cb368211800.",
+      "checked_on": "2026-12-29",
+      "status": "inspected",
+      "limitations": "The report establishes a catalogue identity and two associations. The linked full record and a copy of the missal remain to be inspected."
+    },
+    {
+      "id": "western-uses-orders-2026-11:src-carthusian-nbc1-missals",
+      "title": "Nova bibliographia cartusiana I, 2005, p. 161, missals",
+      "url": "https://cercornum.univ-st-etienne.fr/analectacartusiana/sites/default/files/acpdfsbillets/NBC_1-Generalites_Statuts_Arts-Livres-2005.pdf",
+      "kind": "scholarship",
+      "inspection": "Read the missal list in the CERCOR copy, especially the entries for 1517, 1520, 1539, 1541, 1561, 1562, 1596, 1603, 1627 and 1679.",
+      "checked_on": "2026-12-29",
+      "status": "inspected",
+      "limitations": "Bibliographic descriptions alone cannot determine which books the Pavia licence had in view, which changes a chapter authorized or whether an individual volume has an additional leaf."
     }
   ],
   "stages": [
@@ -952,12 +982,12 @@
       "id": "western-uses-orders-2026-11:carthusian-1517-lyon",
       "tradition_id": "carthusian",
       "label": "1517 Lyon Carthusian folio missal (Simon Bevilacqua)",
-      "date_label": "1517 (reported; not confirmed)",
+      "date_label": "9 May 1517 (colophon quoted by Rosenthal)",
       "start_year": 1517,
       "end_year": 1517,
       "date_kind": "publication",
       "status": "provisional",
-      "scope": "Reported early printing of the Carthusian missal.",
+      "scope": "Printing and correction notice quoted in a historical catalogue, with bibliographical corroboration.",
       "components": [
         "ordinary",
         "propers",
@@ -968,17 +998,27 @@
         "western:carthusian-1517-lyon"
       ],
       "witness_label": "Missale secundum ordinem Carthusiensium (Lyon: Simon Bevilacqua, 1517)",
-      "summary": "A Carthusian missal printed at Lyon in 1517 by Simon Bevilacqua is reported. King's survey, which was named as the source, does not mention it.",
+      "summary": "Rosenthal quotes the Lyon colophon. It dates the printing by Simone Bevilacqua to 9 May 1517 and names Johannes Binchois, scribe of the General Chapter, as corrector. The BnF links both men to this missal.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
-          "source_id": "western-uses-orders-2026-11:src-king1955-lead",
-          "locus": "Whole text searched",
-          "claim": "Does not mention an edition of 1517."
+          "source_id": "western-uses-orders-2026-11:src-carthusian-rosenthal-1884",
+          "locus": "Catalogue XL, pp. 60–61, no. 945, À la fin and the continuation at the top of p. 61, PDF 32",
+          "claim": "The quoted end names Lyon, Simone Bevilacqua and 9 May 1517. It credits Johannes Binchois, scribe of the General Chapter, with correction from originals and older books at the Grande Chartreuse. The catalogue describes a large folio with 14 unnumbered and 168 numbered leaves and specifies losses."
+        },
+        {
+          "source_id": "western-uses-orders-2026-11:src-carthusian-bnf-1517",
+          "locus": "Ordre des Chartreux, pp. 5 and 27, Missale secundum ordinem Carthusiensium (1517), PDF links to cb368211800",
+          "claim": "The BnF report associates both Johannes Binchois and Simone Bevilacqua with the same 1517 missal."
+        },
+        {
+          "source_id": "western-uses-orders-2026-11:src-carthusian-nbc1-missals",
+          "locus": "NBC I, p. 161, 1517 missal entry between Paris 1516 and 1520",
+          "claim": "The bibliography lists a Lyon folio missal under Bevilacqua in 1517."
         }
       ],
-      "limitations": "No catalogue record and no copy has been opened. The edition may exist; nothing read here shows it.",
-      "reception": "Only its publication is reported."
+      "limitations": "No original leaf has been inspected. The quoted notice does not identify the source books by edition, list the corrections or establish a relationship to Pavia 1561.",
+      "reception": "The catalogue describes a particular copy. Its liturgical use has not been established."
     },
     {
       "id": "western-uses-orders-2026-11:carthusian-1679-chapter",
@@ -2909,8 +2949,8 @@
       "tradition_id": "carthusian",
       "period": "1517 Lyon, 1713 Correria, 1883 Montreuil, and 1981 Latin Missale Cartusiense primary inspections",
       "missing": "A reading and comparison of the missals of Bevilacqua (1517), of Montreuil-sur-Mer (1883) and of the postconciliar Latin edition of 1981, and the exact date when the Holy See recognized those of 1981 and 2021.",
-      "next_source": "The Carthusian missal of 1517 at the BnF, the digital copy of Montreuil 1883, and the opening pages of the Latin Missale Cartusiense of 1981.",
-      "consequence": "The missals of 1517, 1883 and 1981 stay marked as not confirmed, and the changes from 1981 to 2021 that Praenotanda §2 reports cannot be compared exactly."
+      "next_source": "Resolve BnF ark:/12148/cb368211800 to a copy and compare the colophon with Rosenthal no. 945. Check the Montreuil 1883 and Lyon 1713 printings, the opening pages of 1981 and the recognition instruments.",
+      "consequence": "Lyon 1517 has catalogue support and a reported colophon. Its text remains unexamined. The 1883 and 1981 editions still need direct checks, including the extent of the changes reported in the 2021 Praenotanda."
     },
     {
       "id": "western-uses-orders-2026-11:gap-premon-1890-1900-postvatican2",

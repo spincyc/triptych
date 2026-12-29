@@ -1805,10 +1805,11 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "The 1582 Ordinarium specifies the sign over the offering after De latere, handwashing with Lavabo and the gesture at Hanc igitur. The offering prayer puts a te before Domine. The list of feasts with the Creed also differs from Pavia. At the end of the Lord’s Prayer the priest’s silent Amen becomes audible. The ordinal also specifies wiping the fingers before the institution narrative and joining the hands for Placeat.",
+      "summary": "The 1582 Ordinarium specifies the sign over the offering after De latere, handwashing with Lavabo and the gesture at Hanc igitur. The offering prayer puts a te before Domine. The list of feasts with the Creed also differs from Pavia. At the end of the Lord’s Prayer the priest’s silent Amen becomes audible. The ordinal also specifies wiping the fingers before the institution narrative and joining the hands for Placeat. Where Pavia’s calendar leaves 19 March blank, the ordinal lists Joseph with Benedict among the solemnities.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "calendar"
       ],
       "changes": [
         {
@@ -1962,6 +1963,25 @@
               "claim": "After the community’s Deo gratias or Amen, the priest bows deeply with hands joined for Placeat and kisses the altar. If an Hour follows at once, he begins Deus in adiutorium at the Epistle side after Deo gratias and says Placeat during the reply."
             }
           ]
+        },
+        {
+          "component": "calendar",
+          "before": "The feast column for 19 and 20 March is blank. Gregory’s prayers lead directly to Benedict, a solemnity on 21 March. The rubric assigns the Common of an abbot except for the Gospel from Luke 12.",
+          "after": "Joseph and Benedict both appear in the printed list of solemnities. Joachim is absent from that list and from the printed lists of chapter feasts and feasts of twelve lessons.",
+          "locus_before": "Pavia, BSB 11, March calendar, lines 19–21, and BSB 385–386, f. 172r–v, especially the left column of the verso",
+          "locus_after": "Paris Ordinarium ff. 6r, 7r and 8r, PA6, PA7 and PA8, chapters I §5, II §3 and III §2",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia, BSB 11, March calendar, lines 19–21, and BSB 385–386, f. 172r–v, especially the left column of the verso",
+              "claim": "The feast column for 19 and 20 March is blank. Gregory’s prayers lead directly to Benedict, a solemnity on 21 March. The rubric assigns the Common of an abbot except for the Gospel from Luke 12."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris Ordinarium ff. 6r, 7r and 8r, PA6, PA7 and PA8, chapters I §5, II §3 and III §2",
+              "claim": "Joseph and Benedict both appear in the printed list of solemnities. Joachim is absent from that list and from the printed lists of chapter feasts and feasts of twelve lessons."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -2009,6 +2029,16 @@
           "source_id": "latin-uses:carthusian1582",
           "locus": "Paris Ordinarium f. 89r, ch. XXVII, PA89, first paragraph",
           "claim": "After the community’s Deo gratias or Amen, the priest bows deeply with hands joined for Placeat and kisses the altar. If an Hour follows at once, he begins Deus in adiutorium at the Epistle side after Deo gratias and says Placeat during the reply."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia, BSB 11, March calendar, lines 19–21, and BSB 385–386, f. 172r–v, especially the left column of the verso",
+          "claim": "The feast column for 19 and 20 March is blank. Gregory’s prayers lead directly to Benedict, a solemnity on 21 March. The rubric assigns the Common of an abbot except for the Gospel from Luke 12."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium ff. 6r, 7r and 8r, PA6, PA7 and PA8, chapters I §5, II §3 and III §2",
+          "claim": "Joseph and Benedict both appear in the printed list of solemnities. Joachim is absent from that list and from the printed lists of chapter feasts and feasts of twelve lessons."
         }
       ],
       "limitations": "A missal and an ordinal serve different purposes. A missing rubric in the Pavia passages cannot date the introduction of an action. The order a te Domine is also found in the earlier undated missal catalogued about 1496.",

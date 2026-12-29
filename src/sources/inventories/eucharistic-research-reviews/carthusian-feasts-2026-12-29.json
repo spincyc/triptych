@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "carthusian-feasts-2026-12-29",
+  "title": "Carthusian feasts in Pavia, Paris and Lyon, the earlier Lyon colophon and a separate Joachim leaf",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "carthusian"
+  ],
+  "checked_on": "2026-12-29",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Carthusian pages",
+  "scope": "A quoted Lyon colophon of 1517, the missals of 1561, 1603 and 1627, the Paris ordinal of 1582 and selected evidence for the feasts of Joseph, Joachim, Anthelm and Irenaeus. No new text, first performance date or identification of the printer of the additional sheet.",
+  "review_files": {
+    "research_packet_sha256": "27aee7304a9377159cb31a3e3d73234405169618b92b19738ec1057894736768",
+    "independent_review_sha256": "f750b321f6a7547762d4000be90ebb271b411e9496028ef7a8a30654b533fc98"
+  },
+  "prior_receipt": {
+    "id": "carthusian-chapters-2026-12-28",
+    "sha256": "eb43a9763c7d42e96495deba2e73ed42edc142d23e4fddb2a7bddb9a8df30e09"
+  },
+  "review_method": "I read the 34 page images, the relevant pages of four PDFs, the Buxheim project description and the web passages in Op de Coul, Excoffon and the CERCOR bibliography. I compared the five proposed inventory updates with the baseline copies. I verified all 48 acquisition lengths and digests, including nine viewer pages, six baseline hashes, five draft hashes, coverage placements, witness IDs and the order of the previous comparisons.",
+  "reconciliation": [
+    "The four books in the prior review remain distinct. The fifth expected record concerns the reported Lyon printing of 1517. Only a catalogue quotation and bibliographic records were available for that witness.",
+    "My reading of Paris PP18 found Irenaeus and companions to the right of Leo. The other reader corrected the original claim that Paris omitted the names. I verified the revised comparison and catalogue against all three June calendars and the propers.",
+    "The March and June readings support six appended comparison entries across four existing transitions. The existing offertory comparison remains limited to those passages. No parentage, binding or extent change follows.",
+    "The printed act supplies the date and Roman rank for Joachim. The chapter excerpt specifies twelve lessons. Neither identifies which of the two prayer sets was used at Lyon. The two ornaments differ and neither dates the additional sheet.",
+    "The printed calendar and proper establish the Anthelm comparison independently of the scholarly date. The unexamined 1607 act, first edition of the entry and local observance remain open."
+  ],
+  "uses": [
+    {
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "id": "carthusian",
+      "transitions": [
+        "latin-uses:carthusian-1582-1603-witnesses",
+        "latin-uses:carthusian-1603-1627-witnesses",
+        "orders-lyon:pavia-to-ordinary-1582",
+        "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+      ],
+      "gaps": [
+        "latin-uses:carthusian-revisions",
+        "western-uses-orders-2026-11:gap-carthusian-1517-1883-1981"
+      ],
+      "finding": "The decree of 2 December 1622 explains the chapter action for Joachim. Lyon assigns Anthelm the Common of a bishop and confessor on 27 June. The three missals agree on Irenaeus and companions on 28 June, both in the calendar and in the proper.",
+      "disposition": "Keep printed witnesses separate. Bound all comparisons to the recorded loci. Treat 1517 as a supported catalogue witness pending an original.",
+      "next_source": "Check Grande Chartreuse MS 1 Cart. 14 in Clark, Analecta Cartusiana 100/39, against the Rhine and Bruges records in 100/21, 100/28 and 100/34. Seek the 1607 feast decision and memorials sent to the prior or scribe after the 1623 order. Trace Rosenthal nos. 945–953 and 956–958, check Lyon 1627 copies after the colophon and compare the 1679 missal. Resolve BnF ark:/12148/cb368211800 to a copy and compare the colophon with Rosenthal no. 945. Check the Montreuil 1883 and Lyon 1713 printings, the opening pages of 1981 and the recognition instruments."
+    }
+  ],
+  "versions": [
+    {
+      "id": "western-uses-orders-2026-11:carthusian-1517-lyon",
+      "date_label": "9 May 1517 (colophon quoted by Rosenthal)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1517-lyon"
+      ],
+      "text_coverage": "not-transcribed",
+      "scope": "Printing and correction notice quoted in a historical catalogue, with bibliographical corroboration.",
+      "disposition": "The year, printer and corrector are supported by the catalogue quotation and bibliography. Keep the physical text unverified."
+    },
+    {
+      "id": "latin-uses:carthusian-1561",
+      "date_label": "28 September 1561 (colophon); licence 28 August 1560",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1561-pavia"
+      ],
+      "text_coverage": "partial",
+      "scope": "Licence, colophon, selected passages of the Ordinary and Canon through Placeat, and March and June calendar entries and propers.",
+      "disposition": "The March calendar leaves 19 and 20 blank. On f. 172v Gregory leads to Benedict with Luke 12. June 27 is blank and the John and Paul prayers lead to the vigil. Irenaeus has a commemoration."
+    },
+    {
+      "id": "latin-uses:carthusian-1582",
+      "date_label": "1582",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-ordinarium-1582"
+      ],
+      "text_coverage": "not-transcribed",
+      "scope": "Printed feast lists in chapters I–III and selected conventual ceremonies from preparation to Placeat in chapters XXV–XXVII.",
+      "disposition": "Joseph and Benedict are printed solemnities. The three selected feast lists give no Joachim. I excluded handwritten additions. The ordinal gives no complete calendar comparison here."
+    },
+    {
+      "id": "latin-uses:carthusian-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-missale-1603"
+      ],
+      "text_coverage": "not-transcribed",
+      "scope": "Title, selected Ordinary and Canon passages through Placeat, and calendar and propers at 19–21 March, 26–28 June and 25 August.",
+      "disposition": "Joseph has a solemnity with the Matthew 1 Gospel and no Creed, Joachim a Mass, then Benedict a solemnity. June 27 is blank. Both calendar and proper expressly name Irenaeus and companions on 28 June."
+    },
+    {
+      "id": "latin-uses:carthusian-1627",
+      "date_label": "1627",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1627",
+        "latin-missal:cartusiense-1620"
+      ],
+      "text_coverage": "partial",
+      "scope": "Title, privilege, colophon, selected Ordinary and Canon passages on pp. 203–205 and 209–217, March, June and August entries, two Commons and the additional Joachim prayers.",
+      "disposition": "Joachim on 20 March and Anthelm on 27 June have twelve lessons. The three main prayers for Joachim differ from Paris. Anthelm takes the Common beginning on second-series p. 7. The separate Joachim leaf follows the colophon in this copy. Its authority and date remain open."
+    }
+  ],
+  "observations": [
+    {
+      "locus": "Pavia 1561, BSB 11 and 385–386. Paris 1582, I.5, II.3, III.2. Paris 1603, PP15 and ff. 145r–v. Lyon 1627, BSB 17 and pp. 332–333.",
+      "finding": "March 19 and 20 are empty in the Pavia feast column. The proper passes from Gregory to Benedict. The printed ordinal already lists Joseph and Benedict as solemnities. Paris gives Joseph the Gospel of Matthew 1 and excludes the Creed, then gives Joachim a Mass on 20 March. Lyon assigns Joachim twelve lessons."
+    },
+    {
+      "locus": "Pavia BSB 14, 401–404. Paris PP18, ff. 152r–v. Lyon BSB 20, pp. 347–349, second series pp. 2, 7–8.",
+      "finding": "In Pavia and Paris, June 26 leads to the vigil of June 28. Lyon places Anthelm on June 27 and directs the whole Mass to the Common of a bishop and confessor. It opens with Statuit ei Dominus, has Ecce sacerdos magnus and Matthew 25 and leaves the name open. The Paschal instruction is separate. All three calendars name Irenaeus and companions with Leo on 28 June. Each proper refers to the common prayer Deus qui nos concedis. Both Paris and Lyon omit those commemorations from an anticipated vigil."
+    },
+    {
+      "locus": "Pavia f. 180v, Paris ff. 145v and 152r, Lyon pp. 332–333 and 347, BSB 517–520.",
+      "finding": "The Lyon Joachim Postcommunion and Baptist octave prayer share the petition for protection after receiving heavenly food. Their openings and named intercessors differ. The petition is present in the earlier Baptist octave prayers. The separate sheet headed Joachim confessor agrees in substance with the Paris set, retaining patriarch in its Secret. Two conclusions are fuller than Paris. The sheet follows the privilege and imprint. Its reverse shows offset or show-through without a separate printed text."
+    },
+    {
+      "locus": "Gregory XV, Cherubini III p. 439, no. XXXIX §§1–2 and upper right date. Op de Coul, AC 100/21 lines 737–743, 749–755 and 801–802. Excoffon p. 171.",
+      "finding": "The brief of 2 December 1622 orders a double for Joachim on 20 March and its entry in future calendars, breviaries and missals. The 1623 order specifies twelve lessons. A separate clause solicits memoranda within six months. The 1624 confirmation names Ex decreto. Excoffon supplies the attribution of 1607 for Anthelm, distinguishing the wider cult of 1630. No direct act for Anthelm was checked."
+    },
+    {
+      "locus": "Rosenthal, Catalogue XL, no. 945, pp. 60–61. BnF report pp. 5 and 27 including PDF links. Nova bibliographia cartusiana I pp. 64 and 161.",
+      "finding": "The quoted ending names Lyon and the ninth day of May 1517. The reference to older books and the role of Binchois do not specify an exemplar. The two BnF names resolve to cb368211800 in the authority report. The bibliography confirms the Lyon folio and identifies further editions of the chapter records."
+    },
+    {
+      "locus": "Rosenthal nos. 946–959, Buxheim inventory p. 107 (PDF 109), Lyon BSB 15, 20, 233–234, 519–520.",
+      "finding": "No. 954 is explicitly Pavia 1562. Nos. 957 and 958 lack pp. 207–208. In Munich p. 207 ends the Speculum with an ornament of a face and clustered fruit. The Joachim leaf instead has winged figures, chains and pendants. BSB 15 has handwritten January entries and BSB 20 has additions in ink well above the printed Anthelm line. The Buxheim entry names UB Freiburg and Cartusia in Buxheim without identifying an appended sheet."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Bibliothèque nationale de France and Rosenthal, Catalogue XL",
+      "url": "https://data.bnf.fr/fr/ark%3A/12148/cb118842047.pdf",
+      "terms": [
+        "1517 Binchois Missale Bevilacqua Lyon"
+      ],
+      "result": "Rosenthal quotes the end of the Lyon missal. BnF names both participants.",
+      "unexamined": "The original Lyon 1517 volume, the source exemplars and the full BnF description."
+    },
+    {
+      "repository": "CERCOR, Nova bibliographia cartusiana I",
+      "url": "https://cercornum.univ-st-etienne.fr/analectacartusiana/sites/default/files/acpdfsbillets/NBC_1-Generalites_Statuts_Arts-Livres-2005.pdf",
+      "terms": [
+        "Carthusian general chapter 1602 1622 missalia Cartusiae de novo imprimi",
+        "Chartae capituli generalis Cartusiensis 1600 1658 1 Cart 14 Clark 100/39 Bruges Rhine"
+      ],
+      "result": "The bibliography identifies AC 100/39, 100/28 and 100/34 and records the 1517 and 1627 editions.",
+      "unexamined": "The full chapter acts and manuscript 1 Cart. 14."
+    },
+    {
+      "repository": "Op de Coul, chapter excerpts",
+      "url": "https://www.academia.edu/9862650/Carthusian_Liturgy_and_Music_Ordinations_in_charters",
+      "terms": [
+        "Ut singulis domibus in memoriali infra sex menses Carthusian 1623"
+      ],
+      "result": "The 1623 decree and invitation to send proposals are distinct. The following year confirms the former.",
+      "unexamined": "The full series, memoranda in reply and their disposition."
+    },
+    {
+      "repository": "Cherubini III, Gregory XV",
+      "url": "https://www.documentacatholicaomnia.eu/01p/1621-1623%2C_SS_Gregorius_XV%2C_Bullarium_%28Cherubini_vol_3_372-451%29%2C_LT.pdf",
+      "terms": [
+        "Gregorius XV 2 Decembris 1622 Joachim Apostolatus officium Bullarium",
+        "Paulus V Ludovici regis Francorum 1618 festum duplex"
+      ],
+      "result": "The brief of 2 December 1622 concerns Joachim. The chapter also refers separately to Louis.",
+      "unexamined": "The direct text of Paul V’s measure for Louis and any Carthusian correspondence."
+    },
+    {
+      "repository": "Excoffon, author’s postprint",
+      "url": "https://excoffon.net/files/01-publis/EXCOFFON_S-Chartreuses_et_eveques_Alpes_du_Nord-XIIe_s-Post-publi.pdf",
+      "terms": [
+        "Anthelme chartreux calendrier 1607"
+      ],
+      "result": "The author assigns Anthelm’s calendar entry to 1607.",
+      "unexamined": "The act underlying the attribution and the earliest printed proper."
+    },
+    {
+      "repository": "Buxheim inventories and Rosenthal nos. 956–958",
+      "url": "https://www.kartause-buxheim.de/pdf/bibliothek/IV_systematisch.pdf",
+      "terms": [
+        "Missale Cartusiani ordinis Pillehotte 1627 exemplaire Buxheim Lyon 1627"
+      ],
+      "result": "The descriptions do not settle the presence of a final Joachim sheet in other copies.",
+      "unexamined": "The last gatherings of other Lyon copies, their provenance and the complete later missals."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb368211800",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.persistentid%20all%20%22ark%3A%2F12148%2Fcb368211800%22",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9127828m/manifest.json",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9127828m/f5/full/1500,/0/native.jpg",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://bdh-rd.bne.es/viewer.vm?id=0000013012",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://bdh.bne.es/bnesearch/detalle/bdh0000013012",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://catalogo.beniculturali.it/detail/HistoricOrArtisticProperty/0800068426-0",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://iris.uniroma1.it/retrieve/e383532e-4923-15e8-e053-a505fe0a3de9/Tesi_dottorato_Garibaldi.pdf",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://iris.uniroma1.it/handle/11573/917490",
+      "status": "curl: (22) The requested URL returned error: 403"
+    },
+    {
+      "url": "https://www.academia.edu/9862650/Carthusian_Liturgy_and_Music_Ordinations_in_charters",
+      "status": "curl: (22) The requested URL returned error: 403 The selected passage was readable in the public web rendering."
+    },
+    {
+      "url": "https://cercornum.univ-st-etienne.fr/analectacartusiana/sites/default/files/acpdfsbillets/NBC_1-Generalites_Statuts_Arts-Livres-2005.pdf",
+      "status": "curl: (22) The requested URL returned error: 403 The selected passage was readable in the public web rendering."
+    },
+    {
+      "url": "https://excoffon.net/files/01-publis/EXCOFFON_S-Chartreuses_et_eveques_Alpes_du_Nord-XIIe_s-Post-publi.pdf",
+      "status": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading The selected passage was readable in the public web rendering."
+    }
+  ],
+  "unresolved_leads": [
+    "Lyon 1517 original, the Paris Kerver issues, Pavia 1562 and the relationship of earlier prints to the Pavia privilege.",
+    "Full chapter texts for 1602 and 1622, Anthelm’s 1607 decision, the Louis act, proposals after the 1623 invitation and the appointment of a particular reviser.",
+    "The authority of the appended Joachim sheet, its date and presence in other copies, the full 1679 volume and the later printings and approvals listed in the dossier gaps."
+  ],
+  "coverage_placements": {
+    "src/sources/inventories/eucharistic-stages/latin-uses.json": {
+      "sources": [
+        "latin-uses:carthusian-gregory-xv-joachim-1622",
+        "latin-uses:carthusian-excoffon-anthelm",
+        "latin-uses:carthusian1561",
+        "latin-uses:carthusian1582",
+        "latin-uses:carthusian1603",
+        "latin-uses:carthusian1627"
+      ],
+      "stages": [
+        "latin-uses:carthusian-1561",
+        "latin-uses:carthusian-1582",
+        "latin-uses:carthusian-1603",
+        "latin-uses:carthusian-1627"
+      ],
+      "transitions": [
+        "latin-uses:carthusian-1582-1603-witnesses",
+        "latin-uses:carthusian-1603-1627-witnesses"
+      ],
+      "gaps": [
+        "latin-uses:carthusian-revisions"
+      ]
+    },
+    "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json": {
+      "transitions": [
+        "orders-lyon:pavia-to-ordinary-1582"
+      ]
+    },
+    "src/sources/inventories/eucharistic-stages/western-uses-orders-2026-11.json": {
+      "sources": [
+        "western-uses-orders-2026-11:src-carthusian-rosenthal-1884",
+        "western-uses-orders-2026-11:src-carthusian-bnf-1517",
+        "western-uses-orders-2026-11:src-carthusian-nbc1-missals"
+      ],
+      "stages": [
+        "western-uses-orders-2026-11:carthusian-1517-lyon"
+      ],
+      "gaps": [
+        "western-uses-orders-2026-11:gap-carthusian-1517-1883-1981"
+      ]
+    },
+    "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json": {
+      "transitions": [
+        "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+      ]
+    },
+    "src/sources/inventories/western-eucharistic-books-timeline-v1.toml": {
+      "sources": [
+        "western-carthusian1561-bsb",
+        "western-carthusian1582",
+        "western-carthusian1603",
+        "western-carthusian1627-primary",
+        "western-carthusian-rosenthal-1884",
+        "western-carthusian-bnf-1517",
+        "western-carthusian-nbc1-missals"
+      ],
+      "candidates": [
+        "carthusian-1561-pavia",
+        "carthusian-ordinarium-1582",
+        "carthusian-missale-1603",
+        "carthusian-1627",
+        "carthusian-1517-lyon"
+      ],
+      "coverage": [
+        "carthusian"
+      ]
+    }
+  },
+  "acquisitions": [
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00011/full/960,/0/default.jpg",
+      "sha256": "a0baca7e89bfc106ab6d1c9fcc9f84d0e5ea73bb2d414060442ae48aaacf548c",
+      "bytes": 239342,
+      "locus": "Pavia, BSB 11, March 19–21",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00014/full/1100,/0/default.jpg",
+      "sha256": "7381e1f60f1757dff5e3765267fc0db51be898a96304a820f6df9c17ff557fde",
+      "bytes": 309979,
+      "locus": "Pavia, BSB 14, June 26–28",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00385/full/1100,/0/default.jpg",
+      "sha256": "850280579309c2eb8a04bd9ab5efb7f62be2afc05c71ab3025ffc2da53033f19",
+      "bytes": 437728,
+      "locus": "Pavia, BSB 385, f. 172r number",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00386/full/1100,/0/default.jpg",
+      "sha256": "5292881832d2e50ae07926dfc076c16819b6c9a6f13fe4b78edcd48a8485276f",
+      "bytes": 538541,
+      "locus": "Pavia, BSB 386, f. 172v Gregory to Benedict",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00401/full/900,/0/default.jpg",
+      "sha256": "f79e835c50fe2b63fa8c5110923c1ba0d4bc3d7fd66fa9fc181630e6134f192f",
+      "bytes": 309317,
+      "locus": "Pavia, BSB 401, f. 180r octave rubric",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00402/full/900,/0/default.jpg",
+      "sha256": "bd555e1081ba6b420f8dcc7590af59408f3650b9ccc2810b06abc896368dee6f",
+      "bytes": 301744,
+      "locus": "Pavia, BSB 402, f. 180v Baptist octave Ad complendum, John and Paul, vigil",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00403/full/900,/0/default.jpg",
+      "sha256": "0e90a5964148a8d3e29bd49770a22726b81f2091c13184b302322ceaa6b6a85c",
+      "bytes": 308085,
+      "locus": "Pavia, BSB 403, f. 181r vigil and Leo",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00404/full/900,/0/default.jpg",
+      "sha256": "c571ed98933d8ba8de2645cf61f19b54181c742c3c72b11e4e69fb078668ece3",
+      "bytes": 400198,
+      "locus": "Pavia, BSB 404, f. 181v Irenaeus and companions",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA6",
+      "sha256": "557665d0de2d4bdbbc274c50b6684528e1c72990be15c2923d8f2db1115dff23",
+      "bytes": 122696,
+      "locus": "Paris PA6, f. 6r I §5",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA6",
+        "sha256": "41fb52a944391e25c8dc44e16ef7333c27475330579c4f07d643754e8cf40587",
+        "bytes": 53006,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA7",
+      "sha256": "61ff036321df5151b27a2dc53c41311eab041f05c6e993acbe8ee428183f9433",
+      "bytes": 117019,
+      "locus": "Paris PA7, f. 7r II §3",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA7",
+        "sha256": "f8dd3d1419dc353d89b3eaac8481fd6f3cac0014b33c8e70696b561009699c1e",
+        "bytes": 53006,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA8",
+      "sha256": "f89ce5dfdf373e7f788e0dce031ad9fc76494d1a1d975877cebd5bdf5ce52289",
+      "bytes": 128668,
+      "locus": "Paris PA8, f. 8r III §2",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA8",
+        "sha256": "5a5f5b7a7675933238a09e6dd1631550c90f3e7eddb8eb2847da4215851c5e5e",
+        "bytes": 53006,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP15",
+      "sha256": "9808566557db47c2bbf23e0ce9b98e900eb85f1c1aab8f1f7515a05730a4965d",
+      "bytes": 87441,
+      "locus": "Paris PP15, March 19–21",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP15",
+        "sha256": "74afdcff23f8213847489d9b109801311f55b65847c162c50932e0bcf34c39df",
+        "bytes": 50345,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP18",
+      "sha256": "97c8210c79f036d91bc161c1fafffb5ae076fb90bd8b415fd560bdc2a2f0df26",
+      "bytes": 89876,
+      "locus": "Paris PP18, June 26–28",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP18",
+        "sha256": "39dd7aeca86623cf9d99cbfb30a31430159b9b4f6ccab4ec3a52f9ab353049a6",
+        "bytes": 50345,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA145",
+      "sha256": "943d8853862fbc6e5ea3c0692bb2041cd14e184c0bfdc9700b283e28d3e3cad6",
+      "bytes": 144293,
+      "locus": "Paris PA145, f. 145r Joseph",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA145",
+        "sha256": "db9a15805c8dea59bf700895875271d5be4ad274bde742f34e95b321da79368f",
+        "bytes": 50373,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA145-IA1",
+      "sha256": "20fd638932d03dc631ed1969cb88614823ad2243bdfbd4868e579b68ad72fa14",
+      "bytes": 143677,
+      "locus": "Paris PA145-IA1, f. 145v Joachim and Benedict",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA145-IA1",
+        "sha256": "7684354bb1a5556a0ee716fc60c87ec6d1ef79b78e12d854622285a340a4bfe6",
+        "bytes": 50397,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA152",
+      "sha256": "9cd139908fbe70ee1ff98efc50f45e853ffdc250bfcdb3514759469df1a3a66c",
+      "bytes": 142365,
+      "locus": "Paris PA152, f. 152r octave prayers and June 26–28",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA152",
+        "sha256": "aa47bc39b7ea20b421fa8c4c27a9f0c3c3c143cea94365f8a1297e5fe80ffb2e",
+        "bytes": 50373,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA152-IA1",
+      "sha256": "6c5db5660bbcc7d8beb8a8bd21cdd946d46a253295991add4622e87fbc415b67",
+      "bytes": 144315,
+      "locus": "Paris PA152-IA1, f. 152v Irenaeus",
+      "retention": "Research only. Retain the citation and digest without distributing the file.",
+      "delivery": "Image served at zoom 3. The stable viewer address identifies the page.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA152-IA1",
+        "sha256": "21d84a806df90c6ff8d310d86ca97ba5b2fd1ca3d7cedf13914896fa3d3290a5",
+        "bytes": 50397,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00015/full/950,/0/default.jpg",
+      "sha256": "c444ee7cd434bdbc9bd032ef869a3056e6b66dd0130fd0f3cb0694ee22196aa2",
+      "bytes": 261940,
+      "locus": "Lyon, BSB 15, January 29 and 31, manuscript entries",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00017/full/950,/0/default.jpg",
+      "sha256": "18c5a34f83654d62f07f60db1a7e492fddbf4d40754ade3e53e2626453568b0e",
+      "bytes": 212895,
+      "locus": "Lyon, BSB 17, March 19–21",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00020/full/950,/0/default.jpg",
+      "sha256": "1c9b626e5c347e2a1b8f17e64e34b152321f325a19bd7313d03fabd0a4d3c333",
+      "bytes": 241232,
+      "locus": "Lyon, BSB 20, June 26–28",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00233/full/1700,/0/default.jpg",
+      "sha256": "f217b27f37f00bf985f3ca4445d37f1ff9f3714fc6b886dbb6347ced67079ada",
+      "bytes": 706001,
+      "locus": "Lyon, BSB 233, p. 207 ornament",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00234/full/840,/0/default.jpg",
+      "sha256": "d0713767798895c28433afd50ca0ceb363d9480483976fca31003d3b1800917b",
+      "bytes": 253223,
+      "locus": "Lyon, BSB 234, unnumbered verso, Crucifixion",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00360/full/950,/0/default.jpg",
+      "sha256": "63a894810330ba671e544bddebf5e69c5ea917697dcb35ccc8b867dfee457279",
+      "bytes": 333921,
+      "locus": "Lyon, BSB 360, p. 332 Joachim",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00361/full/950,/0/default.jpg",
+      "sha256": "4ae1ded19a7bf2a128383776cc6492fcf4e816a6a041a165c1c94ea8eb045d73",
+      "bytes": 335960,
+      "locus": "Lyon, BSB 361, p. 333 Joachim and Benedict",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00375/full/1100,/0/default.jpg",
+      "sha256": "1df0766b3a98e46924d9739146e143937923254ff81b5e75c5ab7ee2ae555d55",
+      "bytes": 411160,
+      "locus": "Lyon, BSB 375, p. 347 Baptist octave and John and Paul",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00376/full/1100,/0/default.jpg",
+      "sha256": "5e79a4b145a5a9b3ea3f509802f654ccb4df6815ec822518e8394dad1338938d",
+      "bytes": 407577,
+      "locus": "Lyon, BSB 376, p. 348 Anthelm and anticipated vigil",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00377/full/950,/0/default.jpg",
+      "sha256": "ccd629f15c09a9c6f109c0d8ce492c173cfc36477a1ffa01327fc93a611dca44",
+      "bytes": 335430,
+      "locus": "Lyon, BSB 377, p. 349 Irenaeus and companions",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00436/full/960,/0/default.jpg",
+      "sha256": "03ece2c3e12a971830c6364a07b5d3e77774401f5c597067d69161f81b6b90ce",
+      "bytes": 315590,
+      "locus": "Lyon, BSB 436, second series p. 2 Common of several martyrs",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00441/full/1050,/0/default.jpg",
+      "sha256": "7d777379bfff4c4467b53a5f546f29a588aef055502500f584fb20fdfb50ff4c",
+      "bytes": 396967,
+      "locus": "Lyon, BSB 441, second series p. 7 Statuit ei Dominus",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00442/full/960,/0/default.jpg",
+      "sha256": "23ce6ce08a1cdcbb2aad5a0aee8061e0024808d34c463f18a5827370b5bf6d1d",
+      "bytes": 331961,
+      "locus": "Lyon, BSB 442, second series p. 8 Gospel, Communion and Postcommunion",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00517/full/1050,/0/default.jpg",
+      "sha256": "57dba8c90fc4185ab42f7b25f2388be58fc6543685f428c3c12d294fe8d0ac53",
+      "bytes": 317223,
+      "locus": "Lyon, BSB 517, second series p. 83 Finis and catchword",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00518/full/950,/0/default.jpg",
+      "sha256": "2b66f74bb6a47ddd236fed111457330602efc6506750cc703ab90ce7ba1b2e59",
+      "bytes": 245481,
+      "locus": "Lyon, BSB 518, privilege and colophon",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00519/full/1700,/0/default.jpg",
+      "sha256": "ed96dd0dcb410d3d83da1474551e19f140a404be84defdb0dc6ea9d2184bbf5f",
+      "bytes": 646488,
+      "locus": "Lyon, BSB 519, additional Joachim leaf",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00520/full/950,/0/default.jpg",
+      "sha256": "a55ae04b9a04eb3683bc372befcac528376e33f24034e4df9424ed26fc29a2f4",
+      "bytes": 185094,
+      "locus": "Lyon, BSB 520, reverse of Joachim leaf",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/01p/1621-1623%2C_SS_Gregorius_XV%2C_Bullarium_%28Cherubini_vol_3_372-451%29%2C_LT.pdf",
+      "sha256": "1ad2f045ef48a205126e28a2cb741ccf237df73628b0d40a9380c32d47e2befe",
+      "bytes": 11025879,
+      "locus": "Cherubini III p. 439 no. XXXIX, PDF 68",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://buxheimlibrary.org/wp-content/uploads/2020/09/Rosenthal-Catalog-40.1884-small.pdf",
+      "sha256": "6f2e8c2a30975759d11c3f9e9db2696ab2ef3dfae36104c536467bede7868104",
+      "bytes": 20114058,
+      "locus": "Title and Catalogue XL pp. 60–61 nos. 945–959, PDF 1 and 32",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://data.bnf.fr/fr/ark%3A/12148/cb118842047.pdf",
+      "sha256": "781f8b8ea09ddc736bab706f0c6f79e8a0834ada8f2100c9a79fc9c183b0217b",
+      "bytes": 1798861,
+      "locus": "Ordre des Chartreux pp. 5, 27 and link targets",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://www.kartause-buxheim.de/pdf/bibliothek/IV_systematisch.pdf",
+      "sha256": "868cbecd67ead4a8244adcf73fa84cf2f82defe0ea0319def331447327e1c008",
+      "bytes": 1406250,
+      "locus": "PDF 109, [Lyon 1627], comparative holding UB Freiburg (Sig. 25) and Cartusia in Buxheim",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    },
+    {
+      "url": "https://www.kartause-buxheim.de/Bibliothek.php",
+      "sha256": "ca1e0179c6f7f7b70bcfcfeae7e52957ae161d3340cc62209bfebec64e07816e",
+      "bytes": 15944,
+      "locus": "Buxheim library project, description of the inventory and online tables",
+      "retention": "Research only. Retain the citation and digest without distributing the file."
+    }
+  ]
+}

@@ -22,8 +22,8 @@
       "id": "historic-tournai-use",
       "label": "Missals of Tournai",
       "family": "latin",
-      "scope": "The Tournai missals printed in Paris in 1498 and 1509 and in Antwerp in 1527 and 1540. The diocesan manual of 1591 prescribes the Roman wedding Mass. The synod of 1600 addresses ceremonies at high Mass.",
-      "coverage_note": "The 1498 Canon is transcribed. The Ghent 1498 and Prague 1540 copies can be compared at two Sunday Masses and in the Order of Mass and Canon. Catalogues describe the 1509 copies. A study reports the two Sunday epistles for 1527, but the Leuven copy still needs identification. The 1498 and 1540 missals also preserve a wedding Mass. Bishop Jean de Vendeville reports the Roman Missal in use in the diocese by 23 March 1591."
+      "scope": "Tournai missals printed in Paris in 1498 and 1509 and in Antwerp in 1527 and 1540. Diocesan statutes from 1481 to 1600 and the parish manual of 1591 describe what priests, singers and parishioners were to do at Mass.",
+      "coverage_note": "The Ghent 1498 and Prague 1540 copies can be compared at two Sunday Masses, in the Order and Canon and at the wedding Mass. The 1498 Canon is transcribed. Catalogues describe the 1509 copies. A study reports two Sunday epistles for 1527, but the Leuven copy still needs identification. In 1589 the synod requires schools to teach Roman Mass responses. On 23 March 1591 Jean de Vendeville reports the Roman Missal in use in the diocese. The 1600 synod requires its ceremonies at high Mass."
     },
     {
       "id": "historic-liege-use",
@@ -483,6 +483,46 @@
       "inspection": "The imprint puts the attribution to the widow of Christoffel van Ruremund in brackets. The record cites Nijhoff–Kronenberg 3540.",
       "limitations": "The catalogue attribution cannot establish the identity of the Leuven volume or a textual relationship to the 1527 edition.",
       "checked_on": "2026-12-28",
+      "status": "inspected"
+    },
+    {
+      "id": "western-originals-batch3:tournai-statuta-paris",
+      "title": "Statuta synodalia diocesis Tornacensis, Paris, Bibliothèque Sainte-Geneviève, 4 C 368 INV 369 RES (P.1)",
+      "url": "https://archive.org/details/4C368INV369RES_P1/page/n14/mode/1up",
+      "kind": "primary-act",
+      "inspection": "Checked the printed heading, chapters II and IV, attestation and index at scan leaves n14, n17, n27, n30, n75–77. Compared annotations on n17 and a handwritten insert on n28 with the 1520 statutes. The library assigns the printing to Arend de Keysere, Ghent, 1483.",
+      "limitations": "The attestation dates the synod to 1481. The date of printing comes from the catalogue. Two final blanks are missing according to the library. The handwritten additions have no established date, author or parish.",
+      "checked_on": "2026-12-29",
+      "status": "inspected"
+    },
+    {
+      "id": "western-originals-batch3:tournai-hartzheim-5",
+      "title": "J. F. Schannat and J. Hartzheim, Concilia Germaniae, vol. 5",
+      "url": "https://archive.org/details/gri_33125010872493/page/n563/mode/1up",
+      "kind": "critical-edition",
+      "inspection": "Compared the indulgences of the Tournai synod of 1481 on p. 528 with the printed statutes in Paris.",
+      "limitations": "Eighteenth-century edition. The comparison covers selected indulgences only.",
+      "checked_on": "2026-12-29",
+      "status": "inspected"
+    },
+    {
+      "id": "western-originals-batch3:tournai-hartzheim-6",
+      "title": "J. F. Schannat and J. Hartzheim, Concilia Germaniae, vol. 6",
+      "url": "https://archive.org/details/gri_33125010872550/page/n110/mode/1up",
+      "kind": "critical-edition",
+      "inspection": "Read the Tournai statutes of 1509, pp. 71–73, and selected portions of 1520, pp. 152, 154, 156–157 and 170, from the images. Checked the rules for the altar, attendance at Mass, the parish prône and service at the altar.",
+      "limitations": "The editor abridges the 1509 statutes and reports variants. The date clause on p. 73 needs comparison with an early print. The notice on p. 170 reports collation with the copy in the cathedral library. Neither the cathedral copy nor an autograph was examined here.",
+      "checked_on": "2026-12-29",
+      "status": "inspected"
+    },
+    {
+      "id": "western-originals-batch3:tournai-1509-statutes-bp16",
+      "title": "BnF, BP16_101638, Statuta sinodalia diocesis Tornacensis, undated, assigned to about 1510",
+      "url": "https://bp16.bnf.fr/ark:/12148/cb41874651z/",
+      "kind": "institutional-catalogue",
+      "inspection": "Checked the date note, typographic attribution and holdings. BP16 links the statutes to the Paris printer and Tournai bookseller of the 1509 missal, BP16_101371. The Paris copy of the statutes is 4 C 368 INV 369 RES (P.2), lacking the title.",
+      "limitations": "The record gives 15 December 1509. The images checked for the earlier statutes at the same shelfmark are part 1 only. The record supplies no Mass text.",
+      "checked_on": "2026-12-29",
       "status": "inspected"
     }
   ],
@@ -1465,6 +1505,257 @@
       ],
       "limitations": "A comparison of the wedding Mass in two kinds of book. The manual names no edition of the Roman Missal. The evidence leaves open when the Roman books came into use, how widely the clergy followed them and how long older local practice continued.",
       "reception": "The bishop reports existing use of the Roman books on 23 March 1591. His order to obtain copies and use them exclusively concerns the new parish manual."
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1481",
+      "tradition_id": "historic-tournai-use",
+      "label": "Tournai at Bruges on carrying the Eucharist and praying at Mass",
+      "date_label": "4 October 1481, St Saviour’s, Bruges",
+      "start_year": 1481,
+      "end_year": 1481,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The priest’s visit to the sick, the care of the altar and indulgences for the faithful in the diocese of Tournai.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:tournai-synod-1481"
+      ],
+      "witness_label": "Statuta synodalia, Paris, Bibliothèque Sainte-Geneviève, 4 C 368 INV 369 RES (P.1)",
+      "summary": "The priest goes publicly with a light and a bell. The faithful may gain an indulgence by kneeling and praying the Lord’s Prayer at named words in the Mass, or by attending a new priest’s first Mass.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "Scan leaves n14, n75–77, opening, printed attestation and index",
+          "claim": "The attestation places the reading and publication of the statutes at St Saviour’s in Bruges on Thursday after St Remigius, 4 October 1481."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "n17, printed chapter II, De sacramento Eucharistie, both paragraphs",
+          "claim": "When visiting the sick with the Eucharist or extreme unction, the priest goes publicly in suitable dress with a light carried before him and a bell sounded. Priests keep the altar, its linen, vessels and vestments clean. Deans report neglect."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "n27 and n30, printed chapter IV, Item animarum through the first paragraph of n30",
+          "claim": "For the penitent who has confessed, kneeling and saying the Lord’s Prayer on hearing Jesus, Mary or Et verbum caro factum est at Mass carries twenty days of remission. Accompanying the priest to the sick carries twenty days by day or forty at night. Attending a priest’s first Mass carries forty."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-5",
+          "locus": "Vol. 5, p. 528, right column, Item animarum (n563)",
+          "claim": "The later edition agrees on the two occasions at Mass and on the day and night allowances."
+        }
+      ],
+      "limitations": "The handwritten notes at n17 and insert at n28 are separate from the printed statutes. The indulgence does not specify where in the Mass the words from John are heard.",
+      "reception": "The attestation records publication. The annotations add further rules, without identifying a parish or establishing compliance."
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1509",
+      "tradition_id": "historic-tournai-use",
+      "label": "Tournai renews the statutes and regulates service at the altar",
+      "date_label": "1509, printed attestation dated 15 December with conflicting weekday and feast",
+      "start_year": 1509,
+      "end_year": 1509,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The diocesan statutes of Bishop Charles, especially chapter IV, no. 6 and the addition to chapter VI.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:tournai-synod-1509"
+      ],
+      "witness_label": "Concilia Germaniae, vol. 6, pp. 71–73",
+      "summary": "The synod retains the indulgences for prayer at Mass and attendance at a priest’s first Mass. It reduces the allowance for accompanying a priest to the sick at night. An addition bars women, including nuns, from approaching the altar or assisting the priest at divine services.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, pp. 71–72, heading, preamble and conclusion of the mandate (n110–111)",
+          "claim": "Bishop Charles orders the deans and priests to obtain a true copy of the statutes within three months, read it frequently and bring it to the next synod."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 72, right column, editorial introduction and chapter IV, no. 6 (n111)",
+          "claim": "The editor identifies the 1481 statutes as the basis. The text gives twenty days for kneeling and praying at the named words, forty for the first Mass, twenty by day and thirty at night for accompanying the priest."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 73, addition to chapter VI and attestation (n112)",
+          "claim": "The addition explicitly includes nuns in the prohibition at the altar. The attestation places the synod in Tournai and gives both Thursday after the winter feast of St Martin and 15 December 1509."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1509-statutes-bp16",
+          "locus": "BP16_101638, date, notes and locations",
+          "claim": "BP16 gives 15 December 1509 and dates the undated Paris printing to about 1510. It identifies the printer by his types and also lists the missal for the same bookseller."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 71, editorial note under the synod heading (n110)",
+          "claim": "The editor also gives the Ides of December. This differs from the numeral in the closing attestation."
+        }
+      ],
+      "limitations": "The weekday, feast and December dates do not agree. Check the month and day in an early copy. The edition omits repeated matter. Neither the mandate nor the indulgences establish the contents or use of the missal dated 21 October 1509.",
+      "reception": "The order concerns copies of the statutes. No return from an individual parish was checked."
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1520",
+      "tradition_id": "historic-tournai-use",
+      "label": "Tournai places the parish prône between offering and Secrets",
+      "date_label": "17 April 1520",
+      "start_year": 1520,
+      "end_year": 1520,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Parish instruction during Mass, altar cloths, chalice, service to the sick and prayer before celebration.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:tournai-synod-1520"
+      ],
+      "witness_label": "Concilia Germaniae, vol. 6, with undated additions in the Paris copy of the earlier statutes",
+      "summary": "The parish priest must give the prône between the offering and the Secrets because some people attended Mass but missed the prône when it came before or after. The statutes also specify the preparation of the altar and the priest.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, pp. 152 and 170, title, attestation and editorial note (n191, n209)",
+          "claim": "The text names Bishop Louis and dates the synod to Tuesday after Quasimodo, 17 April 1520."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+          "claim": "Renew hosts for the sick at least monthly. Prepare the altar with at least two blessed cloths. Use gold, silver or tin. The priest must have said the Hours at least up to Terce. Private houses and oratories require permission."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 156, right, Item decernimus and Ordinamus item (n195)",
+          "claim": "After a direction on catechesis and schoolmasters the bishop places the prône between the offering and the Secrets, explaining the difficulty with attendance."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, pp. 156–157, Item animarum (n195–196)",
+          "claim": "The indulgences again give twenty days for kneeling and praying at the named words, forty for attending the first Mass and thirty for accompanying the priest by night."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "n17, handwritten additions within and below printed chapter II, and n28, handwritten insert, last three lines",
+          "claim": "The notes on renewal at least monthly, two blessed cloths and the Hours up to Terce correspond to chapter V. The insert gives the catechesis passage and the location of the prône with the same reason as on p. 156."
+        }
+      ],
+      "limitations": "The date belongs to the synod. The handwriting in the earlier book does not establish who added the notes or when. No direct copying from a particular print has been established.",
+      "reception": "The attendance problem comes from the synod itself. The marginalia preserve the instructions without demonstrating their observance in a parish."
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1574",
+      "tradition_id": "historic-tournai-use",
+      "label": "Tournai on the elevation, the Hours and singing at high Mass",
+      "date_label": "27 April 1574, convocation dated 17 March 1573 in the text",
+      "start_year": 1574,
+      "end_year": 1574,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "The diocesan synod of Gilbert d’Oignies on the Eucharist, parish Mass and the duties of the celebrant and clergy.",
+      "components": [
+        "rubrics",
+        "chant"
+      ],
+      "witness_ids": [
+        "western:tournai-synod-1574"
+      ],
+      "witness_label": "Concilia Germaniae, vol. 7, pp. 769–783",
+      "summary": "The faithful are to bow in adoration at the elevation. At high Mass the celebrant sings the Preface and Lord’s Prayer and the clergy sing the Gloria and Creed in full. The direction to follow the Roman rite under Pius V expressly concerns the canonical Hours.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 769 and 771, heading and convocation, and p. 1037, editorial note to the 1589 preface (PDF 791, 793, 1054)",
+          "claim": "After consulting the dean and chapter the bishop summons the synod for Tuesday after Misericordia Domini, 27 April. The edition distinguishes the date of convocation in 1573 from the session in 1574."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 772, I.2 (PDF 794)",
+          "claim": "Parish priests must observe uniform ceremonies and prayers, following the form to be set out in a Manuale pastorum."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 774, V.1–4 (PDF 796)",
+          "claim": "The faithful are to adore the sacrament when raised or carried publicly. Hosts for the sick are renewed monthly. The priest takes lights, a bell and at least two hosts so that people will not adore an empty vessel on his return."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 777–778, IX.2, 10–13 and 17 (PDF 799–800)",
+          "claim": "Observe Cambrai’s provincial rules for Mass and choir. Parish Mass is at nine in winter and eight in summer, Vespers at two. Use gold, silver or at least tin after saying the Hours up to Terce. Other Masses must not take place during high Mass in the same church."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 778, IX.15–16 (PDF 800)",
+          "claim": "The Roman rule under Pius V concerns canonical prayers. The next chapter assigns Preface and Lord’s Prayer to the celebrant, Gloria in excelsis and Symbolum Apostolicum to the clergy. Sing the texts in full without the organ replacing them and correct superstitious practices."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 783, XVII.2 (PDF 805)",
+          "claim": "Where sacristans run schools they must be competent to teach the articles of faith, the Lord’s Prayer and the seven psalms."
+        }
+      ],
+      "limitations": "The synod specifies neither the complete text of the Creed nor an edition of the Missal. The school provision describes qualifications. The prospective manual cannot be identified with the 1591 printing from this clause alone.",
+      "reception": "The bishop invokes the provincial council of Cambrai for Mass and choir. The act does not date a change of altar books in Tournai."
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1589",
+      "tradition_id": "historic-tournai-use",
+      "label": "Tournai schools must teach the Mass responses according to Roman use",
+      "date_label": "1589, Tuesday before Pentecost",
+      "start_year": 1589,
+      "end_year": 1589,
+      "date_kind": "effective",
+      "status": "documented",
+      "scope": "Jean de Vendeville’s diocesan synod on Mass attendance, Communion, parish instruction and the books priests must possess.",
+      "components": [
+        "rubrics"
+      ],
+      "witness_ids": [
+        "western:tournai-synod-1589"
+      ],
+      "witness_label": "Concilia Germaniae, vol. 7, pp. 1036–1054",
+      "summary": "Children at day and Sunday schools are to learn the Roman responses at Mass even before the short catechism. The synod also announces a parish manual and makes provision for hearing Mass and receiving Communion in crowded churches.",
+      "text_coverage": "not-transcribed",
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 1036–1037, preface and title (PDF 1053–1054)",
+          "claim": "After consultation with the dean and chapter, Jean de Vendeville held the synod in the cathedral on Tuesday before Pentecost."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1041, III.2 (PDF 1058)",
+          "claim": "Where there is only one Sunday or feast Mass, households should leave just one person at home if necessary, rotating the duty. That person should join in prayer, attend an earlier Mass nearby if possible and otherwise attend Vespers."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1044, V.4 (PDF 1061)",
+          "claim": "A forthcoming Manuale pastorum is to include forms for instructing those receiving the sacraments and others present."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1046, IX.1–2 (PDF 1063)",
+          "claim": "Neighbours should accompany the Eucharist to the sick with lighted torches if available. In crowded parishes at Christmas, Palm Sunday and Easter, at least one priest must be available through the morning until noon to give Communion, even outside Mass. Recipients should first hear Mass."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+          "claim": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1054, XXIII.1 (PDF 1071)",
+          "claim": "Priests must obtain the decrees of Trent, both provincial councils of Cambrai and the two Tournai synods. They must bring the diocesan decrees to their meetings. Visitors will check possession under penalty of a fine."
+        }
+      ],
+      "limitations": "The school rule gives no text of the responses, edition of the Missal or date of first use. The announced manual is still in preparation.",
+      "reception": "This is a diocesan teaching requirement. In 1591 the bishop separately reports the Roman Missal and Breviary in use."
     }
   ],
   "transitions": [
@@ -2426,6 +2717,380 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1481-to-tournai-synod-1509",
+      "from_stage": "western-originals-batch3:tournai-synod-1481",
+      "to_stage": "western-originals-batch3:tournai-synod-1509",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The revised indulgence changes the allowance for accompanying a priest at night. The two examples within Mass remain the same.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Accompanying the priest with the Eucharist or extreme unction brings twenty days of remission by day and forty by night. Prayer at the specified words at Mass brings twenty days and attendance at a first Mass forty.",
+          "after": "The allowance by night falls to thirty. The daytime allowance and both examples at Mass remain unchanged.",
+          "locus_before": "n27 and n30, printed chapter IV, Item animarum through the first paragraph of n30",
+          "locus_after": "Vol. 6, p. 72, right column, editorial introduction and chapter IV, no. 6 (n111)",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-statuta-paris",
+              "locus": "n27 and n30, printed chapter IV, Item animarum through the first paragraph of n30",
+              "claim": "For the penitent who has confessed, kneeling and saying the Lord’s Prayer on hearing Jesus, Mary or Et verbum caro factum est at Mass carries twenty days of remission. Accompanying the priest to the sick carries twenty days by day or forty at night. Attending a priest’s first Mass carries forty."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-hartzheim-6",
+              "locus": "Vol. 6, p. 72, right column, editorial introduction and chapter IV, no. 6 (n111)",
+              "claim": "The editor identifies the 1481 statutes as the basis. The text gives twenty days for kneeling and praying at the named words, forty for the first Mass, twenty by day and thirty at night for accompanying the priest."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "n27 and n30, printed chapter IV, Item animarum through the first paragraph of n30",
+          "claim": "For the penitent who has confessed, kneeling and saying the Lord’s Prayer on hearing Jesus, Mary or Et verbum caro factum est at Mass carries twenty days of remission. Accompanying the priest to the sick carries twenty days by day or forty at night. Attending a priest’s first Mass carries forty."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 72, right column, editorial introduction and chapter IV, no. 6 (n111)",
+          "claim": "The editor identifies the 1481 statutes as the basis. The text gives twenty days for kneeling and praying at the named words, forty for the first Mass, twenty by day and thirty at night for accompanying the priest."
+        }
+      ],
+      "limitations": "The editorial note identifies the earlier statutes. The numerical change concerns an indulgence outside Mass. It establishes no change to the text of a missal.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1481-to-tournai-synod-1520",
+      "from_stage": "western-originals-batch3:tournai-synod-1481",
+      "to_stage": "western-originals-batch3:tournai-synod-1520",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The 1520 chapter on the Eucharist adds directions for furnishing the altar. A reader wrote corresponding directions into the earlier Paris book.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The printed second paragraph requires cleanliness of the altar and linen, then gives the deans their supervisory duty.",
+          "after": "After the corresponding passage, chapter V specifies at least two blessed cloths and the metal of the vessel.",
+          "locus_before": "n17, printed chapter II, De sacramento Eucharistie, both paragraphs",
+          "locus_after": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-statuta-paris",
+              "locus": "n17, printed chapter II, De sacramento Eucharistie, both paragraphs",
+              "claim": "When visiting the sick with the Eucharist or extreme unction, the priest goes publicly in suitable dress with a light carried before him and a bell sounded. Priests keep the altar, its linen, vessels and vestments clean. Deans report neglect."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-hartzheim-6",
+              "locus": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+              "claim": "Renew hosts for the sick at least monthly. Prepare the altar with at least two blessed cloths. Use gold, silver or tin. The priest must have said the Hours at least up to Terce. Private houses and oratories require permission."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "n17, printed chapter II, De sacramento Eucharistie, both paragraphs",
+          "claim": "When visiting the sick with the Eucharist or extreme unction, the priest goes publicly in suitable dress with a light carried before him and a bell sounded. Priests keep the altar, its linen, vessels and vestments clean. Deans report neglect."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+          "claim": "Renew hosts for the sick at least monthly. Prepare the altar with at least two blessed cloths. Use gold, silver or tin. The priest must have said the Hours at least up to Terce. Private houses and oratories require permission."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-statuta-paris",
+          "locus": "n17, handwritten additions within and below printed chapter II, and n28, handwritten insert, last three lines",
+          "claim": "The notes on renewal at least monthly, two blessed cloths and the Hours up to Terce correspond to chapter V. The insert gives the catechesis passage and the location of the prône with the same reason as on p. 156."
+        }
+      ],
+      "limitations": "The comparison covers the printed chapters. The handwritten additions at n17 are undated and cannot establish a line of copying.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1520-to-tournai-synod-1574",
+      "from_stage": "western-originals-batch3:tournai-synod-1520",
+      "to_stage": "western-originals-batch3:tournai-synod-1574",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The two synods keep the monthly renewal of hosts for the sick. In 1574 the bishop specifies the minimum number to take.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The priest goes publicly with a light and bell. Renew the hosts for the sick at least monthly.",
+          "after": "Renew the hosts monthly and carry at least two so that people do not adore an empty vessel as the minister returns.",
+          "locus_before": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+          "locus_after": "Vol. 7, p. 774, V.1–4 (PDF 796)",
+          "evidence": [
+            {
+              "source_id": "western-originals-batch3:tournai-hartzheim-6",
+              "locus": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+              "claim": "Renew hosts for the sick at least monthly. Prepare the altar with at least two blessed cloths. Use gold, silver or tin. The priest must have said the Hours at least up to Terce. Private houses and oratories require permission."
+            },
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, p. 774, V.1–4 (PDF 796)",
+              "claim": "The faithful are to adore the sacrament when raised or carried publicly. Hosts for the sick are renewed monthly. The priest takes lights, a bell and at least two hosts so that people will not adore an empty vessel on his return."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "western-originals-batch3:tournai-hartzheim-6",
+          "locus": "Vol. 6, p. 154, chapter V, De Sacramento Eucharistiae (n193)",
+          "claim": "Renew hosts for the sick at least monthly. Prepare the altar with at least two blessed cloths. Use gold, silver or tin. The priest must have said the Hours at least up to Terce. Private houses and oratories require permission."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 774, V.1–4 (PDF 796)",
+          "claim": "The faithful are to adore the sacrament when raised or carried publicly. Hosts for the sick are renewed monthly. The priest takes lights, a bell and at least two hosts so that people will not adore an empty vessel on his return."
+        }
+      ],
+      "limitations": "These rules concern carrying the Eucharist to the sick. They do not identify a missal edition.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:cambrai-council-1565-to-tournai-synod-1574",
+      "from_stage": "low-countries-2026-12:cambrai-council-1565",
+      "to_stage": "western-originals-batch3:tournai-synod-1574",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "Tournai invokes Cambrai’s provincial rules for Mass and choir and specifies the parts to sing in full.",
+      "components": [
+        "chant",
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "chant",
+          "before": "In the Creed use a simple setting without repetition or organ, so that the words are clear.",
+          "after": "The celebrant sings the Preface and Lord’s Prayer and the clergy the Gloria and Creed. The organ cannot replace them.",
+          "locus_before": "Vol. 7, p. 103, VI.3 (PDF 131)",
+          "locus_after": "Vol. 7, p. 778, IX.15–16 (PDF 800)",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, p. 103, VI.3 (PDF 131)",
+              "claim": "The people should hear the Epistle, Gospel and Creed clearly. The Creed should be sung simply, without organ or repetition."
+            },
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, p. 778, IX.15–16 (PDF 800)",
+              "claim": "The Roman rule under Pius V concerns canonical prayers. The next chapter assigns Preface and Lord’s Prayer to the celebrant, Gloria in excelsis and Symbolum Apostolicum to the clergy. Sing the texts in full without the organ replacing them and correct superstitious practices."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "Parish Mass on Sundays and feasts is at nine in winter and eight in summer. Where there are sermons Vespers is a little before three.",
+          "after": "The diocesan rule repeats nine in winter and eight in summer for Mass and sets Vespers at two.",
+          "locus_before": "Vol. 7, p. 106, VI.15 (PDF 134)",
+          "locus_after": "Vol. 7, pp. 777–778, IX.2, 10–13 and 17 (PDF 799–800)",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, p. 106, VI.15 (PDF 134)",
+              "claim": "For Sundays and feasts the council fixes Mass in villages and parishes at nine in winter and eight in summer. Where there are sermons, Vespers is a little before three."
+            },
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, pp. 777–778, IX.2, 10–13 and 17 (PDF 799–800)",
+              "claim": "Observe Cambrai’s provincial rules for Mass and choir. Parish Mass is at nine in winter and eight in summer, Vespers at two. Use gold, silver or at least tin after saying the Hours up to Terce. Other Masses must not take place during high Mass in the same church."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 103, VI.3 (PDF 131)",
+          "claim": "The people should hear the Epistle, Gospel and Creed clearly. The Creed should be sung simply, without organ or repetition."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 778, IX.15–16 (PDF 800)",
+          "claim": "The Roman rule under Pius V concerns canonical prayers. The next chapter assigns Preface and Lord’s Prayer to the celebrant, Gloria in excelsis and Symbolum Apostolicum to the clergy. Sing the texts in full without the organ replacing them and correct superstitious practices."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 106, VI.15 (PDF 134)",
+          "claim": "For Sundays and feasts the council fixes Mass in villages and parishes at nine in winter and eight in summer. Where there are sermons, Vespers is a little before three."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 777–778, IX.2, 10–13 and 17 (PDF 799–800)",
+          "claim": "Observe Cambrai’s provincial rules for Mass and choir. Parish Mass is at nine in winter and eight in summer, Vespers at two. Use gold, silver or at least tin after saying the Hours up to Terce. Other Masses must not take place during high Mass in the same church."
+        }
+      ],
+      "limitations": "The diocesan synod refers expressly to Cambrai in IX.2. Its direction about the organ concerns the named sung texts.",
+      "comparison_ids": [],
+      "historical_parentage": "established",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:mons-1586-to-tournai-synod-1589",
+      "from_stage": "low-countries-2026-12:mons-1586",
+      "to_stage": "western-originals-batch3:tournai-synod-1589",
+      "kind": "reception",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "The provincial council requires Sunday instruction. The diocesan synod specifies Roman Mass responses for children.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "Establish Sunday schools and teach the short catechism where schools cannot be established. These chapters do not specify the form of the Mass responses.",
+          "after": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism.",
+          "locus_before": "Vol. 7, pp. 1023–1024, XXI.3–6 (PDF 1040–1041)",
+          "locus_after": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, pp. 1023–1024, XXI.3–6 (PDF 1040–1041)",
+              "claim": "Establish Sunday schools and teach the short catechism where schools cannot be established. These chapters do not specify the form of the Mass responses."
+            },
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+              "claim": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 1023–1024, XXI.3–6 (PDF 1040–1041)",
+          "claim": "Establish Sunday schools and teach the short catechism where schools cannot be established. These chapters do not specify the form of the Mass responses."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+          "claim": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1029, publication and subscriptions, right column (PDF 1046)",
+          "claim": "The decrees were published after solemn Mass at St Waltrude’s in Mons on 23 October 1586. The consenting subscribers include the vicar delegated by the Tournai chapter during the vacancy."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1054, XXIII.1 (PDF 1071)",
+          "claim": "Priests must obtain the decrees of Trent, both provincial councils of Cambrai and the two Tournai synods. They must bring the diocesan decrees to their meetings. Visitors will check possession under penalty of a fine."
+        }
+      ],
+      "limitations": "The school chapters do not identify an altar book at the cathedral. The chapter delegate’s consent in 1586 cannot date the introduction of Roman Mass responses.",
+      "comparison_ids": [],
+      "historical_parentage": "attributed",
+      "git_ancestry": false,
+      "text_inheritance": false
+    },
+    {
+      "id": "western-originals-batch3:tournai-synod-1589-to-tournai-1591",
+      "from_stage": "western-originals-batch3:tournai-synod-1589",
+      "to_stage": "western-originals-batch3:tournai-1591",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "primary-description",
+      "summary": "In 1589 the bishop orders Roman Mass responses taught and announces a manual. In 1591 he reports the Roman books in use and orders the new manual for parish work.",
+      "components": [
+        "rubrics"
+      ],
+      "changes": [
+        {
+          "component": "rubrics",
+          "before": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism.",
+          "after": "The bishop reports that the Roman Missal and Breviary are in use in the diocese.",
+          "locus_before": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+          "locus_after": "Images 9–10, letter to the archpriests, parish priests and vicars, Tournai, 23 March 1591",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+              "claim": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1591-vienna",
+              "locus": "Images 9–10, letter to the archpriests, parish priests and vicars, Tournai, 23 March 1591",
+              "claim": "Bishop Jean de Vendeville reports a variety of printed and manuscript manuals. The compilers consulted manuals of Cambrai, Ghent, Ypres, Mechelen and Reims, drawing especially on Ypres and Ghent. They were to follow the decrees of Trent and the Roman Missal and Breviary already in use in the diocese."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "A forthcoming Manuale pastorum is to include forms for instructing those receiving the sacraments and others present.",
+          "after": "The bishop requires the clergy to use this manual alone for their pastoral duties and to obtain one or two copies for their churches.",
+          "locus_before": "Vol. 7, p. 1044, V.4 (PDF 1061)",
+          "locus_after": "Image 10, closing instructions beginning Quae cum ita sint and date",
+          "evidence": [
+            {
+              "source_id": "low-countries-2026-12:hartzheim-7",
+              "locus": "Vol. 7, p. 1044, V.4 (PDF 1061)",
+              "claim": "A forthcoming Manuale pastorum is to include forms for instructing those receiving the sacraments and others present."
+            },
+            {
+              "source_id": "western-originals-batch3:tournai-1591-vienna",
+              "locus": "Image 10, closing instructions beginning Quae cum ita sint and date",
+              "claim": "The bishop requires the clergy to use this manual alone for their pastoral duties and to obtain one or two copies for their churches."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, pp. 1052–1053, XX, De Scholis et Seminariis, chapter 7 (PDF 1069–1070)",
+          "claim": "The bishop orders day and Sunday schools to teach children the responses of the Mass secundum usum Romanum, even before they learn the short catechism."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1591-vienna",
+          "locus": "Images 9–10, letter to the archpriests, parish priests and vicars, Tournai, 23 March 1591",
+          "claim": "Bishop Jean de Vendeville reports a variety of printed and manuscript manuals. The compilers consulted manuals of Cambrai, Ghent, Ypres, Mechelen and Reims, drawing especially on Ypres and Ghent. They were to follow the decrees of Trent and the Roman Missal and Breviary already in use in the diocese."
+        },
+        {
+          "source_id": "low-countries-2026-12:hartzheim-7",
+          "locus": "Vol. 7, p. 1044, V.4 (PDF 1061)",
+          "claim": "A forthcoming Manuale pastorum is to include forms for instructing those receiving the sacraments and others present."
+        },
+        {
+          "source_id": "western-originals-batch3:tournai-1591-vienna",
+          "locus": "Image 10, closing instructions beginning Quae cum ita sint and date",
+          "claim": "The bishop requires the clergy to use this manual alone for their pastoral duties and to obtain one or two copies for their churches."
+        }
+      ],
+      "limitations": "The announcement is consistent with the 1591 publication. It supplies neither a text of the responses nor a date of adoption of the Missal.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished",
+      "git_ancestry": false,
+      "text_inheritance": false
     }
   ],
   "gaps": [
@@ -2448,10 +3113,10 @@
     {
       "id": "western-originals-batch3:tournai-text-and-reception",
       "tradition_id": "historic-tournai-use",
-      "period": "Before, between and after the four printings of 1498–1540",
-      "missing": "The pages of 1509 and 1527, the identity of the Leuven copy cited for 1527, complete gatherings, the exemplar behind the 1540 corrections, the authority for each printing, parish evidence of use and the date when the Roman books first came into use.",
-      "next_source": "Check t4 and the Canon in Ghent BHSL.RES.1197 against BnF VELINS-785 and the Austin copy, allowing for its misplaced gathering A. Compare the statutes read at the synod of 15 December 1509 (BP16_101638, Brussels III 68.813 A R.). Search the Mechelen card catalogue for the Jesuit provenance from Kortrijk. Check the title and colophon of Leuven 9912826540101488 and the cited volume. Compare ff. cvi–cvii and cx, the eighth Sunday’s collect, Quam oblationem, the elevations and Unde et memores with Douai and Cambrai. Compare Prague with Bruges P.IN-1402 and BnF VELINS-236. Check the leaves of the seminary copy of 1498 at Musée Tiroir II. Compare the wedding rites in the Ypres and Ghent manuals. Check chapter records and parish inventories against the provincial council at Mons in 1586, the bishop’s letter of 23 March 1591 and the synod of Tournai in 1600.",
-      "consequence": "The Ghent and Prague missals agree on the opening of the wedding Mass. By March 1591 the bishop reports use of the Roman books. The evidence cannot date the first change or the end of a local practice."
+      "period": "The synods of 1481–1600 and the missals and manual printed between them",
+      "missing": "The pages of 1509 and 1527, the identity of the Leuven copy cited for 1527, complete gatherings, the exemplar behind the 1540 corrections, the authority for each printing and the date and extent of the move to Roman books.",
+      "next_source": "Check t4 and the Canon in Ghent BHSL.RES.1197 against BnF VELINS-785 and the Austin copy, allowing for its misplaced gathering A. Resolve the conflicting dates of the 1509 synod in BP16_101638, Brussels III 68.813 A R. or Paris 4 C 368 INV 369 RES (P.2). Compare the handwritten additions in part 1 with early prints of 1520. Search the Mechelen card catalogue for the Jesuit provenance from Kortrijk. Check the title and colophon of Leuven 9912826540101488 and the cited volume. Compare ff. cvi–cvii and cx, the eighth Sunday’s collect, Quam oblationem, the elevations and Unde et memores with Douai and Cambrai. Compare Prague with Bruges P.IN-1402 and BnF VELINS-236. Check the leaves of the seminary copy of 1498 at Musée Tiroir II. Compare the wedding rites in the Ypres and Ghent manuals. Search chapter minutes, visitation reports, school documents and parish inventories for the change of books, especially between 1574 and 1591.",
+      "consequence": "In 1586 the Tournai delegate consents to a provincial rule that permits both choices. In 1589 schools must teach Roman responses. The bishop reports Roman books in use by 23 March 1591. None of these documents dates the first adoption or the end of older local practice."
     },
     {
       "id": "western-originals-batch3:liege-text-and-reception",

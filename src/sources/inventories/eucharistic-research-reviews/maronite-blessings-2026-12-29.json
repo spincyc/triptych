@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "maronite-blessings-2026-12-29",
+  "title": "The Maronite blessings in Vat. sir. 431 and fourteen Roman anaphoras, with later readings in James and Mark",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "maronite"
+  ],
+  "checked_on": "2026-12-29",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Syriac manuscript and printed pages",
+  "scope": "Blessings, red signs and immediate responses in the 1594 copy, John and the opening of the Twelve Apostles in the Vatican manuscript, the two petitions in John and selected controls in the Vienna, Qozhaya and Bonn witnesses.",
+  "review_files": {
+    "research_packet_sha256": "f5d699a32acc10c370be4a2fb4108a47cc1a047ce53c56b284af581bf8c19af1",
+    "independent_review_sha256": "fd53435ab610fcbc12540e998cab0e301b786ee66b8d97c9a6ca1ab1bc01a6da",
+    "dossier_patch_sha256": "6ce330a40fc21e6d28b8745fd44707753e565ad4778ed38ed582155a8874f7ab",
+    "mass_parts_patch_sha256": "a45adc35313ce9fc3d00d4a01aa2ef142d4fbc91aa39382d4f0ff4c892d2ff7a"
+  },
+  "review_method": "The assigned folios and passages and earlier work on 1762 and 1908 were known. I recorded my own readings before opening the proposed dossier and evidence. I checked the manuscript images, all fourteen Roman pairs and the joins after the formulas. I rendered selected Roman and Bonn pages from the complete PDFs and surveyed the Roman book in page order. I compared the Vienna and Vatican image URLs with their manifests, rechecked the Qozhaya photograph, and matched the byte counts and digests of the 31 cited acquisitions and 107 auxiliary files. Discovery files supply no additional text. I checked the eleven expected printed candidates, the manuscript placement, the six Mass entries, the three transition destinations and the retained bindings. The dating and reconstruction in the scholarship are outside this direct image review.",
+  "reconciliation": [
+    "All eleven printed candidates in the Maronite coverage row are accounted for. Adding Vat. sir. 431 as the manuscript control and treating the Bonn John and Twelve Apostles separately gives thirteen placements. The ministers’ book of 1596 and the 1608 reissue stay outside the comparison.",
+    "The first six narratives in the 1594 copy agree in going directly from blessing to breaking or giving. All eight later in the same book include ܘܩܕܫ at both gifts. I confirmed the fourteen pairs in physical PDF order. The count concerns the Syriac narratives, distinct from the form of the words over the gifts.",
+    "No immediate Amen for the people follows the bread in these fourteen Roman settings. Thirteen give it after the cup. The exception is the right column of PDF p. 150, which continues with a red direction. I checked the response across the page turn at PDF pp. 136–137, 176–177 and 193–194.",
+    "The manuscript John includes sanctification at both gifts and an Amen after each formula. The printed John of 1594 lacks that verb and the immediate response after the bread. The last opening of the Vatican volume allows a check of the abbreviated dialogue of the Twelve Apostles but ends before its blessings.",
+    "The small lines at the foot of f. 45r and the two petitions on Roman PDF p. 111 agree on the request for salvation. The dossier was revised after review to describe agreement without presuming that the marginal hand preceded the print. The date of O and the reconstruction of its parts remain attributed to Jabbour.",
+    "The Rome 1762 and Beirut 1908 comparisons of James and Mark are supported at the stated headings and pages. The Bonn stage also hosts the checked Twelve Apostles selections. Its wider scope identifies the other seven prayers as controls. The James and Mark observations do not extend or alter those selections.",
+    "The 1716 copy leads remain bibliographical. The manuscript supplement at Münster cannot fill the defective printed section. No wording in James or Mark can be assigned here to an intervening edition, editor or community. No further conflict was found."
+  ],
+  "uses": [
+    {
+      "id": "maronite",
+      "inventory": "src/sources/inventories/eucharistic-stages/maronite.json",
+      "transitions": [
+        "maronite-edit1594",
+        "maronite-1594-to-1762-blessings",
+        "maronite-1762-to-1908-james-mark"
+      ],
+      "gaps": [
+        "maronite-ms-parentage",
+        "maronite-1716-primary",
+        "maronite-lebanese-printings"
+      ],
+      "finding": "The same 1594 printing omits the sanctifying verb in six anaphoras and has it in eight, at both blessings. John has the verb at both points in the Vatican manuscript. James and Mark have it in 1594 and 1908, but lack it in 1762.",
+      "disposition": "Keep the attributed reconstruction of O. Use two separate witness successions for the printed comparisons and retain all three native comparisons without extension.",
+      "next_source": "Locate the continuation after Vat.sir.431 f. 65v and check the manuscript of the Twelve Apostles at both blessings. Compare the marginal alterations with the Florence gatherings. Use Milan GERLI. 0740 for the Twelve Apostles and compare James, John and Mark with the printed ranges in Münster Ms. orient. 6. Distinguish the manuscript supplements. Confirm which British Library copy supplied EAPB001050. Obtain the 1855 Twelve Apostles under its own heading and check James and Mark. Repeat for Qozhaya 1816, 1838, 1872 and Beirut 1888, including both responses in John."
+    }
+  ],
+  "versions": [
+    {
+      "id": "maronite-ms1566",
+      "date_label": "1566, date of O according to Jabbour",
+      "witness_ids": [
+        "eastern:maronite-ms-vat-sir431"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Partial direct readings from the Vatican portion. The date of each annotating hand remains open. No native text binding."
+    },
+    {
+      "id": "maronite-rome1592-1594",
+      "date_label": "Rome 1592–94",
+      "witness_ids": [
+        "eastern:mar-1592-94"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Fourteen pairs and their printed response sites. Compared John and the beginning of the Twelve with the manuscript. Keep the five bound units unchanged."
+    },
+    {
+      "id": "eastern:maronite-liber-ministri-1596",
+      "date_label": "Rome 1596",
+      "witness_ids": [
+        "eastern:maronite-liber-ministri-1596"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Ministers’ book outside this check."
+    },
+    {
+      "id": "eastern:maronite-rome1608-reissue-cold",
+      "date_label": "Rome 1608",
+      "witness_ids": [
+        "eastern:maronite-rome1608-reissue-cold"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The reissue is outside this check."
+    },
+    {
+      "id": "maronite-rome1716",
+      "date_label": "Rome 1716",
+      "witness_ids": [
+        "eastern:mar-1716"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Braidense confirms its copy. The Münster excerpt lists the three additional printed anaphoras to check. No text supplied."
+    },
+    {
+      "id": "maronite-rome1762-1763",
+      "date_label": "Rome 1762–63",
+      "witness_ids": [
+        "eastern:mar-1763"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Compared James, John and Mark, with the Twelve Apostles as a control. No new native units."
+    },
+    {
+      "id": "maronite-qozhaya1816",
+      "date_label": "Qozhaya 1816",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1816"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of this printing located."
+    },
+    {
+      "id": "eastern:maronite-qozhaya-1838",
+      "date_label": "Qozhaya 1838",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1838"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of this printing located."
+    },
+    {
+      "id": "maronite-qozhaya1855-john",
+      "date_label": "Qozhaya 1855",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1855"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Existing photograph of John checked again. It provides no readings of the Twelve Apostles, James or Mark."
+    },
+    {
+      "id": "eastern:maronite-qozhaya-1872",
+      "date_label": "Qozhaya 1872",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1872"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of this printing located."
+    },
+    {
+      "id": "maronite-dibs1888",
+      "date_label": "Beirut 1888",
+      "witness_ids": [
+        "eastern:mar-dibs-1888"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Earlier editorial evidence retained. No 1888 leaf found."
+    },
+    {
+      "id": "maronite-dibs1908-twelve-apostles",
+      "date_label": "Beirut 1908",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ],
+      "text_coverage": "partial",
+      "disposition": "James and Mark compared separately using the complete Bonn PDF. Existing selection of the Twelve Apostles unchanged."
+    },
+    {
+      "id": "maronite-dibs1908-john",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ],
+      "date_label": "Beirut 1908",
+      "text_coverage": "not-transcribed",
+      "disposition": "John on whole PDF 292, 289–288. Confirmed the previously reported join."
+    }
+  ],
+  "observations": [
+    {
+      "printing": "Vat. sir. 431, Sixtus and John",
+      "locus": "Images 15, 17–18, 39, 42–43. Sixtus at ff. 14r, 16r–17r and John at ff. 38r, 41r–42r.",
+      "reading": "The marked narratives show groups of three red signs at each gift. In John the large hand separates the two verbs at f. 41r lines 2–3 and f. 41v lines 5–7. The alternating red cues and black Amen are clear at f. 41v line 1 and f. 42r line 5. These readings do not identify the annotator."
+    },
+    {
+      "printing": "John, invocation",
+      "locus": "Vat. sir. 431 images 46–47, last large lines on f. 45r, two lines beneath them and first three lines on f. 45v. Rome PDF p. 111, lines 6–10.",
+      "reading": "The large text has ܠܠܚܡܐ ܗܢܐ in the first petition. The two smaller lines below carry the common ending ܢܥܒܕ ܕܢܗܘܐ ܠܦܘܪܩܢܐ ܕܝܠܢ, asking for salvation. The print has ܘܠܪܐܙܐ ܗܢܐ in the first petition and that common ending in both. The superposed writing, outlines and Latin note do not date these readings."
+    },
+    {
+      "printing": "Twelve Apostles, opening dialogue",
+      "locus": "Vat. sir. 431 images 66–67, f. 64v heading through f. 65v lines 5–6. Rome PDF pp. 126–127, heading and lines 4–5 on p. 127.",
+      "reading": "The cues for love, lifting up and thanksgiving alternate with responses. Some ink at the first pair of manuscript cues is disturbed. Only the order of the turns is compared. There is no continuation to the narrative in the last Vatican image."
+    },
+    {
+      "printing": "Rome 1594, first six prayers",
+      "locus": "Bread and cup in reading order on PDF pp. 78–79, 99–100, 108–109, 119–120, 128–129 and 136. The sixth cup response is on p. 137. John heading on p. 105 and Twelve Apostles on p. 126.",
+      "reading": "Three signs split and close the blessing. Breaking or giving follows. Each bread formula leads to the direction for the cup. An Amen for the people follows each cup."
+    },
+    {
+      "printing": "Rome 1594, remaining eight prayers",
+      "locus": "Syriac right column on PDF pp. 149–151, then full width on pp. 176–177, 184–185, 193–194, 203–204, 219–220, 236–237 and 259–260. James heading on p. 215 and Mark on p. 233.",
+      "reading": "All eight add the verb for sanctifying before the bread is broken or the cup given. In the parallel setting the first cross isolates the conjunction at the bread on p. 149 and precedes the full verb at the cup on p. 150. The red instruction on p. 150 follows the cup without the immediate Amen found in the other seven prayers. The second column is not another prayer."
+    },
+    {
+      "printing": "James and Mark, Rome 1762 and Beirut 1908",
+      "locus": "Vienna heading, bread and cup on canvases 183, 177, 176 for James and 137, 133, 132 for Mark. Bonn whole PDF pp. 310, 306–305 and 279, 276–275 respectively.",
+      "reading": "The Vienna signs divide the blessing alone. The Bonn signs set off both verbs, including ܘܩܕܫ, before breaking or giving. The response follows each formula in each book, with the Bonn cup response at the top of the next page. The reading in Beirut also occurs in Rome 1594. Its route into the Beirut book remains open."
+    },
+    {
+      "printing": "John in three later copies",
+      "locus": "Vienna canvases 156, 152–151. Qozhaya 1855, photograph of the opening, heading and right-hand page. Bonn whole PDF pp. 292, 289–288.",
+      "reading": "In Vienna the people’s Amen follows both formulas. The Qozhaya page has both responses and includes the sanctifying verb. Beirut includes that verb but goes straight from the cup to two columns on the next page. The photograph cannot supply James, Mark or the Twelve Apostles."
+    },
+    {
+      "printing": "Twelve Apostles in three printings",
+      "locus": "Rome PDF pp. 128–130. Vienna canvases 194, 192–191. Bonn whole PDF pp. 318, 316–315.",
+      "reading": "Both Roman copies go directly from the blessing to breaking or giving. The Beirut printing inserts ܘܩܕܫ at both points. This is a control for the headings and passages, with no change to the five selections in each printing."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Braidense",
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "checked": "Milan GERLI. 0740, MILE040858, framed black and red print, descending Syriac pagination, last signature 3Q⁶.",
+      "remaining": "The record did not lead to scanned formulas."
+    },
+    {
+      "repository": "University of Münster, as catalogued by Kaufhold",
+      "url": "https://syriac-anaphoras.org/catalogue/html/kaufhold_2.html",
+      "checked": "Ms. orient. 6, only printed p. 181 of the Twelve Apostles, distinct manuscript supplement. Printed James 182–207, John 208–227, Mark 228–250. Checked catalogue and discoverability of digital surrogate.",
+      "remaining": "These ranges identify where to check the other three prayers. No primary page of 1716 found."
+    },
+    {
+      "repository": "Columbia CLIO",
+      "url": "https://clio.columbia.edu/catalog/13580045/librarian_view",
+      "checked": "British Library original, Gale EAPB001050 and HNDKCP645601265. Search for the shelfmark 14501.e.16 and the two electronic identifiers.",
+      "remaining": "Access limited by licence. The MARC fields do not establish that the source copy is the one in Ellis."
+    },
+    {
+      "repository": "Beirut and Qozhaya discoverability",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "checked": "Searched Dibs, Debs, missale, Qurbono and كتاب القربان with Beirut, Beyrouth, بيروت and 1888. Checked the Bonn record and full download.",
+      "remaining": "No accessible scan of the corresponding 1888 leaves, or of the Twelve Apostles in the Qozhaya printings. The complete Bonn PDF is the 1908 printing."
+    },
+    {
+      "repository": "Scholarly control",
+      "url": "https://www.researchgate.net/publication/351617405_L'identite_religieuse_des_Maronites_du_Mont-Liban_au_XVIe_siecle_au_prisme_du_premier_missel_maronite_imprime_a_Rome",
+      "checked": "Jabbour pp. 64–65, 70–74 via searchable rendered article and journal record. Rechecked the manuscript images independently of the damaged text encoding.",
+      "remaining": "No fresh article PDF. Manuscript date and priority of corrections remain attributed to Jabbour."
+    },
+    {
+      "repository": "Oregon MS 022",
+      "url": "https://expo.uoregon.edu/spotlight/medieval-manuscripts/catalog/9d0a160cad9bdc377e4af28da2598ee1",
+      "checked": "Photograph [010] shows both sets of signs. The red heading in [012] is on a separate leaf.",
+      "remaining": "No continuous sequence connecting [010] to the heading and no precise date. Exclude from dated comparisons."
+    },
+    {
+      "repository": "BnF syr. 438",
+      "url": "https://iiif.biblissima.fr/collections/manifest/8dbad78b4f781b86687e5990fabbec8f036d9b81",
+      "checked": "Biblissima links to Gallica btv1b6000399v.",
+      "remaining": "Gallica did not return the IIIF manifest."
+    },
+    {
+      "repository": "BAV digitized manuscripts",
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.431/manifest.json",
+      "checked": "Used Vat.sir.431, including its last image. Also surveyed two images of Vat.sir.297.",
+      "remaining": "No reading from Vat.sir.297 used to fill a gap in O. The attempted Vat.sir.309 and 434 manifest URLs did not resolve."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://www.syri.ac/vat-sir-297",
+      "status": "403 on direct request."
+    },
+    {
+      "url": "https://www.syri.ac/bnf-syr-438",
+      "status": "403 on direct request."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.434/manifest.json",
+      "status": "404 on direct request."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.309/manifest.json",
+      "status": "404 on direct request."
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b6000399v/manifest.json",
+      "status": "403 on direct request."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/351617405_L'identite_religieuse_des_Maronites_du_Mont-Liban_au_XVIe_siecle_au_prisme_du_premier_missel_maronite_imprime_a_Rome",
+      "status": "403 on direct request."
+    },
+    {
+      "url": "https://link.gale.com/apps/doc/HNDKCP645601265/EAPB",
+      "status": "Invalid parameter notice only. No licensed content retrieved."
+    }
+  ],
+  "unresolved_leads": [
+    "Locate the continuation after Vat.sir.431 f. 65v and check the manuscript of the Twelve Apostles at both blessings. Compare the marginal alterations with the Florence gatherings.",
+    "Use Milan GERLI. 0740 for the Twelve Apostles and compare James, John and Mark with the printed ranges in Münster Ms. orient. 6. Distinguish the manuscript supplements.",
+    "Confirm which British Library copy supplied EAPB001050. Obtain the 1855 Twelve Apostles under its own heading and check James and Mark. Repeat for Qozhaya 1816, 1838, 1872 and Beirut 1888, including both responses in John."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "sha256": "3faa41e25ee1694095aec781632c3744aa0ea58461bc2919497c6fa513a12f06",
+      "bytes": 34178,
+      "locus": "MILE040858, publication, description, notes on type and copy GERLI. 0740, inventory 7 070018302.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://syriac-anaphoras.org/catalogue/html/kaufhold_2.html",
+      "sha256": "c8d699d12e7edb59e68bc3f2f0dd0277b5782b2a79296678f307ea87e7488c41",
+      "bytes": 5881,
+      "locus": "Ms. orient. 6, Kaufhold pp. 108–110 as excerpted, printed texts and manuscript supplements.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://clio.columbia.edu/catalog/13580045/librarian_view",
+      "sha256": "770ecd6ad769ea2978868244845ad24124824d3477c4f75420817b107ae5035f",
+      "bytes": 34291,
+      "locus": "Columbia CLIO 13580045, MARC 035, 300, 500, 533 and 920. Gale identifiers and limitation by licence.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147.jpg",
+      "sha256": "6ab588f7cc28ccb5e294f2f48bd41e7bf2febee38aa9aae2d90cf52c13600cee",
+      "bytes": 1912534,
+      "locus": "Qozhaya opening, running heads, right page, both blessings and both lines after each enlarged formula. Existing identification retained.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://journals.usj.edu.lb/poc/article/view/1200",
+      "sha256": "c400f3697b8327d30444c0da6573e4660cb868ab0a69c541343abea7d8ed305c",
+      "bytes": 31509,
+      "locus": "Journal record, Pierre Jabbour, Proche-Orient Chrétien 70 (2020), title, author and publication. The page is not a facsimile of the article.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.sir.431/manifest.json",
+      "sha256": "674d2b70ffe2bc4a0acad5a3a29b27fb297f911e6824192a1b26b46f29641c7a",
+      "bytes": 81963,
+      "locus": "BAV Vat.sir.431 manifest, 67 images. Image numbers index the digitization, with the recto on the left of a normal opening and the preceding verso on the right.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0015.jp2/full/full/0/default.jpg",
+      "sha256": "54d57332c3ebb377fdeb91c0f3fdf3bbde84b181c7a050690cfe00eb51c069c8",
+      "bytes": 475584,
+      "locus": "Vat.sir.431 image 15, f. 14r, name of Sixtus at the foot.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0017.jp2/full/full/0/default.jpg",
+      "sha256": "26edab25c511bede5c0af617aad16a733f58032cd7c9499217276c53ae35b99c",
+      "bytes": 469897,
+      "locus": "Vat.sir.431 image 17, f. 16r, outline begins at foot.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0018.jp2/full/full/0/default.jpg",
+      "sha256": "dfe316e481f3a01309f9c37879cff383e85f93dcffafd5b3e569e6ba4d7b2473",
+      "bytes": 471776,
+      "locus": "Vat.sir.431 image 18, ff. 16v–17r, Sixtus, red signs in the first two and last four lines on the right, continuation at left.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0039.jp2/full/full/0/default.jpg",
+      "sha256": "681c7256ad266a703acd4fc8ef129b15abc3fe184343f7ef48e71ed93eded46c",
+      "bytes": 504496,
+      "locus": "Vat.sir.431 image 39, f. 38r, John, red heading and first invocation.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0042.jp2/full/full/0/default.jpg",
+      "sha256": "686d4817964b885bb166ba03e851f436fb30420fe6b0baaed1af709a4d7fd2d3",
+      "bytes": 434257,
+      "locus": "Vat.sir.431 image 42, ff. 40v–41r, John, outline on the right and bread blessing on the left, lines 2–3.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0043.jp2/full/full/0/default.jpg",
+      "sha256": "f8629a81a71084dd8eee205deb40cfe1bb368693fe5313bddf1a4e0e085983b7",
+      "bytes": 428321,
+      "locus": "Vat.sir.431 image 43, ff. 41v–42r, both responses, cup blessing and outer marginal note at the end of the outline.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0046.jp2/full/full/0/default.jpg",
+      "sha256": "0e5926862e92a64c81d883f8936638bd7c715d45ec708bbc780f15998a448b95",
+      "bytes": 500110,
+      "locus": "Vat.sir.431 image 46, ff. 44v–45r, John, large-script petition, overwriting, interlinear additions, two lines below, Latin at left.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0047.jp2/full/full/0/default.jpg",
+      "sha256": "88a84cc13bf6ca914268dd34de0cf1d085a7db76dd57f27176bc22c25a360844",
+      "bytes": 450064,
+      "locus": "Vat.sir.431 image 47, f. 45v, cup petition, large script of the main hand and smaller writing above it.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0066.jp2/full/full/0/default.jpg",
+      "sha256": "218a2477fdbf38f3a288a8bbb8579f50bb6c84fdfbe9a3e11d815b290256a6b2",
+      "bytes": 436025,
+      "locus": "Vat.sir.431 image 66, ff. 64v–65r, Twelve Apostles heading and opening.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.sir.431/Vat.sir.431_0067.jp2/full/full/0/default.jpg",
+      "sha256": "8af03092e3dad4e9b9beb4b390f318d7581122c65e0c790ec16d9c7f934901fd",
+      "bytes": 339119,
+      "locus": "Vat.sir.431 image 67, f. 65v, last leaf, lines 5–6 after the outlined passage and the following prayer.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://archive.org/download/bub_gb_5Eqy8WGF9aQC/bub_gb_5Eqy8WGF9aQC.pdf",
+      "sha256": "dbab3b5b32f51018a1b6bcaf2674e1ffe4958ac151ed12fe746c44b1184d83b1",
+      "bytes": 16323194,
+      "locus": "Rome 1594, 300-page PDF. John at 105, 108–109 and 111. Twelve Apostles at 126–130. Fourteen pairs and the joins after the two formulas at PDF 78–79, 99–100, 108–109, 119–120, 128–129, 136–137, 149–151 right column, 176–177, 184–185, 193–194, 203–204, 219–220, 236–237 and 259–260. James heading 215, Mark heading 233.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/ABO_+Z221480402",
+      "sha256": "4a6c3c9a869a6af572aa32e6411fd8acae2769a4db066a4ff3e8a4fa18489838",
+      "bytes": 798433,
+      "locus": "Vienna 22.D.32 ALT PRUNK, decreasing canvas order, identifying the individual source JPEGs.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfko1HPEh/full/max/0/default.jpg",
+      "sha256": "229ba4f3e19fdf5f384e66fed558889b2d239649ccb5a1f40b1508167afa2611",
+      "bytes": 1295953,
+      "locus": "Rome 1762, Vienna canvas 183, p. 182, James, red heading.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfGN1LDHB/full/max/0/default.jpg",
+      "sha256": "c1ab5ceb1aed7ef5e1be372950092ef4a9a8ee9ec712136b8abb9f377b6419e3",
+      "bytes": 1522095,
+      "locus": "Rome 1762, Vienna canvas 177, p. 188, James, third black line below engraving, and response under large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfGFToP8u/full/max/0/default.jpg",
+      "sha256": "213cf25be528e55cd0046d95e980b4aeca054e34e7be0b074bfd6e6b11ff6db4",
+      "bytes": 1167124,
+      "locus": "Rome 1762, Vienna canvas 176, p. 189, James, second black line, and response below the large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neGV7eQ5f/full/max/0/default.jpg",
+      "sha256": "99b122951f638405ecc8ae7e736cf1844d4f26bc5c5bbed16c4236b4532bc3aa",
+      "bytes": 1262313,
+      "locus": "Rome 1762, Vienna canvas 156, p. 209, John, red heading.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neG2wX5WZ/full/max/0/default.jpg",
+      "sha256": "5c2607c94da416608d643bf009ec12c7bbf1b951b22805a00403f4ebb44cfc6c",
+      "bytes": 1438095,
+      "locus": "Rome 1762, Vienna canvas 152, p. 213, John, third black line below engraving, and response under large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neFvPzFNH/full/max/0/default.jpg",
+      "sha256": "096c667cbd11c47bf98dbf6e9a1ceedb5363921e0538e86cbac2c760b73feea4",
+      "bytes": 1344350,
+      "locus": "Rome 1762, Vienna canvas 151, p. 214, John, second black line, and response below the large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGqK2FAh/full/max/0/default.jpg",
+      "sha256": "c753a9e468987a50d79c4a55a49c68a484b22ee58b4df1f4cbdfc28c983514e4",
+      "bytes": 1388508,
+      "locus": "Rome 1762, Vienna canvas 137, p. 228, Mark, red heading.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGP8tvbb/full/max/0/default.jpg",
+      "sha256": "bc0510abd488c9e13c7250045083e9bec4e332ba17fedb3f5ac32109724e055e",
+      "bytes": 1547028,
+      "locus": "Rome 1762, Vienna canvas 133, p. 232, Mark, third black line below engraving, and response under large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGGbN6TK/full/max/0/default.jpg",
+      "sha256": "8d044050e71d495df4c4b0d8c29fc4fd57536e6cc9090def2d26adfc3d4ed03a",
+      "bytes": 1220564,
+      "locus": "Rome 1762, Vienna canvas 132, p. 233, Mark, second black line, and response below the large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFnithub/full/max/0/default.jpg",
+      "sha256": "3b2d9a79aaff61cc7ef022e7cc9442477db7cf1ff50ff8d22a05da7bd71dc294",
+      "bytes": 1148501,
+      "locus": "Rome 1762, Vienna canvas 194, p. 171, Twelve Apostles, joined opening cues after two columns.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFZdq3d3/full/max/0/default.jpg",
+      "sha256": "35d360a00e073a5260f68a06f6356e0c5707fbfecede981943fe9cb93011871a",
+      "bytes": 1445398,
+      "locus": "Rome 1762, Vienna canvas 192, p. 173, Twelve Apostles, third black line below engraving, and response under large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFT6JDUm/full/max/0/default.jpg",
+      "sha256": "2a3ab7cbde58b8cbeb830d82f23477a94b613ab3ddc586f9238c5abb8f7f2344",
+      "bytes": 1267406,
+      "locus": "Rome 1762, Vienna canvas 191, p. 174, Twelve Apostles, second black line, and response below the large type.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/download/pdf/3088113",
+      "sha256": "8dc5d7fd921fa75e14423328a0b1db95f152eda97b9cf7593e180ebfb4fd9ed1",
+      "bytes": 112477135,
+      "locus": "Beirut 1908, complete 447-page PDF. Independent whole-file hash, distinct from the retained part. Whole PDF heading, both blessings and following page for James 310/306/305, Mark 279/276/275, John 292/289/288, Twelve Apostles 318/316/315. Subtract 223 for Part 2 ordinals. Do not use labels of the intervening IIIF canvases as whole-PDF ordinals.",
+      "retention": "Reading copy only. No new redistribution or extension of the bound transcription."
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "braga-manuals-2026-12-29",
+  "title": "Braga, Mass texts in the 1517 and 1562 manuals and comparisons with the missals",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "braga"
+  ],
+  "checked_on": "2026-12-29",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the page images, bibliographical records and proposed placements",
+  "scope": "The 1498 bibliography, the two manuals and selected passages in 1512, 1538, 1558 and 1924. The review covers the new comparisons. Earlier Palm and Vigil findings retain their own reviews.",
+  "review_files": {
+    "research_packet_sha256": "07ca459e99561a3c75120a4596aff7ae988cb5c8afdea436b1053488dce39cc6",
+    "latin_uses_patch_sha256": "0c9002a4d76f9ad28598fd75398c5ee2c629fffe74e049be30c8c8164d4c6e95",
+    "timeline_patch_sha256": "b191cd483b823f4bfe8b2083ba48ca7b4ae2d2e8cde72cc81fda92b789a49f66",
+    "independent_review_sha256": "46a4d399dd54fd00b696e639779fe1df40afedfa804acd90ee93f1474dcbc7ac"
+  },
+  "review_method": "Recorded a separate reading before examining the proposed records. Re-rendered the two earlier bibliographies, the Gozzi spread, Pinheiro and the 1538 and 1924 comparisons. Verified all 58 acquisition and 173 retained discovery digests and sizes. Five further requests retained no body. Matched manual image URLs to the BNP viewer lists and checked coverage, components, transition endpoints and citations. Google page links replace temporary signed links. The digests identify the corresponding image files.",
+  "reconciliation": [
+    "Expected the five dated missal printings, the supplemented altar copy and two manuals with Mass texts. All eight have distinct placements. The manual rows resolve through the Braga coverage row. Their dates mark printings. The existing 1538 transcription remains separate.",
+    "The four 1498 locations are Rio de Janeiro Cofre II-5-7, Évora Inc. 181, Ajuda 48-XII-9 and Huntington 92562. Ajuda lacks 1–8 and 139, Rio lacks 35 and has the Marian Mass at 228r. Card A 290 records the Marian item and blank verso. GW marks Évora defective even though d’Alvarenga gives no defect there.",
+    "The red colophon on BNP image 202 reads xiiij mensis augusti. The month and year used for placement are supported. The table and images locate Sacra on fol. 41r. The printed Placeat at fol. 43r lies beside handwritten Communion prayers.",
+    "In the 1562 manual the catchword In na on image 196 agrees with the Christmas opening at image 197, signature A, printed 105r. The table also assigns Christmas to 105. Image 199, signature A ij, reads 106r on enlargement. No intervening text can be deduced from the numbering.",
+    "The new comparisons in the eight transitions agree with the reviewed passages. Keep the shorter manuals distinct from the missals and their unexamined leaves. The 1558 Memento of the dead rests on the two consecutive index records."
+  ],
+  "uses": [
+    {
+      "id": "braga",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "transitions": [
+        "latin-uses:braga-1498-to-1512",
+        "latin-uses:braga-1512-to-1517-manual",
+        "latin-uses:braga-1517-manual-to-1538",
+        "latin-uses:braga-1558-to-1562-manual",
+        "latin-uses:braga-1562-manual-to-1924",
+        "latin-uses:braga-1512-to-1538",
+        "latin-uses:braga-1538-1558-opening-canon-procession",
+        "latin-uses:braga-1558-1924-succession"
+      ],
+      "gaps": [
+        "latin-uses:braga-1498-1512-collation",
+        "latin-uses:braga-primary-pairs",
+        "latin-uses:braga-layer-map"
+      ],
+      "finding": "The two manuals contain Mass texts that permit comparison of the offering and both commemorations. The 1498 description, 1512 print, later missals and manuals provide different kinds of evidence.",
+      "disposition": "Include the two manual selections as dated witnesses. Retain the 1498 lead, the 1538 blessing and the separate records for the 1924 body and supplemented copy. The comparisons establish neither immediate exemplars nor diocesan acts of revision.",
+      "next_source": "Obtain leaves around the Calvary in 1498, the missing 1538 fol. 112, original pages for the 1558 offering and a second 1924 Canon."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:braga-1498",
+      "date_label": "20 June 1498 (12 Kalendas Julii 1498; GW M24284 / ISTC im00652000)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1498"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Lisbon, Nicolaus de Saxonia. The colophon date is reported. No original leaf seen."
+    },
+    {
+      "id": "latin-uses:braga-1512",
+      "date_label": "8 March 1512",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1512"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Salamanca, Juan de Porras. Title, colophon, offerings, cross, commemorations and two seasonal verses read in the British Library copy."
+    },
+    {
+      "id": "latin-uses:braga-1517-manual",
+      "date_label": "August 1517",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1517-manual"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Braga, BNP RES-6753-P. Select Mass texts from a sacramental manual. No general correction of the missal inferred."
+    },
+    {
+      "id": "latin-uses:braga-1538",
+      "date_label": "16 July 1538",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1538"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Lisbon, BNP RES-1633-A. Both commemorations and the seasonal texts checked. The blessing on fol. 42r–v remains the only bound selection."
+    },
+    {
+      "id": "latin-uses:braga-1558",
+      "date_label": "1558",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1558"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Lyon. Separate the Canon photograph, the two reproductions of the dismissal spread and indirect evidence for the offering and Memento of the dead."
+    },
+    {
+      "id": "latin-uses:braga-1562-manual",
+      "date_label": "July 1562",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1562-manual"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Braga, António de Mariz, BNP RES-3505-P. The archbishop describes revision of a manual. The title identifies the printing. The order of Mass gives a selection."
+    },
+    {
+      "id": "latin-uses:braga-1924",
+      "date_label": "1924",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:inter-multiplices-gravesque-curas-1924",
+        "latin-missal:decretum-missalis-bracarensis-1924"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Retain the two December acts and compare the printed body in the altar copy. No extension of either act to a copy-specific annotation."
+    },
+    {
+      "id": "latin-uses:braga-1924-supplemented",
+      "date_label": "Bound supplements through 21 November 1961 (1924 body)",
+      "date_kind": "attestation",
+      "witness_ids": [
+        "western:braga-1924-supplemented-altar-copy"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The working copy supplies the inspected pages. No second independent photograph of the marginal addition on p. 315 was identified."
+    }
+  ],
+  "other_records": [
+    {
+      "label": "1496, GW M2428210 and the Manuale listed by d’Alvarenga",
+      "disposition": "Keep the uncertain printing and the manual for which table 2 reports no known copy separate. The evidence does not identify the two."
+    },
+    {
+      "label": "26 August 1511",
+      "disposition": "Existing date discrepancy for the Salamanca missal. The 1512 colophon, PP570, remains the basis of placement."
+    },
+    {
+      "label": "Salamanca Manual, 1538",
+      "disposition": "D’Alvarenga, p. 195, lists a different book from the Lisbon missal of the same year. Its text remains unchecked."
+    },
+    {
+      "label": "Arias da Costa, Cerimonial da missa, 1548",
+      "disposition": "Identified by table 2, p. 196. Compare Évora XVI-6370 and Lisbon RES-153-V before using its instructions."
+    },
+    {
+      "label": "Possible additional impression of 1558",
+      "disposition": "Separate reproductions of a spread do not establish a distinct impression."
+    },
+    {
+      "label": "1931 ceremonial and 1962 decree concerning Joseph",
+      "disposition": "Previously distinguished comparators. Neither supplies a further copy of the 1924 body."
+    }
+  ],
+  "observations": [
+    {
+      "component": "propers",
+      "before": "1498, GW M24284 card A 289 and Anselmo item 8, pp. 195–196. The reported title claims added Masses. The calendar and Dominicale precede the Calvary at fol. 139v. The design reproduced at PDF 32 has two angels with cups.",
+      "after": "1512, PP3 and PP570. The title again announces additions and the colophon claims careful revision. PP326 shows a different Calvary with four scenes below, between the prayers at PP325 and Te igitur at PP327.",
+      "limit": "The catalogue card and Anselmo differ in their numbering of the title. Anselmo passes from 139v to 142. Neither the illustration nor the parallel title establishes a reading at 140–141 or identifies an added Mass."
+    },
+    {
+      "component": "rubrics",
+      "before": "1517, BNP images 7, 20, 97–99 and 202. The title describes correction of Requiem Masses. The table puts ceremonies at 39 and Sacra at 41. The Corpus Christi postcommunion leads into Gloria, Creed and vesting, then the chasuble prayer leads to Aufer a nobis.",
+      "after": "1562, images 5–8, 149–151. The archbishop describes comparing books from different churches. After the Office of the Dead comes a heading for the intonations, offering prayers and Canon. Four Gloria intonations precede the text with red interpolations restricted to Marian Masses.",
+      "limit": "Neither sequence settles the opening confession in the missing or unseen missal leaves. No identification of the archbishop’s older manual with RES-6753-P."
+    },
+    {
+      "component": "ordinary",
+      "before": "1512, PP325 left. Acceptabilis has vel stabilitate, then the mixing prayer Ex latere, then a chalice prayer naming calicem salutaris. At lower right, pro me leads directly to ut meum sacrificium.",
+      "after": "1517, fol. 39r–v, images 99–100. Ex latere precedes the Gospel blessing. Acceptabilis reads et stabilitate and the chalice prayer names the blood. The invitation adds peccatore after pro me. Both replies ask forgiveness for the priest.",
+      "limit": "This is a comparison of the printed order. It supplies no text for the lost 1538 fol. 112."
+    },
+    {
+      "component": "ordinary",
+      "before": "1558, Pinheiro pp. 104 n. 492, 245, 260 and 264, first column. Acceptabilis or Suscipe sancte Pater precedes the chalice. The index at USUARIUM 5767, items 899303–305 and 899317–319, supports the alternative and the response with meis if no one answers.",
+      "after": "1562, fols. 69r and 70r–v, images 151, 153–154. Ex latere precedes Munda cor. Acceptabilis with et pro stabilitate passes straight to the chalice. Veni sanctificator leads to Lavabo, then Suscipe sancta Trinitas. The response distinguishes tuis from meis. In 1924, pp. 251–252, instructions for solemn incensation intervene before the washing.",
+      "limit": "The 1558 offering is known here through a transcription and an index. Suscipe sancta Trinitas is separate from the alternative host prayer. A shorter manual cannot establish withdrawal of a prayer."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1512, PP327–328, the third cross follows sancta, the celebrant follows the king and the Memento has no N. before the circumstantes. The offering verb is offerunt. In 1517, fol. 41r, image 103, the cross and celebrant remain, with one N. in the Memento and offerimus.",
+      "after": "1538, fol. 113r, PDF 237. One N. follows tuarum under Pro vivis and both verbs appear in offerimus vel qui tibi offerunt. The celebrant remains and the third cross follows sancta.",
+      "limit": "These are printed places for names. The combined clause does not establish direct copying of either earlier witness."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1558, private photograph 12, fol. 121r, and 1562, fol. 83r, image 179. The third cross precedes sancta, the king leads directly to all the orthodox and Oratio pro vivis has N. et N. and both offering verbs.",
+      "after": "1924, p. 314, PDF 407. The cross remains before sancta. A place for the celebrant follows the king again, with two places in the Memento and both offering verbs.",
+      "limit": "The reappearance does not identify a source edition or date a restoration."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1512, PP329 lower left, and 1517, fol. 42r, image 105. Supplices leads directly into Memento etiam with one N. before qui nos. In 1538, fol. 113v, PDF 238, Commemoratio pro defunctis heads the passage and et omnium fidelium defunctorum intervenes.",
+      "after": "1558, USUARIUM 899379–380, and 1562, fols. 84v–85r, images 182–183. Oratio pro defunctis and one N. before qui nos. In 1924, p. 319, PDF 412, two places precede directions for prayer with hands joined, eyes fixed on the Host.",
+      "limit": "The 1558 heading and incipit are in 899379. The marker and following words are in 899380. Verify the surviving page at image 265."
+    },
+    {
+      "component": "chant",
+      "before": "1512, PP333–334, and 1538, fol. 115r, PDF 241. Verbum patris ends with Ite missa est, Stella fulget with Benedicamus Domino. The replies begin Pacem nobis and Adorantes puerum.",
+      "after": "1558, fols. 125v–126r, sale photograph and Gozzi p. 145 example 6a. Both verses end in benedicunt Domino. The 1924 missal, pp. 332–334, XII–XIII, likewise permits them instead of Ite from Christmas through the Circumcision inclusive and on Epiphany respectively.",
+      "limit": "Compared the words and directions only. The absence of these verses in the inspected 1562 dismissal sequence on fols. 90r–91v does not establish their absence from other sections or books."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Gesamtkatalog der Wiegendrucke",
+      "url": "https://gesamtkatalogderwiegendrucke.de/docs/M24284.htm",
+      "checked": "M24284 and linked cards A 289–290. Date, title report, extent and defects.",
+      "remaining": "Check M2428210 separately and inspect the actual 1498 leaves."
+    },
+    {
+      "repository": "Universal Short Title Catalogue",
+      "url": "https://www.ustc.ac.uk/editions/767298",
+      "checked": "767298, edition data, four holding libraries and link to ISTC im00652000.",
+      "remaining": "No digitisation in the record. The shelfmarks come from d’Alvarenga."
+    },
+    {
+      "repository": "Artur Anselmo, item 8",
+      "url": "https://www.uc.pt/fluc/eclassicos/publicacoes/ficheiros/humanitas31-32/08_Anselmo.pdf",
+      "checked": "PDF 32, 36–37. Woodcut, pp. 195–196, colophon and copy descriptions.",
+      "remaining": "The plate does not identify the impression photographed."
+    },
+    {
+      "repository": "João Pedro d’Alvarenga, table 2",
+      "url": "https://research.unl.pt/ws/portalfiles/portal/3570362/RPM_ns_4.1_ALVARENGA_317_1066_1_PB.pdf",
+      "checked": "PDF 29–30, printed pp. 195–196, including copy notes and shelfmarks for both manuals and the 1548 ceremonial.",
+      "remaining": "Copy descriptions are selective. GW also flags Évora as defective."
+    },
+    {
+      "repository": "Biblioteca Nacional de Portugal, RES-6753-P",
+      "url": "https://purl.pt/24338",
+      "checked": "PURL 24338, title, contents, Mass and colophon. Checked the sequence against 218 viewer image entries.",
+      "remaining": "Votive and sanctoral series outside the sample. Handwritten overlays at fol. 43r left distinct."
+    },
+    {
+      "repository": "Biblioteca Nacional de Portugal, RES-3505-P",
+      "url": "https://purl.pt/23234",
+      "checked": "PURL 23234, July imprint, address, table and Mass selection. Checked the sequence against 292 viewer image entries.",
+      "remaining": "Incomplete copy. The numerical jump from 91v to 105r requires comparison with another copy."
+    },
+    {
+      "repository": "British Library copy in Google Books",
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ",
+      "checked": "PP3, PP325–329, PP333–334 and PP570.",
+      "remaining": "The title does not enumerate individual additions."
+    },
+    {
+      "repository": "Biblioteca Nacional de Portugal, RES-1633-A",
+      "url": "https://purl.pt/14877",
+      "checked": "PDF 237–238 and 241, Canon and two seasonal verses.",
+      "remaining": "The missing fol. 112 still requires another witness."
+    },
+    {
+      "repository": "USUARIUM 5767, Paris B-1478",
+      "url": "https://usuarium.elte.hu/book/5767/conspectuses",
+      "checked": "Offertory entries, 899379–380 and 899476–477.",
+      "remaining": "Index only. Gallica did not supply book images."
+    },
+    {
+      "repository": "Pinheiro, Portuguese Catholic University",
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "checked": "The witness key and the two offering comparisons at pp. 260 and 264.",
+      "remaining": "Verify the opening, offering and complete blessing against a 1558 copy."
+    },
+    {
+      "repository": "Gozzi, example 6a",
+      "url": "https://www.polifoniejournal.it/wp-content/uploads/2020/08/2002_II_It-Gozzi.pdf",
+      "checked": "Printed p. 145, Trento FSM 44. Compared the reproduction with the dealer photograph.",
+      "remaining": "The spread supplies neither the Paris copy nor the preceding offering."
+    },
+    {
+      "repository": "Internet Archive, 1924 working copy",
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "checked": "PDF 344–345, 407, 412 and 425–427. The FSSPX directory points to this copy. Alma Bracarense offers segmented files. Two dealer photographs show covers.",
+      "remaining": "A second independent interior view of p. 315 is still needed."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f23.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f165.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k993722f/manifest.json",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://data.cerl.org/istc/im00652000?format=txt",
+      "status": "Connection timed out"
+    },
+    {
+      "url": "https://objdigital.bn.br/objdigital2/acervo_digital/div_iconografia/icon693313/icon693313.pdf",
+      "status": "Connection timed out"
+    },
+    {
+      "url": "https://www.leiloeiracortereal.pt/web/CATS_PDF/arquivo/2021/FOTOS/04_Leil%C3%A3o_13_e_14-MAI-2021.pdf",
+      "status": "No retained body, size limit"
+    },
+    {
+      "url": "https://purl.pt/24338/1/book.json",
+      "status": "HTTP 404"
+    },
+    {
+      "url": "https://purl.pt/23234/1/book.json",
+      "status": "HTTP 404"
+    },
+    {
+      "url": "https://purl.pt/24338/1/manifest.json",
+      "status": "HTTP 404"
+    },
+    {
+      "url": "https://purl.pt/23234/1/manifest.json",
+      "status": "HTTP 404"
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0245_245_t24-C-R0150.jpg",
+      "status": "Connection timed out"
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0273_273_t24-C-R0150.jpg",
+      "status": "Connection timed out"
+    }
+  ],
+  "remaining": [
+    "No verified text of the 1498 Canon. The possible 1496 witnesses remain unresolved.",
+    "No independent recovery of fol. 112 of the 1538 missal, the opening, full Palm blessing or host alternatives in 1558, or the exact text behind the Paris Memento entry.",
+    "The manuals supply selected prayers and establish no act of revision of a missal.",
+    "No second 1924 interior photograph establishes the history of the Joseph annotation."
+  ],
+  "next_copies": [
+    "Évora Inc. 181, Rio Cofre II-5-7 or Huntington 92562, especially 139–142.",
+    "A 1538 missal retaining fol. 112 and a second 1562 manual, such as Coimbra R-20-29.",
+    "Paris B-1478, first opening, fols. 72r and following, 106r–108r and the commemoration of the dead. Check Lisbon RES-1309-A or RES-1932-A to RES-1934-A as alternatives.",
+    "A separate 1924 altar copy at p. 315 and in the proper forms."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://gesamtkatalogderwiegendrucke.de/docs/M24284.htm",
+      "sha256": "8786c50344e7db321bd06031b6b7a5e522a7d07891779b7f2e1cc9c69c39d1ce",
+      "bytes": 5839,
+      "locus": "GW M24284, date, holding institutions, Ajuda losses, Évora defect and card links.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/pics/24284.jpg",
+      "sha256": "4708154a3a103240020f320b94d7bd306e6351b0f564e7fff1c5e7bea23d9080",
+      "bytes": 161031,
+      "locus": "Card A 289, title transcription. The hand writes noviter and a clause about putting the Masses in their places. Some leaf numbers are corrected.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.gesamtkatalogderwiegendrucke.de/pics/24284a.jpg",
+      "sha256": "ef1690b5dcd52d6bb2bf05b49ecf11b957e5bdf3fd2197554be914d647f0c0bd",
+      "bytes": 140950,
+      "locus": "Card A 290, colophon and blue entry on f. 228, Marian commemoration. No reproduction of the original leaf.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/767298",
+      "sha256": "c1a803ab622443701bab298024bb58ee6e15a600581f09d7439e78ce48f58fea",
+      "bytes": 35050,
+      "locus": "USTC 767298. Four holdings in page data. No digital facsimile in the digitisations field.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.uc.pt/fluc/eclassicos/publicacoes/ficheiros/humanitas31-32/08_Anselmo.pdf",
+      "sha256": "21f29dfc47c36ad0ee114687df433fffc7cf8b843e2eed0fbfdbfd0f430b1c1f",
+      "bytes": 19140706,
+      "locus": "Read item 8 on pp. 195–196, especially the colophon, contents and copy notes on p. 196 (PDF 37). Viewed the Calvary illustration at PDF 32. The illustration identifies the woodcut reused in the 1498 book. The caption leaves the source impression unspecified.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://research.unl.pt/ws/portalfiles/portal/3570362/RPM_ns_4.1_ALVARENGA_317_1066_1_PB.pdf",
+      "sha256": "19ea2402ee74f269015bed5bad7e4d0dc91ba0f850a3cf0e7c2f7eaa75bb6dcc",
+      "bytes": 2381167,
+      "locus": "D’Alvarenga, table 2, pp. 195–196, PDF 29–30, shelfmarks, 1496, 1498, 1512, 1517, 1548, 1558, 1562.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338",
+      "sha256": "7a54c42685fafc2e47ce6fb62e6deb15f65f84a7909c3dafca34d74200c3d118",
+      "bytes": 7185,
+      "locus": "BNP catalogue, title, year, RES-6753-P and extent.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234",
+      "sha256": "cae93c181e5049a9d29fd7649d429dc327dd16a9b4a3a43f42d8d61b897ce0bb",
+      "bytes": 6744,
+      "locus": "BNP catalogue, imprint, RES-3505-P and foliation.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p.mz3",
+      "sha256": "fbf266a4269214896f931df5f4615646230e1e7af93b4d3eaacb2fe51272047e",
+      "bytes": 111183,
+      "locus": "BNP order of 218 image entries. Numbers run from the cover as 1.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p.mz3",
+      "sha256": "a01277b4f7d7e1ff4dc1a34eb8f9c5c931f488221d975cdb3ff9048f890f9dc5",
+      "bytes": 148840,
+      "locus": "BNP order of 292 image entries. Numbers run from the cover as 1.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectuses",
+      "sha256": "e7954f623813cb3b88d9413977199148d90e746f1258a04ea4130207d2113538",
+      "bytes": 259888,
+      "locus": "USUARIUM 5767. Item IDs 899303–305, 899310, 899317–319, 899379–899380, 899476–477. Incipits and rubrics only.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.polifoniejournal.it/wp-content/uploads/2020/08/2002_II_It-Gozzi.pdf",
+      "sha256": "4baa61e104fcc589acb54aa8cd3c2dd447c31aaa8d89bcb60907b4e10e77036c",
+      "bytes": 1004477,
+      "locus": "Gozzi p. 145 example 6a (PDF 39, rotate clockwise), Trento, FSM 44, ff. 125v–126r.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://ordo.fsspx.org/en/text-sources",
+      "sha256": "6ddedcc149f0d8cd56a871398521924bbb332e403c75d480352e7a54a4b0ef8e",
+      "bytes": 671050,
+      "locus": "Missale Bracarense 1924 link under text sources points to the existing Archive copy.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://almabracarense.wordpress.com/missale/",
+      "sha256": "1a398b8415b414f6ccc6937534de2c18ba4efd9afe1d901a08010733ea31ffa1",
+      "bytes": 103440,
+      "locus": "Alma Bracarense, existing segmented scans. No claim of another independent volume here.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.custojusto.pt/braga/desporto-lazer/coleccoes/rarissimo-missale-bracarense--45403208",
+      "sha256": "4be2d5252f87c7532d9d55276c0b7e5264ce6888da9ce80b1c687acb53f10917",
+      "bytes": 923454,
+      "locus": "Expired sale listing for 1924 missal. Cover evidence only.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://www.custojusto.pt/braga/desporto-lazer/coleccoes/rarissimo-missale-bracarense--45550816",
+      "sha256": "ecef099b0c5d989d7b1083698b89ca3d1893e5b009384a785b7e732c0dee17d2",
+      "bytes": 923195,
+      "locus": "Expired sale listing for 1924 missal. Cover evidence only.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://prod-images.custojusto.pt/gallery/3071363183-rarissimo-missale-bracarense-1924-encadernacao-l-l-vilaca-braga.jpg",
+      "sha256": "2a99228a53f3ae33c9c426d1961dc814d0bbc7ac8c6448fec101df9e4029b7a8",
+      "bytes": 15466,
+      "locus": "Outer binding only. Insufficient to identify an independent book or read p. 315.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://prod-images.custojusto.pt/gallery/8911197940-rarissimo-missale-bracarense-1924-encadernacao-l-l-vilaca-braga.jpg",
+      "sha256": "82b9f591bd739608aa9d1394f5b92fdee5e5b9a40f04240a9cabddc3ee859f10",
+      "bytes": 12004,
+      "locus": "Outer binding only. Insufficient to identify an independent book or read p. 315.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP3",
+      "sha256": "4dac60c335581488b8affdf458c6c5bef2490c97369eb020fb4260c311a3178e",
+      "bytes": 109203,
+      "locus": "1512, PP3. Title, additional Masses",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP325",
+      "sha256": "8e418b623401888473c2cf830903ce9d8e3881e5bf59441d24aad3b08dd568cd",
+      "bytes": 146029,
+      "locus": "1512, PP325. Ad patenam, water, chalice and Orate",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP326",
+      "sha256": "74a5c09a5b2014faaa2a6c318a7681a1dd112962bd8ae8d273e9a7297c60490c",
+      "bytes": 129248,
+      "locus": "1512, PP326. Calvary",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP327",
+      "sha256": "e2c8e6c6165b59b7b959e9d7ca2f3d19dc220f8c3cfc444b1673f50e9df4d31e",
+      "bytes": 146412,
+      "locus": "1512, PP327. Te igitur",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP328",
+      "sha256": "ee2f544ea344cc0830954aa2dd70fbf6ec31c568a1536075e3e661bd26030b28",
+      "bytes": 144839,
+      "locus": "1512, PP328. Memento of the living",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP329",
+      "sha256": "baa5916018186858aae652947630119faae72b0192ae9de64ce7e1942b24553d",
+      "bytes": 145158,
+      "locus": "1512, PP329. Memento of the dead",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP333",
+      "sha256": "72346fe8fcb551c5f9cbefb6121a137f2397e759a4406266598e1d144e6703b4",
+      "bytes": 125588,
+      "locus": "1512, PP333. Christmas",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP334",
+      "sha256": "83c1b27a5c9f696c67d86e0cda2bd306dc51a00f478ef3740b4ac8107491aa32",
+      "bytes": 117614,
+      "locus": "1512, PP334. Epiphany",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP570",
+      "sha256": "1c6608bb8393e19270989f56f38166d3dbd3caaa3664dfb63b372c9e44a51b9a",
+      "bytes": 109078,
+      "locus": "1512, PP570. Missa de angelis and colophon",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0007_t24-C-R0150.jpg",
+      "sha256": "8fe66179b84c6f7e7d9dd0d59b0300d27d6c816032a7698594e6bc0589f88069",
+      "bytes": 937550,
+      "locus": "1517, BNP image 7. Title",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0020_t24-C-R0150.jpg",
+      "sha256": "9b9b73b5bc58b5083e8fb739a11daa4d69dbe87a5270e6bffd6a7d0199075c6a",
+      "bytes": 952320,
+      "locus": "1517, BNP image 20. Table of contents",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0097_t24-C-R0150.jpg",
+      "sha256": "22d5a868821ae3901f32a9660e23924031f83bee4ad5d23f3f1c27b4607ad7cc",
+      "bytes": 979871,
+      "locus": "1517, BNP image 97. 38r, Corpus Christi and Gloria",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0098_t24-C-R0150.jpg",
+      "sha256": "3e7ce31b4e7e1e416451a4ee27c84b6dea56aeabe53a5aef50ed0e21efe1b6dc",
+      "bytes": 980698,
+      "locus": "1517, BNP image 98. 38v, Creed, vesting",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0099_t24-C-R0150.jpg",
+      "sha256": "94c377679c721c24621b2a44893ef96c80991f7717df761163638d79078945a1",
+      "bytes": 957347,
+      "locus": "1517, BNP image 99. 39r, chasuble, Aufer, water, Gospel, paten, chalice",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0100_t24-C-R0150.jpg",
+      "sha256": "f33d58aff4d9fb7fab276bf9a2e4a8d7179a6f955c9fa9b392c6b2bb6c283a0a",
+      "bytes": 979989,
+      "locus": "1517, BNP image 100. 39v, Orate and response",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0103_t24-C-R0150.jpg",
+      "sha256": "30af6c600b957b51110463e09b0f6f6333495b039b29c43011ec1034b139d869",
+      "bytes": 972506,
+      "locus": "1517, BNP image 103. 41r, Te igitur and Memento of the living",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0105_t24-C-R0150.jpg",
+      "sha256": "8d7150031d072ea9ee6174fb38f2a51f0aee4a01851eee3d94722f5a3145420e",
+      "bytes": 971548,
+      "locus": "1517, BNP image 105. 42r, Supplices and Memento of the dead",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0106_t24-C-R0150.jpg",
+      "sha256": "8cb7a37577107489c9b236357b9ce5088690e88e579dbeccc965d61694dffe64",
+      "bytes": 949334,
+      "locus": "1517, BNP image 106. 42v, Pater, Communion",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0107_t24-C-R0150.jpg",
+      "sha256": "f15656c0c1a73b7cf39c8fc0db7fbe59e92065991db09e7f88d4548e41a6cc4b",
+      "bytes": 915965,
+      "locus": "1517, BNP image 107. 43r, manuscript overlays, Placeat",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/24338/1/res-6753-p_JPG/res-6753-p_JPG_24-C-R0150/res-6753-p_0202_t24-C-R0150.jpg",
+      "sha256": "30106272bafe5acc6eb7e1f7d051613c3a39a720c4b57d91135e0bff6cdee647",
+      "bytes": 855083,
+      "locus": "1517, BNP image 202. Colophon",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0005_5_t24-C-R0150.jpg",
+      "sha256": "de122927145de837445598e9086a27c6c7bfcfb2a6c1e130280e9fe8bef4a22d",
+      "bytes": 1587566,
+      "locus": "1562, BNP image 5. Title",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0006_6_t24-C-R0150.jpg",
+      "sha256": "093831b3503ff6739223ce4eda4c37d4ff7fa492ae701c8e0250f29705118985",
+      "bytes": 554140,
+      "locus": "1562, BNP image 6. Archbishop’s address",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0007_7_t24-C-R0150.jpg",
+      "sha256": "fc15aa874d1dfa1176d023a2edfcd7f48d0a1dbe25e8d4d509e3d38d4f5d6ee0",
+      "bytes": 541673,
+      "locus": "1562, BNP image 7. Table with Sacer canon and Nativity Mass at 105",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0008_8_t24-C-R0150.jpg",
+      "sha256": "5065c7b55e8160841680ed296359e87615e8c43c576642dd98d43093b1dd1137",
+      "bytes": 568299,
+      "locus": "1562, BNP image 8. Table continued",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0149_149_t24-C-R0150.jpg",
+      "sha256": "b06e4c775b17522caf17290cbc1b9b008ae8a09c022da2a2394aaf5d1b676b19",
+      "bytes": 432161,
+      "locus": "1562, BNP image 149. 68r, section heading",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0150_150_t24-C-R0150.jpg",
+      "sha256": "9bca103afffd823705c62a0e05f2eab113c6dbfe319ff840c27b13e71116fa3d",
+      "bytes": 453228,
+      "locus": "1562, BNP image 150. 68v, Gloria intonations",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0151_151_t24-C-R0150.jpg",
+      "sha256": "88dfb173f44f6102779add4f168e1012ec2268449e92972e40704f7a40443712",
+      "bytes": 519302,
+      "locus": "1562, BNP image 151. 69r, Gloria and mixing of water",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0153_153_t24-C-R0150.jpg",
+      "sha256": "987e8cf19ca3e755b1af557ad027ad2bac451c6bcc659caa30671b7bd0d929e8",
+      "bytes": 517817,
+      "locus": "1562, BNP image 153. 70r, offerings",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0154_154_t24-C-R0150.jpg",
+      "sha256": "e6334ce8c6bda393de6a632cbe85c6a9275b3e9510e109f4ad13364425b0460b",
+      "bytes": 510037,
+      "locus": "1562, BNP image 154. 70v, invitation and responses",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0179_179_t24-C-R0150.jpg",
+      "sha256": "d783922407ca26a6d96b8b849d2d53c0e456aac99b91dcb5547cab1530cd866a",
+      "bytes": 508073,
+      "locus": "1562, BNP image 179. 83r, Te igitur and Memento of the living",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0182_182_t24-C-R0150.jpg",
+      "sha256": "90155c0ab522e698fdc20c38d1465f63a2e128ada5d998f313052cd258afcd38",
+      "bytes": 510009,
+      "locus": "1562, BNP image 182. 84v, Oratio pro defunctis heading",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0183_183_t24-C-R0150.jpg",
+      "sha256": "6682fcdb663203b3e30cde60b51d9ebe110a2cd3ba00d801f9dd1addf94ae500",
+      "bytes": 525407,
+      "locus": "1562, BNP image 183. 85r, Memento of the dead",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0196_196_t24-C-R0150.jpg",
+      "sha256": "c4f7e7327644463d291530555b11c0115ab2a29c45635fa3dd6fe1ed7a434b31",
+      "bytes": 385542,
+      "locus": "1562, BNP image 196. 91v, Requiescant and In na catchword",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0197_197_t24-C-R0150.jpg",
+      "sha256": "724f782b041e3ff576b46ee577e3b5431cb85509101c7d8f957faad58742c4ee",
+      "bytes": 540896,
+      "locus": "1562, BNP image 197. 105r, signature A, Nativity Mass",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/23234/1/res-3505-p_JPG/res-3505-p_JPG_24-C-R0150/res-3505-p_0199_199_t24-C-R0150.jpg",
+      "sha256": "8bab716e6db7a9ad0bd7d7b713f405d664fc2c36d6ffb2ac7e5182308be6754c",
+      "bytes": 517608,
+      "locus": "1562, BNP image 199. 106r, signature A ij, noctem and diem",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://purl.pt/14877",
+      "sha256": "cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d",
+      "bytes": 422386823,
+      "locus": "1538, f. 113r–v and 115r, PDF 237–238 and 241, both commemorations and the Christmas and Epiphany verses.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "sha256": "2be6474d75f495f79a74eac962355aa880d08b326915c3a3547ae7be82930841",
+      "bytes": 176021172,
+      "locus": "1924, pp. 251–252, 314, 319, 332–334, PDF 344–345, 407, 412, 425–427, offerings, both commemorations and the two verses.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRvmwFuHcLwAPI017ADNUu_xEqT6EerzGnzzJahMEKmfxqvpqLEW8Iny-xvOm4NB6cGpllgFXT5JIvxOZ84JwriFrXQkWO78F76ARI9ZslV0i6meF1F73nJdFR6p8BCBrPqAp0916gLBJTt_WdC7idhrJdE5B2NinRSsb6h3MV3CyeZuNrmEB1/s4000/12.jpg",
+      "sha256": "302574e6d2edd02f44e4c43a5789835f52adfb3effddc81c80a933be40eb7bc2",
+      "bytes": 702773,
+      "locus": "1558, f. 121r, private copy. Te igitur and Memento of the living.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://bo.castroesilva.com/FileUploads/Produtos/1309jc049_3.jpg",
+      "sha256": "7e267be9d5f8bed52759f7f2dc3fb2636c150500c5cd73bbdf4de5b8871d57fd",
+      "bytes": 119610,
+      "locus": "1558, sale 1309JC049. Two seasonal verses, ff. 125v–126r, damage at lower left.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    },
+    {
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "sha256": "3f1d117b3dc83a2a434feef5172e0ba41c2b03d19887741d5b4ee458499f268f",
+      "bytes": 7077105,
+      "locus": "Pinheiro pp. 104 note 492 and 245 heading identify column one as MB 1558. Read this column at pp. 260 and 264. No claim of facsimile access here.",
+      "retention": "Consultation and citation only. Retain the reference and digest."
+    }
+  ]
+}

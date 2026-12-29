@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "glagolitic-canon-2026-12-29",
+  "title": "The offering in six Glagolitic missals and the words over the cup at Rijeka and Rome",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "slavonic-roman"
+  ],
+  "checked_on": "2026-12-29",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Glagolitic images",
+  "scope": "The printed directions and selected readings in Unde et memores, from 1483 to 1893. The comparison of 1531 and 1631 also covers four readings over the cup and the position of the direction before the command of remembrance.",
+  "review_files": {
+    "research_packet_sha256": "e3b34a5320d2f414c7b5391d88456355127474abff495016eb72d9f587873290",
+    "draft_dossier_patch_sha256": "c611da2ac45869b307ce802935e7fe9c0e98e8d628d703c5666d7af24d2398ff",
+    "draft_placement_patch_sha256": "a01e4132781a8842ffcbca8649144784f214f7f6e12a69ba1b8a0b53658e76de",
+    "baseline_dossier_sha256": "0ad987a24fe7f9054b287acfd3d165a1fb73fac5affedc07ea91bde4b751c335",
+    "independent_cup_reading_sha256": "979b2816553f2551a4c28afcc539b7e8eacef2afcb1325aacc5f69a78a76d8c7"
+  },
+  "review_method": "Before opening the proposals I read the Rijeka and Rome images and recorded the four readings over the cup. I compared the columns and enlarged details of the Zagreb scans, rendered the Washington and 1893 pages from their PDFs and counted the crosses and positions of red directions. I checked the illustrated catalogues and reports of other copies, the six edition references and the five proposed transitions. I verified all 47 acquisition lengths and SHA-256 digests, 14 image addresses in five Zagreb manifests, six Academy thumbnails and the address of the full Academy opening. Search failures are from the research log.",
+  "reconciliation": [
+    "I expected six printings, including two copies of the 1483 edition. All six already have candidates on the western Slavonic Roman row. The Academy photographs supply evidence about copies. The other candidates on the row are outside this review.",
+    "I counted the invitation to drink as right line 1 in 1531. My initial note numbered gregov as line 8 within the words over the cup alone. It falls on line 9 when the invitation is counted. The first and fourth letters are the same g. I retain the earlier reading despite grehov in Mihaljević, p. 170.",
+    "At Rome in 1631 I counted from the first enlarged line on the left. My independent readings agree in all four places. The second adjective breaks after večna, taina precedes veri, vi is followed by a separate i, and the fourth letter of grehov differs from the first. I exclude my tentative reading of the complete command. Only its position relative to the red directions enters this comparison.",
+    "I distinguished isolated red initials from instructions in continuous red type. I checked the verbal variants against Mihaljević, pp. 170 and 176–177, especially notes 243–244 and 266–268. His comparison excludes rubrics. The repaired text of 1631 cannot establish that all five signs are intact in that copy.",
+    "Each of the 16 proposed Canon placements agrees with its change, index and digest. There is one new observation for 1483 to 1494, one for 1494 to 1528, four for 1528 to 1531, seven for 1531 to 1631 and three for 1483 to 1893. The publication event belongs to slavonic-roman:1631-calendar. The mandate remains at slavonic-roman:1631.",
+    "The two linked comparisons cover five speeches each in 1528 and 1531, and in 1483 and 1893. The offering, the red directions and the opening of the next prayer fall outside those selections. They rest on the printed pages. The comparison to the untranscribed 1631 printing supplies no additional literal text.",
+    "The remaining gaps include the damaged Venetian columns, the reverse of the illustrated Rijeka leaf in a second copy, the repair in Rome 1631 and the intervening 1706 and 1741 printings. Printed contrasts alone do not establish first appearance, a particular exemplar or local performance."
+  ],
+  "uses": [
+    {
+      "id": "slavonic-roman",
+      "inventory": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
+      "transitions": [
+        "slavonic-roman:1483-to-1494",
+        "slavonic-roman:1494-to-1528",
+        "slavonic-roman:1528-to-1531",
+        "slavonic-roman:1531-to-1631-canon",
+        "slavonic-roman:1483-to-1893-institution"
+      ],
+      "gaps": [
+        "slavonic-roman:1483-to-1531-full-collation"
+      ],
+      "finding": "The direction before five crosses is absent in Senj and visible in Venice. Rijeka differs in the opening and three phrases of the offering. Rome 1631 differs at four words or phrases over the cup and at three rubric positions. The 1893 page has an extra conjunction and two further directions compared with 1483.",
+      "disposition": "Keep all 16 comparisons as observations from particular copies. Place the 1631 book separately from the mandate. Preserve the existing speech selections and the open gap for a full collation. No ancestry or text inheritance follows.",
+      "next_source": "Check both Venice columns in the copy described as complete at Košljun or in Croatian Academy R-778. Compare fol. 101v in R-600, Ljubljana or Punat for starago, the pronoun and the last two words over the cup. The Academy photograph of R-600 stops at the recto. Continue through Supra quae in all four printings and check the missing leaves of 1483 and 1494 against other copies. Compare another 1631 copy at the repaired third offering on canvas 403. Check 1706 and 1741 before dating the division of the five crosses or the intervening instructions."
+    }
+  ],
+  "versions": [
+    {
+      "id": "slavonic-roman:1483-editio-princeps",
+      "date_label": "1483-02-22",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1483"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Zagreb and Washington agree on the rubric and positions of the crosses despite differences in initials."
+    },
+    {
+      "id": "slavonic-roman:1494-senj",
+      "date_label": "1494-08-07",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1494"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Cres copy. The direction before the offerings is absent. Wear limits the reading of the last line."
+    },
+    {
+      "id": "slavonic-roman:1528-venice-modrusanin",
+      "date_label": "1528",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1528"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The loss on the left interrupts the prayer. The opening and the surviving red direction in the right column can be compared."
+    },
+    {
+      "id": "slavonic-roman:1531-rijeka-kozicic",
+      "date_label": "1531-04-28",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1531"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The copy in Zagreb gives the cup variants and the wording of the offering. The Academy view stops at the preceding page."
+    },
+    {
+      "id": "slavonic-roman:1631-calendar",
+      "date_label": "Printed at Rome, Propaganda Fide, 1631",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1631"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Treat the Rome missal as a separate publication from the mandate. The cup and rubric readings remain observations."
+    },
+    {
+      "id": "slavonic-roman:1893-witness",
+      "date_label": "1893",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1893"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The contrast of p. 243 with 1483 establishes differences between the two printings. Their dates of introduction remain open."
+    }
+  ],
+  "observations": [
+    {
+      "witness": "Zagreb 1483",
+      "locus": "NSK canvas 246, left lines 25–36 and right lines 1–5",
+      "finding": "A drawn round initial begins the prayer. No i intervenes before the participle. The instruction runs from left line 33 to right line 1. Crosses occur on right lines 1, 2, 3, 3 and 4. Line 5 ends one prayer and begins the next.",
+      "limit": "I did not use this page to supply the worn cup verb."
+    },
+    {
+      "witness": "Washington 1483",
+      "locus": "Washington PDF p. 248, left lines 25–36 and right lines 1–5",
+      "finding": "The red initial differs from the Zagreb initial. The two copies agree in line breaks across the direction and the sequence of five crosses.",
+      "limit": "The same printing in a second copy. The comparison stops at the start of the next prayer."
+    },
+    {
+      "witness": "Senj 1494, Cres copy",
+      "locus": "Cres copy, canvas 218, left lines 25–37 and right line 1",
+      "finding": "The signs after the words for gifts fall on left lines 34, 35, 35, 36 and 37. The other red letters there begin words of the prayer. No red instruction separates the gifts from these signs. The following prayer begins on the right.",
+      "limit": "The fifth sign is discernible. The damaged text beside it remains incomplete."
+    },
+    {
+      "witness": "Venice 1528",
+      "locus": "NSK canvas 260, left lines 27–32 and right lines 1–8",
+      "finding": "Otnuděže leads directly into the participle on left line 27. The top three lines on the right are red. Crosses follow on lines 4, 5, 5, 6 and 7. Lines 5–8 give neporočnu, žizni věčnie and the adjective eternal before salvation.",
+      "limit": "The missing lower right of canvas 259 and lower left of 260 prevent a continuous reading. The surviving red lines need no reconstruction."
+    },
+    {
+      "witness": "Rijeka 1531",
+      "locus": "NSK canvas 221, fol. 101v, right column, lines 13–28 counting the invitation to drink as line 1",
+      "finding": "On the right Otkudu is followed by i on line 13. The instruction on lines 21–23 precedes crosses on lines 24, 24, 25, 25 and 27. Lines 25–27 give neskvrnu, života večnago and salvation before eternal. The red letter on line 28 begins the next prayer.",
+      "limit": "The verbal comparison uses the article as a control. Positions of signs and directions come from the page."
+    },
+    {
+      "witness": "Rijeka 1531",
+      "locus": "NSK canvas 221, fol. 101v, right column, lines 2–12 counting the invitation to drink as line 1",
+      "finding": "I read novago i starago on lines 3–4, taěnstvo veri on 5–6, za vasь on 6–7 and gregov on 9. The command on 10–11 immediately precedes the red line 12.",
+      "limit": "This is the Zagreb copy. The photograph of R-600 cannot check any word on its reverse."
+    },
+    {
+      "witness": "Rome 1631",
+      "locus": "NSK canvas 403, left lines 1–16 counting from the first enlarged line over the cup",
+      "finding": "The enlarged lines read novago i večnago on 2–3, taina veri on 3–4, za vi on 4 and grehov on 6. Red text on 7–9 intervenes before the command on 9–11. Another direction occurs on 11–15. Line 16 has i before the participle.",
+      "limit": "The initial g and the fourth letter h are distinct. The selected words are reading aids. The full command has no transcription here."
+    },
+    {
+      "witness": "Rome 1631",
+      "locus": "NSK canvas 403, left lines 25–30 counting from the first enlarged line over the cup, and right lines 1–5",
+      "finding": "The first red instruction begins on left line 25. There are clear crosses on 27 and 28. Further red type begins at the repaired foot of the column before the bread and cup, whose signs appear on right lines 1 and 2. Right line 4 is red and the next prayer begins on 5.",
+      "limit": "The third offering and part of the intervention below it are damaged. I supply neither a third sign nor missing words."
+    },
+    {
+      "witness": "Rome 1893",
+      "locus": "Printed p. 243, PDF p. 309, left lines 1–18 counting from the opening of Unde et memores, and right lines 1–4",
+      "finding": "The adverb and participle have i between them. Directions on left lines 11–14 and 16–18 precede the groups of three and two crosses. The signs fall on left lines 14, 15, 16 and 18 and right line 1. A separate red direction on right line 3 precedes the next prayer on 4.",
+      "limit": "The starting point for the left count is Unde et memores. Earlier printings may share these features."
+    },
+    {
+      "witness": "Academy R-600 and NSK 1531",
+      "locus": "Runjak, Rijeka item 1, recto opposite the Crucifixion and NSK canvas 220, fol. 101r",
+      "finding": "Both rectos show three lines of red above the woodcut of the Annunciation and three red crosses on two lines below. The Academy image also shows the facing Crucifixion.",
+      "limit": "Neither a view of fol. 101v nor a second reading of the cup text is supplied by that photograph."
+    },
+    {
+      "witness": "Academy R-778",
+      "locus": "DiZbi 273171, six images numbered 055–060, full image of 060, and Runjak, Venice item 1",
+      "finding": "The six images consist of five views of the exterior or edges and a single opening. Neither that opening nor the Runjak illustration shows the damaged Venice passages. The Academy record links to NSK 15228.",
+      "limit": "The catalogue link leads back to the previously examined copy."
+    },
+    {
+      "witness": "Additional copy leads",
+      "locus": "Bolonić, pp. 4–5, sections 3–4 and Žagar, p. 218",
+      "finding": "Bolonić reports the complete Venice missal at Košljun, a damaged one at Krk and the Rijeka printing at Punat. Žagar also names Punat and Ljubljana.",
+      "limit": "Historical reports of holdings. Present condition and the readings at these places remain open."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Croatian Academy R-600",
+      "url": "https://dizbi.hazu.hr/?pr=i&id=273445",
+      "checked": "Shelfmark and description in DiZbi. The published opening matches NSK canvas 220.",
+      "remaining": "Obtain a view of fol. 101v to check starago, vasь and gregov."
+    },
+    {
+      "repository": "Croatian Academy R-778",
+      "url": "https://dizbi.hazu.hr/?pr=i&id=273171",
+      "checked": "The record points to NSK item 15228. Its own manifest shows six photographs, one interior opening.",
+      "remaining": "Seek the Canon pages corresponding to NSK canvases 259–260."
+    },
+    {
+      "repository": "Runjak illustrated catalogue",
+      "url": "https://www.croatianhistory.net/glagoljica/runjak.html",
+      "checked": "Rijeka and Venice entries, compared with the Academy catalogue and NSK images.",
+      "remaining": "The views supplied do not show either disputed locus."
+    },
+    {
+      "repository": "Digital Library of Slovenia",
+      "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-X90XWC5C",
+      "checked": "Indexed record DOC-X90XWC5C. Attempts at the public catalogue and stream timed out.",
+      "remaining": "Verify copy identity and inspect fol. 101v. No page from this site is used as evidence."
+    },
+    {
+      "repository": "Hrčak, Krk holdings",
+      "url": "https://hrcak.srce.hr/file/143541",
+      "checked": "Bolonić pp. 4–5, checked with Žagar p. 218 for Punat and Ljubljana.",
+      "remaining": "Check the current holdings and availability of the Košljun and Punat copies."
+    },
+    {
+      "repository": "Hrčak, Mihaljević",
+      "url": "https://hrcak.srce.hr/file/130388",
+      "checked": "Checked the text on p. 170 and apparatus on pp. 176–177 against the earlier prints.",
+      "remaining": "The article omits rubrics and does not collate the 1631 and 1893 editions."
+    },
+    {
+      "repository": "NSK 1483",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=681720",
+      "checked": "NSK canvas 246, left lines 25–36 and right lines 1–5",
+      "remaining": "The place of printing remains disputed. The Zagreb copy has 211 of 220 leaves and some are misplaced. The two units over the bread follow Zagreb. Wear on line 19 led to the use of the Washington copy for all three units beginning with the invitation to drink. The transcription excludes the narrative and directions."
+    },
+    {
+      "repository": "NSK 1494",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=22254",
+      "checked": "Cres copy, canvas 218, left lines 25–37 and right line 1",
+      "remaining": "The Cres copy lacks its opening and colophon. The direct comparison begins at the direction to take the host and extends to the opening of the next prayer after Unde et memores. The Latin letters used here are reading aids. Expanded contractions follow Mihaljević. Wear affects the words after the fifth cross on line 37."
+    },
+    {
+      "repository": "NSK 1528",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15228",
+      "checked": "NSK canvas 260, left lines 27–32 and right lines 1–8",
+      "remaining": "The wider account of the Canon follows Mihaljević. Damage on the preceding page obscures the lead-in. The direct comparison begins at Iže and includes the surviving parts of Unde et memores through the opening of the next prayer. The transcription covers the two invitations, the words over the bread and the cup and the command of remembrance. It excludes the narrative and directions. The loss at the foot of the leaf lies outside the five selections. The damage interrupts the prayer before the red instructions."
+    },
+    {
+      "repository": "NSK 1531",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15235",
+      "checked": "NSK canvas 221, fol. 101v, right column, lines 13–28 counting the invitation to drink as line 1",
+      "remaining": "The direct comparison begins with the cue to take the host and extends to the opening of the prayer after Unde et memores. The wider account of the Canon follows Mihaljević. The printed directions alone cannot establish the gestures or words used at Mass. The transcription covers the two invitations, the words over the bread and the cup and the command of remembrance. It excludes the narrative and directions. The spellings and the adjective starago follow this copy. The corresponding words in a second copy remain unchecked. The photograph of the Academy copy shows the preceding page."
+    },
+    {
+      "repository": "NSK 1631",
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15281",
+      "checked": "NSK canvas 403, left lines 1–30 counting from the first enlarged line over the cup, and right lines 1–5",
+      "remaining": "The title and most calendar names have no transcription here. This is the same printing as the one associated with the mandate of Urban VIII. The repair at the foot of the left column on canvas 403 obscures part of the third offering and the next direction. This copy does not identify a particular earlier exemplar."
+    },
+    {
+      "repository": "Internet Archive 1893",
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "checked": "Printed p. 243, PDF p. 309, left lines 1–18 counting from the opening of Unde et memores, and right lines 1–4",
+      "remaining": "The transcription gives all five parts of the direct speech. The surrounding directions are described separately. The comparison with 1483 cannot establish descent. Selected Masses and parts of the Canon were read. The permission does not identify a particular Latin edition and the attribution of linguistic restoration rests on institutional scholarship."
+    },
+    {
+      "repository": "Library of Congress 1483",
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "checked": "Washington PDF p. 248, left lines 25–36 and right lines 1–5",
+      "remaining": "Compare beyond this Canon leaf."
+    }
+  ],
+  "unresolved_leads": [
+    "Check both Venice columns in the copy described as complete at Košljun or in Croatian Academy R-778. Compare fol. 101v in R-600, Ljubljana or Punat for starago, the pronoun and the last two words over the cup. The Academy photograph of R-600 stops at the recto. Continue through Supra quae in all four printings and check the missing leaves of 1483 and 1494 against other copies.",
+    "Compare another 1631 copy at the repaired third offering on canvas 403. Check 1706 and 1741 before dating the division of the five crosses or the intervening instructions.",
+    "Obtain independent views of the damaged Venice columns and Rijeka fol. 101v. None of the new copy records resolves the text there."
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-X90XWC5C",
+      "status": "Connection or response timeout, no file."
+    },
+    {
+      "url": "https://dlib.si/details/URN:NBN:SI:DOC-X90XWC5C",
+      "status": "Connection or response timeout, no file."
+    },
+    {
+      "url": "https://www.dlib.si/stream/URN:NBN:SI:DOC-X90XWC5C",
+      "status": "Connection or response timeout, no file."
+    },
+    {
+      "url": "https://www.dlib.si/Details/URN:NBN:SI:DOC-X90XWC5C?language=eng",
+      "status": "Connection or response timeout, no file."
+    },
+    {
+      "url": "https://www.dlib.si/details/URN:NBN:SI:DOC-X90XWC5C",
+      "status": "Connection or response timeout, no file."
+    },
+    {
+      "url": "https://dlib.si/details/URN%3ANBN%3ASI%3ADOC-X90XWC5C",
+      "status": "Connection or response timeout, no file."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/admin/api.php?storage=iiif.i&pi=6062117",
+      "status": "HTTP 500, no file."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/admin/api.php?storage=iiif.i&pi=6062116",
+      "status": "HTTP 500, no file."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/admin/api.php?storage=iiif.i&pi=6062112",
+      "status": "HTTP 500, no file."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/admin/api.php?storage=iiif.i&pi=6062113",
+      "status": "HTTP 500, no file."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/admin/api.php?storage=iiif.i&pi=6062115",
+      "status": "HTTP 500, no file."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/admin/api.php?storage=iiif.i&pi=6062114",
+      "status": "HTTP 500, no file."
+    },
+    {
+      "url": "https://iiif.service4.eindigo.net/online3/iiif/2/https%3A%2F%2Fdizbi.hazu.hr%2Fd17b118n%2Fpart%2Fg%2F2z%2F2jt%2Fg2z2jto27z8o.jpg%3Feinmtime%3D1755679446000/full/1500,/0/default.jpg",
+      "status": "HTTP 403, no file."
+    }
+  ],
+  "acquisitions": [
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=681720",
+      "sha256": "a7287f99de4dd48fc5b75db1d2b054dd2f04f61378c042308f4f9aaca62d2ff1",
+      "bytes": 391897,
+      "locus": "NSK 1483 manifest, 432 canvases",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=22254",
+      "sha256": "0d05f90c1b78c94554bb2fe030b173b70dbb81200cbc48a8784c5b6d82e768b1",
+      "bytes": 291731,
+      "locus": "NSK 1494 manifest, 314 canvases",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15228",
+      "sha256": "f3a7f5a656c04ffb7fcdaab60ac201be6cf4b1c7949d985cdd4fb683bdb01c02",
+      "bytes": 419114,
+      "locus": "NSK 1528 manifest, 460 canvases",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15235",
+      "sha256": "d30fc4dbb6ec4a219c61c64d98eb317b51b6ab6842d467f593d8bfd2d13fca7d",
+      "bytes": 474543,
+      "locus": "NSK 1531 manifest, 519 canvases",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://knjiznica.hazu.hr/wp-content/uploads/2023/05/glagoljske-knjige-u-knjinici-hazu.pdf",
+      "sha256": "44b4ea678a49c694c2726f8b201a84e7874fdfb26cafcb60d14b981d4b756c65",
+      "bytes": 1908104,
+      "locus": "PDF pp. 17 and 19, catalogue illustrations",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/130388",
+      "sha256": "8726e979f0018d56d035156048a1b1edca18697ee6ec61ab3065f529719e5db9",
+      "bytes": 1178447,
+      "locus": "Printed pp. 158, 170, 176–177, notes 243–244, 266–268",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/436467",
+      "sha256": "9a1e646b23f394c240688f23acbeda794778c1b8a6633d9e1494810bb5a4bd16",
+      "bytes": 331896,
+      "locus": "Printed p. 218, left column",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5118779",
+      "sha256": "dca36d9dfc220f5dd6ce6feef4096f03c1eda6d030227960c2e1c64120b9246b",
+      "bytes": 1067246,
+      "locus": "NSK canvas 246, left lines 25–36 and right lines 1–5",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5118780",
+      "sha256": "26c76b15021bf2350e7473fdb83eebf258e8379e7aa2482a6b554f3fdc77f576",
+      "bytes": 986305,
+      "locus": "NSK canvas 247, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1907723",
+      "sha256": "f00745c55e7bf8881dd69abd2792f32a147ed11c28ce1398b23d52dc94e9bfa4",
+      "bytes": 466127,
+      "locus": "Cres copy, canvas 218, left lines 25–37 and right line 1",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1907724",
+      "sha256": "98a7d69d3fe655aed799e9adb6f12cdacf87e8c6984c3b44bfc02d94ec5c975b",
+      "bytes": 431585,
+      "locus": "NSK canvas 219, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920709",
+      "sha256": "04d99225851229263b887788af7965887d1f25e58edf7e376c80261b73dd6ddf",
+      "bytes": 426100,
+      "locus": "NSK canvas 259, damaged foot of right column",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920710",
+      "sha256": "3db7fde7734bc8edb0b58b5858eeb99aab5a8ae564fb7844ebfcd03ac27b1049",
+      "bytes": 458540,
+      "locus": "NSK canvas 260, left lines 27–32 and right lines 1–8",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920711",
+      "sha256": "7ef7f26a3ff8b40d655f267f966dded99e408407ae75ca6f459237e950ace948",
+      "bytes": 456820,
+      "locus": "NSK canvas 261, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927634",
+      "sha256": "2ecc22ffd7f418578eb8e2355d8d65b08124a6fd044edfb350c676e2583f3dd4",
+      "bytes": 471616,
+      "locus": "NSK canvas 220, fol. 101r, opening, woodcut and crosses in left column",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927635",
+      "sha256": "86fd31c2165581822f7944b6a0f413ac7939002fe6888e0db0efa79d6eff7649",
+      "bytes": 436601,
+      "locus": "NSK canvas 221, fol. 101v, right column, lines 2–28 counting the invitation to drink as line 1",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927636",
+      "sha256": "4761f874c4953f2d922a51c83f60d86a2dba6221bcb8ce1becc29356ba01f8ac",
+      "bytes": 450812,
+      "locus": "NSK canvas 222, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://www.croatianhistory.net/glagoljica/runjak.html",
+      "sha256": "b19284339acc71911cd43ae277ac06b6c022d0f9dacb4a5d0dff75f51e91dd20",
+      "bytes": 24517,
+      "locus": "Rijeka item 1 and Venice item 1, captions and images",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://knjiznica.hazu.hr/wp-content/uploads/2013/06/glagoljske-knjige-u-knjinici-hazu.pdf",
+      "sha256": "44b4ea678a49c694c2726f8b201a84e7874fdfb26cafcb60d14b981d4b756c65",
+      "bytes": 1908104,
+      "locus": "Identical earlier distribution URL, PDF pp. 17 and 19",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/",
+      "sha256": "06fd9a5b8015f62318748152d3b8699f6c3a839e9ba7db24ebea1ba3a33ce34e",
+      "bytes": 46225,
+      "locus": "Academy collection search landing page",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://www.croatianhistory.net/glagoljica/slike/runjak/misal_hruaski1531.jpg",
+      "sha256": "53e9c7a357e84f4300ef5405ca878ee5993454d8490518cd74ab82b70e79d880",
+      "bytes": 192323,
+      "locus": "Photograph of R-600 at the Crucifixion and opening of the Canon",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://www.croatianhistory.net/glagoljica/slike/runjak/misal_pavla_modrusanina1528.jpg",
+      "sha256": "abe6381319105358e22d0c9b7fdfde86af2deeb811f5824ce6099e104b18ab1b",
+      "bytes": 153729,
+      "locus": "Photograph of R-778 at another opening",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://www.croatianhistory.net/glagoljica/slike/misal_hruacki1531_1a_hrvacki.jpg",
+      "sha256": "ffada8af122f0540cb8ee10154c598a5a159a2fd6d7e82928f2f21e3d0b16180",
+      "bytes": 104087,
+      "locus": "Separate image of the Rijeka incipit, excluded as control for fol. 101v",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=l&msq=Misal%20hruacki",
+      "sha256": "c0c96d23ac15be55bce20813e267de6c15bebe891831a266670eb594035b71b1",
+      "bytes": 44485,
+      "locus": "Catalogue search by title or shelfmark. Used to locate the individual records only.",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=l&msq=Modru%C5%A1anina",
+      "sha256": "4fa43f242c806d99c0378289642bfce8b8303b258ddaab05c927d0338ab990ce",
+      "bytes": 30517,
+      "locus": "Catalogue search by title or shelfmark. Used to locate the individual records only.",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=l&msq=R-600",
+      "sha256": "e7fd1137f9e3c57731fc249a6ed09575de5059ce63c7b5496d37f88a981b3a92",
+      "bytes": 98864,
+      "locus": "Catalogue search by title or shelfmark. Used to locate the individual records only.",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=l&msq=R-778",
+      "sha256": "99be10aefef30940b25b6203dc9617e41b0672e7d65370e961e547264debcdc1",
+      "bytes": 93804,
+      "locus": "Catalogue search by title or shelfmark. Used to locate the individual records only.",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=i&id=273171",
+      "sha256": "de637d69f34afa55e89fa982c66bdd3b338bc58d446a9832e151a0f96aa12935",
+      "bytes": 38218,
+      "locus": "DiZbi record 273171, R-778, printed description and link to NSK",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=i&id=273445",
+      "sha256": "45342e0d3fcb56ab16c51709e483a305274ca2c42a3a98ad57b4db82a15ec0dd",
+      "bytes": 36744,
+      "locus": "DiZbi record 273445, R-600, printed description and shelfmark",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/?pr=iiif.v.a&id=273171",
+      "sha256": "03f201169f94ce836304ee537b86d7cc8133d8689c76f2a06decb4cbec4d312d",
+      "bytes": 20435,
+      "locus": "R-778 viewer, IIIF manifest address",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/api.php?pr=iiif&id=273171",
+      "sha256": "dbeae1580f4cc7c351f20a24a1e2898215256001bf15326f8d6f5d655c61f066",
+      "bytes": 9311,
+      "locus": "R-778, six IIIF canvases 055–060",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/r/np/2vu/rnp2vuob7n5k.jpg?einmtime=1755679438000",
+      "sha256": "6b65a068d9ae04c53601cc9b215bc3aefe03c4980eee1b722cff218945c8a8f6",
+      "bytes": 28582,
+      "locus": "R-778, thumbnail 055",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/g/z5/3lf/gz53lfz3apnv.jpg?einmtime=1755679439000",
+      "sha256": "7e6887a1b3eb16b0983ca522994057a72e7f25de74428841320ef3147d8cf9f5",
+      "bytes": 28042,
+      "locus": "R-778, thumbnail 056",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/r/l6/e4i/rl6e4iz1nbld.jpg?einmtime=1755679439000",
+      "sha256": "913f3653eaf3c84ac04e34a97f1bb7da814a67f38e487519e9bf923d2102c6a3",
+      "bytes": 26603,
+      "locus": "R-778, thumbnail 057",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/r/7k/4lc/r7k4lcnd79p4.jpg?einmtime=1755679440000",
+      "sha256": "875dac1b0eb5ef8f47095182fc2e95993dd484cc1234dc361549d97075514de7",
+      "bytes": 26963,
+      "locus": "R-778, thumbnail 058",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/g/ao/m4s/gaom4spbj8k4.jpg?einmtime=1755679441000",
+      "sha256": "af7422af2c93b75506974bb238a5973091a0a1062084791babc13e8264ac1382",
+      "bytes": 29941,
+      "locus": "R-778, thumbnail 059",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/g/4k/o6c/g4ko6cnlm9pa.jpg?einmtime=1755679441000",
+      "sha256": "fa1fbe963e2765e66c64e1f0570f9f40d21b8ae6fcda7d2a51b962442e64dedd",
+      "bytes": 42148,
+      "locus": "R-778, thumbnail 060",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://dizbi.hazu.hr/d17b118n/part/g/2z/2jt/g2z2jto27z8o.jpg?einmtime=1755679446000",
+      "sha256": "74530a50f03b7f77e66816aa93259d925fb11ed9244916e7f92090c809d1a2b2",
+      "bytes": 700985,
+      "locus": "R-778, canvas 060, full image of opening",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/143541",
+      "sha256": "5aa69d4df6f549a7f1e5b63810e8c626ec0729e49d09c11cd1fad13d7b18fc88",
+      "bytes": 856675,
+      "locus": "Printed pp. 4–5, sections 3 and 4",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15281",
+      "sha256": "770bfe3307e26e6c77083121ff3293795e1376eb88d59ccb1d875774a534251a",
+      "bytes": 725338,
+      "locus": "NSK 1631 manifest, 798 canvases",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=15281",
+      "sha256": "523e80d2abcf3d0d7a4bcdde2499a67077a122654b56963eb1c8d42d2b42a164",
+      "bytes": 18639,
+      "locus": "NSK catalogue portal record, 1631 edition",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1913019",
+      "sha256": "f0b1be88d3b789bc471dc090e1230f9e171a90699ea52e75ae805ca701a5499a",
+      "bytes": 530699,
+      "locus": "NSK canvas 402, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1913020",
+      "sha256": "8b5e6b9783f8f809ded4fa3bcd6c2e91eddb8e0118ef0b776e2cd6c1502e3eaa",
+      "bytes": 489392,
+      "locus": "NSK canvas 403, left lines 1–30 counting from the first enlarged line over the cup, and right lines 1–5",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1913021",
+      "sha256": "895f8c3b520ff424ed4dd90d3142254c5663e4fe7917d3e5069becebb90dd6f7",
+      "bytes": 532355,
+      "locus": "NSK canvas 404, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1913022",
+      "sha256": "c4648cd0426601742f13b877fbfa280b4a83ec4542b16290894e0f1d50199953",
+      "bytes": 433634,
+      "locus": "NSK canvas 405, neighboring page retrieved for orientation only",
+      "retention": "Temporary research copy only. No new offline publication proposed."
+    },
+    {
+      "url": "https://tile.loc.gov/storage-services/service/rbc/rbc0001/2022/2022vollb14164/2022vollb14164.pdf",
+      "bytes": 81490454,
+      "sha256": "507491347f40a20757edcffe9bf636b2fb3f7d09b9d3db43f52f8067ef1ff43c",
+      "locus": "Washington PDF p. 248, left lines 25–36 and right lines 1–5",
+      "retention": "Previously retrieved complete PDF rehashed for this check. No change to the retained selections."
+    },
+    {
+      "url": "https://archive.org/download/missale-romanum-slavonico-idiomate-1893/MISSALE%20ROMANUM%20SLAVONICO%20IDIOMATE%20MDCCCXCIII.pdf",
+      "bytes": 1323591298,
+      "sha256": "d613911749c4a72ed6cc33093997795d6a01955a4d18cc9776a24dacafb1a8f4",
+      "locus": "Printed p. 243, PDF p. 309, left lines 1–18 counting from the opening of Unde et memores, and right lines 1–4",
+      "retention": "Previously retrieved complete PDF rehashed for this check. No change to the retained selections."
+    }
+  ]
+}
