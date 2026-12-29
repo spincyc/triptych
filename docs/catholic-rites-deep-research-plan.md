@@ -15,15 +15,41 @@ The baseline figures below come from an audit executed on `2026-12-03` across Tr
 
 ---
 
+## Four Glagolitic printings and nine research priorities
+
+The [five speeches over the bread and cup](../src/sources/inventories/catholic-eucharistic-history-v1.toml) can now be compared across **1483, 1528, 1531 and 1893**. Two readers independently transcribed the Venice and Rijeka pages. In the last word of the Rijeka cup formula, the first and fourth letters have the same shape. The text preserves *gregov*. The [review](../src/sources/inventories/eucharistic-research-reviews/glagolitic-prints-2026-12-28.json) records the evidence for that reading and for *starago*. Each reading belongs to the photographed copy.
+
+The [70 dossiers](../src/sources/inventories/eucharistic-stages/) describe **2,034 stages** (1,931 documented and 103 provisional) and **1,715 transitions** (1,668 documented and 47 provisional). Of these, 157 compare texts, 806 describe primary evidence, 719 use scholarship and 33 rely on bibliography alone. The dossiers cite 2,380 sources and identify 519 open questions. The three additional stages cover the Dominican printing of 1562, Tournai’s parish manual of 1591 and the prayer of John in Beirut 1908. The [catalogue](../src/sources/inventories/eucharistic-stage-coverage-v1.json) now includes 1,543 Western candidates, 459 Eastern candidates and 133 legacy entries. Braga 1512 already had a stage and now has a catalogue entry.
+
+All **72 partial stages** link to checked selections. The [Mass ledger](../src/sources/inventories/mass-parts-v1.toml) has 42 additional entries, bringing it to 3,546. The new comparisons carry no claim of descent. The [delivery index](../src/sources/artifact-delivery.json) identifies the four page images in offline archive 0039.
+
+### Next research tasks in order
+
+The first three searches could settle which book contains a change. The next three test readings or distinguish a printing order from evidence of use. The final three require a complete copy, another dispersed leaf or evidence from a binding.
+
+| Order | Result of the latest check | Next source and test |
+| ---: | --- | --- |
+| 1 | [Armenian orders](../src/sources/inventories/eucharistic-research-reviews/armenian-vienna-2026-12-28.json). The 36-page Low Mass order bound with Vienna 1879 includes the Creed and the priest’s prayers. Its opening gives no separate date. The 1904 lectionary repeats the four alternative closing Gospels. | Check the signatures and titles in a second 1879 copy against bibliography no. 3385. Locate the 73-page Vienna 1904 order (HS7gzQEACAAJ). Compare the kneeling rubric, the answers to the two formulas and the three combined blessings on inset pp. 20–25. Keep the 1777 celebrant’s Creed and the exemplar of 1858 open. |
+| 2 | [Maronite anaphoras](../src/sources/inventories/eucharistic-research-reviews/maronite-anaphoras-2026-12-28.json). Qozhaya 1855 prints the response after John’s cup formula. In Beirut 1908 John alone among eight anaphoras passes to the continuation without it. Ghanem describes Dibs’s editorial work by 1903. | Locate Beirut 1888 and check John alongside the Twelve Apostles. In Qozhaya 1855 follow British Library 14501.e.16 and Gale EAPB001050 to the Twelve Apostles. Compare the blessings and responses with Milan GERLI. 0740 and Rome 1762. |
+| 3 | [Dominican books](../src/sources/inventories/eucharistic-research-reviews/dominican-1562-2026-12-28.json). The Amen before *Per quem* is absent in 1562, present in 1596 and absent in both 1603 settings. The four Florence images of 1600 end before the Advent I Gospel. | Inspect Venice 1600 in Genoa 1.C.VIII.5 or Naples SALA 12 171 7. Start with the Advent I verso and the sequence through IV. Check both Mementos, *Nobis quoque*, the Communion prayers and the Masses beginning *Suscepimus Deus* and *Ecce Deus*. |
+| 4 | [Glagolitic witnesses](../src/sources/inventories/eucharistic-research-reviews/glagolitic-prints-2026-12-28.json). The Zagreb pages preserve all ten speeches and both colophons. The published illustration of R-600 shows the other side of the leaf. | Compare Rijeka f. 101v in Croatian Academy R-600 or the Ljubljana copy for *starago* and *otpušćenie gregov*. Check R-778 for the missing lead-in at the foot of Venice canvas 259. Extend the comparison into the surrounding Canon. |
+| 5 | [Tournai](../src/sources/inventories/eucharistic-research-reviews/tournai-propers-2026-12-28.json). Vendeville reports Roman books already in use on 23 March 1591. The wedding prayer now names both spouses. Leuven’s record gives conflicting clues about the edition. | Search episcopal and chapter records between 1540 and 1591 for adoption of the Roman books. Check the Leuven title and colophon, the Mechelen cards for Kortrijk provenance and the 1509 and 1527 Canon, elevation, Sundays and wedding blessing. |
+| 6 | [Carthusians](../src/sources/inventories/eucharistic-research-reviews/carthusian-chapters-2026-12-28.json). The Lyon title cites 1622. The 1623 chapter ordered reprinting and requested corrections. A privilege of 1625 names Pillehotte. | Read the complete 1602 and 1622 records in *Analecta Cartusiana* 100/39. Look for replies sent within six months of the 1623 order. Compare the undated Joachim leaf after the Lyon colophon with other copies. |
+| 7 | [Braga](../src/sources/inventories/eucharistic-research-reviews/braga-1512-2026-12-28.json). The Memento has no name marker in 1512, one in 1538 and two in 1558. Two digital sources for the 1924 Joseph addition reproduce the same page. | Compare Braga 1498 with the Salamanca 1512 opening and Canon. Locate complete 1558 leaves at BnF B-1478, ff. 1r–v and 72r onward, and check the offering of the host. Seek a different physical copy of 1924. |
+| 8 | [White Monastery](../src/sources/inventories/eucharistic-research-reviews/coptic-gregory-2026-12-28.json). The 49 lines of Gregory on pp. 27–28 include differences beyond the 69 checked words. The subscription in another volume gives incompatible years. | Inspect Paris Copte 133(2), f. 95f, for the proposed continuation. Test page order, hair and flesh sides and the repeated prefix. Compare the script with Vat. copt. 111, including the subscription on f. 28r. |
+| 9 | [Bobbio](../src/sources/inventories/eucharistic-research-reviews/bobbio-gatherings-2026-12-28.json). The catalogue divides Lowe’s GG into four groups and records restored joins. A photograph cannot date the sewing. | Compare the catalogue’s 39 groups with McKitterick pp. 19–52 and seek conservation records for GG, MM and NN. Check multispectral images of ff. 295v–296r if available. Keep parallel blessings separate from lost words. |
+
+---
+
 ## Intervening printings and manuscript checks on 28 December 2026
 
-The [70 dossiers](../src/sources/inventories/eucharistic-stages/) now describe **2,031 stages** (1,928 documented and 103 provisional) and **1,709 transitions** (1,662 documented and 47 provisional). Of these, 151 compare texts, 806 describe primary evidence, 719 use scholarship and 33 rely on bibliography alone. There are 2,352 dossier sources and 519 open questions. Two photographs supplied new stages, the Armenian book for ministers printed at Rome in 1777 and the prayer of John printed at Qozhaya in 1855. The five new comparisons establish differences between witnesses. None identifies a parent edition.
+The [70 dossiers](../src/sources/inventories/eucharistic-stages/) at this checkpoint described **2,031 stages** (1,928 documented and 103 provisional) and **1,709 transitions** (1,662 documented and 47 provisional). Of these, 151 compare texts, 806 describe primary evidence, 719 use scholarship and 33 rely on bibliography alone. There were 2,352 dossier sources and 519 open questions. Two photographs supplied new stages, the Armenian book for ministers printed at Rome in 1777 and the prayer of John printed at Qozhaya in 1855. The five new comparisons establish differences between witnesses. None identifies a parent edition.
 
-The [catalogue](../src/sources/inventories/eucharistic-stage-coverage-v1.json) brings together 1,540 Western candidates, 459 Eastern candidates and 133 legacy entries. The [Mass ledger](../src/sources/inventories/mass-parts-v1.toml) has 39 more entries. Its 3,504 entries appear alongside 220 additional changes derived from text comparisons, giving 3,724 in the reader. All 70 partial stages still link to checked text. No additional manuscript image, modern edition or sale photograph enters the 84 published selections.
+The [catalogue](../src/sources/inventories/eucharistic-stage-coverage-v1.json) brought together 1,540 Western candidates, 459 Eastern candidates and 133 legacy entries. The [Mass ledger](../src/sources/inventories/mass-parts-v1.toml) had 39 more entries. Its 3,504 entries appeared alongside 220 additional changes derived from text comparisons, giving 3,724 in the reader. All 70 partial stages linked to checked text. No additional manuscript image, modern edition or sale photograph enters the 84 published selections.
 
-### Next research in priority order
+### Questions carried into the next review
 
-The first three searches target known holdings that could narrow the date of a change. The fourth tests a disputed identification. The remaining tasks extend comparisons or require better images. Each link gives the evidence checked and the questions left open.
+At this checkpoint the first three searches target known holdings that could narrow the date of a change. The fourth tests a disputed identification. The remaining tasks extend comparisons or require better images. Each link gives the evidence checked and the questions left open.
 
 | Order | What the sources establish | Next research task |
 | ---: | --- | --- |
@@ -389,17 +415,17 @@ The detailed tables from 2.1 onward preserve the baseline audit of `2026-12-03` 
 | --- | ---: | ---: | ---: |
 | Stage dossiers | 42 | 70 | **70** |
 | Traditions in the taxonomy | 278 | 370 | **375** |
-| Book stages | 569 | 1,736 (79 provisional) | **2,031 (103 provisional, 70 partial, all 70 linked)** |
-| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) | **1,709 (574 revisions, 732 later witnesses, 372 receptions, 31 branches)** |
-| Transitions with texts compared (`text-collated`) | 38 | 68 | **151** (`36` transitions linking `152` comparison IDs, 8 explicit limits) |
+| Book stages | 569 | 1,736 (79 provisional) | **2,034 (103 provisional, 72 partial, all 72 linked)** |
+| Transitions | 175 | 1,534 (562 revisions, 594 later witnesses, 346 receptions, 32 branches) | **1,715 (574 revisions, 738 later witnesses, 372 receptions, 31 branches)** |
+| Transitions with texts compared (`text-collated`) | 38 | 68 | **157** (`37` transitions linking `153` comparison IDs, 8 explicit limits) |
 | Declared gaps | 318 | 551 | **519** |
 | Relationships between rites | 92 | 287 (225 entities) | **307 (229 entities; 303 sources)** |
-| Source-hashed witness comparisons | 61 | 218 | **300** |
+| Source-hashed witness comparisons | 61 | 218 | **303** |
 | Cross-rite connection chains / parallels | 0 | 60 / 32 | **64 / 32** (`2` families) |
 | Latin acts | 59 | 219 | **219** (`216` Missal, `13` Holy Week, `10` shared) |
 | Eastern acts | not counted | 235 | **235** (`25` lines) |
-| Checked texts in the timeline (`text_versions` / files) | 47 | 71 / 74 | **84 / 84** (`2,530` units; `la` 55, `syr` 11, `grc` 4, `cu` 6, `hy` 4, `ar` 1, `cop` 2, `gez` 1) |
-| Mass-part change entries (`mass-parts-v1.toml`) | 0 | 2,467 on 66 pages | **3,504 on 66 uses** (`171` `set_aside`, `1,243` declared events, `0` unplaced) |
+| Checked texts in the timeline (`text_versions` / files) | 47 | 71 / 74 | **86 / 86** (`2,540` units · `la` 55, `syr` 11, `grc` 4, `cu` 8, `hy` 4, `ar` 1, `cop` 2, `gez` 1) |
+| Mass-part change entries (`mass-parts-v1.toml`) | 0 | 2,467 on 66 pages | **3,546 on 66 uses** (`171` `set_aside`, `1,247` declared events, `0` unplaced) |
 | Stories across rites | 0 | 100 | **100** (`17` themes, `24` churches, `107` connections) |
 
 ### 2.1 Corpus Baseline Totals
