@@ -25,6 +25,13 @@
   <a id="history-churches-link" href="?view=churches">Find your Church</a>
   <a id="history-connections-link" href="?view=connections">Shared by the rites</a>
 </nav>
+<nav id="history-study-bar" class="history-study-bar" aria-label="Study views" hidden>
+  <span class="history-study-bar-label">Study view:</span>
+  <a id="history-study-timeline-link" href="?view=timeline">Every book by year</a>
+  <a id="history-study-overview-link" href="?view=overview">Traditions and connections</a>
+  <a id="history-study-catalogue-link" href="?view=catalogue">All sources</a>
+  <a id="history-study-map-link" href="?view=map">Map of the rites</a>
+</nav>
 <div id="banner" class="banner" role="status" hidden></div>
 
 <main id="reading" tabindex="-1">
@@ -42,12 +49,8 @@
         <button id="timeline-lens-atlas" type="button" class="timeline-lens-btn" data-lens="atlas" aria-pressed="false">All-Rite Atlas</button>
         <button id="timeline-lens-matrix" type="button" class="timeline-lens-btn" data-lens="matrix" aria-pressed="false" hidden>Rite × Region Matrix</button>
       </div>
-      <label class="timeline-format-label" for="timeline-presentation">
-        <span>Read as</span>
-        <select id="timeline-presentation"><option value="chart">Year-axis map</option><option value="list">Chronological reading list</option></select>
-      </label>
       <details id="timeline-legend-disclosure" class="timeline-legend-disclosure">
-        <summary>Legend &amp; reading rules</summary>
+        <summary>Legend &amp; rules</summary>
         <div class="timeline-key" aria-label="Timeline legend">
           <p class="timeline-rules-lead">Each lane names one tradition, recension, or rite family on a shared proportional year axis. A marker dates an attested book state; a bracket gives date uncertainty, <strong>not how long the book was in use</strong>. Only explicitly recorded transitions connect states; contemporary books coexist without descending from each other.</p>
           <ul class="timeline-key-grid">
@@ -95,26 +98,11 @@
   </div>
 
   <div class="timeline-ribbon">
-    <div id="timeline-rite-pills" class="timeline-rite-pills" role="group" aria-label="Filter by rite family" hidden></div>
     <form id="timeline-filter" class="timeline-filter" role="search" aria-label="Choose historical timeline">
       <label class="timeline-ctrl timeline-ctrl-tradition" for="timeline-tradition">
         <span>Tradition or recension</span>
         <select id="timeline-tradition" disabled></select>
       </label>
-      <div id="timeline-discover" class="timeline-discover" hidden>
-        <label class="timeline-ctrl timeline-ctrl-region" for="timeline-region">
-          <span>Region</span>
-          <select id="timeline-region"><option value="">All regions</option></select>
-        </label>
-        <label class="timeline-ctrl timeline-ctrl-subregion" id="timeline-subregion-wrap" for="timeline-subregion" hidden>
-          <span>Subregion</span>
-          <select id="timeline-subregion"><option value="">All subregions</option></select>
-        </label>
-        <label class="timeline-ctrl timeline-ctrl-search" for="timeline-search">
-          <span>Find</span>
-          <input id="timeline-search" type="search" maxlength="120" placeholder="Rite, city, or order…">
-        </label>
-      </div>
       <div class="timeline-years-group">
         <label class="timeline-ctrl timeline-ctrl-year" for="timeline-start">
           <span>From</span>
@@ -126,30 +114,50 @@
         </label>
         <button id="timeline-apply" type="submit" disabled>Apply</button>
       </div>
-      <details id="timeline-more-options" class="timeline-more-options">
-        <summary id="timeline-more-summary">Filters</summary>
-        <div class="timeline-more-panel">
-          <label class="timeline-leads"><input id="timeline-leads" type="checkbox" disabled> Include provisional leads</label>
-          <label id="timeline-events-choice" class="timeline-leads" hidden><input id="timeline-events" type="checkbox" checked> Show Church events</label>
-          <label class="timeline-text-toggle"><input id="timeline-has-text" type="checkbox"> Only traditions with text or diffs</label>
+      <details id="timeline-controls-disclosure" class="timeline-controls-disclosure">
+        <summary id="timeline-more-summary">Filters &amp; compare</summary>
+        <div class="timeline-controls-panel">
+          <div id="timeline-rite-pills" class="timeline-rite-pills" role="group" aria-label="Filter by rite family" hidden></div>
+          <div id="timeline-discover" class="timeline-discover" hidden>
+            <label class="timeline-ctrl timeline-ctrl-region" for="timeline-region">
+              <span>Region</span>
+              <select id="timeline-region"><option value="">All regions</option></select>
+            </label>
+            <label class="timeline-ctrl timeline-ctrl-subregion" id="timeline-subregion-wrap" for="timeline-subregion" hidden>
+              <span>Subregion</span>
+              <select id="timeline-subregion"><option value="">All subregions</option></select>
+            </label>
+            <label class="timeline-ctrl timeline-ctrl-search" for="timeline-search">
+              <span>Find</span>
+              <input id="timeline-search" type="search" maxlength="120" placeholder="Rite, city, or order…">
+            </label>
+          </div>
+          <div class="timeline-nav-strip">
+            <div class="timeline-nav-top">
+              <div id="timeline-eras" class="timeline-eras" role="group" aria-label="Jump to historical era" hidden></div>
+              <div id="timeline-compare-bar" class="timeline-compare-bar" hidden></div>
+              <div class="timeline-tools" role="group" aria-label="Timeline window">
+                <button id="timeline-all-years" type="button" disabled title="Show all recorded years">All years</button>
+                <button id="timeline-local-years" type="button" disabled title="Fit selected history’s full span">Full span</button>
+                <button id="timeline-earlier" type="button" disabled title="Pan to earlier years">‹ Earlier</button>
+                <button id="timeline-later" type="button" disabled title="Pan to later years">Later ›</button>
+                <button id="timeline-zoom-in" type="button" disabled title="Zoom in on narrower years">+</button>
+                <button id="timeline-zoom-out" type="button" disabled title="Zoom out to wider years">−</button>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-more-panel">
+            <label class="timeline-format-label" for="timeline-presentation">
+              <span>Read as</span>
+              <select id="timeline-presentation"><option value="chart">Year-axis map</option><option value="list">Chronological reading list</option></select>
+            </label>
+            <label class="timeline-leads"><input id="timeline-leads" type="checkbox" disabled> Include provisional leads</label>
+            <label id="timeline-events-choice" class="timeline-leads" hidden><input id="timeline-events" type="checkbox" checked> Show Church events</label>
+            <label class="timeline-text-toggle"><input id="timeline-has-text" type="checkbox"> Only traditions with text or diffs</label>
+          </div>
         </div>
       </details>
     </form>
-  </div>
-
-  <div class="timeline-nav-strip">
-    <div class="timeline-nav-top">
-      <div id="timeline-eras" class="timeline-eras" role="group" aria-label="Jump to historical era" hidden></div>
-      <div id="timeline-compare-bar" class="timeline-compare-bar" hidden></div>
-      <div class="timeline-tools" role="group" aria-label="Timeline window">
-        <button id="timeline-all-years" type="button" disabled title="Show all recorded years">All years</button>
-        <button id="timeline-local-years" type="button" disabled title="Fit selected history’s full span">Full span</button>
-        <button id="timeline-earlier" type="button" disabled title="Pan to earlier years">‹ Earlier</button>
-        <button id="timeline-later" type="button" disabled title="Pan to later years">Later ›</button>
-        <button id="timeline-zoom-in" type="button" disabled title="Zoom in on narrower years">+</button>
-        <button id="timeline-zoom-out" type="button" disabled title="Zoom out to wider years">−</button>
-      </div>
-    </div>
     <div id="timeline-compare-pins" class="timeline-compare-pins" hidden></div>
   </div>
 

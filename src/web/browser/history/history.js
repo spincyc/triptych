@@ -695,7 +695,13 @@
               return (options.includeProvisional || t.status === 'documented') &&
                 ((t.to_stage === stage.id && !visibleIds.has(t.from_stage)) || (t.from_stage === stage.id && !visibleIds.has(t.to_stage)));
             });
-            if (hasExt) rows[row].topPad = Math.max(rows[row].topPad, 54);
+            const extDirs = new Set();
+            transitions.forEach(function (t) {
+              if (!options.includeProvisional && t.status !== 'documented') return;
+              if (t.from_stage === stage.id && !visibleIds.has(t.to_stage)) extDirs.add('out');
+              if (t.to_stage === stage.id && !visibleIds.has(t.from_stage)) extDirs.add('in');
+            });
+            if (hasExt) rows[row].topPad = Math.max(rows[row].topPad, extDirs.size > 1 ? 94 : 68);
             return {
               id: stage.id, key: stageKeys.get(stage.id), stage: stage, row: row,
               x: rawX, xStart: clamp(x(stage.start_year)), xEnd: clamp(x(stage.end_year)),
@@ -751,7 +757,7 @@
         top += height;
         return lane;
       });
-      const edges = [], arcRows = new Map(), placedKeyLabels = [];
+      const edges = [], bundles = [], arcRows = new Map(), placedKeyLabels = [];
       const decollideLabel = function (lx, ly) {
         let bestX = Math.max(x0 + 22, Math.min(x1 - 22, lx));
         let bestY = ly;
@@ -776,8 +782,62 @@
         placedKeyLabels.push({ x: bestX, y: bestY });
         return { x: bestX, y: bestY };
       };
+      // Group off-window / cross-tradition external transitions sharing a hub
+      // stage and direction so dense hubs (e.g. 1570 Pius V, 1604 Clement VIII)
+      // bundle >=2 external continuations into one interactive chip instead of
+      // crossing curves and colliding pills. Keep a deep-linked selected
+      // transition unbundled so keyboard focus return lands on its exact ID.
+      const selectedTransitionId = options.selectedTransitionId || null;
+      const extGroups = new Map();
       transitions.forEach(function (transition) {
         if (!options.includeProvisional && transition.status !== 'documented') return;
+        const fromNode = nodeById.get(transition.from_stage), toNode = nodeById.get(transition.to_stage);
+        if ((!fromNode && !toNode) || (fromNode && toNode)) return;
+        const fromStage = byId.get(transition.from_stage), toStage = byId.get(transition.to_stage);
+        if (!fromStage || !toStage) return;
+        if (transition.id === selectedTransitionId) return;
+        const hubNode = fromNode || toNode;
+        const dir = fromNode ? 'out' : 'in';
+        const gKey = hubNode.id + '|' + dir;
+        if (!extGroups.has(gKey)) extGroups.set(gKey, { hubNode: hubNode, dir: dir, items: [] });
+        extGroups.get(gKey).items.push({
+          id: transition.id,
+          key: transitionKeys.get(transition.id),
+          transition: transition,
+          fromStage: fromStage,
+          toStage: toStage,
+          otherStage: fromNode ? toStage : fromStage,
+          otherKey: stageKeys.get(fromNode ? transition.to_stage : transition.from_stage),
+          style: stageStyle(transition.evidence_level, transition.status)
+        });
+      });
+      const bundledIds = new Set();
+      extGroups.forEach(function (grp) {
+        if (grp.items.length < 2) return;
+        grp.items.sort(function (a, b) {
+          const ay = Number.isFinite(a.otherStage.start_year) ? a.otherStage.start_year : 99999;
+          const by = Number.isFinite(b.otherStage.start_year) ? b.otherStage.start_year : 99999;
+          return ay - by || a.key.localeCompare(b.key);
+        });
+        grp.items.forEach(function (item) { bundledIds.add(item.id); });
+        bundles.push({
+          id: grp.hubNode.id + '-' + grp.dir,
+          hubId: grp.hubNode.id,
+          hubKey: grp.hubNode.key,
+          hubStage: grp.hubNode.stage,
+          hubNode: grp.hubNode,
+          direction: grp.dir,
+          hubPoint: { x: grp.hubNode.x, y: grp.hubNode.y },
+          edges: grp.items,
+          count: grp.items.length,
+          label: grp.dir === 'in'
+            ? ('← +' + grp.items.length + ' outside view')
+            : ('+' + grp.items.length + ' outside view →')
+        });
+      });
+      transitions.forEach(function (transition) {
+        if (!options.includeProvisional && transition.status !== 'documented') return;
+        if (bundledIds.has(transition.id)) return;
         const fromNode = nodeById.get(transition.from_stage), toNode = nodeById.get(transition.to_stage);
         if (!fromNode && !toNode) return;
         const fromStage = byId.get(transition.from_stage), toStage = byId.get(transition.to_stage);
@@ -794,7 +854,7 @@
         }).length;
         const sameRow = Boolean(fromNode && toNode && from.y === to.y);
         const crossLane = Boolean(fromNode && toNode && fromStage.tradition_id !== toStage.tradition_id);
-        let path = '', keyLabel = { x: (from.x + to.x) / 2, y: (from.y + to.y) / 2 };
+        let path = '', keyLabel = { x: (from.x + to.x) / 2, y: (from.y + to.y) / 2 }, bezier = null;
         if (sameRow) {
           const tracks = arcRows.get(from.y) || [];
           const span = { left: Math.min(from.x, to.x), right: Math.max(from.x, to.x) };
@@ -808,6 +868,7 @@
           const archHeight = Math.min(54, Math.max(28, spanPx * 0.18)) + trk * 22;
           const lift = from.y - archHeight;
           path = 'M ' + from.x + ' ' + from.y + ' C ' + from.x + ' ' + lift + ' ' + to.x + ' ' + lift + ' ' + to.x + ' ' + to.y;
+          bezier = { p0: { x: from.x, y: from.y }, p1: { x: from.x, y: lift }, p2: { x: to.x, y: lift }, p3: { x: to.x, y: to.y } };
           const crestY = from.y * 0.25 + lift * 0.75;
           keyLabel = decollideLabel((from.x + to.x) / 2, crestY - 4);
         } else if (fromNode && toNode) {
@@ -826,6 +887,7 @@
             cy2 = to.y - 30 - parallel * 14;
           }
           path = 'M ' + from.x + ' ' + from.y + ' C ' + cx1 + ' ' + cy1 + ' ' + cx2 + ' ' + cy2 + ' ' + to.x + ' ' + to.y;
+          bezier = { p0: { x: from.x, y: from.y }, p1: { x: cx1, y: cy1 }, p2: { x: cx2, y: cy2 }, p3: { x: to.x, y: to.y } };
           const mx = 0.125 * from.x + 0.375 * cx1 + 0.375 * cx2 + 0.125 * to.x;
           const my = 0.125 * from.y + 0.375 * cy1 + 0.375 * cy2 + 0.125 * to.y;
           keyLabel = decollideLabel(mx, my);
@@ -836,6 +898,7 @@
           const bend = from.x + side * (parallel + 1) * 54;
           if (externalParallel) {
             path = 'M ' + from.x + ' ' + from.y + ' C ' + bend + ' ' + from.y + ' ' + bend + ' ' + to.y + ' ' + to.x + ' ' + to.y;
+            bezier = { p0: { x: from.x, y: from.y }, p1: { x: bend, y: from.y }, p2: { x: bend, y: to.y }, p3: { x: to.x, y: to.y } };
             keyLabel = decollideLabel(from.x + side * (parallel + 1) * 40, (from.y + to.y) / 2);
           } else if (from.x === to.x) {
             path = 'M ' + from.x + ' ' + from.y + ' L ' + to.x + ' ' + to.y;
@@ -843,6 +906,7 @@
           } else {
             const lift = Math.min(from.y, to.y) - 24 - parallel * 22;
             path = 'M ' + from.x + ' ' + from.y + ' C ' + from.x + ' ' + lift + ' ' + to.x + ' ' + lift + ' ' + to.x + ' ' + to.y;
+            bezier = { p0: { x: from.x, y: from.y }, p1: { x: from.x, y: lift }, p2: { x: to.x, y: lift }, p3: { x: to.x, y: to.y } };
             keyLabel = decollideLabel((from.x + to.x) / 2, (from.y * 0.25 + lift * 0.75) - 4);
           }
         }
@@ -853,7 +917,7 @@
           fromStage: fromStage, toStage: toStage,
           fromPoint: { x: from.x, y: from.y }, toPoint: { x: to.x, y: to.y },
           fromOutside: !fromNode, toOutside: !toNode, external: !fromNode || !toNode,
-          crossLane: crossLane, keyLabel: keyLabel, path: path,
+          crossLane: crossLane, keyLabel: keyLabel, path: path, bezier: bezier,
           style: stageStyle(transition.evidence_level, transition.status)
         });
       });
@@ -864,7 +928,7 @@
       }
       return {
         mode: 'rail', start: start, end: end, width: width, height: top + 20,
-        axis: { x0: x0, x1: x1, y: 42, ticks: ticks }, lanes: lanes, edges: edges,
+        axis: { x0: x0, x1: x1, y: 42, ticks: ticks }, lanes: lanes, edges: edges, bundles: bundles,
         stageKeys: Object.fromEntries(stageKeys), transitionKeys: Object.fromEntries(transitionKeys),
         sourceKeys: Object.fromEntries((history.sources || []).map(function (s, i) { return [s.id, 'C' + String(i + 1).padStart(3, '0')]; })),
         unpositioned: eligible.filter(function (s) { return !Number.isFinite(s.start_year) || !Number.isFinite(s.end_year); }),
@@ -3047,6 +3111,50 @@
         drawing.appendChild(link);
       });
       viewport.appendChild(drawing); section.appendChild(viewport);
+      // Readable narrow-screen stacked fallback below 48rem (replaces sideways-scrolled 1000px SVG)
+      const fallback = T.el('div', 'overview-network-fallback');
+      fallback.setAttribute('aria-label', 'Connected traditions list for narrow screens');
+      const nodeById = new Map(panel.nodes.map(function (n) { return [n.id, n]; }));
+      panel.nodes.forEach(function (node) {
+        const grp = T.el('article', 'overview-fallback-group');
+        const head = T.el('div', 'overview-fallback-head');
+        const gLink = T.el('a', 'overview-fallback-title', node.label);
+        gLink.href = historyURL('catalogue', null, catalogueHash('group:' + node.id, '', ''));
+        head.appendChild(gLink);
+        head.appendChild(T.el('span', 'overview-fallback-caption', node.caption));
+        grp.appendChild(head);
+        const relEdges = panel.edges.filter(function (edge) { return edge.from === node.id || edge.to === node.id; });
+        if (relEdges.length || node.within.length) {
+          const rList = T.el('ul', 'overview-fallback-routes');
+          relEdges.forEach(function (edge) {
+            const style = M.networkStyle(edge.kind);
+            const li = T.el('li', null);
+            if (li.style) li.style.setProperty('--fallback-color', style.color);
+            const otherId = edge.from === node.id ? edge.to : edge.from;
+            const other = nodeById.get(otherId);
+            const arrow = !edge.directed ? '↔' : (edge.from === node.id ? '→' : '←');
+            const rLink = T.el('a', null, arrow + ' ' + (other ? other.label : otherId) + ' · ' + edge.label);
+            rLink.href = '#research-R' + String(edge.numbers[0]).padStart(2, '0');
+            rLink.addEventListener('click', function (event) { focusRelation(edge.numbers[0], event); });
+            li.appendChild(rLink);
+            rList.appendChild(li);
+          });
+          if (node.within.length) {
+            const li = T.el('li', null, 'Within group: ');
+            node.within.forEach(function (number, idx) {
+              if (idx) li.appendChild(T.el('span', null, ', '));
+              const wLink = T.el('a', null, 'R' + String(number).padStart(2, '0'));
+              wLink.href = '#research-R' + String(number).padStart(2, '0');
+              wLink.addEventListener('click', function (event) { focusRelation(number, event); });
+              li.appendChild(wLink);
+            });
+            rList.appendChild(li);
+          }
+          grp.appendChild(rList);
+        }
+        fallback.appendChild(grp);
+      });
+      section.appendChild(fallback);
       const references = T.el('details','network-references');
       references.appendChild(T.el('summary',null,'Route references and evidence qualifications ('+panel.edges.length+' routes)'));
       const list = T.el('ul');
@@ -3893,11 +4001,24 @@
       }).sort(function (a, b) { return b.count - a.count || a.label.localeCompare(b.label); }));
 
       let activeFacet = labels.has(comparisonLink.choice.group) ? comparisonLink.choice.group : '';
-      const chips = T.el('div', 'cat-comp-chips');
-      chips.setAttribute('role', 'group');
-      chips.setAttribute('aria-label', 'Filter witness comparisons by tradition');
-      const countEl = T.el('p', 'cat-comp-count', 'Showing ' + entries.length + ' of ' + entries.length + ' witness comparisons.');
-      const chipBtns = [];
+      const selectLabel = T.el('label', 'cat-comp-select-label');
+      selectLabel.appendChild(T.el('span', null, 'Tradition or group'));
+      const groupSelect = T.el('select', 'cat-comp-select');
+      groupSelect.id = 'catalogue-comparison-group';
+      facets.forEach(function (f) {
+        const opt = T.el('option', null, f.label + ' (' + (f.id ? f.count : entries.length) + ')');
+        opt.value = f.id;
+        groupSelect.appendChild(opt);
+      });
+      groupSelect.value = activeFacet;
+      selectLabel.appendChild(groupSelect);
+
+      const countEl = T.el('p', 'cat-comp-count');
+      const countText = T.el('span', null, 'Showing ' + entries.length + ' of ' + entries.length + ' witness comparisons.');
+      const jumpLink = T.el('a', null, 'Jump to source records ↓');
+      jumpLink.href = '#catalogue-status';
+      countEl.appendChild(countText);
+      countEl.appendChild(jumpLink);
 
       const applyCompFilter = function () {
         let shown = 0;
@@ -3907,28 +4028,18 @@
           entry.item.hidden = !visible;
           if (visible) shown += 1;
         });
-        countEl.textContent = 'Showing ' + shown + ' of ' + entries.length + ' witness comparisons.';
+        countText.textContent = 'Showing ' + shown + ' of ' + entries.length + ' witness comparisons.';
       };
 
-      facets.forEach(function (f) {
-        const btn = T.el('button', 'cat-comp-chip', f.label + ' (' + (f.id ? f.count : entries.length) + ')');
-        btn.type = 'button';
-        btn.setAttribute('aria-pressed', f.id === activeFacet ? 'true' : 'false');
-        btn.addEventListener('click', function () {
-          activeFacet = activeFacet === f.id ? '' : f.id;
-          chipBtns.forEach(function (pair) {
-            pair.btn.setAttribute('aria-pressed', pair.id === activeFacet ? 'true' : 'false');
-          });
-          applyCompFilter();
-          comparisonLink.set({ group: activeFacet });
-        });
-        chipBtns.push({ id: f.id, btn: btn });
-        chips.appendChild(btn);
+      groupSelect.addEventListener('change', function () {
+        activeFacet = groupSelect.value || '';
+        applyCompFilter();
+        comparisonLink.set({ group: activeFacet });
       });
 
       searchInput.value = comparisonLink.choice.find || '';
       searchInput.addEventListener('input', function () { applyCompFilter(); comparisonLink.set({ find: searchInput.value.trim() }); });
-      bar.appendChild(chips);
+      bar.appendChild(selectLabel);
       filterHost.appendChild(bar);
       filterHost.appendChild(countEl);
       filterHost.hidden = false;
@@ -4226,6 +4337,7 @@
     const eventControl=document.getElementById('timeline-events');
     const leadControl=document.getElementById('timeline-leads'),presentation=document.getElementById('timeline-presentation');
     let data,history,current,model;
+    let activeBundle = null;
     let dossierDocked = false;
     let chosenLayout = null;
     let fillList = function () {};
@@ -4634,6 +4746,7 @@
       }
 
       function select(kind,id) {
+        activeBundle = null;
         current={...current,stage:kind==='stage' ? id : null,transition:kind==='transition' ? id : null};
         if (kind==='stage') {
           const selected=byStage.get(id);
@@ -4732,7 +4845,77 @@
         target.appendChild(card);
       }
 
+      function openBundle(bundle) {
+        activeBundle = bundle;
+        showBundleDetail(bundle);
+        revealSelection();
+      }
+
+      function showBundleDetail(bundle) {
+        T.clear(detail);
+        detail.hidden = false;
+        if (readingShell) {
+          readingShell.className = dossierDocked ? 'timeline-reading timeline-reading-docked' : 'timeline-reading';
+        }
+        const dirWord = bundle.direction === 'in' ? 'Incoming continuations into ' : 'Outgoing continuations from ';
+        detail.setAttribute('aria-label', dirWord + bundle.hubKey + ': ' + bundle.count + ' transitions outside this view');
+        const back = T.el('button', 'link-button dossier-back-btn', 'Back to the timeline');
+        back.type = 'button';
+        back.addEventListener('click', function () {
+          activeBundle = null;
+          const chip = document.getElementById('timeline-chart-bundle-' + bundle.id);
+          showDetail();
+          if (chip) { chip.focus(); chip.scrollIntoView({ block: 'center', inline: 'center' }); }
+          else { chart.setAttribute('tabindex', '-1'); chart.focus(); }
+        });
+        detail.appendChild(back);
+
+        const eyebrow = T.el('div', 'dossier-eyebrow');
+        eyebrow.appendChild(T.el('span', 'dossier-key-chip', bundle.hubKey));
+        eyebrow.appendChild(T.el('span', 'stage-badge stage-badge-evidence', bundle.count + ' outside this view'));
+        detail.appendChild(eyebrow);
+
+        detail.appendChild(bidiEl('h3', 'dossier-title', dirWord + bundle.hubStage.label));
+        detail.appendChild(T.el('p', 'panel-note',
+          'These explicitly recorded transitions connect ' + bundle.hubKey + ' (' + bundle.hubStage.date_label +
+          ') to book states in other traditions or outside the current year window. Choose any entry to inspect its evidence or open its tradition.'));
+
+        const bList = T.el('ul', 'bundle-continuation-list');
+        bundle.edges.forEach(function (item) {
+          const li = T.el('li', 'bundle-continuation-item');
+          const other = item.otherStage;
+          const otherTrad = byTradition.get(other.tradition_id);
+          li.appendChild(T.el('p', 'stage-relationship-head',
+            item.key + ' · ' + M.say(item.transition.kind) + ' · ' + M.say(item.transition.evidence_level)));
+          li.appendChild(bidiEl('p', null, item.transition.summary));
+          li.appendChild(T.el('p', 'panel-note',
+            (bundle.direction === 'in' ? 'From ' : 'To ') + item.otherKey + ' · ' + other.date_label + ' · ' + other.label +
+            (otherTrad ? ' (' + otherTrad.label + ')' : '')));
+          const acts = T.el('div', 'bundle-continuation-actions');
+          const trBtn = T.el('button', 'stage-select', 'Inspect transition ' + item.key);
+          trBtn.type = 'button';
+          trBtn.addEventListener('click', function () { select('transition', item.id); });
+          acts.appendChild(trBtn);
+          const stBtn = T.el('button', 'stage-select', 'Open ' + item.otherKey + (otherTrad ? ' in ' + otherTrad.label : ''));
+          stBtn.type = 'button';
+          stBtn.addEventListener('click', function () { select('stage', other.id); });
+          acts.appendChild(stBtn);
+          li.appendChild(acts);
+          bList.appendChild(li);
+        });
+        detail.appendChild(bList);
+
+        chart.querySelectorAll('a[data-continuation-bundle]').forEach(function (node) {
+          if (node.getAttribute('data-continuation-bundle') === bundle.id) node.setAttribute('aria-current', 'true');
+          else node.removeAttribute('aria-current');
+        });
+      }
+
       function showDetail() {
+        if (activeBundle && !current.stage && !current.transition) {
+          showBundleDetail(activeBundle);
+          return;
+        }
         const focused = document.activeElement;
         const heldFocus = !!focused && (focused === detail || (typeof detail.contains === 'function' && detail.contains(focused)));
         T.clear(detail); detail.hidden=!current.stage && !current.transition;
@@ -5362,8 +5545,9 @@
         }
       }
 
-      function drawEraBands(drawing, m) {
+      function drawEraBands(drawing, m, svgHeight) {
         if (m.start === null || m.end === null || m.end <= m.start) return;
+        const h = svgHeight || m.height;
         const bands = [
           {name:'Patristic',s:50,e:900,fill:'#f5f2eb'},
           {name:'Medieval',s:900,e:1470,fill:'#faf7f0'},
@@ -5377,7 +5561,7 @@
           const be = Math.min(m.end, band.e);
           if (be <= bs) return;
           const bx = xAt(bs), bw = xAt(be) - bx;
-          drawing.appendChild(svg('rect',{x:bx,y:50,width:bw,height:Math.max(0,m.height-58),fill:band.fill}));
+          drawing.appendChild(svg('rect',{x:bx,y:50,width:bw,height:Math.max(0,h-58),fill:band.fill}));
           if (bw >= 96) {
             const bl = svg('text',{x:bx+8,y:66,'font-size':11,'font-weight':700,'letter-spacing':'0.06em',fill:'#5a534b'});
             bl.textContent = band.name.toUpperCase();
@@ -5386,57 +5570,187 @@
         });
       }
 
-      // Boxes already spoken for, and the first of the offered places that is still free.
-      function placer() {
+      // Boxes already spoken for, bounded strictly to the chart area, with
+      // guaranteed collision-free placement.
+      function placer(minX, maxX, minY) {
         const taken = [];
+        let deepest = minY || 72;
+        const pad = 2;
+        const inBounds = function (b) {
+          if (Number.isFinite(minX) && b.x < minX) return false;
+          if (Number.isFinite(maxX) && b.x + b.w > maxX) return false;
+          if (Number.isFinite(minY) && b.y < minY) return false;
+          return true;
+        };
         const free = function (b) {
-          return taken.every(function (t) { return b.x + b.w <= t.x || t.x + t.w <= b.x || b.y + b.h <= t.y || t.y + t.h <= b.y; });
+          if (!inBounds(b)) return false;
+          return taken.every(function (t) {
+            return b.x + b.w + pad <= t.x || t.x + t.w + pad <= b.x || b.y + b.h + pad <= t.y || t.y + t.h + pad <= b.y;
+          });
+        };
+        const claim = function (x, y, w, h) {
+          taken.push({ x: x, y: y, w: w, h: h });
+          if (y + h > deepest) deepest = y + h;
         };
         return {
-          take: function (x, y, w, h) { taken.push({ x: x, y: y, w: w, h: h }); },
+          take: claim,
+          maxY: function () { return deepest; },
           find: function (places, w, h) {
             const spot = places.find(function (p) { return free({ x: p.x, y: p.y, w: w, h: h }); });
-            if (spot) taken.push({ x: spot.x, y: spot.y, w: w, h: h });
+            if (spot) claim(spot.x, spot.y, w, h);
             return spot || null;
+          },
+          findOrExpand: function (places, w, h, fallbackX) {
+            const spot = places.find(function (p) { return free({ x: p.x, y: p.y, w: w, h: h }); });
+            if (spot) { claim(spot.x, spot.y, w, h); return spot; }
+            const fx = Math.max(minX || 0, Math.min((maxX || 1320) - w, Number.isFinite(fallbackX) ? fallbackX : (minX || 0)));
+            for (let row = 0; row < 40; row += 1) {
+              const fy = deepest + 4 + row * (h + 6);
+              const attempts = [fx, minX || 0, Math.max(minX || 0, fx - w - 8), Math.min((maxX || 1320) - w, fx + w + 8)];
+              for (let ai = 0; ai < attempts.length; ai += 1) {
+                const cand = { x: attempts[ai], y: fy };
+                if (free({ x: cand.x, y: cand.y, w: w, h: h })) {
+                  claim(cand.x, cand.y, w, h);
+                  return cand;
+                }
+              }
+            }
+            const last = { x: fx, y: deepest + 6 };
+            claim(last.x, last.y, w, h);
+            return last;
           }
         };
       }
 
+      function cubicPoint(b, t) {
+        const u = 1 - t;
+        return {
+          x: u * u * u * b.p0.x + 3 * u * u * t * b.p1.x + 3 * u * t * t * b.p2.x + t * t * t * b.p3.x,
+          y: u * u * u * b.p0.y + 3 * u * u * t * b.p1.y + 3 * u * t * t * b.p2.y + t * t * t * b.p3.y
+        };
+      }
+
       function renderChronicleSVG(m) {
-        const room = placer();
+        const minX = m.axis.x0 + 4, maxX = m.width - 8, minY = 74;
+        const room = placer(minX, maxX, minY);
         room.take(0, 0, m.width, 72); // the years and the names of the periods
+        room.take(0, 0, m.axis.x0, m.height); // left tradition lane headers
         m.lanes.forEach(function (lane) {
           lane.nodes.forEach(function (node) {
-            const left = node.x + 110 > m.width;
-            const keyRoom = Math.max(144, 106 + Math.ceil(node.key.length * 7.5 + 8));
-            room.take(node.labelX - 8, node.labelY - 18, node.cardWidth + 16, node.cardHeight + 4);
-            room.take(left ? node.x - (keyRoom - 8) : node.x - 8, node.y - 22, keyRoom, 30);
+            const stage = node.stage;
+            const hasText = textStageSet.has(stage.id);
+            const hasDiff = diffStageSet.has(stage.id);
+            const keyLeft = node.x + 110 > m.width;
+            const keySpan = Math.max(38, Math.ceil(node.key.length * 7.5 + 8));
+            const badgesW = (hasText ? 41 : 0) + (hasDiff ? 40 : 0);
+            const totalKeyW = 14 + keySpan + badgesW + 6;
+            // Reserve card box, marker dot, date uncertainty bracket, and key+badges strip
+            room.take(node.labelX - 8, node.labelY - 18, node.cardWidth + 16, node.cardHeight + 6);
+            room.take(node.x - 10, node.y - 10, 20, 20);
+            if (stage.start_year !== stage.end_year) {
+              room.take(node.xStart - 4, node.y - 8, Math.max(16, node.xEnd - node.xStart + 8), 16);
+            }
+            room.take(keyLeft ? node.x - totalKeyW : node.x + 8, node.y - 22, totalKeyW, 22);
           });
         });
-        m.edges.forEach(function (edge) { // a transition's own label stays on its own line
-          const pillW = Math.max(38, Math.ceil(edge.key.length * 7.5 + 10));
-          const halfW = pillW / 2 + 2;
-          const at = edge.keyLabel, places = [{ x: at.x - halfW, y: at.y - 13 }];
-          const line = svg('path', { d: edge.path });
-          if (typeof line.getPointAtLength === 'function') {
-            const total = line.getTotalLength();
-            for (let step = 0; step <= 22; step += 1) {
+        // Reserve hollow continuation endpoints of unbundled external edges
+        m.edges.forEach(function (edge) {
+          if (edge.fromOutside) room.take(edge.fromPoint.x - 7, edge.fromPoint.y - 7, 14, 14);
+          if (edge.toOutside) room.take(edge.toPoint.x - 7, edge.toPoint.y - 7, 14, 14);
+        });
+        // Place continuation bundle chips near their hub stage cleanly without
+        // overlap, preferring vertical stacking directly above the hub when
+        // near the left gutter so stub lines never cross through sibling chips.
+        const bundlePlacements = (m.bundles || []).map(function (bundle) {
+          const pillW = Math.max(108, Math.ceil(bundle.label.length * 6.5 + 22));
+          const pillH = 20;
+          const hx = bundle.hubPoint.x, hy = bundle.hubPoint.y;
+          const canSitLeft = hx - pillW - 14 >= minX;
+          const places = [];
+          if (bundle.direction === 'in' && canSitLeft) {
+            [-46, -24, -70, -94].forEach(function (dy) {
+              [-pillW - 14, -pillW - 34, 14].forEach(function (dx) {
+                places.push({ x: Math.max(minX, Math.min(maxX - pillW, hx + dx)), y: hy + dy });
+              });
+            });
+          } else {
+            // Stack cleanly right above the hub first so both in/out chips align
+            // over the hub dot with short, non-crossing curved stubs.
+            [14, -pillW / 2, 46, -pillW - 14, 96, 150, 210].forEach(function (dx) {
+              [-44, -68, -24, -92, 22, -116].forEach(function (dy) {
+                places.push({ x: Math.max(minX, Math.min(maxX - pillW, hx + dx)), y: hy + dy });
+              });
+            });
+          }
+          const spot = room.findOrExpand(places, pillW, pillH, Math.max(minX, hx));
+          return { bundle: bundle, x: spot.x, y: spot.y, w: pillW, h: pillH };
+        });
+        // Place unbundled transition key pills cleanly along their curves or nearby free tracks
+        m.edges.forEach(function (edge) {
+          const pillW = Math.max(42, Math.ceil(edge.key.length * 7.5 + 12));
+          const pillH = 18;
+          const halfW = pillW / 2;
+          const at = edge.keyLabel;
+          const places = [{ x: Math.max(minX, Math.min(maxX - pillW, at.x - halfW)), y: at.y - 12 }];
+          if (edge.bezier) {
+            for (let step = 1; step <= 14; step += 1) {
               [1, -1].forEach(function (side) {
-                const p = line.getPointAtLength(total * (0.5 + side * step * 0.022));
-                places.push({ x: p.x - halfW, y: p.y - 10 });
+                const t = 0.5 + side * step * 0.028;
+                if (t > 0.08 && t < 0.92) {
+                  const p = cubicPoint(edge.bezier, t);
+                  places.push({ x: Math.max(minX, Math.min(maxX - pillW, p.x - halfW)), y: p.y - pillH / 2 });
+                }
               });
             }
           }
-          for (let far = 1; far <= 9; far += 1) {
-            for (let turn = 0; turn < 12; turn += 1) {
-              places.push({ x: at.x - halfW + Math.cos(turn * Math.PI / 6) * far * 22, y: at.y - 13 + Math.sin(turn * Math.PI / 6) * far * 18 });
+          const line = svg('path', { d: edge.path });
+          if (typeof line.getPointAtLength === 'function') {
+            const total = line.getTotalLength();
+            for (let step = 0; step <= 18; step += 1) {
+              [1, -1].forEach(function (side) {
+                const p = line.getPointAtLength(total * (0.5 + side * step * 0.022));
+                places.push({ x: Math.max(minX, Math.min(maxX - pillW, p.x - halfW)), y: p.y - pillH / 2 });
+              });
             }
           }
-          const spot = room.find(places, pillW + 4, 20) || places[0];
-          edge.keyLabel = { x: spot.x + halfW, y: spot.y + 13 };
+          for (let far = 1; far <= 10; far += 1) {
+            for (let turn = 0; turn < 12; turn += 1) {
+              places.push({
+                x: Math.max(minX, Math.min(maxX - pillW, at.x - halfW + Math.cos(turn * Math.PI / 6) * far * 24)),
+                y: at.y - 12 + Math.sin(turn * Math.PI / 6) * far * 20
+              });
+            }
+          }
+          const spot = room.findOrExpand(places, pillW, pillH, at.x - halfW);
+          edge.keyLabel = { x: spot.x + halfW, y: spot.y + 12, pillW: pillW };
         });
+        // Pre-place unbundled single external endpoint text labels so we know final svgHeight
         const outside = new Set();
-        const drawing=svg('svg',{viewBox:'0 0 '+m.width+' '+m.height,width:m.width,height:m.height,'class':'stage-timeline',role:'group','aria-label':'Book states on a proportional year axis'});
+        const extLabels = [];
+        m.edges.forEach(function (edge) {
+          [['from',edge.fromOutside,edge.fromPoint,edge.fromStage,edge.fromKey],['to',edge.toOutside,edge.toPoint,edge.toStage,edge.toKey]].forEach(function (end) {
+            if (!end[1]) return;
+            const point = end[2], st = end[3], left = point.x + 240 > m.width;
+            const year = st.start_year === null ? 'undated' : st.start_year === st.end_year ? String(st.start_year) : st.start_year + '–' + st.end_year;
+            const words = (end[0] === 'from' ? 'From ' : 'To ') + end[4] + ' · ' + year + ' · outside this view';
+            const spotKey = words + Math.round(point.x) + ' ' + Math.round(point.y);
+            if (outside.has(spotKey)) return;
+            outside.add(spotKey);
+            const wide = Math.ceil(words.length * 7.2 + 12), h = 16;
+            const places = [];
+            for (let row = 0; row < 10; row += 1) {
+              [-1, 1].forEach(function (way) {
+                const rawX = left ? point.x - 10 - wide : point.x + 10;
+                places.push({ x: Math.max(minX, Math.min(maxX - wide, rawX)), y: point.y + (way < 0 ? -24 - row * 18 : 10 + row * 18) });
+              });
+            }
+            const at = room.find(places, wide, h);
+            if (at) extLabels.push({ edgeId: edge.id, endKind: end[0], words: words, x: at.x, y: at.y, wide: wide, left: left });
+          });
+        });
+
+        const svgHeight = Math.max(m.height, Math.ceil(room.maxY() + 18));
+        const drawing=svg('svg',{viewBox:'0 0 '+m.width+' '+svgHeight,width:m.width,height:svgHeight,'class':'stage-timeline',role:'group','aria-label':'Book states on a proportional year axis'});
         const defs=svg('defs',{});
         const marker=svg('marker',{id:'stage-arrow',viewBox:'0 0 12 12',refX:21,refY:6,markerWidth:12,markerHeight:12,markerUnits:'userSpaceOnUse',orient:'auto'});
         marker.appendChild(svg('path',{d:'M 0 0 L 12 6 L 0 12 z',fill:'#4f4a44'}));
@@ -5446,9 +5760,9 @@
         defs.appendChild(crossMarker);
         drawing.appendChild(defs);
 
-        drawEraBands(drawing, m);
+        drawEraBands(drawing, m, svgHeight);
         m.axis.ticks.forEach(function (tick) {
-          drawing.appendChild(svg('path',{d:'M '+tick.x+' 50 V '+m.height,stroke:'#dfd8cc','stroke-width':1}));
+          drawing.appendChild(svg('path',{d:'M '+tick.x+' 50 V '+svgHeight,stroke:'#dfd8cc','stroke-width':1}));
           const label=svg('text',{x:tick.x,y:34,'text-anchor':'middle','font-size':14,'font-weight':600,fill:'#453f38','class':'svg-tabular'});
           label.textContent=String(tick.year);
           drawing.appendChild(label);
@@ -5470,7 +5784,7 @@
             drawing.appendChild(label);
           });
           const metaY = lane.top + 32 + lane.labelLines.length * 20;
-          const count=svg('text',{x:24,y:metaY,'font-size':12,fill:'#635c54'});
+          const count=svg('text',{x:24,y:metaY,'font-size':12,fill:'#5e5850'});
           const sub = subregionOf(lane.id);
           count.textContent=lane.visibleCount+' state'+(lane.visibleCount===1?'':'s')+(taxonomy && taxByTradition[lane.id] ? ' · '+lRite.label : '');
           drawing.appendChild(count);
@@ -5492,23 +5806,42 @@
             href:'#'+new URLSearchParams(timelinePairs({...current,stage:null,transition:edge.id}).filter(function (p) { return p[1]; })),
             'aria-label':edge.key+' '+M.say(edge.transition.kind)+': '+edge.transition.summary+'; '+edge.style.label
           };
-          const link=svg('a',linkAttrs);
-          link.addEventListener('click',function (event) { event.preventDefault(); select('transition',edge.id); });
+          // Non-tabbable clickable curve group; single keyboard Tab stop lives on keyLink below.
+          const edgeGroup=svg('g',{'class':'stage-edge-group','aria-hidden':'true'});
+          edgeGroup.addEventListener('click',function (event) { event.preventDefault(); select('transition',edge.id); });
           const edgeStroke = edge.crossLane ? '#2c7a51' : '#58524b';
           const edgeMarker = edge.crossLane ? 'url(#stage-arrow-accent)' : 'url(#stage-arrow)';
-          link.appendChild(svg('path',{
+          edgeGroup.appendChild(svg('path',{
             d:edge.path,fill:'none',stroke:edgeStroke,'stroke-width':edge.crossLane ? Math.max(2.2, edge.style.width) : edge.style.width,
             'stroke-dasharray':edge.style.dash,'marker-end':edgeMarker,'data-transition':edge.id,'class':'stage-edge-path'
           }));
+
+          const keyLink=svg('a',{...linkAttrs,'class':'stage-edge-pill'});
+          keyLink.id='timeline-chart-transition-'+edge.id;
+          if (current.transition===edge.id) {
+            keyLink.setAttribute('aria-current','true');
+            edgeGroup.setAttribute('data-hot','true');
+          }
+          keyLink.addEventListener('click',function (event) { event.preventDefault(); select('transition',edge.id); });
+          const setHot = function (hot) {
+            if (hot) {
+              edgeGroup.setAttribute('data-hot','true');
+              keyLink.setAttribute('data-hot','true');
+            } else if (current.transition!==edge.id) {
+              edgeGroup.removeAttribute('data-hot');
+              keyLink.removeAttribute('data-hot');
+            }
+          };
+          edgeGroup.addEventListener('mouseenter',function () { setHot(true); });
+          edgeGroup.addEventListener('mouseleave',function () { setHot(false); });
+          keyLink.addEventListener('mouseenter',function () { setHot(true); });
+          keyLink.addEventListener('mouseleave',function () { setHot(false); });
+          keyLink.addEventListener('focus',function () { setHot(true); });
+          keyLink.addEventListener('blur',function () { setHot(false); });
           const title=svg('title',{});
           title.textContent=edge.key+' · '+edge.transition.summary+' · '+edge.style.label;
-          link.appendChild(title);
-
-          const keyLink=svg('a',linkAttrs);
-          keyLink.id='timeline-chart-transition-'+edge.id;
-          if (current.transition===edge.id) keyLink.setAttribute('aria-current','true');
-          keyLink.addEventListener('click',function (event) { event.preventDefault(); select('transition',edge.id); });
-          const pillW = Math.max(38, Math.ceil(edge.key.length * 7.5 + 10));
+          keyLink.appendChild(title);
+          const pillW = edge.keyLabel.pillW || Math.max(42, Math.ceil(edge.key.length * 7.5 + 12));
           keyLink.appendChild(svg('rect',{
             x:edge.keyLabel.x - pillW / 2,y:edge.keyLabel.y-11,width:pillW,height:16,rx:8,
             fill:edge.crossLane ? '#e7f4ec' : '#fffdf8',stroke:edge.crossLane ? '#2c7a51' : '#cbc2b4','stroke-width':1
@@ -5523,28 +5856,67 @@
 
           [['from',edge.fromOutside,edge.fromPoint,edge.fromStage,edge.fromKey],['to',edge.toOutside,edge.toPoint,edge.toStage,edge.toKey]].forEach(function (end) {
             if (!end[1]) return;
-            const point=end[2],st=end[3],left=point.x+230>m.width;
+            const point=end[2],st=end[3];
             const year=st.start_year===null ? 'undated' : st.start_year===st.end_year ? String(st.start_year) : st.start_year+'–'+st.end_year;
-            const dot=link.appendChild(svg('circle',{cx:point.x,cy:point.y,r:4,fill:'#fffdf8',stroke:'#4f4a44','stroke-width':1.5,'data-continuation':st.id}));
+            const dot=edgeGroup.appendChild(svg('circle',{cx:point.x,cy:point.y,r:4,fill:'#fffdf8',stroke:'#4f4a44','stroke-width':1.5,'data-continuation':st.id}));
             const words=(end[0]==='from' ? 'From ' : 'To ')+end[4]+' · '+year+' · outside this view';
             const note=svg('title',{}); note.textContent=words+': '+st.label;
             dot.appendChild(note);
-            const spot=words+Math.round(point.x)+' '+Math.round(point.y);
-            if (outside.has(spot)) return;
-            outside.add(spot);
-            const wide=words.length*6.3, places=[];
-            for (let row=0; row<9; row+=1) [-1,1].forEach(function (way) {
-              places.push({x:left ? point.x-8-wide : point.x+8,y:point.y+(way<0 ? -21-row*16 : 7+row*16)});
-            });
-            const at=room.find(places,wide,15);
-            if (!at) return; // the open circle and its title still say where the line goes
-            const label=svg('text',{x:left ? at.x+wide : at.x,y:at.y+12,'font-size':11.5,'text-anchor':left ? 'end' : 'start',fill:'#453f38'});
-            label.textContent=words;
-            link.appendChild(label);
+            const placed = extLabels.find(function (item) { return item.edgeId === edge.id && item.endKind === end[0]; });
+            if (placed) {
+              const label=svg('text',{x:placed.x + 2,y:placed.y + 12,'font-size':11.5,'text-anchor':'start',fill:'#453f38','data-continuation-label':'true'});
+              label.textContent=placed.words;
+              edgeGroup.appendChild(label);
+            }
           });
-          drawing.appendChild(link);
+          drawing.appendChild(edgeGroup);
         });
+
+        // Bundled off-window continuation chips (single crisp stub + interactive pill)
+        const bundleStubs = svg('g', {'data-layer': 'continuation-stubs', 'aria-hidden': 'true'});
+        const bundleLayer = svg('g', {'data-layer': 'continuation-bundles'});
+        bundlePlacements.forEach(function (bp) {
+          const b = bp.bundle;
+          const chipAbove = bp.y + bp.h <= b.hubPoint.y - 4;
+          const anchorX = bp.x + bp.w < b.hubPoint.x ? bp.x + bp.w
+            : bp.x > b.hubPoint.x + 16 ? bp.x
+            : Math.max(bp.x + 12, Math.min(bp.x + bp.w - 12, b.hubPoint.x + 8));
+          const anchorY = chipAbove && Math.abs(anchorX - b.hubPoint.x) <= 24 ? bp.y + bp.h : bp.y + bp.h / 2;
+          const ctrlX = Math.min(b.hubPoint.x, anchorX) - (chipAbove ? 8 : 0);
+          const ctrlY = (b.hubPoint.y + anchorY) / 2;
+          bundleStubs.appendChild(svg('path', {
+            d: 'M ' + b.hubPoint.x + ' ' + b.hubPoint.y + ' Q ' + ctrlX + ' ' + ctrlY + ' ' + anchorX + ' ' + anchorY,
+            fill: 'none', stroke: '#635c54', 'stroke-width': 1.35, 'stroke-dasharray': '4 3'
+          }));
+          bundleStubs.appendChild(svg('circle', { cx: anchorX, cy: anchorY, r: 3.2, fill: '#fffdf8', stroke: '#4f4a44', 'stroke-width': 1.3 }));
+          const dirDesc = b.direction === 'in' ? 'incoming' : 'outgoing';
+          const chipLink = svg('a', {
+            href: '#bundle-' + encodeURIComponent(b.id),
+            'class': 'continuation-bundle-link',
+            'data-continuation-bundle': b.id,
+            'aria-label': b.count + ' ' + dirDesc + ' continuations outside this view for ' + b.hubKey + ' ' + b.hubStage.label + '. Activate to inspect all ' + b.count + '.'
+          });
+          chipLink.id = 'timeline-chart-bundle-' + b.id;
+          if (activeBundle && activeBundle.id === b.id) chipLink.setAttribute('aria-current', 'true');
+          chipLink.addEventListener('click', function (ev) { ev.preventDefault(); openBundle(b); });
+          const bTitle = svg('title', {});
+          bTitle.textContent = b.count + ' ' + dirDesc + ' continuations outside this view (' + b.edges.slice(0, 4).map(function (e) { return e.key; }).join(', ') + (b.count > 4 ? '…' : '') + ')';
+          chipLink.appendChild(bTitle);
+          chipLink.appendChild(svg('rect', {
+            x: bp.x, y: bp.y, width: bp.w, height: bp.h, rx: 10,
+            fill: '#f6f3ec', stroke: '#7c7469', 'stroke-width': 1.15, 'stroke-dasharray': '3 2'
+          }));
+          const bTxt = svg('text', {
+            x: bp.x + bp.w / 2, y: bp.y + 13.5, 'text-anchor': 'middle',
+            'font-size': 11, 'font-weight': 600, fill: '#3a352f', 'class': 'svg-tabular'
+          });
+          bTxt.textContent = b.label;
+          chipLink.appendChild(bTxt);
+          bundleLayer.appendChild(chipLink);
+        });
+        drawing.appendChild(bundleStubs);
         drawing.appendChild(transitionKeys);
+        drawing.appendChild(bundleLayer);
 
         m.lanes.forEach(function (lane) {
           const lRite = riteOf(lane.id);
@@ -5632,7 +6004,7 @@
               ty += node.leading;
             });
             if (node.clippedNote) {
-              const clipEl = svg('text',{x:node.labelX+3,y:ty,'font-size':11,'font-style':'italic',fill:'#6a635a'});
+              const clipEl = svg('text',{x:node.labelX+3,y:ty,'font-size':11,'font-style':'italic',fill:'#5e5850'});
               clipEl.textContent = node.clippedNote;
               link.appendChild(clipEl);
               ty += 15;
@@ -5649,16 +6021,106 @@
       }
 
       function renderAtlasSVG(m) {
-        const drawing=svg('svg',{viewBox:'0 0 '+m.width+' '+m.height,width:m.width,height:m.height,'class':'stage-timeline atlas-timeline',role:'group','aria-label':'Multi-rite historical atlas on a proportional year axis'});
+        const minX = m.axis.x0 + 4, maxX = m.width - 8, minY = 74;
+        const room = placer(minX, maxX, minY);
+        room.take(0, 0, m.width, 72);
+        room.take(0, 0, m.axis.x0, m.height);
+        const nodeBand = new Map();
+        const bandById = new Map();
+        m.bands.forEach(function (band) {
+          bandById.set(band.id, band);
+          (band.nodes || []).forEach(function (node) {
+            nodeBand.set(node.id, band.id);
+            room.take(node.x - 9, node.y - 9, 18, 18);
+          });
+        });
+        // In unfiltered macro Atlas (>24 cross-tradition edges), bundle edges
+        // sharing the same (fromBand, toBand) pair into one clean macro bridge
+        // + interactive count chip so the diagram stays crisp and compact.
+        const macroBundleMode = m.edges.length > 24;
+        let drawnEdges = m.edges;
+        const atlasBundles = [];
+        if (macroBundleMode) {
+          const pairBuckets = new Map();
+          drawnEdges = [];
+          m.edges.forEach(function (edge) {
+            if (current.transition && edge.id === current.transition) {
+              drawnEdges.push(edge);
+              return;
+            }
+            const fb = nodeBand.get(edge.from) || 'a';
+            const tb = nodeBand.get(edge.to) || 'b';
+            const bKey = fb + '|' + tb;
+            if (!pairBuckets.has(bKey)) pairBuckets.set(bKey, { fb: fb, tb: tb, edges: [] });
+            pairBuckets.get(bKey).edges.push(edge);
+          });
+          pairBuckets.forEach(function (bucket) {
+            if (bucket.edges.length === 1) {
+              drawnEdges.push(bucket.edges[0]);
+              return;
+            }
+            const sorted = bucket.edges.slice().sort(function (a, b) {
+              return (a.fromPoint.x + a.toPoint.x) - (b.fromPoint.x + b.toPoint.x);
+            });
+            const rep = sorted[Math.floor(sorted.length / 2)];
+            const fromB = bandById.get(bucket.fb), toB = bandById.get(bucket.tb);
+            const hubStage = rep.fromStage;
+            const bundleItems = sorted.map(function (e) {
+              return {
+                id: e.id, key: e.key, transition: e.transition,
+                fromStage: e.fromStage, toStage: e.toStage,
+                otherStage: e.toStage, otherKey: m.stageKeys[e.to] || e.to,
+                style: e.style
+              };
+            });
+            atlasBundles.push({
+              id: 'atlas-' + bucket.fb + '-to-' + bucket.tb,
+              hubId: rep.from,
+              hubKey: (fromB ? fromB.label : bucket.fb) + ' → ' + (toB ? toB.label : bucket.tb),
+              hubStage: { label: (fromB ? fromB.label : bucket.fb) + ' → ' + (toB ? toB.label : bucket.tb), date_label: m.start + '–' + m.end },
+              direction: 'out',
+              path: rep.path,
+              keyLabel: { x: rep.keyLabel.x, y: rep.keyLabel.y },
+              edges: bundleItems,
+              count: bundleItems.length,
+              label: '+' + bundleItems.length + ' links'
+            });
+          });
+        }
+        const placeAtlasPill = function (at, pillW, pillH) {
+          const halfW = pillW / 2;
+          const places = [{ x: Math.max(minX, Math.min(maxX - pillW, at.x - halfW)), y: at.y - pillH / 2 }];
+          for (let far = 1; far <= 12; far += 1) {
+            for (let turn = 0; turn < 12; turn += 1) {
+              places.push({
+                x: Math.max(minX, Math.min(maxX - pillW, at.x - halfW + Math.cos(turn * Math.PI / 6) * far * 26)),
+                y: at.y - pillH / 2 + Math.sin(turn * Math.PI / 6) * far * 20
+              });
+            }
+          }
+          return room.findOrExpand(places, pillW, pillH, at.x - halfW);
+        };
+        drawnEdges.forEach(function (edge) {
+          const pillW = Math.max(42, Math.ceil(edge.key.length * 7.5 + 12));
+          const spot = placeAtlasPill(edge.keyLabel, pillW, 18);
+          edge.keyLabel = { x: spot.x + pillW / 2, y: spot.y + 10, pillW: pillW };
+        });
+        const atlasBundlePlacements = atlasBundles.map(function (b) {
+          const pillW = Math.max(58, Math.ceil(b.label.length * 6.8 + 14));
+          const spot = placeAtlasPill(b.keyLabel, pillW, 18);
+          return { bundle: b, x: spot.x, y: spot.y, w: pillW, h: 18 };
+        });
+        const svgHeight = Math.max(m.height, Math.ceil(room.maxY() + 18));
+        const drawing=svg('svg',{viewBox:'0 0 '+m.width+' '+svgHeight,width:m.width,height:svgHeight,'class':'stage-timeline atlas-timeline',role:'group','aria-label':'Multi-rite historical atlas on a proportional year axis'});
         const defs=svg('defs',{});
         const marker=svg('marker',{id:'stage-arrow',viewBox:'0 0 12 12',refX:18,refY:6,markerWidth:10,markerHeight:10,markerUnits:'userSpaceOnUse',orient:'auto'});
         marker.appendChild(svg('path',{d:'M 0 0 L 12 6 L 0 12 z',fill:'#4f4a44'}));
         defs.appendChild(marker);
         drawing.appendChild(defs);
 
-        drawEraBands(drawing, m);
+        drawEraBands(drawing, m, svgHeight);
         m.axis.ticks.forEach(function (tick) {
-          drawing.appendChild(svg('path',{d:'M '+tick.x+' 50 V '+m.height,stroke:'#dfd8cc','stroke-width':1}));
+          drawing.appendChild(svg('path',{d:'M '+tick.x+' 50 V '+svgHeight,stroke:'#dfd8cc','stroke-width':1}));
           const label=svg('text',{x:tick.x,y:34,'text-anchor':'middle','font-size':14,'font-weight':600,fill:'#453f38','class':'svg-tabular'});
           label.textContent=String(tick.year);
           drawing.appendChild(label);
@@ -5715,7 +6177,7 @@
             const fTitle = svg('title',{}); fTitle.textContent = 'Focus ' + band.label + ' in Chronicle';
             focusLink.appendChild(fTitle);
             focusLink.appendChild(title);
-            const meta = svg('text',{x:32,y:band.top+37,'font-size':11,fill:'#6c655c'});
+            const meta = svg('text',{x:32,y:band.top+37,'font-size':11,fill:'#5e5850'});
             meta.textContent = (band.subregion ? band.subregion.slice(0, 24) + ' · ' : '') + band.stageCount + ' st' + (band.textCount ? ' · TEXT' : '');
             focusLink.appendChild(meta);
             drawing.appendChild(focusLink);
@@ -5723,50 +6185,85 @@
           }
         });
 
-        // Explicit cross-tradition / cross-band transition arcs (paths first, then dots, then quiet key pills so dots stay unobstructed)
+        // Explicit cross-tradition / cross-band transition arcs (clickable non-tabbable paths first, then dots, then single-tab-stop key pills)
         const transitionKeys = svg('g', {'data-layer': 'transition-keys'});
-        m.edges.forEach(function (edge) {
+        const atlasBundleLayer = svg('g', {'data-layer': 'continuation-bundles'});
+        atlasBundlePlacements.forEach(function (bp) {
+          const b = bp.bundle;
+          const bGroup = svg('g', { 'class': 'atlas-edge-group', 'aria-hidden': 'true' });
+          bGroup.addEventListener('click', function (ev) { ev.preventDefault(); openBundle(b); });
+          bGroup.appendChild(svg('path', {
+            d: b.path, fill: 'none', stroke: '#2c7a51', 'stroke-width': 2.2,
+            'marker-end': 'url(#stage-arrow)', 'class': 'atlas-edge-path'
+          }));
+          drawing.appendChild(bGroup);
+          const chip = svg('a', {
+            href: '#bundle-' + encodeURIComponent(b.id),
+            'class': 'continuation-bundle-link',
+            'data-continuation-bundle': b.id,
+            'aria-label': b.hubKey + ': ' + b.count + ' recorded cross-tradition transitions. Activate to inspect.'
+          });
+          chip.id = 'timeline-chart-bundle-' + b.id;
+          chip.addEventListener('click', function (ev) { ev.preventDefault(); openBundle(b); });
+          const bTitle = svg('title', {});
+          bTitle.textContent = b.hubKey + ' (' + b.count + ' transitions)';
+          chip.appendChild(bTitle);
+          chip.appendChild(svg('rect', {
+            x: bp.x, y: bp.y, width: bp.w, height: bp.h, rx: 9,
+            fill: '#eef6f1', stroke: '#2c7a51', 'stroke-width': 1.1
+          }));
+          const txt = svg('text', {
+            x: bp.x + bp.w / 2, y: bp.y + 12.5, 'text-anchor': 'middle',
+            'font-size': 11, 'font-weight': 700, fill: '#1d5739', 'class': 'svg-tabular'
+          });
+          txt.textContent = b.label;
+          chip.appendChild(txt);
+          atlasBundleLayer.appendChild(chip);
+        });
+        drawnEdges.forEach(function (edge) {
           const linkAttrs = {
             href:'#'+new URLSearchParams(timelinePairs({...current,stage:null,transition:edge.id}).filter(function (p) { return p[1]; })),
             'aria-label':edge.key+' '+M.say(edge.transition.kind)+': '+edge.transition.summary+'; '+edge.style.label
           };
-          const link = svg('a', { ...linkAttrs, 'class': 'atlas-edge-link' });
-          link.addEventListener('click', function (ev) { ev.preventDefault(); select('transition', edge.id); });
-          link.appendChild(svg('path',{
+          const edgeGroup = svg('g', { 'class': 'atlas-edge-group', 'aria-hidden': 'true' });
+          edgeGroup.addEventListener('click', function (ev) { ev.preventDefault(); select('transition', edge.id); });
+          edgeGroup.appendChild(svg('path',{
             d:edge.path,fill:'none',stroke:edge.crossTradition ? '#2c7a51' : '#58524b',
             'stroke-width':edge.crossTradition ? 1.8 : 1.4,'stroke-dasharray':edge.style.dash,
             'marker-end':'url(#stage-arrow)','data-transition':edge.id,'class':'atlas-edge-path'
           }));
-          const title = svg('title', {});
-          title.textContent = edge.key + ' · ' + edge.transition.summary + ' · ' + edge.style.label;
-          link.appendChild(title);
           const keyLink = svg('a', { ...linkAttrs, 'class': 'atlas-key-link' });
           keyLink.id = 'timeline-chart-transition-' + edge.id;
           if (current.transition === edge.id) {
-            link.setAttribute('data-hot', 'true');
+            edgeGroup.setAttribute('data-hot', 'true');
             keyLink.setAttribute('aria-current', 'true');
           }
           keyLink.addEventListener('click', function (ev) { ev.preventDefault(); select('transition', edge.id); });
           const setHot = function (hot) {
             if (hot) {
-              link.setAttribute('data-hot', 'true');
+              edgeGroup.setAttribute('data-hot', 'true');
               keyLink.setAttribute('data-hot', 'true');
             } else if (current.transition !== edge.id) {
-              link.removeAttribute('data-hot');
+              edgeGroup.removeAttribute('data-hot');
               keyLink.removeAttribute('data-hot');
             }
           };
-          link.addEventListener('mouseenter', function () { setHot(true); });
-          link.addEventListener('mouseleave', function () { setHot(false); });
+          edgeGroup.addEventListener('mouseenter', function () { setHot(true); });
+          edgeGroup.addEventListener('mouseleave', function () { setHot(false); });
           keyLink.addEventListener('mouseenter', function () { setHot(true); });
           keyLink.addEventListener('mouseleave', function () { setHot(false); });
-          const pillW = Math.max(38, Math.ceil(edge.key.length * 7.5 + 10));
+          keyLink.addEventListener('focus', function () { setHot(true); });
+          keyLink.addEventListener('blur', function () { setHot(false); });
+          const title = svg('title', {});
+          title.textContent = edge.key + ' · ' + edge.transition.summary + ' · ' + edge.style.label;
+          keyLink.appendChild(title);
+          const pillW = edge.keyLabel.pillW || Math.max(42, Math.ceil(edge.key.length * 7.5 + 12));
           keyLink.appendChild(svg('rect',{x:edge.keyLabel.x - pillW / 2,y:edge.keyLabel.y-10,width:pillW,height:16,rx:8,fill:'#fffdf8',stroke:'#2c7a51','stroke-width':0.9}));
           const kText = svg('text',{x:edge.keyLabel.x,y:edge.keyLabel.y+2,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#1d5739','data-transition-key':edge.id,'class':'svg-tabular'});
           kText.textContent = edge.key;
           keyLink.appendChild(kText);
           transitionKeys.appendChild(keyLink);
-          drawing.appendChild(link);
+          drawing.appendChild(edgeGroup);
         });
 
         // Plot compact milestone dots across all bands
@@ -5808,6 +6305,7 @@
           });
         });
         drawing.appendChild(transitionKeys);
+        drawing.appendChild(atlasBundleLayer);
         chart.appendChild(drawing);
       }
 
@@ -5957,6 +6455,7 @@
       }
 
       function update(state, replace) {
+        activeBundle = null;
         current = state;
         if (replace && typeof T.replaceHash === 'function') T.replaceHash(timelinePairs(state));
         else T.writeHash(timelinePairs(state));
@@ -5989,8 +6488,10 @@
         if (current.events && byStage.has(current.stage) && M.isChurchEvent(byStage.get(current.stage))) current.events = '';
         if (eventControl) eventControl.checked = !current.events;
         if (moreSummary) {
-          const activeOpts = (current.leads ? 1 : 0) + (current.text ? 1 : 0) + (current.events ? 1 : 0);
-          moreSummary.textContent = activeOpts ? 'Filters (' + activeOpts + ')' : 'Filters';
+          const activeOpts = (current.rite ? 1 : 0) + (current.region ? 1 : 0) + (current.subregion ? 1 : 0) +
+            ((current.q && current.q.trim()) ? 1 : 0) + (current.leads ? 1 : 0) + (current.text ? 1 : 0) +
+            (current.events ? 1 : 0) + ((current.pin && current.pin.length) ? 1 : 0);
+          moreSummary.textContent = activeOpts ? 'Filters & compare (' + activeOpts + ')' : 'Filters & compare';
         }
 
         if (!current.tradition) {
@@ -6052,7 +6553,7 @@
         }
         const isFiltered = isDiscoveryFiltered(current);
         const scopedTradIds = scopeTraditionIds(current);
-        const options = { start: current.start, end: current.end, includeProvisional: current.leads, hideChurchEvents: current.events === '0', width: 1320 };
+        const options = { start: current.start, end: current.end, includeProvisional: current.leads, hideChurchEvents: current.events === '0', width: 1320, selectedTransitionId: current.transition || null };
         if (current.pin.length) options.traditions = current.pin;
         else if (current.tradition !== 'all') options.tradition = current.tradition;
         else if (isFiltered) options.traditions = matchingTraditions(current).map(function (t) { return t.id; });
@@ -6298,13 +6799,35 @@
   const overviewScope = document.getElementById('map-overview-link');
   if (overviewScope) overviewScope.href = historyURL('overview');
   if (overviewNav) overviewNav.href = historyURL('overview');
-  const allViewLinks = [changesNav, booksNav, churchesNav, connectionsNav, timelineNav, mapLink, overviewNav, catalogueNav];
+  const studyBar = document.getElementById('history-study-bar');
+  const studyTimelineNav = document.getElementById('history-study-timeline-link');
+  const studyOverviewNav = document.getElementById('history-study-overview-link');
+  const studyCatalogueNav = document.getElementById('history-study-catalogue-link');
+  const studyMapNav = document.getElementById('history-study-map-link');
+  if (studyTimelineNav) studyTimelineNav.href = historyURL('timeline');
+  if (studyOverviewNav) studyOverviewNav.href = historyURL('overview');
+  if (studyCatalogueNav) studyCatalogueNav.href = historyURL('catalogue');
+  if (studyMapNav) studyMapNav.href = historyURL('map');
+  const studyPairs = [
+    [timelineNav, studyTimelineNav],
+    [overviewNav, studyOverviewNav],
+    [catalogueNav, studyCatalogueNav],
+    [mapLink, studyMapNav]
+  ];
+  const allViewLinks = [
+    changesNav, booksNav, churchesNav, connectionsNav,
+    timelineNav, mapLink, overviewNav, catalogueNav,
+    studyTimelineNav, studyOverviewNav, studyCatalogueNav, studyMapNav
+  ];
   const markCurrentNav = function (active) {
+    const studyMatch = studyPairs.find(function (pair) { return pair[0] && pair[0] === active; });
+    const studyPeer = studyMatch ? studyMatch[1] : null;
     allViewLinks.forEach(function (node) {
       if (!node) return;
-      if (node === active) node.setAttribute('aria-current', 'page');
+      if (node === active || (studyPeer && node === studyPeer)) node.setAttribute('aria-current', 'page');
       else node.removeAttribute('aria-current');
     });
+    if (studyBar) studyBar.hidden = !studyMatch;
   };
   markCurrentNav(null);
   if (requestedView && !KNOWN_VIEWS.has(requestedView)) {

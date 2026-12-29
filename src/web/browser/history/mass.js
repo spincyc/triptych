@@ -383,13 +383,38 @@ window.MassPages = (function () {
     return name + '. ' + body + tail;
   }
 
-  let tip = null;
-  function hideTip() { if (tip) tip.remove(); tip = null; }
+  let tip = null, tipOwner = null, tipTimer = null, tipHovered = false, tipEscBound = false;
+  function clearTipTimer() { if (tipTimer) { clearTimeout(tipTimer); tipTimer = null; } }
+  function hideTip() {
+    clearTipTimer();
+    tipHovered = false;
+    tipOwner = null;
+    if (tip) tip.remove();
+    tip = null;
+  }
+  function scheduleHideTip() {
+    clearTipTimer();
+    if (typeof setTimeout !== 'function') { hideTip(); return; }
+    tipTimer = setTimeout(function () {
+      tipTimer = null;
+      if (tipHovered) return;
+      if (tipOwner && document.activeElement === tipOwner) return;
+      hideTip();
+    }, 140);
+  }
   function showTip(node, text) {
+    clearTipTimer();
+    if (tip && tipOwner === node && tip.textContent === text) return;
     hideTip();
     if (!text) return;
+    tipOwner = node;
     const box = node.getBoundingClientRect();
-    tip = E('div', { class: 'mass-tip', 'aria-hidden': 'true' }, text);
+    tip = E('div', {
+      class: 'mass-tip',
+      role: 'tooltip',
+      onmouseenter: function () { tipHovered = true; clearTipTimer(); },
+      onmouseleave: function () { tipHovered = false; scheduleHideTip(); }
+    }, text);
     document.body.append(tip);
     const left = Math.max(8, Math.min(window.innerWidth - tip.offsetWidth - 8, box.left + box.width / 2 - tip.offsetWidth / 2));
     const above = box.top - tip.offsetHeight - 6;
@@ -640,8 +665,8 @@ window.MassPages = (function () {
       const head = E('thead', {},
         E('tr', { class: 'mass-groups' }, E('td', { colspan: 2 }), groups.map(function (one) { return E('th', { colspan: one[1], scope: 'colgroup' }, E('span', {}, divided(one[0]))); })),
         E('tr', { class: 'mass-parts' }, E('td', { colspan: 2 }), use.parts.map(function (one) {
-          return E('th', { scope: 'col' }, E('button', { type: 'button', tabindex: -1, 'aria-pressed': String(one.id === part), title: one.original || null,
-            onclick: function () { focus = 'part'; move({ part: one.id === part ? '' : one.id, at: '', events: '' }, true); } }, E('span', {}, one.name)), E('span', { class: 'mass-print', 'aria-hidden': 'true' }, one.name));
+          return E('th', { scope: 'col' }, E('button', { type: 'button', 'aria-pressed': String(one.id === part), 'data-k': 'part-col:' + one.id, title: one.original || null,
+            onclick: function () { focus = 'part-col:' + one.id; move({ part: one.id === part ? '' : one.id, at: '', events: '' }, true); } }, E('span', {}, one.name)), E('span', { class: 'mass-print', 'aria-hidden': 'true' }, one.name));
         })));
       const body = E('tbody', {});
       const labels = new Map(index.states.map(function (one) { return [one.id, one.label]; }));
@@ -671,7 +696,11 @@ window.MassPages = (function () {
             cell.append(E('button', {
               type: 'button', class: states.length > 2 ? 'is-many' : null, 'aria-pressed': String(on), tabindex: on ? 0 : -1, 'data-k': event.id + '.' + one.id,
               'aria-label': event.when + ', ' + one.name + '. ' + say, onclick: function () { pick(event.id + '.' + one.id); },
-              onmouseenter: function (moved) { showTip(moved.currentTarget, tipText(one.name, held)); }, onmouseleave: hideTip, onblur: hideTip
+              onmouseenter: function (moved) { showTip(moved.currentTarget, tipText(one.name, held)); },
+              onmouseleave: scheduleHideTip,
+              onfocus: function (focused) { showTip(focused.currentTarget, tipText(one.name, held)); },
+              onfocusin: function (focused) { showTip(focused.currentTarget, tipText(one.name, held)); },
+              onblur: function (blurred) { if (!tipHovered && tipOwner === blurred.currentTarget) hideTip(); else scheduleHideTip(); }
             }, states.map(mark)));
             return cell;
           }));
@@ -1471,6 +1500,12 @@ window.MassPages = (function () {
         if (now !== width) { width = now; host.dataset.width = now; redraw(latest); }
       });
       window.addEventListener('scroll', hideTip, { passive: true });
+      if (!tipEscBound) {
+        tipEscBound = true;
+        const onEsc = function (event) { if (event.key === 'Escape' && tip) hideTip(); };
+        if (typeof document.addEventListener === 'function') document.addEventListener('keydown', onEsc);
+        else if (typeof window.addEventListener === 'function') window.addEventListener('keydown', onEsc);
+      }
     } catch (error) { failed(error); }
     return true;
   }
