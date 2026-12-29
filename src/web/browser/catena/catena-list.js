@@ -419,7 +419,8 @@
           if (!box.isConnected) return;
           if (name) {
             box.children[0].textContent = 'Nothing here by ' + name + ' on ' + where + '. Others wrote ' + P.many(picked.spoken.length, 'passage') + '.';
-            document.querySelector('.author-field option:checked').textContent = name + ' (none here)';
+            const chosen = chooser && chooser.options[chooser.selectedIndex];
+            if (chosen) chosen.textContent = name + ' (none here)';
           }
           if (!places.length) return;
           const line = T.el('p', 'elsewhere', 'The nearest chapters with ' + (name || 'this author') + ': ');

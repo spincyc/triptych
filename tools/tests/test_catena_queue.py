@@ -1,5 +1,7 @@
 """Acquisition identity is distinct from a holding, and a receipt from a fragment."""
+import ast
 import hashlib
+import inspect
 import json
 import sys
 import tempfile
@@ -363,3 +365,82 @@ class TestExpression(unittest.TestCase):
         self.library["editions"]["edition.a"]["work_id"] = "work.another"
         with self.assertRaisesRegex(ValueError, "unknown or foreign"):
             self.evaluate()
+
+
+class TestQueueActions(unittest.TestCase):
+    def test_every_action_branch_exists_in_priorities(self):
+        tree = ast.parse(inspect.getsource(queue.action))
+        returned = {
+            node.value.value
+            for node in ast.walk(tree)
+            if isinstance(node, ast.Return)
+            and isinstance(node.value, ast.Constant)
+            and isinstance(node.value.value, str)
+        }
+        self.assertGreaterEqual(len(returned), 13)
+        self.assertEqual(returned - set(queue.PRIORITIES), set())
+
+    def test_action_returns_review_constituent_attributions_for_attribution_held_work(self):
+        base = {
+            "scope": "eligible", "expressions": [], "work_id": None,
+            "artifact_storage": {}, "segment_count": 0, "registered_passages": 0,
+            "holding_candidates": {}, "books": {}, "containers": [],
+        }
+        held_row = {
+            **base,
+            "expressions": [{"pending": [], "units": ["1"], "gaps": {}, "role": "english-translation",
+                             "attribution_held": {"1": ["passage.a.1"]}}],
+        }
+        result = queue.action(held_row)
+        self.assertEqual(result, "review-constituent-attributions")
+        self.assertIn(result, queue.PRIORITIES)
+
+    def test_report_sorts_eligible_attribution_held_work_without_crashing(self):
+        works = {
+            "work.a": {"responsible": "Author A", "title": "Anthology", "work_type": "patristic-catena", "path": "w.toml"},
+            "work.b": {"responsible": "Author B", "title": "Homilies", "work_type": "patristic-commentary", "path": "w2.toml"},
+        }
+        library = {
+            "works": works,
+            "editions": {"edition.a": {"work_id": "work.a", "language": "en", "path": "e.toml", "passages": 1}},
+            "artifacts": {}, "segments": {},
+        }
+        holdings = unittest.mock.Mock(library=library, containers=[])
+        holdings.library_works.return_value = {}
+        scope = unittest.mock.Mock(errors=[])
+        scope.work_decision.return_value = {"status": "eligible"}
+        scope.author_decision.return_value = {"status": "eligible"}
+        yaml_payloads = {
+            "work-aliases.yaml": {"review": {"same_authors": [], "canonical_work_ids": [], "ambiguous_titles": []}, "groups": []},
+            "passage-commentary-index.yaml": {"passages": []},
+            "genesis-work-aliases.yaml": {"groups": []},
+            "septuagint-book-witnesses.yaml": {"books": {}, "witnesses": {}},
+            "book-commentary-audit.yaml": {"books": []},
+            "genesis-availability-survey.yaml": {"works": []},
+            "passage-reviews.yaml": {"reviews": []},
+        }
+        expression = {
+            "work_id": "work.a", "edition_id": "edition.a", "role": "english-translation",
+            "units": ["1"], "pending": [], "gaps": {}, "attribution_held": {"1": ["passage.a.1"]},
+            "state": "all-source-units-reviewed-with-attribution-holds",
+        }
+        with (
+            patch.object(queue._canon, "books", return_value=[{"token": "Gen", "name": "Genesis", "testament": "old", "last_chapter": 1}]),
+            patch.object(queue._containment, "Holdings", return_value=holdings),
+            patch.object(queue._catena_scope, "Scope", return_value=scope),
+            patch.object(queue._catena, "_load_yaml", side_effect=lambda p: yaml_payloads.get(Path(p).name, {"reviews": []})),
+            patch.object(queue._catena, "load_edges", return_value={"fragments": []}),
+            patch.object(queue._catena, "load_absences", return_value={"absences": [], "also_found": []}),
+            patch.object(queue._coverage, "extents", return_value={}),
+            patch.object(queue._septuagint, "Catalogue", return_value=unittest.mock.Mock(native_reviews_by_passage=lambda: {})),
+            patch.object(queue._catena_notes, "load", return_value=unittest.mock.Mock(withdrawn={})),
+            patch.object(queue, "catalogue_leads", return_value=[]),
+            patch.object(queue, "read_toml", return_value={"schema": 1, "expressions": [{"work_id": "work.a", "edition_id": "edition.a"}]}),
+            patch.object(queue, "expression_progress", return_value=expression),
+            patch.object(queue._catena_audit, "book_coverage", return_value=(None, {"0": 1})),
+        ):
+            payload = queue.report(Path("."))
+        by_key = {row["key"]: row for row in payload["works"]}
+        self.assertEqual(by_key["work.a"]["next_action"], "review-constituent-attributions")
+        self.assertEqual(by_key["work.b"]["next_action"], "locate-complete-edition")
+        self.assertEqual([row["key"] for row in payload["works"]], ["work.a", "work.b"])

@@ -274,7 +274,7 @@
     switcher.setAttribute('role', 'group');
     switcher.setAttribute('aria-label', 'Language of this passage');
     for (const one of choices) {
-      one.button = button(one.label, 'version-choice', () => { page.prefer = one.key; show(one); });
+      one.button = button(one.label, 'version-choice', () => { bibtex.hidden = true; page.prefer = one.key; show(one); });
       switcher.appendChild(one.button);
     }
     const standing = versions.map((v) => v.row.standing_note).find(Boolean);
@@ -292,7 +292,7 @@
 
     const where = P.placeName(page.store.book(page.state.book), page.state.chapter, '').replace(/ \d+$/, ' ') +
       P.herePlaces(passage, page.state.chapter).join(', ');
-    const shown = () => current.versions[current.key === 'both' ? current.versions.length - 1 : 0];
+    const shown = () => (current.key === 'both' ? english[0] : current.versions[0]);
     // A version that covers part of several passages does not say which of them is meant.
     const idOf = (version) => (version.partial ? '' : version.row.id) || passage.id;
     const address = (version) => page.link({ at: idOf(version) });
@@ -304,12 +304,13 @@
     const citation = (version) => P.citation(passage, version.row, where, address(version), new Date().toISOString().slice(0, 10));
     /** Each version shown, followed by its own citation: two translators are never credited as one. */
     const copyText = () => {
+      bibtex.hidden = true;
       const standing = current.versions.filter((v) => entry(v).ready), left = current.versions.length - standing.length;
       if (!standing.length) { cited.hidden = false; copy.tell('There are no words here to copy yet.'); return null; }
       return reveal(standing.map((v) => entry(v).text.textContent.trim() + '\n\n' + citation(v).text).join('\n\n'),
         'Text copied, with its source.' + (left ? ' ' + P.many(left, 'version') + ' not loaded, and left out.' : ''));
     };
-    share.appendChild(button('Link', 'text-button', () => reveal(address(shown()), 'Link copied.')));
+    share.appendChild(button('Link', 'text-button', () => { bibtex.hidden = true; return reveal(address(shown()), 'Link copied.'); }));
     share.appendChild(button('Cite', 'text-button', () => reveal(citation(shown()).text, 'Citation copied.').then(() => { bibtex.hidden = false; })));
     share.appendChild(button('Copy text', 'text-button', copyText));
     const bibtex = button('Copy as BibTeX', 'link-button', () => copy(citation(shown()).bibtex, 'BibTeX copied.'));

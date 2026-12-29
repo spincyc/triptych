@@ -96,10 +96,12 @@
   function parse(said) {
     const text = String(said || '').normalize('NFC').replace(/\s+/g, ' ').trim();
     const clauses = [];
+    let at = 0;
     for (const [whole, quoted] of text.matchAll(/["“”„«»]([^"“”„«»]*)(?:["“”„«»]|$)|[^\s"“”„«»]+/g)) {
       const words = wordsOf(quoted === undefined ? whole : quoted).map((one) => one[2]).filter(Boolean);
       if (!words.length) continue;
-      const clause = { phrase: quoted !== undefined || words.length > 1, words, said: (quoted === undefined ? whole : quoted).trim() };
+      const clause = { phrase: quoted !== undefined || words.length > 1, words, said: (quoted === undefined ? whole : quoted).trim(), at };
+      at += words.length;
       if (!clauses.some((one) => one.phrase === clause.phrase && one.words.join(' ') === words.join(' '))) clauses.push(clause);
     }
     return { text, clauses };
@@ -444,9 +446,8 @@
 
     /** The query's own words side by side, the unfiled ones between them passed over. */
     function inOrder(query, live, starts) {
-      const parts = [];
-      query.clauses.forEach((clause, offset) => { if (live.includes(clause)) parts.push({ offset: offset - query.clauses.indexOf(live[0]), places: clause.list.places }); });
-      return runs(parts, starts);
+      const first = live[0].at;
+      return runs(live.map((clause) => ({ offset: clause.at - first, places: clause.list.places })), starts);
     }
 
     /** Near spellings of a word nobody uses, from the file it would have been in. */

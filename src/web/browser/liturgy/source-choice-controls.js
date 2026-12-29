@@ -2216,29 +2216,52 @@
     function visitCitations(properName, citations) {
       (citations || []).forEach(function (citation) {
         if (!citation || citation.unresolved) return;
-        // Catena addresses chapters and verses strictly in Vulgate numbering and recasts internally to `bible`.
-        const vulgateLoci = typeof T.lociFor === 'function' ? T.lociFor(citation, 'vulgate') : null;
-        const picked = T.editionLoci(citation, bible);
-        const loci = (vulgateLoci && vulgateLoci.length) ? vulgateLoci : (picked && picked.loci);
-        if (!loci || !loci.length) return;
+        // Catena addresses chapters and verses strictly in Clementine Vulgate numbering and recasts internally to `bible`.
+        const vulgateLoci = typeof T.lociFor === 'function' ? T.lociFor(citation, 'vulgate', 'clementine-vulgate') : null;
+        const loci = (vulgateLoci && Array.isArray(vulgateLoci.loci) && vulgateLoci.loci.length)
+          ? vulgateLoci.loci : null;
+        if (!loci) return;
         const first = loci[0];
         if (!first || !first.book || !first.chapter) return;
         const sameChapter = loci.filter(function (loc) {
           return loc.book === first.book && loc.chapter === first.chapter;
         });
-        let minVerse = null;
-        let maxVerse = null;
+        const spans = [];
+        let openBound = false;
         sameChapter.forEach(function (loc) {
-          const lo = Number(loc.first != null ? loc.first : loc.start);
-          const hi = Number(loc.last != null ? loc.last : (loc.end != null ? loc.end : lo));
-          if (Number.isInteger(lo) && lo >= 1) {
-            minVerse = minVerse === null ? lo : Math.min(minVerse, lo);
-            const upper = Number.isInteger(hi) && hi >= lo ? hi : lo;
-            maxVerse = maxVerse === null ? upper : Math.max(maxVerse, upper);
+          const rawLo = loc.first != null ? loc.first : loc.start;
+          const rawHi = loc.last != null ? loc.last : loc.end;
+          if (rawLo == null || rawHi == null) {
+            openBound = true;
+            return;
+          }
+          const lo = Number(rawLo);
+          const hi = Number(rawHi);
+          if (Number.isInteger(lo) && lo >= 1 && Number.isInteger(hi) && hi >= lo) {
+            spans.push([lo, hi]);
+          } else {
+            openBound = true;
           }
         });
-        const verses = minVerse === null ? '' : (maxVerse > minVerse ? (minVerse + '-' + maxVerse) : String(minVerse));
-        const displayLoci = (picked && picked.loci && picked.loci.length) ? picked.loci : loci;
+        let verses = '';
+        if (!openBound && spans.length) {
+          spans.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+          const minVerse = spans[0][0];
+          let maxVerse = spans[0][1];
+          let contiguous = true;
+          for (let i = 1; i < spans.length; i += 1) {
+            if (spans[i][0] > maxVerse + 1) {
+              contiguous = false;
+              break;
+            }
+            if (spans[i][1] > maxVerse) maxVerse = spans[i][1];
+          }
+          if (contiguous) {
+            verses = maxVerse > minVerse ? (minVerse + '-' + maxVerse) : String(minVerse);
+          }
+        }
+        const picked = T.editionLoci(citation, bible);
+        const displayLoci = (picked && Array.isArray(picked.loci) && picked.loci.length) ? picked.loci : loci;
         const refText = citation.ref || (T.formatLoci ? T.formatLoci(displayLoci, { book: citation.book || first.book }) : (first.book + ' ' + first.chapter + (verses ? ':' + verses : '')));
         const dedupeKey = [first.book, first.chapter, verses, bible.id].join('|');
         if (seen.has(dedupeKey)) return;

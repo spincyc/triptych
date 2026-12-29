@@ -39,9 +39,10 @@ SCRIPTURAL_TYPES = {
     "patristic-pauline-commentary", "patristic-psalm-commentary",
 }
 PRIORITIES = (
-    "review-native-unit", "enumerate-native-units", "inspect-registered-edition",
-    "inspect-located-witness", "review-identity", "locate-complete-edition",
-    "resolve-recorded-gap", "acquire-original", "locate-english-expression", "review-author-standing",
+    "review-native-unit", "review-constituent-attributions", "enumerate-native-units",
+    "inspect-registered-edition", "inspect-located-witness", "review-identity",
+    "locate-complete-edition", "resolve-recorded-gap", "acquire-original",
+    "locate-english-expression", "review-author-standing",
     "original-verified-english-gap", "all-requested-expressions-verified", "excluded",
 )
 

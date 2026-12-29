@@ -30,7 +30,10 @@
   ]);
   const SHORT_DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const SHORT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  const VULGATE_BIBLES = new Set(['douay-rheims', 'douay-rheims-american-1899', 'clementine-vulgate', 'torres-amat']);
+  const VULGATE_BIBLES = new Set([
+    'douay-rheims', 'douay-rheims-american-1899', 'clementine-vulgate',
+    'catholic-public-domain-version', 'torres-amat'
+  ]);
 
   const BOOK_ALIASES = Object.freeze({
     'gen': 'Gen', 'genesis': 'Gen',
@@ -111,18 +114,13 @@
   function normalizeCatenaVerses(raw) {
     const text = String(raw || '').replace(/[–—]/g, '-').trim();
     if (!text) return '';
-    if (/^\d+(?:-\d+)?$/.test(text)) {
-      const parts = text.split('-').map(Number);
-      if (parts.length === 1 && parts[0] >= 1) return String(parts[0]);
-      if (parts.length === 2 && parts[0] >= 1 && parts[1] >= parts[0]) {
-        return parts[1] === parts[0] ? String(parts[0]) : (parts[0] + '-' + parts[1]);
-      }
-      return '';
-    }
-    const nums = (text.match(/\d+/g) || []).map(Number).filter(function (n) { return Number.isInteger(n) && n >= 1; });
-    if (!nums.length) return '';
-    const lo = Math.min.apply(null, nums);
-    const hi = Math.max.apply(null, nums);
+    // Catena `#verses=` takes only a single verse or single contiguous ascending range.
+    // Cross-chapter spans (`13-53:12`) and non-contiguous verse lists (`34, 37-43`) omit `verses`.
+    const match = /^(\d+)[a-z]*(?:\s*-\s*(\d+)[a-z]*)?$/i.exec(text);
+    if (!match) return '';
+    const lo = Number(match[1]);
+    const hi = match[2] !== undefined ? Number(match[2]) : lo;
+    if (!Number.isInteger(lo) || lo < 1 || !Number.isInteger(hi) || hi < lo) return '';
     return hi > lo ? (lo + '-' + hi) : String(lo);
   }
 
@@ -178,20 +176,33 @@
     return BOOK_ALIASES[key] || null;
   }
 
-  function parseCitationRef(refText, bibleId) {
-    const clean = String(refText || '')
+  function parseCitationRef(refText, bibleId, options) {
+    const raw = String(refText || '');
+    const explicitHebrew = /\(\s*(?:hebrew|hebrea)\b/i.test(raw);
+    const explicitVulgate = /\(\s*(?:vulgate|vulgata)\b/i.test(raw);
+    const clean = raw
       .replace(/Catena\s*↗/g, '')
       .replace(/\(.*?\)/g, '')
       .replace(/·.*$/, '')
       .replace(/[–—]/g, '-')
       .trim();
-    const match = /^((?:[1-4]\s+)?[A-Za-z][A-Za-z.\s]+?)\s+(\d+)(?::(\d+(?:\s*[-,]\s*\d+)*))?/.exec(clean);
+    const match = /^((?:[1-4]\s+)?[A-Za-z][A-Za-z.\s]+?)\s+(\d+)(?::(.*)|(?:\s*-\s*\d+(?::.*)?))?$/.exec(clean);
     if (!match) return null;
     const token = resolveBookToken(match[1], bibleId);
     if (!token) return null;
     const chapter = Number(match[2]);
     if (!Number.isInteger(chapter) || chapter < 1) return null;
-    const verses = match[3] ? normalizeCatenaVerses(match[3]) : '';
+    // DOM fallback has no psalm concordance: refuse Hebrew-numbered or unverified Psalm references.
+    if (token === 'Ps') {
+      if (explicitHebrew) return null;
+      const calendar = options && options.calendar;
+      if (!explicitVulgate && (!VULGATE_BIBLES.has(bibleId) || calendar === 'postconciliar')) return null;
+    }
+    let verses = match[3] ? normalizeCatenaVerses(match[3]) : '';
+    if (token === 'Ps' && (chapter === 115 || chapter === 147) &&
+        bibleId !== 'clementine-vulgate' && bibleId !== 'torres-amat') {
+      verses = '';
+    }
     return { book: token, chapter: chapter, verses: verses, bibleId: bibleId || '' };
   }
 
@@ -291,7 +302,7 @@
         missal: null, bible: null, mass: null, form: null,
         winner: null, season: null, week: null,
         witnesses: null, englishWitnesses: null,
-        commemorations: [], citations: [], missalSourceId: null,
+        commemorations: [], citations: null, missalSourceId: null,
         coverageNotice: (doc.getElementById('coverage-notice') || {}).textContent || ''
       } : null;
     }
@@ -1564,7 +1575,7 @@
 
     function renderInspectorCrossRefs(snap) {
       const state = snap.state;
-      const citations = (snap.citations && snap.citations.length) ? snap.citations : collectDomCitations(state);
+      const citations = Array.isArray(snap.citations) ? snap.citations : collectDomCitations(state);
       if (citations.length) {
         const secCat = makeSection('Scripture in Catena Omnia');
         const ul = doc.createElement('ul');
@@ -1755,12 +1766,14 @@
      * ------------------------------------------------------------------ */
     function collectDomCitations(state) {
       const bibleId = (state && state.bible && state.bible.id) || 'douay-rheims';
+      const calendar = (state && state.edition && state.edition.id) || '';
       const out = [];
       const seen = new Set();
       reading.querySelectorAll('.proper-name > .proper-ref, .citation-ref').forEach(function (node) {
+        if (node.classList && node.classList.contains('citation-ref-recast-only')) return;
         const side = node.closest('.scripture-side');
         const sideBible = (side && side.dataset && side.dataset.bibleEdition) || bibleId;
-        const parsed = parseCitationRef(node.textContent, sideBible);
+        const parsed = parseCitationRef(node.textContent, sideBible, { calendar: calendar });
         if (!parsed) return;
         const key = [parsed.book, parsed.chapter, parsed.verses, parsed.bibleId].join('|');
         if (seen.has(key)) return;

@@ -30,7 +30,7 @@ import _catena_alignment as alignment  # noqa: E402
 
 DOUAY, KJV = "douay-rheims", "king-james-version"
 RV, WEB = "revised-version-1895", "world-english-bible-catholic"
-CPDV, CLEMENTINE = "catholic-public-domain-version", "clementine-vulgate"
+CPDV, CLEMENTINE, TORRES = "catholic-public-domain-version", "clementine-vulgate", "torres-amat"
 SOME = "This edition divides some verses here differently; those verses are not linked to the commentary."
 
 
@@ -213,6 +213,14 @@ class NamedChapterTests(unittest.TestCase):
         chapters = corpus()[1]["Esth"]["chapters"]
         self.assertIn(CPDV, chapters["1"]["refused"])
         self.assertIn(WEB, chapters["16"]["refused"])
+
+    def test_torres_amat_habakkuk_3_collation(self) -> None:
+        hab = self.verses(TORRES, "Hab", 3)
+        self.assertEqual(hab[3, 1], [2])
+        self.assertEqual(hab[3, 2], [2])
+        self.assertEqual([hab[3, n] for n in (3, 4, 5, 6, 7, 19)],
+                         [[3], [4], [5], [5, 6], [7], [19]])
+        self.assertNotIn(1, {verse for carried in hab.values() for verse in carried})
 
 
 class CollationTests(unittest.TestCase):

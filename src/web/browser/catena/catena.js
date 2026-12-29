@@ -77,7 +77,7 @@
   function write(replace, as) {
     const next = as || page.address();
     if (window.location.hash === next && entry && (window.history.state || {}).catena === entry) return;
-    if (!replace) entry = Date.now() + Math.random();
+    if (!replace || !entry) entry = Date.now() + Math.random();
     window.history[replace ? 'replaceState' : 'pushState']({ catena: entry }, '', next);
   }
 
@@ -668,14 +668,14 @@
     return offer('', near.map(complete).concat(read.kind === 'unknown' ? finding(text) : []));
   }
 
-  function refer(text) {
+  function refer(text, arrival) {
     turn += 1;
     const read = interpret(text);
-    if (read.kind === 'exact') return arriveAt(read, read.note);
+    if (read.kind === 'exact') return arriveAt(read, read.note, arrival);
     if (read.kind === 'choice') { offer(read.note || 'Which do you mean?', choices(read)); incipits(read); }
     else if (read.kind === 'range') offer(read.message, []);
     else if (read.kind === 'empty') offer('Type a reference, such as Romans 8:28 or Psalm 22.', []);
-    else if (!read.suggestions.length && !/\d/.test(text)) return find(sought(text));
+    else if (!read.suggestions.length && !/\d/.test(text)) return find(sought(text), arrival);
     else {
       offer('“' + (read.part || read.text) + '” is not a book we recognise. ' + (read.note || (read.suggestions.length ? 'Did you mean one of these?'
         : 'Type a book and chapter, such as Romans 8:28.')), read.suggestions.map(complete).concat(finding(text)));
@@ -685,7 +685,7 @@
     return null;
   }
 
-  async function arriveAt(place, note) {
+  async function arriveAt(place, note, arrival) {
     const book = store.book(place.book), mine = turn += 1;
     let verses = place.verses || '';
     if (place.from || verses) {
@@ -709,7 +709,7 @@
     input.removeAttribute('aria-invalid');
     input.blur();
     const same = shown && place.book === state.book && place.chapter === state.chapter;
-    const done = page.go({ book: place.book, chapter: place.chapter, verses, at: '' });
+    const done = page.go({ book: place.book, chapter: place.chapter, verses, at: '' }, { replace: Boolean(arrival) });
     say(note || '');
     if (same && verses) { toCommentary(); scripture.show(M.parseVerses(verses).first); }
     reference.focus({ preventScroll: true });
@@ -737,10 +737,10 @@
     return searching;
   }
 
-  function find(address) {
-    leave();
+  function find(address, replace) {
+    if (!replace) leave();
     entry = Date.now() + Math.random();
-    window.history.pushState({ catena: entry }, '', address);
+    window.history[replace ? 'replaceState' : 'pushState']({ catena: entry }, '', address);
     return drawSearch(null, true);
   }
 
@@ -768,7 +768,7 @@
       }
       if (entry !== at) return;
       finder = finder || S.view({ root: results, load: T.createPackLoader(32).load, go: (asked) => find(S.address(asked)), announce: T.statusLine,
-        languageName: P.languageName, link: ({ book, chapter, verses = '', at: id = '' }) => page.address({ book, chapter, verses, at: id, only: '', voice: '' }) });
+        languageName: P.languageName, link: ({ book, chapter, verses = '', at: id = '' }) => page.address({ book, chapter, verses, at: id, only: '', voice: '', layout: 'split' }) });
     }
     S = window.CatenaSearch;
     const asked = S.readAddress(raw);
@@ -956,6 +956,27 @@
       order: take('order') || 'work', layout: take('layout') || 'split' };
   }
 
+  const FIND_KEYS = ['find', 'in', 'only', 'language', 'made'];
+
+  function searchProblems(given) {
+    const bad = [];
+    for (const key of new Set(given.keys())) {
+      const all = given.getAll(key);
+      if (!FIND_KEYS.includes(key)) bad.push({ key, value: all.join(', '), note: 'is not used in a search address' });
+      else if (all.length > 1) bad.push({ key, value: all.join(', '), note: 'is cited more than once' });
+    }
+    const made = given.get('made') || '';
+    if (made && made !== 'human' && made !== 'machine') bad.push({ key: 'made', value: made, note: 'may be “human” or “machine”' });
+    return bad;
+  }
+
+  function refuse(bad) {
+    shown = null;
+    if (!state.book) Object.assign(state, readState(new URLSearchParams(), new Set()));
+    controls();
+    invalid(bad);
+  }
+
   function arrive() {
     const raw = window.location.hash;
     const target = raw.slice(1);
@@ -976,6 +997,8 @@
     const hash = T.readHash();
     if (hash.has('find')) {
       leave();
+      const bad = searchProblems(hash);
+      if (bad.length) { refuse(bad); return; }
       const back = traversed && places.get(traversed);
       entry = traversed || Date.now() + Math.random();
       if (!traversed) window.history.replaceState({ catena: entry }, '', raw);
@@ -983,12 +1006,19 @@
       return;
     }
     if (!/=/.test(raw) || hash.has('ref')) {
+      if (hash.has('ref')) {
+        const bad = [];
+        for (const key of new Set(hash.keys())) {
+          if (key !== 'ref') bad.push({ key, value: hash.getAll(key).join(', '), note: 'cannot be used with ref' });
+          else if (hash.getAll(key).length > 1) bad.push({ key, value: hash.getAll(key).join(', '), note: 'is cited more than once' });
+        }
+        if (bad.length) { leave(); refuse(bad); return; }
+      }
       let text = hash.get('ref');
       if (text === null) try { text = decodeURIComponent(target); } catch (malformed) { text = target; }
       if (!mode) startPage();
       input.value = text;
-      window.history.replaceState(null, '', window.location.pathname + window.location.search);
-      refer(text);
+      refer(text, true);
       return;
     }
     if (mode === 'chapter' && raw === page.address()) return;
