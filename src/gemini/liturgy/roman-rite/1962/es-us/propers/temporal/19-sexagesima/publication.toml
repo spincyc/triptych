@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Domingo de Sexagésima (1962)"
+
+[document.main]
+pdftitle = "Domingo de Sexagésima: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para Dominica in Sexagesima — Missale Romanum de 1962 (domingo 31 de enero de 2027)"
+title = "Domingo de Sexagésima"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica in Sexagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Sexagesima}, II clase (\\textit{Statio ad S.~Paulum})"
+occasion-line = "Domingo 31 de enero de 2027 --- Calendario Romano General universal (Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-weakness-grace-and-doctor-of-the-gentiles" },
+  { component = "lane-sower-soils-and-fruit-in-patience" },
+  { component = "lane-third-heaven-rapture-and-altar-of-joy" },
+  { component = "lane-awakening-god-shaken-earth-and-mercy-for-the-nations" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Domingo de Sexagésima: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para Dominica in Sexagesima — Missale Romanum de 1962 (domingo 31 de enero de 2027)"
+title = "Domingo de Sexagésima"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica in Sexagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Sexagesima}, II clase (\\textit{Statio ad S.~Paulum})"
+occasion-line = "Domingo 31 de enero de 2027 --- Calendario Romano General universal (Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Domingo de Sexagésima: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para Dominica in Sexagesima — Missale Romanum de 1962 (domingo 31 de enero de 2027)"
+title = "Domingo de Sexagésima"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica in Sexagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Sexagesima}, II clase (\\textit{Statio ad S.~Paulum})"
+occasion-line = "Domingo 31 de enero de 2027 --- Calendario Romano General universal (Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

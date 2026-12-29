@@ -1,0 +1,65 @@
+evidence_inputs = [
+  "guidance/liturgy/postconciliar-propers-registry.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2027.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/ordinary-time/weeks/05/propers/verified.md",
+]
+
+[document]
+type = "proper-study-v1"
+running-head = "V Domingo del Tiempo Ordinario (Año B)"
+
+[document.main]
+pdftitle = "V Domingo del Tiempo Ordinario (Año B): Estudio amplio"
+pdfsubject = "Rito romano posconciliar (español EE. UU., 2018), V Domingo del Tiempo Ordinario (Año B)"
+title = "V Domingo del Tiempo Ordinario"
+subtitle = "Dominica V per annum --- Estudio litúrgico y exegético amplio (Año B)"
+source-line = "Misal Romano, tercera edición (EE. UU., 2018) --- Leccionario n.~74"
+occasion-line = "Domingo 7 de febrero de 2027 --- Año litúrgico 2027 (Ciclo dominical B, Ciclo ferial I)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-mortal-warfare" },
+  { component = "lane-sunset-and-dawn" },
+  { component = "lane-solitude-and-mission" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "scope-qualifications" },
+  { component = "references" },
+]
+
+[document.synthesis]
+pdftitle = "V Domingo del Tiempo Ordinario (Año B): Estudio conciso"
+pdfsubject = "Rito romano posconciliar (español EE. UU., 2018), V Domingo del Tiempo Ordinario (Año B) — Estudio conciso"
+title = "V Domingo del Tiempo Ordinario"
+subtitle = "Dominica V per annum --- Estudio litúrgico y exegético conciso (Año B)"
+source-line = "Misal Romano, tercera edición (EE. UU., 2018) --- Leccionario n.~74"
+occasion-line = "Domingo 7 de febrero de 2027 --- Año litúrgico 2027 (Ciclo dominical B, Ciclo ferial I)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "V Domingo del Tiempo Ordinario (Año B): Homilía"
+pdfsubject = "Rito romano posconciliar (español EE. UU., 2018), V Domingo del Tiempo Ordinario (Año B) — Homilía"
+title = "V Domingo del Tiempo Ordinario"
+subtitle = "Dominica V per annum --- Homilía (Año B)"
+source-line = "Misal Romano, tercera edición (EE. UU., 2018) --- Leccionario n.~74"
+occasion-line = "Domingo 7 de febrero de 2027 --- Año litúrgico 2027 (Ciclo dominical B, Ciclo ferial I)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Domingo de Septuagésima (1962)"
+
+[document.main]
+pdftitle = "Domingo de Septuagésima: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para Dominica in Septuagesima en el Missale Romanum de 1962 (domingo 24 de enero de 2027)"
+title = "Domingo de Septuagésima"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica in Septuagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Septuagesima}, II clase (\\textit{Statio ad S.~Laurentium extra muros})"
+occasion-line = "Domingo 24 de enero de 2027 --- Calendario Romano General universal (Morado; sin \\textit{Gloria}, Tracto, Prefacio de la Santísima Trinidad, \\textit{Ite, missa est})"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-five-hours-of-history-and-life-in-the-vineyard" },
+  { component = "lane-murmuring-free-grace-and-evil-eye" },
+  { component = "lane-stadium-wilderness-and-perseverance" },
+  { component = "lane-groans-of-exile-and-depths-of-mercy" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Domingo de Septuagésima: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para Dominica in Septuagesima en el Missale Romanum de 1962 (domingo 24 de enero de 2027)"
+title = "Domingo de Septuagésima"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica in Septuagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Septuagesima}, II clase (\\textit{Statio ad S.~Laurentium extra muros})"
+occasion-line = "Domingo 24 de enero de 2027 --- Calendario Romano General universal (Morado; sin \\textit{Gloria}, Tracto, Prefacio de la Santísima Trinidad, \\textit{Ite, missa est})"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Domingo de Septuagésima: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para Dominica in Septuagesima en el Missale Romanum de 1962 (domingo 24 de enero de 2027)"
+title = "Domingo de Septuagésima"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica in Septuagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Septuagesima}, II clase (\\textit{Statio ad S.~Laurentium extra muros})"
+occasion-line = "Domingo 24 de enero de 2027 --- Calendario Romano General universal (Morado; sin \\textit{Gloria}, Tracto, Prefacio de la Santísima Trinidad, \\textit{Ite, missa est})"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

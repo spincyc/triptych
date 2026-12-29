@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review remediation web-edition audit)"
+inspection = "Post-cold-review canonical tools/web-edition conversion using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 40-page PDF (0 undefined references, 0 overfulls, 0 non-embedded fonts; tools/check-proper-components --edition research --phase artifacts exit 0; pages 33-40 visually inspected confirming Variantes y ramas rubricales attached via \\Needspace to branchtable on p. 36 with zero orphan heading on p. 35, Alcance y límites ending cleanly on p. 37 with zero 2-line spill, and complete Referencias + colophon on pp. 38-40 with zero rights-only spill; 23,489 pdftotext words). All 55 fragment links resolved. Zero TRIPTYCHSPANCELL markers, zero ::: leaks, zero <math> blocks, zero raw TeX macros, zero empty table headers. 23887 rendered words. Markdown SHA-256 b415dec4637a97ee34b00e6e18037102191f498bfd1f606eaa7b4cf36224ffb7."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review remediation web-edition audit)"
+inspection = "Post-cold-review canonical tools/web-edition conversion using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 11-page PDF (0 undefined references, 0 overfulls, 0 non-embedded fonts; all 11 rendered PNGs visually inspected and synthesis.aux verified: p. 1 inventory + overview + all 4 senses cleanly seated; 19-row shared generated chronologysharedtable fills p. 2 with its 5-line legend spilling to p. 3 as an open upstream shared-template print-export boundary [scripts/_proper_chronology.py activates passage_block_table only above 24 rows, matching the pc-s06/pc-s10 and en-US PC-S29-B precedent where leaf-local negative \\extrarowheight hits the cap-height strut floor without clearing p. 2]; Temas y movimiento on pp. 4-5; Comentario integrado on pp. 6-9; complete Alcance, resolución litúrgica, Referencias, and colophon cleanly on pp. 10-11 with zero rights-only spill; 5,755 pdftotext words). All 0 fragment links resolved. Zero TRIPTYCHSPANCELL markers, zero ::: leaks, zero <math> blocks, zero raw TeX macros, zero empty table headers. 5838 rendered words. Markdown SHA-256 a9f60bac5317181ac8a40e3a1f478f97a18d74fbdc2eb3a219f6bf7fe55e9244."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Spanish Postconciliar Wave (post-cold-review remediation web-edition audit)"
+inspection = "Post-cold-review canonical tools/web-edition conversion using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 4-page PDF (1,423 spoken words cleanly seated on pp. 1-2 with single-line title Dejar las redes y seguir la luz, Note on p. 3, and complete References including St. Robert Bellarmine exp. 9 and St. John Chrysostom Hom. LII in Ioannem + colophon cleanly on pp. 3-4, all 4 rendered PNGs visually inspected; tools/check-proper-components --edition homily --phase artifacts exit 0; 0 undefined references, 0 overfulls, 0 non-embedded fonts; 2,553 pdftotext words). All 0 fragment links resolved. Zero TRIPTYCHSPANCELL markers, zero ::: leaks, zero <math> blocks, zero raw TeX macros, zero empty table headers. 2601 rendered words. Markdown SHA-256 d6f54eaba554afec81ff56d80fe0fbaf240d38a829da020cdba40f259844d9cc."

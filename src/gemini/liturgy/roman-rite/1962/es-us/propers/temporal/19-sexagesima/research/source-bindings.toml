@@ -1,0 +1,518 @@
+# Vínculos de fuentes para el Domingo de Sexagésima (Missale Romanum de 1962, es-US).
+# Todos los source_id y source_fingerprint fueron verificados mecánicamente contra src/sources/ el 2026-12-29.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "lead"
+states = ["cataloged"]
+loci = ["Proprium de tempore, Dominica in Sexagesima, pp. impresas 51-53 (PDF pp. 132-134, nn. 356-365); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"]
+context = "Facsímil PDF remoto de la edición típica vaticana de 1962 (storage=remote, rights=unresolved); consultado mediante los pasajes colacionados de imágenes de página registrados para las tres oraciones, los cinco propios cantados, las Rubricae generales Missalis y el Canon Communicantes."
+notes = "Control facsimilar remoto; los cuerpos latinos preexistentes viajan lícitamente bajo 17 U.S.C. 103(b) junto con los misales en dominio público anteriores a 1931 (Pustet 1862, Desclée 1889, Tours Mame 1922)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-sexagesima-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada sobre imagen de página de la edición típica de 1962 verificando la Colecta (Deus, qui conspicis, p. 51, n. 357), la Secreta (Oblatum tibi, Domine, p. 53, n. 363) y la Poscomunión (Supplices te rogamus, p. 53, n. 365)."
+source_fingerprint = "sha256:779237df8e31d596867bdeda717327c43bf9ca5e135dfdaafc155dded5eeea02"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase4-en31-seed-sexagesima--main--secret--all--1"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación puntual de imagen de página de 1962 confirmando la Secreta Oblatum tibi, Domine, sacrificium vivificet nos semper et muniat. Per Dominum. sin coma tras sacrificium (p. 53, n. 363)."
+source_fingerprint = "sha256:25b755673ed93c8f5fd013609d5b6fbf2f6f55ab5191a050707bf801743fb986"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación registrada sobre imagen de página de 1962 verificando los cinco propios cantados de Dominica in Sexagesima (Introito Exsurge, Gradual Sciant gentes, Tracto Commovisti con electi tui, Ofertorio Perfice y Comunión Introibo, pp. 51-53)."
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Rubricae generales Missalis Romani de 1962 nn. 424-434 (Judica me, Gloria Patri, omisión de Gloria in excelsis, conmemoraciones en domingo), 471 (Tracto en lugar de Aleluya), 475 a (Credo), 482-499 (Prefacio de la Santísima Trinidad), 501 (Communicantes común) y 507-510 (Ite, missa est y Último Evangelio)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Colación visual registrada del Canon de 1962 (p. 302, n. 1090), confirmando el Communicantes común con la inserción de san José del 13 de noviembre de 1962 (AAS 54, p. 873)."
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Tabla de precedencia (AAS 52, pp. 610-612): coloca los domingos de II clase (fila 15) por encima de las fiestas de santos de III clase (san Juan Bosco, 31 de enero, fila 24)."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 109 (AAS 52, p. 615): distingue conmemoraciones privilegiadas y ordinarias para la ocurrencia del 31 de enero de 2027."
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 111 b-d (AAS 52, p. 615): en domingos de II clase solo se admite una conmemoración de fiesta de II clase o privilegiada; san Juan Bosco (III clase) queda omitido sin conmemoración."
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616): norma de conclusiones largas de las oraciones dirigidas al Padre (Per Dominum nostrum Jesum Christum)."
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507 (AAS 52, pp. 680-681): prescribe Ite, missa est en todas las Misas sin procesión posterior (incluido Sexagésima sin Gloria), restringiendo Benedicamus Domino a Misas con procesión y Jueves Santo por la tarde."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.sexagesima-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo histórico en dominio público de las tres oraciones de Sexagésima en Ratisbona (Pustet, 1862, fols. 47-49), coincidente con 1962 en la ausencia de coma tras sacrificium y en Per Dominum nostrum. en la Poscomunión."
+source_fingerprint = "sha256:7dae5ce6e7054393be288571dacd6b74c18b8605333afbde6452011f4ffc1847"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica in Sexagesima, fols. impresos 47-49 (Introito, Colecta, Epístola 2 Cor 11, 19-12, 9 con íncipit Fratres: Libenter suffertis, Gradual, Tracto, Evangelio Lc 8, 4-15 con íncipit In illo tempore... ad Jesum, Ofertorio, Secreta, Comunión y Poscomunión)"]
+context = "Misal Romano de Ratisbona (Pustet, 1862, dominio público): control textual íntegro para las lecturas, los cantos y las oraciones de Dominica in Sexagesima."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica in Sexagesima, pp. impresas 63-65 (incluyendo variante puntuativa sacrificium, en la Secreta y control de los íncipits de Epístola y Evangelio)"]
+context = "Misal Romano de Tournai (Desclée, 1889, dominio público): control comparativo que documenta la puntuación de la Secreta y la estabilidad del formulario sexagesimal."
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo latino en dominio público del Prefacio de la Santísima Trinidad (Tours, Mame, 1922, pp. 335-336), asignado a los domingos de Septuagésima."
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Testigo latino en dominio público del Communicantes común (Tours, Mame, 1922, p. 341), base anterior a la inserción de san José de 1962."
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial textual conciliada de la Colecta Deus, qui conspicis contra 1962 p. 51, n. 357."
+source_fingerprint = "sha256:41ff9013a0896031e8c4b5716cbb3dcb8230bef0415015ad8e54bda5f0a2ae90"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial textual conciliada de la Secreta Oblatum tibi, Domine contra 1962 p. 53, n. 363."
+source_fingerprint = "sha256:688f82e7099a501eeb90fdafb998e8fc4f2d57e7ddfed994d4dea9f5aefc018d"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial textual conciliada de la Poscomunión Supplices te rogamus contra 1962 p. 53, n. 365."
+source_fingerprint = "sha256:4fb7a3d2ce7c482b812be7f9314edfbe1004fcfd6fd31e1b851d01ae049df06b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Proyección editorial textual conciliada de los cinco cantos del Propio de Sexagésima contra la edición típica de 1962."
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Hadrianum papal propio, IN SEXAGISIMA AD SANCTUM PAULUM, pp. impresas 25-26, fol. 28 (líneas 3541-3572); fórmulas hermanas de san Sixto (p. 92) y san Martín (p. 108, fol. 106v)"]
+context = "Sacramentario Gregoriano Hadrianum (ed. H. A. Wilson, 1915): atestigua ya en el núcleo papal la estación ad Sanctum Paulum, las tres oraciones exactas de 1962 (con actione confidimus) y los cinco íncipits de canto."
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sacramentarium Gelasianum Vetus (Vat. Reg. 316), I, XIV, In Sexagesima, p. impresa 13 (líneas 6317-6345)"]
+context = "Sacramentario Gelasiano antiguo (ed. H. A. Wilson, 1894, p. 13): conserva un formulario distinto (Tuere, quaesumus; Adiuva nos; Intende; Sit nobis), contrastando con la impronta estacional paulina del Hadrianum."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Ps.16.5-7",
+  "Ps.42.4",
+  "Ps.43.2",
+  "Ps.43.23-26",
+  "Ps.59.4-6",
+  "Ps.82.14",
+  "Ps.82.19",
+]
+context = "Base de la Vulgata Clementina para los Salmos 16 (17), 42 (43), 43 (44), 59 (60) y 82 (83), verificando las adaptaciones exactas del Introito y del Tracto (electi tui frente a dilecti tui)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-54-2-corinthians-3f55ae7b"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "2Cor.11.19-33",
+  "2Cor.12.1-9",
+]
+context = "Base de la Vulgata Clementina para 2 Cor 11, 19-12, 9, verificando la supresión litúrgica de enim en el íncipit Fratres: Libenter suffertis."
+source_fingerprint = "sha256:ea2cf7fbc67cab278014e3602d0ba89a0c5fed1d0c21d075ae20d83e28ec8d61"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.8.4-15"]
+context = "Base de la Vulgata Clementina para Lc 8, 4-15, verificando la inserción litúrgica de In illo tempore, la supresión de autem y el cambio de ad eum a ad Jesum."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "Ps.16.5-7",
+  "Ps.42.4",
+  "Ps.43.2",
+  "Ps.43.23-26",
+  "Ps.59.4-6",
+  "Ps.82.14",
+  "Ps.82.19",
+]
+context = "Texto bíblico de estudio en dominio público en español (Félix Torres Amat, Barcelona 1883-1884, Emendatio CC0 1.0) para los Salmos 16 (17), 42 (43), 43 (44), 59 (60) y 82 (83)."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-54-2-corintios-86d847a2"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "2Cor.11.19-33",
+  "2Cor.12.1-9",
+]
+context = "Texto bíblico de estudio en dominio público en español (Félix Torres Amat, Barcelona 1883-1884, Emendatio CC0 1.0) para 2 Cor 11, 19-12, 9."
+source_fingerprint = "sha256:9181b25933425e3049b94bd5397726ed272127a52612bcb201fec4849639c695"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.8.4-15"]
+context = "Texto bíblico de estudio en dominio público en español (Félix Torres Amat, Barcelona 1883-1884, Emendatio CC0 1.0) para Lc 8, 4-15."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["15"]
+context = "San Gregorio Magno, Homilía XV sobre Lc 8, 4-15 en traducción española publicada por Inversiones San Juan Diego (Sabbatismus, CC BY-SA 4.0): cuatro terrenos, espinas de las riquezas, paciencia ante las injurias y ejemplo de san Sérvulo junto a san Clemente."
+notes = "Licencia CC BY-SA 4.0 con atribución local obligatoria a Inversiones San Juan Diego (Sabbatismus); cotejada contra el texto latino de PL 76."
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["15"]
+context = "Texto latino paralelo de san Gregorio Magno, Homilía XV (PL 76 / Wikisource, CC BY-SA 3.0), controlando las citas españolas de Sabbatismus y el léxico original sobre patientia y san Sérvulo."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.spanish-paragraphs-31d83f98"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["59.4-7"]
+context = "San Hilario de Poitiers, Tractatus super Psalmos sobre Sal 59 (60) en traducción española publicada por Inversiones San Juan Diego (Sabbatismus, CC BY-SA 4.0): conmoción de la tierra, grietas sanadas por la gracia y señal dada a los temerosos ante el arco."
+notes = "Licencia CC BY-SA 4.0 con atribución local obligatoria a Inversiones San Juan Diego (Sabbatismus); cotejada contra CSEL 22 latino."
+source_fingerprint = "sha256:c80f1c436336a41b50a7f7537a5c248a1af9cbefb735f419121000b920ec34e3"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["59.4-7"]
+context = "Texto latino paralelo de san Hilario de Poitiers sobre el Salmo 59 (60) (CSEL 22, Sophia Scriptura, CC BY-SA 4.0), confirmando la lectura dilecti tui frente al electi tui del Tracto de 1962."
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositiones in Psalmos, sobre Sal 43 (44), 23-26 y Sal 82 (83), 14-19 (PG 27, griego)"]
+context = "San Atanasio de Alejandría en griego (PG 27, dominio público): el sueño de Dios como longanimidad (ἀνοχή), el vientre apegado a la tierra como afecto carnal y la vergüenza medicinal de las naciones que conduce a reconocer al Señor."
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-vi-4364bd35"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "6.39",
+  "6.40",
+  "6.41",
+  "6.42",
+  "6.43",
+]
+context = "San Ambrosio de Milán en latín (PL 15 / Wikisource, dominio público): Cristo dormido en la barca mientras vela como timonel (ne nostri corporis somno nobis dormiat); obra estrictamente separada de Enarrationes in XII Psalmos."
+source_fingerprint = "sha256:c1a2548b4c4cd819567b3c36fbe52e3836fc85e6994ac676f8afebbfe468c62c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.complete-normalized-da427b24"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["43.27"]
+context = "San Ambrosio de Milán en latín (CSEL 64, Sophia Scriptura, CC BY-SA 4.0): dormiebat corpore, sed virtute vigilabat (§ 27) y perfidis ergo dormit Dominus Iesus, fidelibus vigilat (§ 84), en aplicación directa a Sal 43, 23."
+source_fingerprint = "sha256:d11a06beb9aa5727f3258b2a829d4f6853abe96919ee9548d87bfef13fcc5f26"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-24"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "San Juan Crisóstomo, Homilía XXIV sobre 2 Cor 11, 19-21 (PG 61, griego, dominio público): ironía pastoral contra la tiranía de los falsos apóstoles y discernimiento de la verdadera humildad apostólica."
+source_fingerprint = "sha256:78d0ec594073efb5b007dbdac1e478f9f5876cd2db350229ee60f1cbc6bdcd4e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-25"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "San Juan Crisóstomo, Homilía XXV sobre 2 Cor 11, 22-33 (PG 61, griego, dominio público): catálogo de padecimientos apostólicos, solicitud por todas las Iglesias y fuga de Damasco en una cesta."
+source_fingerprint = "sha256:3b04009ff3c0c312a2de2a13e7277ce9d9b6565cf9ce032f414ad4651e467a31"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-26"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "San Juan Crisóstomo, Homilía XXVI sobre 2 Cor 12, 1-9 (PG 61, griego, dominio público): silencio de catorce años sobre el arrobamiento, aguijón de la carne como adversarios que abofetean y suficiencia de la gracia."
+source_fingerprint = "sha256:249f89b5b21d645b50bc2bfa84a3875f71a3bea90fe37cfd8adeecd8fb6a45be"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-44"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "San Juan Crisóstomo, Homilía XLIV sobre Mateo (parábola del sembrador, paralelo sinóptico de Lc 8, 4-15; Field / PG 57, griego, CC0 1.0): la libertad del corazón humano para convertirse de roca o espino en tierra fértil."
+source_fingerprint = "sha256:448f321ca0f90f4a09be456c75fb15959520a0eee28d1c7f7be842f3a4af6c6e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositio in Psalmos, sobre Sal 43 (44), 23-26 (PG 55, griego)"]
+context = "San Juan Crisóstomo en griego (PG 55, Sophia Scriptura, CC0 1.0): lectura macabea del clamor extremo desde el polvo y apelación exclusiva a la misericordia divina «como suele hacer Pablo»."
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.wikisource-part-5-latin"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "42.5",
+  "43.22-26",
+]
+context = "San Agustín de Hipona en latín (PL 36 / Wikisource parte 5, CC BY-SA 4.0): exégesis directa del Introito (Sal 43) y de la Comunión (Sal 42)."
+source_fingerprint = "sha256:16edefecc15179a8acb9a613c6fb0db5f298a8940ffbd524b3a8a1029bd0ee2c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["82.11,13-14"]
+context = "San Agustín de Hipona en latín (PL 37 / Wikisource parte 9, dominio público): ut rotam (alzados detrás y precipitados delante), stipula y confusión medicinal de las naciones (sic confundantur ut placeant, sic pereant ut permaneant)."
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-ad-litteram.migne-pl-34.degenesi-latin-text-ec363ece"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "12.1",
+  "12.6",
+  "12.24",
+  "12.28",
+  "12.34",
+]
+context = "San Agustín de Hipona en latín (PL 34, dominio público): los tres géneros de visión (corporal, espiritual e intelectual), contemplación de Dios per speciem en Moisés y Pablo, y el tercer cielo como paradisus paradisorum."
+source_fingerprint = "sha256:347652235b2c125f6ade2fec74892c678d0af01ae04f16d58965af426ee30b4b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Lucam, sobre Lc 8, 4-15 (cuatro terrenos, espiga sin harina de Jeremías, fruto de ciento/sesenta/treinta) y sobre Lc 8, 22-25 (citando expresamente Sal 43, 23)"]
+context = "San Cirilo de Alejandría en griego (PG 72, Sophia Scriptura, CC0 1.0): exégesis patrística alejandrina de Lc 8, 4-15 y vínculo expreso entre el sueño en la barca y Sal 43, 23."
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.complete-normalized-41352a32"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Interpretatio in Psalmos, sobre Sal 59 (60), 4-6 (PG 80, griego)"]
+context = "Teodoreto de Ciro en griego (PG 80, Sophia Scriptura, CC0 1.0; escritor eclesiástico de apoyo con censura de Constantinopla II [553] declarada): terremoto histórico y señal en la frente de Ez 9 como figura de la señal cristiana de la Cruz."
+source_fingerprint = "sha256:92b485f295f1c1f4a2606408d2d2e6cdc73ddc95744b374a6f04d5c75694c3cc"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-pg82-greek.complete-normalized-10c0da62"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "11.19",
+  "12.1",
+  "12.7",
+  "12.9",
+]
+context = "Teodoreto de Ciro en griego (PG 82, Sophia Scriptura, CC0 1.0; escritor eclesiástico de apoyo con censura de Constantinopla II [553] declarada): silencio de catorce años, palabras inefables, ángel de Satanás como perseguidores y demostración del poder de Cristo en la flaqueza."
+source_fingerprint = "sha256:c2e6adf383f964e92beea3c7abadec1bb37e8e5bf2d81155937c8ae31da22cb0"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = [
+  "3",
+  "Lc.8.4",
+  "Lc.8.15",
+]
+context = "San Beda el Venerable en latín (PL 92, dominio público): recepción latina de san Gregorio Magno, simbolismo digital del treinta, sesenta y ciento (matrimonio, continencia/viudez y virginidad) y paso de la siembra a la lámpara."
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["De divinis officiis, libro IV, cap. 7, De Sexagesima (PL 170, cols. 93-95)"]
+context = "Ruperto de Deutz en latín (PL 170, dominio público): comentario litúrgico integral de Sexagésima (estación en San Pablo, Pablo arador de lengua incisiva, Ofertorio custodiando la semilla y Comunión elevando la cosecha a los graneros celestes)."
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Mitrale, libro VI, cap. 2 (Dominica de Sexagesima, PL 213, cols. 250-251) y cap. 8 (esquema de las siete edades con Noé como precentor, cols. 273-274)"]
+context = "Sicardo de Cremona en latín (PL 213, dominio público): Sexagésima como tiempo de viudez de la Iglesia (6 x 10 = seis obras de misericordia y Decálogo), estación en San Pablo conformando Colecta y Epístola, y Pablo como spermologus."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Super secundam Epistolam ad Corinthios lectura, cap. 12, lects. 1-3 (Dessain, Malinas, 1857, t. II, pp. 425-436)"]
+context = "Santo Tomás de Aquino en latín (Dessain 1857, dominio público): teología del raptus y del lumen gloriae transitorio (lect. 1), mordax emplastrum del médico divino que atiende a la utilitas sobre la voluntas, Mirus modus loquendi: ignis in aqua crescit y doble perfección materialiter y occasionaliter (lect. 3)."
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Rationale divinorum officiorum, libro VI, cap. 26, De Dominica in Sexagesima (Lyon, 1612, t. II)"]
+context = "Guillermo Durando en latín (Lyon 1612, dominio público): estación en San Pablo, triple Exsurge del Introito para las tres clases de hijos y Tracto como temblor saludable de la conciencia."
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalms-16-28-42-1be35ecf"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Explanatio in Psalmos, t. I (París: Vivès, 1874), sobre Sal 16 (17), 5-7 (via lubrica, sustenta et stabili, mirifica misericordias tuas) y Sal 42 (43), 4 (quasi in intimum ejus cubiculum introductus, renovación de la juventud)"]
+context = "San Roberto Belarmino en latín (Vivès 1874, dominio público): firmeza de pasos en senda resbaladiza para el Ofertorio y acceso a la cámara íntima del Rey en el altar para la Comunión."
+source_fingerprint = "sha256:45b56438bcfc66e39559ff1b7f370a0a2c3947be78394926cd687f9df04a9db4"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-b325db1c"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in secundam Epistolam ad Corinthios, sobre 2 Cor 11, 28-33 y 12, 1-9 (cuatro sentencias sobre stimulus carnis)"]
+context = "Cornelio a Lápide en latín (lapide.org, CC0 1.0): síntesis histórico-exegética de las cuatro sentencias tradicionales sobre el aguijón de la carne y glosa sobre la solicitud apostólica."
+source_fingerprint = "sha256:80c49de6a42eaf6ab27054326299fe086c8006cc3e2ca4a161cc150eac2e5a25"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Evangelium secundum Lucam, sobre Lc 8, 4-15 (en particular v. 15: corde bono et optimo e in patientia)"]
+context = "Cornelio a Lápide en latín (lapide.org, CC0 1.0): análisis filológico y moral de la expresión lucana corde bono et optimo y de la perseverancia paciente en el fruto."
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+verified_on = "2026-12-29"

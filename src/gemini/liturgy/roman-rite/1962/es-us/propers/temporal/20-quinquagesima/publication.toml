@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Domingo de Quincuagésima (1962)"
+
+[document.main]
+pdftitle = "Domingo de Quincuagésima: estudio del Misal Romano de 1962"
+pdfsubject = "Estudio amplio basado en fuentes primarias para Dominica in Quinquagesima en el Missale Romanum de 1962 (domingo 7 de febrero de 2027)"
+title = "Domingo de Quincuagésima"
+subtitle = "Estudio amplio del Propio de la Misa (\\textit{Dominica in Quinquagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Quinquagesima}, II clase"
+occasion-line = "Domingo 7 de febrero de 2027 --- Calendario Romano General universal (Estación en San Pedro; Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-incarnate-passover-and-blind-man-illumination" },
+  { component = "lane-charity-form-of-virtues-and-eye-of-the-heart" },
+  { component = "lane-lenten-threshold-prayer-and-wilderness-warning" },
+  { component = "lane-wondrous-arm-revealed-judgments-and-petrine-station" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Domingo de Quincuagésima: estudio conciso del Misal Romano de 1962"
+pdfsubject = "Estudio comparativo conciso para Dominica in Quinquagesima en el Missale Romanum de 1962 (domingo 7 de febrero de 2027)"
+title = "Domingo de Quincuagésima"
+subtitle = "Estudio comparativo conciso del Propio de la Misa (\\textit{Dominica in Quinquagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Quinquagesima}, II clase"
+occasion-line = "Domingo 7 de febrero de 2027 --- Calendario Romano General universal (Estación en San Pedro; Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Domingo de Quincuagésima: homilía (Misal Romano de 1962)"
+pdfsubject = "Homilía hablada y nota sobre fuentes para Dominica in Quinquagesima en el Missale Romanum de 1962 (domingo 7 de febrero de 2027)"
+title = "Domingo de Quincuagésima"
+subtitle = "Homilía para una asamblea parroquial adulta (\\textit{Dominica in Quinquagesima})"
+source-line = "\\textit{Missale Romanum} (1962) --- \\textit{Dominica in Quinquagesima}, II clase"
+occasion-line = "Domingo 7 de febrero de 2027 --- Calendario Romano General universal (Estación en San Pedro; Prefacio de la Santísima Trinidad; \\textit{Communicantes} común)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

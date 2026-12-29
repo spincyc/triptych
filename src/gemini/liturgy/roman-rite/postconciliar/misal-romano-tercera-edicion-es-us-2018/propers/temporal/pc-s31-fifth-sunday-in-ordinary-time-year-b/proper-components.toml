@@ -1,0 +1,469 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/10-apertura.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/20-textos-senalados.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/30-comentario-detallado.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+depends_on = ["appointed-text"]
+
+[[components]]
+key = "lane-mortal-warfare"
+kind = "interpretive-lane"
+path = "sections/40-interpretacion-milicia-medico.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-sunset-and-dawn"
+kind = "interpretive-lane"
+path = "sections/50-interpretacion-ocaso-aurora.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "lane-solitude-and-mission"
+kind = "interpretive-lane"
+path = "sections/60-interpretacion-soledad-mision.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+depends_on = ["proper-treatment"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/70-comparacion.tex"
+modes = ["research"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+depends_on = [
+  "lane-mortal-warfare",
+  "lane-sunset-and-dawn",
+  "lane-solitude-and-mission",
+]
+
+[[components]]
+key = "chronology-appendix"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/80-resolucion-liturgica.tex"
+modes = ["research"]
+
+[[components]]
+key = "scope-qualifications"
+kind = "terminal-apparatus"
+path = "sections/90-alcance.tex"
+modes = ["research"]
+
+[[components]]
+key = "references"
+kind = "terminal-apparatus"
+path = "sections/95-referencias.tex"
+modes = ["research"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/synthesis/10-inventario.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/synthesis/20-panorama.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/synthesis/30-temas.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/synthesis/40-comentario.tex"
+modes = ["synthesis"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/synthesis/90-aparato.tex"
+modes = ["synthesis"]
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/homily/10-homilia.tex"
+modes = ["homily"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-nota.tex"
+modes = ["homily"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[lanes]]
+key = "mortal-warfare-and-the-divine-physician"
+authors = [
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Bede",
+  "Cyril of Alexandria",
+  "Gregory of Nyssa",
+  "Hilary of Poitiers",
+  "Jerome",
+  "John Chrysostom",
+  "Robert Bellarmine",
+  "Thomas Aquinas",
+  "Ambrosiaster",
+]
+carrying_authors = [
+  "Ambrose of Milan",
+  "Augustine of Hippo",
+  "Bede",
+  "Cyril of Alexandria",
+  "Gregory of Nyssa",
+  "Hilary of Poitiers",
+  "Jerome",
+  "John Chrysostom",
+  "Robert Bellarmine",
+  "Thomas Aquinas",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+component_keys = ["lane-mortal-warfare"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "sunset-cross-and-dawn-resurrection"
+authors = [
+  "Bede",
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Jerome",
+  "John Chrysostom",
+  "Gregory the Great",
+  "Robert Bellarmine",
+  "Thomas Aquinas",
+  "Theodoret of Cyrus",
+]
+carrying_authors = [
+  "Bede",
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Jerome",
+  "John Chrysostom",
+  "Gregory the Great",
+  "Robert Bellarmine",
+  "Thomas Aquinas",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+component_keys = ["lane-sunset-and-dawn"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+
+[[lanes]]
+key = "solitary-prayer-apostolic-bondage-and-beatitude"
+authors = [
+  "Thomas Aquinas",
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Bede",
+  "Gregory of Nyssa",
+  "Gregory the Great",
+  "Jerome",
+  "Hilary of Poitiers",
+  "Robert Bellarmine",
+  "Ambrosiaster",
+  "Theodoret of Cyrus",
+]
+carrying_authors = [
+  "Thomas Aquinas",
+  "John Chrysostom",
+  "Augustine of Hippo",
+  "Bede",
+  "Gregory of Nyssa",
+  "Gregory the Great",
+  "Jerome",
+  "Hilary of Poitiers",
+  "Robert Bellarmine",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "entrance-antiphon",
+  "collect",
+  "first-reading",
+  "responsorial-psalm",
+  "second-reading",
+  "gospel-acclamation",
+  "gospel",
+  "prayer-over-the-offerings",
+  "preface-ordinary-time-sundays",
+  "communion-antiphon-psalm-107",
+  "communion-antiphon-matthew-5",
+  "prayer-after-communion",
+]
+component_keys = ["lane-solitude-and-mission"]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]

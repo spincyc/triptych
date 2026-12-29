@@ -1,0 +1,522 @@
+schema = 2
+appointed_text_completeness = "complete"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/01-opening.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/02-appointed-text.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/03-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "lane-weakness-grace-and-doctor-of-the-gentiles"
+kind = "interpretive-lane"
+path = "sections/04-lane-weakness-grace-and-doctor-of-the-gentiles.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-sower-soils-and-fruit-in-patience"
+kind = "interpretive-lane"
+path = "sections/05-lane-sower-soils-and-fruit-in-patience.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-third-heaven-rapture-and-altar-of-joy"
+kind = "interpretive-lane"
+path = "sections/06-lane-third-heaven-rapture-and-altar-of-joy.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-awakening-god-shaken-earth-and-mercy-for-the-nations"
+kind = "interpretive-lane"
+path = "sections/07-lane-awakening-god-shaken-earth-and-mercy-for-the-nations.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "comparison"
+kind = "terminal-apparatus"
+path = "sections/08-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = [
+  "lane-weakness-grace-and-doctor-of-the-gentiles",
+  "lane-sower-soils-and-fruit-in-patience",
+  "lane-third-heaven-rapture-and-altar-of-joy",
+  "lane-awakening-god-shaken-earth-and-mercy-for-the-nations",
+]
+references = []
+
+[[components]]
+key = "study-chronology"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "study-scope"
+kind = "terminal-apparatus"
+path = "sections/09-scope.tex"
+modes = ["research"]
+element_keys = []
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "study-references"
+kind = "terminal-apparatus"
+path = "sections/10-references.tex"
+modes = ["research"]
+element_keys = []
+depends_on = [
+  "proper-treatment",
+  "lane-weakness-grace-and-doctor-of-the-gentiles",
+  "lane-sower-soils-and-fruit-in-patience",
+  "lane-third-heaven-rapture-and-altar-of-joy",
+  "lane-awakening-god-shaken-earth-and-mercy-for-the-nations",
+  "comparison",
+  "study-scope",
+]
+references = []
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/11-concise-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/12-concise-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory"]
+references = []
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/13-concise-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory", "concise-overview"]
+references = []
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/14-concise-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-themes"]
+references = []
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/15-concise-apparatus.tex"
+modes = ["synthesis"]
+element_keys = []
+depends_on = ["concise-commentary"]
+references = []
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/20-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/21-homily-note.tex"
+modes = ["homily"]
+element_keys = []
+depends_on = ["homily-spoken"]
+references = []
+
+[[lanes]]
+key = "weakness-grace-and-doctor-of-the-gentiles"
+authors = [
+  "John Chrysostom",
+  "Thomas Aquinas",
+  "Augustine of Hippo",
+  "Cornelius a Lapide",
+  "Theodoret of Cyrus",
+  "Sicard of Cremona",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Thomas Aquinas",
+  "Augustine of Hippo",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-weakness-grace-and-doctor-of-the-gentiles"]
+
+[[lanes]]
+key = "sower-soils-and-fruit-in-patience"
+authors = [
+  "Gregory the Great",
+  "Cyril of Alexandria",
+  "John Chrysostom",
+  "Bede",
+  "Cornelius a Lapide",
+  "Rupert of Deutz",
+  "Sicard of Cremona",
+  "William Durandus",
+]
+carrying_authors = [
+  "Gregory the Great",
+  "Cyril of Alexandria",
+  "John Chrysostom",
+  "Bede",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-sower-soils-and-fruit-in-patience"]
+
+[[lanes]]
+key = "third-heaven-rapture-and-altar-of-joy"
+authors = [
+  "Augustine of Hippo",
+  "Thomas Aquinas",
+  "Robert Bellarmine",
+  "Theodoret of Cyrus",
+  "Rupert of Deutz",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Thomas Aquinas",
+  "Robert Bellarmine",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-third-heaven-rapture-and-altar-of-joy"]
+
+[[lanes]]
+key = "awakening-god-shaken-earth-and-mercy-for-the-nations"
+authors = [
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Athanasius of Alexandria",
+  "Ambrose of Milan",
+  "John Chrysostom",
+  "Robert Bellarmine",
+  "Theodoret of Cyrus",
+  "William Durandus",
+  "Rupert of Deutz",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Athanasius of Alexandria",
+  "Ambrose of Milan",
+  "John Chrysostom",
+  "Robert Bellarmine",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-awakening-god-shaken-earth-and-mercy-for-the-nations"]

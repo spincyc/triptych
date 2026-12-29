@@ -1,0 +1,645 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima"
+numbering = "vulgate"
+
+[[sources]]
+id = "src-01-cmaa-facsimile-pdf"
+binding_index = 1
+binding_sha256 = "7006dfbed41e8cf84061af8948ce36d81fbe0b59e101a611ccc91e44d5ad08c5"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+locus = "Proprium de tempore, Dominica in Sexagesima, pp. impresas 51-53 (PDF pp. 132-134, nn. 356-365); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"
+relationship = "lead"
+disposition = "lead"
+reason = "Facsímil remoto catalogado de la edición típica de 1962 sin inspección local directa en esta sesión; las tres oraciones, los cinco propios cantados, las rúbricas y el Communicantes se verifican mediante colaciones registradas, quedando abierta la colación óptica directa de la Epístola y el Evangelio."
+
+[[sources]]
+id = "src-02-v62-sexagesima-orations"
+binding_index = 2
+binding_sha256 = "ab37d6bc042753e35f8bd6bf5e8c3800585adc3e171ab1d62787b80102d79174"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-sexagesima-orations"
+source_fingerprint = "sha256:779237df8e31d596867bdeda717327c43bf9ca5e135dfdaafc155dded5eeea02"
+locus = "Collect at printed p. 51, no. 357; artifact PDF p. 132; Secret at printed p. 53, no. 363; artifact PDF p. 134; Postcommunion at printed p. 53, no. 365; artifact PDF p. 134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial de imágenes de página de 1962 para las tres oraciones dominicales (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-03-v62-sexagesima-secret-collation"
+binding_index = 3
+binding_sha256 = "4ad208a5955f1a408984b2a964107e01f6d8ba5b2669f09e286d3f4af2b614c8"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase4-en31-seed-sexagesima--main--secret--all--1"
+source_fingerprint = "sha256:25b755673ed93c8f5fd013609d5b6fbf2f6f55ab5191a050707bf801743fb986"
+locus = "printed p. 53, no. 363; artifact PDF p. 134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación puntual oficial de la Secreta en la edición típica de 1962 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-04-v62-sung-propers-sundays"
+binding_index = 4
+binding_sha256 = "7fada2c58c19d25f0a0119020fed43701159d7bf1724beca6b55af03a7e364d2"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+locus = "Sung propers beginning on artifact PDF pp. 82, 83, 84, 85, 86, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 114, 115, 116, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 130, 131, 132, 133, 134, 135, 136, 144, 145, 146, 160, 161, 172, 173, 185, 186, 187, 199, 200, 216, 217, 221, 222, 235, 236, 239, 240, 243, 277, 278, 279, 289, 293, 410, 411, 422, 423, 424, 425, 426, 427, 428, 432, 433, 434, 435, 436, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 491, 492, 493, 494, 495, 496, 497, 498, 503, 504, 654, 655, 695, 696, 736, 778, 779"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial de imágenes de página de 1962 para los cinco propios cantados (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-05-v62-rubricae-generales-missalis"
+binding_index = 5
+binding_sha256 = "a36a0f0b2c037f298071e8760da454583ca422ef1dd8884dcd048015f543c315"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+locus = "Rubricae generales Missalis romani, nn. 424-432 and 466-510, printed pp. XXX-XXXV, artifact PDF pp. 28-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de las rúbricas generales del Misal de 1962 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-06-v62-canon-communicantes"
+binding_index = 6
+binding_sha256 = "42266668ab8e8c03d3305390451830dd74ee150d57142a0d828a25ec70130865"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+locus = "Canon Missae, Communicantes and its proper forms, artifact PDF pp. 383-386 (printed pp. 302-305), marginal nn. 1090 and 1093-1100"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial del Canon Communicantes de 1962 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-07-aas52-rg-91-tabella"
+binding_index = 7
+binding_sha256 = "6a69f846c1fe5f0cd13894196aea3558bbd4762f5a6f3daec9c50f18197514be"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+locus = "aas-52-pp-610-612-rubricae-generales-n-91-tabella"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de precedencia litúrgica de 1960 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-08-aas52-rg-109"
+binding_index = 8
+binding_sha256 = "f4b880bc21f6643894db9515176b85cf553da1aad7f13ad110f5649e2e341d3d"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+locus = "aas-52-p-615-rubricae-generales-n-109"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de conmemoraciones de 1960 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-09-aas52-rg-111-b-d"
+binding_index = 9
+binding_sha256 = "f2b4ad07dae205408e91825d0f96d05a06ba358edae6e7b365d8732d3a317bfc"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+locus = "aas-52-p-615-616-rubricae-generales-n-111-b-d"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de conmemoraciones omitidas en domingos de II clase (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-10-aas52-rg-115-a-c"
+binding_index = 10
+binding_sha256 = "472ac1092bf01a0b31d4616f9597f8d04848a4dfa5bb04a0fb30815377cc9cf8"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+locus = "aas-52-p-616-rubricae-generales-n-115-a-c"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de conclusiones de oraciones de 1960 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-11-aas52-rgmr-507"
+binding_index = 11
+binding_sha256 = "80b5b7a40ee043cfa14d1b5cb084d9c942c305daf4b7443559c5582bff5b58ac"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+locus = "aas-52-pp-680-681-rubricae-generales-missalis-n-507"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de la despedida Ite, missa est en 1960/1962 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-12-pustet-1862-sexagesima-orations"
+binding_index = 12
+binding_sha256 = "dd9a2f7545f1b77d5b4b628df509e614138e50bc03bd28724533408c3faa2a44"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.sexagesima-orations"
+source_fingerprint = "sha256:7dae5ce6e7054393be288571dacd6b74c18b8605333afbde6452011f4ffc1847"
+locus = "Collect at printed p. 47; text-layer lines 18635-18640 (formulary heading 'Dominica / in Sexagesima' at 18611-18613; printed-folio marker '48' at line 18646, immediately after); Secret at printed p. 49; text-layer lines 18845-18847 (Offertorium 'Perfice gressus meos' immediately before at 18835-18841; 'Alia Secreta' pointer at 18849; printed-folio marker '49' at line 18761); Postcommunion at printed p. 49; text-layer lines 18858-18863 (Communio 'Introibo ad altare Dei' immediately before at 18852-18854; 'Alia Postcommunio' pointer at 18865)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico en dominio público de las tres oraciones de Sexagésima (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-13-pustet-1862-full"
+binding_index = 13
+binding_sha256 = "01e59d9575e7b071ba182a13565c13a99e913b128875a3f08d9833894d66a9a3"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Dominica in Sexagesima, fols. impresos 47-49 (Introito, Colecta, Epístola 2 Cor 11, 19-12, 9 con íncipit Fratres: Libenter suffertis, Gradual, Tracto, Evangelio Lc 8, 4-15 con íncipit In illo tempore... ad Jesum, Ofertorio, Secreta, Comunión y Poscomunión)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico completo en dominio público del Misal Romano (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-14-desclee-1889"
+binding_index = 14
+binding_sha256 = "fba7dc55c7064eeb29c81b358fa326a263891d9e5db0885225cbb0448f3e40a0"
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+locus = "Dominica in Sexagesima, pp. impresas 63-65 (incluyendo variante puntuativa sacrificium, en la Secreta y control de los íncipits de Epístola y Evangelio)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico comparativo en dominio público del Misal Romano (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-15-mame-1922-preface-trinity"
+binding_index = 15
+binding_sha256 = "dd0ac2765b1ee72e19713f406a4d2cc55cea4d9081f881347520a6cc84dc8cb7"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+locus = "Mame 1922 praefatio-de-ss-trinitate, printed p. 335-336, artifact PDF p. 449-450; TSV physical line 4."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico en dominio público del Prefacio de la Santísima Trinidad (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-16-mame-1922-communicantes"
+binding_index = 16
+binding_sha256 = "c531b10981e86a79d7da6663d5e7557d4d58198d66a125420783ce2270d130a6"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+locus = "Canon Missae, common Communicantes, printed p.341; original artifact p.455, retained packet p.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico en dominio público del Communicantes común (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-17-proj-sexagesima-collect"
+binding_index = 17
+binding_sha256 = "299ceb296c4bdf122c1730962aec78510aa7543915bf1c51992346549b09f67f"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-collect"
+source_fingerprint = "sha256:41ff9013a0896031e8c4b5716cbb3dcb8230bef0415015ad8e54bda5f0a2ae90"
+locus = "sexagesima, Collect; editorial-projection artifact physical lines 12-14; antecedent printed p. 47; text-layer lines 18635-18640 (formulary heading 'Dominica / in Sexagesima' at 18611-18613; printed-folio marker '48' at line 18646, immediately after); target printed p. 51, no. 357; artifact PDF p. 132"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de la Colecta (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-18-proj-sexagesima-secret"
+binding_index = 18
+binding_sha256 = "cc95bdda5774743806917530de46216574d6ba1c0743b2e5abd5ee5d1b4dfbc7"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-secret"
+source_fingerprint = "sha256:688f82e7099a501eeb90fdafb998e8fc4f2d57e7ddfed994d4dea9f5aefc018d"
+locus = "sexagesima, Secret; editorial-projection artifact physical lines 16-17; antecedent printed p. 49; text-layer lines 18845-18847 (Offertorium 'Perfice gressus meos' immediately before at 18835-18841; 'Alia Secreta' pointer at 18849; printed-folio marker '49' at line 18761); target printed p. 53, no. 363; artifact PDF p. 134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de la Secreta (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-19-proj-sexagesima-postcommunion"
+binding_index = 19
+binding_sha256 = "3e8bde3097a5ccc8e4f6e5d88e62d46b622f7267372c8e43bdc51a332f90ef98"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-postcommunion"
+source_fingerprint = "sha256:4fb7a3d2ce7c482b812be7f9314edfbe1004fcfd6fd31e1b851d01ae049df06b"
+locus = "sexagesima, Postcommunion; editorial-projection artifact physical lines 19-21; antecedent printed p. 49; text-layer lines 18858-18863 (Communio 'Introibo ad altare Dei' immediately before at 18852-18854; 'Alia Postcommunio' pointer at 18865); target printed p. 53, no. 365; artifact PDF p. 134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de la Poscomunión (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-20-proj-sexagesima-sung-propers"
+binding_index = 20
+binding_sha256 = "e4d74c2ac88eaae9349b72c4eea4bbdef8dd4605d1fee2adceb2ee65c55a272d"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+locus = "Chant bodies of batch sundays-and-feasts-of-the-lord, one paragraph for each distinct text."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de los cinco cantos del Propio (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-21-hadrianum-wilson-1915"
+binding_index = 21
+binding_sha256 = "bdff6ed08f5611da90f6dc8293bd307e75aecedfd131747db25070bca598a1f8"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "Hadrianum papal propio, IN SEXAGISIMA AD SANCTUM PAULUM, pp. impresas 25-26, fol. 28 (líneas 3541-3572); fórmulas hermanas de san Sixto (p. 92) y san Martín (p. 108, fol. 106v)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico de sacramentario romano antiguo (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-22-gelasianum-wilson-1894"
+binding_index = 22
+binding_sha256 = "d6d964460286355ec6b81a4e5f83cc727d56e033f15c913ea88002c3f1d0803a"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "Sacramentarium Gelasianum Vetus (Vat. Reg. 316), I, XIV, In Sexagesima, p. impresa 13 (líneas 6317-6345)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico de sacramentario romano antiguo (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-23-vulgata-psalms"
+binding_index = 23
+binding_sha256 = "d3ff1c22905e84b71d023a0f010920929a699049715152e44b140b02dedee83f"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.16.5-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico base en latín de la Vulgata Clementina (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-24-vulgata-2cor"
+binding_index = 24
+binding_sha256 = "f1307cc0c24800bdcf12dcb96db6d11815b0daa464da91b17a540edea764db36"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-54-2-corinthians-3f55ae7b"
+source_fingerprint = "sha256:ea2cf7fbc67cab278014e3602d0ba89a0c5fed1d0c21d075ae20d83e28ec8d61"
+locus = "2Cor.11.19-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico base en latín de la Vulgata Clementina (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-25-vulgata-luke"
+binding_index = 25
+binding_sha256 = "22e25622ce26086a2e9efd1e96746eb90d916acc1ea8a66f9fa4d509ad8ae5e5"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.8.4-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico base en latín de la Vulgata Clementina (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-26-torres-amat-salmos"
+binding_index = 26
+binding_sha256 = "6c783cff3ab59bc1ab50bbc60c79477c9b40409cc6f31dc86aa93f2a9922eba5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.16.5-7"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio en español en dominio público (role=translation-control), no comentario bíblico."
+
+[[sources]]
+id = "src-27-torres-amat-2cor"
+binding_index = 27
+binding_sha256 = "6370a77b43d94e157f02b496f51a11899c88d1929b12b6abb1d40d2e056d9f2e"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-54-2-corintios-86d847a2"
+source_fingerprint = "sha256:9181b25933425e3049b94bd5397726ed272127a52612bcb201fec4849639c695"
+locus = "2Cor.11.19-33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio en español en dominio público (role=translation-control), no comentario bíblico."
+
+[[sources]]
+id = "src-28-torres-amat-lucas"
+binding_index = 28
+binding_sha256 = "40d8635d5d9992c91e38f824128f0dd639fdb9e3a37093161319c966584340bf"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.8.4-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio en español en dominio público (role=translation-control), no comentario bíblico."
+
+[[sources]]
+id = "src-29-gregorio-hom15-sabbatismus-es"
+binding_index = 29
+binding_sha256 = "8543da4f91c313532708222c97c73204cfe0b0cce06c8a7482c8e5e718b895c2"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+locus = "15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Homilía estacional patrística en español abierto (Sabbatismus, CC BY-SA 4.0) sobre Lc 8, 4-15; cotejada contra el original latino y diferida para extracción/admisión en la Catena."
+
+[[sources]]
+id = "src-30-gregorio-hom15-pl76-latin"
+binding_index = 30
+binding_sha256 = "467c69a8ba7cf3c5b4148808dfbae08ff24756aab96acceb2f1cbff0facc6e75"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Texto latino original de la Homilía XV de san Gregorio Magno sobre Lc 8, 4-15 (PL 76, CC BY-SA 3.0); diferido para eventual registro de pasaje verificado en la Catena."
+
+[[sources]]
+id = "src-31-hilario-ps59-sabbatismus-es"
+binding_index = 31
+binding_sha256 = "d6f05035ef97032ad0b05d8b6c7639a9688d2d1585fea1b6f35d821ebb0318d0"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.spanish-paragraphs-31d83f98"
+source_fingerprint = "sha256:c80f1c436336a41b50a7f7537a5c248a1af9cbefb735f419121000b920ec34e3"
+locus = "59.4-7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 59, first_verse = 4, last_chapter = 59, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición patrística en español abierto (Sabbatismus, CC BY-SA 4.0) sobre Sal 59 (60), 4-6; diferida para eventual admisión en la Catena."
+
+[[sources]]
+id = "src-32-hilario-ps59-csel22-latin"
+binding_index = 32
+binding_sha256 = "a2f33ce3dec850e32baceeaf4909012ca4edadd74afc6b80ba711b8e20ae6587"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+locus = "59.4-7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 59, first_verse = 4, last_chapter = 59, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Texto latino original de san Hilario sobre Sal 59 (60) (CSEL 22, CC BY-SA 4.0); diferido para extracción/admisión en la Catena."
+
+[[sources]]
+id = "src-33-atanasio-ps43-82-pg27-greek"
+binding_index = 33
+binding_sha256 = "f5fb9b562fd705b09e189ecd142270354ef3aaf150a472a62e8881f452d23203"
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+locus = "Expositiones in Psalmos, sobre Sal 43 (44), 23-26 y Sal 82 (83), 14-19 (PG 27, griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }, { token = "Ps", first_chapter = 82, first_verse = 14, last_chapter = 82, last_verse = 19 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición patrística griega en dominio público sobre los Salmos 43 y 82; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "src-34-ambrosio-expositio-lucae-vi-latin"
+binding_index = 34
+binding_sha256 = "d5688feb1e51334b32ed278bbd77eedb2a48d54c0e2fdc5c4f1cfd1b07c00884"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-vi-4364bd35"
+source_fingerprint = "sha256:c1a2548b4c4cd819567b3c36fbe52e3836fc85e6994ac676f8afebbfe468c62c"
+locus = "6.39"
+relationship = "analogue"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 8, first_verse = 22, last_chapter = 8, last_verse = 25 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exégesis analógica latina de san Ambrosio sobre Lc 8, 22-25 (tempestad calmada) que ilumina el clamor Exsurge del Introito; citada en traducción propia del latín."
+
+[[sources]]
+id = "src-35-ambrosio-enarr-ps43-csel64-latin"
+binding_index = 35
+binding_sha256 = "68d5b395b0abf8d4df06661781e803fb3402d563a6edb089aed6057df5cb38b1"
+source_id = "artifact.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.complete-normalized-da427b24"
+source_fingerprint = "sha256:d11a06beb9aa5727f3258b2a829d4f6853abe96919ee9548d87bfef13fcc5f26"
+locus = "43.27"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exégesis directa latina de san Ambrosio sobre Sal 43 (CSEL 64, CC BY-SA 4.0), estrictamente separada de Expositio Lucae; citada en traducción propia del latín."
+
+[[sources]]
+id = "src-36-crisostomo-2cor-hom24-pg61"
+binding_index = 36
+binding_sha256 = "7367a2526cca19f908a53a827007ada4e501df0edaaea7b4ec75ab148c9baf04"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-24"
+source_fingerprint = "sha256:78d0ec594073efb5b007dbdac1e478f9f5876cd2db350229ee60f1cbc6bdcd4e"
+locus = "24"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-24"]
+reason = "Homilía patrística griega en dominio público sobre 2 Cor 11, 19-21; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "src-37-crisostomo-2cor-hom25-pg61"
+binding_index = 37
+binding_sha256 = "e1d0bf0d1787f6d91052f7f84fe7e3cb11c9df91bf740f0ed40b61c0ec1e37c6"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-25"
+source_fingerprint = "sha256:3b04009ff3c0c312a2de2a13e7277ce9d9b6565cf9ce032f414ad4651e467a31"
+locus = "25"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-25"]
+reason = "Homilía patrística griega en dominio público sobre 2 Cor 11, 22-33; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "src-38-crisostomo-2cor-hom26-pg61"
+binding_index = 38
+binding_sha256 = "53acc502e19bd7efdaee18201126a1769730cf1d84f52f7d5c5d89dcd1ba1851"
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-26"
+source_fingerprint = "sha256:249f89b5b21d645b50bc2bfa84a3875f71a3bea90fe37cfd8adeecd8fb6a45be"
+locus = "26"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-second-corinthians.migne-pg61-paris-1862.homily-26"]
+reason = "Homilía patrística griega en dominio público sobre 2 Cor 12, 1-9; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "src-39-crisostomo-mt-hom44-greek"
+binding_index = 39
+binding_sha256 = "f6be411b4b5020ec7ccd2c1d484d532f6c2edaae875e8b2e052cb67d37936f48"
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-44"
+source_fingerprint = "sha256:448f321ca0f90f4a09be456c75fb15959520a0eee28d1c7f7be842f3a4af6c6e"
+locus = "44"
+relationship = "analogue"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-44"]
+reason = "Homilía patrística griega (CC0 1.0) sobre el paralelo sinóptico de la parábola del sembrador; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "src-40-crisostomo-ps43-pg55-greek"
+binding_index = 40
+binding_sha256 = "66db4b6dfa65eae7c1e1815cd6891c4d4373ec4bd2d9e1916f2a4f0393532387"
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+locus = "Expositio in Psalmos, sobre Sal 43 (44), 23-26 (PG 55, griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición patrística griega (CC0 1.0) sobre Sal 43 (44), 23-26; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "src-41-agustin-enarr-ps42-43-pl36"
+binding_index = 41
+binding_sha256 = "6e04a65746e44f530cfc8007f7e4ddbc27ce551bd84d88893c04eb0ca28caa6c"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.wikisource-part-5-latin"
+source_fingerprint = "sha256:16edefecc15179a8acb9a613c6fb0db5f298a8940ffbd524b3a8a1029bd0ee2c"
+locus = "42.5"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 42, first_verse = 4, last_chapter = 42, last_verse = 4 }, { token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposiciones latinas de san Agustín sobre los Salmos 42 y 43 (PL 36, CC BY-SA 4.0); citadas en traducción propia directa del latín."
+
+[[sources]]
+id = "src-42-agustin-enarr-ps82-pl37"
+binding_index = 42
+binding_sha256 = "497ab9f92b504c41ead871770b04ba570a4d50a1f0e91d67a85172e3c36d5d36"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
+source_fingerprint = "sha256:4ec924c6b55bfe5458a51ad4efa23e437507b846582d1d62cca86f8d68cc730d"
+locus = "82.11,13-14"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 82, first_verse = 14, last_chapter = 82, last_verse = 19 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición latina en dominio público de san Agustín sobre Sal 82 (83), 14-19; citada en traducción propia directa del latín."
+
+[[sources]]
+id = "src-43-agustin-de-genesi-xii-pl34"
+binding_index = 43
+binding_sha256 = "96884bee0ca71e8241b3ec573505a4512ec15af8a89063f3f52b6c7a583bf2a9"
+source_id = "artifact.augustine.de-genesi-ad-litteram.migne-pl-34.degenesi-latin-text-ec363ece"
+source_fingerprint = "sha256:347652235b2c125f6ade2fec74892c678d0af01ae04f16d58965af426ee30b4b"
+locus = "12.1"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "2Cor", first_chapter = 12, first_verse = 2, last_chapter = 12, last_verse = 4 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Tratado latino en dominio público de san Agustín sobre el arrobamiento paulino (2 Cor 12, 2-4); citado en traducción propia directa del latín."
+
+[[sources]]
+id = "src-44-cirilo-in-lucam-pg72-greek"
+binding_index = 44
+binding_sha256 = "6243e1410e3cb0ba161322d55d71f17e3672f7ce01580dea8ca430b0b31a2ee8"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+locus = "Commentarius in Lucam, sobre Lc 8, 4-15 (cuatro terrenos, espiga sin harina de Jeremías, fruto de ciento/sesenta/treinta) y sobre Lc 8, 22-25 (citando expresamente Sal 43, 23)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Fragmentos griegos de cadena de san Cirilo sobre Lc 8, 4-15 y 8, 22-25 (PG 72, CC0 1.0); citados en traducción propia directa del griego."
+
+[[sources]]
+id = "src-45-teodoreto-ps59-pg80-greek"
+binding_index = 45
+binding_sha256 = "585db6351e256a347fca1b6b34ee9917ca80505070777a4905576b864f67dc38"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.complete-normalized-41352a32"
+source_fingerprint = "sha256:92b485f295f1c1f4a2606408d2d2e6cdc73ddc95744b374a6f04d5c75694c3cc"
+locus = "Interpretatio in Psalmos, sobre Sal 59 (60), 4-6 (PG 80, griego)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 59, first_verse = 4, last_chapter = 59, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exégesis griega de apoyo de Teodoreto sobre Sal 59 (60) (PG 80, CC0 1.0, censura de 553 declarada); citada en traducción propia del griego."
+
+[[sources]]
+id = "src-46-teodoreto-2cor-pg82-greek"
+binding_index = 46
+binding_sha256 = "370bb7de6284373e73d9d724ce844b2e6f5c67ee81a64740bcfd6f4444fe2b53"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-pg82-greek.complete-normalized-10c0da62"
+source_fingerprint = "sha256:c2e6adf383f964e92beea3c7abadec1bb37e8e5bf2d81155937c8ae31da22cb0"
+locus = "11.19"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "2Cor", first_chapter = 11, first_verse = 19, last_chapter = 12, last_verse = 9 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exégesis griega de apoyo de Teodoreto sobre 2 Cor 11-12 (PG 82, CC0 1.0, censura de 553 declarada); citada en traducción propia del griego."
+
+[[sources]]
+id = "src-47-beda-in-lucam-pl92-latin"
+binding_index = 47
+binding_sha256 = "f2aeafa38ebfce4c6a44075bf2d2cdc3080ded8ad7879db81c70e2d50474bc88"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "3"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición patrística latina en dominio público de san Beda sobre Lc 8, 4-15; citada en traducción propia directa del latín."
+
+[[sources]]
+id = "src-48-ruperto-de-divinis-officiis-pl170"
+binding_index = 48
+binding_sha256 = "8fd9670ad97e0432cbecf1c3e2484364ff96022da52bbeb036382209b8727e10"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De divinis officiis, libro IV, cap. 7, De Sexagesima (PL 170, cols. 93-95)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }, { token = "Luke", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico medieval en latín (dominio público) sobre el formulario completo de Sexagésima; citado en traducción propia del latín."
+
+[[sources]]
+id = "src-49-sicardo-mitrale-pl213"
+binding_index = 49
+binding_sha256 = "730f7004ed93a476c2ea51a42560b55d9cbbcab8ebf1c24bae87fa785877bd51"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale, libro VI, cap. 2 (Dominica de Sexagesima, PL 213, cols. 250-251) y cap. 8 (esquema de las siete edades con Noé como precentor, cols. 273-274)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }, { token = "2Cor", first_chapter = 11, first_verse = 19, last_chapter = 12, last_verse = 9 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico medieval en latín (dominio público) sobre la estación y los cantos de Sexagésima; citado en traducción propia del latín."
+
+[[sources]]
+id = "src-50-tomas-2cor-1857-latin"
+binding_index = 50
+binding_sha256 = "4aaf218c4135701ee038ae6914b921949b4b68cc1b2548b47292e1b0e8cd50a8"
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+locus = "Super secundam Epistolam ad Corinthios lectura, cap. 12, lects. 1-3 (Dessain, Malinas, 1857, t. II, pp. 425-436)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "2Cor", first_chapter = 12, first_verse = 1, last_chapter = 12, last_verse = 9 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Lectura escolástica latina de Doctor de la Iglesia (dominio público) sobre 2 Cor 12, 1-9; citada en traducción propia directa del latín."
+
+[[sources]]
+id = "src-51-durando-rationale-1612-latin"
+binding_index = 51
+binding_sha256 = "20b233b0c12b06e53b7642ec48f9daf0ac31604c7b48b283bde5b6578b6250b9"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale divinorum officiorum, libro VI, cap. 26, De Dominica in Sexagesima (Lyon, 1612, t. II)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 43, first_verse = 23, last_chapter = 43, last_verse = 26 }, { token = "Ps", first_chapter = 59, first_verse = 4, last_chapter = 59, last_verse = 6 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico clásico en latín (dominio público) sobre el Domingo de Sexagésima; citado en traducción propia del latín."
+
+[[sources]]
+id = "src-52-belarmino-ps16-42-1874-latin"
+binding_index = 52
+binding_sha256 = "b36d22fa81d3c6bc501f40c102daf7a630b87dc773b25457800cb3f3f4f39728"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalms-16-28-42-1be35ecf"
+source_fingerprint = "sha256:45b56438bcfc66e39559ff1b7f370a0a2c3947be78394926cd687f9df04a9db4"
+locus = "Explanatio in Psalmos, t. I (París: Vivès, 1874), sobre Sal 16 (17), 5-7 (via lubrica, sustenta et stabili, mirifica misericordias tuas) y Sal 42 (43), 4 (quasi in intimum ejus cubiculum introductus, renovación de la juventud)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 16, first_verse = 5, last_chapter = 16, last_verse = 7 }, { token = "Ps", first_chapter = 42, first_verse = 4, last_chapter = 42, last_verse = 4 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Exposición latina de Doctor de la Iglesia (dominio público) sobre Sal 16 y Sal 42; citada en traducción propia directa del latín."
+
+[[sources]]
+id = "src-53-lapide-2cor-latin"
+binding_index = 53
+binding_sha256 = "6e17875ba4090a67e1b9b3a88a483485970cda6c02aa5fdd39fe24607a210c39"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-secundam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-b325db1c"
+source_fingerprint = "sha256:80c49de6a42eaf6ab27054326299fe086c8006cc3e2ca4a161cc150eac2e5a25"
+locus = "Commentarius in secundam Epistolam ad Corinthios, sobre 2 Cor 11, 28-33 y 12, 1-9 (cuatro sentencias sobre stimulus carnis)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "2Cor", first_chapter = 11, first_verse = 28, last_chapter = 12, last_verse = 9 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario latino de apoyo (CC0 1.0) sobre 2 Cor 11-12; citado en traducción propia directa del latín."
+
+[[sources]]
+id = "src-54-lapide-lucas-latin"
+binding_index = 54
+binding_sha256 = "6184352359350858bd2d2509ecef306af913e8100929b3a608d2dee69e543c41"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+locus = "Commentarius in Evangelium secundum Lucam, sobre Lc 8, 4-15 (en particular v. 15: corde bono et optimo e in patientia)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 15 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario latino de apoyo (CC0 1.0) sobre Lc 8, 4-15; citado en traducción propia directa del latín."

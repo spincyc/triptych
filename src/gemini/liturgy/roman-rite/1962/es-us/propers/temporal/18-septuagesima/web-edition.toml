@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, 1962 es-US Septuagesima Sunday post-cold-review remediation verification"
+inspection = "Canonical Markdown web edition audited directly against remediated TeX sources and compiled 45-page PDF (0 Overfull hboxes; balanced final p. 45 with bibliographic entries and rights colophon, zero rights-only spill; tail pp. 43-45 visually inspected via PNGs; check-proper-components --phase artifacts exit 0) under pinned Pandoc/Markdown without headless Chromium viewport capture. All 10 proper anchors present, 0 unresolved fragment links, zero raw TeX macros, zero TRIPTYCHSPANCELL markers, zero ::: blocks, zero empty table headers, zero MathML. 25557 rendered words. Markdown SHA-256 5abeaa6ef9ca161ac2d48099060f39d7563ecf647e9aade8d975329babb4aff2."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, 1962 es-US Septuagesima Sunday post-cold-review remediation verification"
+inspection = "Canonical Markdown web edition audited directly against remediated TeX sources and compiled 10-page PDF (0 Overfull hboxes; p. 1 inventory and overview locked cleanly; generated 23-row orientation-v4 chronology table spans pp. 2-3 as an upstream shared-template boundary without leaf preamble hacks, leaving check-proper-components --phase artifacts --edition synthesis at triptych:concise:chronology:end p. 3; Temas y movimiento substantively fills two balanced full pages across pp. 4-5; comparative commentary and intact table across pp. 6-9; complete appendix, verified CC BY-SA 4.0/3.0 and CC0 1.0 license URLs, revision stamp, and rights colophon on p. 10 with zero spill; all 10 pages visually inspected via PNGs) under pinned Pandoc/Markdown without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero TRIPTYCHSPANCELL markers, zero ::: blocks, zero empty table headers, zero MathML. 5817 rendered words. Markdown SHA-256 452b54eb8e32d16a6dcd249c3a41cf78f9fd0d6723031cb41fad189b8c4e5afd."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, 1962 es-US Septuagesima Sunday post-cold-review remediation verification"
+inspection = "Canonical Markdown web edition audited directly against remediated TeX sources and compiled 3-page PDF (0 Overfull hboxes; 1515 spoken words in balanced two-column layout across pp. 1-2; full p. 3 with note, references with Sal 91 removed and full CC BY-SA 4.0/3.0 and CC0 1.0 license URLs, revision stamp, and rights colophon, zero spill; all 3 pages visually inspected via PNGs; check-proper-components --phase artifacts exit 0) under pinned Pandoc/Markdown without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero TRIPTYCHSPANCELL markers, zero ::: blocks, zero empty table headers, zero MathML. 2296 rendered words. Markdown SHA-256 fcd6f6dedeb2fac5731ddfc65508a2d0b6ed729f7ad7384f771828d92c8bca39."

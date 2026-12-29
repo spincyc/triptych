@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, 1962 es-US Quinquagesima Sunday independent verification"
+inspection = "Post-remediation canonical Markdown output audited directly against TeX sources and compiled 42-page PDF (0 Overfull hboxes; clean tail colophon on p. 42, visually inspected via PNGs pp. 40-42) using locked Markdown 3.11.4 without headless Chromium viewport capture. All 10 proper anchors present, 0 unresolved fragment links, zero raw TeX macros, zero TRIPTYCHSPANCELL markers, zero ::: blocks, zero empty table headers, zero MathML. 22556 rendered words (wc -w). Markdown SHA-256 bba4897b56ca79e1fe94e8c1befa9a549eae38a208c637d6e7ec9e798e129e10."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, 1962 es-US Quinquagesima Sunday independent verification"
+inspection = "Post-remediation canonical Markdown output audited directly against TeX sources and compiled 11-page PDF (0 Overfull hboxes; exact pp. 1, 2, 3-4, 5-9, 10-11 pagination; direct thesis opening p. 3; balanced p. 4 and p. 9; unified running head on pp. 10-11; all standalone Referencias URLs; clean rights colophon on p. 11 with zero spill page; all 11 pages visually inspected via PNGs) using locked Markdown 3.11.4 without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero TRIPTYCHSPANCELL markers, zero ::: blocks, zero empty table headers, zero MathML. 6553 rendered words (wc -w). Markdown SHA-256 1b5e1b999f4ac84449def935fc899d0621113fcecb77e44aab0c8cf927a9c8aa."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, 1962 es-US Quinquagesima Sunday independent verification"
+inspection = "Post-remediation canonical Markdown output audited directly against TeX sources and compiled 3-page PDF (0 Overfull hboxes; 1439 spoken words; balanced two-column spoken body on pp. 1-2; clean note, CMAA URL and Vulgate Sal 99 [100], 2-3 reference, and rights colophon on p. 3 with zero spill page; all 3 pages visually inspected via PNGs) using locked Markdown 3.11.4 without headless Chromium viewport capture. 0 unresolved fragment links, zero raw TeX macros, zero TRIPTYCHSPANCELL markers, zero ::: blocks, zero empty table headers, zero MathML. 2043 rendered words (wc -w). Markdown SHA-256 e0f8a7f2f6ffaef15a4c0a61b24785aa87fe078daf5ebf17d8010695cccfb164."

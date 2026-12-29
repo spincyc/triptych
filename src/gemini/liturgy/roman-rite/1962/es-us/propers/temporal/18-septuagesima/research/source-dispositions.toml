@@ -1,0 +1,766 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima"
+numbering = "vulgate"
+
+[[sources]]
+id = "src-01-cmaa-facsimile-pdf"
+binding_index = 1
+binding_sha256 = "0f4e3030e95e10b0f4d72eec720386b13bd8412a81e53e8a944a5dd5a5b89670"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+locus = "Proprium de tempore, Dominica in Septuagesima, pp. impresas 50-51 (PDF pp. 131-132, unidades 346-355); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"
+relationship = "lead"
+disposition = "lead"
+reason = "Facsímil remoto catalogado de la edición típica de 1962 sin inspección local directa en esta sesión; las tres oraciones, los cinco propios cantados, las rúbricas y el Communicantes se verifican mediante colaciones registradas, quedando abierta la colación visual directa de la Epístola y el Evangelio."
+
+[[sources]]
+id = "src-02-v62-septuagesima-orations"
+binding_index = 2
+binding_sha256 = "ec29a576dc953e66a26b37f4699e24d41f05de3ec0dec80b9e1816488b611dac"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-septuagesima-orations"
+source_fingerprint = "sha256:91c6a5faa598507436797e1ce4fd4e9d5ce3e348e54cf9d577e272aa62db2a95"
+locus = "Colación registrada sobre imagen de página de la edición típica de 1962 verificando la Colecta (Preces populi tui, p. 50, n. 347), la Secreta (Muneribus nostris, p. 51, n. 353) y la Poscomunión (Fideles tui, p. 51, n. 355)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial de imágenes de página de 1962 para las tres oraciones dominicales (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-03-v62-sung-propers"
+binding_index = 3
+binding_sha256 = "f8ca78a495373c2c614fc784b834c8460b55f8abc2e802985c8d52393182341d"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+locus = "Colación registrada sobre imagen de página de 1962 verificando los cinco propios cantados de Dominica in Septuagesima (Introito, Gradual, Tracto, Ofertorio y Comunión, pp. 50-51, PDF pp. 131-132)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial de imágenes de página de 1962 para los cinco propios cantados (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-04-v62-rubricae-generales-missalis"
+binding_index = 4
+binding_sha256 = "b436f20276d59a6ac4ae2eceb31b0026d6a940d9f9b66715f0716e9b3a817a6c"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+locus = "Rubricae generales Missalis Romani de 1962 nn. 427-434 (Gloria Patri, omisión de Gloria in excelsis en Septuagésima, límite de conmemoraciones), 469 y 471 (Tracto en lugar de Aleluya), 475 (Credo), 482-499 (Prefacio de la Santísima Trinidad), 501 (Communicantes común) y 507-510 (Ite missa est, Último Evangelio)."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de las rúbricas generales del Misal de 1962 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-05-v62-canon-communicantes"
+binding_index = 5
+binding_sha256 = "1623cbcbf1d14cae94270cf84cf2b0f4f823a1c85e1574a99baaf7aadc43c768"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+locus = "Colación visual registrada del Canon de 1962 (p. 302, n. 1090), confirmando el Communicantes común con la inserción de san José del 13 de noviembre de 1962."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Colación oficial del Canon Communicantes de 1962 con san José (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-06-aas52-rg-91-tabella"
+binding_index = 6
+binding_sha256 = "3e19f19660144917b4c64bfd3b82742351cf81a8f743886aa15c6e1e8c93a073"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+locus = "Codex rubricarum (1960) RG 91 Tabla de precedencia (AAS 52, pp. 610-612)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de precedencia litúrgica de 1960 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-07-aas52-rg-109"
+binding_index = 7
+binding_sha256 = "dd4e79745c6ee8ec1d20cf381245f7d02707965b5f3a58b72d228f9fdd360e3c"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+locus = "Codex rubricarum (1960) RG 109 (AAS 52, p. 615)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de clasificación de conmemoraciones de 1960 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-08-aas52-rg-111-b-d"
+binding_index = 8
+binding_sha256 = "0124ccb420fa06caad6fb6bd6838b7afc6c2ee7cdb9590b7063e9a73fad83334"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+locus = "Codex rubricarum (1960) RG 111 b-d (AAS 52, p. 615)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de límite de conmemoraciones en domingos de II clase (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-09-aas52-rg-115-a-c"
+binding_index = 9
+binding_sha256 = "b6876070d81ec19e8ca99f38db6e40af139739e6e87b02afdf4222fa16f60f1b"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+locus = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de conclusiones de oraciones de 1960 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-10-aas52-rgmr-475"
+binding_index = 10
+binding_sha256 = "c01c08dbbbb8a405495d0a3a4f632f9b2b059ad8b91ed499aab2d4cf0bdefd36"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475"
+source_fingerprint = "sha256:4310cb59c72cb771949c363592b923f2a55a10ccd01f384b585242b920ff8724"
+locus = "Codex rubricarum (1960) RGMR 475 (AAS 52, p. 676)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de la recitación dominical del Credo (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-11-aas52-rgmr-501"
+binding_index = 11
+binding_sha256 = "527d32e6fa0a9e5a3ad803170d3c752a27c0961337c63fc0431b5a0899d9bcad"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-501"
+source_fingerprint = "sha256:ff092a15add2062688d0e00c1be4e1f51422ae9d9881ceac807354350bdc3033"
+locus = "Codex rubricarum (1960) RGMR 501 (AAS 52, p. 679)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial del Communicantes común (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-12-aas52-rgmr-507"
+binding_index = 12
+binding_sha256 = "cd7156809a582a4e2a5d56dc295fd7023ea0b9107cee9caab8b14b3a4bfcc26e"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+locus = "Codex rubricarum (1960) RGMR 507 (AAS 52, pp. 680-681)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial de la despedida Ite, missa est en Septuagésima bajo 1962 (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-13-aas54-san-jose"
+binding_index = 13
+binding_sha256 = "6c13308605d8553edb2d1d90c1162a845900913d72a1435ba760ed6abad195f3"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-54-1962.p-873"
+source_fingerprint = "sha256:7e56d7ba78bc744492cfd85815e7638edcaeb4eaf97e05bc08820bffe6bb18e2"
+locus = "Decreto Novis hisce temporibus (13 de noviembre de 1962, AAS 54, p. 873)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Control oficial del decreto de inserción de san José en el Canon (role=official-control), no comentario bíblico."
+
+[[sources]]
+id = "src-14-pustet-1862"
+binding_index = 14
+binding_sha256 = "29574d77e43602d6a835ce2fe79eb300f2ab0d6066b1cb50740372375a4c10a1"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Dominica in Septuagesima, fols. impresos 45-47, líneas 18360-18604"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico en dominio público del Misal Romano (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-15-pustet-1862-orations"
+binding_index = 15
+binding_sha256 = "a894a36f7d3f8fbc01b2f2f6b81e6ab16a14fb06d92558ee70a80b517330346b"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.septuagesima-orations"
+source_fingerprint = "sha256:37d914b9662545eb86031578bb4a3feb2a752b0179eb450b01bbfe0cfbb445af"
+locus = "Pasaje verificado de Pustet Ratisbona 1862 (fols. 45-47) para la Colecta, Secreta y Poscomunión de Septuagésima."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pasaje en dominio público de las tres oraciones en Pustet 1862 (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-16-venice-1570"
+binding_index = 16
+binding_sha256 = "8d1d8bb1d7007d7c99ae473aeead6b4c4334670cbc76e3afd30e8c1ba0ad2dad"
+source_id = "artifact.catholic-church.missale-romanum.venice-1570.missale-romanum-1570-text-563f4dd2"
+source_fingerprint = "sha256:e76b722596e6d4f31cf9ec2c7d4af5d34cbac1377e03b6926b67866f545a32d4"
+locus = "Dominica in Septuagesima, líneas 14340-14375"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Edición tridentina en dominio público (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-17-mame-1922-preface-trinity"
+binding_index = 17
+binding_sha256 = "94f7e161ea8ea3f021ac43142746a0a7ce2e1617ff741712098cb69be1a63663"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+locus = "Testigo latino en dominio público (Tours Mame 1922, pp. 335-336, PDF pp. 449-450) que verifica palabra por palabra la Praefatio de Ssma Trinitate contra 1962 p. 293, n. 1082."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo en dominio público del Prefacio de la Santísima Trinidad (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-18-mame-1922-communicantes"
+binding_index = 18
+binding_sha256 = "ab930c6a52dcb69466c05bbdfd1931437325587c6230640c90007479f4dc16df"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+locus = "Testigo latino en dominio público (Tours Mame 1922, p. 341) que verifica el cuerpo histórico del Communicantes común."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo en dominio público del Communicantes común (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-19-proj-collect"
+binding_index = 19
+binding_sha256 = "5765346b08dc0acd66583c25927162343d69627a8f539832f6aa7c56215cb9af"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-collect"
+source_fingerprint = "sha256:92d5da68976cc0050cd116cd465cf6ab9a370572e284b5c2063f5f4e57e53ec2"
+locus = "Proyección editorial verificada del texto latino de la Colecta Preces populi tui conforme a 1962 p. 50, n. 347."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de la Colecta (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-20-proj-secret"
+binding_index = 20
+binding_sha256 = "60008c5e1ba5a00ea72055c300a83ba0eedfb55d244ecede5530b5fd01b1ec4e"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-secret"
+source_fingerprint = "sha256:e8a380832cff2fc587f347ac19c5454f7cf066c3974da3f21b0a5f7efe174a0b"
+locus = "Proyección editorial verificada del texto latino de la Secreta Muneribus nostris conforme a 1962 p. 51, n. 353."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de la Secreta (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-21-proj-postcommunion"
+binding_index = 21
+binding_sha256 = "14085bfabfe1c57d86d0ee338dd8831d4b77a87061795fd97e08847a6d6c6136"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-postcommunion"
+source_fingerprint = "sha256:cc1ef04259a6ae90e2131aa71b069f4a51a9d065eef3575b65ca48e4b634f485"
+locus = "Proyección editorial verificada del texto latino de la Poscomunión Fideles tui conforme a 1962 p. 51, n. 355."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de la Poscomunión (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-22-proj-sung-propers"
+binding_index = 22
+binding_sha256 = "0f7247a7355271003a8fcf275c795cc8350789a701d7a80d6eb18e23ba162f9a"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+locus = "Proyección editorial verificada de los cinco propios cantados de Septuagésima (Introito, Gradual, Tracto, Ofertorio y Comunión) conforme a 1962 pp. 50-51."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proyección editorial textual de los cinco cantos propios (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-23-hadrianum-wilson-1915"
+binding_index = 23
+binding_sha256 = "ed4cd298e94082aacdf2d4128d3862f1818abf0aadb98b75078029d452c79c23"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "ORATIO IN SEPTUAGESIMA AD SANCTUM LAURENTIUM FORIS MURUM, p. 25 (fol. 27v, líneas 3529-3554: Preces populi tui, Muneribus nostris, Fideles tui y cinco cantos); IN OCTABAS DOMINI AD SANCTAM MARIAM AD MARTYRES, Super oblata, p. 16 (fol. 19v, líneas 3063-3077)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico de sacramentario romano antiguo (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-24-gelasianum-wilson-1894"
+binding_index = 24
+binding_sha256 = "9e1c9ca396853c8914710aefb4d36b1ce77f8587e9b8dcb715170047ef090577"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "I.xiii (p. 12, líneas 6268-6303: formulario gelasiano antiguo distinto); I.xvii Feria vii in Quinquagesima, Ad Populum (p. 17, líneas 6585-6589, aparato 6623-6626: Fidelibus tuis); I.xcviii In Natale consecrationis Presbyteri, Secreta (p. 150, líneas 15804-15808: Muneribus nostris)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testigo histórico de sacramentario romano antiguo (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-25-vulgata-psalms"
+binding_index = 25
+binding_sha256 = "f0cc66abb16d03c05ed6d2cc456ae956673031f609fbf016d5cfb2bc9dedd604"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.9.10-11; Ps.9.19-20; Ps.17.1-7; Ps.30.16-19; Ps.91.1-5; Ps.129.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico base en latín de la Vulgata Clementina (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-26-vulgata-1cor"
+binding_index = 26
+binding_sha256 = "043d9dd65e16bc4cc813dd059d36a262cb4e65d8ceadf391f5dc665f65097bf5"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "1Cor.9.24-27; 1Cor.10.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico base en latín de la Vulgata Clementina (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-27-vulgata-matthew"
+binding_index = 27
+binding_sha256 = "2deba575f6573ccf6b3c8085a678b5ea6c5286e65d7e0ba60e770556b0ad9639"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.20.1-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico base en latín de la Vulgata Clementina (role=textual-control), no comentario bíblico."
+
+[[sources]]
+id = "src-28-torres-amat-salmos"
+binding_index = 28
+binding_sha256 = "7cfcafc08f85c1463ecd96e6012ad6176d71ae38f4f3f28bd256215dd4927100"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.9.10-11; Ps.9.19-20; Ps.17.1-7; Ps.30.16-19; Ps.91.1-5; Ps.129.1-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio en dominio público (role=translation-control), no comentario bíblico."
+
+[[sources]]
+id = "src-29-torres-amat-1cor"
+binding_index = 29
+binding_sha256 = "428f7e0d5ad583335e11ff546ef1c759d242ecfc7d46df9fe7fefdcb2267b7a2"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-53-1-corintios-b8295cde"
+source_fingerprint = "sha256:11d31a79ef79a43c77e201be7efd5bdc0d22efd94f060891232993c79330ce88"
+locus = "1Cor.9.24-27; 1Cor.10.1-5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio en dominio público (role=translation-control), no comentario bíblico."
+
+[[sources]]
+id = "src-30-torres-amat-mateo"
+binding_index = 30
+binding_sha256 = "e73ac89fd7641627874423ed6874cb56cc42fcfaae1e71e765715d9eddf2db11"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Matt.20.1-16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico de estudio en dominio público (role=translation-control), no comentario bíblico."
+
+[[sources]]
+id = "gregorio-homilia-19-latin"
+binding_index = 31
+binding_sha256 = "22d8e4671bfc89ee1361b942ea16d518e94e9bee9145e0cf9069fc386759bef9"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "19.1-7"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Texto latino completo de Homilia XIX (PL 76) cotejado directamente como control original de la traducción española admitida; diferido para extracción de pasaje latino."
+
+[[sources]]
+id = "gregorio-homilia-19-sabbatismus-es"
+binding_index = 32
+binding_sha256 = "f4a82f0c59c8a5bcce4e747a6011e724555804b65d8dfbc63cfb1b51aa1487e3"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.spanish-paragraphs-297a49ac"
+source_fingerprint = "sha256:bfd141876684c639c608c56ca002a272ba03ea96b2be3a380210f456094cdd69"
+locus = "19.1-7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.19.1-7",
+]
+reason = "Traducción española publicada (© Inversiones San Juan Diego / Sabbatismus, CC BY-SA 4.0) admitida y verificada sobre Mt 20, 1-16, cotejada íntegramente con PL 76."
+
+[[sources]]
+id = "agustin-sermo-87-pl38-latin"
+binding_index = 33
+binding_sha256 = "c4ef4c3fc6a0bd63c5619d81d1cc4a685e5fa52cb84a2192e26aa56170960fd9"
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+locus = "Texto latino de Migne PL 38 completo (OCR de volumen entero; Sermo LXXXVII, De verbis Evangelii Matthaei XX, 1-16, §§ 1-15, cols. 530-539)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Texto latino de Sermo LXXXVII en el volumen completo de PL 38 (OCR); consultado directamente en latín y expuesto con cautela textual, diferido para colación facsimilar y pasaje dedicado."
+
+[[sources]]
+id = "agustin-enarr-ps9-latin"
+binding_index = 34
+binding_sha256 = "7fba285d3b9a06f5f12b10db366d7518eb606a4146ebea8178d84b114eeb692b"
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.wikisource-part-1-raw-a8c1d601"
+source_fingerprint = "sha256:393f44190b79ac481e673af95b2b0b97058b15e8e00c172ef5a2572df29f7276"
+locus = "9.10-11,18-20"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 9, first_verse = 10, last_chapter = 9, last_verse = 20 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Texto latino verificado de san Agustín sobre el Salmo 9 en Wikisource (PL 36, CC BY-SA 4.0); diferido para extracción de pasaje y admisión en Catena."
+
+[[sources]]
+id = "agustin-enarr-ps91-latin"
+binding_index = 35
+binding_sha256 = "9309bdbc724fbe21f0d5cfb381eb97df3bea04bec41ab8640891758af5e66d7d"
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "91.1-6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.91.3",
+]
+reason = "Exposición latina de san Agustín sobre el Salmo 91 (PL 37, dominio público) con pasaje verificado admitido en Catena; citada en traducción propia directa del latín."
+
+[[sources]]
+id = "crisostomo-hom-64-mateo-griego"
+binding_index = 36
+binding_sha256 = "999ec3b5dfdefabb707632fd38d95a818e27cb2ecdf6248bfb1e8da503220936"
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.complete-normalized-582e48e9"
+source_fingerprint = "sha256:8bc780a9df75aebe4cd482b68ee65481949d9a3b9948a6854eca7139e0a340f0"
+locus = "64.1; 64.2; 64.3; 64.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-64",
+]
+reason = "Homilía LXIV griega original (ed. Field, Sophia Scriptura CC0 1.0) admitida y verificada sobre Mt 20, 1-16; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "crisostomo-hom-23-1cor-griego"
+binding_index = 37
+binding_sha256 = "459a2e578c9c30545879d509f9a80df8bd10c8ba7bf5c47b810cd05a90f547a3"
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+locus = "Homilia XXIII in Epistolam I ad Corinthios, §§ 1-4 (PG 61, griego, Sophia Scriptura CC0 1.0)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-23",
+]
+reason = "Homilía XXIII griega original (PG 61, Sophia Scriptura CC0 1.0) admitida y verificada sobre 1 Cor 9, 24-10, 5; citada en traducción propia directa del griego."
+
+[[sources]]
+id = "crisostomo-psalmos-9-129-griego"
+binding_index = 38
+binding_sha256 = "dcb8c7fc515ceaf11635dc38c347f3c0ef958b0e67427e1c812ec8a77cf5be4c"
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+locus = "Expositio in Psalmos, Ps. 9 §§ 5, 8 y Ps. 129 §§ 1-2 (PG 55, griego)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.9-5",
+  "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.9-8",
+  "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.129-1",
+  "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.129-2",
+]
+reason = "Cuatro pasajes griegos originales verificados (PG 55, Sophia Scriptura CC0 1.0) sobre los Salmos 9 y 129; citados en traducción propia directa del griego."
+
+[[sources]]
+id = "jeronimo-in-matt-3-latin"
+binding_index = 39
+binding_sha256 = "3e073ffd6354c7fe27052fed232c9020c59acb0166f7663a9afcdab502508c15"
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+locus = "liber-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.liber-3-14",
+]
+reason = "Pasaje latino verificado de san Jerónimo sobre Mt 20, 1-16 (PL 26, Sophia Scriptura CC BY-SA 4.0) cotejado junto a la versión española publicada."
+
+[[sources]]
+id = "jeronimo-in-matt-3-sabbatismus-es"
+binding_index = 40
+binding_sha256 = "8e0b8b165406cc7dc3e99b6ef2a09f8b6ab93bad6c0070c493fd56abf7d61403"
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.spanish-paragraphs-b68d2a40"
+source_fingerprint = "sha256:81cbcc1cff94e418ebbaf92c4a4dd72616627b3991efaf5683c2d450d68011f8"
+locus = "liber-3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.liber-3-14",
+]
+reason = "Traducción española publicada (© Inversiones San Juan Diego / Sabbatismus, CC BY-SA 4.0) verificada sobre Mt 20, 1-16, cotejada con PL 26."
+
+[[sources]]
+id = "hilario-in-matt-20-latin"
+binding_index = 41
+binding_sha256 = "79dff7ad95eb61cb36b8cfc7ff77f5742a51c1916d8e112fcb445fd813a84a1f"
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.complete-normalized-b134b4d2"
+source_fingerprint = "sha256:eaf63d5171e6e8b29cd4193a7c7910387ab2115378cca8d84e9d13c3957fcb1f"
+locus = "20"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.20",
+]
+reason = "Pasaje latino verificado de san Hilario sobre Mt 20, 1-16 (PL 9, Sophia Scriptura CC BY-SA 4.0) cotejado junto a la versión española publicada."
+
+[[sources]]
+id = "hilario-in-matt-20-sabbatismus-es"
+binding_index = 42
+binding_sha256 = "c60fa32bba3ec4504f4dfc6730125d67d027fd74b9c551f15c4017d5a1feebca"
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.spanish-paragraphs-343583be"
+source_fingerprint = "sha256:fd39a52eb109f1776c130c45c667a0a07d8b436d447614d69399242186904079"
+locus = "20"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sabbatismus-spanish.20",
+]
+reason = "Traducción española publicada (© Inversiones San Juan Diego / Sabbatismus, CC BY-SA 4.0) verificada sobre Mt 20, 1-16, cotejada con PL 9."
+
+[[sources]]
+id = "hilario-ps129-latin"
+binding_index = 43
+binding_sha256 = "f640b7bdc01dafa11f416a707aef3283a7bfe2fc7b58de77038cca84c6c702d6"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+locus = "129.1-11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-129",
+]
+reason = "Pasaje latino verificado de san Hilario sobre el Salmo 129 (CSEL 22, Sophia Scriptura CC BY-SA 4.0) cotejado junto a la versión española publicada."
+
+[[sources]]
+id = "hilario-ps129-sabbatismus-es"
+binding_index = 44
+binding_sha256 = "67709fa87e02d569f8f7aa7a5efdb67bf21c6f016631b270ffb017b64888e533"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.spanish-paragraphs-31d83f98"
+source_fingerprint = "sha256:c80f1c436336a41b50a7f7537a5c248a1af9cbefb735f419121000b920ec34e3"
+locus = "129.1-11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-129",
+]
+reason = "Traducción española publicada (© Inversiones San Juan Diego / Sabbatismus, CC BY-SA 4.0) verificada sobre el Salmo 129, cotejada con CSEL 22."
+
+[[sources]]
+id = "ambrosio-de-mysteriis-latin"
+binding_index = 45
+binding_sha256 = "a7fe43a6b082adc72e3fc86c5a66b7a7aa1d3e4e968ecc9192e1424bc9bda966"
+source_id = "artifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467"
+source_fingerprint = "sha256:09b946511444c45d03b376007be4f45cdbdac0d8f1becf18fb2f4c31fe89f358"
+locus = "12-13; 49"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.ambrose.de-mysteriis.latin-library.12",
+  "passage.ambrose.de-mysteriis.latin-library.13",
+  "passage.ambrose.de-mysteriis.latin-library.49",
+]
+reason = "Tres pasajes latinos originales verificados de san Ambrosio (De Mysteriis §§ 12-13 y 49, dominio público) sobre 1 Cor 10, 1-5; citados en traducción propia directa del latín."
+
+[[sources]]
+id = "ambrosio-de-tobia-92-latin"
+binding_index = 46
+binding_sha256 = "9fe5e0bac911f9eeb08254ef2be9b252faa0c73c3d9eb58649e8d090c4a9cdf9"
+source_id = "artifact.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.sections-1-93-0a019398"
+source_fingerprint = "sha256:43cb9e54f972858da009f6f90c5500f05dea8bb19f9290ec62fa37389ea0c6d3"
+locus = "92"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.92",
+]
+reason = "Pasaje latino original verificado de san Ambrosio (De Tobia § 92, CSEL 32.2, CC BY-SA 4.0) aplicando Mt 20 a la justicia debida al obrero; citado en traducción propia del latín."
+
+[[sources]]
+id = "ambrosio-hexameron-6-27-latin"
+binding_index = 47
+binding_sha256 = "6fdcaeb7a1694e3969111f85540d65a90b9f808ac897fc37cdb59ba8381475bf"
+source_id = "artifact.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.numbered-text-ffcb510b"
+source_fingerprint = "sha256:309d7056f170a58c0ee4a95cddb32a2a4bee7243f5657976b26e53d78f229e36"
+locus = "6.27"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.6.27",
+]
+reason = "Pasaje latino original verificado de san Ambrosio (Hexameron VI, 27, CSEL 32.1, CC BY-SA 4.0) sobre 1 Cor 10, 4 (petra tua Christus est); citado en traducción propia del latín."
+
+[[sources]]
+id = "atanasio-cinco-salmos-griego"
+binding_index = 48
+binding_sha256 = "ca029be7b3a7c108d63fe1681ca5750cdf4c45b9e096d5e56425a41a19364d14"
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+locus = "Expositiones in Psalmos, Pss. 9, 17, 30, 91, 129 (PG 27, griego)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.9",
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.17",
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.30",
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.91",
+  "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.129",
+]
+reason = "Cinco pasajes griegos originales verificados de san Atanasio (PG 27, Sophia Scriptura, dominio público) sobre los cinco salmos de Septuagésima; citados en traducción propia del griego."
+
+[[sources]]
+id = "tomas-st-iii-39-6-latin"
+binding_index = 49
+binding_sha256 = "28731d4a4a916ce8047069ac9e344affffea2c523e2b8313a7473440bacea0a3"
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+locus = "III.39.6.reply-2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+passage_ids = [
+  "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-39-6-reply-2",
+]
+reason = "Pasaje latino original verificado de santo Tomás (Summa Theologiae III, q. 39, a. 6, ad 2, Corpus Thomisticum, dominio público) sobre 1 Cor 10, 4; citado en traducción propia del latín."
+
+[[sources]]
+id = "tomas-super-matthaeum-20-latin"
+binding_index = 50
+binding_sha256 = "6cb3a2d3c9514ecbe72126637d00080e35826ee93d5d8fd6704ffe71e4ec3b46"
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+locus = "Super Evangelium S. Matthaei Lectura, cap. 20, lect. 1 (Venecia: Bettinelli, 1745, pp. 258-262, líneas OCR 33100-33760)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Matt", first_chapter = 20, first_verse = 1, last_chapter = 20, last_verse = 16 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario latino de santo Tomás sobre Mt 20, 1-16 en la edición veneciana de 1745 (OCR, dominio público); consultado directamente en latín y expuesto en análisis fiel, diferido para extracción verificada."
+
+[[sources]]
+id = "belarmino-vives-vol1-salmos-9-17-30"
+binding_index = 51
+binding_sha256 = "a4537c81f0465f629042914b073f6edcc41e8a73d4bc5663fd5b8964feeb93bc"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalms-9-17-30-ff8783c7"
+source_fingerprint = "sha256:9634ee035cecff8a7bd55f6de9ad91ef20ed429dfab70bae1ee9683179d80f66"
+locus = "Explanatio in Psalmos (París: Vivès, 1874), t. I: Sal 9 exps. 9-10, 19, 20; Sal 17 exps. 1, 5-6, 7-8; Sal 30 exp. 20"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-9-explanation-9-10",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-9-explanation-19",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-9-explanation-20",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-17-explanation-1",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-17-explanation-5-6",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-17-explanation-7-8",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-20",
+]
+reason = "Siete pasajes latinos originales verificados de san Roberto Belarmino (Vivès 1874, t. I, dominio público) sobre los Salmos 9, 17 y 30; citados en traducción propia directa del latín."
+
+[[sources]]
+id = "belarmino-vives-vol2-salmos-91-129"
+binding_index = 52
+binding_sha256 = "f384c2482454a189abf65e50c27b53a369079f823d67a95f24f151377a0d85cc"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-psalms-91-129-622006cc"
+source_fingerprint = "sha256:b6d5ab6e7b26550d68cd84c6f04a7be371162125acd8b48879497b7f1dbe83b6"
+locus = "Explanatio in Psalmos (París: Vivès, 1874), t. II: Sal 91 exp. 1; Sal 129 exps. 1, 2, 3, 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-91-explanation-1",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-1",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-2",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-3",
+  "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-4",
+]
+reason = "Cinco pasajes latinos originales verificados de san Roberto Belarmino (Vivès 1874, t. II, dominio público) sobre los Salmos 91 y 129; citados en traducción propia directa del latín."
+
+[[sources]]
+id = "lapide-in-matthaeum-20-latin"
+binding_index = 53
+binding_sha256 = "9ec1939fac668e05d082bc689ffbd7c11cdf0cd280a4bc06ee91ed8b2a35bb95"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.complete-reading-text-3abb846f"
+source_fingerprint = "sha256:e4385e2e850f6514368f6b5736e2b74b22b5537f83dc0f5f48bc795a5502cc0f"
+locus = "Commentarius in Matthaeum, cap. XX, vv. 1-2, 8, 11-16 (latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-20-verse-1",
+  "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-20-verse-2",
+  "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-20-verse-8",
+  "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-20-verse-11",
+  "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-20-verse-13",
+  "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-20-verse-16",
+]
+reason = "Seis pasajes latinos originales verificados de Cornelio a Lápide (CC0 1.0) sobre Mt 20, 1-16; empleados como apoyo exegético subordinado."
+
+[[sources]]
+id = "lapide-in-1cor-9-10-latin"
+binding_index = 54
+binding_sha256 = "421bcd6a98e40318f736200144c87889ed9bf4fe875ece4bd48a91d3f7d79891"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-1183bd8a"
+source_fingerprint = "sha256:5a9040597c4e0acde80e4879d128e46580f0c894de71a1a070ca4d668f68594f"
+locus = "Commentarius in Primam Epistolam ad Corinthios, cap. IX, 24-27 y cap. X, 1-5 (latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-9-verse-24",
+  "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-9-verse-25",
+  "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-9-verse-27",
+  "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-10-verse-1",
+  "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-10-verse-4",
+  "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-10-verse-5",
+]
+reason = "Seis pasajes latinos originales verificados de Cornelio a Lápide (CC0 1.0) sobre 1 Cor 9, 24-10, 5; empleados como apoyo exegético subordinado."
+
+[[sources]]
+id = "prospero-ps129-latin"
+binding_index = 55
+binding_sha256 = "39bab0eb3a884f75f976979b83cc94347b72ade9e7c2d0fe0fa07dd777a04678"
+source_id = "artifact.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-pl51-latin.complete-normalized-8b671ff6"
+source_fingerprint = "sha256:920d85926854d2b56f2d2c0f3698eda05eb4367f8b6a29c87ec5d120a43e7ea6"
+locus = "129.1; 129.2; 129.3; 129.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-pl51-latin.129-1",
+]
+reason = "Pasaje latino verificado de san Próspero de Aquitania sobre el Salmo 129 (PL 51, Sophia Scriptura CC BY-SA 4.0); empleado como apoyo exegético subordinado."
+
+[[sources]]
+id = "ambrosiaster-1cor-9-10-latin"
+binding_index = 56
+binding_sha256 = "c59ba4ff41adbbf63c9c4bd5e31452cb338cd192cfc53941f9abdb099295de02"
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.complete-normalized-ea7431cd"
+source_fingerprint = "sha256:655a330c0a6cc4a740f7332a8b7ad8d47ddf015921b80c277af791d5891d822b"
+locus = "Commentarius in Epistolam ad Corinthios Primam, 1 Cor 9, 24-27 y 10, 1-5 (PL 17, latín)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = [
+  "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-09-v-24",
+  "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-09-v-25",
+  "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-09-v-26",
+  "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-10-v-01",
+  "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-10-v-03",
+  "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-10-v-05",
+]
+reason = "Seis pasajes latinos verificados del autor anónimo del siglo IV (Ambrosiáster, PL 17, Sophia Scriptura CC BY-SA 4.0) sobre 1 Cor 9-10; apoyo subordinado."
+
+[[sources]]
+id = "sicardo-mitrale-vi-1-latin"
+binding_index = 57
+binding_sha256 = "84c08368830020818e8f359d24f8f897c9246ea1582e1ee766a5ce2f11515cf1"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale, libro VI, cap. 1 (De Septuagesima, PL 213, cols. 252-258, líneas OCR 18042-18220)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 17, first_verse = 5, last_chapter = 17, last_verse = 7 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico medieval latino de Sicardo de Cremona (Mitrale VI, 1, PL 213 OCR, dominio público); consultado directamente para exposición analítica y diferido para colación facsimilar."
+
+[[sources]]
+id = "ruperto-de-divinis-officiis-iv-latin"
+binding_index = 58
+binding_sha256 = "0e82d2b88b62c18f3cfe31fb2c95fbe5051de8be771a78108709d621a8f1f6ed"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De Divinis Officiis, libro IV, caps. 1-6 (PL 170, cols. 87-92)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 17, first_verse = 5, last_chapter = 17, last_verse = 7 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico medieval latino de Ruperto de Deutz (De Divinis Officiis IV, 1-6, PL 170 OCR, dominio público); consultado directamente y diferido para colación facsimilar."
+
+[[sources]]
+id = "honorio-gemma-animae-iv-latin"
+binding_index = 59
+binding_sha256 = "e65d883c499032d785d183d298e10b8cfe5743e30979b2633060547ccbdd5cf8"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "III.32; III.38; IV.1; IV.2; IV.3"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 17, first_verse = 5, last_chapter = 17, last_verse = 7 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Comentario litúrgico medieval latino de Honorio Augustodunense (Gemma Animae III-IV, PL 172 OCR, dominio público); consultado directamente y diferido para colación facsimilar."

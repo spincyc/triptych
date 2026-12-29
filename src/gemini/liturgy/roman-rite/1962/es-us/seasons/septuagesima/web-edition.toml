@@ -1,0 +1,11 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/es-us/seasons/septuagesima"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "gemini-4-neon, Antigravity Spanish seasonal handbook verification"
+inspection = "Canonical web-edition Markdown (tools/web-edition under Markdown==3.11.4) and 66-page compiled Letter PDF audit against frozen post-remediation TeX sources after resolving blind cold-review findings B1-B8 and A1-A7. Twelve PDF pages visually inspected via pdftoppm PNGs (pp. 1-3 cover/TOC/Ch. 1; pp. 51-52 and 55-58 Appendix B Marian antiphons, five Candlemas candle-blessing prayers, Ss. Perpetua and Felicity plural Collect, and all six complete multi-stanza hymns; pp. 64-66 Appendix C.5-C.6, D References, and colophon; no headless Chromium viewport capture inside sandbox). Zero Overfull hbox, zero Overfull vbox, zero undefined references, zero colophon stub page (colophon seated cleanly at foot of physical page 66 / Arabic p. 64), and crisp vertical stanza separation inside massbox in both PDF and Markdown. All 68 internal fragment links resolved (0 broken), zero TRIPTYCHSPANCELL or fenced-div leaks, zero raw TeX macros, zero heading slugs starting with proper-, all 11 calendar years 2026-2036 intact, all 7 liturgical crosses rendered cleanly, and D Referencias present in print TOC and web output. 43765 rendered HTML words (44377 Markdown whitespace words; 43647 PDF text words). Markdown SHA-256 d3a8a54f3f01671a35d393af32230801c46f107df964d63363408bcbb3f091cb."

@@ -1,0 +1,31 @@
+# Contexto litúrgico e histórico — V Domingo del Tiempo Ordinario (Año B) (`PC-S31-B`)
+
+- **Ocurrencia fechada:** Domingo **7 de febrero de 2027** (Año litúrgico 2026–2027, Ciclo dominical **B**, Ciclo ferial **I**; diócesis de los Estados Unidos de América, celebración en español `es-US`).
+- **Identidad litúrgica:** **V Domingo del Tiempo Ordinario** (*Dominica V per annum*; encabezado web USCCB *Lecturas del día*: *V Domingo Ordinario*), Leccionario n. 74 (*Ordo Lectionum Missae* [OLM] 1981, n. 74); propietario canónico compartido del formulario del Misal: `../../shared/ordinary-time/weeks/05/propers/verified.md`.
+- **Precedencia y colocación estacional:** El Domingo del Tiempo Ordinario ocupa el **puesto 6 de la Parte II** de la Tabla de los días litúrgicos (*Normas Universales sobre el Año Litúrgico y sobre el Calendario* [NUALC], nn. 4, 43–44, 59). Al caer la Pascua temprano en 2027 (28 de marzo) y el Miércoles de Ceniza el 10 de febrero de 2027, el domingo 7 de febrero es el **último domingo del Tiempo Ordinario antes de la Cuaresma**. No coincide ninguna celebración del Calendario General ni del Calendario Propio de los Estados Unidos el 7 de febrero.
+- **Vestiduras y elementos ordinarios:** Color litúrgico verde (límite local señalado en `weeks/05`). Acto penitencial (fórmulas A, B o C) o rito dominical de bendición y aspersión del agua (IGMR 51); *Gloria* obligatorio (IGMR 53); profesión de fe obligatoria (IGMR 68); sin secuencia (IGMR 64); uno de los ocho Prefacios de los domingos del Tiempo Ordinario (I–VIII) con las Plegarias Eucarísticas I–III, o Plegaria IV con su prefacio propio invariable (IGMR 363–365); bendición ordinaria o bendición solemne / oración sobre el pueblo del Tiempo Ordinario (IGMR 90).
+
+---
+
+## 1. Procedencia histórica del formulario compartido del Misal (`weeks/05`)
+
+El formulario anual de la Semana V del Tiempo Ordinario sirve por igual a los años A, B y C (`PC-S31-A/B/C`) y reúne textos de diversas capas romanas cuya colación, localizadores y régimen de derechos pertenecen exclusivamente a `../../shared/ordinary-time/weeks/05/propers/verified.md`:
+
+1. **Antífona de entrada (*Venite, adoremus Deum*, `Sal 95 [94], 6-7`):** Íncipit sin colación textual en `weeks/05`. Toma el salmo invitatorio clásico del Oficio romano para convocar a la asamblea a postrarse y llorar (`ploremus` en Vulgata y Septuaginta frente a «doblemos la rodilla» en hebreo) ante el Señor que nos hizo, como pueblo de su pastizal y ovejas de su mano.
+2. **Oración colecta (*Familiam tuam, quaesumus, Domine*):** Antigua oración dominical romana colacionada en `weeks/05` (conclusión larga IGMR 54). Suplica a Dios que guarde a su familia con piedad incesante para que, apoyada únicamente en la esperanza de la gracia celestial, quede siempre fortalecida bajo su protección.
+3. **Oración sobre las ofrendas (*Domine Deus noster, qui has potius creaturas*):** Oración de raigambre gelasiana para la cual `weeks/05` ofrece una **reconstrucción latina de estudio no oficial** (`ot-5-complete-la`, nunca texto oficial del Misal; conclusión breve IGMR 77). Confiesa que Dios creó estas criaturas para auxilio de nuestra fragilidad humana y pide que lleguen a ser también sacramento de eternidad.
+4. **Antífonas de la Comunión (*Vel*, rúbrica 6 del Tiempo Ordinario):** Dos alternativas latinas colacionadas en `weeks/05`: Opción 1 *Confiteantur Domino misericordiae eius* (`Sal 107 [106], 8-9`), que alaba las misericordias de Dios por saciar al alma vacía y colmar de bienes al alma hambrienta; y Opción 2 *Beati qui lugent* (Vulgata `Mt 5, 5-6` / griego `Mt 5, 4. 6`), que proclama dichosos a quienes lloran y a quienes tienen hambre y sed de justicia.
+5. **Oración después de la Comunión (*Deus, qui nos de uno pane*):** Lleva `body_status = "removed"` (`rights-withheld`) en `weeks/05` (conclusión breve IGMR 89). Solo se cita su íncipit latino verificado de seis palabras, sin reproducir, reconstruir ni extrapolar su cuerpo retenido ni la redacción española del Misal Romano 2018.
+
+---
+
+## 2. Estructura de doble curso del Leccionario en el Año B (Leccionario n. 74)
+
+En el Año B, el Leccionario recorre de modo semicontinuo el primer capítulo del Evangelio según san Marcos a lo largo de los Domingos III–V del Tiempo Ordinario: la vocación de los cuatro primeros discípulos (`Mc 1, 14-20`, Domingo III), el exorcismo sabático en la sinagoga de Cafarnaún (`Mc 1, 21-28`, Domingo IV) y la continuación inmediata de aquella misma jornada sabática hasta la madrugada siguiente (`Mc 1, 29-39`, Domingo V).
+
+Conforme a `guidance/liturgy/postconciliar-propers.md`, las relaciones entre las unidades de la Misa se mantienen rigurosamente diferenciadas:
+
+- **Par armonizado oficialmente (`Primera lectura` + `Evangelio`):** `Jb 7, 1-4. 6-7` (el lamento de Job ante la fatiga mortal y las noches interminables sin esperanza) está emparejado con `Mc 1, 29-39` (Jesús levanta de la fiebre a la suegra de Simón, sana a los enfermos y endemoniados de Cafarnaún al ponerse el sol, ora a solas antes del amanecer y parte a predicar por toda Galilea).
+- **Anclajes responsorial y aclamatorio:** El `Sal 147 (146), 1-2. 3-4. 5-6` responde al desaliento de Job alabando al Dios que congrega a los dispersos, sana a los quebrantados de corazón, venda sus heridas y llama por su nombre a cada estrella; la Aclamación antes del Evangelio (`Mt 8, 17`, citando `Is 53, 4`) presenta las curaciones de Jesús como la obra del Siervo que cargó con nuestras dolencias y enfermedades.
+- **Curso apostólico semicontinuo independiente (`Segunda lectura`):** `1 Cor 9, 16-19. 22-23` pertenece a la lectura semicontinua de la Primera Carta a los Corintios en el Año B, no a un emparejamiento redaccional con Marcos. Su testimonio sobre la necesidad interior de evangelizar (*«¡ay de mí si no anuncio el Evangelio!»*) y la entrega gratuita para salvar a los débiles converge teológicamente —como síntesis litúrgica y no como intención de un único redactor— con la salida misionera de Jesús hacia las aldeas vecinas (`Mc 1, 38`) y el servicio inmediato de la mujer sanada (`Mc 1, 31`).
+- **Ciclo anual compartido del Misal:** Las oraciones y antífonas (`weeks/05`) son comunes a los tres ciclos A, B y C; su lectura conjunta con las perícopas del Año B es síntesis teológica católica apoyada en la recepción patrística de cada texto.

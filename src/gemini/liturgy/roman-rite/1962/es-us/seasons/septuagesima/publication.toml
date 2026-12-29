@@ -1,0 +1,41 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[document]
+type = "liturgy-reference-v1"
+
+[document.main]
+pdftitle = "Caminar en Septuagésima: Manual del Tiempo de Septuagésima en el rito romano de 1962"
+pdfsubject = "Manual del Tiempo de Septuagésima en el rito romano de 1962 (desde las Primeras Vísperas del Domingo de Septuagésima hasta el Martes anterior al Miércoles de Ceniza): límites móviles de diecisiete días plenos y cómputo gregoriano; despedida del Aleluya, color morado, tractos, Miserere y lectura del Génesis; historia romana desde san Gregorio Magno, los sacramentarios, Amalario y Durando hasta el Codex Rubricarum de 1960 (RG 73, RG 137 y RGMR 507); oración doméstica, sobriedad y los tres estratos del derecho canónico; exposición de los Domingos de Septuagésima, Sexagésima y Quincuagésima con sus estaciones romanas; santoral de enero a marzo (Conversión de san Pablo, Candelaria, san Blas, santa Águeda, Lourdes, Cátedra de san Pedro, san Matías, santo Tomás de Aquino) y Santa María en sábado; las Cuarenta Horas y el umbral del Miércoles de Ceniza; con recorrido diario perpetuo, textos latinos recibidos, salmos y cánticos bíblicos de estudio, apéndice de alcance y referencias."
+pdfkeywords = "Septuagésima, Sexagésima, Quincuagésima, rito romano de 1962, despedida del Aleluya, Tracto, Génesis, Cuarenta Horas, Candelaria, san Blas, santa Águeda, Cátedra de san Pedro, san Matías, san Gregorio Magno, san Bernardo, Codex Rubricarum, RGMR 507, Padres de la Iglesia, oración"
+title-style = "series-detail"
+series-line = "Manual de los tiempos litúrgicos de Triptych"
+title = "Caminar en Septuagésima"
+subtitle = "Manual del Tiempo de Septuagésima en el rito romano de 1962"
+title-detail = '''\textit{Missale Romanum} y \textit{Breviarium Romanum} de 1962\\[0.35em]
+según el \textit{Codex Rubricarum} del 26 de julio de 1960'''
+title-notice = '''Para los horarios de Misa de su parroquia, la adoración de las Cuarenta Horas y las
+obligaciones locales de penitencia, consulten su diócesis y el calendario parroquial;
+\textit{Acerca de este libro} explica los libros litúrgicos, los textos bíblicos de
+estudio y la disciplina canónica que aquí se citan.'''
+body = [
+  "sections/01-entrar-en-septuagesima",
+  "sections/02-destierro-trabajo-y-caridad",
+  "sections/03-como-roma-formo-la-septuagesima",
+  "sections/04-oracion-hogar-ley-y-costumbre",
+  "sections/05-vispera-de-septuagesima-y-despedida-del-aleluya",
+  "sections/06-domingo-y-semana-de-septuagesima",
+  "sections/07-domingo-y-semana-de-sexagesima",
+  "sections/08-domingo-de-quincuagesima-caridad-y-luz",
+  "sections/09-fiestas-de-enero-y-la-candelaria-en-septuagesima",
+  "sections/10-san-blas-santa-agueda-y-santoral-de-febrero-y-marzo",
+  "sections/11-las-cuarenta-horas-y-reparacion-eucaristica",
+  "sections/12-lunes-y-martes-de-quincuagesima-umbral-de-la-ceniza",
+]
+apparatus = [
+  "sections/90-recorrido-diario",
+  "sections/92-oraciones-recibidas",
+  { source = "sections/95-acerca-de-este-libro", roles = ["scope-appendix"] },
+  { source = "sections/99-referencias", roles = ["references"] },
+]

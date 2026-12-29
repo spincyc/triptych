@@ -1,0 +1,65 @@
+evidence_inputs = [
+  "guidance/liturgy/postconciliar-propers-registry.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2027.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/ordinary-time/weeks/03/propers/verified.md",
+]
+
+[document]
+type = "proper-study-v1"
+running-head = "III Domingo del Tiempo Ordinario (Año B)"
+
+[document.main]
+pdftitle = "III Domingo del Tiempo Ordinario (Año B): Estudio amplio"
+pdfsubject = "Rito romano posconciliar (español EE. UU., 2018) — III Domingo del Tiempo Ordinario (Año B)"
+title = "III Domingo del Tiempo Ordinario"
+subtitle = "Dominica III per annum --- Estudio litúrgico y exegético amplio (Año B)"
+source-line = "Misal Romano, tercera edición (EE. UU., 2018) --- Leccionario n.~68"
+occasion-line = "Domingo 24 de enero de 2027 --- Año litúrgico 2027 (Ciclo~B, Ciclo ferial~I) --- Domingo de la Palabra de Dios"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-overthrow-of-sin" },
+  { component = "lane-shortened-time-nets" },
+  { component = "lane-universal-light" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "scope-qualifications" },
+  { component = "references" },
+]
+
+[document.synthesis]
+pdftitle = "III Domingo del Tiempo Ordinario (Año B): Estudio conciso"
+pdfsubject = "Rito romano posconciliar (español EE. UU., 2018) — III Domingo del Tiempo Ordinario (Año B) — Estudio conciso"
+title = "III Domingo del Tiempo Ordinario"
+subtitle = "Dominica III per annum --- Estudio litúrgico y exegético conciso (Año B)"
+source-line = "Misal Romano, tercera edición (EE. UU., 2018) --- Leccionario n.~68"
+occasion-line = "Domingo 24 de enero de 2027 --- Año litúrgico 2027 (Ciclo~B, Ciclo ferial~I) --- Domingo de la Palabra de Dios"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "III Domingo del Tiempo Ordinario (Año B): Homilía"
+pdfsubject = "Rito romano posconciliar (español EE. UU., 2018) — III Domingo del Tiempo Ordinario (Año B) — Homilía"
+title = "III Domingo del Tiempo Ordinario"
+subtitle = "Dominica III per annum --- Homilía (Año B)"
+source-line = "Misal Romano, tercera edición (EE. UU., 2018) --- Leccionario n.~68"
+occasion-line = "Domingo 24 de enero de 2027 --- Año litúrgico 2027 (Ciclo~B, Ciclo ferial~I) --- Domingo de la Palabra de Dios"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]
