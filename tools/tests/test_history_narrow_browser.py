@@ -10,11 +10,14 @@ import importlib.util
 import os
 from pathlib import Path
 import shutil
+import sys
 import tempfile
 import unittest
 import urllib.parse
 
 ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
 spec = importlib.util.spec_from_file_location("history_browser", ROOT / "scripts/_history_browser_acceptance.py")
 owner = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(owner)
@@ -47,7 +50,7 @@ class HistoryNarrowTitleTests(unittest.TestCase):
             encoding="utf-8")
         output = directory / "browser"
         output.mkdir()
-        cls.browser = owner.Browser(ROOT, output, "http://127.0.0.1:0/history/", ROOT)
+        cls.browser = owner.Browser(ROOT, output, "http://127.0.0.1:0/history/", ROOT, data_root=ROOT)
         cls.addClassCleanup(cls.browser.close)
         cls.browser.start()
         cls.url = urllib.parse.urljoin(cls.browser.url, "/" + document.relative_to(ROOT).as_posix())

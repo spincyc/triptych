@@ -81,6 +81,33 @@ class Inventory(unittest.TestCase):
         self.assertEqual((found["before"], found["after"], found["limits"]), ("Old words.", "New words. The Creed is said.", "One copy."))
         self.assertEqual(found["sources"], [{"title": "A constructed book", "url": "https://example.org/book", "at": "p. 1"}])
 
+    def test_unsafe_source_urls_are_stripped_across_records_and_links(self):
+        for bad_url in ("javascript:alert(1)", "data:text/html,<script>1</script>", "https://user:pass@example.org/x", "https://example.org/\nbad"):
+            with self.subTest(bad_url=bad_url):
+                self.records.sources["book"]["url"] = bad_url
+                found = self.rows('part = "canon"\nstate = "reworded"\nsays = "Some words are new."\ntransition = "t1"')[0]["found"]
+                self.assertEqual(found["sources"][0]["url"], "")
+                self.records.acts.rows["slice/act"]["source_url"] = bad_url
+                act_found = self.records.act("slice/act")
+                self.assertEqual(act_found["sources"][0]["url"], "")
+                rel_tables = (
+                    {"r1": {"id": "r1", "kind": "shared-text", "label": "Shared", "certainty": "sourced",
+                            "from": "a", "to": "b", "scope": "S", "basis": "B", "limitations": "L",
+                            "evidence": [{"source_id": "s1", "locus": "p. 1"}]}},
+                    {},
+                    {"s1": {"id": "s1", "title": "Source", "url": bad_url}},
+                )
+                conns = {
+                    "chains": [],
+                    "families": [],
+                    "parallels": [{"id": "p1", "title": "Parallel", "relationship_ids": ["r1"],
+                                   "witnesses": [{"key": "a", "label": "A", "language": "la", "source_id": "s1", "locus": "p. 1"}],
+                                   "rows": [{"english": "Amen.", "text": {"a": "Amen."}}]}],
+                }
+                built = parts.links({"uses": []}, conns, rel_tables, {"a": "Book A", "b": "Book B"}, {}, FORM)
+                self.assertEqual(built["links"]["r1"]["sources"][0]["url"], "")
+                self.assertEqual(built["texts"][0]["books"][0]["source"]["url"], "")
+
     def test_unknown_names_are_refused(self):
         self.refused("no change 0 in transition 'none'", 'part = "canon"\nstate = "added"\ntransition = "none"')
         self.refused("no change 1", 'part = "canon"\nstate = "added"\ntransition = "t1"\nchange = 1')

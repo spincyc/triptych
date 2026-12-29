@@ -211,6 +211,31 @@ class ReconciliationTests(unittest.TestCase):
                 audit.permissions()
                 self.assertIn(code, {row["code"] for row in audit.findings})
 
+    def test_invalid_evidence_basis_does_not_abort_subsequent_permission_checks(self):
+        name = REPORT.PERMISSION_REGISTER
+        path = REPORT.REVIEWS + name + ".json"
+        packet = {
+            "id": name,
+            "permissions": [
+                {"id": "bad-one", "evidence_basis": []},
+                {"id": "bad-two", "evidence_basis": "   "},
+                {"id": "orig", "scope": "A report.", "evidence_basis": "original-instrument"},
+                {"id": "bad-copy", "duplicate_of": "orig", "scope": "Altered.", "evidence_basis": "original-instrument"},
+            ],
+            "scoped_supersessions": [{"permission_id": "orig", "supersedes": "missing",
+                                      "scope": "S", "retained_evidence": "R"}],
+            "register_counts": {},
+        }
+        self.write(path, json.dumps(packet))
+        audit = REPORT.Audit(self.root)
+        audit.permissions()
+        invalid_basis_locs = {row["location"] for row in audit.findings if row["code"] == "invalid-evidence-basis"}
+        self.assertEqual(invalid_basis_locs, {"bad-one", "bad-two"})
+        codes = {row["code"] for row in audit.findings}
+        self.assertIn("invalid-permission-copy", codes)
+        self.assertIn("invalid-supersession", codes)
+        self.assertIn("stale-permission-count", codes)
+
     def test_permission_register_distinguishes_copies_and_scoped_supersessions(self):
         name = REPORT.PERMISSION_REGISTER
         path = REPORT.REVIEWS + name + ".json"

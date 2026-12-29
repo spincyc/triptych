@@ -77,6 +77,19 @@ TUNED_SHARED_COMPONENTS = {
   "liturgy/liturgy.css": {"proper-name"},
 }
 
+# Pre-existing multi-layer liturgy stylesheets intentionally refine a few
+# shared reader-shell classes across sibling sheets loaded by the same HTML;
+# listed explicitly so the list can only shorten, while sibling sheets on
+# history/index.html (history.css + mass.css) and every other entrance must
+# have zero class-name collisions.
+TUNED_SIBLING_COMPONENTS = {
+  ("liturgy/day-missal.css", "liturgy/reader-instrument.css"): {"page-shell"},
+  ("liturgy/day-reader.css", "liturgy/reader-instrument.css"): {"day-reader-candidate-frame"},
+  ("liturgy/propers-reader.css", "liturgy/reader-instrument.css"): {"propers-reader-candidate-frame"},
+  ("liturgy/reader-instrument.css", "liturgy/reader-workspace.css"): {"reader-instrument"},
+  ("liturgy/reader-shell.css", "liturgy/propers-reader.css"): {"surface-field"},
+}
+
 
 def without_comments(text: str) -> str:
   return re.sub(r"/\*.*?\*/", "", text, flags=re.S)
@@ -165,6 +178,58 @@ def citation_words(path: Path) -> dict[str, str]:
   return dict(re.findall(r"'([^']+)'\s*:\s*'([^']*)'", literal.group(1)))
 
 
+def canonical_act_citations() -> tuple[str, ...]:
+  """The authoritative act_citation vocabulary declared by tools/act-history."""
+  text = (ROOT / "tools/act-history").read_text()
+  match = re.search(r"^ACT_CITATIONS\s*=\s*\(([^)]*)\)", text, re.M)
+  if match is None:
+    raise AssertionError("tools/act-history no longer declares ACT_CITATIONS")
+  return tuple(re.findall(r'"([^"]+)"', match.group(1)))
+
+
+def has_referenced_classes(path: Path) -> set[str]:
+  """Every `.class` token referenced inside `:has(...)` (including nested `:not(...)`)."""
+  found: set[str] = set()
+  for sel in selectors(path):
+    i = 0
+    while True:
+      idx = sel.find(":has(", i)
+      if idx == -1:
+        break
+      depth, start = 0, idx + 5
+      j = start
+      while j < len(sel):
+        if sel[j] == "(":
+          depth += 1
+        elif sel[j] == ")":
+          if depth == 0:
+            break
+          depth -= 1
+        j += 1
+      found |= set(re.findall(r"\.([A-Za-z0-9_-]+)", sel[start:j]))
+      i = j + 1
+  return found
+
+
+def sibling_stylesheet_pairs() -> list[tuple[Path, Path, Path]]:
+  """Co-loaded sibling stylesheet pairs (excluding browser-core.css) per published HTML."""
+  pairs: list[tuple[Path, Path, Path]] = []
+  for entrance in published_entrances():
+    for page in sorted((BROWSER / entrance).glob("*.html")):
+      if "visual-reset" in page.name:
+        continue
+      hrefs = re.findall(r'<link[^>]+rel="stylesheet"[^>]+href="([^"]+)"', page.read_text())
+      sheets = []
+      for href in hrefs:
+        resolved = (page.parent / href).resolve()
+        if resolved.is_file() and resolved != CORE_CSS and resolved.is_relative_to(BROWSER):
+          sheets.append(resolved)
+      for i in range(len(sheets)):
+        for j in range(i + 1, len(sheets)):
+          pairs.append((page, sheets[i], sheets[j]))
+  return pairs
+
+
 def declared_landmarks() -> list[str]:
   literal = re.search(r"const DOCUMENT_LANDMARKS = \[([^\]]*)\];", CORE_JS.read_text())
   if literal is None:
@@ -251,6 +316,44 @@ class SharedNamespaceTest(unittest.TestCase):
       with self.subTest(path=path.name):
         offending = {c for c in emitted_classes(path) if c == "detail" or c.startswith("detail-")}
         self.assertEqual(offending, set(), f"{path.name} emits {sorted(offending)}")
+
+  def test_sibling_stylesheets_loaded_by_one_page_do_not_collide_on_classes(self):
+    """Two stylesheets co-loaded by one HTML page must not define different components under one class.
+
+    `history/index.html` loads both `history.css` and `mass.css`; a bare `.mass`
+    in both caused opening a Map state fold (`section.mass`) to trigger mass.css's
+    `:has(.mass:not([hidden]))` chrome rules.
+    """
+    pairs = sibling_stylesheet_pairs()
+    self.assertTrue(
+      any(a.name == "history.css" and b.name == "mass.css" for _, a, b in pairs),
+      "expected history/index.html to co-load history.css and mass.css",
+    )
+    for page, first, second in pairs:
+      a_name = first.relative_to(BROWSER).as_posix()
+      b_name = second.relative_to(BROWSER).as_posix()
+      allowed = TUNED_SIBLING_COMPONENTS.get((a_name, b_name), set()) | TUNED_SIBLING_COMPONENTS.get((b_name, a_name), set())
+      with self.subTest(page=page.relative_to(BROWSER).as_posix(), pair=(a_name, b_name)):
+        collisions = (subject_classes(first) & subject_classes(second)) - allowed
+        self.assertEqual(
+          collisions, set(),
+          f"{page.relative_to(BROWSER).as_posix()} co-loads {a_name} and {b_name}, "
+          f"which both declare bare rules on {sorted(collisions)}",
+        )
+
+  def test_history_and_mass_stylesheets_have_no_cross_surface_class_or_has_collision(self):
+    """Neither history.css nor mass.css may match the other's component classes via bare rules or :has()."""
+    history_css = BROWSER / "history/history.css"
+    mass_css = BROWSER / "history/mass.css"
+    history_classes = subject_classes(history_css)
+    mass_classes = subject_classes(mass_css)
+    self.assertEqual(history_classes & mass_classes, set())
+    # `.history-page` is the shared page root class owned by history/index.html;
+    # no component class (such as `.mass`) may cross surfaces via `:has()`.
+    self.assertEqual((has_referenced_classes(mass_css) & history_classes) - {"history-page"}, set())
+    self.assertEqual((has_referenced_classes(history_css) & mass_classes) - {"history-page"}, set())
+    self.assertNotIn("mass", mass_classes)
+    self.assertNotIn("mass", has_referenced_classes(mass_css))
 
 
 class DocumentLandmarkTest(unittest.TestCase):
@@ -453,17 +556,25 @@ class LayoutChromeScopeTest(unittest.TestCase):
 
 class CitationVocabularyTest(unittest.TestCase):
   def test_the_two_pages_gloss_the_identical_vocabulary(self):
-    """history.js's CITATION_WORDS is a copy of law.js's that lost a key.
+    """history.js's CITATION_WORDS and Lectern's law adapter both gloss ACT_CITATIONS.
 
-    Comparing the two maps, rather than only asserting the missing key is back,
-    is the assertion that would have caught the omission when it happened, and
-    the one that keeps them together until the shared extraction lands. It is a
-    source-level comparison standing in for a runtime one: both literals are
-    plain constant tables inside page IIFEs that no node harness loads.
+    Web `law/law.js` retired its local CITATION_WORDS table when it moved to
+    `law-model.js`, while `tools/act-history` remains the canonical owner of
+    `ACT_CITATIONS` and `scripts/lectern/adapters/law.js` carries the law
+    adapter's glosses. Both gloss tables must cover the exact canonical key
+    set with non-empty prose so no value (such as `none-claimed`) drops out.
     """
+    canonical = set(canonical_act_citations())
+    self.assertTrue(canonical, "ACT_CITATIONS is empty")
     history = citation_words(BROWSER / "history/history.js")
-    law = citation_words(BROWSER / "law/law.js")
-    self.assertEqual(history, law, "the history and law glosses have parted")
+    lectern_law = citation_words(ROOT / "scripts/lectern/adapters/law.js")
+    self.assertEqual(set(history), canonical, "history.js CITATION_WORDS drifted from tools/act-history ACT_CITATIONS")
+    self.assertEqual(set(lectern_law), canonical, "lectern law adapter CITATION_WORDS drifted from ACT_CITATIONS")
+    self.assertEqual(set(history), set(lectern_law), "history and law citation vocabularies have parted")
+    for source_name, table in (("history.js", history), ("lectern/adapters/law.js", lectern_law)):
+      for state, gloss in table.items():
+        with self.subTest(source=source_name, state=state):
+          self.assertTrue(gloss.strip(), f"{source_name} has an empty gloss for {state}")
 
   def test_none_claimed_is_glossed_and_the_gloss_says_something(self):
     """26 of 59 stations in the default slice rendered `none-claimed — ` bare."""

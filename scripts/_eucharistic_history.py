@@ -846,10 +846,17 @@ def presentation_groups(data: dict, entries: list[dict], entities: list[dict]) -
     return sorted(groups.values(), key=lambda row: row["id"])
 
 
+RTL_LANGUAGES = frozenset({"ar", "arc", "he", "syc", "syr"})
+
+
 def safe_url(value: object) -> str | None:
     if not isinstance(value, str):
         return None
+    if any(ord(ch) < 32 or ord(ch) == 127 for ch in value):
+        return None
     parsed = urlsplit(value)
+    if parsed.username or parsed.password:
+        return None
     return value if parsed.scheme in ("https", "http") and parsed.netloc else None
 
 
@@ -1117,7 +1124,7 @@ def native_text(adapter_id: str, root: Path) -> dict:
                       ("unit_id", "source_order", "native_path", "component", "kind", "language",
                        "text", "text_sha256", "witness_id", "witness_pages", "source_id",
                        "source_artifact_id", "text_edition_id", "publication")})
-        units[-1].update(direction="rtl" if language.split("-")[0] in ("ar", "he", "syr", "arc") else "ltr",
+        units[-1].update(direction="rtl" if language.lower().split("-")[0] in RTL_LANGUAGES else "ltr",
                          source_locator=unit["provenance"]["source_locator"])
     for witness in binding["witnesses"]:
         cited.update((witness["edition_id"], witness["artifact_id"]))
@@ -1150,6 +1157,37 @@ def stage_history_projection(payload: dict) -> dict:
         for row in payload.get("entries", [])
         if row["id"] in witness_ids
     ]
+    endpoint_labels = {
+        row["id"]: row.get("title") or row["id"]
+        for row in payload.get("entries", [])
+    }
+    for entity in payload.get("relationship_entities", []):
+        endpoint_labels[entity["id"]] = entity.get("label") or entity["id"]
+    rels_by_endpoint: dict[str, list[dict]] = {}
+    for number, rel in enumerate(payload.get("relationships", []), 1):
+        summary = {
+            "id": rel["id"],
+            "number": number,
+            "kind": rel["kind"],
+            "directed": bool(rel.get("directed")),
+            "certainty": rel["certainty"],
+            "label": rel.get("label") or rel["kind"],
+            "from_id": rel["from"],
+            "from_label": endpoint_labels.get(rel["from"], rel["from"]),
+            "to_id": rel["to"],
+            "to_label": endpoint_labels.get(rel["to"], rel["to"]),
+            "anchor": f"research-R{number:02d}",
+        }
+        for endpoint in (rel["from"], rel["to"]):
+            rels_by_endpoint.setdefault(endpoint, []).append(summary)
+    stage_relationships: dict[str, list[dict]] = {}
+    for stage in stage_history.get("stages", []):
+        seen: dict[str, dict] = {}
+        for wid in stage.get("witness_ids", []):
+            for summary in rels_by_endpoint.get(wid, ()):
+                seen.setdefault(summary["id"], summary)
+        if seen:
+            stage_relationships[stage["id"]] = sorted(seen.values(), key=lambda row: row["number"])
     cross_refs = payload.get("cross_references") or {}
     projected = {
         "schema": STAGE_HISTORY_SCHEMA,
@@ -1158,6 +1196,7 @@ def stage_history_projection(payload: dict) -> dict:
         "stage_history": {k: v for k, v in stage_history.items() if k != "inputs"},
         "comparisons": payload.get("comparisons", []),
         "entries": entries,
+        "stage_relationships": stage_relationships,
     }
     if payload.get("tradition_taxonomy") is not None:
         projected["tradition_taxonomy"] = payload["tradition_taxonomy"]

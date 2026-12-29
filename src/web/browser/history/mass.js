@@ -61,7 +61,7 @@ window.MassPages = (function () {
     'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
   // Beside the changes, never among them: a diocese erected, a union, a bishop named.
   const CHURCH = 'Church government: no change to the Mass recorded';
-  const SCRIPTS = { syr: ['Syriac', '\u0710\u072b'], hy: ['Armenian', '\u0531\u0543'], cop: ['Coptic', '\u2c80\u2c98'], gez: ['Ethiopic', '\u1200\u1218'] };
+  const SCRIPTS = { syr: ['Syriac', '\u0710\u072b'], syc: ['Syriac', '\u0710\u072b'], hy: ['Armenian', '\u0531\u0543'], cop: ['Coptic', '\u2c80\u2c98'], gez: ['Ethiopic', '\u1200\u1218'] };
 
   const count = function (n, one, many) { return n + ' ' + (n === 1 ? one : many || one + 's'); };
   const differ = function (n) { return count(n, 'word differs', 'words differ'); };
@@ -131,6 +131,13 @@ window.MassPages = (function () {
       asked.catch(function () { loaded.delete(path); });
     }
     return loaded.get(path);
+  }
+  function safeHref(url) {
+    if (T && typeof T.safeHref === 'function') return T.safeHref(url);
+    const value = String(url === null || url === undefined ? '' : url).trim();
+    if (!value || /[\u0000-\u001f\u007f]/.test(value)) return null;
+    if (/^https:\/\/[^/\\]/i.test(value)) return value;
+    return /^[a-z][a-z0-9+.-]*:/i.test(value) || /^[/\\]{2}/.test(value) ? null : value;
   }
 
   /* ---------------------------------------------------------------- links */
@@ -444,7 +451,8 @@ window.MassPages = (function () {
   function sources(rows) {
     if (!rows || !rows.length) return null;
     return E('ul', {}, rows.map(function (row) {
-      return E('li', {}, row.url ? E('a', { href: row.url, rel: 'noopener' }, row.title) : row.title, row.at ? '. ' + upper(sentence(row.at)) : '');
+      const href = safeHref(row.url);
+      return E('li', {}, href ? E('a', { href: href, rel: 'noopener noreferrer' }, row.title) : row.title, row.at ? '. ' + upper(sentence(row.at)) : '');
     }));
   }
 
@@ -503,17 +511,20 @@ window.MassPages = (function () {
 
   function timePage(index) {
     const byUse = new Map(index.uses.map(function (use) { return [use.id, use]; }));
-    let links = null, asked = false;
+    let links = null, asked = false, hydrateLinks = null;
 
     async function draw(state) {
       const wanted = byUse.get(state.use || index.default_use), brief = wanted || byUse.get(index.default_use);
       const use = Object.assign({}, brief, await load(brief.path));
       if (latest !== state) return;  // another choice was made while this one loaded
+      show(state, use, state.use && !wanted ? 'the Roman Mass' : '');
       if (index.mass_links_path && !links && !asked) {
         asked = true;
-        load(index.mass_links_path).then(function (data) { links = data; redraw(latest); }).catch(function () { asked = false; });
+        load(index.mass_links_path).then(function (data) {
+          links = data;
+          if (hydrateLinks) hydrateLinks();
+        }).catch(function () { asked = false; });
       }
-      show(state, use, state.use && !wanted ? 'the Roman Mass' : '');
     }
 
     function show(state, use, lost) {
@@ -572,28 +583,48 @@ window.MassPages = (function () {
         !(use.life || []).length ? null : E('label', { class: 'mass-tick' }, E('input', { type: 'checkbox', checked: church, 'data-k': 'events',
           onchange: function (event) { focus = 'events'; const on = event.target.checked; move({ events: on === !part ? '' : on ? '1' : '0' }); } }), 'Show Church events'),
         yearsForm(now, move), anew(now));
+      const themeSlot = part ? E('span', { class: 'mass-links-theme' }) : null;
+      const relatedSlot = E('div', { class: 'mass-links-related' });
+      const detailSlots = [];
+      const fillLinks = function () {
+        if (!links || latest !== state) return;
+        if (themeSlot) {
+          themeSlot.replaceChildren();
+          const theme = themeOf(links, use.id, part);
+          if (theme) add(themeSlot, [' ', E('a', { href: address('connections', { theme: theme.id }) }, 'In every rite: ' + theme.title)]);
+        }
+        relatedSlot.replaceChildren();
+        add(relatedSlot, [related(use, part)]);
+        detailSlots.forEach(function (entry) {
+          entry.slot.replaceChildren();
+          add(entry.slot, detailLinks(use, entry.event, entry.partId));
+        });
+      };
+      hydrateLinks = fillLinks;
       const said = part ? E('p', { class: 'mass-count' }, parts.get(part).name + ': ' + count(rows.length, 'date', 'dates') + ' of ' + use.events.length + ' record something here. ',
-        button('Show the whole Mass', function () { move({ part: '', at: chosen === first ? '' : chosen, events: '' }, true); }),
-        links && themeOf(links, use.id, part) ? [' ', E('a', { href: address('connections', { theme: themeOf(links, use.id, part).id }) }, 'In every rite: ' + themeOf(links, use.id, part).title)] : null) : null;
+        button('Show the whole Mass', function () { move({ part: '', at: chosen === first ? '' : chosen, events: '' }, true); }), themeSlot) : null;
       const foot = [
         E('p', { class: 'mass-note' }, 'A blank means that we have recorded no change there. It does not prove that nothing changed. ' +
           'The rows are set in the order of their dates. Nothing here claims that one book was copied from another.'),
-        related(use, part), remainder(use)
+        relatedSlot, remainder(use)
       ];
       const body = [lost ? notHere(lost) : null, tools];
       if (!rows.length) {
         put(body.concat([E('p', { class: 'mass-head' }, 'We have recorded no change in those years.'), foot]));
+        fillLinks();
         return;
       }
       if (width === 'phone') {
-        put(body.concat([foldout('What the marks mean', { class: 'mass-how' }, key), said, list(use, rows, life, part, chosen, pick, move), foot]));
+        put(body.concat([foldout('What the marks mean', { class: 'mass-how' }, key), said, list(use, rows, life, part, chosen, pick, move, detailSlots), foot]));
+        fillLinks();
         return;
       }
-      const card = opened ? detail(use, opened, openPart, seats, pick, parts) : null;
+      const card = opened ? detail(use, opened, openPart, seats, pick, parts, detailSlots) : null;
       const wide = width === 'wide';
       put(body.concat([key, said, E('div', { class: 'mass-split' },
         E('div', { class: 'mass-main' }, table(use, rows, life, part, opened, openPart, pick, move, wide ? null : card), wide ? foot : null),
         wide && card ? E('aside', { class: 'mass-card mass-side', 'aria-label': 'The chosen change', tabindex: '-1' }, card) : null), wide ? null : foot]));
+      fillLinks();
     }
 
     // `after 1244` and `about 780–800` open at the year; a century stays a century.
@@ -662,7 +693,7 @@ window.MassPages = (function () {
         E('span', { class: width === 'phone' ? 'mass-quiet' : 'visually-hidden' }, ' ' + CHURCH + '.')];
     };
 
-    function list(use, rows, life, part, chosen, pick, move) {
+    function list(use, rows, life, part, chosen, pick, move, detailSlots) {
       const parts = new Map(use.parts.map(function (one) { return [one.id, one]; }));
       const out = E('ol', { class: 'mass-list' }), waiting = life.slice();
       const quiet = function (before) {
@@ -687,14 +718,36 @@ window.MassPages = (function () {
               onclick: function () { if (open) { focus = seat; move({ at: 'none' }); } else pick(seat); } },
               E('span', { class: 'mass-marks' }, Array.from(new Set(held.map(function (one) { return one.state; }))).map(mark)),
               E('span', {}, E('b', {}, parts.get(id).name + '. '), open ? '' : held.map(told).join(' '))),
-              open ? E('div', { class: 'mass-card' }, detail(use, event, id, null, pick, parts)) : null];
+              open ? E('div', { class: 'mass-card' }, detail(use, event, id, null, pick, parts, detailSlots)) : null];
           })));
       });
       quiet(null);
       return out;
     }
 
-    function detail(use, event, partId, seats, pick, parts) {
+    function detailLinks(use, event, partId) {
+      if (!links) return [];
+      const out = [];
+      const near = Object.keys(links.links).filter(function (id) {
+        const link = links.links[id], here = links.parts[use.id + '/' + partId] || [];
+        const elsewhere = Object.values(links.parts).some(function (ids) { return ids.indexOf(id) >= 0; });
+        return [link.from, link.to].some(function (end) { return (end.at || []).some(function (at) { return at[0] === use.id && at[1] === event.id; }); }) &&
+          (here.indexOf(id) >= 0 || !elsewhere);
+      });
+      if (near.length) out.push(E('section', { class: 'mass-near' }, E('h3', {}, 'Shared with another book'), near.map(function (id) { return linkCard(id, links); })));
+      const told = links.stories.filter(function (one) {
+        return one.steps.some(function (step) { return step.use === use.id && step.at === event.id + '.' + partId; });
+      });
+      const theme = themeOf(links, use.id, partId);
+      if (told.length || theme) {
+        out.push(E('p', { class: 'mass-onward' },
+          told.map(function (one) { return E('a', { href: address('connections', { story: one.id }) }, 'Part of a longer story: ' + one.title); }),
+          theme ? E('a', { href: address('connections', { theme: theme.id }) }, 'In every rite: ' + theme.title) : null));
+      }
+      return out;
+    }
+
+    function detail(use, event, partId, seats, pick, parts, detailSlots) {
       const part = parts.get(partId), labels = new Map(index.states.map(function (one) { return [one.id, one.label]; }));
       const held = event.changes.filter(function (one) { return one.part === partId; });
       const seat = seats ? seats.indexOf(event.id + '.' + partId) : -1;
@@ -710,24 +763,9 @@ window.MassPages = (function () {
         out.push(E('p', { class: 'mass-act' }, 'The act: ', event.act ? E('a', { href: record('map', event.act.split('/')[0], '#station=' + event.act.split('/')[1]) }, event.named) : event.named, '.'));
       }
       if (event.dated && event.dated !== event.when) out.push(E('p', { class: 'mass-quiet' }, 'Our record dates it: ' + sentence(event.dated)));
-      if (links) {
-        const near = Object.keys(links.links).filter(function (id) {
-          const link = links.links[id], here = links.parts[use.id + '/' + partId] || [];
-          const elsewhere = Object.values(links.parts).some(function (ids) { return ids.indexOf(id) >= 0; });
-          return [link.from, link.to].some(function (end) { return (end.at || []).some(function (at) { return at[0] === use.id && at[1] === event.id; }); }) &&
-            (here.indexOf(id) >= 0 || !elsewhere);
-        });
-        if (near.length) out.push(E('section', { class: 'mass-near' }, E('h3', {}, 'Shared with another book'), near.map(function (id) { return linkCard(id, links); })));
-        const told = links.stories.filter(function (one) {
-          return one.steps.some(function (step) { return step.use === use.id && step.at === event.id + '.' + partId; });
-        });
-        const theme = themeOf(links, use.id, partId);
-        if (told.length || theme) {
-          out.push(E('p', { class: 'mass-onward' },
-            told.map(function (one) { return E('a', { href: address('connections', { story: one.id }) }, 'Part of a longer story: ' + one.title); }),
-            theme ? E('a', { href: address('connections', { theme: theme.id }) }, 'In every rite: ' + theme.title) : null));
-        }
-      }
+      const linkSlot = E('div', { class: 'mass-links-detail' });
+      if (detailSlots) detailSlots.push({ slot: linkSlot, event: event, partId: partId });
+      out.push(linkSlot);
       if (seats && seats.length > 1) {
         out.push(E('div', { class: 'mass-pager' },
           seat > 0 ? button('Earlier change', function () { pick(seats[seat - 1]); }) : E('span'),
@@ -765,6 +803,10 @@ window.MassPages = (function () {
       const box = E('div', { class: 'mass-reading' });
       const shelfId = change.compare[0], elder = change.compare[1], name = change.compare[2], paths = change.compare[3];
       const onward = function (path) { return address('books', { use: use.id === index.default_use ? '' : use.id, books: elder + ',' + name, prayer: path }); };
+      if (!index.mass_texts_path) {
+        box.append(E('p', {}, E('a', { href: onward(paths[0]) }, 'Read the two books side by side')));
+        return box;
+      }
       load(index.mass_texts_path).then(function (all) {
         return load(all.shelves.find(function (one) { return one.id === shelfId; }).path);
       }).then(function (shelf) {
@@ -821,6 +863,7 @@ window.MassPages = (function () {
   function booksPage(index, shelves) {
     const byUse = new Map(index.uses.map(function (use) { return [use.id, use]; }));
     const words = function (n) { return n === 0 ? 'q0' : n === 1 ? 'q1' : n <= 4 ? 'q2' : n <= 15 ? 'q3' : 'q4'; };
+    let shelfSwitchToken = 0;
 
     async function draw(state) {
       const asked = state.books ? state.books.split(',').filter(Boolean) : [];
@@ -900,11 +943,20 @@ window.MassPages = (function () {
       const setBase = function (value) { focus = 'base'; move({ books: [value].concat(chosen.slice(1).filter(function (id) { return id !== value; })).concat(chosen.indexOf(value) > 0 ? [left] : []).slice(0, 4).join() }, true); };
       const tools = E('div', { class: 'mass-tools' },
         choice('Which prayers', shelf.id, [{ options: shelves.map(function (one) { return [one.id, one.title]; }) }], function (value) {
-          const to = index.uses.find(function (one) { return one.shelves[0] === value && one.shelves.length === 1; });
           const target = shelves.find(function (one) { return one.id === value; });
+          if (!target) return;
+          const to = (target.default_use && byUse.get(target.default_use))
+            || index.uses.find(function (one) {
+              return one.shelves && one.shelves.length === 1 && one.shelves[0] === value
+                && Array.isArray(target.uses) && target.uses.some(function (u) { return (one.reads || []).indexOf(u) >= 0; });
+            });
           focus = 'shelf';
-          if (to && value !== 'syriac-deacon') go({ use: to.id === index.default_use ? '' : to.id, spell: state.spell, rubrics: state.rubrics }, true);
-          else load(target.path).then(function (data) { go({ books: data.books.slice(0, 2).map(function (one) { return one.id; }).join(), spell: state.spell, rubrics: state.rubrics }, true); });
+          const token = ++shelfSwitchToken;
+          if (to) go({ use: to.id === index.default_use ? '' : to.id, spell: state.spell, rubrics: state.rubrics }, true);
+          else load(target.path).then(function (data) {
+            if (token !== shelfSwitchToken || latest !== state) return;
+            go({ books: data.books.slice(0, 2).map(function (one) { return one.id; }).join(), spell: state.spell, rubrics: state.rubrics }, true);
+          }).catch(failed);
         }, { 'data-k': 'shelf' }),
         choice('Compare with', left, onShelf, setBase, { 'data-k': 'base' }),
         group ? choice('Part of the Mass', group, [{ options: groups.map(function (name) { return [name, name]; }) }], function (value) {
@@ -1352,7 +1404,9 @@ window.MassPages = (function () {
           }))));
       put([back(), lines, text.note ? E('p', {}, text.note) : null,
         foldout('Where each text is printed', { class: 'mass-how', open: true }, E('ul', {}, text.books.map(function (book) {
-          return E('li', {}, E('b', {}, book.label + ': '), book.source.url ? E('a', { href: book.source.url, rel: 'noopener' }, book.source.title) : book.source.title,
+          const href = safeHref(book.source && book.source.url);
+          const title = (book.source && book.source.title) || '';
+          return E('li', {}, E('b', {}, book.label + ': '), href ? E('a', { href: href, rel: 'noopener noreferrer' }, title) : title,
             '. ' + upper(sentence(book.locus)) + (book.read_from ? ' Read from the ' + sentence(book.read_from.replace(/^the /, '')) : ''));
         }))),
         E('h2', {}, 'What joins these books'), E('div', { class: 'mass-links' }, text.relationship_ids.map(function (id) { return linkCard(id, links); }))]);
@@ -1364,7 +1418,7 @@ window.MassPages = (function () {
 
   /** Which of these pages an address asks for; null leaves it to history.js. */
   function wanted(view, hash) {
-    if (view) return view !== 'time' && PAGES[view] ? view : null;
+    if (view) return Object.prototype.hasOwnProperty.call(PAGES, view) ? view : null;
     const mine = PAGES.time.keys, held = Array.from(hash.keys());
     // `events` is a switch the year line has too, so alone beside its keys it decides nothing.
     return held.every(function (key) { return key === 'events'; }) || held.some(function (key) { return key !== 'events' && mine.indexOf(key) >= 0; }) ? 'time' : null;
@@ -1374,8 +1428,24 @@ window.MassPages = (function () {
   async function start(name, options) {
     page = name; ranked = options.searchRank;
     host = document.getElementById('mass');
-    const manifest = await T.loadJSON(DATA + 'index.json');
-    if (!manifest.mass_parts_path || (name === 'connections' && !manifest.mass_links_path)) return false;
+    let manifest;
+    try {
+      manifest = await T.loadJSON(DATA + 'index.json');
+    } catch (error) {
+      // A 404 means legacy data predating index.json; transport/HTTP 5xx/JSON
+      // failures belong to this page and must not silently dump into Timeline.
+      if (error && (error.name === 'NotFound' || /\(404\)|\bHTTP 404\b/.test(String(error.message || '')))) return false;
+      host.hidden = false;
+      const failedLink = document.getElementById(PAGES[name].link);
+      if (failedLink) failedLink.setAttribute('aria-current', 'page');
+      failed(error);
+      return true;
+    }
+    const required = name === 'books' ? 'mass_texts_path'
+      : name === 'churches' ? 'mass_churches_path'
+      : name === 'connections' ? 'mass_links_path'
+      : null;
+    if (!manifest || !manifest.mass_parts_path || (required && !manifest[required])) return false;
     host.hidden = false;
     const link = document.getElementById(PAGES[name].link);
     if (link) link.setAttribute('aria-current', 'page');

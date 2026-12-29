@@ -1328,7 +1328,14 @@
   let indexUnitPacks = null;
 
   function fragment(path) {
-    if (!fragments.has(path)) fragments.set(path, T.loadJSON(path));
+    if (!fragments.has(path)) {
+      const pending = T.loadJSON(path);
+      const guarded = pending.catch(function (err) {
+        if (fragments.get(path) === guarded) fragments.delete(path);
+        throw err;
+      });
+      fragments.set(path, guarded);
+    }
     return fragments.get(path);
   }
 
@@ -2083,23 +2090,32 @@
     host.appendChild(T.el('p', 'placeholder', 'Not fetched yet.'));
     block.appendChild(host);
     let started = false;
-    block.addEventListener('toggle', function () {
-      if (!block.open || started) return;
+    function load() {
+      if (started) return;
       started = true;
       progress.textContent='Loading source text…'; host.setAttribute('aria-busy','true');
       T.clear(host);
       host.appendChild(T.el('p', 'placeholder', 'Loading…'));
       fragment(path).then(function (payload) {
-        if (block.isConnected === false) return;
+        if (block.isConnected === false) { started = false; return; }
         render(host, payload);
         host.setAttribute('aria-busy','false'); progress.textContent='Source text loaded.';
       }).catch(function (error) {
+        started = false;
         if (block.isConnected === false) return;
         T.clear(host);
         host.appendChild(T.el('p', 'error',
           path + ' could not be read: ' + String(error.message || error)));
+        const retry = T.el('button', 'link-button', 'Retry');
+        retry.type = 'button';
+        retry.addEventListener('click', load);
+        host.appendChild(retry);
         host.setAttribute('aria-busy','false'); progress.textContent='Source text could not be loaded.';
       });
+    }
+    block.addEventListener('toggle', function () {
+      if (!block.open || started) return;
+      load();
     });
     return block;
   }
@@ -2306,12 +2322,19 @@
     return directFallback();
   }
 
+  let unitRequestToken = 0;
+
   function openUnit(id) {
+    const token = ++unitRequestToken;
     openedUnit = id;
     follow.hidden = false;
     T.clear(unitView);
     unitView.appendChild(T.el('p', 'placeholder', 'Loading ' + id + '…'));
-    loadUnitFragment(id).then(renderUnit).catch(function (error) {
+    loadUnitFragment(id).then(function (payload) {
+      if (token !== unitRequestToken || openedUnit !== id) return;
+      renderUnit(payload);
+    }).catch(function (error) {
+      if (token !== unitRequestToken || openedUnit !== id) return;
       T.clear(unitView);
       unitView.appendChild(T.el('p', 'error',
         'That unit’s history could not be read: ' + String(error.message || error)));
@@ -2716,12 +2739,34 @@
     return anchor;
   }
 
+  function safeHref(url) {
+    if (typeof T.safeHref === 'function') return T.safeHref(url);
+    const value = String(url === null || url === undefined ? '' : url).trim();
+    if (!value || /[\u0000-\u001f\u007f]/.test(value)) return null;
+    if (/^https:\/\/[^/\\]/i.test(value)) return value;
+    return /^[a-z][a-z0-9+.-]*:/i.test(value) || /^[/\\]{2}/.test(value) ? null : value;
+  }
+
   function historyURL(view, slice, hash) {
     const query = new URLSearchParams(window.location.search);
-    query.set('view', view);
-    if (slice) query.set('slice', slice);
+    ['use', 'books', 'prayer', 'spell', 'rubrics', 'theme', 'rite', 'from', 'to',
+      'story', 'family', 'chain', 'step', 'text', 'part', 'at', 'events', 'q'].forEach(function (k) {
+      query.delete(k);
+    });
+    if (view === 'time') {
+      query.delete('view');
+      query.delete('slice');
+    } else if (view === 'books' || view === 'churches' || view === 'connections') {
+      query.set('view', view);
+      query.delete('slice');
+    } else {
+      query.set('view', view);
+      if (slice) query.set('slice', slice);
+      else if (slice === '' || slice === false) query.delete('slice');
+    }
+    const text = query.toString();
     // Relative to this route, including under a project-path deployment.
-    return '?' + query.toString() + (hash || '');
+    return (text ? '?' + text : '?') + (hash || '');
   }
 
   function catalogueHash(family, query, record) {
@@ -3253,6 +3298,12 @@
     return btn;
   }
 
+  const RTL_LANGS = ['ar', 'arc', 'he', 'syc', 'syr'];
+  function isRtlLang(language) {
+    return RTL_LANGS.indexOf(String(language || '').toLowerCase().split('-')[0]) !== -1;
+  }
+  let comparisonInstanceSeq = 0;
+
   function renderComparison(host, payload, declared, gitRepoMeta, kept) {
     if (!comparisonValid(payload, declared)) throw new Error('The witness comparison is malformed or does not match its declared source members.');
     T.clear(host);
@@ -3262,7 +3313,7 @@
     host.appendChild(bidiEl('p', 'comparison-basis', payload.basis));
     host.appendChild(bidiEl('p', 'detail-weak comparison-caveat', payload.apparatus_caveat));
 
-    const rtlLangs = ['ar', 'he', 'syr', 'arc'];
+    const compIdPrefix = 'comparison-' + payload.id + '-' + (++comparisonInstanceSeq);
     const allLangs = [];
     ['left', 'right'].forEach(function (name) {
       payload[name].members.forEach(function (member) {
@@ -3289,7 +3340,7 @@
       const side = payload[name];
       const column = T.el('section', 'comparison-witness');
       const heading = T.el('h4', null, (name === 'left' ? 'Left witness: ' : 'Right witness: ') + side.title);
-      heading.id = 'comparison-' + payload.id + '-' + name;
+      heading.id = compIdPrefix + '-' + name;
       column.setAttribute('aria-labelledby', heading.id);
       column.appendChild(heading);
       column.appendChild(T.el('p', 'panel-note', 'Printed edition / target date: ' + catalogueText(side.target_date) +
@@ -3298,7 +3349,7 @@
       const languages = Array.from(new Set(side.members.map(function (member) { return member.language; })));
       if (languages.length === 1) {
         text.lang = languages[0];
-        if (rtlLangs.indexOf(languages[0].split('-')[0]) !== -1) text.setAttribute('dir', 'rtl');
+        if (isRtlLang(languages[0])) text.setAttribute('dir', 'rtl');
       }
       column.appendChild(text);
       column.appendChild(T.el('p', 'panel-note', side.members.length === 1
@@ -3324,7 +3375,7 @@
       const uList = T.el('ol', 'diff-lines');
       if (allLangs.length === 1) {
         uList.setAttribute('lang', allLangs[0]);
-        if (rtlLangs.indexOf(allLangs[0].split('-')[0]) !== -1) uList.setAttribute('dir', 'rtl');
+        if (isRtlLang(allLangs[0])) uList.setAttribute('dir', 'rtl');
       }
       bodyLines.forEach(function (line) {
         const kind = line.startsWith('@@') ? 'hunk' : line.startsWith('-') ? 'del' : line.startsWith('+') ? 'add' : 'ctx';
@@ -3400,8 +3451,8 @@
       btn.type = 'button';
       btn.setAttribute('role', 'tab');
       btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
-      btn.id = 'comparison-' + payload.id + '-tab-' + tab.id;
-      tab.panel.id = 'comparison-' + payload.id + '-panel-' + tab.id;
+      btn.id = compIdPrefix + '-tab-' + tab.id;
+      tab.panel.id = compIdPrefix + '-panel-' + tab.id;
       tab.panel.setAttribute('aria-labelledby', btn.id);
       btn.setAttribute('aria-controls', tab.panel.id);
       btn.tabIndex = idx === 0 ? 0 : -1;
@@ -3433,7 +3484,6 @@
     const head = T.el('div', 'diff-studio-head');
     head.appendChild(T.el('p', 'diff-studio-title', 'Visual word-by-word witness diff'));
     const stats = T.el('p', 'diff-studio-stats');
-    const rtlLangs = ['ar', 'he', 'syr', 'arc'];
     const units = comparedUnits(payload);
     const size = function (text) { return text ? text.split(' ').length : 0; };
     head.appendChild(stats);
@@ -3498,7 +3548,7 @@
         const flow = T.el('div', 'diff-word-flow');
         if (language) {
           flow.setAttribute('lang', language);
-          if (rtlLangs.indexOf(language.split('-')[0]) !== -1) flow.setAttribute('dir', 'rtl');
+          if (isRtlLang(language)) flow.setAttribute('dir', 'rtl');
         }
         res.unit.runs.forEach(function (run, index) {
           const kind = run[0], extra = (kind.charAt(0) === 's' ? ' diff-word-ortho' : '') + (kind.slice(-1) === 'd' ? ' diff-word-direction' : '');
@@ -3636,7 +3686,7 @@
       return unit.source_order===index+1 && typeof unit.text==='string' && unit.text.trim().length>0 &&
         typeof unit.kind==='string' && strings(unit.native_path) && typeof unit.source_locator==='string' &&
         /^[a-z]{2,3}(?:-[A-Za-z0-9]+)*$/.test(unit.language) &&
-        unit.direction===(['ar','he','syr','arc'].includes(unit.language.split('-')[0]) ? 'rtl' : 'ltr') &&
+        unit.direction===(['ar','arc','he','syc','syr'].includes(unit.language.toLowerCase().split('-')[0]) ? 'rtl' : 'ltr') &&
         artifact && artifact.record_type==='artifact' && artifact.rights_status==='public-domain' &&
         artifact.edition_id===unit.text_edition_id &&
         artifact.rights_jurisdiction==='United States' && typeof artifact.rights_basis==='string' && artifact.rights_basis.length>0 &&
@@ -4893,7 +4943,7 @@
         outgoing.forEach(function (transition) { transitionContent(transition, changeSec); });
         detail.appendChild(changeSec);
 
-        // Cross-tradition research relationships (when loaded from full catalogue) or overview link
+        // Cross-tradition research relationships: full catalogue, projected per-stage summaries, or lazy fallback for pre-existing shards
         if (Array.isArray(data.relationships) && data.relationships.length && stage.witness_ids.length) {
           const widSet = new Set(stage.witness_ids);
           const rels = M.overviewModel(data).relations.filter(function (r) {
@@ -4905,6 +4955,50 @@
             rels.forEach(function (r) { relSec.appendChild(relationDiagram(r, data)); });
             detail.appendChild(relSec);
           }
+        } else if (data.stage_relationships && typeof data.stage_relationships === 'object') {
+          const stageRels = data.stage_relationships[stage.id] || [];
+          if (stageRels.length) {
+            const relSec = T.el('section', 'dossier-section');
+            relSec.appendChild(T.el('h4', 'dossier-section-head', 'Cross-tradition research connections (' + stageRels.length + ')'));
+            const relList = T.el('ul', 'stage-relationship-list');
+            stageRels.forEach(function (r) {
+              const item = T.el('li', 'stage-relationship-item');
+              const num = 'R' + String(r.number).padStart(2, '0');
+              const kindLabel = RELATION_WORDS[r.kind] || r.kind;
+              item.appendChild(T.el('p', 'stage-relationship-head', num + ' · ' + kindLabel + ' · ' + r.certainty));
+              if (r.label && r.label !== r.kind) item.appendChild(T.el('p', 'relation-subtitle', r.label));
+              item.appendChild(T.el('p', 'panel-note',
+                (r.from_label || r.from_id) + (r.directed ? ' → ' : ' ↔ ') + (r.to_label || r.to_id)));
+              const overLink = T.el('a', null, 'Open connection & evidence (' + num + ')');
+              overLink.href = historyURL('overview', null, '#' + (r.anchor || ('research-' + num)));
+              item.appendChild(overLink);
+              relList.appendChild(item);
+            });
+            relSec.appendChild(relList);
+            detail.appendChild(relSec);
+          }
+        } else if (data.counts && data.counts.relationships > 0 && stage.witness_ids.length) {
+          const widSet = new Set(stage.witness_ids);
+          const relSec = T.el('section', 'dossier-section');
+          relSec.appendChild(T.el('h4', 'dossier-section-head', 'Cross-tradition research connections'));
+          const fold = lazyBlock('Check cross-tradition connections for this state', cataloguePath, function (host, fullCatalogue) {
+            T.clear(host);
+            const rels = Array.isArray(fullCatalogue && fullCatalogue.relationships)
+              ? M.overviewModel(fullCatalogue).relations.filter(function (r) {
+                  return r.from && r.to && (widSet.has(r.from.id) || widSet.has(r.to.id));
+                })
+              : [];
+            if (!rels.length) {
+              host.appendChild(T.el('p', 'panel-note', 'No cross-tradition research connections are recorded for this state yet.'));
+              const allLink = T.el('a', null, 'Browse all traditions and connections');
+              allLink.href = historyURL('overview');
+              host.appendChild(allLink);
+              return;
+            }
+            rels.forEach(function (r) { host.appendChild(relationDiagram(r, fullCatalogue)); });
+          });
+          relSec.appendChild(fold);
+          detail.appendChild(relSec);
         }
 
         // Elsewhere in Triptych & Witness Catalogue links
@@ -4916,16 +5010,30 @@
           const xList = T.el('ul', 'history-xref-list');
           (stageXref.source_library_editions || []).forEach(function (ed) {
             const item = T.el('li', null);
-            const a = T.el('a', null, 'Open in the Source Library: ' + ed.title);
-            a.href = ed.url;
-            item.appendChild(a);
+            const href = safeHref(ed && ed.url);
+            const text = 'Open in the Source Library: ' + ((ed && ed.title) || '');
+            if (href) {
+              const a = T.el('a', null, text);
+              a.href = href;
+              if (/^https:\/\//i.test(href)) a.rel = 'noopener noreferrer';
+              item.appendChild(a);
+            } else {
+              item.appendChild(T.el('span', null, text));
+            }
             xList.appendChild(item);
           });
           (stageXref.related_routes || []).forEach(function (route) {
             const item = T.el('li', null);
-            const a = T.el('a', null, route.label);
-            a.href = route.href;
-            item.appendChild(a);
+            const href = safeHref(route && route.href);
+            const text = (route && route.label) || '';
+            if (href) {
+              const a = T.el('a', null, text);
+              a.href = href;
+              if (/^https:\/\//i.test(href)) a.rel = 'noopener noreferrer';
+              item.appendChild(a);
+            } else {
+              item.appendChild(T.el('span', null, text));
+            }
             xList.appendChild(item);
           });
           xBox.appendChild(xList);
@@ -5987,8 +6095,11 @@
         const churchEvents = scopedStages.filter(function (s) { return s.status === 'documented' && M.isChurchEvent(s); }).length;
         const documented = history.transitions.filter(function (t) { return t.status === 'documented' && scopedIds.has(t.to_stage) && !M.isChurchEvent(byStage.get(t.to_stage)); });
         const substantive = documented.filter(function (t) { return t.kind !== 'witness-succession'; }).length;
-        tally.textContent = model.counts.documented + ' books and acts shown by a source · ' + substantive + ' changes between them · ' +
-          (documented.length - substantive) + ' later books with no change shown · ' + model.counts.provisional + ' entries not yet confirmed.' +
+        const unchangedLater = documented.length - substantive;
+        tally.textContent = model.counts.documented + (model.counts.documented === 1 ? ' book or act' : ' books and acts') + ' shown by a source · ' +
+          substantive + (substantive === 1 ? ' change' : ' changes') + ' between them · ' +
+          unchangedLater + (unchangedLater === 1 ? ' later book' : ' later books') + ' with no change shown · ' +
+          model.counts.provisional + (model.counts.provisional === 1 ? ' entry' : ' entries') + ' not yet confirmed.' +
           (churchEvents ? ' ' + churchEvents + (churchEvents === 1 ? ' of them is an act' : ' of them are acts') + ' of Church government, not a change to the Mass.' : '');
 
         const emptyNote = model.mode === 'atlas' && model.hiddenEmptyTraditions > 0
@@ -6163,32 +6274,71 @@
   const catalogueMode = new URLSearchParams(window.location.search).get('view') === 'catalogue';
   const overviewMode = new URLSearchParams(window.location.search).get('view') === 'overview';
   const requestedView = new URLSearchParams(window.location.search).get('view');
-  const legacyMapAddress = new URLSearchParams(window.location.search).has('slice') || T.readHash().has('station') || T.readHash().has('unit');
+  const KNOWN_VIEWS = new Set(['time', 'books', 'churches', 'connections', 'timeline', 'map', 'catalogue', 'overview']);
+  const legacyMapAddress = !requestedView && (new URLSearchParams(window.location.search).has('slice') || T.readHash().has('station') || T.readHash().has('unit'));
   // The Mass pages (mass.js) are the front of this reader. The year line keeps
   // `?view=timeline` and every bare link that names one of its own choices.
   const massPage = window.MassPages && !legacyMapAddress ? window.MassPages.wanted(requestedView, T.readHash()) : null;
-  const timelineMode = !massPage && (requestedView==='timeline' || (!requestedView && !legacyMapAddress));
+  const timelineMode = !massPage && (requestedView === 'timeline' || requestedView === 'time' || (!requestedView && !legacyMapAddress));
+  const changesNav = document.getElementById('history-changes-link');
+  const booksNav = document.getElementById('history-books-link');
+  const churchesNav = document.getElementById('history-churches-link');
+  const connectionsNav = document.getElementById('history-connections-link');
+  if (changesNav) changesNav.href = historyURL('time');
+  if (booksNav) booksNav.href = historyURL('books');
+  if (churchesNav) churchesNav.href = historyURL('churches');
+  if (connectionsNav) connectionsNav.href = historyURL('connections');
   const timelineNav=document.getElementById('history-timeline-link');
   if (timelineNav) timelineNav.href=historyURL('timeline');
   const mapLink = document.getElementById('history-map-link');
   const catalogueNav = document.getElementById('history-catalogue-link');
-  if (mapLink && catalogueNav) {
-    mapLink.href = historyURL('map');
-    catalogueNav.href = historyURL('catalogue');
-    (catalogueMode ? catalogueNav : mapLink).setAttribute('aria-current', 'page');
-    (catalogueMode ? mapLink : catalogueNav).removeAttribute('aria-current');
-  }
+  if (mapLink) mapLink.href = historyURL('map');
+  if (catalogueNav) catalogueNav.href = historyURL('catalogue');
   const overviewNav = document.getElementById('history-overview-link');
   const overviewScope = document.getElementById('map-overview-link');
   if (overviewScope) overviewScope.href = historyURL('overview');
-  if (overviewNav) {
-    overviewNav.href = historyURL('overview');
-    if (overviewMode) {
-      overviewNav.setAttribute('aria-current','page');
-      mapLink.removeAttribute('aria-current');
+  if (overviewNav) overviewNav.href = historyURL('overview');
+  const allViewLinks = [changesNav, booksNav, churchesNav, connectionsNav, timelineNav, mapLink, overviewNav, catalogueNav];
+  const markCurrentNav = function (active) {
+    allViewLinks.forEach(function (node) {
+      if (!node) return;
+      if (node === active) node.setAttribute('aria-current', 'page');
+      else node.removeAttribute('aria-current');
+    });
+  };
+  markCurrentNav(null);
+  if (requestedView && !KNOWN_VIEWS.has(requestedView)) {
+    document.getElementById('historical-map').hidden = true;
+    document.getElementById('catalogue').hidden = true;
+    document.getElementById('timeline').hidden = true;
+    const massHost = document.getElementById('mass');
+    if (massHost) massHost.hidden = true;
+    T.doneBootstrapping();
+    const message = 'Unknown view “' + requestedView + '”. Choose one of the views in the navigation bar to browse this history.';
+    const banner = document.getElementById('banner');
+    if (banner) { banner.textContent = message; banner.hidden = false; }
+    const reading = document.getElementById('reading');
+    if (reading) {
+      const panel = T.el('section', 'panel');
+      panel.id = 'history-unknown-view';
+      panel.setAttribute('role', 'status');
+      panel.appendChild(T.el('h2', 'panel-title', 'View not recognized'));
+      panel.appendChild(T.el('p', null, message));
+      const links = T.el('p', null);
+      [['Through time', 'time'], ['Every book by year', 'timeline'], ['Map of the rites', 'map'], ['All sources', 'catalogue']].forEach(function (pair, idx) {
+        if (idx) links.appendChild(T.el('span', null, ' · '));
+        const a = T.el('a', null, pair[0]);
+        a.href = historyURL(pair[1]);
+        links.appendChild(a);
+      });
+      panel.appendChild(links);
+      reading.appendChild(panel);
     }
+    if (tally) tally.textContent = message;
+    return;
   }
   if (catalogueMode || overviewMode) {
+    markCurrentNav(overviewMode ? overviewNav : catalogueNav);
     document.getElementById('historical-map').hidden = true;
     document.getElementById('catalogue').hidden = false;
     T.setInlineNotice('The source catalogue could not be reached. Serve this page over HTTP with its generated data.');
@@ -6196,23 +6346,22 @@
     return;
   }
   const openTimeline = function () {
+    markCurrentNav(timelineNav);
     document.getElementById('historical-map').hidden=true;
     document.getElementById('catalogue').hidden=true;
     document.getElementById('timeline').hidden=false;
-    if (timelineNav) timelineNav.setAttribute('aria-current','page');
-    if (mapLink) mapLink.removeAttribute('aria-current');
     T.setInlineNotice('The historical timeline could not be reached. Serve this page with its generated source data.');
     startTimeline();
   };
   if (massPage) {
     document.getElementById('historical-map').hidden=true;
-    if (mapLink) mapLink.removeAttribute('aria-current');
     // Data built before these pages existed still opens the year line.
     window.MassPages.start(massPage, { searchRank: searchRank }).catch(function () { return false; })
       .then(function (held) { if (!held) openTimeline(); });
     return;
   }
   if (timelineMode) { openTimeline(); return; }
+  markCurrentNav(mapLink);
 
   if (ASKED === 'code-of-canon-law') {
     const incoming = T.readHash();

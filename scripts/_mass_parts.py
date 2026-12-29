@@ -38,6 +38,7 @@ import tempfile
 import tomllib
 
 import _act_history_mass as mass
+from _eucharistic_history import safe_url
 from _gzip_packs import gzip_bytes, read_json_or_gz
 
 INVENTORY = "src/sources/inventories/mass-parts-v1.toml"
@@ -133,7 +134,7 @@ class Records:
         out = []
         for row in evidence:
             source = sources[row["source_id"]]
-            made = {"title": source["title"], "url": source.get("url") or "", "at": row.get("locus") or ""}
+            made = {"title": source["title"], "url": safe_url(source.get("url")) or "", "at": row.get("locus") or ""}
             if made not in out:
                 out.append(made)
         return out
@@ -148,7 +149,7 @@ class Records:
             "basis": "unread-act" if row.get("read_from") == "not-read" else "act",
             "limits": "",
             "sources": [{"title": row.get("citation") or row.get("instrument") or "",
-                         "url": row.get("source_url") or "", "at": ""}],
+                         "url": safe_url(row.get("source_url")) or "", "at": ""}],
         }
         said = " ".join(str(row.get("effect") or "").split())
         if units is None:
@@ -1126,8 +1127,10 @@ def links(data: Mapping[str, object], connections: Mapping[str, object], tables:
                                                     if other != key and tongue[other] == tongue[key]))]
                       for _, word, words in units] for key, units in split.items()}})
         texts.append({**{key: row[key] for key in ("id", "title", "relationship_ids") }, "note": row.get("note", ""),
-                      "books": [{**one, "source": {k: sources.get(one.get("source_id"), {}).get(k, "") for k in ("title", "url")}}
-                                for one in row["witnesses"]], "rows": made})
+                      "books": [{**one, "source": {
+                          "title": sources.get(one.get("source_id"), {}).get("title", ""),
+                          "url": safe_url(sources.get(one.get("source_id"), {}).get("url")) or "",
+                      }} for one in row["witnesses"]], "rows": made})
     return {"schema": SCHEMA, "form": mass.FORM_ID, "chains": connections["chains"], "texts": texts, "families": connections.get("families", []),
             "links": cards, "parts": parts}
 
@@ -1384,8 +1387,15 @@ def write_products(built: Path, root: Path, *, inventory: Path | None = None, co
         public["marked"] = public["marked"] and not declared.get("directions_run_on")
         public |= {key: declared[key] for key in ("title", "about", "base", "lang", "uses") if key in declared}
         file = _write(built / "mass-texts" / f"{shelf['id']}.json", public, compressed)
+        base_use = str(public.get("base") or "").split("/")[0]
+        matching_uses = [
+            use["id"] for use in parts["uses"]
+            if use.get("shelves") == [shelf["id"]] and (not base_use or base_use in use.get("reads", []))
+        ]
+        default_use = matching_uses[0] if len(matching_uses) == 1 else ""
         index.append({"id": shelf["id"], "path": f"mass-texts/{file}", "title": public.get("title", shelf["id"]),
-                      "uses": sorted({book["use"] for book in shelf["books"]}), "books": len(shelf["books"])})
+                      "uses": sorted({book["use"] for book in shelf["books"]}), "books": len(shelf["books"]),
+                      **({"default_use": default_use} if default_use else {})})
     out["texts"] = _write(built / "mass-texts.json", {"schema": SCHEMA, "shelves": index}, compressed)
     form = mass.Form.from_record(evolution["comparison_form"])
     connections = connections or root / CONNECTIONS

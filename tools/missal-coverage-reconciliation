@@ -264,7 +264,7 @@ class Audit:
             basis = row.get("evidence_basis", "unlabelled")
             if not isinstance(basis, str) or not basis.strip():
                 self.finding("invalid", "invalid-evidence-basis", key, "Expected a nonempty evidence label.")
-                return
+                continue
         distinct = {k: v for k, v in indexed.items() if "duplicate_of" not in v}
         for key in indexed.keys() - distinct.keys():
             row = indexed[key]
@@ -296,7 +296,12 @@ class Audit:
         self.refs(sorted(caveats), original, PERMISSION_REGISTER, "original-instrument")
         totals = {"by_register": counts, "raw_findings": len(rows), "distinct_findings": len(distinct),
                   "active_permission_findings": len(active),
-                  "by_evidence_basis": dict(Counter(row.get("evidence_basis", "unlabelled") for row in active.values())),
+                  "by_evidence_basis": dict(Counter(
+                      row.get("evidence_basis", "unlabelled")
+                      if isinstance(row.get("evidence_basis", "unlabelled"), str) and row.get("evidence_basis", "unlabelled").strip()
+                      else "invalid"
+                      for row in active.values()
+                  )),
                   "uncaveated_original_instruments": len(original - caveats)}
         for field, actual in totals.items():
             self.equal(declared.get(field), actual, PERMISSION_REGISTER + "." + field, "stale-permission-count")
