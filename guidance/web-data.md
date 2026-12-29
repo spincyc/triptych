@@ -195,7 +195,10 @@ the Clementine Vulgate and the seven Bible work trees; `ordinary` watches
 `src/sources/calendars`, `src/sources/inventories` (excluding provider review
 records), and the 29 work trees named by `*-ordo-missae-v1.toml`; `catena`
 watches `src/sources/bibles`, `src/sources/commentary`, `src/sources/works`,
-and its two standing/permission inventories; `documents` and `web-editions`
+`src/web/browser/catena/catena-model.js`, and its five inventories
+(`author-standing-v1.toml`, `catena-reader-notes-v1.toml`,
+`catena-text-marks-v1.toml`, `catena-work-dates-v1.toml`, and
+`noncommercial-permissions-v1.json`); `documents` and `web-editions`
 watch provider trees, `src/common`, `src/sources/bibles`, `src/sources/calendars`,
 `src/sources/chronology`, `missal-designators-v1.toml`, `release/publications`,
 `release/site-languages.toml`, and only the Bible, chronology, and

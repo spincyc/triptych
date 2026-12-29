@@ -36,8 +36,12 @@ COMMON = ('scripts', 'tools')
 SURFACES = {
     'commentary': ('src/sources/bibles', 'src/sources/commentary', 'src/sources/works',
                    'src/sources/inventories/author-standing-v1.toml',
+                   'src/sources/inventories/catena-reader-notes-v1.toml',
+                   'src/sources/inventories/catena-text-marks-v1.toml',
+                   'src/sources/inventories/catena-work-dates-v1.toml',
                    'src/sources/inventories/noncommercial-permissions-v1.json',
-                   'src/web/browser/catena/catena-model.js'),
+                   'src/web/browser/catena/catena-model.js',
+                   'src/web/browser/catena/catena-passages.js'),
     'sources': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini', 'src/common', 'web'),
     'liturgy': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini'),
     'history': ('src/sources', 'src/gpt', 'src/claude', 'src/gemini', 'src/common', 'web',

@@ -20,12 +20,12 @@ async function chapterDensity(model, book, editionIds, chapterFile) {
   return rows;
 }
 /*
- * Catena Omnia, as `src/web/browser/catena/catena.js` assembles it.
+ * Catena Omnia, as `src/web/browser/catena/` assembles it.
  *
  * Every value below is a return of `catena-model.js`, `catena-passages.js` or `browser-core.js`,
- * called in the order catena.js calls them, except the few sentences marked
- * `page:` — prose that lives in catena.js itself and is repeated here with its
- * line so the terminal says what the page says. The model keeps the dated
+ * called in the order the page modules (`catena.js`, `catena-store.js`, `catena-list.js`,
+ * `catena-passage.js`) call them, except the few sentences marked `page:` — prose that lives in
+ * the page scripts themselves so the terminal says what the page says. The model keeps the dated
  * chain's order and sets explicitly undated commentary apart in both readers.
  */
 module.exports = function catena(realm) {
@@ -35,9 +35,9 @@ module.exports = function catena(realm) {
   const T = globalThis.Triptych;
   const M = globalThis.CatenaModel;
   const P = globalThis.CatenaPassages;
-  M.useLanguageNames(T.languageName); // catena.js:18
+  M.useLanguageNames(T.languageName); // catena.js
 
-  /* The page's per-path cache (catena.js:70): the model keys its projections
+  /* Per-path cache (matching catena-store.js): the model keys its projections
    * on the file object, so a chapter must be the same object each time it is
    * asked about, or a fragment's text could not be matched to its row. */
   const files = new Map();
@@ -73,13 +73,13 @@ module.exports = function catena(realm) {
     return files.get(where);
   }
   const gone = new Map();
-  function unfetched(where) { // catena.js:86
+  function unfetched(where) {
     if (!gone.has(where)) gone.set(where, { unfetched: where });
     return gone.get(where);
   }
 
   let started = null;
-  function start() { // catena.js:920
+  function start() { // catena-store.js
     if (!started) {
       started = Promise.all([
         T.loadJSON('structure/catena/index.json'),
@@ -149,10 +149,37 @@ module.exports = function catena(realm) {
     return { state, problems };
   }
 
+  function describeRow(row, book, chapter, canonBooks) {
+    const chapterSpans = M.fragmentChapterSpans(row, chapter);
+    return {
+      id: row.id, author: row.author, work: row.work, date: row.date,
+      ...M.compositionDateMetadata(row),
+      // What a reader is told beside the words: the date as recorded, whose words
+      // these are, and what is to be known of the author and of this text.
+      date_text: row.date_text ? P.recorded(row.date_text) : '',
+      first_published: row.first_published ? P.recorded(row.first_published) : '',
+      standing_note: row.standing_note || '', quality_note: row.quality_note || '',
+      translation_kind: row.translation_kind || '',
+      relation: row.relation || '', opening: row.opening || '',
+      credit: row.voice === M.TRANSLATION ? P.credit(row) : '',
+      language: row.language, voice: row.voice, text_words: row.text_words,
+      locator: row.locator, edition: row.edition, edition_published: row.edition_published,
+      translators: row.translators, rights: row.rights, attribution: row.attribution,
+      rights_basis: row.rights_basis, review: row.review, text_refused: row.text_refused,
+      text_note: row.text_note,
+      extent: M.formatFragmentExtent(row, book.name, canonBooks),
+      span: chapterSpans[0] || null,
+      chapter_spans: chapterSpans,
+      spans: chapterSpans.some((span) => span.crossesBefore || span.crossesAfter),
+      chip: M.languageChip(row),
+      reviewNote: row.review && row.review !== 'verified' ? row.review + ', not collated' : '', // catena-passage.js
+    };
+  }
+
   async function view(token, chapter, bibleId, voice, verses = '', excluded = []) {
     const { state, problems } = await address(token, chapter, bibleId, voice, verses);
     if (problems.length) {
-      return { problems, heading: 'This address cannot be used as written' }; // catena.js:626
+      return { problems, heading: 'This address cannot be used as written' }; // page: catena.js
     }
     const { canon, editions, paragraphs } = state;
     const bibles = editions.bibles;
@@ -186,17 +213,30 @@ module.exports = function catena(realm) {
     const leads = M.chapterLeads(file);
     const total = M.chapterTally(file);
     const held = M.chapterVoices(file);
+    const allRows = missing ? [] : M.chapterFragments(file);
+    const hasVoice = (key) => allRows.some((row) => M.matchesVoice(row, key));
     const selection = M.passageSelection(file, chapter, verses, voice, excluded);
 
-    const voiceOptions = [{ value: '', label: 'Everything held' }] // catena.js:797
-      .concat(held.map((entry) => ({ value: entry.key, label: M.voiceLabel(entry) })));
-    if (voice && !held.some((one) => one.key === voice)) {
-      voiceOptions.push({ value: voice,
-        label: M.voiceLabel(M.parseVoiceKey(voice)) + ((missing || blocked.length) ? '' : ' — none here') });
+    const voiceOptions = [{ value: '', label: 'Everything held' }];
+    if (hasVoice('english')) {
+      voiceOptions.push({ value: 'english', label: M.voiceLabel(M.parseVoiceKey('english')) });
+    }
+    if (hasVoice('english:human')) {
+      voiceOptions.push({ value: 'english:human', label: M.voiceLabel(M.parseVoiceKey('english:human')) });
+    }
+    for (const entry of held) {
+      if (entry.key === 'translation:en') continue;
+      voiceOptions.push({ value: entry.key, label: M.voiceLabel(entry) });
+    }
+    if (voice && !voiceOptions.some((one) => one.value === voice)) {
+      voiceOptions.push({
+        value: voice,
+        label: M.voiceLabel(M.parseVoiceKey(voice)) + ((missing || blocked.length || hasVoice(voice)) ? '' : ' — none here'),
+      });
     }
 
     const refused = M.refusalNote(file, bible.id, chapter);
-    const refusal = refused ? ( // page: catena.js:610-624
+    const refusal = refused ? ( // page: catena.js
       'Boundary not established. Commentary on ' + book.name + ' ' + chapter +
       ' is anchored in Vulgate numbering, and this page will not guess where the boundary moves to in ' +
       bible.label + '. The commentary keeps its canonical address.'
@@ -239,49 +279,29 @@ module.exports = function catena(realm) {
 
     let chain = null;
     let verse_commentary = null;
-    if (!missing) { // catena.js:425
-      const all = M.chapterFragments(file);
+    if (!missing) {
+      const all = allRows;
       const shown = selection.visible;
       const heading = selection.heading;
       const notes = [];
       if (!shown.length) notes.push(selection.empty);
       else if (voice) {
-        const said = M.otherVoicesNote(voice, held.filter((one) => one.key !== voice));
+        const others = held.filter(
+          (one) => one.key !== voice && all.some((row) => M.matchesVoice(row, one.key) && !M.matchesVoice(row, voice))
+        );
+        const said = M.otherVoicesNote(voice, others);
         if (said) notes.push(said);
       }
-      let absences = null; // catena.js:389, only under a translation voice
+      let absences = null; // catena-list.js: under a translation or English voice
       const asked = M.parseVoiceKey(voice);
-      if (asked && asked.voice === M.TRANSLATION) {
-        const rows = M.absenceRows(index(state), file, asked.language);
+      const absenceLanguage = asked && (asked.voice === M.TRANSLATION ? asked.language : asked.voice === 'english' ? 'en' : '');
+      if (absenceLanguage) {
+        const rows = M.absenceRows(index(state), file, absenceLanguage);
         absences = rows.length
-          ? { summary: M.absenceSummary(rows, M.sayLanguage(asked.language)), rows }
+          ? { summary: M.absenceSummary(rows, M.sayLanguage(absenceLanguage)), rows }
           : { unread: M.absencesUnread(index(state)), rows: [] };
       }
-      const describe = (row) => {
-        const chapterSpans = M.fragmentChapterSpans(row, chapter);
-        return {
-          id: row.id, author: row.author, work: row.work, date: row.date,
-          ...M.compositionDateMetadata(row),
-          // What a reader is told beside the words: the date as recorded, whose words
-          // these are, and what is to be known of the author and of this text.
-          date_text: row.date_text ? P.recorded(row.date_text) : '',
-          first_published: row.first_published ? P.recorded(row.first_published) : '',
-          standing_note: row.standing_note || '', quality_note: row.quality_note || '',
-          translation_kind: row.translation_kind || '',
-          credit: row.voice === M.TRANSLATION ? P.credit(row) : '',
-          language: row.language, voice: row.voice, text_words: row.text_words,
-          locator: row.locator, edition: row.edition, edition_published: row.edition_published,
-          translators: row.translators, rights: row.rights, attribution: row.attribution,
-          rights_basis: row.rights_basis, review: row.review, text_refused: row.text_refused,
-          text_note: row.text_note,
-          extent: M.formatFragmentExtent(row, book.name, canon.books),
-          span: chapterSpans[0] || null,
-          chapter_spans: chapterSpans,
-          spans: chapterSpans.some((span) => span.crossesBefore || span.crossesAfter),
-          chip: M.languageChip(row),
-          reviewNote: row.review && row.review !== 'verified' ? row.review + ', not collated' : '', // catena.js:369
-        };
-      };
+      const describe = (row) => describeRow(row, book, chapter, canon.books);
       const ordered = M.commentaryGroups(shown).flatMap((group) => group.fragments);
       const indexOfRow = new Map(ordered.map((row, idx) => [row, idx]));
       const by_verse_order = M.commentaryByVerse(ordered, chapter).map((row) => indexOfRow.get(row));
@@ -327,35 +347,37 @@ module.exports = function catena(realm) {
       chain,
       leads,
       blocked,
-      unfetched: missing ? 'The index records commentary on ' + book.name + ' ' + chapter + // catena.js:713
+      unfetched: missing ? 'The index records commentary on ' + book.name + ' ' + chapter + // page: catena.js
         ', but its record (' + missing + ') could not be read — a data or connection fault, not an empty chapter.' : '',
     };
   }
 
   function index(state) { return state.index; }
 
-  async function body(token, chapter, voice, id, verses = '') { // catena.js:119, :298
+  async function body(token, chapter, voice, id, verses = '') { // catena-store.js, catena-passage.js
     if (!M.parseVerses(verses)) throw new Error('The commentary verse selection is invalid.');
     const { index, canon } = await start();
     const { file } = await chapterFile(token, chapter);
-    const row = M.chapterFragments(file).find((one) => one.id === id);
+    const all = M.chapterFragments(file);
+    const row = all.find((one) => one.id === id);
     if (!row) throw new Error('no fragment ' + id + ' stands under this chapter');
     if (row.text_refused) return { missing: true, said: row.text_note };
     const target = M.textTarget(index, row);
     const owner = M.rowTransport(row);
     if (!owner || !target) return { missing: true, said: 'This fragment cannot be opened.' };
     let completed;
+    let loadedPart = null;
     if (target.mode === 'none') completed = M.textCompleted(owner, M.NO_TEXT);
     else if (target.mode === 'invalid') completed = M.textCompleted(owner, M.textPayload(null));
     else {
       try {
         if (target.mode === 'packed') {
-          const part = await textParts.load(target.partPath);
-          if (M.packMissing(part, target.id)) {
+          loadedPart = await textParts.load(target.partPath);
+          if (M.packMissing(loadedPart, target.id)) {
             const NotFoundCtor = typeof T.NotFound === 'function' ? T.NotFound : Error;
             throw new NotFoundCtor(target.id);
           }
-          completed = M.textCompleted(owner, M.packedTextPayload(target.id, part));
+          completed = M.textCompleted(owner, M.packedTextPayload(target.id, loadedPart));
         } else {
           completed = M.textCompleted(owner, M.textPayload(await T.loadJSON(target.path)));
         }
@@ -370,7 +392,7 @@ module.exports = function catena(realm) {
     }
     const content = completed.content;
     const say = M.bodySaying(content);
-    const book = canon.books.find((one) => one.token === token);
+    const book = canon.books.find((one) => one.token === M.sound(token));
     const snippets = say.missing ? [] : M.matchingSnippets(content, token, chapter, verses).map((snippet) => ({
       id: snippet.id, text: snippet.text,
       blocks: M.textBlocks(content, { start: snippet.start, end: snippet.end }),
@@ -378,8 +400,30 @@ module.exports = function catena(realm) {
       locator: snippet.locator, basis: snippet.basis,
       extent: M.formatExtent(snippet.extent, book.name),
     }));
+    const paired = say.missing ? [] : M.pairedVersions(row, all).map((version) => {
+      let basis = version.basis;
+      if (row.language !== 'en') {
+        basis = M.versionBasis(content, version.fragment.id) || basis;
+      } else if (loadedPart && !M.packMissing(loadedPart, version.fragment.id)) {
+        basis = M.versionBasis(M.packedTextPayload(version.fragment.id, loadedPart), row.id) || basis;
+      }
+      return { ...version, basis };
+    });
+    const labels = paired.length ? M.versionLabels(paired, book.name, canon.books) : [];
+    const versionsOut = paired.map(({ fragment, coverage, basis }, i) => ({
+      id: fragment.id,
+      passage_id: fragment.id,
+      fragment: describeRow(fragment, book, chapter, canon.books),
+      coverage,
+      basis,
+      label: labels[i] || '',
+    }));
+    const englishVersions = row.language === 'en' ? [] : versionsOut;
+    const sourceVersions = row.language === 'en' ? versionsOut : [];
     const notes = say.missing ? [] : M.dedupeNotes(
-      [content.basis].concat(snippets.map((snippet) => snippet.basis))
+      [content.basis]
+        .concat(snippets.map((snippet) => snippet.basis))
+        .concat(versionsOut.map((version) => version.basis))
     );
     return {
       missing: say.missing,
@@ -392,6 +436,8 @@ module.exports = function catena(realm) {
       acknowledgement: content.present ? content.acknowledgement : '',
       acknowledgement_broken: content.present ? content.acknowledgement_broken : false,
       snippets,
+      englishVersions,
+      sourceVersions,
     };
   }
 

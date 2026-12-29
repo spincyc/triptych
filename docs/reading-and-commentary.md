@@ -35,13 +35,16 @@ failure modes are in
 **[The Story of Salvation](../scripture/)** — the plan itself, in three
 lengths, with the translation of your choosing.
 
-**[Catena Omnia](../catena/)** — read a biblical chapter and the commentary
-held on it. Choose a verse or range to narrow the chain to overlapping
-fragments, then choose English or the author's own language. Each fragment
-keeps its complete natural extent and its source. The verse filter uses the
-Catena's canonical Vulgate numbering; the Scripture pane retains the selected
-Bible's own labels. Author groups begin collapsed, and opening a fragment
-loads its text and attribution. The terminal reader offers the same selection.
+**[Catena Omnia](../catena/)** — read a biblical chapter beside the commentary
+held on it. Choose a verse or range to narrow the list to overlapping
+passages, and choose English, English without machine translation, or the
+author's own language. Each passage keeps its complete natural extent and its
+source. The verse filter follows canonical Vulgate numbering, while the
+Scripture pane retains the selected Bible's own labels. On the web page, the
+first commentary tier opens with work groups showing up to about sixty passage
+lines (with passing mentions and book-wide passages closed beside them), and
+opening a passage loads its text and attribution in place; the terminal reader
+offers the same corpus with collapsible author groups.
 
 The chain draws on Catholic commentary authors. Unreviewed acquisition leads,
 unavailable translations and texts not yet transcribed are separate from held

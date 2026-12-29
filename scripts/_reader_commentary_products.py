@@ -6,6 +6,7 @@ numbering, snippets and printed versus projected paragraphs.
 """
 from __future__ import annotations
 
+from collections import Counter
 from collections.abc import Mapping
 from contextlib import contextmanager, ExitStack
 import csv
@@ -192,10 +193,22 @@ def _context(root, index, catalog):
             parsed[relative] = _yaml_bytes(index.read(relative))
         return parsed[relative]
 
+    def load_book_index(root_arg=root):
+        found = [
+            path for path in index.paths(prefix="src/sources/works/", suffix="/book-index.tsv")
+            if "vulgata-clementina" in path and "/artifacts/book-index-" in path
+        ]
+        if len(found) != 1:
+            raise _canon.CanonError(
+                f"expected one Clementine book index under {root_arg}, found {len(found)}"
+            )
+        return list(csv.DictReader(io.StringIO(index.read(found[0]).decode("utf-8")), delimiter="\t"))
+
     with _reader_bibles.READ_LOCK, ExitStack() as stack:
         _clear_psalms()
         stack.enter_context(index.verified_reads())
         stack.enter_context(patch.object(_catena, "_load_yaml", load_yaml))
+        stack.enter_context(patch.object(_canon, "book_index", load_book_index))
         stack.enter_context(patch.object(_canon, "books", lambda root=root: books))
         stack.enter_context(patch.object(_paragraphs, "PROJECTION_ROOT", reference))
         stack.enter_context(patch.object(_psalms, "CONCORDANCE_ROOT", reference))
@@ -219,16 +232,67 @@ def _scope(root, sources):
     return scope
 
 
-def _text(row):
-    return {"id": row["id"],
+def _text(row, *, edge=None, canon_order=None):
+    body = {"id": row["id"],
             **{key: row.get(key, "") for key in _catena.CARRIED_WITH_TEXT},
             **{key: row[key] for key in _catena.OPTIONAL_CARRIED_WITH_TEXT if key in row}}
+    if edge is not None and canon_order is not None:
+        tokens = sorted(
+            {extent.token for extent in _catena.fragment_extents(edge)},
+            key=canon_order.__getitem__,
+        )
+        grounds = []
+        for link in (one for token in tokens for one in _catena._english_versions_for_book(edge, token)):
+            ground = {"passage_id": link["passage_id"], "basis": link["basis"]}
+            if ground not in grounds:
+                grounds.append(ground)
+        if grounds:
+            body["english_versions"] = grounds
+    elif row.get("english_versions"):
+        grounds = [{"passage_id": link["passage_id"], "basis": link["basis"]}
+                   for link in row["english_versions"] if link.get("basis")]
+        if grounds:
+            body["english_versions"] = grounds
+    return body
 
 
 def _metadata(row):
     carried = {*_catena.CARRIED_WITH_TEXT, *_catena.OPTIONAL_CARRIED_WITH_TEXT}
-    return {**{key: value for key, value in row.items() if key not in carried},
+    meta = {**{key: value for key, value in row.items() if key not in carried},
             "text_words": len(str(row.get("text", "")).split())}
+    if _catena_products.carries_opening(meta):
+        meta["opening"] = _catena_products.opening_words(row.get("text", ""))
+    return meta
+
+
+def _work_subjects(root, sources, edges, work_ids, canon_order):
+    """Derive subject books for only the works standing in this chapter."""
+    if not work_ids:
+        return {}
+    homes: dict[str, Counter] = {}
+    for fragment in edges.get("fragments") or ():
+        work_id = str(fragment["work_id"])
+        if work_id in work_ids:
+            homes.setdefault(work_id, Counter())[_catena._home_extent(fragment).token] += 1
+    recorded: dict[str, set[str]] = {}
+    path = root / _catena.WORK_EXTENTS_RELATIVE
+    for row in (_catena._load_yaml(path).get("extents") or ()) if path.is_file() else ():
+        work_id = str(row.get("work_id"))
+        if row.get("within") == "continuous" and work_id in work_ids:
+            recorded.setdefault(work_id, set()).add(str(row.get("token")))
+    forms = _catena.book_forms(root)
+    subjects = {}
+    for work_id in work_ids:
+        work = sources.works.get(work_id) or {}
+        titles = [str(one) for one in (work.get("title"), *(work.get("alternate_titles") or ())) if one]
+        subjects[work_id] = _catena_products.subject_books(
+            titles,
+            homes.get(work_id, Counter()),
+            recorded.get(work_id, ()),
+            canon_order,
+            lambda title: _catena._books_named(title, forms),
+        )
+    return subjects
 
 
 def _validate_selected(root, sources, edges, identifiers):
@@ -277,6 +341,7 @@ def _catena_product(relative, root, index, catalog):
     edges = _catena.load_edges(root)
     sources = _sources(index)
     scope = _scope(root, sources)
+    notes = _catena.reader_notes(root, scope, sources, edges)
     if suffix.startswith("text/") and suffix.endswith(".json"):
         identifier = suffix[len("text/"):-5]
         if not _catena.SAFE_ID.fullmatch(identifier):
@@ -288,10 +353,11 @@ def _catena_product(relative, root, index, catalog):
         _validate_selected(root, sources, edges, {identifier})
         rows = _catena.fragments_for_book(root, edge["extent"]["token"],
             scope=scope, sources=sources, edges=edges, passage_ids={identifier},
-            include_text_structure=True)
+            include_text_structure=True, notes=notes)
         if len(rows) != 1:
             raise ValueError(f"{identifier}: indexed fragment did not resolve uniquely")
-        return _json(_text(rows[0]))
+        canon_order = {entry["token"]: pos for pos, entry in enumerate(catalog["catena"]["canon"])}
+        return _json(_text(rows[0], edge=edge, canon_order=canon_order))
     parts = suffix.split("/")
     if len(parts) != 2 or not parts[1].endswith(".json") or not parts[1][:-5].isdigit():
         return None
@@ -307,8 +373,17 @@ def _catena_product(relative, root, index, catalog):
     _validate_selected(root, sources, edges, set(identifiers))
     rows = _catena.fragments_for_book(root, book["token"], scope=scope,
         sources=sources, edges=edges, passage_ids=set(identifiers),
-        include_text_structure=False)
+        include_text_structure=False, notes=notes)
     here = [_metadata(row) for row in rows]
+    last_chapter = int(book["last_chapter"])
+    last_verse = _catena._verse_ceiling(root, book["token"], last_chapter)
+    canon_tokens = [entry["token"] for entry in catalog["catena"]["canon"]]
+    subjects = _work_subjects(root, sources, edges, {row["work_id"] for row in here}, canon_tokens)
+    for row in here:
+        row["relation"] = _catena_products.relation(
+            [extent._asdict() for extent in _catena.fragment_extents(row)],
+            book["token"], chapter, subjects[row["work_id"]], last_chapter, last_verse,
+        )
     discovery = _catena._load_yaml(root / _catena.INDEX_RELATIVE)
     leads = _catena.leads_for_book(root, book["token"], book["name"], scope=scope, discovery=discovery)
     blocked = _catena.blocked_for_book(root, book["token"], scope=scope, edges=edges)
@@ -321,13 +396,17 @@ def _catena_product(relative, root, index, catalog):
         raise ValueError(f"{relative}: commentary membership index is stale")
     refused = {edition: [row for row in entries if row["chapter"] == chapter]
                for edition, entries in _catena.refusals_for_book(root, book["token"]).items()}
+    passages = _catena_products.passages_among(here)
     shared, slim = _catena._fold_shared(here)
+    withdrawn = notes.replaced({row["id"] for row in here}) if notes.withdrawn else []
     return _json({"token": book["token"], "name": book["name"], "chapter": chapter,
         "chapters": book["last_chapter"], "numbering": _catena._projection.CANONICAL,
-        "text_prefix": "structure/catena/text/", "sources": shared, "fragments": slim,
+        "text_prefix": "structure/catena/text/", "passages": passages,
+        "sources": shared, "fragments": slim,
         "leads": leads.get(str(chapter)) or [],
         "refusals": {edition: rows for edition, rows in refused.items() if rows},
         "blocked": [blocked[int(number)] for number in standing[chapter]],
+        **({"withdrawn": withdrawn} if withdrawn else {}),
         "languages": sorted({row["language"] for row in here if row.get("language")})})
 
 

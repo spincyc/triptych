@@ -556,7 +556,8 @@ translator is `human` even when nobody knows the name.
   structure covers 454 chapters in 31 books — and a catena over *every* chapter
   needs a whole-canon enumeration that no tool wrote. `scripts/_catena.py canon`
   now prints it and `structure` writes it, so
-  `src/web/data/structure/catena/index.json` carries all 73 books with their
+  `build/browser-data/structure/catena/index.json` (generated outside Git, or
+  under `TRIPTYCH_BROWSER_DATA_ROOT`) carries all 73 books with their
   chapter counts, tokens and paths [verified]. The prerequisite is recorded
   rather than deleted because it is why the enumeration is derived in one place
   instead of typed into the browser.
@@ -864,10 +865,11 @@ because a checklist that only ever grows teaches nothing.
    somebody to fill it, and the way this project would fill it is a fluent
    English of a Latin father made here.
 5. ~~The scripture edge of Rule 10, with a validator.~~ **Done.** It lives in
-   `src/sources/commentary/fragment-loci.yaml`, *beside* the passage records
-   rather than inside them, because a field added to a passage would move its
-   `source_fingerprint` and hand a review obligation to every pinned binding
-   above it.
+   the manifest `src/sources/commentary/fragment-loci.yaml` and its per-book
+   shards under `src/sources/commentary/fragment-loci/*.yaml`, *beside* the
+   passage records rather than inside them, because a field added to a passage
+   would move its `source_fingerprint` and hand a review obligation to every
+   pinned binding above it.
 6. **`work_id` reconciled** between the harvest's leads and the source library's
    work records. Partial: three complete works have reviewed canonical IDs;
    the remainder needs the same whole-work review, not an inferred holdings join.
