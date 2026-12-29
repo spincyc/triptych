@@ -13803,9 +13803,43 @@ authorized rebasing this work and pushing it to `main`, including the automatic
 Pages deployment attempt that a main push triggers.
 The full project remains **in progress**.
 
+**Intervening missals, manuals and synods, 29 December 2026.** The
+[history](docs/catholic-rites-history.md) and
+[next nine searches](docs/catholic-rites-deep-research-plan.md#next-research-tasks-in-order)
+link to the nine independent reviews. The 1590 Dominican printing in
+Valencia gives Luke 8 for the Rosary. The 1596 book has Mark 3 and the
+two settings of 1603 direct the reader to Matthew 1. The interior of
+the 1600 printing remains the first priority. Two Braga manuals and
+five Tournai synods account for the other seven new stages. At Tournai
+the 1589 school rule, the bishop’s report of use in 1591 and the 1600
+direction for high Mass establish different things.
+
+The Armenian order bound with Vienna 1879 limits commemoration on
+p. 7 even though p. 25 gives the patriarch a separate place. In the
+Maronite print of 1594 the narratives preceding Christ’s words differ
+across the fourteen anaphoras. The Glagolitic Canon of 1631, the
+Carthusian calendars, the probable Paris continuation of Gregory and
+the Bobbio gatherings are documented with their remaining limits.
+The 70 dossiers now cover 2,042 stages, 1,733 transitions and 519 gaps.
+The 3,612 authored entries and 220 changes from text comparisons give
+3,832 changes in the reader.
+
+**Local verification of `b3bc9a6d29` and `a23a49fe29` after rebasing onto
+`c8e48a72e8`.** The combined catalogue hashes were refreshed and
+Lietzmann’s article linked to its journal volume. Source, delivery,
+release and act checks passed. Coverage reconciliation found zero
+discrepancies. All 346 focused tests passed. Three builds of the parallel
+repository agreed on every reference across 723 commits. Git integrity
+checks passed before and after garbage collection. The reader links all
+72 partial stages to 86 checked selections. All 2,540 unit hashes matched.
+All 1,623 history files across 526 stations matched the local site byte
+for byte. Local GitHub Pages verification passed with warnings for size
+(857.67 MB), file count (14,152) and largest file (10.69 MB, a TeX
+transport). The commits remain local on `feature/missal-timeline`.
+
 **Four Glagolitic printings, 29 December 2026.** The
 [history](docs/catholic-rites-history.md) and
-[ranked research table](docs/catholic-rites-deep-research-plan.md#next-research-tasks-in-order)
+[ranked research table](docs/catholic-rites-deep-research-plan.md#questions-taken-up-in-the-nine-investigations)
 record the nine investigations reviewed on 28 December. Two independent
 readers checked the five speeches over the bread and cup in Venice 1528
 and Rijeka 1531. Three comparisons connect these pages with the printings
