@@ -1,0 +1,526 @@
+# Source bindings for Sexagesima Sunday (1962 Missale Romanum).
+# All source_id values and source_fingerprint digests resolved mechanically against src/sources/ on 2026-12-29.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/19-sexagesima"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de tempore, Dominica in Sexagesima, printed pp. 51-53 (PDF pp. 132-134, units 356-365); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"]
+context = "Controlling 1962 Vatican typical edition facsimile PDF (storage=remote, rights unresolved); referenced via registered 1962 page-image collation passages for the three orations, Secret punctuation collation, five sung propers, Rubricae generales Missalis, and Canon Communicantes."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+verified_on = "2026-12-29"
+notes = "Remote facsimile control; preexisting Latin proper bodies travel lawfully under 17 U.S.C. 103(b) paired with registered pre-1931 public-domain Missals (Pustet 1862, Desclee 1889, Tours Mame 1922)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-sexagesima-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation verifying Collect (Deus, qui conspicis, p. 51, no. 357), Secret (Oblatum tibi, Domine, sacrificium vivificet nos semper et muniat. Per Dominum., p. 53, no. 363), and Postcommunion (Supplices te rogamus... Per Dominum nostrum., p. 53, no. 365)."
+source_fingerprint = "sha256:779237df8e31d596867bdeda717327c43bf9ca5e135dfdaafc155dded5eeea02"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.phase4-en31-seed-sexagesima--main--secret--all--1"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Second independent registered 1962 page-image collation of the Sexagesima Secret confirming zero comma after sacrificium (Oblatum tibi, Domine, sacrificium vivificet nos semper et muniat. Per Dominum.) and resolving the stale lead note in propers.yaml."
+source_fingerprint = "sha256:25b755673ed93c8f5fd013609d5b6fbf2f6f55ab5191a050707bf801743fb986"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation verifying all five sung propers of Dominica in Sexagesima (Introit Exsurge, Gradual Sciant gentes, Tract Commovisti with electi tui, Offertory Perfice gressus, Communion Introibo)."
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missal general rubrics control governing omission of Gloria in excelsis (431), replacement of Alleluia by Tract (471), Sunday Credo (475 a), Trinity Preface (482-499), common Communicantes (501), Ite missa est dismissal (507), and Last Gospel (509-510)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation of the Canon Communicantes confirming the common Communicantes with the 13 November 1962 St. Joseph insertion."
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Table of Precedence placing second-class Sundays (Dominica in Sexagesima) at row 15 above third-class feasts of saints (St. John Bosco, 31 January) at row 24."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 109 distinguishing privileged from ordinary commemorations; confirms St. John Bosco (III classis) is an ordinary commemoration."
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 111 b governing commemoration limits on second-class Sundays: omits St. John Bosco (III classis) without commemoration on Sunday, 31 January 2027."
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 115 a-c governing oration conclusions addressed to God the Father (Per Dominum nostrum Jesum Christum for Collect, Secret, and Postcommunion)."
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-299"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 299 (De Missa in dominicis et feriis, AAS 52, p. 648) prescribing that ferias lacking a proper Mass repeat the Mass of the preceding Sunday (thus this Sexagesima formulary serves the weekdays of Sexagesima week)."
+source_fingerprint = "sha256:ba322ea0a01a577dc7bc8136adc20aeef38de4e529b9bbfb48897b4e76a70d9c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507 establishing that Ite, missa est is said at the close of every Mass including Sexagesima Sunday, restricting Benedicamus Domino strictly to Holy Thursday evening and Masses followed by a procession."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.sexagesima-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Registered public-domain pre-1931 Missal passage (Pustet Ratisbon 1862) corroborating all three Sexagesima orations verbatim against 1962, including zero comma after sacrificium in the Secret and longer Per Dominum nostrum cue in the Postcommunion."
+source_fingerprint = "sha256:7dae5ce6e7054393be288571dacd6b74c18b8605333afbde6452011f4ffc1847"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica in Sexagesima, printed pp. 47-49, text-layer lines 18611-18871"]
+context = "Public-domain pre-1931 Latin Missal witness (Pustet Ratisbon 1862) providing the complete raw Dominica in Sexagesima formulary (Station ad S. Paulum, all ten propers, and historical pre-1960 Benedicamus Domino rubric)."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica in Sexagesima, printed pp. 62-65, text-layer lines 17118-17348"]
+context = "Public-domain pre-1931 Latin Missal witness (Desclee Tournai 1889) documenting the historical punctuation variant Oblatum tibi Domine sacrificium, vivificet nos semper, et muniat and short Postcommunion cue Per Dominum."
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain pre-1931 Latin Missal witness verifying word-exact the Praefatio de Ssma Trinitate appointed on Sexagesima Sunday (1962 p. 53 rubric; p. 293, n. 1082)."
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain pre-1931 Latin Missal witness verifying the historical common Canon Communicantes body (printing Per eumdem for 1962 Per eundem)."
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Repository Latin editorial projection of the Sexagesima Collect reconciled against 1962 p. 51 (unit 357) and Pustet 1862 p. 47."
+source_fingerprint = "sha256:41ff9013a0896031e8c4b5716cbb3dcb8230bef0415015ad8e54bda5f0a2ae90"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Repository Latin editorial projection of the Sexagesima Secret confirming zero comma after sacrificium against 1962 p. 53 (unit 363) and Pustet 1862 p. 49."
+source_fingerprint = "sha256:688f82e7099a501eeb90fdafb998e8fc4f2d57e7ddfed994d4dea9f5aefc018d"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.sexagesima-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Repository Latin editorial projection of the Sexagesima Postcommunion reconciled against 1962 p. 53 (unit 365) and Pustet 1862 p. 49."
+source_fingerprint = "sha256:4fb7a3d2ce7c482b812be7f9314edfbe1004fcfd6fd31e1b851d01ae049df06b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Repository Latin editorial projection of the five sung propers reconciled against 1962 pp. 51-53 and Pustet 1862 pp. 47-49."
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Papal Hadrianum proper, In Sexagesima ad Sanctum Paulum, ed. H. A. Wilson (1915), pp. 25-26, fol. 28 (lines 3460-3486)"]
+context = "Papal Gregorian Hadrianum proper (Wilson 1915, pp. 25-26) attesting the Roman Station ad Sanctum Paulum and all three Sexagesima orations (Collect, Secret, Postcommunion) verbatim in the seventh-century papal core."
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Old Gelasian V, Book I, XIV In Sexagesima (Wilson 1894, p. 13); 8th-century Gelasian MSS R and S (pp. lxvi, 325)"]
+context = "Old Gelasian Sacramentary (Wilson 1894) showing distinct non-Gregorian Sexagesima prayers in manuscript V alongside adoption of the Gregorian Collect Deus, qui conspicis in eighth-century Gelasian manuscripts R and S."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.16.5-7", "Ps.42.4", "Ps.43.2", "Ps.43.23-26", "Ps.59.4", "Ps.59.6", "Ps.82.14", "Ps.82.19"]
+context = "Clementine Vulgate Psalter control documenting liturgical chant adaptations across all five Sexagesima sung propers (including Tract electi tui vs. Vulgate dilecti tui in Ps. 59:6)."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-54-2-corinthians-3f55ae7b"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2Cor.11.19-33", "2Cor.12.1-9"]
+context = "Clementine Vulgate biblical text control for the Epistle (2 Cor. 11:19-12:9), documenting the Missal's initial Fratres: invocation and verbatim alignment."
+source_fingerprint = "sha256:ea2cf7fbc67cab278014e3602d0ba89a0c5fed1d0c21d075ae20d83e28ec8d61"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.8.4-15"]
+context = "Clementine Vulgate biblical text control for the Gospel (Luke 8:4-15), documenting the Missal's liturgical incipit In illo tempore: replacing Cum autem."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-sexagesima--main--collect--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English study rendering of the Sexagesima Collect (O God, Who seest that we put not our trust in any deed of our own, mercifully grant that by the protection of the Teacher of the gentiles we may be defended against all adversities. Through our Lord.)."
+source_fingerprint = "sha256:365d63656803b3cdb9cf0224fa8b5cc0329a331e77db9d8a7977b3aa29887eac"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase4-en31-sexagesima--main--secret--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English study rendering of the Sexagesima Secret (May the sacrifice offered to Thee, O Lord, ever vivify and fortify us. Through our Lord.)."
+source_fingerprint = "sha256:f461fc294ec0b1f3bde2032aab5e326c5631c0171701c00f2b88406c8207456d"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-sexagesima--main--postcommunion--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English study rendering of the Sexagesima Postcommunion (Grant, we humbly beseech Thee, almighty God, that those whom Thou refreshest with Thy sacraments may serve Thee worthily by a life well pleasing to Thee. Through our Lord.)."
+source_fingerprint = "sha256:4bd134fb3811946cd24b7b99928083bcce11f98df5523438b2c1c2815ebb718d"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-trinitate"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English study rendering of the Preface of the Most Holy Trinity."
+source_fingerprint = "sha256:77a1ad4d1f2bc3794150553e6484910871cbf310165093197ebefc89daff1192"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Sexagesima Sunday: Introit, Gradual, Tract, Offertory, and Communion (1946 printing)"]
+context = "Public-domain historical English study rendering of all five sung propers for Sexagesima Sunday."
+source_fingerprint = "sha256:eefef854d6d5e82c1f5c97f73212fd8f6ba2b58fcd48d37df4b5605c3641087b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.16.5-7", "Ps.42.4", "Ps.43.2", "Ps.43.23-26", "Ps.59.4", "Ps.59.6", "Ps.82.14", "Ps.82.19"]
+context = "Public-domain Douay-Rheims (Challoner revision) English Psalter control for Vulgate psalm cross-checking."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-54-2-corinthians-f732ea5d"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2Cor.11.19-12.9"]
+context = "Public-domain Douay-Rheims (Challoner revision) English study text for the Epistle (2 Cor. 11:19-12:9)."
+source_fingerprint = "sha256:d46805368cfb0a0832754b383d0c21f3e10361c941f720df0f6e28be6a1f43d2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Luke.8.4-15"]
+context = "Public-domain Douay-Rheims (Challoner revision) English study text for the Gospel (Luke 8:4-15)."
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.sexagesima-lessons"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. Gregory the Great's own Sexagesima homily on Luke 8:4-15 (four soils, thorny riches, patience as bearing neighbors' wrongs, and the living example of St. Servulus the paralytic beggar at St. Clement's porch)."
+source_fingerprint = "sha256:9bc6b61de5c47ab0aae75cbc3d7b8c9bded0e46e08000b7d45678c17fcfff470"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["15.1-5"]
+context = "Complete Latin text of St. Gregory the Great's Homilia XV delivered at St. Paul outside the Walls on Sexagesima Sunday, supplying exact Latin formulations on patience, grape/olive/grain crushing, and St. Servulus (CC BY-SA 3.0)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-24"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. John Chrysostom on Paul's ironic humility in 2 Cor. 11:19-20, contrasting apostolic freedom with the Corinthian false apostles' tyranny."
+source_fingerprint = "sha256:88f71ee6f1385dccb1411bfbf8d613d11eb636156655764d7e75dfd157a29dc4"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-25"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. John Chrysostom expounding Paul's catalogue of stripes, shipwrecks, daily solicitude for all the churches, burning sympathy with the weak, and humble escape in a basket from Damascus."
+source_fingerprint = "sha256:9ded7b80721ef4eff88d0708d5cab2285437de4db98c16569836bcf04d24b453"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-second-corinthians.ashworth-chambers-npnf1-12-ccel.homily-26"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. John Chrysostom on Paul's rapture to the third heaven, the sting of the flesh identified as persecuting adversaries (Alexander the coppersmith, Hymenaeus, Philetus) rather than headache, and God's power perfected in infirmity."
+source_fingerprint = "sha256:4dff2daba754f3f7f8ed2e3270fdea1a0913ec1900f96d19f38c56c33f1d317e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-44"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "St. John Chrysostom's classic Sower homily explaining why three-fourths of the seed perishes without blaming the Sower and proclaiming human free will: unlike literal stone, the rocky heart can be converted into fertile earth."
+source_fingerprint = "sha256:448f321ca0f90f4a09be456c75fb15959520a0eee28d1c7f7be842f3a4af6c6e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositio in Psalmos, Ps. 42 (43):4 and Ps. 43 (44):2, 23-26 (PG 55 via Sophia Scriptura, CC0 1.0)"]
+context = "St. John Chrysostom reading Ps. 43 (44) historically of the Maccabean martyrs and Ps. 42 (43):4 of the soul's longing to draw near the altar of God who gladdens spiritual youth."
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["16.1-8", "42.1,6-7", "43.18-21", "59.4-7", "82.1-4,9-12"]
+context = "St. Augustine's expositions across all five appointed Sexagesima psalms: Christ sleeping in the boat (Ps. 43:23), belly cleaving to earth as penitent prostration, merciful conversion of enemies (Ps. 82:19), earthquakes and the sign of the Cross (Ps. 59), footsteps perfected in Christ's paths (Ps. 16), and the altar of Christ giving joy to renewed youth (Ps. 42:4)."
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.augustine.de-genesi-ad-litteram.migne-pl-34.degenesi-latin-text-ec363ece"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["12.1", "12.2", "12.3", "12.6", "12.7", "12.24", "12.26", "12.28", "12.34"]
+context = "St. Augustine's classic Latin treatise on 2 Cor. 12:2-4 distinguishing corporeal, spiritual/imaginative, and intellectual vision, arguing that Paul saw the very essence of God in the third heaven."
+source_fingerprint = "sha256:347652235b2c125f6ade2fec74892c678d0af01ae04f16d58965af426ee30b4b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-04-sermons-39-46-text-96f3f16d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentary on the Gospel of St. Luke, Sermons 41-42 (on Luke 8:4-15; trans. R. Payne Smith, 1859)"]
+context = "St. Cyril of Alexandria's Sermons 41-42 on Luke 8:4-15 expounding the Sower as Christ who scatters the Word over every heart, the devil's plunder of the wayside, the shallowness of untried rock, choking cares, and patient endurance in good ground."
+source_fingerprint = "sha256:3e24d8c28debcd31e1007d28df43b7d9441b25a34c1f154d514f7f1790a01c1a"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.wikisource-liber-vi-4364bd35"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["6.39", "6.40", "6.41", "6.42", "6.43"]
+context = "St. Ambrose's Book VI on Luke: passes over Luke 8:4-15 directly (documented as a verified negative result) and illuminates the Introit's Exsurge, quare obdormis through Christ sleeping in the storm-tossed boat (Luke 8:24)."
+source_fingerprint = "sha256:c1a2548b4c4cd819567b3c36fbe52e3836fc85e6994ac676f8afebbfe468c62c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.complete-normalized-da427b24"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["43.10-12", "43.23-24"]
+context = "St. Ambrose's sustained exposition of the Introit psalm (Ps. 43:10-12 [CSEL 64, sec. 27] and Ps. 43:23-24 [CSEL 64, sec. 84]) linking Exsurge, quare obdormis directly to the apostles waking Christ in the storm-tossed boat."
+source_fingerprint = "sha256:d11a06beb9aa5727f3258b2a829d4f6853abe96919ee9548d87bfef13fcc5f26"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["59.5-8"]
+context = "St. Hilary of Poitiers on the Tract psalm (Ps. 59:4, 6), reading God's fatherly merciful anger healing Adam's cursed earth and marking his beloved with the Cross (reading dilecti tui against the Roman Tract's electi tui)."
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositiones in Psalmos, Ps. 43 (44):23-26 and Ps. 82 (83):14-19 (with background on Pss. 16, 42, 59; PG 27 via Sophia Scriptura)"]
+context = "St. Athanasius of Alexandria on the Introit and Gradual psalms: reading belly cleaving to earth (Ps. 43:25) of a fleshly mind clinging to earthly passions, God's sleep as patient forbearance, and the Gradual's ignominy as medicinal mercy leading Gentiles to seek God's name."
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["3", "Lc.8.4", "Lc.8.15"]
+context = "Migne PL 92 Latin volume containing St. Bede's Sower exegesis (distinguishing wayside, rock, thorns, and patient hundredfold perfection, corroborated in Aquinas's Catena Aurea in Lucam ch. 8)."
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.text-fd4db8a0"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Catena Aurea in Lucam, ch. 8, vv. 4-15 (Oxford 1843-1865 English composite)"]
+context = "St. Thomas Aquinas's Catena Aurea on Luke 8:4-15 assembling patristic extracts from Gregory the Great, Bede, Chrysostom, Cyril, and Gregory of Nazianzus on the Parable of the Sower."
+source_fingerprint = "sha256:1308f6707520e79d51cd596043761392464dfe9c136720f097618c7b4d349ae1"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.dessain-volume-2-1857.book-ocr-2b7b11dc"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Super Secundam Epistolam ad Corinthios, ch. 11 lects. 4-7 and ch. 12 lects. 1-3 (Dessain 1857, Vol. 2, pp. 429-438)"]
+context = "St. Thomas Aquinas's Latin commentary on 2 Cor. 11:19-12:9 analyzing Paul's apostolic labors, rapture to the third heaven (intellectual vision of God's essence following Augustine), the four patristic opinions on stimulus carnis, and virtus in infirmitate perficitur (Ignis in aqua crescit)."
+source_fingerprint = "sha256:fc0fe651fc1f34b1d124831a6538442a81cd47acb7ec6161c19a7bfb4269aadf"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["II-II.175.1.corpus", "II-II.175.3.corpus", "II-II.175.3.reply-1", "II-II.175.3.reply-2", "II-II.175.3.reply-3", "II-II.175.4.corpus", "II-II.175.5.corpus", "II-II.175.6.corpus"]
+context = "St. Thomas Aquinas's systematic treatise on rapture (ST II-II q. 175 aa. 1-6) analyzing whether St. Paul saw God's essence in 2 Cor. 12:2-4, why he was withdrawn from the senses, and how the Apostle knew not whether in the body or out of the body."
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalms-16-28-42-1be35ecf"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Explanatio in Psalmos (Paris: Vives, 1874, Vol. 1), Ps. 16 (17):5-7 and Ps. 42 (43):4"]
+context = "St. Robert Bellarmine's Latin Explanatio in Psalmos expounding the Offertory (Ps. 16:5-7, slippery road via lubrica and wonderful mercies) and Communion (Ps. 42:4, entering God's innermost chamber who renews spiritual youth); Pss. 43, 59, 82 are not hydrated in this volume."
+source_fingerprint = "sha256:45b56438bcfc66e39559ff1b7f370a0a2c3947be78394926cd687f9df04a9db4"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["The Sacramentary, Vol. 2 (1925), pp. 33-36 (Sexagesima Sunday: Station at St. Paul outside the Walls)"]
+context = "Bl. Alfredo Ildefonso Schuster's historical-liturgical exposition of Sexagesima Sunday centered on the Roman Station at the Basilica of St. Paul on the Ostian Way, the Doctor of the Gentiles in Collect and Epistle, and the eucharistic altar of Ps. 42:4."
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["De divinis officiis, Book IV, ch. 7 (De Sexagesima), Migne PL 170, cols. 93-95"]
+context = "Rupert of Deutz's twelfth-century liturgical commentary on Sexagesima Sunday uniting the Introit, St. Paul as plowman, the Offertory guarding the Sower's seed, and Christ the Word-Seed carrying our earth to heaven's granaries at Communion."
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Mitrale, Book VI, ch. 2 (De Dominica in Sexagesima), Migne PL 213, cols. 250-251"]
+context = "Sicard of Cremona's medieval liturgical commentary on Sexagesima Sunday noting the Station at St. Paul's, the Introit, the Epistle, and the link between Paul the word-sower (spermologus, Acts 17:18) and Christ the Sower in Luke 8 (Collect misquotation documented as negative result)."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Rationale divinorum officiorum, Book VI, ch. 26 (De Dominica in Sexagesima), Lyon 1612, Tomus II, fols. 190v-191v"]
+context = "William Durandus's classic medieval liturgical rationale on Sexagesima Sunday detailing the Station at St. Paul's, Ps. 120:4 beside the Introit's Exsurge, quare obdormis, and the sequence of Sexagesima propers."
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.1908-grant-cobb.volume-8-ocr-cf0d5c3e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["2Cor.11.19-33", "2Cor.12.1-9"]
+context = "Cornelius a Lapide's encyclopedic commentary on 2 Cor. 11:19-12:9 surveying all four patristic opinions on the sting of the flesh (stimulus carnis), Augustine's candid uncertainty in De natura et gratia ch. 16, and grace sufficient for perseverance."
+source_fingerprint = "sha256:241bb145c2470a521994538a160172f9a08ec8045b3029f828f740e9bfcfca81"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-secundae-ad-corinthios.2026-sophia-scriptura-pg82-greek.complete-normalized-10c0da62"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["12.2", "12.3", "12.4", "12.7", "12.8", "12.9", "12.10"]
+context = "Theodoret of Cyrus (supporting ecclesiastical writer; Three Chapters disclosure recorded in Scope) concisely expounding Paul's fourteen-year silence over rapture, paradise's realities/hymnody, the sting of the flesh as persecutors/heretics, and divine power perfected in weakness."
+source_fingerprint = "sha256:c2e6adf383f964e92beea3c7abadec1bb37e8e5bf2d81155937c8ae31da22cb0"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.2cor-12-9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Bishop Richard Challoner's pastoral annotation on 2 Cor. 12:9 explaining that divine power shines most brilliantly in human infirmity when the soul trusts God alone rather than itself."
+source_fingerprint = "sha256:ff499f202176c218b82a4e8e825938777554137b2d6a5f4ac168e01e38db9332"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.2cor-11-28"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Bishop Richard Challoner's annotation on 2 Cor. 11:28 clarifying 'my daily instance' as the Apostle's unceasing daily pressing care and solicitude for all the churches."
+source_fingerprint = "sha256:9d8baaba6df1dbd1977e400640aa25d927c0fcb02f50a3c6b314741953d6a1af"
+verified_on = "2026-12-29"

@@ -1,0 +1,65 @@
+evidence_inputs = [
+  "guidance/liturgy/postconciliar-propers-registry.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/ordinary-time/weeks/05/propers/verified.md",
+]
+
+[document]
+type = "proper-study-v1"
+running-head = "Fifth Sunday in Ordinary Time (Year B)"
+
+[document.main]
+pdftitle = "Fifth Sunday in Ordinary Time (Year B): Expansive Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Fifth Sunday in Ordinary Time (Year B)"
+title = "Fifth Sunday in Ordinary Time"
+subtitle = "Expansive Liturgical and Exegetical Study (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~74"
+occasion-line = "Sunday, February 7, 2027 --- Liturgical Year 2027 (Year B / Weekday I)"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-mortal-warfare" },
+  { component = "lane-sunset-and-dawn" },
+  { component = "lane-solitude-and-mission" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "scope-qualifications" },
+  { component = "references" },
+]
+
+[document.synthesis]
+pdftitle = "Fifth Sunday in Ordinary Time (Year B): Concise Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Fifth Sunday in Ordinary Time (Year B) --- Concise Study"
+title = "Fifth Sunday in Ordinary Time"
+subtitle = "Concise Liturgical and Exegetical Study (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~74"
+occasion-line = "Sunday, February 7, 2027 --- Liturgical Year 2027 (Year B / Weekday I)"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Fifth Sunday in Ordinary Time (Year B): Homily"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Fifth Sunday in Ordinary Time (Year B) --- Homily"
+title = "Fifth Sunday in Ordinary Time"
+subtitle = "Homily (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~74"
+occasion-line = "Sunday, February 7, 2027 --- Liturgical Year 2027 (Year B / Weekday I)"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

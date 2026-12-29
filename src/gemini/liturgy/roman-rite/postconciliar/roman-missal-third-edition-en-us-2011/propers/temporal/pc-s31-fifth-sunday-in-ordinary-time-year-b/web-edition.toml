@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers independent cold-review remediation lane"
+inspection = "Canonical tools/web-edition conversion (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 (exit 0) audited against remediated TeX sources and compiled 36-page PDF (0 undefined references, 0 overfulls, max 0.00pt; 20,470 pdftotext words; last 2 pages res-35..res-36 visually inspected showing balanced References + colophon with zero spill). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero raw TeX macros, zero empty bold, zero empty table headers, all 12 #proper-* anchors present, 61/61 site-rendered HTML fragment links resolved. 20,230 rendered Markdown words; SHA-256 a9f569bebaa59b363deeef633f0ba40268284a2f26dd97a84645eb718170fce1."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers independent cold-review remediation lane"
+inspection = "Canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against remediated TeX sources and compiled 10-page PDF (0 undefined references, 0 overfulls, max 0.00pt; exact interpretive-pagination-v1 placement verified in synthesis.aux and full visual inspection of all 10 rendered PNG pages syn-01..syn-10: p. 1 inventory+overview+all 4 senses, p. 2 chronology alone, pp. 3-4 themes, p. 5 commentary start, p. 8 full Comparative Summary table intact with matching Interleaved Commentary running head, p. 9 Apparatus and References start, p. 10 substantive references + colophon with zero rights-only spill; 5,708 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero raw TeX macros, zero empty bold, zero empty table headers, 2/2 site-rendered HTML footnote fragment links resolved. 5,838 rendered Markdown words; SHA-256 2d954bfc98454761f73de42af5310feaeb75b14a53b2a366b51bbe72f2568d3e."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers independent cold-review remediation lane"
+inspection = "Canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against remediated TeX sources and compiled 4-page PDF (1,435 spoken words across 13 paragraphs seated cleanly in balanced columns on pp. 1-2 with zero orphan spill, Note on Sources and Delivery on p. 3, References + colophon on p. 4, verified across all 4 rendered PNG pages hom-1..hom-4; 0 undefined references, 0 overfulls, max 0.00pt; 2,527 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero raw TeX macros, zero empty bold, zero empty table headers, 0/0 unresolved site-rendered HTML fragment links. 2,525 rendered Markdown words; SHA-256 10fb250204f0f4d22bb5cf38f3ee90422e5728a44eb3846bbaa6a9c51434672c."

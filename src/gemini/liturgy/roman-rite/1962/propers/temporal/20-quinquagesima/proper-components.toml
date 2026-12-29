@@ -1,0 +1,535 @@
+schema = 2
+appointed_text_completeness = "complete"
+format_contract = "propers-format-v1"
+presentation_contract = "interpretive-pagination-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/01-opening.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "appointed-text"
+kind = "appointed-text"
+path = "sections/02-appointed-text.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "proper-treatment"
+kind = "proper-treatment"
+path = "sections/03-detailed-commentary.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "lane-incarnate-passover-and-blind-man-illumination"
+kind = "interpretive-lane"
+path = "sections/04-lane-incarnate-passover-and-blind-man-illumination.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-charity-form-of-virtues-and-eye-of-the-heart"
+kind = "interpretive-lane"
+path = "sections/05-lane-charity-form-of-virtues-and-eye-of-the-heart.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-lenten-threshold-prayer-and-wilderness-warning"
+kind = "interpretive-lane"
+path = "sections/06-lane-lenten-threshold-prayer-and-wilderness-warning.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "lane-wondrous-arm-revealed-judgments-and-petrine-station"
+kind = "interpretive-lane"
+path = "sections/07-lane-wondrous-arm-revealed-judgments-and-petrine-station.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["appointed-text", "proper-treatment"]
+references = []
+
+[[components]]
+key = "comparison"
+kind = "terminal-apparatus"
+path = "sections/08-comparison.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = [
+  "lane-incarnate-passover-and-blind-man-illumination",
+  "lane-charity-form-of-virtues-and-eye-of-the-heart",
+  "lane-lenten-threshold-prayer-and-wilderness-warning",
+  "lane-wondrous-arm-revealed-judgments-and-petrine-station",
+]
+references = []
+
+[[components]]
+key = "study-chronology"
+kind = "terminal-apparatus"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "study-scope"
+kind = "terminal-apparatus"
+path = "sections/09-scope.tex"
+modes = ["research"]
+element_keys = []
+depends_on = ["appointed-text"]
+references = []
+
+[[components]]
+key = "study-references"
+kind = "terminal-apparatus"
+path = "sections/10-references.tex"
+modes = ["research"]
+element_keys = []
+depends_on = [
+  "proper-treatment",
+  "lane-incarnate-passover-and-blind-man-illumination",
+  "lane-charity-form-of-virtues-and-eye-of-the-heart",
+  "lane-lenten-threshold-prayer-and-wilderness-warning",
+  "lane-wondrous-arm-revealed-judgments-and-petrine-station",
+  "comparison",
+  "study-scope",
+]
+references = []
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/11-concise-inventory.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/12-concise-overview.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory"]
+references = []
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "communion",
+]
+depends_on = []
+references = [
+  "research/chronology-annotations.tex",
+  "research/chronology-table.tex",
+]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/13-concise-themes.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-inventory", "concise-overview"]
+references = []
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/14-concise-commentary.tex"
+modes = ["synthesis"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = ["concise-themes"]
+references = []
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/15-concise-apparatus.tex"
+modes = ["synthesis"]
+element_keys = []
+depends_on = ["concise-commentary"]
+references = []
+
+[[components]]
+key = "homily-spoken"
+kind = "homily"
+path = "sections/20-homily.tex"
+modes = ["homily"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+depends_on = []
+references = []
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/21-homily-note.tex"
+modes = ["homily"]
+element_keys = []
+depends_on = ["homily-spoken"]
+references = []
+
+[[lanes]]
+key = "incarnate-passover-and-blind-man-illumination"
+authors = [
+  "Gregory the Great",
+  "Cyril of Alexandria",
+  "Bede",
+  "Augustine of Hippo",
+  "Ambrose of Milan",
+  "Thomas Aquinas",
+  "Alfredo Ildefonso Schuster",
+  "Cornelius a Lapide",
+]
+carrying_authors = [
+  "Gregory the Great",
+  "Cyril of Alexandria",
+  "Bede",
+  "Augustine of Hippo",
+  "Ambrose of Milan",
+  "Thomas Aquinas",
+  "Alfredo Ildefonso Schuster",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-incarnate-passover-and-blind-man-illumination"]
+
+[[lanes]]
+key = "charity-form-of-virtues-and-eye-of-the-heart"
+authors = [
+  "John Chrysostom",
+  "Thomas Aquinas",
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+  "Rupert of Deutz",
+  "Sicard of Cremona",
+  "Ambrosiaster",
+  "Theodoret of Cyrus",
+  "Cornelius a Lapide",
+]
+carrying_authors = [
+  "John Chrysostom",
+  "Thomas Aquinas",
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-charity-form-of-virtues-and-eye-of-the-heart"]
+
+[[lanes]]
+key = "lenten-threshold-prayer-and-wilderness-warning"
+authors = [
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+  "Athanasius of Alexandria",
+  "Alfredo Ildefonso Schuster",
+  "William Durandus",
+  "Rupert of Deutz",
+  "Sicard of Cremona",
+  "Honorius Augustodunensis",
+]
+carrying_authors = [
+  "Gregory the Great",
+  "Augustine of Hippo",
+  "Robert Bellarmine",
+  "Athanasius of Alexandria",
+  "Alfredo Ildefonso Schuster",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-lenten-threshold-prayer-and-wilderness-warning"]
+
+[[lanes]]
+key = "wondrous-arm-revealed-judgments-and-petrine-station"
+authors = [
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Ambrose of Milan",
+  "Athanasius of Alexandria",
+  "Robert Bellarmine",
+  "Theodoret of Cyrus",
+  "Rupert of Deutz",
+  "Sicard of Cremona",
+]
+carrying_authors = [
+  "Augustine of Hippo",
+  "Hilary of Poitiers",
+  "Ambrose of Milan",
+  "Athanasius of Alexandria",
+  "Robert Bellarmine",
+]
+sources = [
+  "research/interpretations.md",
+  "research/scope.md",
+  "research/source-bindings.toml",
+]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = [
+  "introit",
+  "collect",
+  "epistle",
+  "gradual",
+  "tract",
+  "gospel",
+  "offertory",
+  "secret",
+  "communion",
+  "postcommunion",
+]
+component_keys = ["lane-wondrous-arm-revealed-judgments-and-petrine-station"]

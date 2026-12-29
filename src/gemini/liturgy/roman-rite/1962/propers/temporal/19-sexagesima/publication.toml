@@ -1,0 +1,72 @@
+[[structure]]
+role = "context"
+source = "research/context.md"
+
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "source-dispositions"
+source = "research/source-dispositions.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Sexagesima Sunday (1962)"
+
+[document.main]
+pdftitle = "Sexagesima Sunday: 1962 Roman Missal Study"
+pdfsubject = "Expansive source-first proper study for Dominica in Sexagesima in the 1962 Missale Romanum (Sunday, 31 January 2027)"
+title = "Sexagesima Sunday"
+subtitle = "Expansive Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Dominica in Sexagesima}, II classis (\\textit{Statio ad S.~Paulum})"
+occasion-line = "Sunday, 31 January 2027 --- Universal General Roman Calendar (Trinity Preface; Common \\textit{Communicantes})"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-weakness-grace-and-doctor-of-the-gentiles" },
+  { component = "lane-sower-soils-and-fruit-in-patience" },
+  { component = "lane-third-heaven-rapture-and-altar-of-joy" },
+  { component = "lane-awakening-god-shaken-earth-and-mercy-for-the-nations" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "study-scope" },
+  { component = "study-references" },
+]
+
+[document.synthesis]
+pdftitle = "Sexagesima Sunday: 1962 Roman Missal Concise Study"
+pdfsubject = "Concise comparative proper study for Dominica in Sexagesima in the 1962 Missale Romanum (Sunday, 31 January 2027)"
+title = "Sexagesima Sunday"
+subtitle = "Concise Comparative Study of the Proper of the Mass"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Dominica in Sexagesima}, II classis (\\textit{Statio ad S.~Paulum})"
+occasion-line = "Sunday, 31 January 2027 --- Universal General Roman Calendar (Trinity Preface; Common \\textit{Communicantes})"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Sexagesima Sunday: Homily (1962 Roman Missal)"
+pdfsubject = "Spoken homily and source note for Dominica in Sexagesima in the 1962 Missale Romanum (Sunday, 31 January 2027)"
+title = "Sexagesima Sunday"
+subtitle = "Homily for an Adult Parish Assembly"
+source-line = "1962 \\textit{Missale Romanum} --- \\textit{Dominica in Sexagesima}, II classis (\\textit{Statio ad S.~Paulum})"
+occasion-line = "Sunday, 31 January 2027 --- Universal General Roman Calendar (Trinity Preface; Common \\textit{Communicantes})"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers post-cold-review remediation"
+inspection = "Post-cold-review canonical tools/web-edition conversion using pinned Python Markdown 3.11.4 (exit 0) audited against TeX sources and compiled 37-page PDF (0 undefined references, 0 overfulls, max 0.00pt, 100% embedded fonts; tools/check-proper-components --edition research --phase artifacts exit 0; res-33..res-37 visually inspected confirming shared branchtable on pp. 33-34, clean scope appendix on p. 35, and complete CC BY-SA 3.0/4.0, unresolved-rights, translator, and Tractate 34 references + colophon on pp. 36-37 with zero rights-only spill; 22,831 pdftotext words). Zero TRIPTYCHSPANCELL markers in Markdown and rendered HTML, zero raw fenced-div markers, zero raw TeX macros, zero empty table headers, 0 unresolved links. 22,635 rendered Markdown words; SHA-256 3b04d23e869a68487585fe258a460ee7b495cad83c0da6c60a07440d32ccf14d."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers post-cold-review remediation"
+inspection = "Post-cold-review canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 11-page PDF (0 undefined references, 0 overfulls, max 0.00pt, 100% embedded fonts; full visual inspection of all 11 rendered PNG pages syn-01..syn-11 and synthesis.aux verification: p. 1 inventory [flattened Vulgate (Vg.) 95] + overview + all 4 senses cleanly seated; 19-row shared generated chronology table fills p. 2 with its 5-line generated note/legend spilling to p. 3 as an open upstream shared-template print-export boundary [scripts/_proper_chronology.py activates passage_block_table only above 24 rows, matching the pc-s06/pc-s10 precedent; leaf-local publication.toml synthesis preamble tests with negative \\extrarowheight at -1.5pt and -2pt hit the capital-letter strut floor, moving only the 1-line Psalm numbering note onto p. 2 while leaving the 3-line legend on p. 3, and were reverted]; themes cleanly on pp. 4-5 with all 10 prose paragraphs 62-114 words [<=120 words]; commentary starting p. 6 with Comparative Summary on p. 9; complete apparatus, references, and colophon cleanly on pp. 10-11 with zero rights-only spill; 6,300 pdftotext words). Zero TRIPTYCHSPANCELL markers in Markdown and rendered HTML, zero raw fenced-div markers, zero raw TeX macros, zero empty table headers, clean em-dash subtitle, 1/1 footnote reference resolved. 6,448 rendered Markdown words; SHA-256 6df9bb0edfe122fcefe11b84c467471afb8149b5d99593ce27ebcc5754f150ea."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers post-cold-review remediation"
+inspection = "Post-cold-review canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against TeX sources and compiled 4-page PDF (1,435 spoken words across 15 paragraphs seated cleanly on pp. 1-2 with zero orphan spill, Note on Sources and Delivery on p. 3, complete References including Latin Wikisource CC BY-SA 3.0 for Gregory Homilies 5 & 36 + colophon cleanly on p. 4, verified across all 4 rendered PNG pages hom-1..hom-4; tools/check-proper-components --edition homily --phase artifacts exit 0; 0 undefined references, 0 overfulls, max 0.00pt, 100% embedded fonts; 2,594 pdftotext words). Zero TRIPTYCHSPANCELL markers in Markdown and rendered HTML, zero raw fenced-div markers, zero raw TeX macros, zero empty table headers, clean em-dash subtitle, 0 unresolved links. 2,593 rendered Markdown words; SHA-256 8ca98326dd806d0ab5676a569511b3af29a0ed6611aff4c902592352a35d8797."

@@ -1,0 +1,34 @@
+# Research Scope, Reception Matrix, and Qualifications
+
+## Scope & Strict Tradition Boundary
+This study examines *Dominica in Quinquagesima* (Quinquagesima Sunday, II classis) exclusively in the 1962 typical *Missale Romanum* (`Proprium de tempore`, pp. 53–55; *Praefatio de Ssma Trinitate*, p. 293; common *Communicantes*, p. 302) for Sunday, 7 February 2027, governed by the 1960 *Codex rubricarum* (AAS 52 [1960], pp. 597–740) and the 13 November 1962 St. Joseph decree (AAS 54 [1962], p. 873). No postconciliar liturgical books, calendars, or translations are imported. All scriptural dates and historical locations defer strictly to `research/chronology.toml` (`orientation-v4`).
+
+## Passage-by-Passage Reception Matrix (Locally Inspected Witnesses)
+
+| Proper Element | Biblical / Liturgical Locus | Carrying Fathers, Doctors & Blessed | Supporting Ecclesiastical Writers |
+|---|---|---|---|
+| **Introit** | Ps. 30 (31):3–4, 2 | Augustine (*Enarr. Ps.* 30), Athanasius (*Exp. Ps.* 30), Bellarmine (*Explanatio* Vol. 1, Ps. 30, exps. 1–4), Schuster (*Sacramentary* Vol. 2, p. 36) | Durandus (*Rationale* VI.27), Honorius (*Gemma animae* III.40), Rupert (IV.8), Sicard (*Mitrale* VI.3) |
+| **Collect** | Gregorian *Hadrianum* (p. 26) | Schuster (Vol. 2, p. 36); illuminated by Gregory (*Hom. II*, § 4 on *vincula peccatorum*) | Rupert (IV.8), Sicard (VI.3), Durandus (VI.27) |
+| **Epistle** | 1 Cor. 13:1–13 | John Chrysostom (*Hom. in 1 Cor.* XXXII–XXXIV, PG 61 & NPNF I.12), Thomas Aquinas (*ST* II-II q. 23 aa. 1, 6–8; q. 24 a. 1), Gregory (*Moralia in Job* VIII.2 on v. 4), Augustine (*In Ep. Ioannis* VII & X on v. 3), Ambrose (*Exp. Ps. CXVIII* Sermo II citing v. 9), Schuster (Vol. 2, pp. 36–37) | Ambrosiaster (PL 17), Theodoret (PG 82, censure disclosed), Cornelius a Lapide (*1 Cor.* 13:1, 4, 12, 13), Rupert (IV.8), Sicard (VI.3), Durandus (VI.27) |
+| **Gradual** | Ps. 76 (77):15–16 | Augustine (*Enarr. Ps.* 76 §§ 15–17), Athanasius (*Exp. Ps.* 76), Bellarmine (*Explanatio* Vol. 2, Ps. 76, exps. 13–14), Schuster (Vol. 2, p. 37) | Durandus (VI.27), Sicard (VI.3) |
+| **Tract** | Ps. 99 (100):2–3 | Augustine (*Enarr. Ps.* 99 §§ 1–12), Athanasius (*Exp. Ps.* 99), Bellarmine (*Explanatio* Vol. 2, Ps. 99, exps. 1–4), Schuster (Vol. 2, p. 37) | Theodoret (*Ps.* 99, PG 80, censure disclosed), Durandus (VI.27), Sicard (VI.3) |
+| **Gospel** | Luke 18:31–43 | Gregory the Great (*Hom. II* preached at St. Peter's on Quinquagesima, PL 76 cols. 1081–1086), Cyril of Alexandria (*Luke* Sermons CXXV–CXXVI, Payne Smith & PG 72), Bede (*In Lucae* V, PL 92 cols. 556–560), Augustine (*De consensu Evang.* II.65; *Quaest. Evang.* II.48), Ambrose (*Exp. Lucae* VIII.80, X.1), Thomas Aquinas (*Catena Aurea in Lucam* 18:31–43), Schuster (Vol. 2, pp. 37–38) | Cornelius a Lapide (*Luke* 18:35 & *Matt.* 20:29), Honorius (*Gemma animae* III.40), Rupert (IV.8), Sicard (VI.3), Durandus (VI.27) |
+| **Offertory** | Ps. 118 (119):12–13 | Hilary of Poitiers (*Tract. Ps. CXVIII* Beth, CSEL 22), Ambrose (*Exp. Ps. CXVIII* Sermo II Beth, CSEL 62), Augustine (*Enarr. Ps.* 118 §§ 11–12), Athanasius (*Exp. Ps.* 118), Bellarmine (*Explanatio* Vol. 2, Ps. 118 Beth, exps. 3–8), Schuster (Vol. 2, p. 37) | Durandus (VI.27), Sicard (VI.3) |
+| **Secret** | Gregorian *Hadrianum* (p. 26) | Schuster (Vol. 2, p. 37) | Rupert (IV.8), Sicard (VI.3), Durandus (VI.27) |
+| **Communion** | Ps. 77 (78):29–30a | Augustine (*Enarr. Ps.* 77 §§ 15–16), Athanasius (*Exp. Ps.* 77), Bellarmine (*Explanatio* Vol. 2, Ps. 77, exps. 21–41), Schuster (Vol. 2, p. 38) | Durandus (VI.27), Sicard (VI.3), Rupert (IV.8) |
+| **Postcommunion** | Gregorian *Hadrianum* (p. 26) | Schuster (Vol. 2, p. 38) | Durandus (VI.27), Sicard (VI.3) |
+
+## Author Standing & Qualifications Audit
+All authors were checked against `src/sources/inventories/author-standing-v1.toml`:
+- **Carrying Authority (Fathers, Doctors, Blessed — carrying every interpretive lane):** St. Ambrose of Milan (Father), St. Athanasius of Alexandria (Father), St. Augustine of Hippo (Father), St. Bede the Venerable (Father), St. Cyril of Alexandria (Father), St. Gregory the Great (Father), St. Hilary of Poitiers (Father), St. John Chrysostom (Father), St. Robert Bellarmine (Doctor), St. Thomas Aquinas (Doctor), Bl. Alfredo Ildefonso Schuster (Blessed).
+- **Supporting Ecclesiastical Writers (never carrying a lane alone):** Ambrosiaster (anonymous fourth-century Roman commentator), Cornelius a Lapide, Honorius Augustodunensis, Rupert of Deutz, Sicard of Cremona, Theodoret of Cyrus, William Durandus.
+- **Theodoret of Cyrus Disclosure:** Certain anti-Cyrillian writings of Theodoret of Cyrus were posthumously condemned in the Three Chapters controversy at the Second Council of Constantinople (A.D. 553). He is cited strictly in a supporting grammatical and philological role on 1 Cor. 13 and Ps. 99 alongside carrying Fathers and Doctors.
+
+## Textual Collation Limitation & Negative Results (Honest Exclusions)
+1. **Secret (`delicta`) in Pustet 1862:** In the tracked text layer of Pustet Ratisbon 1862 (p. 51, lines 19051–19056), a column line-break omits `deli-`, leaving `emundet nostra / cta:`. The complete reading `delicta` is independently corroborated by the 1962 typical page image (p. 55, no. 373), Vatican typica 1604 (lines 15397–15405), Venice 1570 (lines 14859–14862), Desclée 1889 (line 17529), and the papal Gregorian *Hadrianum* (Wilson 1915, p. 26).
+2. **St. Thomas Aquinas, *Super I ad Corinthios* ch. 13:** Not locally hydrated in this workspace (the tracked 1857 Dessain volume begins at 2 Corinthians). Not consulted and not cited; Aquinas's theology of charity is grounded strictly in *Summa Theologiae* II-II qq. 23–24 and *Catena Aurea in Lucam* 18:31–43.
+3. **St. Augustine, *De Trinitate* Book XV & *Enchiridion*:** Not locally hydrated (the tracked Haddan *De Trinitate* artifact holds Book III only; *Enchiridion* artifacts are remote). Neither is cited; Augustine is cited strictly from locally inspected *In Epistolam Ioannis* VII & X, *Enarrationes in Psalmos* Pss. 30, 76, 77, 99, 118, *De consensu Evangelistarum* II.65, and *Quaestiones Evangeliorum* II.48.
+4. **St. John Chrysostom, *Expositio in Psalmos* (PG 55):** Does not cover Pss. 30, 76, 77, 99, or 118. Not cited for the psalms.
+5. **Bishop Richard Challoner's *New Testament Annotations*:** Contains no tracked annotation for 1 Cor. 13 or Luke 18:31–43. Not cited as commentary.
+6. **Dom Prosper Guéranger, *The Liturgical Year* Vol. 4 (Septuagesima):** Not locally hydrated. Not cited.
+7. **Excluded Translations & Proxies:** Zero AI-generated translations (`*-claude`, `sermonindex-ai`) and zero `ecatholic2000` web proxies were bound or used. Bellarmine is cited directly from the 1874 Paris Vivès Latin edition. Direct inline renderings from Latin or Greek without a public-domain English witness are marked `(this study's own English rendering)`.

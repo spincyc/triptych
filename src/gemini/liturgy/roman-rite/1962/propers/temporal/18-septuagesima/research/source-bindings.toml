@@ -1,0 +1,515 @@
+# Source bindings for Septuagesima Sunday (1962 Missale Romanum).
+# All source_id values and source_fingerprint digests resolved mechanically against src/sources/ on 2026-12-29.
+
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/propers/temporal/18-septuagesima"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Proprium de tempore, Dominica in Septuagesima, printed pp. 50-51 (PDF pp. 131-132; Collect no. 347, Secret no. 353, Postcommunion no. 355); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"]
+context = "Controlling 1962 Vatican typical edition facsimile PDF (storage=remote, rights unresolved); referenced strictly via registered 1962 page-image collation passages for the three orations, five sung propers, Rubricae generales Missalis, and Canon Communicantes."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+verified_on = "2026-12-29"
+notes = "Remote facsimile control; preexisting Latin proper bodies travel lawfully under 17 U.S.C. 103(b) paired with registered pre-1931 public-domain Missals (Venice 1570, Pustet 1862, Tours Mame 1922)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-septuagesima-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation verifying Collect (Preces populi tui, printed p. 50, no. 347), Secret (Muneribus nostris, p. 51, no. 353), and Postcommunion (Fideles tui, Deus, p. 51, no. 355)."
+source_fingerprint = "sha256:91c6a5faa598507436797e1ce4fd4e9d5ce3e348e54cf9d577e272aa62db2a95"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation verifying all five sung propers of Dominica in Septuagesima (Introit, Gradual, Tract, Offertory, Communion, printed pp. 50-51, PDF pp. 131-132)."
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "1962 Missal general rubrics governing Gloria Patri at Introit (nn. 427-429), omission of Gloria in excelsis in Septuagesima (nn. 431-432), Tract replacing Alleluia (nn. 469-471), Sunday Credo (n. 475), Secret and Trinity Preface (nn. 480-499), common Communicantes (n. 501), dismissal (n. 507), and Last Gospel (nn. 509-510)."
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Registered 1962 Vatican typical edition page-image collation of the Canon Communicantes (printed p. 302, n. 1090), confirming the common Communicantes with the 13 November 1962 St. Joseph insertion."
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 91 Table of Precedence (AAS 52, pp. 610-612): places second-class Sundays (Septuagesima) at row 15 above third-class feasts of saints (St. Timothy, Bishop and Martyr, 24 January) at row 24."
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 109 (AAS 52, p. 615): distinguishes privileged from ordinary commemorations; confirms St. Timothy (III classis) carries only an ordinary commemoration."
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 111 b (AAS 52, p. 615): restricts commemorations on second-class Sundays to at most one privileged commemoration or second-class feast, omitting St. Timothy (III classis) without commemoration on 24 January 2027."
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616): governs oration conclusions (Per Dominum nostrum Jesum Christum for Collect, Secret, and Postcommunion addressed to the Father)."
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 475 a (AAS 52, p. 674): mandates recitation of the Credo on every Sunday, including Septuagesima Sunday."
+source_fingerprint = "sha256:4310cb59c72cb771949c363592b923f2a55a10ccd01f384b585242b920ff8724"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Codex rubricarum (1960) RGMR 507 (AAS 52, pp. 680-681): prescribes Ite, missa est at the conclusion of every non-Requiem Mass even when Gloria in excelsis is omitted, restricting Benedicamus Domino to Holy Thursday evening before solemn reposition and Masses followed by a procession."
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Dominica in Septuagesima, printed pp. 45-47, text-layer lines 18358-18604"]
+context = "Public-domain pre-1931 Latin Missal witness (Pustet Ratisbon 1862) corroborating the full Dominica in Septuagesima formulary, Roman station at St. Lawrence outside the Walls, and 1 Cor. 10:5a Epistle stop at beneplacitum est Deo."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.septuagesima-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Registered public-domain pre-1931 Pustet 1862 passage for the three Septuagesima proper orations backing lawful Latin publication under 17 U.S.C. 103(b)."
+source_fingerprint = "sha256:37d914b9662545eb86031578bb4a3feb2a752b0179eb450b01bbfe0cfbb445af"
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.venice-1570.missale-romanum-1570-text-563f4dd2"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Dominica in Septuagesima, Epistle 1 Cor. 9:24-10:5a and Gradual Ps. 9, text-layer lines 14340-14375"]
+context = "First Tridentine Missale Romanum printing (Venice 1570) independently corroborating the traditional Roman Missal termination of the Septuagesima Epistle at 1 Cor. 10:5a (beneplacitum est Deo)."
+source_fingerprint = "sha256:e76b722596e6d4f31cf9ec2c7d4af5d34cbac1377e03b6926b67866f545a32d4"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Pre-1931 public-domain Missal textual control verifying word-exact the Praefatio de Ssma Trinitate against 1962 p. 293 (n. 1082)."
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Pre-1931 public-domain Missal textual control verifying the historical common Canon Communicantes body (printing Per eumdem for 1962 Per eundem)."
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-collect"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Editorial projection textual control verifying the exact Latin wording and punctuation of the Septuagesima Collect."
+source_fingerprint = "sha256:92d5da68976cc0050cd116cd465cf6ab9a370572e284b5c2063f5f4e57e53ec2"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-secret"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Editorial projection textual control verifying the exact Latin wording and punctuation of the Septuagesima Secret."
+source_fingerprint = "sha256:e8a380832cff2fc587f347ac19c5454f7cf066c3974da3f21b0a5f7efe174a0b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.septuagesima-postcommunion"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Editorial projection textual control verifying the exact Latin wording and punctuation of the Septuagesima Postcommunion."
+source_fingerprint = "sha256:cc1ef04259a6ae90e2131aa71b069f4a51a9d065eef3575b65ca48e4b634f485"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Editorial projection textual control verifying all five sung propers of Septuagesima Sunday (Introit, Gradual, Tract, Offertory, Communion)."
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Papal Hadrianum proper, Oratio in Septuagesima ad Sanctum Laurentium foris murum, printed p. 25, fol. 27v (lines 3529-3554); In Octabas Domini ad S. Mariam ad Martyres, Super oblata, printed p. 17, fol. 19v (lines 3063-3077)"]
+context = "Early papal Roman sacramentary (Wilson 1915) attesting all three Septuagesima orations, the station at St. Lawrence outside the Walls, the five chant incipits in the critical note, and the reuse of the Secret Muneribus nostris on the Octave of the Lord (1 January)."
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+
+[[bindings]]
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Book I, xiii (In Septuagesima, printed p. 12, lines 6268-6303, contrasting Septuagesima formulary); I, xvii (Feria vii in Quinquagesima, printed p. 17, Ad Populum Fidelibus tuis / Fideles tui, lines 6585-6589, apparatus lines 6623-6626); I, xcviii (In Natale consecrationis Presbyteri, printed p. 150, Secreta Muneribus nostris, lines 15804-15808)"]
+context = "Old Gelasian Sacramentary (Wilson 1894) showing distinct older Septuagesima prayers in I.xiii, attesting the Postcommunion Fideles tui as Ad Populum in I.xvii (p. 17), and attesting the Secret Muneribus nostris in I.xcviii (p. 150)."
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-septuagesima--main--collect--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English translation control for the Collect (Do Thou, we beseech Thee, O Lord, graciously hear the prayers of Thy people)."
+source_fingerprint = "sha256:86ef3a038255e6d5723ec2ea6766945b45e54d4eba972ccc2cf2ac7d85dbf277"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-septuagesima--main--secret--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English translation control for the Secret (With our gifts and prayers accepted, we beseech Thee, O Lord)."
+source_fingerprint = "sha256:bda6a0511059016db08ef48d28ab9627dfec11c4919f62c3aee1dbb958f63d0f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-septuagesima--main--postcommunion--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English translation control for the Postcommunion (May Thy faithful, O God, be strengthened by Thy gifts)."
+source_fingerprint = "sha256:fc84cf4506a39d9bd11e9cb76caf2bdbc04a5fbbdce0516b7b4fcf55b08621c3"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-trinitate"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+context = "Public-domain historical English translation control for the Preface of the Most Holy Trinity."
+source_fingerprint = "sha256:77a1ad4d1f2bc3794150553e6484910871cbf310165093197ebefc89daff1192"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Septuagesima Sunday: Introit (p. 202), Gradual (pp. 203-204), Tract (p. 204), Offertory (p. 205), Communion (p. 206)"]
+context = "Public-domain historical English translation control for the five sung propers of Septuagesima Sunday matching the Missal's liturgical adaptations."
+source_fingerprint = "sha256:eefef854d6d5e82c1f5c97f73212fd8f6ba2b58fcd48d37df4b5605c3641087b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.new-roman-missal-text-80b34759"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Septuagesima Sunday, printed pp. 202-204 (lines 18115-18415), verifying exact liturgical Epistle boundary ending at 1 Cor. 10:5a"]
+context = "Public-domain Lasance and Walsh 1945 text layer corroborating the exact Roman Missal Epistle boundary stopping at 1 Cor. 10:5a (But with the most of them God was not well pleased)."
+source_fingerprint = "sha256:244feaa4640a598b268f6a3c82130d020246340db5f96e6b147ce2ba800e4c88"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.9.10-11", "Ps.9.19-20", "Ps.17.1-7", "Ps.30.16-19", "Ps.91.1-5", "Ps.129.1-8"]
+context = "Clementine Vulgate Psalms baseline used to verify every chant adaptation across all five Septuagesima psalms."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1Cor.9.24-27", "1Cor.10.1-5"]
+context = "Clementine Vulgate 1 Corinthians baseline for the Epistle 1 Cor. 9:24-10:5."
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Matt.20.1-16"]
+context = "Clementine Vulgate Matthew baseline for the Gospel Matt. 20:1-16."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Ps.9.10-11", "Ps.9.19-20", "Ps.17.1-7", "Ps.30.16-19", "Ps.91.1-5", "Ps.129.1-8"]
+context = "Public-domain Douay-Rheims (Challoner) Psalms baseline in Vulgate numbering."
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["1Cor.9.24-27", "1Cor.10.1-5"]
+context = "Public-domain Douay-Rheims (Challoner) 1 Corinthians baseline for the Epistle."
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Matt.20.1-16"]
+context = "Public-domain Douay-Rheims (Challoner) Matthew baseline for the Gospel."
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["19.1-7"]
+context = "St. Gregory the Great's stational Septuagesima homily at St. Lawrence outside the Walls expounding the five ages of history and life, the Good Thief, the ancient Fathers' dilatio in Limbo, the twin guardrails of Matt. 20:16 (§ 6), and the eleventh-hour conversion of an unnamed secular guest living in his monastery (§ 7) (Homilia XIX, PL 76, cols. 1153-1159)."
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["St. Augustine, Sermon XXXVII / Benedictine LXXXVII on Matt. 20:1-16, §§ 1-15 (NPNF I.6, physical lines 35990-36420)"]
+context = "St. Augustine's full sermon on the Laborers in the Vineyard: mutual cultivation of God and man, equal eternal duration vs. diverse brightness in heaven, payment of debt vs. free gift, and the two soul-deaths of despair and perverse delay (frenzied vs. lethargic)."
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["9.10-11,18-19", "17.1-7", "30.17-18", "91.1,3", "129.1-3"]
+context = "St. Augustine's direct exposition across all five appointed Septuagesima psalms: totus Christus in Ps. 17, tribulation as due season turning the soul to the eternal I AM in Ps. 9, Jonah and the law of mercy/propitiation in Ps. 129, twofold confession against fatalism in Ps. 91, and God's shining face in Ps. 30."
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["St. John Chrysostom, Homilies on the Gospel of St. Matthew, Homily LXIV, §§ 2-4 (Matt. 20:1-16, NPNF I.10)"]
+context = "St. John Chrysostom's direct exposition of the Vineyard parable: hermeneutical rule against pressing every parabolic detail, rejection of envy in heaven, disposition of those called behind the hours, and direct patristic link citing 1 Cor. 10:3-5 on Matt. 20:16."
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-12.ccel-web-2026-09-28.ccel-text-10a3454d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["St. John Chrysostom, Homilies on First Corinthians, Homily XXIII, §§ 1-4 (1 Cor. 9:24-10:5, NPNF I.12)"]
+context = "St. John Chrysostom's direct exposition of 1 Cor. 9:24-10:5: Olympic/Isthmian temperance shaming lax Christians, disciplining the body as a gymnastic master rather than an enemy of the flesh, Baptism and Eucharistic types in Cloud/Sea/Manna/Rock, and the wilderness overthrow proving sacraments require worthy conduct."
+source_fingerprint = "sha256:c72d9f88324042269c8b3ece8011d4a9732317bb6ce9105acd5d3690f1794509"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.complete-normalized-e8138258"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositio in Psalmos, Ps. 9 §§ 5, 8 and Ps. 129 §§ 1-2 (PG 55 Greek)"]
+context = "St. John Chrysostom in Greek on Ps. 9 (tribulation as 'mother of philosophy' and winter tilling the soil of the soul) and Ps. 129 (prayer rooted deep in the heart like a deep-rooted tree; neither Paul nor Peter could stand strict examination without mercy)."
+source_fingerprint = "sha256:01ec2806edff913eea2961c3318146a366a7d63e0ffa0c95882fd032597c46bd"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-pl26-latin.complete-normalized-aed86f23"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["liber-3"]
+context = "St. Jerome's Latin commentary on Matt. 20:1-16 (PL 26, cols. 140a-142d): Samuel, Jeremiah, and John the Baptist as first-hour workers from the womb; five world-ages ending with 1 John 2:18; logical flaw in the murmurers' charge; the King's image on the denarius; and the parallel with Luke 15's elder brother."
+source_fingerprint = "sha256:ad72e3e396d7c287fd7d939fb708103d6ae2c7c13e68819ea6778aa3d231bd4d"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-pl9-latin.complete-normalized-b134b4d2"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["20"]
+context = "St. Hilary of Poitiers's Latin commentary on Matt. 20:1-16 (cap. 20, PL 9, cols. 1027-1033): covenantal five-hour scheme (Noah, Abraham, Moses, David, Incarnation), marketplace as the tumultuous world, and contrast between wages owed for works and gratuitous grace by justification through faith."
+source_fingerprint = "sha256:eaf63d5171e6e8b29cd4193a7c7910387ab2115378cca8d84e9d13c3957fcb1f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["129.1-11"]
+context = "St. Hilary's Latin exposition of Ps. 129 (CSEL 22) joining De profundis to Rom. 11:33 (depths of God's inscrutable judgments, human suffering, and inward prayer) and explaining why an incorporeal God who hears wholly by nature wills to be entreated by faith."
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.de-mysteriis.1896-npnf2-10-ccel.sections-1-59-aef72a81"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["12-13", "49"]
+context = "St. Ambrose's mystagogical catechesis on 1 Cor. 10:1-5 (NPNF II.10): the Red Sea drowning Egyptian guilt while sparing Hebrew innocence, the kindly Cloud cooling carnal heat and foreshadowing the Spirit overshadowing Mary, and the Body of its Giver surpassing manna and rock."
+source_fingerprint = "sha256:3c19ed5ff008e58482ac3a8701bfc53e062c0fa4c896af4866905335389075e5"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.de-tobia.2014-leipzig-schenkl-csel-32-2.sections-1-93-0a019398"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["92"]
+context = "St. Ambrose's moral application of Matt. 20:1-2 (CSEL 32.2): pay the hired laborer his wage without fraud, because you yourself are Christ's hired worker in his vineyard awaiting a heavenly reward (merces reposita caelestis)."
+source_fingerprint = "sha256:43cb9e54f972858da009f6f90c5500f05dea8bb19f9290ec62fa37389ea0c6d3"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.numbered-text-ffcb510b"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["6.27"]
+context = "St. Ambrose's vivid counsel on 1 Cor. 10:4 (CSEL 32.1): when the spiritual wolf rises against you, seize the Rock and he flees; your Rock is Christ, whom Peter seized on the waves."
+source_fingerprint = "sha256:309d7056f170a58c0ee4a95cddb32a2a4bee7243f5657976b26e53d78f229e36"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Expositiones in Psalmos, Pss. 9, 17, 30, 91, 129 (PG 27 Greek)"]
+context = "St. Athanasius in Greek across all five Septuagesima psalms: invisible warfare and unlawful thoughts in Ps. 17; Christ's hidden mysteries and defeat of death in Ps. 9; propitiation as source of cleansing in Ps. 129; the future Sabbath rest (sabbatismos) after labor in Ps. 91; and repentance from sin's distraction (ekstasis) in Ps. 30."
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-pl51-latin.complete-normalized-8b671ff6"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["129.1", "129.2", "129.3", "129.4"]
+context = "Prosper of Aquitaine (supporting ecclesiastical writer, PL 51) on Ps. 129 as a Canticle of Degrees ascending from the depths of the world's sea to God's mercy."
+source_fingerprint = "sha256:920d85926854d2b56f2d2c0f3698eda05eb4367f8b6a29c87ec5d120a43e7ea6"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.complete-normalized-ea7431cd"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Epistolam ad Corinthios Primam, 1 Cor. 9:24-27; 10:1-5 (PL 17 Latin)"]
+context = "Ambrosiaster (supporting ecclesiastical writer) on Paul's athletic self-discipline validating his preaching, Israel's baptism under the cloud and sea, manna falling first on Sunday as bread of angels, and Christ accompanying Israel as the spiritual rock."
+source_fingerprint = "sha256:655a330c0a6cc4a740f7332a8b7ad8d47ddf015921b80c277af791d5891d822b"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalms-9-17-30-ff8783c7"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Explanatio in Psalmos (Paris: Vivès, 1874), Vol. I: Ps. 9 exps. 9-10, 19, 20; Ps. 17 exps. 1, 5-6, 7-8; Ps. 30 exp. 20"]
+context = "St. Robert Bellarmine's primary Latin psalm commentary (1874 Vivès edition) on Pss. 9, 17, and 30: Hebrew terms racham, salhhi (petra), and metsudati (arx) in Ps. 17, death and infernus before Christ's Passion, refuge in tribulation in Ps. 9, and reconciliation restoring God's shining face in Ps. 30."
+source_fingerprint = "sha256:9634ee035cecff8a7bd55f6de9ad91ef20ed429dfab70bae1ee9683179d80f66"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-psalms-91-129-622006cc"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Explanatio in Psalmos (Paris: Vivès, 1874), Vol. II: Ps. 91 exp. 1; Ps. 129 exps. 1, 2, 3, 4"]
+context = "St. Robert Bellarmine's primary Latin psalm commentary (1874 Vivès edition) on Ps. 91 (fourfold goodness of praise: justum, utile, delectabile, honorificum) and Ps. 129 (Spirit-inspired rhetoric of v. 3, observaveris as debt-ledger, two pillars of true penance: misery and mercy)."
+source_fingerprint = "sha256:b6d5ab6e7b26550d68cd84c6f04a7be371162125acd8b48879497b7f1dbe83b6"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.text-130e334a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Catena Aurea in Matthaeum, ch. 20:1-16 (Oxford 1842 English, trans. Mark Pattison)"]
+context = "St. Thomas Aquinas's compiled patristic chain on Matt. 20:1-16, preserving Gregory, Chrysostom, Jerome, Hilary, Augustine (De Sancta Virginitate 26), Remigius, and Rabanus side by side."
+source_fingerprint = "sha256:a20a42738d002266a696f9ee7bad2f93e00da53f0fc1eedaa815ec8cdca270f5"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["III.39.6.reply-2", "III.70.1.reply-2"]
+context = "St. Thomas Aquinas's scholastic synthesis of 1 Cor. 10:1-4 (Summa Theologiae, English Dominicans): why the created rock was named Christ through its action (III.39.6 ad 2), and why the cloud and Red Sea were figures rather than sacraments of the Old Law (III.70.1 ad 2)."
+source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.complete-reading-text-3abb846f"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Matthaeum, cap. 20, vv. 1-2, 8, 11-16 (Latin)"]
+context = "Cornelius a Lapide's Latin commentary on Matt. 20:1-16 answering Jovinian and Calvin on equal eternal duration vs. degrees of glory, surveying patristic readings of the steward and murmuring, and explaining Greek in meis and oculus nequam."
+source_fingerprint = "sha256:e4385e2e850f6514368f6b5736e2b74b22b5537f83dc0f5f48bc795a5502cc0f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-1183bd8a"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Commentarius in Primam Epistolam ad Corinthios, cap. 9 vv. 24-27 and cap. 10 vv. 1-5 (Latin)"]
+context = "Cornelius a Lapide's Latin commentary on 1 Cor. 9:24-10:5 expounding the Isthmian games at Corinth, bodily mortification, and the sacramental types of the Exodus."
+source_fingerprint = "sha256:5a9040597c4e0acde80e4879d128e46580f0c894de71a1a070ca4d668f68594f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+loci = ["Matt.20.15", "1Cor.9.27", "1Cor.10.2-4"]
+context = "Bishop Richard Challoner's Douay-Rheims annotations on divine bounty (Matt. 20:15), Christian mortification (1 Cor. 9:27), and baptismal/Eucharistic figures in the Exodus (1 Cor. 10:2-4)."
+source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
+verified_on = "2026-12-29"
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["The Sacramentary, Vol. 2 (Benziger 1925), pp. 31-33 (Septuagesima Sunday, lines 3643-3765)"]
+context = "Bl. Alfredo Ildefonso Schuster's liturgical commentary on Septuagesima Sunday: historical backdrop of Lombard war, plague, and earthquake under St. Gregory, the Campus Veranus station at St. Lawrence, the Epistle athlete and wilderness warning (Phil. 2:12), Gregory's three aunts (Tarsilla, Emiliana, Gordiana), and the Secret shared with the Octave of the Nativity."
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+
+[[bindings]]
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["Mitrale, Book VI, ch. 1 (De Dominica in Septuagesima, PL 213, cols. 255-257, lines 18042-18275)"]
+context = "Sicard of Cremona's medieval liturgical commentary on Septuagesima: the seventy days recalling the seventy-year Babylonian exile (Ps. 136:4), laying aside the angelic Hebrew Alleluia and Gloria in excelsis until Easter, and replacing Alleluia with the Tract."
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+
+[[bindings]]
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["De Divinis Officiis, Book IV, chs. 1, 5-6 (De Septuagesima; Cur alleluia dimittatur; Cur statio fiat ad S. Laurentium, PL 170, cols. 87-92, lines 5973-6260)"]
+context = "Rupert of Deutz's medieval liturgical exposition on why Alleluia is laid aside during earthly exile (2 Cor. 5) and why the Roman station opens Septuagesima at St. Lawrence (linking the blood of righteous Abel in the first age to the cry of St. Lawrence's martyrdom and Circumdederunt me)."
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+loci = ["IV.2", "IV.3"]
+context = "Honorius Augustodunensis's liturgical exposition (PL 172, cols. 689-691) mapping Septuagesima's exact Mass elements (Circumdederunt me, 1 Cor. 9:24, Adjutor in opportunitatibus, Matt. 20:4, Bonum est confiteri) onto the pilgrimage and return from Babylon to Jerusalem."
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/19-sexagesima"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Sexagesima Sunday (1962) post-cold-review remediation and verification"
+inspection = "Official tools/web-edition build executed under pinned workspace venv (Markdown 3.11.4, deflate 0.9.0; exit 0) after blind cold-review remediation (B1-B7, A1-A7) and audited against TeX sources and locally compiled 38-page PDF (0 overfull hboxes, 0 overfull vboxes, 0 undefined references on final pass, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 17 internal fragment links resolved. Zero TRIPTYCHSPANCELL or fence leaks, zero raw TeX macros, zero empty table headers. 24394 Markdown words / 24570 rendered HTML words (24423 pdftotext words). Canonical tools/web-edition Markdown SHA-256 79a6f86aa254b8e8a5426201af6c245ac6ef89a62c591fa240bc90191c02687f."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Sexagesima Sunday (1962) post-cold-review remediation and verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited after blind cold-review remediation (B1-B7, A1-A7) against TeX sources and locally compiled 10-page PDF verified by check-proper-components --edition synthesis --phase artifacts --aux (Page 1 inventory+4-sense overview, Page 2 chronology only, Pages 3-4 Themes and Movement, Pages 5-9 Comparative Commentary with corrected Page 9 running head, Pages 9-10 Scope and References; 0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 orphan headings, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 5 internal fragment links resolved, zero TRIPTYCHSPANCELL or fence leaks, zero raw TeX macros, zero empty table headers. 6355 Markdown words / 6393 rendered HTML words (6226 pdftotext words). Canonical tools/web-edition Markdown SHA-256 98c974a95bb52c00dee7ab04f106acc23eda571e23fe44c5fd9e8bcf142b2d57."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Sexagesima Sunday (1962) post-cold-review remediation and verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited after blind cold-review remediation (B1-B7, A1-A7) against TeX sources and locally compiled 4-page PDF verified by check-proper-components --edition homily --phase artifacts --aux (Pages 1-2 continuous 1575-word spoken homily, Pages 3-4 Note on Sources and Delivery and References; 0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 2 internal fragment links resolved, zero TRIPTYCHSPANCELL or fence leaks, zero raw TeX macros, zero empty table headers. 2853 Markdown words / 2894 rendered HTML words (2840 pdftotext words; 1575 spoken homily words). Canonical tools/web-edition Markdown SHA-256 c3f5a42895e58b1c215bcaa2a8553452895b3f0047b2faca4b9b03aabfcfafdc."

@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Quinquagesima Sunday (1962) post-cold-review remediation verification"
+inspection = "Official tools/web-edition build executed under pinned workspace venv (Markdown 3.11.4, deflate 0.9.0; exit 0) and audited against remediated TeX sources and locally compiled 37-page PDF (0 overfull hboxes, 0 overfull vboxes, 0 final undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 17 internal fragment links resolved. Zero TRIPTYCHSPANCELL markers, zero fenced-div ::: leaks, zero raw TeX macros, zero empty table headers; only the 10 declared proper-* anchors present; all CC BY-SA 4.0 and CC BY-SA 3.0 third-party attributions and exact Sophia Scriptura / Latin Wikisource URLs verified in rendered HTML. 22559 Markdown words / 22872 rendered HTML words (22562 pdftotext words). Canonical tools/web-edition Markdown SHA-256 6e34b7524ed700752e894561b7c01b36809e94aa349b66b5313d4f2b4c71a4e5."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Quinquagesima Sunday (1962) post-cold-review remediation verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited against remediated TeX sources and locally compiled 10-page PDF verified by check-proper-components --edition synthesis --phase artifacts --aux (Page 1 inventory+4-sense overview, Page 2 chronology only, Pages 3-4 Themes and Movement, Page 5+ Comparative Commentary, Pages 9-10 unified Scope and References running head; 0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; all 10 rendered PNGs visually inspected; offline environment without headless Chromium viewport capture). Zero broken internal fragment links (5/5 resolved). Zero TRIPTYCHSPANCELL markers, zero fenced-div ::: leaks, zero raw TeX macros, zero empty table headers; all CC BY-SA 4.0 and CC BY-SA 3.0 attributions verified in rendered HTML. 5998 Markdown words / 6076 rendered HTML words (5868 pdftotext words). Canonical tools/web-edition Markdown SHA-256 3dbfeaac71148acc4424b72277df097e55df41b295a62907bd796f3000ea949f."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Quinquagesima Sunday (1962) post-cold-review remediation verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited against remediated TeX sources and locally compiled 4-page PDF verified by check-proper-components --edition homily --phase artifacts --aux (0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; all 4 rendered PNGs visually inspected; offline environment without headless Chromium viewport capture). Zero broken internal fragment links (2/2 resolved). Zero TRIPTYCHSPANCELL markers, zero fenced-div ::: leaks, zero raw TeX macros, zero empty table headers; Latin Wikisource CC BY-SA 3.0 attribution for Gregory the Great verified in rendered HTML. 2813 Markdown words / 2845 rendered HTML words (2805 pdftotext words; 1420 spoken homily words). Canonical tools/web-edition Markdown SHA-256 1ce38323ea1c368ea578e912ff9cb46cb23a90ea7e5200b20b66016c817927b0."

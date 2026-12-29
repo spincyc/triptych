@@ -1,0 +1,829 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/20-quinquagesima"
+numbering = "vulgate"
+
+[[sources]]
+id = "src-01-cmaa-facsimile-pdf"
+binding_index = 1
+binding_sha256 = "9fed15b7fb0349720cebb1719d291672e3f9cdab015ef207e914a7561ef43f7b"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Proprium de tempore, Dominica in Quinquagesima, printed pp. 53-55 (PDF pp. 134-136, orations nn. 367, 373, 375); Praefatio de Ssma Trinitate, p. 293 (n. 1082); Canon Communicantes, p. 302 (n. 1090)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Controlling 1962 Vatican typical edition Missal witness (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-02-v62-temporal-quinquagesima-orations"
+binding_index = 2
+binding_sha256 = "c5ff341285f0953737fe6373aec52ae43d28e1e3ca2216165143aee0f1392469"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-quinquagesima-orations"
+source_fingerprint = "sha256:d996c349359c88c049a3d0e3e6f6f9b29e2c692c1958c7dc2acc1b157422ca59"
+locus = "1962 Vatican typical edition, pp. 53-55 (units 367, 373, 375: Collect, Secret, Postcommunion)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Registered 1962 page-image collation of the three Sunday orations (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-03-v62-sung-propers-sundays"
+binding_index = 3
+binding_sha256 = "7eeb3381a5edc46149f73ffa39e3d121726116d2829b1c3e5e9bafa06be2f9ab"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+locus = "1962 Vatican typical edition, pp. 53-55 (Introit, Gradual, Tract, Offertory, Communion)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Registered 1962 page-image collation of the five sung propers (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-04-v62-rubricae-generales-missalis"
+binding_index = 4
+binding_sha256 = "59ab529a023b681cf31426f9df66bbdfe6a25ff8da2c76814a9913ccd7381cb4"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.rubricae-generales-missalis"
+source_fingerprint = "sha256:33a6853806d9d65ee4a5e322277e7656ca592fb02d9b995f655c2767f992ce84"
+locus = "1962 Missal front matter, Rubricae generales Missalis nn. 427-432, 471-475, 480-481, 500-501, 507-510"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1962 Missal general rubrics control (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-05-v62-canon-communicantes"
+binding_index = 5
+binding_sha256 = "d47f0305c3197939f8b76b46b2a8620b7fe5410202983b534f665c62ce6630d2"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+locus = "1962 Vatican typical edition, Canon of the Mass, common Communicantes with St. Joseph (p. 302, n. 1090)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Registered 1962 page-image collation of the Canon Communicantes (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-06-aas52-rg-91-tabella"
+binding_index = 6
+binding_sha256 = "903760ea817776df4b78a78448602490ccb67ac6254ff615b62a3ce4e3782dad"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-91-tabella"
+source_fingerprint = "sha256:481f0e79f6d8a63ff2e9e97c9c6c2da1c522327ccf6cbff1582c5fb45cdd56c7"
+locus = "Codex rubricarum (1960) RG 91 Table of Precedence, rows 15 and 24 (AAS 52, pp. 610-612)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Codex rubricarum precedence table control (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-07-aas52-rg-109"
+binding_index = 7
+binding_sha256 = "ac8bcb84a2b2802c436d9fd93e130ecfd6db52199221035436e55abcf019b4ef"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-n-109"
+source_fingerprint = "sha256:616918d69863262b141ac58be07855fe25091fdebe569306754e14496ab4de0e"
+locus = "Codex rubricarum (1960) RG 109 (AAS 52, p. 615)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Codex rubricarum commemoration classification control (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-08-aas52-rg-111-b-d"
+binding_index = 8
+binding_sha256 = "efac09877b582f96ddd4b4bb00e4f7181293e0d2b5fc4232092e4c9db1850637"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-111-b-d"
+source_fingerprint = "sha256:644072e57e2e4f89cfd0d82113d8561dd1a4aefd564dfa7f0d44e89c44b9f245"
+locus = "Codex rubricarum (1960) RG 111 b (AAS 52, p. 615)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Codex rubricarum Sunday commemoration rule (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-09-aas52-rg-115-a-c"
+binding_index = 9
+binding_sha256 = "4a6cae375cdc6d2911372d5611a377bbb38c5931ba95ac3157bf96f78a8ea4cb"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rg-115-a-c"
+source_fingerprint = "sha256:f85858c4823838a89d609774dd2a0697d764c54aafd6c00d9ee9a5fa8d2060a2"
+locus = "Codex rubricarum (1960) RG 115 a-c (AAS 52, p. 616)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Codex rubricarum oration-conclusion control (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-10-aas52-rgmr-475"
+binding_index = 10
+binding_sha256 = "6357fc4af09c64d768958303dc7d5e9acbf83dc41cff47890c94886a6c0eb213"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-475"
+source_fingerprint = "sha256:4310cb59c72cb771949c363592b923f2a55a10ccd01f384b585242b920ff8724"
+locus = "RGMR 475 a (AAS 52 [1960], p. 673)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Missal rubric governing the Sunday Creed (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-11-aas52-rgmr-484"
+binding_index = 11
+binding_sha256 = "eb514e8d7b77acb2f562c722e0d319da5218ebf799cc1b9c7ba684e89d0a23cb"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-484"
+source_fingerprint = "sha256:95bc9bdb755a2a852417248611e1ece27d522dfecb90d9e6f20f444c7e095155"
+locus = "RGMR 484 (AAS 52 [1960])"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Missal rubric governing the Sunday Trinity Preface (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-12-aas52-rgmr-501"
+binding_index = 12
+binding_sha256 = "7bd45c163350476358b74f54a690e38cb108e893d784004b088214edeb0a7e0a"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-rgmr-501"
+source_fingerprint = "sha256:ff092a15add2062688d0e00c1be4e1f51422ae9d9881ceac807354350bdc3033"
+locus = "RGMR 501 (AAS 52 [1960])"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Missal rubric governing proper vs. common Canon Communicantes (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-13-aas52-rgmr-507"
+binding_index = 13
+binding_sha256 = "6e3c8306c0b7228417ac109235424c77ebbb1c4657b54484e894b62e96ec40c1"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.rubricae-generales-missalis-n-507"
+source_fingerprint = "sha256:b98b470c11092ed4a9ce240f8e7d67e68e33ad60bd21443966c35eee6b999935"
+locus = "RGMR 507 (AAS 52 [1960], pp. 680-681)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "1960 Missal dismissal rubric establishing Ite, missa est on Quinquagesima Sunday (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-14-aas54-st-joseph-canon"
+binding_index = 14
+binding_sha256 = "07891e421ff8a1970a8a64085f53486f856863a9bf11d0260e7558826d026dec"
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-54-1962.p-873"
+source_fingerprint = "sha256:7e56d7ba78bc744492cfd85815e7638edcaeb4eaf97e05bc08820bffe6bb18e2"
+locus = "AAS 54 (1962), p. 873"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official 1962 liturgical decree inserting St. Joseph into the Canon (role=official-control), not biblical commentary."
+
+[[sources]]
+id = "src-15-pustet-1862-missal"
+binding_index = 15
+binding_sha256 = "4011192674f6aa12a37f7a7cc25b8edbd5639dcdd131139ccca0af502dd28052"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Dominica in Quinquagesima, printed pp. 50-51, text-layer lines 18876-19084"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pre-1931 public-domain Missal textual control (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-16-desclee-1889-missal"
+binding_index = 16
+binding_sha256 = "2029d7ce108cf39e9e215d3d81f790ed669bc74a8f0b2483578996cb21d2f8ed"
+source_id = "artifact.catholic-church.missale-romanum.1889-tournai-desclee-leo-xiii-recognitum.ia-djvu-ocr-715f57fd"
+source_fingerprint = "sha256:1e2fa64e68288f89f1e52927076ec6f28c9bbf68e9feabcb6ed4ba4235d194ce"
+locus = "Dominica in Quinquagesima, text-layer lines 17355-17565"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pre-1931 public-domain Missal textual control (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-17-vatican-1604-missal"
+binding_index = 17
+binding_sha256 = "a5323b2b22e9865f0c1fee801667a4375bc5f394ca22a82fde7c7f2d598e3405"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1604.missale-romanum-1604-text-6d12feef"
+source_fingerprint = "sha256:85c11b5a5cc329885db8a51b7d4fb065a6a1b4a3ce1733dc29b1bdc52e0ae915"
+locus = "Dominica in Quinquagesima, text-layer lines 15328-15432"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pre-1931 public-domain Missal textual control corroborating the Secret delicta (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-18-venice-1570-missal"
+binding_index = 18
+binding_sha256 = "6329fb22e7f15ede0f990f57afcb3a0331dbb890a2bfd2e05df4bbdb95cfad37"
+source_id = "artifact.catholic-church.missale-romanum.venice-1570.missale-romanum-1570-text-563f4dd2"
+source_fingerprint = "sha256:e76b722596e6d4f31cf9ec2c7d4af5d34cbac1377e03b6926b67866f545a32d4"
+locus = "Dominica in Quinquagesima, Secret and Postcommunion, text-layer lines 14859-14883"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pre-1931 public-domain Missal textual control corroborating the Secret delicta (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-19-mame-1922-trinity-preface"
+binding_index = 19
+binding_sha256 = "4e9510af1368fc6964dd867feabc6ecc6e1766cc337b17a76d414a2f2a409bb6"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-ss-trinitate"
+source_fingerprint = "sha256:8a551581f6b017c183867bbee9125ef70fdbf307f26594b6ecab9023693e46e4"
+locus = "Tours Mame 1922, printed pp. 335-336 (PDF pp. 449-450): Praefatio de Ssma Trinitate"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pre-1931 public-domain Missal textual control for the Trinity Preface (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-20-mame-1922-communicantes-common"
+binding_index = 20
+binding_sha256 = "bbf6001acd028efce5de250812984c6079ed5a2a5f53782188d652d7d524cde1"
+source_id = "passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.english-completion-20261030-ordinary-communicantes-common"
+source_fingerprint = "sha256:3998182324d17a13ddc8456909c9d36ec6213811e42f4c5bb09ebb2c7c219d20"
+locus = "Tours Mame 1922, printed p. 341: common Canon Communicantes"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Pre-1931 public-domain Missal textual control for the common Communicantes (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-21-proj-quinquagesima-collect"
+binding_index = 21
+binding_sha256 = "98c5e78a32eb1c98ad91e1ede698242a4d81ace0ff1040b639e2b15b874949d2"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.quinquagesima-collect"
+source_fingerprint = "sha256:5cce7baf19dadc1e66060145f400f8c99c84a72baa8a64a81371817874066c2a"
+locus = "Dominica in Quinquagesima Collect editorial projection (1962 p. 53, no. 367)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Project editorial projection verifying the Latin Collect text (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-22-proj-quinquagesima-secret"
+binding_index = 22
+binding_sha256 = "9e7ec824ff16d00acc3552757c074856a637ff74a05af2130dc4e3bd99e2e355"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.quinquagesima-secret"
+source_fingerprint = "sha256:d81b124bcbcb236b5f7e0af0a0592b0263c12cf938ed38795518a098531d7747"
+locus = "Dominica in Quinquagesima Secret editorial projection (1962 p. 55, no. 373)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Project editorial projection verifying the Latin Secret text and documenting the 1862 OCR defect (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-23-proj-quinquagesima-postcommunion"
+binding_index = 23
+binding_sha256 = "afb2cb72560da608c1d12c4439db23bc58dff360882c2f4821e3a1aa787db103"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.quinquagesima-postcommunion"
+source_fingerprint = "sha256:5ae713c7710a4d986e5c7da52431b3f96ab6a53a0e06fc0c2d77ee4fba7fe902"
+locus = "Dominica in Quinquagesima Postcommunion editorial projection (1962 p. 55, no. 375)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Project editorial projection verifying the Latin Postcommunion text (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-24-proj-sung-propers"
+binding_index = 24
+binding_sha256 = "780f4c4ce949ffc00629b7b7bc674c186a79a05030c850cff64bc6c6b5ca4153"
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+locus = "Sung propers editorial projection lines 199-215 (Dominica in Quinquagesima)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Project editorial projection verifying the five Latin sung propers (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-25-hadrianum-wilson-1915"
+binding_index = 25
+binding_sha256 = "eddb4ddb78f3279eb7e6ecf902b93c34d18968cc7b40b8e5f58224bfd21b8cd8"
+source_id = "artifact.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.pdf-text-layout-6ca97fd7"
+source_fingerprint = "sha256:0da5f3259e645fa4908aa632beef47483824fccf4e5b83ddc7e60b0f313fe9bb"
+locus = "In Quinquagesima ad Sanctum Petrum, printed p. 26 (lines 3487-3526)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical Roman sacramentary witness for the three orations and station (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-26-gelasian-wilson-1894"
+binding_index = 26
+binding_sha256 = "e2be9a02fecf3639f8f8d8cf6092a3fad47340f975a665b0cd71714bf43e0fa1"
+source_id = "artifact.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.historical-book-ocr-e4500b54"
+source_fingerprint = "sha256:2d64972c72d09c7bfef6a319f05023a9752ba6eb5a5da0a57c90829339f3f5b2"
+locus = "Book I, section xvii (In Quinquagesima), printed p. 15 (lines 6450-6515)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical Roman sacramentary witness contrasting Gelasian and Gregorian Quinquagesima prayers (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-27-vulgate-psalms"
+binding_index = 27
+binding_sha256 = "4eb01f1768ce0f4747ab11f8708a43ce722e273cc9548f3226151dd3f7be7e93"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.30.2-4; Ps.76.15-16; Ps.77.29-30; Ps.99.1-3; Ps.118.12-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate biblical text witness (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-28-vulgate-1cor"
+binding_index = 28
+binding_sha256 = "5b59acf5bdf2b40cd7efee34d0e2bf5d06bc6dd7a5cfc010ada0deb6ab880b4e"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-53-1-corinthians-82f86d50"
+source_fingerprint = "sha256:c82beb331c7ee02b49e217eb826eb024d8c87614af17bbb662f8374cd5880b74"
+locus = "1Cor.13.1-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate biblical text witness (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-29-vulgate-luke"
+binding_index = 29
+binding_sha256 = "47006bf415b2d358df9e091fc6450911d3e1c9e89c6d1376156c596066db1f0c"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.18.31-43"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Vulgate biblical text witness (role=textual-control), not biblical commentary."
+
+[[sources]]
+id = "src-30-lasance-collect"
+binding_index = 30
+binding_sha256 = "2dc9d7b8ff119aaf77c6712a87a6585b3765c14b7b169cc6a0ed43925b758617"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-quinquagesima--main--collect--all--1"
+source_fingerprint = "sha256:4c9074425ad54ed63d474dd6ce0b85b3af1c4e54c2bc65d5a8991a08f9fb1dac"
+locus = "Lasance and Walsh (rev. 1945), pp. 211-212: Quinquagesima Collect"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Collect (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-31-lasance-secret"
+binding_index = 31
+binding_sha256 = "150d2a14d4de742c59296f0ccf800f19fe5eacee164cb572f2366f34fe1960f7"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-quinquagesima--main--secret--all--1"
+source_fingerprint = "sha256:8aef56e95afcb2a10c831941ce0fc2e2aea1373758abaa9e816af73bb2d9c910"
+locus = "Lasance and Walsh (rev. 1945), pp. 214-215: Quinquagesima Secret"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Secret (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-32-lasance-postcommunion"
+binding_index = 32
+binding_sha256 = "7c468b07b53776a615dc044d743eacef743ad1df0cff39bc078e665879f7f9f6"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-quinquagesima--main--postcommunion--all--1"
+source_fingerprint = "sha256:415e5d109cc547a483c0f1ccd6522ef0817ccfdd05327bb145b0fe6965c6d80f"
+locus = "Lasance and Walsh (rev. 1945), p. 215: Quinquagesima Postcommunion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Postcommunion (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-33-lasance-trinity-preface"
+binding_index = 33
+binding_sha256 = "f483e514fe1b89e7123375f063c753c6158a9a7faaca2dbc95ac5f802c049ae0"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-trinitate"
+source_fingerprint = "sha256:77a1ad4d1f2bc3794150553e6484910871cbf310165093197ebefc89daff1192"
+locus = "Lasance and Walsh (rev. 1945): Preface of the Most Holy Trinity"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Trinity Preface (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-34-lasance-1946-introit"
+binding_index = 34
+binding_sha256 = "fe5dc3d2912d5ca00a3488ac5394552630ddbeb12bc57527a71ae08b5c5ae9fb"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-quinquagesima--main--introit--1-publish"
+source_fingerprint = "sha256:f50affaa2fe36d91dedf5ee3c6233b00e57f7bce93ca275c398441e67f023fed"
+locus = "Lasance and Walsh (1946 printing), p. 211: Quinquagesima Introit"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Introit (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-35-lasance-1946-gradual"
+binding_index = 35
+binding_sha256 = "450f5fef2287238568d55a898f9a0e5aed83c63328c82ec93a10a35160bb6169"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-quinquagesima--main--gradual--1-publish"
+source_fingerprint = "sha256:eb0e3c53c5753783014fede896f55a658efad681ef6b0914a38116a28dd5bb78"
+locus = "Lasance and Walsh (1946 printing), p. 213: Quinquagesima Gradual"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Gradual (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-36-lasance-1946-tract"
+binding_index = 36
+binding_sha256 = "3aad19a1c630cf07cba11448ff1b4ba6801df0902be5f554fddb650b95173290"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-quinquagesima--main--tract--1-publish"
+source_fingerprint = "sha256:deefa384dd3ce139bc04f027dbf37f8ee2f4b5f5973644b4b2450b79a7c50b77"
+locus = "Lasance and Walsh (1946 printing), p. 213: Quinquagesima Tract"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Tract (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-37-lasance-1946-offertory"
+binding_index = 37
+binding_sha256 = "43938f4179d0f01a03984e45011304990c5ca8b5b4cdd393052f178f8e4a26b3"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-quinquagesima--main--offertory--1-publish"
+source_fingerprint = "sha256:c89edd3940aa513896aad7f91a400804f36a81c62ae6816c43c265c70b56ec9c"
+locus = "Lasance and Walsh (1946 printing), p. 214: Quinquagesima Offertory"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Offertory (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-38-lasance-1946-communion"
+binding_index = 38
+binding_sha256 = "d1ea84fbcc746e5a7d2f556345acfea2da44f808180bad8b5b6bb7124309500b"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-quinquagesima--main--communion--1-publish"
+source_fingerprint = "sha256:1cc25617f936d8745c163d53134f08bdae772fb4f1e8c69ae2905e03e630b62c"
+locus = "Lasance and Walsh (1946 printing), p. 215: Quinquagesima Communion"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study translation of the Communion (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-39-douay-psalms"
+binding_index = 39
+binding_sha256 = "3110684a911ec3c9307ed27918463db68f47295a2c25928e98333e4d676af3b0"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.30.2-4; Ps.76.15-16; Ps.77.29-30; Ps.99.1-3; Ps.118.12-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain English Bible study translation (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-40-douay-1cor"
+binding_index = 40
+binding_sha256 = "01b5469abf46c6b1cdbaff2cf45afd965e070e86fad7c3722cfa9aa2eb0ffd0e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-53-1-corinthians-ffc4f260"
+source_fingerprint = "sha256:86aa4aafa5cb1a66218d81b3f7735715d33eac0a1b62c9c471499728c0838a11"
+locus = "1Cor.13.1-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain English Bible study translation (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-41-douay-luke"
+binding_index = 41
+binding_sha256 = "8342325485b9234a638b2c27e1f545859f8159203818ac2e9ed5c98fbbd886c9"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.18.31-43"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Public-domain English Bible study translation (role=translation-control), not biblical commentary."
+
+[[sources]]
+id = "src-42-gregory-homilia-2-luke18"
+binding_index = 42
+binding_sha256 = "7a9c796f7af140a423af540a358627020018977c2dca06148636c3f63adace69"
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.complete-extracted-text-dc25dd69"
+source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
+locus = "2.1-8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.gregory-the-great.homiliae-in-evangelia.wikisource-web-2026-09-17.2.1-8-luke-18"]
+reason = "Preexisting admitted Catena passage for Gregory the Great Homilia II on Luke 18:31-43, directly inspected in full."
+
+[[sources]]
+id = "src-43-gregory-moralia-1cor13"
+binding_index = 43
+binding_sha256 = "98af6624f0ea80a7653739bc0a4bb9d61ed24b18fd8f9864fd40aeb3ac61f606"
+source_id = "artifact.gregory-the-great.moralia-in-iob.2026-10-12-library-of-fathers-lectionarycentral.complete-text-d9f9ed86"
+source_fingerprint = "sha256:b42fc825264b60a3c02967dbd2591ba13a39b3b206e178c6413996da51f596d0"
+locus = "8.2"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "1Cor", first_chapter = 13, first_verse = 4, last_chapter = 13, last_verse = 4 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Direct patristic exposition of 1 Cor. 13:4 inspected in Moralia in Job VIII.2; deferred pending checked passage extraction."
+
+[[sources]]
+id = "src-44-cyril-luke-payne-smith"
+binding_index = 44
+binding_sha256 = "ffbd998c06d88ccbd049b9f65120eed70ea9dbd85687bb453b00234e62a41598"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-12-sermons-124-134-text-09b6538f"
+source_fingerprint = "sha256:78981117170978399b051a544cbc6e681df91c4f4d319e51bcddbc916c4504a3"
+locus = "Sermon CXXV (Luke 18:31-34) and Sermon CXXVI (Luke 18:35-43), trans. Payne Smith"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 31, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Public-domain English Payne Smith witness of Cyril Sermons CXXV-CXXVI inspected directly; deferred pending checked passage extraction."
+
+[[sources]]
+id = "src-45-cyril-luke-pg72-greek"
+binding_index = 45
+binding_sha256 = "31a95a28d61f7b713e857bfaa451aec150af4336d2405df952c226451d0de4e1"
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.complete-normalized-a06d343b"
+source_fingerprint = "sha256:1a4baa359a59f21fc75cd8e5cb9c39f2737a1600d27bdc34c301498793c4fedd"
+locus = "Luke 18:31-34 and Luke 18:35-43 (PG 72 Greek fragments)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-18-31-34", "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-18-35-43"]
+reason = "Preexisting admitted Catena passages for Cyril of Alexandria PG 72 Greek on Luke 18:31-43, directly inspected."
+
+[[sources]]
+id = "src-46-bede-in-lucae-v"
+binding_index = 46
+binding_sha256 = "f5262ea99b8408041afb4e4895f866c23d349de8766038f665c640c1458784ec"
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+locus = "5"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 31, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Direct Latin patristic exposition of Bede In Lucae V inspected in PL 92 OCR; deferred pending facsimile collation and checked passage extraction."
+
+[[sources]]
+id = "src-47-ambrose-luke-csel32"
+binding_index = 47
+binding_sha256 = "e40f016e426206401a4218e9fda73cd67e6c6bf32b8a1c44e5e4a08084d6ab09"
+source_id = "artifact.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.complete-normalized-de3e03d6"
+source_fingerprint = "sha256:44093bdcd8fc616a73951302bfd44ab35f5f6669a8dfaab521be205a0e754884"
+locus = "8.80; 10.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.8-80"]
+reason = "Preexisting admitted Catena passage for Ambrose Expositio Lucae VIII.80 on Luke 18:35-43, directly inspected alongside X.1."
+
+[[sources]]
+id = "src-48-ambrose-ps118-csel62"
+binding_index = 48
+binding_sha256 = "2e9cddc720992a62356081b9a70459a4362e08ff3e1a350ad6894c8b10a8df81"
+source_id = "artifact.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.complete-normalized-1bd75301"
+source_fingerprint = "sha256:cc08b25a69db011a2cabc94a340b86b7551ed6db53df4fc5142721e4c5e71061"
+locus = "sermon-02-beth"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-csel62-latin.sermon-02-beth"]
+reason = "Preexisting admitted Catena passage for Ambrose Expositio Psalmi CXVIII Sermo II Beth on Ps. 118:9-16, directly inspected."
+
+[[sources]]
+id = "src-49-augustine-de-consensu-ii-65"
+binding_index = 49
+binding_sha256 = "47e297a403661e6d1ab393d5771b9316d7daaec03b8873cb30a4a4e0b4ff9c78"
+source_id = "artifact.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.complete-normalized-75a194a9"
+source_fingerprint = "sha256:7a4890beddc5a05b0956e097a2ef489773da770733e8ff3c4a09ff0a5c974706"
+locus = "Book II, ch. 65, secs. 125-126 (CSEL 43 Latin)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 35, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Direct patristic synoptic harmonization of Luke 18:35-43 inspected in De consensu Evangelistarum II.65; deferred pending checked passage extraction."
+
+[[sources]]
+id = "src-50-augustine-quaest-evang-ii-48"
+binding_index = 50
+binding_sha256 = "18ab80b34fefc29b9e862fd2090b79c26395d0303d6f58dc464af2fa66181c10"
+source_id = "artifact.augustine.quaestiones-euangeliorum.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-latin-text"
+source_fingerprint = "sha256:09a10c393684ed493bbf5201cc5e886d0b259ae88f5aa8ea6343618f43ce6a8b"
+locus = "Book II, Quaestio 48 (on Luke 18:35-43, PL 35 Latin)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 35, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Direct patristic exposition of Luke 18:35-43 inspected in Quaestiones Evangeliorum II.48; deferred pending checked passage extraction."
+
+[[sources]]
+id = "src-51-augustine-in-ep-ioannis"
+binding_index = 51
+binding_sha256 = "344e9bbda52aeb893a260cb41f578a59683e58378f5afc1fb0eb79a34b5acb8c"
+source_id = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.1888-browne-npnf.complete-126-sections-17c2d32d"
+source_fingerprint = "sha256:296d59a2dda4cba451ab550ff2ed7b0902edc52f811ad865865fbaf300804045"
+locus = "Homily VII (secs. 1-2) and Homily X (sec. 1), trans. Browne (NPNF I.7)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "1Cor", first_chapter = 13, first_verse = 1, last_chapter = 13, last_verse = 13 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Direct patristic exposition of 1 Cor. 13 and charity inspected in In Epistolam Ioannis Homilies VII and X; deferred pending checked passage extraction."
+
+[[sources]]
+id = "src-52-augustine-enarr-psalms-npnf8"
+binding_index = 52
+binding_sha256 = "6b468db7f65255bd2bb3a0d4fb240281bfe6d64a349d00d2da196ef4569d2adf"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "30.1-4; 76.15-17; 77.15-16; 99.3-7; 118.11-12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-30.2", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-30.3", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-30.4", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-76.15", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-76.16", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-77.15", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-99.10", "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-99.11", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118.11", "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-118.12"]
+reason = "Preexisting admitted Catena passages for Augustine Enarrationes in Psalmos across Pss. 30, 76, 77, 99, and 118, directly inspected in NPNF I.8."
+
+[[sources]]
+id = "src-53-hilary-ps118-csel22"
+binding_index = 53
+binding_sha256 = "71c12f29ec5a6538d0ec11c10f0590cf6370f97a8037de60314303cc9762425a"
+source_id = "artifact.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.complete-normalized-fd522d1d"
+source_fingerprint = "sha256:3dd64c98d7c9f580993d259f11dea0d2ef91d430b046d30b234a16b269856f03"
+locus = "118.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-118-02-beth"]
+reason = "Preexisting admitted Catena passage for Hilary of Poitiers on Ps. 118 Beth (vv. 9-16), directly inspected."
+
+[[sources]]
+id = "src-54-athanasius-psalms-pg27"
+binding_index = 54
+binding_sha256 = "5a8b39b43e08438f41aac17cae3743dc417b887b63bf8b5645a33111e75d8e03"
+source_id = "artifact.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.complete-normalized-48704193"
+source_fingerprint = "sha256:657da9a3a9e8344cc6e5b0bdb33f5475676f49b3e36bf529ed5437278b4e995c"
+locus = "Expositiones on Pss. 30, 76, 77, 99, 118 (PG 27 Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.30", "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.76", "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.77", "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.99", "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.118"]
+reason = "Preexisting admitted Catena passages for Athanasius Expositiones in Psalmos on Pss. 30, 76, 77, 99, and 118, directly inspected."
+
+[[sources]]
+id = "src-55-chrysostom-1cor-pg61-greek"
+binding_index = 55
+binding_sha256 = "9cc6d1a2823042d1648e540ded6d4c057af1b4a53269a7f1bb73a67ef8460599"
+source_id = "artifact.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.complete-normalized-b0125f64"
+source_fingerprint = "sha256:ce13ef0b24860ac00efad18dc47b8f0abfc60598c56b90087bc6cf9b290e2e41"
+locus = "Homilies XXXII, XXXIII, and XXXIV on 1 Cor. 13:1-13 (PG 61 Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-32", "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-33", "passage.john-chrysostom.homilies-on-first-corinthians.2026-sophia-scriptura-pg61-greek.homily-34"]
+reason = "Preexisting admitted Catena passages for Chrysostom Homilies XXXII-XXXIV PG 61 Greek on 1 Cor. 13:1-13, directly inspected."
+
+[[sources]]
+id = "src-56-chrysostom-1cor-npnf12"
+binding_index = 56
+binding_sha256 = "0878fa7117d17c4d90de0b2f0e46385f8c81bc718d02832c85b560ae95ed5ec6"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-12.ccel-web-2026-09-28.ccel-text-10a3454d"
+source_fingerprint = "sha256:c72d9f88324042269c8b3ece8011d4a9732317bb6ce9105acd5d3690f1794509"
+locus = "St. John Chrysostom, Homilies on First Corinthians XXXII, XXXIII, and XXXIV (NPNF I.12 English)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-32-section-6", "passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-32-sections-8-10", "passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-33-section-3", "passage.john-chrysostom.homilies-on-first-corinthians.ccel-web-2026-09-28.homily-34"]
+reason = "Preexisting admitted Catena passages for Chrysostom Homilies XXXII-XXXIV English (NPNF I.12) on 1 Cor. 13:1-13, directly inspected."
+
+[[sources]]
+id = "src-57-aquinas-catena-luke18"
+binding_index = 57
+binding_sha256 = "bb86884350503eae07808f4c6ea8bec549852ae7bcfc2971f37cff9325c8c79e"
+source_id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.text-fd4db8a0"
+source_fingerprint = "sha256:1308f6707520e79d51cd596043761392464dfe9c136720f097618c7b4d349ae1"
+locus = "Catena Aurea in Lucam, ch. 18, vv. 31-34 and 35-43 (Oxford English)"
+relationship = "direct-exegesis"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 31, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["verified-passage-state"]
+reason = "Direct patristic catena synthesis on Luke 18:31-43 inspected in Oxford English Catena Aurea; existing Catena passages remain in inspected state pending verification."
+
+[[sources]]
+id = "src-58-aquinas-st-ii-ii-q23-q24"
+binding_index = 58
+binding_sha256 = "a4f938a9962b1e8d91a69a1f32adf0102e3ff3c548138f142cb04a1d7c2fb08b"
+source_id = "artifact.thomas-aquinas.summa-theologiae.2006-english-dominicans-gutenberg-secunda-secundae.pg18755-body-13b14d17"
+source_fingerprint = "sha256:a85980f155106dc475c0a698619c509a12e9ec9f175ff42dd4f11734323234e9"
+locus = "II-II.23.1.corpus; II-II.23.6.corpus; II-II.23.7.corpus; II-II.23.8.corpus; II-II.24.1.corpus"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "1Cor", first_chapter = 13, first_verse = 1, last_chapter = 13, last_verse = 13 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Scholastic synthesis of 1 Cor. 13 charity theology inspected in Summa Theologiae II-II qq. 23-24; deferred pending checked passage extraction."
+
+[[sources]]
+id = "src-59-bellarmine-ps30-1874"
+binding_index = 59
+binding_sha256 = "92137f26c5667da3d586116f44323cfa7f0377b99a175c1174232fa384c8c9fa"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalm-30-44ed1acd"
+source_fingerprint = "sha256:be886df1d3fcf4f07590dfa2f439dd610fe2c9450df144d1993648cf1a2d0aa8"
+locus = "Explanatio in Psalmos (Paris: Vives, 1874), Vol. 1, Ps. 30, explanations 1-4 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-3", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-30-explanation-4"]
+reason = "Preexisting admitted Catena passages for Bellarmine 1874 Paris Vives Latin on Ps. 30:2-4, directly inspected."
+
+[[sources]]
+id = "src-60-bellarmine-ps76-77-99-118-1874"
+binding_index = 60
+binding_sha256 = "a21d73c530b55efd5815f0885aac94385f06213d9009c1868f8dd7ee1c09c21d"
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-psalms-76-77-99-118-cf4d215d"
+source_fingerprint = "sha256:5fc324e9c202d0169c4e38e31675bab49575b8a9086806b99e5b5ff47da13989"
+locus = "Explanatio in Psalmos (Paris: Vives, 1874), Vol. 2, Ps. 76 (exps. 13-14), Ps. 77 (exps. 21-41), Ps. 99 (exps. 1-4), Ps. 118 Beth (exps. 3-8) (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-76-explanation-13", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-76-explanation-14", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-77-explanation-21-33", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-77-explanation-34-41", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-99-explanation-1", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-99-explanation-2", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-99-explanation-4", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-118-explanation-beth-3-4", "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-118-explanation-beth-5-8"]
+reason = "Preexisting admitted Catena passages for Bellarmine 1874 Paris Vives Latin on Pss. 76, 77, 99, and 118, directly inspected."
+
+[[sources]]
+id = "src-61-schuster-sacramentary-vol2"
+binding_index = 61
+binding_sha256 = "e16508f4e302be75233e688523f666cb7fb9219ee670313142bd2b5bce7e8b79"
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1925-benziger-volume-2-english.isidore-machine-text-4f45cab9"
+source_fingerprint = "sha256:78ae492cc7d2542c62db179f3a6a41cc6e8cf66a5c7ccc7aa383fe65f77d157f"
+locus = "The Sacramentary, Vol. 2 (New York: Benziger, 1925), pp. 30-31 (Septuagesima season) and pp. 36-38 (Quinquagesima Sunday)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 31, last_chapter = 18, last_verse = 43 }, { token = "1Cor", first_chapter = 13, first_verse = 1, last_chapter = 13, last_verse = 13 }, { token = "Ps", first_chapter = 77, first_verse = 29, last_chapter = 77, last_verse = 30 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Liturgical commentary inspected in Schuster The Sacramentary Vol. 2 pp. 30-31 and 36-38; deferred pending facsimile collation and checked passage extraction."
+
+[[sources]]
+id = "src-62-durandus-rationale-vi-27"
+binding_index = 62
+binding_sha256 = "3141466c669f5d82ff1a1c6675535bd78dd23bfe2c8d196607bc884d6d5c5b7e"
+source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
+source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
+locus = "Rationale divinorum officiorum, Book VI, ch. 27 (De Dominica in Quinquagesima, 1612 Lyon Latin)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 99, first_verse = 2, last_chapter = 99, last_verse = 3 }, { token = "Ps", first_chapter = 77, first_verse = 29, last_chapter = 77, last_verse = 30 }, { token = "1Cor", first_chapter = 13, first_verse = 1, last_chapter = 13, last_verse = 13 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Medieval liturgical commentary inspected in Durandus Rationale VI.27 (1612 Lyon OCR); deferred pending facsimile collation and checked passage extraction."
+
+[[sources]]
+id = "src-63-rupert-de-divinis-officiis-iv-8"
+binding_index = 63
+binding_sha256 = "16f70cda4d5035eebffcb34f22c9d95d7e48cfc48996669aa41974ccc5a578ac"
+source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
+source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
+locus = "De divinis officiis, Book IV, ch. 8 (De Quinquagesima, Migne PL 170, cols. 95-96)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "1Cor", first_chapter = 13, first_verse = 1, last_chapter = 13, last_verse = 13 }, { token = "Luke", first_chapter = 18, first_verse = 31, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Medieval liturgical commentary inspected in Rupert of Deutz IV.8 (PL 170 OCR); deferred pending facsimile collation and checked passage extraction."
+
+[[sources]]
+id = "src-64-sicard-mitrale-vi-3"
+binding_index = 64
+binding_sha256 = "b9e0a435de4bcc853ca98b97a023d1861a36117c777686f1d3954b09394497e7"
+source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
+source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
+locus = "Mitrale, Book VI, ch. 3 (De Quinquagesima, Migne PL 213, cols. 257-260)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 31, last_chapter = 18, last_verse = 43 }, { token = "1Cor", first_chapter = 13, first_verse = 1, last_chapter = 13, last_verse = 13 }, { token = "Ps", first_chapter = 118, first_verse = 12, last_chapter = 118, last_verse = 13 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Medieval liturgical commentary inspected in Sicard Mitrale VI.3 (PL 213 OCR); deferred pending facsimile collation and checked passage extraction."
+
+[[sources]]
+id = "src-65-honorius-gemma-animae-iii-40"
+binding_index = 65
+binding_sha256 = "d359c8c4d15921df6aa0ea1db920485e627e89984e58b5e966f51beb213879b8"
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+locus = "III.40"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+scripture_extents = [{ token = "Ps", first_chapter = 30, first_verse = 2, last_chapter = 30, last_verse = 4 }, { token = "Ps", first_chapter = 99, first_verse = 2, last_chapter = 99, last_verse = 3 }]
+missing_criteria = ["facsimile-collation-of-raw-ocr", "checked-passage-extraction", "catena-edge-admission"]
+reason = "Medieval liturgical commentary inspected in Honorius Gemma animae III.40 (PL 172 OCR); deferred pending facsimile collation and checked passage extraction."
+
+[[sources]]
+id = "src-66-ambrosiaster-1cor13"
+binding_index = 66
+binding_sha256 = "fbaa92b1ce64742bd6afab57b4a3039c5de908570a7f70f6e8ff37a18a16e0ef"
+source_id = "artifact.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.complete-normalized-ea7431cd"
+source_fingerprint = "sha256:655a330c0a6cc4a740f7332a8b7ad8d47ddf015921b80c277af791d5891d822b"
+locus = "Commentarius in Epistolam ad Corinthios Primam, ch. 13, vv. 1-13 (PL 17 Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-13-v-01", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-13-v-02", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-13-v-03", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-13-v-04", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-13-v-07", "passage.ambrosiaster.commentarius-in-epistolam-ad-corinthios-primam.2026-sophia-scriptura-pl17-latin.ch-13-v-13"]
+reason = "Preexisting admitted Catena passages for Ambrosiaster on 1 Cor. 13:1-13, directly inspected."
+
+[[sources]]
+id = "src-67-theodoret-1cor13"
+binding_index = 67
+binding_sha256 = "a8ec69d5a05c972d4efda3af494edd2cca4de359236746f1b60102b8de38e189"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.complete-normalized-2eb3b14e"
+source_fingerprint = "sha256:372cdbbe4a82c7ac77b2979fb283f729cd404df42d67ed18b9c7f74d4de66207"
+locus = "13.1; 13.3; 13.4; 13.6; 13.8; 13.11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.chapter-13-verse-1", "passage.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.chapter-13-verse-3", "passage.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.chapter-13-verse-4", "passage.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.chapter-13-verse-6", "passage.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.chapter-13-verse-8", "passage.theodoret-of-cyrus.interpretatio-epistolae-primae-ad-corinthios.2026-sophia-scriptura-pg82-greek.chapter-13-verse-11"]
+reason = "Preexisting admitted Catena passages for Theodoret of Cyrus on 1 Cor. 13:1-13, directly inspected."
+
+[[sources]]
+id = "src-68-theodoret-ps99"
+binding_index = 68
+binding_sha256 = "6fd643bf1582219e2123e15bcfe9c5d97dd6ed157ddee9242ee4d7dc918eab18"
+source_id = "artifact.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.complete-normalized-41352a32"
+source_fingerprint = "sha256:92b485f295f1c1f4a2606408d2d2e6cdc73ddc95744b374a6f04d5c75694c3cc"
+locus = "Interpretatio in Psalmos, Ps. 99 (PG 80 Greek)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-99"]
+reason = "Preexisting admitted Catena passage for Theodoret of Cyrus on Ps. 99, directly inspected."
+
+[[sources]]
+id = "src-69-lapide-1cor13"
+binding_index = 69
+binding_sha256 = "0eeb2cf292d8746a83d85c02ff1137501020b39d739cd9c6ee3a18e5120ef1a6"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.complete-reading-text-1183bd8a"
+source_fingerprint = "sha256:5a9040597c4e0acde80e4879d128e46580f0c894de71a1a070ca4d668f68594f"
+locus = "Commentarius in Primam Epistolam ad Corinthios, ch. 13, vv. 1, 4, 12, 13 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-13-verse-1", "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-13-verse-4", "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-13-verse-12", "passage.cornelius-a-lapide.commentarius-in-primam-epistolam-ad-corinthios.lapide-org-latin.chapter-13-verse-13"]
+reason = "Preexisting admitted Catena passages for Cornelius a Lapide on 1 Cor. 13:1, 4, 12, 13, directly inspected."
+
+[[sources]]
+id = "src-70-lapide-luke18"
+binding_index = 70
+binding_sha256 = "2d8ce2884e56b3469865dafdecb139e0b4ff77afcb14c18fdbcbb0502a199828"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+locus = "Commentarius in Evangelium secundum Lucam, ch. 18, v. 35 (Latin)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-18-verse-35"]
+reason = "Preexisting admitted Catena passage for Cornelius a Lapide on Luke 18:35, directly inspected."
+
+[[sources]]
+id = "src-71-lapide-matt20"
+binding_index = 71
+binding_sha256 = "3e48a5e80498261cc72ad70e8cfcc616256ead9aefdab4a97560eaa199e6bfea"
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.complete-reading-text-3abb846f"
+source_fingerprint = "sha256:e4385e2e850f6514368f6b5736e2b74b22b5537f83dc0f5f48bc795a5502cc0f"
+locus = "Commentarius in Evangelium secundum Matthaeum, ch. 20, v. 29 (Latin)"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+scripture_extents = [{ token = "Luke", first_chapter = 18, first_verse = 35, last_chapter = 18, last_verse = 43 }]
+missing_criteria = ["checked-passage-extraction", "catena-edge-admission"]
+reason = "Parallel synoptic commentary on Matt. 20:29 illuminating Luke 18:35-43 inspected directly; deferred pending checked passage extraction for Luke 18:35-43."

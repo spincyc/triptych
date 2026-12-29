@@ -1,0 +1,21 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/1962/propers/temporal/18-septuagesima"
+
+eligibility = "eligible"
+blocking_constructs = []
+contents = true
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Septuagesima Sunday (1962) post-cold-review remediation verification"
+inspection = "Official tools/web-edition build executed under pinned workspace venv (Markdown 3.11.4, deflate 0.9.0; exit 0) after blind cold-review remediation (B2-B6, A1-A6) and audited against TeX sources and locally compiled 39-page PDF verified by check-proper-components --edition research --phase artifacts --aux (0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 71 targets and all 6 internal fragment links (#sec:date-location) resolved. Zero raw TeX macros, zero TRIPTYCHSPANCELL or ::: leaks, zero empty table headers. 24816 Markdown words / 25529 rendered HTML words (24792 pdftotext words). Canonical tools/web-edition Markdown SHA-256 7d72ea49d0928ae7a5b9147f69ae3eace9315c4932a22a86ea60211a86d29c75."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Septuagesima Sunday (1962) post-cold-review remediation verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited after blind cold-review remediation (B1 empirical test, B2-B6, A1-A6) against TeX sources and locally compiled 10-page PDF (0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 orphan headings, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). Upstream shared-template boundary (B1, matching pc-s06/pc-s10 precedent): leaf-local preamble tests with \\setlength{\\extrarowheight}{-1.5pt} and -1.8pt were empirically built and visually inspected; both still overflowed physical Page 2 onto Page 3 by 9-10 lines (Epistle row plus legends) because the auto-generated 23-row orientation-v4 table renders 64 lines in chronologysharedtable (scripts/_proper_chronology.py:2032 switches to compact chronologypassagetable only at > 24 rows), so preamble was reverted cleanly and synthesis.pdf remains a balanced 10 pages with zero colophon spill. All 17 targets resolved; 0 broken links. Zero raw TeX macros (including Needspace), zero TRIPTYCHSPANCELL or ::: leaks, zero empty table headers. 5725 Markdown words / 5868 rendered HTML words (5567 pdftotext words). Canonical tools/web-edition Markdown SHA-256 e7a6b785e480ae3191ceee7396fda5e0cf8bc8c19b50650a2a06eb0e858ddd21."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Septuagesima Sunday (1962) post-cold-review remediation verification"
+inspection = "Official tools/web-edition converter (convert_markdown / edition_selection under pinned workspace venv Markdown 3.11.4, deflate 0.9.0) audited after blind cold-review remediation (B2, A5) against TeX sources and locally compiled 4-page PDF verified by check-proper-components --edition homily --phase artifacts --aux (2 balanced two-column spoken pages + 2 apparatus pages; 0 overfull hboxes, 0 overfull vboxes, 0 undefined references, 0 colophon-only spill pages; offline environment without headless Chromium viewport capture). All 3 targets resolved; 0 broken links. Zero raw TeX macros, zero TRIPTYCHSPANCELL or ::: leaks, zero empty table headers. 2761 Markdown words / 2805 rendered HTML words (2749 pdftotext words; 1534 spoken homily words). Canonical tools/web-edition Markdown SHA-256 dcd37d7b1ae7961ed380a9cbafa407df71f3d5223fb2780a312b68c296b047e5."

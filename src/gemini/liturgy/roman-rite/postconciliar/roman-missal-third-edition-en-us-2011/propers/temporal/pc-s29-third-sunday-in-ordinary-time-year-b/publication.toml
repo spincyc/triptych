@@ -1,0 +1,65 @@
+evidence_inputs = [
+  "guidance/liturgy/postconciliar-propers-registry.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/README.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/occurrences-2027.md",
+  "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/ordinary-time/weeks/03/propers/verified.md",
+]
+
+[document]
+type = "proper-study-v1"
+running-head = "Third Sunday in Ordinary Time (Year B)"
+
+[document.main]
+pdftitle = "Third Sunday in Ordinary Time (Year B): Expansive Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Third Sunday in Ordinary Time (Year B)"
+title = "Third Sunday in Ordinary Time"
+subtitle = "Expansive Liturgical and Exegetical Study (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~68"
+occasion-line = "Sunday, January 24, 2027 --- Liturgical Year 2027 (Year B / Weekday I) --- Sunday of the Word of God"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "proper-treatment" },
+  { component = "lane-overthrow-of-sin" },
+  { component = "lane-shortened-time-nets" },
+  { component = "lane-universal-light" },
+  { component = "comparison" },
+]
+apparatus = [
+  { component = "liturgical-resolution" },
+  { component = "scope-qualifications" },
+  { component = "references" },
+]
+
+[document.synthesis]
+pdftitle = "Third Sunday in Ordinary Time (Year B): Concise Study"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Third Sunday in Ordinary Time (Year B) — Concise Study"
+title = "Third Sunday in Ordinary Time"
+subtitle = "Concise Liturgical and Exegetical Study (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~68"
+occasion-line = "Sunday, January 24, 2027 --- Liturgical Year 2027 (Year B / Weekday I) --- Sunday of the Word of God"
+opening = [
+  { component = "concise-inventory" },
+  { component = "concise-overview" },
+]
+body = [
+  { component = "concise-themes" },
+  "\\clearpage",
+  { component = "concise-commentary" },
+  { component = "concise-apparatus" },
+]
+
+[document.homily]
+pdftitle = "Third Sunday in Ordinary Time (Year B): Homily"
+pdfsubject = "Postconciliar Roman Rite (U.S. English, 2011) Third Sunday in Ordinary Time (Year B) — Homily"
+title = "Third Sunday in Ordinary Time"
+subtitle = "Homily (Year B)"
+source-line = "Roman Missal, Third Edition (2008 Latin / 2011 U.S. English) --- U.S. Lectionary No.~68"
+occasion-line = "Sunday, January 24, 2027 --- Liturgical Year 2027 (Year B / Weekday I) --- Sunday of the Word of God"
+homily = [
+  { component = "homily-spoken" },
+]
+apparatus = [
+  { component = "homily-note" },
+]

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "web-edition"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b"
+
+eligibility = "eligible"
+blocking_constructs = []
+reviewed = "2026-12-29"
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers independent authoring verification"
+inspection = "Canonical tools/web-edition conversion using pinned Python Markdown 3.11.4 (exit 0) audited against remediated TeX sources and compiled 40-page PDF (0 undefined references, 0 overfulls; 19,562 plain body words, 21,167 incl. references, 22,949 pdftotext words; final 2 pages res-39..res-40 visually inspected with substantive bibliography + colophon and zero rights-only spill). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero <math> blocks, zero raw TeX macros, zero empty table headers, 0/0 fragment links unresolved. 22,702 rendered Markdown words; SHA-256 8547ce7fabcc3cdb3c09b29c3e43ca5a86e858de0e2ff085bea34b1dc62479e3."
+
+[companions.synthesis]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers independent authoring verification"
+inspection = "Canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against remediated TeX sources and compiled 12-page PDF (0 undefined references, 0 overfulls; full visual inspection of all 12 rendered PNG pages syn-01..syn-12: p. 1 inventory+overview+all 4 senses locked cleanly, pp. 2-3 deterministic 28-row/12-group generated chronologypassagetable [open upstream print-export boundary outside leaf ownership], pp. 4-5 exact 2-page themes, pp. 6-10 interleaved commentary, p. 12 substantive references + colophon with zero rights-only spill; 5,209 plain body words, 6,444 incl. apparatus/refs, 6,799 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero <math> blocks (all 7 MathML asterisks replaced with clean <sup>), clean em-dash pdfsubject, zero raw TeX macros, zero empty table headers, 1/1 footnote resolved. 6,948 rendered Markdown words; SHA-256 58636eda067d54b191005128599417796c5bbfd43cc5acfca6239667ee27d69b."
+
+[companions.homily]
+inspected = "2026-12-29"
+inspected_by = "Gemini, Antigravity Ordinary Time Propers independent authoring verification"
+inspection = "Canonical tools/web-edition converter (we.convert_markdown with we.edition_selection) using pinned Python Markdown 3.11.4 audited against remediated TeX sources and compiled 4-page PDF (1,494 spoken words across 13 paragraphs seated cleanly on pp. 1-2 with zero orphan spill, Note on Sources and Delivery on p. 3, References + colophon on p. 4, verified across all 4 rendered PNG pages hom-1..hom-4; 0 undefined references, 0 overfulls; 2,652 plain words incl. note/refs, 2,678 pdftotext words). Zero TRIPTYCHSPANCELL markers, zero raw fenced-div markers, zero <math> blocks, clean em-dash pdfsubject, zero raw TeX macros, zero empty table headers, 0/0 fragment links unresolved. 2,677 rendered Markdown words; SHA-256 e2ac24c621c3bc5ef0ff86320d5d5dc30b4fb353f9a93792cef79381bdbc44e7."
