@@ -838,14 +838,21 @@ class PublisherTest(unittest.TestCase):
     def test_planned_tokens_become_tags_in_text_only(self):
         marked = self.tool.mark_planned_tags(
             '<p>Previsto · <a href="x" title="Previsto">a</a> <code>Previsto</code> Previstos</p>'
-            '<table><tbody><tr><td data-label="Claude" class="catalogue-absent">Previsto</td>'
+            '<table><tbody><tr><td data-label="Claude" class="catalogue-absent">'
+            '<span class="planned-tag">Previsto</span></td>'
             '<td data-label="Gemini">Previsto · <a href="../../web/gemini/x.html">en inglés</a></td></tr></tbody></table>',
             "es-US",
         )
-        self.assertEqual(marked.count('class="planned-tag"'), 2)
-        self.assertIn('<td data-label="Claude" class="catalogue-absent">Previsto</td>', marked)
+        self.assertEqual(marked.count('class="planned-tag"'), 3)
+        self.assertEqual(marked.count('class="planned-tag__note"'), 2)
+        self.assertIn(
+            '<td data-label="Claude" class="catalogue-absent"><span class="planned-tag">Previsto</span></td>',
+            marked,
+        )
         self.assertIn('title="Previsto"', marked)
         self.assertIn("<code>Previsto</code>", marked)
+        # Re-running mark_planned_tags is idempotent (no double-wrapped pills).
+        self.assertEqual(self.tool.mark_planned_tags(marked, "es-US"), marked)
 
     def test_cross_language_links_get_hreflang(self):
         marked = self.tool.mark_cross_language_links(

@@ -152,6 +152,89 @@ class SiteChromeParityTest(unittest.TestCase):
             else:
                 self.assertNotIn('class="planned-tag"', inner, href)
 
+    def test_planned_tags_are_consistent_across_english_spanish_catalogs_calendars_and_scripts(self) -> None:
+        # 1. Both EN and ES catalogue tables wrap every Planned/Previsto absent cell
+        #    in `.planned-tag` (without cross-language note), while cross-language
+        #    links in ES carry `.planned-tag` WITH `.planned-tag__note` and uniform
+        #    `.catalogue-sep` middle dots.
+        import markdown
+        for rel, tag in (
+            ("library/novus-ordo-liturgy.md", "en-US"),
+            ("es/library/novus-ordo-liturgy.md", "es-US"),
+            ("library/traditional-latin-mass.md", "en-US"),
+            ("es/library/traditional-latin-mass.md", "es-US"),
+            ("es/library/faith.md", "es-US"),
+            ("es/README.md", "es-US"),
+        ):
+            with self.subTest(page=rel):
+                md_text = (ROOT / rel).read_text(encoding="utf-8")
+                rendered = markdown.markdown(
+                    md_text, extensions=self.tool.MARKDOWN_EXTENSIONS, output_format="html5"
+                )
+                marked = self.tool.mark_catalogue_tables(rendered, tag, rel)
+                if tag != "en-US":
+                    marked = self.tool.mark_planned_tags(marked, tag)
+                token = self.tool.site_strings(tag)["planned"]
+                tds = re.findall(r"<td\b[^>]*>.*?</td>", marked, re.DOTALL)
+                for td in tds:
+                    stripped = re.sub(
+                        r'<span class="planned-tag">.*?</span>(?:</span>)?',
+                        "",
+                        td,
+                        flags=re.DOTALL,
+                    )
+                    self.assertIsNone(
+                        re.search(r"(?<![\w-])" + re.escape(token) + r"(?![\w-])", stripped),
+                        f"bare {token!r} left outside .planned-tag in {rel}: {td}",
+                    )
+                    if "catalogue-absent" in td:
+                        self.assertNotIn("planned-tag__note", td)
+                if rel == "es/library/faith.md":
+                    self.assertIn('</span><span class="catalogue-sep"> · </span><a', marked)
+
+        # 2. 1962 Spanish catalog does not repeat Previsto on sibling links in one cell/line.
+        tlm_es = (ROOT / "es/library/traditional-latin-mass.md").read_text(encoding="utf-8")
+        self.assertNotIn("· Previsto · [Manual del instructor]", tlm_es)
+        self.assertNotIn("· Previsto · [Tarjetas de indicaciones]", tlm_es)
+        self.assertNotIn("· Previsto · [El juicio]", tlm_es)
+
+        # 3. Spanish calendar hubs use the uniform `Previsto · <a ...>` legal link pattern.
+        years = range(2026, 2037)
+        cal_payloads = {
+            prof.route(year): {"events": 100, "bytes": b"ics"}
+            for prof in self.tool._calendar_ics.profiles_for("es-US")
+            for year in years
+        }
+        plan_payloads = {
+            feed.route(year): {"events": 100, "bytes": b"ics"}
+            for feed in self.tool._reading_plan_ics.feeds_by_id("es-US").values()
+            for year in years
+        }
+        with mock.patch.object(self.tool, "native_print_pages", return_value={"readers": {}}):
+            cal_html = self.tool.render_calendar_ics_page(False, {}, cal_payloads, "es-US")
+            plan_html = self.tool.render_reading_plan_ics_page(False, {}, plan_payloads, "es-US")
+        for name, page in (("liturgy-ics", cal_html), ("scripture-ics", plan_html)):
+            with self.subTest(page=name):
+                self.assertIn(
+                    f'{self.tool.planned_tag("es-US")} · <a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> (CC BY 4.0).',
+                    page,
+                )
+                self.assertIn(
+                    f'{self.tool.planned_tag("es-US")} · <a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a>. Ambos documentos están en inglés.',
+                    page,
+                )
+                self.assertNotIn("(CC BY 4.0; <span", page)
+
+        # 4. propers-table.js renders cycle-filter fallback cells with `.planned-tag`.
+        propers_js = (ROOT / "release/public-alpha/assets/propers-table.js").read_text(encoding="utf-8")
+        self.assertIn('plannedTag.className = "planned-tag";', propers_js)
+        self.assertNotIn('absentText.className = "catalogue-absent-text";', propers_js)
+
+        # 5. Spanish Scripture track renders `.planned-tag` on Catena Omnia cross-links.
+        track_js = (ROOT / "src/web/browser/scripture/track.js").read_text(encoding="utf-8")
+        self.assertIn("T.el('span', 'planned-tag', 'Previsto')", track_js)
+        self.assertNotIn("Catena Omnia (en inglés)", track_js)
+
     @unittest.skipIf(NODE is None, "node is required to evaluate browser-core.js")
     def test_language_name_respects_page_language_and_corpus_codes(self) -> None:
         script = r"""

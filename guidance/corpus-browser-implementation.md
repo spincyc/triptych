@@ -2463,9 +2463,11 @@ English pages differ only by the switch.
 **Page language.** A chrome page's language is its path prefix's; a reader's
 or print page's is its publication's. `wrap_in_layout` sets `<html lang>`,
 the chrome strings, and navigation to that language's chrome pages. On a
-mirror, every whole-word planned token (`Previsto`) in the text is rendered as
-the planned tag, and every local link to another language's page gets
-`hreflang`.
+mirror, every whole-word cross-language planned token (`Previsto`) in the text
+is rendered as the planned pill with its cross-language screen-reader note,
+every absent-edition `Planned` / `Previsto` catalogue cell in both English and
+Spanish renders the same `.planned-tag` pill without that cross-language note,
+and every local link to another language's page gets `hreflang`.
 
 **The switch.** It is the last item of the primary navigation: a
 `<details class="language-switch">` that opens without script and by
@@ -2485,14 +2487,22 @@ on `liturgy/day.html` and `liturgy/index.html`). There is no Spanish 404:
 GitHub Pages serves only the root `404.html`, whose switch entry for Spanish is
 planned and opens `es/index.html`.
 
-**The planned tag.** One pill, `.planned-tag`, with a note for assistive
-technology and copied text, «Previsto (aún no disponible en español)». It is
-written `Previsto ·` before a link to an English-only page or edition in the
-mirror's Markdown, and `Previsto` alone in an empty catalog cell. A link to
-an English edition reads `[en inglés]` when the English label was only a
-format or treatment (PDF, Read, Full Study Guide), and keeps its translated
-name otherwise. Repository-only records (`AGENTS.md`, `guidance/`, `src/`) are
-plain text on the English site and get no tag.
+**The planned tag.** One pill, `.planned-tag`, used uniformly everywhere
+`Planned` (English) or `Previsto` (Spanish) appears as a status tag: in the
+language switch, beside links to another language's page or edition (carrying
+the hidden `.planned-tag__note`, «Previsto (aún no disponible en español)» or
+«Planned (not yet available in English)», for assistive technology and copied
+text), and in absent-edition catalogue cells and cycle-filter fallbacks
+(omitting the cross-language note because no edition exists in any language
+yet). It is written `Previsto ·` before a link (or a single-work group of
+sibling links) to an English-only page or edition in prose and catalogue
+tables, `(Previsto · menús en inglés)` after the partially Spanish `Misal de
+hoy` link, and inside compact navigation links (the language switch, Scripture
+browser footer nav, and Liturgy Details links). A link to an English edition
+reads `[en inglés]` when the English label was only a format or treatment
+(PDF, Read, Full Study Guide), and keeps its translated name otherwise.
+Repository-only records (`AGENTS.md`, `guidance/`, `src/`) are plain text on
+the English site and get no tag.
 
 **Why tracked Markdown and a parity check.** The mirrors are ordinary tracked
 Markdown that the existing pipeline renders: `filter_catalog`, `rewrite_links`,

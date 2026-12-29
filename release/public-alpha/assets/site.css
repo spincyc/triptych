@@ -606,8 +606,9 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 .site-header .language-switch__list a[aria-current] { color: var(--rubric-dark); font-weight: 600; }
 .site-header .language-switch__list a:hover { background: var(--panel); text-decoration: underline; }
 
-/* The planned tag: content this language does not have yet. One small pill
-   everywhere; its note is for assistive technology and for copied text. */
+/* The planned tag: one small pill wherever a Planned / Previsto status
+   appears (both absent editions and cross-language fallbacks); when linking
+   another language, its hidden note is for assistive technology and copied text. */
 .planned-tag {
   display: inline-block;
   padding: 0 0.45em;
@@ -1314,8 +1315,8 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   letter-spacing: 0.03em;
   white-space: nowrap;
 }
-/* Planned or absent editions are a status, set apart from the links in words
-   and in tone, never by colour alone. */
+/* Absent editions are a status, set apart from the links in words and tone;
+   `Planned` / `Previsto` inside them carries the shared `.planned-tag` pill. */
 .catalogue-table .catalogue-absent { color: var(--muted); font-size: 0.88rem; font-style: italic; }
 
 /* ---- Condensed propers tables across both rites + postconciliar cycle bar ---- */
@@ -2095,6 +2096,10 @@ a.footnote-backref { text-decoration: none; }
     font-weight: 600;
     font-style: normal;
     letter-spacing: 0.02em;
+  }
+  .catalogue-table-handbooks tbody tr > td[data-label] > .planned-tag,
+  .catalogue-propers tbody tr > td[data-label] > .planned-tag {
+    justify-self: start;
   }
   .catalogue-propers tbody tr > td[data-label] > * { grid-column: 2; }
   .catalogue-propers tbody tr > td[data-label] a { padding-block: 0.18rem; }

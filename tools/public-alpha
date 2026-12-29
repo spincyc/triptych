@@ -640,28 +640,37 @@ def publication_catalog(key: tuple[str, str], publication: dict) -> object:
     return _site_chrome.catalog_page(key[1], catalog)
 
 
-def planned_tag(tag: str) -> str:
-    """The one planned tag: content language `tag` has no edition of yet."""
+def planned_tag(tag: str, *, cross_language: bool = True) -> str:
+    """The one planned pill, with a hidden cross-language note when linking another language."""
     strings = site_strings(tag)
-    return ('<span class="planned-tag">' + html.escape(strings["planned"], quote=False)
-            + '<span class="planned-tag__note">' + html.escape(strings["planned_note"], quote=False)
-            + "</span></span>")
+    note = (
+        '<span class="planned-tag__note">'
+        + html.escape(strings["planned_note"], quote=False)
+        + "</span>"
+        if cross_language
+        else ""
+    )
+    return '<span class="planned-tag">' + html.escape(strings["planned"], quote=False) + note + "</span>"
 
 
 def mark_planned_tags(content: str, tag: str) -> str:
-    """Render each planned token in a chrome page's text as the planned tag.
+    """Render each cross-language planned token in a chrome page's text as the planned pill.
 
-    Empty `<td class="catalogue-absent">` cells carry an absent-edition status
-    for a work that has no edition in any language and stay muted italic text
-    rather than cross-language planned pills.
+    `<td class="catalogue-absent">` cells carry an absent-edition status (already
+    wrapped in `.planned-tag` without the cross-language note by
+    `mark_catalogue_tables`) and existing `.planned-tag` spans stay untouched so
+    the pass is idempotent and never adds a misleading cross-language note.
     """
     token = site_strings(tag)["planned"]
     pattern = re.compile(r"(?<![\w-])" + re.escape(token) + r"(?![\w-])")
     replacement = planned_tag(tag)
-    # Text between tags only: never an attribute, a code span, a block, or an
-    # absent catalogue cell.
+    # Text between tags only: never an attribute, a code span, a pre block, an
+    # absent catalogue cell, or an already-rendered planned pill.
     parts = re.split(
-        r'(<pre\b.*?</pre>|<code\b.*?</code>|<td\b[^>]*\bclass="[^"]*\bcatalogue-absent\b[^"]*"[^>]*>.*?</td>|<[^>]+>)',
+        r'(<pre\b.*?</pre>|<code\b.*?</code>'
+        r'|<td\b[^>]*\bclass="[^"]*\bcatalogue-absent\b[^"]*"[^>]*>.*?</td>'
+        r'|<span\b[^>]*\bclass="[^"]*\bplanned-tag\b[^"]*"[^>]*>(?:<span\b[^>]*>.*?</span>|[^<])*</span>'
+        r'|<[^>]+>)',
         content,
         flags=re.DOTALL,
     )
@@ -7337,7 +7346,7 @@ def _enhance_propers_table(
                 if absent_check:
                     if "class=" not in c_attrs:
                         c_attrs += ' class="catalogue-absent"'
-                    new_cells.append((c_attrs, absent_check.group(2)))
+                    new_cells.append((c_attrs, _format_absent_cell(absent_check.group(2), tag)))
                 else:
                     all_providers_absent = False
                     structured, cell_cycles = _parse_propers_provider_cell(c_inner, strings)
@@ -7576,6 +7585,25 @@ def catalogue_cell_patterns(tag: str | None = None) -> tuple[re.Pattern[str], re
             re.compile(r"(<td>|<br\s*/?>\s*)(" + re.escape(strings["cycle_label"]) + r" [ABC]):\s*"))
 
 
+def _format_absent_cell(text: str, tag: str | None = None) -> str:
+    """Render the planned status word in an absent catalogue cell as `.planned-tag`.
+
+    Absent-in-all-languages cells omit the cross-language screen-reader note,
+    while sharing the exact `.planned-tag` pill across English and Spanish.
+    Multi-word phrases (such as `Planned with Easter Sunday`) wrap in one
+    inline span so narrow-screen CSS Grid cells keep pill and qualifier together.
+    """
+    resolved = tag or default_language_tag()
+    token = site_strings(resolved)["planned"]
+    pattern = re.compile(r"(?<![\w-])" + re.escape(token) + r"(?![\w-])")
+    if not pattern.search(text):
+        return text
+    formatted = pattern.sub(planned_tag(resolved, cross_language=False), text)
+    if text.strip() != token:
+        return f'<span class="catalogue-absent-text">{formatted}</span>'
+    return formatted
+
+
 def label_catalogue_cells(body: str, tag: str | None = None) -> str:
     """Mark absent editions, inline cycle labels, and link separators.
 
@@ -7584,14 +7612,23 @@ def label_catalogue_cells(body: str, tag: str | None = None) -> str:
     Inline `Year A:` / `Year B:` / `Year C:` prefixes keep one row per week in
     the postconciliar Sunday calendar while distinguishing each Lectionary cycle.
     """
+    resolved_tag = tag or default_language_tag()
     absent_cell, cycle_label = ((CATALOGUE_ABSENT_CELL_RE, CATALOGUE_CYCLE_LABEL_RE)
-                                if (tag or default_language_tag()) == default_language_tag()
-                                else catalogue_cell_patterns(tag))
+                                if resolved_tag == default_language_tag()
+                                else catalogue_cell_patterns(resolved_tag))
     body = absent_cell.sub(
-        lambda found: f'<td{found.group(1)} class="catalogue-absent">{found.group(2)}</td>'
-        if "class=" not in found.group(1) else found.group(0), body)
+        lambda found: (
+            f'<td{found.group(1)} class="catalogue-absent">{_format_absent_cell(found.group(2), resolved_tag)}</td>'
+            if "class=" not in found.group(1) else found.group(0)
+        ), body)
     body = cycle_label.sub(
         r'\1<span class="catalogue-cycle">\2</span> ', body)
+    planned_token = site_strings(resolved_tag)["planned"]
+    body = re.sub(
+        r"(?<![\w-])(" + re.escape(planned_token) + r")\s*·\s*(<(?:strong|a)\b)",
+        r'\1<span class="catalogue-sep"> · </span>\2',
+        body,
+    )
     return re.sub(r"</a>\s*·\s*<a\b",
                   '</a><span class="catalogue-sep"> · </span><a', body)
 
@@ -8985,13 +9022,13 @@ def render_calendar_ics_page(
         "propias de su diócesis, comunidad religiosa o parroquia y otros traslados, consulten el "
         "<em>Ordo</em> anual correspondiente.</p>",
         '<p>Las notas biográficas de Triptych se ofrecen bajo la '
-        '<a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> '
-        f'(CC BY 4.0; {planned_tag("es-US")}). Para la meditación diaria se citan pasajes de obras de '
+        f'{planned_tag("es-US")} · <a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> '
+        '(CC BY 4.0). Para la meditación diaria se citan pasajes de obras de '
         "dominio público. Proceden de <em>La ciudad de Dios</em>, de san Agustín de Hipona, del "
         "<em>Libro de la vida</em>, de santa Teresa de Jesús, y de <em>De los nombres de Cristo</em>, "
         "de fray Luis de León. Cada pasaje lleva su referencia; consulten también el "
-        '<a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a> '
-        f'({planned_tag("es-US")}; ambos documentos están en inglés).</p></details>',
+        f'{planned_tag("es-US")} · <a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a>. '
+        'Ambos documentos están en inglés.</p></details>',
     ] if es else [
         '<details class="ics-notes"><summary>How to subscribe, scope, and rights</summary>',
         "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
@@ -9149,10 +9186,10 @@ def render_reading_plan_ics_page(
             f"<p>{_reading_plan_ics.TORRES_AMAT_RIGHTS_LINE} El lector ofrece ocho ediciones de la Biblia "
             "y enlaces a los comentarios de Catena Omnia.</p>"
             '<p>El orden de las lecturas, los títulos y las notas se ofrecen bajo la '
-            '<a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> '
-            f'(CC BY 4.0; {planned_tag("es-US")}). Consulten también el '
-            '<a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a> '
-            f'({planned_tag("es-US")}). Ambos documentos están en inglés.</p>',
+            f'{planned_tag("es-US")} · <a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> '
+            '(CC BY 4.0). Consulten también el '
+            f'{planned_tag("es-US")} · <a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a>. '
+            'Ambos documentos están en inglés.</p>',
         ),
         "</details>",
     ])

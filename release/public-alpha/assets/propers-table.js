@@ -277,10 +277,10 @@
             fallback.className = "catalogue-cycle-fallback";
             fallback.textContent = "";
 
-            const absentText = document.createElement("span");
-            absentText.className = "catalogue-absent-text";
-            absentText.textContent = plannedWord;
-            fallback.append(absentText);
+            const plannedTag = document.createElement("span");
+            plannedTag.className = "planned-tag";
+            plannedTag.textContent = plannedWord;
+            fallback.append(plannedTag);
 
             if (otherCycles.length) {
               const sep = document.createElement("span");

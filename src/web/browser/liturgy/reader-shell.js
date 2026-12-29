@@ -46,8 +46,16 @@
       SITE_LINKS.forEach(([en, sp, path, m]) => {
         const li = mk('li'), a = mk('a');
         a.setAttribute('href', ((m === 1 ? es : m === 2 && !es) ? '../es/' : '../') + path);
-        a.textContent = es ? sp : en;
+        const planned = (m === 2 && !es) || (es && !m);
+        a.textContent = (es ? sp : en) + (planned ? ' ' : '');
         if (m === 2 || (es && !m)) a.setAttribute('hreflang', es ? 'en-US' : 'es-US');
+        if (planned) {
+          const pill = mk('span', 'planned-tag'), note = mk('span', 'planned-tag__note');
+          pill.textContent = 'Previsto';
+          note.textContent = ' (aún no disponible en español)';
+          pill.appendChild(note);
+          a.appendChild(pill);
+        }
         li.appendChild(a); ul.appendChild(li);
       });
       p.textContent = es

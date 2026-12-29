@@ -906,10 +906,20 @@
     if (!chapters.length) return null;
 
     const box = T.el('section', 'catena-links');
-    const title = es ? 'Comentarios patrísticos en Catena Omnia (en inglés)' : 'Patristic commentary in Catena Omnia';
-    box.setAttribute('aria-label', title);
+    const title = es ? 'Comentarios patrísticos en Catena Omnia' : 'Patristic commentary in Catena Omnia';
+    box.setAttribute('aria-label', es ? title + ' (aún no disponible en español)' : title);
     const line = T.el('p', 'catena-links-body');
-    line.appendChild(T.el('span', 'catena-links-label', title + (es ? ' · ' : ': ')));
+    const label = T.el('span', 'catena-links-label');
+    if (es) {
+      label.appendChild(document.createTextNode(title + ' '));
+      const pill = T.el('span', 'planned-tag', 'Previsto');
+      pill.appendChild(T.el('span', 'planned-tag__note', ' (aún no disponible en español)'));
+      label.appendChild(pill);
+      label.appendChild(document.createTextNode(' · '));
+    } else {
+      label.textContent = title + ': ';
+    }
+    line.appendChild(label);
     chapters.forEach((item, index) => {
       if (index > 0) line.appendChild(document.createTextNode(' · '));
       const anchor = T.el('a', 'catena-link', (entry.book || item.token) + ' ' + item.chapter);

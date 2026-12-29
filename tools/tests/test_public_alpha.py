@@ -4802,8 +4802,15 @@ class PublicAlphaTest(unittest.TestCase):
         marked = self.tool.mark_catalogue_tables(handbook)
         self.assertIn("catalogue-table-handbooks", marked)
         self.assertIn('data-label="ChatGPT"', marked)
-        self.assertIn('class="catalogue-absent" data-label="Claude">Planned</td>', marked)
-        self.assertIn('class="catalogue-absent" data-label="Gemini">Planned with Easter Sunday</td>', marked)
+        self.assertIn(
+            'class="catalogue-absent" data-label="Claude"><span class="planned-tag">Planned</span></td>',
+            marked,
+        )
+        self.assertIn(
+            'class="catalogue-absent" data-label="Gemini"><span class="catalogue-absent-text">'
+            '<span class="planned-tag">Planned</span> with Easter Sunday</span></td>',
+            marked,
+        )
         self.assertIn('class="catalogue-absent" data-label="ChatGPT">Unresolved</td>', marked)
         guide_table = (
             "<table><thead><tr><th>ID</th><th>Guide</th><th>ChatGPT</th><th>Claude</th><th>Gemini</th></tr></thead>"
@@ -4873,8 +4880,27 @@ class PublicAlphaTest(unittest.TestCase):
                 self.assertEqual(marked.count('class="catalogue-season"'), expected_seasons)
                 if tag != "en-US":
                     marked = self.tool.mark_planned_tags(marked, tag)
-                    tds = re.findall(r"<td\b[^>]*>.*?</td>", marked, re.DOTALL)
-                    self.assertEqual([td for td in tds if "catalogue-absent" in td and "planned-tag" in td], [])
+                tds = re.findall(r"<td\b[^>]*>.*?</td>", marked, re.DOTALL)
+                token = self.tool.site_strings(tag)["planned"]
+                # Every Planned/Previsto absent cell renders `.planned-tag` without
+                # the misleading cross-language note, and no bare status word leaks.
+                self.assertEqual(
+                    [td for td in tds if "catalogue-absent" in td and "planned-tag__note" in td],
+                    [],
+                )
+                planned_absent = [td for td in tds if "catalogue-absent" in td and token in td]
+                self.assertTrue(planned_absent)
+                self.assertTrue(all('class="planned-tag"' in td for td in planned_absent))
+                self.assertEqual(
+                    [
+                        td for td in tds
+                        if re.search(
+                            r"(?<![\w-])" + re.escape(token) + r"(?![\w-])",
+                            re.sub(r'<span class="planned-tag">.*?</span>(?:</span>)?', "", td, flags=re.DOTALL),
+                        )
+                    ],
+                    [],
+                )
                 if "traditional-latin-mass" in rel:
                     self.assertIn('<div class="catalogue-provider-links">', marked)
 

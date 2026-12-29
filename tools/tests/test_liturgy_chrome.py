@@ -95,7 +95,10 @@ class El {
 
 function collectLinks(node, out = []) {
   if (!node) return out;
-  if (node.tagName === 'A') out.push({ text: node.textContent, href: node.getAttribute('href'), hreflang: node.getAttribute('hreflang') });
+  if (node.tagName === 'A') {
+    const planned = (node.children || []).some(c => c.className === 'planned-tag');
+    out.push({ text: node.textContent, href: node.getAttribute('href'), hreflang: node.getAttribute('hreflang'), planned });
+  }
   (node.children || []).forEach(c => collectLinks(c, out));
   return out;
 }
@@ -270,6 +273,10 @@ class LiturgyChromeTests(unittest.TestCase):
             en_hrefs,
             ["../index.html", "../es/index.html", "../about.html", "../license.html", "../third-party.html", "../contributing.html"],
         )
+        self.assertEqual(
+            [row["href"] for row in en_initial["footerLinks"] if row["planned"]],
+            ["../es/index.html"],
+        )
         # Re-attached cleanly after populateDetails() replaces children.
         self.assertEqual(results[0]["afterReplace"]["footerClass"], "details-site-context")
         self.assertEqual(results[0]["afterReplace"]["childCount"], 2)
@@ -281,6 +288,10 @@ class LiturgyChromeTests(unittest.TestCase):
         self.assertEqual(
             es_hrefs,
             ["../es/index.html", "../index.html", "../es/about.html", "../license.html", "../third-party.html", "../es/contributing.html"],
+        )
+        self.assertEqual(
+            [row["href"] for row in es_hash["initial"]["footerLinks"] if row["planned"]],
+            ["../license.html", "../third-party.html"],
         )
         self.assertEqual(es_hash["afterHash"]["brandHref"], "../index.html")
 

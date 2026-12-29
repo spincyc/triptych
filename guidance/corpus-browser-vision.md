@@ -441,9 +441,13 @@ postconciliar Sunday table adds an open-band four-button segmented cycle bar
 (`All | Year A | Year B | Year C`, defaulting to `All`, `?cycle=` query state
 preserving `#sunday-propers-calendar` and scroll restoration, keeping
 cycle-invariant solemnities visible with explicit cross-cycle cues); and
-Spanish `mark_planned_tags` leaves `<td class="catalogue-absent">` cells as
-muted italic text rather than wrapping them in cross-language `.planned-tag`
-pills.
+since 2026-12-29 every `Planned` / `Previsto` status cell in both English and
+Spanish catalogue tables (including `Planned with Easter Sunday` / `Previsto
+con el Domingo de Pascua` and cycle-filtered fallback cells in
+`propers-table.js`) renders the shared `.planned-tag` pill without the
+cross-language screen-reader note, while cross-language fallback links retain
+`.planned-tag` with `.planned-tag__note` and `Unresolved` / `Sin resolver` /
+`—` stay muted italic `.catalogue-absent` text.
 
 Breakpoints are discovered from content rather than assigned to device names.
 The foundation prototype's breakpoints are starting hypotheses. Real routes
