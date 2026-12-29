@@ -4,7 +4,7 @@ schema_version = 1
 id = "gemini-septuagesima-to-quinquagesima-2026-12-28"
 owner = "PROJECT-WORK.md"
 promise = "Independently research, author, blind-cold-review, remediate, verify, and integrate on feature/triptych/propers fifteen Gemini publications (39 readers): U.S. Spanish Solemn Mass with a Deacon cue cards, 1962 Septuagesima seasonal handbooks (EN and ES), and three-document Sunday proper studies for 24 January, 31 January, and 7 February 2027 across 1962 (18-septuagesima, 19-sexagesima, 20-quinquagesima) and U.S. postconciliar Year B (PC-S29-B, PC-S30-B, PC-S31-B) in EN and ES."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "authorizations-and-owners"
@@ -26,7 +26,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "cue-cards-pc-deacon-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish Postconciliar Solemn Mass with a Deacon cue cards leaf and shared action cards."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/publication.toml",
@@ -37,7 +37,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-1962-septuagesima-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Septuagesima seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/seasons/septuagesima/publication.toml",
@@ -48,7 +48,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "hb-1962-septuagesima-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Septuagesima seasonal handbook."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/seasons/septuagesima/publication.toml",
@@ -59,7 +59,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-18-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Septuagesima Sunday (18) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/publication.toml",
@@ -70,7 +70,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-18-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Septuagesima Sunday (18) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/publication.toml",
@@ -81,7 +81,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s29-b-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Third Sunday in Ordinary Time, Year B (PC-S29-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/publication.toml",
@@ -92,7 +92,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s29-b-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Third Sunday in Ordinary Time, Year B (PC-S29-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/publication.toml",
@@ -103,7 +103,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-19-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Sexagesima Sunday (19) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/publication.toml",
@@ -114,7 +114,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-19-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Sexagesima Sunday (19) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/publication.toml",
@@ -125,7 +125,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s30-b-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Fourth Sunday in Ordinary Time, Year B (PC-S30-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/publication.toml",
@@ -136,7 +136,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s30-b-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Fourth Sunday in Ordinary Time, Year B (PC-S30-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/publication.toml",
@@ -147,7 +147,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-20-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Quinquagesima Sunday (20) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/publication.toml",
@@ -158,7 +158,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-1962-20-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Quinquagesima Sunday (20) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/publication.toml",
@@ -169,7 +169,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s31-b-en"
   criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Fifth Sunday in Ordinary Time, Year B (PC-S31-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/publication.toml",
@@ -180,7 +180,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "proper-pc-s31-b-es"
   criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Fifth Sunday in Ordinary Time, Year B (PC-S31-B) three-document proper study."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/publication.toml",
@@ -191,7 +191,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "integration-and-gates"
   criterion = "Wire catalogs, 39 alpha release records, Gemini altar-server unit tests, Gemini source inventories, and release bindings, and pass document-schema, content-preflight, source-library, site-languages, web-edition, print/native-print, and deployment-sources gates locally on feature/triptych/propers."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = [
     "library/traditional-latin-mass.md",

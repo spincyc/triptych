@@ -5,7 +5,7 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-28.
+Last reconciled: 2026-12-29.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 
@@ -20,10 +20,81 @@ publications, 39 readers) on `feature/triptych/propers`:
 4. **Sunday 31 January 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/19-sexagesima` and U.S. `PC-S30-B` EN/ES)
 5. **Sunday 7 February 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/20-quinquagesima` and U.S. `PC-S31-B` EN/ES)
 
-Status (`2026-12-28`): In progress. Phase 0 authorizations, six canonical
-shared Missal owners (`weeks/03`, `weeks/04`, `weeks/05` in EN and ES), and EN
-and ES registry updates (`formula-dispositions.md`, `occurrences-2027.md`) are
-committed on `feature/triptych/propers`.
+Status (`2026-12-29`): Local work is complete on `feature/triptych/propers`
+(unpushed, awaiting maintainer push to `main`). All seventeen requirements in
+`promised-deliverables.toml` passed:
+
+- **Authorizations & shared owners:** Recorded 2026-12-28 authorizations in
+  `guidance/liturgy/propers-production-plan.md`; created six canonical EN and ES
+  shared Missal owners (`weeks/03`, `weeks/04`, `weeks/05` under
+  `shared/ordinary-time/`) and adopted `PC-S29-B`, `PC-S30-B`, and `PC-S31-B` in
+  Gemini's EN and ES postconciliar registries (`formula-dispositions.md`,
+  `occurrences-2027.md`).
+- **U.S. Spanish altar-server series finale (1 print-only leaf / 1 reader):**
+  - `postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards`
+    (Doc. #21, 10 pp. Letter duplex, 0 overfulls, 0.17 mm centering, 11 bindings
+    covering 89 Latin / 90 Spanish IGMR loci, `shared/solemn-deacon-action-cards.tex`,
+    `research/cold-review.md` Parte VII, Doc. #19 companion re-verified at 10 pp.;
+    `tools/tests/test_gemini_altar_server_guides.py` updated to 21 leaves, 4/4 OK).
+- **English leaves (7 leaves / 19 readers, all independently blind-cold-reviewed,
+  remediated, visually inspected, and web-verified with pinned `Markdown==3.11.4`):**
+  - `1962/seasons/septuagesima` (*Keeping Septuagesima: A Companion to the 1962
+    Roman Rite*, 61 pp., 43,831 words, 189 bindings, `RG 73` & `RGMR 507` verified)
+  - `1962/propers/temporal/18-septuagesima` (39 pp. study / 10 pp. synthesis /
+    4 pp. homily, 1,534 spoken words, 60 bindings)
+  - `1962/propers/temporal/19-sexagesima` (38 pp. study / 10 pp. synthesis /
+    4 pp. homily, 1,575 spoken words, 61 bindings; exact `interpretive-pagination-v1`)
+  - `1962/propers/temporal/20-quinquagesima` (37 pp. study / 10 pp. synthesis /
+    4 pp. homily, 1,420 spoken words, 71 bindings; exact `interpretive-pagination-v1`)
+  - `postconciliar/...-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b`
+    (37 pp. study / 11 pp. synthesis / 4 pp. homily, 1,435 spoken words, 123 bindings)
+  - `postconciliar/...-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b`
+    (40 pp. study / 12 pp. synthesis / 4 pp. homily, 1,494 spoken words, 127 bindings;
+    both withheld orations strictly incipit-only)
+  - `postconciliar/...-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`
+    (36 pp. study / 10 pp. synthesis / 4 pp. homily, 1,435 spoken words, 90 bindings;
+    exact `interpretive-pagination-v1`)
+- **U.S. Spanish leaves (`es-US`, 7 handbook/proper leaves / 19 readers, natively
+  authored with *ustedes*, `spanishwitness` + `renderings.toml`, Torres Amat study
+  Bible, Sabbatismus CC BY-SA 4.0 and direct Greek/Latin `own-rendering` witnesses,
+  all independently blind-cold-reviewed, remediated, visually inspected, and
+  web-verified):**
+  - `1962/es-us/seasons/septuagesima` (*Caminar en Septuagésima: Manual del Tiempo
+    de Septuagésima en el rito romano de 1962*, 66 pp., 43,765 HTML words, 156
+    bindings, 55 renderings)
+  - `1962/es-us/propers/temporal/18-septuagesima` (45 pp. study / 10 pp. synthesis /
+    3 pp. homily, 1,515 spoken words, 59 bindings, 40 renderings)
+  - `1962/es-us/propers/temporal/19-sexagesima` (40 pp. study / 11 pp. synthesis /
+    3 pp. homily, 1,359 spoken words, 54 bindings, 33 renderings; exact
+    `interpretive-pagination-v1`)
+  - `1962/es-us/propers/temporal/20-quinquagesima` (42 pp. study / 11 pp. synthesis /
+    3 pp. homily, 1,439 spoken words, 62 bindings, 38 renderings; exact
+    `interpretive-pagination-v1`)
+  - `postconciliar/...-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b`
+    (40 pp. study / 11 pp. synthesis / 4 pp. homily, 1,423 spoken words, 118
+    bindings, 41 renderings)
+  - `postconciliar/...-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b`
+    (42 pp. study / 12 pp. synthesis / 4 pp. homily, 1,508 spoken words, 120
+    bindings, 45 renderings; both withheld orations strictly incipit-only)
+  - `postconciliar/...-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`
+    (38 pp. study / 11 pp. synthesis / 4 pp. homily, 1,430 spoken words, 74
+    bindings, 44 renderings; exact `interpretive-pagination-v1`)
+- **Repository integration & gates:** Wired all four catalogs (`library/` and
+  `es/library/` for 1962 and Postconciliar), added 39 alpha release records under
+  `release/publications/gemini/`, updated `tools/tests/test_gemini_altar_server_guides.py`
+  (4/4 OK), resolved classifications and refreshed
+  `src/sources/inventories/gemini-publications-v1.toml` (`publications=203`,
+  `source_surface_files=6024`, `owners=19`), and verified
+  `tools/release-bindings status` (0 stale), `tools/document-types refresh --all --check`,
+  `tools/check-generation-metadata --provider gemini` (`190` canonical, `13` inherited),
+  `tools/check-web-edition --provider gemini` (`168` eligible, `6` conditional, `29`
+  ineligible), `make check-site-languages` (`70/70` OK), `make check-deployment-sources`
+  (`644` documents, `1,090` outputs, `0` source schema errors; `13` provider-neutral
+  families, `0` errors), and `tools/tpt check-promised-deliverables --require-complete`.
+  Upstream shared-template chronology-table overflow on `18-septuagesima` (23 rows),
+  `PC-S29-B` (19 rows), and `PC-S30-B` (28 rows) follows the recorded `pc-s06`/`pc-s10`
+  precedent and is documented in each leaf's `research/cold-review.md` and
+  `web-edition.toml` without modifying shared `scripts/` or `src/common/`.
 
 ## Catena Omnia after reconciliation with main, 28 December 2026
 
