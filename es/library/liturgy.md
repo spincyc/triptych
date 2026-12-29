@@ -4,7 +4,7 @@
 
 Manuales de los tiempos litúrgicos, Ordinarios de la Misa, calendarios, diccionarios del presbiterio y estudios de los propios para los ritos romanos de 1962 y posconciliar.
 
-**[Misal de hoy](../../liturgy/day.html#bible=torres-amat&orations=es)** (Previsto · Menús en español). Para estudiar las lecturas se ofrece la Biblia de Torres Amat. Se indican las oraciones que no están disponibles en español.
+**[Misal de hoy](../../liturgy/day.html#bible=torres-amat&orations=es)** (Previsto · menús en inglés). Para estudiar las lecturas se ofrece la Biblia de Torres Amat. Se indican las oraciones que no están disponibles en español.
 
 Previsto · [Consultar los propios de la Misa por misal y traducción](../../liturgy/) · [Calendarios litúrgicos (.ics)](../liturgy/calendars/index.html).
 
@@ -12,7 +12,7 @@ Previsto · **[Los libros eucarísticos a lo largo de la historia](../../history
 aprobados, los libros de celebración y las recensiones de los ritos católicos sobre un eje anual común,
 examinen textos verificados en la lengua original y comparaciones visuales entre testimonios, y rastreen
 las conexiones entre tradiciones en Previsto · [Panorama de las tradiciones](../../history/?view=overview),
-Previsto · [Catálogo de fuentes](../../history/?view=catalogue),
+Previsto · [Catálogo de libros eucarísticos](../../history/?view=catalogue),
 Previsto · [Origen, desarrollo y promulgación de los ritos católicos](../../docs/catholic-rites-history.md)
 (Previsto · [Plan de investigación a fondo](../../docs/catholic-rites-deep-research-plan.md)) y el
 repositorio Git paralelo derivado [`spincyc/acta-missalis`](https://github.com/spincyc/acta-missalis).

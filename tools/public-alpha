@@ -6719,7 +6719,10 @@ def page_classes(source_relative: str, output_relative: str) -> str:
     elif (
         source_relative.startswith("library/")
         or output_relative.startswith("library/")
-        or source_relative == CALENDAR_ICS_SOURCE_RELATIVE.as_posix()
+        or source_relative in (
+            CALENDAR_ICS_SOURCE_RELATIVE.as_posix(),
+            READING_PLAN_ICS_SOURCE_RELATIVE.as_posix(),
+        )
     ):
         kind = "catalog"
     else:
@@ -6931,10 +6934,16 @@ def navigation_state(source_relative: str) -> tuple[str, str, str]:
         return ("", "", ' aria-current="page"')
     if source_relative == "ABOUT.md":
         return ("", ' aria-current="page"', "")
+    browser_prefix = WEB_BROWSER_ROOT_RELATIVE.as_posix() + "/"
+    browser_entrance = (
+        _site_chrome.unprefixed(source_relative.removeprefix(browser_prefix)).split("/", 1)[0]
+        if source_relative.startswith(browser_prefix)
+        else ""
+    )
     if (
-        source_relative.startswith(("library/", "web/", "print/", *SOURCE_READER_SHELVES))
+        source_relative.startswith(("library/", "docs/", "web/", "print/", *SOURCE_READER_SHELVES))
         or source_reader_shelf(source_relative) is not None
-        or _site_chrome.unprefixed(source_relative.removeprefix("src/web/browser/")) in READING_PLAN_BROWSER_PAGES
+        or browser_entrance in WEB_BROWSER_ENTRANCES
         or source_relative in (
             PICTORIAL_MANIFEST_RELATIVE.as_posix(),
             POSTCONCILIAR_PICTORIAL_MANIFEST_RELATIVE.as_posix(),
@@ -6942,8 +6951,8 @@ def navigation_state(source_relative: str) -> tuple[str, str, str]:
             READING_PLAN_ICS_SOURCE_RELATIVE.as_posix(),
         )
     ):
-        # A shelf, gallery, or reading/print page is reached from the landing
-        # page, which is where the library lives.
+        # A shelf, gallery, browser instrument, build doc, or reading/print page
+        # is reached from the landing page, which is where the library lives.
         return (' aria-current="page"', "", "")
     return ("", "", "")
 
@@ -8391,10 +8400,17 @@ def native_print_pages() -> dict:
                 record, output = records[(provider, leaf)]
                 tag = _site_languages.publication_language(leaf)
                 strings = site_strings(tag) if tag != default_language_tag() else None
-                if strings is not None:
-                    landing_lang = default_language_tag()
-                label = (PROVIDER_LABELS.get(provider, provider) + " edition · "
-                         + treatment_label(output["role"], record["kind"], strings))
+                provider_label = PROVIDER_LABELS.get(provider, provider)
+                if tag == "es-US":
+                    landing_lang = tag
+                    label = ("Edición de " + provider_label + " · "
+                             + treatment_label(output["role"], record["kind"], strings))
+                    reader_label = "Leer esta edición en línea"
+                else:
+                    if strings is not None:
+                        landing_lang = default_language_tag()
+                    label = (provider_label + " edition · "
+                             + treatment_label(output["role"], record["kind"], strings))
                 reader = publication_reader_path(provider, leaf)
                 reader = reader if reader in reviewed else None
                 route = print_route(identity)
@@ -8921,7 +8937,7 @@ def render_calendar_ics_page(
             "de 1 MB e incluye las celebraciones principales y secundarias, vidas de los santos y "
             "pasajes para la meditación diaria.\n\n"
             'Consulten también el <a href="../../../liturgy/day.html#bible=torres-amat&amp;orations=es">'
-            'Misal de hoy</a> (menús en inglés) y los '
+            f'Misal de hoy</a> ({planned_tag("es-US")} · menús en inglés) y los '
             '<a href="../../scripture/calendars/index.html">calendarios de La historia de la salvación (.ics)</a>.',
         ),
         "",
@@ -8968,10 +8984,14 @@ def render_calendar_ics_page(
         "<p>Estos calendarios se calculan a partir del Calendario Romano General. Para confirmar las fiestas "
         "propias de su diócesis, comunidad religiosa o parroquia y otros traslados, consulten el "
         "<em>Ordo</em> anual correspondiente.</p>",
-        "<p>Las notas biográficas de Triptych se ofrecen bajo la licencia CC BY 4.0. Para la meditación "
-        "diaria se citan pasajes de obras de dominio público. Proceden de <em>La ciudad de Dios</em>, "
-        "de san Agustín de Hipona, del <em>Libro de la vida</em>, de santa Teresa de Jesús, y de "
-        "<em>De los nombres de Cristo</em>, de fray Luis de León. Cada pasaje lleva su referencia.</p></details>",
+        '<p>Las notas biográficas de Triptych se ofrecen bajo la '
+        '<a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> '
+        f'(CC BY 4.0; {planned_tag("es-US")}). Para la meditación diaria se citan pasajes de obras de '
+        "dominio público. Proceden de <em>La ciudad de Dios</em>, de san Agustín de Hipona, del "
+        "<em>Libro de la vida</em>, de santa Teresa de Jesús, y de <em>De los nombres de Cristo</em>, "
+        "de fray Luis de León. Cada pasaje lleva su referencia; consulten también el "
+        '<a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a> '
+        f'({planned_tag("es-US")}; ambos documentos están en inglés).</p></details>',
     ] if es else [
         '<details class="ics-notes"><summary>How to subscribe, scope, and rights</summary>',
         "<p>Select <strong>Google Calendar</strong> to subscribe directly in Google Calendar, "
@@ -9129,9 +9149,10 @@ def render_reading_plan_ics_page(
             f"<p>{_reading_plan_ics.TORRES_AMAT_RIGHTS_LINE} El lector ofrece ocho ediciones de la Biblia "
             "y enlaces a los comentarios de Catena Omnia.</p>"
             '<p>El orden de las lecturas, los títulos y las notas se ofrecen bajo la '
-            '<a href="../../../license.html">licencia de Triptych</a> (CC BY 4.0). Consulten también el '
-            '<a href="../../../third-party.html">aviso sobre materiales de terceros</a>. '
-            'Ambos documentos están en inglés.</p>',
+            '<a href="../../../license.html" hreflang="en-US">licencia de Triptych</a> '
+            f'(CC BY 4.0; {planned_tag("es-US")}). Consulten también el '
+            '<a href="../../../third-party.html" hreflang="en-US">aviso sobre materiales de terceros</a> '
+            f'({planned_tag("es-US")}). Ambos documentos están en inglés.</p>',
         ),
         "</details>",
     ])

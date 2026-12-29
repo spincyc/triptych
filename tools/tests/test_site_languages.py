@@ -726,6 +726,9 @@ class PublisherTest(unittest.TestCase):
                         for text in ("Calendarios litúrgicos", "Año siguiente", "Todos los años", "489 eventos",
                                      "Misal Romano de 1962", "Misal Romano posconciliar", "menús en inglés",
                                      "La ciudad de Dios", "Libro de la vida", "De los nombres de Cristo",
+                                     'href="../../../license.html" hreflang="en-US"',
+                                     'href="../../../third-party.html" hreflang="en-US"',
+                                     'class="planned-tag"',
                                      'src="../../../assets/calendar-ics.js" defer'):
                             self.assertIn(text, page)
                         self.assertNotIn("Roman Missal", page)
@@ -733,6 +736,10 @@ class PublisherTest(unittest.TestCase):
                     for feed in site._reading_plan_ics.feeds_by_id("es-US").values() for year in years}
             plan = site.render_reading_plan_ics_page(False, {}, data, "es-US")
             self.assertIn('href="../../liturgy/calendars/index.html"', plan)
+            self.assertIn('class="page-shell page-catalog section-toned section-gold"', plan)
+            self.assertIn('href="../../../license.html" hreflang="en-US"', plan)
+            self.assertIn('href="../../../third-party.html" hreflang="en-US"', plan)
+            self.assertIn('class="planned-tag"', plan)
             self.assertNotIn("calendarios litúrgicos en inglés", plan)
 
     def test_spanish_scripture_pages_share_controls_assets_and_static_fallbacks(self):
@@ -1073,9 +1080,13 @@ class PublisherTest(unittest.TestCase):
                "title": "Primer Domingo de Adviento"}
         ctx = {"documents": {identity: row}, "source_revision": "a" * 40, "endpoint": "", "archives": {}}
         page = native.landing(identity, f"print/claude/{ES_LEAF}.html", ctx,
-                              label="Claude edition · Estudio completo", lang="en-US")
-        self.assertIn('<article class="native-print-landing" lang="en-US" data-print-edition=', page["html"])
-        self.assertIn("Claude edition · Estudio completo", page["html"])
+                              label="Edición de Claude · Estudio completo", lang="es-US")
+        self.assertIn('<article class="native-print-landing" lang="es-US" data-print-edition=', page["html"])
+        self.assertIn("Edición de Claude · Estudio completo", page["html"])
+        self.assertIn(">Generar PDF</button>", page["html"])
+        self.assertIn(">Cancelar</button>", page["html"])
+        self.assertIn(">Descargar PDF</a>", page["html"])
+        self.assertNotIn("Generate PDF", page["html"])
         self.assertIn(
             ">Generar PDF</a>",
             native.reader_action(f"web/claude/{ES_LEAF}.html", f"print/claude/{ES_LEAF}.html", "Generar PDF"),

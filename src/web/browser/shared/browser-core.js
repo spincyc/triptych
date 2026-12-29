@@ -328,7 +328,7 @@ window.Triptych = (function () {
   let inlineNotice =
     'No data root could be reached, so this page is showing its small built-in ' +
     'fallback rather than the corpus. Serve the pages over HTTP with the data ' +
-    'at "' + DATA_ROOT + '", or try ?data=fixture.';
+    'at "' + DATA_ROOT + '".';
 
   function setInlineNotice(text) {
     inlineNotice = text;
@@ -1918,18 +1918,46 @@ window.Triptych = (function () {
   // The missals hold their orations in Latin; a translation is an addition to
   // that, never a replacement of it.
   const SOURCE_LANGUAGE = 'la';
-  const LANGUAGE_NAMES = {
+  const LANGUAGE_NAMES = SPANISH ? {
+    la: 'Latín',
+    en: 'Inglés',
+    fr: 'Francés',
+    de: 'Alemán',
+    es: 'Español',
+    it: 'Italiano',
+    pl: 'Polaco',
+    pt: 'Portugués',
+    nl: 'Neerlandés',
+    grc: 'Griego',
+    el: 'Griego',
+    he: 'Hebreo',
+    syr: 'Siríaco',
+    ar: 'Árabe',
+    hy: 'Armenio',
+    cop: 'Copto'
+  } : {
     la: 'Latin',
     en: 'English',
     fr: 'French',
     de: 'German',
-    es: 'Español',
+    es: 'Spanish',
     it: 'Italian',
-    pl: 'Polish'
+    pl: 'Polish',
+    pt: 'Portuguese',
+    nl: 'Dutch',
+    grc: 'Greek',
+    el: 'Greek',
+    he: 'Hebrew',
+    syr: 'Syriac',
+    ar: 'Arabic',
+    hy: 'Armenian',
+    cop: 'Coptic'
   };
 
   function languageName(code) {
-    return LANGUAGE_NAMES[code] || String(code || '').toUpperCase();
+    return Object.prototype.hasOwnProperty.call(LANGUAGE_NAMES, code)
+      ? LANGUAGE_NAMES[code]
+      : String(code || '').toUpperCase();
   }
 
   // Translate display labels only. The edition's own slot names identify
@@ -2295,7 +2323,7 @@ window.Triptych = (function () {
   function orationLanguageLabel(entry) {
     // A zero denominator is not a ratio: "0 of 0" reads as a total absence.
     // Once a missal's orations/translations are complete, omit the "N of M" ratio.
-    if (entry.lang === 'es') return languageName(entry.lang) + (!Number.isInteger(entry.targets)
+    if (entry.lang === 'es') return 'Español' + (!Number.isInteger(entry.targets)
       ? ' — cobertura sin evaluar'
       : entry.targets === 0 ? ' — sin textos propios'
         : entry.available_targets >= entry.targets ? ''

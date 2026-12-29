@@ -618,7 +618,7 @@ class ScriptureStaticHtmlCssContractTest(unittest.TestCase):
             html = (SCRIPTURE / name).read_text(encoding="utf-8")
             with self.subTest(page=name):
                 self.assertIn('<meta name="description"', html)
-                self.assertNotIn("page-mark", html)
+                self.assertIn('<span class="page-mark" aria-hidden="true">α</span>', html)
                 self.assertNotIn("<header", html)
                 self.assertNotIn("<footer", html)
                 self.assertEqual(html.count("<main"), 1)

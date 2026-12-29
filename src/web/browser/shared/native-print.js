@@ -3,9 +3,9 @@
   'use strict';
   const SCHEMA = 'triptych-native-print/v1';
   const installations = new WeakMap();
-  // Only the Spanish reading-plan readers and their print pages have a
-  // translated print interface. Other editions can also have Spanish chrome.
-  const es = document.documentElement?.lang === 'es-US' && location.pathname.includes('/es/reading-plans/');
+  // Use the Spanish print interface on every es-US page (publication readers,
+  // reading plans, catalogues, and their print landings).
+  const es = document.documentElement?.lang === 'es-US';
   const generateLabel = es ? 'Generar PDF' : 'Generate PDF';
   const progressLabel = es ? 'Progreso de la generación del PDF' : 'PDF generation progress';
   const tabHint = es ? 'Mantengan esta pestaña visible hasta que termine.' : 'Keep this tab visible until it finishes.';

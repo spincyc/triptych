@@ -399,6 +399,15 @@ class PublicAlphaTest(unittest.TestCase):
             self.tool.page_classes(calendar_src, self.tool.CALENDAR_ICS_PAGE_OUTPUT),
             "page-shell page-catalog section-toned section-red",
         )
+        reading_plan_src = self.tool.READING_PLAN_ICS_SOURCE_RELATIVE.as_posix()
+        self.assertEqual(
+            self.tool.page_classes(reading_plan_src, "scripture/calendars/index.html"),
+            "page-shell page-catalog section-toned section-gold",
+        )
+        self.assertEqual(
+            self.tool.page_classes(reading_plan_src, "es/scripture/calendars/index.html"),
+            "page-shell page-catalog section-toned section-gold",
+        )
         self.assertIn(
             'href="../index.html"',
             self.tool.breadcrumb("library/faith.md", "library/faith.html"),
@@ -702,6 +711,22 @@ class PublicAlphaTest(unittest.TestCase):
             self.tool.navigation_state("reading-plans/narrative-spine-story-douay-rheims.html"),
             (' aria-current="page"', "", ""),
         )
+        self.assertEqual(
+            self.tool.navigation_state("docs/printing.md"),
+            (' aria-current="page"', "", ""),
+        )
+        for entrance in self.tool.WEB_BROWSER_ENTRANCES:
+            self.assertEqual(
+                self.tool.navigation_state(f"src/web/browser/{entrance}/index.html"),
+                (' aria-current="page"', "", ""),
+                entrance,
+            )
+        self.assertEqual(
+            self.tool.navigation_state("src/web/browser/es/scripture/track.html"),
+            (' aria-current="page"', "", ""),
+        )
+        for utility in ("LICENSE", "THIRD_PARTY.md", "release/public-alpha/404.md"):
+            self.assertEqual(self.tool.navigation_state(utility), ("", "", ""), utility)
 
     def test_reader_breadcrumb_uses_owning_subject_shelf(self) -> None:
         crumb = self.tool.breadcrumb(
@@ -1664,11 +1689,16 @@ class PublicAlphaTest(unittest.TestCase):
             "Text.[^1]\n\n| Name | Value |\n| --- | --- |\n| One | Two |\n\n"
             "```text\nline one\nline two\n```\n\n[^1]: Endnote.\n"
         )
+        from _web_reader_markup import expand
         page = self.tool.render_page("web/gpt/work.md", article, "web/gpt/work.html", True, {})
-        content = self.tool.add_table_header_scopes(self.tool.render_markdown(article, self.root))
+        content = expand(
+            self.tool.add_table_header_scopes(self.tool.render_markdown(article, self.root)),
+            "web/gpt/work.html",
+        )
         self.assertIn(content, page)
         for fragment in ('id="proper-collect"', 'id="repeated_1"', 'class="footnote"',
-                         '<th scope="col">Name</th>', '<pre><code class="language-text">'):
+                         '<table aria-label="Name, Value">', '<th scope="col">Name</th>',
+                         '<pre><code class="language-text">'):
             self.assertIn(fragment, page)
         self.write("requirements-public-alpha.txt", b"Markdown>=3\n")
         with self.assertRaisesRegex(self.tool.ReleaseError, "exactly one exact Markdown pin"):
@@ -1826,7 +1856,7 @@ class PublicAlphaTest(unittest.TestCase):
                 self.assertEqual(set(re.findall(r'h2\[id="([^"]+)"\]', opening)), ids)
                 self.assertEqual(set(re.findall(r'h2\[id="([^"]+)"\]', ending)), ids)
                 self.assertIn(" ~ h2 ~ table)", ending)
-        narrow = css[css.index("@media (max-width: 760px)"):]
+        narrow = css[css.rindex("@media (max-width: 47.5rem)"):]
         self.assertRegex(narrow, r"~ h2 ~ table\) tr \{[^}]*display: grid;")
         self.assertRegex(
             narrow,

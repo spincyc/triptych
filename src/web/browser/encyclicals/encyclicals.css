@@ -66,6 +66,25 @@
   max-width: 100%;
 }
 
+/* When the eight-column table scrolls sideways between the stacked narrow view
+   and wide desktop, fade whichever horizontal edge has more columns beyond it
+   (matching site.css's reading-table overflow fade). A scroll timeline is
+   inactive when the table fits without scrolling, and disabled in print. */
+@supports (animation-timeline: scroll()) {
+  @media screen and (min-width: 48.0625rem) {
+    .enc-scroll {
+      animation: enc-scroll-overflow linear both;
+      animation-timeline: scroll(self inline);
+    }
+  }
+}
+
+@keyframes enc-scroll-overflow {
+  0% { mask-image: linear-gradient(to left, transparent, #000 1.25rem); }
+  2%, 98% { mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 1.25rem), transparent); }
+  100% { mask-image: linear-gradient(to right, transparent, #000 1.25rem); }
+}
+
 .enc-scroll-hint {
   margin: 0 0 0.5rem;
   font-size: 0.82rem;

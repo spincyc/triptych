@@ -504,6 +504,7 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   align-items: end;
   min-width: 2.4rem;
   height: 2rem;
+  text-decoration: none;
 }
 .triptych-mark i {
   display: block;
@@ -513,6 +514,10 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   background: rgba(255, 255, 255, 0.42);
 }
 .triptych-mark i:nth-child(2) { height: 1.9rem; }
+.triptych-mark:hover i {
+  border-color: var(--rubric-dark);
+  background: rgba(255, 255, 255, 0.72);
+}
 
 .brand { display: flex; flex-direction: column; line-height: 1.15; gap: 0.12rem; }
 .site-header > .brand { min-width: 0; overflow-wrap: anywhere; }
@@ -537,6 +542,7 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 .site-header nav { display: flex; align-items: center; gap: 1.35rem; font-family: var(--font-ui); font-size: var(--text-ui); font-weight: 500; }
 .site-header nav a { color: var(--ink); text-decoration: none; }
 .site-header nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
+.site-header nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 0.16rem; text-underline-offset: 0.35rem; }
 
 /* The language switch: the last item of the primary navigation, so it sits at
    the header's upper right on every page and wraps with the navigation on a
@@ -789,6 +795,8 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
   font-family: var(--font-mark);
   font-size: 0.72em;
   font-style: normal;
+  font-variant-caps: normal;
+  font-feature-settings: "smcp" 0, "locl" 0;
   font-weight: 400;
   opacity: 0.62;
 }
@@ -837,9 +845,9 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
    converter's `sec:date-location` label or the plain or Appendix heading slug, and
    it ends at the next h2; test_public_alpha holds every edition to those ids.
    Wide, it is an ordinary table: its longest words need about 570px at most,
-   which every width above the 760px query affords, and a block that scrolls
+   which every width above the 47.5rem query affords, and a block that scrolls
    let one edition's fixed 87% width clip its Date column at desktop widths.
-   Narrow, see the 760px query. */
+   Narrow, see the 47.5rem query. */
 .page-shell.reading :is(h2[id="sec:date-location"], h2[id="scriptural-date-and-location"], h2[id="appendix-scriptural-date-and-location"], h2[id="historical-appendix"]) ~ table:not(:is(h2[id="sec:date-location"], h2[id="scriptural-date-and-location"], h2[id="appendix-scriptural-date-and-location"], h2[id="historical-appendix"]) ~ h2 ~ table) {
   display: table;
 }
@@ -849,7 +857,7 @@ h1 { margin-top: 0; font-size: clamp(2.15rem, 5.5vw, 3.6rem); font-weight: 400; 
 h2 { margin-top: 2.3rem; padding-top: 0.2rem; font-size: clamp(1.55rem, 3.4vw, 2.05rem); font-weight: 600; letter-spacing: -0.005em; line-height: 1.18; color: var(--rubric-dark); }
 h3 { font-size: 1.28rem; font-weight: 600; line-height: 1.26; }
 h4 { margin-top: 1.85rem; margin-bottom: 0.4rem; font-size: 1.12rem; font-weight: 600; color: var(--rubric-dark); }
-h5 { margin-top: 1.55rem; margin-bottom: 0.35rem; font-size: 1.04rem; font-style: italic; font-weight: 500; }
+h5 { margin-top: 1.55rem; margin-bottom: 0.35rem; font-size: 1.04rem; font-style: italic; font-weight: 600; }
 h6 {
   margin-top: 1.4rem;
   margin-bottom: 0.3rem;
@@ -1059,7 +1067,7 @@ html:has(.sanctuary-table) { scroll-behavior: auto; }
 .gallery-rights { color: var(--muted); font-size: 0.85rem; }
 .gallery-note { margin-top: 1.5rem; padding-top: 0.8rem; border-top: 1px solid var(--line); }
 
-@media (max-width: 760px) {
+@media (max-width: 47.5rem) {
   .page-shell:has(.sanctuary-table) { padding-inline: 1rem; }
   .dictionary-toolbar label { flex: 1 1 100%; }
   /* A prose cell must fit at one scroll position, even on a 320px viewport. */
@@ -1264,7 +1272,7 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
    table's automatic layout otherwise squeezed a narrow provider column beside
    a long descriptive one until a two-word name broke in two (2026-11-16). A
    long title still wraps. Narrow screens reflow the row instead (below). */
-@media (min-width: 761px) {
+@media (min-width: 47.5625rem) {
   .catalogue-table:not(.catalogue-propers) td:has(> a) { min-width: 10.5rem; }
 }
 @media (min-width: 64rem) {
@@ -1871,13 +1879,16 @@ a.footnote-backref { text-decoration: none; }
   border-block-width: 0;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 56.25rem) {
+  .page-catalog.section-toned {
+    padding-inline: clamp(2.15rem, 2.8vw, 2.75rem);
+  }
   .section-toned > h2 {
     position: relative;
   }
   .section-toned > h2::before {
     position: absolute;
-    left: -1.65rem;
+    left: -1.45rem;
     top: 0.34em;
     color: var(--section-accent);
     content: var(--section-symbol-secondary);
@@ -1889,7 +1900,7 @@ a.footnote-backref { text-decoration: none; }
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 47.5rem) {
   .site-header { grid-template-columns: auto 1fr; padding-block: 1rem 0.5rem; }
   .site-header nav { grid-column: 1 / -1; flex-wrap: wrap; border-top: 1px solid var(--line); }
   /* On a narrow screen the navigation takes its own row, so the switch moves
