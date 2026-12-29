@@ -2296,6 +2296,21 @@ unresolved = "The volume prints an alphabetical run of signed articles and its r
 # ---------------------------------------------------------------------------
 
 [[containers]]
+id = "work.goerres-gesellschaft.oriens-christianus"
+manifest_sha256 = "5e2369f67118a1b1688cc52830f8988b1adb82f5d1065ad0fa3c49450327e120"
+status = "partial"
+basis = "The journal record identifies the Sahidic edition in the volume edited by Anton Baumstark. The title page of the Leipzig printing (PDF 4) identifies Neue Serie IX, 1920. The retained scan includes the preliminary leaves and the first article."
+unresolved = "Later contributions to this volume begin on printed p. 20, beyond the retained pages. They and the other volumes of the journal have not been inventoried here."
+
+[[containers.constituents]]
+author = "Hans Lietzmann"
+title = "Sahidische Bruchstücke der Gregorios- und Kyrillosliturgie"
+work_id = "work.hans-lietzmann.sahidische-bruchstuecke"
+whole = true
+locator = "Oriens Christianus, Neue Serie IX (Leipzig, 1920), printed pp. 1–19 (PDF 8–26)"
+basis = "The verified segment segment.hans-lietzmann.sahidische-bruchstuecke.1920-leipzig.oriens-christianus-pages-1-19 runs from the heading and byline on p. 1 through the final notes and acknowledgment on p. 19. The contents on PDF 6 place the next article on p. 20."
+
+[[containers]]
 id = "work.holy-see.acta-apostolicae-sedis"
 manifest_sha256 = "dbd515d5261517853daef65aeb4db095e8e4140990356bd620bd06c98c98fc88"
 status = "partial"
