@@ -812,9 +812,15 @@
   .reader-instrument:has(> .reader-workspace-bar) .reader-masthead { padding-left: max(min(1.5rem, 24px), var(--reader-safe-left)); }
   .reader-instrument:has(> .reader-workspace-bar) .reader-brand { gap: min(0.55rem, 9px); padding-inline: 3px; font-size: min(1.18rem, 19px); }
   .reader-instrument:has(> .reader-workspace-bar) .reader-brand-mark {
-    width: min(1.35rem, 22px);
-    height: min(1.25rem, 20px);
-    background-size: min(0.2rem, 3.2px) 74%, min(0.22rem, 3.5px) 100%, min(0.2rem, 3.2px) 74%;
+    grid-template-columns: repeat(3, min(0.34rem, 5.5px));
+    gap: min(0.13rem, 2.2px);
+    height: min(1.35rem, 22px);
+  }
+  .reader-instrument:has(> .reader-workspace-bar) .reader-brand-mark i {
+    height: min(0.98rem, 16px);
+  }
+  .reader-instrument:has(> .reader-workspace-bar) .reader-brand-mark i:nth-child(2) {
+    height: min(1.3rem, 21px);
   }
   .reader-instrument:has(> .reader-workspace-bar) .reader-place,
   .reader-instrument:has(> .reader-workspace-bar) .reader-actions {

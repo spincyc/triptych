@@ -365,8 +365,8 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
 
     def test_candidate_routes_have_static_privacy_and_route_neutral_identity(self) -> None:
         expected = {
-            PRODUCTION_DAY: ("Day — Triptych", "Date"),
-            PRODUCTION_PROPERS: ("Propers — Triptych", "Browse"),
+            PRODUCTION_DAY: ("Day", "Date"),
+            PRODUCTION_PROPERS: ("Propers", "Browse"),
         }
         robots = (
             '<meta name="robots" content="noindex, nofollow, noarchive, '

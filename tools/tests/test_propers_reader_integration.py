@@ -44,7 +44,7 @@ class PropersReaderIntegrationTests(unittest.TestCase):
         self.assertEqual(html.count(robots), 1)
         self.assertNotIn("meta[name=\"robots\"]", script)
         self.assertNotIn("robots.content", script)
-        self.assertIn("<title>Propers — Triptych</title>", html)
+        self.assertIn("<title>Propers</title>", html)
         self.assertNotIn('class="candidate-flag"', html)
         self.assertNotIn("Internal Propers Read candidate", html)
         self.assertNotIn("internal candidate", html)

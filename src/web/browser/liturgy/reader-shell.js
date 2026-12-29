@@ -16,6 +16,66 @@
     });
   }
 
+  const SITE_LINKS = [
+    ['Home', 'Inicio', 'index.html', 1], ['Español', 'English', 'index.html', 2],
+    ['About', 'Acerca de', 'about.html', 1], ['Licensing', 'Licencias', 'license.html', 0],
+    ['Third-party material', 'Material de terceros', 'third-party.html', 0],
+    ['Feedback', 'Comentarios', 'contributing.html', 1]
+  ];
+
+  function installSiteContext(shell, masthead) {
+    const brand = masthead?.querySelector('.reader-brand'), body = shell.querySelector('[data-reader-details]');
+    let refEs = false, box = null, boxEs = null;
+    try {
+      const u = document.referrer && window.location && new URL(document.referrer, window.location.href);
+      refEs = Boolean(u && u.origin === window.location.origin && /(?:^|\/)es(?:\/|$)/.test(u.pathname));
+    } catch (_e) {}
+    const spanish = () => {
+      if (typeof URLSearchParams !== 'function' || !window.location) return refEs;
+      const q = new URLSearchParams(window.location.search).get('lang') || '';
+      if (/^(?:es|en)(?:-|$)/i.test(q)) return /^es/i.test(q);
+      const h = new URLSearchParams((window.location.hash || '').slice(1));
+      return ['orations', 'ordinary-lang', 'bible', 'lang'].some(
+        k => /^(?:es|la-es|torres-amat)$/i.test(h.get(k) || '')) || refEs;
+    };
+    const build = es => {
+      const mk = (t, c) => Object.assign(document.createElement(t), c ? { className: c } : {});
+      const f = mk('footer', 'details-site-context'), nav = mk('nav'), ul = mk('ul', 'details-site-links'), p = mk('p', 'details-site-note');
+      f.dataset.readerSiteContext = '';
+      nav.setAttribute('aria-label', es ? 'Acerca de Triptych' : 'About Triptych');
+      SITE_LINKS.forEach(([en, sp, path, m]) => {
+        const li = mk('li'), a = mk('a');
+        a.setAttribute('href', ((m === 1 ? es : m === 2 && !es) ? '../es/' : '../') + path);
+        a.textContent = es ? sp : en;
+        if (m === 2 || (es && !m)) a.setAttribute('hreflang', es ? 'en-US' : 'es-US');
+        li.appendChild(a); ul.appendChild(li);
+      });
+      p.textContent = es
+        ? 'Ediciones de estudio independientes; no son publicaciones oficiales de la Iglesia.'
+        : 'Independent study editions—not official Church publications.';
+      nav.appendChild(ul); f.append(nav, p); return f;
+    };
+    const sync = () => {
+      const es = spanish();
+      if (brand) {
+        brand.setAttribute('href', es ? '../es/index.html' : '../index.html');
+        brand.setAttribute('aria-label', es ? 'Triptych — Inicio' : 'Triptych home');
+      }
+      if (!body) return;
+      if (!box || boxEs !== es) {
+        const next = build(es);
+        if (box && box.parentNode === body) body.replaceChild(next, box);
+        box = next; boxEs = es;
+      }
+      if (body.lastElementChild !== box) body.appendChild(box);
+    };
+    ['hashchange', 'popstate', 'triptych:workspace-sync', 'triptych:settings-change'].forEach(
+      ev => window.addEventListener(ev, sync));
+    if (body && typeof MutationObserver === 'function') new MutationObserver(sync).observe(body, { childList: true });
+    sync();
+    return sync;
+  }
+
   function create(options) {
     const held = options || {};
     const shell = held.root;
@@ -49,6 +109,7 @@
     const locusMaj = locusOut && locusOut.querySelector('[data-reader-locus-major]');
     const locusUnit = locusOut && locusOut.querySelector('[data-reader-locus-unit]');
     const locusSep = locusOut && locusOut.querySelector('.reader-locus-separator');
+    const syncSiteContext = installSiteContext(shell, masthead);
 
     // A page may hide or fold parts; a part nobody sees is not where the reader is.
     function isHidden(node) { return typeof held.isHidden === 'function' && held.isHidden(node); }
@@ -261,6 +322,7 @@
       preservedLocation = currentLocation;
       invoker = returnTo || actions.get(name) || null;
       if (typeof held.beforeOpen === 'function') held.beforeOpen(name);
+      if (name === 'details') syncSiteContext();
       openName = name;
       const action = actions.get(name);
       if (action) action.setAttribute('aria-expanded', 'true');
@@ -318,6 +380,7 @@
       });
       contents.replaceChildren(list);
       markCurrent();
+      syncSiteContext();
     }
 
     actions.forEach(function (button, name) {

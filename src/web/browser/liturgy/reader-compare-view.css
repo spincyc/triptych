@@ -74,7 +74,7 @@
    has on the day. The side headings are then for screen readers only; stacked
    and printed layouts show them again. */
 .reader-instrument .reader-document .compare-heads { display: none; }
-@media screen and (min-width: 52.0625rem) {
+@media screen and (width > 52rem) {
   .reader-instrument .reader-document .compare-heads {
     position: sticky;
     top: 0;

@@ -169,7 +169,7 @@ class DayReaderIntegrationTests(unittest.TestCase):
         )
         self.assertNotIn("meta[name=\"robots\"]", script)
         self.assertNotIn("robots.content", script)
-        self.assertIn("<title>Day — Triptych</title>", source)
+        self.assertIn("<title>Day</title>", source)
         for obsolete in (
             "Internal W3 candidate", "live Day page is unchanged",
             "Available and active in this candidate",
@@ -653,9 +653,11 @@ console.log(JSON.stringify({cases,negatives,settled}));
     def test_reader_size_remains_bounded_after_compatibility_closure(self) -> None:
         # The production shell has gained semantic Contents, focus restoration,
         # and print behavior since the frozen prototype. Its tracked 17,334 B
-        # already exceeded the old quarter-prototype ratio before C6; keep a
-        # fixed 18 KiB production budget instead of measuring a stale oracle.
-        self.assertLess(SHELL_JS.stat().st_size, 18 * 1024)
+        # already exceeded the old quarter-prototype ratio before C6.
+        # 2026-12-29: Spanish masthead return context and quiet Details legal
+        # links (About, Licensing, Third-party material, Feedback) grew the
+        # shell from 15,894 B to ~19.1 KB; keep a concrete 20 KiB ceiling.
+        self.assertLess(SHELL_JS.stat().st_size, 20 * 1024)
         # Atomic Proper choices and honest non-full Missal frames add production
         # rendering contracts here. C2 claim-local truth (2026-10-19) adds the
         # recension caveat, the selected-outcome report and Contents locations;
