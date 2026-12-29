@@ -436,6 +436,21 @@
   }
 
   /**
+   * Collation key for an author string, stripping leading non-letter OCR noise
+   * (e.g. `! Clemens PP. XIII.` or `14.6 ACTA GREGORII PP. XVI.`) without
+   * altering the recorded author label used for display and filtering.
+   * Missing authors sort last (U+FFFF); punctuation-only values sort after
+   * letters (U+FFFE + lower) rather than ahead of A. Matches `author_sort_key`
+   * in `tools/source-reader`.
+   */
+  function authorSortKey(author) {
+    if (!author) return '\uffff';
+    const lower = String(author).toLowerCase();
+    const stripped = lower.replace(/^[^\p{L}]+/u, '');
+    return stripped || ('\ufffe' + lower);
+  }
+
+  /**
    * Order, taking each key from every visible edition of the work.
    *
    * Ties fall back to the work id, which is unique, so the order is total and a
@@ -453,7 +468,7 @@
       return {
         row: row,
         // U+FFFF sorts after every assigned character.
-        author: row.work.author ? row.work.author.toLowerCase() : '￿',
+        author: authorSortKey(row.work.author),
         title: row.work.title ? row.work.title.toLowerCase() : '￿' + row.work.id,
         year: years.length ? Math.min.apply(null, years) : Infinity,
         readable: row.editions.reduce(function (sum, one) {
@@ -575,6 +590,7 @@
     haystack: haystack,
     matches: matches,
     narrow: narrow,
+    authorSortKey: authorSortKey,
     order: order,
     tally: tally,
     editionPath: editionPath,

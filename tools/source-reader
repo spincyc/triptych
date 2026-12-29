@@ -78,6 +78,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import zlib
 from pathlib import Path
 from typing import Any, Iterable
@@ -409,6 +410,27 @@ def reading_of(library, passage: dict) -> dict:
 # --- the corpus, as works and editions -------------------------------------
 
 
+def author_sort_key(author: str | None) -> str:
+    """Collation key for an author string that ignores leading non-letter OCR noise.
+
+    Exact recorded author strings remain untouched for display, filtering and
+    facets. Leading punctuation, symbols, digits and whitespace (e.g.
+    `! Clemens PP. XIII.` or `14.6 ACTA GREGORII PP. XVI.`) are stripped only
+    from the collation key so Page 1 opens on actual authors rather than OCR
+    debris. Missing authors sort last (`\\uffff`); punctuation-only values sort
+    after letters (`\\ufffe` + lower) rather than ahead of `A`. Matches
+    `ReaderModel.authorSortKey` in `src/web/browser/sources/reader-model.js`.
+    """
+    if not author:
+        return "\uffff"
+    lower = str(author).lower()
+    index = 0
+    while index < len(lower) and not unicodedata.category(lower[index]).startswith("L"):
+        index += 1
+    stripped = lower[index:]
+    return stripped if stripped else "\ufffe" + lower
+
+
 def _natural(value: str) -> tuple:
     """Sort key that reads 11.6 before 11.19 rather than after it.
 
@@ -601,7 +623,11 @@ def _corpus(library) -> list[dict]:
 
     ordered = sorted(
         works.values(),
-        key=lambda work: (str(work["author"] or "~"), str(work["title"] or ""), work["id"]),
+        key=lambda work: (
+            author_sort_key(work["author"]),
+            str(work["title"]).lower() if work["title"] else "\uffff" + work["id"],
+            work["id"],
+        ),
     )
     for work in ordered:
         # Chronological, and an undated edition last. The same rule the file
@@ -813,7 +839,10 @@ def facets(works: list[dict]) -> dict:
     return {
         # By name, because a reader looking for Augustine looks under A.
         "authors": [
-            {"id": name, "works": count} for name, count in sorted(authors.items())
+            {"id": name, "works": count}
+            for name, count in sorted(
+                authors.items(), key=lambda row: (author_sort_key(row[0]), row[0])
+            )
         ],
         # By how much of the corpus each reaches, so the control opens on the
         # kinds of thing the library actually holds.
@@ -972,7 +1001,7 @@ def discovery_files(
     """A small entry point and bounded metadata shards, in finder default order."""
     # Match reader-model.order('author'), including its missing-field treatment.
     works = sorted(built["works"], key=lambda work: (
-        str(work["author"]).lower() if work["author"] else "\uffff",
+        author_sort_key(work["author"]),
         str(work["title"]).lower() if work["title"] else "\uffff" + work["id"], work["id"]))
     files: dict[str, str | bytes] = {}
     shards = []

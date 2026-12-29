@@ -13824,7 +13824,7 @@ The 70 dossiers now cover 2,042 stages, 1,733 transitions and 519 gaps.
 The 3,612 authored entries and 220 changes from text comparisons give
 3,832 changes in the reader.
 
-**Local verification of `b3bc9a6d29` and `a23a49fe29` after rebasing onto
+**Local verification of `bc005b3837` and `0e4cdfe107` after rebasing onto
 `c8e48a72e8`.** The combined catalogue hashes were refreshed and
 Lietzmann’s article linked to its journal volume. Source, delivery,
 release and act checks passed. Coverage reconciliation found zero
@@ -13835,7 +13835,7 @@ checks passed before and after garbage collection. The reader links all
 All 1,623 history files across 526 stations matched the local site byte
 for byte. Local GitHub Pages verification passed with warnings for size
 (857.67 MB), file count (14,152) and largest file (10.69 MB, a TeX
-transport). The commits remain local on `feature/missal-timeline`.
+transport). The commits merged onto `main` as `bc005b3837` and `0e4cdfe107`.
 
 **Four Glagolitic printings, 29 December 2026.** The
 [history](docs/catholic-rites-history.md) and
@@ -13856,7 +13856,7 @@ Its own date remains uncertain. The 70 dossiers now cover 2,034 stages,
 1,715 transitions and 519 open questions. The 3,546 entries in the Mass
 ledger and 220 changes from text comparisons give 3,766 in the reader.
 
-**Local verification of `3ebc815158` and `69cf6598c3` after rebasing onto
+**Local verification of `6b37ce9802` and `08d3438bbb` after rebasing onto
 `1920767da9`.** Source, delivery and release checks passed. Coverage
 reconciliation found no discrepancies. All 346 focused tests passed.
 Three builds of the parallel repository agreed on every reference across
@@ -13865,8 +13865,8 @@ All 72 partially transcribed stages resolved to checked texts. The hashes
 matched for all 2,540 units across 86 selections. All 1,623 history files
 across 526 stations matched the local site byte for byte. GitHub Pages
 verification passed with warnings for site size (852.85 MB), file count
-(14,130) and largest file (10.69 MB, a TeX transport). The work remains
-local on `feature/missal-timeline`.
+(14,130) and largest file (10.69 MB, a TeX transport). The commits merged
+onto `main` as `6b37ce9802` and `08d3438bbb`.
 
 **Intervening printings and manuscripts, 28 December 2026.** The
 [nine independent reviews and next searches](docs/catholic-rites-deep-research-plan.md#intervening-printings-and-manuscript-checks-on-28-december-2026)
