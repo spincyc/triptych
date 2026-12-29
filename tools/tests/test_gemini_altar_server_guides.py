@@ -81,6 +81,10 @@ GEMINI_LEAVES = {
         "server-postconciliar-sung",
         "server-postconciliar-sung-guide-v1",
     ),
+    f"gemini/{PC_ES_BASE}/03-solemn-mass-with-deacon-cue-cards": (
+        "server-postconciliar-cards",
+        "server-postconciliar-cue-cards-v1",
+    ),
 }
 
 
