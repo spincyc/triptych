@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "braga-1512-2026-12-28",
+  "title": "Braga 1512 and the later witnesses to the blessing, Vigil, offertory and Canon",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "braga"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the pages, photographs, index entries and catalogue proposals",
+  "scope": "Selected readings in the Salamanca missal of 1512 compared with Lisbon 1538, Lyon 1558 and the 1924 Braga missal. Distinguish the 1931 ceremonial, the 1962 decree and the marginal note in the working copy.",
+  "review_files": {
+    "research_packet_sha256": "a9f32b533adc59c58d657090594465883b618d8e215c9cbbf61b7c31453504db",
+    "latin_uses_patch_sha256": "c3b759773e68f55cdf9fbcd8ca1c9387d688c865fa0706e5ba952a25d0f7b8f3",
+    "timeline_patch_sha256": "25fa118c7a3ea69e1f02987fe7f45c3324882715e46753d22a1d2265027dabe0",
+    "independent_review_sha256": "d5af2814ab47b89c84535633cafba0c2ee5f2e2c40b3ee3f4d8aa0d384cb4560"
+  },
+  "review_method": "Read the printed pages against the proposed claims. Re-rendered the Vigil directions, solemn rubrics, Mass opening, two versions of the Canon photograph and the 1931 ceremonial. Checked page turns, source references and component assignments. Verified lengths and SHA-256 digests for six reused sources, 24 acquisitions, 92 discovery files and ten access responses. The Google page links identify the corresponding downloaded JPEGs. Hashes refer to the images. No inference from denial pages.",
+  "reconciliation": [
+    "The expected set includes the 1498 predecessor, five reviewed stages, a 1931 ceremonial and a 1962 decree as supporting evidence. The 1496 report remains unverified. The conflicting 1511 table date does not outweigh the 1512 colophon.",
+    "The title names the use of Braga. PP570 gives Salamanca, Juan de Porras and octavo idus Martii in 1512. Inclusive counting gives 8 March. The Google record names the British Library. USUARIUM 6973 supplies C.62.d.8.",
+    "The catalogue draft adds braga-1512 to the Braga row with its two source records. The stage patch leaves the witness list empty pending this addition. Link western:braga-1512 at integration. Keep the 1924 approval records separate from the photographed altar copy.",
+    "The five comparison records and three gaps match the passages examined. The 1512 and 1538 comparison supports a direct reading. The wider 1512 to 1558 comparison remains limited by the offering and response in a scholarly transcription. No parentage or new binding follows.",
+    "The p. 315 photographs have the same framing, edge defects and marks. The Archive image is 602 × 918 pixels and Alma’s is 1604 × 2447. Alma’s PDF metadata records modification in 2019. The Archive date of 1 February 2026 dates the upload. Neither dates the marginal addition."
+  ],
+  "uses": [
+    {
+      "id": "braga",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "transitions": [
+        "latin-uses:braga-1498-to-1512",
+        "latin-uses:braga-1512-to-1538",
+        "latin-uses:braga-1512-1558-ordinary",
+        "latin-uses:braga-1538-1558-opening-canon-procession",
+        "latin-uses:braga-1558-1924-succession"
+      ],
+      "gaps": [
+        "latin-uses:braga-1498-1512-collation",
+        "latin-uses:braga-primary-pairs",
+        "latin-uses:braga-layer-map"
+      ],
+      "finding": "The opening of the Canon differs between 1512 and 1538. The 1558 photographs confirm a further change to the third cross and name markers. The 1512 offering and response can be compared with excerpts for 1558.",
+      "disposition": "Add the 1512 printed witness to Braga. Retain the partial 1538 transcription, the distinct 1558 sources and both 1924 records. No historical parent, new transcription or new missal edition follows.",
+      "next_source": "Obtain 1498 pages, another 1538 copy retaining fol. 112, full 1558 fols. 1r–v and following, 72r and following and 106r–108r, and another 1924 altar copy."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:braga-1498",
+      "date_label": "20 June 1498",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1498"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Earlier Lisbon printing, identified by catalogue. No text comparison with Salamanca."
+    },
+    {
+      "id": "latin-uses:braga-1512",
+      "date_label": "8 March 1512",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1512"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Salamanca, 8 March. Selected passages and colophon checked. Add the catalogue witness at the publication date."
+    },
+    {
+      "id": "latin-uses:braga-1538",
+      "date_label": "16 July 1538",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1538"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Lisbon RES-1633-A. The blessing on fol. 42r–v remains the only bound constituent. Fol. 112 is missing."
+    },
+    {
+      "id": "latin-uses:braga-1558",
+      "date_label": "1558",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:braga-1558"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Lyon. Distinguish the private photographs from the index of Paris B-1478 and the scholarly excerpts. No second impression established."
+    },
+    {
+      "id": "latin-uses:braga-1924",
+      "date_label": "1924",
+      "date_kind": "publication",
+      "witness_ids": [
+        "latin-missal:inter-multiplices-gravesque-curas-1924",
+        "latin-missal:decretum-missalis-bracarensis-1924"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The two December acts retain their witness links. The printed body of the working copy supports the liturgical comparison."
+    },
+    {
+      "id": "latin-uses:braga-1924-supplemented",
+      "date_label": "Bound supplements through 21 November 1961 (1924 body)",
+      "date_kind": "attestation",
+      "witness_ids": [
+        "western:braga-1924-supplemented-altar-copy"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Separate altar copy. The date concerns the last dated insert. The ordinary Canon has an undated marginal addition."
+    }
+  ],
+  "other_records": [
+    {
+      "label": "Possible 1496 printing",
+      "disposition": "Unconfirmed mention associated with GW M2428210. No stage or copy inferred."
+    },
+    {
+      "label": "26 August 1511",
+      "disposition": "Conflicting date reported in de Groot’s table. The 1512 colophon governs the Salamanca printing. No extra edition established."
+    },
+    {
+      "label": "Possible second impression of 1558",
+      "disposition": "A prior scholarly lead. No new physical comparison demonstrates separate printings here."
+    },
+    {
+      "label": "Braga cathedral chapter ceremonial, 1931",
+      "disposition": "Supporting instructions for the sung Mass. No separate missal edition."
+    },
+    {
+      "label": "Sacred Congregation of Rites decree III of 13 November 1962",
+      "disposition": "The decree concerns Joseph in the ordinary and proper formulas. It supplies context for the marginal text only."
+    }
+  ],
+  "observations": [
+    {
+      "component": "propers",
+      "before": "1512, PP127 right to PP129 right. The conditional sermon and blessing towards the east introduce three prayers. Qui miro leads straight to Deus qui dispersa and three more prayers. The branches are sprinkled and incensed before Pueri Hebreorum tollentes.",
+      "after": "1538, fol. 42r–v. The seven prayers occur in the same order. In both books the third has valeant and the sixth valeat before apparere.",
+      "limit": "The antiphon also appears earlier on PP126. The comparison concerns the occurrence after the seventh prayer. It establishes order and selected words only."
+    },
+    {
+      "component": "rubrics",
+      "before": "1512, PP183 left and PP193 right. None is delayed for a night Mass. The instruction after the Creed omits singing the offertory.",
+      "after": "1538, fols. 63r and 66v, PDF 139 and 146. The direction for night Mass and the exception to the sung offertory recur.",
+      "limit": "In both books the secret still follows. No observation about local timing or actual singing follows from these directions."
+    },
+    {
+      "component": "ordinary",
+      "before": "1512, PP324 right, and 1538, fol. 111v right. The three versicles and Omnipotens precede Iudica. The Lisbon page ends at Confiteor Deo. In 1512 Adiutorium and Qui fecit come after Indulgentiam.",
+      "after": "The private 1558 Ordo photograph puts Adiutorium and Qui fecit after the repeated Introibo and before the confession.",
+      "limit": "The next surviving Lisbon page is fol. 113r. No claim about the position of Adiutorium on the missing fol. 112. The 1558 image starts after the Ave."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1512, PP327–328. The third cross follows sancta. The Memento of the living has no printed N. after tuarum and reads pro quibus tibi offerunt.",
+      "after": "1538, fol. 113r. The cross again follows sancta. Pro vivis, one N. and the longer offerimus vel qui tibi offerunt appear. In 1558, fol. 121r, the cross precedes sancta. The red warning, Oratio pro vivis and two name markers are visible. The longer clause remains.",
+      "limit": "The 1512 Canon does include red name markers elsewhere. Its Memento of the dead on PP329 is a distinct passage. The 1558 photograph is of a private copy."
+    },
+    {
+      "component": "ordinary",
+      "before": "1512, PP325. A single Acceptabilis with vel stabilitate precedes the mixing and a chalice prayer addressed to clementissime pater. The bystanders ask forgiveness of the priest’s sins.",
+      "after": "Pinheiro pp. 260 and 264 give et pro stabilitate, the alternative Suscipe sancte Pater and a reply with tuis or meis according to the speaker. The 1924 book, pp. 251–252, has the single Acceptabilis and the two forms of reply.",
+      "limit": "For 1558 these are table and index readings. Pinheiro p. 261 moves from Per intercessionem to Dirigatur. USUARIUM 899310 indexes Incensum istud. Check the leaf before treating this as an omission in print."
+    },
+    {
+      "component": "rubrics",
+      "before": "1924, pp. 245–246 and title 6, §§1–4. The Ave is divided at Jesus and omitted for the dead. The deacon joins in the host and chalice prayers at solemn Mass.",
+      "after": "Almeida 1931, pp. 10–11 and 26–27. The celebrant kneels for the Ave except at Requiems. The deacon says Acceptabilis and Offerimus with him, supporting the paten, chalice or celebrant’s arm.",
+      "limit": "A ceremonial for sung Mass with ministers. It cannot establish how a parish conducted the rite."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1924 altar copy, p. 315. Both reproductions show an asterisk after sed et and a line naming Joseph in the upper margin.",
+      "after": "In the two sets of proper Communicantes for Christmas, Epiphany, Easter, Ascension and Pentecost, the corresponding junction passes directly to the apostles. No matching mark is visible there.",
+      "limit": "The 1962 decree includes the proper forms. The absence of a mark at these ten points does not establish omissions in recitation. The 1961 insert and the undated marginal line are separate evidence."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "British Library original in Google Books",
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ",
+      "checked": "Title and colophon, PP126–129, PP183, PP193 and PP324–329. The PP identifiers locate viewer pages.",
+      "remaining": "No whole-book comparison. The title does not specify every added Mass."
+    },
+    {
+      "repository": "USUARIUM, Miklós István Földváry and collaborators, Eötvös Loránd University, Budapest",
+      "url": "https://usuarium.elte.hu/book/6973/view",
+      "checked": "Books 6972, 6973, 5767 and 6496. Checked C.62.d.8 and the 1558 entries 899077–899081, 899258, 899303–899305, 899310 and 899317–899319, including the longer rubric attributes.",
+      "remaining": "No 1498 leaves or independent 1924 photograph. Check the 1558 rubrics against the leaves in Paris."
+    },
+    {
+      "repository": "Biblioteca Nacional de Portugal, RES-1633-A",
+      "url": "https://purl.pt/14877",
+      "checked": "Fols. 42r–v, 63r, 66v, 111v and 113r.",
+      "remaining": "Obtain a second copy with fol. 112 and compare the intervening prayers."
+    },
+    {
+      "repository": "Bibliothèque nationale de France, B-1478",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb36817386v",
+      "checked": "The catalogue identifies the Lyon printing. Gallica requests returned HTTP 403.",
+      "remaining": "No original leaves inspected through Gallica. The image numbers tried were search probes, with no confirmed match to USUARIUM numbering."
+    },
+    {
+      "repository": "Peter Kwasniewski, photographs of a private 1558 missal",
+      "url": "https://www.newliturgicalmovement.org/2026/09/a-missal-for-rite-of-braga-1558.html",
+      "checked": "Photographs 9.jpg and 12.jpg, confession and opening of the Canon.",
+      "remaining": "Neither opening Ave nor the offered host appears in the cropped Ordo. The proposed fol. 106v is unnumbered in the photograph."
+    },
+    {
+      "repository": "Sérgio Miguel Mota Pinheiro, Universidade Católica Portuguesa",
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "checked": "Appendix E, pp. 259–261 and 264, first column.",
+      "remaining": "The offering, incense and fallback reply require direct confirmation in the 1558 book."
+    },
+    {
+      "repository": "Alma Bracarense and Internet Archive",
+      "url": "https://almabracarense.wordpress.com/missale/",
+      "checked": "Compared the two photographs of p. 315, ten seasonal passages, the index and the 2020 acquisition notice. Checked the 1924 body and the 1931 ceremonial separately.",
+      "remaining": "A different physical altar copy and clearer images of the blurred inserted approvals remain outstanding."
+    },
+    {
+      "repository": "Google Books, 1924 catalogue",
+      "url": "https://books.google.com/books?id=mJElrgEACAAJ&pg=PA315",
+      "checked": "Catalogue lookup for p. 315.",
+      "remaining": "No second photograph obtained."
+    },
+    {
+      "repository": "Acta Apostolicae Sedis 54, 1962",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-54-1962-ocr.pdf",
+      "checked": "Decree III, p. 873, including the final paragraph about proper Communicantes.",
+      "remaining": "No evidence here of the date of local implementation."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f165.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f24.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k993722f/manifest.json",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://www.googleapis.com/books/v1/volumes/u1ppAAAAcAAJ",
+      "status": "HTTP 429"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f165.image",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f23.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f27.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f233.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f236.item",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k993722f/f237.item",
+      "status": "HTTP 403"
+    }
+  ],
+  "remaining": [
+    "Check the opening Ordinarium, kneeling Ave Maria and offertory in the 1558 book. Check the full Palm blessing around the preface and Sanctus, including the omitted portions of the Noah and Passion petitions. Another 1538 copy is needed for fol. 112.",
+    "Verification of the remaining blurred approval numerals in the inserted leaves, especially on the two indistinct inserted approval leaves. The marginal addition naming Joseph is undated.",
+    "Images of the first edition, Lisbon 1498, and a comparison of its text (BNP and GW M24284) and the 1512 Salamanca edition (BL C.62.d.8), plus 13th–15th century Braga manuscript missals between Mateus (c. 1125) and 1498."
+  ],
+  "next_copies": [
+    "Paris BnF B-1478, Gallica bpt6k993722f",
+    "Coimbra, Biblioteca Geral, Cofre 29",
+    "Lisbon, BNP Res. 1309 A. and Res. 1932–1934 A.",
+    "Braga, Res. 70 P. and Res. 71 P.",
+    "Évora, Séc. XVI-1803, XVI-1804 and XVI-1808.",
+    "Trento FSM 44, incomplete. First verify survival of the relevant leaves.",
+    "Another 1538 copy retaining fol. 112.",
+    "A 1924 physical copy independent of the Alma reproductions."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP3",
+      "sha256": "4dac60c335581488b8affdf458c6c5bef2490c97369eb020fb4260c311a3178e",
+      "bytes": 109203,
+      "locus": "Salamanca 1512, PP3. Title and arms.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP126",
+      "sha256": "c253669fbdc01be9ff6c3ae90ae672fab875fe5a34024edfe087f76dbafaea3d",
+      "bytes": 138221,
+      "locus": "Salamanca 1512, PP126. Earlier Pueri and reading before the Gospel.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP127",
+      "sha256": "ec0a9abe3c8a4d218d7cd43cf291186809ec479fa8ededddc20e10667d5d050f",
+      "bytes": 139623,
+      "locus": "Salamanca 1512, PP127. Gospel, conditional sermon and first two prayers.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP128",
+      "sha256": "7b7c4f65e72eb8fd9acb14b9f65534c5290e668b78d73fac678379aa22e8ebfb",
+      "bytes": 135643,
+      "locus": "Salamanca 1512, PP128. Third prayer, Qui miro, fourth and start of fifth.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP129",
+      "sha256": "91de89c64d196879f0fbb8092b391f5b4385b299fe8f52971d91fbf33063f3af",
+      "bytes": 141161,
+      "locus": "Salamanca 1512, PP129. Conclusion of fifth, sixth and seventh prayers, sprinkling and incensing.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP183",
+      "sha256": "a2f213fc24f437270e03390457d060fd19804427d4243bd1a7bca556e9283d11",
+      "bytes": 129875,
+      "locus": "Salamanca 1512, PP183. Holy Saturday, timing of None.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP193",
+      "sha256": "6bb5eb4d0ae822400a3f061ff5eaf64b3352d4be1eaa38de7f7089e83b253431",
+      "bytes": 146526,
+      "locus": "Salamanca 1512, PP193. Vigil Mass after Credo.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP324",
+      "sha256": "92065668789b468e9893f3ceb759cd82ac84a2de4c34c3f6cf6f44a6203f7b3c",
+      "bytes": 147173,
+      "locus": "Salamanca 1512, PP324. Vesting and confession through Adiutorium.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP325",
+      "sha256": "8e418b623401888473c2cf830903ce9d8e3881e5bf59441d24aad3b08dd568cd",
+      "bytes": 146029,
+      "locus": "Salamanca 1512, PP325. Offering and response.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP326",
+      "sha256": "74a5c09a5b2014faaa2a6c318a7681a1dd112962bd8ae8d273e9a7297c60490c",
+      "bytes": 129248,
+      "locus": "Salamanca 1512, PP326. Crucifixion between offering and Canon.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP327",
+      "sha256": "e2c8e6c6165b59b7b959e9d7ca2f3d19dc220f8c3cfc444b1673f50e9df4d31e",
+      "bytes": 146412,
+      "locus": "Salamanca 1512, PP327. Te igitur.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP328",
+      "sha256": "ee2f544ea344cc0830954aa2dd70fbf6ec31c568a1536075e3e661bd26030b28",
+      "bytes": 144839,
+      "locus": "Salamanca 1512, PP328. Living Memento.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP329",
+      "sha256": "baa5916018186858aae652947630119faae72b0192ae9de64ce7e1942b24553d",
+      "bytes": 145158,
+      "locus": "Salamanca 1512, PP329. Control for the Memento of the dead.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ&pg=PP570",
+      "sha256": "1c6608bb8393e19270989f56f38166d3dbd3caaa3664dfb63b372c9e44a51b9a",
+      "bytes": 109078,
+      "locus": "Salamanca 1512, PP570. Colophon below the Mass of the angels, lower right.",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=u1ppAAAAcAAJ",
+      "sha256": "9d720a7bf47bb3de7bb2f26ad8546e98039e83db616c117913efd03c0eda908c",
+      "bytes": 38970,
+      "locus": "British Library credit for the 1512 volume",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6972/view",
+      "sha256": "0aaaace6e0edf9e904c240c6a9b76b3b599b53d2507f1da9a77aaec8ee280f65",
+      "bytes": 17019,
+      "locus": "USUARIUM 6972, catalogue only",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6973/view",
+      "sha256": "1b4884d8e7f5ed0b11617aafdb8a577d3452910352d9dece1f453451addfe862",
+      "bytes": 17135,
+      "locus": "USUARIUM 6973, shelfmark and year",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/view",
+      "sha256": "5a7bcef384869083f23b5674f63e79d9cf8184a36ca21e6b7b11a6c4f50150fc",
+      "bytes": 57123,
+      "locus": "USUARIUM 5767, 1558 and Paris B-1478",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb36817386v",
+      "sha256": "3aad6a0ef345eece24548dda50418eb9c0505830c1648fa6901584a84894725e",
+      "bytes": 76290,
+      "locus": "BnF catalogue entry cb36817386v",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectuses",
+      "sha256": "e7954f623813cb3b88d9413977199148d90e746f1258a04ea4130207d2113538",
+      "bytes": 259888,
+      "locus": "USUARIUM 5767, preparations on image 23 and offering through image 237",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/5767/conspectus/69",
+      "sha256": "0ec1747ea7be1476c6e0600b701c756ed7b63aeaadacc0dfd42d18a2fbdefec6",
+      "bytes": 132681,
+      "locus": "USUARIUM 5767, ordinary sequence starting at 899081",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/6496/view",
+      "sha256": "2ef6305dc4ad4a4d979ff0282268a66544447beb6b1b6187c5f89c4a17ccd496",
+      "bytes": 16584,
+      "locus": "USUARIUM 6496, 1924 catalogue only",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://books.google.com/books?id=mJElrgEACAAJ&pg=PA315",
+      "sha256": "b1ccf3559f1b0ff54ffd244d877b72032478c3e1ec046695f2aaec800adaa3dc",
+      "bytes": 17670,
+      "locus": "1924 catalogue lookup for p. 315",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://archive.org/metadata/missale-bracarense-1924",
+      "sha256": "83f7f27aa7c895ad33796637e2a7b3f6928983ad45aa96393d7ecbbc15bfe08a",
+      "bytes": 7961,
+      "locus": "Archive publication and upload on 1 February 2026",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://almabracarense.wordpress.com/missale/",
+      "sha256": "1a398b8415b414f6ccc6937534de2c18ba4efd9afe1d901a08010733ea31ffa1",
+      "bytes": 103440,
+      "locus": "Index link to Ordo Missae, part 8",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://public-api.wordpress.com/rest/v1.1/sites/almabracarense.wordpress.com/posts/?search=missal&number=100",
+      "sha256": "dd73de4ff3cd89ef89421a6af8ef36dfca9e799ca87a366589c291d4168b8998",
+      "bytes": 983925,
+      "locus": "Missal Acquisition, 17 February 2020",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://almabracarense.wordpress.com/wp-content/uploads/2019/11/cerimbrac.pdf",
+      "sha256": "df01af1cb95e223b6544c30c180f5e77c7ebdac2730ec8316aa16af8d381ddf4",
+      "bytes": 22771237,
+      "locus": "Title, imprimatur of 8 April 1931 and pp. 10–11 and 26–27",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://almabracarense.wordpress.com/wp-content/uploads/2019/02/pt8.pdf",
+      "sha256": "9411a6f21f56b3825acabdd81817bfd0bd3bc54f8c0e14d5a2128a28475833d2",
+      "bytes": 72543338,
+      "locus": "Alma Bracarense part 8, pp. 255–257, 262, 264, 266, 301–302, 304–306 and 315",
+      "retention": "Consultation and citation only. No public deposit of the reproduction."
+    },
+    {
+      "url": "https://purl.pt/14877",
+      "sha256": "cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d",
+      "bytes": 422386823,
+      "locus": "Lisbon RES-1633-A, PDF 97–98, 139, 146 and 236–237",
+      "retention": "Reuse existing acquisition for inspection only. No new public deposit."
+    },
+    {
+      "url": "https://archive.org/details/missale-bracarense-1924",
+      "sha256": "2be6474d75f495f79a74eac962355aa880d08b326915c3a3547ae7be82930841",
+      "bytes": 176021172,
+      "locus": "Archive, PDF 58, 338–339, 344–345 and 408",
+      "retention": "Reuse existing acquisition for inspection only. No new public deposit."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfdwRPmBdHLJPUX-7tWj7t4JhGPejpX5gh6YUfEDSuBcJmPVDUPg5xrc7RzzuiuGud5-aWYph4O13FlOh2ngSUU6sHGMcmtcfy3fAMq7HXBu987DZ12eAd6vNB1fvP56DYMElVNOd-yGwGxyhbTUwEvH-caWk0Nyhtv66Y9jv7wpBM_YGASIkJ/s4000/9.jpg",
+      "sha256": "f1f689951edebbdff4c52301390241a953bdaac20a182ce92c2683bdf0341838",
+      "bytes": 671238,
+      "locus": "Private 1558 copy, photograph 9.jpg, left column",
+      "retention": "Reuse existing acquisition for inspection only. No new public deposit."
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRvmwFuHcLwAPI017ADNUu_xEqT6EerzGnzzJahMEKmfxqvpqLEW8Iny-xvOm4NB6cGpllgFXT5JIvxOZ84JwriFrXQkWO78F76ARI9ZslV0i6meF1F73nJdFR6p8BCBrPqAp0916gLBJTt_WdC7idhrJdE5B2NinRSsb6h3MV3CyeZuNrmEB1/s4000/12.jpg",
+      "sha256": "302574e6d2edd02f44e4c43a5789835f52adfb3effddc81c80a933be40eb7bc2",
+      "bytes": 702773,
+      "locus": "Private 1558 copy, photograph 12.jpg, fol. 121r",
+      "retention": "Reuse existing acquisition for inspection only. No new public deposit."
+    },
+    {
+      "url": "https://hdl.handle.net/10400.14/29449",
+      "sha256": "3f1d117b3dc83a2a434feef5172e0ba41c2b03d19887741d5b4ee458499f268f",
+      "bytes": 7077105,
+      "locus": "Pinheiro, pp. 259–261 and 264, first column",
+      "retention": "Reuse existing acquisition for inspection only. No new public deposit."
+    },
+    {
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-54-1962-ocr.pdf",
+      "sha256": "fb64f5f96696b5dd2aa6dce86dfc6e6437246732c303824d659277cf88646208",
+      "bytes": 4176239,
+      "locus": "AAS 54, p. 873, decree III",
+      "retention": "Reuse existing acquisition for inspection only. No new public deposit."
+    }
+  ]
+}

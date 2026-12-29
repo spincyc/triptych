@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "tournai-propers-2026-12-28",
+  "title": "Tournai wedding Masses and the diocesan manual of 1591",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "tournai"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Tournai sources",
+  "scope": "Wedding Masses in the Ghent and Prague copies, the mandate and wedding rite in Vienna and a further search for the Tournai missals of 1509 and 1527.",
+  "review_files": {
+    "research_packet_sha256": "42bb3034ff32ecb8c50c482ff9a10c5a153c740a567d5f06dacb562d7051e454",
+    "independent_review_sha256": "4235a422310974b5a5fcb4b25da9f5232afffdb123e2e9bb27b806be3b88ea67",
+    "proposed_records_sha256": "d828092b8c319152f78a9a0b60c5910c467ab103589c6f651fe3eea1f64b348e",
+    "proposed_timeline_sha256": "f727ae222995ae6bd157d3f6ad55cb393e5a7e7d5e21f05659f411732ce84324",
+    "dossier_sha256": "001b0505d1c8447c82e3bfb6c33143fbeec3e06dd8a08746a048b6c5a0aa06b8"
+  },
+  "review_method": "I read the primary images and checked their sequence against the Ghent archive and the Prague and Vienna manifests. I also examined the bibliographic records, the 1925 supplement and the complete Leuven result windows for the two targeted Missale searches. All 109 packet acquisitions and both proposals matched their SHA-256 and byte counts. Four additional Ghent controls establish the foliation.",
+  "reconciliation": [
+    "The four expected missal printings and the 1591 pastoral manual correspond to five witness links in the proposed Tournai coverage row. No other edition follows from the short 1498 description or the conflicting Leuven references.",
+    "The 1540–1591 comparison is supported at the introit, rubric and two clauses of the second prayer. The manual’s order to the clergy concerns its own use. The starting date of Roman observance is unknown.",
+    "The frozen Mechelen search summary needs a qualification recorded in the reviewed stage dossier. The three early records are printed missals with exact years. The 67 records also include a fifteenth-century manuscript, 9992491309401488, which cannot supply the 1527 printing."
+  ],
+  "uses": [
+    {
+      "id": "tournai",
+      "tradition_id": "historic-tournai-use",
+      "inventory": "src/sources/inventories/eucharistic-stages/western-originals-batch3.json",
+      "transitions": [
+        "western-originals-batch3:tournai-1540-1591"
+      ],
+      "gaps": [
+        "western-originals-batch3:tournai-text-and-reception"
+      ],
+      "finding": "The two local missals open with Benedicta sit sancta Trinitas. The parish manual specifies Deus Israel coniungat vos and extends the final petition to both spouses.",
+      "disposition": "Keep the four missal witnesses and add the 1591 manual. The comparison documents witness succession only.",
+      "next_source": "Check the 1509 and 1527 originals, the cited Leuven book, the Mechelen cards and the manuals of Ypres and Ghent."
+    }
+  ],
+  "versions": [
+    {
+      "id": "western-originals-batch3:tournai-1498",
+      "date_label": "20 October 1498 printing completion, original colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:tournai-1498-ghent-higman"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The Ghent missal supplies the earliest wedding text checked. The Tournai seminary holding requires separate collation. The alternate 1498 description in Weale–Bohatta no. 1547 remains unresolved."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1509",
+      "date_label": "21 October 1509, colophon as reported by the catalogues",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1509-7573"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Retain the Paris printing as provisional. USTC 436778 confirms the reference. No wedding, Canon or Sunday text for 1509 was established here."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1527",
+      "date_label": "18 October 1527, date reported by Weale",
+      "date_kind": "publication",
+      "status": "provisional",
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1527-7574"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Retain the Antwerp printing as provisional. The Mechelen and Leuven searches leave the Kortrijk copy and the basis of the reported Sunday readings open."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1540",
+      "date_label": "24 March 1540, date printed in the colophon",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:amiet-nonfrance-tournai-1540-7575"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The Prague copy supplies the later local wedding Mass. The widow’s workshop remains an attribution. Check the copies at Leuven, Bruges and Paris separately."
+    },
+    {
+      "id": "western-originals-batch3:tournai-1591",
+      "date_label": "1591 printing, with the bishop’s letter dated 23 March 1591",
+      "date_kind": "publication",
+      "status": "documented",
+      "witness_ids": [
+        "western:tournai-1591-manuale-vienna"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Add the Leuven manual as a complementary witness for the city and diocese of Tournai. It supplies directions for the Roman wedding Mass and attests existing Roman use. It does not identify a new missal edition."
+    }
+  ],
+  "observations": [
+    "The Ghent numbering restarts at i on PP313 and reaches C on PP511. The heading at PP529 reads Cix. In Prague the new sequence has xviii on image 505 and xix on 507. On both versos the running head anticipates the dedication of an altar while the nuptial formulary continues beneath it.",
+    "Ghent PP529 and Prague 505 both give Benedicta sit sancta Trinitas, Exaudi nos, the Epistle Nescitis quoniam corpora from 1 Corinthians 6, Matthew 19, the Creed, Suscipe quaesumus and the preface cue Qui cum unigenito. The blessing heading follows that cue in print. Its position on the page does not settle when the prayers were spoken.",
+    "Ghent PP530 and Prague 506 both print Propitiare and Deus qui potestate. The latter asks Respice quaesumus and continues Et videat filios filiorum suorum with singular perveniat. The Communion and prayer after it follow in print.",
+    "Vienna image 7 gives Leuven as the place of printing and Tournai as a place of sale. Images 9–10 report a variety of manuals, consultation of other dioceses and particular reliance on Ypres and Ghent. The bishop records use of the Roman Missal and Breviary. His order of 23 March 1591 concerns the new manual, including obtaining one or two copies for each church.",
+    "On pp. 75–76 the Roman nuptial Mass begins Deus Israel coniungat vos. A double feast calls for the feast Mass and a nuptial commemoration. The priest turns toward the kneeling spouses from the Epistle side after Pater noster and before Libera nos.",
+    "On pp. 76–77 the blessing retains the opening petitions for the bride but now reads Respice propitius and Et videant ambo filios filiorum suorum. The plural continues in perveniant. A separate instruction gives Deus Abraham after Ite missa est before the blessing.",
+    "Page 78 distinguishes a widow who has already received the blessing from one widowed before receiving it. It allows a prayer after Mass. Page 85 refers the reader to the Roman Missal for the font and Paschal candle.",
+    "The two Leuven searches yielded 241 and 67 distinct records within their respective result sets. They overlap. The 1527 Missale in the wider search is for Liège. The record for 1540 in the narrower provenance search concerns Marulić. The 1527 Leuven record numbered 9912827070101488 is for Cambrai, while 9912826540101488 describes Tournai 1540."
+  ],
+  "searches": [
+    {
+      "repository": "Séminaire de Tournai",
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=27386",
+      "checked": "Notice 27386 lists Musée Tiroir II, barcode 27284. Its reported eight unnumbered and 136 numbered leaves require comparison with Ghent. Searches for Tornacense, Missale, Missel and Tornacensis produced no 1509 or 1527 interior. The institution describes the online portion as barely a third of the library. The card index remains open."
+    },
+    {
+      "repository": "KU Leuven, Maurits Sabbe Library and Collectiewijzer",
+      "url": "https://collectiewijzer.be/col/cweb-10866",
+      "checked": "The Mechelen collection of about 30,000 volumes transferred in 1974. Some records remain accessible by card only. The transfer cannot identify a particular 1527 copy."
+    },
+    {
+      "repository": "KU Leuven, Mechelen provenance search",
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "checked": "All 67 Missale records checked. The printed entries with exact years before 1550 concern Cologne, Rome and Utrecht. Record 9992491309401488 is a manuscript dated 14uu. The searches by provenance and dates 1509 and 1527 returned no matches. Incomplete indexing and alternate forms of provenance remain possible."
+    },
+    {
+      "repository": "KU Leuven, CometaMSB and Missale",
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "checked": "All 241 distinct IDs checked in five windows. The 1527 Missale is for Liège. Overlap with the 67 provenance results precludes adding the two totals. Wider collection searches sampled the first 50 results only."
+    },
+    {
+      "repository": "KU Leuven, specific MARC records",
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.mms_id%3D9912826540101488&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "checked": "Record 9912826540101488 describes the 1540 book. Its notes cite conflicting Weale–Bohatta numbers. The Google selection flag supplies no pages. The 1527 Cambrai record and the 1540 Marulić record do not locate Tournai 1527."
+    },
+    {
+      "repository": "USTC and Kronenberg",
+      "url": "https://www.ustc.ac.uk/editions/438089",
+      "checked": "USTC 436778, 437374, 438089 and 412762 were checked. USTC 185898 concerns Petit, Paris 1537, and is excluded. Kronenberg and USTC attribute the 1540 printing to the widow of Christoffel van Ruremund. The imprint names Hillenius. The attribution remains bibliographic. Other reported copies remain uncollated."
+    },
+    {
+      "repository": "Internet Archive and specialist catalogues",
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28grand+seminaire+de+malines+OR+mechelen+grootseminarie%29&fl=identifier%2Ctitle%2Cdate&rows=60&output=json",
+      "checked": "Searches for the Mechelen seminary, Tournai missals and Quaritch catalogue 375 produced no verified 1509 or 1527 image. A result limit or inaccessible item cannot establish absence."
+    },
+    {
+      "repository": "USUARIUM and the Österreichische Nationalbibliothek",
+      "url": "https://usuarium.elte.hu/book/7968/view",
+      "checked": "USUARIUM 7968 identifies the Vienna copy. The 238-image manifest confirms 41.V.106 ALT PRUNK. Read selected leaves only. The Ypres and Ghent models named by the bishop await comparison."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k110638b/f1.item",
+      "status": "403",
+      "locus": "Alternate route failed. No negative holding inferred."
+    },
+    {
+      "url": "https://gsb.limo.libis.be/view/sru/32KUL_GSB?operation=searchRetrieve&version=1.2&query=alma.mms_id%3D9912826540101471&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "status": "400",
+      "locus": "Alternate route failed. No negative holding inferred."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/10717482/manifest",
+      "status": "404",
+      "locus": "Alternate route failed. No negative holding inferred."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v2/10717482/manifest",
+      "status": "404",
+      "locus": "Alternate route failed. No negative holding inferred."
+    }
+  ],
+  "unresolved_leads": [
+    "Compare the seminary copy of 1498 with Ghent and the competing descriptions of its extent.",
+    "Check Ghent BHSL.RES.1197, BnF VELINS-785 and Austin for the 1509 Canon, wedding and Sunday texts.",
+    "Trace the Jesuit provenance from Kortrijk for 1527, including the Mechelen card catalogue, Cambrai and Douai. Verify the volume cited at Leuven.",
+    "Compare Prague 1540 with Bruges P.IN-1402 and BnF VELINS-236. Identify the Leuven colophon and printer evidence separately.",
+    "Check local inventories, chapter and synod records and the manuals of Ypres and Ghent to date reception of the Roman books."
+  ],
+  "limitations": "The evidence concerns printed directions and selected prayers. It cannot settle the first year of Roman use, universal compliance or the end of older practice. No missing passages or musical settings were reconstructed. Vienna and Prague images remain research material only.",
+  "acquisitions": [
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&nb_results_per_page=200&nbr_lignes=200&user_query=Dioecesis%20Tornacensis",
+      "locus": "Séminaire de Tournai, search for Dioecesis Tornacensis.",
+      "bytes": 146459,
+      "sha256": "3f54bab35f726abba2c029a1cfd1d1546d074400e02d23ed9e82f56143ce2633",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&nb_results_per_page=200&nbr_lignes=200&user_query=Missale",
+      "locus": "Séminaire de Tournai, search for Missale.",
+      "bytes": 180580,
+      "sha256": "32e0e7946b182bb724af7947f62201dd6582e3443f5841fb1173fdfd094a4832",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&nb_results_per_page=200&nbr_lignes=200&user_query=Missel",
+      "locus": "Séminaire de Tournai, search for Missel.",
+      "bytes": 178989,
+      "sha256": "713a1c83462d60806a09d6b1fc13e90d8224b41e301270305045785288b1f4b6",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&nb_results_per_page=200&nbr_lignes=200&user_query=Ruremundensis",
+      "locus": "Séminaire de Tournai, search for Ruremundensis.",
+      "bytes": 20934,
+      "sha256": "be8b2159e96083a9e69380b68c70ebc7176559f3c40d34d5d15b7adc3d2c08f8",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&nb_results_per_page=200&nbr_lignes=200&user_query=Tornacensis%20Missale",
+      "locus": "Seminary of Tournai, combined search for Tornacensis Missale",
+      "bytes": 58046,
+      "sha256": "6020bd43d00185729d7ce674f763ec53e67fdbb7ae6413ee6a70aff69cd40397",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&nb_results_per_page=200&nbr_lignes=200&user_query=Tornacensis",
+      "locus": "Séminaire de Tournai, search for Tornacensis.",
+      "bytes": 173849,
+      "sha256": "4b47fea0a64308efe2e0d32a9405828b6c4e57000ea8540411f2d620fdee7b23",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bib.kuleuven.be/erfgoed/erfgoedcollecties/herkomst/herkomstcollecties",
+      "locus": "Mechelen provenance, printed card catalogue.",
+      "bytes": 52461,
+      "sha256": "274a35c99ff93544b123c88481702ff1cdb080573673a9b1fc9921201f7bbb42",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=CometaMSB AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 78765,
+      "sha256": "6ff9657990384b452f3e783d8bfb401a196e8d7ad9ae82a14138a24b8285a410",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.main_pub_date%3D1540&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=CometaMSB AND alma.main_pub_date=1540, starting at record 1.",
+      "bytes": 158553,
+      "sha256": "d1cc6127109133c3c69c470a2c575a0b6f4c83b2c1223db717db915503b9fde7",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.main_pub_date%3D1509&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\" AND alma.main_pub_date=1509, starting at record 1.",
+      "bytes": 420,
+      "sha256": "694e2f1fbb63d7e6b3cb69c5fd8d378e28aaeed3d4d3a50a25bf2c4551a2f4c8",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\" AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 420,
+      "sha256": "694e2f1fbb63d7e6b3cb69c5fd8d378e28aaeed3d4d3a50a25bf2c4551a2f4c8",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.main_pub_date%3D1540&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Mechelen provenance, year 1540, Marulić",
+      "bytes": 7644,
+      "sha256": "2bcbc18b5d5f355e4daa95d02402b2a84783d887fddaaca21fafb25be75f5da7",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Grootseminarie%22+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Grootseminarie\" AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 420,
+      "sha256": "7eafd70bbe3b72f451e4adda5caa3bf3da12d5e6dcd2f85ca8448f262ee840ba",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Grootseminarie%22+AND+alma.main_pub_date%3D1540&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Grootseminarie\" AND alma.main_pub_date=1540, starting at record 1.",
+      "bytes": 7644,
+      "sha256": "5bc3ad11f162046c18e1ccf97cbe1093d1cac251ba1a6af709031fea9aeffabb",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.all_for_ui%3DRuremund&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\" AND alma.all_for_ui=Ruremund, starting at record 1.",
+      "bytes": 7335,
+      "sha256": "635c514ebb6b54e9c1ed0e58be177c9e6509aefba779dbb1ea76c222bf6e170d",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.all_for_ui%3DKortrijk&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\" AND alma.all_for_ui=Kortrijk, starting at record 1.",
+      "bytes": 98445,
+      "sha256": "a620e5f320a5ffb19f66ab24de9536cf4151ca23dd8ea3d24ef788a5de576cf6",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=51",
+      "locus": "Leuven title search for Missale, records 51 through 67 of 67.",
+      "bytes": 107269,
+      "sha256": "5605422f93b648af64dbc2f5393f842bcb6885fad60b4e2140a24273a9e55399",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven title search for Missale, records 1 through 50 of 67.",
+      "bytes": 329635,
+      "sha256": "767e28008f4a7b1d7e348f90476ef93b7191f7b9d1c6e67d7d6c3832965ce7af",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.all_for_ui%3DTornacensis&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\" AND alma.all_for_ui=Tornacensis, starting at record 1.",
+      "bytes": 400243,
+      "sha256": "8ed2f77c0ed8ebe78db537c16590f4da13efa2054e5f74c09a97dfffb0c84ef6",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.all_for_ui%3DTornacense&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\" AND alma.all_for_ui=Tornacense, starting at record 1.",
+      "bytes": 420,
+      "sha256": "694e2f1fbb63d7e6b3cb69c5fd8d378e28aaeed3d4d3a50a25bf2c4551a2f4c8",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Herkomstcollectie Mechelen Bibliotheek Grootseminarie\", starting at record 1.",
+      "bytes": 337668,
+      "sha256": "756ffc57a68caa715f20715f29b18eb44f74af0e02270ebdee8f94d0e8f8adc1",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Kortrijk%22+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Kortrijk\" AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 420,
+      "sha256": "becd73fb2cdf7e9a5a2668d9357a8e0f62c3551b90f837a28e0c766bfbee3973",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Collegij%22+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Collegij\" AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 420,
+      "sha256": "becd73fb2cdf7e9a5a2668d9357a8e0f62c3551b90f837a28e0c766bfbee3973",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=101",
+      "locus": "Leuven title search for Missale, records 101 through 150 of 241.",
+      "bytes": 268588,
+      "sha256": "89a88d29439ba59a49106c2fd50237879d3b5f4af5c3a12381932dfa3f20de01",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=151",
+      "locus": "Leuven title search for Missale, records 151 through 200 of 241.",
+      "bytes": 281836,
+      "sha256": "5d122280adf604ad5f7b1b41f372efb6be985c2867b08d52c2ba79c07c19376a",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=201",
+      "locus": "Leuven title search for Missale, records 201 through 241 of 241.",
+      "bytes": 188404,
+      "sha256": "8a77c9f6af133d2f928b0ea673fca84e504585b378556a94a8d07d8308e729fb",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=51",
+      "locus": "Leuven title search for Missale, records 51 through 100 of 241.",
+      "bytes": 253691,
+      "sha256": "e6ecd0cbff0ca8a0ec507f3fa3b486dbf44702b069ac8445811ed2967dbf87a9",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven title search for Missale, records 1 through 50 of 241.",
+      "bytes": 232629,
+      "sha256": "4ba106d3f9b82f9bd6c88bc7c35e24e545e97ec2e884d01c5d244f1456e451ea",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3DCometaMSB&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=CometaMSB, starting at record 1.",
+      "bytes": 225856,
+      "sha256": "9162ca978f341919af4b2c1349c1c10d75c5f7abe2010f3beb335489d8386d36",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://collectiewijzer.be/s/nl/ms/cweb-10813",
+      "locus": "KU Leuven, collections list.",
+      "bytes": 145080,
+      "sha256": "782534e3c87a1af9f67da8d129c90bd7e506025d9ddd390549443dafd935ced9",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://collectiewijzer.be/col/cweb-10866",
+      "locus": "Collectiewijzer collection cweb-10866, transfer in 1974",
+      "bytes": 70431,
+      "sha256": "b0eae987ee8b9c75ccee13ef4ec70654119bffe850abae72dd940bea511fadd8",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Annae+Isaaci%22&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Annae Isaaci\", starting at record 1.",
+      "bytes": 420,
+      "sha256": "94170bb0c9fb16d2d2531794cfb82d2ab139d6432e0dfbf2268b4fdd38ce30b0",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28grand+seminaire+de+malines+OR+mechelen+grootseminarie%29&fl=identifier%2Ctitle%2Cdate&rows=60&output=json",
+      "locus": "Discovery search, title:(grand seminaire de malines OR mechelen grootseminarie).",
+      "bytes": 306,
+      "sha256": "0e008d88708a337bf512806f86dd31dc8b80c133f0f870d6055d9527f74dc46f",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28cathedral+OR+calendriers+OR+missels+OR+missel%29+AND+%28tournay+OR+tournai%29&fl=identifier%2Ctitle%2Cdate&rows=60&output=json",
+      "locus": "Discovery search, title:(cathedral OR calendriers OR missels OR missel) AND (tournay OR tournai).",
+      "bytes": 913,
+      "sha256": "4ec4af95a9aa98f4f83c514b1482fc4234d3115a7c6ec81d41de1625cc710dd4",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://archive.org/advancedsearch.php?q=title%3A%28quaritch+catalogue+375%29&fl=identifier%2Ctitle%2Cdate&rows=60&output=json",
+      "locus": "Discovery search, title:(quaritch catalogue 375).",
+      "bytes": 244,
+      "sha256": "1f8a79af854589d73ea06eed1f27d3105b251a270ffb21e65c513007b917d830",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Christophori%22+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Christophori\" AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 5483,
+      "sha256": "0a078d9907928d66baabe520669c8e5b6e76811fb7c834f443f4ded188e2c8a4",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?version=1.2&operation=explain",
+      "locus": "Leuven SRU explanation of available indexes.",
+      "bytes": 200272,
+      "sha256": "824a2c64e32ba82e9623e01f9c72c1d1d28cd81bf39d96aafbe4d26217bfaf81",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php",
+      "locus": "Séminaire de Tournai, online catalogue coverage.",
+      "bytes": 35682,
+      "sha256": "254adcd5a22135fbab033215a268a5be7ee8fef572a72f5ec1e0dbfb78ec2e31",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Tornacensis%22+AND+alma.main_pub_date%3D1540&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Tornacensis\" AND alma.main_pub_date=1540, starting at record 1.",
+      "bytes": 12153,
+      "sha256": "89b50226ef36890ebbd414806dfeb0fe195eeb23e22cd17e137a480b4ade4729",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/7968/view",
+      "locus": "USUARIUM 7968, title, genre and shelfmark",
+      "bytes": 44495,
+      "sha256": "489ad28d55317eceb0e00509080d4c53f7792e4aff622bf6c2b740acb7649b51",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/412762",
+      "locus": "USTC 412762, ritual, imprint and copies",
+      "bytes": 36933,
+      "sha256": "4cf2e70486cdc69e4e742af1e0a41faa37233edaf8a740bff84ff563285cc19d",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.mms_id%3D9912826540101471&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.mms_id=9912826540101471, starting at record 1.",
+      "bytes": 420,
+      "sha256": "ee25928b84d72c3bd257dede9ac40af0a43b2926a2e0b6473294ddff89a33202",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.mms_id%3D9912827070101488&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven MARC 9912827070101488, 1527 Cambrai Missal",
+      "bytes": 5019,
+      "sha256": "b1531644d88d3691f4cd74aab09534f3d6bb85cd3e1cd5621e7f4243ff1d2d88",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Tornacensis%22+AND+alma.main_pub_date%3D1527&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven SRU, alma.all_for_ui=\"Tornacensis\" AND alma.main_pub_date=1527, starting at record 1.",
+      "bytes": 6401,
+      "sha256": "fa76f83b9e0465ea209b0c4aa905357f1636fca87e156c5e904f35b46b40e588",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.mms_id%3D9912826540101488&recordSchema=marcxml&maximumRecords=50&startRecord=1",
+      "locus": "Leuven MARC 9912826540101488, title and 1540 imprint",
+      "bytes": 5965,
+      "sha256": "04e6adfba08f213fda23d8cbcca6825b0f10d55545b4a259dbaa4db270195bf8",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000504/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 504, locating the nuptial Mass.",
+      "bytes": 1756451,
+      "sha256": "111ec34eaeb0af533c9da8645b5808493883c6d8291773b75c952f878348ed56",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000505/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, image 505, f. xviii, opening and blessing heading",
+      "bytes": 1801331,
+      "sha256": "8dfd850f8347e9484c4fb5b9f27f3bcd9c8cab7fb0d71c04a35cb8d1b1c87280",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000506/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, image 506, verso, blessing and Communion",
+      "bytes": 1829980,
+      "sha256": "9b87076828da81d38bae7ae2ce59b38e5b0b5e2229581ddc31b761da975cf643",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000507/full/full/0/default.jpg",
+      "locus": "Prague 65 C 001101, image 507, f. xix",
+      "bytes": 1721326,
+      "sha256": "0245fffe07da7947b4b714c604c1878cc61c33f77308e4103ba05a1841bcf2f4",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://archive.org/download/nederlandschebibliographievannijhoee/nederlandschebibliographievannijhoee.pdf",
+      "locus": "Kronenberg, Eerste aanvulling, title (PDF 9) and p. 40, Missale Tornacense.",
+      "bytes": 3040405,
+      "sha256": "fa4f0cccebc3b961625d507799bb39b839f7ae22a18d2c06450008458af066ed",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://anet.be/desktop/stcv",
+      "locus": "STCV catalogue entry point.",
+      "bytes": 1383,
+      "sha256": "63f07d48012e6a665a74ffc464ae9f8ca6551b44e0f0b2ec4941b1d11a1f9284",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/436778",
+      "locus": "USTC 436778, Tournai 1509.",
+      "bytes": 35822,
+      "sha256": "ea9369726a149cc54a32d1a67a29b47d493fefd5ad78a4a6107f5c3421695098",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/437374",
+      "locus": "USTC 437374, 1527 locations",
+      "bytes": 35872,
+      "sha256": "6d0c9d5a0a3af66bc38d5fc60e60cbb675488482de8b93f4e32295ff5239f29a",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/438089",
+      "locus": "USTC 438089, 1540 copies",
+      "bytes": 37094,
+      "sha256": "4adf9015e005087ba19f9aaddd136ee9f170a061d1b9adeb2dc3a3e3ca506f3c",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000469/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 469, locating the nuptial Mass.",
+      "bytes": 123961,
+      "sha256": "0d50fac8a45979e72f0ad7f6a1e7c569fecbd1e04c484f9a8d63f0cfd581af0a",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000471/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 471, locating the nuptial Mass.",
+      "bytes": 119820,
+      "sha256": "d3bf66b1ca692ab7d4fed6b83ddceb79cf3e74dc9e4a06a1201c5c55f38dce89",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000487/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 487, locating the nuptial Mass.",
+      "bytes": 123592,
+      "sha256": "28114c3fb0623d52b0ceeb2192601368ded2bda6e33d6ea42bda6f2bd5e7f42e",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000495/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 495, locating the nuptial Mass.",
+      "bytes": 125168,
+      "sha256": "c8e5182e5f5264897a80324890cfcae3f51052740256128d25f25affc9bd28dc",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000499/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 499, locating the nuptial Mass.",
+      "bytes": 125624,
+      "sha256": "ea296bcc7ff6aa76da10ad7fac7de298a01de4307ae1111d2536f5ec91ce965b",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000503/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 503, locating the nuptial Mass.",
+      "bytes": 126899,
+      "sha256": "ebbdf9e87ec4e1bdef6c0e189677eb31fd9ce5f9903d16fd5b2e49df9c7e0fa2",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000505/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 505, locating the nuptial Mass.",
+      "bytes": 123512,
+      "sha256": "9447bca2b3fa57fe6eb65f963736ff62524147c601f72bbf2ab3e956122b9a18",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000507/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 507, locating the nuptial Mass.",
+      "bytes": 128205,
+      "sha256": "86cda0832891293c30f322626f61e870aba1b7ad32e687bb03c5a0d82fc82298",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000511/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 511, locating the nuptial Mass.",
+      "bytes": 118951,
+      "sha256": "b542d7c059543e7b059339203438422dd16fb2cd6378c621c69debe1c7bad1a1",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000515/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 515, locating the nuptial Mass.",
+      "bytes": 126826,
+      "sha256": "6d2460d6b936cc8442c9b1e8322d75c87be6a02450af3c93ee9144116612399c",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000519/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 519, locating the nuptial Mass.",
+      "bytes": 127224,
+      "sha256": "20461927d3bfa2850f2858bd5a09da831756fb8835d54ce80c636e242164bb97",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000525/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 525, locating the nuptial Mass.",
+      "bytes": 128750,
+      "sha256": "ee6659ececdcb5d6708087c6da71c97b0bee97db43c9003e6ba41223932e828e",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000538/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 538, locating the nuptial Mass.",
+      "bytes": 124747,
+      "sha256": "fc0788dba0087e2d6aaa76c3f05169ee221cea02482952593fe08bc58ae14b54",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://imagines.manuscriptorium.com/loris/NKCR__-NKCR__65_C_001101_0710OS0-cs/IMG00000545/full/380,/0/default.jpg",
+      "locus": "Prague 65 C 001101, canvas 545, locating the nuptial Mass.",
+      "bytes": 121760,
+      "sha256": "2295e249c7b0198b59faa4ed0feca967759759a117873ed4b36015996f81397b",
+      "retention": "Prague IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kQnQgKXxd/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 10, mandate, close and date",
+      "bytes": 614706,
+      "sha256": "3b4d2f9e1b0657be72ae88ad5ab6caacd359fdb3c8cbcc3dbf7c47ce0806e1dd",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kQnXDrN6u/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 11, adjacent material outside the principal comparison.",
+      "bytes": 715895,
+      "sha256": "f2278e5ba1a7efe74567d23a81a3e0a4020fabb110dc43f80b2ca43147500216",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kSHr1GpYR/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 47, adjacent material outside the principal comparison.",
+      "bytes": 702917,
+      "sha256": "dbfb9a15cc17f2f35ab8b31d3ba09cae5a714c0e323c2d45ff15194041d42c80",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kSJ56LUpy/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 49, adjacent material outside the principal comparison.",
+      "bytes": 763445,
+      "sha256": "beae9d014e7a7fc18479ef8a741f60cdec08cc47fd27c3cb8d121187cab68753",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kQJ6DuC9P/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 5, adjacent material outside the principal comparison.",
+      "bytes": 259166,
+      "sha256": "ade986196347c91f98f5a36253798f62de70e928ec1727672d535ec63e3e4c68",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kSmwNdW57/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 50, adjacent material outside the principal comparison.",
+      "bytes": 678904,
+      "sha256": "3551f2e82a99655ce71efcee0cdac29d6f4a8341a6b091bfff024a35fcba4b69",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kSn3vALDP/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 51, adjacent material outside the principal comparison.",
+      "bytes": 691801,
+      "sha256": "0daf322e07ca58f375bcffd79eede3809ab0e0b42cc09d71ec35de04cc45129b",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kSnAThAMf/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 52, adjacent material outside the principal comparison.",
+      "bytes": 687278,
+      "sha256": "21fe487f7bd4a88d066b5d6fe45d1e9b2bb4065123d8ee0339b693b2438bc035",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kSnH1DzVw/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 53, adjacent material outside the principal comparison.",
+      "bytes": 754843,
+      "sha256": "4f392e9d7bfd83e67f639fe585c041432bad7169c3e90f72edb868c6686644e8",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kQJKJxrRw/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 7, title and imprint",
+      "bytes": 671390,
+      "sha256": "da225e406289443106934c868b2eb6ff08244e44758536dca81d82a0d572158d",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kQJRrVgaD/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 8, contents of the manual",
+      "bytes": 576047,
+      "sha256": "1baed9aeff48dd2a608168db928a8e642889ae66043d31ac4bc7c41137e11061",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUH34zJE5/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 84, adjacent material outside the principal comparison.",
+      "bytes": 672511,
+      "sha256": "f94bb1a66e5d366e3b498cbaeab888088804c7f773f3ce456513453368f03850",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUH9cX8NM/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 85, p. 75, Roman reference, feast exception and cue",
+      "bytes": 688646,
+      "sha256": "f83a9291d756800fa473d39c3a11ec4e77251187543aa00ff82fbd64668e4280",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUHGA3xWd/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 86, p. 76, Propitiare and Deus qui potestate",
+      "bytes": 734307,
+      "sha256": "a5c41eb3111c67477182344bd66c44eb86b59fd4d5a0caadd6411c9bc9788ac8",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUHNhaneu/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 87, p. 77, final petition and action after Ite",
+      "bytes": 739070,
+      "sha256": "55b7de86d6a0b7141c34e862678279dcec63c08fd5d89beb45b43de87df42598",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUHVF7coB/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 88, p. 78, second marriages",
+      "bytes": 740342,
+      "sha256": "69c7324eac584c2f43fb61c3bb9683696dd55762c31f99d9ce620767f962195d",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUHbneSwT/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 89, adjacent material outside the principal comparison.",
+      "bytes": 706841,
+      "sha256": "d5701d9b7e603074c3d7e144b621d908f3c9a16bb15bb3b19e4aa7a60d16b4b7",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kQJYQ2WiV/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 9, mandate, opening",
+      "bytes": 738795,
+      "sha256": "173f2e0f3c330130e6d96570f263f443457ebb01af87c54cac4135da35f9849e",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUmU4wUBb/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 90, adjacent material outside the principal comparison.",
+      "bytes": 636550,
+      "sha256": "65250f3e3e508652beb0acfcd63ab98a835ae320be1ac72f56a25af1870fe707",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUmacUJKs/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 91, adjacent material outside the principal comparison.",
+      "bytes": 723022,
+      "sha256": "da5b8b321ab7860db805b5ceb791f864331ef9d48998b7853ec5c88b7b92b0ef",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUmhA18U9/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 92, adjacent material outside the principal comparison.",
+      "bytes": 690725,
+      "sha256": "218a9722967c38b52036e9f96ce2065c719a7f6810e446aed04e388741f301cc",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUmohXxcR/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 93, adjacent material outside the principal comparison.",
+      "bytes": 717762,
+      "sha256": "c7ed51ec15d748c4e558bfe9c897dd9bd7139ad441726fc87b3e9adedf875836",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/10717482/uk4nGb4kUn2nbcty/full/max/0/default.jpg",
+      "locus": "Vienna 41.V.106, image 95, p. 85, font and Paschal candle",
+      "bytes": 767276,
+      "sha256": "e3831b52aa6f8220a38a94339a6766e83551b6022f8bd2a0547e1ea0dfa18502",
+      "retention": "Vienna IIIF image, NoC-NC. Research comparison only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10717482",
+      "locus": "Vienna, 41.V.106 ALT PRUNK, IIIF manifest 10717482.",
+      "bytes": 440373,
+      "sha256": "745892f7a19c10de33e53b2bbc562efa8162c22b24af2f8be50e65a1575a1cee",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://viewer.onb.ac.at/10717482",
+      "locus": "Vienna viewer, discovery route.",
+      "bytes": 1667,
+      "sha256": "ec1516a89992722527aef36bcdd2bc5269121a297466c443166eaf85c7fcdc22",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://viewer.onb.ac.at/iiif/presentation/v3/10717482/manifest",
+      "locus": "Vienna catalogue route.",
+      "bytes": 1667,
+      "sha256": "ec1516a89992722527aef36bcdd2bc5269121a297466c443166eaf85c7fcdc22",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=27386",
+      "locus": "Notice 27386, catalogue warning and holding 27284.",
+      "bytes": 21087,
+      "sha256": "f1c28ec2e01e5bd63ed065561da6005cb3952e04c405efc79ca21ec51bee0f69",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&user_query=Missale",
+      "locus": "Séminaire de Tournai, search for Missale.",
+      "bytes": 180455,
+      "sha256": "4aa711f526d6f142708eb00ccbcb0bb089827fe7fa987c0037505cf42e8301be",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&user_query=Ruremund",
+      "locus": "Séminaire de Tournai, search for Ruremund.",
+      "bytes": 20875,
+      "sha256": "e6bee184a75dc6a189c6b45cfcbda8e164a3a2d2e70edb93c78dae3dca2bc687",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&user_query=Tornacense",
+      "locus": "Séminaire de Tournai, search for Tornacense.",
+      "bytes": 55652,
+      "sha256": "63b2165d3f1ed709c60a18a0b43fb090fe2293a3091ad0c17501b4930110a614",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&user_query=Tornacensis",
+      "locus": "Séminaire de Tournai, search for Tornacensis.",
+      "bytes": 173724,
+      "sha256": "5b18c3e66da7637a1be7928089d72e780432948135770e2ca82dc505063f5560",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&autolevel1=1&look_ALL=1&user_query=Tournay",
+      "locus": "Séminaire de Tournai, search for Tournay.",
+      "bytes": 174233,
+      "sha256": "ac8512042a2bdd9ce7137664861ad1270f4c4780d0043c3f6ca619377d8a7f2d",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://www.ustc.ac.uk/editions/185898",
+      "locus": "USTC 185898, excluded. This entry describes a work by Petit printed in 1537.",
+      "bytes": 34950,
+      "sha256": "33cdf115268f554198b5288b750549237f7a1dd96a6202cfcaa932154b297f9c",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/117/view",
+      "locus": "USUARIUM 117, discovery lead.",
+      "bytes": 41635,
+      "sha256": "962638abff64d06227fc315b4fc3d086093b29544319c18996ddf9c0896f9a40",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://usuarium.elte.hu/book/13/view",
+      "locus": "USUARIUM 13, discovery lead.",
+      "bytes": 34358,
+      "sha256": "636e9331c82238656134b230e91b13529f7962112df183ed09033f931d4767a1",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&mode=tous&nb_per_page_custom=200&user_query=Missale",
+      "locus": "Séminaire de Tournai, search for Missale.",
+      "bytes": 38863,
+      "sha256": "872f72bd6d7ff46b38fbd388e3af4e7ae9b11ff93b17e54c3bc6959b3339502f",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&mode=tous&nb_per_page_custom=200&user_query=Missel",
+      "locus": "Séminaire de Tournai, search for Missel.",
+      "bytes": 38858,
+      "sha256": "004763f431aaa6a0394a4c15cb7bc1b8c7016803554361dd29c0d6a1fa8f867d",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://bibliotheque.seminaire-tournai.be/index.php?lvl=more_results&mode=tous&nb_per_page_custom=200&user_query=Tornacensis",
+      "locus": "Séminaire de Tournai, search for Tornacensis.",
+      "bytes": 38883,
+      "sha256": "9906a0207a8f6491fbd100dbc655acb23fae9090a5c4fa8e455879a22950177a",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP529",
+      "locus": "Ghent, PP529, f. Cix, marriage formulary",
+      "bytes": 126545,
+      "sha256": "2027858f0c99260e20325f505b216aa0ee9c114c875924196174a97d9618d8b4",
+      "retention": "Existing research archive. No additional retention."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP530",
+      "locus": "Ghent, PP530, verso of f. Cix, blessing and Communion",
+      "bytes": 123467,
+      "sha256": "49a788b403f6c6fb054fa3a7a00e12e84d6f5b0329d2317e7d698fda5a92f285",
+      "retention": "Existing research archive. No additional retention."
+    },
+    {
+      "url": "https://collectiones.manuscriptorium.com/assorted/NKCR__/NKCR__/0/NKCR__-NKCR__65_C_001101_0710OS0-cs/",
+      "locus": "Prague, 65 C 001101, IIIF manifest and canvas sequence.",
+      "bytes": 699362,
+      "sha256": "836c32a054544c9556c32582afc8dccf9df34c5c69430f5c56eec90b02850866",
+      "retention": "Disposable research copy. Retain the citation and bounded findings only."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP313",
+      "locus": "Ghent, PP313, f. i",
+      "bytes": 129328,
+      "sha256": "2c1b954362037fa75a6636c7a58b4cb48fd19fa616049411961bcf0a75f8e728",
+      "retention": "Existing source archive. No additional copy for retention."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP511",
+      "locus": "Ghent, PP511, f. C",
+      "bytes": 126533,
+      "sha256": "13fe128c4f3e17ebad87aecb34987cd2e97811fa78fd533ae00fa49e9db1c545",
+      "retention": "Existing source archive. No additional copy for retention."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP527",
+      "locus": "Ghent, PP527, f. Cviii",
+      "bytes": 132951,
+      "sha256": "efa75dd124256878d764faf9a7d7c60f76e4313122c9079c8e3794e6e3235bbd",
+      "retention": "Existing source archive. No additional copy for retention."
+    },
+    {
+      "url": "https://books.google.com/books?id=HldPAAAAcAAJ&pg=PP531",
+      "locus": "Ghent, PP531, f. C.x",
+      "bytes": 128395,
+      "sha256": "e348c2a34b89bc2b3d841e6440000b9b9023b27c7723861aec518e772f03bbc4",
+      "retention": "Existing source archive. No additional copy for retention."
+    }
+  ],
+  "git_parent_authorized": false,
+  "text_inheritance": false
+}

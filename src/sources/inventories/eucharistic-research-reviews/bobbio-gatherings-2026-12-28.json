@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "bobbio-gatherings-2026-12-28",
+  "title": "Bobbio, the catalogue gatherings and the surviving joins",
+  "lane": "bobbio-gatherings",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "reviewer": "OpenAI Codex, a separate reader from the researcher who assembled the Bobbio packet",
+  "independent": true,
+  "target_inventory": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
+  "coverage_rows": [
+    "gallican-insular"
+  ],
+  "scope": "Upsert complete source, stage and gap records by ID. Preserve all prior evidence, the existing date range and the Canon binding. No new transcription, transition, print version or hand attribution.",
+  "review_files": {
+    "research_packet_sha256": "49c138d3f6528f4649f519dc92c36fb0df350d87205ddd4af510928bb5825a0e",
+    "dossier_proposal_sha256": "5d3be35d5be28546078d3b079ad2af08cfc8ffb63e0d9f1a62d23570a32b67dc",
+    "independent_review_sha256": "cf65902ae0875aef21a7df0d32bcabe04ea65815351d89c50c1c1f302325e1e3"
+  },
+  "uses": [
+    {
+      "use": "early-western-bobbio",
+      "inventory": "src/sources/inventories/eucharistic-stages/early-western-round2.json",
+      "stage_id": "early-western-round2-bobbio",
+      "coverage": "gallican-insular",
+      "dispositions": [
+        {
+          "gap": "early-western-round2-gap-bobbio",
+          "status": "narrowed",
+          "period": "Core around 700 and additions of uncertain date",
+          "finding": "Lowe p. 66 groups ff. 245–256 as GG. The BnF description displayed by Biblissima divides those leaves into two singletons, two sets of four leaves and two more singletons joined in restoration. The two descriptions agree on the extent of the inner group at ff. 251–254. The overlapping numbers in catalogue groups 28 and 29 prevent an unqualified reconstruction from this list.",
+          "decision": "Retain one manuscript with undated additions and the existing partial Canon binding.",
+          "next": "Consult McKitterick, The scripts of the Bobbio Missal (2004), pp. 19–52, especially pp. 44, 49 and 50. Compare her diagram with BnF gatherings 30–33 and seek conservation records or pre-restoration images of those leaves and gatherings 38–39. Check folds and sewing on the original, compare the inks across ff. 7r, 253v and 291v–295v, and seek multispectral images of ff. 295v–296r."
+        }
+      ]
+    }
+  ],
+  "reviewed_findings": [
+    {
+      "topic": "Gatherings",
+      "finding": "Lowe p. 66 groups ff. 245–256 as GG. The BnF description displayed by Biblissima divides those leaves into two singletons, two sets of four leaves and two more singletons joined in restoration. The two descriptions agree on the extent of the inner group at ff. 251–254. The overlapping numbers in catalogue groups 28 and 29 prevent an unqualified reconstruction from this list."
+    },
+    {
+      "topic": "Earlier assessments",
+      "finding": "The review by Frazier reports 36 gatherings in McKitterick’s account. The figure of 39 is the catalogue count. Hen p. 168 n. 32 treats the whole range ff. 245–256 as an addition. None of those statements dates the attachment of ff. 251–254."
+    },
+    {
+      "topic": "Binding",
+      "finding": "The pen trials on f. 250v face the decorated opening on f. 251r. The end of the longer preface faces the Romans reading on f. 256r. The photographed knot at ff. 252v–253r and strip at ff. 255v–256r do not date the sewing. In the last gatherings the catalogue records guards at ff. 289–290 and a single f. 296 attached to a paper flyleaf. Photographs of the gutters show repairs and exposed threads without establishing the shape of the original sheet."
+    },
+    {
+      "topic": "Hands",
+      "finding": "Plate I no. 21 illustrates the forms in A alone according to the key on PDF p. 78. The comparison with the smaller hand therefore requires the pages themselves. Compare the crossed di on ff. 5v, 253v and 292r and the variation within f. 7r. The two changes of tone around ff. 292 and 294v agree with the divisions on Lowe p. 65. Neither the ink nor the common forms settle how many scribes worked here."
+    },
+    {
+      "topic": "Damaged blessing",
+      "finding": "A group compatible with qui pa on the third line of f. 295v falls within the phrase printed by Lowe in §589. Show-through and abrasion limit the reading. Two reproductions of the same printed plate supply no independent completion. The parallels for §587 cannot fill these losses."
+    }
+  ],
+  "independent_review": {
+    "reviewer": "OpenAI Codex, a separate reader from the researcher who assembled the Bobbio packet",
+    "expected": [
+      "Check the catalogue division against GG, MM and NN and the visible gutters.",
+      "Distinguish the reported assessment by McKitterick from direct examination.",
+      "Test the proposed hands against the plate key and manuscript.",
+      "Check the damaged blessing without borrowing from either parallel."
+    ],
+    "reconciliation": [
+      "Lowe p. 66 groups ff. 245–256 as GG. The BnF description displayed by Biblissima divides those leaves into two singletons, two sets of four leaves and two more singletons joined in restoration. The two descriptions agree on the extent of the inner group at ff. 251–254. The overlapping numbers in catalogue groups 28 and 29 prevent an unqualified reconstruction from this list.",
+      "The review by Frazier reports 36 gatherings in McKitterick’s account. The figure of 39 is the catalogue count. Hen p. 168 n. 32 treats the whole range ff. 245–256 as an addition. None of those statements dates the attachment of ff. 251–254.",
+      "The pen trials on f. 250v face the decorated opening on f. 251r. The end of the longer preface faces the Romans reading on f. 256r. The photographed knot at ff. 252v–253r and strip at ff. 255v–256r do not date the sewing. In the last gatherings the catalogue records guards at ff. 289–290 and a single f. 296 attached to a paper flyleaf. Photographs of the gutters show repairs and exposed threads without establishing the shape of the original sheet.",
+      "Plate I no. 21 illustrates the forms in A alone according to the key on PDF p. 78. The comparison with the smaller hand therefore requires the pages themselves. Compare the crossed di on ff. 5v, 253v and 292r and the variation within f. 7r. The two changes of tone around ff. 292 and 294v agree with the divisions on Lowe p. 65. Neither the ink nor the common forms settle how many scribes worked here.",
+      "A group compatible with qui pa on the third line of f. 295v falls within the phrase printed by Lowe in §589. Show-through and abrasion limit the reading. Two reproductions of the same printed plate supply no independent completion. The parallels for §587 cannot fill these losses."
+    ],
+    "limits": "No direct reading of McKitterick pp. 19–52 or of original sewing under the restored binding. No multispectral image located."
+  },
+  "versions": [
+    {
+      "id": "early-western-round2-bobbio",
+      "label": "Bobbio manuscript sacramentary core",
+      "date_label": "Late seventh or early eighth century. The BnF description dates the manuscript to the early eighth century.",
+      "date_kind": "attestation",
+      "witness_ids": [
+        "western:bobbio-bnf13246"
+      ],
+      "text_binding": "native-book:bobbio-lowe-1917-canon-missae",
+      "disposition": "One manuscript state retained. The Mass for a ruler, the surrounding cursive additions and the longer parallel preface remain within the single witness. No separate dated version is established."
+    }
+  ],
+  "searches": [
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "McKitterick and later scholarship",
+      "result": "Web searches for McKitterick, The scripts of the Bobbio Missal, p. 49 and the GG diagram led to publisher captions, library metadata and Frazier’s review. No direct inspection of pp. 19–52. The prior Calloni and Stegeman references remain indirect."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "BnF and Biblissima",
+      "result": "Web searches for Latin 13246, cahiers, restoration and guards recovered a fuller French description from Biblissima. The overlap in the two ranges before GG is unresolved. No pre-restoration diagram or complete sewing report located."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "Spectral images and printed plates",
+      "result": "Web searches for the Bobbio Missal, folio 295v, palimpsest, multispectral imaging and ultraviolet photography did not locate an accessible spectral image of this opening. The second 1917 scan repeats the same plates. No reading was supplied from a parallel witness."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc743249",
+      "result": "Direct BnF Archives et manuscrits record unavailable here. Used the BnF description displayed by Biblissima."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b550103970/manifest.json",
+      "result": "Gallica manifest unavailable here. Used direct Library of Congress photographs."
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://archive.org/metadata/bobbiomissallitu0000unse",
+      "result": "2004 volume listed, PDF and OCR marked private. No chapter access.",
+      "sha256": "0ea1a96f5affb728a6ee8d318c9a993ce5138b28b8dde765a17ec57f79ee138d",
+      "bytes": 13267
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://archive.org/details/bobbiomissallitu0000unse/page/48/mode/2up",
+      "result": "Book viewer shell, no legible figure on p. 49.",
+      "sha256": "77140d4b71c91f9f91f57eb71193713c7ac940d06445fcf98fa7ed43bf4065ba",
+      "bytes": 228572
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://books.google.com/books?vid=ISBN0521823935&pg=PA49",
+      "result": "Google Books metadata, no p. 49 image.",
+      "sha256": "4ee692f71f340f0f2ec24d79534ae76cb8a45e74bf45357d81cf9c7a1e2a9456",
+      "bytes": 36664
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://books.google.com/books?vid=ISBN9780521823937&pg=PA19",
+      "result": "Google Books metadata, no chapter beginning on p. 19.",
+      "sha256": "f0b6ad50f7ff32505064891a534204dc7cb7e6cfc645669a8c45254fe3ac341d",
+      "bytes": 36670
+    },
+    {
+      "use": "early-western-bobbio",
+      "repertoire": "https://assets.cambridge.org/97805218/23937/excerpt/9780521823937_excerpt.pdf",
+      "result": "Cambridge excerpt covers the introduction only. No pp. 19–52.",
+      "sha256": "a9e0f9254720fa34a47352f3df7da83d97220597bd39851b067c11f8dad51021",
+      "bytes": 134859
+    }
+  ],
+  "acquisitions": [
+    {
+      "sha256": "e732b98ded6e60d1dac0d2825291bbd4d0822d1e7a5897e0ef9a1a5293e741d5",
+      "bytes": 37618,
+      "url": "https://iiif.biblissima.fr/collections/manifest/c574b1049f3885f8c1566ddcec38b0a1fc791bb3",
+      "source_id": "early-western-round2-bobbio-biblissima-13246",
+      "locus": "Date and Physical Description, nos. 28–33 and 38–39, ruling and modern binding",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "05867f6005c5a3e6417b64490842d1e7ddb41392cbbc472cd11c46ddac4e72ae",
+      "bytes": 72813,
+      "url": "https://portail.biblissima.fr/en/ark:/43093/mdatab1df0ca9a5f1b62c82769cba3b8a6071daac31fc",
+      "source_id": "early-western-round2-bobbio-biblissima-13246",
+      "locus": "Latin 13246, parallel Biblissima display of Gallica description",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "297a0814d87509dfee3d2d4f1392e1d960724a617a5e1a152c24f3991468245d",
+      "bytes": 165107,
+      "url": "https://www.h-net.org/reviews/showpdf.php?id=11136",
+      "source_id": "early-western-round2-bobbio-frazier-2005",
+      "locus": "Review pp. 1, 3–4, especially p. 4 left column",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "a27a3800f6c0077bf48f640fde18e1d8145f1867ef0b12c87e619ca39030e7e5",
+      "bytes": 1864494,
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/87/2020715487/2020715487.pdf",
+      "source_id": "early-western-round2-bobbio-hen-2016",
+      "locus": "Title, contents and p. 168 n. 32 (PDF 178)",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "9a51620961f6b2312ac24d7539c6a8172b70e04a04e3fd0e3215501e1e56f456",
+      "bytes": 19140112,
+      "url": "https://archive.org/download/bobbiomissalgall0053cath/bobbiomissalgall0053cath.pdf",
+      "source_id": "early-western-round2-bobbio-facsimile-1917-alt",
+      "locus": "PDF 5, 7 and 596–597, ff. 295v–296r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "a752cba7de7fdfb09d76798d3c4ba9c0b265cfb0ba056fe1d71f5ca30c6f0d50",
+      "bytes": 24708,
+      "url": "https://assets.cambridge.org/052182/3935/frontmatter/0521823935_frontmatter.htm",
+      "source_id": "early-western-round2-bobbio-plates-2004",
+      "locus": "List of illustrations, chapter 2 figure on p. 49, caption only",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "2f47299ab31378a525ae216b6a3d6d3b108cd9eb2fc21eab81ca6e1700b6c677",
+      "bytes": 645505,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000014/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 14 of 614, f. 5v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "2169fe3ac327694b4eda980a29caae95c275d4883edd5828f7802af865509574",
+      "bytes": 663033,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000017/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 17 of 614, f. 7r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "5566283bb4e849b0b9ba65bf7e942128d7ccc935cdebfe43f14281f4dac83948",
+      "bytes": 602012,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000496/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 496 of 614, f. 246v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "9a74621ef8ed35022aecdb2ac5e4cc256152786d8c1f4b8e71526c4a6456422e",
+      "bytes": 598939,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000497/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 497 of 614, f. 247r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "41f87bc8ca28ce65f929a34805c8a4b4c2877a9773deaa0f9f781ee7b937827a",
+      "bytes": 580602,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000500/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 500 of 614, f. 248v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "06232bf47955ee8461060e1c667e0f367283f96eb4830e9499318d5a2dc454b7",
+      "bytes": 699464,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000501/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 501 of 614, f. 249r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "b6349a8c04363ceadeb79f1ed1d08cdd0ebe1a03cdfe987733b9433ddb01b565",
+      "bytes": 639680,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000502/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 502 of 614, f. 249v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "d9f3026fda6f3a3fcfd3bb4dd4d036b382ef82937dee2164bad2d0d7b90ad53b",
+      "bytes": 628305,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000504/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 504 of 614, f. 250v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "3ce15ecd15a32f75e5e4b6b82d5fe0f70d4b39b682834f2cf65255ede4533352",
+      "bytes": 926160,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000505/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 505 of 614, f. 251r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "57152dc878749ffafef601601defff44c9aeaf8967425885670dc1c642440edb",
+      "bytes": 705921,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000508/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 508 of 614, f. 252v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "818290411dc845e627b63ac8fd05f38d223b874b3739af4ba2d798ef8388ae14",
+      "bytes": 706857,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000509/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 509 of 614, f. 253r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "c718bc38beb41bdd22eb8b496b7303e2ad171deef4973e8b0f536aad56f46405",
+      "bytes": 739960,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000510/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 510 of 614, f. 253v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "27692a9b89a7bff17659913248b4e08a65efde2eb6a7fde432b12ff1373d12e0",
+      "bytes": 523842,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000512/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 512 of 614, f. 254v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "4601c19dfda55270e579263d45dc5b5bc9a31e67ac74d6412769ef5c7e767ed1",
+      "bytes": 720980,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000513/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 513 of 614, f. 255r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "937b80bce0e5bb787ba88b74e03f8a50d6e8ddc1f5b87a7bb848363058355b0e",
+      "bytes": 643809,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000514/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 514 of 614, f. 255v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "f80a80ed9e4a9ef45eccaf2de9bc90222202f4b0cfafec0a8c2a4bc31abaee3d",
+      "bytes": 832054,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000515/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 515 of 614, f. 256r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "f4389f2fbefcd08ac8aa5d035087e578f3b0610570f9bb426db2437b2ef10ad1",
+      "bytes": 644919,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000516/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 516 of 614, f. 256v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "dfe7bc2205f52b9c20415b7fc1d8809340ad687fe55e0cc354f0d84a92ad0165",
+      "bytes": 646954,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000517/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 517 of 614, f. 257r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "8dba2f71ff165263fc23288e1303dbed34f74f9c978920d373dad2516dd4a759",
+      "bytes": 710886,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000582/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 582 of 614, f. 289v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "6a9e0ad6d269b78d1ea9d4102cd6da29956b500d8dfc154da76eaec38b7adc72",
+      "bytes": 616675,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000583/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 583 of 614, f. 290r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "d99ce0a0f54af9cd5fc725d44c1ea0e0d0bdc8eccc1ad0f9f6df2713920bac7b",
+      "bytes": 585185,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000586/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 586 of 614, f. 291v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "69eefc17b149be7fff96eb6c5c127b9a93bbbb2ea1639111dba7311f78d2c04e",
+      "bytes": 622245,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000587/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 587 of 614, f. 292r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "1bbb8dc42a4a76aef865070da7f3c28eddb11f5b6fb6609146e1c8c5f3c0bb36",
+      "bytes": 708960,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000588/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 588 of 614, f. 292v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "e13ed3ba9380c236a800558a7b72de5bd2fbe9fd1c678a556e524c613f7faad8",
+      "bytes": 658502,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000592/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 592 of 614, f. 294v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "b5aa783227c8a0967ca4366f1e6e252e955932ec4d387c088d055b4ed8db66b5",
+      "bytes": 699699,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000593/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 593 of 614, f. 295r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "042d093f7d4aab8dcfcb76946acf92263dd64c9cca5d1645e592bc10a334b715",
+      "bytes": 655319,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000594/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 594 of 614, f. 295v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "b89039895f2b30ab25386845df6257696b81275ba74374031aaac543280c7816",
+      "bytes": 671422,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000595/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 595 of 614, f. 296r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "9ca22ce414baf4b0891989542ba0a0c9b7b1f3d798e737077bde476ea3e9d83f",
+      "bytes": 668054,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000598/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 598 of 614, f. 297v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "eff4cd214a79e52eead75b78153bfb5aa70b26b81f0c5e10b81341b729015a61",
+      "bytes": 619282,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000599/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 599 of 614, f. 298r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "e814058a1749ff82b6f31963698442e2014ad2350811a9a8fe77b62dca808dce",
+      "bytes": 695852,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000604/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 604 of 614, f. 300v",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "d3d345201fc6d3d7c894b02a3be5ac711285b81756646c061c49919ad6072e8b",
+      "bytes": 590674,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000605/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 605 of 614, endpaper view 1",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "e096746ecf289311a6dd03bece2507aa67b452d87f214abdc5cb2dd9be8c9cb2",
+      "bytes": 671129,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000606/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 606 of 614, endpaper view 2",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "62ed50ed39b7d7e1b74d87a8dfee5ad7b1879d5fd18297686c1dce56c0454f5b",
+      "bytes": 419757,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000607/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 607 of 614, endpaper view 3",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "5cf894fdf4980f446d27ee0c09e1ce0e392c0663526ad0e89508df4f590f391f",
+      "bytes": 557404,
+      "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:20:01:0:wdl_20010:T0000608/full/pct:100/0/default.jpg",
+      "source_id": "early-western-round2-bobbio-wdl-20010",
+      "locus": "Full-size colour, image 608 of 614, endpaper view 4",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "697f4c50c17691a677dd28ecc6eb28165fe52eeff18fd0be58c383c3783e1023",
+      "bytes": 25593916,
+      "url": "https://archive.org/download/bobbiomissalgall01cath/bobbiomissalgall01cath.pdf",
+      "source_id": "early-western-round2-bobbio-facsimile-1917",
+      "locus": "PDF 602–603, ff. 295v–296r",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "94ef8fca7d98c0e13358c8120efff473ff9436b7e5b210c5cacc2704f29e95d3",
+      "bytes": 10034779,
+      "url": "https://archive.org/download/bobbiomissalgall0058cath/bobbiomissalgall0058cath.pdf",
+      "source_id": "early-western-round2-bobbio-lowe-1920",
+      "locus": "pp. 4–5, 150–151, 153–154, 177, 179–180 (PDF 20–21, 166–167, 169–170, 193, 195–196)",
+      "disposition": "reference-only"
+    },
+    {
+      "sha256": "095d83050b5c17c71b7cbbb1a2710a167d03950c47f585843db1dd5b159537b7",
+      "bytes": 10772480,
+      "url": "https://archive.org/download/bobbiomissalgall0000cath/bobbiomissalgall0000cath.pdf",
+      "source_id": "early-western-round2-bobbio-lowe-1924",
+      "locus": "Plate I, no. 21 and key (PDF 9, 78), pp. 65–66 and 71–72 (PDF 81–82 and 87–88)",
+      "disposition": "reference-only"
+    }
+  ],
+  "storage": "Retain the locators and checksums for research. No additional images or texts proposed for distribution."
+}

@@ -1,0 +1,810 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "carthusian-chapters-2026-12-28",
+  "title": "Carthusian chapter orders, the Lyon privilege and selected readings from Pavia to Lyon",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "carthusian"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Carthusian pages",
+  "scope": "Pavia 1561, Paris 1582 and 1603, Lyon 1627 and the selected acts. No full chapter text, new transcription, music or finding of textual descent.",
+  "review_files": {
+    "research_packet_sha256": "9817195e3b3f0cfff7310fe1767e2c69f6f7eaac9ffdb7e5063aaa7d45b86844",
+    "independent_review_sha256": "efc85c9b76a5842ae438ed6be4f25af70a5eb82b4e83fcdf843b3201bb563465"
+  },
+  "prior_receipt": {
+    "id": "carthusian-1603-2026-12-28",
+    "sha256": "631073b15fca9e7fe6d4e494a46c85233d3c6b6fe07613322f62325904d81bf0"
+  },
+  "review_method": "I read 49 page images, the two saved selections of Op de Coul, the relevant pages in Garibaldi and Hendrickx, the series and library entries and the Lyon manifest. I compared the four proposed transitions and five draft files. I verified 56 acquisition digests and byte counts, 25 corresponding viewer records, the five draft hashes and each proposed dossier array hash.",
+  "reconciliation": [
+    "I expected four books in the existing Carthusian coverage row. Each maps to the intended stage. The Lyon identifier ending in 1620 remains a legacy alias for the printing dated 1627. The earlier offertory review remains separate. The two partial transcriptions retain their bounds.",
+    "The 1603 and 1627 titles name chapters in 1602 and 1622. The retrieved chapter selections have a gap after 1599. The two clauses for 1622 cannot establish the scope of that chapter or disprove the title.",
+    "I checked the saved Latin selections against all 16 corresponding lines of the public web rendering. A stray page number interrupts the August date in that rendering. The Lyon calendar and proper both give 25 August. The chapter orders explain the ranks without identifying the exact prayers.",
+    "The Paris dismissal list ends with Amen before Finita missa. The later prose on the same page repeats Requiescant in pace without that Amen. The comparison is confined to the first list.",
+    "The observed differences support the four proposed comparisons. No earlier exemplar, new transcription, actual compliance or direct descent follows. The undated additional sheet remains evidence specific to the inspected Lyon copy."
+  ],
+  "uses": [
+    {
+      "id": "carthusian",
+      "inventory": "src/sources/inventories/eucharistic-stages/latin-uses.json",
+      "transitions": [
+        "orders-lyon:pavia-to-ordinary-1582",
+        "latin-uses:carthusian-1582-1603-witnesses",
+        "latin-uses:carthusian-1603-1627-witnesses",
+        "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+      ],
+      "gaps": [
+        "latin-uses:carthusian-revisions"
+      ],
+      "finding": "The four inspected books distinguish titles, printed prayers and ceremonial cues. Separate excerpts document the orders about feasts and printing. The Lyon privilege governs purchases.",
+      "disposition": "Accept the bounded comparisons. Retain witness succession from Paris to Lyon, the separate function of the ordinal and the existing limits of both offertory transcriptions.",
+      "next_source": "Check Grande Chartreuse MS 1 Cart. 14 in John Clark, Analecta Cartusiana 100/39, against the Rhine extracts in 100/21 and the Bruges records in 100/28 and 100/34. Compare other copies of Lyon 1627 after the colophon. Examine the Kerver and Lyon printings named in the Pavia licence, the earlier statutes and the 1679 book."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:carthusian-1561",
+      "date_label": "28 September 1561 (colophon); licence 28 August 1560",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1561-pavia"
+      ],
+      "text_coverage": "partial",
+      "scope": "Licence, colophon and selected passages of the Ordinary and Canon, through Placeat.",
+      "disposition": "Pavia 1561. BSB 260 has dedit twice and no intervening finger rubric. BSB 261 omits Amen at both Per eundem conclusions around the Memento for the dead. BSB 262 directs silence for the priest’s Amen. BSB 263 gives the shorter Communion prayer, oculis tuae maiestatis and tibi acceptabile in Placeat. I excluded the writing in the lower margin."
+    },
+    {
+      "id": "latin-uses:carthusian-1582",
+      "date_label": "1582",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-ordinarium-1582"
+      ],
+      "text_coverage": "not-transcribed",
+      "scope": "Selected conventual ceremonies from preparation to Placeat in chapters XXV–XXVII.",
+      "disposition": "Paris 1582. The Ordinarium directs wiping the thumbs and forefingers on f. 84r. It specifies extended hands, crossed hands and a single inaudible touch of the breast on ff. 85r–v. On f. 86r the priest answers the community audibly before continuing quietly. The single Agnus and the two after Communion are explicit on ff. 86v and 88v. I checked the bow before Domine Iesu Christe and the directions at f. 89r if an Hour follows."
+    },
+    {
+      "id": "latin-uses:carthusian-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-missale-1603"
+      ],
+      "text_coverage": "not-transcribed",
+      "scope": "Title, selected Ordinary and Canon passages through Placeat, and the calendar and propers at 20 March and 25 August.",
+      "disposition": "Paris 1603. The title distinguishes 1602 from 1603. Viewer PA94 bears the number 72. The book prints deditque twice and Amen on each side of the Memento for the dead. The prayer before Communion expands the petition and Placeat ends in vitam aeternam. At f. 95v Amen appears both at the end of the response and after the priest’s rubric. At f. 96v the dismissal list adds Amen to Requiescant in pace. These printed prompts leave the number of responses actually spoken open."
+    },
+    {
+      "id": "latin-uses:carthusian-1627",
+      "date_label": "1627",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:carthusian-1627",
+        "latin-missal:cartusiense-1620"
+      ],
+      "text_coverage": "partial",
+      "scope": "Title, privilege, colophon, selected Ordinary and Canon passages on pp. 203–205 and 209–217, March and August entries and the additional Joachim prayers.",
+      "disposition": "Lyon 1627. BSB 235–243 agree with Paris on the king, gestures, deditque twice, the Amens around the Memento, the Communion prayer and Placeat. BSB 241 retains only the priest’s audible Amen at the end of the Lord’s Prayer. BSB 243 has no Amen at the end of the dismissal list. The title cites 1622. BSB 518 distinguishes Pillehotte’s role from Cayne’s press."
+    }
+  ],
+  "observations": [
+    {
+      "locus": "Paris PP15, PP20, ff. 145v and 161r–v. Lyon BSB 17, 22, 360–361 and 397–398.",
+      "finding": "Paris marks Joachim on 20 March with Missa and gives three prayers. The line for 25 August is blank. Bartholomew leads to Augustine in the proper. Lyon assigns twelve lessons to Joachim and Louis. Its Joachim collect mentions twenty childless years. Its Louis Mass on 25 August includes Os iusti and three prayers."
+    },
+    {
+      "locus": "Lyon BSB 519 after the colophon and Paris f. 145v.",
+      "finding": "The additional Joachim sheet agrees with the earlier prayer set in substance. The Paris collect ends Per eundem. The separate sheet prints Per Dominum nostrum Iesum Christum Filium tuum. It gives no date or direction to replace the main text."
+    },
+    {
+      "locus": "Op de Coul selections from Analecta Cartusiana 100/38, pp. 99–100 and 112, and 100/21, lines 360–365, 621–631, 677–682, 737–743, 749–755 and 801–802.",
+      "finding": "In 1597 the measure for three lessons and a proper Mass for Joachim awaits two confirmations. The 1599 clause confirms it and reports the intervening confirmation. The 1615 request to print precedes the two selected clauses of 1622 on profession and discipline. The 1623 printing order gives six months for proposals. In 1624 the confirmation names Ex decreto, the feast order for Joachim and Louis. No corresponding confirmation of the printing order follows from that wording."
+    },
+    {
+      "locus": "Garibaldi pp. 42–43, notes 124 and 125. BnF FRBNF36652233 and Hendrickx no. 554.",
+      "finding": "Garibaldi distinguishes the prohibition of a Paris Diurnale from the later printing requests. The bibliography and BnF identify De Backer’s Rhine extracts. No full set of chapter acts was examined."
+    },
+    {
+      "locus": "Lyon BSB 7 and 518, Privilegium and colophon.",
+      "finding": "On 5 September 1625 Bruno invokes a repeated General Chapter order, entrusts printing to the bookseller Pillehotte and restricts purchases to his shop for ten years. The colophon names Claudius Cayne and gives 1627. The privilege leaves individual textual revisions undated."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Analecta Cartusiana series catalogue and Bibliothèque nationale de France",
+      "url": "https://analectacartusianacatalogue.blogspot.com/2015/11/updated-11022016-le-catalogue-catalogue.html",
+      "terms": [
+        "Chartae 1600–1658",
+        "Extracts of the chartae 1609–1625",
+        "Cartae Capitulorum Generalium"
+      ],
+      "result": "Bibliographic leads for Grande Chartreuse 1 Cart. 14 and Bruges. BnF confirms De Backer’s volume.",
+      "unexamined": "Printed volumes and manuscripts themselves. No independently accessible full 1602 or 1622 chapter text found."
+    },
+    {
+      "repository": "Indexed Carthusian acts and scholarship",
+      "url": "https://www.academia.edu/9862650/Carthusian_Liturgy_and_Music_Ordinations_in_charters",
+      "terms": [
+        "1602 1622 Chartae Capituli generalis Ordinis Cartusiensis",
+        "Carthusian Liturgy and Music Ordinations",
+        "ordinamus missalia 1623",
+        "Cartes du chapitre général chartreux 1602 1622"
+      ],
+      "result": "Published selections in the working document include clauses from 1622. The 1623 text explicitly orders fresh printing. The introduction signals a gap from 1599 to 1609 in its coverage.",
+      "unexamined": "Other entries and unindexed material. No comprehensive series or manuscript checked."
+    },
+    {
+      "repository": "Sapienza IRIS",
+      "url": "https://iris.uniroma1.it/retrieve/e383532e-4923-15e8-e053-a505fe0a3de9/Tesi_dottorato_Garibaldi.pdf",
+      "terms": [
+        "Clark",
+        "1600-1658",
+        "missalium",
+        "1623"
+      ],
+      "result": "Garibaldi pp. 42–43 supplies other references for the reprinting orders.",
+      "unexamined": "Referenced printed editions and remaining thesis."
+    },
+    {
+      "repository": "Google Books",
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP5",
+      "terms": [
+        "UxFlAAAAcAAJ",
+        "-Hih_Z4tbL4C"
+      ],
+      "result": "Read the cited 1603 and 1582 pages. No chapter order found on the title verso or final printed page in the Paris missal.",
+      "unexamined": "Unlisted pages, other copies, music and all local performance."
+    },
+    {
+      "repository": "Bayerische Staatsbibliothek",
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10496380",
+      "terms": [
+        "bsb10197405",
+        "bsb10496380"
+      ],
+      "result": "Compared the specified prayers, directions, calendars and the privilege of 1625. The separate undated sheet after the colophon agrees more closely with the earlier Joachim set.",
+      "unexamined": "Other copies, the origin of the final sheet, local execution and the remainder of both books."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://www.academia.edu/9862650/Carthusian_Liturgy_and_Music_Ordinations_in_charters",
+      "status": "Direct request returned 403 for the researcher. The saved selections agree with the accessible public rendering. Their hashes cover only the labelled selections."
+    }
+  ],
+  "unresolved_leads": [
+    "The earlier Paris and Lyon printings cited by Pavia, the early ordinals and the full chapter texts for 1602 and 1622. The priority and authority of the separate Joachim sheet in the Lyon copy remain open. The complete 1677 ordinance also needs checking.",
+    "Check Grande Chartreuse MS 1 Cart. 14 in John Clark, Analecta Cartusiana 100/39, against the Rhine extracts in 100/21 and the Bruges records in 100/28 and 100/34. Compare other copies of Lyon 1627 after the colophon. Examine the Kerver and Lyon printings named in the Pavia licence, the earlier statutes and the 1679 book.",
+    "Check the 1678 printing provision separately in Garibaldi p. 44 n. 127 after Analecta Cartusiana 100/13 p. 64. The 1677 ordinance itself is not established by that quotation."
+  ],
+  "coverage_placements": {
+    "src/sources/inventories/eucharistic-stages/latin-uses.json": {
+      "sources": [
+        "latin-uses:carthusian1561",
+        "latin-uses:carthusian1582",
+        "latin-uses:carthusian1603",
+        "latin-uses:carthusian1627",
+        "latin-uses:carthusian-privilege-1625",
+        "latin-uses:carthusian-op-de-coul",
+        "latin-uses:carthusian-garibaldi"
+      ],
+      "stages": [
+        "latin-uses:carthusian-1561",
+        "latin-uses:carthusian-1582",
+        "latin-uses:carthusian-1603",
+        "latin-uses:carthusian-1627"
+      ],
+      "transitions": [
+        "latin-uses:carthusian-1603-1627-witnesses",
+        "latin-uses:carthusian-1582-1603-witnesses"
+      ],
+      "gaps": [
+        "latin-uses:carthusian-revisions"
+      ]
+    },
+    "src/sources/inventories/eucharistic-stages/orders-lyon-2026-12.json": {
+      "transitions": [
+        "orders-lyon:pavia-to-ordinary-1582"
+      ]
+    },
+    "src/sources/inventories/eucharistic-stages/western-orders-2026-12.json": {
+      "transitions": [
+        "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+      ]
+    },
+    "src/sources/inventories/western-eucharistic-books-timeline-v1.toml": {
+      "coverage": [
+        "carthusian"
+      ],
+      "candidates": [
+        "carthusian-1561-pavia",
+        "carthusian-ordinarium-1582",
+        "carthusian-missale-1603",
+        "carthusian-1627"
+      ],
+      "sources": [
+        "western-carthusian1561-bsb",
+        "western-carthusian1582",
+        "western-carthusian1603",
+        "western-carthusian1627-primary"
+      ]
+    }
+  },
+  "acquisitions": [
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00260/full/1700,/0/default.jpg",
+      "sha256": "e271b2fee28d277a08a8f2865a6ae44a7f9f696ec4d95f4c2437169dbdafad23",
+      "bytes": 833926,
+      "locus": "Pavia f. 109v, left, end of Quam oblationem to both accounts of the institution. Both read dedit, no wiping rubric here.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00261/full/1700,/0/default.jpg",
+      "sha256": "51c074441ccf5a22bd39ca8a7adc2874d4c9695c217d17109bf8926a48ec6757",
+      "bytes": 777121,
+      "locus": "Pavia f. 110r, left. No printed Amen in either Per eundem conclusion around the Memento. Hic tangit pectus and Nobis quoque follow.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00262/full/1700,/0/default.jpg",
+      "sha256": "86b2e45c2ae3d91fdb3a9532122fec9a5e9f1b07db67541ebf77c47457b36266",
+      "bytes": 782672,
+      "locus": "Pavia f. 110v, right, under the response ending in malo, Deinde sacerdos subdit in silentio. Amen.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10197405_00263/full/1700,/0/default.jpg",
+      "sha256": "971ce98bb45db60cf055b7c6c60efa7aa9273329fa90a3e15a573a21fa3caee7",
+      "bytes": 831089,
+      "locus": "Pavia f. 111r, left under Oratio ante sumptionem and continuing top right. Placeat lower right. Handwritten text below excluded.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA84",
+      "sha256": "dcc12a98f3da0be94f92ed7dbe55b5ac900e2615534fa07d7ae7efd396ba3592",
+      "bytes": 131482,
+      "locus": "Paris Ordinarium 1582 f. 84r, XXVII §4, first five lines, wiping thumbs and forefingers.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA84",
+        "sha256": "61fce52a7f1a90dd5f7af15a04ed1b175c0e6d31c4d24d0fb97f3dacf5da6b0c",
+        "bytes": 53020,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA85",
+      "sha256": "20bcea7ea005667d24928d33917de0009367561f31c162768b6a17bfd8901a96",
+      "bytes": 129599,
+      "locus": "Paris Ordinarium 1582 f. 85r, XXVII §7. Unde and Supplices gestures.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA85",
+        "sha256": "3bf0b294dc9e1095337edf3277ebf44e3aae326650fa8a1c8ebdfb9b99d754dd",
+        "bytes": 53020,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA85-IA1",
+      "sha256": "0bb1d69692a4155d2559ef54072f9f3c16826f2e76e26e6c7b6e92cf48967d21",
+      "bytes": 108971,
+      "locus": "Paris Ordinarium 1582 f. 85v §8, dead Memento and silent breast touch.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA85-IA1",
+        "sha256": "c57fa55b01bb43d87a6a35bc753a83e8eeb783f228d71e96d49466ed19a83cd2",
+        "bytes": 53044,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA86",
+      "sha256": "ef023dc5fda201a782b10841a3fffbe246b8949b0accf64a74b1f48e17fe5313",
+      "bytes": 130169,
+      "locus": "Paris Ordinarium 1582 f. 86r, XXVII §10, lines 5–8 of paragraph. Community response and audible priestly Amen, Libera quietly.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA86",
+        "sha256": "a8deb96fb96ecc61fa3b96e7a49cabe2850a338f2b6375e118dc98348dcd163a",
+        "bytes": 53020,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA86-IA1",
+      "sha256": "933449d69d95afc8c4c1e136a35db82359994e313dda4ac96f734468d1c534d7",
+      "bytes": 113514,
+      "locus": "Paris Ordinarium 1582 f. 86v, end §11 and §12. First Agnus, bow and prayer beginning.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA86-IA1",
+        "sha256": "9d5156e1c0696f23dbdc0c1982606578761abd0f405aa09b514492cacad29e52",
+        "bytes": 53044,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA87",
+      "sha256": "e1f97902fcfee299c8db73cc82f62d3bdf68c38eb42acb282bba000024f2e02a",
+      "bytes": 127060,
+      "locus": "Paris Ordinarium 1582 f. 87r, top, continuation of Domine Iesu Christe and Communion.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA87",
+        "sha256": "09ba3756ffcf73eab30787f878153c9d0e5f4bb086b67093ed482a738c6aa1c9",
+        "bytes": 53020,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA88-IA1",
+      "sha256": "2312b24c52e8dc72d838ef4d88f0026d651fda4b35a2aabcb0fb81a64514c7fa",
+      "bytes": 110142,
+      "locus": "Paris Ordinarium 1582 f. 88v §17, Agnus twice after Communion.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA88-IA1",
+        "sha256": "ad76f3fc816a9b830024440e72883d382582ab4aceed2b5d11e9de36fa018e01",
+        "bytes": 53044,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA89",
+      "sha256": "d46d27d1b3253257fd6de7744da29da9991d2d8db68381db52199ade51af8c76",
+      "bytes": 126256,
+      "locus": "Paris Ordinarium 1582 f. 89r, lines 1–15, dismissal responses, Placeat gestures and sequence if an Hour follows.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA89",
+        "sha256": "97755127a437affc333ea629d6f8ed669ab21396dd22e2b0dc2f45aa1abf6670",
+        "bytes": 53020,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP5",
+      "sha256": "3fcd9097b0664aee1c72b27cce88ade6c7dccd3090156b450255bbafda7b003e",
+      "bytes": 107326,
+      "locus": "Paris 1603 title, heading through Moderator and imprint. Chapter MDCII under Bruno Daffringues, Jamet Mettayer MDCIII.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP5",
+        "sha256": "33f77934b43fd877e1c868878eb0edeea494fd7579ddc118dccb1ef4e942ddd8",
+        "bytes": 50333,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP6",
+      "sha256": "9f30bbcc2e9c7a07635dde70631f129251003611e07d351a8789a250c23f4eed",
+      "bytes": 57068,
+      "locus": "Paris 1603, verso after title. No enacted text here.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP6",
+        "sha256": "a728cffd9d49c11cd2dab8996bddd7e6803c58dc4bb3a0808fa4056bed42668e",
+        "bytes": 50332,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP7",
+      "sha256": "ca670784f37875d6191adc54c62b1f8919af398f8af18169cbafa9b4692cffdc",
+      "bytes": 138710,
+      "locus": "Paris 1603, De defectibus begins after the title verso.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP7",
+        "sha256": "73f8fbbf9776b242f0de64d782a2da2e53404296724c0f37090453a75bbdda9d",
+        "bytes": 50332,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=RA1-PT1",
+      "sha256": "fee4b41700dae1ab318b0b97eed017b734f741bbec0a3733a81d2318a513b6cc",
+      "bytes": 140375,
+      "locus": "Paris 1603, Benedictiones and Finis, no chapter order here.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=RA1-PT1",
+        "sha256": "d8b0ed2db02d46c052d955cebbdd8b5fe98a4a2279c6ca850166b56f023d94c0",
+        "bytes": 50383,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP15",
+      "sha256": "9808566557db47c2bbf23e0ce9b98e900eb85f1c1aab8f1f7515a05730a4965d",
+      "bytes": 87441,
+      "locus": "Paris March calendar, 20, Joachim marked Missa.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP15",
+        "sha256": "2f4ab9f2ed81e33dbab55eac29987c2ee1f7ba6c6eb77a6e2a2cd9330bb6d4fb",
+        "bytes": 50345,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP20",
+      "sha256": "dda92f5484cf9e4ef64c1bc28675d5206c875b191173d1b11f1d21fc1c9f6d41",
+      "bytes": 96746,
+      "locus": "Paris August calendar, 25 blank between Bartholomew and Augustine.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP20",
+        "sha256": "4efc6949aebc8f77c813fccd86ef1153867e083eb3973d8d1769cd746ce85a4a",
+        "bytes": 50345,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA93",
+      "sha256": "3a58b3138cc994634712efda5f30203186abae36342786c153636a35f2a4bce7",
+      "bytes": 135327,
+      "locus": "Paris f. 93r, Te igitur includes king after bishop, living Memento has illorum et illarum.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA93",
+        "sha256": "86505975bd9934290e63fbc9555b09907d5f7fef36dc3fe52c1e3e2c423142b0",
+        "bytes": 50360,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA93-IA1",
+      "sha256": "0b89a7105f1aebbdb0a4df4254f3d81cb201b95b542b52bee70cf2b1d7cace87",
+      "bytes": 133392,
+      "locus": "Paris f. 93v, end of right column, wiping before Qui pridie.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA93-IA1",
+        "sha256": "4aae3f1b70d88d0b0ff263690b5db09a724f9683ce035b284abfa4460caef538",
+        "bytes": 50384,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA94",
+      "sha256": "a1bb6cd1b5a102e87bf8a56be9308e985903320213c4a2e3a284f2a86e2c456d",
+      "bytes": 133365,
+      "locus": "Paris, viewer PA94 after f. 93v, number printed 72. Left column twice deditque. Right column Expansis manibus before Unde.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA94",
+        "sha256": "427b8f1f6812ffde7abab6cb33f672bcfcca230f068a346f7de342628f8351cd",
+        "bytes": 50360,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA94-IA1",
+      "sha256": "6581641afdd74723e850501cbe8ace913a2c5f51514539e50eebf2804eb94b7f",
+      "bytes": 134056,
+      "locus": "Paris after printed 72, before f. 95r, Supplices and Memento, two Amens, breast touch before Nobis quoque.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA94-IA1",
+        "sha256": "b8abd848ab20c32906895c683a0586179ab8502e16b9e1ca118c0a3521f60f71",
+        "bytes": 50384,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA95",
+      "sha256": "e5b2e3e6eefdd3f139884036003f2a9b72b66c35a25a6babe899f48f9283c456",
+      "bytes": 135893,
+      "locus": "Paris f. 95r, left, Nobis quoque to Per quem without Amen.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA95",
+        "sha256": "5e04213ec720597c30b069fc17ca1747a6d4b0b0c03595aad98a98587918a5c5",
+        "bytes": 50360,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA95-IA1",
+      "sha256": "34b8b794f3e00797f0105d44e7a04d53c3aa0037da5aa2eabff8ede42e34773b",
+      "bytes": 134731,
+      "locus": "Paris f. 95v, end of response under last staff on left and priest’s rubric immediately below it. Two printed Amens.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA95-IA1",
+        "sha256": "5d1e374675219314d039cca14d34531d259411e06db89dfc50a750774df08fb9",
+        "bytes": 50384,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA96",
+      "sha256": "e190999896e4b25b9adff14150287efcb44db1b69c359d50eb5db3a7c573bc38",
+      "bytes": 137017,
+      "locus": "Paris f. 96r, split Agnus Dei and Domine Iesu Christe.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA96",
+        "sha256": "290babc50674a77d7e32c38f7860c3e3ec6318a60d0a82d5555a964e47dfe219",
+        "bytes": 50360,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA96-IA1",
+      "sha256": "55b24e4501364ba77d43bc752570c7e584b7019b486e2e58eb2f2d92adab0a82",
+      "bytes": 122181,
+      "locus": "Paris f. 96v, first four lines and following Placeat. Right column directions if a canonical Hour follows immediately.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA96-IA1",
+        "sha256": "aa430726089747ff2b9e9ec2cb61e8eacc4037c874f11eff181c6cf6a435dbe9",
+        "bytes": 50384,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA145-IA1",
+      "sha256": "20fd638932d03dc631ed1969cb88614823ad2243bdfbd4868e579b68ad72fa14",
+      "bytes": 143677,
+      "locus": "Paris f. 145v, 20 March, whole left column before Benedict, three Joachim prayers and Common reference.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA145-IA1",
+        "sha256": "fc451a8cd4bd9ecfb03b7ac34cc3d3e3530c77cd4da35dd12b5f6e957a9ac679",
+        "bytes": 50397,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA161",
+      "sha256": "4367c5403c46b8aef142a0aabc9cb85e98a44c2977817634a5dd84e3c94fd60c",
+      "bytes": 144639,
+      "locus": "Paris f. 161r, 24 August starts lower right.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA161",
+        "sha256": "570b3c1a2e73e437928f1c3711ea73ac815eff6d7d0e7fc68dd19bf69a3de8cb",
+        "bytes": 50373,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA161-IA1",
+      "sha256": "1695cd7552a16b8b02f8a126e6a0eac407d3f1318af50ca364094c13daf8eafb",
+      "bytes": 145442,
+      "locus": "Paris f. 161v, left column, end of Bartholomew and beginning of Augustine on 28, no Louis between.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "Hash of the image served by the public viewer at zoom 3. The temporary image URL is omitted.",
+      "landing_page": {
+        "url": "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PA161-IA1",
+        "sha256": "6f58c9fef0a6290a0aa1f135c0ed0209f44d0de48bd008282bfb7cafb3901470",
+        "bytes": 50397,
+        "retention": "Research only. Temporary viewer page."
+      }
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00007/full/1700,/0/default.jpg",
+      "sha256": "00f7cba9ee8c61f04917c495350f4524134411f9f7df26a972e1b43ad30cc01a",
+      "bytes": 775205,
+      "locus": "Lyon title heading, MDCXXII under Bruno, lower imprint sumptibus Pillehotte, MDCXXVII.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00008/full/1700,/0/default.jpg",
+      "sha256": "c6214d4b4fc657ce8fbb5469e231da002cbfa66b15e31e44c16a0ecb27519d2c",
+      "bytes": 431953,
+      "locus": "Lyon title verso, no enactment here.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00009/full/1700,/0/default.jpg",
+      "sha256": "5d493f6c1bf78b6b7005167ef66093187e0441dc67042b7abd0108a0ff19d91d",
+      "bytes": 874032,
+      "locus": "Lyon De defectibus begins after title verso.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00017/full/1700,/0/default.jpg",
+      "sha256": "30d604555720ccf5c62347af5fecc92bc9b762a2b754bbb68047efda5dd25444",
+      "bytes": 531514,
+      "locus": "Lyon March calendar, 20, Joachim xij. lect.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00022/full/1700,/0/default.jpg",
+      "sha256": "c2428e1a12300c06031202f3885895385a96fce610a7cafe3974c5e54339c198",
+      "bytes": 607539,
+      "locus": "Lyon August calendar, 25, Louis xij. lect.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00235/full/1700,/0/default.jpg",
+      "sha256": "0003ffd0bb280e5ce3a9fce7875fde979fba5dbc185c954c301098d56304d68c",
+      "bytes": 873508,
+      "locus": "Lyon p. 209, right, king after bishop and living Memento illorum et illarum.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00236/full/1700,/0/default.jpg",
+      "sha256": "2bc471719f85302c66f0b75e9b5426727c28657233c8a6e919d42720589710e4",
+      "bytes": 751997,
+      "locus": "Lyon p. 210, right, Hanc igitur rubric and opening of Quam oblationem.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00237/full/1700,/0/default.jpg",
+      "sha256": "e556e4ec1fea585864aafd4255ab865ae0b32f396786e1b003a3c24185107e90",
+      "bytes": 779997,
+      "locus": "Lyon p. 211, left wiping and Qui pridie, right Simili modo. Deditque in both accounts.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00238/full/1700,/0/default.jpg",
+      "sha256": "78a4983dfbb325d8867c294c1f719e46ebd2b7ec0a439a91898a0d805a05b8c7",
+      "bytes": 719140,
+      "locus": "Lyon p. 212, Expansis before Unde, hands crossed at Supplices.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00239/full/1700,/0/default.jpg",
+      "sha256": "e947dc2c6d1f4dcb51696542fa1a88a64c100c8766177832f8b716f4a0f57f53",
+      "bytes": 778228,
+      "locus": "Lyon p. 213, left Amens and Hic tangit pectus. Right direct transition to Per quem.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00240/full/1700,/0/default.jpg",
+      "sha256": "0efdd35748191199a3a10ccaadc6b29ddf6dacd783c22facaabe8a23739add9e",
+      "bytes": 687931,
+      "locus": "Lyon p. 214, end of Canon and start of Pater noster. Music excluded.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00241/full/1700,/0/default.jpg",
+      "sha256": "5460a7fbca86b09f6ff3c9c27ef450a2cca0130f90448ce4425c06c728f5a3c3",
+      "bytes": 790800,
+      "locus": "Lyon p. 215, top left, only one printed Amen after the priest’s rubric before Libera.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00242/full/1700,/0/default.jpg",
+      "sha256": "10d13e4a4548f152c0c3472e6317308cdc564b3d71d945d2868addafcc9775dc",
+      "bytes": 733383,
+      "locus": "Lyon p. 216, split Agnus Dei and Domine Iesu Christe.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00243/full/1700,/0/default.jpg",
+      "sha256": "ec3c21d31fdb81e437beb891f628e3e1b8237ab96d503991aa0c3ea57b4766fd",
+      "bytes": 834088,
+      "locus": "Lyon p. 217, top left, end of dismissal list to Finita and Placeat. Right column if an Hour follows immediately.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00360/full/1700,/0/default.jpg",
+      "sha256": "d4e46b7b7768fd612316b6891c371529db7dd1dc0079396edc72ba711cc01f3d",
+      "bytes": 792619,
+      "locus": "Lyon p. 332, right column, 20 March, Joachim collect on Anne and Joachim and Secret beginning Praesta.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00361/full/1700,/0/default.jpg",
+      "sha256": "ade3f6b92dba565651528bf687bdb75914bc25fc613bbd163b552e1f6270bbe6",
+      "bytes": 789391,
+      "locus": "Lyon p. 333, top left, Joachim Postcommunion before Benedict.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00397/full/1700,/0/default.jpg",
+      "sha256": "5161f3fb81390e4ec8d22501d10206f83d7647c9225b954476e2464c2608078d",
+      "bytes": 788172,
+      "locus": "Lyon p. 369, right column, 24 August starts.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00398/full/1700,/0/default.jpg",
+      "sha256": "a48321db475275d26673bd22b85055dcba54c1d27374c22c2d497a5008bba00b",
+      "bytes": 740304,
+      "locus": "Lyon p. 370, lower left to mid right between Bartholomew and Augustine. Louis on 25 August, Os iusti, collect, Secret, Postcommunion.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00518/full/1700,/0/default.jpg",
+      "sha256": "c6201618d1ba286e0cacf51dfdb21d9a432b0afede60a67d7aec2ca82ebaa848",
+      "bytes": 595841,
+      "locus": "Lyon unnumbered Privilegium. Address lines 1–4 and paragraph Cum pro implenda lines 5–15. Repeated order lines 5–7, bookseller 7–9, exclusivity and sanctions 10–14, date 15. Printed names Bruno and Iustus Perrot, colophon Claudius Cayne 1627.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10496380_00519/full/1700,/0/default.jpg",
+      "sha256": "ed96dd0dcb410d3d83da1474551e19f140a404be84defdb0dc6ea9d2184bbf5f",
+      "bytes": 646488,
+      "locus": "Lyon BSB separate sheet In festo S. Ioachimi Confessoris after colophon. Three prayers correspond to Paris f. 145v with differences in the printed conclusions. Date and instruction for use absent.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://analectacartusianacatalogue.blogspot.com/2015/11/updated-11022016-le-catalogue-catalogue.html",
+      "sha256": "54b8108ff057d79c89f3c88feb652e89302d33bf1113b5796fee505a224b3ac9",
+      "bytes": 541019,
+      "locus": "Analecta Cartusiana series list, HTML 1999–2006, 2043–2045, 2070–2072, 2088–2094. 100/21, 28, 34, 38 and 39. John Clark 100/39, Grande Chartreuse 1 Cart. 14 (1600–1658), 2001.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb366522338",
+      "sha256": "0e3760481e0087a2eb6bd3089c5cfc23fc8de2baf2a3ebed6cd456ce37efa37a",
+      "bytes": 76168,
+      "locus": "FRBNF36652233, title, year, series and copy (HTML 249, 255, 1000–1022 and 1214). Christian de Backer, 1609–1625 Rhine extracts, Salzburg 1989, Analecta Cartusiana 100/21, BnF Tolbiac 16-H-1356 (100,21).",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://medialibrary.uantwerpen.be/oldcontent/container2452/files/Hendrickx/OGE_Literatuuroverzicht%201989.pdf",
+      "sha256": "16401fa293d1b067d08c3cf66950099cc0335f7045eaee7fe14110fc5d24adff",
+      "bytes": 9643435,
+      "locus": "F. Hendrickx, Literatuuroverzicht 1989, PDF 32, pp. 370–371, item 554. Bibliographic control for 100/21 only.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://iris.uniroma1.it/retrieve/e383532e-4923-15e8-e053-a505fe0a3de9/Tesi_dottorato_Garibaldi.pdf",
+      "sha256": "4f101b4fb312d7075e001691450c61cb86812b9a8260c6b2357616f4f1ae0bd2",
+      "bytes": 2060052,
+      "locus": "Emanuela Garibaldi pp. 41–44, PDF 42–45. §1.4 notes 124–125, distinction of the Paris Diurnale, 1615 request and reference to the 1623 call for proposals. Note 127 on 1678 falls outside the comparison.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10496380/manifest",
+      "sha256": "3f16e9ba32d10b8d2124a7888b2d2f8eaaeac9e69fe2a5001b1ed0e3a6508c63",
+      "bytes": 496550,
+      "locus": "BSB bsb10496380 IIIF manifest, 526 canvases. Count distinct from 527-page IA file. Locators use BSB numbering.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution."
+    },
+    {
+      "url": "https://www.academia.edu/9862650/Carthusian_Liturgy_and_Music_Ordinations_in_charters",
+      "sha256": "10133c12a9e148739a15e4781a155ce6dc3ccab273411598ddca78293888013b",
+      "bytes": 4930,
+      "locus": "Introduction and AC 100/21. Online text lines 0–5 and 142–144. Rhine extracts 360–365, 621–631, 677–682, 737–743, 749–755, 801–802. Page number 19 interrupts the August date after 25 in the web rendering. The calendar and proper give 25.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "SHA-256 and byte size of the saved UTF-8 selection of public rendered text with line labels, not the host HTML or PDF. Direct curl returned 403. Research-only extracts."
+    },
+    {
+      "url": "https://www.academia.edu/9862650/Carthusian_Liturgy_and_Music_Ordinations_in_charters",
+      "sha256": "6262ee775ef88a75e8712a387a7758a8974d147bfc85436345c9f799f58642bc",
+      "bytes": 3149,
+      "locus": "AC 100/38. Online text lines 467–471 and 479–480, covering the 1597 and 1599 clauses at pp. 99–100 and 112.",
+      "retention": "Research only. Retain the citation and digest. No image, music, article or selection for redistribution.",
+      "delivery": "SHA-256 and byte size of the saved UTF-8 selection of public rendered text with line labels, not the host HTML or PDF. Direct curl returned 403. Research-only extracts."
+    }
+  ]
+}

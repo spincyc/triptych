@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "glagolitic-prints-2026-12-28",
+  "title": "Five speeches in the Glagolitic Roman missals of Venice 1528 and Rijeka 1531",
+  "side": "western",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "slavonic-roman"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Glagolitic images",
+  "scope": "The five speeches in each institution narrative and the printed dates. No complete Canon or direct line of transmission is claimed.",
+  "review_files": {
+    "research_packet_sha256": "9a6153c83925befe447678b9f0618c117d50927a700c77f237c49ce76b3b9eef",
+    "draft_dossier_patch_sha256": "22be3f43b8460f047be0b8737fc6a7fa384f1e1abcc6f8ae8fc3399ead0d5264",
+    "independent_review_sha256": "75cd33160857a35d6928218588a3289b923880dd6acc63ebd992f1d05ccb62aa",
+    "transcriber_initial_sha256": "78596ab87d0a700630408f74cf72fcf4c151d5860382dcee84483704a7e6e374",
+    "transcriber_reconciled_sha256": "069b12a0cd5b06072d8c591ebc1d5a2b32984157d4cf028162c07db33989d2a5",
+    "independent_1528_sha256": "7cf1ad876c5400aef3fb4e1038c30ace70b3e24ceec57d17ed900b67f9dc4363",
+    "independent_1531_sha256": "782831ca5641eb697a024153b7c42f8e5f40c8093a8921efb7c2a3e688fcba5b",
+    "binding_1528_sha256": "7f994f705771d9f3687cca630db21f742ba1ec2847b2bdb40d6c9fabea577537",
+    "extent_1528_sha256": "f9d1e82ab96cfe9aaf7e3c0e2d0c4c73c0a209051d9ac03269a0f7363c825667",
+    "review_1528_sha256": "55bf7fa100909ba08270d73c4682f49cb56a22209e8eb1ecefa79ea1a3b10d4c",
+    "text_1528_sha256": "ebb8f329d8c91bdd5dea9998aa3efb71a5e7f8ea9c00069b7d84ba958aff470b",
+    "binding_1531_sha256": "df484894e78a29b1c9bb567e3db38ce061c7a0db6912cc6c0520a52fc35ed8c9",
+    "extent_1531_sha256": "5029165a3bb27f2a202b608a4f2812dfb678cf17319155693ada5e7b2452813b",
+    "review_1531_sha256": "b7ac6f586eb9d907812ab03cf92c87cb2db4ac0dc85cb861fa9975c66fbf0318",
+    "text_1531_sha256": "bf7c468bb640b46f10703dd9f84befd78021b6a8e0584f74419622333baaf396"
+  },
+  "review_method": "I checked the two printings and their colophons against the Zagreb scans and catalogue records, verified the selection boundaries and reconciled both transcriptions. I checked all 33 acquisition lengths and digests and all 24 image addresses against the IIIF manifests. The four JPEGs prepared for offline delivery match the inspected originals byte for byte. I checked both edition records, six artifacts, fourteen passage records and both sets of binding, extent and collation hashes. The review also covered the proposed dossier updates, the candidate placements and selected scholarly controls.",
+  "reconciliation": [
+    "I expected two new speech selections from the same five printings treated in the earlier narrative review. Both appear in the Slavonic Roman coverage row of the western inventory under the existing edition candidates. The other candidates on that row were outside this pass. No new printing is inferred from a second image or a separate component.",
+    "I had seen these pages during the earlier narrative study. For this review I made fresh transcriptions of both sets of five speeches without opening the other transcriber’s readings. I compared the two frozen sets and returned to enlarged details of the scanned pages.",
+    "The first readings agreed in all five Venice units. Reinspection separated the raised o in bo from the following marked e and confirmed the closing strokes, punctuation and line divisions. The missing foot of canvas 259 does not remove a word from the five speeches.",
+    "One letter differed in the Rijeka cup. The initial transcription gave grehov, as on p. 170 of Mihaljević. My independent reading gave gregov. The same g appears as the first and fourth letters and in mnogie two lines above. The h in hvali in the left column is formed differently. The agreed reading is gregov. Both transcriptions also show a separate š before ć in otpušćenie.",
+    "The two literal files match my independent readings in all ten units. Each has 48 words in five lines. The headings, narrative, red directions and following prayers fall outside these selections. Both complete extents and the supporting collation records agree with the page images.",
+    "The Academy photographs identify further copies. The view of R-600 shows the facing Crucifixion and the opening of the Canon. The reverse of that text leaf is needed for the Rijeka reading. The view of R-778 does not supply the missing Venice lines. Counts reported by the catalogues, Nazor and Žagar are dated reports with differing totals."
+  ],
+  "uses": [
+    {
+      "id": "slavonic-roman",
+      "inventory": "src/sources/inventories/eucharistic-stages/slavonic-roman.json",
+      "transitions": [
+        "slavonic-roman:1494-to-1528",
+        "slavonic-roman:1528-to-1531"
+      ],
+      "gaps": [
+        "slavonic-roman:1483-to-1531-full-collation"
+      ],
+      "disposition": "Two complete selections of five units. Each represents partial coverage of one historical missal. Keep the four Senj to Venice observations and eleven Venice to Rijeka observations in the dossier. Neither comparison establishes a direct parent.",
+      "next_source": "Check the lower right column corresponding to Venice canvas 259 in another copy such as Croatian Academy R-778. Compare the words over the cup on fol. 101v in R-600 or in the Ljubljana copy, including starago and the final two words. Compare the rest of the Canon in the four printings and check the missing leaves of 1483 and 1494 against other copies.",
+      "finding": "The Venice and Rijeka speech selections have one identical invitation to eat and four differing units. Joined letters, overlines and raised letters were checked on the images. In Rijeka the last word of the cup formula differs from the modern transliteration."
+    }
+  ],
+  "versions": [
+    {
+      "id": "slavonic-roman:1483-editio-princeps",
+      "date_label": "1483-02-22",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1483"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The selection in 1483 retains its earlier two-copy assessment. No new reading from Zagreb or Washington."
+    },
+    {
+      "id": "slavonic-roman:1494-senj",
+      "date_label": "1494-08-07",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1494"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Retain the historical comparison with Venice. The distinction in the order of words is supported by Mihaljević p. 175, note 211. No new Cres transcription."
+    },
+    {
+      "id": "slavonic-roman:1528-venice-modrusanin",
+      "date_label": "1528",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1528"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Five speeches on canvas 260, with date control on 453. The preceding loss lies outside the selected words.",
+      "binding_id": "native-book:glagolitic-1528-institution"
+    },
+    {
+      "id": "slavonic-roman:1531-rijeka-kozicic",
+      "date_label": "1531-04-28",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:roman-adaptations-slavonic1531"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Five speeches on canvas 221, with date control on 515. Retain starago and the spelling gregov as readings of this copy.",
+      "binding_id": "native-book:glagolitic-1531-institution"
+    },
+    {
+      "id": "slavonic-roman:1893-witness",
+      "date_label": "1893",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:slavonic-roman-1893"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Retain the previously checked five speeches. No new 1893 text or comparison with the rest of that Canon."
+    }
+  ],
+  "observations": [
+    {
+      "witness": "Zagreb, RIIA-8°-9 b, Venice 1528",
+      "locus": "NSK 15228, canvas 453, Italian colophon beside the woodcut, lines 1–7",
+      "finding": "The Venetian imprint ends with M.D.XXVIII. The parallel Glagolitic imprint stands at left.",
+      "limit": "The catalogue supplies the standardized printer names. The imprint supplies a publication date."
+    },
+    {
+      "witness": "Venice 1528, first two speeches",
+      "locus": "Canvas 260, left 8–9",
+      "finding": "The invitation splits vsi across the lines and ends with a point. A raised o beside b is followed by an e under an overline. The bread formula ends before the red direction.",
+      "limit": "Keep bo and the marked e distinct. Leave the contraction unexpanded."
+    },
+    {
+      "witness": "Venice 1528, last three speeches",
+      "locus": "Canvas 260, left 17–24",
+      "finding": "The invitation has iz nee. No point follows vsi here. The cup has věčnago and ends with otpućenie grěhovь. The command includes tvorite twice and closes before the red direction.",
+      "limit": "Damage at the foot of this page and the preceding page lies outside these units. The preceding narrative cannot be fully reconstructed from this opening."
+    },
+    {
+      "witness": "Zagreb, RIIA-8°-8, Rijeka 1531",
+      "locus": "NSK 15235, canvas 515, red colophon above the cross and arms, especially lines 10–13",
+      "finding": "The day numeral and month give 28 April. The four final year signs give 1531. The catalogue identifies the place as Rijeka.",
+      "limit": "The place and date refer to this printing. No effective date follows."
+    },
+    {
+      "witness": "Rijeka 1531, first three speeches",
+      "locus": "Canvas 221, fol. 101v, left 21–22 and right 1",
+      "finding": "The bread has est telo without a final upright on est. The right column begins with the invitation to drink, including ž něe and a point after vsi. Both invitations close with a point.",
+      "limit": "The space separating ž from něe is editorial. The normalization does not reproduce type size."
+    },
+    {
+      "witness": "Rijeka 1531, cup and command",
+      "locus": "Canvas 221, fol. 101v, right 2–11. Count the invitation as line 1.",
+      "finding": "The cup has an upright after est, starago on line 4 and otpušćenie gregov on lines 8–9. The command repeats stvorite and ends before red type on line 12.",
+      "limit": "The printed reading is specific to the copy at hand. The reason for the spelling remains open."
+    },
+    {
+      "witness": "Mihaljević, Fluminensia 24/1 (2012)",
+      "locus": "Printed pp. 166, 170 and 175–176, especially notes 211, 226, 236 and 238–242",
+      "finding": "The article identifies the adjective starago in the Rijeka cup formula. Its ending on p. 170 gives otpućenie grehov. The apparatus distinguishes Senj and the older version represented in Venice.",
+      "limit": "The modern transliteration supplies a comparison. Both native texts were read from the original page images."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "National and University Library in Zagreb, Glagolitic portal, record 15228",
+      "url": "https://glagolitic.eu/?books=i&id=15228",
+      "checked": "The original catalogue and 460-canvas manifest. Full-sized canvases 259 and 260. A contact sheet for 451–460 led to the colophon on 453, inspected at original size.",
+      "remaining": "The 1528 estimate of nine copies is catalogue evidence only. No leaf-by-leaf collation. Earlier project work acquired 1–288. Canvases 289–450 fall outside that earlier acquisition and this pass."
+    },
+    {
+      "repository": "National and University Library in Zagreb, Glagolitic portal, record 15235",
+      "url": "https://glagolitic.eu/?books=i&id=15235",
+      "checked": "The original catalogue and 519-canvas manifest. Full-sized canvases 220 and 221. A contact sheet for 510–519 led to the colophon on 515, inspected at original size.",
+      "remaining": "The catalogue gives inconsistent counts of leaves and extant copies. This selection covers only the institution speeches on 221."
+    },
+    {
+      "repository": "Hrčak, Mihaljević, 2012",
+      "url": "https://hrcak.srce.hr/file/130388",
+      "checked": "The article treats starago on p. 166 and gives the transliteration on pp. 169–170. The notes on pp. 175–176 distinguish the older witnesses. The final two words of the Rijeka cup formula were compared to the scan.",
+      "remaining": "The article omits rubrics. No second printed exemplar confirmed by this comparison."
+    },
+    {
+      "repository": "Library of the Croatian Academy of Sciences and Arts, Tamara Runjak, 2010",
+      "url": "https://knjiznica.hazu.hr/wp-content/uploads/2023/05/glagoljske-knjige-u-knjinici-hazu.pdf",
+      "checked": "The illustration of R-600, PDF 17, shows the Crucifixion facing the page corresponding to NSK canvas 220. PDF 19 identifies R-778.",
+      "remaining": "Neither the reverse corresponding to 1531 canvas 221 nor the passage at the foot of Venice 259 is illustrated. Both copies remain leads."
+    },
+    {
+      "repository": "Digital Library of Slovenia, URN:NBN:SI:DOC-X90XWC5C",
+      "url": "https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-X90XWC5C",
+      "checked": "The indexed result identifies Misal hrvacki, 1531, Šimun Kožičić Benja, from the National and University Library in Ljubljana. Direct requests timed out.",
+      "remaining": "No manifest or page reached. Seek fol. 101v."
+    },
+    {
+      "repository": "Hrčak, Žagar, 2023",
+      "url": "https://hrcak.srce.hr/file/436467",
+      "checked": "Pages 218–223 list further holdings in Ljubljana, London, Moscow, Oxford, Wrocław, Rome, the Vatican, Saint Petersburg and Odesa, among others, and describe a sixteenth copy.",
+      "remaining": "No corresponding second image located in the holdings search or the article. Search terms included Misal hruacki, Misal hrvacki and Glagolitic missal with the place and year."
+    },
+    {
+      "repository": "University of Zagreb, Croatian Missal exhibition",
+      "url": "https://hit.ffzg.unizg.hr/en/other-activities/they-wrote-in-glagolitic-script/virtual-exhibition/croatian-missal/",
+      "checked": "The exhibition identifies the Zagreb original used in the modern reproduction.",
+      "remaining": "The reproduction is no independent control."
+    },
+    {
+      "repository": "Hrčak, Nazor, 1984",
+      "url": "https://hrcak.srce.hr/file/22230",
+      "checked": "Printed p. 12. The author gives about twenty copies of the 1528 printing and dates the Rijeka missal to 28 April 1531.",
+      "remaining": "Do not combine different dates or methods of counting. The earlier estimate alone does not displace either shelfmark."
+    },
+    {
+      "repository": "Published translations",
+      "checked": "The transcriber reports edition-specific English searches for the two missals, the Canon and the institution formulas. The two catalogue links and source limitations identify the books and search terms.",
+      "remaining": "No identified English edition aligned with either printing. No independent assessment of all published translations.",
+      "url": "https://glagolitic.eu/?books=i&id=15228"
+    },
+    {
+      "repository": "National Library of Russia",
+      "url": "https://expositions.nlr.ru/slav_culture/berchich.php",
+      "checked": "The transcriber reported a timeout for the exhibition.",
+      "remaining": "No independent reading of a Saint Petersburg copy."
+    }
+  ],
+  "unresolved_leads": [
+    "Venice, Croatian Academy R-778 or another copy preserving the lost text before the institution narrative.",
+    "Rijeka, Croatian Academy R-600, Ljubljana and other copies of fol. 101v for independent comparison of starago and the last two words of the cup formula.",
+    "The unexamined portions of the four early Canons and evidence for any editorial relationship among them.",
+    "Exact English editions corresponding to either printing."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15228",
+      "bytes": 419114,
+      "sha256": "f3a7f5a656c04ffb7fcdaab60ac201be6cf4b1c7949d985cdd4fb683bdb01c02",
+      "locus": "NSK IIIF manifest 15228",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920710",
+      "bytes": 458540,
+      "sha256": "3db7fde7734bc8edb0b58b5858eeb99aab5a8ae564fb7844ebfcd03ac27b1049",
+      "locus": "NSK 15228, canvas 260, RIIA-8-9b_0131_L",
+      "retention": "Keep the original JPEG as offline source evidence in the archive identified by SHA-256 cbd38dcba2b9fefac1e87f2150b15d3284f8da1f83ff6bfb1fa69c6867260372. The NSK record marks this copy Javno dobro."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920709",
+      "bytes": 426100,
+      "sha256": "04d99225851229263b887788af7965887d1f25e58edf7e376c80261b73dd6ddf",
+      "locus": "NSK 15228, canvas 259, RIIA-8-9b_0130_R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=15228",
+      "bytes": 19375,
+      "sha256": "d2524a5e0ee004940c3eef076b2633440e89d987f33ab466c2d19a15de639acc",
+      "locus": "NSK catalogue 15228, copy and rights statement",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.m&ri=15235",
+      "bytes": 474543,
+      "sha256": "d30fc4dbb6ec4a219c61c64d98eb317b51b6ab6842d467f593d8bfd2d13fca7d",
+      "locus": "NSK IIIF manifest 15235",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927635",
+      "bytes": 436601,
+      "sha256": "86fd31c2165581822f7944b6a0f413ac7939002fe6888e0db0efa79d6eff7649",
+      "locus": "NSK 15235, canvas 221, RIIA-8-8_0112_1L",
+      "retention": "Keep the original JPEG as offline source evidence in the archive identified by SHA-256 cbd38dcba2b9fefac1e87f2150b15d3284f8da1f83ff6bfb1fa69c6867260372. The NSK record marks this copy Javno dobro."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927634",
+      "bytes": 471616,
+      "sha256": "2ecc22ffd7f418578eb8e2355d8d65b08124a6fd044edfb350c676e2583f3dd4",
+      "locus": "NSK 15235, canvas 220, RIIA-8-8_0111_2R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://glagolitic.eu/?books=i&id=15235",
+      "bytes": 21730,
+      "sha256": "411ab61dfb818f026d832ab6aba67ca5102793d83dc42594a5030e9e14882068",
+      "locus": "NSK catalogue 15235, copy and rights statement",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/130388",
+      "bytes": 1178447,
+      "sha256": "8726e979f0018d56d035156048a1b1edca18697ee6ec61ab3065f529719e5db9",
+      "locus": "Mihaljević, Fluminensia 24/1, pp. 158, 166, 169–170, 175–176.",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920901",
+      "bytes": 411309,
+      "sha256": "cde839502c97a71c01032c3181e26c1e8519add6b4ccba299a993f700940fad4",
+      "locus": "NSK 1528, canvas 451, RIIA-8-9b_0226_R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920902",
+      "bytes": 438627,
+      "sha256": "821c67f7885aa3426ab20b13aa055d6ac4cfcdbb0628c0729f781cf055366f70",
+      "locus": "NSK 1528, canvas 452, RIIA-8-9b_0227_L",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920903",
+      "bytes": 279838,
+      "sha256": "7e6abf7fcf295f26040e240c76a60bad3e32da9232a80aa713f26184cf4de3f5",
+      "locus": "NSK 1528, canvas 453, RIIA-8-9b_0227_R",
+      "retention": "Keep the original JPEG as offline source evidence in the archive identified by SHA-256 cbd38dcba2b9fefac1e87f2150b15d3284f8da1f83ff6bfb1fa69c6867260372. The NSK record marks this copy Javno dobro."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920904",
+      "bytes": 298663,
+      "sha256": "81fe17ce1c382977dd77a5f5684f4521b4b8ccc1b69f29351c0f620d90f5b70f",
+      "locus": "NSK 1528, canvas 454, RIIA-8-9b_0228_L",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920905",
+      "bytes": 225158,
+      "sha256": "bb1c8e6d770e089c35779e07bf00bb565a44dfcfc388aef9f588867e80f79e02",
+      "locus": "NSK 1528, canvas 455, RIIA-8-9b_0228_R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920906",
+      "bytes": 289728,
+      "sha256": "dff701c8f92fea57357a45dfa78a6b3d4e8c4e240022c62d8f956c6acc0886a5",
+      "locus": "NSK 1528, canvas 456, RIIA-8-9b_0229_L",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920907",
+      "bytes": 235730,
+      "sha256": "1ce6060e30b6a815895147c96ae6e539f5d0805d24a4ea42618a7326c3a9ee97",
+      "locus": "NSK 1528, canvas 457, RIIA-8-9b_0229_R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920908",
+      "bytes": 220323,
+      "sha256": "6a9b87f6feb2c1b1a33c0b20453c8c644d8773d64773ab897b7bdb98d3540e1f",
+      "locus": "NSK 1528, canvas 458, RIIA-8-9b_0230_R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920909",
+      "bytes": 186840,
+      "sha256": "8b7667b93443ccb3644419b8ac6965cfc386cd8f2844d5ac3adb2625e5eaf9f6",
+      "locus": "NSK 1528, canvas 459, RIIA-8-9b_0231_R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1920910",
+      "bytes": 436112,
+      "sha256": "433d3543c6017915cb4fef6699360a7d2a974547f744afcb2defc159cd0bc102",
+      "locus": "NSK 1528, canvas 460, RIIA-8-9b_0232",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927927",
+      "bytes": 408999,
+      "sha256": "ec9a58080b13283cd1d951fc91b8063166ed6fc418b56b26e70adfd18b282704",
+      "locus": "NSK 1531, canvas 510, RIIA-8-8_0256_2R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927928",
+      "bytes": 465681,
+      "sha256": "fc04a5fee85bcdc85ed32559ec997c776bab1d8528344ea4c11b740df25e1791",
+      "locus": "NSK 1531, canvas 511, RIIA-8-8_0257_1L",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927929",
+      "bytes": 407843,
+      "sha256": "cb6d6ceb0ef2f182c3c98e0faa06c52362fbf9145fa9b6c6ae2eab0cc2d428c4",
+      "locus": "NSK 1531, canvas 512, RIIA-8-8_0257_2R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927930",
+      "bytes": 461400,
+      "sha256": "d1c2a30ca7b0478d0479c2c582b594601bae2ac6520b5e6489b57a42eb1bbab3",
+      "locus": "NSK 1531, canvas 513, RIIA-8-8_0258_1L",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927931",
+      "bytes": 386992,
+      "sha256": "b41a388258c7b3b22ee84ebab7db34aff9de2b0325319aa87671ca3102ad79ef",
+      "locus": "NSK 1531, canvas 514, RIIA-8-8_0258_2R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927932",
+      "bytes": 342935,
+      "sha256": "340055de34badf763e7dbaf859a28d8a3881d95cd56f070260d406c72b98da0a",
+      "locus": "NSK 1531, canvas 515, RIIA-8-8_0259_1L",
+      "retention": "Keep the original JPEG as offline source evidence in the archive identified by SHA-256 cbd38dcba2b9fefac1e87f2150b15d3284f8da1f83ff6bfb1fa69c6867260372. The NSK record marks this copy Javno dobro."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927933",
+      "bytes": 172243,
+      "sha256": "b7c92c114312bcec161626e08384745cf69406c0033a0f7f1d3c3fb43d900eda",
+      "locus": "NSK 1531, canvas 516, RIIA-8-8_0259_2R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927934",
+      "bytes": 221101,
+      "sha256": "0dfe16055f17216b84d723d622c7d402c78f28818a8eeb6c57cd89bf1d46fa2e",
+      "locus": "NSK 1531, canvas 517, RIIA-8-8_0260_1L",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927935",
+      "bytes": 167566,
+      "sha256": "eafc3cf890d091812863befd26bd69f791a6b505e008b21109b47d0d57609f7a",
+      "locus": "NSK 1531, canvas 518, RIIA-8-8_0260_2R",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=1927937",
+      "bytes": 439937,
+      "sha256": "ef84013fbdb63be09bf6677ceb2897b9f78b47d09b84fa74d63e6c4a04482e07",
+      "locus": "NSK 1531, canvas 519, RIIA-8-8_0261",
+      "retention": "Temporary image for context or colophon search. Retain only the locator and digest."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/22230",
+      "bytes": 11222504,
+      "sha256": "c551b9b94352bddb05a4973890fdb82c7c8cb26139eaab7fcb7f564dcd545968",
+      "locus": "Anica Nazor, Slovo 34 (1984), p. 12, PDF p. 6. Prints of 1528 and 1531, editor and date. The estimate of about twenty Venice copies differs from the NSK count of nine.",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://hit.ffzg.unizg.hr/en/other-activities/they-wrote-in-glagolitic-script/virtual-exhibition/croatian-missal/",
+      "bytes": 45737,
+      "sha256": "f19ec113196124ee4fe37593a5169e37026cdc0c53a7627ade97e13c26f89534",
+      "locus": "University of Zagreb virtual exhibition, English entry for Croatian Missal. The modern reproduction uses the Zagreb exemplar. It supplies no independent printing of the passage.",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://hrcak.srce.hr/file/436467",
+      "bytes": 331896,
+      "sha256": "9a1e646b23f394c240688f23acbeda794778c1b8a6633d9e1494810bb5a4bd16",
+      "locus": "Mateo Žagar, Slovo 73 (2023), pp. 218–223. P. 218 lists other holdings and reports a sixteenth copy. Pages 219–223 describe that copy. No corresponding page image for the words over the cup.",
+      "retention": "Research only. Retain only the locator and digest."
+    },
+    {
+      "url": "https://knjiznica.hazu.hr/wp-content/uploads/2023/05/glagoljske-knjige-u-knjinici-hazu.pdf",
+      "bytes": 1908104,
+      "sha256": "44b4ea678a49c694c2726f8b201a84e7874fdfb26cafcb60d14b981d4b756c65",
+      "locus": "Library of the Croatian Academy of Sciences and Arts, presentation PDF pp. 17 and 19. Copies R-600 and R-778. The illustrated openings do not show either reading sought.",
+      "retention": "Research only. Retain only the locator and digest."
+    }
+  ]
+}

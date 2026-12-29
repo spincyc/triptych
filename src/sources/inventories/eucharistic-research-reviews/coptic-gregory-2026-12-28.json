@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "coptic-gregory-2026-12-28",
+  "title": "The continuation of Gregory on MONB.VE pp. 27–28 and the two year numbers in a related hand",
+  "lane": "coptic-gregory",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "coptic"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the manuscript and the edition, separate from the author of this comparison.",
+  "scope": "From the next word after the checked Sanctus through the foot of the Vatican verso. Review of the probable next fragment and of the date of a different manuscript.",
+  "review_files": {
+    "research_packet_sha256": "b16fd1b5989f274a302041b2b97316a1d7321892bf358f6943c9de6acda7339e",
+    "dossier_patch_sha256": "60f4d4cd45110b4d0c382f551de542b5003336f67cea46266340b342ab2457fc",
+    "independent_review_sha256": "78e5539e352d299b5d5a84dd1a6f92a8441e9c7b5f8e09e73bec0071861ccfe5",
+    "src/sources/inventories/eucharistic-books/coptic-monb-ve-lietzmann-1920-gregory-sanctus.json": "197fc520f9d10d8fe9e057baad9b1582dcbc08f29a1b7f0821c13736f97c7463",
+    "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-extent.json": "7082218dbc4904a0d32591756ad49ce12b20de9a08222c11f680e03aece2774f",
+    "src/sources/inventories/eucharistic-books/support/coptic-monb-ve-lietzmann-1920-gregory-sanctus-review.json": "9f6b26162ce1e7cbe7746bc1a9508151a4b86a3b9728cdd282ada5b335b0d24b"
+  },
+  "review_method": "I read both faces in the Göttingen and Vatican reproductions, inspected the edition and its apparatus, and independently rendered PDF pages 11, 13 and 15 of the existing extract. I recalculated all 49 pairs of line digests and counts. I checked the quire and shelfmarks, the comparison hand, the two calendar tables and the source and stage references. I rehashed the 25 packet sources, the parent journal, the working inputs and the existing binding, extent and review.",
+  "reconciliation": [
+    "The expected extent was the rest of the recto and the entire verso, without carrying the prayer across the missing material. The images give 18 recto line portions and 31 verso lines. The two reproductions agree in their visible readings.",
+    "I reconciled 1,234 printed positions to 1,216 agreements, two substitutions, six editorial additions and ten uncertain edge positions. The repeated kappa agrees with the print despite the modern transcription.",
+    "Of the next leaf, the catalogue and the study support a probable placement. The Paris control confirms occurrences of ⲁⲕ, without establishing the reading of an entire clause.",
+    "The two year numbers pertain to the dated comparison hand. Neither provides an exact date for MONB.VE. The existing text, companion placements and partial coverage stand."
+  ],
+  "uses": [
+    {
+      "id": "coptic",
+      "inventory": "src/sources/inventories/eucharistic-stages/alexandrian.json",
+      "stages": [
+        "alexandrian-stages-white-monastery-monbve"
+      ],
+      "witness_ids": [
+        "eastern:coptic-ms-monb-ve",
+        "eastern:coptic-ms-monb-vd",
+        "eastern:coptic-ms-monb-vf",
+        "eastern:coptic-ms-monb-vg"
+      ],
+      "components": [
+        "anaphoras"
+      ],
+      "placement": "The eastern inventory places all four White Monastery records under ancestry_candidate_ids for coptic. They are historical Sahidic witnesses. No later Catholic reception is inferred.",
+      "finding": "The continuation of Gregory survives to the foot of p. 28. The print changes two letters and supplies six. Ten further manuscript positions remain uncertain.",
+      "disposition": "Retain the partial 69-word selection from Lietzmann for MONB.VE alone. The added comparison leaves the text binding, coverage, transmission and number of versions unchanged.",
+      "next_source": "Inspect the Paris remnant itself, especially the first surviving words, pagination and surfaces. Seek independent confirmation of the hand and both readings of the dated subscription."
+    }
+  ],
+  "versions": [
+    {
+      "id": "eastern:coptic-ms-monb-ve",
+      "label": "MONB.VE, the Great Euchologion",
+      "date_label": "Late tenth century, palaeographic attribution",
+      "text_coverage": "partial",
+      "disposition": "Manuscript pp. 27–28 compared beyond the checked Sanctus. Only the existing selection has a text binding. The late tenth-century date remains approximate."
+    },
+    {
+      "id": "eastern:coptic-ms-monb-vd",
+      "label": "MONB.VD",
+      "date_label": "Tenth to eleventh century in the catalogue",
+      "text_coverage": "not-transcribed",
+      "disposition": "Companion codex. No passage checked here."
+    },
+    {
+      "id": "eastern:coptic-ms-monb-vf",
+      "label": "MONB.VF",
+      "date_label": "Ninth to eleventh century across the reported estimates",
+      "text_coverage": "not-transcribed",
+      "disposition": "Companion codex. The dating disagreement remains open."
+    },
+    {
+      "id": "eastern:coptic-ms-monb-vg",
+      "label": "MONB.VG",
+      "date_label": "Seventh to eighth century or tenth century",
+      "text_coverage": "not-transcribed",
+      "disposition": "Companion codex. The dating disagreement remains open."
+    },
+    {
+      "id": "native-book:coptic-monb-ve-lietzmann-1920-gregory-sanctus",
+      "label": "Hans Lietzmann, Sahidische Bruchstücke",
+      "date_label": "1920, publication",
+      "text_coverage": "partial",
+      "disposition": "The 1920 print controls the existing selection. The continuation on pp. 4, 6 and 8 was read through the final incomplete phrase."
+    },
+    {
+      "id": "alexandrian-stages-vat-copt-111-subscription",
+      "label": "Vat. copt. 111, first fascicle, eighth original recto",
+      "date_label": "25 January 990 in Suciu’s reading, with a second reckoning pointing to 989",
+      "text_coverage": "not-transcribed",
+      "disposition": "Comparison hand in the separate homily On Riches. The dates apply to the subscription in this other manuscript."
+    },
+    {
+      "id": "Paris BnF Copte 133 (2), f. 95f",
+      "label": "Proposed continuation of MONB.VE on pp. 29–30",
+      "date_label": "Late tenth century if the attribution holds",
+      "text_coverage": "not-transcribed",
+      "disposition": "Probable codicological continuation. The precise words at the join remain unchecked."
+    },
+    {
+      "id": "SIUD.AA",
+      "label": "Two-column fragments including Paris Copte 133 (2), f. 95",
+      "date_label": "Outside the present dating comparison",
+      "text_coverage": "not-transcribed",
+      "disposition": "Distinct from f. 95f. Excluded from the Gregory passage."
+    }
+  ],
+  "observations": [
+    {
+      "component": "anaphoras",
+      "locus": "Borg. copt. 109, cass. XXIV, fasc. 100, f. 2r, p. 27 line 13 after the checked selection through line 30, and f. 2v, p. 28 lines 1–31",
+      "finding": "Read from ϥⲥⲟⲧⲡ to the incomplete ⲙⲙⲓⲛ ⲉ. At the turn of the leaf ⲁⲕⲍⲱ continues with ⲅⲣⲁⲫⲉⲓ. Lietzmann’s next heading on p. 8 introduces Cyril and falls outside the comparison."
+    },
+    {
+      "component": "anaphoras",
+      "locus": "P. 27 lines 14, 27–29 and Lietzmann pp. 4 and 6, note 1 on each",
+      "finding": "The manuscript reads theta in ⲛⲧⲉⲕⲑⲩⲥⲓⲁ. The editor chooses omicron on Greek and Bohairic evidence. Two kappas follow the epsilon in ⲙⲡⲉⲕⲕⲁⲁⲧ. Each has its own upright and angled stroke, as in line 29. The modern control has a single kappa. The rho alternative at p. 6 n. 1 remains a suggestion in the apparatus."
+    },
+    {
+      "component": "anaphoras",
+      "locus": "P. 28 lines 21–25 and 30, Lietzmann p. 8 nn. 1–4",
+      "finding": "The manuscript leaves space after the last word of line 21. The edition supplies six letters in angle brackets. It keeps ⲛⲁⲓ in the main text on line 24 despite note 3. In line 30 the first group ends in kappa on the leaf and fai in print. Note 4 credits this correction to R. S."
+    },
+    {
+      "component": "anaphoras",
+      "locus": "Outer edge of p. 27 lines 21, 23, 24 and 29, and p. 28 lines 22–25",
+      "finding": "Withheld one, two, one and one final letters respectively on the recto, and two, one, one and one initial letters on the verso. This includes partly visible strokes. The four letters in square brackets in the edition belong to this uncertainty count."
+    },
+    {
+      "component": "anaphoras",
+      "locus": "Second quire, regular positions 29–32, and Atanassova and Elhage-Mensching (2023), pp. 63 and 65–66",
+      "finding": "Regular positions 29–30 correspond to actual pp. 27–28. The Paris fragment assigned to the next two positions is consistent in pagination and hair and flesh sides. Repeated second-person forms support the proposal. A full account of the institution cannot be recovered from these checks."
+    },
+    {
+      "component": "anaphoras",
+      "locus": "Vat. copt. 111, current ff. 23r, 24r and 28r, pp. 133, 135 and 143, with Suciu pp. 193 and 195–198",
+      "finding": "The tapered ornament below the writing and spiralling shai are visible in the homily and Gregory. The homily has two columns. Its subscription occurs in the left column on f. 28r, formerly fascicle I f. 8r. Suciu reads an unusual sign as six and a cursive lambda as thirty. The handwriting comparison supports a period only."
+    },
+    {
+      "component": "anaphoras",
+      "locus": "Subscription lines 3–5 below the coloured band, Suciu p. 197 nn. 32–35, Williams p. 48 table H-3 and General Table of the Hijra pp. 192 and 195",
+      "finding": "Year 706 of the Martyrs begins on Julian 29 August 989. The 30th day of month five is 149 days later, 25 January 990. AH 379 began on 11 April 989 and AH 380 on 31 March 990 in the table. The corresponding 30 Tobe in AH 378 fell on 25 January 989. Suciu prefers 990. The discrepancy remains unresolved."
+    }
+  ],
+  "alignment": {
+    "normalization": "Count lowercase Coptic base letters only. Count ti as one. Omit marks, punctuation and whitespace. Editorial words in angle brackets count only on the printed side. The ten doubtful positions are held out before counting matches.",
+    "recto": {
+      "print": 448,
+      "matched": 442,
+      "unresolved": 5,
+      "inserted": 0,
+      "substitutions": 1
+    },
+    "verso": {
+      "print": 786,
+      "matched": 774,
+      "unresolved": 5,
+      "inserted": 6,
+      "substitutions": 1
+    },
+    "substitutions": [
+      [
+        27,
+        14,
+        [
+          [
+            12,
+            "ⲑ",
+            "ⲟ"
+          ]
+        ]
+      ],
+      [
+        28,
+        30,
+        [
+          [
+            5,
+            "ⲕ",
+            "ϥ"
+          ]
+        ]
+      ]
+    ],
+    "position_order": "Manuscript page, line, then one-based position within the line portion, manuscript letter and printed letter."
+  },
+  "searches": [
+    {
+      "repository": "Göttingen Virtual Manuscript Room and Sahidic Euchologia Project",
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/projects/coptot/mssview/?docID=690021",
+      "checked": "Document 690021, second quire and opening of the third, Vatican images and catalogue placement of Paris. Modern controls for page IDs 270, 280, 290 and 300.",
+      "remaining": "Gaps around the Gregorian prayer and the division of prayers on p. 81 remain open. No review of all surviving quires."
+    },
+    {
+      "repository": "Biblioteca Apostolica Vaticana, Borg. copt. 109",
+      "url": "https://digi.vatlib.it/iiif/MSS_Borg.copt.109.cass.XXIV.fasc.100/manifest.json",
+      "checked": "Canvases 6 and 7, f. 2r–v, compared with the Göttingen views.",
+      "remaining": "The two sets reproduce one leaf. Other leaves remain outside this comparison."
+    },
+    {
+      "repository": "IGNCA 31490, Oriens Christianus",
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "checked": "Printed pp. 4, 6 and 8, including the Coptic apparatus.",
+      "remaining": "No collation of the parallel Greek, translation, Cyril or the full article."
+    },
+    {
+      "repository": "Atanassova and Elhage-Mensching, Paris fragments",
+      "url": "https://api.pageplace.de/preview/DT0400.9783447394321_A48258525/preview-9783447394321_A48258525.pdf",
+      "checked": "Pp. 63–66 and item c, checked against the quire reconstruction.",
+      "remaining": "No direct reading of Paris f. 95f. Ff. 94a, 95a and 95e remain unassigned in this study."
+    },
+    {
+      "repository": "Biblissima and Gallica",
+      "url": "https://iiif.biblissima.fr/collections/manifest/992c2c20c0b2914af47dba5cdb0e121c62e807fc",
+      "checked": "The catalogue route identifies the Paris volume. The linked Gallica routes did not supply images.",
+      "remaining": "Direct inspection of the Paris fragment is outstanding."
+    },
+    {
+      "repository": "Mihálykó, reconstruction of the Great Euchologion",
+      "url": "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-",
+      "checked": "Proposed contents of the neighbouring pages.",
+      "remaining": "The outline cannot recover the missing text of pp. 23–26, 31–32 and 35–38."
+    },
+    {
+      "repository": "Biblioteca Apostolica Vaticana, Vat. copt. 111",
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.copt.111/manifest.json",
+      "checked": "First fascicle, especially canvases 47, 49 and 57. Compared the subscription with Suciu and the two calendar tables.",
+      "remaining": "No independent identification of a scribe. Other fascicles and wider palaeographic comparisons remain open."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b52501766h",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52501766h/manifest.json",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://gallica.bnf.fr/services/Pagination?ark=ark:/12148/btv1b52501766h",
+      "status": "HTTP 403"
+    }
+  ],
+  "unresolved_leads": [
+    "Direct inspection of Paris Copte 133 (2), f. 95f and the neighbouring losses.",
+    "Readings at the ten edge positions and the reason for the omitted word on p. 28.",
+    "The cause of the disagreement between the two year numbers and the strength of the scribal identification.",
+    "The total number of anaphoras and the relationship of the companion manuscripts."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "sha256": "a1ac56dc97da8843df26624426f50fa28100325c9b0701683cd35a780c7d98c9",
+      "bytes": 49357893,
+      "locus": "IGNCA 31490, source issue for the extract. The digest and byte count identify the full download.",
+      "retention": "Retain the established 26-page extract. No new copy of the whole journal."
+    },
+    {
+      "url": "https://archive.org/download/in.gov.ignca.31490/31490.pdf",
+      "sha256": "9c13593a235dc1f74bf77a0eb6445b2d108a80dc2eae95f7de80b90f703ec4e1",
+      "bytes": 5344545,
+      "locus": "Existing PDF extract of issue pages 1–26. Oriens Christianus (1920), Sahidic column, printed pp. 4, 6, 8 and apparatus. PDF 11, 13, 15.",
+      "retention": "Existing bound edition. No new publication.",
+      "derived_from_sha256": "a1ac56dc97da8843df26624426f50fa28100325c9b0701683cd35a780c7d98c9"
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/projects/coptot/mssview/?docID=690021",
+      "sha256": "c7d4b311f285302797054afacf2bf82af281030ad71614d0ee8ef7bf1980bf62",
+      "bytes": 49132,
+      "locus": "VMR 690021, quire II last two leaves and quire III opening.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/metadata/manuscript/get/?docID=690021&detail=10&format=xml",
+      "sha256": "0c5c7811b9ae98f742b3029658774265533db54f1dd506a8810fefa03ac0853f",
+      "bytes": 98210,
+      "locus": "Page IDs 270, 280, 290, 300. Images on shelf 1514. Shelf 1924 gives protected placeholders.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/images/webfriendly/Rome_BAV/Borg.copt.109.cass.XXIV.fasc.100/RBV_Borg.copt.109.cass.XXIV.fasc.100.f.002r_lib.jpg",
+      "sha256": "c250dd212c46a123be0f28d72d97da914eb15f8237267fc446af43ed532f1518",
+      "bytes": 1822412,
+      "locus": "Borg. copt. 109, fasc. 100, f. 2r, line 13 after ⲟⲩⲡⲁⲛⲁⲅⲓⲟⲥ through line 30.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/images/webfriendly/Rome_BAV/Borg.copt.109.cass.XXIV.fasc.100/RBV_Borg.copt.109.cass.XXIV.fasc.100.f.002v_lib.jpg",
+      "sha256": "28639a1b44503af3610959fdaf13dbece754b5acdfa1ee46334107c415476d27",
+      "bytes": 1798193,
+      "locus": "Same leaf f. 2v, all 31 lines.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Borg.copt.109.cass.XXIV.fasc.100/manifest.json",
+      "sha256": "7ab2b95aba64b5876fc26e6e54d7a9c76d30dd40e9643db99876f0cfc9581857",
+      "bytes": 53212,
+      "locus": "DigiVatLib 2r and 2v are canvases 6 and 7.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.copt.109.cass.XXIV.fasc.100/Borg.copt.109.cass.XXIV.fasc.100_0006_fa_0002r.jp2/full/full/0/default.jpg",
+      "sha256": "68e070140a8ff8e3c5a2937843f6a7d4699c65c61b47d9a01cb87ef0ef7200e4",
+      "bytes": 527334,
+      "locus": "DigiVatLib canvas 6. Compare theta in line 14 and double kappa in lines 27 and 29.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.copt.109.cass.XXIV.fasc.100/Borg.copt.109.cass.XXIV.fasc.100_0007_fa_0002v.jp2/full/full/0/default.jpg",
+      "sha256": "cbff5c48bb1d3ddd1b536d7865ca604c28f8f7c8488cbcdce3d28f3808d1865d",
+      "bytes": 505238,
+      "locus": "DigiVatLib canvas 7. Compare left edge and line 30.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://api.pageplace.de/preview/DT0400.9783447394321_A48258525/preview-9783447394321_A48258525.pdf",
+      "sha256": "814fa5747c5853c23c56fe158597a75b58f9e9236a01f685ac6d29d33a829eff",
+      "bytes": 7929725,
+      "locus": "Atanassova and Elhage-Mensching (2023), pp. 63–66, PDF 90–93. Date, SIUD.AA, pagination, substrate and placement of f. 95f.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://iiif.biblissima.fr/collections/manifest/992c2c20c0b2914af47dba5cdb0e121c62e807fc",
+      "sha256": "ad4fd164a596c9e92c65103c1fc2de2f6374b13479bd0f451ee89524e789658f",
+      "bytes": 32343,
+      "locus": "Biblissima links BnF Copte 133 (2), [4] to Gallica btv1b52501766h. No image viewed.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/images/webfriendly/PDF/KUAYISU2.pdf",
+      "sha256": "8157a9f90a6ccd9a705dcff1d709fb61033506aaf16b418d2e7200ec093064f5",
+      "bytes": 1193803,
+      "locus": "Paris volume identified via the citation in n. 157, printed p. 25.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/blog/-/blogs/the-twelve-anaphoras-of-ibn-sabba-and-the-great-euchologion-of-the-white-monastery-monb-ve-",
+      "sha256": "fcd0352e5202a670a8fe4f2eae2bbdb05afcd8f5f91fa43bee4727a2d38a6c9f",
+      "bytes": 71491,
+      "locus": "Mihálykó, table of contents for manuscript pp. 21–42, reconstruction only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://alinsuciu.com/wp-content/uploads/2011/01/vc_065_02_189-198.pdf",
+      "sha256": "16327bd980da1f0927a14e78941144be8eb88e8d1b3bd012b9d940e05c71d5c3",
+      "bytes": 378659,
+      "locus": "Suciu, Vigiliae Christianae 65, pp. 193, 195–198, especially nn. 32, 33, 35.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiif/MSS_Vat.copt.111/manifest.json",
+      "sha256": "a464af8fb905eb8ddf0a0d10ced65f535e1bdd2f3c314c51f5abd1f30a5eb1d3",
+      "bytes": 311880,
+      "locus": "Vat. copt. 111, foliation and IIIF service identifiers for the first fascicle.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0057_fa_0028r.jp2/full/full/0/default.jpg",
+      "sha256": "646813fd2c379c7a2cafeba4f7008014923f34d8935e27f74bf71308ca475fb8",
+      "bytes": 768469,
+      "locus": "Canvas 57, current f. 28r. Left column below panel, lines 3–5 of the subscription.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://www.annalsofgeophysics.eu/index.php/annals/article/download/8836/7657",
+      "sha256": "52559851e29a4648cf91fcbb095f12812c4db360e1cf3dc3922f4371ea4e60a6",
+      "bytes": 1038971,
+      "locus": "Jefferson Williams, 2024 supplemental appendices, p. 48 table H-3. Epoch and ordinary Julian year Tobe dates.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Essays_on_Indian_antiquities-_historics%2C_numismatic%2C_and_paleographic_%28IA_dli.ministry.01982%29.pdf",
+      "sha256": "e16189086ad4cf302f259add75164eb18c251c4e116f0c8efd1de3c3036aa875",
+      "bytes": 10291256,
+      "locus": "General Table of the Hijra, printed pp. 192, 195, PDF 155 and 158, old style note and years 378–380.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0043_fa_0021r.jp2/full/full/0/default.jpg",
+      "sha256": "bd67a637fa40681240b373b4651dd452f30b6679c485d76f93ad2d31304e1206",
+      "bytes": 784041,
+      "locus": "Vat. copt. 111 canvas 43, p. 129. Fascicle and layout control only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0045_fa_0022r.jp2/full/full/0/default.jpg",
+      "sha256": "e9225473520676945f3afec76fb3c2257156e09d497c46a4b1cea1a837ef0c80",
+      "bytes": 789244,
+      "locus": "Vat. copt. 111 canvas 45, p. 131. Fascicle and layout control only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0047_fa_0023r.jp2/full/full/0/default.jpg",
+      "sha256": "8b678d3c00fad1b23b5f902b44f0d0afaef4b9bc4d694a9c1657eeea6b74f4e9",
+      "bytes": 774328,
+      "locus": "Vat. copt. 111 canvas 47, p. 133. Close view of recto marks beneath text and shai curls.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0049_fa_0024r.jp2/full/full/0/default.jpg",
+      "sha256": "d450b15f47853dfd3e6cde6bce7877de162f7f4a9276d1d4027145f2c1aad9e6",
+      "bytes": 773722,
+      "locus": "Vat. copt. 111 canvas 49, p. 135. Close view of recto marks beneath text and shai curls.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0051_fa_0025r.jp2/full/full/0/default.jpg",
+      "sha256": "4300dea06278193f32e864b8e11433097bfe3ad76516fbe33150cbe420d19c39",
+      "bytes": 771552,
+      "locus": "Vat. copt. 111 canvas 51, p. 137. Fascicle and layout control only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0053_fa_0026r.jp2/full/full/0/default.jpg",
+      "sha256": "3b20a07d455d5d89f4e190de756a59e183a1b3e105dd3b74c2a43122f8bdc9b5",
+      "bytes": 811989,
+      "locus": "Vat. copt. 111 canvas 53, p. 139. Fascicle and layout control only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0055_fa_0027r.jp2/full/full/0/default.jpg",
+      "sha256": "9225a72dd50cd64f4bb5e6a2fee4158a222a59f7fb1269157123ff2b140c9084",
+      "bytes": 859361,
+      "locus": "Vat. copt. 111 canvas 55, p. 141. Fascicle and layout control only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    },
+    {
+      "url": "https://digi.vatlib.it/iiifimage/MSS_Vat.copt.111/Vat.copt.111_0056_fa_0027v.jp2/full/full/0/default.jpg",
+      "sha256": "223d7e363d7fb88420da8b345a80a9ef8db6fde25dab25ed23486abb908806f2",
+      "bytes": 838512,
+      "locus": "Vat. copt. 111 canvas 56, p. 142. Fascicle and layout control only.",
+      "retention": "Disposable research copy only. Credit the linked repository. No redistribution."
+    }
+  ],
+  "control_method": "Göttingen VMR, Lina Elhage-Mensching with Diliana Atanassova and Ágnes T. Mihálykó. Repeated the four XHTML requests and reproduced the neutralized digests after replacing hexadecimal 8-4-4-4-12 identifiers by ASCII UUID. For pp. 27–28 the check uses lowercase Coptic letters without marks. For pp. 29–30 it checks only rows containing the adjacent letters ⲁⲕ in the markup. No modern transcription is retained.",
+  "independent_controls": [
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/transcript/get/?docid=690021&pageID=270&format=xhtml",
+      "retrievals": [
+        {
+          "role": "author",
+          "sha256": "108683bc3796ca20ff5ee5e0afdad7b4da7bd992c6e17897be2cdc8b87982e8d",
+          "bytes": 31661
+        },
+        {
+          "role": "author-repeat",
+          "sha256": "a59c51280e06ebe662daf3349108fcb81b4b4a568fc79cc4d34b315174a6c634",
+          "bytes": 31661
+        },
+        {
+          "role": "reviewer",
+          "sha256": "d6b00580717270bdac5e879ad0b80f95078f56302e6d7bd345c0131d56453ea6",
+          "bytes": 31661
+        }
+      ],
+      "neutralized_sha256": "3ca30c4e224f9cc72b1ac509a4ac0836e71ac7eb59853477fc59b3abeab11068",
+      "lines": 30,
+      "retention": "In-memory comparison only. Retain the digests."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/transcript/get/?docid=690021&pageID=280&format=xhtml",
+      "retrievals": [
+        {
+          "role": "author",
+          "sha256": "3ae69f796014264e9abcaf3205b757796920abcaa8e4a91bf2168d188c43eead",
+          "bytes": 31350
+        },
+        {
+          "role": "author-repeat",
+          "sha256": "0fd3e6479091421a40a34c098b6f2af8d4ea3c50c1de44b670c8bf9eb1f7c8fd",
+          "bytes": 31350
+        },
+        {
+          "role": "reviewer",
+          "sha256": "2d6124c857329a11b00764d6891de2dc26e661c00c67c8d3c1817486a0d5acba",
+          "bytes": 31350
+        }
+      ],
+      "neutralized_sha256": "58966005ac2f65498b48761b7b255f50aebbc396864864e1d9f1dde99a505441",
+      "lines": 31,
+      "retention": "In-memory comparison only. Retain the digests."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/transcript/get/?docid=690021&pageID=290&format=xhtml",
+      "retrievals": [
+        {
+          "role": "author",
+          "sha256": "06fd8b23e673786c82aa9978b6bdd4becb73ef45bf0e8ef6e7da8bc9a01b5e99",
+          "bytes": 23571
+        },
+        {
+          "role": "author-repeat",
+          "sha256": "8ff8e50ac3c0aa290825023a0213b17ef9808d38d656a1ee4fb8a06d47cd86bb",
+          "bytes": 23571
+        },
+        {
+          "role": "reviewer",
+          "sha256": "d8403a1c7c7de5dbfd1a26d8cd85e302df53f63c249fa5a1b890d235a7a68aa4",
+          "bytes": 23571
+        }
+      ],
+      "neutralized_sha256": "aab81fff68839dae0b98353418a96603101aaec401a3d9287992654a2f301983",
+      "lines": 32,
+      "retention": "In-memory comparison only. Retain the digests."
+    },
+    {
+      "url": "https://coptot.manuscriptroom.com/community/vmr/api/transcript/get/?docid=690021&pageID=300&format=xhtml",
+      "retrievals": [
+        {
+          "role": "author",
+          "sha256": "5b065be1dd5674d592d430c1cc413b017bd34abbeb1ccbfb4836eda8136a8355",
+          "bytes": 23253
+        },
+        {
+          "role": "author-repeat",
+          "sha256": "ff0988038615e10d9a1f1496838e15dadc6991691a2c200ad5614c13effd9b2a",
+          "bytes": 23253
+        },
+        {
+          "role": "reviewer",
+          "sha256": "d2d24c1db2a9e43dced2966637f9ef3d525a207e8c90880ed290510dc54bf700",
+          "bytes": 23253
+        }
+      ],
+      "neutralized_sha256": "1531debf6d9566fe8fc6786f43d0f381ccd15029a45925d708c16668759f2977",
+      "lines": 32,
+      "retention": "In-memory comparison only. Retain the digests."
+    }
+  ]
+}

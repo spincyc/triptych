@@ -2691,20 +2691,19 @@ existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 date_role = "catalogue/publication date or candidate date as qualified; not necessarily approval or effective date"
 version_status = "witness-or-revision-candidate-see-qualification"
 scope_disposition = "in-scope-original-book-or-historical-witness"
-chronology_layout = "unpositioned-pending-date-evidence-or-dispute-resolution"
 source_library_work_id = "work.archdiocese-of-braga.missale-bracarense"
 source_library_edition_id = "edition.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde"
 source_library_artifact_ids = ["artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.bnp-complete-pdf-cc797a89", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-095-5a8abdb3", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-097-2608fd0e", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-098-a11f7876", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-363-3d456853", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-364-0916d20b", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.folium-042-d3c11e38", "artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-faab1cbc"]
 source_library_passage_ids = ["passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-095", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-097", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-098", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-363", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.pdf-page-364", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-opening-rubric", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-oratio", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-oremus", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-omnipotens-sempiterne-deus", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-petimus-te", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-deus-cuius-filius", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-sursum-corda", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-vere-dignum", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-deus-qui-dispersa", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-domine-iesu-christe", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-benedic-domine", "passage.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-omnipotens-iesu-christe"]
 acquisition_status = "complete-delivered-file-acquired-with-bounded-tracked-page-images"
 transcription_status = "Partial. Checked prayers for the blessing of palms on f. 42r–v."
-collation_status = "Independent image review of the prayers for the blessing of palms on f. 42r–v only."
+collation_status = "Independent image review of the seven Palm prayers and preface on fol. 42r–v. Selected passages of the Palm blessing, Easter Vigil, opening prayers and Canon compared with 1512."
 chronology_start = 1538
 chronology_end = 1538
 chronology_kind = "publication-witness-date"
 chronology_certainty = "exact-colophon-date-visually-verified"
 sources = ["western-braga1538-primary"]
-source_locus = "Colophon fol. 184v (PDF 364), preceding printed foliation 184r (PDF 363); Palm blessing fol. 42r–v (PDF 97–98). For the comparisons also see ff. 42v–43r and 111v (PDF 98–99, 236)."
+source_locus = "Colophon fol. 184v (PDF 364), preceding printed foliation 184r (PDF 363); Palm blessing fol. 42r–v (PDF 97–98). For the comparisons also see ff. 42v–43r and 111v (PDF 98–99, 236). For the Easter Vigil and opening of the Canon see fols. 63r, 66v and 113r (PDF 139, 146, 237)."
 source_library_checked_text_artifact_ids = ["artifact.archdiocese-of-braga.missale-bracarense.1538-lisbon-galharde.benedictio-palmarum-faab1cbc"]
 
 [[candidates]]
@@ -2721,12 +2720,12 @@ existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 date_role = "publication year on the title"
 version_status = "The dialogue, Canon and procession differ from the 1538 printing. The immediate exemplar is unknown."
 scope_disposition = "in-scope-original-book-or-historical-witness"
-sources = ["western-braga1558-kwasniewski", "western-braga1558-conspectus", "western-braga1558-coimbra", "western-braga1558-bnf", "western-braga1558-pinheiro-facsimiles", "western-braga-pinheiro", "western-braga-braganca-limpo"]
+sources = ["western-braga1558-kwasniewski", "western-braga1558-conspectus", "western-braga1558-coimbra", "western-braga1558-bnf", "western-braga1558-pinheiro-facsimiles", "western-braga-pinheiro", "western-braga-braganca-limpo", "western-braga1558-ordinarium-index"]
 chronology_start = 1558
 chronology_end = 1558
 chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
-collation_status = "Selected printed passages compared with 1538 and 1924."
+collation_status = "Selected printed passages compared with 1512, 1538 and 1924. Preparations on fol. 1r and offertory on fols. 107v–108r remain indirect."
 
 [[candidates]]
 id = "braga-1924-supplemented-altar-copy"
@@ -2736,11 +2735,11 @@ date = "1924 body; latest supplement leaf 1961-11-21"
 kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://archive.org/details/missale-bracarense-1924"
-sources = ["western-braga1924-supplemented-copy", "western-braga-joseph-1962"]
-qualification = "One physical copy of the Vatican 1924 Braga missal with twenty-one supplement inserts, each carrying its own approbation (Sacred Congregation of Rites concordat, Turin archdiocesan concordat or imprimatur, or Braga imprimatur) dated from 17 May 1925 to 21 November 1961, plus a scan-assembly duplicate run (PDF 534-573 repeats 494-533). The copy attests the supplemented state of an altar book; it is not a new edition and does not date local adoption. The 1924 edition itself keeps its act-witness IDs. Separately, the margin of p. 315 bears the addition naming Joseph, corresponding to the decree of 13 November 1962. The addition itself has no date."
+sources = ["western-braga1924-supplemented-copy", "western-braga-joseph-1962", "western-braga1924-alma-canon"]
+qualification = "One physical copy of the Vatican 1924 Braga missal with twenty-one supplement inserts, each carrying its own approbation (Sacred Congregation of Rites concordat, Turin archdiocesan concordat or imprimatur, or Braga imprimatur) dated from 17 May 1925 to 21 November 1961, plus a scan-assembly duplicate run (PDF 534-573 repeats 494-533). The copy attests the supplemented state of an altar book; it is not a new edition and does not date local adoption. The 1924 edition itself keeps its act-witness IDs. Separately, the margin of p. 315 bears the addition naming Joseph, corresponding to the decree of 13 November 1962. The addition itself has no date. The same photograph of p. 315 appears in Alma Bracarense part 8. Ten proper Communicantes in that file show no corresponding addition at the same point in the text."
 existing_record = "missale-bracarense"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
-date_role = "attestation of a supplemented copy between its latest dated insert leaf (21 November 1961) and its digitization (Internet Archive item added 1 February 2026); not publication of a new edition"
+date_role = "attestation of a supplemented copy between its latest dated insert leaf (21 November 1961) and the Internet Archive upload on 1 February 2026; not publication of a new edition"
 version_status = "witness-or-revision-candidate-see-qualification"
 scope_disposition = "in-scope-original-book-or-historical-witness"
 chronology_start = 1961
@@ -2944,7 +2943,7 @@ title = "Bobbio Missal, BnF Latin13246"
 kind = "composite-manuscript-service-book"
 status = "checked-primary-book-pages"
 sources = ["bobbio-galway", "bobbio-scan", "bobbio-1917-registered"]
-qualification = "Bobbio is the find-place. The date of the main copy remains approximate. The daily Canon follows Lowe’s edited text, including later and cancelled readings. The manuscript does not establish direct Celtic, Gallican or Roman descent."
+qualification = "Bobbio is the find-place. The date of the main copy remains approximate. The daily Canon follows Lowe’s edited text, including later and cancelled readings. The manuscript does not establish direct Celtic, Gallican or Roman descent. The BnF catalogue divides the leaves Lowe calls GG into four groups and records a restored join between ff. 255 and 256. The date of insertion remains unknown."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "composite-manuscript-no-established-parent"
 date = "701-800 (catalogue)"
@@ -3616,7 +3615,7 @@ chronology_start = 1553
 chronology_end = 1553
 chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
-source_locus = "Title canvas 5; Dominica septima (post octavam Trinitatis), canvases 276-277; renumbering rubric fol. 114r, canvas 269."
+source_locus = "Title canvas 5; Dominica septima (post octavam Trinitatis), canvases 276-277; renumbering rubric fol. 114r, canvas 269. Advent I and Canon, images 41–42 and 219–221."
 source_library_edition_id = "edition.order-of-preachers.missale.1553-venice-giunta"
 transcription_status = "strict-canon-and-order-of-mass-constituents; whole-book-not-transcribed"
 
@@ -3637,7 +3636,7 @@ chronology_start = 1596
 chronology_end = 1596
 chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
-source_locus = "ÖNB images 5, 10–12 and 598 for title, addresses and colophon, 55 for the ablutions, 77 for Advent I, 238, 241 and 243–244 for the Canon, 247–250 for ff. 84r–85v, 298–302 for ff. 109v–111v."
+source_locus = "ÖNB images 5, 10–12 and 598 for title, addresses and colophon, 55 for the ablutions, 77 for Advent I, 238, 241 and 243–244 for the Canon, 247–250 for ff. 84r–85v, 298–302 for ff. 109v–111v. Advent Sundays I–IV, images 77–80 and 87."
 transcription_status = "selected-passages-inspected-not-transcribed"
 
 [[candidates]]
@@ -3649,7 +3648,7 @@ kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490"
 sources = ["western-dominican1600-bncf", "western-dominican1600-edit16", "western-src-dominican-1600-sbn", "western-src-dominican-1600-genoa", "western-src-dominican-1600-naples"]
-qualification = "Florence, Biblioteca nazionale centrale di Firenze, BNCF0003289490. The title repeats the date of Beccaria’s reform, MDXCV, above the Venice imprint of MDC. The colophon also reads MDC and names Giovanni Bernardo Sessa. The first page of Advent I gives three collects and Romans 13. The four available images omit the Canon and the Sundays after Trinity. The third collect for Advent I has a fuller ending. Reported preliminary leaf counts differ."
+qualification = "Florence, Biblioteca nazionale centrale di Firenze, BNCF0003289490. The title repeats the date of Beccaria’s reform, MDXCV, above the Venice imprint of MDC. The colophon also reads MDC and names Giovanni Bernardo Sessa. The first page of Advent I gives three collects and Romans 13. The four available images omit the Canon and the Sundays after Trinity. The third collect for Advent I has a fuller ending. Reported preliminary leaf counts differ. The direction to repeat Ad te levavi still lacks the stopping point printed in both Roman settings of 1603. The Florence image ends before the Gospel."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-see-qualification"
 date_role = "publication year on title page and colophon"
@@ -3677,7 +3676,7 @@ chronology_start = 1603
 chronology_end = 1603
 chronology_kind = "publication-witness-date"
 chronology_certainty = "title-imprint-visually-verified"
-source_locus = "Title canvas 7; Dominica sexta post octavas Trinitatis pp. 263-264, canvases 333-334. Munich images 11, 265–268, 271 and 332–336. Regensburg pp. 173–176 and 226–230."
+source_locus = "Title canvas 7; Dominica sexta post octavas Trinitatis pp. 263-264, canvases 333-334. Munich images 11, 265–268, 271 and 332–336. Regensburg pp. 173–176 and 226–230. Advent Sundays I–IV, Munich images 61–65 and 74–75, Regensburg images 55–59 and 65–66."
 source_library_edition_id = "edition.order-of-preachers.missale.1603-rome-ciacconi"
 transcription_status = "strict-canon-and-order-of-mass-constituents; whole-book-not-transcribed"
 
@@ -4236,7 +4235,7 @@ date = "1582"
 kind = "printed-ordinal-mass-and-office"
 status = "checked-primary-book-pages"
 sources = ["palecki-carthusian-2015", "western-carthusian1582"]
-source_locus = "Title, ff. 74v, 80r–81v and 83v."
+source_locus = "Title, ff. 74v, 80r–81v and 83v. Also ch. XXVII, ff. 84r, 85r–87r, 88v and 89r."
 qualification = "The ordinal gives one or two additional verses at the washing of hands on f. 80r. The reference to f. 81v in Pałęcki p. 119 n. 61 concerns a later washing of the fingers."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-state-not-independently-established"
@@ -4258,7 +4257,7 @@ kind = "printed-witness-candidate"
 status = "checked-primary-book-pages"
 route = "https://www.digitale-sammlungen.de/en/view/bsb10197405"
 sources = ["western-carthusian1561-bsb"]
-source_locus = "Patentes canvas 8 (licence 28 August 1560); Ordinary fols 106v–107v, canvases 254-256; colophon canvas 498. Canon, canvas 259, right column."
+source_locus = "Patentes canvas 8 (licence 28 August 1560); Ordinary fols 106v–107v, canvases 254-256; colophon canvas 498. Canon, canvas 259, right column. Also ff. 109v–111r, BSB 260–263."
 qualification = "Prior General's licence under General Chapter authority to print the Order's books in the same form as Thielman Kerver's Paris editions (now sold out), the large Lyon missals being also exhausted; colophon dated 28 September 1561. Selected Ordinary loci checked; no whole-book collation."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-revision-candidate-see-qualification"
@@ -4303,8 +4302,8 @@ date = "1603"
 kind = "printed-missal-witness"
 status = "checked-primary-book-pages"
 sources = ["palecki-carthusian-2015", "western-carthusian1603"]
-source_locus = "Title (PP5), ff. 92r–v, [92a]r–v and 93r–v. The designation [92a] follows Pałęcki nn. 47–48."
-qualification = "The chapter named on the title met in 1602. The 1603 printing has two or three additional verses at the washing of hands, as in Lyon 1627. The selected readings establish no immediate parent."
+source_locus = "Title (PP5), ff. 92r–v, [92a]r–v and 93r–v. The designation [92a] follows Pałęcki nn. 47–48. Also PP15, PP20, PA94 through PA96-IA1 and ff. 145v and 161r–v."
+qualification = "The chapter named on the title met in 1602. The 1603 printing has two or three additional verses at the washing of hands, as in Lyon 1627. The selected readings establish no immediate parent. The two printed occurrences of Amen at the end of the Lord’s Prayer cannot establish two spoken responses."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-state-not-independently-established"
 date_role = "publication-witness-date"
@@ -7253,9 +7252,9 @@ existing_record_ids = ["missale-mozarabicum"]
 id = "braga"
 title = "Braga use"
 status = "selected-original-witness-and-1971-ordo-account"
-sources = ["iberian-braga-fragment-braganca", "iberian-braga-notitiae-073", "western-braga1924-supplemented-copy", "western-braga1558-kwasniewski", "western-braga1558-conspectus", "western-braga1558-coimbra", "western-braga-joseph-1962", "western-braga1558-bnf", "western-braga1558-pinheiro-facsimiles", "western-braga-pinheiro", "western-braga-braganca-limpo", "western-braga1538-primary"]
-candidate_ids = ["braga-1498", "braga-1538", "braga-1558", "braga-1924-supplemented-altar-copy", "braga-twelfth-century-bifolium"]
-remaining_work = "Inspect the original 1558 blessing of branches on f. 72r and adjacent leaves, the start of the opening prayers, the offering and the conclusion. Check the missing f. 112 against another 1538 copy. Verify the undated marginal addition in other 1924 altar books. Place the photographed extracts in the sequence and check assit or adsit in the opening prayers."
+sources = ["iberian-braga-fragment-braganca", "iberian-braga-notitiae-073", "western-braga1924-supplemented-copy", "western-braga1558-kwasniewski", "western-braga1558-conspectus", "western-braga1558-coimbra", "western-braga-joseph-1962", "western-braga1558-bnf", "western-braga1558-pinheiro-facsimiles", "western-braga-pinheiro", "western-braga-braganca-limpo", "western-braga1538-primary", "western-braga1512-primary", "western-braga-usuarium-6973", "western-braga1558-ordinarium-index", "western-braga1924-alma-canon", "western-braga-almeida1931"]
+candidate_ids = ["braga-1498", "braga-1512", "braga-1538", "braga-1558", "braga-1924-supplemented-altar-copy", "braga-twelfth-century-bifolium"]
+remaining_work = "Inspect the original 1558 blessing of branches on f. 72r and adjacent leaves, the start of the opening prayers, the offering and the conclusion. Check the missing f. 112 against another 1538 copy. Verify the undated marginal addition in other 1924 altar books. Place the photographed extracts in the sequence and check assit or adsit in the opening prayers. Compare 1498 with the 1512 openings, Palm blessing and Canon. Alma Bracarense part 8 repeats the p. 315 photograph in the Archive compilation."
 scope = "western-original-source-trajectory"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 existing_record_ids = ["missale-bracarense"]
@@ -7410,39 +7409,9 @@ scope = "western-original-source-trajectory"
 id = "dominican"
 title = "Dominican trajectory"
 status = "selected-witnesses-and-scoped-textual-relationships-documented"
-sources = ["dominican-usuarium", "ocarroll-1979-pericopes", "french-census-7100-usuarium", "western-dominican1596-onb", "western-dominican1600-bncf", "western-dominican1600-edit16", "western-dom1603-regensburg", "western-dom1604", "western-ordo-dominican-1603", "western-src-dominican-1600-sbn", "western-src-dominican-1600-genoa", "western-src-dominican-1600-naples", "western-dominican1553-bsb", "western-dominican1603-bsb"]
-candidate_ids = [
-  "dominican-correctorium-1256",
-  "dominican-early-prints",
-  "dominican-1553-venice-giunta",
-  "dominican-1596-venice-sessa",
-  "dominican-1600-venice-sessa",
-  "dominican-1603-rome-ciacconi",
-  "dominican-1933-1939-1965",
-  "dominican-master-exemplar-add23935",
-  "mendicant-op-pre-humbert",
-  "mendicant-op-medieval-components",
-  "mendicant-op-armenian1728",
-  "mendicant-op-1933",
-  "mendicant-op-1939",
-  "mendicant-op-holyweek1959",
-  "mendicant-op-1965",
-  "mendicant-op-holyweek1965",
-  "mendicant-op-1977-78",
-  "mendicant-op-directorium1979",
-  "mendicant-op-1985",
-  "mendicant-op-additamenta2006",
-  "mendicant-op-calendar2019",
-  "mendicant-op-1969-control",
-  "mendicant-op-1977-calendar",
-  "mendicant-op-1983-preface",
-  "mendicant-op-1983-annual",
-  "mendicant-op-1983-angelico",
-  "mendicant-op-claverie2019",
-  "dominican-usuarium-7100-1687",
-  "dominican-1482-scotus",
-]
-remaining_work = "Documented 1256 reform context and shared Temporal pericopes. Still need component-level prototype revisions, 1267 instrument, pre-Humbert witnesses and substantive boundaries of printed series. Added medieval, printed and modern book/component candidates include the cited 1969 control, 1977 and 1983 decisions and 1985 proper/lectionary. Inspect original instruments and local reception, collate exact component changes, and do not infer a complete predecessor chain. The Vienna copy of Venice 1596 retains the earlier collect and Gospel for Suscepimus Deus seen in 1553. Rome 1603 combines them differently. The four Florence images establish the Venice printing of 1600 and part of Advent I. Obtain its Canon and Sundays after Trinity to narrow the interval. Inspect Genoa 1.C.VIII.5 or Naples SALA 12 171 7 for the Canon, Communion prayers and Sunday sequence of 1600."
+sources = ["dominican-usuarium", "ocarroll-1979-pericopes", "french-census-7100-usuarium", "western-dominican1596-onb", "western-dominican1600-bncf", "western-dominican1600-edit16", "western-dom1603-regensburg", "western-dom1604", "western-ordo-dominican-1603", "western-src-dominican-1600-sbn", "western-src-dominican-1600-genoa", "western-src-dominican-1600-naples", "western-dominican1553-bsb", "western-dominican1562-bsb", "western-dominican1603-bsb"]
+candidate_ids = ["dominican-correctorium-1256", "dominican-early-prints", "dominican-1553-venice-giunta", "dominican-1562-venice-giunta", "dominican-1596-venice-sessa", "dominican-1600-venice-sessa", "dominican-1603-rome-ciacconi", "dominican-1933-1939-1965", "dominican-master-exemplar-add23935", "mendicant-op-pre-humbert", "mendicant-op-medieval-components", "mendicant-op-armenian1728", "mendicant-op-1933", "mendicant-op-1939", "mendicant-op-holyweek1959", "mendicant-op-1965", "mendicant-op-holyweek1965", "mendicant-op-1977-78", "mendicant-op-directorium1979", "mendicant-op-1985", "mendicant-op-additamenta2006", "mendicant-op-calendar2019", "mendicant-op-1969-control", "mendicant-op-1977-calendar", "mendicant-op-1983-preface", "mendicant-op-1983-annual", "mendicant-op-1983-angelico", "mendicant-op-claverie2019", "dominican-usuarium-7100-1687", "dominican-1482-scotus"]
+remaining_work = "Documented 1256 reform context and shared Temporal pericopes. Still need component-level prototype revisions, 1267 instrument, pre-Humbert witnesses and substantive boundaries of printed series. Added medieval, printed and modern book/component candidates include the cited 1969 control, 1977 and 1983 decisions and 1985 proper/lectionary. Inspect original instruments and local reception, collate exact component changes, and do not infer a complete predecessor chain. The Vienna copy of Venice 1596 retains the earlier collect and Gospel for Suscepimus Deus seen in 1553 and 1562. Rome 1603 combines them differently. The four Florence images establish the Venice printing of 1600 and part of Advent I. Obtain its Canon and Sundays after Trinity to narrow the interval. Inspect Genoa 1.C.VIII.5 or Naples SALA 12 171 7 for the Canon, Communion prayers and Sunday sequence of 1600. Check the Gospel of Advent I and the later Advent Sundays in Venice 1600."
 scope = "western-original-source-trajectory"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 existing_record_ids = ["missale-ordinis-praedicatorum"]
@@ -7704,7 +7673,7 @@ title = "Slavonic / Glagolitic Roman books"
 status = "historical-native-celebrant-series-and-revision-mandate-documented"
 sources = ["slavonic-roman:1893", "slavonic-roman:jelic1906", "slavonic-roman:lokmer2008", "slavonic-roman:nsk1483", "slavonic-roman:stin", "roman-adaptations-src-aas1927", "roman-adaptations-src-ambrosiani2019", "roman-adaptations-src-cold-kuhar2018", "roman-adaptations-src-cold-mihaljevic2012", "roman-adaptations-src-google1927", "roman-adaptations-src-nsk1494", "roman-adaptations-src-nsk1528", "roman-adaptations-src-nsk1531", "roman-adaptations-src-parcic1860", "roman-adaptations-src-sinai2019", "roman-adaptations-src-stats2024", "roman-adaptations-src-stinms", "roman-adaptations-src-stinprint", "roman-adaptations-src-tkadlcik1992", "roman-adaptations-src-vajs1922", "roman-adaptations-src-veprek2010", "roman-adaptations-src-veprek2015", "slavonic-roman:loc1483"]
 candidate_ids = ["kiev-folia-nbu301-328", "slavonic-roman-1483", "slavonic-roman-1631", "slavonic-roman-1706", "slavonic-roman-1741", "slavonic-roman-1789-supplement", "slavonic-roman-1893", "slavonic-roman-1896", "slavonic-roman-1905", "roman-adaptations-slavonic1494", "roman-adaptations-slavonic1528", "roman-adaptations-slavonic1531", "roman-adaptations-slavonic1637", "roman-adaptations-slavonic1707", "roman-adaptations-slavonic1767", "roman-adaptations-slavonic1860", "roman-adaptations-slavonic1864", "roman-adaptations-slavonic1881", "roman-adaptations-slavonic1922", "roman-adaptations-slavonic1927", "roman-adaptations-slavonic1963", "roman-adaptations-slavonic1972", "roman-adaptations-slavonic1980", "roman-adaptations-slavonic1992", "roman-adaptations-ms-vat4", "roman-adaptations-ms-novak", "roman-adaptations-ms-copenhagen", "roman-adaptations-ms-berlin", "roman-adaptations-ms-hrvoje", "roman-adaptations-ms-novi", "roman-adaptations-ms-roc", "roman-adaptations-ms-beram1", "roman-adaptations-ms-beram2", "roman-adaptations-ms-vat8", "roman-adaptations-ms-bribir", "roman-adaptations-ms-oxford2", "roman-adaptations-ms-zagreb", "roman-adaptations-ms-newyork", "roman-adaptations-ms-vrbnik1", "roman-adaptations-ms-vrbnik2", "roman-adaptations-ms-oxford172", "roman-adaptations-ms-paris73", "roman-adaptations-ms-oxford1", "roman-adaptations-vienna-folia", "roman-adaptations-split-fragment", "roman-adaptations-sinai5n"]
-remaining_work = "The reviewed receipt adds 37 bounded Glagolitic and Slavonic Roman witnesses and components. Compare original books before inferring textual descent or a new normative recension. NSK 15228 acquired 288 of 460 offered canvases, leaving 289–460 unexamined; NSK 15235 canvases 220–221 were read from the 519 offered. The 1896 Parčić printing differs in sanctoral extent (182 pages plus four-page appendix versus 170 pages in 1893), while changed prayers and normative status remain unverified. eastern-gaps batch 4 (2026-10-21): NSK public-domain copies of 1631, 1706, 1741 and 1896 are inspected at title leaves; the October (1631, 1741) and November (1631, 1706, 1741) calendar pages are page-collated, documenting post-1631 calendar additions in 1741 (now a documented stage); Jelić's reported new Masses in 1706 and Lokmer's longer 1896 sanctoral remain unchecked. The five speeches, narrative and directions have been compared in 1483 and 1893, with intermediate checks for 1494, 1528 and 1531. Still open are the rest of the Canon, the 1741 pro aliquibus locis appendix, 1789, 1896 changes and 1905."
+remaining_work = "The reviewed receipt adds 37 bounded Glagolitic and Slavonic Roman witnesses and components. Compare original books before inferring textual descent or a new normative recension. The 1528 and 1531 colophons and five speeches have been read. In NSK 15228 canvases 289–450 remain unexamined. Seek a second copy of each printing to check the damaged Venetian page and the Rijeka covenant reading. The 1896 Parčić printing differs in sanctoral extent (182 pages plus four-page appendix versus 170 pages in 1893), while changed prayers and normative status remain unverified. eastern-gaps batch 4 (2026-10-21): NSK public-domain copies of 1631, 1706, 1741 and 1896 are inspected at title leaves; the October (1631, 1741) and November (1631, 1706, 1741) calendar pages are page-collated, documenting post-1631 calendar additions in 1741 (now a documented stage); Jelić's reported new Masses in 1706 and Lokmer's longer 1896 sanctoral remain unchecked. The five speeches, narrative and directions have been compared in 1483 and 1893, with intermediate checks for 1494, 1528 and 1531. Still open are the rest of the Canon, the 1741 pro aliquibus locis appendix, 1789, 1896 changes and 1905."
 scope = "western-original-source-trajectory"
 existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
 existing_record_ids = ["missale-romanum-slavonico-idiomate"]
@@ -8450,14 +8419,14 @@ source_locus = "USUARIUM840 identity/related books; Déri 2009 pp. XLI, XLIII, X
 id = "western-braga1538-primary"
 url = "https://purl.pt/14877"
 type = "primary-book"
-inspection = "Complete 368-page file acquired and hashed; Palm blessing fols 41r–43r (PDF 95–99) and colophon fol. 184v (PDF 364) visually inspected. Whole-file SHA-256 cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d. The physical copy is incomplete according to BNP. All pages supporting these bounded claims are retained. See also ff. 42v–43r and 111v (PDF 98–99, 236)."
+inspection = "Complete 368-page file acquired and hashed; Palm blessing fols 41r–43r (PDF 95–99) and colophon fol. 184v (PDF 364) visually inspected. Whole-file SHA-256 cc797a89ed2122ee8595da02d60363a97e6954c3f458b7e783b5e90ad8c0a06d. The physical copy is incomplete according to BNP. All pages supporting these bounded claims are retained. See also ff. 42v–43r and 111v (PDF 98–99, 236). Rechecked the Easter Vigil on PDF 139 and 146, and Te igitur and Memento on fol. 113r (PDF 237)."
 inspected_on = "2026-12-28"
 
 [[sources]]
 id = "western-carthusian1561-bsb"
 url = "https://www.digitale-sammlungen.de/en/view/bsb10197405"
 type = "primary-book"
-inspection = "BSB IIIF page images viewed on 2026-10-21: title canvas 7, Patentes canvas 8 (1300 px), calendar canvases 9-10, sweep of canvases 20-380, Ordinary canvases 254-256 (850 px), colophon canvas 498 (1300 px). Canon, canvas 259, right column."
+inspection = "BSB IIIF page images viewed on 2026-10-21: title canvas 7, Patentes canvas 8 (1300 px), calendar canvases 9-10, sweep of canvases 20-380, Ordinary canvases 254-256 (850 px), colophon canvas 498 (1300 px). Canon, canvas 259, right column. Read BSB images 260–263 at the institution narratives, dead Memento, priest’s Amen, Communion prayer and Placeat."
 inspected_on = "2026-12-28"
 
 [[sources]]
@@ -8470,20 +8439,22 @@ inspection = "2026-10-22 orders batch5: BSB IIIF manifest metadata ([Speyer]: [P
 id = "western-dominican1553-bsb"
 url = "https://www.digitale-sammlungen.de/en/view/bsb10869682"
 type = "primary-book"
-inspection = "BSB IIIF manifest (526 canvases) and page images viewed on 2026-10-21: title canvas 5 (1551 Salamanca chapter reform, Venice Giunta 1553) and canvases 270-281 of the Sundays after Trinity, with canvases 276-277 read at 1400 px. Compared the Canon at Simili modo and Unde et memores on image 220 on 28 December 2026."
+inspection = "BSB IIIF manifest (526 canvases) and page images viewed on 2026-10-21: title canvas 5 (1551 Salamanca chapter reform, Venice Giunta 1553) and canvases 270-281 of the Sundays after Trinity, with canvases 276-277 read at 1400 px. Compared the Canon at Simili modo and Unde et memores on image 220 on 28 December 2026. Compared Advent I, the two Mementos and Nobis quoque on BSB images 41–42 and 219–221."
+inspected_on = "2026-12-28"
 
 [[sources]]
 id = "western-dominican1596-onb"
 url = "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6"
 type = "primary-book"
-inspection = "On 27 December 2026 two readers checked the title, Beccaria’s act, booksellers’ address and colophon on images 5, 10–12 and 598 of 604. Both compared Libera, the prayer before Communion and Placeat on images 247–250 and the two Sundays on 299–300. Image 301 was also read for the close of Sunday VIII. On 28 December 2026 checked also the ablutions on image 55, Advent I on image 77 and the Canon at Simili modo and Unde et memores on image 241. Both Mementos and Nobis quoque on images 238 and 243–244. Adjoining Sundays on 298–302."
+inspection = "On 27 December 2026 two readers checked the title, Beccaria’s act, booksellers’ address and colophon on images 5, 10–12 and 598 of 604. Both compared Libera, the prayer before Communion and Placeat on images 247–250 and the two Sundays on 299–300. Image 301 was also read for the close of Sunday VIII. On 28 December 2026 checked also the ablutions on image 55, Advent I on image 77 and the Canon at Simili modo and Unde et memores on image 241. Both Mementos and Nobis quoque on images 238 and 243–244. Adjoining Sundays on 298–302. Checked Advent Sundays I–IV and the preceding Ember Saturday Gospel on ÖNB images 77–80 and 86–87."
 inspected_on = "2026-12-28"
 
 [[sources]]
 id = "western-dominican1600-bncf"
 url = "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490"
 type = "primary-book"
-inspection = "Checked all four images in the Florence digital selection BNCF0003289490 on 28 December 2026. The title and colophon date this printing to 1600. The other images give the opening of Beccaria’s letter and the first page of Advent I."
+inspection = "Checked all four images in the Florence digital selection BNCF0003289490 on 28 December 2026. The title and colophon date this printing to 1600. The other images give the opening of Beccaria’s letter and the first page of Advent I. Compared the direction to repeat Ad te levavi on image 3 with the Advent openings in Venice 1596 and both settings of Rome 1603."
+inspected_on = "2026-12-28"
 
 [[sources]]
 id = "western-dominican1600-edit16"
@@ -8495,7 +8466,7 @@ inspection = "Checked EDIT16 CNCE 38926, the title photograph and holdings on 28
 id = "western-dominican1603-bsb"
 url = "https://www.digitale-sammlungen.de/en/view/bsb10164238"
 type = "primary-book"
-inspection = "BSB IIIF manifest (728 canvases) and page images viewed on 2026-10-21: title canvas 7 (Rome, Ciacconi apud Vulliettum, 1603), front matter canvases 9-11, pp. 237-275 (canvases 306-345), with pp. 263-264 (canvases 333-334) read at 1300 px. Compared Advent I on images 61–62 and the Canon at Simili modo and Unde et memores on images 266–267 on 28 December 2026. Further checks on images 11, 265–268, 271 and 332–336."
+inspection = "BSB IIIF manifest (728 canvases) and page images viewed on 2026-10-21: title canvas 7 (Rome, Ciacconi apud Vulliettum, 1603), front matter canvases 9-11, pp. 237-275 (canvases 306-345), with pp. 263-264 (canvases 333-334) read at 1300 px. Compared Advent I on images 61–62 and the Canon at Simili modo and Unde et memores on images 266–267 on 28 December 2026. Further checks on images 11, 265–268, 271 and 332–336. Checked Advent Sundays I–IV and the Ember Saturday cross-reference on Munich images 61–65 and 74–75."
 inspected_on = "2026-12-28"
 
 [[sources]]
@@ -8509,7 +8480,7 @@ inspected_on = "2026-12-28"
 id = "western-carthusian1627-primary"
 url = "https://www.digitale-sammlungen.de/en/view/bsb10496380"
 type = "primary-book"
-inspection = "Complete 527-page Internet Archive file acquired: 452,460,457 bytes, SHA-256 eab1a2289a878da9a97d08ffea74ae5ec41a431cee7d029e772533e7c3287339. Title at BSB canvas 7 states chapter 1622 and Lyon publication 1627; Internet Archive metadata 1620 is erroneous. Ordinary pp. 203–205 (BSB canvases 229–231) directly checked; four complete images retained. Hanc igitur rubric, p. 210, canvas 236."
+inspection = "Complete 527-page Internet Archive file acquired: 452,460,457 bytes, SHA-256 eab1a2289a878da9a97d08ffea74ae5ec41a431cee7d029e772533e7c3287339. Title at BSB canvas 7 states chapter 1622 and Lyon publication 1627; Internet Archive metadata 1620 is erroneous. Ordinary pp. 203–205 (BSB canvases 229–231) directly checked; four complete images retained. Hanc igitur rubric, p. 210, canvas 236. Compared the calendars on BSB images 17 and 22, pp. 209–217, 332–333 and 369–370 on images 235–243, 360–361 and 397–398, and the privilege, colophon and separate Joachim prayers on images 518–519."
 inspected_on = "2026-12-28"
 
 [[candidates]]
@@ -8527,8 +8498,8 @@ date = "1627"
 kind = "printed-missal-witness"
 status = "checked-primary-book-pages"
 sources = ["western-carthusian1627-primary"]
-source_locus = "Title, BSB canvas 7; Ordinary pp. 203–205, BSB canvases 229–231. Hanc igitur rubric, p. 210, canvas 236."
-qualification = "The title cites the general chapter of 1622 under Bruno d’Affringues; the imprint is 1627. Internet Archive item missale-carthusiense incorrectly gives 1620. This is the same book represented by the legacy cartusiense-1620 stable ID, not an additional 1620 state. The whole file was acquired and bounded prayer loci checked. No immediate parent or intervening revision extent is asserted."
+source_locus = "Title, BSB canvas 7; Ordinary pp. 203–205, BSB canvases 229–231. Hanc igitur rubric, p. 210, canvas 236. Also BSB 17, 22, pp. 209–217, 332–333 and 369–370, privilege and colophon on 518 and undated Joachim prayers on 519."
+qualification = "The title cites the chapter of 1622. Bruno’s printed privilege of 5 September 1625 names Ioannes Pillehotte as the bookseller and restricts purchases for ten years. The colophon gives the press of Claudius Cayne, Lyon, 1627. The Internet Archive date of 1620 is erroneous. The legacy ID cartusiense-1620 points to the same book. The Joachim leaf after the colophon is undated."
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "bounded-historical-book-state-not-newly-established-universal-recension"
 date_role = "publication-witness-date"
@@ -17064,7 +17035,7 @@ id = "roman-adaptations-src-nsk1528"
 url = "https://glagolitic.eu/?books=i&id=15228"
 type = "original-digitised-book-and-catalogue"
 title = "NSK catalogue and images: Modrušanin missal, 1528"
-inspection = "NSK item 15228 catalogue title, printer and date fields; manifest 460 canvases, images 1–288 retained and 289–460 unexamined; no colophon image checked. Institution narrative, NSK canvases 259–260."
+inspection = "Catalogue title, date and IIIF sequence checked. NSK 15228 offers 460 canvases. Images 1–288 and 451–460 have been acquired. Canvases 289–450 remain unexamined. Institution narrative on canvases 259–260 and Venetian imprint on canvas 453."
 limitations = "No complete original text collation is claimed."
 inspected_on = "2026-12-28"
 integration_review = "Independent cold V3 verdict accepted bounded metadata; receipt src/sources/inventories/eucharistic-research-reviews/roman-adaptations-2026-10-20.json."
@@ -17074,7 +17045,7 @@ id = "roman-adaptations-src-nsk1531"
 url = "https://glagolitic.eu/?books=i&id=15235"
 type = "original-digitised-book-and-catalogue"
 title = "NSK catalogue and images: Kožičić, Misal hruacki, 1531"
-inspection = "NSK item 15235, catalogue title, date and conflicting extent fields. Manifest of 519 canvases. Institution narrative, NSK canvases 220–221, including f. 101v."
+inspection = "Catalogue title, date and IIIF sequence checked. NSK 15235 offers 519 canvases. Images 220–221 and 510–519 have been acquired. The two catalogue extent statements still need reconciliation. Institution narrative on canvases 220–221 including f. 101v and red colophon on canvas 515."
 limitations = "No complete original text collation is claimed."
 inspected_on = "2026-12-28"
 integration_review = "Independent cold V3 verdict accepted bounded metadata; receipt src/sources/inventories/eucharistic-research-reviews/roman-adaptations-2026-10-20.json."
@@ -17740,21 +17711,26 @@ title = "Misal Pavla Modrušanina"
 date = "1528"
 kind = "edition-witness"
 status = "checked-primary-book-pages"
-qualification = "The foot of canvas 259 is damaged. The colophon and canvases 289–460 remain unexamined. No whole-book descent established."
+qualification = "The foot of canvas 259 is damaged. The five speeches on canvas 260 survive. A second copy is needed to recover the lead-in."
 date_role = "printing-attestation"
 version_status = "source-witness-or-component; substantive whole-book revision unestablished"
 scope_disposition = "in-scope-original-or-historical-language-witness"
 sources = ["roman-adaptations-src-nsk1528", "roman-adaptations-src-stinprint"]
-source_locus = "roman-adaptations-src-nsk1528: NSK item 15228 catalogue title, printer and date fields; IIIF manifest 460 offered canvases, only canvases 1–288 acquired; no colophon image inspected and canvases 289–460 unexamined. Institution narrative, NSK canvases 259–260."
-acquisition_status = "Canvases 1–288 acquired and selected pages inspected."
-collation_status = "Selected prayers, narrative and directions compared."
-transcription_status = "not-complete"
+source_locus = "Institution narrative on canvases 259–260 and Venetian imprint on canvas 453."
+acquisition_status = "The page of the five speeches and the colophon are retained as complete JPEG images."
+collation_status = "Two independent readings compared against the Zagreb copy. The narrative and directions were checked separately."
+transcription_status = "Partial. The direct speech in the institution narrative comprises five units."
 chronology_start = 1528
 chronology_end = 1528
 chronology_kind = "printing-attestation"
-chronology_certainty = "NSK catalogue date; acquired images partial"
-acquisition_extent = "NSK 15228 canvases 1–288 of 460 retained and individually hashed in partial-nsk-15228-images.json; 289–460 unexamined."
+chronology_certainty = "The colophon and library record agree."
+acquisition_extent = "NSK 15228 offers 460 canvases. Images 1–288 and 451–460 have been acquired. Canvases 289–450 remain unexamined."
 existing_inventory = "src/sources/inventories/eucharistic-research-reviews/roman-adaptations-2026-10-20.json"
+source_library_work_id = "work.catholic-church.missale-romanum"
+source_library_edition_id = "edition.catholic-church.missale-romanum.1528-venice-glagolitic-nsk"
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.nsk-canon-3db7fde7", "artifact.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.nsk-colophon-7e6abf7f", "artifact.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.institution-ebb8f329"]
+source_library_checked_text_artifact_ids = ["artifact.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.institution-ebb8f329"]
+source_library_passage_ids = ["passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.colophon-date", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.institution-speech-extent", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.invitation-to-eat", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.consecration-of-the-bread", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.invitation-to-drink", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.consecration-of-the-cup", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.command-of-remembrance"]
 
 [[candidates]]
 id = "roman-adaptations-slavonic1531"
@@ -17763,21 +17739,26 @@ title = "Misal hruacki"
 date = "1531"
 kind = "edition-witness"
 status = "checked-primary-book-pages"
-qualification = "The cup formula has “new and old”. Check another copy before attributing that reading to the edition as a whole. No whole-book descent established."
+qualification = "The cup formula has “new and old” in the Zagreb copy. Compare a second copy before generalizing that reading or the spelling gregov."
 date_role = "printing-attestation"
 version_status = "source-witness-or-component; substantive whole-book revision unestablished"
 scope_disposition = "in-scope-original-or-historical-language-witness"
 sources = ["roman-adaptations-src-nsk1531", "roman-adaptations-src-stinprint", "roman-adaptations-src-cold-mihaljevic2012"]
-source_locus = "roman-adaptations-src-nsk1531: NSK item 15235 catalogue title and 28 April 1531 date fields, 519 canvases offered; roman-adaptations-src-cold-mihaljevic2012: FLUMINENSIA 24(1) (2012) pp. 157–160 and §5 pp. 166–167 support bounded Canon revision, not full-book collation. Institution narrative, NSK canvases 220–221, including f. 101v."
-acquisition_status = "Selected page images inspected."
-collation_status = "Selected prayers, narrative and directions compared."
-transcription_status = "not-complete"
+source_locus = "Institution narrative on canvases 220–221 including f. 101v and red colophon on canvas 515. Mihaljević, Fluminensia 24 (2012), pp. 166–170, provides the comparison with earlier printings."
+acquisition_status = "The page of the five speeches and the colophon are retained as complete JPEG images."
+collation_status = "Two independent readings compared against the Zagreb copy. The narrative and directions were checked separately."
+transcription_status = "Partial. The direct speech in the institution narrative comprises five units."
 chronology_start = 1531
 chronology_end = 1531
 chronology_kind = "printing-attestation"
-chronology_certainty = "Date from the library catalogue."
-acquisition_extent = "Two canvases inspected out of 519 offered."
+chronology_certainty = "The colophon and library record agree."
+acquisition_extent = "NSK 15235 offers 519 canvases. Images 220–221 and 510–519 have been acquired. The two catalogue extent statements still need reconciliation."
 existing_inventory = "src/sources/inventories/eucharistic-research-reviews/roman-adaptations-2026-10-20.json"
+source_library_work_id = "work.catholic-church.missale-romanum"
+source_library_edition_id = "edition.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk"
+source_library_artifact_ids = ["artifact.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.nsk-canon-86fd31c2", "artifact.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.nsk-colophon-340055de", "artifact.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.institution-bf7c468b"]
+source_library_checked_text_artifact_ids = ["artifact.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.institution-bf7c468b"]
+source_library_passage_ids = ["passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.colophon-date", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.institution-speech-extent", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.invitation-to-eat", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.consecration-of-the-bread", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.invitation-to-drink", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.consecration-of-the-cup", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.command-of-remembrance"]
 
 [[candidates]]
 id = "roman-adaptations-harley5512"
@@ -43285,8 +43266,8 @@ chronology_end = 1527
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "catalogue-reported-year; original-colophon-uninspected"
 status = "checked-catalogue-metadata"
-sources = ["amiet-nonfrance-book-7574", "tournai-weale-1886", "tournai-1527-ustc", "tournai-1527-van-der-biest", "tournai-leuven-title", "tournai-mechelen-library", "tournai-weale-exhibition", "tournai-weale-bohatta", "tournai-leuven-call", "tournai-leuven-cambrai", "tournai-leuven-1540"]
-qualification = "USUARIUM 7574, Amiet 1549, USTC 437374. Weale (1886), p. 203 gives the date and Antwerp printer Christoffel van Ruremund. USTC adds Michael Hillenius and Willem Vorsterman and lists Leuven, Cambrai and Douai. Weale lists Mechelen, Douai and Cambrai. Van Der Biest (2025), p. 34 n. 26 cites two Sunday epistles at Leuven, Maurits Sabbe Library, P264.12/Fo MISS. Weale’s exhibition no. 35 describes the Mechelen copy from the Jesuit college at Kortrijk. His heading and transcribed dates disagree. The Leuven shelfmark is shared by a 1527 Cambrai missal and a 1540 Tournai missal. The copy cited by Van Der Biest remains unidentified. No missal pages inspected."
+sources = ["amiet-nonfrance-book-7574", "tournai-weale-1886", "tournai-1527-ustc", "tournai-1527-van-der-biest", "tournai-leuven-title", "tournai-mechelen-library", "tournai-weale-exhibition", "tournai-weale-bohatta", "tournai-leuven-call", "tournai-leuven-cambrai", "tournai-leuven-1540", "tournai-mechelen-transfer", "tournai-mechelen-missale", "tournai-mechelen-missale-51", "tournai-leuven-imprint"]
+qualification = "USUARIUM 7574, Amiet 1549, USTC 437374. Weale (1886), p. 203 gives the date and Antwerp printer Christoffel van Ruremund. USTC adds Michael Hillenius and Willem Vorsterman and lists Leuven, Cambrai and Douai. Weale lists Mechelen, Douai and Cambrai. Van Der Biest (2025), p. 34 n. 26 cites two Sunday epistles at Leuven, Maurits Sabbe Library, P264.12/Fo MISS. Weale’s exhibition no. 35 describes the Mechelen copy from the Jesuit college at Kortrijk. His heading and transcribed dates disagree. The Leuven shelfmark is shared by a 1527 Cambrai missal and a 1540 Tournai missal. The copy cited by Van Der Biest remains unidentified. No missal pages inspected. The Mechelen collection transferred in 1974. The 67 online records returned for Missale with this provenance do not identify the 1527 copy. The card catalogue remains to check."
 language_priority = ["Latin"]
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "witness-or-component-candidate-not-proven-recension"
@@ -43320,16 +43301,16 @@ chronology_end = 1540
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "original colophon checked against the title and printed numerals"
 status = "bounded-original-witness-inspected"
-sources = ["amiet-nonfrance-book-7575", "tournai-1540-prague-original", "tournai-weale-bohatta", "tournai-leuven-call", "tournai-leuven-cambrai", "tournai-leuven-1540", "tournai-brugge-1540"]
-qualification = "USUARIUM 7575, Amiet 1550, USTC 438089. The original checked is the Prague copy named in the catalogue note. BnF VELINS-236 remains a separate, unexamined copy. The title offers the book for sale in Antwerp by Michael Hillenius and the colophon names him as bearing the expense. The printer and the exemplar remain unidentified by these statements. Selected passages have been compared with the 1498 printing. No direct dependence or adoption date is established. Copies are catalogued as Bruges GGSB P.IN-1402 and Leuven 9912826540101488. Leuven’s references 1515 and 1549 conflict with Weale–Bohatta no. 1550 for this printing."
+sources = ["amiet-nonfrance-book-7575", "tournai-1540-prague-original", "tournai-weale-bohatta", "tournai-leuven-call", "tournai-leuven-cambrai", "tournai-leuven-1540", "tournai-brugge-1540", "tournai-1540-kronenberg", "tournai-1540-ustc", "tournai-leuven-imprint"]
+qualification = "USUARIUM 7575, Amiet 1550, USTC 438089. The original checked is the Prague copy named in the catalogue note. BnF VELINS-236 remains a separate, unexamined copy. The title offers the book for sale in Antwerp by Michael Hillenius and the colophon names him as bearing the expense. The printer and the exemplar remain unidentified by these statements. Selected passages have been compared with the 1498 printing. No direct dependence or adoption date is established. Copies are catalogued as Bruges GGSB P.IN-1402 and Leuven 9912826540101488. Leuven’s references 1515 and 1549 conflict with Weale–Bohatta no. 1550 for this printing. Kronenberg and USTC attribute the printing to the widow of Christoffel van Ruremund. The book itself leaves the printer unnamed."
 language_priority = ["Latin"]
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "printing-witness; substantive-recension-unestablished"
 acquisition_status = "original-pages-inspected-research-only"
 transcription_status = "no-new-verified-transcription"
-collation_status = "selected-canon-and-ordinary-passages-compared-with-1498. Selected Gospel limits, prayers and Quam oblationem compared with Ghent."
+collation_status = "selected-canon-and-ordinary-passages-compared-with-1498. Selected Gospel limits, prayers and Quam oblationem compared with Ghent. Wedding introit and selected blessings compared with the manual of 1591."
 route = "https://www.manuscriptorium.com/hub/catalog/default/detail/single/manuscriptorium%7CNKCR__-NKCR__65_C_001101_0710OS0-cs?lang=cs"
-source_locus = "Manuscriptorium canvases 7 and 23, 293–301, 304–305 and 553. Further Sunday comparisons on Prague images 234–235 and 242. Image 243 confirms the foliation."
+source_locus = "Manuscriptorium canvases 7 and 23, 293–301, 304–305 and 553. Further Sunday comparisons on Prague images 234–235 and 242. Image 243 confirms the foliation. The wedding Mass is on images 505–506."
 
 [[sources]]
 id = "amiet-nonfrance-book-7213"
@@ -43662,11 +43643,11 @@ collation_status = "no-new-complete-collation"
 
 [[coverage]]
 id = "tournai"
-title = "Tournai historical local-use missal witnesses"
+title = "Tournai missals and the parish manual of 1591"
 status = "selected-original-witness-and-catalogue-leads-documented"
-sources = ["amiet-nonfrance-book-7573", "amiet-nonfrance-book-7574", "amiet-nonfrance-book-7575", "tournai-1498-ghent-original", "tournai-1540-prague-original", "tournai-1509-bp16", "tournai-1509-ghent", "tournai-1509-austin", "tournai-weale-1886", "tournai-1527-ustc", "tournai-1527-van-der-biest", "tournai-leuven-title", "tournai-mechelen-library", "tournai-1860", "tournai-weale-exhibition", "tournai-weale-bohatta", "tournai-leuven-call", "tournai-leuven-cambrai", "tournai-leuven-1540", "tournai-brugge-1540"]
-candidate_ids = ["amiet-nonfrance-tournai-1509-7573", "amiet-nonfrance-tournai-1527-7574", "amiet-nonfrance-tournai-1540-7575", "tournai-1498-ghent-higman"]
-remaining_work = "Compare the Canon, elevation and two Sunday Epistles in the 1509 and 1527 copies. Identify the Leuven book by imprint and provenance. Trace the Mechelen volume from the Jesuit college at Kortrijk."
+sources = ["amiet-nonfrance-book-7573", "amiet-nonfrance-book-7574", "amiet-nonfrance-book-7575", "tournai-1498-ghent-original", "tournai-1540-prague-original", "tournai-1509-bp16", "tournai-1509-ghent", "tournai-1509-austin", "tournai-weale-1886", "tournai-1527-ustc", "tournai-1527-van-der-biest", "tournai-leuven-title", "tournai-mechelen-library", "tournai-1860", "tournai-weale-exhibition", "tournai-weale-bohatta", "tournai-leuven-call", "tournai-leuven-cambrai", "tournai-leuven-1540", "tournai-brugge-1540", "tournai-1591-vienna", "tournai-1498-seminary", "tournai-mechelen-transfer", "tournai-mechelen-missale", "tournai-mechelen-missale-51", "tournai-leuven-imprint", "tournai-1540-kronenberg", "tournai-1540-ustc"]
+candidate_ids = ["amiet-nonfrance-tournai-1509-7573", "amiet-nonfrance-tournai-1527-7574", "amiet-nonfrance-tournai-1540-7575", "tournai-1498-ghent-higman", "tournai-1591-manuale-vienna"]
+remaining_work = "Compare the 1509 and 1527 Canon, elevations, Sunday Masses and wedding rites. Check the Leuven colophon and the Mechelen card catalogue for the Kortrijk provenance. Date the introduction of the Roman books reported in use by March 1591."
 scope = "western-original-source-trajectory"
 
 [[coverage]]
@@ -43784,17 +43765,17 @@ chronology_end = 1498
 chronology_kind = "printed-witness-publication"
 chronology_certainty = "original colophon checked; exact day retained in date"
 status = "bounded-original-witness-inspected"
-sources = ["tournai-1498-ghent-original", "tournai-weale-bohatta"]
+sources = ["tournai-1498-ghent-original", "tournai-weale-bohatta", "tournai-1498-seminary"]
 route = "https://books.google.com/books?id=HldPAAAAcAAJ"
-source_locus = "PP 5, 21 and 582 in the identity selection. The separate Canon facsimile preserves PP 307–310. Sunday Gospels and prayers on PP 245–246, 253–254."
-qualification = "Original title and Temporale incipit name Tournai use. The colophon gives Paris, Johannes Higman, at the expense of Wilhelm Houtmart, 20 October 1498. All 580 offered images of Ghent BHSL.RES.1379 are accounted for. The Canon is transcribed and selected passages are compared with Prague 65 C 001101 (1540). The physical gatherings, intervening editions, authority and local reception remain open. Weale–Bohatta nos. 1546–1547 report 290 and 336 leaves. Compare gatherings before identifying these descriptions with the Ghent copy."
+source_locus = "PP 5, 21 and 582 in the identity selection. The separate Canon facsimile preserves PP 307–310. Sunday Gospels and prayers on PP 245–246, 253–254. The wedding Mass is on PP 529–530."
+qualification = "Original title and Temporale incipit name Tournai use. The colophon gives Paris, Johannes Higman, at the expense of Wilhelm Houtmart, 20 October 1498. All 580 offered images of Ghent BHSL.RES.1379 are accounted for. The Canon is transcribed and selected passages are compared with Prague 65 C 001101 (1540). The physical gatherings, intervening editions, authority and local reception remain open. Weale–Bohatta nos. 1546–1547 report 290 and 336 leaves. Compare gatherings before identifying these descriptions with the Ghent copy. The Séminaire de Tournai records another copy, Musée Tiroir II., barcode 27284. Its surviving contents need inspection."
 language_priority = ["Latin"]
 scope_disposition = "in-scope-original-book-or-historical-witness"
 version_status = "printing-witness; substantive-recension-unestablished"
 acquisition_status = "complete-offered-image-sequence-acquired; physical-book-completeness-unverified"
 acquisition_extent = "580 offered images, 72,963,221 image bytes. A 14-page identity selection and a separate four-page Canon facsimile retain the original images."
 transcription_status = "Partial. Checked Canon on PP 307–310."
-collation_status = "Independent image review of the Canon on PP 307–310 only."
+collation_status = "Independent image review of the Canon on PP 307–310 only. Wedding introit and selected blessings compared with the manual of 1591."
 source_library_work_id = "work.diocese-of-tournai.missale-tornacense"
 source_library_edition_id = "edition.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379"
 source_library_artifact_ids = ["artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.google-images-1c403b1c", "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.selected-facsimile-3e98b4b6", "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-facsimile-1311a9d4", "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-missae-latin-930f0c51", "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.canon-rebuild-12ba41a6"]
@@ -45318,7 +45299,7 @@ title = "Ordinarium Cartusiense, Paris, ex typographia Henrici Theoderici, 1582"
 url = "https://books.google.com/books?id=-Hih_Z4tbL4C&pg=PA1"
 type = "primary-book"
 inspected_on = "2026-12-28"
-inspection = "Read the title and selected leaves in Google Books -Hih_Z4tbL4C. PA74-IA1 is f. 74v. PA80, PA80-IA1, PA81 and PA81-IA1 show ff. 80r–81v. PA83-IA1 shows f. 83v. Chapters XXV–XXVII specify the conventual ceremonies."
+inspection = "Read the title and selected leaves in Google Books -Hih_Z4tbL4C. PA74-IA1 is f. 74v. PA80, PA80-IA1, PA81 and PA81-IA1 show ff. 80r–81v. PA83-IA1 shows f. 83v. Chapters XXV–XXVII specify the conventual ceremonies. Compared chapter XXVII at ff. 84r, 85r–87r, 88v and 89r for the gestures, the priest’s Amen, the Agnus Dei, Communion and the end of Mass."
 limitations = "This complementary ordinal supplies directions and prayer cues. Its descriptions cannot establish which words another book printed or what every charterhouse did. Only the cited passages were checked."
 
 [[sources]]
@@ -45327,7 +45308,7 @@ title = "Missale Cartusiani Ordinis, Paris, ex officina Iametii Mettayer, 1603"
 url = "https://books.google.com/books?id=UxFlAAAAcAAJ&pg=PP5"
 type = "primary-book"
 inspected_on = "2026-12-28"
-inspection = "Read Google Books UxFlAAAAcAAJ images PP5 (title), PA92 and PA92-IA1 (f. 92r–v), PA92-IA2 and PA92-IA3 (unnumbered leaf [92a]r–v) and PA93 and PA93-IA1 (f. 93r–v). The title distinguishes the General Chapter of 1602 from the printing of 1603."
+inspection = "Read Google Books UxFlAAAAcAAJ images PP5 (title), PA92 and PA92-IA1 (f. 92r–v), PA92-IA2 and PA92-IA3 (unnumbered leaf [92a]r–v) and PA93 and PA93-IA1 (f. 93r–v). The title distinguishes the General Chapter of 1602 from the printing of 1603. Compared PP15 and PP20, the March and August calendars, and PA93 through PA96-IA1, PA145-IA1 and PA161–PA161-IA1. PA94 bears the printed number 72 between ff. 93 and 95."
 limitations = "Selected page images were available in the public viewer despite the earlier failed PDF download. The supplied number [92a] follows Pałęcki’s notes 47–48. Only particular prayers and rubrics were compared."
 
 [[sources]]
@@ -45336,7 +45317,7 @@ title = "Missale iuxta ritum sacri ordinis Praedicatorum S. P. N. Dominici (Rome
 url = "https://www.digitale-sammlungen.de/en/view/bsb11057591"
 type = "primary-book"
 inspected_on = "2026-12-28"
-inspection = "Checked the imprint and Xavierre’s letter on images 3 and 7. Compared selected passages in the Canon, Communion rite and Sundays after Trinity on pp. 173–176, 178–179 and 226–230, images 233–236, 238–239 and 286–290."
+inspection = "Checked the imprint and Xavierre’s letter on images 3 and 7. Compared selected passages in the Canon, Communion rite and Sundays after Trinity on pp. 173–176, 178–179 and 226–230, images 233–236, 238–239 and 286–290. Checked Advent Sundays I–IV and the Ember Saturday Gospel on Regensburg images 55–59 and 65–66."
 limitations = "The comparison covers selected pages. The Munich copy supplies the registered transcriptions of the Canon and Order of Mass."
 
 [[sources]]
@@ -45392,3 +45373,196 @@ type = "primary-book"
 inspected_on = "2026-12-28"
 inspection = "The complete 433-page PDF was acquired (SHA-256 507491347f40a20757edcffe9bf636b2fb3f7d09b9d3db43f52f8067ef1ff43c). The Canon on PDF pp. 247–248 and the colophon on p. 430 correspond to NSK canvases 245–246 and 428. On p. 248 the line endings and types match those in Zagreb. The decorated initials differ. The separate image 0247.jp2 was checked for the small type. The invitation to drink, formula over the cup and command of remembrance were read on p. 248, left column, lines 15–21. The following direction occupies lines 22–24. Checked the narrative on p. 248, left column, lines 9–14, including the words after supper and the blessing of the chalice."
 limitations = "The calendar and last blank are wanting according to the catalogue. The page count includes covers. Only PDF p. 248 is retained here. This comparison does not reconstruct the missing leaves of the Zagreb copy. A 28 December 2026 web search for “Misal po zakonu rimskoga dvora” 1483 Canon “English translation” chalice institution liturgies collection Glagolitic found no published English rendering of these words from this print."
+
+[[sources]]
+id = "western-dominican1562-bsb"
+title = "Missale secundum ordinem Fratrum Praedicatorum, Venice, Giunta heirs, 1562. Munich, Bayerische Staatsbibliothek, Res/2 Liturg. 233"
+url = "https://www.digitale-sammlungen.de/en/view/bsb10164236"
+type = "primary-book"
+inspected_on = "2026-12-28"
+inspection = "Checked the 544-image manifest bsb10164236 and selected pages. BSB images 5–6 for the title and opening documents, 37–38 for Advent I, 203–204 and 207 for the Canon and Communion, 264–266 for Sundays VII–VIII after the octave of Trinity and 534 for the colophon."
+limitations = "The comparison covers selected passages. The title and colophon date the missal. The date of material bound after the colophon remains open."
+
+[[candidates]]
+id = "dominican-1562-venice-giunta"
+family = "dominican"
+title = "Missale secundum ordinem Fratrum Praedicatorum, Venice, Giunta heirs, 1562. Munich, Bayerische Staatsbibliothek, Res/2 Liturg. 233"
+date = "1562"
+kind = "printed-witness-candidate"
+status = "checked-primary-book-pages"
+route = "https://www.digitale-sammlungen.de/en/view/bsb10164236"
+sources = ["western-dominican1562-bsb"]
+qualification = "The title credits the Salamanca chapter of 1551. Both imprint and colophon read MDLXII. The Canon gives one N. in each Memento and no Amen before Per quem. Sunday VII pairs Suscepimus Deus with Matthew 7. Ad Corinthios heads an Epistle from Romans 8. Sunday VIII pairs Ecce Deus with Luke 16."
+scope_disposition = "in-scope-original-book-or-historical-witness"
+version_status = "witness-or-revision-candidate-see-qualification"
+date_role = "publication year on title page and colophon"
+chronology_start = 1562
+chronology_end = 1562
+chronology_kind = "publication-witness-date"
+chronology_certainty = "title-imprint-visually-verified"
+source_locus = "BSB images 5–6 for the title and opening documents, 37–38 for Advent I, 203–204 and 207 for the Canon and Communion, 264–266 for Sundays VII–VIII after the octave of Trinity and 534 for the colophon."
+transcription_status = "selected-passages-inspected-not-transcribed"
+
+[[sources]]
+id = "western-braga1512-primary"
+title = "Missale secundum ritum et consuetudinem alme Bracharensis ecclesie (Salamanca: Juan de Porras, 1512), Google Books copy"
+url = "https://books.google.com/books?id=u1ppAAAAcAAJ"
+type = "primary-book"
+inspection = "Read the title at PP3 and the colophon at PP570. Examined the Palm blessing at PP126–129, the Easter Vigil at PP183 and PP193, the opening prayers and offertory at PP324–325 and the opening of the Canon at PP327–328. The Google Books viewer identifies the original as British Library. Append &pg=PP324 to the book URL for the first page of the Ordo."
+inspected_on = "2026-12-28"
+limitations = "PP numbers are Google Books image identifiers. Only selected passages were checked. The title does not identify the newly added Masses individually."
+
+[[sources]]
+id = "western-braga-usuarium-6973"
+title = "USUARIUM 6973 (Amiet 196 B), Missale Bracarense, 1512 (British Library C.62.d.8)"
+url = "https://usuarium.elte.hu/book/6973/view"
+type = "institutional-catalogue"
+inspection = "The card was read: 1512, British Library C.62.d.8, Amiet no. 196 B. It gives no place and no printer."
+inspected_on = "2026-12-28"
+limitations = "Catalogue card only. The place, printer and date can also be checked at Google Books PP570. Data attribution to Eötvös Loránd University, USUARIUM, 2015–."
+
+[[sources]]
+id = "western-braga1558-ordinarium-index"
+title = "USUARIUM 5767, index of the complete set of recorded rubrics and items for the Lyon missal of 1558"
+url = "https://usuarium.elte.hu/book/5767/conspectuses"
+type = "institutional-catalogue"
+inspection = "Compared the full rubric excerpts in the title attributes at items 899077–899081 with 899258. Checked the offertory entries, especially 899303–899305, 899310 and 899317–899319. The broader view includes the preparations on image 23 before the confession on image 24."
+inspected_on = "2026-12-28"
+limitations = "Catalogue entries and rubric excerpts only. No page of the Paris copy was seen. Data retrieved from USUARIUM: A Digital Library and Database for the Study of Latin Liturgical History in the Middle Ages and Early Modern Period (http://usuarium.elte.hu) built by Miklós István Földváry et al. at Eötvös Loránd University (Budapest, Hungary), Research Group of Liturgical History—from 2015 onwards."
+
+[[sources]]
+id = "western-braga1924-alma-canon"
+title = "Missale Bracarense, 1924 working copy, Alma Bracarense, part 8"
+url = "https://almabracarense.wordpress.com/wp-content/uploads/2019/02/pt8.pdf"
+type = "primary-book"
+inspection = "Compared the photograph of p. 315 (PDF 75) with the Archive compilation at PDF 408. Examined both sets of proper Communicantes on pp. 255–257, 262, 264, 266, 301–302 and 304–306 (PDF 15–17, 22, 24, 26, 61–62 and 64–66)."
+inspected_on = "2026-12-28"
+limitations = "The p. 315 photograph is the same in both files. The PDF metadata records modification on 2 February 2019. This dates a digital file only. The images cannot establish the date of annotation or how the proper forms were said."
+
+[[sources]]
+id = "western-braga-almeida1931"
+title = "Manuel Gomes de Almeida, Cerimonial da Missa Cantada segundo o Rito Bracarense (Braga, Cabido da Catedral Bracarense, 1931)"
+url = "https://almabracarense.wordpress.com/wp-content/uploads/2019/11/cerimbrac.pdf"
+type = "primary-book"
+inspection = "Checked the title and imprimatur of 8 April 1931 (PDF 1–2), the celebrant and ministers at the opening on pp. 10–11 (PDF 8–9) and the offertory on pp. 26–27 (PDF 24–25)."
+inspected_on = "2026-12-28"
+limitations = "A cathedral chapter manual for sung Mass with ministers. The instructions illuminate the solemn rubrics of the 1924 missal. They do not establish actual observance or a new edition of the missal."
+
+[[candidates]]
+id = "braga-1512"
+family = "braga"
+title = "Missale secundum ritum et consuetudinem alme Bracharensis ecclesie, Salamanca, Juan de Porras"
+date = "1512-03-08"
+kind = "printed-witness-candidate"
+status = "checked-primary-book-pages"
+route = "https://books.google.com/books?id=u1ppAAAAcAAJ"
+qualification = "Google Books identifies a British Library original. USUARIUM records BL C.62.d.8. The colophon after Missa de angelis dates the Salamanca printing to the eighth day before the Ides of March 1512. Seven Palm prayers, a direction for a night Mass at the Vigil and the position of Adiutorium after the absolution are visible."
+existing_record = "missale-bracarense"
+existing_inventory = "src/sources/inventories/missal-acquisition-audit-v1.toml"
+date_role = "Publication date in the colophon"
+version_status = "The Memento of the living lacks the name marker and the longer offering clause visible in the 1538 printing. Direct descent remains unestablished."
+scope_disposition = "in-scope-original-book-or-historical-witness"
+sources = ["western-braga1512-primary", "western-braga-usuarium-6973", "western-braga1538-primary"]
+chronology_start = 1512
+chronology_end = 1512
+chronology_kind = "publication-witness-date"
+chronology_certainty = "exact-colophon-date-visually-verified"
+collation_status = "Selected passages compared with 1538 and the 1558 photographs. The 1558 offertory rests on scholarly extracts."
+source_locus = "Google Books PP3, PP126–129, PP183, PP193, PP324–325, PP327–328 and PP570 (colophon, lower right). Compare 1538 fols. 42r–v, 63r, 66v, 111v and 113r."
+acquisition_status = "Selected page images consulted for research."
+transcription_status = "No constituent transcribed."
+
+[[sources]]
+id = "tournai-1591-vienna"
+title = "Manuale pastorum for the city and diocese of Tournai (Leuven, Joannes Masius, 1591), Österreichische Nationalbibliothek, Vienna, 41.V.106"
+url = "https://viewer.onb.ac.at/10717482"
+type = "holding-library-original-printing-digitization"
+inspected_on = "2026-12-28"
+inspection = "Read the title on image 7 and the bishop’s letter on images 9–10. He describes the preparation of the manual, reports use of the Roman Missal and Breviary and requires the new manual. Read the wedding Mass directions on pp. 75–78 (images 85–88), including the choice of Mass and the prayers before Libera nos and after Ite missa est."
+limitations = "A parish manual with instructions for Mass. The letter does not date the introduction of the Roman books or identify an edition. The selected pages do not supply the Canon or the Sunday Masses. The library marks the images NoC-NC."
+
+[[sources]]
+id = "tournai-1498-seminary"
+title = "Bibliothèque du Séminaire de Tournai, Missale Tornacense, notice 27386"
+url = "https://bibliotheque.seminaire-tournai.be/index.php?lvl=notice_display&id=27386"
+type = "institutional-catalogue"
+inspected_on = "2026-12-28"
+inspection = "Musée Tiroir II., barcode 27284. The catalogue dates the Paris printing for Willem Houtmaert to 20 October 1498, lists eight unnumbered and 136 numbered leaves and cites Polain III, no. 2743."
+limitations = "Separate holding. The record does not identify which gatherings survive. The library directs readers to its card file for much of the collection."
+
+[[sources]]
+id = "tournai-mechelen-transfer"
+title = "Collectiewijzer, Oude bibliotheek Grootseminarie Mechelen, cweb-10866"
+url = "https://collectiewijzer.be/col/cweb-10866"
+type = "institutional-catalogue"
+inspected_on = "2026-12-28"
+inspection = "The entry for the Maurits Sabbe Library dates the transfer of this collection of about 30,000 volumes to 1974. The books came from several libraries."
+limitations = "Collection history alone cannot identify a copy of a missal."
+
+[[sources]]
+id = "tournai-mechelen-missale"
+title = "KU Leuven Libraries, Mechelen seminary provenance and title Missale, results 1–50"
+url = "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=1"
+type = "institutional-catalogue"
+inspected_on = "2026-12-28"
+inspection = "The provenance phrase Herkomstcollectie Mechelen Bibliotheek Grootseminarie and Missale in the title returned 67 records. No Tournai missal of 1527 appears in the first 50."
+limitations = "Search of online records by title and provenance. An unrecorded provenance, another title or an entry confined to the card catalogue could escape this search."
+
+[[sources]]
+id = "tournai-mechelen-missale-51"
+title = "KU Leuven Libraries, Mechelen seminary provenance and title Missale, results 51–67"
+url = "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.all_for_ui%3D%22Herkomstcollectie+Mechelen+Bibliotheek+Grootseminarie%22+AND+alma.title%3DMissale&recordSchema=marcxml&maximumRecords=50&startRecord=51"
+type = "institutional-catalogue"
+inspected_on = "2026-12-28"
+inspection = "The last 17 records also contain no Tournai missal of 1527. The only printed missals with exact years before 1550 in field 008 are for Cologne, Rome and Utrecht. The manuscript Missale, record 9992491309401488, is dated 14uu."
+limitations = "Partial online catalogue. This search leaves the whereabouts of the Kortrijk copy open."
+
+[[sources]]
+id = "tournai-leuven-imprint"
+title = "KU Leuven Libraries, MARC record 9912826540101488 for the Tournai missal"
+url = "https://kuleuven.limo.libis.be/view/sru/32KUL_KUL?operation=searchRetrieve&version=1.2&query=alma.mms_id%3D9912826540101488&recordSchema=marcxml&maximumRecords=50&startRecord=1"
+type = "institutional-catalogue"
+inspected_on = "2026-12-28"
+inspection = "Fields 245 and 264 give the Tournai title, the Antwerp sale by Michael Hillenius and the year 1540. Fields 500 and 510 cite conflicting bibliography numbers."
+limitations = "The library record supplies neither an image of the title leaf nor a transcription of the colophon. The recorded date needs checking in the book."
+
+[[sources]]
+id = "tournai-1540-kronenberg"
+title = "M. E. Kronenberg, Nederlandsche bibliographie van 1500 tot 1540, Eerste aanvulling (1925), p. 40"
+url = "https://archive.org/download/nederlandschebibliographievannijhoee/nederlandschebibliographievannijhoee.pdf"
+type = "scholarship"
+inspected_on = "2026-12-28"
+inspection = "The entry for Missale Tornacense attributes the printing of 24 March 1540 to the widow of Christoffel van Ruremund in Antwerp for Michiel Hillen van Hoochstraten."
+limitations = "A bibliographical attribution. The Prague title and colophon name Hillenius as seller and financier without naming the printer."
+
+[[sources]]
+id = "tournai-1540-ustc"
+title = "Universal Short Title Catalogue 438089, Missale ad usum insignis ecclesiae Tornacensis (1540)"
+url = "https://www.ustc.ac.uk/editions/438089"
+type = "institutional-catalogue"
+inspected_on = "2026-12-28"
+inspection = "The imprint puts the attribution to the widow of Christoffel van Ruremund in brackets. The record cites Nijhoff–Kronenberg 3540."
+limitations = "The catalogue attribution cannot establish the identity of the Leuven volume or a textual relationship to the 1527 edition."
+
+[[candidates]]
+id = "tournai-1591-manuale-vienna"
+family = "historic-tournai-use"
+title = "Manuale pastorum for the city and diocese of Tournai (Leuven, Joannes Masius, 1591), Österreichische Nationalbibliothek, Vienna, 41.V.106"
+kind = "historical-witness"
+date = "1591"
+date_role = "date on title. Episcopal letter dated 23 March 1591"
+chronology_start = 1591
+chronology_end = 1591
+chronology_kind = "printed-witness-publication"
+chronology_certainty = "printed title and episcopal letter inspected"
+status = "bounded-original-witness-inspected"
+sources = ["tournai-1591-vienna"]
+qualification = "Complementary parish manual, USUARIUM 7968, USTC 412762. Jean de Vendeville reports use of the Roman Missal and Breviary in Tournai by 23 March 1591. The bishop orders the clergy to obtain copies of the new manual and to use it alone for pastoral duties. The evidence leaves the edition and date of introduction of the Roman books open."
+language_priority = ["Latin"]
+scope_disposition = "in-scope-original-book-or-historical-witness"
+version_status = "parish-manual-witness-to-roman-missal-use"
+acquisition_status = "original-pages-inspected-research-only"
+transcription_status = "no-new-verified-transcription"
+collation_status = "Wedding introit and selected blessing passages compared with Ghent 1498 and Prague 1540."
+route = "https://viewer.onb.ac.at/10717482"
+source_locus = "ÖNB 10717482, images 7 and 9–10, pp. 75–78 on images 85–88."

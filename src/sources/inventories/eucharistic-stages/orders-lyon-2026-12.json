@@ -1805,7 +1805,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "The 1582 Ordinarium specifies the sign over the offering after De latere, handwashing with Lavabo and the gesture at Hanc igitur. The offering prayer puts a te before Domine. The list of feasts with the Creed also differs from Pavia.",
+      "summary": "The 1582 Ordinarium specifies the sign over the offering after De latere, handwashing with Lavabo and the gesture at Hanc igitur. The offering prayer puts a te before Domine. The list of feasts with the Creed also differs from Pavia. At the end of the Lord’s Prayer the priest’s silent Amen becomes audible. The ordinal also specifies wiping the fingers before the institution narrative and joining the hands for Placeat.",
       "components": [
         "ordinary",
         "rubrics"
@@ -1905,6 +1905,63 @@
               "claim": "At Hanc igitur the priest extends both hands with open palms over the chalice and host through the opening petition of Quam oblationem."
             }
           ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The text passes directly from Quam oblationem to Qui pridie without a direction here to wipe the fingers.",
+          "after": "The priest wipes his thumbs and forefingers on the corporal as he begins Qui pridie.",
+          "locus_before": "Pavia f. 109v, BSB 260, left column, Qui pridie and Simili modo",
+          "locus_after": "Paris Ordinarium f. 84r, ch. XXVII §4, PA84, opening lines",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 109v, BSB 260, left column, Qui pridie and Simili modo",
+              "claim": "Both institution narratives have dedit discipulis suis. The book passes from Quam oblationem to Qui pridie without a direction here for wiping the fingers."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris Ordinarium f. 84r, ch. XXVII §4, PA84, opening lines",
+              "claim": "The priest wipes his thumbs and forefingers on the corporal as he begins Qui pridie."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest adds Amen in silence, as directed by Deinde sacerdos subdit in silentio.",
+          "after": "The community answers Sed libera nos a malo. The priest says Amen in an audible voice and then continues Libera nos quietly.",
+          "locus_before": "Pavia f. 110v, BSB 262, right column after Sed libera nos a malo",
+          "locus_after": "Paris Ordinarium f. 86r, ch. XXVII §10, PA86, after Oremus",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 110v, BSB 262, right column after Sed libera nos a malo",
+              "claim": "The priest adds Amen in silence, as directed by Deinde sacerdos subdit in silentio."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris Ordinarium f. 86r, ch. XXVII §10, PA86, after Oremus",
+              "claim": "The community answers Sed libera nos a malo. The priest says Amen in an audible voice and then continues Libera nos quietly."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest bows for Placeat. This rubric does not specify the depth of the bow or the position of his hands.",
+          "after": "The priest bows deeply with hands joined for Placeat.",
+          "locus_before": "Pavia f. 111r, BSB 263, right column, Finita missa and Placeat",
+          "locus_after": "Paris Ordinarium f. 89r, ch. XXVII, PA89, first paragraph",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 111r, BSB 263, right column, Finita missa and Placeat",
+              "claim": "The priest bows. Placeat has hoc sacrificium, oculis tuae maiestatis and tibi acceptabile. It ends Per Christum Dominum nostrum. Amen."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris Ordinarium f. 89r, ch. XXVII, PA89, first paragraph",
+              "claim": "After the community’s Deo gratias or Amen, the priest bows deeply with hands joined for Placeat and kisses the altar. If an Hour follows at once, he begins Deus in adiutorium at the Epistle side after Deo gratias and says Placeat during the reply."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1922,6 +1979,36 @@
           "source_id": "latin-uses:carthusian1496",
           "locus": "BSB bsb00030081, canvas 231, printed f. xxix, right column",
           "claim": "The oblation has et animo contrito suscipiamur a te Domine. In nomine Patris follows the oblation."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 109v, BSB 260, left column, Qui pridie and Simili modo",
+          "claim": "Both institution narratives have dedit discipulis suis. The book passes from Quam oblationem to Qui pridie without a direction here for wiping the fingers."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium f. 84r, ch. XXVII §4, PA84, opening lines",
+          "claim": "The priest wipes his thumbs and forefingers on the corporal as he begins Qui pridie."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 110v, BSB 262, right column after Sed libera nos a malo",
+          "claim": "The priest adds Amen in silence, as directed by Deinde sacerdos subdit in silentio."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium f. 86r, ch. XXVII §10, PA86, after Oremus",
+          "claim": "The community answers Sed libera nos a malo. The priest says Amen in an audible voice and then continues Libera nos quietly."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 111r, BSB 263, right column, Finita missa and Placeat",
+          "claim": "The priest bows. Placeat has hoc sacrificium, oculis tuae maiestatis and tibi acceptabile. It ends Per Christum Dominum nostrum. Amen."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium f. 89r, ch. XXVII, PA89, first paragraph",
+          "claim": "After the community’s Deo gratias or Amen, the priest bows deeply with hands joined for Placeat and kisses the altar. If an Hour follows at once, he begins Deus in adiutorium at the Epistle side after Deo gratias and says Placeat during the reply."
         }
       ],
       "limitations": "A missal and an ordinal serve different purposes. A missing rubric in the Pavia passages cannot date the introduction of an action. The order a te Domine is also found in the earlier undated missal catalogued about 1496.",

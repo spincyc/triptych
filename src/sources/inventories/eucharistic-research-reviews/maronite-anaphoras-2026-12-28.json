@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "maronite-anaphoras-2026-12-28",
+  "title": "Blessings and responses in eight Maronite anaphoras",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "maronite"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Syriac and Garshuni pages",
+  "scope": "Two blessings, the positions of the crosses and the responses immediately after each formula in the Rome and Beirut copies. Only John the Apostle is visible on the Qozhaya opening.",
+  "review_files": {
+    "research_packet_sha256": "df033a5298c4a9b41ae7457b541fbf5ddd1a47c50b9272a00bf5e76da0c6ea5d",
+    "independent_review_sha256": "7d4c1930c485eec0a5d527d51690ca09b5734d40eda529064763e614c74eeeb4",
+    "dossier_patch_sha256": "5b7f401f003e9aff8adb9002f8152c91214c1fe14410dad215db79989900fd45",
+    "supplement_sha256": "5cc7f84b1ac5d2f6be3c32b39d0ce319504fad80caee748d592e8402fd4f6975",
+    "independent_supplement_review_sha256": "473cbbecc44682f9a775ae11a0528d076cbfe833fa3e7d7b342ba87b776f4ec6"
+  },
+  "review_method": "The proposed exception in John was known before review. I read the openings and prepared a separate list of headings and page positions before reading the patch and packet. I rendered the Bonn pages from the retained second part, inspected the Vienna images and the three Qozhaya photographs, and matched all 25 Vienna image URLs to the manifest. I checked the byte counts and digests of all 37 original files, the patch against the dossier, and each printed witness against the Maronite coverage row. I separately verified the size and digest of Ghanem’s volume and rendered the title page and biography from the PDF.",
+  "reconciliation": [
+    "The eleven expected printed candidates account for the twelve placements. The Bonn copy supplies two different stages, one for the Twelve Apostles and one for John. The latter has no text binding. The 1596 ministers’ book and 1608 reissue remain outside the passage comparison.",
+    "The Roman Church moves from seventh position to first. The order of the other seven headings is the same. On Vienna canvas 116 the new heading for Xystus is below the rule. The running head still names Mark. John the Apostle and John Maron are separate in both books.",
+    "The independent page list agrees with the proposed locators in both books. Adding 223 to each Bonn second-part page gives the whole-volume image number. For the Roman Church the cup is on a separate page and the verb of giving starts a new line.",
+    "All sixteen blessings in each book and the immediate response positions agree with the proposed findings. The later response in John below four lines in two columns on whole PDF 288 does not occupy the position directly after the cup.",
+    "The date of the earliest change, editorial responsibility, direct descent and spoken practice remain open. The Qozhaya opening gives no reading for the Twelve Apostles. The Maronite coverage row remains incomplete.",
+    "Ghanem’s 1903 report predates the second Beirut printing. It supports the reported editorial work of Dibs without dating the earlier missal. It adds a source to the existing Beirut 1888 stage and no further missal witness."
+  ],
+  "uses": [
+    {
+      "id": "maronite",
+      "inventory": "src/sources/inventories/eucharistic-stages/maronite.json",
+      "transitions": [
+        "maronite-1762-to-1908-twelve-apostles",
+        "maronite-1855-to-1908-john"
+      ],
+      "gaps": [
+        "maronite-1716-primary",
+        "maronite-lebanese-printings"
+      ],
+      "finding": "Rome prints the blessing followed by breaking or giving throughout. Beirut places “and sanctified” between those verbs in all eight prayers. John alone in Beirut lacks the printed Amen and direction immediately after the cup. The Qozhaya John prints both.",
+      "disposition": "Accept the Beirut John stage and the comparison with Qozhaya as a succession of witnesses. Keep the native Twelve Apostles selections, comparison identifiers and limits on parentage unchanged.",
+      "next_source": "Inspect Milan GERLI. 0740 and locate the Twelve Apostles in Qozhaya 1816, 1838, 1855 and 1872 and Beirut 1888. Check John in the other Lebanese printings. Match the British Library original behind Gale EAPB001050 to the Ellis shelfmark before identifying copies."
+    }
+  ],
+  "versions": [
+    {
+      "id": "maronite-rome1592-1594",
+      "date_label": "Rome 1592–94",
+      "witness_ids": [
+        "eastern:mar-1592-94"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Prior Twelve Apostles and John controls retained. No fresh reading here."
+    },
+    {
+      "id": "eastern:maronite-liber-ministri-1596",
+      "date_label": "Rome 1596",
+      "witness_ids": [
+        "eastern:maronite-liber-ministri-1596"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Ministers’ book outside this check."
+    },
+    {
+      "id": "eastern:maronite-rome1608-reissue-cold",
+      "date_label": "Rome 1608",
+      "witness_ids": [
+        "eastern:maronite-rome1608-reissue-cold"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The reissue is outside this check."
+    },
+    {
+      "id": "maronite-rome1716",
+      "date_label": "Rome 1716",
+      "witness_ids": [
+        "eastern:mar-1716"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Milan copy confirmed by the record. No page of the Twelve Apostles inspected."
+    },
+    {
+      "id": "maronite-rome1762-1763",
+      "date_label": "Rome 1762–63",
+      "witness_ids": [
+        "eastern:mar-1763"
+      ],
+      "text_coverage": "partial",
+      "disposition": "All eight Syriac headings and both blessings and responses under each heading."
+    },
+    {
+      "id": "maronite-qozhaya1816",
+      "date_label": "Qozhaya 1816",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1816"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of this printing located."
+    },
+    {
+      "id": "eastern:maronite-qozhaya-1838",
+      "date_label": "Qozhaya 1838",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1838"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of this printing located."
+    },
+    {
+      "id": "maronite-qozhaya1855-john",
+      "date_label": "Qozhaya 1855",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1855"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "The three photographs support John only. Checked the title, colophon, both blessings and both Amens."
+    },
+    {
+      "id": "eastern:maronite-qozhaya-1872",
+      "date_label": "Qozhaya 1872",
+      "witness_ids": [
+        "eastern:maronite-qozhaya-1872"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "No page of this printing located."
+    },
+    {
+      "id": "maronite-dibs1888",
+      "date_label": "Beirut 1888",
+      "witness_ids": [
+        "eastern:mar-dibs-1888"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Ghanem reports Dibs’s editorial work by 1903. The specific date of the earlier Beirut printing rests on separate evidence. No copy of the 1888 text was read."
+    },
+    {
+      "id": "maronite-dibs1908-twelve-apostles",
+      "date_label": "Beirut 1908",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Keep the five units unchanged. The other prayers provide a check on blessings and printed responses."
+    },
+    {
+      "id": "maronite-dibs1908-john",
+      "witness_ids": [
+        "eastern:mar-dibs-1908"
+      ],
+      "date_label": "Beirut 1908",
+      "text_coverage": "not-transcribed",
+      "disposition": "Separate stage for John on whole PDF 292 and 289–288. Compare both blessings and the printed join following the cup with the Qozhaya opening."
+    }
+  ],
+  "observations": [
+    {
+      "printing": "Rome 1762–63",
+      "locus": "Vienna canvases for heading, bread and cup in reading order. Peter 226/221/220, Twelve Apostles 196/192/191, James 183/177/176, John the Apostle 156/152/151, Mark 137/133/132, Xystus 116/113/112, Roman Church 103/101/100, John Maron 94/89/88. Bread on the third black line below the engraving and cup on the second black line on the next page. Read each response on the first line beneath the corresponding enlarged formula.",
+      "reading": "Each set of crosses encloses the first letter of ܘܒܪܟ and then the rest of that verb. The bread account continues with ܘܩܨܐ and the cup with ܘܝܗܒ. Each of the sixteen formulas has an Amen beneath it."
+    },
+    {
+      "printing": "Qozhaya 1855",
+      "locus": "Photograph 1, right page, lines in red just beneath the enlarged bread and cup formulas and last line above the catchword. The bread blessing is on the third black line below the first red direction, the cup blessing on the second black line below the two red lines after the bread.",
+      "reading": "The left running head names John the Apostle. On the right, three crosses mark the blessing, ܘܩܕܫ and the breaking or giving. Two red lines beginning with ܥܡܐ ܐܡܝܢ stand under each enlarged formula. Parallel text resumes below the second pair of lines."
+    },
+    {
+      "printing": "Beirut 1908",
+      "locus": "Bonn whole PDF for heading, bread, cup and next page in reading order. Roman Church 352/348/347/346, Peter 330/327/327/326, Twelve Apostles 318/316/316/315, James 310/306/306/305, John the Apostle 292/289/289/288, Mark 279/276/276/275, Xystus 264/262/262/261, John Maron 255/251/251/250. Bread in black line 3, cup in black line 2 of the respective narratives. The Roman Church has the bread on 348 and cup on 347, with the third cross at line end and ܘܝܗܒ on line 3.",
+      "reading": "The three crosses precede the blessing, ܘܩܕܫ and the breaking or giving. An Amen follows each bread formula and seven of the eight cup formulas."
+    },
+    {
+      "printing": "Beirut 1908, John the Apostle",
+      "locus": "Bonn whole PDF 292, 289 and 288, second part 69, 66 and 65. Red heading, foot of the cup page and first four lines below the next running head.",
+      "reading": "The cup ends in the last enlarged line on 289. On 288 the parallel text begins immediately. The people’s response printed below those four lines belongs to a later position. No inference about recitation follows."
+    },
+    {
+      "printing": "Ghanem’s account of Dibs, Beirut 1903",
+      "locus": "Album de la confrérie Saint Maron, part II, bilingual title on PDF 5 and printed p. 30 on PDF 34, final paragraph lines 2–5.",
+      "reading": "Under the heading for Bishop Yūsuf al-Dibs the paragraph names the missal on its second line. It reports correction of errors in copying and printing, closer checking of the Gospels against the Syriac original and a preface describing editions in Rome and Lebanon. The date on the title belongs to Ghanem’s volume."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Braidense and Italian union-catalogue discovery",
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "checked": "MILE040858, GERLI. 0740, title and 1716 imprint",
+      "remaining": "Milan confirms the physical item and manuscript-room consultation. No page found for checking the formula."
+    },
+    {
+      "repository": "Columbia and British Library discovery",
+      "url": "https://clio.columbia.edu/catalog/13580045",
+      "checked": "1855, 14501.e.16, Syriac title and publisher, CLIO 13580045",
+      "remaining": "The record describes the licensed reproduction. No shelfmark matching Ellis is given."
+    },
+    {
+      "repository": "Columbia MARC",
+      "url": "https://clio.columbia.edu/catalog/13580045/librarian_view",
+      "checked": "Control fields 035 and 920, physical description and electronic reproduction note",
+      "remaining": "Use EAPB001050 and HNDKCP645601265 to locate the 361 images within Gale. No licensed page inspected."
+    },
+    {
+      "repository": "Open Library",
+      "url": "https://openlibrary.org/works/OL32439264W/editions.json",
+      "checked": "Work OL32439264W and edition OL44216393M",
+      "remaining": "The edition links to CLIO and imports a Columbia MARC record. It gives no second independent image set."
+    },
+    {
+      "repository": "Google Books",
+      "url": "https://books.google.com/books?id=XqtPzQEACAAJ",
+      "checked": "Syriac title and year in XqtPzQEACAAJ",
+      "remaining": "The entry has no readable pages."
+    },
+    {
+      "repository": "Antiquarian listings",
+      "url": "https://pictures.abebooks.com/inventory/30253403147.jpg",
+      "checked": "Folio missals, Qozhaya, Qozhayya, Quzhayya, Farhat and dates 1816, 1838, 1855 and 1872, including Syriac and Arabic forms",
+      "remaining": "The three views of item 30253403147 cover John, title and colophon. No other matching image of the Twelve Apostles was identified."
+    },
+    {
+      "repository": "Beirut printings",
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "checked": "Dibs, Debs, Beirut, 1888, 1908, Maronite missal, Syriac and Arabic title forms",
+      "remaining": "The Bonn book is the second printing. Its preface counts eight for Qozhaya without a matching page of the Twelve Apostles. No checked 1888 text located."
+    },
+    {
+      "repository": "Arabic Collections Online, American University of Beirut",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco000325/aub_aco000325_lo.pdf",
+      "checked": "Joseph Kattar Ghanem, Album de la confrérie Saint Maron, part II. Bilingual title and Arabic biography of Dibs, p. 30.",
+      "remaining": "The passage provides no date for the missal and quotes no anaphora. The printed text and preface of the earlier Beirut missal remain to be checked."
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://openlibrary.org/works/OL32439264W",
+      "status": "Human verification page. The separate editions endpoint supplied the bibliographic record."
+    },
+    {
+      "url": "https://clio.columbia.edu/catalog/13580045",
+      "status": "The metadata are public. The reproduction note limits access to the 361 images by licence. No licensed image examined."
+    }
+  ],
+  "unresolved_leads": [
+    "Ellis, volume I, column 960 gives 14501.e.16. CLIO 13580045 names the British Library and identifies Gale EAPB001050 in MARC 035 and HNDKCP645601265 in 920. These fields do not confirm the shelfmark.",
+    "Open Library OL44216393M points back to Columbia and lists Columbia MARC as the source. Google Books XqtPzQEACAAJ supplies a title and year only. Neither supplies an additional opening.",
+    "The headings and the two blessings in the remaining Qozhaya prayers, the intervening position of John’s response and the 1888 Beirut text still require pages. The count in the 1908 preface cannot supply their wording."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/ABO_+Z221480402",
+      "sha256": "4a6c3c9a869a6af572aa32e6411fd8acae2769a4db066a4ff3e8a4fa18489838",
+      "bytes": 798433,
+      "locus": "IIIF presentation manifest for the Vienna canvases. Read in decreasing order.",
+      "retention": "Use the existing acquisition. No new distribution."
+    },
+    {
+      "url": "https://digitale-sammlungen.ulb.uni-bonn.de/content/titleinfo/3088113",
+      "sha256": "5b0fbb003b4e8deb29c7f2a785a51494a7afd83135e25537f942595ec26f1594",
+      "bytes": 67659959,
+      "locus": "Bonn whole PDF for heading, bread, cup and next page in reading order. Roman Church 352/348/347/346, Peter 330/327/327/326, Twelve Apostles 318/316/316/315, James 310/306/306/305, John the Apostle 292/289/289/288, Mark 279/276/276/275, Xystus 264/262/262/261, John Maron 255/251/251/250. The whole PDF page is the Part 2 page plus 223. Preface surveyed on Part 2 pp. 216–207, including the counts on 213. The record URL identifies the volume. The digest identifies the retained second part.",
+      "retention": "Use the existing acquisition. No new distribution."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ppFi5Eqeh/full/max/0/default.jpg",
+      "sha256": "3e6510152a38b149d4186e1d665043bb8f8037e4fe7d7df77199280dbac63e6b",
+      "bytes": 1295268,
+      "locus": "Vienna canvas 226, printed p. 139. Peter, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ppF9MagwK/full/max/0/default.jpg",
+      "sha256": "9f30044d0f5a9e37fd2e005752881c63ee76774cf75fa46874a518515ac55667",
+      "bytes": 1426523,
+      "locus": "Vienna canvas 221, printed p. 144. Peter, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ppF2p3ro3/full/max/0/default.jpg",
+      "sha256": "b047e2aa7af6b631333c14d5c1bbcc155053021bc2313476e8ba1a0bc1013068",
+      "bytes": 1168642,
+      "locus": "Vienna canvas 220, printed p. 145. Peter, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngG1oxNC9/full/max/0/default.jpg",
+      "sha256": "0bc7ee79340a4f301aaf25e9450989bda2ff30341ef1710c0fe5c635412702c5",
+      "bytes": 1320500,
+      "locus": "Vienna canvas 196, printed p. 169. Twelve Apostles, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFZdq3d3/full/max/0/default.jpg",
+      "sha256": "35d360a00e073a5260f68a06f6356e0c5707fbfecede981943fe9cb93011871a",
+      "bytes": 1445398,
+      "locus": "Vienna canvas 192, printed p. 173. Twelve Apostles, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ngFT6JDUm/full/max/0/default.jpg",
+      "sha256": "2a3ab7cbde58b8cbeb830d82f23477a94b613ab3ddc586f9238c5abb8f7f2344",
+      "bytes": 1267406,
+      "locus": "Vienna canvas 191, printed p. 174. Twelve Apostles, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfko1HPEh/full/max/0/default.jpg",
+      "sha256": "229ba4f3e19fdf5f384e66fed558889b2d239649ccb5a1f40b1508167afa2611",
+      "bytes": 1295953,
+      "locus": "Vienna canvas 183, printed p. 182. James, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfGN1LDHB/full/max/0/default.jpg",
+      "sha256": "c1ab5ceb1aed7ef5e1be372950092ef4a9a8ee9ec712136b8abb9f377b6419e3",
+      "bytes": 1522095,
+      "locus": "Vienna canvas 177, printed p. 188. James, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nfGFToP8u/full/max/0/default.jpg",
+      "sha256": "213cf25be528e55cd0046d95e980b4aeca054e34e7be0b074bfd6e6b11ff6db4",
+      "bytes": 1167124,
+      "locus": "Vienna canvas 176, printed p. 189. James, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neGV7eQ5f/full/max/0/default.jpg",
+      "sha256": "99b122951f638405ecc8ae7e736cf1844d4f26bc5c5bbed16c4236b4532bc3aa",
+      "bytes": 1262313,
+      "locus": "Vienna canvas 156, printed p. 209. John the Apostle, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neG2wX5WZ/full/max/0/default.jpg",
+      "sha256": "5c2607c94da416608d643bf009ec12c7bbf1b951b22805a00403f4ebb44cfc6c",
+      "bytes": 1438095,
+      "locus": "Vienna canvas 152, printed p. 213. John the Apostle, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neFvPzFNH/full/max/0/default.jpg",
+      "sha256": "096c667cbd11c47bf98dbf6e9a1ceedb5363921e0538e86cbac2c760b73feea4",
+      "bytes": 1344350,
+      "locus": "Vienna canvas 151, printed p. 214. John the Apostle, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGqK2FAh/full/max/0/default.jpg",
+      "sha256": "c753a9e468987a50d79c4a55a49c68a484b22ee58b4df1f4cbdfc28c983514e4",
+      "bytes": 1388508,
+      "locus": "Vienna canvas 137, printed p. 228. Mark, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGP8tvbb/full/max/0/default.jpg",
+      "sha256": "bc0510abd488c9e13c7250045083e9bec4e332ba17fedb3f5ac32109724e055e",
+      "bytes": 1547028,
+      "locus": "Vienna canvas 133, printed p. 232. Mark, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ndGGbN6TK/full/max/0/default.jpg",
+      "sha256": "8d044050e71d495df4c4b0d8c29fc4fd57536e6cc9090def2d26adfc3d4ed03a",
+      "bytes": 1220564,
+      "locus": "Vienna canvas 132, printed p. 233. Mark, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ncGxRLRyB/full/max/0/default.jpg",
+      "sha256": "5dd947141e76e5777d444beffe1b0764faf4a709b4c23c76242735bff8b06db4",
+      "bytes": 1200418,
+      "locus": "Vienna canvas 116, printed p. 249. Xystus, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ncGcnjwYM/full/max/0/default.jpg",
+      "sha256": "7c9587bd60a78adefed18c7960977485d34d6af68916cc83306f5f200ec3fce5",
+      "bytes": 1421892,
+      "locus": "Vienna canvas 113, printed p. 252. Xystus, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4ncGWFD7Q5/full/max/0/default.jpg",
+      "sha256": "4489d41a6d26c4dce01cbab3636d2599df395fd1d2f09ab316db3cf3c08bf511",
+      "bytes": 1115594,
+      "locus": "Vienna canvas 112, printed p. 253. Xystus, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nbmjcfT1j/full/max/0/default.jpg",
+      "sha256": "d31a88c86f97078b4db86d3813c00f1f907bf86fcdf49c8fa517846f2cb07028",
+      "bytes": 1338554,
+      "locus": "Vienna canvas 103, printed p. 262. Roman Church, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nbmWXbnjB/full/max/0/default.jpg",
+      "sha256": "ccdc311e5d983133f3a4eb17988cb98c65943b102463261e81addf2a240cb701",
+      "bytes": 1529034,
+      "locus": "Vienna canvas 101, printed p. 264. Roman Church, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4nbmPz4xau/full/max/0/default.jpg",
+      "sha256": "f19c40dcd917dca0378cbbac1a548576a220ac7e882f40e6e4e7e3fbd4975431",
+      "bytes": 1259187,
+      "locus": "Vienna canvas 100, printed p. 265. Roman Church, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kUmvF4nkh/full/max/0/default.jpg",
+      "sha256": "c28a8418ba463848f7f354fc52c8b94bfb472384f19cbfc7f7edda4f8ef0a2dc",
+      "bytes": 1150043,
+      "locus": "Vienna canvas 94, printed p. 271. John Maron, heading in red.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kUHbneSwT/full/max/0/default.jpg",
+      "sha256": "264a23c5bc3f7e741592c20b2cf42a315613bec1b30c7d371658f2bc9ed0ee76",
+      "bytes": 1413026,
+      "locus": "Vienna canvas 89, printed p. 276. John Maron, third black line under the engraving, blessing of bread and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4kUHVF7coB/full/max/0/default.jpg",
+      "sha256": "aceeb7fe0fad27932152e40a95c187e39768d6a2dc91473831c6888b116ae014",
+      "bytes": 1122010,
+      "locus": "Vienna canvas 88, printed p. 277. John Maron, second black line, blessing of the cup and response after the enlarged formula.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://opac.bibliotecabraidense.org/bid/MILE040858",
+      "sha256": "3faa41e25ee1694095aec781632c3744aa0ea58461bc2919497c6fa513a12f06",
+      "bytes": 34178,
+      "locus": "Record MILE040858, description, notes, signatures, GERLI. 0740 and inventory 7 070018302. Copy identification only.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://clio.columbia.edu/catalog/13580045",
+      "sha256": "d798ce5b6cf755a249d0c0c1c7293abc200d8459dc2167782947b4454dc75ef9",
+      "bytes": 27741,
+      "locus": "Title, edition, series, description, original, reproduction note and licensing of CLIO 13580045.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://openlibrary.org/works/OL32439264W/editions.json",
+      "sha256": "c1a9a8fed112d22cfedcf7e9480d37024de35fb9e1c7b216178f1739093053e6",
+      "bytes": 2098,
+      "locus": "Open Library editions list for OL32439264W. Single entry OL44216393M, notes, pagination, link and Columbia source record. No independent digitization.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://openlibrary.org/works/OL32439264W",
+      "sha256": "05cde6d7db595401831852cab64142ea07dc81e6c6b65320e102f480403a815a",
+      "bytes": 47518,
+      "locus": "Human verification page. No book content used.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://books.google.com/books?id=XqtPzQEACAAJ",
+      "sha256": "0f76a831820253e3a2f900122c003068a6e9dfe2c7a3c9f86bcd3b4e3fc7124a",
+      "bytes": 19791,
+      "locus": "Google Books XqtPzQEACAAJ, title and 1855 date. No ebook or text inspected.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147.jpg",
+      "sha256": "6ab588f7cc28ccb5e294f2f48bd41e7bf2febee38aa9aae2d90cf52c13600cee",
+      "bytes": 1912534,
+      "locus": "Photograph 1, right page, lines in red just beneath the enlarged bread and cup formulas and last line above the catchword. Also checked headings and third and second black lines of the respective blessing narratives.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://clio.columbia.edu/catalog/13580045/librarian_view",
+      "sha256": "7eb8f4382af5384a424e746166226de25bb02de27f31aa1da3bdf383a61f9610",
+      "bytes": 34291,
+      "locus": "MARC 001, 035, 300, 500, 533, 856 and 920. Item controls for the Gale reproduction.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://gale.com/product-catalog/primary-sources/early-arabic-printed-books-from-the-british-library/early-arabic-printed-books-religion-and-law",
+      "sha256": "abe43d3d4988bd00368028414cdfb84a6ba7381f5f5268ad4a14e374625a3bd7",
+      "bytes": 307521,
+      "locus": "Early Arabic Printed Books, Religion and Law. Product record only. No copy-specific images or data used.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://api.onb.ac.at/iiif/image/v3/1082C8FC/uk4nGb4neForTRE1/full/max/0/default.jpg",
+      "sha256": "f98ca1779c35f085a9d1ec9674d6b50892c025b7ea6f4ba38aea99bec48f92b8",
+      "bytes": 1238102,
+      "locus": "Vienna canvas 150, printed p. 215. Further text in two columns within John. Used to check the continuation.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147_2.jpg",
+      "sha256": "56ce920a6f8daee47df4ca1c7ee4cce1fd54f05bf6e32ceac392aee889aeb9ac",
+      "bytes": 2003318,
+      "locus": "Photograph 2, first two large printed lines. Title begins Book of the Oblation.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://pictures.abebooks.com/inventory/30253403147_3.jpg",
+      "sha256": "bc7489227e3fef1b77f5bc4d96eec820fc9e53a197b7da695a6340a70f80a891",
+      "bytes": 1937793,
+      "locus": "Photograph 3, Garshuni colophon lines 7 and 14 below the page numeral. Monastery and date.",
+      "retention": "Temporary research file. Retain URL, byte count and digest only."
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco000325/aub_aco000325_lo.pdf",
+      "bytes": 47738324,
+      "sha256": "eb0c09997c86ca18faf1fa8549a35afccbcc7055a33df0bfe0d695166e0149e1",
+      "locus": "PDF 5, title and imprint, and PDF 34, printed p. 30, biography of Bishop Yūsuf al-Dibs, final paragraph lines 2–5.",
+      "retention": "Research only. Retain the locator and digest."
+    }
+  ]
+}

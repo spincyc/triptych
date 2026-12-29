@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "glagolitic-1531-institution",
+  "title": "Words of institution in the 1531 Glagolitic Roman Missal",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The narrative introducing each speech, all rubrics including those interposed between the selected words, and all other parts of the Canon",
+    "The rest of the Order of Mass, the propers, calendar, supplementary rites and front matter"
+  ],
+  "scope": "Five discontinuous speeches of Christ in the institution narrative of the Roman Canon. All narrative, directions, other prayers, titles and paratext are excluded. The two selections over the bread occupy left lines 21–22 on fol. 101v. Five lines in red intervene before the narrative resumes. The invitation to drink opens the right column. Display lines 1–8 of the cup formula correspond to whole-column lines 2–9. The two smaller black lines after them contain the command. The red line before Otkudu is outside the selection.",
+  "transcribed_by": "AI transcriber of the Roman Glagolitic missals",
+  "stage_ids": [
+    "slavonic-roman:1531-rijeka-kozicic"
+  ],
+  "catalogue_witness_ids": [
+    "western:roman-adaptations-slavonic1531"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "cu"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Rijeka, house of Bishop Šimun Kožičić Benja, Dominik and Bartolomeo of Brescia, 28 April 1531",
+    "start_year": 1531,
+    "end_year": 1531,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.colophon-date",
+        "locus": "NSK RIIA-8°-8, canvas 515, RIIA-8-8_0259_1L"
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "glagolitic-1531-canon",
+      "edition_id": "edition.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.nsk-canon-86fd31c2",
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.institution-speech-extent",
+          "locus": "NSK 15235, canvas 221, RIIA-8-8_0112_1L"
+        }
+      ],
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1531-institution-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1531-institution-review.json",
+  "units": [
+    {
+      "unit_id": "unit.glagolitic-1531-institution.invitation-to-eat",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "invitation-to-eat"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "invitation",
+      "witness_id": "glagolitic-1531-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.invitation-to-eat",
+      "text_sha256": "a1a324d12f0b8080a3f810f0063903619ed42af0df36e5566c93b101c0bc7152"
+    },
+    {
+      "unit_id": "unit.glagolitic-1531-institution.consecration-of-the-bread",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-bread"
+      ],
+      "source_order": 2,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1531-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.consecration-of-the-bread",
+      "text_sha256": "f3e14ec5a7fb86aecc86237f9fe95f4c1d9cf8b755f5faaff87b19f4ef6caf3f"
+    },
+    {
+      "unit_id": "unit.glagolitic-1531-institution.invitation-to-drink",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "invitation-to-drink"
+      ],
+      "source_order": 3,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "invitation",
+      "witness_id": "glagolitic-1531-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.invitation-to-drink",
+      "text_sha256": "9dd03ea311ca45aec0b87e1fc748c3af088abc51a08609cda10b3c6d277fe4f4"
+    },
+    {
+      "unit_id": "unit.glagolitic-1531-institution.consecration-of-the-cup",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-cup"
+      ],
+      "source_order": 4,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1531-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.consecration-of-the-cup",
+      "text_sha256": "e0feccb66e9805f740ec6b50e7155dc620c01d0ea9b538e744145630b520cdaf"
+    },
+    {
+      "unit_id": "unit.glagolitic-1531-institution.command-of-remembrance",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "command-of-remembrance"
+      ],
+      "source_order": 5,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "command",
+      "witness_id": "glagolitic-1531-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.command-of-remembrance",
+      "text_sha256": "cbf14f0c209699f26db6e7db67da33c75303afbbb9d876fcd0b16a6e49b8656f"
+    }
+  ]
+}

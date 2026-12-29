@@ -7763,6 +7763,24 @@ text_set = "glagolitic-1483-host-formula"
 parents = []
 
 [[text_sets]]
+id = "glagolitic-1528-institution"
+adapter = "native-book:glagolitic-1528-institution"
+
+[[text_versions]]
+id = "glagolitic-1528-institution"
+text_set = "glagolitic-1528-institution"
+parents = []
+
+[[text_sets]]
+id = "glagolitic-1531-institution"
+adapter = "native-book:glagolitic-1531-institution"
+
+[[text_versions]]
+id = "glagolitic-1531-institution"
+text_set = "glagolitic-1531-institution"
+parents = []
+
+[[text_sets]]
 id = "glagolitic-1893-host-formula"
 adapter = "native-book:glagolitic-1893-host-formula"
 
@@ -7800,6 +7818,57 @@ source_refs = ["passage.catholic-church.missale-romanum.1483-glagolitic-nsk.inst
 text_set = "glagolitic-1483-host-formula"
 record_id = "western:slavonic-roman-1483"
 unit_ids = ["unit.glagolitic-1483-host-formula.invitation-to-eat", "unit.glagolitic-1483-host-formula.consecration-of-the-bread", "unit.glagolitic-1483-host-formula.invitation-to-drink", "unit.glagolitic-1483-host-formula.consecration-of-the-cup", "unit.glagolitic-1483-host-formula.command-of-remembrance"]
+[comparisons.right]
+text_set = "glagolitic-1893-host-formula"
+record_id = "western:slavonic-roman-1893"
+unit_ids = ["unit.glagolitic-1893-host-formula.invitation-to-eat", "unit.glagolitic-1893-host-formula.consecration-of-the-bread", "unit.glagolitic-1893-host-formula.invitation-to-drink", "unit.glagolitic-1893-host-formula.consecration-of-the-cup", "unit.glagolitic-1893-host-formula.command-of-remembrance"]
+
+[[comparisons]]
+id = "glagolitic-institution-1483-and-1528"
+label = "The words of institution in the Glagolitic Roman Missals of 1483 and 1528"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both invitations agree. The first printing gives estь over the bread and est over the cup. Venice uses an overlined e in both places. Before otpućenie the first printing has v and Venice has va. The command in Venice has a stroke after krat and a final point."
+apparatus_caveat = "The two bread passages of 1483 follow Zagreb and the last three units follow the same setting in Washington. The damaged Venetian lead-in on the preceding page falls outside the selection. The comparison covers the five speeches alone. It does not establish an exemplar."
+source_refs = ["passage.catholic-church.missale-romanum.1483-glagolitic-nsk.institution-speech-extent", "passage.catholic-church.missale-romanum.1483-glagolitic-nsk.cup-speech-extent", "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.institution-speech-extent"]
+[comparisons.left]
+text_set = "glagolitic-1483-host-formula"
+record_id = "western:slavonic-roman-1483"
+unit_ids = ["unit.glagolitic-1483-host-formula.invitation-to-eat", "unit.glagolitic-1483-host-formula.consecration-of-the-bread", "unit.glagolitic-1483-host-formula.invitation-to-drink", "unit.glagolitic-1483-host-formula.consecration-of-the-cup", "unit.glagolitic-1483-host-formula.command-of-remembrance"]
+[comparisons.right]
+text_set = "glagolitic-1528-institution"
+record_id = "western:roman-adaptations-slavonic1528"
+unit_ids = ["unit.glagolitic-1528-institution.invitation-to-eat", "unit.glagolitic-1528-institution.consecration-of-the-bread", "unit.glagolitic-1528-institution.invitation-to-drink", "unit.glagolitic-1528-institution.consecration-of-the-cup", "unit.glagolitic-1528-institution.command-of-remembrance"]
+
+[[comparisons]]
+id = "glagolitic-institution-1528-and-1531"
+label = "The words of institution in the Glagolitic Roman Missals of 1528 and 1531"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "The invitation to eat agrees. Rijeka has est telo over the bread where Venice has e tělo. The invitation to drink changes from iz nee to ž něe. Over the cup Rijeka gives starago in place of věčnago and vasь in place of vi. The command has stvorite twice in place of tvorite."
+apparatus_caveat = "Venice has a raised o in bo and an unexpanded e with an overline. Both readers identified otpušćenie gregov in Rijeka. A second copy is needed to test the spelling and the adjective starago. The comparison covers the five speeches alone. It does not establish an exemplar."
+source_refs = ["passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.institution-speech-extent", "passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.institution-speech-extent"]
+[comparisons.left]
+text_set = "glagolitic-1528-institution"
+record_id = "western:roman-adaptations-slavonic1528"
+unit_ids = ["unit.glagolitic-1528-institution.invitation-to-eat", "unit.glagolitic-1528-institution.consecration-of-the-bread", "unit.glagolitic-1528-institution.invitation-to-drink", "unit.glagolitic-1528-institution.consecration-of-the-cup", "unit.glagolitic-1528-institution.command-of-remembrance"]
+[comparisons.right]
+text_set = "glagolitic-1531-institution"
+record_id = "western:roman-adaptations-slavonic1531"
+unit_ids = ["unit.glagolitic-1531-institution.invitation-to-eat", "unit.glagolitic-1531-institution.consecration-of-the-bread", "unit.glagolitic-1531-institution.invitation-to-drink", "unit.glagolitic-1531-institution.consecration-of-the-cup", "unit.glagolitic-1531-institution.command-of-remembrance"]
+
+[[comparisons]]
+id = "glagolitic-institution-1531-and-1893"
+label = "The words of institution in the Glagolitic Roman Missals of 1531 and 1893"
+kind = "same-prayer-witness-comparison"
+membership_status = "established"
+basis = "Both invitations begin Primite at Rijeka and Priměte at Rome. Over the bread Rijeka gives est telo and Rome estь Tělo. Over the cup starago contrasts with věčьnago and vasь with vi. The two occurrences of stvorite in Rijeka correspond to tvoriti budete and sьtvorite at Rome."
+apparatus_caveat = "The Rijeka readings belong to the Zagreb copy. The invitation to drink ends on p. 242 of the Roman printing. Its formula over the cup and command follow separate directions on p. 243. The comparison covers the five speeches alone. It does not establish an exemplar."
+source_refs = ["passage.catholic-church.missale-romanum.1531-rijeka-glagolitic-nsk.institution-speech-extent", "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.institution-speech-extent", "passage.catholic-church.missale-romanum.1893-rome-slavonic-parcic.cup-speech-extent"]
+[comparisons.left]
+text_set = "glagolitic-1531-institution"
+record_id = "western:roman-adaptations-slavonic1531"
+unit_ids = ["unit.glagolitic-1531-institution.invitation-to-eat", "unit.glagolitic-1531-institution.consecration-of-the-bread", "unit.glagolitic-1531-institution.invitation-to-drink", "unit.glagolitic-1531-institution.consecration-of-the-cup", "unit.glagolitic-1531-institution.command-of-remembrance"]
 [comparisons.right]
 text_set = "glagolitic-1893-host-formula"
 record_id = "western:slavonic-roman-1893"

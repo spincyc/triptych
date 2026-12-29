@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "dominican-1562-2026-12-28",
+  "title": "Dominican Missal of Venice 1562 and the Advent readings in Venice and Rome, 1553–1603",
+  "lane": "dominican-1562",
+  "side": "western",
+  "checked_on": "2026-12-28",
+  "reviewed_on": "2026-12-28",
+  "target_inventory": "src/sources/inventories/western-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "dominican"
+  ],
+  "scope": "Selected passages in the Canon, Communion and Sundays after the octave of Trinity. Advent I in the Venetian editions and the four Advent Sundays in Venice 1596 and both Roman settings of 1603. The selection from Venice 1600 ends before the first Advent Gospel.",
+  "review_files": {
+    "research_packet_sha256": "b7e0c990f0eadb251cb0e3acc281842417c1d3e9dc1c7958d7aeffb44bc89068",
+    "independent_review_sha256": "1bb2952ac0ddf8eac24dd66273c47f9fad2c95c2b11f58e726cbfd000b910c2c",
+    "prior_receipt_sha256": {
+      "dominican-1600-2026-12-28": "6a0859fbdbff71a401a8f9247d0dd0ec4588042d1bff9989be0b5e91fb5ded8a",
+      "dominican-1603-2026-12-28": "0f8d9f60f99e33a64e212f96a22fa58aacf37e458f4a834e111c5265dc5b2be7"
+    },
+    "draft_sha256": {
+      "latin-uses.patch.json": "71c9934e9c157ba5c201230086440524ae56ef0964aebf98bd19ae5457152cb8",
+      "western-orders-2026-12.patch.json": "c9e791ce2b95bc9ed744a260a223b5afe02fb2013c6a8c0308206b2b0cfb66cc",
+      "timeline.json": "2c4e9a30fe0f23e6bba91f0f5c93356e9448e9ab1b06ea8453679bbaa18efa71"
+    },
+    "array_hash_method": "SHA-256 of the proposed arrays as UTF-8 JSON with keys sorted, array order preserved, Unicode unescaped and no added whitespace. These hashes identify the proposals reviewed before integration.",
+    "array_sha256": {
+      "latin-uses.patch.json": {
+        "sources": "dd8602d40943e744c8decfad99c5b2fae9853dcce41c6d4a607dbef918d85b66",
+        "stages": "6f36efd8b6e50a94826f59823bdf40c6d51450401b44966d691d96e63d12be1f",
+        "transitions": "d87e2ba8398c14598de894b9cef0eecc727c30af06d43270cd332e360fae2093",
+        "gaps": "b88b5af5670bcea84a6ffd23fea5b1d2463abd10f826510d0ef11a03ff9549ea"
+      },
+      "western-orders-2026-12.patch.json": {
+        "sources": "397a74fcebd48f4bdd359f1091b68cfc69024360a52e7058aba1c27ef43cb0fd",
+        "stages": "66728688b1d92d1b1e97da3a56978d25cffcec7f6358828bc7637310caabc632",
+        "transitions": "b8a73047231142727d742944a9af586a465328464a14b65fbfc920d760bd1429",
+        "gaps": "08a98c7d8f4c11fb3b29e3a823848f7789ab34097c1c87ff7a7988ab3af2005f"
+      },
+      "timeline.json": {
+        "sources": "19065307952c7707c2ba1e8917b46038615924c3bf246a960a1c10abb45f463f",
+        "candidates": "a72220202bba327f18759f6f9c1ad054fb1bb9b8bba88893bf5a6ba0e31c6d1d",
+        "coverage": "ef7a117a75bf60d6b39d744ec07510912d9599c966d868865bb49b5f967a48c8"
+      }
+    }
+  },
+  "uses": [
+    {
+      "id": "dominican",
+      "candidate_id": "dominican-1562-venice-giunta",
+      "stage_id": "latin-uses:dominican-1562",
+      "finding": "The 1562 Giunta printing separates the Communion variant from the later change in the chalice narrative. Its omission of Amen before Per quem recurs in 1603 with an intervening Amen in 1596. Both Roman settings redistribute the Advent readings.",
+      "disposition": "Document the selected passages of the Munich 1562 witness. Retain the direct comparisons between earlier and later book pages. Keep both 1603 settings at one publication date. The intermediate Florence opening establishes no reading for its missing verso.",
+      "next_source": "Read the first Advent verso, Sundays II–IV, the Canon, Communion and the Sundays beginning Suscepimus Deus and Ecce Deus at Genoa 1.C.VIII.5 or Naples SALA 12 171 7."
+    }
+  ],
+  "searches": [
+    {
+      "repertoire": "USUARIUM 3626 and the Bavarian State Library, Res/2 Liturg. 233",
+      "searched": "Checked the 1562 record and 544-image manifest of bsb10164236 against the printed title and colophon. Checked for another record of this copy in the scoped Western inventory.",
+      "unexamined": "Other copies of the 1562 impression, unidentified material following the colophon and pages outside the cited selection."
+    },
+    {
+      "repertoire": "Genoa and Naples university libraries",
+      "searched": "Genoa catalogues by shelfmark, imprint and Beccaria, plus the Teca digitale list. Naples SI 39526, SALA 12 171 7. The researcher found a notice for books printed at Naples through the web index but could not download it. The Venetian imprint lies outside that project.",
+      "unexamined": "The copies themselves, their gatherings and the interior leaves of the 1600 printing. The digital list and local consultation note do not establish a global absence of scans."
+    },
+    {
+      "repertoire": "SBN CFIE000180, EDIT16 CNCE 38926, BNCF0003289490, Internet Culturale, Colmar, Munich and Vienna",
+      "searched": "The search used title, shelfmark, Monteregali, Beccaria, Sessas and the year 1600. The national records identify Italian copies. The Florence selection contains four frames. No further interior pages of this printing were located.",
+      "unexamined": "The unshown pages of Florence, the incomplete Palermo copy and other holdings without accessible interior images."
+    },
+    {
+      "repertoire": "Munich bsb10869682 and bsb10164238, Vienna 10885EE6 and Regensburg bsb11057591",
+      "searched": "Checked the named comparative plates for Venice 1553 and 1596 and Advent pages in both settings of Rome 1603. The earlier Dominican reviews supply controls for the Roman Canon and Sundays after Trinity.",
+      "unexamined": "Unlisted leaves, other exemplars, possible printing variants, relative priority of the Roman settings and local performance."
+    }
+  ],
+  "unavailable_urls": [
+    {
+      "url": "https://bibliotecauniversitarianapoli.cultura.gov.it/it/608/cinquecentine-napoletane",
+      "reason": "The institutional notice was visible through the web index. Direct curl timed out. No downloaded copy claimed."
+    }
+  ],
+  "versions": [
+    {
+      "id": "latin-uses:dominican-1553",
+      "date_label": "1553",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1553-venice-giunta"
+      ],
+      "source_id": "latin-uses:dom1553",
+      "finding": "One place for a name in each Memento. Nobis quoque has Amen, the Communion prayer has Deo, Debitores sumus is headed Ad Romanos."
+    },
+    {
+      "id": "latin-uses:dominican-1562",
+      "date_label": "1562, Venice",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1562-venice-giunta"
+      ],
+      "source_id": "latin-uses:dom1562",
+      "finding": "The Giunta heirs again credit the reform of 1551. Each Memento prints one N. Nobis quoque ends without Amen. Domine Iesu Christe already has cum eodem Patre. Sunday VII keeps Matthew 7 with Suscepimus Deus. Its Epistle is Romans 8 despite the heading Ad Corinthios. Sunday VIII pairs Ecce Deus with Luke 16."
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1596-castrucci",
+      "date_label": "1595 colophon; 1596 title page (Venice: Sessa & Baretio)",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1596-venice-sessa"
+      ],
+      "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+      "finding": "Two printed places in the Memento of the living. One for the dead. Nobis quoque has Amen. Communion reads cum eodem Patre. Sunday VII identifies Debitores sumus as Romans. The chalice narrative has deditque."
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1600-sessa",
+      "date_label": "1600, Venice, Giovanni Bernardo Sessa",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1600-venice-sessa"
+      ],
+      "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+      "finding": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
+    },
+    {
+      "id": "latin-uses:dominican-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1603-rome-ciacconi"
+      ],
+      "source_id": "latin-uses:dom1603",
+      "finding": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita ends in print with Qui vivis. The third collect ends with Per. The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Ember Saturday refers ahead to Anno quintodecimo in the next Mass."
+    },
+    {
+      "id": "latin-uses:dominican-1603",
+      "date_label": "1603",
+      "date_kind": "publication",
+      "witness_ids": [
+        "western:dominican-1603-rome-ciacconi"
+      ],
+      "source_id": "latin-uses:dom1603-regensburg",
+      "finding": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita gives the conclusion through Per omnia saecula saeculorum and the response Amen. The third collect ends with Per. The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Sunday IV refers back to Anno quintodecimo in the preceding Mass of Ember Saturday."
+    }
+  ],
+  "unresolved_leads": [
+    {
+      "use": "dominican",
+      "dates": [
+        "1551, Grenoble",
+        "1562, Bloomington and Paris",
+        "1575, Paris",
+        "1579, Lisbon",
+        "1587, Lyon",
+        "1590, Chicago and Rome"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-amiet-missels"
+      ],
+      "finding": "Amiet p. 119, carried forward from the earlier review. The 1562 check covers the Munich copy alone. Compare headings, Mementos and conclusions before extending the findings."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1600, Genoa 1.C.VIII.5",
+        "1600, Naples SALA 12 171 7",
+        "1600, Colmar VIII/246",
+        "1600, Palermo IT-PA0064",
+        "1600, Florence BNCF0003289490"
+      ],
+      "finding": "Establish the preliminary count from the gatherings. Check the Advent I Gospel for Matthew 21 or Luke 21 and the Epistles on III and IV. The Canon, Communion prayers and Sundays after Trinity remain open in this printing."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1603, Munich bsb10164238 and Regensburg 999/2Liturg.22",
+        "1603, Florence 10.P.2.12",
+        "1603, Paris B 860",
+        "1603, Rome 8.38.N.15"
+      ],
+      "source_ids": [
+        "western-orders-2026-12:src-amiet-missels"
+      ],
+      "finding": "Munich bsb10164238 and Regensburg bsb11057591 agree on the assignments checked. Compare the remaining pages, seek dated evidence of priority and verify the three additional copies identified by Amiet in the earlier review."
+    },
+    {
+      "use": "dominican",
+      "dates": [
+        "1921 Ordinarium",
+        "1923 altar missal",
+        "1969 Analecta Sacri Ordinis Fratrum Praedicatorum 39, pp. 250–251"
+      ],
+      "finding": "The later leads carried in the same gap record remain outside this collation. Distinguish the 1921 historical source from the altar missal and examine the original chapter decision and Roman concession."
+    }
+  ],
+  "placements": [
+    {
+      "transition": "latin-uses:dominican-1553-to-1562-giunta",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "latin-uses:dominican-1562",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1553",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1562-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1562",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1600-sessa",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "western-orders-2026-12:dominican-1600-sessa",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1600-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1600-sessa",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "witness-succession",
+      "historical_parentage": "unestablished",
+      "comparison_ids": []
+    },
+    {
+      "transition": "western-orders-2026-12:dominican-1596-to-1603-xavierre",
+      "from_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "to_stage": "latin-uses:dominican-1603",
+      "kind": "witness-succession",
+      "historical_parentage": "attributed",
+      "comparison_ids": []
+    }
+  ],
+  "proposed_records": {
+    "latin-uses.patch.json": {
+      "sources": [
+        "latin-uses:dom1553",
+        "latin-uses:dom1562",
+        "latin-uses:dom1603",
+        "latin-uses:dom1603-regensburg"
+      ],
+      "stages": [
+        "latin-uses:dominican-1562"
+      ],
+      "transitions": [
+        "latin-uses:dominican-1553-to-1562-giunta"
+      ],
+      "gaps": [
+        "latin-uses:dominican-intermediates"
+      ]
+    },
+    "western-orders-2026-12.patch.json": {
+      "sources": [
+        "western-orders-2026-12:src-dominican-1596-onb",
+        "western-orders-2026-12:src-dominican-1600-bncf"
+      ],
+      "stages": [
+        "western-orders-2026-12:dominican-1600-sessa"
+      ],
+      "transitions": [
+        "western-orders-2026-12:dominican-1553-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1562-to-1596-castrucci",
+        "western-orders-2026-12:dominican-1596-to-1600-sessa",
+        "western-orders-2026-12:dominican-1600-to-1603-xavierre",
+        "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+      ],
+      "gaps": [
+        "western-orders-2026-12:gap-dominican-1596-primary"
+      ]
+    },
+    "timeline.json": {
+      "sources": [
+        "western-dominican1562-bsb",
+        "western-dominican1553-bsb",
+        "western-dominican1596-onb",
+        "western-dominican1600-bncf",
+        "western-dominican1603-bsb",
+        "western-dom1603-regensburg"
+      ],
+      "candidates": [
+        "dominican-1562-venice-giunta",
+        "dominican-1553-venice-giunta",
+        "dominican-1596-venice-sessa",
+        "dominican-1600-venice-sessa",
+        "dominican-1603-rome-ciacconi"
+      ],
+      "coverage": [
+        "dominican"
+      ]
+    }
+  },
+  "storage": "Bibliographic metadata and findings only. The 60 packet acquisitions are disposable research material. The Vienna manifest was checked against the earlier receipt. No page image, complete book or new transcription enters the source library in this lane.",
+  "acquisitions": [
+    {
+      "locus": "Genoa binding catalogue, PDF 30, 1.C.VIII.5",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/legature.pdf",
+      "sha256": "4bfc7cf6dfcd6510afb3b07025cc7040f49ed49c01415a2baa164a4d5f806c2a",
+      "byte_size": 4654683
+    },
+    {
+      "locus": "Genoa music catalogue, p. 112, no. 301",
+      "url": "https://www.bibliotecauniversitaria.ge.it/images/fondi/cataloghi_descrittivi/Manoscritti_musicali.pdf",
+      "sha256": "8472e19163e40277d69a6c7dea453008bc1a2d7af048e98d3ff456dd86c7a07d",
+      "byte_size": 782572
+    },
+    {
+      "locus": "Genoa, Teca digitale, listed collections",
+      "url": "https://www.bibliotecauniversitaria.ge.it/collezioni/raccolte/teca-digitale.html",
+      "sha256": "b1e9f3d8f63769414673551cf5e106f54c51155da755a35e00dba9f5bd780a40",
+      "byte_size": 64580
+    },
+    {
+      "locus": "Biblioteca universitaria di Napoli, SI 39526, SALA 12 171 7",
+      "url": "https://polosbn.bnnonline.it/SebinaOpac/Opac.do?q=BID:CFIE000180",
+      "sha256": "38818d5aaeff50ce1f270e7bbd92f3545291ba957e3fdeaac731a173384cbfcd",
+      "byte_size": 158683
+    },
+    {
+      "locus": "SBN CFIE000180, bibliographic and digital-resource fields",
+      "url": "https://opac.sbn.it/o/opac-api/title?id=CFIE000180&core=sbn",
+      "sha256": "b06dceaf07ad44e3c266da91940d75ba7d62430fbf93d167291a7c97389e4637",
+      "byte_size": 14128
+    },
+    {
+      "locus": "EDIT16 CNCE 38926, title and physical description",
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/title?id=CNCE038926",
+      "sha256": "7c63ede806b30718b3cfc25b2c07778fc621765b72360a1e949e65b2078d5310",
+      "byte_size": 8549
+    },
+    {
+      "locus": "EDIT16 CNCE 38926, Italian holdings",
+      "url": "https://edit16.iccu.sbn.it/o/edit16-api/detail-search-biblios?id=CNCE038926&bib_stato=ITALIANA&detail=full",
+      "sha256": "e15234a6b4573a2e2e9e846f33478fb02f35d3c261cd00a27d81e0518d49fd7f",
+      "byte_size": 1451
+    },
+    {
+      "locus": "Florence BNCF0003289490, four image entries",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490&azione=readBook",
+      "sha256": "cb07b18b6716a2ca022caaf2e2234189c36dec201b44a2a83b197665456cce88",
+      "byte_size": 1167
+    },
+    {
+      "locus": "USUARIUM 3626, shelfmark and contents",
+      "url": "https://usuarium.elte.hu/book/3626/view",
+      "sha256": "a8c984684a4b77e106d118bb0cb12b6c26f860a030dbd551c4bf96693224a4f4",
+      "byte_size": 56885
+    },
+    {
+      "locus": "BSB manifest bsb10164236, bibliographic identity and 544 canvases",
+      "url": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10164236/manifest",
+      "sha256": "042eac316f9b350d5b7e87f13f77e962e1a1957a522bc142ccf317f6af9fcff6",
+      "byte_size": 512831
+    },
+    {
+      "locus": "Florence, Venice 1600, image 1, title",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289491&azione=showImg&sequence=1",
+      "sha256": "86a8d0b1819e92b9004c6b52a0b87c0306430cde089647f4d03cc8a4155b29a7",
+      "byte_size": 410087
+    },
+    {
+      "locus": "Florence, Venice 1600, image 2, opening address",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289492&azione=showImg&sequence=2",
+      "sha256": "205534d77896264a371e10842aca75f9e4650e6807e476880d30c481d2eff8e9",
+      "byte_size": 313532
+    },
+    {
+      "locus": "Florence, Venice 1600, image 3, signature A, Advent I introit, collects and Epistle",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289493&azione=showImg&sequence=3",
+      "sha256": "3411bea7276c690b882298263c9df250a4564e503388b5ad8b7168ea79741913",
+      "byte_size": 258761
+    },
+    {
+      "locus": "Florence, Venice 1600, image 4, colophon",
+      "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289494&azione=showImg&sequence=4",
+      "sha256": "848c67e79289cc0911ee6067bba91b80d6ce81e93b150d6e836d05e757500c82",
+      "byte_size": 223220
+    },
+    {
+      "locus": "Munich, Venice 1553, image 41, f. 1r, introit rubric",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00041/full/1200,/0/default.jpg",
+      "sha256": "b3c9807e0fe0ba69d0ece8b90ea51ad424118f0f46009ad5c6cb672072828113",
+      "byte_size": 522828
+    },
+    {
+      "locus": "Munich, Venice 1553, image 42, f. 1v, collects, Epistle and Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00042/full/1200,/0/default.jpg",
+      "sha256": "25df9619fd79a2ffe35888393f46c5a28a4ca85ff1314039b4d4b0c47c089509",
+      "byte_size": 505368
+    },
+    {
+      "locus": "Munich, Venice 1553, image 219, f. 89r, Memento of the living",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00219/full/1500,/0/default.jpg",
+      "sha256": "578e57ce5148ef211c73848f456cb5128c2e927ca6e42a8a1b76ee00b946bd8c",
+      "byte_size": 832670
+    },
+    {
+      "locus": "Munich, Venice 1553, image 220, f. 89v, chalice narrative",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00220/full/1500,/0/default.jpg",
+      "sha256": "a86da917a1071d553645016e9ad1ed343db607e4cc3e52a7d39b9ac0eddcff58",
+      "byte_size": 699218
+    },
+    {
+      "locus": "Munich, Venice 1553, image 221, f. 90r, Memento of the dead and Nobis quoque",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00221/full/1500,/0/default.jpg",
+      "sha256": "d9aa9a6b014f44400822919282d76661b895b6e2fd30689ca4c205b35e02785e",
+      "byte_size": 672258
+    },
+    {
+      "locus": "Munich, Venice 1553, image 223, f. numbered 92r, Domine Iesu Christe",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00223/full/1500,/0/default.jpg",
+      "sha256": "73208e499a1bedf4204aef22f153fcbea80f4c6b8ef429fafb5d0d924bb63db0",
+      "byte_size": 692911
+    },
+    {
+      "locus": "Munich, Venice 1553, image 276, f. 117v, Sunday VII, Ad Romanos",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10869682_00276/full/1500,/0/default.jpg",
+      "sha256": "4b8952ea66c44e3302e7776b39d9550c1ac3bf0b9da1c76eaec3dfcc6bac81cc",
+      "byte_size": 734083
+    },
+    {
+      "locus": "Munich, Venice 1562, image 5, title",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00005/full/1550,/0/default.jpg",
+      "sha256": "39ebd6d798231900d3c7b75bc895f080e70f8e1d159af62f1e09323ef59cf775",
+      "byte_size": 626423
+    },
+    {
+      "locus": "Munich, Venice 1562, image 6, address and brief",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00006/full/1550,/0/default.jpg",
+      "sha256": "eca337c0a76c5a1f7d73f1b402bb7b586bf2f908afd3614e260a09d10cad4c0b",
+      "byte_size": 778281
+    },
+    {
+      "locus": "Munich, Venice 1562, image 37, f. 1r, Advent I introit, collects, Epistle",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00037/full/1550,/0/default.jpg",
+      "sha256": "8854cbf0f454656429415aef36f2c63de4b47ec1da914ee9d186edf514f43d9a",
+      "byte_size": 744611
+    },
+    {
+      "locus": "Munich, Venice 1562, image 38, f. 1v, Advent I Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00038/full/1550,/0/default.jpg",
+      "sha256": "c8d6e33ad6740064b9092284c4555e36fbe4cc2092c1bd7cf0da5d6c82e7c420",
+      "byte_size": 762443
+    },
+    {
+      "locus": "Munich, Venice 1562, image 203, f. 83r, Memento of the living, chalice narrative",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00203/full/1550,/0/default.jpg",
+      "sha256": "54082c0bc7612d0ed22b11f6a3e176ea3ee8a14fccda62efe49932e7d229bfc9",
+      "byte_size": 781089
+    },
+    {
+      "locus": "Munich, Venice 1562, image 204, f. 83v, Unde et memores, Memento of the dead, Nobis quoque",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00204/full/1550,/0/default.jpg",
+      "sha256": "4ac3d10099c27f8353ffab7f93e1d921c137b11d70be13765d85b2c10de3dfa9",
+      "byte_size": 742210
+    },
+    {
+      "locus": "Munich, Venice 1562, image 207, f. 85r, Domine Iesu Christe and Placeat",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00207/full/1550,/0/default.jpg",
+      "sha256": "6190cdf70a8827936c994a1e9acddabf8571c9ba782df50c16c1c9b302d8769b",
+      "byte_size": 755850
+    },
+    {
+      "locus": "Munich, Venice 1562, image 264, f. 110v, Sunday VII, heading Ad Corinthios and text of Romans 8",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00264/full/1550,/0/default.jpg",
+      "sha256": "a6ef11cf6525a8369153f20864c5257c3e72676fc6ebd8e80cea11eca8b276bb",
+      "byte_size": 777823
+    },
+    {
+      "locus": "Munich, Venice 1562, image 265, f. 111r, end of VII and start of VIII",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00265/full/1550,/0/default.jpg",
+      "sha256": "cd4765ac2366dc92753fde4294daff11d0bf43da75d4a5e779d83f9e3be5ba46",
+      "byte_size": 796875
+    },
+    {
+      "locus": "Munich, Venice 1562, image 266, f. 111v, end of VIII",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00266/full/1550,/0/default.jpg",
+      "sha256": "87281b57bff259890d55705a822c2c877698603c3b7cff41313f91cdc125c54f",
+      "byte_size": 787380
+    },
+    {
+      "locus": "Munich, Venice 1562, image 534, f. 229v, colophon",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164236_00534/full/1550,/0/default.jpg",
+      "sha256": "965bc138a2efcfdcc048bef577537797de235a58db3b9f42aeca4bd047a50c01",
+      "byte_size": 652947
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 77, f. 1r, Advent I introit through Epistle",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnVXWJ8H/full/1250,/0/default.jpg",
+      "sha256": "428bd829b71628f0a211c928d86dceb8fef8d7bf4c9616e0ef78c321e467a13d",
+      "byte_size": 613371
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 78, f. 1v, Advent I Gospel",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnc538GZ/full/1250,/0/default.jpg",
+      "sha256": "ece9b3b24009e05b8324220b41a96b80ddcd641bbdce945afffd7f7bca91074e",
+      "byte_size": 610137
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 79, f. 2r, Advent II",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kTnicZxQq/full/1250,/0/default.jpg",
+      "sha256": "92dc94f5c27f1eb1c298bf865a723012e0a7f94e56c6ea781139c1e20779f42d",
+      "byte_size": 650864
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 80, f. 2v, Advent III",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kUGatryey/full/1250,/0/default.jpg",
+      "sha256": "0c1d01a84543294ac16702c5fb0948c1839eb86663570c40101dddff0bdc578e",
+      "byte_size": 625868
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 86, f. 5v, Ember Saturday, Luke 3",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kUHGA3xWd/full/1250,/0/default.jpg",
+      "sha256": "9d3c32b36841782cb128e1158ab970a17e42025528b77bdd85ce19f2a472fc88",
+      "byte_size": 588313
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 87, f. 6r, Advent IV",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4kUHNhaneu/full/1250,/0/default.jpg",
+      "sha256": "9e6fa25554b7316f68bd3df9265aa1c2281e2c073c95d1d3405d08e7796c152e",
+      "byte_size": 624615
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 238, f. 79v, Memento of the living",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4ppkpLNzTs/full/1250,/0/default.jpg",
+      "sha256": "711cd72ab8b2eeb49ceedf1540ea508df687e49db4c08738c0357f0d359f1ec8",
+      "byte_size": 529264
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 241, f. 81r, chalice narrative",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqEuhjfzZ/full/1250,/0/default.jpg",
+      "sha256": "b4d44b5e256634dc022721e2d545bc854b8b3f4f6487fd8bc931810d38756bb1",
+      "byte_size": 535801
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 243, f. 82r, Memento of the dead",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqF8noLH7/full/1250,/0/default.jpg",
+      "sha256": "de45c6b991f3807b85a9e0ed2ed692b1a7d7dcbb4fcdb8879c6b4c2a65c1a3b1",
+      "byte_size": 529865
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 244, f. 82v, Nobis quoque",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqFFLLARP/full/1250,/0/default.jpg",
+      "sha256": "825c25d64db07c95a29ffcdb8d9b3fd3df24ca0bf98ce0bfffc8e1c914bc9112",
+      "byte_size": 529797
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 249, f. 85r, Domine Iesu Christe",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pqFp3zK8m/full/1250,/0/default.jpg",
+      "sha256": "3af4f4e674c901b68d938933512ca82fd998ec3402d5905f9d64123c11095e31",
+      "byte_size": 505349
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 299, f. 110r, Sunday VII",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4pskDvNmms/full/1250,/0/default.jpg",
+      "sha256": "77f257a0caf1cb9e95a6139524099b1b052d76a0dc5b5605a0d07a159a9e4358",
+      "byte_size": 660309
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 300, f. 110v, end of VII and start of VIII",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzj8winth/full/1250,/0/default.jpg",
+      "sha256": "3ec7df3657e0ee6aa1095c8968e922040e505bc350a8a26f2a96a43a0ae384db",
+      "byte_size": 655822
+    },
+    {
+      "locus": "Vienna, Venice 1596, image 301, f. 111r, end of VIII",
+      "url": "https://api.onb.ac.at/iiif/image/v3/10885EE6/uk4nGb4rzjFVFd2y/full/1250,/0/default.jpg",
+      "sha256": "0b0af780ea2441ad6912d0ceb415b7f99ca5a712b3c53bdfbe43cfb7192987b1",
+      "byte_size": 666847
+    },
+    {
+      "locus": "Munich, Rome 1603, image 61, p. 1, Advent I introit and collect",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00061/full/1550,/0/default.jpg",
+      "sha256": "73fadb386ce4490b1f7255c471a98d168de512d056073582e524407e09560717",
+      "byte_size": 766289
+    },
+    {
+      "locus": "Munich, Rome 1603, image 62, p. 2, Advent I Epistle and Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00062/full/1550,/0/default.jpg",
+      "sha256": "c7a7304de82292da03c4baa28de2e954c8993a33b4738a6e877950037d491141",
+      "byte_size": 684292
+    },
+    {
+      "locus": "Munich, Rome 1603, image 63, p. 3, Advent II",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00063/full/1550,/0/default.jpg",
+      "sha256": "c3e6c48f468b19009761749c5eedafc0086b288e4f3ab6674f5b44e36a4272c1",
+      "byte_size": 689254
+    },
+    {
+      "locus": "Munich, Rome 1603, image 64, p. 4, Advent II Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00064/full/1550,/0/default.jpg",
+      "sha256": "fe075affc55dfe1b499f33b092bf26afb967a567b3ff026d13a7f8a64ed41ee7",
+      "byte_size": 692900
+    },
+    {
+      "locus": "Munich, Rome 1603, image 65, p. 5, Advent III",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00065/full/1550,/0/default.jpg",
+      "sha256": "f47bc600c481342019bac2709ebc51bd2ca2a2dd9052953bebe7324659bfd51a",
+      "byte_size": 731956
+    },
+    {
+      "locus": "Munich, Rome 1603, image 74, p. 12, Ember Saturday cross-reference and Advent IV opening",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00074/full/1550,/0/default.jpg",
+      "sha256": "25c0d24f1f9d2e937fd0b41feb27aa42132cfdf526457e92e426ff6e688e8d82",
+      "byte_size": 682386
+    },
+    {
+      "locus": "Munich, Rome 1603, image 75, p. 13, Advent IV readings",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10164238_00075/full/1550,/0/default.jpg",
+      "sha256": "842bd5306bb3108aed3c7d707a5636266bdcb00f4d8fcec9bcb7ae3ee6c5ebeb",
+      "byte_size": 681056
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 55, p. 1, Advent I introit and collect",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00055/full/1550,/0/default.jpg",
+      "sha256": "09b6eef5137b063f85d0327bfd875791d83de0692700172663fba527f7b940cb",
+      "byte_size": 765822
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 56, p. 2, Advent I Epistle and Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00056/full/1550,/0/default.jpg",
+      "sha256": "cbe0c0e329880cb517eb9b9b7606fcc9392195358575e4a2819dd98ce2768a1a",
+      "byte_size": 714433
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 57, p. 3, Advent II",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00057/full/1550,/0/default.jpg",
+      "sha256": "bad7b4a73e61b83ad2857150be03e2d563f3beefc873f673f2b8db08518bbcb1",
+      "byte_size": 709078
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 58, p. 4, Advent II Gospel and Advent III Epistle",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00058/full/1550,/0/default.jpg",
+      "sha256": "fe27beff81c6fa8076ef1417efed9f2a38780825f9414513d1b07a189a748a3d",
+      "byte_size": 726911
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 59, p. 5, Advent III Gospel",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00059/full/1550,/0/default.jpg",
+      "sha256": "b45b064200245de16db77973be7c42a8391d267bf6cdf9338b1358c1cad3849d",
+      "byte_size": 705461
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 65, p. 11, Ember Saturday Gospel and Advent IV opening",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00065/full/1550,/0/default.jpg",
+      "sha256": "3fdd38329eb337e2595e72d8c908611f1f1fc907363df5467a6ef31624138981",
+      "byte_size": 706752
+    },
+    {
+      "locus": "Regensburg, Rome 1603, image 66, p. 12, Advent IV readings, cross-reference",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11057591_00066/full/1550,/0/default.jpg",
+      "sha256": "522159609a33267bdcc3bcd6103d9e24adec8b0a9a1c94f6197102d3757014d7",
+      "byte_size": 723402
+    }
+  ],
+  "reused_manifest": {
+    "url": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10885EE6",
+    "locus": "ÖNB manifest 10885EE6",
+    "sha256": "fbf244a979590a705796278f41be6f4fa39e9a15118d1302ef5471b8d5896be6",
+    "byte_size": 1109412
+  },
+  "independent_review": {
+    "reviewer": "Independent AI reader of the Dominican missal pages and copy descriptions",
+    "checked_on": "2026-12-28",
+    "verdict_sha256": "1bb2952ac0ddf8eac24dd66273c47f9fad2c95c2b11f58e726cbfd000b910c2c",
+    "scope": "Independent reading of all 50 page images named in the packet. Checked the two Genoa catalogue entries, digital collections list, Naples, SBN, EDIT16, Florence image list, USUARIUM and the Munich manifest. Verified all 60 acquisition sizes and hashes, plate identifiers, the three frozen drafts and their eleven arrays. Checked witness and coverage references, cited sources, both loci for all 25 proposed change pairs and progression across the six comparisons. Earlier evidence outside these pages remains with the prior Dominican reviews.",
+    "reconciliation": "I expected an intermediate Giunta witness after the Salamanca reform, the existing Venetian witnesses of 1553, 1596 and 1600 and the two settings of Rome 1603. The drafts identify five publication dates and six readings by copy in the same Dominican coverage row. They add a Munich source, one 1562 candidate and stage, and two succession comparisons with parentage unestablished. Four existing comparisons retain their own endpoints. The dossier arrays contain six source records, two stages, six transitions and two gaps. The catalogue arrays address six sources, five candidates and one coverage row. The pages support these placements with the introit qualification recorded here. There is no new text binding, demonstrated line of descent or evidence to rank the two Roman settings by date.",
+    "findings": [
+      {
+        "locus": "Munich bsb10164236, images 5–6 and 534, and USUARIUM 3626.",
+        "finding": "The title and colophon agree on MDLXII. The first mentions Salamanca 1551 and the second identifies the Giunta heirs. Romeo’s address and the brief of Julius III dated 3 May 1552 follow the title. These dates distinguish the commission and approval from the printing. The date of the material bound after f. 229 remains open."
+      },
+      {
+        "locus": "Venice 1553, Munich images 219–221 and 223. Venice 1562, Munich images 203–204 and 207. Venice 1596, Vienna images 238, 241, 243–244 and 249.",
+        "finding": "Each 1553 and 1562 Memento has one printed N. In 1596 the living have two after tuarum and the dead retain one after in somno pacis. Both earlier chalice narratives read et dedit, while 1596 gives deditque. The three have nos tui servi. After Nobis quoque, Amen precedes Per quem in 1553 and 1596 but is absent in 1562. At Communion, cum eodem Deo Patre in 1553 becomes cum eodem Patre by 1562 and remains so in 1596. The omissions have different histories. No conclusion follows about how many people a celebrant named."
+      },
+      {
+        "locus": "Venice 1553, Munich image 276. Venice 1562, Munich images 264–266. Venice 1596, Vienna images 299–301.",
+        "finding": "On Sunday VII, Debitores sumus has the heading Ad Romanos in 1553 and 1596. In 1562 the heading Ad Corinthios conflicts with the text of Romans 8. The Mass retains Deus cuius providentia. In 1562 and 1596 Matthew 7 follows, with Deus qui legalium, Gustate et videte and Tua nos Domine medicinalis. On VIII Ecce Deus has Largire nobis, 1 Corinthians 10, Luke 16, Suscipe munera, Primum quaerite and Sit nobis Domine reparatio. The heading on VII is insufficient evidence for a new reading."
+      },
+      {
+        "locus": "Venice 1553, Munich images 41–42. Venice 1562, Munich images 37–38. Venice 1596, Vienna images 77–78. Venice 1600, Florence BNCF0003289490, images 1–4.",
+        "finding": "All four Venetian Advent openings give tota and direct the return to Ad te levavi. After the third collect 1553 refers to the ordinary of prayers. By 1562 there is an explicit exception for another commemoration. The opening in Florence reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. Its first collect ends in print with Qui vivis et regnas cum. The third adds in vnitate eiusdem Spiritus after Per dominum. The frame breaks in the responsory after Romans 13. Only the three earlier books show Matthew 21 on the pages checked."
+      },
+      {
+        "locus": "Rome 1603, Munich bsb10164238, images 61–62 and Regensburg bsb11057591, images 55–56.",
+        "finding": "Both introit rubrics omit the Venetian tota and specify the stopping point before the verse. Munich gives Gloria Patri and Regensburg continues with the Son and an abbreviation. The printed Excita ends at Qui vivis in Munich. Regensburg continues through the response Amen. The third collect ends with Per in each. These differences can concern the space given to familiar conclusions."
+      },
+      {
+        "locus": "Venice 1596, Vienna images 77–80 and 86–87. Rome 1603, Munich images 61–65 and 74–75, Regensburg images 55–59 and 65–66.",
+        "finding": "Advent I and II retain Romans 13 and 15. In 1596 III has 1 Corinthians 4 and IV Philippians 4. In both Roman settings III has Philippians 4 and IV 1 Corinthians 4. The Gospels move from Matthew 21, Luke 21, Matthew 11 and John 1 to Luke 21, Matthew 11, John 1 and Luke 3. In 1596 Luke 3 occurs on Ember Saturday. Munich refers from the Saturday to the next Mass. Regensburg prints Luke 3 on the Saturday and refers back on Sunday IV. This difference of placement leaves the assignment in both settings the same."
+      },
+      {
+        "locus": "Genoa, binding catalogue PDF 30 and music catalogue p. 112. Naples SI 39526. SBN CFIE000180, EDIT16 CNCE 38926 and the Florence image list.",
+        "finding": "Genoa 1.C.VIII.5 is no. 301 in the music catalogue despite the reference to 302 in the binding catalogue. Both give 40 preliminary leaves. The Naples record gives 18 and local consultation, EDIT16 gives 38. The Palermo copy lacks the title, c8 and Ll7. The four Florence images identify the 1600 imprint and limits of the available text. These descriptions leave the question of distinct issues unresolved."
+      }
+    ]
+  }
+}

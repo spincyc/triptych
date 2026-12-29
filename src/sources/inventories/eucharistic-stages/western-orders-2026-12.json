@@ -280,7 +280,7 @@
       "title": "Missale iuxta ritum fratrum ordinis Praedicatorum, Venice, Sessa and Baretio, 1596. Vienna, Österreichische Nationalbibliothek, 22.B.8 ALT PRUNK",
       "url": "https://data.onb.ac.at/rep/10885EE6",
       "kind": "primary-book",
-      "inspection": "ÖNB IIIF manifest 10885EE6, 604 images. Two readers checked the title (5), Beccaria’s letter and the booksellers’ address (10–12), colophon (598), ff. 84r–85v (247–250) and ff. 110r–v (299–300). Also inspected the preliminary rubrics (33, 38, 48) and the end of Sunday VIII on f. 111r (301). On 28 December 2026 checked also the ablutions on image 55, Advent I on image 77 and the Canon at Simili modo and Unde et memores on image 241. Compared the adjacent Sundays on ff. 109v–111v, images 298–302. Checked the two Mementos and the close of Nobis quoque on ff. 79v and 82r–v, images 238 and 243–244.",
+      "inspection": "ÖNB IIIF manifest 10885EE6, 604 images. Two readers checked the title (5), Beccaria’s letter and the booksellers’ address (10–12), colophon (598), ff. 84r–85v (247–250) and ff. 110r–v (299–300). Also inspected the preliminary rubrics (33, 38, 48) and the end of Sunday VIII on f. 111r (301). On 28 December 2026 checked also the ablutions on image 55, Advent I on image 77 and the Canon at Simili modo and Unde et memores on image 241. Compared the adjacent Sundays on ff. 109v–111v, images 298–302. Checked the two Mementos and the close of Nobis quoque on ff. 79v and 82r–v, images 238 and 243–244. Checked Advent Sundays I–IV and the preceding Ember Saturday Gospel on ÖNB images 77–80 and 86–87.",
       "checked_on": "2026-12-28",
       "status": "inspected",
       "limitations": "The title and colophon give different dates. The selected passages leave the full relationship of the 1596 and 1600 settings open."
@@ -290,7 +290,7 @@
       "title": "Missale iuxta ritum fratrum Ordinis predicatorum under Ippolito Maria Beccaria (Venice, Giovanni Bernardo Sessa, 1600). Biblioteca nazionale centrale di Firenze, BNCF0003289490",
       "url": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003289490",
       "kind": "primary-book",
-      "inspection": "Checked all four images in the Florence digital selection BNCF0003289490 on 28 December 2026. The title and colophon date this printing to 1600. The other images give the opening of Beccaria’s letter and the first page of Advent I.",
+      "inspection": "Checked all four images in the Florence digital selection BNCF0003289490 on 28 December 2026. The title and colophon date this printing to 1600. The other images give the opening of Beccaria’s letter and the first page of Advent I. Compared the direction to repeat Ad te levavi on image 3 with the Advent openings in Venice 1596 and both settings of Rome 1603.",
       "checked_on": "2026-12-28",
       "status": "inspected",
       "limitations": "The Florence selection ends the letter at the catchword Castrucij and the Advent page during the responsory. It supplies neither the Canon nor the Sundays after Trinity."
@@ -542,7 +542,7 @@
         "western:dominican-1600-venice-sessa"
       ],
       "witness_label": "Biblioteca nazionale centrale di Firenze, BNCF0003289490, images 1–4.",
-      "summary": "The title repeats the claim of reform under Beccaria in 1595. Both imprint and colophon date this printing to 1600. The first page of Advent I gives three collects followed by Romans 13. It prints a fuller conclusion to the third collect than Venice 1596 or Rome 1603.",
+      "summary": "The title repeats the claim of reform under Beccaria in 1595. Both imprint and colophon date this printing to 1600. The first page of Advent I gives three collects followed by Romans 13. It prints a fuller conclusion to the third collect than Venice 1596 or Rome 1603. As in 1596, the introit rubric directs a return to Ad te levavi. Both Roman settings of 1603 specify where to stop.",
       "text_coverage": "not-transcribed",
       "evidence": [
         {
@@ -604,6 +604,26 @@
           "source_id": "western-orders-2026-12:src-dominican-1600-genoa",
           "locus": "PDF p. 30, 1.C.VIII.5.",
           "claim": "The Genoa binding catalogue describes the restored copy in dark morocco with a Crucifixion on the front cover. It also gives 40 preliminary and 300 numbered leaves."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, Advent I, f. 1r, ÖNB image 77.",
+          "claim": "After Gloria Patri the rubric gives tota and directs a return to Ad te levavi. The Mass heading reads Missale secundum ordinem Fratrum Praedicatorum S. Dominici."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+          "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
+          "claim": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, Munich setting, Advent I, pp. 1–2, BSB images 61–62.",
+          "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita ends in print with Qui vivis. The third collect ends with Per."
+        },
+        {
+          "source_id": "latin-uses:dom1603-regensburg",
+          "locus": "Rome 1603, Regensburg setting, Advent I, pp. 1–2, images 55–56.",
+          "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita gives the conclusion through Per omnia saecula saeculorum and the response Amen. The third collect ends with Per."
         }
       ],
       "limitations": "The selection omits the rest of Beccaria’s letter, the Canon and the Sundays after Trinity. The preliminary leaf counts of 18 in the Naples record, 36 for Colmar, 38 in EDIT16 and 40 for Genoa require physical verification before distinguishing issues.",
@@ -1462,7 +1482,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "Both Venice printings put Suscepimus Deus on Sunday VII with the same collect and Gospel. The conclusion of Domine Iesu Christe differs by one word. In the Canon, et dedit gives way to deditque in the chalice narrative.",
+      "summary": "Both Venice printings put Suscepimus Deus on Sunday VII with the same collect and Gospel. The conclusion of Domine Iesu Christe differs by one word. In the Canon, et dedit gives way to deditque in the chalice narrative. Venice 1562 already omits Deo in the prayer but still prints et dedit in the Canon.",
       "components": [
         "propers",
         "calendar",
@@ -1550,6 +1570,16 @@
           "source_id": "western-orders-2026-12:src-dominican-acts-v",
           "locus": "Rome 1589, p. 293, Commissiones, and Venice 1592, p. 335, lines 21–27.",
           "claim": "Rome asks for corrected liturgical books to be printed and for review of offices including the Rosary. Venice directs completion of the correction and use of the revised books by friars and nuns."
+        },
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, ff. 83r–v, BSB images 203–204.",
+          "claim": "Each Memento has one N. The living have it after tuarum, the dead after in somno pacis. The chalice narrative reads postea quam and et dedit. Unde et memores has nos tui servi."
+        },
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, f. 85r, BSB image 207.",
+          "claim": "Domine Iesu Christe has obedire mandatis and in perpetuum separari. The conclusion reads cum eodem Patre. Placeat retains hoc sacrificium and Qui vivis."
         }
       ],
       "limitations": "Beccaria names Romeo’s work. The earlier printing used for any particular prayer remains unidentified. The missing word could be a printing variant.",
@@ -1563,7 +1593,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "Both Venetian titles credit Beccaria’s reform of 1595. Both Advent I pages place Deus qui charitatis dona third before the commemoration rubric and Romans 13. The second book prints more of its conclusion.",
+      "summary": "Both Venetian titles credit Beccaria’s reform of 1595. Both Advent I pages place Deus qui charitatis dona third before the commemoration rubric and Romans 13. The second book prints more of its conclusion. Both direct the reader to repeat Ad te levavi after Gloria Patri.",
       "components": [
         "propers",
         "rubrics",
@@ -1615,6 +1645,16 @@
           "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
           "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
           "claim": "Ad te levavi introduces the Mass. The Gloria is omitted except on feasts of saints. The third collect, Deus qui charitatis dona, prints Per dominum. in vnitate eiusdem Spiritus. The Advent commemoration rubric and Romans 13 follow."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, Advent I, f. 1r, ÖNB image 77.",
+          "claim": "After Gloria Patri the rubric gives tota and directs a return to Ad te levavi. The Mass heading reads Missale secundum ordinem Fratrum Praedicatorum S. Dominici."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+          "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
+          "claim": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
         }
       ],
       "limitations": "A fuller printed conclusion can reflect an abbreviation practice. The shared title wording and address do not establish which copy the printer used or what the priest said.",
@@ -1628,7 +1668,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "The Roman title credits Xavierre. Advent I still has three collects, the commemoration rubric and Romans 13. The third collect now gives only the first word of its conclusion.",
+      "summary": "The Roman title credits Xavierre. Advent I still has three collects, the commemoration rubric and Romans 13. The third collect now gives only the first word of its conclusion. Both Roman settings specify how far to repeat the introit. The printed ending of the first collect differs between them.",
       "components": [
         "propers",
         "rubrics",
@@ -1651,6 +1691,54 @@
               "source_id": "latin-uses:dom1603",
               "locus": "Rome 1603, Advent I, pp. 1–2, BSB images 61–62.",
               "claim": "Ad te levavi opens the Mass. The third collect, Deus qui charitatis dona, ends in print with Per. The Advent commemoration rubric and Romans 13 follow."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "After Gloria Patri the rubric gives tota and directs a return to Ad te levavi.",
+          "after": "Both settings omit tota and add usque ad vers. exclusive, stopping before the verse.",
+          "locus_before": "Venice 1600, Advent I, signature A, BNCF image 3.",
+          "locus_after": "Rome 1603, Munich setting, Advent I, pp. 1–2, BSB images 61–62.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+              "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
+              "claim": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich setting, Advent I, pp. 1–2, BSB images 61–62.",
+              "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita ends in print with Qui vivis. The third collect ends with Per."
+            },
+            {
+              "source_id": "latin-uses:dom1603-regensburg",
+              "locus": "Rome 1603, Regensburg setting, Advent I, pp. 1–2, images 55–56.",
+              "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita gives the conclusion through Per omnia saecula saeculorum and the response Amen. The third collect ends with Per."
+            }
+          ]
+        },
+        {
+          "component": "propers",
+          "before": "The first collect, Excita, ends in print with Qui vivis et regnas cum.",
+          "after": "The Munich setting stops at Qui vivis. The Regensburg setting prints the full conclusion with the response Amen.",
+          "locus_before": "Venice 1600, Advent I, signature A, BNCF image 3.",
+          "locus_after": "Rome 1603, Munich setting, Advent I, pp. 1–2, BSB images 61–62.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+              "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
+              "claim": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich setting, Advent I, pp. 1–2, BSB images 61–62.",
+              "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita ends in print with Qui vivis. The third collect ends with Per."
+            },
+            {
+              "source_id": "latin-uses:dom1603-regensburg",
+              "locus": "Rome 1603, Regensburg setting, Advent I, pp. 1–2, images 55–56.",
+              "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita gives the conclusion through Per omnia saecula saeculorum and the response Amen. The third collect ends with Per."
             }
           ]
         }
@@ -1680,9 +1768,24 @@
           "source_id": "latin-uses:dom1603",
           "locus": "Rome 1603, Advent I, pp. 1–2, BSB images 61–62.",
           "claim": "Ad te levavi opens the Mass. The third collect, Deus qui charitatis dona, ends in print with Per. The Advent commemoration rubric and Romans 13 follow."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+          "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
+          "claim": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, Munich setting, Advent I, pp. 1–2, BSB images 61–62.",
+          "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita ends in print with Qui vivis. The third collect ends with Per."
+        },
+        {
+          "source_id": "latin-uses:dom1603-regensburg",
+          "locus": "Rome 1603, Regensburg setting, Advent I, pp. 1–2, images 55–56.",
+          "claim": "The direction to repeat Ad te levavi adds usque ad vers. exclusive. Excita gives the conclusion through Per omnia saecula saeculorum and the response Amen. The third collect ends with Per."
         }
       ],
-      "limitations": "The difference concerns how much of the conclusion appears in print. The available Venice pages supply neither the Canon nor the later Sunday formularies needed to date the other changes.",
+      "limitations": "A more explicit rubric and different lengths of printed conclusions do not establish a difference in performance. The Florence selection breaks off before the Gospel of Advent I and omits the Canon and later Sundays.",
       "comparison_ids": [],
       "historical_parentage": "unestablished"
     },
@@ -1693,7 +1796,7 @@
       "kind": "witness-succession",
       "status": "documented",
       "evidence_level": "text-collated",
-      "summary": "In 1603 the collect, Gospel, Secret and prayer after Communion paired with Suscepimus Deus correspond to those of Ecce Deus on Sunday VIII in 1596. Romans 8 stays with Suscepimus Deus. The Communion Gustate et videte stays there too. The word order changes in the Secret. The Canon retains deditque but shortens postea quam and changes the word order in Unde et memores. On either side of Suscepimus Deus, Omnes gentes and Ecce Deus also keep their Epistles and take the collect and Gospel found one Mass later in the Venetian sequence. At Ecce Deus the Secret and prayer after Communion also correspond to those of the next Venetian Mass, with changes in wording. Both 1603 settings print two places for names in the Memento for the dead and omit the Amen before Per quem.",
+      "summary": "In 1603 the collect, Gospel, Secret and prayer after Communion paired with Suscepimus Deus correspond to those of Ecce Deus on Sunday VIII in 1596. Romans 8 stays with Suscepimus Deus. The Communion Gustate et videte stays there too. The word order changes in the Secret. The Canon retains deditque but shortens postea quam and changes the word order in Unde et memores. On either side of Suscepimus Deus, Omnes gentes and Ecce Deus also keep their Epistles and take the collect and Gospel found one Mass later in the Venetian sequence. At Ecce Deus the Secret and prayer after Communion also correspond to those of the next Venetian Mass, with changes in wording. Both 1603 settings print two places for names in the Memento for the dead and omit the Amen before Per quem. In Advent the last two Sunday Epistles exchange places. Each of the first three Sundays takes the Gospel of the next Venetian Sunday. Both Roman settings give Luke 3 on IV, with opposite directions for finding the passage shared with Ember Saturday.",
       "components": [
         "propers",
         "calendar",
@@ -1872,6 +1975,54 @@
               "claim": "Ecce Deus on VII retains Iustitiae Domini and Primum quaerite. Its Secret reads Concede nobis quaesumus Domine haec digne frequentare. The prayer after Communion opens Tui nobis quaesumus Domine."
             }
           ]
+        },
+        {
+          "component": "lectionary",
+          "before": "Advent Sundays I–IV have Matthew 21, Luke 21, Matthew 11 and John 1.",
+          "after": "Both settings give Luke 21, Matthew 11, John 1 and Luke 3.",
+          "locus_before": "Venice 1596, Advent Sundays I–IV, ff. 1r–2v and 6r, ÖNB images 77–80 and 87.",
+          "locus_after": "Rome 1603, Munich setting, Advent Sundays I–IV, pp. 1–5 and 12–13, BSB images 61–65 and 74–75.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, Advent Sundays I–IV, ff. 1r–2v and 6r, ÖNB images 77–80 and 87.",
+              "claim": "The Epistles are Romans 13, Romans 15, 1 Corinthians 4 and Philippians 4. The Gospels are Matthew 21, Luke 21, Matthew 11 and John 1."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich setting, Advent Sundays I–IV, pp. 1–5 and 12–13, BSB images 61–65 and 74–75.",
+              "claim": "The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Ember Saturday refers ahead to Anno quintodecimo in the next Mass."
+            },
+            {
+              "source_id": "latin-uses:dom1603-regensburg",
+              "locus": "Rome 1603, Regensburg setting, Advent Sundays I–IV, pp. 1–5 and 11–12, images 55–59 and 65–66.",
+              "claim": "The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Sunday IV refers back to Anno quintodecimo in the preceding Mass of Ember Saturday."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "Advent III has 1 Corinthians 4 and Advent IV has Philippians 4.",
+          "after": "Both settings give Philippians 4 on III and 1 Corinthians 4 on IV. Romans 13 and Romans 15 remain on I and II.",
+          "locus_before": "Venice 1596, Advent Sundays I–IV, ff. 1r–2v and 6r, ÖNB images 77–80 and 87.",
+          "locus_after": "Rome 1603, Munich setting, Advent Sundays I–IV, pp. 1–5 and 12–13, BSB images 61–65 and 74–75.",
+          "evidence": [
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, Advent Sundays I–IV, ff. 1r–2v and 6r, ÖNB images 77–80 and 87.",
+              "claim": "The Epistles are Romans 13, Romans 15, 1 Corinthians 4 and Philippians 4. The Gospels are Matthew 21, Luke 21, Matthew 11 and John 1."
+            },
+            {
+              "source_id": "latin-uses:dom1603",
+              "locus": "Rome 1603, Munich setting, Advent Sundays I–IV, pp. 1–5 and 12–13, BSB images 61–65 and 74–75.",
+              "claim": "The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Ember Saturday refers ahead to Anno quintodecimo in the next Mass."
+            },
+            {
+              "source_id": "latin-uses:dom1603-regensburg",
+              "locus": "Rome 1603, Regensburg setting, Advent Sundays I–IV, pp. 1–5 and 11–12, images 55–59 and 65–66.",
+              "claim": "The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Sunday IV refers back to Anno quintodecimo in the preceding Mass of Ember Saturday."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -1994,9 +2145,29 @@
           "source_id": "latin-uses:dom1603-regensburg",
           "locus": "Regensburg, pp. 227–229, images 287–289.",
           "claim": "Sunday VI pairs Suscepimus Deus and Romans 8 with Largire nobis and Luke 16. The Secret and prayer after Communion end in print with Per. and Per Dominum. Sunday VII pairs Ecce Deus and 1 Corinthians 10 with Pateant aures and Luke 19. Its prayers include haec digne frequentare and Tui nobis quaesumus Domine."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, Advent Sundays I–IV, ff. 1r–2v and 6r, ÖNB images 77–80 and 87.",
+          "claim": "The Epistles are Romans 13, Romans 15, 1 Corinthians 4 and Philippians 4. The Gospels are Matthew 21, Luke 21, Matthew 11 and John 1."
+        },
+        {
+          "source_id": "latin-uses:dom1603",
+          "locus": "Rome 1603, Munich setting, Advent Sundays I–IV, pp. 1–5 and 12–13, BSB images 61–65 and 74–75.",
+          "claim": "The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Ember Saturday refers ahead to Anno quintodecimo in the next Mass."
+        },
+        {
+          "source_id": "latin-uses:dom1603-regensburg",
+          "locus": "Rome 1603, Regensburg setting, Advent Sundays I–IV, pp. 1–5 and 11–12, images 55–59 and 65–66.",
+          "claim": "The Epistles are Romans 13, Romans 15, Philippians 4 and 1 Corinthians 4. The Gospels are Luke 21, Matthew 11, John 1 and Luke 3. Sunday IV refers back to Anno quintodecimo in the preceding Mass of Ember Saturday."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1600-bncf",
+          "locus": "Venice 1600, Advent I, signature A, BNCF image 3.",
+          "claim": "The heading reads Missale iuxta ritum Fratrum Ordinis Praedicatorum. The rubric after Gloria Patri gives tota and directs a return to Ad te levavi. Excita ends in print with Qui vivis et regnas cum. The page breaks during the responsory after Romans 13."
         }
       ],
-      "limitations": "The exact first printing of this combination is unknown. The comparison of 1553 and 1603 also covers the heading, collect, Gospel and three prayers in the Order of Mass. The 1596 witness narrows the interval for these changes without identifying the source of the 1603 text. The four Florence images of Venice 1600 do not show these passages. The commission of 1601 calls for Gospel changes without specifying these Sundays. The number of printed initials does not determine how many names a priest commemorated.",
+      "limitations": "The exact first printing of this combination is unknown. The comparison of 1553 and 1603 also covers the heading, collect, Gospel and three prayers in the Order of Mass. The 1596 witness narrows the interval for these changes without identifying the source of the 1603 text. The Florence selection of Venice 1600 shows Romans 13 on Advent I. It omits that Gospel and the later Sundays. The commission of 1601 calls for Gospel changes without specifying these Sundays. The number of printed initials does not determine how many names a priest commemorated.",
       "comparison_ids": [],
       "historical_parentage": "attributed"
     },
@@ -2107,10 +2278,11 @@
       "kind": "revision",
       "status": "documented",
       "evidence_level": "primary-description",
-      "summary": "Where Pavia moves from De latere straight to the chalice offering, Lyon prints In nomine and Lavabo with a direction for two or three more verses. Lyon also places a te before Domine and prescribes the Creed for Bruno. All these readings appear in the Paris missal by 1603.",
+      "summary": "Where Pavia moves from De latere straight to the chalice offering, Lyon prints In nomine and Lavabo with a direction for two or three more verses. Lyon also places a te before Domine and prescribes the Creed for Bruno. All these readings appear in the Paris missal by 1603. The two later missals also have deditque twice in the institution narratives and print Amen on either side of the dead Memento. They expand the prayer before Communion and recast Placeat. The priest’s audible Amen at the Lord’s Prayer is already prescribed in 1582.",
       "components": [
         "ordinary",
-        "rubrics"
+        "rubrics",
+        "anaphoras"
       ],
       "changes": [
         {
@@ -2188,6 +2360,131 @@
               "claim": "Bruno takes the Creed. Joseph and Anne are among the exceptions unless the feast falls on Sunday."
             }
           ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Both Qui pridie and Simili modo have dedit discipulis suis.",
+          "after": "Both have deditque discipulis suis.",
+          "locus_before": "Pavia f. 109v, BSB 260, left column, Qui pridie and Simili modo",
+          "locus_after": "Lyon pp. 211–212, BSB 237–238, Qui pridie, Simili modo and Supplices",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 109v, BSB 260, left column, Qui pridie and Simili modo",
+              "claim": "Both institution narratives have dedit discipulis suis. The book passes from Quam oblationem to Qui pridie without a direction here for wiping the fingers."
+            },
+            {
+              "source_id": "latin-uses:carthusian1627",
+              "locus": "Lyon pp. 211–212, BSB 237–238, Qui pridie, Simili modo and Supplices",
+              "claim": "The priest wipes thumbs and forefingers on the corporal at Qui pridie. Both narratives have deditque discipulis suis. He extends his hands at Unde et memores and crosses them at Supplices."
+            },
+            {
+              "source_id": "latin-uses:carthusian1603",
+              "locus": "Paris missal f. 93v and next recto, PA93-IA1 and PA94, printed 72",
+              "claim": "The priest wipes thumbs and forefingers on the corporal at Qui pridie. Both institution narratives have deditque discipulis suis. He extends his hands at Unde et memores."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The printed conclusions of Supplices and the prayer for the dead both end at Dominum nostrum.",
+          "after": "Both conclusions add Amen. Nobis quoque still passes to Per quem without Amen.",
+          "locus_before": "Pavia f. 110r, BSB 261, left column, Memoria defunctorum",
+          "locus_after": "Lyon p. 213, BSB 239, both columns",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 110r, BSB 261, left column, Memoria defunctorum",
+              "claim": "Neither the conclusion before the heading nor the conclusion after Ipsis et omnibus prints Amen. Hic tangit pectus follows the second."
+            },
+            {
+              "source_id": "latin-uses:carthusian1627",
+              "locus": "Lyon p. 213, BSB 239, both columns",
+              "claim": "Amen stands immediately before the dead Memento and at its close. The priest touches his breast at Nobis quoque. The prayer passes to Per quem without Amen."
+            },
+            {
+              "source_id": "latin-uses:carthusian1603",
+              "locus": "Paris missal PA94-IA1, both columns at Supplices and Commemoratio pro defunctis, and f. 95r, PA95, left column",
+              "claim": "The priest crosses his hands at Supplices. Amen stands both before the dead Memento and at its close. The priest touches his breast at Nobis quoque, which runs into Per quem without Amen."
+            }
+          ]
+        },
+        {
+          "component": "rubrics",
+          "before": "The priest adds Amen in silence, as directed by Deinde sacerdos subdit in silentio.",
+          "after": "The priest answers Amen in an audible voice.",
+          "locus_before": "Pavia f. 110v, BSB 262, right column after Sed libera nos a malo",
+          "locus_after": "Lyon p. 215, BSB 241, left column, end of the Lord’s Prayer",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 110v, BSB 262, right column after Sed libera nos a malo",
+              "claim": "The priest adds Amen in silence, as directed by Deinde sacerdos subdit in silentio."
+            },
+            {
+              "source_id": "latin-uses:carthusian1627",
+              "locus": "Lyon p. 215, BSB 241, left column, end of the Lord’s Prayer",
+              "claim": "Sed libera nos a malo ends at malo. The only Amen here follows the direction that the priest respond intelligibili voce."
+            },
+            {
+              "source_id": "latin-uses:carthusian1582",
+              "locus": "Paris Ordinarium f. 86r, ch. XXVII §10, PA86, after Oremus",
+              "claim": "The community answers Sed libera nos a malo. The priest says Amen in an audible voice and then continues Libera nos quietly."
+            },
+            {
+              "source_id": "latin-uses:carthusian1603",
+              "locus": "Paris missal f. 95v, PA95-IA1, left column, end of the Lord’s Prayer",
+              "claim": "Amen appears after Sed libera nos a malo and again after the direction that the priest respond intelligibili voce."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "Domine Iesu Christe has per mortem tuam mundum and asks deliverance a cunctis iniquitatibus meis et omnibus malis.",
+          "after": "Between the first Agnus Dei and the other two invocations the priest bows for Domine Iesu Christe. The prayer reads per piissimam mortem tuam universum mundum, includes sins and perverse thoughts, and names past, present and future evils.",
+          "locus_before": "Pavia f. 111r, BSB 263, left column, Oratio ante sumptionem sacramenti",
+          "locus_after": "Lyon p. 216, BSB 242, both columns",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 111r, BSB 263, left column, Oratio ante sumptionem sacramenti",
+              "claim": "Domine Iesu Christe has per mortem tuam mundum and asks deliverance a cunctis iniquitatibus meis et omnibus malis."
+            },
+            {
+              "source_id": "latin-uses:carthusian1627",
+              "locus": "Lyon p. 216, BSB 242, both columns",
+              "claim": "Between the first Agnus Dei and the other two invocations the priest bows for Domine Iesu Christe. The prayer reads per piissimam mortem tuam universum mundum, includes sins and perverse thoughts, and names past, present and future evils."
+            },
+            {
+              "source_id": "latin-uses:carthusian1603",
+              "locus": "Paris missal f. 96r, PA96, both columns",
+              "claim": "Between the first and the other two invocations of Agnus Dei the priest bows for Domine Iesu Christe. It has per piissimam mortem tuam universum mundum, names sins and perverse thoughts, and asks deliverance from past, present and future evils."
+            }
+          ]
+        },
+        {
+          "component": "ordinary",
+          "before": "The priest bows. Placeat has hoc sacrificium, oculis tuae maiestatis and tibi acceptabile. It ends Per Christum Dominum nostrum. Amen.",
+          "after": "The priest bows deeply with hands joined. Placeat has sacrificium laudis, tibi sit placens and propitiabile in vitam aeternam. Amen. If an Hour follows immediately, he begins Deus in adiutorium at the Epistle side and says Placeat during the response.",
+          "locus_before": "Pavia f. 111r, BSB 263, right column, Finita missa and Placeat",
+          "locus_after": "Lyon p. 217, BSB 243, Finita missa and Quando vero",
+          "evidence": [
+            {
+              "source_id": "latin-uses:carthusian1561",
+              "locus": "Pavia f. 111r, BSB 263, right column, Finita missa and Placeat",
+              "claim": "The priest bows. Placeat has hoc sacrificium, oculis tuae maiestatis and tibi acceptabile. It ends Per Christum Dominum nostrum. Amen."
+            },
+            {
+              "source_id": "latin-uses:carthusian1627",
+              "locus": "Lyon p. 217, BSB 243, Finita missa and Quando vero",
+              "claim": "The priest bows deeply with hands joined. Placeat has sacrificium laudis, tibi sit placens and propitiabile in vitam aeternam. Amen. If an Hour follows immediately, he begins Deus in adiutorium at the Epistle side and says Placeat during the response."
+            },
+            {
+              "source_id": "latin-uses:carthusian1603",
+              "locus": "Paris missal f. 96v, PA96-IA1, Finita missa and Quando vero",
+              "claim": "The priest bows deeply with hands joined. Placeat has sacrificium laudis, tibi sit placens and propitiabile in vitam aeternam. Amen. If an Hour follows immediately, he begins Deus in adiutorium at the Epistle side and says Placeat during the response."
+            }
+          ]
         }
       ],
       "evidence": [
@@ -2210,9 +2507,104 @@
           "source_id": "latin-uses:carthusian1627",
           "locus": "Lyon, pp. 204–205, BSB canvases 230–231",
           "claim": "Lyon repeats those readings and directions."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 109v, BSB 260, left column, Qui pridie and Simili modo",
+          "claim": "Both institution narratives have dedit discipulis suis. The book passes from Quam oblationem to Qui pridie without a direction here for wiping the fingers."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium f. 84r, ch. XXVII §4, PA84, opening lines",
+          "claim": "The priest wipes his thumbs and forefingers on the corporal as he begins Qui pridie."
+        },
+        {
+          "source_id": "latin-uses:carthusian1603",
+          "locus": "Paris missal f. 93v and next recto, PA93-IA1 and PA94, printed 72",
+          "claim": "The priest wipes thumbs and forefingers on the corporal at Qui pridie. Both institution narratives have deditque discipulis suis. He extends his hands at Unde et memores."
+        },
+        {
+          "source_id": "latin-uses:carthusian1627",
+          "locus": "Lyon pp. 211–212, BSB 237–238, Qui pridie, Simili modo and Supplices",
+          "claim": "The priest wipes thumbs and forefingers on the corporal at Qui pridie. Both narratives have deditque discipulis suis. He extends his hands at Unde et memores and crosses them at Supplices."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 110r, BSB 261, left column, Memoria defunctorum",
+          "claim": "Neither the conclusion before the heading nor the conclusion after Ipsis et omnibus prints Amen. Hic tangit pectus follows the second."
+        },
+        {
+          "source_id": "latin-uses:carthusian1603",
+          "locus": "Paris missal PA94-IA1, both columns at Supplices and Commemoratio pro defunctis, and f. 95r, PA95, left column",
+          "claim": "The priest crosses his hands at Supplices. Amen stands both before the dead Memento and at its close. The priest touches his breast at Nobis quoque, which runs into Per quem without Amen."
+        },
+        {
+          "source_id": "latin-uses:carthusian1627",
+          "locus": "Lyon p. 213, BSB 239, both columns",
+          "claim": "Amen stands immediately before the dead Memento and at its close. The priest touches his breast at Nobis quoque. The prayer passes to Per quem without Amen."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 110v, BSB 262, right column after Sed libera nos a malo",
+          "claim": "The priest adds Amen in silence, as directed by Deinde sacerdos subdit in silentio."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium f. 86r, ch. XXVII §10, PA86, after Oremus",
+          "claim": "The community answers Sed libera nos a malo. The priest says Amen in an audible voice and then continues Libera nos quietly."
+        },
+        {
+          "source_id": "latin-uses:carthusian1603",
+          "locus": "Paris missal f. 95v, PA95-IA1, left column, end of the Lord’s Prayer",
+          "claim": "Amen appears after Sed libera nos a malo and again after the direction that the priest respond intelligibili voce."
+        },
+        {
+          "source_id": "latin-uses:carthusian1627",
+          "locus": "Lyon p. 215, BSB 241, left column, end of the Lord’s Prayer",
+          "claim": "Sed libera nos a malo ends at malo. The only Amen here follows the direction that the priest respond intelligibili voce."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 111r, BSB 263, left column, Oratio ante sumptionem sacramenti",
+          "claim": "Domine Iesu Christe has per mortem tuam mundum and asks deliverance a cunctis iniquitatibus meis et omnibus malis."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium ff. 86v–87r and 88v, ch. XXVII §§11–12 and 17, PA86-IA1, PA87 and PA88-IA1",
+          "claim": "The priest says Agnus Dei once after the Pax. He bows deeply for Domine Iesu Christe before Communion. After Communion he says Agnus Dei twice."
+        },
+        {
+          "source_id": "latin-uses:carthusian1603",
+          "locus": "Paris missal f. 96r, PA96, both columns",
+          "claim": "Between the first and the other two invocations of Agnus Dei the priest bows for Domine Iesu Christe. It has per piissimam mortem tuam universum mundum, names sins and perverse thoughts, and asks deliverance from past, present and future evils."
+        },
+        {
+          "source_id": "latin-uses:carthusian1627",
+          "locus": "Lyon p. 216, BSB 242, both columns",
+          "claim": "Between the first Agnus Dei and the other two invocations the priest bows for Domine Iesu Christe. The prayer reads per piissimam mortem tuam universum mundum, includes sins and perverse thoughts, and names past, present and future evils."
+        },
+        {
+          "source_id": "latin-uses:carthusian1561",
+          "locus": "Pavia f. 111r, BSB 263, right column, Finita missa and Placeat",
+          "claim": "The priest bows. Placeat has hoc sacrificium, oculis tuae maiestatis and tibi acceptabile. It ends Per Christum Dominum nostrum. Amen."
+        },
+        {
+          "source_id": "latin-uses:carthusian1582",
+          "locus": "Paris Ordinarium f. 89r, ch. XXVII, PA89, first paragraph",
+          "claim": "After the community’s Deo gratias or Amen, the priest bows deeply with hands joined for Placeat and kisses the altar. If an Hour follows at once, he begins Deus in adiutorium at the Epistle side after Deo gratias and says Placeat during the reply."
+        },
+        {
+          "source_id": "latin-uses:carthusian1603",
+          "locus": "Paris missal f. 96v, PA96-IA1, Finita missa and Quando vero",
+          "claim": "The priest bows deeply with hands joined. Placeat has sacrificium laudis, tibi sit placens and propitiabile in vitam aeternam. Amen. If an Hour follows immediately, he begins Deus in adiutorium at the Epistle side and says Placeat during the response."
+        },
+        {
+          "source_id": "latin-uses:carthusian1627",
+          "locus": "Lyon p. 217, BSB 243, Finita missa and Quando vero",
+          "claim": "The priest bows deeply with hands joined. Placeat has sacrificium laudis, tibi sit placens and propitiabile in vitam aeternam. Amen. If an Hour follows immediately, he begins Deus in adiutorium at the Epistle side and says Placeat during the response."
         }
       ],
-      "limitations": "The checked comparison covers only the two endpoint offertories. The Creed rubric and the two intervening books were read separately. These are dates of attestation. Neither the date of introduction nor an exemplar follows from the sequence.",
+      "limitations": "The linked transcription comparison covers only the two endpoint offertories. The Creed rubric, Canon, Communion and conclusions were read separately on the printed pages. The ordinal often gives just a cue. The selected passages establish neither the first performance of a rite nor the exemplar used.",
       "comparison_ids": [
         "carthusian-1561-1627-offertory"
       ],
@@ -3822,6 +4214,149 @@
       "historical_parentage": "unestablished",
       "git_ancestry": false,
       "text_inheritance": false
+    },
+    {
+      "id": "western-orders-2026-12:dominican-1562-to-1596-castrucci",
+      "from_stage": "latin-uses:dominican-1562",
+      "to_stage": "western-orders-2026-12:dominican-1596-castrucci",
+      "kind": "witness-succession",
+      "status": "documented",
+      "evidence_level": "text-collated",
+      "summary": "The 1596 book prints two places for names in the Memento of the living. Amen appears again before Per quem. The heading of the Epistle on Sunday VII again agrees with its text. Both books pair Suscepimus Deus with Matthew 7 and Ecce Deus with Luke 16.",
+      "components": [
+        "anaphoras",
+        "lectionary",
+        "ordinary",
+        "propers"
+      ],
+      "changes": [
+        {
+          "component": "anaphoras",
+          "before": "Each Memento prints one N.",
+          "after": "The living have N. & N. The dead still have one N.",
+          "locus_before": "Venice 1562, ff. 83r–v, BSB images 203–204.",
+          "locus_after": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "evidence": [
+            {
+              "source_id": "latin-uses:dom1562",
+              "locus": "Venice 1562, ff. 83r–v, BSB images 203–204.",
+              "claim": "Each Memento has one N. The living have it after tuarum, the dead after in somno pacis. The chalice narrative reads postea quam and et dedit. Unde et memores has nos tui servi."
+            },
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+              "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "Nobis quoque has no Amen before Per quem.",
+          "after": "Amen follows Per Christum Dominum nostrum.",
+          "locus_before": "Venice 1562, f. 83v, BSB image 204.",
+          "locus_after": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "evidence": [
+            {
+              "source_id": "latin-uses:dom1562",
+              "locus": "Venice 1562, f. 83v, BSB image 204.",
+              "claim": "Nobis quoque reads et cum omnibus sanctis tuis. Per quem follows Per Christum Dominum nostrum without Amen."
+            },
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+              "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+            }
+          ]
+        },
+        {
+          "component": "anaphoras",
+          "before": "The chalice narrative reads et dedit.",
+          "after": "The corresponding word is deditque.",
+          "locus_before": "Venice 1562, ff. 83r–v, BSB images 203–204.",
+          "locus_after": "Venice 1596, f. 81r, ÖNB image 241.",
+          "evidence": [
+            {
+              "source_id": "latin-uses:dom1562",
+              "locus": "Venice 1562, ff. 83r–v, BSB images 203–204.",
+              "claim": "Each Memento has one N. The living have it after tuarum, the dead after in somno pacis. The chalice narrative reads postea quam and et dedit. Unde et memores has nos tui servi."
+            },
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, f. 81r, ÖNB image 241.",
+              "claim": "The chalice narrative has postea quam and deditque. Unde et memores has nos tui servi."
+            }
+          ]
+        },
+        {
+          "component": "lectionary",
+          "before": "Debitores sumus is headed Ad Corinthios.",
+          "after": "Debitores sumus is headed Ad Romanos.",
+          "locus_before": "Venice 1562, Sunday VII, ff. 110v–111r, BSB images 264–265.",
+          "locus_after": "Venice 1596, Sundays VII–VIII, ff. 110r–111r, ÖNB images 299–301.",
+          "evidence": [
+            {
+              "source_id": "latin-uses:dom1562",
+              "locus": "Venice 1562, Sunday VII, ff. 110v–111r, BSB images 264–265.",
+              "claim": "Suscepimus Deus has Deus cuius providentia and Matthew 7. The heading Ad Corinthios stands over Debitores sumus from Romans 8. The Secret is Deus qui legalium, the Communion Gustate et videte and the prayer after Communion Tua nos Domine medicinalis."
+            },
+            {
+              "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+              "locus": "Venice 1596, Sundays VII–VIII, ff. 110r–111r, ÖNB images 299–301.",
+              "claim": "Suscepimus Deus has Deus cuius providentia, Debitores sumus under Ad Romanos and Matthew 7. Ecce Deus has Largire nobis, 1 Corinthians 10 and Luke 16."
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, ff. 83r–v, BSB images 203–204.",
+          "claim": "Each Memento has one N. The living have it after tuarum, the dead after in somno pacis. The chalice narrative reads postea quam and et dedit. Unde et memores has nos tui servi."
+        },
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, f. 83v, BSB image 204.",
+          "claim": "Nobis quoque reads et cum omnibus sanctis tuis. Per quem follows Per Christum Dominum nostrum without Amen."
+        },
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, f. 85r, BSB image 207.",
+          "claim": "Domine Iesu Christe has obedire mandatis and in perpetuum separari. The conclusion reads cum eodem Patre. Placeat retains hoc sacrificium and Qui vivis."
+        },
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, Sunday VII, ff. 110v–111r, BSB images 264–265.",
+          "claim": "Suscepimus Deus has Deus cuius providentia and Matthew 7. The heading Ad Corinthios stands over Debitores sumus from Romans 8. The Secret is Deus qui legalium, the Communion Gustate et videte and the prayer after Communion Tua nos Domine medicinalis."
+        },
+        {
+          "source_id": "latin-uses:dom1562",
+          "locus": "Venice 1562, Sunday VIII, ff. 111r–v, BSB images 265–266.",
+          "claim": "Ecce Deus has Largire nobis, 1 Corinthians 10 and Luke 16. Suscipe munera, Primum quaerite and Sit nobis Domine reparatio follow."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, ff. 79v and 82r–v, ÖNB images 238 and 243–244.",
+          "claim": "The living have N. & N. after tuarum. The dead have one N. after in somno pacis. Nobis quoque has et cum omnibus Sanctis tuis and ends with Amen before Per quem."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, f. 81r, ÖNB image 241.",
+          "claim": "The chalice narrative has postea quam and deditque. Unde et memores has nos tui servi."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, f. 85r, ÖNB image 249.",
+          "claim": "Domine Iesu Christe has obedire mandatis, in perpetuum separari and cum eodem Patre."
+        },
+        {
+          "source_id": "western-orders-2026-12:src-dominican-1596-onb",
+          "locus": "Venice 1596, Sundays VII–VIII, ff. 110r–111r, ÖNB images 299–301.",
+          "claim": "Suscepimus Deus has Deus cuius providentia, Debitores sumus under Ad Romanos and Matthew 7. Ecce Deus has Largire nobis, 1 Corinthians 10 and Luke 16."
+        }
+      ],
+      "limitations": "The conclusion cum eodem Patre occurs in both books. The intervening editions remain to be compared. Printed initials do not specify how many people a priest commemorated.",
+      "comparison_ids": [],
+      "historical_parentage": "unestablished"
     }
   ],
   "gaps": [
@@ -3829,8 +4364,8 @@
       "id": "western-orders-2026-12:gap-dominican-1596-primary",
       "tradition_id": "dominican",
       "period": "1553–1969",
-      "missing": "The Canon, Communion prayers and pages for Suscepimus Deus and Ecce Deus in the Venice impression of 1600. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
-      "next_source": "Check Genoa 1.C.VIII.5 or Naples SALA 12 171 7 for the preliminary gatherings and the readings at both Mementos, Simili modo, Unde et memores, Nobis quoque and the Communion prayers. Compare the Gospels, Secrets and prayers after Communion beside Suscepimus Deus and Ecce Deus. Other leads are Colmar VIII/246 and the incomplete Palermo copy in SBN CFIE000180. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
+      "missing": "The Gospel of Advent I, Advent Sundays II–IV, the Canon, Communion prayers and pages for Suscepimus Deus and Ecce Deus in the Venice impression of 1600. The Dominican Missal of 1923 and ASOP 39 (1969), pp. 250–251, also remain to be read.",
+      "next_source": "Find the verso of the opening Advent leaf in Venice 1600. Check for Matthew 21 or Luke 21 and compare the Epistles on Advent III and IV. Check Genoa 1.C.VIII.5 or Naples SALA 12 171 7 for the preliminary gatherings and the readings at both Mementos, Simili modo, Unde et memores, Nobis quoque and the Communion prayers. Compare the Gospels, Secrets and prayers after Communion beside Suscepimus Deus and Ecce Deus. Other leads are Colmar VIII/246 and the incomplete Palermo copy in SBN CFIE000180. Check the 1923 altar missal separately from the historical Ordinarium of 1921, then the Dominican chapter and Roman concession in Analecta Sacri Ordinis Fratrum Praedicatorum 39.",
       "consequence": "Both checked Roman settings of 1603 agree on these Sunday pairings and the selected Canon readings. The placing of Venice 1600 between the earlier and later readings still depends on inspection of those leaves."
     },
     {

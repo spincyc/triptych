@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-research-lane-review",
+  "id": "armenian-vienna-2026-12-28",
+  "title": "Vienna Armenian Catholic books, the Low Mass order bound with 1879 and the closing Gospels of 1904",
+  "side": "eastern",
+  "target_inventory": "src/sources/inventories/eastern-eucharistic-books-timeline-v1.toml",
+  "coverage_rows": [
+    "armenian"
+  ],
+  "checked_on": "2026-12-28",
+  "independent": true,
+  "reviewer": "OpenAI Codex, independent AI reader of the Armenian page images",
+  "scope": "The four changes in the Vienna comparison, the limits of the Creed chronology and the shared readings of 1879 and 1904. Earlier and later stages are listed for placement. Only the acquisitions below received fresh examination.",
+  "review_files": {
+    "research_packet_sha256": "b21179a0d712f34a86d6b8a9b3342596cc6312f2153e8071041408e8568988fb",
+    "independent_review_sha256": "a606a1581a3d40fc773e328136656f27977c4261d96fa0926f9fea55af958be4"
+  },
+  "review_method": "I compared the page images, checked the opening and closing spreads of the separately paginated text and rerendered passages from the PDFs. I checked all 113 file hashes and sizes. Of 106 Google page images I used the eleven selected for reading and five further controls. The other ninety are discovery material pinned in the packet. The final comparison distinguishes the threefold direction from the deacon’s quiet Amen.",
+  "reconciliation": [
+    "I expected a celebrant’s order, three sets of blessings, the closing Gospel and a check on whether the later copy repeats the Epiphany reading and four further Gospels. The images support all these comparisons. The two editions use different ministerial arrangements.",
+    "The 1879 declaration seeks examination by the bishops. The 1904 book reprints it. Permission no. 1093 authorizes a second printing subject to patriarchal consent for changes. This leaves the timing and origin of the Low Mass insert open.",
+    "The heading Կանոնադրութիւն թիւ Պատարագի faces lection p. 174. Page 36 ends the inset. The Pentecost plate and opening face one another on PDF 115, immediately before p. 178 on PDF 116. The index reaches p. 388. Bibliography entry 3385 gives 174 and 388 pages with one illustrated leaf. It cannot identify the 36-page inset as a separate 174-page order.",
+    "The 1904 scan continues the Gospel of Zacchaeus across pp. 745–746 and its index reaches p. 775. The reported length of 745 pages needs verification in the original bibliography. The 73- and 848-page records identify no pages for collation.",
+    "Keep the 1879 and 1904 witnesses together at the existing 1879 stage. Retain 1858 separately. Neither ministerial differences nor the reprint permission establish historical parentage or a date for a change in the rite."
+  ],
+  "uses": [
+    {
+      "id": "armenian",
+      "inventory": "src/sources/inventories/eucharistic-stages/armenian.json",
+      "transitions": [
+        "armenian-eucharistic-stages:creed1823-2007",
+        "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+      ],
+      "gaps": [
+        "armenian-eucharistic-stages:gap-1879",
+        "armenian-eucharistic-stages:gap-1994"
+      ],
+      "finding": "The 36-page order contains the Creed and the priest’s eucharistic prayer. The repetitions, speaker labels and places of the responses are visible in print.",
+      "disposition": "Keep the existing Armenian Catholic coverage placements. Add the comparison of 1858 with the bound Low Mass order and qualify the Creed comparison dating. The evidence adds no stage, binding or claim of direct descent.",
+      "next_source": "Inspect a second 1879 copy, the separate 1904 ordinary and the episcopal corrections. Compare the effective 1994 edition with the classical text printed in 2007."
+    }
+  ],
+  "versions": [
+    {
+      "id": "armenian-eucharistic-stages:rome1777-deacons-choir",
+      "date_label": "Rome, 1777: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-rome1777-deacons-choir"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Existing comparison for the differing Son article in the ministers’ text. The celebrant’s Creed remains unexamined."
+    },
+    {
+      "id": "armenian-eucharistic-stages:venice1823-state",
+      "date_label": "Venice, 1823: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:arm-1823"
+      ],
+      "text_coverage": "partial",
+      "disposition": "Existing earlier endpoint of the long Creed comparison. No recollation of Venice in this review."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vienna1858-state",
+      "date_label": "Vienna, 1858: publication",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1858"
+      ],
+      "text_coverage": "partial",
+      "disposition": "The six existing passages remain partial. The concluding Gospel cue and the Creed were also checked on the page. The title gives no year for the Roman exemplar."
+    },
+    {
+      "id": "armenian-eucharistic-stages:vienna1879",
+      "date_label": "Vienna, 1879",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1879",
+        "eastern:armenian-vienna1904"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Use the bound Low Mass order as evidence about this copy. The date of the insertion is unknown. The second printing authorized in 1903 and issued in 1904 supplies the later lections and closing Gospels. No new text binding."
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:vienna1880-clerks",
+      "date_label": "Vienna 1880",
+      "date_kind": "publication",
+      "disposition": "Annual order for deacons and clerks. Compare the Creed only. Distinguish it from the Maštocʻ of 1880 named in the permission."
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:vienna1892-clerks",
+      "date_label": "Vienna 1892",
+      "date_kind": "publication",
+      "disposition": "Order for deacons and clerks with an appendix. Compare the Creed only."
+    },
+    {
+      "source_id": "armenian-eucharistic-stages:vienna1904-scan",
+      "date_label": "Vienna 1904",
+      "date_kind": "publication",
+      "witness_ids": [
+        "eastern:armenian-vienna1904"
+      ],
+      "disposition": "California copy jJIwAQAAMAAJ. The four closing Gospels are a separately paginated sequence. No complete order of the priest was found in the pages examined. HS7gzQEACAAJ (73 pages) and CsNyzgEACAAJ (848 pages) are catalogue leads only."
+    },
+    {
+      "id": "armenian-eucharistic-stages:synod-rome-1911",
+      "date_label": "Papal mandate of 30 August 1911, synod recognised on 14 September 1913",
+      "date_kind": "approval",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "Existing reception evidence. The act and episcopal corrections were outside this reading."
+    },
+    {
+      "id": "armenian-eucharistic-stages:revised1994",
+      "date_label": "Effective from Pentecost 1994",
+      "date_kind": "effective",
+      "witness_ids": [
+        "eastern:armenian-catholic-1994"
+      ],
+      "text_coverage": "not-transcribed",
+      "disposition": "Reported revision. The decree and original text still need comparison."
+    },
+    {
+      "id": "armenian-eucharistic-stages:zmmar2007-classical",
+      "date_label": "Zmmar, 2007 (decree 7 November 2006)",
+      "date_kind": "publication",
+      "witness_ids": [],
+      "text_coverage": "not-transcribed",
+      "disposition": "Existing later endpoint of the Creed comparison. No new collation or inference that its words date to 1994."
+    }
+  ],
+  "observations": [
+    {
+      "component": "rubrics",
+      "before": "1858 p. 31. The words մարդացաւ and ծնաւ are adjacent in the Creed.",
+      "after": "Low Mass p. 20, column 1. A parenthesis at this place directs bending the knee. Both print “before all ages”, “consubstantial with the Father”, procession from the Father and the Son, and the anathema before the doxology.",
+      "limit": "The clerks’ copies of 1880 pp. 14–15 and 1892 pp. 13–15 also have the four readings and lack this parenthesis at this place. The printed direction alone cannot date a gesture."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1858 p. 36. The cross follows Հօր. The deacon gives the invitation to thanksgiving.",
+      "after": "Low Mass p. 22. Crosses divide Որդւոյ and precede ընդ ամենեսեան. The speaker of the invitation is Քահ. and the answer belongs to Սպաս.",
+      "limit": "The books assign parts to different ministers."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1858 p. 40. The narrative continues directly after each formula.",
+      "after": "Low Mass p. [23], right column opposite the Crucifixion. Each formula is followed by Սպաս. Ամէն and by a direction for the priest before the narrative resumes.",
+      "limit": "No conclusion about unprinted responses in performance."
+    },
+    {
+      "component": "anaphoras",
+      "before": "1858 pp. 41–42. Three bread and three cup blessings, then one printed joint blessing. Երիցս անգամ կրկնեսցէ զաղօթս directs threefold repetition. The deacon says Amen quietly before the priest’s petition aloud.",
+      "after": "Low Mass pp. 24–25. Each of the three groups has three printings. Only the third joint blessing includes the transformation by the Holy Spirit. The server’s Amen comes after the petition for the recipients.",
+      "limit": "The count concerns the words set in type. It does not establish a numerical change in performance."
+    },
+    {
+      "component": "ordinary",
+      "before": "1858 pp. 54–55. John’s opening is a brief cue before the response and prayer of protection.",
+      "after": "Low Mass pp. 30–32. The announcement is followed by John through “grace and truth” in 1:14, the response and prayer, then the psalm of thanksgiving.",
+      "limit": "The 1904 closing series begins with other readings. The preceding order has yet to be found in a corresponding 1904 copy."
+    },
+    {
+      "component": "lectionary",
+      "before": "Low Mass pp. 33–34, left to right. Matthew 1:18–21, Matthew 28:16–20, John 21:15–19, then the Transfiguration, numbered Mark 9:1–8 in this book.",
+      "after": "1904 separate pp. [1]–3. Same headings and sequence. Matthew 28 crosses the page boundary. The last heading specifies the second day of Vardavar. Further selections continue to p. 6.",
+      "limit": "The references follow the printed numeration. The order of these four readings does not establish agreement of the entire books."
+    },
+    {
+      "component": "lectionary",
+      "before": "1879 pp. 19–20. The fourth day of Epiphany includes 1 John 5:4–10. The line about witnesses in heaven breaks after Հայր and resumes with Բանն եւ Հոգին սուրբ. The earthly witnesses and John 1:29–34 follow.",
+      "after": "1904 pp. 26–27. The heading appears on p. 26. Page 27 gives both lists of witnesses in the same order, followed by the same Gospel.",
+      "limit": "The 1879 index on PDF 219 distinguishes the fourth day of the Nativity from the fourth day of Epiphany."
+    }
+  ],
+  "searches": [
+    {
+      "repository": "Pan-Armenian Digital Library, Vienna printings",
+      "url": "https://arar.sci.am/dlibra/publication/292708/edition/268743",
+      "checked": "The pages in the acquisition list, including the boundaries of the inset, the Creed, the anaphora, the Epiphany reading and the end of Mass.",
+      "remaining": "Intervening leaves, other readings and the gathering structure of a second copy. The 1880 and 1892 books for deacons and clerks were sampled at title and Creed only."
+    },
+    {
+      "repository": "National Bibliography of Armenian Books",
+      "url": "https://arar.sci.am/Content/263057/matenaget%2042.pdf",
+      "checked": "1851–1900 volume, p. 262, no. 3385.",
+      "remaining": "The basis for the extent statement and the physical copies behind the entry."
+    },
+    {
+      "repository": "Google Books, Vienna 1904",
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ",
+      "checked": "Sixteen page images including the title, permission, original declaration as reprinted, Epiphany, pagination controls, index ending and closing series. Two further catalogue records supplied lengths only.",
+      "remaining": "Most of the intervening lections and any separately issued ordinary. Check the complete Handēs Amsōreay 1904 entries 118–119 against the printed pagination."
+    }
+  ],
+  "unresolved_leads": [
+    "The date and source of the 36-page order and its relation to the 174 pages in entry 3385.",
+    "The two 1904 catalogue records and the discrepancy between the reported 745 pages and the printed index ending on p. 775.",
+    "Episcopal returns and the original synodal act. The date of the later Creed changes and their authority remain open."
+  ],
+  "acquisitions": [
+    {
+      "url": "https://arar.sci.am/Content/268727/xorhrdatetr1858.pdf",
+      "sha256": "35f6e0a284208deb3602bd9791180e4f178a98a3f1cdc13d56d0e64583c05d53",
+      "bytes": 68775752,
+      "locus": "Vienna 1858. Title PDF 3, Creed pp. 31–32 (PDF 33–34), pp. 36–42 (PDF 38–44, including the blank face) and pp. 54–55 (PDF 56–57).",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://arar.sci.am/Content/268743/xorhrdatetr_srboy_1879.pdf",
+      "sha256": "b57d49313c53c9909f4adb590abb5eae4ec0fc4955339c7a13a8f049b42facd3",
+      "bytes": 281799510,
+      "locus": "Vienna 1879. Title and declaration PDF 5–7. Fourth day of Epiphany pp. 19–20 (PDF 15–16), insert opening and end PDF 95 and 114, inset pp. 16–25, 30–36 (PDF 103–108, 111–114). Checked surrounding spreads PDF 94, 115–117, 219 and 225.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://arar.sci.am/Content/269234/tarevor1880.pdf",
+      "sha256": "ad42863a89a3fb94c732faf7336721a239dd687584c09e962d4425b29130e9c6",
+      "bytes": 69307104,
+      "locus": "Vienna 1880, title PDF 3 right, Creed and anathema pp. 14–15, PDF 26.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://arar.sci.am/Content/268755/karg_dprutyan1892.pdf",
+      "sha256": "a1251848080bcc4b29b138cda5d6cdc80affc25b0a21cbcf421c491d906bc3f6",
+      "bytes": 71098506,
+      "locus": "Vienna 1892, title PDF 7, Creed and anathema pp. 13–15, PDF 25–27. The last two pages complete the reading beyond the initial excerpt.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://arar.sci.am/Content/263057/matenaget%2042.pdf",
+      "sha256": "c52187145da54d99ae71dfb19307157677c52738d12496ffe7839b7bee38d38b",
+      "bytes": 113069810,
+      "locus": "Armenian National Bibliography 1851–1900, p. 262, right column, entry 3385 (PDF 310).",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=HS7gzQEACAAJ",
+      "sha256": "69941bfa6f22180d3f9379f9e858c80dce921ff60c1b5eceecdebd4764fcf175",
+      "bytes": 22279,
+      "locus": "HS7gzQEACAAJ. Mekhitarist printing of 1904, 73 pages. Description only.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=CsNyzgEACAAJ",
+      "sha256": "d80e65e5f9b5fa9eec17ebf656db8571e097ccfd204b249514692dae9023c2c4",
+      "bytes": 21634,
+      "locus": "CsNyzgEACAAJ. Mekhitarist printing of 1904, 848 pages. Description only.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA26",
+      "sha256": "ea49abb4818140b5562f5cce41dc671d8e58e7a664656c02b564c584e96c3591",
+      "bytes": 46365,
+      "locus": "Printed p. 26. Heading for the fourth day of Epiphany.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA27",
+      "sha256": "d174beb724037659f662bd5a5aafae12fea8ab18e5e69554806be611d4092b9b",
+      "bytes": 48980,
+      "locus": "Printed p. 27. 1 John 5:4–10 and John 1:29–34.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA745",
+      "sha256": "359117ee063978dfa997c4fbd478faf3ffa4b7715e75315ebd9b8a63e1e9446f",
+      "bytes": 48249,
+      "locus": "Printed p. 745. The Gospel of Zacchaeus opens in the second half.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA746",
+      "sha256": "c5d4e9519e2706b2ba5a0f78af2e1c15bcaa3811c5309a83359b2c3e6d728b49",
+      "bytes": 45298,
+      "locus": "Printed p. 746. The same Gospel concludes before the next Sunday.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA775",
+      "sha256": "3235d02e955cb83f3e6fee49dc6abfcbccbc58271ae39a47a7b0f390e5811e51",
+      "bytes": 13507,
+      "locus": "Printed p. 775. End of the index.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PA777",
+      "sha256": "a48b39d4dcb70e36ce817954738959fbc10bb58dc7282adc959d69e84564fd40",
+      "bytes": 31519,
+      "locus": "Closing Gospels, separate p. [1]. Matthew 1 and beginning of Matthew 28.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PP11",
+      "sha256": "668afdd7e98dfa74220fa88d8157b0f7a38eef5ec3da547741450a698d10ddcc",
+      "bytes": 55229,
+      "locus": "Title and imprint of Vienna 1904.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PP13",
+      "sha256": "e2377b4365e4f9a4067022276f3e0e662ee4a57f38d84dfb901ec84eeeadb9d8",
+      "bytes": 39082,
+      "locus": "Reprinted declaration, opening and reference to 1847.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PP14",
+      "sha256": "7f6f3c9ca44d2c1f455b68fef9f0eac033fb9d09825c178bd8f0f6edf2b9ff0d",
+      "bytes": 44716,
+      "locus": "Reprinted declaration, proposal to print for examination.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PP15",
+      "sha256": "58536ed00cb86d3fa1cfa07b2f3518ca25e25b90885969c4621c2022186826c9",
+      "bytes": 26691,
+      "locus": "Reprinted declaration, proposed approval and signature of Anton Petros IX dated 6 January 1879.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PP17",
+      "sha256": "db4c9a61e690930217f8af7bfdee072263adaae63e2d324705e1b7ec326bd2dd",
+      "bytes": 22672,
+      "locus": "Patriarchal permission no. 1093, dated 17 May 1903.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PT1",
+      "sha256": "4a13e741c7d26cab31fc48fa3fb3b01684c33eed0fb24a2719b7f3f471ce8350",
+      "bytes": 40193,
+      "locus": "Separate p. 2. End of Matthew 28, then John 21.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PT2",
+      "sha256": "b90a696493d5c339bae1df4ae4127c527d061656c1321834484408d620625d4d",
+      "bytes": 30281,
+      "locus": "Separate p. 3. Mark 9 under the second day of Vardavar.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PT3",
+      "sha256": "ccfa3cd5350fd4e9755d7174a730580b01a583161a0300f8c06f07e8d5709b3a",
+      "bytes": 31359,
+      "locus": "Separate p. [4]. Selections following the four Gospels.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PT4",
+      "sha256": "04010bc431ca5056307bbf68c817ec0ca6a67394a11262559d2fd0495c8a6133",
+      "bytes": 41457,
+      "locus": "Separate p. 5. Further selections including the martyrs.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    },
+    {
+      "url": "https://books.google.com/books?id=jJIwAQAAMAAJ&pg=PT5",
+      "sha256": "ba57daf664bcb6966070ec1156efdd963772e02f73bc1ac0c53ac26f156abe0b",
+      "bytes": 41852,
+      "locus": "Separate p. 6. Martyrs and resurrection selections, final ornament.",
+      "retention": "Citation and comparison only. Keep the existing link or artifact. No new scan or transcription for distribution."
+    }
+  ],
+  "discovery": {
+    "repository": "Google Books jJIwAQAAMAAJ",
+    "count": 90,
+    "bytes": 4676917,
+    "manifest_sha256": "cb201bb4c5673c4db4190cb51aa392ec30d6ae96f1e957fe786ad665c0529b16",
+    "method": "SHA-256 of the ninety remaining acquisition rows in packet order, encoded as compact UTF-8 JSON with keys sorted. Retain citations only."
+  }
+}

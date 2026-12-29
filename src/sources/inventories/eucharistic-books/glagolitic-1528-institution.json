@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-native-book",
+  "id": "glagolitic-1528-institution",
+  "title": "Words of institution in the 1528 Glagolitic Roman Missal",
+  "extent_kind": "constituent",
+  "excluded_book_divisions": [
+    "The narrative introducing each speech, all rubrics including those interposed between the selected words, and all other parts of the Canon",
+    "The rest of the Order of Mass, the propers, calendar, supplementary rites and front matter"
+  ],
+  "scope": "Five discontinuous speeches of Christ in the institution narrative of the Roman Canon. All narrative, directions, other prayers, titles and paratext are excluded. The two selections over the bread occupy lines 8–9. Red type separates them from the account of supper. The last three speeches occupy lines 17–24. On line 24 a point ends the command before the next red direction. Damage below line 32 and at the foot of the preceding canvas lies outside all five selections.",
+  "transcribed_by": "AI transcriber of the Roman Glagolitic missals",
+  "stage_ids": [
+    "slavonic-roman:1528-venice-modrusanin"
+  ],
+  "catalogue_witness_ids": [
+    "western:roman-adaptations-slavonic1528"
+  ],
+  "components": [
+    "anaphoras"
+  ],
+  "languages": [
+    "cu"
+  ],
+  "date": {
+    "kind": "publication",
+    "label": "Venice, Francesco Bindoni and Maffeo Pasini, 1528",
+    "start_year": 1528,
+    "end_year": 1528,
+    "evidence": [
+      {
+        "source_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.colophon-date",
+        "locus": "NSK RIIA-8°-9 b, canvas 453, RIIA-8-9b_0227_R"
+      }
+    ]
+  },
+  "witnesses": [
+    {
+      "id": "glagolitic-1528-canon",
+      "edition_id": "edition.catholic-church.missale-romanum.1528-venice-glagolitic-nsk",
+      "artifact_id": "artifact.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.nsk-canon-3db7fde7",
+      "completeness_evidence": [
+        {
+          "source_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.institution-speech-extent",
+          "locus": "NSK 15228, canvas 260, RIIA-8-9b_0131_L"
+        }
+      ],
+      "scope_pages": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "extent_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1528-institution-extent.json",
+  "collation_path": "src/sources/inventories/eucharistic-books/support/glagolitic-1528-institution-review.json",
+  "units": [
+    {
+      "unit_id": "unit.glagolitic-1528-institution.invitation-to-eat",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "invitation-to-eat"
+      ],
+      "source_order": 1,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "invitation",
+      "witness_id": "glagolitic-1528-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.invitation-to-eat",
+      "text_sha256": "a1a324d12f0b8080a3f810f0063903619ed42af0df36e5566c93b101c0bc7152"
+    },
+    {
+      "unit_id": "unit.glagolitic-1528-institution.consecration-of-the-bread",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-bread"
+      ],
+      "source_order": 2,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1528-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.consecration-of-the-bread",
+      "text_sha256": "65a3b2e1d450de8debc0d44c81c79694ddbee6cdb0a0ce5bffeca9bf0e418b2c"
+    },
+    {
+      "unit_id": "unit.glagolitic-1528-institution.invitation-to-drink",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "invitation-to-drink"
+      ],
+      "source_order": 3,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "invitation",
+      "witness_id": "glagolitic-1528-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.invitation-to-drink",
+      "text_sha256": "493f3579acd5e72c2358967054c8d129cf5bdfed52aa5c5ca9160d779e4a1d93"
+    },
+    {
+      "unit_id": "unit.glagolitic-1528-institution.consecration-of-the-cup",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "consecration-of-the-cup"
+      ],
+      "source_order": 4,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "consecration-formula",
+      "witness_id": "glagolitic-1528-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.consecration-of-the-cup",
+      "text_sha256": "3d9543472a7d5ca9f91ec3d4d2622bd24b725a93bbd448fb290afc71980ccab4"
+    },
+    {
+      "unit_id": "unit.glagolitic-1528-institution.command-of-remembrance",
+      "native_path": [
+        "canon-missae",
+        "institution-narrative",
+        "command-of-remembrance"
+      ],
+      "source_order": 5,
+      "language": "cu",
+      "component": "anaphoras",
+      "kind": "command",
+      "witness_id": "glagolitic-1528-canon",
+      "witness_pages": [
+        [
+          1,
+          1
+        ]
+      ],
+      "passage_id": "passage.catholic-church.missale-romanum.1528-venice-glagolitic-nsk.command-of-remembrance",
+      "text_sha256": "ac599b20394e94b2ec399c0b5a92f32788280b5b4be245b14ff222c2f2794f21"
+    }
+  ]
+}

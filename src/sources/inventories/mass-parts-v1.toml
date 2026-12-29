@@ -12493,7 +12493,16 @@ use = "maronite"
 id = "1908"
 title = "Dibs’s edition, printed again"
 texts = ["maronite/1908"]
-stages = ["maronite-dibs1908-twelve-apostles"]
+stages = ["maronite-dibs1908-twelve-apostles", "maronite-dibs1908-john"]
+
+[[changes]]
+use = "maronite"
+part = "institution"
+state = "removed"
+says = "In John the Apostle the cup formula ends the page. The next page resumes in two columns without the Amen printed at Qozhaya in 1855."
+pin = "4d6d9df001a0"
+transition = "maronite-1855-to-1908-john"
+change = 0
 
 [[changes]]
 use = "maronite"
@@ -14846,6 +14855,59 @@ state = "reworded"
 says = "Vienna gives the opening words of John’s prologue before the prayer for protection. Venice prints two readings in full at that point."
 pin = "149282de35cc"
 transition = "armenian-eucharistic-stages:venice1823-to-vienna1858"
+change = 4
+
+# ---- Armenian, 1879
+
+[[events]]
+use = "armenian"
+id = "1879"
+title = "The order for Low Mass bound with the Vienna readings"
+stages = ["armenian-eucharistic-stages:vienna1879"]
+
+[[changes]]
+use = "armenian"
+part = "creed"
+state = "rubric"
+says = "The Low Mass order bound with this book directs a bend of the knee at the Incarnation."
+pin = "47930ba680b3"
+transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+change = 0
+
+[[changes]]
+use = "armenian"
+part = "dialogue"
+state = "rubric"
+says = "The blessing now has two crosses. The priest invites thanksgiving with the whole heart and the server replies."
+pin = "1f8f16cce37d"
+transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+change = 1
+
+[[changes]]
+use = "armenian"
+part = "institution"
+state = "added"
+says = "The server answers Amen after the words over the bread and again after the words over the cup."
+pin = "0c403319f731"
+transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+change = 2
+
+[[changes]]
+use = "armenian"
+part = "epiclesis"
+state = "moved"
+says = "The blessing over both gifts is printed three times. The server’s Amen follows the petition for the communicants, where the 1858 deacon’s Amen preceded it."
+pin = "bc6e69ab06f4"
+transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
+change = 3
+
+[[changes]]
+use = "armenian"
+part = "last"
+state = "added"
+says = "The Low Mass order prints John 1 through verse 14, then gives four alternative closing Gospels after the psalm of thanksgiving."
+pin = "a9bb58bd0912"
+transition = "armenian-eucharistic-stages:vienna1858-to-1879-low-mass"
 change = 4
 
 [[events]]
@@ -19806,6 +19868,50 @@ pin = "ea4b121bc8d5"
 transition = "latin-uses:dominican-1550-1553-heading"
 change = 0
 
+# ---- Dominican, 1562
+
+[[events]]
+use = "dominican"
+id = "1562"
+title = "The Giunta heirs’ Missal at Venice"
+stages = ["latin-uses:dominican-1562"]
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "removed"
+says = "The Giunta heirs’ printing omits the Amen after Nobis quoque before Per quem."
+pin = "c160c7fed798"
+transition = "latin-uses:dominican-1553-to-1562-giunta"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "communion"
+state = "removed"
+says = "The conclusion of Domine Iesu Christe reads cum eodem Patre, dropping Deo."
+pin = "37b17429420f"
+transition = "latin-uses:dominican-1553-to-1562-giunta"
+change = 1
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "reworded"
+says = "The heading for Debitores sumus says Ad Corinthios, though the reading is still from Romans 8."
+pin = "f6c12142a40e"
+transition = "latin-uses:dominican-1553-to-1562-giunta"
+change = 2
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "rubric"
+says = "The rubric after the third collect of Advent I expressly allows another commemoration."
+pin = "a99e651d5042"
+transition = "latin-uses:dominican-1553-to-1562-giunta"
+change = 3
+
 # ---- Dominican, 1596
 
 [[events]]
@@ -19813,6 +19919,42 @@ use = "dominican"
 id = "1596"
 title = "Castrucci’s revision, Venice"
 stages = ["western-orders-2026-12:dominican-1596-castrucci"]
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "added"
+says = "Two places for names appear in the commemoration of the living. The dead still have one."
+pin = "6cf1b136a53f"
+transition = "western-orders-2026-12:dominican-1562-to-1596-castrucci"
+change = 0
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "added"
+says = "Amen returns at the end of Nobis quoque before Per quem."
+pin = "3e595dd9aad9"
+transition = "western-orders-2026-12:dominican-1562-to-1596-castrucci"
+change = 1
+
+[[changes]]
+use = "dominican"
+part = "canon"
+state = "reworded"
+says = "In the account of the cup deditque takes the place of et dedit in the 1562 printing."
+pin = "f168e7372fc8"
+transition = "western-orders-2026-12:dominican-1562-to-1596-castrucci"
+change = 2
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "reworded"
+says = "The heading for Debitores sumus again names Romans."
+pin = "b35bd8bf36e8"
+transition = "western-orders-2026-12:dominican-1562-to-1596-castrucci"
+change = 3
 
 [[changes]]
 use = "dominican"
@@ -19858,6 +20000,42 @@ title = "Master General Xavierre’s Missal"
 acts = ["latin-missal/praedicatorum-xavierre-1603"]
 stages = ["latin-uses:dominican-1603"]
 texts = ["dominican/1603"]
+
+[[changes]]
+use = "dominican"
+part = "start"
+state = "rubric"
+says = "Both Roman settings drop tota and tell the reader to stop before the verse when repeating Ad te levavi."
+pin = "f57ad5e231de"
+transition = "western-orders-2026-12:dominican-1600-to-1603-xavierre"
+change = 1
+
+[[changes]]
+use = "dominican"
+part = "prayers"
+state = "reworded"
+says = "Excita on Advent I ends at Qui vivis in the Munich copy. The Regensburg setting prints the conclusion through the answering Amen."
+pin = "d7fb8b189e23"
+transition = "western-orders-2026-12:dominican-1600-to-1603-xavierre"
+change = 2
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "moved"
+says = "The Gospels for Advent II–IV in 1596 move forward one Sunday. Advent IV now has Luke 3."
+pin = "2d143eb61bfd"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 9
+
+[[changes]]
+use = "dominican"
+part = "readings"
+state = "moved"
+says = "The Epistles for the last two Advent Sundays exchange places. Philippians 4 goes to III and 1 Corinthians 4 to IV."
+pin = "ba5db55760fb"
+transition = "western-orders-2026-12:dominican-1596-to-1603-xavierre"
+change = 10
 
 [[changes]]
 use = "dominican"
@@ -21030,6 +21208,11 @@ name = "Directions and rules"
 group = "The whole book"
 
 [[uses.parts]]
+id = "calendar"
+name = "Calendar"
+group = "The whole book"
+
+[[uses.parts]]
 id = "book"
 name = "The altar book"
 group = "The whole book"
@@ -21041,6 +21224,15 @@ use = "carthusian"
 id = "1603"
 title = "The Paris Missal"
 stages = ["latin-uses:carthusian-1603"]
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "added"
+says = "Amen appears twice in print at the end of the Lord’s Prayer, once after malo and once after the direction for the priest’s response."
+pin = "4d52036d7047"
+transition = "latin-uses:carthusian-1582-1603-witnesses"
+change = 2
 
 [[changes]]
 use = "carthusian"
@@ -21067,6 +21259,96 @@ use = "carthusian"
 id = "1627"
 title = "The Missal of Lyon"
 stages = ["latin-uses:carthusian-1627"]
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "removed"
+says = "Lyon prints only the Amen following the instruction for the priest to answer audibly."
+pin = "80bccb59de42"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 0
+
+[[changes]]
+use = "carthusian"
+part = "end"
+state = "removed"
+says = "The list of dismissals ends with Requiescant in pace. The Amen printed there in Paris is absent."
+pin = "d93ff117eda9"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 1
+
+[[changes]]
+use = "carthusian"
+part = "calendar"
+state = "added"
+says = "Joachim on 20 March and Louis on 25 August both have twelve lessons. Paris lists a Mass for Joachim and leaves 25 August blank."
+pin = "758da21ad18b"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 2
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "reworded"
+says = "Joachim keeps Os iusti but receives three different prayers. The collect recalls Joachim and Anne’s twenty years without a child."
+pin = "f2f3598f754a"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 3
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "added"
+says = "A Mass for Louis appears between those for Bartholomew and Augustine. It takes Os iusti and gives three prayers."
+pin = "e64310502ee6"
+transition = "latin-uses:carthusian-1603-1627-witnesses"
+change = 4
+
+[[changes]]
+use = "carthusian"
+part = "canon"
+state = "reworded"
+says = "In the accounts of both bread and cup the priest reads deditque discipulis suis where Pavia has dedit discipulis suis."
+pin = "90de9f151ba6"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 4
+
+[[changes]]
+use = "carthusian"
+part = "canon"
+state = "added"
+says = "Amen closes Supplices and the prayer for the dead. Nobis quoque still leads directly to Per quem."
+pin = "377eb06430ba"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 5
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "rubric"
+says = "Lyon retains the audible Amen after the Lord’s Prayer already directed in 1582. Pavia in 1561 prescribed silence."
+pin = "65f8a1ebd9b3"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 6
+
+[[changes]]
+use = "carthusian"
+part = "communion"
+state = "reworded"
+says = "Domine Iesu Christe now names sins and perverse thoughts, then past, present and future evils."
+pin = "95a411b9598e"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 7
+
+[[changes]]
+use = "carthusian"
+part = "end"
+state = "reworded"
+says = "Placeat calls the offering sacrificium laudis. When an Hour follows immediately, the priest says the prayer during the response to Deus in adiutorium."
+pin = "de27a6a7737e"
+transition = "western-orders-2026-12:carthusian-1561-to-1627-rubrics-revision"
+change = 8
 
 [[changes]]
 use = "carthusian"
@@ -21174,6 +21456,33 @@ use = "carthusian"
 id = "1582"
 title = "The Ordinary of 1582"
 stages = ["latin-uses:carthusian-1582"]
+
+[[changes]]
+use = "carthusian"
+part = "canon"
+state = "rubric"
+says = "The priest wipes his thumbs and forefingers on the corporal as he begins Qui pridie."
+pin = "c9d37976e7eb"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 5
+
+[[changes]]
+use = "carthusian"
+part = "prayers"
+state = "rubric"
+says = "The priest says Amen audibly after the community’s Sed libera nos a malo, then continues Libera nos quietly."
+pin = "5c342ece2e7d"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 6
+
+[[changes]]
+use = "carthusian"
+part = "end"
+state = "rubric"
+says = "The priest bows deeply for Placeat with his hands joined."
+pin = "d5498b33d792"
+transition = "orders-lyon:pavia-to-ordinary-1582"
+change = 7
 
 [[changes]]
 use = "carthusian"
@@ -24382,6 +24691,23 @@ id = "book"
 name = "Which book is used"
 group = "The whole book"
 
+# ---- Braga, 1538
+
+[[events]]
+use = "braga"
+id = "1538"
+title = "Galharde’s Braga Missal"
+stages = ["latin-uses:braga-1538"]
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "added"
+says = "Pro vivis heads the commemoration of the living. One N marks a place for a name. The offering now includes both those for whom we offer and those who offer."
+pin = "230ec39238b1"
+transition = "latin-uses:braga-1512-to-1538"
+change = 0
+
 # ---- Braga, 1558
 
 [[events]]
@@ -24390,6 +24716,42 @@ id = "1558"
 title = "Archbishop Limpo’s Missal"
 acts = ["latin-missal/bracarense-limpo-1558"]
 stages = ["latin-uses:braga-1558"]
+
+[[changes]]
+use = "braga"
+part = "canon"
+state = "moved"
+says = "The third cross in Te igitur now precedes sancta. A warning tells the priest to bless at the red crosses."
+pin = "c2805b716097"
+transition = "latin-uses:braga-1538-1558-opening-canon-procession"
+change = 4
+
+[[changes]]
+use = "braga"
+part = "opening"
+state = "moved"
+says = "Adiutorium and its response move from after the absolution to before the confession."
+pin = "03614d88bc29"
+transition = "latin-uses:braga-1512-1558-ordinary"
+change = 0
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "added"
+says = "Pinheiro reports Suscipe sancte Pater as a second prayer for the paten. The chalice prayer now asks for our salvation and that of the whole world."
+pin = "7d1360612d2a"
+transition = "latin-uses:braga-1512-1558-ordinary"
+change = 1
+
+[[changes]]
+use = "braga"
+part = "offertory"
+state = "reworded"
+says = "In Pinheiro’s account the invitation names “my sacrifice and yours”. A rubric supplies words for the priest when nobody replies."
+pin = "dec8cd0b0b2a"
+transition = "latin-uses:braga-1512-1558-ordinary"
+change = 2
 
 [[changes]]
 use = "braga"
@@ -24760,7 +25122,7 @@ use = "braga"
 part = "opening"
 state = "rubric"
 says = "The priest begins the Hail Mary and those present finish it. Masses for the dead omit it."
-pin = "670931a68031"
+pin = "261c92b89e19"
 transition = "latin-uses:braga-1558-1924-succession"
 change = 0
 
@@ -25500,8 +25862,8 @@ change = 1
 use = "glagolitic"
 part = "canon"
 state = "reworded"
-says = "Venice again puts the particle before the verb in the words over the bread. Both are abbreviated."
-pin = "47e448ae2264"
+says = "Venice puts bo before the verb in the words over the bread. The o rises above the b. An overlined e stands for the verb."
+pin = "c10ae41402e5"
 transition = "slavonic-roman:1494-to-1528"
 change = 0
 
@@ -25513,6 +25875,24 @@ id = "1531"
 title = "Bishop Kožičić’s Missal, Rijeka"
 acts = ["latin-missal/slavonico-fluminis-1531"]
 stages = ["slavonic-roman:1531-rijeka-kozicic"]
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The invitation to drink has ž něe and a point after vsi. Venice has iz nee without a stop after vsi."
+pin = "16082a542e0a"
+transition = "slavonic-roman:1528-to-1531"
+change = 9
+
+[[changes]]
+use = "glagolitic"
+part = "canon"
+state = "reworded"
+says = "The Zagreb copy ends the words over the cup with va otpušćenie gregov. Venice has va otpućenie grěhovь."
+pin = "ab4f8d14481c"
+transition = "slavonic-roman:1528-to-1531"
+change = 10
 
 [[changes]]
 use = "glagolitic"
@@ -39987,6 +40367,41 @@ use = "low-countries"
 id = "1586"
 title = "The council of Mons"
 stages = ["low-countries-2026-12:mons-1586"]
+
+# ---- Low-countries, 1591
+
+[[events]]
+use = "low-countries"
+id = "1591"
+title = "The Roman wedding Mass at Tournai"
+stages = ["western-originals-batch3:tournai-1591"]
+
+[[changes]]
+use = "low-countries"
+part = "chant"
+state = "reworded"
+says = "At Tournai the manual gives Deus Israel coniungat vos from the Roman wedding Mass in place of Benedicta sit sancta trinitas."
+pin = "1148fa3e7c88"
+transition = "western-originals-batch3:tournai-1540-1591"
+change = 0
+
+[[changes]]
+use = "low-countries"
+part = "rules"
+state = "rubric"
+says = "The priest faces the kneeling couple from the Epistle side for the two blessings after the Lord’s Prayer and before Libera nos."
+pin = "9b872b44d00a"
+transition = "western-originals-batch3:tournai-1540-1591"
+change = 1
+
+[[changes]]
+use = "low-countries"
+part = "pray"
+state = "reworded"
+says = "The closing wish for grandchildren and old age now includes both spouses. Et videant ambo and perveniant replace the singular forms."
+pin = "016b7d72c5fe"
+transition = "western-originals-batch3:tournai-1540-1591"
+change = 2
 
 # ---- The Low Countries, 1600
 

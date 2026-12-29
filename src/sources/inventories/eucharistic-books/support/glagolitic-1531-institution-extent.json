@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "record_type": "eucharistic-book-extent",
+  "title": "Extent of the words of institution in the 1531 Glagolitic Roman Missal",
+  "book_id": "glagolitic-1531-institution",
+  "status": "complete",
+  "unresolved": [],
+  "omitted": [],
+  "expected_unit_ids": [
+    "unit.glagolitic-1531-institution.invitation-to-eat",
+    "unit.glagolitic-1531-institution.consecration-of-the-bread",
+    "unit.glagolitic-1531-institution.invitation-to-drink",
+    "unit.glagolitic-1531-institution.consecration-of-the-cup",
+    "unit.glagolitic-1531-institution.command-of-remembrance"
+  ],
+  "pages": [
+    {
+      "witness_id": "glagolitic-1531-canon",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ],
+      "role": "text",
+      "unit_ids": [
+        "unit.glagolitic-1531-institution.invitation-to-eat",
+        "unit.glagolitic-1531-institution.consecration-of-the-bread",
+        "unit.glagolitic-1531-institution.invitation-to-drink",
+        "unit.glagolitic-1531-institution.consecration-of-the-cup",
+        "unit.glagolitic-1531-institution.command-of-remembrance"
+      ],
+      "description": "NSK 15235, canvas 221, RIIA-8-8_0112_1L. The two selections over the bread occupy left lines 21–22 on fol. 101v. Five lines in red intervene before the narrative resumes. The invitation to drink opens the right column. Display lines 1–8 of the cup formula correspond to whole-column lines 2–9. The two smaller black lines after them contain the command. The red line before Otkudu is outside the selection."
+    }
+  ],
+  "normalization": "UTF-8 Unicode Glagolitic in NFC. Spaces separate words. Opening capitals mark enlarged initials or the onset of display type. Joined letters are written separately. Superscript letters follow their bases. A plain upright stroke is štapić (U+2C5C). No vowel is supplied. Overlines are omitted without expansion. Single points are middle dots. Paired points are colons. Printed line breaks and end-of-line division signs are omitted."
+}
