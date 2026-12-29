@@ -7,6 +7,38 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Catena Omnia after reconciliation with main, 28 December 2026
+
+The 34 Catena commits through `e0a238d156` were replayed onto
+`1920767da9`. The four research reports below describe the collection
+at the time of each review. Their original revision IDs remain in the
+acquisition records to identify the material actually examined.
+
+| Review | Original tip | Rebased tip |
+| --- | --- | --- |
+| Evidence and depth | `a37ce2bed3` | `f56ab67c66` |
+| Surviving fragments | `25f1d4c7d7` | `0ba37c2d41` |
+| Aquinas on Job and five books | `1b5c946f19` | `ae6766a4ee` |
+| Tostado, Trochon and four histories | `e0a238d156` | `97d00938e7` |
+
+The [combined collection](docs/catena-collection.md) has 120,979
+fragments from 412 works. Main supplied 268 more fragments and corrected
+Bede’s treatment of Mark 15. His exposition resumes at verse 31 after
+verse 27. The 35,809 Clementine verses now divide into 82 with one work,
+8,027 with two and 27,700 with at least three. The same 82 verses still
+have one work. The [research priorities](#catena-omnia-tostado-trochon-and-four-historical-books)
+stand.
+
+All 72 focused tests passed, including the five discovery checks that
+previously failed on Genesis 1 and Matthew 9. The Catena check still
+reports 3,272 passages in 47 editions without a classified translation
+method.
+
+The source records and all 1,334 reader chapters agree on 162,519
+links between works and verses. A fresh build matched all 3,288 reader
+files. The [book index](docs/septuagint-index.md), collection register,
+publication inventories and source catalog reflect the combined tree.
+
 ## Catena Omnia, Tostado, Trochon and four historical books
 
 <!-- promised-deliverable: catena-exodus-deuteronomy-four-histories-2026-12-28 -->
