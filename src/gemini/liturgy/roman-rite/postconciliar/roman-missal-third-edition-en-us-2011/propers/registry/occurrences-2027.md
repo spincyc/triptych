@@ -57,3 +57,33 @@ and corroborated against dated official United States calendar witnesses.
 - **Canonical shared Missal formulary owner:** [`weeks/02`](../temporal/shared/ordinary-time/weeks/02/propers/verified.md).
 - **Liturgical year and cycle:** Liturgical Year 2026–2027 (`Y = 2027`, Sunday Cycle B, Weekday Cycle I); Year B matches `PC-S28-B` (`1 Sm 3:3b–10, 19`; `Ps 40 [Vg. 39]:2, 4ab, 7–8a, 8b–9, 10`; `1 Cor 6:13c–15a, 17–20`; `Jn 1:41, 17b`; `Jn 1:35–42`).
 - **Precedence & witnesses:** Table of Liturgical Days, Part II, place 6 (Sunday in Ordinary Time, NUALC nn. 4, 43–44, 59); omits the Obligatory Memorial of St. Anthony, Abbot (17 January, Part III, place 10) without commemoration. Verified directly from USCCB *Liturgical Calendar 2027* (`passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.ordinary-time-week-numbering`, SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce`), *Ordo lectionum Missae* (1981) n. 65, and registered USCCB Daily Readings metadata `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-15-page-for-2027-01-17.lectionary-65-8188a1eb` (SHA-256 `8188a1ebb9bcf8e4a3060953bd37cc08ca621b5688c94a807c10b91552befebd`).
+
+### 2027-01-24 (Sunday) — Third Sunday in Ordinary Time (`PC-S29-B`)
+
+- **Civil date:** Sunday, 24 January 2027 (`2027-01-24`).
+- **Resolved celebration:** Third Sunday in Ordinary Time (*Dominica III per annum*, observed annually as Sunday of the Word of God per Pope Francis, *Aperuit illis*).
+- **Permanent parent and formula key:** `PC-S29` / `PC-S29-B` (Lectionary No. 68, Year B).
+- **Full publication slug:** `pc-s29-third-sunday-in-ordinary-time-year-b`.
+- **Canonical shared Missal formulary owner:** [`weeks/03`](../temporal/shared/ordinary-time/weeks/03/propers/verified.md).
+- **Liturgical year and cycle:** Liturgical Year 2026–2027 (`Y = 2027`, Sunday Cycle B, Weekday Cycle I); Year B matches `PC-S29-B` (`Jon 3:1–5, 10`; `Ps 25 [Vg. 24]:4–5ab, 6–7bc, 8–9`; `1 Cor 7:29–31`; `Mk 1:15`; `Mk 1:14–20`).
+- **Precedence & witnesses:** Table of Liturgical Days, Part II, place 6 (Sunday in Ordinary Time, NUALC nn. 4, 43–44, 59); omits the Obligatory Memorial of St. Francis de Sales, Bishop and Doctor of the Church (24 January, Part III, place 10) without commemoration. Verified directly from USCCB *Liturgical Calendar 2027* (`ordinary-time-week-numbering`, SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce`), *Ordo lectionum Missae* (1981) n. 68, and registered USCCB Daily Readings metadata `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-21-page-for-2027-01-24.lectionary-68-32475efe` (SHA-256 `32475efe7feb11545b781a856ca8f27f2c3c483ec28ef94f94ee865dcf8fbf7e`).
+
+### 2027-01-31 (Sunday) — Fourth Sunday in Ordinary Time (`PC-S30-B`)
+
+- **Civil date:** Sunday, 31 January 2027 (`2027-01-31`).
+- **Resolved celebration:** Fourth Sunday in Ordinary Time (*Dominica IV per annum*).
+- **Permanent parent and formula key:** `PC-S30` / `PC-S30-B` (Lectionary No. 71, Year B).
+- **Full publication slug:** `pc-s30-fourth-sunday-in-ordinary-time-year-b`.
+- **Canonical shared Missal formulary owner:** [`weeks/04`](../temporal/shared/ordinary-time/weeks/04/propers/verified.md).
+- **Liturgical year and cycle:** Liturgical Year 2026–2027 (`Y = 2027`, Sunday Cycle B, Weekday Cycle I); Year B matches `PC-S30-B` (`Dt 18:15–20`; `Ps 95 [Vg. 94]:1–2, 6–7, 8–9`; `1 Cor 7:32–35`; `Mt 4:16`; `Mk 1:21–28`).
+- **Precedence & witnesses:** Table of Liturgical Days, Part II, place 6 (Sunday in Ordinary Time, NUALC nn. 4, 43–44, 59); omits the Obligatory Memorial of St. John Bosco, Priest (31 January, Part III, place 10) without commemoration. Verified directly from USCCB *Liturgical Calendar 2027* (`ordinary-time-week-numbering`, SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce`), *Ordo lectionum Missae* (1981) n. 71, and registered USCCB Daily Readings metadata `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-21-page-for-2027-01-31.lectionary-71-e3a37fc6` (SHA-256 `e3a37fc6a768edf6db58c109c5571fb7ddb37eba36a54c1b438be6c81487341e`).
+
+### 2027-02-07 (Sunday) — Fifth Sunday in Ordinary Time (`PC-S31-B`)
+
+- **Civil date:** Sunday, 7 February 2027 (`2027-02-07`).
+- **Resolved celebration:** Fifth Sunday in Ordinary Time (*Dominica V per annum*, last Sunday in Ordinary Time before Ash Wednesday, 10 February 2027).
+- **Permanent parent and formula key:** `PC-S31` / `PC-S31-B` (Lectionary No. 74, Year B).
+- **Full publication slug:** `pc-s31-fifth-sunday-in-ordinary-time-year-b`.
+- **Canonical shared Missal formulary owner:** [`weeks/05`](../temporal/shared/ordinary-time/weeks/05/propers/verified.md).
+- **Liturgical year and cycle:** Liturgical Year 2026–2027 (`Y = 2027`, Sunday Cycle B, Weekday Cycle I); Year B matches `PC-S31-B` (`Jb 7:1–4, 6–7`; `Ps 147 [Vg. 146]:1–2, 3–4, 5–6`; `1 Cor 9:16–19, 22–23`; `Mt 8:17`; `Mk 1:29–39`).
+- **Precedence & witnesses:** Table of Liturgical Days, Part II, place 6 (Sunday in Ordinary Time, NUALC nn. 4, 43–44, 59); no General or U.S. Proper Calendar celebration falls on 7 February. Verified directly from USCCB *Liturgical Calendar 2027* (`ordinary-time-week-numbering`, SHA-256 `d7997b57de96fdbf6433af917a65597b108c720c930f3c39356bf0f5058074ce`), *Ordo lectionum Missae* (1981) n. 74, and registered USCCB Daily Readings metadata `artifact.united-states-conference-of-catholic-bishops.daily-readings.2026-12-21-page-for-2027-02-07.lectionary-74-web-text-af534e8a` (SHA-256 `af534e8a67a2904061ecccd1c037dd10d8b928b323be5fd82b899f29a23a4e88`).

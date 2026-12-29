@@ -863,6 +863,35 @@ architecture without translating English prose.
 - Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`.
 - Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s28-second-sunday-in-ordinary-time-year-b`.
 
+Later on 28 December 2026 the maintainer authorized twelve additional Gemini
+three-document proper targets on `feature/triptych/propers` covering Sundays,
+24 January, 31 January, and 7 February 2027 across both the 1962 Roman Missal
+and the U.S. postconciliar Roman Missal in English and U.S. Spanish: 1962
+Septuagesima (`18-septuagesima`), Sexagesima (`19-sexagesima`), and
+Quinquagesima (`20-quinquagesima`) in EN and ES, and U.S. postconciliar Third,
+Fourth, and Fifth Sundays in Ordinary Time, Year B (`PC-S29-B`, `PC-S30-B`,
+`PC-S31-B`) in EN and ES, alongside the U.S. Spanish Solemn Mass with a Deacon
+cue cards (`03-solemn-mass-with-deacon-cue-cards`) and the 1962 Septuagesima
+seasonal handbooks in English and U.S. Spanish. Each target is an independent
+Gemini production under its own calendar family and language rules, borrowing
+no prose or interpretations from GPT or Claude and never crossing 1962 and
+postconciliar paths; each Spanish proper leaf preserves its English Gemini
+counterpart's section architecture while being written natively in U.S.
+Catholic Spanish (*ustedes*) without translating English prose.
+
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/18-septuagesima`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/19-sexagesima`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/propers/temporal/20-quinquagesima`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`.
+- Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`.
+
 ### Reference-only publication scope
 
 An additional authorization here replaces full appointed-text reproduction

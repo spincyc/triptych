@@ -1,6 +1,209 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gemini-septuagesima-to-quinquagesima-2026-12-28"
+owner = "PROJECT-WORK.md"
+promise = "Independently research, author, blind-cold-review, remediate, verify, and integrate on feature/triptych/propers fifteen Gemini publications (39 readers): U.S. Spanish Solemn Mass with a Deacon cue cards, 1962 Septuagesima seasonal handbooks (EN and ES), and three-document Sunday proper studies for 24 January, 31 January, and 7 February 2027 across 1962 (18-septuagesima, 19-sexagesima, 20-quinquagesima) and U.S. postconciliar Year B (PC-S29-B, PC-S30-B, PC-S31-B) in EN and ES."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "authorizations-and-owners"
+  criterion = "Record the 2026-12-28 authorizations for 18-20 and PC-S29-B through PC-S31-B (EN and ES) in guidance/liturgy/propers-production-plan.md, create canonical EN and ES shared Missal owners for weeks/03, weeks/04, and weeks/05, and adopt PC-S29-B, PC-S30-B, and PC-S31-B in Gemini's EN and ES postconciliar registries."
+  status = "pass"
+  check = "path_exists"
+  evidence = [
+    "guidance/liturgy/propers-production-plan.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/ordinary-time/weeks/03/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/ordinary-time/weeks/03/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/ordinary-time/weeks/04/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/ordinary-time/weeks/04/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/ordinary-time/weeks/05/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/ordinary-time/weeks/05/propers/verified.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry/formula-dispositions.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md",
+  ]
+
+  [[deliverables.requirements]]
+  id = "cue-cards-pc-deacon-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish Postconciliar Solemn Mass with a Deacon cue cards leaf and shared action cards."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards/web-edition.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/shared/solemn-deacon-action-cards.tex",
+  ]
+
+  [[deliverables.requirements]]
+  id = "hb-1962-septuagesima-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Septuagesima seasonal handbook."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/seasons/septuagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/seasons/septuagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/seasons/septuagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "hb-1962-septuagesima-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Septuagesima seasonal handbook."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/es-us/seasons/septuagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/seasons/septuagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/es-us/seasons/septuagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-1962-18-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Septuagesima Sunday (18) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/18-septuagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-1962-18-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Septuagesima Sunday (18) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/18-septuagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-pc-s29-b-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Third Sunday in Ordinary Time, Year B (PC-S29-B) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-pc-s29-b-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Third Sunday in Ordinary Time, Year B (PC-S29-B) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s29-third-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-1962-19-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Sexagesima Sunday (19) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/19-sexagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-1962-19-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Sexagesima Sunday (19) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/19-sexagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-pc-s30-b-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Fourth Sunday in Ordinary Time, Year B (PC-S30-B) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-pc-s30-b-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Fourth Sunday in Ordinary Time, Year B (PC-S30-B) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s30-fourth-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-1962-20-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English 1962 Quinquagesima Sunday (20) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/propers/temporal/20-quinquagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-1962-20-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish 1962 Quinquagesima Sunday (20) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/publication.toml",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/1962/es-us/propers/temporal/20-quinquagesima/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-pc-s31-b-en"
+  criterion = "Complete, blind-cold-review, remediate, and verify the English U.S. postconciliar Fifth Sunday in Ordinary Time, Year B (PC-S31-B) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "proper-pc-s31-b-es"
+  criterion = "Complete, blind-cold-review, remediate, and verify the U.S. Spanish postconciliar Fifth Sunday in Ordinary Time, Year B (PC-S31-B) three-document proper study."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/publication.toml",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/research/cold-review.md",
+    "src/gemini/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b/web-edition.toml",
+  ]
+
+  [[deliverables.requirements]]
+  id = "integration-and-gates"
+  criterion = "Wire catalogs, 39 alpha release records, Gemini altar-server unit tests, Gemini source inventories, and release bindings, and pass document-schema, content-preflight, source-library, site-languages, web-edition, print/native-print, and deployment-sources gates locally on feature/triptych/propers."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "library/traditional-latin-mass.md",
+    "library/novus-ordo-liturgy.md",
+    "es/library/traditional-latin-mass.md",
+    "es/library/novus-ordo-liturgy.md",
+    "src/sources/inventories/gemini-publications-v1.toml",
+    "src/sources/inventories/gemini-classification-review-v1.toml",
+    "tools/tests/test_gemini_altar_server_guides.py",
+  ]
+
+[[deliverables]]
 id = "catena-exodus-deuteronomy-four-histories-2026-12-28"
 owner = "src/sources/commentary/README.md"
 promise = "Review 60 unrepresented chapters of Tostado and Trochon and seek independent commentary for 71 verses in four historical books."

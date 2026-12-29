@@ -7,6 +7,24 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2026-12-28.
 
+## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
+
+<!-- promised-deliverable: gemini-septuagesima-to-quinquagesima-2026-12-28 -->
+
+Later on 28 December 2026 the maintainer requested rows 1–5 for Gemini (15
+publications, 39 readers) on `feature/triptych/propers`:
+
+1. **Spanish Postconciliar Solemn Mass with a Deacon cue cards** (`liturgy/roman-rite/postconciliar/2008-latin-2018-us-spanish/reference/altar-server-guides/03-solemn-mass-with-deacon-cue-cards`, closing the U.S. Spanish altar-server series)
+2. **1962 Septuagesima seasonal handbooks** (`liturgy/roman-rite/1962/{,es-us/}seasons/septuagesima`, opening Saturday 23 January 2027 at First Vespers)
+3. **Sunday 24 January 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/18-septuagesima` and U.S. `PC-S29-B` EN/ES)
+4. **Sunday 31 January 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/19-sexagesima` and U.S. `PC-S30-B` EN/ES)
+5. **Sunday 7 February 2027 three-document proper studies** (`1962/{,es-us/}propers/temporal/20-quinquagesima` and U.S. `PC-S31-B` EN/ES)
+
+Status (`2026-12-28`): In progress. Phase 0 authorizations, six canonical
+shared Missal owners (`weeks/03`, `weeks/04`, `weeks/05` in EN and ES), and EN
+and ES registry updates (`formula-dispositions.md`, `occurrences-2027.md`) are
+committed on `feature/triptych/propers`.
+
 ## Catena Omnia after reconciliation with main, 28 December 2026
 
 The 34 Catena commits through `e0a238d156` were replayed onto
@@ -22059,7 +22077,6 @@ Cross built for the relics of the Cross; the Rorate votive Mass and the
 household customs (wreath, St Nicholas, Jesse tree); a 1962 Breviary's own
 statement of the Te Deum's omission. No 1961–62 Breviary is held; the Office
 texts rest on the 1888 Breviary and Bute's English, as About This Book says.
-
 
 ## GPT Advent primer for the 1962 Roman Rite, 2026-11-20
 
