@@ -206,6 +206,43 @@ class PublicAlphaFontTest(unittest.TestCase):
         self.site_css.write_text("/* legacy system font stack */\n")
         shutil.rmtree(self.site_css.parent / "fonts")
         self.assertEqual(self.tool.site_font_files(), {})
+        self.assertEqual(self.tool.site_font_preloads("index.html", "page-shell page-home"), "")
+
+    def test_editorial_fonts_block_briefly_and_preload_above_the_fold_on_home(self) -> None:
+        css = (REPOSITORY / "release/public-alpha/assets/site.css").read_text(encoding="utf-8")
+        self.assertNotIn("font-display: swap", css)
+        self.assertIn("font-display: block", css)
+        layout = (REPOSITORY / "release/public-alpha/layout.html").read_text(encoding="utf-8")
+        self.assertIn("{{FONT_PRELOADS}}", layout)
+        # Stylesheet precedes preloads so fonts start in parallel without starving CSS.
+        self.assertLess(layout.index("{{ASSET_PATH}}"), layout.index("{{FONT_PRELOADS}}"))
+
+        en_preloads = self.tool.site_font_preloads("index.html", "page-shell page-home")
+        es_preloads = self.tool.site_font_preloads("es/index.html", "page-shell page-home")
+        for asset in (
+            "assets/fonts/cormorant-regular-latin.woff2",
+            "assets/fonts/cormorant-semibold-latin.woff2",
+            "assets/fonts/ebgaramond-regular-latin.woff2",
+            "assets/fonts/ebgaramond-italic-latin.woff2",
+            "assets/fonts/ebgaramond-semibold-latin.woff2",
+            "assets/fonts/triptych-sans-regular-latin.woff2",
+            "assets/fonts/triptych-sans-medium-latin.woff2",
+            "assets/fonts/triptych-sans-bold-latin.woff2",
+            "assets/fonts/triptych-marks-liturgical.woff2",
+            "assets/fonts/triptych-marks-ornaments.woff2",
+        ):
+            self.assertIn(f'href="{asset}" as="font" type="font/woff2" crossorigin', en_preloads)
+            self.assertIn(f'href="../{asset}" as="font" type="font/woff2" crossorigin', es_preloads)
+        self.assertNotIn("triptych-mono-regular-latin.woff2", en_preloads)
+        # Suppressed-chrome liturgy pages omit the header tagline italic preload.
+        liturgy_preloads = self.tool.site_font_preloads(
+            "liturgy/index.html",
+            "page-shell page-browser section-toned section-red propers-reader-candidate",
+        )
+        self.assertNotIn("ebgaramond-italic-latin.woff2", liturgy_preloads)
+        # Home README avoids stray inline code ticks that would trigger a mono WOFF2 fetch.
+        readme = (REPOSITORY / "README.md").read_text(encoding="utf-8")
+        self.assertNotIn("`.ics`", readme)
 
 
 if __name__ == "__main__":

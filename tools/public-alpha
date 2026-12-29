@@ -409,6 +409,29 @@ SITE_FONT_ASSETS = {
     "assets/fonts/OFL-Junicode.txt":
         PurePosixPath("release/public-alpha/assets/fonts/OFL-Junicode.txt"),
 }
+# Above-the-fold editorial faces preloaded alongside `site.css` so browsers fetch
+# them in parallel with the stylesheet instead of waiting for CSS parse.
+SITE_CORE_FONT_PRELOADS: tuple[str, ...] = (
+    "assets/fonts/cormorant-regular-latin.woff2",
+    "assets/fonts/cormorant-semibold-latin.woff2",
+    "assets/fonts/ebgaramond-regular-latin.woff2",
+    "assets/fonts/triptych-sans-regular-latin.woff2",
+    "assets/fonts/triptych-sans-medium-latin.woff2",
+)
+SITE_CHROME_ITALIC_PRELOAD = "assets/fonts/ebgaramond-italic-latin.woff2"
+SITE_CATALOG_FONT_PRELOADS: tuple[str, ...] = (
+    "assets/fonts/ebgaramond-semibold-latin.woff2",
+    "assets/fonts/triptych-sans-bold-latin.woff2",
+)
+SITE_HOME_FONT_PRELOADS: tuple[str, ...] = (
+    "assets/fonts/triptych-marks-liturgical.woff2",
+    "assets/fonts/triptych-marks-ornaments.woff2",
+)
+SITE_SUPPRESSED_CHROME_CLASSES = frozenset({
+    "day-reader-candidate",
+    "propers-reader-candidate",
+    "visual-reset-page",
+})
 # Fragments stay beside the edition that owns them, where index-bible checks
 # them for staleness and orphans; copying them into src/web/data as well would
 # put the same verse text in the tree twice.
@@ -4583,6 +4606,27 @@ def site_font_files() -> dict[str, Path]:
     return _validated_font_assets(SITE_FONT_ASSETS, "site")
 
 
+def site_font_preloads(output_relative: str, page_class: str) -> str:
+    """Emit `<link rel="preload" as="font">` hints for above-the-fold faces."""
+    available = site_font_files()
+    if not available:
+        return ""
+    classes = set(page_class.split())
+    targets = list(SITE_CORE_FONT_PRELOADS)
+    if not (classes & SITE_SUPPRESSED_CHROME_CLASSES):
+        targets.append(SITE_CHROME_ITALIC_PRELOAD)
+    if classes & {"page-home", "page-catalog"}:
+        targets.extend(SITE_CATALOG_FONT_PRELOADS)
+    if "page-home" in classes:
+        targets.extend(SITE_HOME_FONT_PRELOADS)
+    return "".join(
+        f'\n  <link rel="preload" href="{relative_link(output_relative, asset)}" '
+        'as="font" type="font/woff2" crossorigin>'
+        for asset in targets
+        if asset in available
+    )
+
+
 def _validated_font_assets(mapping: dict[str, PurePosixPath], kind: str) -> dict[str, Path]:
     files: dict[str, Path] = {}
     for artifact, relative in mapping.items():
@@ -7863,6 +7907,7 @@ def wrap_in_layout(
         "{{HEAD_BASE}}": head_base,
         "{{ALTERNATES}}": alternates,
         "{{SOCIAL}}": social,
+        "{{FONT_PRELOADS}}": site_font_preloads(output_relative, page_class),
         "{{ICON_PATH}}": relative_link(output_relative, SITE_ICON_RELATIVE),
         "{{ASSET_PATH}}": relative_link(output_relative, "assets/site.css"),
         "{{HEAD_EXTRA}}": head_extra,
