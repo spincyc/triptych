@@ -24,7 +24,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   it, and the contents, the editor''s notice and the chaplet, which cite none. The 2026-12-16 review
   adds Augustine on Romans 1:3–4 in De praedestinatione sanctorum XV.31.
   A 2026-12-23 review compares the Latin of Cornelius a Lapide published by Lapide.org with the 1866 Paris
-  Vivès printing and holds 625 passages whose wording is not established from the print.'
+  Vivès printing and holds 625 passages whose wording is not established from the print.
+  A 2026-12-30 review records three passages registered for the Mass at Dawn of the Nativity, two of
+  Alphonsus on Titus 3:4 and Schuster on that Mass, which await a correction of their edition or work record.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -40760,6 +40762,22 @@ reviews:
   basis: 'The checked text and its context were read in the passage record. It is the chaplet recited before the second Christmas
     novena (pp. 300-301): nine invocations recalling the events of the Infancy, each with a response and the Our Father, Hail
     Mary and Glory be. No verse is cited or expounded.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.december-21-meditation-6
+  passage_sha256: 5edb5f3bdec064f069ec31b117c731e05882c18aa29df1a31ac6c27017eaa7b5
+  disposition: needs-admission
+  basis: The checked opening paragraphs of Meditation VI for December 21 (pp. 309-310) explain Titus 3:4, that mercy
+    appeared most when the Son of God took flesh to save man by his sufferings. The 1886 edition names Eugene
+    Grimm as editor and no translator. Current Catena admission requires documentary translator credit for a
+    translation, and the editor must not be relabeled as translator. Establish and register that credit before
+    adding the edge.
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.darts-of-fire-4
+  passage_sha256: 4935ffcf3e6dee5e42becf4598726965f65834439eb627f2ea9dddc55cc70b1d
+  disposition: needs-admission
+  basis: The checked text of the fourth of the Darts of Fire (p. 363) explains Titus 3:4, that power and wisdom
+    appeared before the Incarnation and love when the Son of God became man. The 1886 edition names Eugene Grimm
+    as editor and no translator. Current Catena admission requires documentary translator credit for a
+    translation, and the editor must not be relabeled as translator. Establish and register that credit before
+    adding the edge.
 - passage_id: passage.ambrosiaster.commentarius-in-epistolam-ad-ephesios.2026-sophia-scriptura-pl17-latin.0-1
   passage_sha256: fc29e5a793d371bfea96159741b4ec20680edfb2ca61cd1d68fa0c764b87ba5c
   disposition: no-scripture-commentary
@@ -47682,3 +47700,10 @@ reviews:
     of Lamentations and classifies the forms of complaint and indignation. The supporting biblical examples
     illustrate these terms without a separate verse exposition. The preceding explanation of Isaiah 33:7
     and the following explanation of the prologue to Lamentations 1:1 have their own Catena links.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.second-mass-at-dawn-pp369-372
+  passage_sha256: 044af5dbd0ec36de60d7fae70d77051b73ad86ce122dc8df612c95b9242a7978
+  disposition: needs-admission
+  basis: The checked extracts from volume I, pp. 369-372, comment on Isaiah 9:2, Titus 3:4, Luke 2:15-20 and Zechariah
+    9:9 as they stand in the older Roman Mass at dawn. The work record lists English beside Italian among its
+    original languages, while this English edition names a translator, so an edge is refused. Correct the language
+    statement of the work record before adding the edge.

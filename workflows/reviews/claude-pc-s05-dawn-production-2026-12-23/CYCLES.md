@@ -153,11 +153,18 @@ below is this account's.
 
 ## After acceptance
 
-**What differs from the reviewed files.** No file of the guide does. The landing
-corrected the guide's two rows in the edition's registry, which still named the
+**What differs from the reviewed files.** No text of the study, the concise study
+or the homily does. In the research, six bindings and their disposition rows have
+new fingerprints, because `main` had since corrected the descriptions of
+Eusebius's *Commentary on Isaiah* and Origen's *Homilies on Numbers* and had its
+own record of one page of Bede. The passages themselves are unchanged. The
+landing corrected the guide's two rows in the edition's registry, which still named the
 bishops' readings page as a witness for the psalm and the Alleluia. In the
 library, one page image of Bede's homilies had been registered twice; `main`'s
-record of it was kept.
+record of it was kept. Three verified passages, two of Alphonsus and one of
+Schuster, are recorded as waiting for a corrected edition or work record before
+they can be linked to Scripture. Four page images that Git ignores are listed for
+delivery from an offline pack.
 
 **The web page.** The web review read the converted expansive study, SHA-256
 `ef55a0060d2b233c4d88344d57de3b37d5fdaaf5263722411ea68f5b7ec514bd`. The pages of
