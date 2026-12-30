@@ -359,3 +359,42 @@ That is an estimate from the word count. Nobody has delivered or timed it.
 - The checks of the homily's preflight pass: the generated files, the component check, the content checks and the check of the generation record against the run.
   The homily was not converted to its web form or typeset again, because its text is the same.
 - The generation record names no new work, because nothing a reader sees was written.
+
+## Publication
+
+Install-publication stage of `proper-study` v24, run `7fee0ad035669186`, iteration 0, 30 December 2026, by
+Claude Opus 5.6 (`claude-opus-5-6`). No blocking finding was handed to it. It changed no sentence of the study, the concise
+study or the homily, and no research record but this one.
+
+- **Reviews.** The dispositions are those in the run's own record. The hash is the start of the SHA-256 of the last result.
+
+  | Review | Iterations | Last result |
+  | --- | --- | --- |
+  | Research | 0 changes required; 1 pass | `2483dd3518bba110` |
+  | Expansive study | 0 changes required; 1 pass; 2 pass | `83efc3035fd3d70a` |
+  | Concise study | 0 changes required; 1 pass; 2 pass | `c03abc78aaafc4e7` |
+  | Homily | 0 and 1 changes required; 2 pass; 3 pass | `c14e3cc308ff1d41` |
+  | Source checks before the web page | 0 pass; 1 pass | `8d6a7c139b783c84` |
+  | Web page of the expansive study | 0 changes required; 1 pass | `30d6f46473c7af4a` |
+
+  The last pass of the study, the concise study, the homily and the web page came after the correction of the year-end date.
+  Between the commit of that correction and this stage no section, entrypoint, declaration or source record of the leaf changed: only this record, the
+  engine's record of findings and the web receipt did.
+- **Web page.** The expansive study was converted again from its committed sources before anything was edited. The result is the
+  reviewed page byte for byte, SHA-256 `ef55a0060d2b233c4d88344d57de3b37d5fdaaf5263722411ea68f5b7ec514bd`, as in
+  `research/web-artifact.json`. `web-edition.toml` records the passed web review as the inspection of that page. The web pages of the concise
+  study and the homily have had no web review. The converter's checks are all that covers them.
+- **Release records.** The study, the concise study and the homily each have one, made with the repository's release tool, with the status
+  `alpha` under the standing authorization `perpetual-public-repository-2026`.
+- **Catalog.** In `library/novus-ordo-liturgy.md` the Claude cell of the row for the Nativity of the Lord, until now `Planned`, links the three
+  web pages under Mass at Dawn. The page has one publication marker for this Mass in Claude's name. In the Spanish catalog,
+  `es/library/novus-ordo-liturgy.md`, the Claude cell of the same row gives the Mass at Dawn as planned (`Previsto`), with a link to the
+  English study. No other cell, row or marker was changed.
+- **Advisories.** Nineteen stand, none of them blocking, and `evaluations/blocking-findings-v1.toml` has them all. Four of them, in the reviews of
+  the concise study and of the web page, concern two places in the expansive study: the note that gives Ambrose II.54 for words that stand in
+  II.53, and the statement that Aquinas thinks first of Cyrus. They are left as they are, because this stage may not
+  change a reviewed text.
+- **Print.** No print export was asked for, and none was made.
+- **Checks.** All three web pages convert with every fidelity check. The web-edition record, the document schema of the three outputs and the
+  release bindings are valid. The inputs that the engine seals for each of the five reviews were computed before and after this stage's edits
+  and are the same. The publication gate and the checks of the whole site come after this record.
