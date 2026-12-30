@@ -140,10 +140,13 @@ below is this account's.
 
 ## After acceptance
 
-**What differs from the reviewed files.** No file of the guide was changed for the
-landing. In the library, one passage of Cassiodorus was removed because two
-others hold the same text; the guide binds his whole exposition of the Psalm and
-does not name the passage that was removed.
+**What differs from the reviewed files.** No text of the study, the concise study
+or the homily does. In the research, two bindings of Eusebius's *Commentary on
+Isaiah* and their disposition rows have new fingerprints, because `main` had
+since corrected the work's description and the edition's note. The passages
+themselves are unchanged. In the library, one passage of Cassiodorus was removed
+because two others hold the same text; the guide binds his whole exposition of
+the Psalm and does not name the passage that was removed.
 
 **The web page.** The web review read the converted expansive study, SHA-256
 `1265476e7aecf87853590ab88522e8a590f0325ff98e06b1c979be8c362e8f03`. The pages of
