@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "87e69df1bbc191a8"
 workflow = "proper-study"
 workflow_version = 24
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 18
+advisory_count = 20
 observation_count = 0
 
 [[stages]]
@@ -103,6 +103,18 @@ workflow_version = 24
 standing = 0
 accepted_count = 0
 advisory_count = 6
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "87e69df1bbc191a8"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[advisories]]
@@ -248,3 +260,19 @@ severity = "advisory"
 location = "research/chronology-table.tex (generated), rows for Genesis 15:1-6 and Ecclesiasticus 3:3-7, 14-17a"
 problem = "Two lookups on the generated table serve the reader poorly. Someone who looks up Genesis 15:1-6 finds only that the text is attested in the 1598 Clementine Vulgate, 'A.D. 1598', and nothing about the promise to Abram or a statement that its date is unresolved. Someone who comes from page 1 with 'Sir 3:2-6, 12-14' finds 'Ecclus. 3:3-7, 14-17a'; the note under the table explains the double numbering of the Psalms only. The label 'First Reading (principal set)' still leads to the right row."
 required_result = "The shared projection gives Genesis 15:1-6 its episode, with a date or 'date unresolved', and explains the Vulgate numbering of Ecclesiasticus as it does that of the Psalms. No author of this document edits the table."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "sections/90-apparatus.tex, References, Chronology sources, last entry (page line 771), and Scope, Rights (page line 675); compare Evidence for each date, Psalm 105, Composition (page line 571)"
+problem = "The reference entry says the New American Bible, Revised Edition introductions to the Psalms and Baruch are “protected, and described only”. The page itself quotes the Psalms introduction under Evidence for each date: “there is no sure way of dating any Psalm. [...] not as late as the Maccabean period (ca. 165)”. The Rights paragraph, which lists the protected works that are quoted, does not mention the NABRE."
+required_result = "The entry says that a short passage of the Psalms introduction is quoted and that the Baruch introduction is described, and the Rights paragraph names the NABRE introductions among the protected works from which only short passages are quoted."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "sections/40-sign-and-sword.tex, A sign that is contradicted, paragraph beginning “That quarrel touches the words of this Mass” (page line 462)"
+problem = "The paragraph says that those who held the Lord had no body, “or only the look of one”, could not have sung at Communion that our God was seen on earth, or given thanks, with Preface I, that God is seen with our eyes. Being seen is what someone who allows him only the look of a body would grant, so these two texts do not exclude that view as stated. Only the third text named, Preface III on the Word taking our weakness, does."
+required_result = "The argument against a merely apparent body rests on Preface III's words about the Word taking our weakness, or the paragraph says why the Communion Antiphon and Preface I exclude that view as well."
