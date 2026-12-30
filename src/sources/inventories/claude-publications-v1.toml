@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-28"
+audited_on = "2026-12-30"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 94
-source_surface_file_count = 4397
-snapshot = "sha256:19127bb666c5c900177d89b68a085c1392d777cd38fc1f860751f26166ac5f91"
+publication_count = 95
+source_surface_file_count = 4480
+snapshot = "sha256:e7f171bfd270cbdd67b54630cb6d3e5cc3315281cfc46d21699b3c66a3388248"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -51,11 +51,6 @@ roots = ["src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-n
 id = "owner.research.liturgy.roman-rite.1962.propers.temporal.11-holy-family"
 kind = "research-only-leaf"
 roots = ["src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
-kind = "research-only-leaf"
-roots = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[owners]]
 id = "owner.typesetting.common"
@@ -921,6 +916,20 @@ inventory_state = "sources-categorized"
 source_categories = ["canon-law", "finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+main = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
@@ -22449,87 +22458,585 @@ owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-201
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/blocking-findings-v1.toml"
-sha256 = "005b80e5241c25c3c5608588235b4d8e0c0c0c90b0a129ae7ce6ab275c0cfedb"
+sha256 = "412ed761a3c1fa84ef71e7160478716fa6e697e5916f2ec14907aee7cadb7cf5"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/artifact-gates-0000.txt"
+sha256 = "a3754d205ca617b139842d25dc5950243efaa74319dd8cee7b0dd8e1cdaa5af3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/author-study-0000.txt"
+sha256 = "40fc5dec20254a1974e6d3b6ab223438cd8dd21782eae9b372d1eeaccaeadee7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/author-study-0001.txt"
+sha256 = "4ed841c1054ffc473adca2f2d0f177ef2c42370cd85e0ae21cbf39ca32ea0918"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/author-study-0002.txt"
+sha256 = "a6fb3f9625aa4efd7e29788a705e3cd0eb0aa6f5d281a5d09c65dbd6e31f360c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/build-artifacts-0000.txt"
+sha256 = "f52343316d20b364264663395ed056cdc4179611bfccd813a7dee1cadf91768d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/derive-homily-0000.txt"
+sha256 = "cf91fd597e66ad62de7b4557ea812df733a1ac23694b75aa149e3bcdd4f919cd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/derive-homily-0001.txt"
+sha256 = "6153654297d57cec3c2ef582747d0d624a237c8bee0af784e1f775ac7eee0a77"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/derive-synthesis-0000.txt"
+sha256 = "3deaf5218a0fa6cc70b2b4c3f6c78a1600c919369962a7e75fae55a1933566e2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/derive-synthesis-0001.txt"
+sha256 = "1587d138d3c3ddf420f3534a7cc1f4a07ecc9477c64b9b1f570f4b25c0cae7be"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/generate-web-0000.txt"
+sha256 = "82b33808616392534392a8938ae12665d1eaf766e1acbdc236cebd3c9a87cade"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/homily-preflight-0000.txt"
+sha256 = "0b5ca869b0eed79555aac16af37457983a1e95970a133799c9ae36665b772146"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/homily-preflight-0001.txt"
+sha256 = "5d26b2d19d62f199a2ada8692ea315363dc7cd22110057acba3602d4ce93e0f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/homily-review-0000.txt"
+sha256 = "4dd842c4077649303ed7b2004907fe4b0bdf79f2ecbaad687e7b9f309e7cc348"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/homily-review-0001.txt"
+sha256 = "d1374ec7728fc977c81d330c7a553c0789db03718cc7473ddb89e60299a48f7e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/install-publication-0000.txt"
+sha256 = "659ebe42f0e276e42133fd70a6b9a00546eaa4e07aa64738d88f94bb64d64212"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/publication-gates-0000.txt"
+sha256 = "83e696de67bde9f86273cbed1e406eb42102fdf8edfe7b03cc24e87a2cfd7821"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0000.txt"
+sha256 = "c25de2a3eec7306d9a1d329434a54751e02c9d38201852e56cd428a8422b3482"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0001.txt"
+sha256 = "463de8468c4df70bfa351da4cc0c2fedcc6fefd38460207b0ec5c262f6182ca9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0002.txt"
+sha256 = "9d1b05d1fe05e2912162b0e2c332cdd8c64c1d12c7b54e0b853e66be48a99afb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0003.txt"
+sha256 = "ff70f355f01edd23fa3bf6b48fefdef55b5bf98f7611a24cda41b409d270578a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0004.txt"
+sha256 = "59f38a82127d3c1ecc67d3b120912aaa1c766dd1b51808fb0815ebafcad6d861"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0005.txt"
+sha256 = "7b6a6b5f07fe4e81761aa74a58ed944076bd189bbbcd552366ecc01e5b139b51"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-0006.txt"
+sha256 = "8d43b04f05d21459538e46bf3e668c1849ff39b6548be223b64a10159589ba6a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0000.txt"
+sha256 = "258dc8c8b08138cd681a1de8e865db08618fe48d432d59a26ce5d4adc4d1521d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0001.txt"
+sha256 = "3218b7d04b58a1efacc2a3e32ff9827343a434a148428f633048affc78b15cf8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0002.txt"
+sha256 = "85952fc2c2e785277602849f7fc28d81395b2c97c24088e4e6fe54f494d62d51"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0003.txt"
+sha256 = "1957ab04b6f0bcc4beb590a46d4b8af5c8fbc0a3b1097b38d86032315a51f3b6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0004.txt"
+sha256 = "19f5c7e571de2fa54d5701cc296dee57a9120e842b76c9d51fe39bf78a9522bc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0005.txt"
+sha256 = "0fb8bcb4b138c36857712c74fe6fc2367cbfa78676d99a39ea351af91972b359"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-preflight-0006.txt"
+sha256 = "53c97912a19821655a9cbad90f65325a2778fef6d8b786e24aad27bb8e74100d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0000.txt"
+sha256 = "03cd718207d420740413c507a5565d2b87123906bdadc90b0e8bcd71f4568bf3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0001.txt"
+sha256 = "37f3475ecc1e3936f3b96d0db124834276575433ac14aa2d9b359a0576bd1a0e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0002.txt"
+sha256 = "c62f978727324c4a8fc3a722c17e3a17be04bf7b5705e2aab28fd17781575902"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0003.txt"
+sha256 = "9693277d820bbd343979162c3c93a05a97697460121f4675f5fd6572df0a619f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0004.txt"
+sha256 = "866cb006537b54b77e341d97f2c93530c314a1bc4a7a059441a5b5a436b26c0e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0005.txt"
+sha256 = "7650050aaea18556c351acfa2a676601da274592d57c8f19de1e0948c186620d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/research-review-0006.txt"
+sha256 = "bbad35eafade6043333dead205daa778cd757abdeae567727f62f250565f7bbf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/resolve-context-0000.txt"
+sha256 = "9c1af502c1504b0cd0abc1281ab14d7507996066fabccc1ec00554da6be4f912"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/scope-gate-0000.txt"
+sha256 = "f6d0e09709e6e74b17aca4ea580d5c27573f941cb9be8a1bf54a2d61645d1b62"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0000.txt"
+sha256 = "5491a3e3f058f148c25c492442a84c6f95f2cf6822e229a23289accf7b4fe747"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0001.txt"
+sha256 = "7d946ac840f802531b91db2e1c5823d1c717b7be08324d900e2538becc1e7960"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0002.txt"
+sha256 = "ff82944d493aa44a38af0e46b029f3c62090e80ee78d1356615c22106d6f2438"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0003.txt"
+sha256 = "b08f1dc72f8a19a8e833055f4101119416b8eccda1e972891ed919b2b4b35647"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0004.txt"
+sha256 = "fb7228d1b519fa8a363a4205bd78580957c928b3d1040ea27ee63d2937e0bdb5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0005.txt"
+sha256 = "754c3e4675e9f54933745a7540c94ea31b2d447802f8d3941ac29317617b92bc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/source-registration-0006.txt"
+sha256 = "b9e4a6e64904e81f1b61cb017b0ad8bf8cedf75ae59778ee6f19a8b79986e2b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/study-preflight-0000.txt"
+sha256 = "9f2760b15b15eaf15fd565704703a3ed19457c3fb9d409b5a295da2790d12ae7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/study-preflight-0001.txt"
+sha256 = "e6fc36a67598da8423423f481036aef6fe3bc913c478cb18c89607c3eabf6ffa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/study-preflight-0002.txt"
+sha256 = "9b9b8827691d220ed91195f6e5253e47a5cc4f7a1747284d43b090c1f6b0139b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/study-review-0000.txt"
+sha256 = "5fc00eb9d39e2daec7824959da31d23c353d7273dff96cdfd3f5b93aba2d341e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/study-review-0001.txt"
+sha256 = "710a1c830ec41428679d967c2771879efd4085d1ecb3df0e84726e6ceb4946ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/study-review-0002.txt"
+sha256 = "a4d60609e0ab29dd3628a034d3ec21222b11ed4a1da1faa0e70005ffa4bc2a85"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/synthesis-preflight-0000.txt"
+sha256 = "48abd3a5e9d54e6ac498104278b8f4220b850c3e8d1f92d02ebcbe82c81f5d1f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/synthesis-preflight-0001.txt"
+sha256 = "cb681f3f37991ddeda982508e400d4c6be7c7962d8aa0081a02aaa9b540973f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/synthesis-review-0000.txt"
+sha256 = "073d7383adc78d591b9113d694f0231d75031c9a22b94b9dc4db879c2fca67cf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/synthesis-review-0001.txt"
+sha256 = "c8c2026120282ddfa12df7642fc69fe628554b020cb9f3725314759fb60dfb0c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/packets/web-review-0000.txt"
+sha256 = "1dbf281b9ef303dc97b278882fcbd77dd17f08d9c1c9063b4376f15d2cff9070"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/record.md"
+sha256 = "e1fd98830ae715e71ccb4f1a941e9b35210f4a573925435b756fdd5ab612f82d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/format.tex"
+sha256 = "8175289f5aac56fea305886d1eb17211564e399a24746e3d03de91f599f06605"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generated/scriptural-date-location-page.tex"
+sha256 = "d8b8e406790f8a2b9d2ee4320ce173f20981ae1c8797e1d207f7595ba3db893d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generated/scriptural-date-location.tex"
+sha256 = "9eb3c72f4abe7154609f170d1226071fa482147b09689cd5d452d600ddbf1f63"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex"
+sha256 = "eecda331616a08ebf5f096368610f2993223139a6d7aaf2b9532c399b013ca19"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/instance/manifest.md"
-sha256 = "9383e7a78c63ebf7a2777642ce2484f70239f102001874ca35e185fc0d4ddd2a"
+sha256 = "571813eb087a0112c13509dca7103aa5445e7d1c9179fb16220edaf22811ebf4"
 kind = "instance-manifest"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/main.tex"
+sha256 = "dce74b26114075c04415c9402178642b622e60fb962f4cab419ccba2fcc03433"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/proper-components.toml"
+sha256 = "4f07c372cd293a86f9a18f560b4cba14fbe82829752f6d05724fc7c32d3a9a0d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md"
-sha256 = "24c4517b351c498c47b2ce24a9a6476b927b4a2d420dbdc21b21e274f5efa2ae"
+sha256 = "94ae91d39a0e15cba8be60cbc34aeac822eb6e7771c3c191caf70fb5b71d0b28"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/publication.toml"
+sha256 = "b0c9e4189c810f0ad1bf2c55ff8c89bf276f686499fb26ae38d0708af0e5546b"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-annotations.tex"
-sha256 = "9cb9c004c767189128711f49b1dd87f3ae440a51023da0bd447d27a9cea96c97"
+sha256 = "145a1b76bd859e1e3685368cd44507c7313614e75e4015983bb1e4da1530a02f"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-inputs.toml"
-sha256 = "41aa10307f5f9cf2e2d8615549924408a9c7c84e91cfa62ac6031cf31b99b9cc"
+sha256 = "f5812fc4db37a7b8e093aa38904fe805ca63d43556dfd11548c3af3a22aad3c0"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-table.tex"
 sha256 = "6fe91d64fe9d3356ca461c4df0f4a3c29de48fd065bbae745e6175ca96e6e992"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology.toml"
-sha256 = "1e71640fee43b7d578bf9c7deda9a450cb02c3d930922c672a3c41c2d22fc193"
+sha256 = "96122f11e3186c2f1f8e6717ceddeea1de4fbbd0a2c6528f45f1a9180e5693be"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/context.md"
-sha256 = "10bc22677ac4195fadea6b6fb8cdc6f34fb094e3973b520d9ea2ed00bcc6b281"
+sha256 = "5eac2c1ee213a0a62bd8be007078a30764052db2ee98793a59e6f76252f02488"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md"
-sha256 = "88865eabc612e61a1fdec20599956ebceb0150eb27eff89da725726b92bf864b"
+sha256 = "1e4924e703e1196c7d23d69a03e00b9e59b4c1b2ab3e77d9ea701c642c6a08e2"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md"
+sha256 = "7db2cb2a89e0ae7acb02239d5844397afb16511bf9d78750bc4279477680c08d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/review-dependencies.toml"
-sha256 = "3c04c520bafc321846d0f2748f368a171f67715296ef9569a5c0e15a723f162c"
+sha256 = "d5b59d28de20280b742c1a3dda61062f6cb068628b794c5dd99707938c64dd3f"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md"
-sha256 = "3c2f4ea779700d5b75412d678318e00c43691da706af0ec6c134bebe4e055051"
+sha256 = "440d6b1fb2973a9d56a92b6f6cb2c4d2050302ed1dea6a0588b9e3c83c751a46"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml"
-sha256 = "61275ec21e16cbcf03b0035f65bda69322f2cc58ad7f80a4c0b051d587c5f49c"
+sha256 = "39f8833b4bd74772e48d36386942fa729e2df0069250e6200c2bc3cd783bdc2f"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-dispositions.toml"
-sha256 = "dfda44b2d8287dd2abaad59b572de25702f56bab0412343dd0e17d75a968c51c"
+sha256 = "bd866c278ec8f3803acc963e086c3b4cb2a52710567a5251aeb425a192294368"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
-path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/status.toml"
-sha256 = "69e71c8b5d997044c2fcda2e95cb8d5b910e6d2364960d2155ea2eb5b920f846"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011.propers.temporal.pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/00-opening.tex"
+sha256 = "b5489a4d74f970054be16620a5c4b048d8892bc323c997aa28ce2409418f699d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/05-appointed-texts.tex"
+sha256 = "7caaf8aa104bea7722a91a692efb90c63cd9d26c342162bca2642555f564ba1b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/10-texts-in-setting.tex"
+sha256 = "2efac6810af3619978880204f720efba83dbceaf5c4f649a8f3723e57181fbf8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/20-under-the-law-in-the-house.tex"
+sha256 = "e41cfdd1f2a7e8fdcd601fc150320ada2b5e77fc3ee8a6c93a34a3da47228d03"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/30-heir-of-the-promise.tex"
+sha256 = "80a93bef19511d40af345d375fa8a0bc858c8af47fe6097ef36dd721e84c3dc1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/40-sign-and-sword.tex"
+sha256 = "290e1aaa15fc83c0e3f204393cfdabbe0e76f49dfca0d153ee3a322266da3250"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/50-comparison.tex"
+sha256 = "2808d0fce830e11cea857958ccb2efa60558fd44f8913083b06a3c4d4382d4b3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/85-liturgical-resolution.tex"
+sha256 = "ede503ac61846be60f0e9f5dfdef3142f7a684200d279c8475683a22ad636946"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/90-apparatus.tex"
+sha256 = "a81569eca00734e481dd3fdb89b6b58622cd37b83f2121b2f0d1a08d1fa86e2c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/concise/01-inventory.tex"
+sha256 = "08420ba1f91c08086df28fef2c850f16f49b52723772c9bdbc26b16d4ee28c6e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/concise/02-overview.tex"
+sha256 = "fe4d75a49121614bf053931b617a7a00961b4adf9a93b332b0d89167b3ba9047"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/concise/04-themes.tex"
+sha256 = "13acff39b5f1308a29aeef9e74a2302ad0c230669efced76dd0d90867a4736e8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/concise/10-commentary.tex"
+sha256 = "81ad352e51f705c4dc9ffa9b02408b09841d20d9fc564b05a05431821416ff28"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/concise/90-apparatus.tex"
+sha256 = "b97ef8b6eff754c963f288e767a98ecd34c63fa2d99d99142afdff706641135b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily/10-homily.tex"
+sha256 = "ff3a6d62d744b2c205e8f49311a54d8bfa0477d53b798a070aa6ef1501a9e9da"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily/90-note.tex"
+sha256 = "a9c91479f3eaae1269e77ec2c83e0b76cdd5e44b79d5f635e4de5866bf8da0ae"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/synthesis.tex"
+sha256 = "9675263453b6e7d4bc042b36c7c5e082938ccc6c7023a9b8b1fd4eed3fa5a634"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml"
+sha256 = "b2a17a2e388173a8b33c7a7dbc7d79752afa9cdd9eb78c0c6da71db62e53ff7a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml"
