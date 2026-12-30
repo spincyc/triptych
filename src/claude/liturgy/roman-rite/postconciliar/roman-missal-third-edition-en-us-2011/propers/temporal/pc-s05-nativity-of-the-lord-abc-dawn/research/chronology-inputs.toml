@@ -1,0 +1,131 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Citations are those of instance/manifest.md and propers/verified.md. The
+# Prefaces, Communicantes and solemn blessing are owned by the Nativity of the
+# Lord shared owner. Every other element is collated in this leaf, because the
+# shared owner locates the Mass at Dawn without collating it. Written on
+# 2026-12-23 by the research stage (iteration 0) of proper-study run
+# 7fee0ad035669186 (proper-study v24).
+#
+# - Entrance antiphon: the Missal prints Cf. Is 9, 1.5; Lc 1, 33 in its 2008
+#   state. That numbering of Isaiah 9 is one verse behind the Vulgate's. The
+#   input accepts Isaiah in the Vulgate's numbering only, and the printed ref
+#   must repeat the citation, so the same two verses are entered as Isaiah 9:2
+#   and 9:6, the numbers of the Vulgate and Douay-Rheims. The antiphon follows
+#   none of the three verses exactly (audit, finding 1), so each is an
+#   adaptation. Its likeness to Luke 2:11 is an observation and not a printed or
+#   identified source, and no query is made for it.
+# - Psalm: the national numbering is Psalm 97; the Ordo prints Ps 96. The verse
+#   numbers agree. The response is the opening of the Entrance antiphon, printed
+#   by the Ordo with no citation. It is not a verse of the psalm and has no
+#   query of its own; the antiphon's queries cover its source.
+# - Alleluia verse: Luke 2:14 is a cited verse and is queried as appointed.
+# - Communion antiphon: the Missal prints Cf. Zac 9, 9. It changes the
+#   prophet's words and stops before the poor king and the ass (audit, finding
+#   4), so it is an adaptation.
+# - Orations, Prefaces, Communicantes and blessing: composed texts.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn"
+calendar = "postconciliar"
+formula = "PC-S05-ABC-DAWN"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Entrance Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 9:2, 6", citation = "Isaiah 9:2, 6", system = "vulgate", kind = "adaptation" },
+  { ref = "Cf. Luke 1:33", citation = "Luke 1:33", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. The Hadrianum has it as the second prayer of the night Mass at Saint Anastasia (audit, finding 2); its petition, that conduct should match the light faith has kindled, is not the wording of a verse."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Isaiah 62:11-12", citation = "Isaiah 62:11-12", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Psalm 97:1, 6, 11-12", citation = "Psalm 97:1, 6, 11-12", system = "hebrew", kind = "appointed" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Titus 3:4-7", citation = "Titus 3:4-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia Verse"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Luke 2:14", citation = "Luke 2:14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Luke 2:15-20", citation = "Luke 2:15-20", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Prayer over the Offerings"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. The older Gelasian book has it as the secret of its Night Mass and the Hadrianum at Saint Anastasia (audit, finding 3); its comparison between the one person of the newborn, man and God, and the gift on the altar is not the wording of a verse."
+
+[[elements]]
+key = "preface"
+name = "Preface of the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Three composed Prefaces, any one of which may be said, with no scriptural locator. Their subjects are Christ as light, the restoring of all things in the incarnation, and the exchange between God and man; none is the wording of a verse."
+
+[[elements]]
+key = "communicantes"
+name = "Proper Communicantes"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed insert of the Roman Canon with no scriptural locator; it recalls the day of the Virgin's childbearing."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = [
+  { ref = "Cf. Zechariah 9:9", citation = "Zechariah 9:9", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator; no older seat was found for it (audit, finding 5). Its petition, for knowledge and love of the mystery's secrets, is not the wording of a verse."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Solemn Blessing for the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Optional composed blessing of three invocations and the Trinitarian blessing, with no scriptural locator; its shepherds and angel recall Luke 2:8-14 without quoting it."
