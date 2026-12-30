@@ -205,3 +205,56 @@ them.
 
 **Not done here.** The strict build of the whole source library, which belongs to the next gate. No print edition was asked
 for, and no PDF was built or inspected. These checks do not establish fidelity to the sources or the quality of the texts.
+
+## Publication
+
+Install-publication stage of `proper-study` v24, run `573d0c47447a3668`, iteration 0, 30 December 2026 (model
+`claude-opus-5-6`). No finding was handed to it. It changed no sentence of the study, the concise study or the homily, and
+no research record but this one.
+
+**Reviews.** The dispositions are those in the run's own record. The hash is the start of the SHA-256 of the last result.
+
+| Review | Iterations | Last result |
+| --- | --- | --- |
+| Research | 0, 1 and 2 changes required; 3 pass | `f6cca47fa67c0287` |
+| Expansive study | 0, 1 and 2 changes required; 3 pass | `bd277c2fd4a2e08e` |
+| Concise study | 0 changes required; 1 pass | `5da89e3fbd830ada` |
+| Homily | 0 pass | `6ec1e1f2689d0056` |
+| Source checks before the web page | 0 pass | `97af5c9c6c70bfc4` |
+| Web page of the expansive study | 0 pass | `b6ef1b11d607d464` |
+
+The inputs of the five reviews were computed again before anything was edited. Each set is the one the run recorded when it
+sent out the review that passed.
+
+**Web page.** The expansive study was converted again from its committed sources before anything was edited. The result is
+the reviewed page byte for byte, SHA-256 `1265476e7aecf87853590ab88522e8a590f0325ff98e06b1c979be8c362e8f03`, as in
+`research/web-artifact.json`. `web-edition.toml` records the passed web review as the inspection of that page. The review
+viewed the page in Chromium at 1280 px and in part at 390 px, as a local page with the site's renderer and CSS, not in the
+full public build. The web pages of the concise study and the homily have had no web review; only the converter's checks
+cover them.
+
+**Release records.** The study, the concise study and the homily each have one, made with `tools/release-bindings
+add-publication`, with the status `alpha` under the standing authorization `perpetual-public-repository-2026`.
+
+**Catalog.** In `library/traditional-latin-mass.md` the Claude cell of row 06, until now `Planned`, links the three web
+pages, and the page has one publication marker for this guide in Claude's name. In the Spanish catalog,
+`es/library/traditional-latin-mass.md`, the Claude cell of the same row stays planned (`Previsto`) and now links the
+English study. No other cell, row or marker was changed.
+
+**Advisories.** Fifteen stand, none of them blocking: two on the research, three on the study, five on the concise study,
+four on the homily and one on the web page. `evaluations/blocking-findings-v1.toml` has them all. SYN-101, SYN-102 and
+SYN-105 also name sentences of the expansive study, and WEB-001 asks that Guéranger be cited at p. 225 as well as p. 185.
+They are left as they are, because this stage may not change a reviewed text.
+
+**Print.** No print export was asked for, and none was made.
+
+**Checks.** In this checkout three of the four commands of the publication gate stop at Claude's Vigil of the Nativity
+(`05-vigil-of-the-nativity`), which is unfinished and has no `web-edition.toml`: the publication check, the catalogue check and the web
+conversion check. The fourth, the public-release check, stops because the browser data have not been built here. No other guide was
+changed to get past this. The same four commands were then run in a private view of the checkout, in which the six
+unfinished Claude guides (the Vigil, the octave day and the Holy Family of 1962, and the Vigil Mass, the Holy Family and Mary,
+Mother of God of the current Missal) were hidden and the browser data came from another checkout of this repository. All four
+pass there: the three web pages convert with every fidelity check, and the release records and the catalog links are
+valid. In the checkout as it stands, the content schema of the three outputs, the release bindings and the comparison of
+the Spanish catalog with the English one pass. The gate itself, on the whole repository, and the checks of the whole
+site come after this record.
