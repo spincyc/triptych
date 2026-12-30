@@ -448,3 +448,63 @@ concise section or research evidence record was changed.
   and of the leaf, and `provenance-matches-run`; `check-generation-metadata`;
   `document-schema check`: pass. The eight Scripture quotations agree with the tracked
   Douay-Rheims by script. The homily was not compiled in this stage.
+
+## Install-publication, iteration 0
+
+Recorded 30 December 2026 in the same run by `claude-opus-5-6` in a fresh Claude Code
+harness subagent (dispatched reasoning effort high). No finding was forwarded. No text,
+component manifest, research evidence or generation record was changed.
+
+**The reviews that accepted this guide.** Iterations, verdicts and advisories are those in
+`evaluations/blocking-findings-v1.toml`. The SHA-256 is that of the accepting result, from
+the run's ledger.
+
+| Review | Passed at | Advisories left | Accepting result |
+| --- | --- | --- | --- |
+| Research records | iteration 6 | RES-032 to RES-034 | `a1753a996d1e81b401f59bfa3ca011a5a03a2424f1dd36fab093c61f902857b9` |
+| Expansive study | iteration 2 | STU-018 to STU-022 | `f6fd50123d1972522bf76c1fc29fea4486b3e83388ddda74f2048149d96e2607` |
+| Concise study | iteration 1 | SYN-009 to SYN-014 | `184ebd1c95971593ba287e0a3ad44eda56a847930cb7cdf126ca88138a2aefd6` |
+| Homily | iteration 1 | HOM-006 to HOM-009 | `0066d91ff2ccbc8337405444c7d5cabc81b1bb8037a54ce060e1de08f131ad7a` |
+| Web conversion of the expansive study | iteration 0 | WEB-001, WEB-002 | `d1b85804336f9511938b512d6d7f3e699071370076d3ecfcee4101aa30038b1c` |
+
+WEB-001 concerns what the References and the rights paragraph of the expansive study say of
+the New American Bible's introductions. WEB-002 concerns its argument, in "A sign that is
+contradicted", against those who gave Christ only the look of a body. None of the
+advisories was acted on at this stage.
+
+**The web edition.** The study was converted again from the committed sources. The result
+is byte for byte the conversion that was reviewed (SHA-256
+`e29c5ed6c55233ae42844322979dfb0eacc2f5e97095db1863d9a9e20aa65a40`, as in
+`research/web-artifact.json`). `web-edition.toml` now records that review, which passed on
+30 December 2026, as the inspection of the study's page. The entry
+gives the reviewer's method: a comparison with the TeX word by word, a second conversion, and
+a rendering at 1440 and 390 pixels. No inspection is recorded for the pages of the
+concise study and the homily.
+
+**Release records and catalogue.** The study, the concise study and the homily each have a
+release record, `alpha` under the standing authorization
+`perpetual-public-repository-2026`. The maintainer opened this guide on 16 December 2026
+and extended that decision to publication on `main` on 23 December, once its run is
+accepted, its record archived and the deployment checks passed
+(`guidance/liturgy/propers-production-plan.md`). In `library/novus-ordo-liturgy.md` the
+Claude cell of the Holy Family now links the three texts under Year B, and the page carries
+one marker for the guide, with the provider's name because GPT is the primary provider. In
+`es/library/novus-ordo-liturgy.md` the Claude cell of the same row says that the Spanish
+edition is planned and links the English study. There is no Spanish edition of this guide,
+so that page has no marker or release record for it. No other cell or marker was changed in
+either catalogue.
+
+**Checks.** The check of the web declaration, the document-schema check (three outputs) and
+the comparison of the English and Spanish catalogues passed. The inputs of the four
+accepting reviews and of the web review were computed before and after these edits and are
+the same.
+
+The publication-phase check of the three documents, the check of the document library and the
+conversion of all three readers with every check of the converter also passed. They were run
+by the coordinator with the unfinished guides of this branch, which have no
+`web-edition.toml`, set aside for the length of the run. The release check needs the shared
+browser data and belongs to the terminal gate.
+
+**Not done here.** The shared browser data, the checks of the whole repository, the site and
+the deployment checks belong to the push that publishes this guide. No PDF was built, and
+the printed extent of the three texts is not proved.
