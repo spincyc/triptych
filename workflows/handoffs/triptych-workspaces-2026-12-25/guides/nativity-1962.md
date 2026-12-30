@@ -10,7 +10,7 @@ State on 25 December 2026. Paths are from the repository root; short paths are f
 | Earlier commits of the guide | `54ef5a5e1d` (repaired study), `f1d59e730e`, `e24ef2fb7b`, `6d1ed804ef` |
 | Workflow run | `573d0c47447a3668`, `proper-study` version 24 |
 | Stage reached | `study-preflight`, iteration 1: the gate has not been run |
-| On `main` | no part of the guide |
+| On `main` | an earlier state of the research, without `main.tex`, since 26 December. The branch is ahead of it |
 
 The branch and the saved run record are only in the workspace `triptych/main`: see the [overview](../README.md#branches-that-hold-unfinished-work).
 

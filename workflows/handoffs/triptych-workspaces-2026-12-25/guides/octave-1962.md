@@ -10,7 +10,7 @@ State on 25 December 2026. Paths are from the repository root; short paths are f
 | Earlier commits of the guide | the branch starts from `5b67c13085` |
 | Workflow run | `929f8f74a4c63973`, `proper-study` version **26** |
 | Stage reached | `source-registration`, iteration 0: packet written, no work done |
-| On `main` | no part of the guide |
+| On `main` | an earlier state of the research, without `main.tex`, since 26 December. The branch is ahead of it |
 
 The branch and the saved run record are only in the workspace `triptych/main`: see the [overview](../README.md#branches-that-hold-unfinished-work).
 
@@ -49,12 +49,11 @@ size and SHA-256, so they can be fetched again. Section 18 lists the bindings th
 
 ## Two ways to resume
 
-**A. Continue the run.** Put the saved run record at `build/tpt-runs/929f8f74a4c63973/`, on the branch **or on `main`**. This is the only one of the
-unfinished Claude runs that `main` can continue as it stands: both are at version 26 with identical workflow files. On a copy, the engine loaded the
-record against `main` and accepted its workflow. Advancing was not tested. The leaf and its shared source changes must be there
-too. If `main` moves to a later workflow version, this route closes, except on the branch.
+**A. Continue the run on its own branch.** Put the saved run record at `build/tpt-runs/929f8f74a4c63973/` in a checkout of the branch. Do not merge or
+rebase `main` into it. `main` could also continue this run on 25 December. It no longer can: `2d37548ea7` changed one fragment of the workflow later
+that day, and the engine refuses a run when any workflow file differs. Advancing the run was not tested.
 
 **B. Seed a new version 26 run on `main`.** Little is lost: only context and research would be repeated, and no review has been held.
 
 While the guide is unfinished, `main.tex` must not be in the leaf on `main`: the site build takes a leaf with `main.tex` for a
-finished publication and fails. On the branch this leaf has only the one-line placeholder. Before seeding, put back a one-line `main.tex`: `% Proper-study source owner reserved; author-study supplies the document.` For route A on `main`, put the same line back before continuing.
+finished publication and fails. On the branch this leaf has only the one-line placeholder. Before seeding, put back a one-line `main.tex`: `% Proper-study source owner reserved; author-study supplies the document.`

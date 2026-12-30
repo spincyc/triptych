@@ -26,10 +26,16 @@ Two Spanish guides for Advent are also unfinished:
 this wave are on `main`: the Advent and Christmas handbooks and Our Lady of
 Guadalupe.
 
-**Do not merge `main` into these branches.** A run is bound to the workflow
-version it began with. **Do not copy an unfinished leaf with a `main.tex` onto
-`main`.** The site builder takes it for a finished publication and stops. On 25
-December a trial landing of all eight guides failed three deployment gates.
+**Do not merge `main` into these branches, or rebase them onto it.** A run is
+bound to the workflow files it began with. Checked on 30 December against
+`d7cea07591`: `main` can continue none of the nine saved runs. Eight still match
+their own branch. The ninth, the 1962 Holy Family, matches neither, so it needs a
+new run on `main`, which now holds all its research. Nothing on
+`feature/triptych/propers` is needed for it any more.
+
+**Do not copy an unfinished leaf with a `main.tex` onto `main`.** The site
+builder takes it for a finished publication and stops. On 25 December a trial
+landing of all eight guides failed three deployment gates.
 
 ## Found on the way
 

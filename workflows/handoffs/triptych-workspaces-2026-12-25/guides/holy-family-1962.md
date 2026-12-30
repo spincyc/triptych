@@ -10,7 +10,7 @@ State on 25 December 2026. Paths are from the repository root; short paths are f
 | Earlier commits of the guide | `1f24b29f3c`, already on GitHub, holds the same leaf with its placeholder `main.tex` |
 | Workflow run | `a6bf0c92ed8c49e4`, `proper-study` version 23 |
 | Stage reached | `source-registration`, iteration 0: packet sent out, no result |
-| On `main` | no part of the guide |
+| On `main` | the same research as on the branch, without `main.tex`, since 26 December. Work from `main` |
 
 The branch and the saved run record are only in the workspace `triptych/main`: see the [overview](../README.md#branches-that-hold-unfinished-work).
 
@@ -61,7 +61,7 @@ cold `research-review`.
 
 **A. Continue the run on its own branch.** Check out the branch. Put the saved run record at
 `build/tpt-runs/a6bf0c92ed8c49e4/`. Do not merge or rebase `main` into the branch first: `main` is at version 26, and the
-engine refuses a version 23 run as soon as the workflow files change. Little is gained: only context and research had passed. This record was not tested.
+engine refuses a version 23 run as soon as the workflow files change. Little is gained: only context and research had passed. Checked on 30 December: the engine refuses this record on the branch too, because the workflow files there have changed.
 When the run is accepted, carry its commits to `main` by cherry-pick, in order. Three accepted Claude guides landed that way.
 
 **B. Seed a new version 26 run on `main`.** Use this if the run record or the branch is gone. **This is the right route for this guide.**

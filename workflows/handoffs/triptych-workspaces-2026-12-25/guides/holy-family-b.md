@@ -10,7 +10,7 @@ State on 25 December 2026. Paths are from the repository root; short paths are f
 | Earlier commits of the guide | `4a435d1c8b` (sources) |
 | Workflow run | `87e69df1bbc191a8`, `proper-study` version 24 |
 | Stage reached | `generate-web`, iteration 0: nothing converted yet |
-| On `main` | no part of the leaf; a few of its source records are there |
+| On `main` | an earlier state of the research, without `main.tex`, since 26 December. `4d5d59c73b` changed it on 28 December: settle that by hand when the branch lands |
 
 The branch and the saved run record are only in the workspace `triptych/main`: see the [overview](../README.md#branches-that-hold-unfinished-work).
 
