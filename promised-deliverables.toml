@@ -2276,15 +2276,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-1962-05-vigil-nativity-2026-12-24-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 24; the version 22 run stopped in research and could not continue) for provider claude, identity liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/0c8ae33eb6a1e55c/record.md",
+    "workflows/reviews/claude-1962-05-production-2026-12-23/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-1962-05-vigil-nativity-2026-12-24-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog library/traditional-latin-mass.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/web-edition.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-1962-05-vigil-nativity-2026-12-24-main-and-pages"
@@ -2408,15 +2414,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-pc-s05-vigil-2026-12-24-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 24; the version 22 run stopped in research and could not continue) for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/73fdef372529b9c5/record.md",
+    "workflows/reviews/claude-pc-s05-vigil-production-2026-12-23/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-pc-s05-vigil-2026-12-24-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-pc-s05-vigil-2026-12-24-main-and-pages"
@@ -2540,15 +2552,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-pc-s06-holy-family-year-b-2026-12-27-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b, date 2026-12-27, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 24; the version 22 run stopped in research and could not continue) for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b, date 2026-12-27, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/87e69df1bbc191a8/record.md",
+    "workflows/reviews/claude-pc-s06-year-b-production-2026-12-23/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-pc-s06-holy-family-year-b-2026-12-27-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-pc-s06-holy-family-year-b-2026-12-27-main-and-pages"
@@ -2573,15 +2591,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-pc-s07-mary-mother-of-god-2027-01-01-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc, date 2027-01-01, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 24; the version 22 run stopped in research and could not continue) for provider claude, identity liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc, date 2027-01-01, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/c3a7f3ae92330242/record.md",
+    "workflows/reviews/claude-pc-s07-production-2026-12-23/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-pc-s07-mary-mother-of-god-2027-01-01-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-pc-s07-mary-mother-of-god-2027-01-01-main-and-pages"

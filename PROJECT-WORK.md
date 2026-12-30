@@ -2712,6 +2712,13 @@ accepted. A usage limit had stopped the first seven English runs in research on
 16 December. Their records were carried onto current `main` on 23 December and
 version 23 runs, which a version 22 run cannot become, verify them afresh.
 
+By 30 December four of the English guides had been accepted under version 24:
+the 1962 Vigil, the postconciliar Vigil, Mary, the Holy Mother of God, and the
+Holy Family, Year B. The first three are on the public site. The other six
+English guides are in research or review. The Spanish editions of Mary, the
+Holy Mother of God, and of the postconciliar Vigil have begun; the rest wait
+for their English counterparts or for a free place.
+
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
 <!-- promised-deliverable: gpt-es-studies-6-8-main-2026-12-16 -->
