@@ -1,0 +1,312 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-301",
+      "location": "sections/homily/10-homily.tex lines 100-102 (the kindness asked for)",
+      "problem": "The request is well grounded in Titus 3:2-5, but every form it offers is contact: 'Do not wait for that person to change, or to speak first. Go, or call, or make room at the table.' Said to a whole assembly on Christmas morning, it will also be heard by someone whose 'one person' has been violent or is not safe to meet, and by someone who cannot reach that person at all. The speech leaves them nothing they can do.",
+      "required_result": "Keep the request and add one form of it that needs no contact. For example, after 'make room at the table': 'If you cannot safely meet, or have no way to reach that person, pray for that person today.' Chrysostom, Homilies on Titus 5, already cited in the note, says at verse 3 that one delivered from such a state 'ought not to reproach others, but to pray'.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-302",
+      "location": "sections/homily/10-homily.tex lines 61-63 (the new names, then the reward)",
+      "problem": "The paragraph takes two unconnected steps. It explains Isaiah's names, and then says 'Bellarmine also calls the light a reward of the just.' Bellarmine was last heard four paragraphs earlier, so a listener has nothing to attach 'also' to, and the one real difficulty for the argument passes before it is understood as one.",
+      "required_result": "Give the reward its own short step and say why it comes up. For example: 'Bellarmine says one more thing about this light. He calls it a reward of the just. That is true as well, because Christ gives more of it to those who live by it. But none of us earned the light we began with.' Isaiah's names can then close the paragraph on being made just.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-303",
+      "location": "sections/homily/10-homily.tex line 24",
+      "problem": "'That is how the light has risen' repeats what the three sentences before it have just said. An isolated instance of the restating closer that guidance/editorial.md, 'Each sentence adds something', cuts.",
+      "required_result": "Delete the sentence, so that the paragraph ends: 'Now he has been born of Mary as one of us, and shepherds can go and look at him.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-304",
+      "location": "sections/homily/10-homily.tex lines 106-109 (the altar)",
+      "problem": "The paragraph is accurate, but it does not say what Communion has to do with the argument. It goes from kindness to the meaning of 'Bethlehem' and describes the prayer, and never says that here too God gives what we have not earned. The full study makes that link at the same prayer (sections/20-light-for-the-just.tex lines 74-76). Heard once, the paragraph can sound added on.",
+      "required_result": "Add the link in one plain sentence in the preacher's own voice, and record it in the note as the study's. For example, after 'what is divine may come to us': 'Bread and wine are not worth what we hope to receive. God gives it, as he gave us his Son.' The speech has room within 1,300-1,700 words.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 3,
+  "observations": [
+    {
+      "location": "sections/homily/10-homily.tex lines 100-102",
+      "note": "The invitation is close to that of this provider's 1962 homily for the Third Sunday of Advent, twelve days earlier ('Do not wait for the apology, because Christ did not wait for ours'). It is another calendar family, and here Titus 3:2-5 earns the application, so it is not raised as a defect. The production record compares the postconciliar Advent homilies only."
+    },
+    {
+      "location": "sections/homily/90-note.tex lines 44-46",
+      "note": "The note gives Leo alone for baptism joining us to Christ's death and rising. That is Paul's own teaching in Romans 6:3-5, which a reader of the note may expect to see named. The claim is sound and Leo is quoted correctly."
+    },
+    {
+      "location": "sections/concise/10-commentary.tex, 'What Mary kept'; sections/30-word-seen-and-told.tex, 'Mary's silence'",
+      "note": "Seen while checking agreement with the studies, and not used by the homily: for the same words of Ambrose, 'strengthen the faith even of Mary', the concise study cites On the Gospel of Luke II.53, and the full study and research/interpretations.md cite II.54. The registered Latin has the sentence in II.53 ('a pastoribus etiam Maria fidem colligit'), so the full study's section number is the one to correct when that file is next opened."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Gregory of Nyssa",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "light-for-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "light-for-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Gregory of Nazianzus"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "word-seen-and-told"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen-and-told",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Leo the Great",
+            "Irenaeus of Lyons",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "saviour-to-zion"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "saviour-to-zion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/format.tex": "13327ff9c7c83544cf501bbbb3c8b8d43da47ad705a9d67cacd297f1e3961168",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/homily.tex": "614b8924471b83bbac3b9d18438121439edf5aa68b62b104f40197b8d3252cf7",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md": "da5816d9e21a56fe51875509316ad0b4d35ad24ea3d96d8febf12f4e4f7974cb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md": "2ddcdc21ab51fc19a18abf5291f61df73d87a5ba693a537f1dee8244e2d7277c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/scope.md": "0f3eeadfccccf4830d5a359a1c6e0d5f5498e78854aba7e9deb8d09148a218e5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homily/10-homily.tex": "a2e28b3079a996680a8a54c08416305b7638b86630f85a078dfd4170c86cdf93",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homily/90-note.tex": "b5d8e051e44821c6cd885ed2bbf37c53d5633422bf4c2324a190a05f99ebd522",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "7fee0ad035669186",
+            "3cd1ad8752c3ea666c8e93a307fe055f4301f888",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Artifact: the homily 'Light for the Just' (sections/homily/10-homily.tex, 90-note.tex, homily.tex), whose hashes match REVIEW_INPUTS. No blocking defect; four advisories. The speech asks one question that this Mass's own texts raise: the psalm gives the light to the just, and Titus 3:5 says God saved us for no just works of ours. It answers that the light is Christ, who makes people just, and it carries that answer to baptism, to the shepherds who believed before they saw, to the Collect, and to a kindness given to someone who has not earned it. With other readings the argument would fall. It is plain to hear: 1,442 words by my count, 94 sentences averaging about 15 words, one over 30, eight short quotations, no Latin, no dates; 11 to 12 minutes is an estimate from the count, not a timing. I read every quotation in the speech and note beside the registered text: Bellarmine on Ps 96:11-12; Augustine, Sermon 185.2-3 (Latin), Expositions 96 sections 15-16, Predestination 15.31; Chrysostom on Matthew 14.1 and Titus 5; Ambrose, On Paradise 29 and On Luke II.53; Gregory of Nyssa II.9; Cyril on Luke 2:7-8; Leo, Sermon 26.2; Bernard's First Sermon for Christmas Day; and the Douay-Rheims of Luke 2:8-20, Titus 3:1-8, Isaiah 9:2 and 62:11-12, Matthew 4:13-17 and Psalm 96. The quotations match, the note's own English of Sermon 185 agrees with the Latin, and the note says truly whose each link is. The speech agrees with the first interpretation of the full study and with the concise study. In REVIEW_SCOPE, the corrected end of the liturgical year (27 November 2027) is right and touches nothing in the homily. The homily content preflight exits 0. Limits: registered transcriptions were read, not page images; the proclaimed psalm and Titus openings were checked only through an automated reading of the bishops' web page; no print or web rendering was inspected; nothing was timed. My verdict was written down before I opened research/production-review.md, which records an earlier pass."
+}

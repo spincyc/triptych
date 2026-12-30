@@ -1,0 +1,587 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/00-opening.tex:48; sections/10-texts-in-setting.tex:20; sections/30-word-seen-and-told.tex:55 and 120; sections/40-saviour-to-zion.tex:43 and 117-118; sections/50-comparison.tex:25",
+      "problem": "A recurring register pattern: the study makes itself, or its own procedure, the subject of the sentence. Instances: 00:48 \"The study first prints or describes the thirteen texts, then sets each in its own place\"; 10:20 \"the likeness is this study's observation\"; 30:55 \"The study would add that this is how Bethlehem worked\"; 30:120 \"An honest account has to add that telling does not always work\"; 40:43 \"This study takes from him that the wait for the reward is already over in part\"; 40:117-118 \"The tense at Communion has no commentator among the authors cited here, so what follows is only the study's own thought\" (also a negative search result, which belongs in the appendix); 50:25 \"this study leaves the disagreement standing\". guidance/editorial.md names \"the book or its apparatus as the subject of a sentence\" as a defect and asks for the finding, not the process. The inferences are honestly marked as inferences; it is the form of the marking that has to change. The pattern runs through five of the seven body sections, so it is not isolated.",
+      "repair_target": "study",
+      "required_result": "Each listed sentence says what is so about the texts, and an inference that is not a named author's is still recognizable as one, in ordinary words. No inference is moved to a Father or to a text in the process. The negative about commentators on the Communion tense goes to the appendix or is dropped. Plain rewrites for some of them: 30:55 \"Bethlehem itself had been like that: something small and earthly could be seen there, and God came by it.\" 40:43 \"Cyril's thief had very little work to show. If he was given paradise that same day, then the wait for the reward is already over in part.\" 40:117 \"The antiphon is sung while the people are walking up to receive him, and the future tense may be heard in that light. He has come, as Paul says; ...\" 50:25 \"On some points the authors do not agree.\" 30:120 \"Telling does not always work. Luke says that the hearers wondered.\" 10:20 \"The Missal does not cite that verse, but the likeness is close.\"",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-light-for-the-just.tex:71-72, 96-97, 124 and 131-132; sections/30-word-seen-and-told.tex:121-122",
+      "problem": "A recurring register pattern, concentrated in the first interpretation: a quotation or argument is followed by a sentence that restates it as a maxim. 20:71-72, directly after Augustine's \"not recompensed to us for any merit, but freely given\": \"That is Christmas and Titus in one thought. The birth we keep today and the 'laver of regeneration' are the same kind of event, and neither was a payment.\" 20:96-97, directly after Theodoret's \"to all; but there are those who shut their eyes\": \"A person can refuse the light, but no one has been left out of it.\" 20:124, directly after Bernard's prayer that God's goodness appear so that man may be conformed to it: \"A goodness that can be seen can be copied.\" 20:131-132: \"Didymus was right that virtue and light go together. This Mass asks for the virtue because it has been given the light.\" 30:121-122: \"... the result was in other hands.\" These fail editorial.md's tests \"Each sentence adds something\" and \"Say it once\": deleted, they take no fact or step of the argument with them.",
+      "repair_target": "study",
+      "required_result": "Each listed place ends where its information ends, or the closing sentence is replaced by one that adds a fact or a step. Plain rewrites for some of them: 20:96-97, end the paragraph on Theodoret's words, \"'sent down the rays of salvation to all; but there are those who shut their eyes'.\" 20:71-73, \"That second birth is Paul's 'laver of regeneration'. The Prayer over the Offerings asks for a gift of the same kind.\" 20:124-127, cut the maxim and go from Bernard's prayer straight to Augustine: \"Augustine wants his hearers to pass the light on. Of the heavens in the psalm that declare God's justice he says to each of them: 'Even thou, if thou wilt, shalt be a heaven.'\" 30:121-122, end the paragraph at \"those whose hearts God touched.\"",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/40-saviour-to-zion.tex:19-22",
+      "problem": "Saint Cyril of Jerusalem is made to hold the reverse of what he says. The paragraph sets his Catechetical Lectures X.12 beside Jerome and concludes: \"On this view the prophet had said the child's name aloud centuries before Mary and Joseph did.\" At that locus (NPNF, series 2, vol. 7, read in the bound passage) Cyril says that the prophetic gift, foreseeing the Lord's enemies, \"veiled His name, lest from knowing it plainly beforehand they might plot against Him readily. But He was openly called Jesus not by men, but by an Angel\". His point is that Isaiah gave the name under cover, in the word Saviour, and that it was first said openly to Joseph. The study's own quotation, \"indirectly announced beforehand by the Prophets\", already tells against its conclusion.",
+      "repair_target": "study",
+      "required_result": "The conclusion agrees with Cyril's text: Isaiah gave the name in a veiled form, as the word Saviour, and the angel was the first to say it openly. Cyril's reason for the veiling may be given or left out, but no sentence says or implies that on his view the name was spoken aloud by the prophet. Any difference from Jerome, who simply equates the two words, is kept.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-light-for-the-just.tex:68-76",
+      "problem": "An inference of the study is credited to Saint Thomas. After a paragraph on baptismal rebirth (Augustine's \"our being born again of water and the Spirit\", Paul's \"laver of regeneration\") the text says that Aquinas \"gives this second birth to the Mass at dawn\". In Summa theologiae III, q. 83, a. 2, ad 2 the births are Christ's, a \"threefold nativity\", and the one assigned to the dawn is \"His nativity in time, and the spiritual birth, whereby Christ rises 'as the day-star in our hearts'\". He speaks of Christ's birth in us and does not mention baptism or our rebirth. The words quoted are accurate, but \"this second birth\" tells the reader that he has assigned the laver of Titus to this Mass, and he is the only authority given for that link. The run from \"a third gift of that kind\" to \"this second birth\" also leaves the reader unsure what is being counted.",
+      "repair_target": "study",
+      "required_result": "Aquinas is reported as saying what he says: among Christ's three births, the dawn Mass stands for his birth in time and for the spiritual birth by which Christ rises in our hearts. If the study wishes to connect that birth with baptism, it does so as its own inference and not in his name. The passage no longer passes from a \"third gift\" to a \"second birth\" without saying which is meant.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/00-opening.tex:17-19 with sections/90-apparatus.tex:25-28 and the References; own renderings at sections/20-light-for-the-just.tex:63, 65-66, 101-102 and 116-117, sections/30-word-seen-and-told.tex:28-29, 38-39 and 89, sections/40-saviour-to-zion.tex:55-57, 61-66 and 113-114",
+      "problem": "A reader cannot tell, where a passage is quoted, whose English it is, and the opening's rule gives the wrong answer for some passages. guidance/editorial.md (\"Rights, quotation, and received prayer\") requires an own rendering to be \"said to be the work's own where it stands ... and in the references\". Here the English of Augustine's Sermons 185 and 193, Honorius, Bede on Luke, part of Bede's homily, Bernard's First Sermon for the Epiphany and Aquinas on Matthew is the study's own, but the notes at those quotations do not say so and the References entries say at most that the Latin text was used; only one sentence in the scope appendix lists them. The opening says instead that English renderings of Latin passages \"are the study's own unless a translation is named\". No note names one for Ambrose On Paradise 29 (20:43-44), Jerome on Isaiah and on Zechariah (40:16-19, 36 and 109) or Lapide (30:9-10 and 124-125), so by that rule they too are the study's own, when they are published machine translations marked only by an asterisk in the References. Two sermons of Bernard stand side by side in section 40 with notes of the same form, one in the Mount Melleray translation and one in the study's English.",
+      "repair_target": "study",
+      "required_result": "At its first use for each work, the note at an own rendering says that the English is the study's own from the Latin, and the References entry says the same. The opening's rule is made true for every quotation, either by naming the translation in the notes or by sending the reader to the References for it, so that no published translation, machine-made ones included, can be taken for the study's own.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/20-light-for-the-just.tex:109-110",
+      "problem": "\"Cornelius a Lapide explains how the two go together\" gives him the study's reconciliation of Titus 3:5 with 3:8. At the place cited he says only that Paul means the merit of just works, \"since no such works went before faith and justice\". He does not there take up verse 8 or the command to do good works.",
+      "required_result": "The sentence reports what Lapide says about works before faith, and the step from there to the good works of verse 8 is made in the study's own voice.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-007",
+      "location": "sections/20-light-for-the-just.tex:11-18",
+      "problem": "The quotation from Didymus is closed with a full stop where his sentence goes on: the light of knowledge has dawned, \"being none other than the true light; of which the Father said: 'For those who fear my name the sun of righteousness will rise.'\" His light is Christ. Cut off there and then explained by the example of the liar and the kind man, it reads as moral insight only. That he puts virtue before the light is correctly reported.",
+      "required_result": "The quotation shows that it is cut, or gives the rest of the sentence, and the explanation lets the reader see that for Didymus the light which dawns on the virtuous is the true light, the Sun of righteousness.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-008",
+      "location": "sections/30-word-seen-and-told.tex:79-81",
+      "problem": "In \"Mary knew more than anyone, and 'would divulge them to no one'\" the quoted \"them\" has nothing to refer to. In the Catena's English it is \"the secrets of Christ\", which the study has left out.",
+      "required_result": "The sentence names what she would not divulge, for example: she \"had known the secrets of Christ\" and \"would divulge them to no one\".",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-009",
+      "location": "sections/10-texts-in-setting.tex:133-134",
+      "problem": "\"does not stand in the Gelasian or Gregorian sacramentary, so far as their printed editions show\" is stronger than the evidence. propers/verified.md, finding 5, records that three phrases of the prayer were not found in optical texts that have errors, and calls it a limited negative. The appendix says this correctly (90:46-48); the body does not.",
+      "required_result": "The body says that the prayer was not found in those two books, or leaves the history of this prayer to the appendix, and claims no more than the search showed.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-010",
+      "location": "sections/30-word-seen-and-told.tex:116-117",
+      "problem": "Gregory Nazianzen is said to end \"his great Christmas sermon\" by sending his hearers to join both choirs. The words are in Oration 38.17. The complete text in the source library goes on to a long chapter 18, on Herod's murder of the infants and on following Christ through his whole life to the resurrection, and ends there.",
+      "required_result": "The sentence says that he does this near the end of the sermon, or gives no place for it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-011",
+      "location": "sections/05-appointed-texts.tex:27 and 210; sections/10-texts-in-setting.tex:94-95 and 134; sections/40-saviour-to-zion.tex:116",
+      "problem": "\"The Missal of 1862\" is used six times as the older Missal and is never introduced. A reader who knows of the 1962 Missal will take it for a misprint, or will suppose that a new Missal was issued in 1862. Only the References show that it is a Ratisbon printing of the older Roman Missal.",
+      "required_result": "At its first use the text says what it is, for example \"an 1862 printing of the older Roman Missal\".",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-texts-in-setting.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "light-for-the-just",
+          "kind": "interpretive-lane",
+          "path": "sections/20-light-for-the-just.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen-and-told",
+          "kind": "interpretive-lane",
+          "path": "sections/30-word-seen-and-told.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "saviour-to-zion",
+          "kind": "interpretive-lane",
+          "path": "sections/40-saviour-to-zion.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "light-for-the-just",
+            "word-seen-and-told",
+            "saviour-to-zion"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-liturgical-resolution.tex",
+          "references": [
+            "format.tex",
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Gregory of Nyssa",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "light-for-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "light-for-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Gregory of Nazianzus"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "word-seen-and-told"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen-and-told",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Leo the Great",
+            "Irenaeus of Lyons",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "saviour-to-zion"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "saviour-to-zion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/format.tex": "13327ff9c7c83544cf501bbbb3c8b8d43da47ad705a9d67cacd297f1e3961168",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generated/scriptural-date-location.tex": "a7d5330deeb6fd33b405dfaebf6640356a677eeab345d832dda6f2808d778ae3",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/instance/manifest.md": "4a8b3b70308b5a40813c5d03d9e05d3c721153c6d9c64ade1d7ca6296afbf906",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/main.tex": "fdaebbcc1dd60e89d1110dcefe3f1de7cb8776cb80e5aab39a10c366a91c3307",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md": "da5816d9e21a56fe51875509316ad0b4d35ad24ea3d96d8febf12f4e4f7974cb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology-annotations.tex": "4518ece1a30460001eba21c5211bf41a1bd657d15f15588586326fcd7cb05d14",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology-table.tex": "57c5e85cc780ac67522ae89d3dfd85f330f9fbbf689bb72c9774f0d98210bbb1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology.toml": "4f5537a9deb5ad578fb8b7f3ab928c799adaed37a6ff96a9c6c4ba76ebf22bf2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/context.md": "3caf1c3a4a4609d44ba34dcb5582b6cf41863f15d84da596b85220b82979996a",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md": "2ddcdc21ab51fc19a18abf5291f61df73d87a5ba693a537f1dee8244e2d7277c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/scope.md": "0f3eeadfccccf4830d5a359a1c6e0d5f5498e78854aba7e9deb8d09148a218e5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/source-bindings.toml": "68898b5308aaef0e67bf25bec10ec5a8e1422b95da06d842e61b6e9addb081eb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/00-opening.tex": "a87fe54c5d8265985f23ade8003be0f7affe75d2f1e36448deb34d04f92c9501",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/05-appointed-texts.tex": "416805b6ec6c6d61f262a409bda7f2f306f91ec27b1690d3fc37438e8e0883f9",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/10-texts-in-setting.tex": "d6167ca071815bbd88d1fd0e35229446bf5c069f13b0efeb9175978621c3cc43",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/20-light-for-the-just.tex": "e83d93e6940a1ed7c3142236918576d6fc6e607aa77776b71877e735ea1067ea",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/30-word-seen-and-told.tex": "c8c70c5b8346e5b9f69784d980ab45c85a8efda186b9a24cc3a1b859f175b92b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/40-saviour-to-zion.tex": "88c972bd7319f98fceb1f0faf5834ff025f9853881044462385fbf21d921e151",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/50-comparison.tex": "7c438d2b71c383199754b4fd125d2f4620c89a96faa3312b3257443bac9f8423",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/85-liturgical-resolution.tex": "6098b4fa2800c2eff7c185da15c90b1b84a78e92cd94ecc30fd977ee96da6181",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/90-apparatus.tex": "49159ffe155d961a50232b207401112a9c8009e9e508a695827123cd60353216",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "7fee0ad035669186",
+            "3cd1ad8752c3ea666c8e93a307fe055f4301f888",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Cold review of the canonical expansive study (sections 00-90, main and format files) of the Christmas Mass at Dawn, PC-S05-ABC-DAWN, against the packet, the research and source records and the cited loci. The study is close. It has three distinct and coherent interpretations, each beginning from a real difficulty in the texts, each engaging the thirteen elements where its argument uses them, each with its own four senses and with several Fathers or saints contributing reasoning; there is no roll call, no Father's comment is offered as a synthesis of the Mass, disagreement is kept, and the exposition runs to roughly 9,000-9,800 words. Checked: all 24 sealed inputs match their hashes; source-library validate (272 bindings), the content preflight, the proper-study content check and the source-dispositions check all exit 0; 162 quoted strings were compared with the bound passages and the Douay-Rheims, and the 21 not found are the study's own renderings, glosses or titles; the passages cited in the three interpretations were read in context in the bound texts, including the Latin of Bede and of Bernard's Epiphany sermon. Consequential-difficulty test, Isaiah 62:11 (which coming, and what reward): Eusebius, Eclogae IV.33, does say that the words on the reward show \"the second coming of Christ\"; Jerome, In Isaiam XVII, does argue for the first coming from the name Jesus; Cyril of Alexandria, V.5, does find the reward already given to Peter and the thief; and Aquinas, Super Isaiam 62, fetched once from Corpus Thomisticum and matched to the registered hash, has \"Mystice de adventu Christi ad judicium\" after a literal sense of Cyrus. The prose teaches the question and the inference is intelligible, but at one step it reverses Cyril of Jerusalem (STU-003). The same test at Luke 2:17 (Lapide's two senses of the longer Greek verb) passes. Limits: the bishops' conference page of readings and the printed Lectionary were not inspected; the page images of the 1862 Missal and of the Hadrianum were not reopened, so the readings refulsit, ut qui nova and venit rest on the leaf's records; the generated date page was read only to test the authored prose, which neither restates nor contradicts it. Verdict: CHANGES_REQUIRED, for two recurring register patterns, two misattributions and the marking of the study's own renderings, all of them the study's to repair."
+}

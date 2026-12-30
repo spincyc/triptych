@@ -1,0 +1,313 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-009",
+      "location": "sections/homily/10-homily.tex, whole speech; the places where it goes missing are lines 11-12, 34-38, 48-49, 51-54 and 91-93",
+      "problem": "The speech is about a light and never says who the light is. It also never speaks the name Jesus or the word Christ: a word search of the spoken body finds neither, and there are 1,445 words of a Christmas homily. The listener is told of 'a Saviour', 'the child', God's 'only Son' and 'his Word', and near the end that 'the child is God', but nothing joins any of these to the light that has risen. The only answer given to 'what sort of light it is' (lines 34-38) is Bellarmine's light of justice, by which a person begins to know good from evil. Four texts the speech uses make the missing link, and each time it is left out. (1) The angel says 'a Saviour, who is Christ the Lord' (Lk 2:11); lines 11-12 stop at 'a Saviour'. (2) The Church's song gives the reason for its light, 'quia natus est nobis Dominus'; line 48 reports only that 'this light is for us, today'. (3) Paul says that the Spirit is poured out 'through Jesus Christ our Saviour' (Tit 3:6), inside the passage retold at lines 51-54; the clause is passed over. (4) The Collect speaks of the light of the incarnate Word ('nova incarnati Verbi tui luce'; propers/verified.md, 'the light of the Word who took flesh'); lines 91-93 call it God's light, 'now that his Word has become flesh', which turns whose light it is into a statement of when. The interpretation the homily says it follows does make the link: 'The light is the Son of God showing himself to men in our flesh' (sections/20-light-for-the-just.tex, Allegorical), and so does the concise overview. The gap also blurs the second half, where 'light' is by turns the brightness in the field, what makes a person just, what Augustine's listener cannot see, and the news passed on (lines 74-87), with nothing to tell a person hearing it once that these belong together. So the clear exegetical claim and the precise theology this stage requires fail at the homily's central word.",
+      "repair_target": "homily",
+      "required_result": "A person who hears the speech once can say who the light is and why his birth is its rising. The speech says plainly, early enough for the rest to depend on it, that the light risen on people who had none is Jesus Christ, born today, and it names him. It takes this from the appointed texts that already say it (any of the four above), and the Collect is described as speaking of the Word's own light. Bellarmine's light of justice is then heard as what Christ does in a person and not as a second light. The note records whose the link is. The length stays within 1,300-1,700 words and the stated word count is corrected.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-010",
+      "location": "sections/homily/10-homily.tex, lines 51-58 and 109-118",
+      "problem": "The speech tells how God made people just, speaks of baptism, and turns to Communion, and says nothing of the Lord's death or resurrection. The three-document profile says that the readings and prayers lead through Christ's Paschal mystery to the Eucharist and daily life, and that this governs a homily's movement. The appointed texts of this Mass do not themselves speak of the Passion, and the speech does reach the altar and daily life, so this does not block.",
+      "required_result": "One plain sentence, at baptism or at the altar, that says what the child came to do: that he died and rose for us, and that it is into this that we are baptized, or this that we receive.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-011",
+      "location": "sections/homily/10-homily.tex, lines 64-66; sections/homily/90-note.tex, lines 45-47",
+      "problem": "The speech sets Isaiah's reward (62:11) beside Bellarmine's and explains both by one sentence, that God gives more light to those who live by the light they have. The note calls this 'the study's thought'. The studies say it of Bellarmine's word only (sections/20-light-for-the-just.tex, 'What the light is for'; sections/concise/10-commentary.tex, 'What is asked of those who have seen'). For Isaiah's reward they give other answers: works judged (Jerome), gifts already given to Peter and the thief (Cyril of Alexandria), the last day (Eusebius). Taking Isaiah's reward for more light is therefore the homily's own step, and the note neither says so nor says that the authors differ.",
+      "required_result": "Either the speech applies the explanation to Bellarmine's word alone, or the note says that extending it to Isaiah's reward is the homily's own and that the authors explain that reward differently.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-012",
+      "location": "sections/homily/10-homily.tex, lines 75-79; sections/homily/90-note.tex, lines 48-52",
+      "problem": "The note says that Luke does not use the word 'believe' of the shepherds and that 'the homily infers it'. A Father says it outright, in a passage this leaf already binds and the full study already quotes from: Ambrose, On the Gospel of Luke II.53, 'The shepherds believed the angel. Wilt not thou believe Father, Son, and Holy Ghost, Angels, Prophets, and Apostles?' (Bute's Breviary, 1908, pp. 303-304; Latin 'Vides pastores angelo credidisse'). The note gives to the homily what Ambrose taught, and the speech rests this step on Augustine, who, as the note says, was speaking of something else.",
+      "required_result": "The note names Ambrose for the shepherds' faith, with the reference added. The speech may use him there if it helps; it need not.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-013",
+      "location": "sections/homily/10-homily.tex, lines 109-110; sections/homily/90-note.tex, lines 63-66",
+      "problem": "The turn to the altar is asserted without its reason: 'The shepherds went to Bethlehem to find the child, and we have come here.' Both studies have the reason. Bethlehem means 'house of bread', and Cyril of Alexandria asks where the shepherds should have hastened 'but to the spiritual house of the heavenly bread, that is, the Church', where that bread is offered every day. The note calls the likeness 'the study's' and does not mention Cyril, from whom the study draws it.",
+      "required_result": "The note credits Cyril for what he says and keeps for the study only its application to the people present. If the speech gives the reason, one short sentence on the name of Bethlehem is enough.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-014",
+      "location": "Full study, sections/30-word-seen-and-told.tex, line 71 (footnote); also research/interpretations.md, the table row 'Ambrose, II.54'. Not in the homily",
+      "problem": "A wrong section number in a sealed study, which the homily does not repeat. 'The shepherds strengthen the faith even of Mary' is cited to On the Gospel of Luke II.54. In the Latin held here the sentence 'a pastoribus etiam Maria fidem colligit' is in II.53, and II.54 begins 'Discamus sanctae Virginis'. The concise study has II.53, so the two studies disagree.",
+      "required_result": "If the full study is opened again for another reason, its footnote and the research row read II.53. Nothing is asked of the homily.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Gregory of Nyssa",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "light-for-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "light-for-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Gregory of Nazianzus"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "word-seen-and-told"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen-and-told",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Leo the Great",
+            "Irenaeus of Lyons",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "saviour-to-zion"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "saviour-to-zion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/format.tex": "13327ff9c7c83544cf501bbbb3c8b8d43da47ad705a9d67cacd297f1e3961168",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/homily.tex": "614b8924471b83bbac3b9d18438121439edf5aa68b62b104f40197b8d3252cf7",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md": "da5816d9e21a56fe51875509316ad0b4d35ad24ea3d96d8febf12f4e4f7974cb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md": "2ddcdc21ab51fc19a18abf5291f61df73d87a5ba693a537f1dee8244e2d7277c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/scope.md": "0f3eeadfccccf4830d5a359a1c6e0d5f5498e78854aba7e9deb8d09148a218e5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homily/10-homily.tex": "6ce4aff8fab17accdb0b8b3dcaa83664d622eb3008c5b7b5e039b9da2420becd",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homily/90-note.tex": "9076b045e50b5057d0b642a0594e5be94e0f9d9ca1adf8f278025bb624568bca",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "7fee0ad035669186",
+            "3cd1ad8752c3ea666c8e93a307fe055f4301f888",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed homily.tex, sections/homily/10-homily.tex and 90-note.tex, read through as a listener would hear them and then checked against both accepted studies, propers/verified.md, research/interpretations.md, research/scope.md and the registered texts of every author and Scripture verse the homily uses. The quotations are exact and the reports of Bellarmine, Chrysostom, Augustine and Bernard are faithful; the argument depends on this Mass's own texts and would not survive other readings; the response is concrete and earned; the spoken body has 1,445 words as stated. One blocking defect: a homily about the light of Christmas never says that the light is Christ, and never names him, though four of its own texts do. Five advisories. Limits: research/production-review.md is in REVIEW_SCOPE but was closed to this reviewer by the dispatch, so the production audit was not reviewed; the United States Lectionary's English was not seen; delivery time is an estimate from the word count."
+}

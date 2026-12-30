@@ -1,0 +1,421 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-201",
+      "location": "sections/concise/10-commentary.tex, 'What is asked of those who have seen', the sentence 'Even someone who seems to live alone is a shepherd'; the same rendering in sections/30-word-seen-and-told.tex, 'the one who seems to live alone'",
+      "problem": "Bede's words in Homilies I.6 are 'qui etiam privatus vivere creditur', and the Oxford Catena has 'supposed to live as a private person'. He means someone with no charge of others, not someone who is solitary. The contrast in the passage is between having people in one's care and having none.",
+      "required_result": "The sentence says that even someone thought to live as a private person, with no one in his care, is a shepherd of his own good actions and thoughts.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-202",
+      "location": "sections/concise/10-commentary.tex, same subsection, 'Luke's shepherds, when they had told their news, went back to the work they had left.'",
+      "problem": "Luke 2:20 says only that the shepherds returned, glorifying and praising God. That they went back to their work is an inference. The study rests it on Lapide's comment on 2:20; the concise study keeps the inference as Luke's own report and drops the author.",
+      "required_result": "The sentence either says what Luke says, that they returned glorifying and praising God, or names Lapide for the return to their work.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-203",
+      "location": "sections/concise/04-themes.tex, the paragraph on Isaiah 62, 'Saint Thomas thinks first of Cyrus'; the same wording in sections/10-texts-in-setting.tex",
+      "problem": "On the word 'salvator' in Isaiah 62:11 Aquinas's literal gloss is 'Deus vel Cyrus', God or Cyrus. His literal reading of the passage does run through Cyrus's envoys and edict, so the sentence is fair to the whole, but beside a quotation of 62:11 it leaves out his first alternative.",
+      "required_result": "The sentence reports that by the letter Aquinas takes the saviour to be God or Cyrus, and keeps the figurative sense of Christ coming to judge.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-204",
+      "location": "sections/concise/04-themes.tex, the paragraph on the Prayer over the Offerings, 'He does not say that the two are alike in everything.'",
+      "problem": "The sentence denies something no one has claimed. The next sentence, that the child is God and the gifts have yet to be consecrated, already states the difference. It is an isolated instance, not a pattern.",
+      "required_result": "The difference between the child and the gifts is stated directly, without the denial before it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-205",
+      "location": "sections/30-word-seen-and-told.tex, 'Mary's silence', the footnote to 'strengthen the faith even of Mary'; research/interpretations.md, the row 'Ambrose, II.54'",
+      "problem": "The quoted words translate 'a pastoribus etiam Maria fidem colligit', which stands in section 53 of Ambrose's second book in the Migne text; section 54 begins 'Discamus sanctae Virginis'. The concise study cites II.53, correctly, so the two documents now give different loci for one quotation.",
+      "required_result": "The study and the research record cite On the Gospel of Luke II.53 for these words, as the concise study does. The concise study needs no change.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-206",
+      "location": "sections/concise/04-themes.tex and sections/concise/10-commentary.tex, extent",
+      "problem": "By my count, with footnotes excluded, the themes run to about 1,500 words and the commentary to about 3,900, some 5,400 together and about 5,900 with the inventory and overview. The guideline is roughly 3,200-4,500 words and 10-12 pages. I found no padding that accounts for the excess, and the page count is unknown because no print edition was built.",
+      "required_result": "When a print edition is built, its page count is checked against the 10-12 page target; if it runs over, the commentary is shortened without losing an interpretation's answer or a stated disagreement.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Gregory of Nyssa",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "light-for-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "light-for-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Gregory of Nazianzus"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "word-seen-and-told"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen-and-told",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Leo the Great",
+            "Irenaeus of Lyons",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "saviour-to-zion"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "saviour-to-zion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/format.tex": "13327ff9c7c83544cf501bbbb3c8b8d43da47ad705a9d67cacd297f1e3961168",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generated/scriptural-date-location-page.tex": "cb76a4eade115503e33451d57f2eaf3daddeb1968665a896f4c548240be6b3c8",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md": "da5816d9e21a56fe51875509316ad0b4d35ad24ea3d96d8febf12f4e4f7974cb",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology-annotations.tex": "4518ece1a30460001eba21c5211bf41a1bd657d15f15588586326fcd7cb05d14",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology-table.tex": "57c5e85cc780ac67522ae89d3dfd85f330f9fbbf689bb72c9774f0d98210bbb1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology.toml": "4f5537a9deb5ad578fb8b7f3ab928c799adaed37a6ff96a9c6c4ba76ebf22bf2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/context.md": "3caf1c3a4a4609d44ba34dcb5582b6cf41863f15d84da596b85220b82979996a",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md": "2ddcdc21ab51fc19a18abf5291f61df73d87a5ba693a537f1dee8244e2d7277c",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/scope.md": "0f3eeadfccccf4830d5a359a1c6e0d5f5498e78854aba7e9deb8d09148a218e5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/concise/01-inventory.tex": "77244e7d6ebab1a7b42c862c5b883c2a1b982ff9f5899cfdcd820f2a368d79bf",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/concise/02-overview.tex": "26ea3b53506286c9967f1feacfdcf7b1748adab4d83c76ce6e4226737c5a82b6",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/concise/04-themes.tex": "d712ba7b91039a29f81e3a2ed266ed3294c1e9cfcea977b648b999d34a6c87aa",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/concise/10-commentary.tex": "d1d066387bddc66c723f31d212923d3153d66c3a96909cede953be20a66fbfc1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/concise/90-apparatus.tex": "f7b595d62390df764de482a6c18ec3d9cf55609911b43bb63f7094772fec4cb5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/synthesis.tex": "d04a824de67bb0d3245d190dfb83b1a0a681569327f9fdd9b6206525903bf851",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "7fee0ad035669186",
+            "3cd1ad8752c3ea666c8e93a307fe055f4301f888",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the Claude concise study of the Nativity of the Lord, Mass at Dawn (synthesis.tex with sections/concise/01, 02, 04, 10, 90 and the generated Scriptural Date and Location page), judged from source, not from a rendered PDF. Read alone first, it gives three distinct answers. Light for the Just: the light is a gift that makes just people who had no justice of their own, and it is to be seen in works. The Word the Shepherds Saw and Told: the shepherds both knew and told, and the Word seen in flesh is kept and then told. The Saviour Who Comes to Zion: Isaiah's coming is heard as the first coming, in mercy, with the reward already given in part, and he comes again in justice. These agree with the expansive study's comparison section. The commentary is arranged by question. The three interpretations meet on Titus 3, on Isaiah's reward, at the manger, over Mary's silence, on the good will, at the altar and in conduct, and the authors' real disagreements are kept (Didymus and the commentary under Athanasius's name; Bede and Lapide; Eusebius and Jerome; Augustine and Cyril of Alexandria on Luke 2:14). It explains reasons that the themes section only opens. Opening blocks are in order: a 13-row inventory with Prefaces I, II and III, the Communicantes with Eucharistic Prayer I and the optional solemn blessing all recognizable; exactly four senses rows; the generated page; themes; commentary. The closing table keeps the four senses of each interpretation apart. Date-table lookup: Gospel, Luke 2:15-20, leads to the shepherds finding the child, Bethlehem, the Nativity, proposals spanning about 7 to 3 B.C., with the disputed composition date of Luke given separately; Second Reading, Titus 3:4-7, leads to the letter to Titus in Crete, written perhaps on the way to Nicopolis or nearby, with its alternative dates. Both were found directly, so the page is usable. Evidence: the quotations and paraphrases were compared with the registered texts of Bernard, Augustine, Didymus, Theodoret, Gregory of Nyssa, the Expositions under Athanasius's name, Bellarmine, Ambrose, Chrysostom, Lapide, Jerome (Isaiah, Titus, Zechariah), Eusebius, Cyril of Jerusalem, Irenaeus, Cyril of Alexandria, Bede, Leo, Gregory Nazianzen, Aquinas, Schuster, Sicard and Durandus. The statements about Isaiah 62:11 and Luke 2:14 and 2:17 were checked in the Nova Vulgata, the Nestle 1904, SBL and Robinson-Pierpont texts; the statements about the Hebrew of Isaiah 62:11 and Psalm 97:11 were checked in the registered Leningrad Codex text. No new source-dependent claim and no upgrade of evidence that changes an argument was found; the small imprecisions are the advisories below. The concise scope note agrees with the changed sections/85-liturgical-resolution.tex on the date, the options and the absence of a choice among the Prefaces. All 18 REVIEW_INPUTS hashes matched the files read. The synthesis content preflight and the synthesis component check both exited 0. Limits: no print edition was requested or built, so page positions and the 10-12 page extent are not verified; the homily was not reviewed. Verdict: PASS, with six advisories."
+}

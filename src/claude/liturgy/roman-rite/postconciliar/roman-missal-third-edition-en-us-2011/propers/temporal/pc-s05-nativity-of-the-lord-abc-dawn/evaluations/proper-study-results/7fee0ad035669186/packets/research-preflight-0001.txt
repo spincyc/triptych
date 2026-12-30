@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 7fee0ad035669186
+COMMIT: 3cd1ad8752c3ea666c8e93a307fe055f4301f888
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-10","location":"propers/verified.md, \"Outstanding\"","problem":"The section still says that the page images of the 1862 Missal (pp. 17-19) and of the Hadrianum (p. 10) \"are not yet registered\". They are registered and bound (bindings 27 and 30-32), as context.md and scope.md \u00a710 say.","required_result":"The statement agrees with the bindings. The chronology record pins this file's hash, so it is regenerated and checked after the change.","severity":"advisory"},{"id":"RES-11","location":"research/interpretations.md, reading 3, \"The thirteen elements\", row First reading, and the supporting line on Rupert; research/scope.md \u00a74","problem":"The row makes the Holy Week use of Isaiah 62:11 part of what the first reading gives this interpretation. The profile keeps what another day's Mass contained in the research records and out of the readings, the concise study and the homily. As research evidence the material is sound: both reading-lists were checked again for this review and say what \u00a74 reports.","required_result":"The record tells the author stage that the Holy Week lesson is research evidence, and the first reading has a contribution to reading 3 that does not depend on it.","severity":"advisory"},{"id":"RES-12","location":"research/scope.md \u00a73.3 rows Jerome and Augustine, \u00a73.6 row Eusebius, \u00a79 \"Our own renderings\"","problem":"Three small inaccuracies. (a) \"The clearest Trinity\" is printed as a quotation from Jerome on Titus, but the bound English reads \"we shall find the Trinity most plainly in the present passage\"; the phrase is an own rendering of \"manifestissimam Trinitatem\", and \u00a79 does not list it. (b) Augustine is cited as Sermon 185.1-3, while the bound passage and \u00a710 have 185.2-3. (c) The Eusebius row calls his \"a Greek text without the names the antiphon uses\", but the bound Eclogae IV.7 also reports the names from Aquila, the Hebrew and Symmachus, among them Mighty and Prince of Peace.","required_result":"Quotations match a bound text or are marked as our own; the Augustine locus matches what was read and bound; the Eusebius row does not deny what the passage contains.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

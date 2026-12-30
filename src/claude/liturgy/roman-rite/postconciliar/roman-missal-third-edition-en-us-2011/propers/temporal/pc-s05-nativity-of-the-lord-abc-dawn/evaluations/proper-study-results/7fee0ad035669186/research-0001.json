@@ -1,0 +1,924 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-01",
+      "note": "The witnesses named were read and unbound, as the finding says; the library held a record for each. Opened and bound (82 bindings, nos. 188-269), including Ad Stephanum 15, the source of the \"like a light\" quotation. The opening statement of scope.md is now true; section 7 names the two groups left unbound (passing quotations found by word search; Lapide's synopses) with the reason. Cyril on Isaiah 9 had been left out of the table and is in it.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-02",
+      "note": "The three General Instruction chapters and the canons were read in context.md and unbound. Bound at the numbers relied on. Loci widened on the 2002 Missal, altar book, Ordo, both calendars and the Hadrianum. context.md says what the shared owner already holds and what it does not.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-03",
+      "note": "Cyril 5.5.16 says that the Saviour looks on \"the way of life, that is, the work, of each person\", gives rewards \"to those to whom it is fitting\", and shows the thief that \"faith is not without reward\". \"It is no wage\" is removed; his own account stands, the inference is marked as the editor's, and the contrast with Eusebius is now one of time.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-04",
+      "note": "The homily confirms it: two appearings is on Titus 2:11-13 and \"revile no one\" on 3:2-3, both before 3:5. The decision for the first coming now rests on Titus 3:4-7 with Bernard on 3:4, Schuster on this Epistle and Chrysostom on 3:7; the step from Titus 2 is marked as the editor's and the \"So\" is gone. Sermon 185 is given as on Psalm 84 (85):12. Same fault repaired for Eusebius on Psalm 96 (v. 2, not v. 11), Ambrose on Titus 3:3, De sermone Domini, Chrysostom on Matthew 4:16, De paradiso and Aquinas on Matthew 21.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-05",
+      "note": "Bellarmine's comment on 96:11 does open with \"Another reward of the just is\", and In Ioannem I.9 is a proof that the Son alone is light by nature. Both are now reported so. The claim rests on Augustine, Ambrose and Chrysostom, with the Expositions on the verse itself; Cyril's five quotations of Titus 3:5 in the Twelve Prophets are added; \"a prize\" is dropped as the opponent.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-06",
+      "note": "Jerome does begin with the entry into Jerusalem, and his words on the birth explain 9:10. Cyril, Theodoret, Eusebius (\"literally too\"), Augustine, Aquinas and Lapide also place the fulfilment there. Matrix, disagreement 9, reading 3, its Limits and the bindings now say so, with the link to Christmas where an author makes one. Origen is the partial exception: on Numbers he applies the prophecy to the entry into the heavenly Jerusalem.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-07",
+      "note": "Nestle and the SBL text have the simple verb in 2:15 and 2:17; the Byzantine text has the compound in 2:17, as Lapide prints it. Both forms and their holders are stated, and the same-verb argument is limited to the first. Two more Greek texts bound. \"The Greek\" at 2:14, Isaiah 9:6 and Zechariah 9:9 was qualified in the same way.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-08",
+      "note": "Checked author by author: of the seven only Schuster names all the shared texts. Section 4 now gives each one's heading, what he shares, what differs and what his text does not show. The general sentence is removed there and in interpretations.md.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-09",
+      "note": "The inventory has no row for Photius, and none for Newman, Birgitta or Benedict XVI. scope.md says so. Reading 2's answer on witness now rests on Cyril, with Bede on v. 18; Photius is context only. The censures of Theodoret, Didymus and Origen are recorded, and none is cited on the point censured.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": {
+    "advisories": {
+      "RES-10": "verified.md, Outstanding: the page images are registered and bound; finding 9 no longer says that all was read in optical text. Chronology regenerated.",
+      "RES-11": "Holy Week lesson and Rupert on it marked as research evidence, not for the guide; the first reading has its own contribution to reading 3.",
+      "RES-12": "Jerome quoted from the registered English; Sermon 185.2-3; the Eusebius row reports the names from Aquila, the Hebrew and Symmachus.",
+      "scope section 11": "Titus: the preferred row is \"about thirty-three years after our Lord's ascension\"; 58, about 64 and 66 are the alternatives."
+    },
+    "checks": [
+      {
+        "command": "packet SHA-256",
+        "exit": 0
+      },
+      {
+        "command": "source-library validate --bindings",
+        "exit": 0,
+        "result": "269 bindings valid"
+      },
+      {
+        "command": "proper-chronology record --write, --check",
+        "exit": 0
+      },
+      {
+        "command": "proper-chronology annotations --write, --check",
+        "exit": 0
+      },
+      {
+        "command": "_proper_study.py check --phase research --mode source",
+        "exit": 0
+      },
+      {
+        "command": "_proper_study.py source-dispositions --mode source",
+        "exit": 1,
+        "result": "expected: sources[1] digest disagrees with bindings[1]; the disposition rows are owed"
+      },
+      {
+        "command": "check-content-preflight",
+        "exit": 1,
+        "result": "references-used and unquoted-not-quoted only: the leaf has no References section yet"
+      }
+    ],
+    "exposures": "none",
+    "refused_fetches": "none; nothing was fetched",
+    "registration_owed": {
+      "changed_rows": {
+        "binding_indexes": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          26,
+          36,
+          57,
+          61,
+          69,
+          92,
+          97,
+          104,
+          107,
+          112,
+          113,
+          114,
+          115,
+          130,
+          148,
+          177,
+          178
+        ],
+        "note": "Loci or context changed, so binding_sha256 (and locus where given) must be renewed."
+      },
+      "new_records_needed": "none",
+      "new_rows": [
+        {
+          "binding_index": 188,
+          "binding_sha256": "fdf78f916dbc157ad39ddee6bcd02f068fc151ddf9e9f45b7edf6f12e6b613e0",
+          "context": "Settles the chant substitutions, the sprinkling rite, the Gloria, the homily, the Creed, the Universal Prayer and the classes of the psalm and the acclamation.",
+          "loci": [
+            "48",
+            "51",
+            "53",
+            "61",
+            "62",
+            "66",
+            "68",
+            "69",
+            "74",
+            "87"
+          ],
+          "role": "official-control",
+          "source_id": "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-ii-wayback-2026-10-15-b6bc5b79",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 189,
+          "binding_sha256": "eba3cc631a4af854c4aac606bbe623beb14e49231d7a3c0a7e80143226ad0cf7",
+          "context": "Settles which Eucharistic Prayers may be used with the Nativity Prefaces.",
+          "loci": [
+            "365(a)",
+            "365(b)",
+            "365(c)",
+            "365(d)"
+          ],
+          "role": "official-control",
+          "source_id": "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-vii-wayback-2026-06-13-e973bb8f",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 190,
+          "binding_sha256": "64b64748b47bac644d826a18b82ac7fef017a677a2f704f04e1693fb77174819",
+          "context": "Excludes ritual Masses and Masses for various needs on a solemnity.",
+          "loci": [
+            "372",
+            "374"
+          ],
+          "role": "official-control",
+          "source_id": "artifact.catholic-church.institutio-generalis-missalis-romani.english-us-2011-emended-2021.usccb-chapter-viii-wayback-2026-06-18-dbdf98d9",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 191,
+          "binding_sha256": "14845eb891788c07c609c4c1500539764f2347612deadec6833a8922054877ac",
+          "context": "The Nativity as a day of obligation, and what satisfies the obligation.",
+          "loci": [
+            "canon-1246",
+            "canon-1248"
+          ],
+          "role": "official-control",
+          "source_id": "artifact.catholic-church.codex-iuris-canonici-1983.english-vatican-web-codex-2026-07-25.vatican-cann1244-1253-html",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 192,
+          "binding_sha256": "c71c9d80c1e8d603873080a14f9517a03f25aee52ed852032819bc593277b059",
+          "context": "The Byzantine Greek with its notes of the Nestle-Aland text. Luke 2:14 good will among men; 2:15 the simple verb, made known; 2:17 the compound verb, where Nestle-Aland has the simple one.",
+          "loci": [
+            "Luke 2:14-20"
+          ],
+          "role": "textual-control",
+          "source_id": "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-luk-82225821",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 193,
+          "binding_sha256": "a0df2b5d8daba871f1561baf2932e92f92b067e6fdd978746eed4e9346193a76",
+          "context": "The SBL Greek text. Luke 2:14 of good will; the same simple verb in 2:15 and 2:17.",
+          "loci": [
+            "Luke 2:14-20"
+          ],
+          "role": "textual-control",
+          "source_id": "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 194,
+          "binding_sha256": "30a321f0a970aba6033f46440fa03b4d87ccac2a40363c6f5198bb38446925c6",
+          "context": "Searched for the phrases of the Prayer after Communion, which it does not have.",
+          "loci": [
+            "Section XL, In Natale Domini"
+          ],
+          "role": "analogue",
+          "source_id": "artifact.catholic-church.sacramentarium-veronense.feltoe-1896.nativity-propers-checked-latin-b18f7ad3",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 195,
+          "binding_sha256": "d8e59651bb2673fc5163feaf93f94affb76e1fdbc7dbaec587894cdf7b850c14",
+          "context": "A third old reading-list, in an optical text too broken to show its Christmas lessons. Nothing rests on it.",
+          "loci": [
+            "Christmas entries"
+          ],
+          "role": "context",
+          "source_id": "artifact.andre-wilmart.le-comes-de-murbach.1913-revue-benedictine-volume-30.ia-djvu-ocr-e3bbfad4",
+          "suggested": "not-commentary"
+        },
+        {
+          "binding_index": 196,
+          "binding_sha256": "fb9917094dd62c7bdc856892c0f83679998851c52cf0db00ebaa60d3699889ae",
+          "context": "Under the name of Methodius. Quotes Psalm 96:11 of the light brought into the temple, and does not explain the verse.",
+          "loci": [
+            "Oration concerning Simeon and Anna, V"
+          ],
+          "role": "context",
+          "source_id": "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 197,
+          "binding_sha256": "343aa8fe8591426f0591bd30d7bbbf3126df88b48c4ebf0af3705fb257d4f76e",
+          "context": "Isaiah 9:1-2: the light on those in darkness, at the coming of Christ.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.1-5-18",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 198,
+          "binding_sha256": "6a1a886d5614055dcf8ba78ae9415d035b47d326d4f9b80e6d1032603fdbf5f5",
+          "context": "Isaiah 9:2 and the verses after it: the light and the joy of those who sat in darkness.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.1-5-19",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 199,
+          "binding_sha256": "cd1b8ea074de5430c624ead3e6913c6f253a401c1bdca1b0822c1108fd0b4b83",
+          "context": "Isaiah 9:5-6: born for us and not for himself; the shoulder as the cross, or as strength.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.1-5-21",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 200,
+          "binding_sha256": "11679c99da1ec7adfdf636304a09728d1fb00b626b789af746ac9327162e6e0b",
+          "context": "Isaiah 9:6-7: Angel of great counsel; a kingdom without end over the whole world, whose peace is made by worship.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-claude.1-5-22",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 201,
+          "binding_sha256": "ea2e215bff2f1840b108dea8c206370e2199b4a6d500703b6cda330bc37eb14e",
+          "context": "On Hosea 2:18-20, quoting Titus 3:5: we were saved by mercy, drawn from another\u2019s rule, and not by works of justice.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.1-2-19",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 202,
+          "binding_sha256": "08bdbc7d4d246f0a0e757ac8706521d0a53945206248430f818f7496a6c1ab67",
+          "context": "On Micah 7:14-17, quoting Titus 3:5 with Romans 5:6: made holy while still sinners, by mercy and grace.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.6-7-14",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 203,
+          "binding_sha256": "f75f72e21ed2251a384304e91fc383f32201fc70f0479f2402ee4f65e5131664",
+          "context": "On Habakkuk 3:4-5, quoting Titus 3:5: saved by the Father\u2019s gentleness and not by the boasts of the Law.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.8-3-5",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 204,
+          "binding_sha256": "f3e1d917655189948c5935fa0a63e2ef1f140b032d21226bdfd95a4321aa5cb8",
+          "context": "On Zephaniah 3:11, quoting Titus 3:5 of the forgiveness that came with the coming.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.9-3-11",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 205,
+          "binding_sha256": "ab572e06cfbd9369643135b76d5312035f35758e93f1b5e83a9052fb8a2896b1",
+          "context": "On Zechariah 8:20-23, quoting Titus 3:5 of the peace that shone out in Christ.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-claude.11-8-23",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 206,
+          "binding_sha256": "1fd1faff2188a7ad86ef973019c3832d627ca49017f6ceca2017b5e58ca184de",
+          "context": "Luke 1:32-33: the throne of David is a rule that shone out over the world like a light. The source of that quotation.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.15",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 207,
+          "binding_sha256": "1970972888cec493e8b23d5bd38141f74a865b1784c9da4244c223e2d0a9c41b",
+          "context": "Reconciles Matthew and Luke on the infancy. Explains no appointed verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-claude.16",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 208,
+          "binding_sha256": "326767d19d0d33af5315ffc7443d8c03d38aeb5c27398bb6892d56edc4453c8b",
+          "context": "Isaiah 9:1-2 in Galilee, before the passage on the names.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-claude.9-1",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 209,
+          "binding_sha256": "f91cbeeb4ade11712aeb4e39d3af23026271dcc83d10aa8b06089f193b73e816",
+          "context": "The title and verse 1 of Psalm 96: read there of the glorious second coming; the islands as churches, or as steadfast souls.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-claude.ps-95-96-bridge",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 210,
+          "binding_sha256": "a2ebf8595cbe2f9d08b0bc26bd6bfceb4c650eaf26cd8aded92330e93ada1641",
+          "context": "The light of Isaiah 9:2 in the land of Zebulun and Naphtali.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.ambrose.de-patriarchis.2026-sophia-scriptura-claude.28",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 211,
+          "binding_sha256": "ec1e95ff60132a2ebc2854af0564795d7eba47c31077359a5578356383c1239d",
+          "context": "The ass and the colt as the gathering of the nations; words the antiphon leaves out.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.ambrose.de-patriarchis.2026-sophia-scriptura-claude.23",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 212,
+          "binding_sha256": "702b19f0b144bae8424e4fed3b32863e99b671539563793798687e5b316317b3",
+          "context": "Isaiah 9:6 quoted on the ram caught by its horns: the government on his shoulders and the cross.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.ambrose.de-abraham.2026-historical-christian-faith-schenkl.1.77",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 213,
+          "binding_sha256": "7b5335d3077ba3bf4ccea6b5c5354027be210970c4649835847f532924b41f94",
+          "context": "The ass as the Gentiles; words the antiphon leaves out.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.ambrose.de-abraham.2026-historical-christian-faith-schenkl.1.71",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 214,
+          "binding_sha256": "3a2548394e38d679ba57678acb812b401a23366982347290016837716a8d063c",
+          "context": "Isaiah 9:2: the great light is Christ, who enlightens every man.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.4-43",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 215,
+          "binding_sha256": "1b0a2267adb8b85b8c48e716d7c49c5d0b83d50c74f269ab0e995de01a17df1c",
+          "context": "Read with II.50-54 for the end of the shepherds\u2019 story. Not used.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-55",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 216,
+          "binding_sha256": "d115c8bb63e490e245c448fd1960edddac1d185b5b9c25e80bd1db7d08a7b6be",
+          "context": "Luke 1:28-33 on the greatness of the Son. Does not explain the words the antiphon takes.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-claude.2-8",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 217,
+          "binding_sha256": "3a3259122c6e44e05b505e678aaf2f37a269424a4d1bb5ace8bf3c62e1368473",
+          "context": "Migne\u2019s text of II.53, the same as in the bound passage II.50-54.",
+          "loci": null,
+          "role": "textual-control",
+          "source_id": "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-53",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 218,
+          "binding_sha256": "7e1083e59fd44bf8f2f69fe89a027a95cbe1308a217a03e464975833e0df3b29",
+          "context": "Migne\u2019s text of II.54, the same as in the bound passage II.50-54.",
+          "loci": null,
+          "role": "textual-control",
+          "source_id": "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-54",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 219,
+          "binding_sha256": "17bdfb2ef33b7567e74aaecefadae789fcb8b38cb14120f32f5071c0c392cc21",
+          "context": "Matthew 21:1-5 with Zechariah 9:9: why Zion is told to rejoice.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.origen.commentarium-in-matthaeum.2026-sophia-scriptura-claude.16-14",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 220,
+          "binding_sha256": "d91a471de97bac66aec85dc327e3961a3250e484a3b2b954b3e5cdf1d25c2580",
+          "context": "Zion and Jerusalem as the heavenly city; the ass and the colt as believers from the Jews and from the nations.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.origen.commentarium-in-matthaeum.2026-sophia-scriptura-claude.16-15",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 221,
+          "binding_sha256": "3e02c095c5f95a8cad0106818d9abee7e2e623c5366a5d8347ab500678f34965",
+          "context": "The king who comes to save with justice; what other Greek versions have at Zechariah 9:9.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.origen.commentarium-in-matthaeum.2026-sophia-scriptura-claude.16-16",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 222,
+          "binding_sha256": "94d3730ba7866f19cbb91805a3be2601f49e412e5c0cae3468c65eec95b22bdc",
+          "context": "The ass of Balaam and the ass of the Gospel. Not on the antiphon\u2019s words.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.origen.homiliae-in-numeros.2026-sophia-scriptura-claude.14-4",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 223,
+          "binding_sha256": "a1e736f40f86e014c1c1abf7603af631971a2e34c57688ee22c47026753a38db",
+          "context": "On the division of the Psalter and the psalms of Moses. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.1055",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 224,
+          "binding_sha256": "0038bcb03d5fb32d8a408ae83818ae83ef5a7afa20f657654776df91399bef4c",
+          "context": "Counts Psalm 96 among the psalms of Moses, by a Jewish account. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-claude.1057",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 225,
+          "binding_sha256": "ab2b885288b53accf60253eff916c93bc945825c7c26f3f5055a4a1ced8e92be",
+          "context": "On the annunciation and Elizabeth. Not on Luke 1:33.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.origen.fragmenta-in-lucam.2026-sophia-scriptura-claude.319",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 226,
+          "binding_sha256": "d2f49d0dc911366e35ec1896323dc05f030b01e27b3a287484623c321bce4187",
+          "context": "On the peacemakers (Matthew 5:9): peace for men of good will is an ordered man under Truth.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.augustine.de-sermone-domini-in-monte.2026-sophia-scriptura-claude.1-2",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 227,
+          "binding_sha256": "4b81a2b61df24e686fb678badbf25ec55740221f8b1e855a51c852ed06a6d0d0",
+          "context": "Harmony of the infancy narratives. Repeats Luke 2:14-20 and does not explain it.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.2-14-17",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 228,
+          "binding_sha256": "199d5a90c2fe8ee5f62792a8bc3bbfea45baebd4b8a750b323faafd1c47abd64",
+          "context": "Why Matthew has an ass and a colt, and the prophet\u2019s words in Greek and Hebrew. Not on the antiphon\u2019s words.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-claude.2-127-128",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 229,
+          "binding_sha256": "8a027d7bec37d1cb06091032430b7bcfb7113607c87c945c444e662a7442f2a2",
+          "context": "Quotes \u201cnot an ambassador, nor an angel, but Himself coming will save them\u201d, the words Cyril uses at Isaiah 62:12.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.24.7",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 230,
+          "binding_sha256": "b41129bb053ba4a0b92a7294d25a9490ee7c3d442d771817df0c8dd37510c485",
+          "context": "When to sing Psalm 96. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude.23",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 231,
+          "binding_sha256": "0a8e41982a0f194ef3945f9164418b0636292b2005eceb0119b4167bf3fc6b1d",
+          "context": "On the whole Psalter. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.1-3",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 232,
+          "binding_sha256": "ae8badd8bae2a40817fa2711715320dbbb4d35b6c05da0c586b4bc4d4cfee064",
+          "context": "On the whole Psalter. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.1-5",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 233,
+          "binding_sha256": "74043ff4abff533976b48c2c1c310673072d22e8c43e07980598e0b1ebd14647",
+          "context": "On the titles of the psalms. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.2-1",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 234,
+          "binding_sha256": "7ed72f2a2ca4288621374b84e318feceb5f17cf8c1b522252d7c9e2f42fc92a7",
+          "context": "On the titles of the psalms. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.2-2",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 235,
+          "binding_sha256": "9be0e871b4cb4b2efb401c837b73872bb2e1b712fc913e12f794a0ae2d3c5dbe",
+          "context": "On the titles of the psalms. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.2-3",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 236,
+          "binding_sha256": "5251a25f387f92c2c34deb7b7192ad4a895a7013c11f89668f0a6815b79812a5",
+          "context": "On the word Alleluia. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.2-7",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 237,
+          "binding_sha256": "ada819e95331b3a373958a28125e9930a0af4e38973265649c8aca1f2bacab4e",
+          "context": "Preface to the Psalter: all prophecy looks to the Lord\u2019s coming. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-claude.instructio",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 238,
+          "binding_sha256": "d4a602512388d9de4b64a281447378bddb5587c9daea82967d60d7e8053ad435",
+          "context": "Preface to the Psalter. Explains no sung verse.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-claude.prologue",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 239,
+          "binding_sha256": "262b2abe49afa10af352a07bbb424c37cdaf0892e33d0b73421685f6fe0cb1f3",
+          "context": "Chapter headings on Isaiah. No exposition.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-claude.10",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 240,
+          "binding_sha256": "97bb9e7832ceec650f391fabe207fdb3fc9f5302eee2b087a22f4b97209c689b",
+          "context": "Chapter headings on Isaiah. No exposition.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-claude.6",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 241,
+          "binding_sha256": "ca7d8dc8a4a6f23b9f04606861bf6d587cfe01585fce54eb7b3fec8e72829b1a",
+          "context": "Chapter headings on Zechariah and Malachi. No exposition.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-claude.11",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 242,
+          "binding_sha256": "bc4e01ead2d794a51fa771b75ee28e960e70d0c51aec9e50b5227b59250d99f0",
+          "context": "Why the evangelists name one animal or two. Not on the antiphon\u2019s words.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hesychius-of-jerusalem.collectio-difficultatum-et-solutionum.2026-sophia-scriptura-claude.25",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 243,
+          "binding_sha256": "c698875f3a13e9d2c55c27aeb88309f46e138ef1b2a6c30c44787281eb0afc53",
+          "context": "Matthew 21: the ass and the colt as peoples to be called. Not on the antiphon\u2019s words.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hilary-of-poitiers.commentarius-in-matthaeum.2026-sophia-scriptura-claude.21",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 244,
+          "binding_sha256": "e8db1f83ec1a01e5b0f3311fa581aaea19325d36b79dff54168b7fd64e7de895",
+          "context": "Matthew 21:1-11: defers the prophecy to its own place, and explains the ass and the colt.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-3-17",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 245,
+          "binding_sha256": "dc3b88d2b90f26adf6360c2edfcab4f67c0ada373fb5721ebdc304465d09c2f1",
+          "context": "Matthew 21:1-11: the sitting on the ass fulfils Zechariah and teaches lowliness. Not on the antiphon\u2019s words.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-66",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 246,
+          "binding_sha256": "debe7d3e9716d7077a2c5204a21b50eda5f717f37c56e5f12560bbec07922581",
+          "context": "Matthew 1:17-21. Not on Luke 1:33.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-claude.homily-04",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 247,
+          "binding_sha256": "8a447d161f98bc0956c4f497981f4d1389b5952df051c055da6e25cd08d8a8d1",
+          "context": "The chain on Matthew 21:1-9. Not on the antiphon\u2019s words.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.thomas-aquinas.catena-aurea-in-matthaeum.1842-english-oxford-ccel.21-01-09",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 248,
+          "binding_sha256": "21d58c0c244d929a3e6ba5ea488a008aefe7402ec1f8472eef6be08a4cfbd4cb",
+          "context": "Prefers the view that Matthew cites Zechariah only, and not Isaiah 62:11 with him.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-claude.chapter-21-verse-5",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 249,
+          "binding_sha256": "98dc610014d64cf38470b9167a523fbba4516dadc52637e37d92f8959255d8b7",
+          "context": "Luke 1:33: the angel cites Isaiah 9:6-7; the kingdom by grace here and by glory in heaven.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-claude.chapter-1-verse-33",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 250,
+          "binding_sha256": "5b83284f45a971031190ed3ab339aa783262f7edc23834f8f1e98289aaa37a7a",
+          "context": "Quotes Psalm 96:11 in passing.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-canticum-canticorum.lapide-org-claude.chapter-7-verse-9",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 251,
+          "binding_sha256": "a2898baec6941496978a8edc0163a9d71a4e3471c90d0abfb1b2426fb7404b3c",
+          "context": "Quotes Psalm 96:11 of the joy of the just.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-danielem-prophetam.lapide-org-claude.chapter-3-verse-50",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 252,
+          "binding_sha256": "7e32d113895362824efa15309d337744759722272944ce69c70d25617459f0b3",
+          "context": "Quotes Psalm 96:11 of the joy of a good conscience.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-ecclesiasten.lapide-org-claude.chapter-9-verse-7",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 253,
+          "binding_sha256": "93b664fdcdce1d1883f15fd0750e45df5c1f034e8075a3532ba432859dfbf9e9",
+          "context": "Quotes Psalm 96:11 to show that light can mean God\u2019s favour.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.cornelius-a-lapide.commentarius-in-numeros.lapide-org-claude.chapter-6-verse-25",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 254,
+          "binding_sha256": "564f20f015fbd8a53797d03e5a9469cc63bff8fc7b16899e19433067e5f8170a",
+          "context": "The same words of Cyril as in his Sermon 2 on Luke.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-079-2",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 255,
+          "binding_sha256": "adcf411e268e9c05c57d56ec569588d265cd3b895bf2ea6e73043be5e09a0268",
+          "context": "The same words of Cyril as in his Sermon 2 on Luke.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-houghton-2-0-2020.scholium-080-1",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 256,
+          "binding_sha256": "6275a4b21a7521e770168df015506f0e67f3fa9338d7717c7070cbfa8b4212aa",
+          "context": "Oxford English of a comment read here in Bede\u2019s Latin.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.bede-on-luke-2-13-14",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 257,
+          "binding_sha256": "8d99399da0f548ac2f52316989d025350d9e6cffae3ae52a8effc663ca0d23fc",
+          "context": "Oxford English of the comment read here in Chrysostom on Colossians.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.chrysostom-on-luke-2-14",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 258,
+          "binding_sha256": "86820047080c4e3ea4eb29c0e86bf30a8626ee7667e23e12d8781d865306cd68",
+          "context": "Oxford English of a comment read here in Gregory\u2019s homily.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.gregory-on-luke-2-14",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 259,
+          "binding_sha256": "c34a5850439571b1c3de91114da3c2c0d3221d862fb36d3af75bb1cfa3f573bb",
+          "context": "Quotes Isaiah 9:6: the child was born, the Son was given.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.severian-of-gabala.in-cosmogoniam-homiliae.2026-sophia-scriptura-claude.homilia-4",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 260,
+          "binding_sha256": "abf9994d6ca1a47d3f7b90fccb1f9d86db3c2d118a8a3a16ef178f3a99e63331",
+          "context": "The names of Isaiah 9 mean in some way the same as Jesus, salvation.",
+          "loci": null,
+          "role": "reception",
+          "source_id": "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-37-2-reply-1",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 261,
+          "binding_sha256": "5fcae848fad808674eccaf9d0381fcfff2a612842542697a0b87a98a7db9e401",
+          "context": "On the throne of David in Luke 1:32-33. Not on the words the antiphon takes.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-claude.q-086",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 262,
+          "binding_sha256": "6e04ff778ce2a071ebc68f7233e751d9c7c85a2b1c9bdd6b1414fb84edfc4b05",
+          "context": "On the conception. Not on Luke 1:33.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-claude.12-1",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 263,
+          "binding_sha256": "75427c70e2b53eb093053019da66afced6730bc02ea685e8b06f421508eb3efc",
+          "context": "On the conception. Not on Luke 1:33.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.hippolytus-of-rome.fragmenta-in-scripturam-sacram.2026-sophia-scriptura-claude.7-2",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 264,
+          "binding_sha256": "33136f639911b6b3d06756ec524900416ab74bafc951bd399aa5393e30c8b61c",
+          "context": "Quotes Isaiah 9:7 and Luke 1:32-33: the promise to David is Christ\u2019s.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-3",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 265,
+          "binding_sha256": "b46d06bd5cfeb5769ae63c630515f115252b1761e2287e67ca0673c32143a500",
+          "context": "Quotes Luke 1:33 on the kingdom without end.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-28",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 266,
+          "binding_sha256": "7651b75304798795e58609a3d4dd2d10b38c5338c707abcb60605dbcaf0e220b",
+          "context": "Read as a lead only. Nothing rests on it.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.benedict-xvi.homily-2006-12-24.english-vatican-web-2026-12-09.christmas-handbooks-b-paragraphs-2-6",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 267,
+          "binding_sha256": "c6d53e397fb38fd0968611d1bfb55e46b4b7acd2a1aa805b28ab28021f0dab9d",
+          "context": "Read as a lead only. Nothing rests on it.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.benedict-xvi.homily-2012-12-24.english-vatican-web-2026-12-09.christmas-handbooks-b-paragraphs-2-3",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 268,
+          "binding_sha256": "e6ed18fb73426e4a645b8d7f26bda8b97b20dc40c7b7947bd33d46c04249b1a2",
+          "context": "A lead on the shepherds\u2019 going over and their haste. Nothing rests on it.",
+          "loci": null,
+          "role": "context",
+          "source_id": "passage.benedict-xvi.homily-2012-12-24.english-vatican-web-2026-12-09.christmas-handbooks-b-paragraphs-8-10",
+          "suggested": "commentary or passing quotation; registration to test for a Scripture edge"
+        },
+        {
+          "binding_index": 269,
+          "binding_sha256": "336a96e5e6a1abdcac2abe2ed5810c5f8960a2942704624a4fa1e9dba1dccbda",
+          "context": "The 1945 English of the antiphon Lux fulgebit at the second Mass of Christmas, printed p. 140. Not used in the study text.",
+          "loci": null,
+          "role": "translation-control",
+          "source_id": "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.gap-campaign-20261114-advent-christmas-mary-mother-of-god-main-entrance-antiphon-alternative-source",
+          "suggested": "not-commentary"
+        }
+      ],
+      "reasons_to_correct": {
+        "binding_indexes": [
+          36,
+          57,
+          61,
+          69,
+          92,
+          97,
+          104,
+          107,
+          112,
+          113,
+          114,
+          115,
+          148,
+          177,
+          178
+        ],
+        "note": "The reason in these rows repeats the old binding note. Use the new context."
+      }
+    },
+    "shared_record_errors": [
+      "The author-standing inventory has no row for Photius, John Henry Newman, Birgitta of Sweden or Benedict XVI.",
+      "The shared Nativity owner still lists the Dawn formulary as located and not collated; this leaf collates it."
+    ],
+    "tool_defects": "none"
+  },
+  "stage": "research",
+  "summary": "All nine blocking findings were checked at the witness and found right; all nine are repaired, with other cases of the same faults. The three advisories and the note on the date of Titus are cleared. The disposition file must be brought up to date by source registration before its check can pass."
+}

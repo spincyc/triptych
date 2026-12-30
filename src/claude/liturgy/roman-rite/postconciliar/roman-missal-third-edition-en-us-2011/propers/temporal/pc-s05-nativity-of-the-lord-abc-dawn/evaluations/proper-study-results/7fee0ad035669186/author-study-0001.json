@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-001",
+      "note": "The seven listed sentences now speak of the texts. Also repaired: the section opening of the texts in their setting, 'Here two of the authors need to be heard together', 'This interpretation asks something hard', and four 'quoted below' pointers. The negative about the Communion tense is in the scope appendix.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-002",
+      "note": "The listed closers are cut or replaced by a step of the argument. Also cut: the last sentence on Psalm 97 in its setting, 'Nobody can copy God's power', 'what lies fallen does not get up by itself', the paraphrase after Ambrose on Mary, the third statement of the first Preface, the closing sentence on Titus under 'Which coming?', and the last two sentences of the third interpretation.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-003",
+      "note": "Cyril now says that the prophet veiled the name and that an angel, not a man, first gave it openly, to Joseph. The difference from Jerome is kept.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-004",
+      "note": "Aquinas is reported on three births of Christ, with the dawn Mass standing for his birth in time and the spiritual birth. The text says he does not mention baptism there, and the link is made in the study's own voice.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "STU-005",
+      "note": "The first note at an own rendering from each work says so, and so does each reference; the note is repeated for Bernard's Epiphany sermon beside his other sermon. The opening sends the reader to the References for every published translation and explains the asterisk.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "ADVISORIES, all cleared: STU-006 (Lapide says only that no just works went before faith; the step to verse 8 is the study's), STU-007 (Didymus quoted to the end of his thought; the light is Christ), STU-008 ('the secrets of Christ' restored), STU-009 (the search result is now only in the appendix, as 'not found'), STU-010 ('near the end', and the quotation completed), STU-011 (introduced as an 1862 printing of the older Roman Missal).\nCUT QUOTATIONS, same kind as STU-007: completed for Theodoret, Bernard's Epiphany sermon (two) and Gregory Nazianzen; closed so that the cut shows for Bellarmine, Augustine On the Predestination of the Saints, Cyril on Isaiah, Ambrose, Leo, Bernard on the Canticle and Isaiah 9:6.\nCHANGED BEYOND THE FINDINGS: (1) the first interpretation said of the names in the Communicantes, Mary first, that 'this has happened' to them, directly after Bellarmine on people changed 'from being impious and wicked'. It now says that God made them holy, Mary first, 'whom his grace kept from all sin'. (2) The sentence after Bernard's 'it was not felt' now reports Bernard's own next words. (3) Honorius's mereatur is kept, 'may be found worthy to'. (4) 'or the verse says nothing' is no longer given to Augustine. (5) The comparison no longer credits the Expositions under Athanasius's name with putting 'the gift' first. (6) The References name Schuster's translator and the series of the English Augustine.\nSEALED RECORDS: none has the errors of STU-003, STU-004 or STU-009. research/interpretations.md, Reading 1, table of the thirteen elements, row Communicantes, has the milder phrase 'the saints, whom the light made just', from which the sentence in (1) had come; no change is asked.\nCHECKS on the final text, all exit 0: source-library validate --bindings (272); _proper_study.py check --phase research and --phase content (--edition research --mode source, with all --require flags); _proper_study.py source-dispositions --mode source; check-content-preflight; tpt web-edition to artifacts/author-study-1/web-probe. The production record's statement that source dispositions do not complete was corrected: they do in source mode. After the last edits only the two passages they touched were reread on the page; the rest of the interpretations, the settings, the notes and the scope appendix had been read there before.\nNOT RUN, as the brief directs: document-schema check and any print build. The page count is still unproved.\nLIMITS: Aquinas on Matthew 21:5 is held by address only; 'for your benefit' was checked against the Latin phrase in research/scope.md section 3.7, not against the page. Scripture quotations were unchanged and were not collated again. No web fetch was made and none was refused.\nEXPOSURE: while reading the brief's files the worker listed the scratch directory of author-study iteration 0 and opened three files there that were not named to it, extract.py, quotes.py and final-checks.txt (two scripts and a check log, no prose or review). The name of one file in evaluations/ was seen in a listing; it was not opened. Nothing else closed was read.",
+  "stage": "author-study",
+  "summary": "The expansive study of the Christmas Mass at Dawn is repaired after its independent review. All five blocking findings and the six advisories were settled at the bound texts and cleared, and the same kinds of fault were looked for in every section. The binding validation, the research and content checks, the source dispositions, the content preflight and the web conversion pass. No sealed record was changed."
+}
