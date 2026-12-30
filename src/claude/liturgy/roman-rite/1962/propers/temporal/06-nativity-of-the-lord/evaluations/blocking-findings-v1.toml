@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "573d0c47447a3668"
 workflow = "proper-study"
 workflow_version = 24
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 14
+advisory_count = 15
 observation_count = 0
 
 [[stages]]
@@ -103,6 +103,18 @@ workflow_version = 24
 standing = 0
 accepted_count = 0
 advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "573d0c47447a3668"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[advisories]]
@@ -216,3 +228,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex, lines 139-140"
 problem = "Augustine is reported as saying that dust had flown into man's eye \"and he could not bear to look at the light.\" The Latin (Tractatus 2.16) is \"videre non poterat lucem\": he could not see it. The next words quoted, \"Flesh had blinded you\", need blindness and not sore eyes. The wording comes from the accepted study (sections/30-light-seen.tex, lines 64-66)."
 required_result = "The paraphrase says that he could not see the light. The study's sentence should be changed in the same way when it is next opened."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "First interpretation, the paragraph on the third birth (web line 682; sections/20-two-births.tex, near line 186), and the Guéranger entry in the References (web line 1262; sections/90-apparatus.tex, line 116)"
+problem = "The study says that Dom Guéranger gave the first Mass to the birth in the flesh and the third to the birth from the Father, and cites only The Liturgical Year: Christmas, vol. 1, p. 185. Page 185 names the three births and gives the first Mass to the birth according to the flesh, but it does not say which birth the third Mass honours. That statement is on p. 225: \"The Mystery, which the Church honours in this Third Mass, is the eternal generation or Birth of the Son of God, in the Bosom of his Father.\" The claim is true, but a reader who opens p. 185 will find only half of it."
+required_result = "When the study is next edited, cite pp. 185 and 225 in the body and in the References. Page 225 is already among the bound loci, so no new research is needed."
