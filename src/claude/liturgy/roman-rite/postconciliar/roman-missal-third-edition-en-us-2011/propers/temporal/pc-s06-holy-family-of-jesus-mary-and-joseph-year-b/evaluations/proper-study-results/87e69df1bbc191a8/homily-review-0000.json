@@ -1,0 +1,357 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/90-note.tex, item 'The sword' (lines 48-52), with sections/homily/10-homily.tex lines 86-90",
+      "problem": "The speech gives Bede's reading of the sword and of Mary's mind ('She did not doubt that her Son would overcome death, he says'), and nothing in the speech or the note says that other Fathers read the verse otherwise. research/interpretations.md, Reading 3, 'What stays open', sets the rule for this verse: 'A study or homily that follows one names it as that Father's reading and says that others read otherwise.' The homily does the first and omits the second. Both accepted studies state the disagreement: Ambrose, on whom this homily relies elsewhere, takes the sword as the word of God (In Lucam II.61); Cyril says that Mary did not know that her Son would be more mighty than death and rise again (Sermon IV); Basil has a testing reach even her, and be healed (Letter 260). Cyril contradicts the very clause that the speech takes from Bede. A preacher or reader who has only this document would take Bede's account for the common one.",
+      "repair_target": "homily",
+      "required_result": "State the difference in the note's item on the sword, briefly and with loci, keeping Bede's reading as his. For example: 'Other Fathers read the verse differently: Ambrose takes the sword as the word of God (On Luke II.61), Cyril of Alexandria thinks that Mary did not know how her Son's death would end (Commentary on Luke, Sermon IV), and Basil speaks of a testing that reached even her and was healed (Letter 260). The Church teaches that her faith never wavered.' Add to the References any work so named. The spoken paragraph may stand as it is, since it names Bede and then gives the Church's teaching; if a clause is added there, it should be short and should not weaken the sentence to bereaved parents, which holds on Cyril's reading as well as on Bede's.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homily/90-note.tex, item 'The sword' (lines 48-50) and the Bede entry for PL 92 in the References; the same report stands in sections/40-sign-and-sword.tex line 66, sections/concise/10-commentary.tex line 250 and research/interpretations.md lines 1000, 1053 and 1196",
+      "problem": "The note cites Migne, PL 92, for Bede's statement that Mary did not doubt that Christ 'would overcome death'. I read the page image of the 1862 printing (Internet Archive patrologiaecur92mign, col. 346): it prints 'mortemque ipsam non dubitaret esse devitaturum', that he would escape death, so the registered transcription is faithful to the print. 'Overcome' is nevertheless well supported. The same sentence, in a homily for the Sunday within the Octave of Christmas printed among the doubtful homilies in PL 94 (hom. subdititia 32, col. 340), reads 'devicturum' on the page image; the Oxford English of the Catena aurea on Luke 2:35 has Bede say 'would overcome death'; and Bede's own homily I.15 says that she did not doubt he would rise. The meaning reported is therefore sound, but a reader who opens the edition cited finds a different verb and no explanation.",
+      "required_result": "Add a clause to the note, for example: 'Migne's text of the commentary prints devitaturum, would escape; the same sentence in PL 94, col. 340, has devicturum, would overcome, which is followed here.' Record the two readings in research/scope.md when that file is next open. The wording of the speech and of both studies can stay.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homily/10-homily.tex lines 93-97 ('Saint Paul speaks of the stars when he is writing about the resurrection, and Ambrose remembered it...')",
+      "problem": "The step from the stars to the risen dead is missing for a listener. The speech says that Paul mentions stars and that Ambrose remembered it, but not what Paul says, so nobody hearing it once can tell why Abram's stars should have anything to do with people raised from the dead. Ambrose's reasoning (De Abraham I.20) depends on Paul's comparison: star differs from star in brightness, and so it is with the resurrection of the dead (1 Cor 15:41-42). The conclusion about everyone we have buried is sound, but its reason has to be taken on trust.",
+      "required_result": "Say what the comparison is, in one plain sentence. For example: 'Saint Paul compares the dead whom God raises to the stars, each shining with its own brightness. Ambrose thought of that when he read of Abram looking up at the sky: the descendants God was showing him would be people risen from the dead.' Then continue with Christ's gift of a share in his resurrection.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homily/10-homily.tex lines 101-104 ('Bede remembered something else when he wrote about those stars... Abraham's children will come from everywhere, and they will sit at one table.')",
+      "problem": "This is the weakest join in the speech, and the response to a neighbour who eats alone hangs on it. The paragraph is introduced only by what a Father happened to remember, straight after another paragraph introduced in the same way (Ambrose, line 94), and it brings in the centurion as a new subject. Bede's text gives a closer link: the Lord's words to the centurion are his ground for saying that the others would be gathered from the whole world ('ex toto orbe colligendi; juxta quod in Evangelio credenti centurioni... ait ipse Dominus', In principium Genesis IV, on 15:5), a point the speech has already made at lines 45-47. The last sentence then largely repeats the quotation just heard.",
+      "required_result": "Join the paragraph to what the listener already knows and let the quotation carry the table. For example: 'Bede said that Abraham's children would be gathered from all over the world because he had the Lord's own word for it. When a Roman centurion believed in him, Jesus said that many would come from the east and the west \"and shall sit down with Abraham, and Isaac and Jacob in the kingdom of heaven.\"' Then go straight to the person who will eat alone today.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homily/90-note.tex, 'Where each part comes from' (lines 22-59)",
+      "problem": "The speech quotes the psalm ('hath remembered his covenant for ever', 10-homily.tex lines 29-30), but no item of the note gives the verse. The psalm appears in the note only as 'Psalm 105 (104)' among the readings supposed, while every other Scripture quotation can be found from an item's reference.",
+      "required_result": "Give the locus in the item on the Temple or in one of its own: Psalm 105:8 (104:8 in the Douay-Rheims).",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading-sirach",
+        "first-reading-genesis",
+        "responsorial-psalm-128",
+        "responsorial-psalm-105",
+        "second-reading-colossians",
+        "second-reading-colossians-short",
+        "second-reading-hebrews",
+        "acclamation-colossians",
+        "acclamation-hebrews",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "under-the-law-in-the-house"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "under-the-law-in-the-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bede",
+            "Hilary of Poitiers",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede"
+          ],
+          "component_keys": [
+            "heir-of-the-promise"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "heir-of-the-promise",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Basil of Caesarea",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Basil of Caesarea",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "sign-and-sword"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "sign-and-sword",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/format.tex": "8175289f5aac56fea305886d1eb17211564e399a24746e3d03de91f599f06605",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex": "eecda331616a08ebf5f096368610f2993223139a6d7aaf2b9532c399b013ca19",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md": "053b18ad399c5ecefb8c8d69dfafe772d96435ef934a78eb9c947c2448a5036d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md": "1e4924e703e1196c7d23d69a03e00b9e59b4c1b2ab3e77d9ea701c642c6a08e2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md": "8fa12979c1ebb93bf40c0126fcd42b624fe686a5de4d80557a6ade01a0bc25c9",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily/10-homily.tex": "22deb8e55d158ce8c38bb6c23d3f2e4c34e0be90eec79757dff05cdb614d0a1e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily/90-note.tex": "8825e2f32b770d38dc1ae80aa4f2a7581ffe9f7d0c78fbd3f21e6afdeedfd27f",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "87e69df1bbc191a8",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the homily 'The Children Promised to Abraham' (sections/homily/10-homily.tex, sections/homily/90-note.tex, and its publication, component and generation records), first alone as speech and then against the accepted studies, the research records and the sources. The argument belongs to this Mass (Abram indoors and outside, the heir in Simeon's arms, Isaac and the Son not spared), can be followed at one hearing, and ends on a practicable response. The eight Douay-Rheims quotations are exact, and the reports of Ambrose, Bede on Genesis, Chrysostom, Augustine, Aquinas and the Catechism agree with their sources at the loci cited. The body has 1,480 words, an estimated 11.4 to 12.3 minutes; no delivery was timed. One defect blocks: neither the speech nor the note says that the Fathers disagree about Simeon's sword and about what Mary knew, which the accepted research record requires of a homily that follows one of them. The repair is a sentence in the note. Four advisories follow. On the question left open about Bede on Luke 2:35, the printed Migne does read 'devitaturum'; 'overcome' is supported by another printing of the same sentence."
+}

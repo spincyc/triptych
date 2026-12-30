@@ -1,0 +1,21 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b advance 87e69df1bbc191a8 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "2026-12-27",
+    "language": "en-US",
+    "proper": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "provider": "claude",
+    "research_handoff": "workflows/handoffs/claude-christmas-propers-2026-12-23/s06b.md"
+  },
+  "packet_hash": "f6d0e09709e6e74b17aca4ea580d5c27573f941cb9be8a1bf54a2d61645d1b62",
+  "packet_path": "build/tpt-runs/87e69df1bbc191a8/packets/scope-gate-0000.txt",
+  "repo_commit": "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+  "run_id": "87e69df1bbc191a8",
+  "stage": "scope-gate",
+  "workflow_digest": "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+  "workflow_id": "proper-study",
+  "workflow_version": 24
+}

@@ -1,0 +1,349 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-006",
+      "location": "sections/homily/10-homily.tex, the paragraph beginning \"The reading says that Abraham was being tested\"",
+      "problem": "The speech says that Abraham received Isaac back as a symbol \"and the Fathers of the Church saw in it the offering of Christ\", and never says what they saw. The next words are a difference (\"Isaac went home alive\"), so someone hearing it once is told that a son's safe return stands for an offering and is left to work out why. Elsewhere the speech gives each Father's reason. The likeness the three authors share is easy to say: a father offered his only son, and another victim died in the boy's place.",
+      "required_result": "One plain clause gives the likeness before the difference, without choosing among the three mappings the note records. For example: \"It also says that Abraham received Isaac back as a symbol. A father had been ready to offer his only son, and the Fathers of the Church saw there the offering of Christ.\" The count in the note is then taken again.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "sections/homily/10-homily.tex, the paragraph beginning \"We did not come into this family by being born\", last sentence",
+      "problem": "\"Ambrose says that a virgin had already prophesied, and a married woman, and that a widow had to do so too\" does not say who the first two are. A reader can stop and think of Mary and Elizabeth; a listener cannot, and neither prophecy is in this Mass. The sentence has to be understood at once, since it supports the point that no way of life is left out.",
+      "required_result": "The speech names them, for example: \"Mary, a virgin, had already prophesied, Ambrose says, and Elizabeth, a married woman, and a widow had to do so too, so that no way of life should be missing.\" The note adds that II.62 gives only the states of life, and that Ambrose names Elizabeth as prophesying at II.58 (Elizabeth prophetat).",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "research/scope.md, the row for Bede, In Luc. I (2:35), and research/source-bindings.toml, the bindings of Bede on Luke and of PL 94; used in sections/homily/90-note.tex, the item \"The sword\"",
+      "problem": "The research record belongs to research, and it does not hold what the homily's note prints. Its rows and the binding of In Lucam report Bede on 2:35 as saying that Mary did not doubt that Christ \"would overcome death\", while Migne's page of that work prints devitaturum, that he would escape it. Homily 32 of the subdititiae, which has devicturum and which the note cites, is recorded nowhere in scope.md or the bindings; only production-review.md mentions it. I read both sentences on the printed pages and the note is right about both. The PL 94 volume is already bound as a tracked text, which has the sentence at lines 25713-25724, so nothing new has to be acquired. This does not block: no reader is misled, the speech's sentence is supported, and the note states both forms with their columns.",
+      "required_result": "When research is next opened, scope.md gives the two printed forms of the sentence with their columns (PL 92, col. 346; PL 94, col. 340) and says that Migne prints the homily among those not Bede's own, and the PL 94 binding lists the locus of Homily 32.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-009",
+      "location": "sections/homily/90-note.tex, items \"Abram's complaint and his faith\" and \"The offering of Isaac\", with the two Chrysostom entries in the References",
+      "problem": "The note cites Chrysostom by whole homilies, while Ambrose, Augustine, Basil and Aquinas have a section, chapter or article, and Bede a verse. (Cyril's Sermon IV is cited whole too, but beside the verses it explains.) Homily 36 on Genesis is long, and a preacher who wants to see where Chrysostom says that Abram looked neither to himself nor to Sarah has to read through it.",
+      "required_result": "The note gives the sections: Homilies on Genesis 36, section 5, for Abram's faith; Homilies on Hebrews 25, sections 1-3, for the command against the promise, the trial that showed others, and the figure.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading-sirach",
+        "first-reading-genesis",
+        "responsorial-psalm-128",
+        "responsorial-psalm-105",
+        "second-reading-colossians",
+        "second-reading-colossians-short",
+        "second-reading-hebrews",
+        "acclamation-colossians",
+        "acclamation-hebrews",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "under-the-law-in-the-house"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "under-the-law-in-the-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Bede",
+            "Hilary of Poitiers",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Bede"
+          ],
+          "component_keys": [
+            "heir-of-the-promise"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "heir-of-the-promise",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Basil of Caesarea",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Basil of Caesarea",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "sign-and-sword"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "sign-and-sword",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/format.tex": "8175289f5aac56fea305886d1eb17211564e399a24746e3d03de91f599f06605",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex": "eecda331616a08ebf5f096368610f2993223139a6d7aaf2b9532c399b013ca19",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md": "053b18ad399c5ecefb8c8d69dfafe772d96435ef934a78eb9c947c2448a5036d",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md": "1e4924e703e1196c7d23d69a03e00b9e59b4c1b2ab3e77d9ea701c642c6a08e2",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md": "8fa12979c1ebb93bf40c0126fcd42b624fe686a5de4d80557a6ade01a0bc25c9",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily/10-homily.tex": "ff3a6d62d744b2c205e8f49311a54d8bfa0477d53b798a070aa6ef1501a9e9da",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homily/90-note.tex": "a9c91479f3eaae1269e77ec2c83e0b76cdd5e44b79d5f635e4de5866bf8da0ae",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "87e69df1bbc191a8",
+            "3e73679d11e48be8cf0720b93dc8f890823ca5c9",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Year B Holy Family homily, \"The Children Promised to Abraham\" (10-homily.tex, 90-note.tex, homily.tex, its publication, component and generation entries). The speech makes one argument a listener can follow: the heir promised to a childless man is Christ, whom Simeon receives, and those who belong to Christ are the descendants whom God showed Abram outside, so a place in this family does not depend on having children and death cannot end it. It rests on Genesis 15 (indoors, then outside), Hebrews 11 and Luke 2 and would not survive other readings. I read the speech and note against the second and third interpretations of the full study, the concise commentary, the research record of the second interpretation and its entries on Luke 2:35, and these sources at their loci: Ambrose, On Abraham I.20-21 and On Luke II.58, 61, 62; Bede, On Genesis IV on 15:1-6, and On Luke I on 2:28-40 in the printed page (PL 92, cols. 345-348) with Homily 32 of the subdititiae (PL 94, cols. 339-342); Chrysostom, Genesis 36 (faith passages) and Hebrews 25; Augustine, City of God XVI.32; Aquinas on Hebrews 11 lecture 4 and III, q. 27, a. 4, ad 2; Cyril, Sermon IV on 2:32 and 2:35; Basil, Letter 260, section 9, in Jackson and Houghton; Catechism 149, 529 and 706; and the bishops' page of readings for the day. Every attribution tested holds. PL 92 prints devitaturum and PL 94 devicturum, as the note says. All eight Scripture quotations agree with the tracked Douay-Rheims. The spoken text counts 1,498 words, 11.5 to 12.5 minutes by estimate; no human delivery was timed. No PDF was built or inspected, and the Missal prayers were compared with the record's descriptions, not with a printed Missal. Four advisories; no blocking defect."
+}

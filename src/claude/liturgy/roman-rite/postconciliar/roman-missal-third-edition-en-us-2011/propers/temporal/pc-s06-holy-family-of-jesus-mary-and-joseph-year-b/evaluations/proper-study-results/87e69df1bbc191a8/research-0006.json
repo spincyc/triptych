@@ -1,0 +1,24 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STU-014",
+      "note": "Corrected in propers/verified.md (row 5a, findings 3, 4 and 9), research/context.md (Boundary checks), research/interpretations.md (reading table, author-word table, Reading 1 inference, element table and moral sense, comparison), research/scope.md (section 3.5, section 7 item 8) and the contexts of bindings 16, 75, 77 and 100. What Chrysostom draws from the phrase is kept as his comment. The two notes in sections/05-appointed-texts.tex are the study author's and are unchanged.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 6,
+  "notes": [
+    "Newly found and corrected in the records: Genesis 21:1, where Bede argues from 'visited' and the proclaimed text has another verb (added to the author-word table); Sirach 3:4 and 3:16, where the Nova Vulgata's 'exorabit' and 'pro peccatis' had been reported as the proclaimed 'atones' and the child's own sins; Genesis 15:1, 'erit' beside 'God will make it so'. Smaller, changing no argument: Genesis 15:2 (the Nova Vulgata too has 'vadam'), Sirach 3:17, Hebrews 1:1, 11:17 and 11:18, Luke 2:25 (the Spirit), 2:33, 2:37 and 2:38; and 1 Paralipomenon 16:11, which has the Nova Vulgata's sense and not the proclaimed one.",
+    "STU-016: the records now give Bede's second reason at Luke 2:32 (Christ came from Israel, as foretold) in the difficulty test, comparison and limits, and Ambrose II.58, 'qui non suam, sed populi gratiam requirebat', in Reading 2 and binding 31. STU-015: the table already named each word it lists; no change was needed. STU-017 is study prose only.",
+    "RES-031: the opening of interpretations.md names iterations 5 and 6.",
+    "For the study author: sections/05-appointed-texts.tex lines 171-172 (Psalm 105:4) and 207-208 (Colossians 3:20) still carry the errors. Lines 74-78 say that at Sirach 3:4 the proclaimed 'makes up for sins' follows the Nova Vulgata and that the Greek agrees with the present Latin there; the verb is the Greek's, and the Nova Vulgata has 'exorabit'. sections/30-heir-of-the-promise.tex lines 97-98 and 113 are the STU-016 places.",
+    "Rows for source registration to review: bindings 16, 31, 75, 77, 100 and 108 (contexts corrected or completed, rows re-pinned; reasons of 31 and 77 changed). 240 rows for 210 bindings, dispositions as before: 138 admitted, 22 deferred, 6 rejected, 68 not commentary, 6 leads. No source, locus, state or fingerprint changed; nothing added.",
+    "Twelve restricted files were fetched on 24 December 2026, all matching their registered hashes, and deleted; Bede's In Lucam was read from an earlier scratch copy with the registered hash. The owner's descriptions of the prayers were compared with the 2002 Latin and the altar book and needed no change.",
+    "Receipts: <worker-scratch>/s06b/scratch/research-6 (receipts.txt, checks.out, cl-dr.txt, and before/, the records as received).",
+    "Checks after the last edit, all exit 0: chronology record and annotations, written and checked; source-library validate --bindings (210); source-dispositions; research-phase check; content preflight."
+  ],
+  "stage": "research",
+  "summary": "STU-014 is repaired in every research record. At Colossians 3:20 the records now say that 'in Domino' goes with 'placitum est' in both Latin texts and in Chrysostom's, and at Psalm 105:4 the Clementine, the Nova Vulgata and the proclaimed text are described one by one. Reading 1's inference, moral sense, tables and comparison no longer say that children are told to obey 'in the Lord'. Every other entry of the comparison was checked against each text, and the inexact ones were corrected."
+}

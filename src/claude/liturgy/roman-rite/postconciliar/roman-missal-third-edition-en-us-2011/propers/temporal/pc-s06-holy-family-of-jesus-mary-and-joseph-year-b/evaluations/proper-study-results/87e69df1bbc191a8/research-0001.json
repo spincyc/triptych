@@ -1,0 +1,35 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "All four places in interpretations.md (three) and propers/verified.md (one) now say what the Latin supports; the join of the two sung texts is synthesis; scope.md section 1 agrees with section 14.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Controlling claim, inference, element rows, limits, comparison table, difficulty test and scope.md section 7 item 2 credit each author with his own clause. The same pattern was corrected on the sword (Basil's words at 2:35 are now his own and Ambrosiaster's doubt is kept to Ambrosiaster), Joseph's fatherhood (Bede's first reason), the heir, and Athanasius beside Eusebius. The wider rule on prosperity is marked as the editor's.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "Test entry for Hebrews 11:17-18 from Chrysostom, Augustine and Aquinas, carried into Reading 2's evidence and limits; Lapide's reason added to the Sirach entry, with what Reading 1 may and may not claim about pardon.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Test entry for Colossians 3:18-19, evidence and limits in Reading 1, scope.md rows and section 7 item 10. No magisterial text was used; the qualification is marked as the editor's.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "Catena row lists the further senses at 2:34 and, checked at pp. 90-91, those on the thoughts revealed at 2:35; no further sense of the sword stands there. The sign is in Reading 3, the comparison, the test and scope.md section 7 item 9, with Ambrose silent and Basil's reason given.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "Three bindings and rows were added, all from sources the library already held: 138 and 139 (the Greek of Codex Zacynthius scholia 087-1 and 088-1, admitted) and 140 (Jackson's English of Basil, Letter 260, sections 6-9, NPNF 2.8, deferred: no passage record); there are now 144 rows for 140 bindings. For source registration: review these, and the rows re-pinned for bindings 44 (two rows), 48, 49, 52, 54, 58, 73, 75, 76, 77, 79, 80, 84 and 112; their contexts were corrected or completed, with no change of source, locus, state or fingerprint. Receipts: Aquinas, Super Heb. 11, was fetched again (HTTP 200, 205,071 bytes, SHA-256 66e8bbc40821cc53fd10f9f0b76ef762a6853038982ff5ad47c58b872e5302f8, matching the registered restricted artifact), read, and deleted. Bede's In Lucam was read from the earlier receipt in scratch/research-0/dl/bede/lucam.txt (SHA-256 116db0ca... confirmed). Working copies of the records before this repair are in scratch/research-1/before-research/ and before-verified.md. Open: no papal text on the mutual subjection of husband and wife was sought; a study that wants one must bind it first (scope.md section 10). Basil at Luke 2:35: the records had said flatly that he gives Mary a doubt. The Greek word is diakrisis; Houghton has separation, Jackson some doubt. The records now give the word and both translations and do not settle it. The registered restricted Spanish translation was fetched (HTTP 200, 1,092,792 bytes, SHA-256 a523a616bb38bd47e63503bae313be917eaeec9fb46021387119a5f85ad2e752, matching), read and deleted; nothing rests on it. Copies before this last change are in scratch/research-1/before-basil/. propers/verified.md was not touched by it, so the chronology seals did not change.",
+  "stage": "research",
+  "summary": "Repaired the reasoning records after reading each witness again: Lapide on Hebrews 1:1, the credit lines on the purification and Psalm 128, the two untested difficulties (Hebrews 11:17-18; honour to a father and pardon), Colossians 3:18-19, and the sign of Luke 2:34 with the Catena aurea row. What Basil says of Mary at Luke 2:35 was then settled against the Greek and two translations and corrected throughout. The three advisories are cleared, and the chronology seals were regenerated after the last edit."
+}

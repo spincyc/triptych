@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-010",
+      "note": "Both parts of Basil's comment and his conclusion are in the opening table, claim, evidence, inference, senses, comparison and test of Reading 3, in a new limit on how to report him, in scope.md sections 3.8 and 7 item 9, and in bindings 49, 112 and 140 with their rows. Cyril and Bede are credited with the cross and the faith of the cross only. Jackson's 'Or else' and Houghton's 'This is a sign' are both given and the question is left open. The Catena row has the second Basil extract. The Greek of 086-1 is binding 141 with an admitted row.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "For source registration: review the new binding 141 and its row, and the rows re-pinned for bindings 16, 31, 32, 35, 41 (two rows), 49, 112 and 140; contexts only changed, with no source, locus, state or fingerprint. There are now 145 rows for 141 bindings. The passage record passage.basil-of-caesarea.epistula-ad-optimum-260.1895-edinburgh-npnf-ccel.sections-6-9 has a context that says only 'the sign is the cross'; it needs the same completion, and research did not edit src/sources. Two element rows of Reading 3 that depended on the old claim (communion-antiphon, gospel-short) changed too, and Reading 2's gospel row now names Ambrose II.58-59 and 62 only. Retrieval: the Nova Vulgata Psalms page (HTTP 200, 269,126 bytes, SHA-256 e508ed1c4add8cd5f6962fcfaa6c70848023553307eb95ba1d9b62ed3575fb42, matching the registered restricted artifact) was read at Psalm 127 (128):3 and deleted; it has in lateribus like the Clementine, so the difference at that verse lies in the translation and not between the two Latins. research/context.md was corrected in two places (that difference; its last section). Open: the Greek of Basil's letter in a printed edition was not read, so whether 'Or else' rests on a different text is not known; no claim turns on it. Copies of the records before this repair are in scratch/research-2/before/. One mistyped search ran over the whole checkout for up to two minutes before it was stopped; the ten lines shown were tool and CI code, and its remaining output was not opened.",
+  "stage": "research",
+  "summary": "Read Basil's comment on Luke 2:34-35 again whole (Letter 260, sections 6-9, in Jackson; scholium 086-1 in Greek and Houghton), with Cyril, Bede, Ambrose and the Catena on the sign, and corrected the report of him everywhere it is used: he begins from the cross and ends with Christ as the sign that is opposed. Reading 3's controlling claim and inference changed accordingly. The five advisories are cleared, and the chronology seals were regenerated after the last edit."
+}

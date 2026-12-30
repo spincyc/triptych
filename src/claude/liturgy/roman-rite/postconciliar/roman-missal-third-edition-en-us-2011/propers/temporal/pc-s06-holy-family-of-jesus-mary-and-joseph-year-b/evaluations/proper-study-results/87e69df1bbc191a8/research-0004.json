@@ -1,0 +1,29 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-021",
+      "note": "Bede's Homily I.15 on Luke 2:34 (the fall of one who has known the truth; the graver contradiction by false brethren who deny the cross by their deeds) is reported in Reading 3, the comparison, the difficulty test and scope.md, and the kind was closed by a sweep of every bound author and work, repeated against the library's verse index (scope.md section 1; scratch table sweep-authors.md).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-022",
+      "note": "Luke 2:35 ('soul', and the words on the sword between dashes) and seventeen smaller places are in the list of differences of text; interpretations.md has a table of the words authors argue from that the assembly does not hear, with their names; context.md and propers/verified.md agree (scratch table sweep-text.md).",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 4,
+  "notes": [
+    "Advisories: RES-023 Catechism 144-149 reported in Readings 2 and 3; RES-024 Bede on 2:43-44, 2:46 (two purposes) and 2:51 reported; RES-025 Church teaching on husband and wife read (Leo XIII, Pius XI, Gaudium et spes, John Paul II, Francis, Catechism) and both ways of speaking reported; RES-026 the count of rows corrected.",
+    "Rows to review: 226 rows for 198 bindings. New bindings 158-198 with their rows; new rows for bindings 41, 42, 80 and 144; rows re-pinned for bindings 15, 16, 18, 41 (three), 42 (two), 45, 46, 80, 95 (lead to admitted), 99-101, 144 (five), 148, 150 and 156. No source or fingerprint of an existing binding changed, except that binding 95 now has one.",
+    "Bindings 164 (Casti connubii) and 166 (Familiaris consortio) are leads: the library's English records name an address and pin no bytes. Binding 165 is the tracked Latin of Arcanum, read at the paragraph on husband and wife.",
+    "To register (addresses, sizes and SHA-256 in scope.md section 5, list in section 11): eight Catechism pages (__P1N, __P22, __P23, __P54, __P66, __P7S, __P7U, __P91), Mulieris dignitatem, the PDF of Amoris laetitia, and the bytes of the English Casti connubii, Familiaris consortio and Arcanum. Reading 1's account of the Church's teaching, and Reading 2's of Catechism 706 and 2571-2572, name these as unregistered; a study must not cite them until they are registered and bound.",
+    "Receipts: <worker-scratch>/s06b/scratch/research-4/ (receipts.txt with sizes and hashes of everything fetched, sweep-authors.md, sweep-text.md, cmp.out, frag.out, checks.out). The restricted downloads were deleted, so source registration must fetch the unregistered items again.",
+    "Checks, run after the last edit: chronology record and annotations written and current; source-library validate --bindings valid for 198; source-dispositions, the research-phase check and the content preflight pass (exit 0 each).",
+    "Disclosure: early in the stage, helper scripts (not findings or results) in the scratch of research-review-1 and research-review-2 were opened to reuse a text printer. No reviewer's finding or result there was read, beyond what the packet carries.",
+    "Limits left standing: Hugh of Saint-Cher and the other leads in scope.md sections 1, 3 and 4 were not opened; the Catechism of the Council of Trent on marriage and Pius XII's addresses to spouses were not sought."
+  ],
+  "stage": "research",
+  "summary": "RES-021 and RES-022 are repaired and all four advisories answered. Every bound author was read again at the verses the readings turn on, in the whole bound work and against the library's verse index; the texts were compared at every appointed verse; the Church's teaching on Colossians 3:18 was read at the Vatican's site. New evidence changes Reading 2 in particular: Chrysostom, with Aquinas, has Sarah's barrenness prepare for the Virgin's childbearing, Ambrose and Bede both join the birds of Genesis 15:9 to the Presentation, and Bede himself reads the stars as the nations."
+}

@@ -1,0 +1,6 @@
+{
+  "encoded": false,
+  "stage": "generate-web",
+  "text": "Correction to the last host note: the browser data build it announces did not run. It was stopped while still waiting for the shared lock, and no sibling guide was moved. The generate-web 0 worker was not started either, because no slot was free. The coordinator paused the run here at a committed checkpoint; generate-web 0 is the next dispatch. No content conclusion.",
+  "timestamp": "2026-12-24T13:21:19Z"
+}
