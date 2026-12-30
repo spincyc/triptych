@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/web-edition.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "Added the three release records, the Claude cell and marker in library/traditional-latin-mass.md, the Spanish mirror's link to the English study, the web inspection record and the publication facts; no reviewed text changed. The reviewed page reconverts byte for byte (SHA-256 1265476e...) and all five review seals equal those the run recorded. In the checkout as it stands the four publication-gate commands fail: three stop at the unfinished sibling claude 1962 05-vigil-of-the-nativity, which has no web-edition.toml, and public-alpha check stops at missing browser data (bibles.json). With the six unfinished Claude siblings hidden in a private mount view and another checkout's browser data mounted read-only, all four pass. Owed by the coordinator: a checkout in which those siblings are complete or absent, browser data (make browser-data-bibles or prepare-browser-data), the publication gate itself, tools/browser-products record and check, make check-sources, the deployment gates in AGENTS.md, and the Claude publication inventory refresh."
+}

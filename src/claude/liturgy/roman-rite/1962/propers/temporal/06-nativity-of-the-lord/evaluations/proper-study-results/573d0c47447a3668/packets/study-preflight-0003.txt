@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 573d0c47447a3668
+COMMIT: 6d1ed804ef611eb4aedc31adaeab5e44901f25f4
+STAGE: study-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t06.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-202","location":"sections/30-light-seen.tex lines 86-87; sections/50-king-comes.tex lines 88-93","problem":"In two isolated places authors follow one another with a sentence each and the step from one to the next is left unsaid. In the paragraph on John 1:3-4, Cyril and Bede are said only to \"divide the words as Augustine does\", and Thomas to allow it, and the reader is not told what that division means for the point being made, that the light is life. In the paragraph on the endless reign, Irenaeus, Bede and Bernard each speak to a different part of Gabriel's promise (who reigns, over whom, and how), but the prose does not say so. The surrounding paragraphs argue well, and this is not a pattern of the section or the document.","required_result":"Say in a few words what each author adds, or leave him out. For the first: \"Cyril and Bede read the verse as Augustine does, and St Thomas allows that it can be explained so without error. On either division it is the Word who is life.\" For the second: \"Gabriel said this to Mary, and said also that her son would reign over the house of Jacob. How can a reign over one house have no end? Because of who the king is, says St Irenaeus: nobody could reign so but Jesus Christ our Lord. Because of what the house is, says Bede: it is the whole Church. St Bernard adds how he reigns there, 'now by grace and for ever by glory.'\" Keep the citations and Bede's remark on judgment and justice where they fit.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

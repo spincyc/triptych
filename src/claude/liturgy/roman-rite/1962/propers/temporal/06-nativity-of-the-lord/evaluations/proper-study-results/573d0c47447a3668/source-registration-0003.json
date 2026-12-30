@@ -1,0 +1,15 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 3,
+  "notes": [
+    "Row text corrected: honorius-gemma-iii-104-106 (binding 57) now quotes 'magnus consilii angelus', as the OCR and scope.md section 4 have it, not 'magni'.",
+    "Binding contexts corrected: 46 (process narration removed); 52 (Lk 2:8-19, not 2:15-20); 119 (Isa 9:4-5 with 9:5-7 quoted); 141 (points to scope.md 8.1 for what was found of Lapide's names, instead of saying the others were not checked); 182 and 184 (Augustine, Tractates 24 and 3, read whole in this stage); 256, 259, 261, 264 (verses as in the registered passage edges); 266 (Eusebius: heaven and earth are the Lord's because he made them; only the inhabited world with its fulness is mankind or the Church); 332 (spelling of a quotation).",
+    "Rows with only binding_sha256 renewed: gregory-8-1-shepherds, gregory-8-2, ambrose-luke-2-50, cyril-isaiah-1-5-20, lapide-hebrews-1-5, augustine-john-24-7, augustine-john-3, cyril-luke-zacynthius-075-2, cyril-luke-zacynthius-078-2, cyril-luke-zacynthius-079-2, titus-bostra-luke-2-3, eusebius-ps-88-6, augustine-confessiones-11-13-16.",
+    "scope.md corrected: section 4.2, Lapide on Heb 1:5, said his lists were not otherwise checked, against sections 8.1 and 10, and now points to 8.1; section 4.1, Ps 88:12, 15, named the attributed Expositiones without reporting them, and now gives their sense on 88:12 from binding 100.",
+    "Limits: the script comparison covers marked quotations and Latin runs of three words or more; bindings without machine-readable text (1-7, 9, 12, 137, 138, 341) are outside it, and Greek witnesses were settled by reading only where a hit arose. context.md was compared by script and in its lists of works, not read whole.",
+    "Checks after the last edit: source-dispositions --mode source, exit 0; source-library validate --bindings, exit 0 (342 bindings); check --mode source --phase research, exit 0. check-content-preflight, exit 1 on references-used and unquoted-not-quoted only, because the leaf prints no References section yet. Unscoped source-library validate not run: src/sources was not changed in this stage."
+  ],
+  "stage": "source-registration",
+  "summary": "The 395 dispositions satisfy the packet and agree with the sentences the research stage corrected; none of those needed a row changed. Comparing rows, binding contexts and research records found no statement or quotation under the wrong author. One quotation in one row, twelve binding contexts and two cells of scope.md were corrected, each against the bound text or the registered passage edge, and the 13 rows of the edited bindings carry renewed digests. No witness, row or binding was added or removed, and nothing under src/sources was changed."
+}

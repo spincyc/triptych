@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 573d0c47447a3668
+COMMIT: 6d1ed804ef611eb4aedc31adaeab5e44901f25f4
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t06.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-202","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md, section 9, the item \"Isaiah and Zechariah\" (lines 843-848)","problem":"The item says that the missing Nativity referent for Isa 9:2 is no gap in the chronology corpus, because \"the witnesses refer Isa 9:2 to the preaching in Galilee\", and cites section 7.12 for it. Section 7.12 says more than that: under \"Others refer it to the Incarnation\" it gives Leo 25.3-4, Aquinas (Super Io. 1 l. 5) and Ambrose on Ps 1 (1.33), and Honorius's sermon, which says outright that the nations saw the great light today, when Christ was born. The two sections contradict each other on what the witnesses say. No reading rests on the sentence in section 9.","required_result":"The item says that Matthew and the commentators on the verse refer Isa 9:2 to the preaching in Galilee, that Leo, Aquinas on John and Ambrose on Ps 1 refer it to the coming of the Word in the flesh, with Honorius in support for the day of the birth, and that the generated record has a referent row for neither. The judgment on Zach 9:9 can stand.","severity":"advisory"},{"id":"RES-203","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/context.md, lines 416 and 418 (against propers/verified.md, lines 540, 542, 619 and 831)","problem":"The same words, Viderunt omnes fines terrae salutare Dei nostri, are cited as Ps 97:3c in context.md, for the day Gradual and the Communion, and as Ps 97:3b in propers/verified.md. A later stage has two labels for one half-verse and no way to tell which is meant.","required_result":"Both files use one label for these words. Changing context.md to \"Ps 97:3b-4a and 2\" and \"Ps 97:3b\" agrees with the four places in propers/verified.md.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
