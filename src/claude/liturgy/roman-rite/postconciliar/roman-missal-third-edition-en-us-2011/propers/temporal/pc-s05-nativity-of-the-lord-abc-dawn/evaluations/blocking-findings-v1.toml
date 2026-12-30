@@ -49,17 +49,17 @@ provider = "claude"
 run_id = "7fee0ad035669186"
 workflow = "proper-study"
 workflow_version = 24
-stage = "synthesis-review"
-iteration = 2
+stage = "web-review"
+iteration = 1
 disposition = "PASS"
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 16
-observation_count = 0
+advisory_count = 19
+observation_count = 3
 
 [[stages]]
 stage = "homily-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "7fee0ad035669186"
 workflow = "proper-study"
@@ -67,7 +67,7 @@ workflow_version = 24
 standing = 0
 accepted_count = 0
 advisory_count = 4
-observation_count = 0
+observation_count = 3
 
 [[stages]]
 stage = "research-review"
@@ -107,56 +107,47 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "7fee0ad035669186"
 workflow = "proper-study"
 workflow_version = 24
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 3
 observation_count = 0
 
-[[findings]]
-stage = "web-review"
-id = "WEB-001"
-severity = "blocking"
-location = "sections/85-liturgical-resolution.tex, lines 19-20, paragraph \"Cycle and occurrence\"; converted page line 510"
-problem = "The page says that the feast falls \"in the liturgical year that began on 29 November 2026 and ends on 21 November 2027, which is Year B of the Sunday cycle\". The liturgical year does not end on 21 November 2027. That day is the Sunday of Christ the King, the last Sunday of the year; the year runs to Saturday 27 November 2027, the day before the First Sunday of Advent on 28 November 2027. guidance/liturgy/calendar-computation.md gives the interval as 2026-11-29 to 2027-11-27. The study has joined two statements that research/context.md keeps apart: that the liturgical year \"began on 29 November 2026 and ends in 2027\", and that the national calendar's cycle table gives Year B \"from 29 November 2026 to 21 November 2027\", its first and last Sundays. The conversion copies the sentence faithfully, so the error is in the source. It is a false date in the one paragraph whose purpose is to state the calendar exactly."
-required_result = "State the end of the year correctly, or give the two Sundays as the limits of the Sunday cycle and not of the year. For example: \"In 2026 the feast falls on Friday 25 December, in the liturgical year that began on 29 November 2026 and ends on 27 November 2027. Its Sundays follow Year B.\" Then reconvert the page. No other sentence on the page depends on the date."
-repair_target = "study"
+[[advisories]]
+stage = "homily-review"
+id = "HOM-301"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 100-102 (the kindness asked for)"
+problem = "The request is well grounded in Titus 3:2-5, but every form it offers is contact: 'Do not wait for that person to change, or to speak first. Go, or call, or make room at the table.' Said to a whole assembly on Christmas morning, it will also be heard by someone whose 'one person' has been violent or is not safe to meet, and by someone who cannot reach that person at all. The speech leaves them nothing they can do."
+required_result = "Keep the request and add one form of it that needs no contact. For example, after 'make room at the table': 'If you cannot safely meet, or have no way to reach that person, pray for that person today.' Chrysostom, Homilies on Titus 5, already cited in the note, says at verse 3 that one delivered from such a state 'ought not to reproach others, but to pray'."
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-015"
+id = "HOM-302"
 severity = "advisory"
-location = "sections/homily/10-homily.tex, lines 61-63, the paragraph beginning 'In the first reading the people are given new names'"
-problem = "The paragraph takes two separate steps in four sentences. The first two sentences say that Isaiah's people are holy because they are redeemed. The third, 'Bellarmine also calls the light a reward of the just', goes back without a transition to an author last heard four paragraphs earlier and to the light, which the names have not mentioned. Someone hearing it once has to work out what 'also' refers to, just where the speech grants the strongest thing to be said on the other side. The profile asks for one step to a paragraph."
-required_result = "A listener can tell that the new names and the reward are two points, and hears that the second returns to what Bellarmine said about the light, before the sentence that none of us earned the light we began with."
+location = "sections/homily/10-homily.tex lines 61-63 (the new names, then the reward)"
+problem = "The paragraph takes two unconnected steps. It explains Isaiah's names, and then says 'Bellarmine also calls the light a reward of the just.' Bellarmine was last heard four paragraphs earlier, so a listener has nothing to attach 'also' to, and the one real difficulty for the argument passes before it is understood as one."
+required_result = "Give the reward its own short step and say why it comes up. For example: 'Bellarmine says one more thing about this light. He calls it a reward of the just. That is true as well, because Christ gives more of it to those who live by it. But none of us earned the light we began with.' Isaiah's names can then close the paragraph on being made just."
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-016"
+id = "HOM-303"
 severity = "advisory"
-location = "sections/homily/10-homily.tex, line 20 ('Light is risen to the just'), with line 30, where the older Bible is first named"
-problem = "The speech quotes the psalm from the Douay-Rheims as what the psalm of this Mass 'says', and tells the listener that it is using an older English Bible only two paragraphs later, for Titus alone. The assembly has just heard the psalm in the Lectionary's approved English. The note identifies the version for every quotation, so nothing is misattributed on the page, but the hearer is not told at the first quotation, and the word 'risen' is then used through the rest of the speech."
-required_result = "The first Scripture quotation taken from the Douay-Rheims is the one at which the speech says that the words come from an older English Bible, or the speech otherwise makes plain that its psalm verse is not the wording just proclaimed."
+location = "sections/homily/10-homily.tex line 24"
+problem = "'That is how the light has risen' repeats what the three sentences before it have just said. An isolated instance of the restating closer that guidance/editorial.md, 'Each sentence adds something', cuts."
+required_result = "Delete the sentence, so that the paragraph ends: 'Now he has been born of Mary as one of us, and shepherds can go and look at him.'"
 
 [[advisories]]
 stage = "homily-review"
-id = "HOM-017"
+id = "HOM-304"
 severity = "advisory"
-location = "sections/homily/90-note.tex, lines 46-49, the Baptism entry, on Augustine's Sermon 185"
-problem = "The note says that Augustine 'preaches on Psalm 84 (85):12 and on Romans 5:1, where the Latin has Paul's word for \"justified\", and explains it: justificari, hoc est ... justum fieri'. That reads as if he explained the word at Romans 5:1. In the Latin (PL 38:998-999) the explanation stands in section 2, on the psalm verse and Romans 10:3 ('ne ... se homo a se ipso justificari, hoc est a se justum fieri credens, Dei justitiam recusaret'); Romans 5:1 is quoted afterwards, at the start of section 3, without it. What the speech says of him is right."
-required_result = "The note places the explanation of 'justified' where Augustine gives it, in section 2 on the psalm verse, and keeps Romans 5:1 as the place in section 3 where Paul's word is quoted."
-
-[[advisories]]
-stage = "homily-review"
-id = "HOM-018"
-severity = "advisory"
-location = "sections/30-word-seen-and-told.tex, line 71 (the accepted expansive study), footnote to 'strengthen the faith even of Mary'"
-problem = "The expansive study cites this sentence of Ambrose to On the Gospel of Luke II.54. In both registered Latin texts, Migne's and the Vienna edition's, 'a pastoribus etiam Maria fidem colligit' stands in II.53; II.54 begins with Mary's keeping of the words. The concise study cites the same sentence to II.53, so the two studies disagree. research/interpretations.md, line 178, also has II.54. The homily does not use the sentence, and its own citation of II.53, for 'The shepherds believed the angel', is correct."
-required_result = "The expansive study and the interpretation record give II.53 for this sentence, as the concise study does, whenever those files are next opened. Nothing is asked of the homily."
+location = "sections/homily/10-homily.tex lines 106-109 (the altar)"
+problem = "The paragraph is accurate, but it does not say what Communion has to do with the argument. It goes from kindness to the meaning of 'Bethlehem' and describes the prayer, and never says that here too God gives what we have not earned. The full study makes that link at the same prayer (sections/20-light-for-the-just.tex lines 74-76). Heard once, the paragraph can sound added on."
+required_result = "Add the link in one plain sentence in the preacher's own voice, and record it in the note as the study's. For example, after 'what is divine may come to us': 'Bread and wine are not worth what we hope to receive. God gives it, as he gave us his Son.' The speech has room within 1,300-1,700 words."
 
 [[advisories]]
 stage = "research-review"
@@ -253,3 +244,42 @@ severity = "advisory"
 location = "sections/concise/04-themes.tex and sections/concise/10-commentary.tex, extent"
 problem = "By my count, with footnotes excluded, the themes run to about 1,500 words and the commentary to about 3,900, some 5,400 together and about 5,900 with the inventory and overview. The guideline is roughly 3,200-4,500 words and 10-12 pages. I found no padding that accounts for the excess, and the page count is unknown because no print edition was built."
 required_result = "When a print edition is built, its page count is checked against the 10-12 page target; if it runs over, the commentary is shortened without losing an interpretation's answer or a stated disagreement."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Note 37, under 'Mary's silence' (sections/30-word-seen-and-told.tex, line 71)"
+problem = "The note gives Ambrose, On the Gospel of Luke II.54, for the quotation 'strengthen the faith even of Mary'. In the bound Latin those words (a pastoribus etiam Maria fidem colligit) stand in II.53. II.54 has the next thought, that Mary learns from the shepherds (Si Maria a pastoribus discit), which supports the sentence before the quotation. The References already cite II.53-54, so a reader is one section away from the words."
+required_result = "The note reads 'On the Gospel of Luke II.53-54', which covers both the learning and the quoted words."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "The Appointed Texts, Preface, second paragraph (sections/05-appointed-texts.tex, line 180)"
+problem = "The page says that Preface III 'is titled “Of the exchange”'. The Missal's title, as the shared formulary record gives it, is De commercio in Incarnatione Verbi, 'Of the exchange in the Incarnation of the Word'. The titles of Prefaces I and II are given whole in the same paragraph, so a reader will take the short form for the full title."
+required_result = "The title is given whole, for example: 'is titled “Of the exchange in the Incarnation of the Word”'."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "Each Text in Its Setting, Isaiah's messengers, second paragraph, with note 3 (sections/10-texts-in-setting.tex, lines 45-47)"
+problem = "The page says that Aquinas 'thinks first of Cyrus'. That is true of the chapter: at 62:1 he has 'salvator, Cyrus', and he takes the messengers and the signal of 62:10 as Cyrus's. But on the verse this Mass reads, 62:11, he writes 'salvator, Deus vel Cyrus', the Saviour, God or Cyrus. The page leaves out the first of the two, and it is the one that agrees with the study's own literal sense, that God will save Jerusalem."
+required_result = "The sentence reports both, for example: 'Saint Thomas Aquinas, who was strict about the letter, thinks of God himself or of Cyrus, the king who let the exiles go home, and in the figurative sense of Christ's coming to judge.'"
+
+[[observations]]
+stage = "homily-review"
+location = "sections/homily/10-homily.tex lines 100-102"
+note = "The invitation is close to that of this provider's 1962 homily for the Third Sunday of Advent, twelve days earlier ('Do not wait for the apology, because Christ did not wait for ours'). It is another calendar family, and here Titus 3:2-5 earns the application, so it is not raised as a defect. The production record compares the postconciliar Advent homilies only."
+
+[[observations]]
+stage = "homily-review"
+location = "sections/homily/90-note.tex lines 44-46"
+note = "The note gives Leo alone for baptism joining us to Christ's death and rising. That is Paul's own teaching in Romans 6:3-5, which a reader of the note may expect to see named. The claim is sound and Leo is quoted correctly."
+
+[[observations]]
+stage = "homily-review"
+location = "sections/concise/10-commentary.tex, 'What Mary kept'; sections/30-word-seen-and-told.tex, 'Mary's silence'"
+note = "Seen while checking agreement with the studies, and not used by the homily: for the same words of Ambrose, 'strengthen the faith even of Mary', the concise study cites On the Gospel of Luke II.53, and the full study and research/interpretations.md cite II.54. The registered Latin has the sentence in II.53 ('a pastoribus etiam Maria fidem colligit'), so the full study's section number is the one to correct when that file is next opened."
