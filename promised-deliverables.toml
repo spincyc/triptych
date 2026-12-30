@@ -2315,15 +2315,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-1962-06-nativity-2026-12-25-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord, date 2026-12-25, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 24) for provider claude, identity liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord, date 2026-12-25, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/evaluations/proper-study-results/573d0c47447a3668/record.md",
+    "workflows/reviews/claude-1962-06-production-2026-12-24/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-1962-06-nativity-2026-12-25-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog library/traditional-latin-mass.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/web-edition.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-1962-06-nativity-2026-12-25-main-and-pages"

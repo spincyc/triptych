@@ -2712,12 +2712,12 @@ accepted. A usage limit had stopped the first seven English runs in research on
 16 December. Their records were carried onto current `main` on 23 December and
 version 23 runs, which a version 22 run cannot become, verify them afresh.
 
-By 30 December five of the English guides had been accepted under version 24:
-the 1962 Vigil, the postconciliar Vigil, the Mass at Dawn, Mary, the Holy
-Mother of God, and the Holy Family, Year B. The two Vigils and Mary are on the
-public site. The other five English guides are in research or review. The
-Spanish editions of Mary, the Holy Mother of God, and of the postconciliar
-Vigil have begun; the rest wait for their English counterparts or for a free
+By 30 December six of the English guides had been accepted under version 24:
+the 1962 Vigil, the 1962 Nativity, the postconciliar Vigil, the Mass at Dawn,
+Mary, the Holy Mother of God, and the Holy Family, Year B. The two Vigils and
+Mary are on the public site. The other four English guides are in research or
+review. The Spanish editions of Mary, the Holy Mother of God, and of both
+Vigils have begun; the rest wait for their English counterparts or for a free
 place.
 
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
