@@ -257,8 +257,14 @@ or the homily differs from what was reviewed.
 the concise study and the homily were not inspected, and the built site was not
 seen.
 
-**Print.** Only the concise study was measured, at 12 pages in scratch. The
-study and the homily were not compiled. No print edition was made.
+**Print.** During the run only the concise study was measured, at 12 pages in
+scratch. For the landing, `tools/native-print-compile` typeset all three
+editions on 30 December with no failure: the study in 32 pages, the concise
+study in 12 and the homily in 5, all on letter paper. The study has one line
+2.5 pt too wide, at *Communicantes* in its table of texts, and its last page
+holds only the rights note. The study and the concise study were looked at only
+as small images of whole pages, and the homily's pages were not looked at. This
+is not a print-layout approval.
 
 The source inventory, the deployment gates and the push belong to the landing.
 They were still to do when this was written, and are not recorded here.
