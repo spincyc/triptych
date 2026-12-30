@@ -5,12 +5,18 @@ Nativitate Domini*, I classis cum octava II classis, white, with its three
 Masses, *Ad primam Missam in Nocte*, *Ad secundam Missam in Aurora* (with the
 commemoration of St Anastasia) and *Ad tertiam Missam in die Nativitatis
 Domini*, each with Gloria and Credo, the Preface of the Nativity and the
-Christmas *Communicantes* (research/context.md, occurrence section). Read and
-recorded on 16 December 2026 in the research stage (iteration 0) of proper-study
-run `75d50e27fccfbbb3`. The three
-formularies (PDF pp. 98-103) were compared again with the 1962 page images on 23
-December 2026 in the research stage (iteration 0) of run `8288dbd2c64f7207`,
-which found no difference; the Preface and *Communicantes* pages were not. The study is in the ordinary `complete` appointed-text
+Christmas *Communicantes* (research/context.md, occurrence section). The text was
+transcribed from the 1962 page images on 16 December 2026 in proper-study run
+`75d50e27fccfbbb3` (model `claude-opus-5-5`). On 23 December, in run
+`8288dbd2c64f7207` (model `claude-opus-5-6`), the three formularies (PDF pp.
+98-103) were compared with the images word for word, with no difference. The same
+pages, the Preface (PDF 365) and the *Communicantes* (PDF 385) were also read on
+the images on 23 and 24 December for the inventory, loci, order and rubrics in
+research/context.md; the Preface and *Communicantes* were not then compared word
+for word with this file. The comparison with the Vulgate and the English were completed on 23
+December in run `32a48c776993d69a`, and the comparison with the Hebrew, the Greek
+and the Douay was added on 24 December in run `573d0c47447a3668` (both
+`claude-opus-5-6`). The study is in the ordinary `complete` appointed-text
 mode, not reference-only.
 
 ## Provenance
@@ -518,15 +524,15 @@ textual observations; they do not establish where a wording came from.
 | Element | Missal | Clementine |
 | --- | --- | --- |
 | Night Introit and Alleluia | Ps 2:7, 2:1 | the same words |
-| Night Gradual | Ps 109:3 and 109:1 | the same words; 109:1 opens with the title *Psalmus David.*, which the chant omits |
-| Night Communion | Ps 109:3b | the same words |
+| Night Gradual | Ps 109:3 and 109:1 | the same words, pointed otherwise in 109:3 (below); 109:1 opens with the title *Psalmus David.*, which the chant omits |
+| Night Communion | Ps 109:3b | the same words, taken from the middle of a Vulgate phrase (below) |
 | Night Offertory | *Læténtur cæli, et exsúltet terra ante fáciem Dómini: quóniam venit* | Ps 95:11a *Lætentur cæli, et exsultet terra* and 95:13 *a facie Domini, quia venit, quoniam venit judicare terram*: the antiphon joins two verses, reads *ante fáciem*, and keeps only *quoniam venit* |
 | Dawn Introit antiphon | *Lux fulgébit hódie super nos: quia natus est nobis Dóminus* | Isa 9:2 *lux orta est eis*; not the same words (an adaptation) |
 | Dawn Introit antiphon | *et vocábitur Admirábilis, Deus, Princeps pacis, Pater futúri sǽculi* | Isa 9:6 *Admirabilis, Consiliarius, Deus, Fortis, Pater futuri sæculi, Princeps pacis*: two titles absent, order changed |
-| Dawn Introit antiphon | *cuius regni non erit finis* | not in Isa 9:6-7 (9:7 *pacis non erit finis*); Lk 1:33 *et regni ejus non erit finis* |
+| Dawn Introit antiphon | *cuius regni non erit finis* | not in Isa 9:6-7 (9:7 *pacis non erit finis*); Lk 1:33 *et regni ejus non erit finis*, which the Missal does not cite (it prints only *Isai. 9, 2 et 6*) |
 | Dawn Introit verse | Ps 92:1 *decórem indútus est … præcínxit se* | the same words, without the title *Laus cantici ipsi David, in die ante sabbatum, quando fundata est terra* |
 | Dawn Alleluia | *decórem índuit: índuit Dóminus fortitúdinem, et præcínxit se virtúte* | Ps 92:1 *decorem indutus est: indutus est Dominus fortitudinem, et præcinxit se*: a different Latin psalter's form, with *virtúte* added |
-| Dawn Gradual | Ps 117:26a, 27a, 23 | the same words, three half-verses joined |
+| Dawn Gradual | Ps 117:26a, 27a, 23 | the same words: the first halves of 26 and 27, then 23 whole |
 | Dawn Offertory | *Deus firmávit orbem terræ … paráta sedes tua, Deus, ex tunc* | Ps 92:1c *Etenim firmavit orbem terræ*; 92:2 *Parata sedes tua ex tunc*: *Deus* added twice, *Etenim* absent |
 | Dawn Communion | *Exsúlta, fília Sion, lauda, fília Ierúsalem: ecce Rex tuus venit sanctus, et salvátor mundi* | Zach 9:9 *Exsulta satis, filia Sion; jubila, filia Jerusalem: ecce rex tuus veniet tibi justus, et salvator*: adapted (*lauda*, *venit*, *sanctus*, *mundi*) |
 | Day Introit antiphon | *Puer natus est nobis … cuius impérium super húmerum eius … magni consílii Angelus* | Isa 9:6 *Parvulus enim natus est nobis … factus est principatus super humerum ejus … Admirabilis, Consiliarius …*: not the Vulgate's words; *magni consilii Angelus* is the Septuagint's title for the child (Jerome, below and research/scope.md) |
@@ -535,19 +541,89 @@ textual observations; they do not establish where a wording came from.
 | Day Offertory | *orbem terrárum* | Ps 88:12 *orbem terræ*; 88:15a the same words |
 | Day Communion | *fines terræ* | Ps 97:3b *termini terræ* |
 | Night Epistle | *Caríssime: Appáruit grátia …* | Tit 2:11 *Apparuit enim gratia*: *Caríssime* added, *enim* absent |
-| Night Epistle | *Hæc lóquere, et exhortáre: in Christo Iesu Dómino nostro.* | Tit 2:15 *Hæc loquere, et exhortare, et argue cum omni imperio. Nemo te contemnat.*: the lesson stops in 2:15 and adds a close |
-| Dawn Epistle | *Caríssime: Appáruit benígnitas* | Tit 3:4 *Cum autem apparuit benignitas*; 3:7 *hæredes* (spelling); the close *in Christo Iesu Dómino nostro* added |
+| Night Epistle | *Hæc lóquere, et exhortáre: in Christo Iesu Dómino nostro.* | Tit 2:15 *Hæc loquere, et exhortare, et argue cum omni imperio. Nemo te contemnat.*: the Missal cites 2:11-15, but the lesson stops within 2:15 and adds a close |
+| Dawn Epistle | *Caríssime: Appáruit benígnitas* | Tit 3:4 *Cum autem benignitas et humanitas apparuit Salvatoris nostri Dei*: *Caríssime* added, *Cum autem* absent, and the verb moved to the front; 3:7 *hæredes* (spelling); the close *in Christo Iesu Dómino nostro* added |
 | Night Gospel | *In illo témpore: Exiit edíctum* | Lk 2:1 *Factum est autem in diebus illis, exiit edictum*; then the same words |
 | Dawn Gospel | *In illo témpore: Pastóres loquebántur* | Lk 2:15 *Et factum est, ut discesserunt ab eis angeli in cælum: pastores loquebantur*; then the same words |
 | Day Epistle | Heb 1:1-12 | the same words (*herédem*, *hereditávit*, *exsultatiónis* are spellings) |
 | Day Gospel | Jn 1:1-14 | the same words; *(Hic genuflectitur)* is a rubric |
 
+**The pointing of Ps 109:3.** The Missal prints *in die virtútis tuæ: in splendóribus sanctórum, ex útero ante
+lucíferum génui te*. The Clementine prints *in die virtutis tuæ in splendoribus sanctorum: ex utero, ante luciferum,
+genui te*, and Pustet 1862 points as the Clementine does. In the Vulgate's pointing the splendours of the saints
+belong to the day of the king's power; in the Missal's, and in the Communion, which begins with them, they stand with
+the begetting. The words do not differ, and pointing does not change a publication verdict. No Father read discusses
+the pointing as such. Expounding Ps 109, Augustine, Chrysostom and Bellarmine take the splendours with the day of
+power; on Ps 92:2 Augustine quotes *In splendore sanctorum ex utero* as one phrase, of the birth in the flesh, and
+Bernard quotes *In splendoribus sanctorum … ex utero ante luciferum genui te* as one phrase, of the Father's begetting
+(research/scope.md, section 7.2).
+
 The day Alleluia verse is not a verse of Scripture, and the Missal prints no
-citation for it. Its words were not searched against the whole Clementine in
-this stage; *illúxit nobis* stands in Ps 117:27, the dawn Gradual's verse, and
+citation for it. Its words were not searched against the whole Clementine;
+*illúxit nobis* stands in Ps 117:27, the dawn Gradual's verse, and
 *lux magna* in Isa 9:2 (*vidit lucem magnam*). No claim of source is made.
 
+### The Hebrew, the Greek and the Douay
+
+Differences of sense or of numbering between the Missal's words and the Hebrew, the Septuagint, the Greek New
+Testament and the Douay. The witnesses are bindings 170-177 and 341 of research/source-bindings.toml: the Westminster
+Leningrad text of the Psalms and Isaiah, Swete's Septuagint Psalms, Brenton's English of the Septuagint for Isaiah and
+Zechariah, the SBL Greek text of Luke, the Byzantine text of Luke and John, and the SBL Greek New Testament, from its
+registered archive, for Titus, Hebrews and Jn 1:3-4. The library holds no Hebrew Zechariah. The Douay follows the
+Clementine unless it is named. English of the Hebrew is this record's own.
+
+| Verse | Difference |
+| --- | --- |
+| Numbering | The Vulgate's Psalms 88, 92, 95, 97, 109 and 117 are the Hebrew 89, 93, 96, 98, 110 and 118; Ps 2 is the same in both. Isa 9:2, 9:6 and 9:7 are the Hebrew 9:1, 9:5 and 9:6. |
+| Ps 2:1, 2:7 | None of sense. The Hebrew verb of 2:7 can be said of father or mother ("begotten", "borne"); the Greek and Latin have "begotten". |
+| Ps 109:1 | None. |
+| Ps 109:3 | The greatest of the day. Hebrew: "Your people are willing in the day of your might; in the splendours of holiness, from the womb of the dawn, yours is the dew of your youth." It has no "principality" and no "I begot thee"; "holiness" stands where the others have "the saints". The Greek, the Latin and the Douay read: "With thee is the principality … from the womb before the day star I begot thee." Every Father read expounds the Greek or the Latin; Eusebius gives the other Greek versions, which agree with the Hebrew. Swete's Greek, like the Clementine, puts the splendours with what goes before. |
+| Ps 95:11 | None. |
+| Ps 95:13 | The Hebrew and Greek say twice that he "comes"; the Latin *venit* can be present or past, and Augustine hears a coming past and one to come. The Greek "before the face of the Lord" agrees with the Missal's *ante faciem*; the Clementine has *a facie*, the Douay "Before the face". The verse goes on "to judge the earth" in all; the chant stops before it. |
+| Ps 92:1-2 | None of sense. "From of old" (*ex tunc*, Hebrew and Greek "from then"), which Augustine's text gives as *ex illo*. *Deus*, twice in the Offertory, is in none of them. The Challoner text's "My throne" is a misreading of *sedes tua*. |
+| Ps 117:23, 26, 27 | None of sense. Where the Latin has *illuxit*, the Greek verb is that of *Apparuit* in Tit 2:11 and 3:4: "he appeared" or "shone upon us". |
+| Ps 97:1-4 | None. *Fines terrae* and *termini terrae* say the same. |
+| Ps 88:12, 15 | 88:15: the Hebrew has the "foundation" of the throne; the Greek, the Latin and the Douay its "preparation". |
+| Isa 9:2 | The Hebrew and the Vulgate speak of the past ("have seen a great light"). The Septuagint has a command and a future: "behold a great light … a light shall shine upon you". The Introit's *Lux fulgebit hodie* is likewise future; no claim is made that it comes from there. |
+| Isa 9:6 | The Hebrew has the names ("Wonderful Counsellor, Mighty God, Everlasting Father, Prince of Peace"), which the Vulgate divides into six and the Douay into five; the dawn Introit takes four from them. The Septuagint has one title, "Messenger of great counsel", which the day Introit sings. |
+| Lk 1:33 | None. |
+| Zach 9:9 | The Missal's *sanctus, et salvator mundi* is in none of them: the Vulgate has *justus, et salvator*, the Douay "the just and saviour". "Poor" (Vulgate, Douay) is "meek" in the Septuagint; the Communion does not sing the word. |
+| Tit 2:11 | The Greek has "the grace of God, saving, to all men" (σωτήριος πᾶσιν ἀνθρώποις), without "our Saviour"; the Latin and the Douay, "the grace of God our Saviour". Jerome's and Ambrosiaster's Latin has *Illuxit* for *Apparuit*. |
+| Tit 2:13 | None. The Greek too has one article for "our great God and Saviour Jesus Christ". |
+| Tit 3:4 | *Humanitas* is in Greek "love for men" (φιλανθρωπία), as Lapide says; Douay "kindness". The verb is that of 2:11, ἐπεφάνη. In 3:5 the Greek has "through the washing of rebirth and of renewal of the Holy Spirit", as the Latin. |
+| Lk 2:1-20 | 2:14: the SBL text has "men of good will", as the Vulgate, the Missal and the Douay; the Byzantine text has "good will among men", a third clause. 2:15: the Greek for *verbum* can mean "word" or "thing". Of the other verses the Greek was not compared. |
+| Heb 1:1-12 | 1:6 quotes the Septuagint (Ps 96:7, Deut 32:43). 1:12: *mutabis*, "change", agrees with the Hebrew; the Greek has "roll up" (ἑλίξεις) and adds "as a garment"; the sense, says Lapide, comes to the same. 1:3: the SBL text, like the Missal, has "purification of sins", without "our". In 1:1-12 no other difference of sense was seen. |
+| Jn 1:1-14 | 1:3-4: only the pointing differs. The Byzantine text and the Missal stop after *quod factum est*; Augustine, Cyril and the SBL text stop before it (research/scope.md, section 7.8). Of the other verses the Greek was not compared. |
+
 ## English
+
+
+The 1962 profile gives the scriptural elements to the Douay-Rheims (Challoner) and the prayers to a
+registered public-domain hand missal. The Douay is used wherever the Missal's words are the Vulgate's,
+or differ from it only where the Douay's English fits both. Lasance is used for the prayers and for the
+chants whose words the Douay does not carry. English is not composed.
+
+| Element | English |
+| --- | --- |
+| Night Introit with its verse, Gradual, Alleluia, Communion | Douay, Ps 2:7 and 2:1; 109:3 and 1; 2:7; 109:3b |
+| Night Epistle | Douay, Tit 2:11-15, as far as *exhort*; the opening *Dearly beloved, the grace* (for *For the grace*) and the close are Lasance's |
+| Night Gospel | Douay, Lk 2:1-14; the opening *At that time* is Lasance's |
+| Night Offertory | Lasance (Ps 95:11 and 13 joined and adapted) |
+| Dawn Introit | Lasance for the antiphon; Douay, Ps 92:1, for the verse |
+| Dawn Epistle | Douay, Tit 3:4-7; the opening *Dearly beloved, the goodness and kindness of God our Saviour hath appeared* and the close are Lasance's |
+| Dawn Gradual | Douay, Ps 117:26a, 27a, 23 |
+| Dawn Alleluia, Offertory, Communion | Lasance (another psalter's text; *Deus* added; Zach 9:9 adapted) |
+| Dawn Gospel | Douay, Lk 2:15-20, from *the shepherds said*; the opening is Lasance's |
+| Day Introit | Lasance for the antiphon; Douay, Ps 97:1a, for the verse |
+| Day Epistle | Douay, Heb 1:1-12 |
+| Day Gradual, Communion | Douay, Ps 97:3b, 4a, 2; 97:3b |
+| Day Alleluia | Lasance (not Scripture) |
+| Day Gospel | Douay, Jn 1:1-14 |
+| Day Offertory | Douay, Ps 88:12 and 15a |
+| All the Collects, Secrets and Postcommunions, the Preface and the *Communicantes* | Lasance |
+
+In a Douay element the glory words and the *Alleluia* are the Missal's own. The one place where the
+tracked Douay is faulty, Ps 92:2, is in an element that takes Lasance.
 
 ### Lasance 1945, printed pp. 137-146, 795 and 798-800
 
@@ -640,10 +716,8 @@ Second Mass:
   He who was begotten as man shone forth also as God, so also may this earthly
   substance bring us that which is divine. Through the same." (printed pp.
   142-143). Lasance's Latin column omits *hæc* before *terréna*; the 1962,
-  Mame and Pustet pages print it. The English is Lasance's own; this corrects
-  research/context.md, which said only a project-created English existed for
-  this prayer (the translations ledger's row is still project-created; see
-  research/scope.md, section 11).
+  Mame and Pustet pages print it. The English is Lasance's own (the translations
+  ledger's row is still project-created; see research/scope.md, section 11).
 - **Secret of St Anastasia.** "Accept, we pray Thee, O Lord, the gifts duly
   offered to Thee, and, by the interceding merits of blessed Anastasia, Thy
   martyr, grant them to be profitable for the furtherance of our salvation.
@@ -723,7 +797,7 @@ Christmas this special Communicantes is not said*):
 The overlay rows in `src/sources/inventories/roman-1962-proper-translations-v1.toml`
 for the nine principal orations other than the dawn Secret, the three St
 Anastasia prayers and the day Alleluia were not compared word for word with
-these pages in this stage; this record's English is the page's.
+these pages; this record's English is the page's.
 
 ### Douay-Rheims (Challoner)
 
@@ -748,7 +822,7 @@ Vulgate's words:
   world which shall not be moved." Ps 92:2 in the tracked file: "My throne is
   prepared from of old: thou art from everlasting." (*My* for *Thy*, against
   the Latin *sedes tua*; a defect of the tracked text or of its printing,
-  research/scope.md, section 11).
+  research/scope.md, section 11; the 1899 American Douay has "Thy throne").
 - Ps 117:26a "Blessed be he that cometh in the name of the Lord." 117:27a "The
   Lord is God, and he hath shone upon us." 117:23 "This is the Lord's doing,
   and it is wonderful in our eyes."
@@ -760,12 +834,13 @@ Vulgate's words:
   fulness thereof thou hast founded:" 88:15a "Justice and judgment are the
   preparation of thy throne."
 
-The Douay cannot carry the Missal's forms of the night Offertory, the dawn
-Introit, Alleluia, Offertory and Communion, or the day Introit, and it renders
-the Vulgate's *termini terræ* in the day Gradual and Communion with the same
-words as the Missal's *fines terræ* ("ends of the earth"). For those chants the
-English is Lasance's, above, under its attribution; English is not composed to
-fill a difference.
+The Douay cannot carry the Missal's forms of the night Offertory, the antiphon of
+the dawn Introit, the dawn Alleluia, Offertory and Communion, or the antiphon of
+the day Introit. For those chants the English is Lasance's, above, under its
+attribution. In the day Gradual and Communion it renders the Vulgate's *termini
+terræ* as "ends of the earth", which is also the English of the Missal's *fines
+terræ*, and in the day Offertory "the world" serves *orbem terræ* and *orbem
+terrárum* alike, so the Douay carries those three.
 
 ## Unresolved discrepancies
 

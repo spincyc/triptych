@@ -1,7 +1,7 @@
 # Records outside this leaf that the research relies on and that
-# research/source-bindings.toml does not already seal. Declared on 2026-12-16 in the
-# research stage (iteration 0) of run 75d50e27fccfbbb3, and carried forward on 2026-12-23 by
-# run 8288dbd2c64f7207, whose research relies on the same records. All are in the roman-1962 family
+# research/source-bindings.toml does not already seal. Declared on 2026-12-16 in
+# proper-study run 75d50e27fccfbbb3 (model claude-opus-5-5); runs 8288dbd2c64f7207, 32a48c776993d69a and
+# 573d0c47447a3668 (model claude-opus-5-6, 2026-12-23 and 2026-12-24) rely on the same records. All are in the roman-1962 family
 # or the provider-neutral source library.
 #
 # - The rights records behind the publication basis of the Latin and the English
@@ -14,6 +14,9 @@
 # - The calendar wiring and the precedence row inspected for the chronology and the
 #   occurrence (research/scope.md 1, 9, 11).
 # - The commentary finding aids behind `commentary-work-index` (research/scope.md 3).
+# - The index of commentary by verse, src/sources/commentary/fragment-loci/ (research/scope.md 3 to 3.2). All 73
+#   files were scanned for entries that touch an appointed verse. The first seven listed hold the main extents at
+#   those verses; the other twelve gave further extents that were followed (research/scope.md 3.1 and 3.2).
 #
 # The chronology engine seals the corpus files it reads, so they are not listed.
 paths = [
@@ -26,6 +29,25 @@ paths = [
   "src/sources/inventories/author-standing-v1.toml",
   "src/sources/commentary/formulary-loci.yaml",
   "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/commentary/fragment-loci/Ps.yaml",
+  "src/sources/commentary/fragment-loci/Is.yaml",
+  "src/sources/commentary/fragment-loci/Zach.yaml",
+  "src/sources/commentary/fragment-loci/Luke.yaml",
+  "src/sources/commentary/fragment-loci/John.yaml",
+  "src/sources/commentary/fragment-loci/Tit.yaml",
+  "src/sources/commentary/fragment-loci/Heb.yaml",
+  "src/sources/commentary/fragment-loci/Gen.yaml",
+  "src/sources/commentary/fragment-loci/Ex.yaml",
+  "src/sources/commentary/fragment-loci/Deut.yaml",
+  "src/sources/commentary/fragment-loci/Mal.yaml",
+  "src/sources/commentary/fragment-loci/Matt.yaml",
+  "src/sources/commentary/fragment-loci/Mark.yaml",
+  "src/sources/commentary/fragment-loci/Col.yaml",
+  "src/sources/commentary/fragment-loci/1Pet.yaml",
+  "src/sources/commentary/fragment-loci/2Pet.yaml",
+  "src/sources/commentary/fragment-loci/1John.yaml",
+  "src/sources/commentary/fragment-loci/2John.yaml",
+  "src/sources/commentary/fragment-loci/Apoc.yaml",
   "src/sources/calendars/roman-1962/propers.yaml",
   "src/sources/calendars/roman-1962/rubrics.yaml",
 ]

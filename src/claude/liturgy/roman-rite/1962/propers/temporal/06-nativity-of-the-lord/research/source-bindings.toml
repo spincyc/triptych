@@ -2,15 +2,18 @@ schema = 2
 record_type = "bindings"
 document = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
 
-# How this leaf's research used the source library. Written on 2026-12-16 by the research stage
-# (iteration 0) of proper-study run 75d50e27fccfbbb3 (model claude-opus-5-5), and extended on
-# 2026-12-23 by the research stage (iteration 0) of run 8288dbd2c64f7207 (model claude-opus-5-6). 'inspected' means that the bound locus was read in the bytes named; 'verified'
-# means that it was read on a page image. Fingerprints are from tools/source-library fingerprint.
-# 'reception' is the role of a commentator on these Masses or of a feast sermon; 'direct-witness'
-# is exegesis of an appointed passage. Every source read was already registered (research/scope.md,
-# section 13). Leads are held works that were not read; they are catalog-only. Bindings keep their
-# order, because research/source-dispositions.toml indexes them: the second run changed bindings 31,
-# 32, 34, 36, 52, 64-71, 74 and 76-78 in place and added those from 83 on.
+# How this leaf's research used the source library. Written on 2026-12-16 in proper-study run
+# 75d50e27fccfbbb3 (model claude-opus-5-5); checked and extended on 2026-12-23 and 2026-12-24 in runs
+# 8288dbd2c64f7207, 32a48c776993d69a and 573d0c47447a3668 (model claude-opus-5-6). 'inspected' means that
+# the bound locus was read in the bytes named; 'verified' means that it was read on a page image.
+# Fingerprints are those of tools/source-library. 'reception' is the role of a commentator on these Masses
+# or of a feast sermon; 'direct-witness' is exegesis of an appointed passage; 'textual-control' and
+# 'translation-control' are texts compared. Every source read was already registered (research/scope.md,
+# section 13). Leads are held works that were not read; they are catalog-only. Bindings keep their order,
+# because research/source-dispositions.toml indexes them. Bindings 179 ff. are the witnesses that the index of
+# commentary by verse files at the appointed verses and that were read on 24 December; research/scope.md, section 14, groups them.
+# Bindings 313 ff. are the texts found in the collected volumes and by a search of single works, read on the same day
+# (research/scope.md, sections 3, 3.3 and 4.4). Loci in OCR and web text give the physical lines of the artifact named.
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
@@ -128,7 +131,7 @@ context = "Clementine Vulgate text of the appointed passages and their contexts,
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
-loci = ["Isa.9.1-7"]
+loci = ["Isa.9.1-7", "Isa.52.10"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
@@ -267,14 +270,14 @@ loci = ["109.12-17"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
-context = "Augustine, En. in Ps. 109.12-15 (Tecum principium of the end, when the Father is seen with the Son; the saints will shine like the sun; the form of a servant was seen and the form of God is promised) and 109.16-17 on Ex utero ante luciferum genui te: two readings, of the Father (ex substantia mea, ante tempora) and of the virgin's womb at night (noctu enim natus est Dominus ... indicant testimonia pastorum); 109.17 the priest propter carnem assumptam. Latin (PL 37); physical lines 282-287."
+context = "Augustine, En. in Ps. 109.12-15 (Tecum principium of the end, when the Father is seen with the Son; the saints will shine like the sun; the form of a servant was seen and the form of God is promised) and 109.16-17 on Ex utero ante luciferum genui te: two readings with two speakers: the Father, of the eternal birth (ex substantia mea, ante tempora); then perhaps (forte) David, of the virgin's womb at night (noctu enim natus est Dominus ... indicant testimonia pastorum); 109.17 the priest propter carnem assumptam. Latin (PL 37); physical lines 282-287."
 
 [[bindings]]
 source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-2"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:2cf6dac09037eee0b7536d8f6456c36fb762b1ca196f3c687ec85af1e204bf1f"
-context = "Hilary, Tract. super Ps. 2.23-30 (CSEL 22): hodie is a difficulty because the Only-begotten is before time; he reviews the baptism (2.29) and holds (2.30) that by apostolic authority (Acts 13:33) the verse belongs not to the virgin birth nor to the font but to the firstborn from the dead."
+context = "Hilary, Tract. super Ps. 2.23-30 (CSEL 22): hodie is a difficulty because the Only-begotten is before time; he grants that Christ was born again for God at his baptism, with this voice (2.29), and holds (2.30) that by apostolic authority (Acts 13:33) the psalm's own verse belongs not to the virgin birth nor to the font but to the firstborn from the dead."
 
 [[bindings]]
 source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
@@ -282,7 +285,7 @@ loci = ["Hom. 1 in Heb., from physical line 35047", "Hom. 2 in Heb., from physic
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
-context = "Chrysostom, Hom. 1 in Heb. (Heb 1:1-3: to the fathers God spoke by prophets, fellow-servants, to us by the Only-begotten; the brightness of his glory leads to unapproachable light, then down again to the Incarnation) and Hom. 2 in Heb. (Heb 1:5: 'To-day seems to me to be spoken here with reference to the flesh'). Hom. 3 in Heb. (Heb 1:6-13: Thy throne, O God, against those who deny the Son's eternal and uncreated being; Thou, Lord, in the beginning; the world will be changed and he remains). Hom. 5 in Io., the wording of the reading he rejects at Jn 1:3-4. NPNF 1/14 English."
+context = "Chrysostom, Hom. 1 in Heb. (Heb 1:1-3: to the fathers God spoke by prophets, fellow-servants, to us by the Only-begotten; the brightness of his glory leads to unapproachable light, then down again to the Incarnation) and Hom. 2 in Heb. (Heb 1:5: the verse expresses nothing else than 'from [the time] that God is', the eternal birth; the one word 'To-day' seems to him spoken with reference to the flesh). Hom. 3 in Heb. (Heb 1:6-13: Thy throne, O God, against those who deny the Son's eternal and uncreated being; Thou, Lord, in the beginning; the world will be changed and he remains). Hom. 5 in Io., the wording of the reading he rejects at Jn 1:3-4. NPNF 1/14 English."
 
 [[bindings]]
 source_id = "artifact.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.pg19950-body-4597132e"
@@ -290,14 +293,14 @@ loci = ["III.83.2.reply-2"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:44bb2918bacdd01a424eae980d78ad285fcea31c85426a00800aafd120952178"
-context = "Aquinas, ST III q. 83 a. 2 ad 2: the three Masses for Christ's threefold birth (eternal, night, Dominus dixit; spiritual in hearts as the day-star, dawn, Lux fulgebit; bodily, day, Puer natus), and the converse fittingness of the Gospels (the bodily birth at night, the eternal in full light). English Dominican translation, physical lines 46322-46340."
+context = "Aquinas, ST III q. 83 a. 2 ad 2: the three Masses for Christ's threefold birth (eternal, night, Dominus dixit; in time and spiritual, in hearts as the day-star, dawn, Lux fulgebit; bodily, day, Puer natus), and the converse fittingness of the Gospels (the bodily birth at night, the eternal in full light). English Dominican translation, physical lines 46322-46340."
 
 [[bindings]]
 source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:92667e9e00be1a97da9c79e81de3052e683919c2ef4e5580a01375f697a2905e"
-context = "Augustine, Tract. in Io. 2.13 (the Only Son would not remain one; Ps 2:7-8 cited) and 2.15-16 (Jn 1:12-14): ut homines nascerentur ex Deo, primo ex ipsis natus est Deus; the nativity made an eye-salve so that through his humility we might see his majesty."
+context = "Augustine, Tract. in Io. 2.12 (Jn 1:11: sui, the men he made and first the Jews; no one is saved who does not receive Christ when he comes), 2.13 (the Only Son would not remain one; Ps 2:7-8 cited) and 2.15-16 (Jn 1:12-14): ut homines nascerentur ex Deo, primo ex ipsis natus est Deus; the nativity made an eye-salve so that through his humility we might see his majesty."
 
 [[bindings]]
 source_id = "artifact.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.complete-normalized-7305191e"
@@ -372,21 +375,21 @@ loci = ["8.1", "8.2"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:dd03fd6ff09944af5ba01e741418ae3278e9bc68a08acb4d0cd4538129984eea"
-context = "Gregory, Hom. in Ev. 8.1-2 in the whole Latin text (physical lines 84-89): the close of 8.1 (line 87) reads the angel's appearing to the watching shepherds as the pastors' watch over the flock (Lk 2:8-9); 8.2 (line 88), on Lk 2:13-14, has the angels, once at odds with men, now sing peace. Research placed the shepherds in 8.2; source registration corrected the locus."
+context = "Gregory, Hom. in Ev. 8.1-2 in the whole Latin text (physical lines 84-89): the close of 8.1 (line 87) reads the angel's appearing to the watching shepherds as the pastors' watch over the flock (Lk 2:8-9); 8.2 (line 88), on Lk 2:13-14, has the angels, once at odds with men, now sing peace."
 
 [[bindings]]
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c0d36fd707ff5cf74d95774a074edf55f6599f2ee0dbcc2f775cbe46105ec972"
-context = "Jerome, In Is. III on Isa 9:6-7 (PL 24): the six names one by one; the Seventy, awed by the names, put magni consilii angelum for them; principatus super humerum (the cross); pacis non erit finis."
+context = "Jerome, In Is. III on Isa 9:6-7 (PL 24): the six names one by one; the Seventy, he thinks (reor), awed by the names, put magni consilii angelum for them; principatus super humerum (the cross he bore, or the strength of his arm); pacis non erit finis."
 
 [[bindings]]
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-1"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:3a0180345424a0e901c0469e3ec529f46c2afa52e34735c6a1d006f429aa05bc"
-context = "Jerome, In Is. III on Isa 9:1-2 (PL 24:125d-127c): Matthew cites the verse after the Hebrew; the light is not small, as of the other prophets, but great, as of him who says Ego sum lux mundi; fulfilled when the Gospel shone first in Galilee."
+context = "Jerome, In Is. III on Isa 9:1-2 (PL 24:125d-127c): Matthew cites the verse after the Hebrew, and Jerome quotes Mt 4:12-17 whole; the light is not small, as of the other prophets, but great, as of him who says Ego sum lux mundi; the people saw it in the region of Capharnaum, where the Lord chiefly stayed. That the Gospel reached the nations he only reports: from the Hebrews who believe in Christ, that it was sown from there among them all; from the Nazarenes, that it shone to them through Paul's preaching. He does not refer this verse to the birth."
 
 [[bindings]]
 source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.12"
@@ -400,7 +403,7 @@ source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismu
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:385f8581bd6f0aa8bcad4c07e4c44962765f979ad4259e182ea862e333d0ceac"
-context = "Jerome, In Tit. on 3:4-7: bonitas et humanitas illuxit; in this chapter the Trinity most plainly; salus credentium, mysterium Trinitatis est."
+context = "Jerome, In Tit. on 3:4-7: bonitas et humanitas illuxit; Paul was saved per lavacrum secundae regenerationis; that he speaks of all believers under the apostles' person is the view of others (alii); the word baptism does not occur; in this chapter the Trinity most plainly; salus credentium, mysterium Trinitatis est."
 
 [[bindings]]
 source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-13.english-ccel-web-2026-09-05.ccel-npnf113-text-54274dd9"
@@ -415,7 +418,7 @@ source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scri
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:d3832ff829f2f6ddbac6a838e39ab6f06baff7e8ebed6ba82b9f50ea4f1762d6"
-context = "Ambrose, Exp. Lc. II.50-54 (CSEL 32.4) on Lk 2:15-20: the beginning of the rising Church; the shepherds as priests; they hasten to see the Word, for when the Lord's flesh is seen the Word is seen; Mary conferebat in corde."
+context = "Ambrose, Exp. Lc. II.50-54 (CSEL 32.4) on Lk 2:8-19: the beginning of the rising Church; the shepherds as priests; they hasten to see the Word, for when the Lord's flesh is seen the Word is seen; Mary conferebat in corde."
 
 [[bindings]]
 source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
@@ -423,7 +426,7 @@ loci = ["Hom. I.6 (PL 94), physical lines 2049ff."]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
-context = "Bede, Hom. I.6, In aurora Nativitatis Domini, on Lk 2:15-20: the light with the angels reserved for this day; the Word born of the Father not made, who could not be seen in that birth, was made flesh to be seen; Bethlehem, house of bread (PL 94 OCR)."
+context = "Bede, Hom. I.6, In aurora Nativitatis Domini, on Lk 2:15-20: the light with the angels reserved for this day, by which the Sun of justice is attested as risen; that we may deserve to see reigning on the Father's throne him whom the shepherds saw crying in the manger; the Word born of the Father not made, who could not be seen in that birth, was made flesh to be seen; Bethlehem, house of bread (PL 94 OCR)."
 
 [[bindings]]
 source_id = "passage.jerome.commentarii-in-zachariam.2026-sophia-scriptura-pl25-latin.2-9-5"
@@ -434,11 +437,11 @@ context = "Jerome, In Zach. II on 9:9-10 (PL 25): fulfilled at the entry into Je
 
 [[bindings]]
 source_id = "artifact.gregory-of-nazianzus.oration-38.1894-browne-swallow-english-web-2026-09-29.complete-oration-text-635aae9d"
-loci = ["13"]
+loci = ["1", "2", "3", "13"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:b57dbda0410367e4e62f72274c8dfe3ee207fa91c4b94f30a9bf6bde00b8ebfc"
-context = "Gregory Nazianzen, Or. 38.13: 'O new commingling ... He assumes the poverty of my flesh, that I may assume the richness of His Godhead.' NPNF 2/7 English."
+context = "Gregory Nazianzen, Or. 38, on the feast of the birth. 38.1: 'Let the heavens rejoice, and let the earth be glad, for Him Who is of heaven and then of earth' (Ps 95:1 and 11, without quoniam venit). 38.2: 'The people that sat in the darkness of ignorance, let it see the Great Light of full knowledge' (words of Isa 9:2; the web text prints 9:6), with Isa 9:6, the government raised up with the Cross, and the Angel of the Great Counsel. 38.3: 'God was manifested to man by birth'. He uses these verses and does not expound them. 38.13: 'O new commingling ... He assumes the poverty of my flesh, that I may assume the richness of His Godhead.' NPNF 2/7 English."
 
 [[bindings]]
 source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-djvu-ocr-b9b266dd"
@@ -446,7 +449,7 @@ loci = ["VI.13 (printed pp. 173-177; physical lines about 2340-2790)"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:5be12620687e1829e19de144d3c79009d8b9dce221c126174799a60e3facbb4a"
-context = "Durandus, Rationale VI.13 on the three Masses: Telesphorus instituted them for the fathers of the three times; the night Introit is de utraque generatione and hodie is expounded aeternaliter after Augustine; prima missa pertinet ad generationem aeternam, secunda ad temporalem, tertia composita; he reports that quidam refer the whole first office to the temporal birth (hodie, hac die; ante luciferum, the morning star); the night Gospel is of the humanity and the day Gospel of the divinity because since the union neither is without the other. Commentator on these Masses, identified by their chants."
+context = "Durandus, Rationale VI.13 on the three Masses: Telesphorus instituted them for the fathers of the three times; the night Introit's ego hodie genui te is de utraque generatione and hodie is expounded aeternaliter after Augustine; the day Introit, Gradual and Offertory are touched on; prima missa pertinet ad generationem aeternam, secunda ad temporalem, tertia composita; he reports that quidam refer the whole first office to the temporal birth (hodie, hac die; ante luciferum, the morning star); Christ was born at night to show that he came hidden under the flesh, or that he came to light our night, with the words of Isa 9:2, which he reports as the prophecy of the night Mass; the night Gospel is of the humanity and the day Gospel of the divinity because since the union neither is without the other. Commentator on these Masses, identified by their chants."
 
 [[bindings]]
 source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
@@ -454,23 +457,23 @@ loci = ["III.104", "III.105", "III.106"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
-context = "Honorius, Gemma animae III.104-106: the three Masses as the three times; the night Collect in the person of the shepherds; the day Gradual ex persona prophetarum. Commentator, identified by the chants and prayers (physical lines 57563-57660)."
+context = "Honorius, Gemma animae III.104-106: the three Masses as the three times; in the night Mass Isa 9:2 is read and the Introit tells the rising of the true light; the night Collect in the person of the shepherds; the day Collect asks release from the yoke of sin; the day Gradual ex persona prophetarum; the dawn and day Offertories praise the divinity. Commentator, identified by the chants and prayers (physical lines 57563-57660)."
 
 [[bindings]]
 source_id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
-loci = ["III.20-22, physical lines about 5380-5560"]
+loci = ["III.20-22, physical lines about 5380-5620"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:7ec56124e31762f147f8aed197516894e92dc2d5ec7de99bcc91a9f11d1a98d3"
-context = "Rupert, De div. off. III.20-22: Augustine's hodie; how the night chants of the eternal birth agree with a Gospel of the human birth; the dawn Mass of pastors; decorem as the humanity; the Anastasia station. Commentator."
+context = "Rupert, De div. off. III.20-22: Augustine's hodie; how the night chants of the eternal birth agree with a Gospel of the human birth; the dawn Mass of pastors; decorem as the humanity; the Anastasia station; the day Mass (22): Isa 52:10, Epistle, Gradual and Alleluia set beside the Gospel, and why the Offertory of the victorious king suits the birth. Commentator."
 
 [[bindings]]
 source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
-loci = ["V (In Nativitate Domini), physical lines about 16440-16560"]
+loci = ["V (In Nativitate Domini), physical lines about 16440-16620"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
-context = "Sicard, Mitrale V (the Nativity): the same scheme as Rupert's, which Durandus follows. Commentator; dependent witness."
+context = "Sicard, Mitrale V (the Nativity): the same scheme as Rupert's, which Durandus follows, and the same question about the day Offertory. Commentator; dependent witness."
 
 [[bindings]]
 source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-christmas-vol-1-checked-318dc354"
@@ -478,7 +481,7 @@ loci = ["vol-ii-p-184", "vol-ii-p-185", "vol-ii-p-186", "vol-ii-p-208", "vol-ii-
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:ba11a28b30610f1f86d1e34a8cf078e0a045bf076061168fdf0a1978b932fa04"
-context = "Gueranger, The Liturgical Year, Christmas I: the night Mass of the birth in the flesh, the dawn of the birth in the shepherds' hearts, the day of the eternal generation; on 'Angel of the great Counsel'. Commentator."
+context = "Gueranger, The Liturgical Year, Christmas I: the night Mass of the birth in the flesh, the dawn of the birth in the shepherds' hearts, the day of the eternal generation; on 'Angel of the great Counsel'. Checked extract; the pages it lacks are read in binding 145. Commentator."
 
 [[bindings]]
 source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.isidore-machine-text-e78f3515"
@@ -486,7 +489,7 @@ loci = ["printed pp. 362-377, physical lines about 19980-21100"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:ba1999084cfbd51b025743c26d07fc6b441d12c5bdd506f9d5ce07c875628280"
-context = "Schuster, The Sacramentary I: the stational origin of the three Masses (ad praesepe; St Anastasia); the Introit Ps 2 applied to the eternal, the Marian and the resurrection generations; the dawn Communion Zach 9:9 of Palm Sunday; the threefold parousia. Commentator."
+context = "Schuster, The Sacramentary I: the stational origin of the three Masses (ad praesepe; St Anastasia); the Introit Ps 2 applied to the eternal, the Marian and the resurrection generations; the dawn Communion Zach 9:9 of Palm Sunday; the threefold parousia; his own scheme of the three Masses, eternal birth, birth in time, final coming (pp. 364-365); glosses on the Secrets, Postcommunions and Offertories. Commentator."
 
 [[bindings]]
 source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03724b-0b10cf9e-article-text"
@@ -530,7 +533,7 @@ source_id = "passage.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-s
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:6258257aeb360a7e295cee13ae83704e71e461b7ce06f2baa09ff29a9061bd4c"
-context = "Prosper on Ps 109:3: of the Father's substance before time, or of David's descendant from the virgin's womb before daybreak. Support only."
+context = "Prosper on Ps 109:3: of the Father's substance before time, or, if the prophet David speaks in his own person, of his descendant from the virgin's womb before daybreak. Support only."
 
 [[bindings]]
 source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-1-luke-2-7"
@@ -564,26 +567,28 @@ context = "Cyril of Alexandria on Zach 9:9 (dawn Communion): the king shown with
 source_id = "work.thomas-aquinas.catena-aurea-in-lucam"
 role = "lead"
 states = ["cataloged"]
-context = "Held; not read in this stage."
+context = "Held; not read."
 
 [[bindings]]
 source_id = "work.thomas-aquinas.catena-aurea-in-ioannem"
 role = "lead"
 states = ["cataloged"]
-context = "Held; not read in this stage."
+context = "Held; not read."
 
 [[bindings]]
 source_id = "passage.thomas-aquinas.super-titum.1929-marietti-volume-2.2-3"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:fd3f16a800aac89394b6f90fcd716065e5fa8d86654b8666b6f10f0d7d7611d1"
-context = "Aquinas, Super Tit. 2 l. 3 (night Epistle): grace and teaching appeared in the nativity, with Isa 9:2 and Ps 97:3; the first coming in humility, the second in glory; magni Dei against Arius; redemption from the slavery of sin."
+context = "Aquinas, Super Tit. 2 l. 3 (night Epistle): grace and teaching appeared in the nativity, with Isa 9:2 and Isa 52:10 (videbunt omnes fines terrae; Ps 97:3 has the same words in the past tense); the first coming in humility, the second in glory; magni Dei against Arius; redemption from the slavery of sin."
 
 [[bindings]]
-source_id = "work.thomas-aquinas.super-evangelium-ioannis-lectura"
-role = "lead"
-states = ["cataloged"]
-context = "Held; not read."
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+loci = ["1.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+context = "Aquinas, Super Io. 1 l. 2 on Jn 1:3-4: the pointings of Augustine, Hilary and Chrysostom, with Origen's and a homily's way of taking the words, which can be expounded in several ways without error; all the Greek books are pointed as Chrysostom points. Restricted page, read at https://www.corpusthomisticum.org/cih01.html and matched to its registered hash; no bytes are held. The rest of the lectures on John was not read."
 
 [[bindings]]
 source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-05"
@@ -618,15 +623,14 @@ role = "lead"
 states = ["cataloged"]
 context = "Held; Amalarius is censured (author-standing-v1); located on the three Masses but not used."
 
-# Added by the source-registration stage: the Clementine verses research/scope.md reports reading
-# for the borrowed wording of the dawn Communion and the night Introit, which were not bound.
+# Clementine verses behind the wording of the dawn Communion and the night Introit.
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
-loci = ["Matt.21.5"]
+loci = ["Matt.4.12-17", "Matt.21.5"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
-context = "Clementine Vulgate Matt 21:5, the evangelist's quotation of Zach 9:9 (dawn Communion), read beside John 12:15 for the join Jerome and Schuster report."
+context = "Clementine Vulgate Matt 4:12-17, the evangelist's quotation of Isa 9:1-2 of the preaching in Galilee (dawn Introit), and Matt 21:5, the evangelist's quotation of Zach 9:9 (dawn Communion), read beside John 12:15 for the join Jerome and Schuster report."
 
 [[bindings]]
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-51-acts-d47f5064"
@@ -636,7 +640,7 @@ states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:4a21475f42acd74fc5380e8520edad4b6629b27846fba3a830ee351ba50b8baf"
 context = "Clementine Vulgate Acts 13:33, Paul's application of Ps 2:7 (night Introit) to the resurrection, on which Hilary's reading rests."
 
-# Added by the research stage of run 8288dbd2c64f7207.
+# Further exegesis and sermons.
 [[bindings]]
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-109-explanation-1"
 role = "direct-witness"
@@ -748,7 +752,7 @@ loci = ["97.1", "97.2", "97.3", "97.4"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:c0fd120279c1507cf6a44882875d71cddc4e2a2f76f55f339f39646e096b694d"
-context = "Cassiodorus on Ps 97:1-4 (day Introit verse, Gradual and Communion): the salutare whom Simeon held; the ends of the earth saw with the mind, for few could see him with bodily eyes. Support only."
+context = "Cassiodorus on Ps 97:1-4 (day Introit verse, Gradual and Communion): the salutare whom Simeon held; the ends of the earth saw with the mind, for few could see him with bodily eyes; the call to rejoice at 97:4 he refers to the Lord's judgment, and omnis terra to the universal Church. Support only."
 
 [[bindings]]
 source_id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.monumenta-ps88-apparatus-latin-text"
@@ -798,7 +802,7 @@ source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophi
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:bf127f85ac0baecf170557d5e3d783c5560d5784f42cd7f15640b4638db1cbf0"
-context = "Attributed Expositiones on Ps 117: the day of the resurrection. Support only. Greek read; the English beside it is a machine aid and is not quoted."
+context = "Attributed Expositiones on Ps 117: the corner stone joins two peoples (117:22-23); Benedictus qui venit is the cry at Jerusalem (117:26); the day of the resurrection is said of 117:24, which is not appointed; nothing on illuxit nobis. Support only. Greek read; the English beside it is a machine aid and is not quoted."
 
 [[bindings]]
 source_id = "passage.prosper-of-aquitaine.expositio-psalmorum-c-cl.2026-sophia-scriptura-pl51-latin.117-1"
@@ -882,28 +886,28 @@ source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scri
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:02f9d831b6a3834094e6a432e4b4bf5e3636c16d006645f3fb1b755066e4781a"
-context = "Cyril of Alexandria on Isa 9:1-2: Zabulon and Nephthali and the call of the apostles. Greek read; the English beside it is a machine aid and is not quoted."
+context = "Cyril of Alexandria on Isa 9:1-2: with Mt 4:13-22, the preaching at Capharnaum and the call of the Galilean fishermen, then the nations; not the birth. Greek read; the English beside it is a machine aid and is not quoted."
 
 [[bindings]]
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-19"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:7f7b1a2b84069c8762bd1c7516094fbc4ff3654752b00e521af4d3197dab4521"
-context = "Cyril of Alexandria on Isa 9:2-4: light for those sick with ignorance of God; the yoke taken away. Greek read; the English beside it is a machine aid and is not quoted."
+context = "Cyril of Alexandria on Isa 9:2-4: the light through Christ and the Gospel for those sick with ignorance of God; the yoke taken away is the yoke of sin under Satan's tyranny, said chiefly of the nations. Greek read; the English beside it is a machine aid and is not quoted."
 
 [[bindings]]
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-20"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:8278c3309b6cbf6f4697fc0351818cbc356e3969b99b6a05a1b4196145397bdc"
-context = "Cyril of Alexandria on Isa 9:4-6: the exactors are Satan and the demons, who exact sins; the light is Christ's, for the whole world. Greek read; the English beside it is a machine aid and is not quoted."
+context = "Cyril of Alexandria on Isa 9:4-5, with 9:5-7 quoted: the exactors are Satan and the demons, who exact sins; for those of Israel the yoke is also the Law's burden (Acts 15:10) and the rod their leaders' rapacity; the light is Christ's, for the whole world. Greek read; the English beside it is a machine aid and is not quoted."
 
 [[bindings]]
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:2f75811152a3f5a37ff7dcaca401113c19c9d68c4b10657f8d91be22d057f390"
-context = "Cyril of Alexandria on Isa 9:6-7: the Angel of great counsel makes known the Father's counsel. Greek read; the English beside it is a machine aid and is not quoted."
+context = "Cyril of Alexandria on Isa 9:6-7: the Angel of great counsel makes known the Father's counsel, with John's witness to him (Jn 3:33-34) and his own word to the apostles (Jn 15:14-15). Greek read; the English beside it is a machine aid and is not quoted."
 
 [[bindings]]
 source_id = "passage.cyril-of-alexandria.commentarius-in-xii-prophetas-minores.2026-sophia-scriptura-pg71-72-greek.11-9-10"
@@ -1030,3 +1034,1475 @@ role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:881b7b1b81641fbacbbc12244391230d9812ccf9cda20e268cf0ab20cf910a68"
 context = "Dated Ordo for 25 December 2026: I class, white. Provincial evidence; the 1962 books govern."
+
+# Aquinas on Hebrews, Lapide, Gueranger's whole volume and Bellarmine's Latin.
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+loci = ["1.l3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b1bd5a42f87636c8c6d2097672a51b4db07b9c458a452cd83143eb61b57f4dc8"
+context = "Aquinas, Super Heb. 1 l. 3 on Heb 1:5 (night Introit and Alleluia, day Epistle): the begetting is eternal, hodie id est in aeternitate, with Ps 109:3; it can also be expounded of the birth in time. Isa 9:6 is quoted for the next clause, Ego ero illi in patrem, of Christ as man. Restricted page, read at https://www.corpusthomisticum.org/che01.html and matched to its registered hash; no bytes are held."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.complete-reading-text-54010a96"
+loci = ["1.3-4 (physical lines 115-128)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea0f0e995476d4ede035c5e8986a2dd3788705a8205612fcf5abc2ad30a1ce8b"
+context = "Lapide on Jn 1:3-4: three pointings and who follows each. Ecclesiastical writer; support only."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.complete-reading-text-0e00063c"
+loci = ["1.5 (physical lines 75-83)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1687c8f592cc0a02861e68f57c7e1093a539a8ed67c9b39020a069d1dec7451a"
+context = "Lapide on Heb 1:5: the authors for the birth as man and those for the eternal birth, which he prefers; Chrysostom is among the second. He adds that Ambrose, Hilary, Chrysostom and Jansenius expound the words also of the resurrection, as Paul seems to in Acts 13:33, but says that Paul's argument there is another. Support only; what was found of the names in the first list is said in research/scope.md, section 8.1."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.complete-reading-text-c15d67c3"
+loci = ["9.1-2 (physical lines 2504-2512)", "9.6-7 (physical lines 2524-2544)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f348375f36fda5601da2d5f9796fd918fe31b7c02098293c74e6478c1cd0c709"
+context = "Lapide on Isa 9:1-2: the higher sense is Christ beginning to preach in Galilee, as Matthew 4 shows, and the great light is the truth of the Gospel and Christ himself. On Isa 9:6-7: born for us, given from the divinity, in a homily printed under Eusebius of Emesa; magni consilii Angelus as a further name in the Seventy; Lk 1:33 looks to this place. Support only."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-zachariam-prophetam.lapide-org-latin.complete-reading-text-1ab3c13b"
+loci = ["9.9 (physical lines 692-693)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:800541223fe8d35f634338b151ff0930938affd8ab00e6a475f62612f8ab6898"
+context = "Lapide on Zach 9:9 (dawn Communion): the literal sense is the entry into Jerusalem. Support only."
+
+[[bindings]]
+source_id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.complete-reading-text-b6d0ccbc"
+loci = ["1.33 (physical line 169)", "2.7 (physical lines 494, 516)", "2.12 (physical line 559)", "2.15 (physical lines 575-576)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6d97da6e4e0670b8ec2369eeec437dcca3cf4cb1cfce28e23b3cd0df49c29c59"
+context = "Lapide on Lk 1:33 (with Isa 9:6-7), 2:7, 2:12 (first coming in humility, second in majesty) and 2:15 (hoc verbum is this thing so new and wonderful, the Word incarnate and the Messiah born; he reports Bede as expounding it symbolice of the divine Word). Support only."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.ia-djvu-text-975e7e8e"
+loci = ["vol-ii-p-184", "vol-ii-p-185", "vol-ii-p-186", "vol-ii-p-187", "vol-ii-p-188", "vol-ii-p-189", "vol-ii-p-190", "vol-ii-p-191", "vol-ii-p-192", "vol-ii-p-193", "vol-ii-p-212", "vol-ii-p-213", "vol-ii-p-214", "vol-ii-p-215", "vol-ii-p-216", "vol-ii-p-217", "vol-ii-p-225", "vol-ii-p-226", "vol-ii-p-227", "vol-ii-p-228", "vol-ii-p-229", "vol-ii-p-230", "vol-ii-p-231"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eed76ce990ab1985338b0a046c3ea080e69689837acf766ba2f78c3431862694"
+context = "Gueranger, The Liturgical Year, Christmas I, whole volume, uncorrected text layer (physical lines about 13490-14060, 15740-16160 and 16770-17240): his remarks on the three Masses in the pages that binding 60 lacks; to-day as the day of eternity (p. 228); glosses on the dawn Offertory, the day Collect, Communion and Postcommunion. Commentator."
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+loci = ["Psalm 2, explanation 7, printed p. 16 = PDF p. 18"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cd4e8ce970d92575ba46b49c0fd55ed01786a0048469a6120cc606789104c98f"
+context = "Bellarmine's Latin on Ps 2:7: three literal expositions of hodie, the eternal generation (Heb 1:5, with Ps 109:3), the resurrection (Acts 13:33) and the birth in the flesh, which he gathers from the Introit of the night Mass of Christmas. The abridged English of binding 65 leaves out the Introit. Read on the page image; remote artifact, matched to its registered hash."
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+loci = ["Psalm 95, explanation 9, printed p. 152 = PDF p. 155", "Psalm 95, explanation 11-12, printed pp. 152-153 = PDF pp. 155-156", "Psalm 109, explanation 4 (Ps 109:3), printed pp. 255-256 = PDF pp. 258-259"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+context = "Bellarmine's Latin on Ps 95:9: the summons to earth, heaven and sea is of both comings, after Jerome, Augustine, Theodoret and Euthymius, which seems to him more probable; by coming the Lord began a spiritual reign. On Ps 95:11-13: the first coming hallowed all things and the second will glorify them, but to refer both clauses of the coming to the judgment is simpler and perhaps more literal. On Ps 109:3: the eternal generation, the common exposition of the Fathers, then Augustine's less principal one, in David's mouth, of the Virgin's womb, and Tertullian's. The abridged English of bindings 84 and 91 leaves out the second sense at each place, and that of binding 148 weakens his preference at verse 9. Read on the page images; remote artifact, matched to its registered hash."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-95-explanation-9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:511c96c9c9f36fcd47e3dea32f66f8b3d0d52ead3a4e20a90abfe78e22bddfcf"
+context = "Bellarmine on Ps 95:9 in O'Sullivan's abridged English, which opens the summons to creation that the night Offertory takes up: some refer the passage to the first coming, others to the second, 'but we see no reason why it should not take in both'. The Latin of binding 147 says that both is more probable."
+
+# Witnesses of research/scope.md, section 4.3, and the texts compared in propers/verified.md.
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.92.6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2ed0dd0259238d1639ce45b5ffae4cf68c0adda2bcd5d6288c339dfc6556a1ef"
+context = "Augustine on Ps 92:2 (dawn Offertory): ex illo of the birth in the flesh, a saeculo of the eternity, with Ps 109:3 (night Gradual and Communion): in splendore sanctorum ex utero of the birth in the flesh, ante luciferum of the birth before time, and no change of speaker. God's seat is the just and humble soul."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-92-coxe-5-nativity"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a862975b7720c91857603e507ee868ac6ed64b195793f4010db4f6cd6121bf1b"
+context = "The same section in Coxe's English, quoted for one sentence; it leaves out the comparison with Ps 109:3."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6ccc9f65ca3365e7fc7a405d981a347d1880fdef6f76d7b54978c24c0fab660f"
+context = "Athanasius to Marcellinus: the psalms sing of the Saviour's coming as God (Ps 117:27, dawn Gradual) and of the Father's voice (Ps 109:3, night Gradual and Communion). Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.ambrose.de-interpellatione-iob-et-david.2014-leipzig-schenkl-csel-32-2.4.25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f6d3aa7700b334c4868fe74d495d7964918a7891e6fcd5307daf77b4fe77d606"
+context = "Ambrose on Ps 21:10-11: it is the Father who says ex utero ante luciferum genui te (Ps 109:3), and the Son is joined to him in one substance."
+
+[[bindings]]
+source_id = "passage.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.45"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aaf0c538bb59a5b245d4f0cd72ddcc052266775986c659528eb189ad42a7079b"
+context = "Ambrose on Ps 92:1 (dawn Alleluia and Introit verse): the grace of the Church put on beauty in the laver."
+
+[[bindings]]
+source_id = "passage.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.31"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:57e78f740ee6d75fa22d3e7cf21d2e7a0c7fff229d521f3b03cb4bcf82081921"
+context = "Ambrose on Isa 9:6 (day Introit), at Gen 49:15: the government on his shoulder is the divine power over the body's passion, or the cross standing above the body."
+
+[[bindings]]
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e88f3f5adf65890aa8bdf577ba3cb8b8cc1760f61c290ad1fe9f7200ab07a800"
+context = "Apologia David altera, printed as Ambrose's, authorship not examined, on Ps 109:1, 3 (night Gradual): he who took a body and did not begin from a body was begotten before the brightness of all lights."
+
+[[bindings]]
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.26"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:55ed7c74fba88ede48a668cdfd58084536a83a4ecbe26915b4f30e1e0201ca37"
+context = "The same work on Ps 109:1: audit quasi homo, sedet quasi dei filius."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8d6a725dbe9f8786f70f503037906ee6f9aa64f6be3dd127b8669a4a248469e3"
+context = "Bernard on Isa 9:6 (day and dawn Introits): born for us and not for himself, who before time was born of the Father far more nobly."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9f111f29f1674eb8f6bef7a07ec69023a4bec067b47e31269521c261171b7d5e"
+context = "Bernard on Isa 9:6, continued: become like this little one, and offer him as propitiation, for which he was born and given to us."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.117"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f077c9ccea4a176eecbfd348a573c7bbc388353eb973793c3c7bd9a2c575c73f"
+context = "Hesychius, fragments on Ps 117:27 (dawn Gradual): the prophet marvels at the Incarnation. Support only. Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc33cdaf983fddcdb08f8f25d2134ad5d464890e44dfde1798721989ca9f0de7"
+context = "Eusebius on Ps 2:7: today is a word of time, of the begetting in time according to the dispensation, with Ps 109:3 for the begetting without beginning. Support only. Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-109"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb73c59c73598b9fbc927a4e1d4a7b8081c58ac835fa83b76f7d1984140a29c5"
+context = "Eusebius on Ps 109:3: the versions of Aquila, Symmachus and the fifth edition, by which the verse seems to him to signify the birth in the flesh. Support only. Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.4-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:af32f8c04b58705a5b4baeb07c277474e836736ece1be4b7b8bae776ee0124ed"
+context = "Eusebius on Isa 9:6: the Seventy's one title beside the names in Aquila, Symmachus and the Hebrew. Support only. Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.5-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a6d40885911702bd47bd12a8eb2366b74bc2c3884886d39d3761111c1831f31"
+context = "Augustine on the pointing of Jn 1:3-4 (day Gospel): quod factum est, in illo uita est, not a stop after in illo."
+
+[[bindings]]
+source_id = "passage.augustine.de-civitate-dei.hoffmann-csel40-2-harvard-1900.18.35-zechariah"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5311d30199b1390def6859ffb03866b8d4e69f25c07303270894e756f9ad4673"
+context = "Augustine on Zach 9:9 (dawn Communion): the Gospel shows when it was done, and recalls the prophecy in part."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:14f3c6d9ad30d01aaa513e2b97c2de0310964572363b8d1266d3cbdd532fe2d2"
+context = "Chrysostom on Jn 1:11-13 (day Gospel): the mystical birth and the cleansing of former sins come from baptism; zeal is needed to keep its image unstained. Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eff22eacd317abd8515c33d91c42eac26d66fd498e64100a0b6e23534e845160"
+context = "Chrysostom on Jn 1:14 (day Gospel): his glory could not have been seen had he not appeared in a body like ours. Greek read; the English beside it is a machine aid and is not quoted."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:02bbe8b9776b2a77f5126c3cf0e9955a3d2f610848aff2d9844af30ec76edf24"
+context = "Lapide on Tit 2:11 (night Epistle): the grace is God's mercy shown in the Incarnation, or the Saviour incarnate; the Greek reads saving grace where the Latin has Salvatoris nostri. Support only."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-3-verse-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ee100510ad933dd667757c40e43337001d63992ead51b45c05bb286401c09337"
+context = "Lapide on Tit 3:4 (dawn Epistle): humanitas is God's love for men, not the assumption of human nature as Aquinas says; Salvator is here the Father. Support only."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-3-verse-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9218eeffeb2696b1dd08e934875f5d1df1f79625a326ff3c1093ce2b4ac0cece"
+context = "Lapide on Tit 3:5: the laver of regeneration is baptism. Support only."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb"
+loci = ["Ps.2.1", "Ps.2.7", "Ps.89.12", "Ps.89.15", "Ps.93.1-2", "Ps.96.11", "Ps.96.13", "Ps.98.1-4", "Ps.110.1", "Ps.110.3", "Ps.118.23", "Ps.118.26-27"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e5c1e778f26189655c3b388e2d9cd3577a8b2212e347ae88eb90bae999bee5d8"
+context = "The Hebrew of the appointed psalm verses, in the Hebrew numbering. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d"
+loci = ["Isa.9.1", "Isa.9.5-6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de9cbcc92161d3a4c7269e297d2054bd1bd79fcf961f1dfc288fc06fc2a7ca8f"
+context = "The Hebrew of Isa 9:2 and 9:6-7, which are 9:1 and 9:5-6 in the Hebrew numbering. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-github-digitisation-2026-09-05.lxx-swete-psalmi-d9a8fe86"
+loci = ["Ps.2.1", "Ps.2.7", "Ps.88.12", "Ps.88.15", "Ps.92.1-2", "Ps.95.11", "Ps.95.13", "Ps.97.1-4", "Ps.109.1", "Ps.109.3", "Ps.117.23", "Ps.117.26-27"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a397778b31439304f932a294673fda1dada3ce33d62705f4c3004297f6ce9881"
+context = "The Septuagint of the appointed psalm verses (Swete). Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-44-isaiah-35d29327"
+loci = ["Isa.9.1", "Isa.9.5-6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4454c977ac81a44e8c8904b8ce162678614c3671eb88258435dc3f3b5249628c"
+context = "Brenton's English of the Septuagint at Isa 9:2 and 9:6-7, numbered as the Hebrew. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.lancelot-brenton.septuagint-english-translation.ebible-eng-brenton.verse-text-42-zechariah-e32a7093"
+loci = ["Zech.9.9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d9895c32fe08c379c9918e33254e9029e1b60d4c487822aeaecbc659b6752223"
+context = "Brenton's English of the Septuagint at Zach 9:9. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec"
+loci = ["Luke.1.33", "Luke.2.14-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3c79e8b08ce2bf3117f3d480c4527f4fae6893718b86cb7011b79bc1db5bf81"
+context = "The SBL Greek text of Lk 1:33 and 2:14-15. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-luk-82225821"
+loci = ["Luke.1.33", "Luke.2.14-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0dcb9cf834727b00d8e1796afb84d1fb28f251444982dd5cbc9b56cbdad7de86"
+context = "The Byzantine Greek text of Lk 1:33 and 2:14-15. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-joh-1e4f4305"
+loci = ["John.1.3-4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:29b2daef412b8cead0025d8070cd43a52e7faa0d183c110da45e01d3c83ee0aa"
+context = "The Byzantine Greek text of Jn 1:3-4, with its pointing. Read for the table of text differences in propers/verified.md."
+
+[[bindings]]
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.american-1899-ebible.verse-text-21-psalms-6d114c22"
+loci = ["Ps.92.2"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2c0c07bbac7a7e547fc0be807dfbb67f9a1746ea5ae62bd07c6f7e3015eaa05b"
+context = "The 1899 American Douay at Ps 92:2, Thy throne, against My throne in the text of binding 21."
+
+[[bindings]]
+source_id = "passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.13"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:388a3a6ea23146ea1d9e7e280a31e38e4580702d2f31288afb9e9789732f3cee"
+context = "Gaudentius, Tract. 13, Die natali Domini, on Jn 1:14: after Verbum caro factum est the Evangelist adds et habitavit in nobis, tamen quia permanet esse quod ante hominem fuerat; sic ergo coepit esse quod prius non erat, ut non desisteret esse quod erat. Born today of the Virgin he restored man's image, corrupted by the serpent, so that its maker might also be its repairer. The rest is on Judas and on alms. Used: reading 1 at the day Gospel, and support in reading 3."
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.10.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4421b30ea52b3dc730ada074da15eb97feca24bc92a6b81a8f27bc7ea184beef"
+context = "Irenaeus, Adv. haer. III.10.2 (English), on Lk 1:32-33: none but Jesus Christ can reign over the house of Jacob without interruption and for ever; he became Son of man that man also might become the son of God. Further on he quotes Ps 97:2, God hath made known his salvation, and Jn 1:14, of Christ who is salvation as being flesh. Used: readings 3 and 4."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:17d49615dc91928c4d66e9b22c20b7f9885dd66df70ece1d7bdced69c2cdc831"
+context = "Augustine, Sermo 293.5, close, on Jn 1:14: in his divinity alone no one could have borne him; suscepit quod nos eramus, ne remaneremus quod eramus: sed quod nos eramus natura, non culpa; homo apparuit inter homines, latens Deus. A sermon for the birth of John the Baptist. Used: reading 3 at the day Gospel."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-024"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:58d54dd85826fe78e947101fc1ea079a7dc31dff8637e0e5691d04e62aa7ffde"
+context = "Augustine, Tract. in Io. 24.7, on the title magni consilii Angelus: angels are messengers, and Christ is so called because he brought a message, exhorting to faith and to eternal life; as the Word made flesh he is Lord of angels and prophets. The tractate was read whole. Used: the difficulty of the title in reading 2 (Isa 9:6)."
+
+[[bindings]]
+source_id = "passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.1.59"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4bc94f2a6b39f4ddd38130a47f4abac6e43b14b93040814ac700fa0f199366eb"
+context = "Augustine, Quaest. in Hept. I.59: Christ seldom calls the Father his Lord, least of all before he took flesh; it is fitting secundum id, quod formam serui accepit, and dominus dixit ad me: filius meus es tu is said secundum huius rei futurae prophetiam. It bears on the opening words of the night Introit, not on hodie. He also calls Christ magni consilii angelus, and hears the Father speak to the Son in Ps 109:1. Used: the difficulty of Ps 2:7 in reading 1."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6fa23ff9a93596cbc0f0ca3d48af4a0368abf2491c0b2c0946097d09db5f1c62"
+context = "Augustine, Tract. in Io. 3, on Jn 1:15: audi vocem Patris ad Filium, Ante luciferum genui te (Ps 109:3); begotten before lucifer, he enlightens all. Before it he goes through Jn 1:1-14 again, with quod factum est, in ipso vita erat. The tractate was read whole. Used: reading 1 at Ps 109:3."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4f17921b6410edab02752d63c7c898b6c02b4105f85815f50c1edbe38d091cb9"
+context = "Ambrose, Exp. in Lc. II.8-13, on the annunciation: he closes on Lk 1:33, qui ubique est et erit semper, quia regni eius non erit finis. Used: reading 4 at Lk 1:33."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.4-43"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:83af1b72310cf8a4425c97080e3eb75e24317e533c2a99a4cf5a632c1ceaa92b"
+context = "Ambrose, Exp. in Lc. IV.43: Isa 9:1-2 is fulfilled at the Lord's return to Galilee; quis est enim lux magna nisi Christus, qui inluminat omnem hominem uenientem in hunc mundum? (Jn 1:9). Used: the difficulty of Isa 9:2 in reading 2."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.14.1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ad3e51a32d25e12ae48d66663b0c3d2084388dc7934b4dd25e1a6c427b4a19a5"
+context = "Chrysostom, Hom. 14 in Matth. 1 (English), on Mt 4:12-16: the great light of Isa 9:2 is no light of sense but the true one; it sprang up of itself upon men who sat in darkness and did not seek it. He refers the verse to the withdrawal to Galilee. Used: the difficulty of Isa 9:2 in reading 2."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.26"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5ddfeadb857995b3baba2c15eda52dd2a5b7efd5d5ac53d46423fdcd40eed3c5"
+context = "Athanasius, Ad Marcellinum 26: Pss 44 and 109 show the Saviour's true begetting from the Father and his coming in the flesh; Ps 2 the plot against him; a later group of psalms, whose numbers are damaged in the text layer, his benefits to us through his sufferings. Used: reading 1, as an account of Ps 109 whole."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:76bd1cf3a94db5af3d58cdc6828bd9cdca2a2bf287b2a8a1771e2121dce0198f"
+context = "Bernard, Super Missus est 4.11, on Mary's fiat: Verbum quod erat in principio apud Deum, fiat caro de carne mea (Jn 1:1, 1:14), and then multifariam multisque modis olim Deus locutus est Patribus in prophetis (Heb 1:1). Used: reading 1, where he joins the day Epistle's opening to the day Gospel."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1841ab268d992b8b26335fc664f61b14c5746fea41722325398461c74dd5fcb0"
+context = "Aquinas, ST III q. 37 a. 2 ad 1: the names of Isa 9:6 show the way and the end of our salvation, admirabili divinitatis consilio et virtute, ad haereditatem futuri saeculi perducimur, in quo erit pax perfecta filiorum Dei, sub ipso principe Deo. Used: reading 4 at the names in Isa 9:6."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.9-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:80755a1a3d12225bec91ba8aef5b21db7f11bd7dc698371bd5cd27dc08f00ceb"
+context = "Eusebius, In Is. on 9:1-3: the great light is Christ first preached in Galilee, the darkness ignorance of God, the harvesters' joy that of the apostles. He does not refer 9:2 to the birth. Used: support for the difficulty of Isa 9:2 in reading 2."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.9-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3e109be6b2d1904e574e108a023afecb7e6cc67ed8056aa38113a306c25fdf07"
+context = "Eusebius, In Is. on 9:4-7: the yoke broken is the devil's power; the child's rule is the Church's spread through the world and his place above every power (Eph 1:19-21), and his peace has no end. He quotes 9:6 without comment on the birth or the title. Used: support in reading 4 at Isa 9:6."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:560de4fe62f3abfc4fa7678b47472c264fae8629d5a9a5aefec468fb13fc14cd"
+context = "Eusebius, Ad Stephanum 15, on Lk 1:32-33: the throne of David is the everlasting throne promised in Ps 88, given to the one born of the Virgin; the house of Jacob is all who are called to adoption. Used: support in reading 4 at Lk 1:33."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.104"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8a36dafc993212b4bc987be96ed1174c85385b4d751e9b16d1d4a98dffa30a03"
+context = "Hesychius, fragments on Ps 109: 109:1 shows equal honour; on Tecum principium he takes the rule for the cross carried on his shoulders, and quotes Isa 9:6. Nothing on before the morning star. Used: support in reading 4, where he joins Ps 109:3 to Isa 9:6."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.2-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5da2e9020908d2968aa08ec9bbf513206aef3631952ac5b0619fcc0cf840289a"
+context = "Ambrosiaster, In Tit. on 2:11-15: text illuxit; what shone, by God's mercy, is the truth of the one God made manifest in Christ, that we might leave the darkness of ignorance and impiety; the hope is of the glory at the judgment. Used: support for the text note on Tit 2:11."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.3-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2bef5b3871000e0c14113169b3d763c25bd5ee867366aa93beb857b6dcac184a"
+context = "Ambrosiaster, In Tit. on 3:4-7: text illuxit; reborn by Christ's grace, we received the Holy Spirit. He does not name baptism here. Used: support for the text note on Tit 3:4."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.csel-32-4-schenkl-1902.ambrose-expositio-lucae-2.43"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:650f57d53f8efeff1e80a99cf0c31390f892aaa8adabde2735d289182b447829"
+context = "Ambrose, Exp. in Lc. II.43: the manger signifies the nations fed with the sacred food. Not used: Bede and Gregory carry the manger as food already."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-53"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:233008fa98a0b4a186c2aee52fec3355a7a0f38b0968efcc33f8fdd92420df62"
+context = "Ambrose, Exp. in Lc. II.53: when the Lord's flesh is seen the Word is seen; Mary gathers matter of faith from the shepherds' words. Not used: the first clause is quoted from binding 52."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.book-2-section-54"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:951f569ee3b200bbfc68640ca0ff75c7938b0039ba6cf466bfc8cca5339dbf21"
+context = "Ambrose, Exp. in Lc. II.54, on Lk 2:19: Mary's silence, a pattern of modesty. Not used: no reading turns on it."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
+context = "Ambrose, Exp. in Lc. II.55-57: the child circumcised is the one of whom Isaiah says puer natus est nobis, filius datus est nobis; he was made under the law. Not used: it expounds the Gospel of the Circumcision, and Bernard 3.13-14 is fuller on the clause."
+
+[[bindings]]
+source_id = "passage.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.28"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b202e05d13f51f37ae47c49fb89705218a6403f952ba715e855bf50cf0ca7b63"
+context = "Ambrose, De patriarchis 28: Isa 9:2 said of the princes of Zabulon and Nephthalim in the churches (Ps 67:28), some who free from the night (Rom 13:12) and others of apostolic breadth. Not used: Exp. in Lc. IV.43 is used for the verse."
+
+[[bindings]]
+source_id = "passage.ambrose.de-paradiso.2014-leipzig-schenkl.29"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a426e2fe4c83f978779b27bdf5153fcc78209949d5510460ce37654be5aebe66"
+context = "Ambrose, De paradiso 29: men sat in the shadow of death (Isa 9:2), and the light rose on them by God's grace. Not used: the verse is quoted in an answer about paradise."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.1.67"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cba1dff3985e3675c2e3e2d5d17dfed9826c85e3a6406eb6b3cb489913bc434b"
+context = "Ambrose, De Abraham I.67: quotes Ps 109:1 in passing. Not used: a quotation only."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.1.77"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cfe3113e442aaf01d2edfb74879ce95dbc4205d92ace9da90ef16ee73a4a776"
+context = "Ambrose, De Abraham I.77, on the ram: cujus principatus super humeros ejus (Isa 9:6), the flesh lifted up in the Passion. Not used: De patriarchis 31, which is used, says the same of the cross and of the verse."
+
+[[bindings]]
+source_id = "passage.ambrose.apologia-david-altera.2026-sophia-scriptura-csel32-2-latin.28"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4ee237628b227488b31998ce58161c5659d9c25a72e8a65bed8831b86865d2ed"
+context = "Apologia David altera 28, printed as Ambrose's: the promise to David's seed is fulfilled in God's Son, who took flesh of Mary and sits on the heavenly throne. Not used: an attributed work, on which nothing rests alone."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-086"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc4dca1cb12baa3de70365ec54c91a0d082cef3c73d7d82f61ca4768355c1d7d"
+context = "Ambrosiaster, Quaest. 86: Lk 1:32-33 proves that Mary was of David's seed. Not used: it answers a question of descent that no reading asks."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-122"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c60f9754598d06440d7fc3f1d66244be8f545d12b3cdf9c009cfa266cc4044b7"
+context = "Ambrosiaster, Quaest. 122, on Jn 1:1-4 with Col 1:15-16: the Word is without beginning, and what was made is life in him. Not used: Augustine, a Father, carries the same pointing."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c154e9be331c5ffcda6c316f870f016c437633722cbed706a4cb5338313645ff"
+context = "Athanasius, Ad Marcellinum 7: Ps 2:1-2 foretells the plot of the Passion. Not used: Augustine 2.1 is used for Ps 2:1."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c11be68dc5a2aca4635edc96d3637d977b4c4f9c87ffa21ebb41079b4f4db6af"
+context = "Athanasius, Ad Marcellinum 8: Ps 109:1 foretells the session at the Father's right hand, after the Ascension. Not used: Bellarmine is used for the same sense."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:68750543494e175ba557ff85d998706b10f1eafd0664bf0dc37b943bb95cfa61"
+context = "Athanasius, Ad Marcellinum 15: Ps 2 is for reproaching the plot against the Saviour. Not used: a guide to praying the psalms, not on the appointed words."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.18"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:499ab4228e7368cd60720805ab7405c399838e8eff9c045b163c2ceb0c0526ae"
+context = "Athanasius, Ad Marcellinum 18-19: Ps 88 stands in a list of psalms that recall God's benefits to the fathers. Not used: a list; nothing on 88:12 or 88:15."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:26943953a7bf63c2e567681efbd8752b335d65797ea5de5c136ecdb5f62a1148"
+context = "Athanasius, Ad Marcellinum 21: Ps 117 stands in a list of psalms of confession. Not used: a list; nothing on the appointed verses."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.23"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:764feeb498b3c3894f9ccbf3b86273b9fe123f2e4af3ec8f2da39cd2b46b4e2f"
+context = "Athanasius, Ad Marcellinum 23: Ps 92 for the Friday, when God's house was built at the cross; Ps 95 for the house rebuilt after the captivity. Not used: a guide to praying the psalms; it agrees with the superscription's setting of Ps 95 (research/scope.md 9)."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e27961064ba1559950fd1584e46ffad6876c310632603ab247989fc5ec490a9e"
+context = "Athanasius, Ad Marcellinum 25: Pss 92 and 97 for singing to the Lord. Not used: a list, with damaged numbers."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.92.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffbb294808b48fa098e1369618ee48cd433909d9cf925895721074ce663c8f2b"
+context = "Augustine, En. in Ps. 92.5, on 92:1: the world that shall not be moved is the faithful who stand firm; good and bad are mixed until the winnowing. Not used: the clause is not sung."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.109.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:057738bb863dd182be740a5d3cb06ee989de552d0b45eb1b27a25bb9b93711d0"
+context = "Augustine, En. in Ps. 109.4, on 109:1: Christ is both David's son and David's Lord. Not used: 109.12-17 carries the reading."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-95-coxe-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a74355ac7256b73a5537a173247d4cf8988414d1082901c700237c4109c3195"
+context = "Augustine, En. in Ps. 95.15 (Coxe's English), on 95:13: he will judge the whole world, for he paid the price of the whole; mercy now prepares for judgment. Not used: the clause is not sung; 95.14 is used."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35.53.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4514717e1e1066bb75efcc9646f43fccfa709638dd53f84ced67a785b2254d72"
+context = "Augustine, Tract. in Io. 53.2: the Son is called the Father's arm because all things were made through him (Jn 1:3). Not used: it expounds Jn 12:38."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35.53.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1b78e7df92e2aba97f5b85d8c99c639e26ecc0c40dd4638fb321e2a77c821b6f"
+context = "Augustine, Tract. in Io. 53.3: the title arm does not make Father and Son one person. Not used: it expounds Jn 12:38."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.leipzig-2014-migne-pl35.53.8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9f4037b116065f1023281db2a0a390e8048ba1aabacb15da8ee17c1fdb1842a5"
+context = "Augustine, Tract. in Io. 53.8: dedit eis potestatem filios Dei fieri (Jn 1:12) shows both God's gift and the will. Not used: it expounds Jn 12:39-40."
+
+[[bindings]]
+source_id = "passage.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.5-13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d38642805c9ae9ceecabaad94ad921b59493f87e0ca1e0800c590b5eb7ca3514"
+context = "Augustine, De Gen. ad litt. V.13: all things were known in the Word before they were made (Jn 1:1-4). Not used: V.14, which is used, treats the pointing itself."
+
+[[bindings]]
+source_id = "passage.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.5-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:063f336dc17934da6f9dc2280083c19c8596ee937a6ba4bd83665a1b70267b33"
+context = "Augustine, De Gen. ad litt. V.15: quod factum est, in illo uita est, of what God knew before he made it. Not used: as V.13."
+
+[[bindings]]
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.2-14-17"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e7862a86b9bc497574a8b863b0b0def75790bff884932a52d23d7785fd13d2d1"
+context = "Augustine, De consensu II.14-17: weaves Matthew and Luke into one account of the birth and infancy, quoting Lk 1:32-33 and 2:1-20 without exposition. Not used: a harmony; it expounds no appointed verse."
+
+[[bindings]]
+source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-csel43-latin.4-11-12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c15a8229f7217dcf7797774393894a2008b43df8b265201b31a2361bbceb0f6a"
+context = "Augustine, De consensu IV.11-12: the first three evangelists are chiefly on Christ's manhood, and John on the divinity in which he is equal to the Father, the Word made flesh. Not used: Ambrose II.40 joins the two Gospels of the day more closely."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.20"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e0ce60c96040e63ef6493d01c09fa426cfaa3edb19c0a147ebf563d2054f584b"
+context = "Bede, In Lc. I on 2:20: the shepherds glorify God after the angels' example; teachers return from contemplation to their flock. Not used: Bede on 2:15-19 carries the dawn Gospel."
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.luke-2-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71dbb894ac6dcaf83134d939ce3278bf879a21f586342e8075515aa485d1a4f0"
+context = "Challoner on Lk 2:7: firstborn is the Hebrew manner of speaking, and implies no other child. Not used: no reading turns on it."
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.heb-1-3-a"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44d6712f8bcef1604eea1d7a591571b61aae25375945d87b6204c67d9eb5852f"
+context = "Challoner on Heb 1:3: the figure of his substance is the express image, of the same substance. Not used: Chrysostom carries the verse."
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.heb-1-3-b"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7e98785d60cd1c2571bf844bd51d3f3c8c587c47872ffdee454a4a16df725dce"
+context = "Challoner on Heb 1:3: Christ made purgation of sins by his passion. Not used: Chrysostom carries the verse."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6544b5e16d6afc0c1a7ae643bb51593ec46761e0be42bf172b893bc2999676b2"
+context = "Lapide on Jn 1:5: the Word, being light, did his part to scatter the darkness, but men hardened in ignorance and sin shut their eyes; he shone most after he took flesh. Not used: support only; the Fathers used at Jn 1:4-5 suffice."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d7c19944b44c403754f76a82e02644c06076c107c0c076a7a55c90bac0f7907f"
+context = "Lapide on Jn 1:6: John's mission from God gives weight to his witness. Not used: the readings use nothing on the Baptist."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f5c490997b1a34ff4f98c64e9f9a1be44e9f7f83cfe724dc7741f857234e391"
+context = "Lapide on Jn 1:7: John bore witness as the moon or the morning star does to the sun. Not used: the readings use nothing on the Baptist."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:df39600021b70fc22d706d1065d79b66471f59e158520feed3bd81d6b3eab0c4"
+context = "Lapide on Jn 1:8: John was not the light, but shared in it. Not used: the readings use nothing on the Baptist."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c35d2523d8ea1ce1b9f699c2400cea74563427b285566f370425748388244aa0"
+context = "Lapide on Jn 1:9: the Word is the true light by essence, the saints only by sharing; he enlightens every man as far as in him lies. Not used: Chrysostom, Hom. 8, says so as a Father."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6193308851bda0b76464c7dae7c93958bf26abc1e18d65492241e0af9cc75409"
+context = "Lapide on Jn 1:10: the world, though made by him, did not know him. Not used: Augustine, Tract. 2, carries the verse."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:600ac704dd27e4cbda278196dc878fbe3f155923b2785b81a1dec2808914079e"
+context = "Lapide on Jn 1:11: his own are better the whole world that he made; others say the Jews. Not used: Augustine, Tract. 2.12, carries the verse."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ce7613b9339049494e702e9eef9f7df37bf594f8fd1ccd3d170a63138adc8b84"
+context = "Lapide on Jn 1:12: the power is that of becoming adopted sons, by faith and baptism. Not used: Chrysostom, Hom. 10, carries the verse."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7023ab7082ad5c6890733a3e266f4ce1a6e6a076cb42872fefb19103d278f988"
+context = "Lapide on Jn 1:13: those who receive him are born of God by grace, not of flesh. Not used: Augustine and Cyril carry the verse."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56e7768e9ad4c410225bccbd536723afb5632739464906f183372a118e950d97"
+context = "Lapide on Heb 1:1: God spoke in many ways by the prophets, and now by his Son. Not used: support only; Chrysostom, Hom. 1, carries it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ce05d5c50e75200ebe0e022494d38f6f2740c82907bc86458d42256a11f82e49"
+context = "Lapide on Heb 1:2: Christ is heir of all as man. Not used: Chrysostom, Hom. 1, says so as a Father."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:46ec9bc68b9a801dc9dd3f4705101445e3c81a0f9f81d726133612215de700a7"
+context = "Lapide on Heb 1:3: the brightness is his divinity, the exact image of the Father's person. Not used: Chrysostom, Hom. 1, carries it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:117903f97758a3da87cf11414e74b74b5ab4597d338a4e6d14b1ca67b565c83c"
+context = "Lapide on Heb 1:4: his name above the angels is Son of God, his by birth. Not used: support only."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae5a16b7a86bed7629ee5138cbb49c17e477950d199763cc3fd52e81a43dc245"
+context = "Lapide on Heb 1:6: the second bringing-in is better taken of the judgment, though others take it otherwise; the angels first adored him at the nativity. Not used: no reading turns on when the Father brings him in; Cyril is used on Firstborn."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a274e56c3163e3865d0d83b8a199218f5c1881377fe7dc56b53503506cd787d"
+context = "Lapide on Heb 1:7: the angels are ministers, and the Son is Lord. Not used: support only."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:649d8bb518d88359c2f27e7cd3bae11486f4ca29d5ca8ac7a9d5052304e62392"
+context = "Lapide on Heb 1:8: the Son's throne is eternal. Not used: Chrysostom, Hom. 3, carries it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cf4e58814166ba3bb9f6f2d821892e454f5e9b81aba2dd077c9e050979cd8c81"
+context = "Lapide on Heb 1:9: the oil of gladness is rather the glory Christ won at the resurrection than the grace of his conception. Not used: support only."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:46d22edb12940ef98065e782fcad9cadaad57624ae3c2bbccb9a10c7b012444e"
+context = "Lapide on Heb 1:10: the Messiah founded the earth at the beginning of the world. Not used: Chrysostom, Hom. 3, carries it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7f8da8abd233041e1fde5a87f6c4254a77f91852a204681131b5d9fd940646f5"
+context = "Lapide on Heb 1:11: the heavens will be changed, and he remains. Not used: Chrysostom, Hom. 3, carries it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7bbd8c80a49cba5d9d993ec9caf16026081edc070d81df0d158923f07c5cbbfa"
+context = "Lapide on Heb 1:12: at the judgment Christ will change the heavens to a new light and glory. Not used: Chrysostom, Hom. 3, carries it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eed1b7910db0608f71caf246b73920d7fc391cce86ff46983dc66ad60de59810"
+context = "Lapide on Heb 1:13: Ps 109:1 is said to Christ as man, ascending in triumph; until does not end his reign. Not used: the verse is past the end of the lesson; Bellarmine is used for the sense."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fe171c6a2a88cb072eff70ff7c6b6241b30b1d1a2d3cbfc4732a2582c0a7a1ce"
+context = "Lapide on Tit 2:14: Christ gave himself to ransom us from the devil, death and hell, and to make a people his own. Not used: Aquinas, a Doctor, carries the verse."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e6db6997b85f101e4f1fcb93b4826c2e94d91a7ec1d669c88a5af73b5911089f"
+context = "Lapide on Tit 2:15: with what authority Titus is to teach. Not used: no reading turns on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-3-verse-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ae4ecdda88e5a565a0e288430c6dea88271c9141e8347771034c4878308f64e9"
+context = "Lapide on Tit 3:6-7: the Spirit poured out abundantly; in baptism we are justified and enrolled as heirs in hope. Not used: Aquinas carries the verses."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-06-08"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3426419741db2faac76ceebfc2cdd37e80f31dc04a620e39b145d23d3715228e"
+context = "Cyril, In Io. I on 1:6-8: John is a man sent from God, a trustworthy witness to the Light. Not used: the readings use nothing on the Baptist."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-10-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dc8d3a9c60e45d8a75c3809cff47c8fb9b2ada4742211dc74deb644261ded9f5"
+context = "Cyril, In Io. I on 1:10-11: the Son enlightens, and the creature dulls the grace, as a blind man is in the sun; his own are chiefly Israel, and the grace passes to the nations. Not used: Augustine, Tract. 2.12, is used for 1:11."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-075-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:25b9186d5138d56029b9120a714dab2552e971542dd5edbbbdd75462b3feede6"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:5-7: Christ, the firstfruits and second Adam, was born of the Spirit, that he might send the Spirit's grace to us also, who were to have our rebirth from God through the Spirit, first in Christ. Used: reading 3 at the night Gospel."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-075-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ad47859152416e0d33021e0203527cc01d89cc124f4f5627ef48ac607a36c887"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:4: the census brought the Virgin to Bethlehem, and Micah's prophecy was fulfilled. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-076-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9b749bd09d2de630c1d57d240437491d756d41a71f20c5e5f713585a90e2683b"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:7: firstborn, though Mary had no other son, with Heb 1:6. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-077-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:69b44982524fddfe83dd0129188845b95358b1d35da76021964020c8637eabcc"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:7: laid in the manger as food for men who had become like the beasts. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-078-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:40550740294732bf95da791fb7d82cd440c528873ed1754e967e608d7f0a8b3a"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:8-10: the shepherds are a figure of the Church's shepherds; the curse on the woman is undone. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-079-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6623e5e195b6574b94c436d558831b26f12156c0df749ef854d2549b88f4f7cc"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:12-13: do not stop at the child in swaddling clothes, but rise to his glory as God. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-079-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bf608a5870c64b672a43b4faa3e77853a3ca5e80e942d47a7891b78cb223050b"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:12-14: see in our poverty the one who as God is rich. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-080-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:24750fac81abf359289b720e30d1c41a09e5b94ad842106a0817b16fd149a630"
+context = "Cyril on Luke in the Codex Zacynthius (Greek), on Lk 2:14: Christ is our peace, who has joined us to the Father. Not used: Cyril's homilies are used in Payne Smith's English (bindings 68 and 112-114)."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-074-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5ad60c609149a8d64da443f9184b4f8bb7387a2bc3b4b1a2fbf2a44164ee773b"
+context = "Titus of Bostra in the Codex Zacynthius, on Lk 2:1: one decree goes out through the whole world, as one Saviour is born for the whole world and grace is about to shine on all. Not used: support only; Ambrose and Gregory carry the census."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-074-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a165b33473cc0c2f7ae29c3c608dc08e4463b6357e6a7487c892bd7850153b49"
+context = "Titus of Bostra in the Codex Zacynthius, on Lk 2:3-4: Joseph goes to his own town; the rule of the earth serves the spread of religion. Not used: support only; Ambrose and Gregory carry the census."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-075-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e209424287d3e72f52c0d6df6f66a5f402999f9055c0b60c7d4abbb6a9f6aaa7"
+context = "Isidore of Pelusium, a letter in the Codex Zacynthius, on the census: the Lord, enrolled while still in the womb, teaches us to obey rulers where piety is not harmed. Not used: no reading turns on obedience to rulers."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-b"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2963c075c18de4947e4d27caf017f4f17aae05eb1d2addeb31ba3e75e423b572"
+context = "Eusebius on Ps 88:6-15: heaven and earth are his because he made them; the inhabited world with its fulness is mankind, or the Church founded on the rock; justice and judgment are the base of the throne. Not used: support only; Augustine and Bellarmine carry the verses."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-c"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b78439bf1bf509c7f5f445fd68eee36eda0c3f09232e0014d7d75a2cf5aa7e9f"
+context = "Eusebius on Ps 88:15: mercy tempers justice. Not used: support only; Bellarmine carries it."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-91-92-bridge"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f5f08221086150b93f141910b8c44e76bb94581bb5271b448a12ce71f863b108"
+context = "Eusebius, at the opening of Ps 92: the Lord reigned when the Word took a mortal body, died and rose, and brought the kingdom to all nations. Not used: support only; Augustine carries Dominus regnavit."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-92"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b94dedfb9354bb1471b25e96e0005319e1b7001c63543312c260efb187dc505f"
+context = "Eusebius on Ps 92:1-2: he put on beauty when after the resurrection he regained his glory; the throne was ready not first at the Ascension but before all ages. Not used: support only; Bellarmine has the same sense."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-95-96-bridge"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a7cb25292ea99e719ef30ef3d93a297c3169d0885d292e875d36572f6d9fcf3e"
+context = "Eusebius, at the close of Ps 95: churches fill the islands; he quotes 95:13 without expounding it. Not used: nothing on quoniam venit."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-97"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4780826f0ceee9896106556306753bf11ec6b14b9802fea12c9defc65ea21e65"
+context = "Eusebius on Ps 97: it foretells both appearings, and more the second; the arm is the Saviour, and the ends of the earth saw through the Gospel. Not used: support only; Bellarmine and Cassiodorus have the preaching."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-117"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1ee567254bf70e1f04190d5dda64c2b078bd50cd1d3366ac55fc1b51be4d9da9"
+context = "Eusebius on Ps 117:26-27: the prophet rejoices with those who are blessed; God is Lord and has shone on us confesses that no other than the Lord himself appeared to the prophets and showed them the salvation of those they bless. Not used: support only; Chrysostom says as much as a Father."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.2-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2b7b620a96ccc02eef1b72dfeb295f96bc39b578a1e8ecf3b3d34904230f527e"
+context = "Eusebius, Eclogae 2.2, on Ps 2:1-8: the plotters at the Passion; 2:7 is the Father's word to the Son. He does not say here which birth it means. Not used: his commentary on Ps 2 is used."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.2-13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c13951e2f7bf57e0204d6aa06deb53d013a053e3ddab6417cd6e81af5b3c833"
+context = "Eusebius, Eclogae 2.13, on Ps 21: ends with a quotation of Ps 117:26. Not used: a quotation only."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.3-24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7e1c7c7dfbc27888a75f5d5f33fa479e8d8da264cd3dded762315f1651355770"
+context = "Eusebius, Eclogae 3.24, on Zach 9:9: the coming to souls and to the Church, and literally the entry into Jerusalem. Not used: support only; Jerome and Cyril carry the entry."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.16"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c61e26009abe24f4ffc690286e0efbe0866420d6bfb92e11eaabfa2f55308cae"
+context = "Eusebius, Ad Stephanum 16: the order of Luke's and Matthew's accounts of the infancy. Not used: a harmony; no reading turns on it."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek.2-9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6c5e5d912ea3cb64e6d2c70dac1f470a48368c47067ddc98de1e277069e4639a"
+context = "Gregory of Nyssa, In inscr. Ps. II.9: the house built after the captivity in the title of Ps 95 is our nature rebuilt; heaven and earth rejoice because the Lord reigns and has set right the world that evil had undone, and the sea, the adverse power, is troubled. Not used: he expounds the title and course of the psalm, and nothing on quoniam venit."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.capita-in-duodecim-prophetas.2026-sophia-scriptura-pg93-greek.11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4decd7f6831d2772158faff5eca5928ae95b195ee8c824129800101d1c5976b8"
+context = "Hesychius, chapter headings on Zechariah: the one for Zach 9:9 tells of Christ, who sat on the ass and gives peace to the nations; the good news of the Lord's coming with flesh to Sion is the heading at Zach 2. Not used: a heading, which gives no exposition of the verse."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-pg93-greek.6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:62b8e4dc8785449663b6b52696b53744b046cf471c44b24c9394d906b2636cbf"
+context = "Hesychius, chapter heading on Isa 9:1-7: the calling and freeing of the nations, and the envy of the Jews, at the birth of Christ, who renewed David's kingdom. Not used: a heading, which gives no exposition of the verse."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.76"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:691fee933fe11871c672e4322d3976873db2419e5a1c80f63b53bfbf9ff88340"
+context = "Hesychius, fragments on Ps 88: nothing on 88:12 or 88:15. Not used: silent on the appointed verses."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.97"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8f177629215a27234faca1fcf89fd3d8b2a3e77006402bf83f752d3aaad6e8a9"
+context = "Hesychius, fragments on Ps 97: the arm is the Only-begotten; the ends of the earth are the nations, and all the earth is all mankind. Not used: support only; Augustine and Bellarmine carry the verses."
+
+[[bindings]]
+source_id = "passage.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-gcs1-greek.12-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2df9ac66eb4433744b1bf13e0e9bfb50bb39640f9c703de70a2516420a571d65"
+context = "Hippolytus, fragment on Lk 1:31-35: the firstborn Word from heaven was joined in the womb to the firstborn man. Not used: nothing on the reign of 1:33; and his row in the standing file cautions on his account of the Word."
+
+[[bindings]]
+source_id = "passage.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-gcs1-greek.3-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:80d92d2c414b0edb65d8dedc52f19e78f1fe63d515f590d73b2c5e1d24f86ccf"
+context = "Hippolytus, fragment with Ps 95:11: the Gospel crosses the seas, and churches fill the islands. Not used: on the sea, which the chant leaves out."
+
+[[bindings]]
+source_id = "passage.hippolytus-of-rome.fragmenta-in-scripturam-sacram.2026-sophia-scriptura-gcs1-greek.7-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:17ec9e051e5130dfa16dee2d4c9c9072fbc8bf9a9f4805505a2c196284ddca3a"
+context = "Hippolytus, a second text of the fragment on Lk 1:31-35. Not used: as the first."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sophia-scriptura.2.15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:acc594d1e99ad8b736cf538f1dff41f21c418cff1df1f923c26126d1e7a11ee1"
+context = "Jerome, In Tit. on 2:15 (English): teaching, consoling and reproof. Not used: no reading turns on it."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.109-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7b81afdffa0b5b0d1defa698d06a830358fb089c3c58bc7713c2d935fc29ee3b"
+context = "Chrysostom, Exp. in Ps. 109.1: against the Jews, Ps 109:1 is not said of Abraham, Zorobabel or the people. Not used: 109.5-6 carries verse 3."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.expositio-in-psalmos.2026-sophia-scriptura-pg55-greek.109-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f4e5505ca9425a7ab99af078e7ee0d6581d0d59bb1a77d591a4ec442eeb24a1e"
+context = "Chrysostom, Exp. in Ps. 109.2: against Paul of Samosata he quotes 109:3 of one who was before Mary; the shared throne shows equal honour, and until sets no end to the reign. Not used: Bellarmine is used for the verse."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-06"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3155725ab1f59af4c34a9dd3a5081838be2c3cdf472d49ae4a8b9a7d1ed87990"
+context = "Chrysostom, Hom. 6 in Io., on Jn 1:6-8: John bears witness for the hearers' sake; the Word put on flesh lest he come with his Godhead bare. Not used: the readings use nothing on the Baptist; Hom. 12 has the veiled glory."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-07"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:75cd708b7a6c6fbce3b640f08d2dc57890f62c6a54bf9c1d0dd8d76cd54dca45"
+context = "Chrysostom, Hom. 7 in Io., on Jn 1:9: how the Son was begotten is not to be pried into; he is radiance (Heb 1:3). Not used: no reading turns on it."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-08"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd4ceadc968ba7dd062bd8b3aceeb44cca628129a306f3ae18444198ff51f15b"
+context = "Chrysostom, Hom. 8 in Io., on Jn 1:9-10: he enlightens every man as far as in him lies; those who shut their eyes keep themselves in the dark. Not used: reading 2 takes the light and its being seen from Augustine 1.18 and 2.16."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-09"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:861bf3fabfe0f3ecd21e31a82caa3cf284222ed5201ddadb0cc5254be221dd81"
+context = "Chrysostom, Hom. 9 in Io., on Jn 1:11: his own are the Jews, or all men as made by him; the Gentiles received him. Not used: Augustine, Tract. 2.12, is used for the verse."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek.3-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:02d7522d9d3fbeb1cffb21b098108d90c7792c6c56b29a87c582caf8d2d356f7"
+context = "Chrysostom, In principium Act. 3.6, to the newly baptized, on Jn 1:12-13: birth from God has no pangs, tears or swaddling bands. Not used: Hom. 10 in Io. is used for the birth from God in baptism."
+
+[[bindings]]
+source_id = "passage.severian-of-gabala.de-serpente.2026-sophia-scriptura-pg56-greek.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8161c54a244334c30826bd47a3fe5560eb936789240cd9022c7027525d9887f8"
+context = "Severian, De serpente 4: Jn 1:10, he was in the world; sent means that he appeared in the flesh. Not used: support only; nothing further for a reading."
+
+[[bindings]]
+source_id = "passage.severian-of-gabala.de-serpente.2026-sophia-scriptura-pg56-greek.8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5e55c4265a9dba8520750c80884c0bb381a11bc74e55f57932f9c65ee45865a8"
+context = "Severian, De serpente 8: Ps 109:1 in an argument on the titles Lord and God. Not used: a quotation in an argument."
+
+[[bindings]]
+source_id = "passage.severian-of-gabala.de-serpente.2026-sophia-scriptura-pg56-greek.9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4b0e6779b31576f9c1f337dcaaeebfcc06a8749652667a56fb03845cfeaa00df"
+context = "Severian, De serpente 9: the argument on the titles Lord and God, continued with Ps 109:1. Not used: a quotation in an argument."
+
+[[bindings]]
+source_id = "passage.severian-of-gabala.in-illud-in-principio-erat-verbum.2026-sophia-scriptura-pg63-greek.543"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7a381e0c143837c6cd39f896a9ae84b17ca2d84b68a8c3997665400eafcf1c59"
+context = "Severian on Jn 1:1-3: Word shows a begetting without passion; all things made through him does not include the Spirit. The text breaks off. Not used: support only; Augustine and Chrysostom carry the verses."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-5-corpus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:73b5a560473accbb8e02e216348196c360d0ed0ccdede882f250de4cf136492b"
+context = "Aquinas, ST III q. 36 a. 5 c.: Christ was shown to the shepherds, who were Jews, by angels, and to the Magi by a star. Not used: no reading turns on the manner of the showing."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-088"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a95a7bc3a732c2079b03ee682fab0b69fe88e8377d1cbb5e341cd1d08c8a308"
+context = "Didymus, fragments on Ps 88, read whole: at 88:12 the world and its fulness are the Church; at 88:14-15 no one comes near God without mercy and truth. Not used: a censured writer (research/scope.md 5)."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-097"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:89f8d2025dfefdcebfcf9770438e1050470f0cec11203b9ccbe1821f7528bad6"
+context = "Didymus, fragments on Ps 97, read whole. Not used: a censured writer (research/scope.md 5)."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-109"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:833e109b721885b46dd5dad8c0c9910818ea50efc17a203fa46daa5dbe00f1aa"
+context = "Didymus, fragments on Ps 109, read whole: 109:3 is of the eternal begetting. Not used: a censured writer (research/scope.md 5)."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-117"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:29fd87f73ad649e38817c2ee784aab8da746e02140d26446c23e481728e04568"
+context = "Didymus, fragments on Ps 117, read whole: at 117:26 he alone comes in the Lord's name with authority. Not used: a censured writer (research/scope.md 5)."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-2-4-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6336cd91daafc77ff7345b39e97b532b9fe08f1f5ea987db833343c76c8a231"
+context = "Bernard, second sermon for the Circumcision, 4-5 (read in the registered Spanish, which is not quoted), on the names of Isa 9:6: the one name Jesus is poured out in them all, and he could not be Saviour if one were wanting. Wonderful in changing our wills, Counsellor in the choice of penance, God in forgiving, Mighty in our combat, Father of the world to come because through him we rise to immortality, Prince of Peace because he reconciles us with the Father; and the endless peace shows a salvation that cannot fail. Used: reading 4 at the names in the dawn Introit."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a559b88387a37034b020249aaa51aabeb2bd86c7e236003997bc784cb1eff845"
+context = "Bellarmine (abridged English) on Ps 97:9, whose words repeat Ps 95:13: he cometh to judge the earth may be referred to the first coming, to rule the earth by just laws in visible and corporal appearance, or to the second. Used: the difficulty of quoniam venit in reading 4."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-2-explanation-1-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:572379c45db53ef2a6bc5ce3dfc25ff814a9472c57c5f36c2c645b215ab08c38"
+context = "Bellarmine (abridged English) on Ps 2:1-2: the Messiah's persecutors, the first of whom was Herod, when all Jerusalem was troubled with him (Mt 2:3); then Pilate, and after the resurrection the emperors. Used: reading 4 at the night Introit's verse."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70815b96002b9a9f4b4a5a535c0e413681b5eb8339a8ed5d5b7edb826702da80"
+context = "Bellarmine (abridged English) on Ps 88:4-5: the promise to David's seed is of Christ alone; he sets beside it Isa 9:7 and Gabriel's words, of his kingdom there shall be no end. Used: reading 4, where he joins the day Offertory's psalm to the dawn Introit's last clause."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-28"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6afd8fff5b56de015023f1ed0a511d38d0b2850c69160ff7af1470094cff69b0"
+context = "Bellarmine (abridged English) on Ps 88:29: the eternity of Christ's kingdom, with Lk 1:33. Not used: he says the same at 88:4-5."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:344621396c414ee517d0f7c98040e1f1e5076c31a769b7fc0623e5a762834d35"
+context = "Bellarmine (abridged English) on Ps 96:7: the angels adore him (Heb 1:6) at the second coming. Not used: no reading turns on when the Father brings him in."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-109-explanation-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3c9a2f639eef07968c8aef1ffb34f05ff24058ee054cab46a046b3f87e4479d8"
+context = "Bellarmine (abridged English) on Ps 109:5: quotes 109:1 of Christ seated at the right hand. Not used: a quotation only."
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.matt-1-25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c2f427e6b7a01d58d3b88926a87b109714031d45bd0855a3ccce6e1bc493b242"
+context = "Challoner on Mt 1:25: until in Ps 109:1 sets no end to the session; an only son was also called firstborn. Not used: no reading turns on it."
+
+[[bindings]]
+source_id = "passage.richard-challoner.new-testament-annotations.gutenberg-1581.col-1-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e315e3380dc7584a14281de1c3f166308b7de706c46ab4dd2d7b0cb54ef2e1f7"
+context = "Challoner on Col 1:15: firstborn means first begotten, before all ages. Not used: it expounds Col 1:15."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-90.5-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6bd2e249d7719b75f9502868ad56f935f25f1b62f0e48ffdfca313fa0a32be8f"
+context = "Augustine on Ps 90:4-5 (Coxe's English): since we were weak, the Wisdom of God made itself weak when the Word was made flesh (Jn 1:14). Not used: it expounds Ps 90; the exchange is stated more fully in Tract. in Io. 2.15."
+
+[[bindings]]
+source_id = "artifact.peter-chrysologus.sermones.1894-garnier-migne-pl-52.ia-djvu-ocr-098e5136"
+loci = ["149"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cf3fe93db1088721e4a0f1b975f3eb4e23db8d5a474062927077878c1fdab2f3"
+context = "Sermo 149, printed among Peter Chrysologus's: the angels' good news of Lk 2:10-11, turned to the peace restored to the Church. Read in uncorrected OCR (PL 52, from col. 598; physical lines 46377 and following). The volume's preface (physical line 13546) gives the sermon to Severian of Gabala, and a note on the sermon denies that. Not used: the author is in doubt and the text uncorrected."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-5.ccel-web-2026-10-13.ccel-text-a02b61c3"
+loci = ["Testimonia II.8 (physical lines 51976-52004)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2734f36495223970e22cee6bcc810142a01d0e91785405ceebecc202c3a92e46"
+context = "Cyprian, Three Books of Testimonies against the Jews II.8, under his own heading 'That although from the beginning He had been the Son of God, yet He had to be begotten again according to the flesh': his first proof is Ps 2:7-8, then Lk 1:41-43, Gal 4:4 and 1 Jn 4:2-3. He applies the night Introit's verse to the birth in the flesh as his own view, and confesses the Sonship from the beginning in the same heading. He does not comment on the word 'this day'. Also II.29 (from physical line 52895), 'That He will reign as a King for ever', with Zech 9:9 first among the proofs. ANF V, English. The author-standing inventory has no row for him."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-3.ccel-web-2026-11-30.ccel-text-9299f3fa"
+loci = ["Adversus Marcionem V.9 (physical lines 44020-44078)", "Adversus Praxean 7 and 11 (physical lines 59966-59992 and 60386-60397)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ca9be9b54efffc0238783b8cbfc37eba55d2ef759d86347290a3fd068e8b49d3"
+context = "Tertullian. Against Marcion V.9, on Ps 109:3: the Lord 'was born at night, that so it might be \"before the morning star\"', as the star and the angel's word to the shepherds show; 'Perhaps, too, there was a mystic purpose', for he was destined 'to be the light of the truth amidst the dark shadows of ignorance'; 'from the womb' is 'from a womb only, without a man's seed'; God would say 'I have begotten Thee' only to his true Son. Against Praxeas 7 quotes Ps 2:7 with the words of Ps 109:3 of the Word's proceeding before all things, and 11 quotes both to show the Father distinct from the Son. ANF III, English. Support only: the author-standing inventory has no row for him."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+loci = ["Orationes contra Arianos I.53-64 (from physical line 51104)", "IV.24 and IV.27-28 (from physical lines 66589 and 66806)", "Excursus C (physical lines 65135-65160)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+context = "Athanasius, Against the Arians I.53-64, on Heb 1:4: the Apostle wrote it of the time when God spoke by his Son, that is when the Word became man; 'better' marks a difference of nature from the angels, and 'become' is said of his ministry and economy, for which he gives Jn 1:14 (I.64). He quotes Heb 1:5, 1:7-8 and 1:10-12 in proof and does not expound 'to-day'. Discourse IV.24 and 27-28 argue against those who refer 'from the womb before the morning star' to Mary and to the birth by night, and take it of the time before the Incarnation; the volume's own Excursus C disputes the place and authorship of that Discourse, so nothing rests on it alone. NPNF II.4 in uncorrected OCR: paraphrased."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+loci = ["De fide V.1.24 (physical lines 29824-29841)", "De fide III.7.53 to III.9.60 (from physical line 26017)", "De fide I.89, IV.88-89", "De excessu fratris I.12 (physical line 17288)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+context = "Ambrose. De fide V.1.24: Arius noted 'to-day', not 'yesterday', in the second psalm, 'referring this which was spoken of the assumption of our flesh to the eternity of the divine generation', with Acts 13:32-33. Of Heb 13:8 he then says: '\"Yesterday\" on account of His eternity; \"to-day\" on account of His taking to Himself a human body'. Here he takes the psalm's verse of the flesh, as his own view; for another use of it see Enarr. 40.35. III.8.54-58, on Isa 9:6: 'Though born of the Father, yet is He not born, but given to us'; 'To us, then, was born that which was not before-that is, a child of the Virgin, a body from Mary'; he brings in the angel's word of Lk 2:11. III.7.53: the government on the shoulder is the Cross. De excessu I.12 divides the verse in the same way. At I.89 and IV.88-89 he takes Ps 109:3 of the eternal generation. NPNF II.10, English."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-1.ccel-web-2026-10-13.ccel-text-ee9c7f0a"
+loci = ["Dialogus 63 (physical lines 20713-20722)", "Dialogus 83 (physical lines 21931-21960)", "Dialogus 88 (physical lines 22267-22279)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:55185d261b4711561d2908f7ad9d4398cd02feb77eac70722120ef8090518990"
+context = "Justin, Dialogue with Trypho. 88: the voice at the Jordan spoke Ps 2:7, his generation taking place for men at the time when they would come to know him. 63: he asks whether Ps 109:3 does not show that he was from of old, and that the Father intended him to be begotten by a human womb; 83 says that the verse, with the splendours of the saints, is said to Christ. ANF I, English. Used for the positions in section 8.1; carries no reading."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+loci = ["Catechesis XI.5 (physical lines 11862-11879)", "Catechesis XII.24 (physical lines 13091-13102)", "Catechesis XIV.27 (physical lines 15606-15623)", "Catechesis XV.2 (from physical line 16204)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+context = "Cyril of Jerusalem, Cat. XI.5, on Ps 2:7: 'Now this to-day is not recent, but eternal: a timeless to-day, before all ages', with Ps 109:3 beside it. XII.24, on Isa 9:6-7: 'Mark thou that at first He was the Son of God, then was given to us', and 'of the kingdom of the Son of God there is no bound'. XIV.27 quotes Ps 92:2 to show that the Son did not gain his throne by advancement. XV.2 quotes Tit 2:11-13 for the two comings. NPNF II.7, English."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-6.ccel-web-2026-11-30.ccel-text-cd739171"
+loci = ["Symposium VIII.9 (physical lines 31941-31960)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dd2e8d38f21488710cc0cfe404c032217462327f520c165faac5fcc5e025cccb"
+context = "Methodius, Symposium VIII.9: Ps 2:7 says that he who was before the ages in heaven was willed to be begotten on the earth, 'that is, that He who was before unknown should be made known'. ANF VI, English. Used for the positions in section 8.1; carries no reading."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+loci = ["De Trinitate II.19-21 (physical lines 11676-11746)", "De Trinitate IV.23-26 (physical lines 13499-13607)", "De Trinitate XI.18 (physical lines 24505-24520)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+context = "Hilary, De Trinitate II.20, on Jn 1:3-4: 'That which was made in Him is life', so he joins 'in him' to what goes before; the Word is the life that made all possible. IV.23-26, on the angel who spoke to Hagar: the Son is called the Angel of great counsel, and he who executes the ministry of declaring that counsel is himself in name and nature God. XI.18: Ps 2:7 is the Father's voice at the Jordan. NPNF II.9, English."
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
+context = "Loci: Sermones 184-196 (physical lines 69761-71660); Sermo 119.4-5 (physical lines 47150-47300). Augustine, the thirteen sermons on the birth of the Lord, 184-196, read whole, and Sermo 119.4-5. 190.2: this day celebrates the human birth, and two births are to be held by the catholic faith. 194.4: we cannot yet contemplate that he was begotten of the Father before the morning star, so let us frequent that he was born of a virgin in the hours of night. 189.3: by his human birth we come to the divine regeneration. 192.1: he who was God was made man to make gods of those who were men. 187.4: Isa 9:6. None quotes Ps 2:7. PL 38 in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.ccel-web-2026-09-28.ccel-text-7bb1db6e"
+loci = ["Sermones XXIII, XXIV, XXVII and XXVIII (from physical lines 13845, 14030, 14510 and 14760)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f46e21f750c46c8eabc5db09be985f0f6bbee42101c20dcdea2fc47b044e24bd"
+context = "Leo, four sermons on the Nativity, read whole. XXIII.5: 'as the Lord Jesus became our flesh by being born, so we also became His body by being re-born'. XXIV.3: 'to every one when he is re-born, the water of baptism is like the Virgin's womb'. XXVII.2: 'the descent of God to man's estate became the exaltation of man to God's'. XXVIII quotes Ps 109:1. NPNF II.12, English."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+context = "Loci: Sermones XXV, XXIX and XXX (physical lines 14584-14931 and 16059-16616). Leo, three sermons on the Nativity that the English selection leaves out, read whole. XXV.3-4 takes Isa 9:2, in the words of Mt 4:16, of the mission by which Christ appeared to the world, which is that the Word was made flesh and born of the Virgin (Gal 4:4). XXV.5: Originem quam sumpsit in utero virginis, posuit in fonte baptismatis. XXIX.3 sets Ps 97:2, Isa 9:2 and Ps 2:7-8 together in a sermon on the birth and does not say which birth hodie names. PL 54 in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+loci = ["Hymns on the Nativity I-XIX (physical lines 17881-20949)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:433322775153c5d222ad80af22a06edfafdf8594ac6b3a0c7e90809c1535a021"
+context = "Ephrem, the Nineteen Hymns on the Nativity, read whole in the English of Morris (I-XIII) and Johnston (XIV-XIX). XVIII.8: David sings 'Thou art My Son and I-this day have begotten Thee' in the glories of holiness, and 'On His day watch thou'; he does not say which birth is meant. I: 'To-day was born the Child, and His name was called Wonder!' VIII: 'The rich went in, He came out poor'. XVI.5: 'Thy Birth became the author of birth to all'. XVII.11: 'two Comings of Christ'. NPNF II.13. The authenticity of the single hymns was not examined."
+
+[[bindings]]
+source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
+loci = ["Hom. I.7 (PL 94), physical lines 2325-2752"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
+context = "Bede, Hom. I.7, In die natali Domini, on Jn 1:1-14, the day Gospel, read whole. He passes from the birth in time, known from Matthew and Luke, to the eternity of the Word in John; reads quod factum est, in ipso vita erat; the invisible light put on flesh in which it could be seen; the only Son did not wish to remain one, but became son of man to bring men over into sons of God; at the close, the human birth is honoured yearly and both natures always. PL 94 in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.maximus-of-turin.homiliae.1862-migne-pl-57.ia-djvu-ocr-acb74efb"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cd7edb567c931394e3993576de080a3bbaae91fade2ff4e9de64060945f8719"
+context = "Loci: Homiliae VI-XV, De Nativitate Domini (physical lines 12732-14060). Homilies on the Nativity printed under Maximus of Turin's name, read with lacunae in poor OCR. X: Hodie, fratres carissimi, Christus natus est, nos renati. XIII: Hodie exortum est in tenebris lumen. None is on Ps 2:7 or 109:3. Context only: the edition ascribes more to him than is his, and prints of some that they stand elsewhere under Augustine or Leo."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+context = "Loci: In vigilia Nativitatis IV.3 and V.4 (physical lines 7634 and 9194); In Nativitate IV.1 and IV.3 (from physical lines 11038 and 11137) and V (from physical line 11440); In Epiphania I (physical lines 12515-12745); Sermo de quatuor solemnitatibus (physical lines 11385-11440); De diversis LIII (from physical line 60143); De aquaeductu 1-2, for the Nativity of Mary (physical lines 39148-39215); In Cantica XXII.3 and XLV.9 (from physical lines 77845 and 89031). Bernard, sermons of the season. Nativity IV.1: the Saviour wrapped in swaddling clothes is the high priest in sordid garments, who changed his dress and put on beauty (Ps 92:1) when our head was exalted. Nativity IV.3, on Tit 2:11-13: he has appeared in the little one for our instruction, and will be great and glorious at his coming. Vigil V.4 uses the opening words of the day Alleluia, dies sanctificatus illuxit nobis, and calls it a day of salvation, not of glory. Epiphany I expounds Tit 3:4: the kindness was hidden before the humanity appeared. The sermon on the four feasts opens with Ps 117:26-27 of Christ born. De diversis LIII gives the six names of Isa 9:6 to six moments, admirabilis to the nativity and princeps pacis to everlasting blessedness. De aquaeductu 1-2, on Ps 109:3: the Father begot him in splendoribus sanctorum, the mother not in splendour but in the shade with which the Most High overshadowed her; the sermons on the Canticle use the same words of his eternal birth. PL 183 in uncorrected OCR."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-ocr-02c6dc25"
+loci = ["Super Isaiam 9 (physical lines 74440-74720)", "Super Psalmos 2 (physical lines 22877-23340)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31b59669c8b760c4cdad3cd9e682a73e60b6f9f94fda17edb12e01095c3ae5cc"
+context = "Aquinas. Super Ps. 2: Ps 2:7 does not wholly fit David and is understood of Christ, of his eternal generation; hodie is eternally, for the word signifies presence. Super Is. 9: he takes 9:2 by the letter of Judah's comfort in Sennacherib's time; 9:6 of the Saviour, received in our nature in the nativity, with Lk 2:10-11; the shoulder is the cross; David's throne is the Church; the Seventy put the Angel of great counsel for the names; he is called little in his birth for his age, and for his poverty (2 Cor 8:9). Parma 1863, XIV, in raw OCR. The volume prints Pss 1-54 only."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.opera-editio-altera-veneta-tomus-3.venice-bettinelli-1745.ia-djvu-ocr-10aa155e"
+loci = ["Super Ioannem 1, lectiones 5-7 (physical lines 53560-54420)", "Super Matthaeum 4, on 4:15-16 (physical lines 8385-8435)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9fcd48561f23ea12b2a7271b5cbcdeaee88f85652a5194fe6756bfb2b4aa558f"
+context = "Aquinas on Jn 1:10-14. Lect. 5 gives reasons why God willed to be incarnate: men's darkness, with Isa 9:2; the insufficiency of the prophets' witness, with Heb 1:1; the insufficiency of creatures. Lect. 6: the power to become sons of God may be referred to baptism. On Mt 4:15-16 the light of Isa 9:2 is Christ's preaching in Galilee. Venice 1745, III, in raw OCR."
+
+[[bindings]]
+source_id = "artifact.bonaventure.opera-omnia-quaracchi.1893-volume-6.ia-djvu-ocr-e7f54e11"
+loci = ["volume-6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b680955c68dab3eadbe75bcc07332cc947b21dca4aff86aaabd463c2e554c225"
+context = "Commentarius in Ioannem 1 (physical lines 42005-42140, 42270-42560 and 42640-42720). Bonaventure on Jn 1:3-4 and 1:9-14: he reports Chrysostom's and Augustine's pointings of 1:3-4; God, though the highest light, was not known by the world before the Incarnation, and was made visible to be known; the fruit of receiving him is divine sonship. Quaracchi VI in raw OCR. Read; the readings already have these senses from others."
+
+[[bindings]]
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+loci = ["Discourse VI (physical lines 3866-3990)", "openings of Discourses I to V"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+context = "Alphonsus Liguori, Discourse VI for the Christmas novena, on Isa 9:6: the King is come to reign in men's hearts by suffering and dying for their love; he sets Lk 2:11 beside it. Only this Discourse and the openings of I to V were read; VII to IX and the Discourse for Christmas night were not. Grimm's English of 1886, OCR. Cited once, in reading 4."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-1.ccel-web-2026-10-13.ccel-text-21000696"
+loci = ["Confessiones XI.13.16 (physical lines 16124-16133)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8107c8312db683f3a6bfab04fe1f0992df14d62972def172358894ca9f8ac889"
+context = "Augustine, Conf. XI.13.16: 'Thy today is eternity', and therefore the Father begot the Co-eternal, to whom he said Ps 2:7. NPNF I.1, English."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-3.ccel-web-2026-12-03.ccel-text-cc8d3ff7"
+loci = ["Enchiridion 49 (physical lines 21004-21013)", "De Trinitate I.12.24 (physical lines 2345-2349)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:67bf0b1398ebca27b986caf15bf78baef58a2efac660eff81738b597570aa6d9"
+context = "Augustine, Ench. 49: Ps 2:7 is of the day of an unchangeable eternity and not of the baptism. De Trin. I.12.24: Ps 109:3 is one of the sayings by which the Son is understood as begotten before all creation. NPNF I.3, English."
+
+[[bindings]]
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxix-three-masses"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a7914cb49afac0d60d1f47851ed3aeef6bb054fe129c560d90d4ebc7552c792"
+context = "John Beleth, Summa LXIX, on the three Masses, in the library's checked transcription; the rest of the chapter was read in the OCR of PL 202, physical lines 5062-5153. Prima ergo pertinet ad generationem ex Patre sine matre, videlicet aeternam; secunda ad eam quae fuit ex matre sine patre, ut temporalem; tertia ... tradit enim utramque. Puer natus est nobis is the temporal, In principio the eternal, Verbum caro factum est the temporal birth. He answers one who objects to the future Lux fulgebit. Support."
+
+[[bindings]]
+source_id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
+loci = ["Micrologus XXXIV, De Natali Domini (from physical line 78422)"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d18f2adf9a8a4257e4b9826ccbdb1d910b32559fefc9cadede2219c903d8a9bf"
+context = "Bernold of Constance, Micrologus XXXIV: the night Mass is said after the genealogy and the Te Deum and before Lauds, and ends with Benedicamus Domino, not with Ite missa est. He says nothing of the sense of its texts. PL 151 in uncorrected OCR. Read; not used."
+
+[[bindings]]
+source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
+context = "Loci: Speculum Ecclesiae, De Nativitate Domini (from physical line 64624). Honorius, Speculum Ecclesiae, sermon for the Nativity: it opens on Laetentur caeli et exsultet terra, the words of Ps 95:11, with those of Isa 49:13 after them, which the volume refers to Isaiah, the heavens being the just and the earth sinners, and takes Isa 9:2 of the birth. PL 172 in uncorrected OCR. Support."
+
+[[bindings]]
+source_id = "artifact.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.complete-normalized-da427b24"
+loci = ["1.33", "40.35"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d11a06beb9aa5727f3258b2a829d4f6853abe96919ee9548d87bfef13fcc5f26"
+context = "Ambrose, Enarrationes in XII psalmos. Ps 1.33: he quotes Isa 9:2 and answers whence so great a brightness comes with 9:6, puer, quia ortus ex uirgine est, filius, quia ex deo natus tantae auctor est lucis; nobis natus est, quia uerbum caro factum est et habitauit in nobis. So he derives the light of 9:2 from the child of 9:6 and from Jn 1:14. (Physical lines 108-110 and 932-934.) Ps 40.35, on suscepisti me: suscepit eum resurgentem; the Father says Ps 2:7 to the Son who rises and returns to him unstained, hoc est: generationis meae in te priuilegium recognosco. He does not call the resurrection a birth. CSEL 64."
+
+[[bindings]]
+source_id = "artifact.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.complete-126-sections-949b2e83"
+loci = ["Tractatus 2.5 (physical line 19)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ab5e1fffb13c979e46920c39228580a1e630b81fb48a33f05e7b27e70df7d8ef"
+context = "Augustine, In epistulam Iohannis 2.5: the day of eternity is one, without yesterday or to-morrow; it is called a day when Ps 2:7 is said to the Lord, Ab aeterno Patre genitus, ex aeternitate genitus, in aeternitate genitus; then Ps 109:3, before heaven and earth, with Jn 1:3."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-michaeam.2026-sophia-scriptura-pl25-latin.2-5-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:38c4e37f932609d19f6c498d41eb0817095f2c2be6ff6836e7ca4d02e860e109"
+context = "Jerome, In Michaeam II on 5:2, the prophecy of Bethlehem: the taking of flesh does not hinder the divine majesty, for he is born of the Father before all ages, to whom God said Ante Luciferum genui te; with Jn 1:1-2. He takes Ps 109:3 of the eternal birth."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:81b2c326ea742e14321fa5f4744f56819660a7ebf789150c5d6537a2bb608898"
+context = "Jerome, In Gal. II on 4:7: Christ speaks Ps 2:7-8 ex persona hominis assumpti, and all who believe are heirs with him. He does not expound hodie."
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.github-archive-c4d241a-cc1715f3"
+loci = ["Titus 2:11-15 and 3:4-7", "Hebrews 1:1-12", "John 1:3-4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e428f0640a557bb0e2cb915b4b2a2eb072846ca98dbe9fdbc11407bca9f53ee8"
+context = "The SBL Greek New Testament, read in the repository archive fetched on 24 December 2026, whose SHA-256 matched the registered one; the library keeps no copy. Compared with the Latin of the three Epistles and of Jn 1:3-4 (propers/verified.md)."
+
+[[bindings]]
+source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
+loci = ["Libellus de quibusdam rebus ad missae officium pertinentibus, chapter headings (physical lines 84818-86040)"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4778aee25531318267265263f4cd2dd69bb05dcae281e5fd650bbf8d6e3433d3"
+context = "Berno of Reichenau: the chapter headings name no chapter on the texts of the Christmas Masses. In the same volume, a part of his De varia psalmorum atque cantuum modulatione (physical lines 91194-91500) was read; it compares the Roman and the Gallican psalter. The volume, PL 142, also prints Bruno of Wurzburg's glosses on the psalms and Odilo's first sermon, for the Nativity, which were read in part and are not used. Uncorrected OCR."

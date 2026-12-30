@@ -1,0 +1,218 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+provider = "claude"
+run_id = "573d0c47447a3668"
+workflow = "proper-study"
+workflow_version = 24
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 14
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "573d0c47447a3668"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "573d0c47447a3668"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "573d0c47447a3668"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "573d0c47447a3668"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/sections/homily/10-homily.tex, lines 79-91"
+problem = "The speech tells baptized people who have gone back to sin, 'you can ask again to be freed', then points to the Secret, to a petition made while kneeling in the Creed, and goes straight on to Communion. All of this is true, and asking is what the Collect does. But the speech has just explained that the first freeing came through a sacrament, and it does not say that the Church also has a sacrament for the baptized who fall. A listener in grave sin could suppose that the petition in the Creed is all he needs before he comes to Communion."
+required_result = "One plain clause where the return is mentioned, with no new topic opened; for example: 'If you have gone back, you can ask again to be freed, and in confession Christ frees you.' The response at the Creed can stand as it is."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/sections/homily/10-homily.tex, lines 84-85 and 93"
+problem = "Two references to what the listener will hear are loose. (a) 'When we come to the birth of Christ we shall kneel again': the kneeling is at 'Et incarnatus est ... et homo factus est' (Rubricae generales Missalis no. 518 b). The only words of birth in this Creed are 'born of the Father before all ages', which come earlier, and at which no one kneels. In a speech about two births, that is the wrong cue. (b) 'The last prayer of Christmas Day': the Postcommunion is the last of the proper prayers of the three Masses, but Vespers is still to come."
+required_result = "(a) Name the words, which also recalls the opening: 'when we come to the words that he was made man, we shall kneel again.' (b) Say what it is: 'After Communion the priest will say the last prayer of this Mass', or 'the last of the prayers proper to the Christmas Masses'."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-003"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/sections/homily/10-homily.tex, line 24"
+problem = "'God was first born of them' renders 'primo ex ipsis natus est Deus' correctly on the page. Heard once, it can be taken as 'God was firstborn of them', and the next paragraph says 'her firstborn son'. This sentence carries the argument, so the listener needs to hear 'first' as a matter of order."
+required_result = "A word order that cannot be misheard, for example: 'That men might be born of God, God was born of them first.' If the wording is to stay identical with the study's English, the sentence that follows it (lines 24-26) already helps, and the finding may be left."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-004"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/sections/homily/90-note.tex, lines 33-38"
+problem = "The list of 'the preacher's own connections', of which 'no Father is their author', begins with 'that Christ's birth came first although John writes of ours first'. Augustine says both parts in Tractate 2.15: 'Prius ipsum Verbum voluit nasci ex homine, ut tu securus nascereris ex Deo', and 'Ideo cum dixisset, ex Deo nati sunt ... ait: Et Verbum caro factum est'. Only the phrasing is the preacher's. The list also omits two links the speech does make: Leo's saying about the birthday of the Head drawn as a consequence ('So Leo could say') from the reason that Thomas gives for the power of the font, and the manger of Gregory's homily read as food for the children newly born."
+required_result = "Credit the priority of Christ's birth, and the order of John's two sentences, to Augustine 2.15, and keep as the preacher's own only the way it is put. Add the two omitted links to the list."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-301"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md:37-41 (section 1)"
+problem = "The paragraph lists, as part of context.md's occurrence, \"the three Masses under RGMR 518 b\". RGMR 518 b does not provide for three Masses: it directs that in the three Masses of the Nativity all kneel at a sung Et incarnatus est, and context.md:191-193 uses it only for that. The provision is the rubric printed on p. 17, In festo Nativitatis Domini quivis sacerdos tres Missas celebrare potest, which the same sentence goes on to quote. The paragraph also says the occurrence was not re-derived from the rubric pages and that the precedence row was inspected in the YAML, while context.md:123-129 says every locus, RG 91 row 1 on printed p. XVI included, was read on the page. A reader of scope.md alone gets a wrong citation and a weaker account of the evidence than the leaf holds. No reading and no text rests on it."
+required_result = "Cite the rubric on printed p. 17 for the three Masses, and drop RGMR 518 b here or give it for the kneeling only. Say in one sentence which pass read the rubric pages, in agreement with context.md:123-129, for example: \"The precedence row and the commemoration rules were read on the rubric pages for research/context.md; this section did not read them again.\""
+
+[[advisories]]
+stage = "research-review"
+id = "RES-302"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord/research/scope.md:166, 172, 226-236 and 448; research/source-dispositions.toml:2564 (eusebius-isaiah-9-2)"
+problem = "Two library passages that continue commentaries the study uses are neither bound nor named as unread. (1) scope.md:166 says Eusebius, In Isaiam, was read on 9:1-7, but only units 9-1 and 9-2 are bound. Unit 9-2 breaks off in the middle of Eusebius's sentence on the endless peace, and unit 9-3 (passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.9-3) finishes it. There he expounds the rest of 9:7, the throne of David restored by one born of David's seed according to the flesh, and says that this third prophecy no longer mentions the virginal conception, already taught, but teaches who the child is. So the statement at scope.md:448, that he quotes 9:6 without comment on the birth, holds for unit 9-2 and not for his commentary. (2) scope.md:172 lists Cyril, Serm. 1-2 on Luke, as read. The unit of Sermon 2 on Lk 2:12-13 (passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-2-luke-2-12-13-objection), which asks how the powers above could praise a swaddled child as God, is filed in the index at a verse of the night Gospel, yet it is not bound and not in the list at 226-236 of parts not read. Both authors are otherwise used, Eusebius as support only, and no reading depends on either passage."
+required_result = "Read the two units. Bind and dispose each, or name it in the list at scope.md:226-236 with the reason it was left. If Eusebius 9-3 is read, correct scope.md:448 and the disposition reason, for example: \"In the unit on 9:4-7 he quotes 9:6 without comment; at 9:7 he says that this prophecy passes over the virginal conception, already foretold, and teaches who the child is.\" If it is left unread, give the range at scope.md:166 as 9:1 to the first clause of 9:7."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-301"
+severity = "advisory"
+location = "sections/30-light-seen.tex, lines 83-88"
+problem = "One paragraph takes Chrysostom, Augustine, Bede, Cyril and Thomas in turn on where the sentence ends at John 1:3-4, most of them in a single sentence each. Each report is accurate, and the paragraph does draw a conclusion, but the reader is not told what depends on the punctuation until after five names. It is an isolated instance; the rest of the section argues in its own voice."
+required_result = "Optional. State the question first and give the conclusion the main place. For example: 'Where does the sentence end? The Missal stops before \"In him was life,\" and Chrysostom insists on that stop, because heretics who read on made the Holy Spirit a creature.' Then: 'Others read on without that error. For Augustine the words mean that all things lived in the Wisdom of God before they were made, as a chest lives in the craftsman's mind. For Cyril they mean that the Word was in everything that was made, as its life.' Bede's agreement and Thomas's allowance can be one short sentence, before the existing conclusion that on either division the life is the Word's own."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-302"
+severity = "advisory"
+location = "sections/20-two-births.tex, lines 129-130"
+problem = "The study quotes St Paul as saying that we look for 'the coming of the glory of the great God and our Saviour Jesus Christ'. The first 'the' stands inside the quotation marks, but the English printed in the study's own appointed texts is 'the blessed hope and coming of the glory of the great God' (sections/05-appointed-texts.tex, line 74). The sense is not affected."
+required_result = "Optional. Move the article outside the quotation marks: we look for the ``coming of the glory of the great God and our Saviour Jesus Christ''."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-303"
+severity = "advisory"
+location = "research/production-review.md, line 35"
+problem = "The record says that Bellarmine's full Latin was read at Ps 2:7 and 95:9-13. research/scope.md (lines 75, 408 and 998) records that it was also read at Ps 109:3. The published study quotes only the abridged English at 109:3 and says so, so nothing printed is wrong; the production record is incomplete."
+required_result = "Optional. Add Ps 109:3 to the places named in line 35, so that the two records agree."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-101"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 163-165 (end of \"The great light, in Galilee and at Bethlehem\")"
+problem = "The sentence says that the dawn Collect asks that this light may be shown in our deeds, \"and after Communion we ask that it may stay new.\" The dawn Postcommunion does not ask that. Its words are \"Huius nos, Domine, sacramenti semper novitas natalis instauret: cuius Nativitas singularis humanam reppulit vetustatem\": it asks that the newness of the birthday may ever restore us, and it does not mention the light. The accepted study (sections/30-light-seen.tex, lines 135-137) has the same clause but goes on, \"and that the newness of this birthday may ever restore us\"; the compression kept the study's own link and dropped what the prayer says. The concise Themes (lines 74-75) report the prayer rightly. This is the only prayer of the day that I found misreported."
+required_result = "The sentence reports the petition of the Postcommunion as the prayer has it, for example: \"The Collect of the dawn asks that this light, which shines by faith in our minds, may be shown in our deeds, and after Communion we ask that the newness of this birth may always restore us.\" The same clause in the study should be put right when the study is next opened."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-102"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 287-290, with the Aquinas entry in sections/concise/90-apparatus.tex"
+problem = "The commentary says that Thomas gave the dawn Mass \"the spiritual birth by which Christ rises in our hearts\" (Summa III, q. 83, a. 2, ad 2). That is right by the Latin, which I read at Corpus Thomisticum: \"Alia autem est temporalis, sed spiritualis, qua scilicet Christus oritur tanquam Lucifer in cordibus nostris.\" But the References name only the English Dominican translation for this place, and that has \"His nativity in time, and the spiritual birth.\" The accepted study (sections/20-two-births.tex, lines 178-180) follows the translation and gives the dawn two births. A reader who checks the reference, or who has both documents, meets a different statement and is not told why. The production review records the difference, but no reader sees that."
+required_result = "The Aquinas entry in the concise References says that III, q. 83, a. 2, ad 2 was read in Latin (Corpus Thomisticum), beside or in place of the translation. The commentary's sentence stays as it is. When the study is next opened, its sentence should give the dawn one birth, in time but spiritual, so that the two documents agree."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-103"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 251-273 (two paragraphs of \"Because He cometh\")"
+problem = "These two paragraphs set down eleven statements from seven authors, most of them one sentence each, and leave the reader to find what joins them. The first asks \"What sort of king comes in this way?\" and never answers in its own words: the government on the child's shoulder is followed by Jerome's two explanations, Nazianzen's and Chrysostom's, and nothing is said of what they show about the king. The second goes from the casting out of the devil to the cornerstone, the house of Jacob, the refusal and the throne in the heart. Each statement is supported by its source. The other sections of the commentary argue from one author to the next, so this is one place and not a pattern of the document."
+required_result = "Each paragraph says what its authors together show. For lines 256-260, for example: \"In the third Mass the government is on his shoulder. Other kings rule by their armies, says Chrysostom, who quotes the verse when he explains the night Gradual, but this one has his rule in himself, by nature. Nazianzen understands the shoulder of the cross, and Jerome knew both that explanation and another, the strength of his arm.\" For lines 263-268, for example: \"His kingdom is the Church, and he gathers it from two sides. The walls that meet in the stone of the dawn Gradual are for Chrysostom the believers from the Jews and from the Greeks, and the house of Jacob, over which Gabriel said that he would reign, is for Bede the whole Church.\" The citations and the qualifications now in the text are kept."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-104"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 94-96 and 115-116 (\"The child and the Word\")"
+problem = "Two closing sentences only say which interpretation uses a text: \"The first interpretation can begin from the shepherds' words, since it asks who has been born, and so can the second, since it asks how the unseen God is seen\", and \"The first interpretation takes up what Ambrose says of the child, and the third what Bernard says of the use we are to make of the gift.\" Neither says what the interpretation learns from the text. Elsewhere such sentences carry a reason (lines 39-44, 197-199, 238-239), and those are useful."
+required_result = "Each sentence is cut, or says what the interpretation gains. For lines 94-96, for example: \"So the shepherds' words answer the first question and the second together: the child who has been born is the Word, and it is by his flesh that the Word is seen.\" For lines 115-116, for example: \"Ambrose tells us who was given, and Bernard what we are to do with the gift, which is to become like him.\""
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-105"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 139-140"
+problem = "Augustine is reported as saying that dust had flown into man's eye \"and he could not bear to look at the light.\" The Latin (Tractatus 2.16) is \"videre non poterat lucem\": he could not see it. The next words quoted, \"Flesh had blinded you\", need blindness and not sore eyes. The wording comes from the accepted study (sections/30-light-seen.tex, lines 64-66)."
+required_result = "The paraphrase says that he could not see the light. The study's sentence should be changed in the same way when it is next opened."

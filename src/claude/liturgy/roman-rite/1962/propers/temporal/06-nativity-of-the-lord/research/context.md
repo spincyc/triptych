@@ -1,28 +1,35 @@
 # Celebration context and complete appointed inventory
 
-Resolved 23 December 2026 for the `proper-study` v23 production of the Claude
-1962 leaf, run `8288dbd2c64f7207`, seeded at commit
-`b6bfdb517ebd2aee1481e2a6ccbe987a3664b675`. The record was first written on 16
-December 2026 in an unfinished version 22 run (`75d50e27fccfbbb3`). This stage
-read it again against the facsimile, the live Ordos and the shared records as
-they now stand, and corrected it; *Changes of 23 December 2026* at the end lists
-what moved. The production-plan entry of 2026-12-16 in
+Record of the celebration for the Claude 1962 leaf, `proper-study` v24 run
+`573d0c47447a3668`, seeded at commit
+`6d1ed804ef611eb4aedc31adaeab5e44901f25f4`. It was written on 16 December 2026 in
+run `75d50e27fccfbbb3` (model `claude-opus-5-5`) and checked against the
+facsimile, the Ordos and the shared records on 23 December 2026 in runs
+`8288dbd2c64f7207` and `32a48c776993d69a` (model `claude-opus-5-6`). On 24
+December 2026 this run (model `claude-opus-5-6`) compared the inventory, its loci
+and order, and the rubrics named under *Governing edition*, with the page images
+again.
+
+The production-plan entry of 2026-12-16 in
 `guidance/liturgy/propers-production-plan.md` authorizes provider `claude` for
 this identity, for Friday 25 December 2026, as one of twenty independent Claude
-Christmas productions. As written, that entry covers preparation on the feature
-branch and says that publication to main is not part of the decision. The plan's
-*Reference-only publication scope* states that no reference-only target is
-authorized, so this production runs in the ordinary `complete` publication mode
-(`appointed_text_completeness = "complete"`, canonical label *Full PDF*).
+Christmas productions; since 23 December 2026 it also allows publication on
+`main` once the run is accepted, its record archived and the deploy gates pass.
+The plan's *Reference-only publication scope* states that no reference-only
+target is authorized, so this production runs in the ordinary `complete`
+publication mode (`appointed_text_completeness = "complete"`, canonical label
+*Full PDF*).
 
-`ARGS.research_handoff` is `none`. The other providers' leaves of this identity
-in either language, their release records and every production or review record
-of this identity were not opened; no postconciliar calendar row, formulary or
-leaf is evidence here. The earlier run read the Claude Immaculate Conception
-context record only as a model of this record's shape; none of its findings is
-relied on. This record settles what is studied. It holds no study prose, spoken
-text, timing claim or review verdict. The research stage collates the sources
-and may correct it from evidence.
+`ARGS.research_handoff` is
+`workflows/handoffs/claude-christmas-propers-2026-12-23/t06.md`, the stage notes
+of run `8288dbd2c64f7207`. They are leads that this record and the leaf's other
+records supersede where they differ; no acceptance is inherited from them. The
+other providers' leaves of this identity in either language, their release
+records and every production or review record of this identity were not
+opened; no postconciliar calendar row, formulary or leaf is evidence here. This
+record settles what is studied. It holds no study prose, spoken text, timing
+claim or review verdict. The research stage collates the sources and may correct
+it from evidence.
 
 ## Identity, governing books and territory
 
@@ -45,19 +52,21 @@ and may correct it from evidence.
   Vaticanis 1962 (`edition.catholic-church.missale-romanum.vatican-typica-1962`),
   controlled on the page images of
   `artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf`.
-  The copy read in this stage was fetched from the registered source URL on
-  2026-12-23 and matched the registered SHA-256
+  The copy read was fetched from the registered source URL on 2026-12-23 and
+  matches the registered SHA-256
   `648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a` and
-  82,815,941 bytes before any page was read. Read on page images at 200 dpi: the
-  three formularies (PDF pp. 98-103, printed pp. 17-22), the Preface of the
-  Nativity without chant (PDF 365, printed 284) and in the solemn tone (PDF
+  82,815,941 bytes. Read on page images: at 200 dpi, the
+  three formularies (PDF pp. 98-103, printed pp. 17-22); at 150 dpi, the Preface
+  of the Nativity without chant (PDF 365, printed 284) and in the solemn tone (PDF
   305-306, printed 224-225), the proper *Communicantes* (PDF 385, printed 304),
   the December *Calendarium* (PDF 55, printed LIII), the RG and RGMR pages
   cited below (PDF 13, 14, 16, 17, 20 and 29-34; printed XV, XVI, XVIII, XIX,
-  XXII and XXXI-XXXVI) and *Ritus servandus* tit. XIV (PDF 67, printed LXV).
-  The dawn commemoration rubric and RG 119 were read again at 400 dpi; printed
-  pp. 225 and 254 were read at 110 dpi. Pages marked "text layer" were not read
-  on an image.
+  XXII and XXXI-XXXVI) and *Ritus servandus* tit. XIV (PDF 67, printed LXV); and
+  at 400 dpi, the dawn commemoration rubric. The ferial-tone Preface (PDF
+  335-336) and printed p. 305 (PDF 386) were read in the text layer only. The
+  reading of 24 December covered all of these images but PDF 67 and 305-306 and
+  the 400-dpi crop. PDF pp. 98-103, 365 and 385 had also been read on the page
+  images on 16 December, when the text in propers/verified.md was transcribed.
 - Printed place, heading and rank. The feast opens the *Tempus Nativitatis* in
   the **Proprium de Tempore**. Printed p. 17 (PDF 98, no visible folio; it lies
   between pp. 16 and 18) carries a full-width engraving (captions *VIDERUNT
@@ -189,8 +198,8 @@ as part of the day's Masses.
   infulsit: ut, dum visibiliter Deum cognoscimus, per hunc in invisibilium
   amorem rapiamur.* The words are the same in the solemn tone, pp. 224-225,
   no. 1043 (PDF 305-306), which is the tone for festal Masses (RGMR 515 b, printed
-  p. XXXVI). A ferial-tone setting stands at pp. 254-255, no. 1058 (PDF 335-336;
-  p. 255 text layer); its own rubric does not assign it to this feast. The same
+  p. XXXVI). A ferial-tone setting stands at pp. 254-255, no. 1058 (PDF 335-336,
+  text layer); its own rubric does not assign it to this feast. The same
   Preface in all three Masses.
 - *Communicantes*: the proper form *In Nativitate Domini et per octavam*, *Canon
   Missae*, printed p. 304, no. 1093 (PDF 385): *Communicantes, et (noctem
@@ -212,14 +221,14 @@ as part of the day's Masses.
 - Several Masses by one priest: *Ritus servandus* tit. XIV (printed p. LXV, PDF
   67) governs ablutions and the purification of the chalice when one
   priest says two or three Masses with or without interruption. It changes no
-  text.
+  proper text.
 
 **Dated official witnesses.** Ordos of institutes that celebrate with the 1962
-books were read live for this date on 2026-12-23 (about 14:24 UTC). The library
-now registers the first two, each as retrieved on 2026-12-16; the pages are
-served with changing bytes, so today's responses have other hashes, and the
-entries for 25 December say what the registered passages say. Research binds the
-registered passages if the study cites an Ordo.
+books were read live for this date on 2026-12-23 (about 22:22 UTC). The library
+registers the first two, each as retrieved on 2026-12-16; the pages are
+served with changing bytes, so the responses of 23 December have other hashes,
+and the entries for 25 December say what the registered passages say. Those passages are
+bindings 137-138 of `research/source-bindings.toml`.
 
 - ICRSP France, *Ordo*, <https://icrspfrance.fr/ordo.php?d=2026-12-25>,
   registered as `passage.icrsp-france.ordo.2026-12-16-web.2026-12-25`: *vendredi
@@ -277,7 +286,7 @@ celebration of that Mass on 25 December 2026.
 
 The keys are the `proper-components.toml` element keys (schema 2, thirty-five
 elements). For the thirty-three proper elements they are the keys the shared
-chronology wiring now gives this leaf (`tools/tpt proper-chronology loci`): the
+chronology wiring gives this leaf (`tools/tpt proper-chronology loci`): the
 form id joined to the element's slug, with the names *Night Introit*, *Dawn
 Introit*, *Day Introit* and so on. `preface` and `communicantes` are the two
 texts appointed alike in all three Masses, which the wiring does not list. The
@@ -288,8 +297,8 @@ manifest does not exist yet and must adopt these keys.
 | Order and key | Element and printed locus | Liturgical place, extent and status |
 |---|---|---|
 | 1 `night-introit` | *Ant. ad Introitum*, *Ps. 2, 7*; verse *Ps. ibid., 1*; p. 17, no. 108 | Said. Antiphon *Dominus dixit ad me: Filius meus es tu, ego hodie genui te.*; verse *Quare fremuerunt gentes: et populi meditati sunt inania?*; *V. Gloria Patri*; repetition (RGMR 427). |
-| 2 `night-collect` | *Oratio* *Deus, qui hanc sacratissimam noctem veri luminis fecisti illustratione clarescere*; p. 17, no. 109 (corrected in research: the Collect stands wholly on p. 17, at the foot of the left column and the head of the right) | Said, under its own conclusion; printed *Qui tecum vivit et regnat in unitate.* |
-| 3 `night-epistle` | *Lectio Epistolae beati Pauli Apostoli ad Titum*, *Tit. 2, 11-15*; pp. 17-18, no. 110 | Said. Opens *Carissime: Apparuit gratia Dei Salvatoris nostri omnibus hominibus*; ends *Haec loquere, et exhortare: in Christo Iesu Domino nostro.* (see wording below). |
+| 2 `night-collect` | *Oratio* *Deus, qui hanc sacratissimam noctem veri luminis fecisti illustratione clarescere*; p. 17, no. 109 (foot of the left column and head of the right) | Said, under its own conclusion; printed *Qui tecum vivit et regnat in unitate.* |
+| 3 `night-epistle` | *Lectio Epistolae beati Pauli Apostoli ad Titum*, *Tit. 2, 11-15*; pp. 17-18, no. 110 | Said. Extent Tit 2:11-15a: the lesson stops within verse 15, although the printed citation names the verse whole. Opens *Carissime: Apparuit gratia Dei Salvatoris nostri omnibus hominibus*; ends *Haec loquere, et exhortare: in Christo Iesu Domino nostro.* (see wording below). |
 | 4 `night-gradual` | *Graduale*, *Ps. 109, 3 et 1* (110:3, 1); p. 18, no. 111 | Said. *Tecum principium in die virtutis tuae: in splendoribus sanctorum, ex utero ante luciferum genui te.* V. *Dixit Dominus Domino meo: Sede a dextris meis: donec ponam inimicos tuos, scabellum pedum tuorum.* |
 | 5 `night-alleluia` | *Alleluia, alleluia*, verse *Ps. 2, 7*; p. 18, no. 112 | Said. *Dominus dixit ad me: Filius meus es tu, ego hodie genui te. Alleluia.* No Sequence. |
 | 6 `night-gospel` | *Sequentia sancti Evangelii secundum Lucam*, *Luc. 2, 1-14*; p. 18, no. 113 | Said. Opens *In illo tempore: Exiit edictum a Caesare Augusto*; ends *et in terra pax hominibus bonae voluntatis.* Then *Credo, per totam octavam.* |
@@ -304,7 +313,7 @@ manifest does not exist yet and must adopt these keys.
 
 | Order and key | Element and printed locus | Liturgical place, extent and status |
 |---|---|---|
-| 13 `dawn-introit` | *Ant. ad Introitum*, *Isai. 9, 2 et 6*; verse *Ps. 92, 1* (93:1); p. 19, no. 118 | Said. *Lux fulgebit hodie super nos: quia natus est nobis Dominus: et vocabitur Admirabilis, Deus, Princeps pacis, Pater futuri saeculi: cuius regni non erit finis.*; verse *Dominus regnavit, decorem indutus est: indutus est Dominus fortitudinem, et praecinxit se.*; *V. Gloria Patri.* A composed antiphon adapting its cited verses (below). |
+| 13 `dawn-introit` | *Ant. ad Introitum*, *Isai. 9, 2 et 6*; verse *Ps. 92, 1* (93:1); p. 19, no. 118 | Said. *Lux fulgebit hodie super nos: quia natus est nobis Dominus: et vocabitur Admirabilis, Deus, Princeps pacis, Pater futuri saeculi: cuius regni non erit finis.*; verse *Dominus regnavit, decorem indutus est: indutus est Dominus fortitudinem, et praecinxit se.*; *V. Gloria Patri.* The Missal cites only Isaias 9 for the antiphon; its last clause, *cuius regni non erit finis*, answers to Lk 1:33 (*et regni ejus non erit finis*), which it does not cite. Loci to study: Is 9:2, 6; Lk 1:33; Ps 92:1. A composed antiphon (below). |
 | 14 `dawn-collect` | *Oratio* *Da nobis, quaesumus, omnipotens Deus: ut, qui nova incarnati Verbi tui luce perfundimur*; p. 19, no. 119 | Said, first oration; printed *Per eundem Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.* |
 | 15 `dawn-collect-st-anastasia` | *Oratio* of St Anastasia, *Da, quaesumus, omnipotens Deus: ut, qui beatae Anastasiae Martyris tuae solemnia colimus*; p. 19, no. 120 | Said after the Collect, *etiam in Missis in cantu*, under its own conclusion (RGMR 436-437); printed *Per Dominum nostrum Iesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate.* |
 | 16 `dawn-epistle` | *Lectio Epistolae beati Pauli Apostoli ad Titum*, *Tit. 3, 4-7*; p. 19, no. 121 | Said. Opens *Carissime: Apparuit benignitas et humanitas Salvatoris nostri Dei*; ends *secundum spem vitae aeternae: in Christo Iesu Domino nostro.* |
@@ -345,15 +354,19 @@ appointed text.
 ### Wording against the Clementine Vulgate
 
 Compared against the tracked Clementine Vulgate chapter files
-(`src/sources/bibles/clementine-vulgate/`) and through `tools/tpt mass-propers
-show --calendar roman-1962 --mass nativitate-domini-octave --bible
-clementine-vulgate`. These are textual observations about wording and boundary.
-No origin is asserted for any form; where a reading is said to agree with
-another witness, research verifies it there before any study relies on it.
+(`src/sources/bibles/clementine-vulgate/`). These are textual observations about
+wording and boundary. No origin is asserted for any form; where a reading is said
+to agree with another witness, research verifies it there before any study relies
+on it.
 
-- **Night Introit, Alleluia, Gradual, Communion.** Ps 2:7, Ps 2:1 and Ps 109:3,
-  1 as in the Clementine, without the psalm title of 109:1; the Communion is the
-  second half of Ps 109:3.
+- **Night Introit, Alleluia, Gradual, Communion.** The words of Ps 2:7, Ps 2:1
+  and Ps 109:3, 1 are the Clementine's, without the psalm title of 109:1; the
+  Communion is the last part of Ps 109:3. At Ps 109:3 the pointing differs, and it
+  moves a phrase: the Clementine reads *in die virtutis tuae in splendoribus
+  sanctorum: ex utero, ante luciferum, genui te*; the Gradual prints *in die
+  virtutis tuae: in splendoribus sanctorum, ex utero ante luciferum genui te*, and
+  the Communion begins at *In splendoribus*. The Missal thus joins the splendours
+  of the saints to the begetting.
 - **Night Epistle.** Tit 2:11-15 opens *Carissime: Apparuit gratia* (the
   Clementine has *Apparuit enim*), and stops in verse 15 after *Haec loquere, et
   exhortare*, omitting *et argue cum omni imperio. Nemo te contemnat.* and
@@ -374,8 +387,8 @@ another witness, research verifies it there before any study relies on it.
 - **Dawn Epistle.** Tit 3:4-7: *Carissime: Apparuit benignitas et humanitas
   Salvatoris nostri Dei* for *Cum autem benignitas et humanitas apparuit
   Salvatoris nostri Dei*, and the close *in Christo Iesu Domino nostro* added.
-- **Dawn Gradual.** Ps 117:26a, 27a and 23, each a half-verse as in the
-  Clementine.
+- **Dawn Gradual.** Ps 117:26a and 27a, the first halves of their verses, and
+  Ps 117:23 whole, in the Clementine's words.
 - **Dawn Alleluia.** Ps 92:1 reads *decorem induit: induit Dominus
   fortitudinem, et praecinxit se virtute*, where the Clementine (and this Mass's
   own Introit verse) reads *decorem indutus est: indutus est ... et praecinxit
@@ -400,9 +413,9 @@ another witness, research verifies it there before any study relies on it.
   the rubric of genuflection. At Jn 1:3-4 the words agree and the pointing does
   not: the Missal prints *factum est nihil, quod factum est: in ipso vita erat*,
   with a colon where the Clementine text has a full stop.
-- **Day Gradual and Communion.** Ps 97:3c-4a and 2 with *fines* for the
+- **Day Gradual and Communion.** Ps 97:3b-4a and 2 with *fines* for the
   Clementine *termini* and *ante conspectum gentium* for *in conspectu gentium*;
-  the Communion is Ps 97:3c with *fines*.
+  the Communion is Ps 97:3b with *fines*.
 - **Day Offertory.** Ps 88:12 with *orbem terrarum* for *orbem terrae*, and
   15a.
 
@@ -413,7 +426,7 @@ The study refers to them and does not reproduce the Ordinary. *Ordo Missae*
 marginal numbers are those of the registered passage records
 `…vatican-typica-1962.ordo-missae-ad-gradum`, `…ordo-missae-kyrie-gloria`,
 `…ordo-missae-credo` and `…ordo-missae-conclusio`, which research re-reads where
-the study relies on them; they were not opened in this stage.
+the study relies on them; they were not opened for this record.
 
 | Place | Text and appointment | Status and source |
 |---|---|---|
@@ -448,7 +461,7 @@ with the 1962 page.
   `…1922-tours-mame-editio-quarta-iuxta-typicam.christmas-nine-orations-la-checked-825c69f4`)
   and the project projection
   `artifact.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-20.christmas-nine-orations-00f947d9`.
-  Both artifact files matched their registered SHA-256 in this stage. The
+  Both artifact files matched their registered SHA-256 on 23 December 2026. The
   ledger records the printed conclusion lengths noted in the tables above.
 - **Latin, St Anastasia.** Three ledger rows (`Collect (St Anastasia)`, `Secret
   (St Anastasia)`, `Postcommunion (St Anastasia)`), Mame 1922 printed pp. 22-23
@@ -477,10 +490,10 @@ with the 1962 page.
   `…pustet-ratisbon-1862.gap-campaign-20261114-ordinary-christological-nativity-*`);
   and the Mame 1922 page images
   (`…1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a`), whose
-  Christmas Masses stand at printed pp. 19-25 (PDF 133-139; corrected in
-  research, which read those pages, propers/verified.md). Those passage records
-  were made for a postconciliar campaign; research reads the Pustet and Mame
-  pages afresh for the 1962 form and relies on no postconciliar ledger row.
+  Christmas Masses stand at printed pp. 19-25 (PDF 133-139). Those passage records
+  were made for a postconciliar campaign, and no postconciliar ledger row is relied
+  on: propers/verified.md records the reading of the Pustet and Mame pages for the
+  1962 form, and gives the publication basis.
 - **Latin, Preface and Communicantes.** The proper *Communicantes* is registered
   as `communicantes-nativitate` in
   `artifact.triptych.roman-1962-ordinary-editorial-projection.editorial-projection-2026-10-19.proper-communicantes-four-heads-20261026-1e80c25b`
@@ -490,8 +503,8 @@ with the 1962 page.
   Nativity is an `appointments` option of that inventory; registered leads for
   its text are the Mame passage
   `…1922-tours-mame-editio-quarta-iuxta-typicam.coldrev-1962-ordinary-praefatio-de-nativitate`
-  and the Cummiskey 1861 *praefationes* artifacts. Research names the witness
-  for the form the study prints.
+  and the Cummiskey 1861 *praefationes* artifacts. propers/verified.md names Mame
+  1922 (p. 329, PDF 443) as the witness for both texts.
 - **English, the orations.** The Lasance *New Roman Missal*, Benziger revision
   of 1945
   (`edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945`;
@@ -502,27 +515,27 @@ with the 1962 page.
   dawn Collect and Postcommunion pp. 140-143, day pp. 143-146), the three St
   Anastasia prayers (pp. 141, 143) and the day Alleluia (p. 145). **The dawn
   Secret's only English row is `project-created`**; it is not a public-domain
-  witness and this profile forbids printing it. Research registers Lasance's own
-  English for the dawn Secret (within pp. 140-143) or the study gives the Latin
-  with a description. *Research found that Lasance prints it, on printed pp.
-  142-143 (artifact PDF pp. 143-144), read on the page images
-  (propers/verified.md, *English*); the ledger row is therefore a defect for its
-  owner (research/scope.md, section 11).* These are that book's English under
+  witness and this profile forbids printing it. Lasance prints his own English of
+  it on printed pp. 142-143 (artifact PDF pp. 143-144), recorded in
+  propers/verified.md (*English*); the study uses that. The ledger row is a defect
+  for its owner (research/scope.md, section 11). These are that book's English under
   its attribution, not an approved liturgical translation, and its surrounding
   rubrics are pre-1960.
 - **English, the scriptural elements.** The Douay-Rheims (Challoner) as
   registered
   (`edition.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581`,
-  with `…american-1899-ebible`). It fits the elements that quote the Vulgate. It
-  cannot carry the Missal's forms of the dawn Introit, Alleluia, Offertory and
-  Communion, the day Introit, Gradual, Offertory and Communion, the night
-  Offertory, or the epistles' liturgical openings and closes. English must never
+  with `…american-1899-ebible`). It fits the elements that quote the Vulgate, and the day
+  Gradual, Offertory and Communion, whose small differences (*fines*, *ante conspectum*,
+  *terrarum*) its English does not show. It cannot carry the Missal's forms of the
+  antiphons of the dawn and day Introits, the dawn Alleluia, Offertory and Communion,
+  the night Offertory, or the lessons' liturgical openings and closes. propers/verified.md
+  (*English*) lists the route of every element. English must never
   be composed to fill those differences: use Lasance's English of the chants
   (pp. 137-146; the ledger has a row for the day Alleluia and for no other chant
-  or lesson of these Masses) under its own attribution once research registers
-  and checks it, or give the Latin with a description.
+  or lesson of these Masses) under its own attribution, as propers/verified.md
+  records it from the page images, or give the Latin with a description.
 
-No source was registered or retained in this stage. The existing library was
+No source was registered or retained for this record. The existing library was
 read first; everything fetched was a registered artifact matched to its
 registered hash or a live response whose identity is written above.
 The three formularies are printed in this family's own Missal and are local to
@@ -532,11 +545,10 @@ declared.
 
 ## Source plan for research
 
-The registered works below bear on the appointed passages and the feast. This
-stage confirmed that they are in the library and read none of them for content.
-research/scope.md and research/interpretations.md, carried over from the version
-22 run, say which were read there and at what loci; this run's research stage
-verifies those records against the witnesses before anything rests on them.
+The registered works below bear on the appointed passages and the feast. They were
+confirmed to be in the library and not read for content here.
+research/scope.md (sections 3-6 and 10) says which have been read, at what loci,
+and which are leads only.
 
 - Gospels. Lk 2:1-20: Gregory the Great, *Homiliae in Evangelia* (the
   Christmas homily on Lk 2:1-14, the lead for his remark on the three Masses);
@@ -547,24 +559,23 @@ verifies those records against the witnesses before anything rests on them.
   on John*; Cyril of Alexandria, *Commentary on John*; Origen, *Commentarii in
   Iohannem*; Aquinas, *Super evangelium Ioannis lectura* and *Catena aurea in
   Ioannem*; Bede, *Homiliae evangelii*.
-- Epistles. Tit 2:11-15 and 3:4-7: Jerome, *Commentariorum in epistolam ad
-  Titum*; Chrysostom, *Homilies on Titus*; Aquinas, *Super Titum*. Heb 1:1-12:
-  Chrysostom, *Homilies on Hebrews*; Aquinas, *Super Hebraeos*; Athanasius,
-  *Orationes contra Arianos* (Heb 1:4 and the Arian dispute).
+- Epistles. Tit 2:11-15 and 3:4-7: Jerome, *Commentariorum in epistolam ad Titum*; Chrysostom, *Homilies on Titus*;
+  Aquinas, *Super Titum*. Heb 1:1-12: Chrysostom, *Homilies on Hebrews*; Aquinas, *Super Hebraeos*; Athanasius,
+  *Orationes contra Arianos* (Heb 1:4 and the Arian dispute; the work's own folder has no text, which stands in NPNF
+  II.4).
 - Prophecy and psalms. Is 9:2-7: Jerome and Cyril of Alexandria on Isaiah,
-  Chrysostom, *Commentarius in Isaiam*, Aquinas, *Expositio super Isaiam*
+  Chrysostom, *Commentarius in Isaiam* (which ends at 8:10), Aquinas, *Expositio super Isaiam*
   (including the *magni consilii Angelus* reading). Zach 9:9: Jerome,
   *Commentarii in Zachariam*; Cyril, *Commentarius in XII prophetas minores*.
   Ps 2, 109, 95, 92, 117, 97, 88: Augustine, *Enarrationes in Psalmos*; Hilary,
   *Tractatus super Psalmos*; Athanasius, *Expositiones in Psalmos*; Aquinas,
   *Super Psalmos* (where it reaches).
-- The feast. Leo the Great, *Sermones* (the Christmas sermons); Augustine, the
-  registered Christmas sermons (*sermo-185*, *sermo-191*); Gregory of Nazianzus,
-  *Oration 38*; Bernard of Clairvaux, the Christmas sermons in the two
-  registered English collections; Peter Chrysologus and Maximus of Turin,
-  *Sermones*/*Homiliae*; Aquinas, *Summa theologiae* III (the lead for the three
-  Masses in his treatment of the Mass, and qq. 35-36 on the birth); Alphonsus
-  Liguori, *The Incarnation, Birth and Infancy of Jesus Christ*.
+- The feast. Leo the Great, *Sermones* (the Christmas sermons); Augustine, the registered Christmas sermons
+  (*sermo-185*, *sermo-191*, and in PL 38 with 184-196); Ephrem, *Hymns on the Nativity* (in NPNF II.13); Gregory of
+  Nazianzus, *Oration 38*; Bernard of Clairvaux, the Christmas sermons in the two registered English collections;
+  Peter Chrysologus and Maximus of Turin, *Sermones*/*Homiliae*; Aquinas, *Summa theologiae* III (the lead for the
+  three Masses in his treatment of the Mass, and qq. 35-36 on the birth); Alphonsus Liguori, *The Incarnation, Birth
+  and Infancy of Jesus Christ*.
 - Liturgical commentators: Amalarius, *Liber officialis*; Rupert of Deutz, *De
   divinis officiis*; Honorius, *Gemma animae*; Sicard, *Mitrale*; Durandus,
   *Rationale*; Guéranger, *The Liturgical Year*; Schuster, *The Sacramentary*.
@@ -578,14 +589,13 @@ verifies those records against the witnesses before anything rests on them.
 
 ## Shared records: observations for their owners
 
-This stage owns no source, calendar, ledger or tool record, so these are
+These belong to source, calendar, ledger or tool records outside this leaf, and are
 reported rather than repaired.
 
-- The chronology wiring now keys the three Masses apart, so the defect recorded
-  here on 16 December is closed. The leaf's `research/chronology.toml` is older
-  than that change and than later corpus work: `tools/tpt proper-chronology record
-  --check` refuses it as drifted, and it still carries names such as *Introit (Ad
-  primam Missam in nocte)*. Research regenerates it with `--write`, never by hand.
+- The chronology wiring keys the three Masses apart, and
+  `tools/tpt proper-chronology record --check` finds the leaf's
+  `research/chronology.toml` current. The record has no row for Lk 1:33 at the
+  dawn Introit, because it follows the calendar entry below.
 - `dated` and `composition-only` in the loci report are the strongest answer over
   all of an element's verses, not a verdict on one verse. Ps 2:7 stands in a
   `dated` element at the night Introit because Ps 2:1 is dated, and alone it is
@@ -596,9 +606,10 @@ reported rather than repaired.
   Anastasia commemoration, which the formulary directs *etiam in Missis in
   cantu* against the general ceiling of RG 111 a.
 - `src/sources/calendars/roman-1962/propers.yaml` encodes the dawn Introit as Is
-  9:2, 6 with Ps 92:1 and does not record that its last clause matches Lk 1:33;
-  it still encodes the night Epistle as Tit 2:11-15 entire, where the Missal stops in
-  verse 15 and adds a close. Its other ranges agree with the pages.
+  9:2, 6 with Ps 92:1 and omits Lk 1:33, which its last clause sings; and it
+  encodes the night Epistle as Tit 2:11-15 entire, where the Missal stops within
+  verse 15 and adds a close. The inventory above governs. Its other ranges agree
+  with the pages.
 - The Latin provenance ledger lacks rows for the twenty scriptural chants and
   lessons of the three Masses; the translations ledger lacks Lasance rows for
   the same twenty and carries a `project-created` English for the dawn
@@ -610,66 +621,32 @@ reported rather than repaired.
 ## Remaining verification for research
 
 The leaf holds `propers/retrieved.txt`, `propers/verified.md`,
-`research/scope.md`, `research/interpretations.md`, the bindings, dispositions,
-review dependencies and chronology of the version 22 run. This stage used them as
-leads and did not audit them. Research checks each task below against what they
-record, and does afresh what they do not settle.
+`research/scope.md`, `research/interpretations.md`, the bindings with their
+dispositions, the review dependencies and the chronology. On 23 December 2026 the
+Latin of the thirty-five elements in `propers/verified.md` was compared with the
+page images and no difference was found in the words. The reception research, the
+bindings and the English were not audited for this record. Research starts from
+those records and:
 
-- Collate every element word for word against the 1962 page images at 200 and
-  400 dpi, with conclusions and orthography, including the Preface (p. 284) and
-  *Communicantes* (p. 304); write `propers/retrieved.txt` and
-  `propers/verified.md`.
-- Collate the twenty scriptural chants and lessons against Pustet 1862 and, where
-  needed, Mame 1922 page images, and record the publication basis.
-- Register and check the Lasance English of the chants and lessons if the study
-  prints it, and Lasance's dawn Secret; otherwise give Latin with a description.
-- Bind the registered ICRSP or FSSP Ordo passage for 25 December 2026 if the study
-  cites an Ordo; research/scope.md (section 12) still says that none is
-  registered.
-- Read each appointed passage in its literary context: Ps 2 whole; Tit 2:1-15
-  and 3:1-11; Ps 109 whole; Lk 1:26-38 and 2:1-40; Ps 95 whole; Is 9:1-7 in the
-  Vulgate's numbering (with the Septuagint of 9:6 for the day Introit); Ps 92
-  whole; Ps 117 whole; Zach 9:9-10 (with Mt 21:5 and Jn 12:15, which quote it);
-  Heb 1:1-2:4; Ps 97 whole; Jn 1:1-18; Ps 88:1-19; and, for St Anastasia, only
-  what her three prayers name.
-- Settle the textual difficulty the interpretations will turn on before
-  drafting. The three Masses set side by side three different "births" in their
-  texts (*ego hodie genui te* and *ex utero ante luciferum genui te*; *natus est
-  vobis hodie Salvator*; *In principio erat Verbum ... Et Verbum caro factum
-  est*); check at their loci the witnesses who explain why the day has three
-  Masses before any study attributes a reading of that structure to them, and
-  keep the whole-day connection labelled editorial synthesis.
-- Regenerate `research/chronology.toml` and its two projections, and inspect the
-  chronology sources the rows cite.
-- Recheck every binding fingerprint and disposition: shared source records
-  registered on both sides are now `main`'s versions.
-- Bind the controlling sources in `research/source-bindings.toml` and declare
-  the external owners in `research/review-dependencies.toml`. The authorities
-  adopted here are the 1962 facsimile artifact and its passage records, the
-  facsimile-rights inventory, the Latin provenance and translations ledgers, the
-  1962 Ordo Missae inventory and the Communicantes projection, Mame 1922 and its
-  derivatives and projections, the Pustet 1862 text artifact, the Lasance
-  edition with its rights inventory, the Clementine and Douay-Rheims editions
-  and the psalm concordance, and, as computation inputs,
-  `src/sources/calendars/roman-1962/propers.yaml` and `rubrics.yaml`.
-- Keep `carrying_authors` in `proper-components.toml` in agreement with
-  `research/interpretations.md`, and keep machine paths and scratch locations
-  out of tracked records.
-
-## Changes of 23 December 2026
-
-- Corrected: the FSSPX Ordo does contradict the Missal on St Anastasia at a sung
-  Mass; the earlier record said that no witness contradicted it.
-- Corrected: the earlier report of inconsistent chronology statuses for Ps 109:3
-  and Is 9:6, which misread an element's status as a verse's.
-- Corrected: twenty scriptural chants and lessons, not twenty-one, lack a Latin
-  ledger row; the earlier count included the day Alleluia, which is not Scripture
-  and has one. research/scope.md and propers/verified.md repeat the old count.
-- Closed by `main`: the chronology keys of the three Masses, and the missing Ordo
-  passages for 25 December 2026.
-- Added: RG 108, RGMR 434 a, 449-451, 461 and 515 b; the solemn and ferial tones
-  of the Preface; the reach of RGMR 501; the misprinted letter in RG 119; the
-  pointing of Jn 1:3-4.
-- Confirmed on the page images: the thirty-five elements, their order, loci,
-  marginal numbers, conclusions and rubrics. The rubrics that had only been
-  located were read.
+- checks each claim that the four readings rest on against its bound witness, and
+  corrects only what is wrong, missing or stale;
+- notes the pointing of Ps 109:3 (above) where it treats the night Gradual and
+  Communion; `propers/verified.md` compares the words only;
+- keeps Lk 1:33 among the studied loci of the dawn Introit, read in its context
+  (Lk 1:26-38), and the night lesson at Tit 2:11-15a, whatever the shared calendar
+  encodes;
+- keeps each passage in its literary context: Ps 2, 92, 95, 97, 109 and 117
+  whole; Ps 88:1-19; Is 9:1-7 in the Vulgate's numbering, with the Septuagint of
+  9:6; Zach 9:9-10, with Mt 21:5 and Jn 12:15; Lk 1:26-38 and 2:1-40; Jn 1:1-18;
+  Tit 2:1-15 and 3:1-11; Heb 1:1-2:4;
+- keeps the textual difficulty of the "births" in view: the three Masses set side
+  by side *ego hodie genui te* and *ex utero ante luciferum genui te*, *natus est
+  vobis hodie Salvator*, and *In principio erat Verbum ... Et Verbum caro factum
+  est*. No reading of that structure is attributed to a witness who does not give
+  it, and the whole-day connection stays labelled editorial synthesis;
+- rechecks the binding fingerprints and dispositions against the shared records
+  as they now stand, and the external owners declared in
+  `research/review-dependencies.toml`;
+- keeps `carrying_authors` in `proper-components.toml`, when it is made, in
+  agreement with `research/interpretations.md`, and machine paths and scratch
+  locations out of tracked records.
