@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "929f8f74a4c63973"
 workflow = "proper-study"
 workflow_version = 26
-stage = "homily-review"
-iteration = 1
+stage = "web-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 14
+advisory_count = 18
 observation_count = 0
 
 [[stages]]
@@ -103,6 +103,18 @@ workflow_version = 26
 standing = 0
 accepted_count = 0
 advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "929f8f74a4c63973"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
 observation_count = 0
 
 [[advisories]]
@@ -216,3 +228,35 @@ severity = "advisory"
 location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/production-review.md, last item under \"Repairs in iteration 2 of the concise study\"; src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/90-apparatus.tex, References"
 problem = "The record's page count (13) is, as it says, that of the text before the iteration-2 repair. A disposable proof of the present text has 14 pages: the generated date table still runs onto a second sheet, and the fourteenth page holds only the last five references, the revision line and the rights notice. The profile's print target is 10-12 pages. No print edition is requested and the HTML is canonical, so this decides nothing now."
 required_result = "If a print edition is requested, or the concise study is opened again, count the pages anew and correct the record. Shortening the commentary or the appendix by about a dozen lines would probably save the last page; no argument, qualification or source should be dropped for it."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Web lines 261, 271 and 303; notes 10, 11, 16 and 34; References line 601 (sections/20-eighth-day-cleansing.tex and sections/90-apparatus.tex)"
+problem = "The piece cited as Bernard's Third Sermon on the Circumcision, Mount Melleray pp. 437-446, is headed in that 1921 volume 'Sermon for the Octave of the Feast of Circumcision', with the running head 'For the Octave of the Circumcision'. 'Third Sermon' is the Latin edition's numbering. The page numbers are right, but a reader who looks for a third sermon in the English contents will not find it under that name."
+required_result = "Say once, in note 10 or in the References entry, that the 1921 English prints the Third Sermon as the 'Sermon for the Octave of the Feast of Circumcision'."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "Notes 33 and 81, for the quotations at web lines 301 and 435; scope appendix, line 573"
+problem = "The scope appendix says that a note marks English made for this study with 'rendered here', and that everything without that mark or a named translator is paraphrase. Note 33 (Bede, 'by the daily practice of the virtues') and note 81 (Augustine, 'seeing God') cover quoted words but carry neither. Both quotations are accurate, and the References entries do say 'Rendered here from the Latin'."
+required_result = "Add 'rendered here from the Latin' to notes 33 and 81."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-003"
+severity = "advisory"
+location = "Scriptural Date and Location, web lines 515, 525 and 535; wording from scripts/_proper_chronology_page.py line 132"
+problem = "Three entries read 'No date: no date for this has yet been drawn from the sources.' This is the shared generator's label for its 'research-pending' status. It repeats itself and tells the reader about the state of the project's research instead of about the psalm. The same wording appears in other guides, so it is not a fault of this leaf or of its conversion."
+required_result = "In the shared generator, use a plain reader's statement such as 'No date is given here for this setting', then regenerate the affected guides."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-004"
+severity = "advisory"
+location = "Scriptural Date and Location, evidence for Titus and Hebrews, web lines 553 and 557"
+problem = "The generated citations 'Commentaria in omnes D. Pauli epistolas (1614)' and 'Commentarius in Epistolam ad Titum (2026)' name no author. The second also gives the year of a web edition as though it were the date of the work, which is Cornelius a Lapide's seventeenth-century commentary."
+required_result = "In the shared generator or its source records, name the author, and mark 2026 as the date of the web edition, not of the commentary."

@@ -6,7 +6,7 @@ Run `929f8f74a4c63973`, workflow `proper-study` v26. This record covers the expa
 Claude Code harness, in a fresh session; iterations 1, 2 and 3 of the expansive study and iterations 1
 and 2 of the concise study repaired it after a review, and iteration 1 of the homily repaired the homily. The sections down to "Limits" concern the
 expansive study, "Concise study" and its repairs the concise study, and "Homily" and its repairs the homily,
-and "Source validation" the stage `build-artifacts`.
+"Source validation" the stage `build-artifacts`, and "Publication" the stage `install-publication`.
 
 ## Scope
 
@@ -311,3 +311,43 @@ accepted the research, the two studies and the homily. Only this record was chan
   the note of the homily calls the phrase the translator's. The concise study cites the sentence as section 2; the
   Latin has it in section 3, and the numbering of the English was not checked.
 - Not done: the strict build of the whole source library, which belongs to the next gate, and any view of the web page.
+
+## Publication
+
+Stage `install-publication`, iteration 0, on 30 December 2026 by Claude Opus 5.6 in a fresh session. No finding was handed to
+it. It changed no sentence of the three texts, and no research record but this one. The guide is wired into the catalogue in this
+checkout; it was not deployed from here.
+
+- Reviews: the results are those in the run's own state. The hash is the start of the SHA-256 of the last result.
+
+| Review | Iterations | Last result |
+| --- | --- | --- |
+| Research | 0 changes required; 1 pass | `92b3908d249b9544` |
+| Expansive study | 0, 1 and 2 changes required; 3 pass | `780b22a243ae4c70` |
+| Concise study | 0 and 1 changes required; 2 pass | `fdbb1e004038f668` |
+| Homily | 0 changes required; 1 pass | `147ee0c8ec745195` |
+| Source checks before the web page (program gate) | 0 pass | `97af5c9c6c70bfc4` |
+| Web page of the expansive study | 0 pass | `983270a6775736dc` |
+
+- Review closure: before anything was edited, the inputs of the five reviews were computed again. Each set equals the one the run
+  recorded when it sent out the review that passed.
+- Web page: before anything was edited, the expansive study was converted again. The result is the reviewed page byte for byte,
+  SHA-256 `3be3dbbf57d6a8fcad50689b3c36ad1cbbe4bc8b346dba6649e477cd603aa86e`, as in `research/web-artifact.json`.
+  `web-edition.toml` records the passed review as its inspection. This stage read the review's disposition and hash, and not its
+  text; the coordinator added from the review how the page was viewed and at what widths. The web pages of the concise study and the homily have had
+  no web review; only the converter's checks cover them.
+- Release records: one each for the study, the concise study and the homily, made with `tools/release-bindings
+  add-publication` and set to the status `alpha` under the standing authorization `perpetual-public-repository-2026`.
+- Catalogue: in `library/traditional-latin-mass.md` the Claude cell of row 08, until now `Planned`, links the three web pages, and
+  the page has one publication marker for this guide in Claude's name. In `es/library/traditional-latin-mass.md` the Claude
+  cell of the same row stays planned (`Previsto`) and links the English study. No other cell, row or marker was changed.
+- Findings that did not block are in `evaluations/blocking-findings-v1.toml`. This stage did not open that file. The text faults
+  listed under "Source validation" were left as they are, because a reviewed text may not change here.
+- Checks in this checkout: the publication-phase check for 1 January 2027, the document-library check, the web conversion of all three
+  outputs with every fidelity check, the document schema check, the release bindings, the web-edition declaration and
+  the comparison of the Spanish catalogue with the English one passed.
+- The public-release check stops here, first because the browser data are not built, and then, with the data of another checkout of
+  this repository, at Claude's unfinished Nativity guide (`06-nativity-of-the-lord`). It passed with those data in a private view of the
+  checkout in which the five unfinished Claude guides were hidden. No other guide was changed.
+- Print: no print edition was asked for, and no PDF was built or inspected in this stage.
+- Not done: the publication gate itself, the browser data, `make check-sources`, and the build and checks of the whole site.
