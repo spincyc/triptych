@@ -46,76 +46,222 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
 provider = "claude"
-run_id = "cc7705b5ed2c972f"
+run_id = "3ce678a2dc28bca0"
 workflow = "proper-study"
-workflow_version = 22
-stage = "research-review"
+workflow_version = 26
+stage = "web-review"
 iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 3
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 18
+observation_count = 1
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "3ce678a2dc28bca0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 6
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
 iteration = 0
-disposition = "CHANGES_REQUIRED"
-run_id = "cc7705b5ed2c972f"
+disposition = "PASS"
+run_id = "3ce678a2dc28bca0"
 workflow = "proper-study"
-workflow_version = 22
-standing = 3
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "3ce678a2dc28bca0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 8.1; src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 3 `hidden-king` (question table row 3; Carrying authors, Cyril bullet; Difficulty and disagreement)"
-problem = "The consequential difficulty (Lk 2:52) is staged as Cyril against Bede on a point they share, and Cyril is misstated. The record says Cyril infers that 'the advance is one of manifestation in the human being' while 'Bede infers from the parallel of body and soul that the soul truly advanced'. But Cyril, Comm. in Luc. on 2:40 (PG 72:505; bound passage luke-02-40-47), in the sentence group that supplies the quoted κατὰ βραχὺ τῆς σοφίας τὴν ἔκφανσιν, states that parallel himself: Προκόπτει δὲ ἡλικίᾳ μὲν σῶμα, σοφίᾳ δὲ ψυχή· Θεότης γὰρ οὐδετέραν ἐπίδοσιν ἐπιδέχεται. On 2:52 (PG 72:507; luke-02-48-52) he assigns the advance to τὸ ἀνθρώπινον ('Jesus', not 'the Word', advanced) and adds that it is more truly the growth of wonder in the beholders. Bede (In Luc. I, PL 92:350) adds that the soul could not advance si naturalem intelligentiam ... non haberet, and gives the saving purpose (pro remedio nostrae salutis). The κατὰ βραχὺ clause is also cited as Cyril 'on 2:52'; it is his comment on 2:40. The profile forbids dramatizing complementary emphases as a dispute and requires crediting each author only with the clause he states; as recorded, a study would tell the assembly that Cyril denied what he affirms."
-required_result = "Restate scope 8.1 and reading 3's Cyril bullet, table row and Difficulty paragraph from both Cyril loci, cited exactly (2:40 at PG 72:505; 2:52 at PG 72:507). Record that Cyril and Bede both place the advance in the assumed humanity, body in stature and soul in wisdom, and deny growth in the Godhead. Give Cyril's distinctive clauses (the Word's gradual disclosure of his wisdom in step with bodily age; growing wonder in beholders), Bede's (the soul's natural intelligence; proof of true flesh and soul against Manichaeans and Apollinarists; the saving purpose) and Aquinas's (a real advance in acquired knowledge; infused and beatific knowledge not growing). Then state only the disagreement these texts carry and conform the controlling claim's 'the Fathers do not agree on what that growth is' to it."
-repair_target = "research"
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "3ce678a2dc28bca0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 4 `one-thing-asked` (Controlling claim; question table row 4, answer; Difficulty and disagreement; Four senses, Literal); src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 8.4"
-problem = "The controlling claim says 'Augustine and Bellarmine read the house as the Church and, at the end, heaven', and the table answers 'The house is the Church in this life and heaven at the end'. Bellarmine (Ps 26 expl. 4; bound passage psalm-26-explanation-4) reads the house only as heaven, 'not only the true, but even the literal meaning', and expressly denies the this-life dwelling: 'while here on earth ... we do not dwell with, but rather walk with God; nor do we rest in his house, but in his tent.' Augustine's first exposition (En. 26 I.4) makes the dwelling this life's remaining among those who hold the unity of faith throughout the world. The two carrying authors therefore do not agree on the controlling claim's first half; 'The reading keeps both' smooths Bellarmine's explicit denial into a combined account he rejects; and the Literal sense ('longs for the courts of the temple') stands without Bellarmine's contrary judgment of the literal sense of Ps 26:4. Bede and Chrysostom, also listed, do not expound the psalm's house."
-required_result = "Make reading 4's controlling claim and table answer state only what its carrying authors agree on (the one thing asked is the eternal house: Augustine En. 26 II.7-9 and 83.8; Bellarmine Ps 26 expl. 4 and Ps 83 expl. 1-2), credit Bellarmine with heaven only, and record beside the claim, as a disagreement and not a synthesis, Augustine I.4's this-life reading against Bellarmine's 'nor do we rest in his house, but in his tent'. Show Bellarmine's literal-sense judgment beside the Literal sense. Keep any Nazareth-to-heaven bridge marked editorial."
-repair_target = "research"
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "3ce678a2dc28bca0"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 1
 
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 4 matrix, row 'Epistle: Col 3:12-15 | Chrysostom, Hom. in Col. 8'; src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 1 `subject-at-nazareth`, What each element contributes, Epistle bullet"
-problem = "The matrix puts 'as a garment' and 'bowels of mercy' in quotation marks as Chrysostom's words. The bound passage (8.col-3.12-15, NPNF 13 lines 26655-26769) has neither: Paul 'shows the easiness of virtue, so that they might both possess it continually, and use it as the greatest ornament', and the lemma is 'A heart of compassion' ('as fathers towards children'). Reading 1 then says Chrysostom and Aquinas 'expound them as the new man's garments'. That clause is Aquinas's (Super Col. 3 lect. 3: induere novi hominis partes, sc. virtutes); Chrysostom's comment on 3:9-10 in the same homily (NPNF 13 lines 26610-26636) treats old and new man as moral choice and does not call the virtues the new man's garments. A study drawing on these records would quote words the witness does not contain."
-required_result = "Quote Chrysostom's Hom. in Col. 8 only in the bound translation's words ('the greatest ornament'; 'A heart of compassion' ... 'as fathers towards children'; the girding ropes; peace as umpire), take quotation marks off paraphrase, and credit the new man's garments to Aquinas alone in reading 1, citing Chrysostom there only for what he says of 3:12-14."
-repair_target = "research"
+[[advisories]]
+stage = "homily-review"
+id = "HOM-101"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, last paragraph, last sentence ('may you find Jesus there, as they did'); and the paragraph beginning 'You may tell me', last sentence ('You can go, and leave the rest to Jesus')"
+problem = "Two short words that close a thought have no clear referent for someone hearing the speech once. In the last sentence 'there' is meant to be the Father's house of the sentence before, but the words that come between are 'your last hour' and 'may they come to meet you', and neither is a place. It is the final sentence, and the place is what it is about. In the other paragraph 'You can go' follows 'he can be patient with that person too'; it can be heard as leave to walk away, or as the end of Mass, where the sense is 'go to that person'."
+required_result = "Name the place and the person. For example: 'When your last hour comes, may they come to meet you, and may you find Jesus in his Father's house, as they did.' And: 'You can go to that person, and leave the rest to Jesus.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-102"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, the paragraphs beginning 'In the Alleluia we heard Jesus called a king' and 'In the Gradual we heard the psalmist ask God for one thing'"
+problem = "Both paragraphs start a new subject without a spoken step from the one before. The first follows directly on 'If you are a child, tell a grown-up whom you trust', and the listener learns only several sentences later that the King is brought in because he had come down for us before he went down to Nazareth. The second follows on the King hidden under the appearances of bread and wine, and its reason, that some hearers have no family for whom to make the prayer of the Secret, appears only near its middle. Elsewhere the steps are clear ('The Collect uses the same word as St Luke'; 'That path led him up to the temple')."
+required_result = "One plain linking sentence or clause at each place. For example: 'This Child who obeyed at Nazareth is a king. We heard it in the Alleluia: ``Truly Thou art a hidden King.''' And: 'Perhaps you have no family at home to think of in that prayer. In the Gradual we heard the psalmist ask God for one thing ...'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-103"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, the paragraph beginning 'The Collect uses the same word as St Luke', last sentence"
+problem = "The Epistle's list 'mercy, benignity, humility, modesty, patience' is all that the speech says about how authority at home is to be used, and it is left in the Douay's words without an explanation. 'Benignity' is not a word most of an adult congregation uses. The study says 'kindness' at the same point (sections/20-subject-at-nazareth.tex, 'The household that learns from him')."
+required_result = "Explain the word in passing, for example by adding after the quotation: 'Benignity is kindness.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-104"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, last paragraph, 'Mary and Joseph once searched for Jesus for three days'"
+problem = "By the homily's own second paragraph, and by St Luke, they travelled a day before they looked for him, and it was after three days that they found him. 'Searched for three days' is loose beside that telling. No argument rests on it."
+required_result = "Keep to the Gospel's words, for example: 'Mary and Joseph once looked for Jesus in sorrow, and after three days they found him in his Father's house.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-105"
+severity = "advisory"
+location = "sections/homily/90-note.tex, 'The homily's own links', first item (the going down to Nazareth was itself the Father's business), with 'The going down'"
+problem = "The note rightly gives this link to the homily and to no author. It does not say that Bede, in the sentence which the speech has just paraphrased, sets the two things side by side as different: because they could not follow him in the things that were truly his Father's (in iis quae vere patris ejus essent), he went down and began to stay in the things that were theirs (in his quae illorum erant) (Homilies I.12, PL 94:66). The speech passes from Bede's second phrase to its own statement that Jesus did not leave his Father's business behind. The two can stand together, since Bede calls the subjection a loving dispensation and Catechism 532 sees in it the image of the Son's obedience to his Father, but someone who checks Bede will meet the contrast without having been told of it."
+required_result = "One clause in the note, for example: 'Bede sets the things of the Father and the things that were theirs beside each other as two; that Jesus was about his Father's business in both is the homily's own thought, and Catechism 532 stands near it.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-106"
+severity = "advisory"
+location = "sections/homily/90-note.tex, 'Authority, obedience and their limit', 'On cruelty and danger at home the homily speaks for itself'"
+problem = "The idiom ordinarily means that something needs no explanation. What is meant is that no author is being followed there."
+required_result = "Say that, for example: 'What the homily says of cruelty and danger at home is its own, and no author is cited for it.'"
 
 [[advisories]]
 stage = "research-review"
-id = "RES-004"
+id = "RES-INT-001"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 2 `two-fathers`, Controlling claim; reading 1 `subject-at-nazareth`, Controlling claim"
-problem = "Reading 2 says 'Ambrose and Bede read the exchange as the first open showing of his two generations'. Ambrose (Exp. Luc. II.63-64) names the two generations at 2:49 but says nothing of a first showing; 'first' is Bede's pandere coepit, Cyril's πρώτως and Rupert's primum testatus est. Reading 1 says 'the Doctors read it as humility without example'; that is Bernard's humilitas absque exemplo, while the Alphonsus sentence recorded (p. 266) says only that the Son made himself the servant of his creatures."
-required_result = "Credit 'first' to Bede (with Cyril and Rupert as recorded) and Ambrose only with the two generations; credit 'humility without example' to Bernard and give Alphonsus his own clause."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md, reading 2, Augustine's entry (lines 267-276) and the moral sense (line 369); research/scope.md 8.6, 'Marriage and the husband's headship' (lines 842-849)"
+problem = "The record says that Augustine praises Mary's modesty in naming her husband first, and that the study draws no rule of rank from it. It does not say that Augustine himself gives a reason of rank. Sermo 51.18 continues: 'Pater tuus, inquit, et ego: quia caput mulieris vir. Quanto minus debent superbire caeterae feminae?'; and 51.30 has 'praeponamus virum feminae ordine naturae et legis Dei'. Both stand in the bound passages. A drafter working from the dossier would report the modesty and not know that its stated ground was left out."
+required_result = "Record Augustine's stated ground at both places, with the Latin and the section numbers, beside the teaching of Casti connubii 26-29 and Catechism 1642 and 2203 already given in 8.6. The study may still choose to tell only the modesty, but then by a choice that the record discloses."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-005"
+id = "RES-SRC-001"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md reading 2 `two-fathers`, What each element contributes (Introit) and Four senses (Allegorical)"
-problem = "Bede on Prov 23:25 (PL 91:1007 as quoted in scope section 4, and as Cornelius cites him mystice) reads the son as the baptized believer: Gaudeat Deus Pater de tua justitia; gaudeat et Ecclesia mater; sed et sacerdos, qui te per gratiam baptismi regeneravit. Reading 2 summarizes this as the Church 'rejoicing in the just son' and, in its allegorical sense, 'the eternal Father and the Church as mother rejoicing in the just (Bede)', inside a reading about Christ's two generations; it drops the priest and does not say whose justice it is, so a study could take Bede to read the Introit's son as Christ."
-required_result = "Say that Bede's just son is the believer regenerated in baptism, keep the priest clause, and mark any application of the verse to Christ's Father and Mother as editorial, consistent with the reading's Limits."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md 8.2, 'What the Church teaches' (Joseph's fatherhood), and section 4 on Lk 2:51"
+problem = "The held library has an act of Leo XIII, the pope who approved this feast's first Office and Mass, that speaks directly of Lk 2:51 and of Joseph's authority, and the record does not mention it: Quamquam pluries, 15 August 1889 (ASS 22:65-69). Its registered Latin text is public domain and tracked (artifact.papal.leo-xiii.hf-l-xiii-enc-15081889-quamquam-pluries.2026-10-26-vatican-la.latin-text-9b0e7c64245f). It says that Joseph was 'habitus hominum opinione pater', that for this reason 'Verbum Dei Iosepho modeste subesset', and that the divine house which he governed 'velut potestate patria ... initia exorientis Ecclesiae continebat'. The texts now cited in 8.2 for the Church's teaching are restricted, and Schuster's thought of Nazareth as the Church's beginning has here an earlier papal statement."
+required_result = "Read the encyclical at that place and either bind it as a supporting act for reading 2 and for the household as the Church's beginning, or record in scope.md that it was read and why it is not used."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-006"
+id = "RES-INT-002"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/context.md Ordinary table, row 'After the Kyrie' (Gloria); src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md section 10"
-problem = "Context requires research to cite the Breviary rule behind RGMR 431 a (Te Deum said at Matins) from the 1960 Acta before the study states the Gloria's reason; scope section 10 leaves it open. RGMR 431 a and 432 are confirmed in the 1962 Missal's text layer; the Breviary rubric is not bound."
-required_result = "Either bind the 1960 Breviary rubric that prescribes the Te Deum for this Office, or record that the study says only that the Gloria is said (RGMR 431 a; ICRSP Ordo) and gives no Te Deum reason."
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md, reading 2, 'Anagogical' (lines 370-371)"
+problem = "The anagogical sense of reading 2 is given as wholly editorial, although two witnesses already quoted in the same reading supply one: Schuster on the Postcommunion ('that greater family which dwells with God in heaven', line 323) and Bede, Hom. I.12, on the spiritual house that is built to praise God for ever ('ad laudandum eum in aeternum construitur', line 329)."
+required_result = "Ground the anagogical sense in one or both of these, credited for what each says, and keep the Editorial mark only on what the study adds."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-SCO-001"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md sections 13-28 (lines 983-2266) and its opening paragraphs; the opening of research/interpretations.md; the header comment of research/source-bindings.toml"
+problem = "More than half of scope.md is a history of the rounds in which the record was made: what was wrong in an earlier round, what was read on which day, what was handed to registration. Statements since superseded stand in it beside bracketed corrections. The roman-1962 profile says of this file, 'It is an audit record, not a diary', and guidance/editorial.md asks for evidence without a search diary. The live record in sections 1-12 is current and sound, so drafting is not misled if it works from those sections; but a later reader must compare the two halves to know which statement holds. In the same way binding 1 keeps verified_on = 2026-12-16 although its rubric pages were added on 30 December."
+required_result = "Move what is still true and needed (registrations, rights, bounds of searches, dispositions of rejected leads) into sections 1-12 or one compact register, delete superseded statements and the history of rounds, shorten the header comment of the bindings likewise, and give binding 1 the date on which its present loci were last read."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-301"
+severity = "advisory"
+location = "sections/30-two-fathers.tex lines 108-109 (`In Proverbia` III, on 23:25); sections/90-apparatus.tex line 90 (`In Proverbia Salomonis` III, on 23:25, PL 91)"
+problem = "The book number is wrong. In PL 91 Bede's second book runs from Proverbs 10 to the end of chapter 24, and the third begins at chapter 25 (`LIBER TERTIUS. CAPUT XXV`); the comment on 23:25, col. 1007, is in Book II. The study's own research record says II (research/scope.md, the rows for Prov 23:25; research/source-dispositions.toml, `In Proverbia Salomonis II, on Prov 23:25`). The quotation, the author, the verse and the volume are right, so the passage can still be found, and no argument depends on the number."
+required_result = "Both places cite Book II: `\\work{In Proverbia} II, on 23:25` in section 30 and `\\work{In Proverbia Salomonis} II, on 23:25, PL~91` in the References."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-302"
+severity = "advisory"
+location = "sections/20-subject-at-nazareth.tex, `What his parents learned`, first paragraph (`Bede then blushes for teachers like himself.`)"
+problem = "The homily does not say that Bede blushes. He writes `Quid pro his nostra agat superbia obsecro paucis attendamus` (Homilies I.12, PL 94:66) and then describes how `we` grow proud toward simpler brothers. The shame is supplied by the study and given to Bede as a report. The sentences that follow report him correctly."
+required_result = "The sentence says what Bede does, for example: `Bede then asks his hearers to consider how our own pride behaves, and he counts himself among the proud.`"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-303"
+severity = "advisory"
+location = "sections/20-subject-at-nazareth.tex, `What his parents learned`, second paragraph, first sentence (`What he gave up in going down was no small thing.`)"
+problem = "The sentence asserts that something is important before the reader has been told what it is. The next two sentences, on the soul that longs for the courts of the Lord and on the Boy who left them because his parents wished it, show this without help. It is an isolated instance in the section."
+required_result = "The paragraph begins with the matter itself, for example: `The Introit sings of a soul that ``longeth and fainteth for the courts of the Lord.'' The Boy had stayed on in those courts, and he left them because his parents wished it.`"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-201"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 35-44 (\"Thy father and I\")"
+problem = "The paragraph before says that Joseph is truly the father and that this fatherhood is real. Jerome is then reported as saying that all but a few took Jesus for Joseph's son, that Mary's good name was preserved in this way, and that the Evangelists speak as people spoke. In the passage cited (Against Helvidius 4) he also says, \"Not (as I said before) that Joseph was really the father of the Saviour: but that, to preserve the reputation of Mary, he was regarded by all as his father.\" The reader is not told this, and so cannot see that Jerome explains the name by common opinion where Augustine and the Church's teaching find a true fatherhood. The expansive study (30-two-fathers.tex, the paragraph on Cyril, Chrysostom and Jerome) has the same omission. Nothing said of Jerome is false."
+required_result = "Optional. Say in a clause that Jerome denies that Joseph was really the father, for example: \"St Jerome, defending Mary's perpetual virginity against Helvidius, does not allow that Joseph was really the Saviour's father. All but a few took him to be so, he says, Mary's good name was preserved in this way, and the Evangelists speak as people spoke.\" The next paragraph can then say that Bede and Augustine find more in the name. If this is taken up, the expansive study should say the same."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-202"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 77-81, with sections/concise/90-apparatus.tex, lines 24-27"
+problem = "The sentence that reports Rupert's examples adds \"of which we sing at the Offertory\" and \"of which we sing at the Communion.\" Rupert is explaining the chrism of Maundy Thursday and does not speak of this Mass. The concise apparatus says that a connection between two texts belongs to an author where he is named as making it, and here Rupert is the author named. The expansive study's apparatus lists this joining as its own and adds that Rupert's list is taken from Amalarius of Metz; the concise apparatus has dropped both statements."
+required_result = "Optional. Add to the joins listed as our own in 90-apparatus.tex, lines 26-27, \"the joining of Rupert's examples to the Offertory and the Communion,\" and, if there is room, that his list comes from Amalarius of Metz."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-203"
+severity = "advisory"
+location = "sections/concise/04-themes.tex, lines 21-23 and 30-31"
+problem = "Lines 30-31 announce two disagreements among the authors, about the advance in wisdom and about the house of the Lord. The list above them has told the reader the second, with its authors. Of the first it has given only the Church's teaching that Christ's human knowledge was full and that it grew, which is not a disagreement among authors. The reader learns what the first disagreement is only in the commentary, and the text passes at once to the history of the feast."
+required_result = "Optional. Say what the disagreement is where it is announced, for example: \"The authors disagree on two points that change how the Mass is understood. St Gregory of Nazianzus says that the Boy's wisdom was only shown more and more, and Ambrose that a human mind advanced in it; and they differ on whether the house of the Lord is heaven alone or already the Church on earth.\""
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-204"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex, lines 130-134, with sections/concise/90-apparatus.tex, lines 16-22"
+problem = "Ambrose's argument is quoted in our own English as \"The human mind, then, advanced; therefore he took a human mind,\" and the paragraph depends on the word \"mind.\" The Latin word is sensus, which can be translated in other ways. The expansive study's apparatus tells the reader that sensus is translated \"mind\"; the concise apparatus does not."
+required_result = "Optional. Restore the short note under Texts and translations: \"In Ambrose, sensus is translated 'mind.'\""
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-01"
+severity = "advisory"
+location = "build/web/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family.md, Appendix: Scope and Qualifications, paragraph 'The growth of Christ in wisdom' (converted without change from the study's scope section)"
+problem = "The paragraph speaks of 'the propositions of 1907 and 1918 mentioned under this head' and of 'the acts cited there'. No proposition is mentioned earlier in the paragraph, and no section of the page has this title. The propositions are in the section 'What the Church teaches' of the third interpretation, so a reader who comes to the appendix cannot tell where to look."
+required_result = "Name the place, for example: 'The propositions of 1907 and 1918 given in the section What the Church teaches are those which the Holy Office refused.'"
+
+[[observations]]
+stage = "web-review"
+location = "The opening table of the ten texts in build/web/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family.md, as the site stylesheet shows it at 390 and 320 pixels"
+note = "The table is 560 pixels wide in a box of 326 or 256 pixels, so on a phone the column 'What it says' is reached only by scrolling the table sideways, and the names of the texts are then out of view; nothing is lost, and the cause is the site stylesheet and not this leaf or its conversion."

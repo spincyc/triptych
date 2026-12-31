@@ -8,6 +8,13 @@ no commemoration (research/context.md). Read and recorded on 16 December 2026 in
 the research stage (iteration 0) of proper-study run `cc7705b5ed2c972f`. The
 study is in the ordinary appointed-text mode, not reference-only.
 
+On 30 December 2026 the resolve-context stage of run `3ce678a2dc28bca0` read all
+the Missal pages named below again, from newly fetched copies whose hashes matched:
+the 1962 in 400-dpi crops, the Mame in 480-dpi quarter pages, Lasance at 220 dpi. No
+word of the appointed Latin changed. Corrected were four accents in the rubric that
+appoints the formulary, two differences of pointing in the Mame that were not listed,
+and one capital in Lasance's Gospel.
+
 ## Provenance
 
 - **Controlling witness.** *Missale Romanum*, editio typica, Typis Polyglottis
@@ -45,11 +52,15 @@ study is in the ordinary appointed-text mode, not reference-only.
   <https://archive.org/download/fr-lasance-missal-1937/fr-lasance-missal-1937.pdf>;
   SHA-256 `6cf3c3d01b853bc4a35c1cc9b0a4e54a0489a5ccf5d9a742bb681ac10608ce70`,
   75,268,976 bytes; fetched whole on 2026-12-16 after one failed attempt and
-  matched). *Sunday Within the Octave of the Epiphany / The Holy Family, Jesus,
-  Mary, Joseph (White) / Double Major*, printed pp. 178-182 = PDF pp. 179-183,
-  and the Epistle to which it refers, printed pp. 196-197 = PDF pp. 196-197
-  (the scan lacks printed p. 191, so the offset changes), read on 240-dpi page
-  images. The Douay-Rheims (Challoner) verse texts are named under *English*.
+  matched). The scan is of a printing of about 1955-56 of that revision, with a
+  later appendix (its artifact record, and
+  `src/sources/inventories/lasance-new-roman-missal-rights-v1.toml`); the pages used
+  here are ordinary numbered pages. *Sunday Within the Octave of the Epiphany
+  / The Holy Family, Jesus, Mary, Joseph (White) / Double Major*, printed pp.
+  178-182 = PDF pp. 179-183, and the Epistle to which it refers, printed pp.
+  196-197 = PDF pp. 196-197 (the scan lacks printed p. 191, so the offset
+  changes), read on 240-dpi page images. The Douay-Rheims (Challoner) verse
+  texts are named under *English*.
 - **Machine pulls.** propers/retrieved.txt holds the text layers of these
   pages, unedited.
 
@@ -68,9 +79,10 @@ the 1962 words. Collated word for word on the page images, it differs only:
 - in spelling: *Jesu*, *Joseph*, *Justi*, *Jerosólymam*, *Jerúsalem*, *ejus*,
   *Allelúja*, *júgiter*, and *quotídie* in the paschal verse where the 1962 has
   *cotídie*;
-- in pointing: *pater Justi: gáudeat* (Introit); *psalmis, hymnis et cánticis*
-  and *in verbo aut in ópere* (Epistle); *omnes qui eum audiébant super
-  prudéntia et respónsis*, *pater tuus et ego*, *in his quæ Patris* (Gospel);
+- in pointing: *pater Justi: gáudeat* (Introit); *psalmis, hymnis et cánticis*,
+  *Omne quodcúmque* and *in verbo aut in ópere* (Epistle); *omnes qui eum
+  audiébant super prudéntia et respónsis*, *pater tuus et ego*, *in his quæ Patris*
+  and *verbum quod locútus* (Gospel);
 - in cues and headings: *Introitus* for *Antiphona ad Introitum*, the Gradual's
   citation run into its line, *Per eúmdem Dóminum* in the Secret's cue, and
   *Qui vivis.* closing the Collect and the Postcommunion;
@@ -83,14 +95,17 @@ the 1962 words. Collated word for word on the page images, it differs only:
 It prints the same capitals as the 1962 in the Introit (*pater Justi*,
 *Pater tuus et Mater tua*), so that typography predates the 1962 edition.
 
-The three orations already have collated ledger rows
-(`src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml`,
-`mass = "holy-family"`), publishing through
+The three orations and the five chants have collated rows in
+`src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml`
+(`mass = "holy-family"`), checked on 30 December 2026. The orations publish
+through
 `passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations`.
-For the seven scriptural elements no ledger row or 1962 collation passage
-exists; the word-for-word agreement recorded here is the evidence on which the
-source-registration stage can register one. This settles the item that
-research/context.md left to this stage.
+The chants' rows, dated 23 December 2026, name the Mame pages above as
+antecedent and
+`passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord`
+as the 1962 control. The Epistle, the Gospel, the Tract and the paschal
+Alleluia have no row there; the word-for-word agreement recorded here is their
+evidence.
 
 ## Appointed text, as printed in 1962
 
@@ -157,7 +172,7 @@ dicitur* — no. 266, *Tractus*, *Hebr. 10, 5*; verses *Ps. 39, 7-8* and
 > et pro peccáto non postulásti: tunc dixi: Ecce vénio. ℣. In cápite libri
 > scriptum est de me: Ut fáciam, Deus, voluntátem tuam.
 
-*¶ Tempore autem paschali omittitur graduale, et eius loco dicitur* — no. 267;
+*¶ Tempore autem paschali omittitur graduale, et eius loco dicitur:* — no. 267;
 verses *Prov. 8, 34* and *Col. 3, 3*:
 
 > Allelúia, allelúia. ℣. Beátus homo qui audit me, et qui vígilat ad fores meas
@@ -228,11 +243,13 @@ ferias of the week, follows in the same column and is not this formulary.
 ### The rubric that appoints the formulary — p. 39, left column, above no. 261
 
 > ¶ De dominica I post Epiphaniam suo die nihil fit, sed eius locum tenet
-> festum Sanctæ Familiæ Iesu, Mariæ, Ioseph, cum ómnibus iuribus et privilégiis
-> dominicæ. Diebus ferialibus a 7 ad 12 ianuarii ante dominicam I post
-> Epiphaniam occurréntibus, dicitur Missa de festo Epiphaniæ; post eandem
+> festum Sanctæ Familiæ Iesu, Mariæ, Ioseph, cum omnibus iuribus et privilegiis
+> dominicæ.
+>
+> Diebus ferialibus a 7 ad 12 ianuarii ante dominicam I post
+> Epiphaniam occurrentibus, dicitur Missa de festo Epiphaniæ; post eandem
 > dominicam vero Missa de eadem dominica In excélso throno, ut infra 40 cum
-> Glória et præfatione de Epiphania, sine Credo et Communicántes próprio.
+> Glória et præfatione de Epiphania, sine Credo et Communicántes proprio.
 
 ## The chants and lessons against the Clementine Vulgate
 
@@ -257,8 +274,8 @@ asserted for any.
   secundum legem Moysi*) left out.
 - **Communion.** Lk 2:51a with *Iesus* supplied for *Et descendit cum eis*.
 - **Conditional chants.** As research/context.md records: Heb 10:5b; Ps
-  39:7b-8a; Heb 10:7 from *In capite libri*; Prov 8:34; Col 3:3 with *nostra*
-  for *vestra*.
+  39:7b-8a; Heb 10:7 from *In capite libri*; Prov 8:34; Col 3:3 without its
+  first clause (*Mortui enim estis, et*), and with *nostra* for *vestra*.
 
 ## English
 
@@ -297,7 +314,7 @@ Read on the page images:
   Lasance also prints the Tract and the "Greater Alleluia" with their rubrics.
 - **Gospel** (pp. 180-181): opens "And when Jesus was twelve years old, they
   going up into Jerusalem according to the custom of the feast"; it renders
-  2:48 "thy father and I have sought Thee sorrowing", 2:49 "I must be about My
+  2:48 "Thy father and I have sought Thee sorrowing", 2:49 "I must be about My
   Father's business", 2:51 "was subject to them", and 2:52 "And Jesus advanced
   in wisdom, and age, and grace with God and man." Its Latin column prints
   *Mater ejus* with a capital and *cognatos, et notos*; the Latin of this book
@@ -378,11 +395,12 @@ Missal's Vulgate loci (Ps 26 and 83 are Ps 27 and 84 in Hebrew numbering,
 - **Chants and orations:** Lasance as printed, every element but the Epistle,
   with the Introit verse cited as Ps 83 (the Missal's reference) and the misprint
   disclosed. The orations' English has overlay rows in
-  `src/sources/inventories/roman-1962-proper-translations-v1.toml`; the chants
-  lie on the same freed numbered pages (printed pp. 178-182) of the 1945
-  edition (`src/sources/inventories/lasance-new-roman-missal-rights-v1.toml`),
-  outside the excluded lettered ranges, and the source-registration stage
-  records their disposition.
+  `src/sources/inventories/roman-1962-proper-translations-v1.toml`, and since 23
+  December 2026 the five chants have rows there too, collated from the 1946
+  printing of the same edition (printed pp. 178, 179 and 181). All lie on the
+  freed numbered pages of the 1945 edition
+  (`src/sources/inventories/lasance-new-roman-missal-rights-v1.toml`), outside
+  the excluded lettered ranges.
 - **Epistle:** Douay-Rheims Col 3:12-17, which closes "by him" with the Missal's
   *per ipsum*. Its opening "Put ye on therefore" carries the Vulgate's *ergo*,
   which the Missal omits, and it has no "Brethren"; the study quotes it as it

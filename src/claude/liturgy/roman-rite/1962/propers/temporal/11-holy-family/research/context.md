@@ -1,9 +1,12 @@
 # Celebration context and complete appointed inventory
 
 Resolved 16 December 2026 in Claude's unfinished `proper-study` v22 run
-`cc7705b5ed2c972f`, and checked again and corrected on 23 December 2026 for the
-`proper-study` v23 production of the same leaf, run `a6bf0c92ed8c49e4`, seeded at
-commit `9a21a2e4c6043d2b704213429294d6b7f5c9ab60`. The production-plan entry of
+`cc7705b5ed2c972f`; checked and corrected on 23 December 2026 in the v23 run
+`a6bf0c92ed8c49e4`; checked again on 30 December 2026 in the v26 run
+`a189111654698929`, which ended in its research reviews; and tested once more on
+that day for the present v26 run, `3ce678a2dc28bca0`, seeded at commit
+`3692f014b40b3d777f74618b0e1e0afdd2afebc6`. No result of an earlier run counts as
+accepted in this one. The production-plan entry of
 2026-12-16 in `guidance/liturgy/propers-production-plan.md` (the prose
 paragraph on Claude's Christmas proper studies and the line "Authorized
 2026-12-16: provider `claude`, identity
@@ -11,21 +14,31 @@ paragraph on Claude's Christmas proper studies and the line "Authorized
 for this provider, "the Holy Family on the first Sunday after the Epiphany (10
 January 2027)", under the current three-document contract, as an independent
 Claude production; the same paragraph states that no other provider's leaf of
-the identity is an input. `ARGS.research_handoff` is `none`, so no handoff was
-supplied. No other provider's leaf, review or release record of this identity
-was opened, and no postconciliar record was used: the postconciliar Holy Family
-(`pc-s06`) and its inventory rows are another family's object and are outside
-this record's evidence. Provider-neutral library records under `src/sources/`
-are used as library evidence and are named where used. This record settles what
-is studied. The research stage collates the sources and may correct it from
-evidence.
+the identity is an input. `ARGS.research_handoff` names
+`workflows/handoffs/claude-christmas-propers-2026-12-23/t11.md`, the stage notes
+of the 23 December run, which describe the leaf as it was then. They were read
+as leads and reports, not as acceptance. No other provider's leaf, review or
+release record of this identity was opened, and no postconciliar record was
+used: the postconciliar Holy Family (`pc-s06`) and its inventory rows are
+another family's object and are outside this record's evidence. Provider-neutral
+library records under `src/sources/` are used as library evidence and are named
+where used. This record settles what is studied. The research stage collates the
+sources and may correct it from evidence.
 
 In this record "read" means read on a page image. Every 1962 page cited below was
-read on 23 December 2026, except where another reading is named; PDF 48 and 123,
-cited only for a page number and a boundary, were checked on the text layer. Pages of the
-1922 Mame and of Lasance were read on 16 December and were not opened again.
+read on 23 December 2026, except where another reading is named; PDF 48, 123 and
+1040, cited only for a page number or a boundary, were checked on the text layer.
 
-### What the second check changed
+For the present run every page was opened again in newly fetched copies whose hashes
+matched. Read on page images: the formulary (PDF 120-121) in 400-dpi crops of each
+column; PDF 119, 122 and 366 whole; the January *Calendarium* (PDF 47); the rubrics
+cited from PDF 10, 15, 17, 23, 24 and 29-32; the head of PDF 1039; the 1922 Mame, PDF
+614-616, at 480 dpi; and Lasance, PDF 179-183 and 196-197, at 220 dpi. Checked on the
+text layer only: PDF 11, 13, 14, 16 and 33.
+
+### What the later checks changed
+
+On 23 December:
 
 - The rubrics that the first record had only located on the text layer were read
   on the page images. All stand.
@@ -38,8 +51,33 @@ cited only for a page number and a boundary, were checked on the text layer. Pag
   sprinkling to Sunday is recorded, so neither is left open.
 - The dated witnesses were read again; the library now registers a second state
   of the ICRSP page.
-- The verification list at the end separates what the earlier run's research did
-  from what remains.
+
+On 30 December nothing in the identity, occurrence, inventory or boundaries
+changed. Corrected were:
+
+- The shared ledgers now carry rows for the five chants, in Latin and in
+  English. The study-text routes below use them. The Epistle and the Gospel
+  still have none.
+- The dated witnesses were read a third time.
+- The verification list at the end no longer names faults that the 23 December
+  research repaired.
+
+For the present run nothing in the identity, occurrence, inventory, order or
+boundaries changed, and no word of the appointed Latin. Corrected were:
+
+- The ground of an external solemnity of the Epiphany. RGMR 358 i, a feast kept with a
+  particular concourse of the people, is itself one of the cases that hold *ipso
+  iure*; the earlier record set it against them.
+- The local additions now name the priest's own ordination anniversary, the
+  Sunday for the missions and an impeded votive Mass, which RGMR 451, 453 and 343 c
+  allow under one conclusion, and the other votive Masses of the II class that RGMR
+  341-342 allow on this day.
+- The paschal verse also leaves out the first clause of Col 3:3.
+- Lasance's scan is of a printing of about 1955-56 of the 1945 revision.
+- In propers/verified.md: four accents in the appointing rubric, two differences of
+  pointing in the Mame, one capital in Lasance's Gospel.
+- The lists of remaining work, which described the leaf before the earlier runs'
+  research, are replaced by its present state.
 
 ## Publication mode
 
@@ -81,10 +119,10 @@ declares `complete`.
   which the library records as remote and holds no bytes of.
   A copy fetched from the registered `source_url` matched the registered
   SHA-256 `648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a`
-  and 82,815,941 bytes before any page was read, on 16 December and again on 23
-  December 2026. Read on the second date: PDF 120 and 121 whole at 260 dpi (the
-  formulary); PDF 119 and 122 at 170 dpi (the end of the Epiphany with its rubrics; the following
-  Sunday Mass); PDF 47 (the *Calendarium* for January), 366 (the Preface), 10,
+  and 82,815,941 bytes before any page was read, on 16 and 23 December 2026 and
+  twice, for two runs, on 30 December. Read on the second date: PDF 120 and 121
+  whole at 260 dpi (the formulary); PDF 119 and 122 at 170 dpi (the end of the
+  Epiphany with its rubrics; the following Sunday Mass); PDF 47 (the *Calendarium* for January), 366 (the Preface), 10,
   13, 15, 16, 17 (the *Rubricae generales*), 23, 24 and 29-33 (the *Rubricae
   generales Missalis romani*) at 190 dpi; PDF 11 and 14 at 130 dpi; PDF 1039 at
   150 dpi (the blessing of water). In the Proper of Time and the Prefaces the PDF
@@ -175,9 +213,9 @@ classis*. At the foot of January the same page carries the movable entry
   the Epiphany is said; after the Sunday, the Mass *In excelso throno* of the
   same Sunday, with Gloria and the Epiphany Preface, without Credo or proper
   *Communicantes*. In 2027 the ferias of 7 and 8 January have the Mass of the
-  Epiphany. Saturday 9 January is a feria of the IV class (RG 26), on which the
-  Office is of our Lady on Saturday (RG 78, printed p. XVI, PDF 14), and the
-  FSSP *Ordo* below lists it so. From 11 January the ferias have *In excelso
+  Epiphany. Saturday 9 January is a feria of the IV class (RG 26, printed
+  p. XIII, PDF 11), on which the Office is of our Lady on Saturday (RG 78, printed
+  p. XVI, PDF 14), and the FSSP *Ordo* below lists it so. From 11 January the ferias have *In excelso
   throno*. None of these is this formulary.
 - After the Collect, after the Secret and after the Postcommunion the formulary
   prints *Et non fit commemoratio dominicae* (PDF 120-121, read).
@@ -207,18 +245,27 @@ RG 120 a, feasts of the Lord (printed p. XIX, PDF 17).
 
 **Local additions, not computed.** An *oratio imperata* is prohibited on all
 I- and II-class days (RGMR 457 d, printed p. XXXII, PDF 30). Orations
-added under one conclusion for a local or personal fact (a ritual oration,
-RGMR 447-448; the Pope's or the diocesan bishop's anniversary, RGMR 449, which
-row 14 does not exclude) are outside the universal formulary and are not
-supplied.
+added under one conclusion for a local or personal fact are outside the universal
+formulary and are not supplied: a ritual oration (RGMR 447-448); that of an impeded
+votive Mass of the II class (RGMR 343 c); and those for the Pope's or the diocesan
+bishop's anniversary (RGMR 449), for the priest himself on the anniversary of his
+ordination (RGMR 451), and for the Propagation of the Faith on a Sunday that the
+Ordinary has fixed for the missions (RGMR 453). The last four are excluded only on
+the days of rows 1, 2, 3 and 8 of the table, not on one of row 14. At most one such
+oration may be added (RGMR 445). Likewise a votive Mass of the II class that a
+particular occasion calls for, as at the consecration of an altar or the Forty Hours
+(RGMR 341-342, printed p. XXV, PDF 23), is another Mass and not a form of this one;
+the Mass *pro Sponsis* is forbidden on every Sunday (RGMR 341).
 
 **A particular branch this study does not take.** RGMR 356-361 (printed
 pp. XXV-XXVI, PDF 23-24) allow an external solemnity of a feast, in
 the form of a II-class votive Mass (RGMR 342 d, 360), on a day of the II, III
-or IV class (RGMR 341). Such a solemnity belongs to the Epiphany only by a
-particular indult (RGMR 361) or by the Ordinary's judgment of a feast kept with
-a particular concourse of the people (RGMR 358 i); it does not belong to it
-*ipso iure* (RGMR 358 a-h). Where it is kept on 10 January the Mass of the
+or IV class (RGMR 341). It belongs to a feast either *ipso iure* or by particular
+indult (RGMR 357). The feasts to which it belongs *ipso iure* do not include the
+Epiphany by name (RGMR 358 a-h); the Epiphany comes among them only where it is kept
+with a particular concourse of the people, of which the Ordinary of the place is
+judge (RGMR 358 i), and the solemnity may then be held on the Sunday immediately
+after (RGMR 359). Where it is kept on 10 January the Mass of the
 Epiphany replaces this formulary only at the Masses so celebrated, one sung and
 one low or two low (RGMR 360), and under an older indult never more than two
 (RGMR 361); it does not displace the formulary at the other Masses. The two French
@@ -228,9 +275,10 @@ mention it only as a particular observance, and must not present it as the
 day's Mass.
 
 **Dated official witnesses.** Three dated Ordos of communities that celebrate
-with the 1962 books were read live on 16 December 2026 and again on 23 December
-2026. Their entries for the day were the same on both dates. The responses read
-here are not retained or registered in this stage.
+with the 1962 books were read live on 16 and 23 December 2026 and twice on 30
+December. Their entries for the day were the same each time. The responses read
+here are not retained or registered, and none is bound: they corroborate this
+record only, and the study may not cite them.
 
 - ICRSP France, *Ordo*, <https://icrspfrance.fr/ordo.php?d=2027-01-10>:
   *dimanche 10 janvier 2027* — *Sainte Famille de Jésus, Marie & Joseph*,
@@ -241,8 +289,12 @@ here are not retained or registered in this stage.
   Messe … comme à la fête, sans mémoire*. The page is regenerated: the
   responses were 125,341 bytes, SHA-256
   `cd487db27de14b8e41708a3886855e60453dd3cccf27b2bf2319abaa01a49f89` (16
-  December), and 125,160 bytes, SHA-256
+  December), 125,160 bytes, SHA-256
   `024b2cd812d169cbb0d76487756f6e783f6afc7fd8cdd6cc7f9201754c55dcc3` (23
+  December), and 124,992 bytes, SHA-256
+  `b3dde64f86e20e8cbf6e5f18b6a7c723355dde8023c723e3ac245791382c5441` (30
+  December), and, for the present run, 125,535 bytes, SHA-256
+  `7b32b157d1895f5382bf39b2aab8b555738407ec7676c1ba577eef22ae06359e` (30
   December). The library registers two earlier states of the same page with a
   passage for this date, each reporting the same assignment:
   `passage.icrsp-france.ordo.2026-12-15-web.2027-01-10` (artifact SHA-256
@@ -253,7 +305,11 @@ here are not retained or registered in this stage.
   172,554 bytes, SHA-256
   `836ea339c57c12a5e1922ebc1de2969f908f1839435f910614aceefe927dcdc5`; 23
   December: 188,018 bytes, SHA-256
-  `ce3a224de1bef3c872a949de0ac8e7b1ea0622a102f3f36bfe90f94f310f7432`), under
+  `ce3a224de1bef3c872a949de0ac8e7b1ea0622a102f3f36bfe90f94f310f7432`; 30
+  December: 188,033 bytes, SHA-256
+  `2841113ef9cc0824900209e9ee08ddaac61f2bbab107c48deca4fafec6bc54f7`, and, for the
+  present run, 188,016 bytes, SHA-256
+  `20629706c9c4fe5e28d27c757be954a0b2482383243f2dbbb2a684be53be9e81`), under
   January 2027: *Dimanche 10 janvier* — *fête de la Sainte Famille* /
   *solennité obligatoire de l'Épiphanie (1ère classe, Blanc)*. The one-line entry
   joins the feast to the French external solemnity and gives one class for the
@@ -264,7 +320,7 @@ here are not retained or registered in this stage.
   `5d1a27abc67dc5285482f1b036f12fcefa57cb205905f5789cf546de0d5b21f7`) and
   `…/2027/1/10/texts` (7,514 bytes, SHA-256
   `bc3d0f7bdc249ebc4ee6a95ee51daaca4da47cbb1682458e9011a9a6ae0fcc10`), the same
-  bytes on both dates: celebration *Fête de la Sainte Famille*, rank 2, colour
+  bytes each time: celebration *Fête de la Sainte Famille*, rank 2, colour
   *albus*, kind *festum*, `commemorations: []`, `solemnity: null`; its Mass texts
   list the Introit (*Pr 23, 24 et 25*), Collect, Epistle *Col 3, 12-17*, Gradual
   (*Ps 26, 4*), Alleluia (*Is 45, 15*), Gospel *Lc 2, 42-52*, Offertory (*Lc 2,
@@ -363,8 +419,9 @@ about wording and boundary; no origin is asserted for any of them.
 - **Conditional texts, for completeness.** The Tract's first verse follows Heb
   10:5 to *aptasti mihi*; its second takes Ps 39:7b-8a (*Holocaustum et pro
   peccato non postulasti: tunc dixi: Ecce venio*); its third is Heb 10:7 from *In
-  capite libri*. The paschal verse reads *Vita **nostra** est abscondita* where
-  Col 3:3 has *vita vestra*. Neither is said on this date.
+  capite libri*. The paschal verse takes Prov 8:34 whole and then the
+  second clause of Col 3:3, leaving out *Mortui enim estis, et*, and reads *Vita
+  **nostra** est abscondita* for *vita vestra*. Neither is said on this date.
 
 ## Other text-bearing parts of this Mass
 
@@ -406,22 +463,30 @@ for every element therefore runs through the 1922 Mame.
   in `src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml`),
   through
   `passage.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.holy-family-orations`.
-- **Latin, the Introit, Epistle, Gradual, Alleluia, Gospel, Offertory and
-  Communion, and the two conditional chants.** The ledger carries no row for
-  these, and the library registers no 1962 collation passage for this
-  formulary's scriptural propers. Public-domain antecedent: the 1922 Mame
-  (`edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam`),
-  read at 110 dpi in the first check on the registered scan
+- **Latin, the Introit, Gradual, Alleluia, Offertory and Communion.** The same
+  ledger now carries a collated row for each, dated 2026-12-23,
+  `publication_status = "permitted"` at confidence `high`, also publishing on the
+  1922 Mame. The 1962 control is the verified passage
+  `passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord`,
+  whose locus includes PDF 120 and 121.
+- **Latin, the Epistle and Gospel, and the two conditional chants.** The ledger
+  carries no row for these, and the library registers no 1962 collation passage
+  for them. The evidence is the collation in propers/verified.md.
+- **The 1922 Mame, antecedent of every element.** The edition
+  (`edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam`)
+  was read at 110 dpi in the first check on the registered scan
   (`artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a`,
   SHA-256 `9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005`
-  matched, artifact `rights_status = "public-domain"`), printed pp. 500-502,
+  matched, artifact `rights_status = "public-domain"`): printed pp. 500-502,
   PDF 614-616, under *Festa Januarii*, *Dom. infra Oct. Epiphaniae*. It prints
   the same elements in the same order, with the same incipits and citations,
   including *Rex absconditus*, the Tract and the paschal Alleluia; its Gospel
   opens *Cum factus esset Jesus annorum duodecim*. That is agreement of
   element, incipit and citation at reading resolution. The earlier run's research
   then collated every element word for word at 360 dpi and found the same words
-  (propers/verified.md); that collation is the evidence for `complete`.
+  (propers/verified.md); so did a second word-for-word reading at 480 dpi for the
+  present run. That collation, with the ledger rows, is the evidence
+  for `complete`.
   The same pages carry the pre-1955 commemorations of the Sunday (*Vota,
   quaesumus*) and the Octave (*Deus, qui hodierna*), at each oration, and the
   direction for the Epiphany *Communicantes* within the octave; none governs
@@ -438,10 +503,12 @@ for every element therefore runs through the 1922 Mame.
   was twelve years old").
 - **English, every element but the Epistle.** F. X. Lasance, *The New Roman
   Missal*, Benziger revision of 1945, prints this Mass with English beside the
-  Latin, read at 90 dpi in the first check on the registered scan
+  Latin, read at 90 dpi in the first check, and at 220 dpi for the present run, on the
+  registered scan
   (`artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0`,
   SHA-256 `6cf3c3d01b853bc4a35c1cc9b0a4e54a0489a5ccf5d9a742bb681ac10608ce70`
-  matched), printed pp. 178-182, PDF 179-183, as *Sunday within the Octave of
+  matched; a printing of about 1955-56 of that revision, by its artifact record),
+  printed pp. 178-182, PDF 179-183, as *Sunday within the Octave of
   the Epiphany: The Holy Family, Jesus, Mary, Joseph (White)*: Introit, Prayer,
   Gradual, "Lesser Alleluia" ("Truly Thou art a hidden King"), Tract, "Greater
   Alleluia", Gospel, Offertory, Secret, Communion, Postcommunion. **It does not
@@ -452,7 +519,15 @@ for every element therefore runs through the 1922 Mame.
   Epistle the Douay is the route. The overlay
   `src/sources/inventories/roman-1962-proper-translations-v1.toml` carries
   public-domain rows for the Collect (p. 179), Secret (p. 181) and
-  Postcommunion (pp. 181-182); the other elements have no row. The artifact
+  Postcommunion (pp. 181-182) from this scan, and, since 23 December, for the
+  Introit (pp. 178-179), Gradual and Alleluia (p. 179), Offertory and Communion
+  (p. 181) from the 1946 printing of the same revision
+  (`edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946`).
+  Their wording is the wording propers/verified.md records from the 1945 scan. The
+  Epistle and Gospel have no row. The 1962 profile names the Douay as the English
+  of scriptural elements; where the Missal's wording differs from the Vulgate's,
+  as in *Rex absconditus*, the Lasance row is the registered English of the
+  chant as printed, and the study says which it quotes. The artifact
   record itself keeps `rights_status = "unresolved"`, a status of the scan. The
   edition's text is governed by
   `src/sources/inventories/lasance-new-roman-missal-rights-v1.toml`, which holds
@@ -467,19 +542,20 @@ for every element therefore runs through the 1922 Mame.
 - **Epiphany Preface.** Appointed by rubric and not reproduced here. Whether the
   study quotes or only cites it is for research.
 
-No source was registered or retained in this stage on either date. The existing
+No source was registered or retained in this stage on any date. The existing
 library was read first. On 16 December the three registered artifacts named above
 were fetched and matched to their recorded hashes; on 23 December only the 1962
 facsimile was fetched again, for the page reading, and the three live Ordo
-responses identified above. No liturgical owner is imported: the formulary is
-printed whole in this leaf's own edition and family, so there is no
-shared-formulary Makefile dependency to declare.
+responses identified above; on 30 December those were fetched again, and for the
+present run all three artifacts and the three Ordo responses. No liturgical owner is
+imported: the formulary is printed whole in this leaf's own edition and family, so
+there is no shared-formulary Makefile dependency to declare.
 
 Observations about shared records and tools, reported rather than repaired. Each
-was found to stand on 23 December 2026:
+was found to stand on 30 December 2026:
 
-- The three `holy-family` rows of the Latin provenance ledger each say, in
-  `publication_evidence`, that "the independent registered public-domain
+- The three oration rows for `holy-family` in the Latin provenance ledger each
+  say, in `publication_evidence`, that "the independent registered public-domain
   witness is the tracked 1862 Pustet text artifact", while their own
   `locator` records that the 1862 Pustet does not carry the formulary and their
   `publication_source_ids` name the 1922 Mame scan. The basis actually recorded
@@ -501,61 +577,40 @@ was found to stand on 23 December 2026:
 
 ## Remaining verification for research
 
-The leaf already holds the earlier run's research: propers/retrieved.txt and
+The leaf already holds the earlier runs' research: propers/retrieved.txt and
 propers/verified.md, the chronology files, research/scope.md,
-research/interpretations.md, research/source-bindings.toml,
-research/source-dispositions.toml and research/review-dependencies.toml. This
-stage read research/scope.md, propers/verified.md and the review findings, and
-compared the Latin in propers/verified.md with PDF 120-121, where it agrees. It
-did not re-read the commentary witnesses. The research stage verifies those
-records at their witnesses, keeps what stands and does not retrieve again what
-the library holds.
+research/interpretations.md, research/source-bindings.toml (323 bindings),
+research/source-dispositions.toml (352 rows) and research/review-dependencies.toml.
+None of it counts as accepted in this run. This stage tested propers/verified.md
+whole against the page images, the Clementine and Challoner texts and the ledgers,
+and the four pulls in propers/retrieved.txt against the fetched scans, whose text
+layers still give the stated hashes. Of research/scope.md it read only the parts that
+bear on the celebration, the text and its rights, the open leads and the last round
+(sections 1, 2, 10-14, 25 and 26). It did not test the commentary witnesses, the
+readings, the dispositions or the chronology.
 
-### Done in the earlier run, to be confirmed
+The research stage tests those records at their witnesses, keeps what stands and
+does not retrieve again what the library holds.
 
-- The 400-dpi collation of the 1962 pages, the word-for-word collation of the 1922
-  Mame, and Lasance's English at full resolution, with its rights record
-  (propers/verified.md; research/scope.md, section 2).
-- The Breviary rule behind the Gloria (research/scope.md, section 14.4; bindings
-  row 54).
-- The reception sweep of each passage and of the liturgical commentators
-  (research/scope.md, sections 3-6), and the repair of three blocking review
-  findings (section 14). The review recorded in
-  evaluations/blocking-findings-v1.toml is the one before that repair.
-- The disposition rows for bindings 33 (Chrysostom on Col 3:16-17) and 54 (the
-  rubric), written but not confirmed when source registration was interrupted.
+### State of the leaf on 30 December 2026, before the research of this run
 
-### Changed on `main` since the earlier run
-
-- `research/chronology.toml` is current with the corpus, but
-  `research/chronology-annotations.tex` is not the current projection (`tools/tpt
-  proper-chronology annotations … --presentation orientation-v4 --check` refuses
-  it on 23 December 2026). It is generated, and is rewritten with `--write`, never
-  by hand.
-- The bindings check (`check-content-preflight --check bindings-valid`) refuses
-  the leaf on 23 December 2026: row 16 of research/source-bindings.toml,
-  Ambrose, *Expositio evangelii secundum Lucam* 2.55
-  (`passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55`),
-  carries a fingerprint that is no longer the library's. The passage record is
-  read again before the fingerprint is renewed. That is the one row the check
-  named; it is run again after the repair.
-- Augustine, *Sermo* 51, which the earlier research recorded as not held and left
-  as an unread lead on Joseph's fatherhood and Lk 2:48, is now registered in
-  Latin (`artifact.augustine.sermo-51.2026-12-16-latin-augustinus-it.discorso-063-64e5e26f`,
-  restricted: identity and address only, no passage cut). It should be read at
-  that address before the study treats the question.
-- Aquinas, *ST* III q.12 a.2, is now held in Latin
-  (`passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-corpus`,
-  with the *sed contra* and replies 1 and 2). The earlier research bound only the
-  English *sed contra* and reply 1.
-- `commentary-work-index discover` for Luke 2:42-52, run again on 23 December,
-  also lists held passages that research/scope.md records as unread or does not
-  name: Cornelius a Lapide on Luke 2 by verse; Augustine, *De consensu
-  evangelistarum* 2.14-17 and 2.18-24; and Bernard, *Super Missus est* II.10 (Lk
-  2:52). Each is a lead until read. The other passages were not run again here.
-- The later ICRSP passage named under the occurrence can be bound if the study
-  relies on a dated Ordo. No passage for this date is registered for the other
-  two witnesses.
+- These checks pass: `proper-chronology record --check`; `proper-chronology annotations
+  --presentation orientation-v4 --check`; and `check-content-preflight` for
+  `bindings-valid`, `chronology-record-current`, `chronology-annotations-current`,
+  `restricted-not-reproduced` and `identifiers-resolve`. They show that the records are
+  consistent and current, not that what they say of a witness is true.
+- What this record asked of research on 23 December has been answered: the 400-dpi
+  collation and Lasance's English (propers/verified.md), the Breviary rule behind the
+  Gloria (research/scope.md, section 14.4; binding 54), the acts that instituted and
+  extended the feast (6.2), and the ledger rows and the sung-propers passage (section 2;
+  binding 125).
+- Binding 1, the 1962 facsimile, lists the rubric pages that this record rests on. Two
+  loci are missing there: PDF 11 (RG 26, printed p. XIII), and RGMR 341, for its span
+  on PDF 23-24 begins at 342.
+- Authorities that research names and does not hold are listed in research/scope.md,
+  section 10. What must be compared with a page before it is quoted is in 26.3.
+- The study may not cite a dated Ordo, so the later ICRSP passage stays unbound. No
+  passage for this date is registered for the other two witnesses.
 
 ### Standing requirements
 
@@ -578,29 +633,32 @@ the library holds.
     with Ps 39:7-9, Prov 8:32-36 and Col 3:1-4.
 - Identify a liturgical commentator's Mass by its elements, not its Sunday
   number. `commentary-work-index formulary --calendar roman-1962 --mass
-  holy-family`, run again on 23 December, compares 40 loci and lists none, so the
+  holy-family`, run again on 30 December, compares 40 loci and lists none, so the
   commentators are searched directly. A commentator's First Sunday after the
   Epiphany will share the Gospel and, at most, other elements; the match is
   recorded element by element. A Breviary lesson of the feast is the Office's use
   of a Father; research reads the underlying work at its own locus.
 - If the study states when or by whom the feast was instituted or extended, find
-  an exact source; nothing in this record or in the earlier research supplies
-  one. The record establishes only that the 1862 Pustet lacks the formulary and
-  the 1922 Mame prints it.
+  an exact source; nothing in this record supplies one, and research/scope.md,
+  section 6.2, gives four acts of 1892-1921. This record establishes only that the
+  1862 Pustet lacks the formulary and the 1922 Mame prints it.
 - No biblical date is asserted in this record. The distinct directly appointed
   passages said on this date, in Catholic canonical then verse order, are Ps 26:4
   (Gradual), Ps 83:2-3 and 83:5 (Introit verse; Gradual verse), Prov 23:24-25
   (Introit), Isa 45:15 (Alleluia), Lk 2:22 (Offertory), Lk 2:42-52 (Gospel;
   Communion at 2:51) and Col 3:12-17 (Epistle). `proper-chronology loci`, run
-  again on 23 December, resolves the Introit, Epistle and Gradual as
+  again on 30 December, resolves the Introit, Epistle and Gradual as
   `composition-only` and the Alleluia, Gospel, Offertory and Communion as `dated`.
 - Keep research/source-bindings.toml and research/review-dependencies.toml in step
-  with the authorities adopted here: the 1962 facsimile artifact and its
-  `temporal-holy-family-orations` passage; its Ordinary, Preface and
+  with the authorities adopted here: the 1962 facsimile artifact, with the rubric
+  pages read (binding 1), and its
+  `temporal-holy-family-orations` and `sung-propers-sundays-and-feasts-of-the-lord`
+  passages; its Ordinary, Preface and
   holy-water-Ordo passages; the *Acta* passage of the Breviary rubric; the
   expected-target rows; the facsimile-rights inventory; the Latin provenance
   ledger with its editorial-projection passages; the 1922 Mame scan and its
   `holy-family-orations` passage; the Clementine Vulgate and Douay-Rheims editions
-  and the psalm concordance; Lasance 1945 with its rights record and the English
+  and the psalm concordance; Lasance 1945 and its 1946 printing
+  with their rights record and the English
   overlay; and, as computation inputs, `src/sources/calendars/roman-1962/propers.yaml`
   and `rubrics.yaml`.

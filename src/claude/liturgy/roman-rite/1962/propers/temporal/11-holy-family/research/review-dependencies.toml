@@ -1,7 +1,11 @@
 # Records outside this leaf that the research relies on and that
 # research/source-bindings.toml does not already seal. Declared on 16 December 2026
 # (run cc7705b5ed2c972f) and checked on 23 December 2026 in the research stage of run
-# a6bf0c92ed8c49e4, which added none: its new witnesses are bound. All are in the roman-1962 family
+# a6bf0c92ed8c49e4 and on 30 December 2026 in that of run a189111654698929. Neither
+# added any: their new witnesses are bound. The third round of the last (iteration 2) added
+# the Missal's holy-water rite, which research/context.md cites. The fourth (iteration 3) and
+# the fifth (iteration 4) added none, nor did the research stage of run 3ce678a2dc28bca0 on the same
+# day, whose new texts are bound or are named by address and hash in research/scope.md 27.4. All are in the roman-1962 family
 # or the provider-neutral source library.
 #
 # - The rights records and Latin and English ledgers behind propers/verified.md.
@@ -26,6 +30,7 @@ paths = [
   "src/sources/commentary/passage-commentary-index.yaml",
   "src/sources/calendars/roman-1962/propers.yaml",
   "src/sources/calendars/roman-1962/rubrics.yaml",
+  "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-ad-aspergendam-aquam-benedictam.toml",
   "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-ad-gradum.toml",
   "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-kyrie-gloria.toml",
   "src/sources/works/catholic-church/missale-romanum/editions/vatican-typica-1962/passages/ordo-missae-credo.toml",

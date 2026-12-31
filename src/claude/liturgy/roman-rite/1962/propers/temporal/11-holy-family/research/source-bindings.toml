@@ -10,16 +10,49 @@ document = "liturgy/roman-rite/1962/propers/temporal/11-holy-family"
 #
 # Bindings 1-54 were made on 16 December 2026 (run cc7705b5ed2c972f). The research stage of run
 # a6bf0c92ed8c49e4, 23 December 2026, re-pinned binding 16, whose record had moved while its text had
-# not, and added bindings 55-98 (scope 16).
+# not, and added bindings 55-98 (scope 16). The research stage of run a189111654698929, 30 December
+# 2026, found every fingerprint current, corrected the context note of binding 18 and added bindings
+# 99-129 (scope 17). Its source-registration stage, the same day, added bindings 130-167, the passages and
+# texts registered there, and brought the notes of bindings 17, 55, 56, 106 and 114-116 up to date (scope 18).
+# The second round of the research stage, the same day, extended the loci of bindings 35, 48, 114 and 117 and
+# added bindings 168-179 (scope 19). The second round of source registration, the same day, added bindings
+# 180-191 and brought the notes of bindings 35, 48, 114, 169, 170, 171 and 173 up to date (scope 20).
+# Bindings 180-191 name the passages to quote where an earlier binding names only the bytes they were cut from.
+# The third round of the research stage (iteration 2), the same day, named in binding 1 the rubric pages that
+# research/context.md rests on, extended the loci of bindings 109, 110, 111 and 116, corrected the note of
+# binding 45 and added bindings 192-202 (scope 21). The third round of source registration, the same
+# day, added bindings 203-212 and brought the notes of bindings 109, 111, 116, 194 and 195 up to date (scope 22).
+# Bindings 203-212 are Ambrose's De incarnationis and the Latin of his De fide V.18, an English of each new Latin
+# text that had none here, and the printed pages on which these and Jerome's words on Jeremiah were checked.
+# The fourth round of the research stage (iteration 3), the same day, extended the loci of bindings 111, 112, 114
+# and 195, corrected the notes of bindings 71 and 197 and added bindings 213-274 (scope 23): witnesses that the
+# earlier rounds had called silent or had not named, and the held passages on the appointed verses that had no place.
+# The fourth round of source registration, the same day, added bindings 275-288 and brought the notes of bindings
+# 111, 112, 114, 195, 213, 214, 216, 221, 225, 226, 232, 234, 249, 257 and 258 up to date (scope 24). Bindings
+# 275-288 are the passages of Bernard, Alphonsus, Chrysostom, Ambrose and Gregory that were cut from page images
+# or compared with them, and the printed pages on which Ambrose's and Jerome's words were checked.
+# The fifth round of the research stage (iteration 4), the same day, extended the loci of bindings 49, 55, 58, 59,
+# 110, 114 and 115, corrected the note of binding 197 and added bindings 289-314 (scope 25): what the held texts say
+# on Lk 2:40 and 2:52 that the earlier rounds had not found, or had set aside as passing.
+# The fifth round of source registration, the same day, added bindings 315-323 and brought the notes of bindings 206, 289
+# and 290 up to date (scope 26): the page of Ambrose's Letter 81, the English of 1963 that may be cited and not quoted,
+# and the Greek of Cyril's extracts.
+# The research stage of run 3ce678a2dc28bca0 (iteration 0), the same day, found every fingerprint current, extended the
+# loci of bindings 1, 58 and 110 and added bindings 324-339 (scope 27): the acts of the Church on the points where the
+# authors differ, with the role 'official-control', and Gregory the Great's letter to Eulogius (329). An act of the
+# Church carries no reading.
+# The source-registration stage of run 3ce678a2dc28bca0 (iteration 0), 30-31 December 2026, added bindings 340-349 and
+# brought the notes of bindings 58, 110 and 324-330 up to date, with a second place in 330 (scope 28). Bindings 346-349
+# name the passages to quote where bindings 58, 325 and 326 name only the OCR.
 
 [[bindings]]
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
-loci = ["Sanctae Familiae Iesu, Mariae, Ioseph, printed pp. 39-40 = artifact PDF pp. 120-121, marginal nos. 261-272, with the rubric above no. 261"]
+loci = ["Sanctae Familiae Iesu, Mariae, Ioseph, printed pp. 39-40 = artifact PDF pp. 120-121, marginal nos. 261-272, with the rubric above no. 261", "Rubricae generales: PDF 10 (RG 12, 16, 17), 11 (RG 26), 13, 14 (RG 78), 15 (RG 91), 16 (RG 109), 17 (RG 119-120)", "Rubricae generales Missalis romani: PDF 23-24 (RGMR 341-361), 29-33 (RGMR 425-510)", "Calendarium for January, PDF 47", "Epiphany, end, PDF 119; the following Sunday, PDF 122", "Preface of the Epiphany, PDF 366", "Ordo ad faciendam et aspergendam aquam benedictam, PDF 1039"]
 role = "textual-control"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-16"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
-context = "The 1962 formulary, all ten elements, the two conditional chants and the printed rubrics, read in 400-dpi crops of each column."
+context = "The 1962 formulary, all ten elements, the two conditional chants and the printed rubrics, read in 400-dpi crops of each column. The rubric, calendar and Preface pages are those that research/context.md cites for rank, precedence, Gloria, Credo and Preface; it says at what resolution and on which day each was read."
 
 [[bindings]]
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-holy-family-orations"
@@ -142,7 +175,7 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-16"
 source_fingerprint = "sha256:3981a2960807ec7791ccaeacea2ae22c4538de275394e485412579cc16338e5e"
-context = "Bede, In Luc. I on Lk 2:42-52, PL 92 cols. 348D-350D = artifact PDF pp. 178-179, read on 300-dpi page images (the tracked OCR is poor). Carries readings 1, 2 and 3; supports the Gospel element of reading 4."
+context = "Bede, In Luc. I on Lk 2:42-52, PL 92 cols. 348D-350D = artifact PDF pp. 178-179, read on 300-dpi page images (the tracked OCR is poor). Carries readings 1, 2 and 3; supports the Gospel element of reading 4. The same columns are cut as passages at bindings 142-149."
 
 [[bindings]]
 source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-91.1862-paris.ia-pdf-ed4485d6"
@@ -151,7 +184,7 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected", "verified"]
 verified_on = "2026-12-16"
 source_fingerprint = "sha256:6b352d0e40c18da878b4a58e728f502f65a54acfadbb804871d3a2eb44cd2170"
-context = "Bede on the Introit's Prov 23:25 (Gaudeat Deus Pater de tua justitia; gaudeat et Ecclesia mater), read on a 300-dpi page image after the whole file was fetched and matched. No work record joins Bede's In Proverbia to this volume (scope 11). Cited in reading 2."
+context = "Bede on the Introit's Prov 23:25 (Gaudeat Deus Pater de tua justitia; gaudeat et Ecclesia mater), read on a 300-dpi page image after the whole file was fetched and matched. The library's own passage of the comment is binding 104; this page is its control. Cited in reading 2."
 
 [[bindings]]
 source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-40-47"
@@ -267,11 +300,11 @@ context = "Aquinas, Super Col. 3 lect. 3 (Marietti 1929). Reading 1."
 
 [[bindings]]
 source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.wikisource-part-3-raw-7dc03d0b"
-loci = ["26.4", "26.7-9"]
+loci = ["26.4", "26.6", "26.7-9", "26.10-13"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:690aa5f2b309598647869eff1044ca2d85995501166c2b51227915f134a1db44"
-context = "Augustine on Ps 26:4, the Gradual (Migne text): Enarratio I section 4 and Enarratio II sections 7-9. Carries reading 4. The source-registration stage cut both from these bytes as passages 26-enarratio-i-4 and 26-enarratio-ii-7-9 of this edition."
+context = "Augustine on Ps 26:4, the Gradual (Migne text): Enarratio I section 4 and Enarratio II sections 6-13; the first exposition whole and II.1-17 were read. II.6 says that the house is properly the eternal one and that here we have the tent; II.12-13, that the tent is holy Church. Carries reading 4. All four places are cut from these bytes as passages 26-enarratio-i-4, -ii-6, -ii-7-9 and -ii-10-13 of this edition; the English of the last three is at bindings 183-185."
 
 [[bindings]]
 source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
@@ -343,7 +376,7 @@ loci = ["Lk 2:41-52"]
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:7dcbae2b900619de9e61e3d836d7b2312ceab9d8753c79904921f8352c94040e"
-context = "The Catena on Lk 2:41-52, read in uncorrected OCR as a map of whom to read (scope 3.2); nothing is cited from it. Role context, not lead, because it was read (source registration)."
+context = "The Catena on Lk 2:41-52, read in uncorrected OCR as a map of whom to read (scope 3.2); nothing is cited from it. Role context, not lead, because it was read (source registration). Bindings 196 and 197 are the passages since registered from another text of the same printing, corrected where this is not."
 
 [[bindings]]
 source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.christmas-handbooks-b-octave-epiphany-holy-name-hymns-checked-b95ce590"
@@ -363,19 +396,19 @@ context = "Rupert in uncorrected OCR: III.24 on the Gospel of the first Sunday a
 
 [[bindings]]
 source_id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-djvu-ocr-2ebfcb5f"
-loci = ["III.22"]
+loci = ["III.22", "IV.110"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:665511bc1fd8296ba8431c2e3e3717b6e29df4fa145e1b6706a78bf81dafd667"
-context = "Honorius, Gemma animae III.22, Dominica post Epiphaniae festum, PL 172 col. c. 648: on the Gospel's place after the twelve days (uncorrected OCR). Scope 6."
+context = "Honorius, Gemma animae III.22, Dominica post Epiphaniae festum, PL 172:648: on the Gospel's place after the twelve days; and IV.110, Dominica In excelso throno, PL 172:731: the older Mass element by element, with the subjection and the two natures. Found in this uncorrected OCR and transcribed from page images of the same scan (leaves n323 and n365) at bindings 187-188, which are the ones to quote. Supports readings 1 and 2. Scope 6.3."
 
 [[bindings]]
 source_id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813"
-loci = ["V.9, PL 213 col. c. 940", "V.10, De officiis post Dominicam primam Epiphaniae, PL 213 col. c. 940-941"]
+loci = ["V.9, PL 213 col. c. 940", "V.10, De officiis post Dominicam primam Epiphaniae, PL 213 col. c. 940-941", "IV, before chapter VII, at the words on the sevenfold wisdom and Lk 2:52"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:f7ef227833c6454f7bea588021ba7c000d14f6dc1220746e710f6f3d8a19f761"
-context = "Sicard lists the elements of the Sunday within the Octave: In excelso, Obsecro, Cum esset, Vota (V.9); the reason he promises there follows in V.10, read at source registration: by the Gospel's Nesciebatis quia in his quae Patris mei sunt he declares himself God, and the Communion agrees with the Gospel (uncorrected OCR). Scope 6."
+context = "Sicard lists the elements of the Sunday within the Octave: In excelso, Obsecro, Cum esset, Vota (V.9); the reason he promises there follows in V.10, read at source registration: by the Gospel's Nesciebatis quia in his quae Patris mei sunt he declares himself God, and the Communion agrees with the Gospel (uncorrected OCR). Scope 6. Before that, in book IV, he says that Christ's soul was fully adorned from the conception and could advance in nothing, and that Lk 2:52 is to be understood for us."
 
 [[bindings]]
 source_id = "artifact.william-durandus.rationale-divinorum-officiorum.1568-durandus-and-beleth-composite.ia-djvu-ocr-2bd5ccb5"
@@ -417,18 +450,18 @@ context = "Rubricae generales Breviarii n. 237 c (AAS 52, 1960, p. 637): the Te 
 
 [[bindings]]
 source_id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376"
-loci = ["Homilia XII (lib. I), In dominica prima post Epiphaniam, on Luke 2:42-52, PL 94 cols. 63-68"]
+loci = ["Homilia XII (lib. I), In dominica prima post Epiphaniam, on Luke 2:42-52, PL 94 cols. 63-68", "the homily on Luke 2 drawn from his commentary, PL 94 col. 355, on Luke 2:40"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:ffd979aaa46dc2d00315daafa817d338b6ffb289d155850171ea00ca10c906d7"
-context = "Bede's homily on this very Gospel, read whole in this OCR and, for every phrase quoted, on the three page images of the same scan (leaves n37-n39), whose registration is pending (scope 16.2). Carries readings 1, 3 and 4 and supports reading 2; joins the Gospel to Ps 26:4 and to Prov 1:8-9; denies that Christ became wiser."
+context = "Bede's homily on this very Gospel, read whole in this OCR and, for every phrase quoted, on the three page images of the same scan (leaves n37-n39), now registered. The homily is cut as a passage at binding 130, which is the one to quote. Carries readings 1, 3 and 4 and supports reading 2; joins the Gospel to Ps 26:4 and to Prov 1:8-9; denies that Christ became wiser. At col. 355 the volume prints a homily drawn from his commentary on Luke; its words on Lk 2:40 were read there in OCR."
 
 [[bindings]]
 source_id = "artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46"
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:d0a7efbe88650877087935110e9f138f9a9ced13a1d616f30f185e0754174232"
-context = "Augustine, Sermo LI.16-21 (PL 38 cols. 342-344) and LI.30 (cols. 350-351), printed in the volume this OCR covers: Augustine on Lk 2:48-51 and on Joseph's fatherhood, read in this OCR of the volume and, for every phrase quoted, on the page images of the same scan (leaves n177, n178, n181, n182), whose registration is pending (scope 16.2). Carries readings 1 and 2. The record belongs to Sermo 185, so no locus of Sermo 51 can be named on it and its role is context; the direct Latin witness is to be bound to the page images once they are registered."
+context = "Augustine, Sermo LI.16-21 (PL 38 cols. 342-344) and LI.30 (cols. 350-351), printed in the volume this OCR covers: Augustine on Lk 2:48-51 and on Joseph's fatherhood, read in this OCR of the volume and, for every phrase quoted, on the page images of the same scan (leaves n177, n178, n181, n182), now registered. The record belongs to Sermo 185, so no locus of Sermo 51 can be named on it and its role is context. The direct Latin witness is bound at 131-132, which carry readings 1 and 2."
 
 [[bindings]]
 source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
@@ -440,19 +473,19 @@ context = "MacMullen's English of Augustine, Sermo 51.16-21 and 30, read against
 
 [[bindings]]
 source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
-loci = ["Athanasius, Four Discourses against the Arians, III.51-53, printed pp. 421-422"]
+loci = ["Athanasius, Four Discourses against the Arians, III.51-53, printed pp. 421-422", "Newman's note on III.52, with the later editor's addition", "Athanasius, the same, III.43 and 45-46, printed pp. 417-419, with Newman's notes there"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
-context = "Athanasius on Lk 2:52 in the 1892 English, read in OCR: the Word did not advance; the manhood advanced in Wisdom, and with the body the manifestation of the Godhead. Used in reading 3's difficulty."
+context = "Athanasius on Lk 2:52 in the 1892 English, read in OCR: the Word did not advance; the manhood advanced in Wisdom, and with the body the manifestation of the Godhead. Used in reading 3's difficulty. Newman's note on III.52 finds that Athanasius resolves the advance into manifestation; the later editor answers with Athanasius's own words, that the manhood advanced in wisdom. III.43 and 45-46, on Mk 13:32 and without Lk 2:52: as man he does not know, since to be ignorant is the property of human nature; as the Word he knows. Those sections are now transcribed from the page images; quote them from bindings 348 and 349. Newman's note 8 on III.43 and note 2 on III.45 discuss whether an ignorance in fact is meant. Scope 8.1."
 
 [[bindings]]
 source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
-loci = ["John of Damascus, Exposition of the Orthodox Faith, III.22"]
+loci = ["John of Damascus, Exposition of the Orthodox Faith, III.22", "John of Damascus, Exposition of the Orthodox Faith, IV.18"]
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
-context = "Damascene on Lk 2:52 in Salmond's English: no addition of wisdom or grace, because of the union from the first origin of the flesh. Used in reading 3's difficulty. He has no row in the author-standing inventory and carries no reading."
+context = "Damascene on Lk 2:52 in Salmond's English: no addition of wisdom or grace, because of the union from the first origin of the flesh. Used in reading 3's difficulty. He has no row in the author-standing inventory and carries no reading. IV.18 lists Lk 2:52 among the things said to reveal him to us and strengthen our faith."
 
 [[bindings]]
 source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.2.10"
@@ -536,7 +569,7 @@ source_id = "passage.augustine.de-consensu-evangelistarum.2026-sophia-scriptura-
 role = "context"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:5e708d8500b648523dfcf307de3c328bfc8299fe6ef112a95abc869041e76ffc"
-context = "Opening of the section read: Lk 2:52 is only the point from which Luke passes to John's preaching. No claim rests on it."
+context = "Read whole in the fourth round: Lk 2:52 is only the point from which Luke passes to John's preaching, and he explains how the parents could go up to Jerusalem every year though Archelaus reigned. No claim rests on it."
 
 [[bindings]]
 source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
@@ -726,3 +759,1920 @@ role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:d5915281f3365ac97155098ee14905c72860916f1bc3aec53e153ac2aabdfc4c"
 context = "Cornelius on Col 3:17: daily work referred to God's praise. Supports the Epistle in reading 2."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-scan-volume-3-410f6d11"
+loci = ["Feast of the Holy Family of Nazareth, Jesus, Mary, and Joseph, printed pp. 330-336 = artifact PDF pp. 346-352"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:765e56515c01f4983b213615c6241c91fdb853e38d082a70ca61373369b43f6c"
+context = "Schuster on this very Mass, element by element, read on the page images after the file was fetched and its hash matched. The one commentator read on this formulary (scope 6.1). Cited in all four readings."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.025.historical-text-0cd99634"
+loci = ["Leo XIII, Brief Neminem fugit, 14 June 1892, ASS 25, pp. 8-15"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:914925f9361bc3d8f4944d3876ff5a0a65c4ddbf95fc3127564def79ae0ffceb"
+context = "The Association of the Holy Family; the family of Nazareth as the pattern of households. History in scope 6.2; named in support in readings 1 and 3."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.026.historical-text-15a33cfd"
+loci = ["Sacred Congregation of Rites, De novo officio et Missa s. Familiae, 14 June 1893, ASS 26, pp. 52-53"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:79178131a9fe74c32e9bd0b5e997617de0cbeb22198faa2f1f3607ff57f604b6"
+context = "Grant of the new Office and Mass on request, for the Third Sunday after the Epiphany (scope 6.2)."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.006.historical-text-fb3b4bd1"
+loci = ["Sacred Congregation of Rites, 28 April 1914, AAS 6, pp. 196-197"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e5397c533cb24ed1aa5222a12a87a4ad46768615b81830d2811a17462b27cc8b"
+context = "The feast on 19 January where it was still to be kept (scope 6.2)."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.013.historical-text-9bf27994"
+loci = ["Sacred Congregation of Rites, Urbis et orbis, 26 October 1921, AAS 13, pp. 543-544"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:963ea47bfbd9c1d97c4b4d9f36ba9d0a7c6b700c7235cf7a7829422623caea79"
+context = "Extension of the feast to the whole Church on the Sunday within the Octave of the Epiphany (scope 6.2)."
+
+[[bindings]]
+source_id = "passage.bede.in-proverbia-salomonis-libri-iii.2026-12-23-migne-pl91-wikisource.23-25"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:546e0207b6ceeaf20a10bfd225321114778f70c5fe28fcee816de2de8cc90770"
+context = "Bede on Prov 23:25, the Latin of the comment that binding 18 controls on the page. Cited in reading 2."
+
+[[bindings]]
+source_id = "passage.bede.super-epistolas-catholicas-expositio.2026-12-23-migne-pl93-wikisource.second-peter-008"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d9b0d660c3c0a03c071ad8245d4799c9b578731f26a1409c21142d52d450824c"
+context = "Bede cites Ps 83:3 as an instance of a desire that does not corrupt. Read; no claim rests on it."
+
+[[bindings]]
+source_id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-djvu-text-2681d6ae"
+loci = ["Lc.2.22"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3135edf75956831e8041fdb00aad271d810c034f0c1d968932aa87f1ddd5d666"
+context = "PL 92 col. 341A-B, Book I. Bede on the Offertory's verse. The OCR is poor; the column was read on a page image, from which the passage of binding 141 is cut. Cited in reading 1."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-51.ccel-web-2026-09-17.51.16-21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0064a7da56c858bb61444c893163d96e2b5437813184f3cbc7b6e6f542c07869"
+context = "Augustine, Sermo 51.16-21, in MacMullen's English: both were his parents, and he was subject to both. The passage cut from the volume of binding 57. Cited in readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-51.ccel-web-2026-09-17.51.26-30"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4f7e0a0da39078ffba9b2f5a899023b970b9dbbce6b2868390978db549f29266"
+context = "Augustine, Sermo 51.26-30, in MacMullen's English; section 30, on Joseph's fatherhood. The passage cut from the volume of binding 57. Cited in reading 2."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-5.ccel-web-2026-09-17.ccel-text-bf3dd167"
+loci = ["Augustine, On Marriage and Concupiscence I.12", "Augustine, On the Merits and Forgiveness of Sins II.48 (II.29.48)"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2faecd3dc73e33988e6c7ac3abd9fc216c3cce4161daa677940ab8a88e44baef"
+context = "Augustine on Lk 2:48-51: parents of his humility, not of his sublimity. Cited in reading 2. De peccatorum meritis II.48: he cannot suppose in the infant Christ the ignorance and weakness of mind of other infants; not said of Lk 2:52. Cut from this artifact as passage 2.48. In the difficulty of reading 3."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-7.ccel-web-2026-10-06.ccel-text-56d84cfa"
+loci = ["Gregory Nazianzen, Oration 43.38", "Gregory Nazianzen, Letter 101, to Cledonius, the anathemas", "Gregory Nazianzen, Oration 29.18", "Gregory Nazianzen, Oration 30.15-16"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1f357ee73bda8276cc25eb0133278376e91529929c0187de2d364f9c3b192261"
+context = "Gregory on Lk 2:52: the qualities were disclosed, not increased. Cited in reading 3, Difficulty. Letter 101 was read because Cornelius cites it on Lk 2:52: it condemns those who say that Christ was made perfect by works, and allows progress to be said of his gradual manifestation. Context. Oration 29.18 lists the ignorance and the increase among the lowly things, which are said of him who for us emptied himself and was made flesh; it names Lk 2:52 in the editor's note only. Oration 30.15-16, on Mk 13:32 and without Lk 2:52: he knows as God and knows not as man; or the Son knows the day as the Father does. It is cut from this artifact as a passage of the oration, which is the one to quote. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-10.ccel-web-2026-10-13.ccel-text-14fa05cc"
+loci = ["Ambrose, Exposition of the Christian Faith V.14.171-173", "Ambrose, Exposition of the Christian Faith V.18.219-223", "Ambrose, Exposition of the Christian Faith I.3.20-27", "Ambrose, Exposition of the Christian Faith II.10.88"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:71c2da20461a210a60d7d1b536390ec6048ba02c13e0ded9ae509ae12ae1f926"
+context = "Ambrose on Lk 2:51 against the Arians: when he was made subject he was reigning. Cited in readings 1 and 3. V.18.219-223, on Mk 13:32 (Migne numbers the sections one higher, 220-224), reports as held by others the view that rests on Lk 2:52, and holds back from it: in the difficulty of reading 3; its Latin is binding 207. I.3.20-27 reads Isa 45:14-15 of the Son, in whom the Father is: scope 8.5. These places and II.10.88 are cut from this artifact as passages of its De fide edition. II.10.88, on Lk 2:51: he was subject to Joseph and Mary, and is not therefore less than men, for piety is one thing and power another; its Latin is binding 283. Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-6.ccel-web-2026-11-30.ccel-text-53fb977f"
+loci = ["Jerome, The Perpetual Virginity of Blessed Mary (Against Helvidius) 4", "Jerome, Letter XXII, at the words on Lk 2:51", "Jerome, Letter CVII, at the words on Lk 2:52", "Jerome, Letter CXVII.2"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:828b2d8775557a43536398e053ccd61da3892e0c996e73fe8e302bdc5a00cd1f"
+context = "Jerome on Joseph called father. Cited in reading 2, Difficulty. Letter 117.2: the Lord was subject to his parents, reverenced his mother and respected his foster-father. Letter 22 bids Eustochium be subject to her parents after his example; Letter 107 wishes a girl growth in wisdom and stature. The first supports reading 1; the others are passing. The three letters are paraphrased only and no passage of them is cut."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-9.1898-edinburgh-ccel.ccel-complete-859ba34c"
+loci = ["Hilary of Poitiers, On the Trinity IV.38-41 and V.38"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4b493efcadaaaffe58256d8c1f349d082079813a8d8450d43610fc5f97fb4d6d"
+context = "Hilary on Isa 45:14-16 in the Septuagint's words, of God the Son. Cited in reading 3."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+loci = ["column-140", "column-521", "column-523", "column-528", "column-866", "column-160", "column-290", "column-291", "column-292", "column-1047"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+context = "In Circumcisione III.7 (col. 140), In Dedicatione Ecclesiae I.6-7 (col. 521) and IV.4 (col. 528), In Cantica XIX.7 (col. 866). Bernard on Lk 2:51 and on Ps 26:4 with Ps 83:3 and 83:5. These four places are cut from page images as passages at bindings 136-139, which are the ones to quote. In Dedicatione II.4 (col. 523), on the house in heaven and the house of those who fight, is cut from its page image (leaf n267) at binding 189. Cited in readings 1 and 4. Added in the fourth round: Dominica I post octavam Epiphaniae, sermo II.5 (col. 160), and In tempore Resurrectionis, sermo III.4-5 (cols. 290-292), both cut from page images at bindings 275 and 276. Reading 1, Difficulty. In Cantica LVI.1 (col. 1047): he learned by experience what he already knew. Lk 2:52 is not cited there. Read in OCR."
+
+[[bindings]]
+source_id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-djvu-text-a66ad9a3"
+loci = ["Third Sermon for the Circumcision, 7, printed pp. 442-443", "the translator's note at printed pp. 79-80"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7d7edebc95dca1e4cf1a7074359b2be96f8752ec435a17537ea6a4d303e02219"
+context = "Public-domain English of Bernard, In Circumcisione III.7, on Lk 2:51. Read to control the Latin; cut from page images as the passage of binding 140. The translator's note at pp. 79-80 points from Lk 2:52 to In Cantica LVI."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.sth4002-text-189880a5"
+loci = ["III.7.12.objection-3", "III.7.12.reply-3", "III.12.2.objection-3", "III.12.2.reply-3", "III.12.3.reply-1", "III.12.3.reply-3", "III.9.1.sed-contra", "III.9.4.corpus", "III.15.3.objection-3", "III.15.3.corpus", "III.15.3.reply-3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:44551843578f0eb695b4e06df01aaf7615e9db1fa51baa019c95161fbc9589fc"
+context = "Aquinas on Lk 2:52, with his answer to John of Damascus. Cited in reading 3, Difficulty. III.12.3, on Lk 2:46-47 (he asked in order to teach), was read at source registration; no claim rests on it yet. III.9.1 s.c. quotes Ambrose, De incarnationis dominicae sacramento 71, for a created knowledge in Christ; III.9.4 gives the ground of an acquired knowledge; III.15.3 denies ignorance in him and, on Isa 8:4, that he was ever man and did not know; the English of ad 3 is binding 212. III.15.3 obj. 3 was read and is not cut; every other place is."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-psalmos.latin-corpusthomisticum-web-2026-07-28.cps21-html-5e8fdbbe"
+loci = ["26.n3", "26.n4", "29.n1"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d7e2f9d87d27ac76392972b00af3983181d6071724944573eae45a7c370b68dd"
+context = "Aquinas on Ps 26:4 with Ps 83:5: the Church militant as the way and gate to the Church triumphant. 29 n. 1: the present Church is the tent of those who fight, the house is theirs who rest. Reported in English with a few words of Latin. Cited in reading 4."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-chapters-40-49-2026-10-13.aquinas-isaiah40-e257c197"
+loci = ["Super Isaiam, chapter 45, on 45:14-15"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:746ec252978527e01935f06eed43d4a3a388489c9be1f5251ebd44baa1f58866"
+context = "Aquinas on Isa 45:15: hidden, not visible. Reported in English with a few words of Latin (scope 4, 8.5)."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bf0459c455f383cc423d0dbd75598e5b89e99b1d88fbec6de1d881c7f71be0f8"
+context = "Theodoret on Ps 26, for the literal temple. Censured for other writings; named for context in reading 4 and carries nothing."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-83"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1c2ddc6db5ff3c6777d0c49336fa85d0323a70b0133f8cd3b990cbedc5f555ee"
+context = "Theodoret on Ps 83. Censured for other writings; context only (scope 8.4)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.sermon-3-luke-2-22-24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b5a02fd92914d559b9ee3501bced2eb5d40444d969f32cce23e65799197ffe61"
+context = "Cyril on Lk 2:22-24, in Payne Smith's English: Christ offered himself, that he might offer us. Cited in reading 2."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-pdf-188-189-verify"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5d80a7d6f2ab242d57bb21a4bfee4c2eb5e1c4936c5f1327b958114b205492e9"
+context = "The English of the Introit from the 1946 printing, behind the translation ledger's row (scope 2)."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-pdf-189-verify"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2f6df6de52547c3ed28a6a7fa41999c1e74b45cad0c9b449658035e9f2b23b8"
+context = "The English of the Gradual and the Alleluia from the 1946 printing, behind the translation ledger's rows (scope 2)."
+
+[[bindings]]
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945-printing-1946.sung-propers-en-1-sundays-and-feasts-pdf-191-verify"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:624ece0db79922e43924a216cfbab1982d90b1c9e84f7597d9c48fbb0c45eb86"
+context = "The English of the Offertory and the Communion from the 1946 printing, behind the translation ledger's rows (scope 2)."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+context = "The registered 1962 chants, the control of the Latin ledger's rows for this Mass (scope 2)."
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.luke-main-102d65ec"
+loci = ["Luke 2:22, 2:42-52"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c3c79e8b08ce2bf3117f3d480c4527f4fae6893718b86cb7011b79bc1db5bf81"
+context = "Greek of the Offertory, Gospel and Communion, compared with the Latin (scope 7.1)."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb"
+loci = ["Ps.27.4", "Ps.84.2-3", "Ps.84.5"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e5c1e778f26189655c3b388e2d9cd3577a8b2212e347ae88eb90bae999bee5d8"
+context = "Hebrew numbering of Ps 26:4 and 83:2-3, 5. Hebrew of the psalm verses, compared with the Latin (scope 7.1)."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d"
+loci = ["Isa.45.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de9cbcc92161d3a4c7269e297d2054bd1bd79fcf961f1dfc288fc06fc2a7ca8f"
+context = "Hebrew of the Alleluia's verse, compared with the Latin (scope 7.1)."
+
+[[bindings]]
+source_id = "artifact.catss.lxxm-morphology.unicode-fddec9b.github-archive-fddec9b-74c72484"
+loci = ["Prov 23:24-25; Ps 26:4; 83:2-3, 5; Isa 45:15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:72d8dd57e164e5bf068d4c95765e9e4d2911136d962a2204c6ef44dd3f1a5a45"
+context = "Septuagint of the Old Testament verses, compared with the Latin (scope 7.1)."
+
+[[bindings]]
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.i.12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:6751040cf4b0c800921a76b5ac47a1d8c37ba97006c6f6c560169e1c7cd70343"
+context = "Bede, Hom. I.12 whole, on this Gospel, transcribed from three page images of PL 94 (cols. 63-68). The passage to quote; binding 55 is the OCR of the same printing."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-51.1845-migne-pl38.51.16-21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:cec97a95472b39680b21a9ca5a97f0aef952dc68d6ab03bd4f22ab30693cb7ed"
+context = "Augustine, Sermo 51.16-21 whole, transcribed from page images of PL 38 (cols. 342-345): Mary put her husband's name first; Christ was subject to both. The Latin of binding 107; carries what binding 56 could only be context for."
+
+[[bindings]]
+source_id = "passage.augustine.sermo-51.1845-migne-pl38.51.30"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:a321617bc92ada4340493493da2b3048822bc55d12689834e73a5676cbd8ea93"
+context = "Augustine, Sermo 51.30 whole, transcribed from page images of PL 38 (cols. 350-351), on Joseph's fatherhood. The Latin of the last section of binding 108."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30.ps26-11-12-and-26"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6529b264039a878eaefc3bab3c9811527a8c2c6e867a8033d9ed166f6e69a55e"
+context = "Cassiodorus on Ps 26:4, with the conclusion of the psalm: one petition, to dwell in the Lord's house not for a short time but always. Read in a web text that names no printed edition. Ecclesiastical writer: may support reading 4, does not carry it."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30.ps83-6-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:959ccf97827f63cbb9a08bfd40187d8aaf28e10a70516ff54b43c9d1f3b87cf1"
+context = "Cassiodorus on Ps 83:2-3: the soul fails for what it cannot yet reach, and heart and flesh rejoice together. Same text and same limit as binding 133."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30.ps83-10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c4c9bebf5d2f71d23035f5a8ef9d738cfc426132d1ecae207ec410ee5a25c839"
+context = "Cassiodorus on Ps 83:5: the happiness of the Lord's house has no equal in kind or length, and its source is God's praise. Same text and same limit as binding 133."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-circumcisione-3.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:29701072222efe8e7cb4cb3dbd068c3987a27e6e2c0906742baac7797aacbfcf"
+context = "Bernard, In Circumcisione III.7 whole, transcribed from the page image (PL 183 col. 140): a disciple before a master, after the Lord who was subject to them. Cited in reading 1."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-dedicatione-1.6-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:596321b6f3ba055ff24434ba1ec2d789fa7c1c38eb9b792f386cfbcc87308635"
+context = "Bernard, In Dedicatione I.6-7 whole, transcribed from the page image (PL 183 col. 521), on Ps 83:5 and 26:4. Cited in reading 4."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-dedicatione-4.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:9712a8235b54297d030d39bd44f998995665640ee5faa0b647c7a1d2de8902e7"
+context = "Bernard, In Dedicatione IV.4 whole, transcribed from the page image (PL 183 cols. 527-528), on the tabernacles, courts and house of Ps 83. The editors' note 80 stands with the text. Cited in reading 4."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-cantica-19.7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:390b40914c99c4faa21437c02feb018b8c3818bd5e9b7eb36bbb67f651a4fa04"
+context = "Bernard, In Cantica XIX.7 whole, transcribed from two page images (PL 183 cols. 866-867): the boy Jesus as the pattern of obedience for the young. Cited in reading 1."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-circumcisione-3.7"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:21afc62ffcda3d35451f96bdb96cca4a166a03e437f7f00323af8690174d9365"
+context = "The public-domain English of binding 136, transcribed from the page images of the 1921 volume (pp. 442-443) and compared with the Latin."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.22"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:594befc5f0da49c1121c15da4587ed54995837c1f1ef3a9d004a299d81ed319f"
+context = "Bede, In Luc. I on Lk 2:22, transcribed from the page image of PL 92: the law of the forty days, from which mother and child were free and which both kept. Cited in reading 1; the OCR of binding 106 is too poor to quote."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.42-43"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:b89db5f122dc3e81e90b301177833cb666c9b34c317698e0c056cd0d9c7ab0c7"
+context = "Bede, In Luc. I on Lk 2:42-43, transcribed from the page image of PL 92: at twelve he begins to show both natures."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.43-45"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:dd738ede4127cc45f4a5b9a9be9cfe06097cd3b23127c31a820729a9da5bb46d"
+context = "Bede, In Luc. I on Lk 2:43-45, transcribed from the page image of PL 92: why his parents did not miss him."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.46"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:dabd9145180fdcf64655e1326bc3d1fb1a2bb8ab166d2a1e872fd623f39eeec2"
+context = "Bede, In Luc. I on Lk 2:46, transcribed from the page image of PL 92: fountain of wisdom and pattern of humility, he hears and asks before he teaches."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.47"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:51c5101211189a4372c7968d32fab924ca3356f714efc584b963e57cc2be1ee5"
+context = "Bede, In Luc. I on Lk 2:47, transcribed from the page image of PL 92: the tongue showed divine wisdom, the age human weakness."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.48-49"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:fd00bca1eb3ad3609c1ce34af26bb89c6f9f44a37fa46f4a4eb51fbf29c5ef65"
+context = "Bede, In Luc. I on Lk 2:48-49, transcribed from the page image of PL 92: Joseph is called father for his faithful service, and Christ does not deny it."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.50-51"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:935177646fa6f66d41e492a3464427d50a04e528c999f42898d427aad8ac7bae"
+context = "Bede, In Luc. I on Lk 2:50-51, transcribed from the page image of PL 92: he deferred to a man and to a handmaid, to teach what we owe to parents."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.51-heart"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:8ef3936487a0d4d6ef77127556fc67af61612fd5c968b7e6d584201830bdd971"
+context = "Bede, In Luc. I on Lk 2:51, second half, transcribed from the page image of PL 92: what Mary understood and what she could not yet understand she kept alike."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.52"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:b2e974916dd521570ffbdff50460e05c73752b1504c6523e240b07c8909eff95"
+context = "Bede, In Luc. I on Lk 2:52, transcribed from the page image of PL 92: true flesh and true soul, both taken to be healed."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.orationes-contra-arianos.1892-npnf2-4-newman-robertson.3.51-53"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:3185677c595555e3d49300cc3f6881d2e3dc3f99ee88a8abdd3421f8c337f4d0"
+context = "Athanasius, Contra Arianos III.51-53 whole, on Lk 2:52, in Newman's English as revised by Robertson, transcribed from the page images (pp. 421-422): the Word did not advance; the manhood advanced in Wisdom. The passage to quote in reading 3's difficulty; binding 58 is the OCR."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-330-336-holy-family-checked-text-ec582c9b"
+loci = ["volume III, printed pp. 330-336"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:d8adee7c32888219f9a735c45ef63555e1135182cea74707f2076c0a105e0cf8"
+context = "Schuster on this Mass, pp. 330-336 whole, transcribed from the page images and cut by element into twelve passages of the same edition. The text to quote; binding 99 is the scan."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-proverbs-xml-964f99c0"
+loci = ["Prov.23.24-25"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cc972b544edb32b2bb60d9110fc3bdce605e8cab90f17755ac2588d67a8fc64"
+context = "The Hebrew of Prov 23:24-25 (Westminster Leningrad Codex), with its written and read forms, used in scope 7.1."
+
+[[bindings]]
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.colossians-main-665ef40d"
+loci = ["Col.3.12-17"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a5f9b71f02593b760e511998ddd6f8d315fa93fd067ed62b6487c3e2e88f5e66"
+context = "The Greek of Col 3:12-17 (SBL Greek New Testament), used in scope 7.1."
+
+[[bindings]]
+source_id = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.2026-12-30-morard-gloss-e.psalm-26-html-2df53e08"
+loci = ["Ps 26:4"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:29150d993d962d37b8da1b7920be5504a043dd5fe7aefabc24c5e4796bd813ba"
+context = "Hugh of Saint-Cher on Ps 26, read on a restricted web page; only its metadata is kept. No claim rests on it."
+
+[[bindings]]
+source_id = "artifact.hugh-of-saint-cher.postilla-in-totam-bibliam.2026-12-30-morard-gloss-e.psalm-83-html-c793529d"
+loci = ["Ps 83:2-3", "Ps 83:5"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:85db3509a34f864a811758e53b0c224c08101283910c875d527f12339be32fc2"
+context = "Hugh of Saint-Cher on Ps 83, read on a restricted web page, whose bytes differ from the state registered on 5 September 2026; only its metadata is kept. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-in-dedicatione-1.6-7"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:57fe47c3f9ea5f85485b121c07547a2b48f044ec62652cce52cda03d2bd61f0a"
+context = "The public-domain English of binding 137, transcribed from the page images of the 1923 volume (pp. 390-394) and compared with the Latin. Free in places."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-in-dedicatione-4.4"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:53ce43f9fd1d09ab5e32c60fe0c0fe8db6d6d73749d4588760e1337430726243"
+context = "The public-domain English of binding 138, transcribed from the page images of the 1923 volume (pp. 410-412) and compared with the Latin. Free in places."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-on-the-canticle-of-canticles-volume-1.1920-dublin-browne-and-nolan.bernard-in-cantica-19.7"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:340a8c26bd9249367c3741eb98d90ca26da6b2806abb88db858c46bd5ddd3903"
+context = "The public-domain English of binding 139, transcribed from the page images of the 1920 volume (pp. 191-193) and compared with the Latin. Free in places."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-22"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:08c049c70afe32c981f7469511961556e9300c537c6e884c4eebeb1b9880df85"
+context = "The library's AI-assisted, openly licensed English of binding 141, compared with the Latin. It misrenders a phrase; do not quote it without the Latin."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-42-43"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6e5ffe8a2fa4214352f0ba8233b82fc1fbc3650cffaaacbff9ab52e6ba981f43"
+context = "The library's AI-assisted, openly licensed English of binding 142, compared with the Latin. It weakens what the Son owes to Father and mother."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-43-45"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9e22e3808ee737bf4b242ac035f1858fe186c19b1fbf85595f71d3c5ff65500a"
+context = "The library's AI-assisted, openly licensed English of binding 143, compared with the Latin."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-46"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4916bc984d9e807ee0c50c237f6d14efbb52929a3b4917e6487be76180213e03"
+context = "The library's AI-assisted, openly licensed English of binding 144, compared with the Latin."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-47"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2a8913c5dbe2f8d40065a00d51df4dfb28eba8edd6320063261b9d488156c58e"
+context = "The library's AI-assisted, openly licensed English of binding 145, compared with the Latin."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-48-49"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:780bbefe1f4a884e0eeb1e5149abe1ccd0cc4d97c7f90d3708e614b8670e0a40"
+context = "The library's AI-assisted, openly licensed English of binding 146, compared with the Latin. At what the Son owes to his Father it reverses the Latin and must not be quoted there."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-50-51"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d4ed218982de68e391ed354e5f78b6740e14a96fd87add29f9511f370cb6212c"
+context = "The library's AI-assisted, openly licensed English of binding 147, compared with the Latin. At the virginity of Mary it misreads the Latin and must not be quoted there."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-51-heart"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:99e371123b1d06d8019911bd8ee52c18660c6eb9e35e43b01e177ac0551c0b4b"
+context = "The library's AI-assisted, openly licensed English of binding 148, compared with the Latin."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.2026-sermonindex-ai.luke-2-52"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ef9c1d6d9df86616f1535a25d682c677344bd339330cbd6bc3ff69baf8f9bfda"
+context = "The library's AI-assisted, openly licensed English of binding 149, compared with the Latin."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.42.1-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ef69f1a31b28f8602155f0be02ae5b05234215408e2a0b04bb483a881d016bf8"
+context = "Augustine, En. in Ps. 42 (Migne text), section 4: the tent is for pilgrims, the house for those who dwell together, with Ps 83:5 cited for the house. The same distinction as En. 26 II.6. Reading 4."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-42-coxe-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:94bbfe11f18507af7eec00661191ccce162264afa6652418a42de60450d8aa5a"
+context = "Oxford English of Augustine, En. in Ps. 42.4 (abridged edition): the public-domain English to quote for tent and house on Psalm 42. For Psalm 26 it is binding 183. Reading 4."
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.wikisource-part-5-latin"
+loci = ["41.9"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:16edefecc15179a8acb9a613c6fb0db5f298a8940ffbd524b3a8a1029bd0ee2c"
+context = "Augustine, En. in Ps. 41, section 9 (Migne text), read in this artifact and cut from it at binding 182. In the tent, the Church on pilgrimage, is found the way to the house. Reading 4."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-121"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:371d3d8412b5b53e506ae75022e5e8532f2e467236f2d02d702d1ad5da07c599"
+context = "Hilary, Tractate on Psalm 121, sections 2-4 read: the house of the Lord is the heavenly Jerusalem (121.2), and Ps 26:4 is cited of it, beside Ps 25:8 (121.3). The verse is cited, not expounded, so the passage has no edge to it. Reading 4."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-claude.ps-121"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2553d63e8e6ba87c1d41f2ca364f7afb9b187ce00593111806bc1bc7eb9da30f"
+context = "The library's openly licensed English of binding 171, made by Claude; sections 2-4 read beside the Latin."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.22"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:65e7cd44c4c05d55153cde0ec56c6bb1a90708fb4a6235be5270908057251b9e"
+context = "Athanasius, Ad Marcellinum 22: whoever longs for the house of God and his eternal tabernacles is to say Psalm 83. On the psalm as a whole. The Greek held is machine-read; this sentence was checked against PG 27:36 (binding 191). Distinct from the Expositiones of bindings 75-76. Reading 4."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-claude.22"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bb362138bc799a0237a3ecb849e1d189d26a62e2bcbb42f5306c5b15dbda7ddd"
+context = "The library's openly licensed English of binding 173, made by Claude; read beside the Greek at the sentence on Psalm 83."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:87152461c8834afb9d42c89f42892b4db8e816b25eeed20416897725868aa74c"
+context = "Ad Marcellinum 14 lists Psalm 26 among those that boast in the Lord. Read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.16"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:742668ff044374bc5e4e414ee2501b2350cab837a1a8851a89a26adf3357f337"
+context = "Ad Marcellinum 16 gives Psalms 8 and 83 to those who sing in thanksgiving a song of the winepress. Read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.17"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:867aa27c9e0c539c63d0ec86ee00c2ce5c06727d5ef932f9a247a74c91a6c5d4"
+context = "Ad Marcellinum 17 gives Psalm 26 to one hard pressed by enemies; it does not comment on verse 4. Read; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-pg44-greek.2-5"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1b12b45db60d08671db45879ed3427cd82c60289e15ac46d452f91858fcccbbe"
+context = "Gregory of Nyssa, In inscriptiones Psalmorum II.5, on the title For the winepresses, which Psalm 83 shares. Read at that title; it does not expound the appointed verses, and no claim rests on it."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.instructio"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5629f6bd1d2086f1172b4b4183dff82efc7fb2892ae25adaf9e9aff34f586441"
+context = "Hilary, Instructio, section 13 read: the title pro torcularibus of Psalms 8, 80 and 83. It does not expound the appointed verses, and no claim rests on it."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.26-enarratio-ii-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f633aa161e9d5c8626a7efc08fe4f658021f1ebfa8c031774c35c55db7ba4423"
+context = "Augustine, En. in Ps. 26 II.6 whole (Migne text), cut from the artifact of binding 35: the house is properly where we shall always abide, and here we have the tent. The passage to quote for tent and house at Ps 26:4. Its English is binding 183. Reading 4."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-12-latin-migne-wikisource.26-enarratio-ii-10-13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7045b71098bb32c3699f741d7707c71016bc8a528ada60bb817b94e455ab4b45"
+context = "Augustine, En. in Ps. 26 II.10-13 whole (Migne text), cut from the artifact of binding 35, on Ps 26:5-6: God hides us in his tent as a pledge of the house, and the tent is holy Church. Its English is binding 185. Reading 4."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.41.9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e24c272d300776b7fb5e3a6a1e236434ccb2f5e169dde94b2f85b0f39967b4c1"
+context = "Augustine, En. in Ps. 41.9 whole (Migne text), cut from the artifact of binding 170, on Ps 41:5: in the tent, the Church on pilgrimage, is found the way to the house. Its English is binding 186. Reading 4."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1847-oxford-i.26-enarratio-ii-6"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:2f6c1a20a6693f64fb3e79455577f8959d7a568c9aa2be5919e506b5e1322167"
+context = "The public-domain English of binding 180, transcribed from the page images of the Oxford volume of 1847 (pp. 194-195) and compared with the Latin: 'yet properly the latter is the house, the former the tent'. The translator concealed his name."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1847-oxford-i.26-enarratio-ii-7-9"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:2cbc3936c818401e6691c7e0bd29c7a3ce775e69524e3fa47ad1b370cbc2722b"
+context = "The public-domain English of the passage 26-enarratio-ii-7-9 (cut from the artifact of binding 35), transcribed from the page images of the Oxford volume of 1847 (pp. 195-198) and compared with the Latin."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1847-oxford-i.26-enarratio-ii-10-13"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:262d9301ad2cdf4a6ac83358ab0fb951834d135d1ecdee65faac60f6c9d069ec"
+context = "The public-domain English of binding 181, transcribed from the page images of the Oxford volume of 1847 (pp. 198-201) and compared with the Latin. It says 'tabernacle' here, where section 6 says 'tent'; the Latin has tabernaculum in both."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.1848-oxford-ii.41.9"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:bc2dd7c721b59a7927ab384fbaf2536d7d10aba716d53964056bbdcd5541adc9"
+context = "The public-domain English of binding 182, transcribed from the page images of the Oxford volume of 1848 (pp. 187-189) and compared with the Latin. Coxe's abridgement of it leaves out the sentence that reading 4 quotes. The volume names no translator."
+
+[[bindings]]
+source_id = "passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iii.22"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:54433af59cbce813f842c666cae7cb58b297baf4632d1f15e75bec92521566ae"
+context = "Honorius, Gemma animae III.22, its opening on this Sunday's Gospel, transcribed from the page image (PL 172:648): as after twelve days, so after twelve years. Prints quira for quia. Supports readings 1 and 2. Scope 6.3."
+
+[[bindings]]
+source_id = "passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.110"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:cc8b0cf16638609b7dc9ed44425a88e9db7d0380e2dc4cdc6d91281ebdd91d1f"
+context = "Honorius, Gemma animae IV.110 whole, transcribed from the page image (PL 172:731): the older Mass In excelso throno element by element, with the subjection and the two natures. Supports readings 1 and 2. Scope 6.3."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-dedicatione-2.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:9178111f0bbf599ba312259a36856d95a0605489f4c46c624f44f0d43e489a28"
+context = "Bernard, In Dedicatione II.4 whole, transcribed from the page image (PL 183 col. 523): the house in heaven, and the community on earth, which holds together like a tent of men at war. It cites Col 3:14 for the charity that binds the brethren, and does not cite Ps 26:4. Cited in reading 4."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-in-dedicatione-2.4"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:ec09ea89d0db39e0dae7d0481d7d7a5acac08f3c2dc1449e0e97262139656cd6"
+context = "The public-domain English of binding 189, transcribed from the page images of the 1923 volume (pp. 398-399) and compared with the Latin. Free, and it leaves out the sentence Illa nimirum domus laetitiae, ista militiae est, which reading 4 quotes: quote that in Latin."
+
+[[bindings]]
+source_id = "artifact.athanasius-of-alexandria.epistula-ad-marcellinum.migne-pg-27-paris.ia-leaf-n22-f7bb0a79"
+loci = ["22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:da7916489add9d858893a46a28dc7f5d64348b4d4e5ebaa3c2b5f5fb4d8a65ee"
+context = "The page of Migne on which the Greek of Ad Marcellinum 22 on Psalm 83 was checked: the sentence in binding 173 agrees with it word for word. Cite the Greek at PG 27:36."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.10-22"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9fdea647b19649e87059fcd18c096501da1f46df1cf288cb1d14224f6eac55eb"
+context = "Ambrose, Exp. Luc. X.32 (the eleventh of the passage's fourteen sections), applies the words of Lk 2:52 morally: the word of God is to grow in the hearer as in Mary. It says nothing on what Christ's own advance was. Scope 4."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2025-03-14-wikisource-migne-book-3.isaiah-7-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5dc98c394595a3b7e7b74a3ac370fac1597c412fd5086c4da96c89f7bbb7f615"
+context = "Jerome on Isa 7:15 takes up Lk 2:52: it was said to prove the truth of the human body, yet the child in swaddling clothes judged between good and evil. Cornelius on Isa 7:15 quotes it. In the difficulty of reading 3."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-ieremiam.2026-sophia-scriptura-csel59-latin.6-22"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba5c0ad39a8a2b4410b8c98f3a6fb7646afa451b3e1b62e4245b4ec788cbed16"
+context = "Jerome on Jer 31:22, the place Cornelius cites on Lk 2:52: by the stages of age he will seem to advance (proficere uidebitur), but a perfect man will be held in the womb. Machine-read text of CSEL 59 with recognition errors; the sentence that reading 3 quotes was compared with pp. 397-398 (bindings 210 and 211), and the print is the text to quote. In the difficulty of reading 3."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-5.ccel-web-2026-11-30.ccel-text-cef97404"
+loci = ["Gregory of Nyssa, Against Eunomius VI.4", "Gregory of Nyssa, Letter XVII"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f546e69770630b8ab74200223d99bac63b8bfc4b0e57d93b6371a4b2a1a2e74a"
+context = "Gregory of Nyssa cites Lk 2:52 against Eunomius: to say that the human nature advances is not unreasonable, for the Gospel ascribes increase to the Lord in respect of his humanity. Cut from this artifact as passage 6.4-lord-and-christ; he expounds Acts 2:36 there and cites Luke in support. In the difficulty of reading 3. Letter 17: Christ's human nature was not made more divine by advance; the increase in stature, wisdom and favour is written to prove that he was truly in our human compound. It qualifies the sentence of VI.4. The letter is paraphrased only and no passage of it is cut."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.02-42-50"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d1c6a5664ac8d16f606ea4eec1dccb88fa24f92a8d5e90e898e94083f57a335c"
+context = "The Oxford Catena on Lk 2:42-50, read whole as a map of whom to read. Its text was corrected against other copies and in places against the page; the whole was not compared with the scan. Not cited for a claim. Scope 3.2."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.02-51-52"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:156a2c69286f6ef3c0e275eefe9565f5407f2401fc82cd258eacbd76285f0688"
+context = "The Oxford Catena on Lk 2:51-52, read whole in the same way and with the same limit. It carries extracts under the names of Theophylact and Basil, and of an unnamed Greek, that were not found at their own loci; that under the name of Gregory of Nyssa is from In Canticum, homily 3. On 2:52 it has two more: Cyril, with the margin 'l. x. c. 7', which is the place Cornelius gives as Thesaurus X.7, and Amphilochius. The unnamed Greek on 2:51 orders the love of God, honour to parents, and the preferring of God to them; scope 3.2, 8.1 and reading 1 report these as what the Catena prints, and nothing rests on them."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-7-verse-15-know-to-refuse-evil"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:096b2f9f2fd0d643811f7c76ef678e4c9d1391be129eaa6468371fff0de6a2c1"
+context = "Cornelius on Isa 7:15, against Calvin's use of Lk 2:52 to prove ignorance in the infant Christ; by the acquired knowledge he learned by experience what he already knew by the infused. Supports only. Scope 8.1."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.chapter-2-verse-22"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a9275a0a67020be0cbce19c5cbe5c9ed743bd597fa9bdb2c6251d68c6b809d03"
+context = "Ambrosiaster cites Isa 45:14-15 of the Son, who always appeared while who he was lay hidden. Cornelius quotes it as Ambrose's on Rom 2. Machine-read text of PL 17. Scope 8.5."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.45-3"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5948b3e8e2c89255a33a0e0c25243cdc8dd77f1af965d8d42fbd8b95ea09294f"
+context = "Eusebius on Isa 45:12-16: the king who builds the city is Cyrus, or Zerubbabel, in the history; those who come over will serve Christ. An ecclesiastical writer. Scope 8.5."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-hiezechihelem-prophetam.1849-migne-pl-76-corpus-corporum.wikisource-raw-wikitext-16854df0"
+loci = ["I.2.3"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eef2e45be4261088b0f3ede88ae172bac8ff3c4f12787d8433f85b82b81b6079"
+context = "The place that Aquinas cites in III.12.3 ad 3: at twelve the Lord chose to be found asking and not teaching, so that no one should dare to preach at a weak age. On Lk 2:46, not 2:52. Scope 4."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.ordo-ad-aspergendam-aquam-benedictam"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3278bed791d3031b2c4bc4b1108755eb0ac2ab7f0c3ec9a71775b7910fb643e8"
+context = "The Missal's rite for blessing and sprinkling water on Sundays, which research/context.md cites for the Asperges before the principal Mass. It is outside this Mass and controls no word of it."
+
+[[bindings]]
+source_id = "passage.ambrose.de-incarnationis-dominicae-sacramento.latin-migne-corpus-corporum-web-2026-12-30.7.71-76"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:2563dd3fa2e4e0721eab6c559128ab77348edd5c851512b4439ba76607e8e6c5"
+context = "Ambrose, De incarnationis dominicae sacramento 7.71-76 whole (PL 16:836-838), on Lk 2:52 and 2:40 and Isa 8:4: the mind that advanced was human, and so Christ took a human mind. Compared word by word with the page images at bindings 204 and 205. The passage to quote in the difficulty of reading 3. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-16.1845-paris.ia-leaf-n419-360f7741"
+loci = ["PL 16:835-836, the opening of section 71"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:b0f803c25bd41b98221189e548aee60e327005480e72732b819ee5c0ba0919ef"
+context = "The page of Migne on which the opening of De incarnationis 7.71 was checked, with the Maurists' note on the passage. Cite the Latin at PL 16:836-838."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-16.1845-paris.ia-leaf-n420-12cfcdf8"
+loci = ["PL 16:837-838, sections 71-76"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:fc497b0e4b9578fe6f6fea6bc576bb04751994204fceda44b33be411841f9ea9"
+context = "The page of Migne on which the rest of De incarnationis 7.71-76 was checked: the words agree with binding 203."
+
+[[bindings]]
+source_id = "passage.ambrose.de-incarnationis-dominicae-sacramento.2026-sophia-scriptura-claude.7.71-76"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:14d4ab2745175433ee0adec0f4b201b0a46951e5aa19ad5b1ad85348b6c89719"
+context = "An English of binding 203 that may be reproduced: a machine translation by Claude, published by Sophia Scriptura and dedicated CC0. Compared with the Latin; whole and faithful, with 'mind' for sensus and age before wisdom. If it is quoted, say that it is a machine translation. The English of 1963 (Deferrari) may not be reproduced: its rights are not settled (scope 22.2; binding 316)."
+
+[[bindings]]
+source_id = "passage.ambrose.de-fide.latin-migne-corpus-corporum-web-2026-12-30.5.18.220-224"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:9699ede97ec41736d3727f5537bc07357e6b7555e4943f0aa657d2a58f627863"
+context = "The Latin of Ambrose, De fide V.18.220-224 whole (PL 16:694-695), numbered 219-223 in the English at binding 111. On Mk 13:32; section 221 reports the use that others make of Lk 2:52. Compared word by word with the page images at bindings 208 and 209. In the difficulty of reading 3."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-16.1845-paris.ia-leaf-n348-49a19975"
+loci = ["PL 16:693-694, V.18.220-222"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:6b22ae7d696fb581e71d6347c1bbd15842e94eea4fb79338e8d91faa52003828"
+context = "The page of Migne on which De fide V.18.220-221 was checked, with the Maurists' note d on 221."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-16.1845-paris.ia-leaf-n349-4b98b86d"
+loci = ["PL 16:695-696, V.18.222-224"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:e4e126433ab3910f4d0d08130d458ccaee47890b13ea1402392f8ad54854ff0b"
+context = "The page of Migne on which De fide V.18.222-224 was checked."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-ieremiam.1913-reiter-csel-59.ia-leaf-n525-11a8c189"
+loci = ["6.22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:022e67af5b2eea80885c31a2677fc5da5c120c2306b7d99e47dae0f850b1bba0"
+context = "The page of Reiter's edition on which Jerome's words at binding 194 were checked. It prints qui iuxta incrementa quidem aetatis per uagitus et infantiam proficere uidebitur sapientia et aetate, as reading 3 quotes them. Cite CSEL 59, p. 397."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-ieremiam.1913-reiter-csel-59.ia-leaf-n526-45671e1c"
+loci = ["6.22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:53db31f2c5422a7140a53d38ac4443951197f0e86ca7bab2d193d90eb60f3b3e"
+context = "The next page (CSEL 59, p. 398): sed perfectus uir in uentre femineo solitis mensibus continebitur, the rest of Jerome's sentence at binding 194."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.english-dominicans-gutenberg-tertia-2006.iii-15-3-reply-3"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:93081d200ed21b30363ffd02e935ccf5219389b177dec0aed64e2fbc941ff1f4"
+context = "The public-domain English of ST III q.15 a.3 ad 3, on Isa 8:4, compared with the Latin at binding 116: 'Nor are we to understand this as if He had been some time a man without knowing it'."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:925ab282485506c49efcea323087bd24b802002c9857567184b0f69b8d69e650"
+context = "Chrysostom, Hom. in Io. 21, on Jn 2:4: that Christ greatly respected his mother is proved from Lk 2:51, and a rule follows: parents are to be obeyed where they do not hinder the things of God, and not where they do. He applies the rule to Jn 2:4 and Mt 12:48, not to Lk 2:49. Machine-read Greek of PG 59; the rule was compared with the page and is transcribed from it at binding 282. Reading 1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-14.ccel-web-2026-12-03.ccel-text-e26f55f8"
+loci = ["Homily XX", "Homily XXI"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3b305996f48b80c1fd796b6606f16b1b244871a5d0795c46f5e839719ef8786e"
+context = "The English of Chrysostom's rule in Homily 21, quoted in reading 1. Cut from this artifact as passage 21.2-john-2-4 of its edition. Homily 20 was searched by word for Lk 2, because the Catena names it: nothing was found in it."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-082"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a4c81f0a007ca54ca4058cfe1bf919272c3da47e3ddb2e05f52b83060d35c34d"
+context = "Augustine, In Io. tract. 82.4, on Jn 15:9-10, reads Lk 2:52 of Christ secundum id quod homo est, and goes on to the grace by which human nature belongs to the person of the Son. He does not say whether the wisdom grew or was shown. Reading 3, Difficulty."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-7.ccel-web-2026-09-17.ccel-text-266502c9"
+loci = ["Tractate LXXXII.4"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10294711891b3ca7163bf578e02d0a027dbd110257bdaf2fb0b89b65ffe858de"
+context = "The English of Augustine, In Io. tract. 82.4, which the study may quote; no passage of it is cut, and its printed page was not compared."
+
+[[bindings]]
+source_id = "passage.augustine.de-genesi-ad-litteram.zycha-csel-28-1-leipzig-2014.10-18"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:cc70f9f8211066f868702fa96abc35f3b712c0c708646b36720eab0cf2755ea5"
+context = "Augustine, De Genesi ad litteram X.18, on Wis 8:19-20: puer proficiebat aetate et sapientia is among the words said of Christ by reason of the form of a servant and of the unity of the body with its head. It does not say how he advanced. Reading 3, Difficulty."
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.8-73"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb4bffdb04773839acdc2d45f17d2de306c86e9d8a76a99422619c4e89b1eac6"
+context = "Ambrose, Exp. Luc. VIII.73-75, on the commandment to honour parents, cites Lk 2:51: honorabat igitur Ioseph et Mariam Christus non naturae debito, sed pietatis officio; and honour includes feeding them. Supports reading 1."
+
+[[bindings]]
+source_id = "passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.61-1-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a142e3ee7caba3a4fc5fc161320ca26089b0b0a85ebbcde74b8f0888465efd11"
+context = "Ambrose on Ps 61:2: subjection is a teaching of human virtue and not a lessening of divine power; if he is less than the Father because subject, is he less than his mother? Cites Lk 2:51. The same argument as Exp. Luc. II.65-66. Supports reading 1."
+
+[[bindings]]
+source_id = "passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.36-7-11"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0d0334c33c11c2fa6242eb8dfbb798f98db267e594cfd2ec73608742ec9c89bd"
+context = "Ambrose on Ps 36:7: pro pietate erat, non pro infirmitate Ioseph et Mariae parentibus subditus. One clause on Lk 2:51; adds nothing to Exp. Luc. II."
+
+[[bindings]]
+source_id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.ia-djvu-text-13c0bbad"
+loci = ["25.6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d6e97546a3f4c28ab085c1a9ee0b1610fa5f9ad5380e1139335c24538542c9c2"
+context = "Gregory the Great, Hom. in Ev. 25.6: the Son calls himself less than the Father by reason of his humanity, ex qua subjectus erat etiam parentibus in terra. Bede on Lk 2:51 has the sentence from him. Supports reading 1. The words are cut from the page image at binding 285, which is the text to quote. The rest of the homilies were searched by word in both Latin texts."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.9"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0e92012513d6d78ca625189c43b11a5f9b9d7beaa8baf1556f59a44924662175"
+context = "Jerome on Tit 2:9, of servants: the Saviour too was subject to his parents, but while he was twelve and differed nothing from a servant, though Lord of all (Gal 4:1). Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.amalarius-of-metz.liber-de-ordine-antiphonarii.latin-migne-pl-105.ia-djvu-ocr-f6438466"
+loci = ["De ecclesiasticis officiis I.12, on the consecration of the chrism"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fee49e6e75127cc9264d6a1d1194669c283f53418d51dcb74c97df395e0e8481"
+context = "Amalarius lists the times when the Lord's divinity lay covered, among them the carrying to the temple, the finding among the doctors and the subjection to his parents. Rupert, De div. off. V.18, follows him nearly word for word. OCR. Censured in the standing inventory, so context only."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-184.1879-paris-garnier.ia-djvu-text-cd6cbb65"
+loci = ["column-849"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:78907e6586fd1d32bfd03ed2b9d5f9a1c5a4f8ed05afd8629b8a5ac0c6c6c601"
+context = "Aelred of Rievaulx, De Iesu puero duodenni (PL 184:849-870), on Lk 2:42-52. He says of 2:51 that it commends an example of humility, obedience and giving up one's own will, and declines to judge between the opinions on 2:52. Sections 1-18 were read in OCR and the rest gone through. He has no row in the standing inventory and carries nothing."
+
+[[bindings]]
+source_id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-djvu-text-571b32b3"
+loci = ["Octave of the Epiphany, Meditation VI, pp. 279-280", "Meditation VII, pp. 281-282", "Meditation VIII, pp. 283-285"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d2f5ccc31fcef24345024de7e8cfaa8c5e256a4ce96461c4a14e2b044b996118"
+context = "Alphonsus on this Gospel: the dwelling at Nazareth and Lk 2:51; Lk 2:52, that he advanced only in what he manifested; and the loss in the temple, with the lesson that we must leave relatives when the glory of God is in question. OCR of Grimm's English. The three meditations are cut from page images at bindings 279-281, which are the ones to quote. Readings 1 and 3."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-12.ccel-web-2026-09-28.ccel-text-7bb1db6e"
+loci = ["Leo, Letter XVI.3", "Leo, Letter CXX.3"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f46e21f750c46c8eabc5db09be985f0f6bbee42101c20dcdea2fc47b044e24bd"
+context = "Leo the Great, Letter 16.3 (chapter III in this English): his answer in the temple signified that he was the Son of him whose temple it was. Supports reading 2. Letter 120.3 (to Theodoret): it is absurd that the eternal Wisdom could progress in wisdom. The common ground of reading 3's difficulty. Both places are cut from this artifact as passages of the letters' own editions."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.homiliae-in-canticum-canticorum.2026-sophia-scriptura-pg44-greek.3"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1bf9c4c4f72182dae90ea719d97ccbde4b62e34c2778e515806ee5736a3d9826"
+context = "The place from which the Catena takes its Gregory of Nyssa on Lk 2:52: the child Jesus, born to us, advances differently in those who receive him, according to the measure of each. Of Christ in the soul, not of his own advance. Scope 3.2."
+
+[[bindings]]
+source_id = "passage.basil-of-caesarea.homiliae-in-psalmos.2026-sophia-scriptura-pg29-greek.44-4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0977cf6c934dc67f91bdfcc288c319a0b65cfad47c135185461ada171eb05365"
+context = "Basil on Ps 44:3: the words are to be referred to the human nature, according to which he advanced in wisdom, stature and grace. One clause; it does not say how. Scope 8.1."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-claude.book-01-john-01-14-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9baf79c73a2dd5ce6b33c62ad6e422642b8941cd2f5a49edad3f09d4daf13e2f"
+context = "Cyril on Jn 1:14: the Son, full of grace, admits no addition; the increase was in the disposition of those who admired him. What he says on Lk 2:52 in the commentary on Luke. Read in the library's machine English (CC0). Scope 8.1."
+
+[[bindings]]
+source_id = "passage.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c2189861cd00b06e1a30c7ae5fa6239e2255a66a9eb3ddc9d9e9ee3f5712ae05"
+context = "Jerome on Eccl 2:9: Ecclesiastes made great suits the Lord only if one fits to it Lk 2:52; and wisdom stands with him who is always in its fullness and receives no advance. Reading 3, Difficulty."
+
+[[bindings]]
+source_id = "passage.jerome.commentarius-in-ecclesiasten.2026-sophia-scriptura-pl23-latin.4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3ebea498fd2ea2ad777cacb31617a4417dfffc7e03a6b30a00a33d3a758d4827"
+context = "Jerome on Eccl 4:13 reports an exposition by which the poor and wise boy is Christ, wise because he advanced. The words are reported as others'."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.15-54-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31cb81b2594ecc86703a7417e0a282227a4b6017db048a9c919f42f2425b915f"
+context = "Jerome on Isa 54:1-3 sets together Ps 83:2-3, Ps 83:5 and Ps 26:4, all said in this Mass: tents change place, and finis tabernaculorum, aeternae domus possessio est. Machine-read text with recognition errors; the words that the study quotes were compared with the page at binding 286. Reading 4."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-claude.15-54-1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9b279ef1c02315534339ebadf31f7215a2f12763410316bfa0982ce86c971f9f"
+context = "The library's machine English of the passage on Isa 54:1-3 (CC0), read beside the Latin. If it is quoted, say that it is a machine translation."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-zachariam.2026-sophia-scriptura-pl25-latin.3-14-16"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1daf2d37eb12c4bf2965bf3dc5a71dee07917471843aed9d66fa11f7e3e7a068"
+context = "Jerome on Zech 14:16 sets the same three places together: while we run and fight we dwell in tents, and strive to pass to the firm dwelling, the house of God. Compared with the pages at bindings 287 and 288, which print Quamdiu for Quandiu. Reading 4."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-zachariam.2026-sophia-scriptura-claude.3-14-16"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:32aa48c77fe4ebe3e62ff16e00bec61d4cb8e30e2891669047c211429dfca601"
+context = "The library's machine English of the passage on Zech 14:16 (CC0), read beside the Latin."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.1-2-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9680fc475c71338947105a245033b4779c10b3fbd239c2117f2f382103037471"
+context = "Jerome on Isa 2:2: the house for which the prophet sighs in Ps 26:4 is the house of which Paul writes, the Church of the living God. The other side of the difficulty of reading 4."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-83-title"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4a243b05d07fc7f3fbda868cbbfc13d74eccc6d0efeb63839e6bc8a1da2f1ae7"
+context = "Bellarmine on the title and opening of Ps 83: with the Fathers (cum Patribus) he takes the longing of the heavenly tabernacles even in the literal sense, against two readings of the earthly one. Reading 4; it corrects scope 10."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1277"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1ceb75a8e25c5bf00e9f37d54722c1385aadaae66480c2b3c1ca52a4724959da"
+context = "Origen, Selecta, on Ps 26:4: the house of God is the Church, of living stones. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1279"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bc5c7f2f1a3b79e9e8b870534010b8ab3cc41539cbbf1d66a73699db499ef027"
+context = "Origen, Selecta, on Ps 26:4-5: the house of God is the Church, of living stones. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1061"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37093adff1f5aee74c700a1325c14eedaddce54d4f83fe83e53e51336c36051c"
+context = "Origen, Selecta, on the titles and on Ps 83. Censured, context only; no claim rests on it."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1541"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d882f6afee69418bb08c26e9947fb2c1f601a61a21c1022d1691ff0083c7190f"
+context = "Origen, Selecta, on Ps 83:5, among others: the house of God is the Church, of living stones. Censured, context only."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-026"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4c13979b35e986194e8482145f8b5d00b943fdec9f95566928d57beb1d5bafbd"
+context = "Didymus on Ps 26:4-5: he asks to dwell in the Church; the tent signifies progress and the house perfection. Censured, context only. Read with the library's English."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3d4e92ec2197a6a34809c2ef3d08c4a092df29320e15d205abb9f366ced88c77"
+context = "Eusebius on Ps 26:4-5: the Lord's beauty is beheld in the house of God, that is, in his church; the tent is David's life in the deserts. Read with the library's English. Reading 4's difficulty, in support."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-83-a"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6f543bf93b49e4db2ef76d052562c1d634092acb1000bb983702a2a2188eaff4"
+context = "Eusebius on Ps 83:1-7: the tents, courts and altars are the churches, and those who dwell there always obtain eternal life; on 83:4, parents are to offer their young to God. Read with the library's English. Reading 4's difficulty, in support."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.76"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:691fee933fe11871c672e4322d3976873db2419e5a1c80f63b53bfbf9ff88340"
+context = "Hesychius, a gloss of one line on Ps 83:5. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.4-22"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fabd75e8daf715e53718d0692dc3ce7592c16fbf68a8ed35416396b47857c107"
+context = "Eusebius, Eclogae IV.22, on Isa 45:12-16: of Christ, spoken as by those who have come to know him; against Jews, Ebionites, Artemon and Paul of Samosata. In support of reading 3."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-pg93-greek.9"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8dca782be399ef18e5ee5bf47d798f5c036330d1422773ac2a77df0937553182"
+context = "Hesychius, chapter headings on Isa 10-53; that at 45:14-15 is a few words. No claim rests on it."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-11.ccel-web-2026-11-30.ccel-text-8b1206d4"
+loci = ["John Cassian, On the Incarnation IV.11-13"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e62e9360a68961c23fa8b4aefb637930818d3ae24d6a65595ef80154932b8e76"
+context = "Cassian on Isa 45:14-15, against Nestorius: in Thee is God is said of Christ, and Thou art our God and we knew Thee not is the confession of Jews and Gentiles who believe. No row in the standing inventory; in support of reading 3 at most."
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.sth4027-text-9c530903"
+loci = ["III.36.1.sed-contra"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5bd81eb3f07dc6e0607ea429850dfabfd163a1a53af028b7c1e7743218c6e491"
+context = "Aquinas, ST III q.36 a.1: that Christ's birth should not be made known to all rests in the sed contra on Isa 45:15, tu es Deus absconditus. In support of reading 3. The sed contra is cut from this artifact as a passage of its edition."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-4-corpus"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:df8f6e58925041fbf27dbef179f1a6eb59839c0db3a9e1bb4cba687dfbf5fd23"
+context = "Aquinas on the Mother's purification: as Christ willed to be under the law though not bound, so she, to give an example of humility and obedience. On Lk 2:22, not on the Child's presentation."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-4-reply-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b7cb1f62272e3a80900f293bd91fbd3b104ddbc0dddf624083420679d48a6085"
+context = "The same article, ad 2, on the wording of the law. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.02-22-25"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:526617a679e7eba3ed4b5b0d1a0189a70795ddbe455baa90fcf997f7743afe95"
+context = "The Oxford Catena on Lk 2:22-25, read in part. Under the name of Athanasius it prints that for our sakes he is presented to the Lord, that we also might learn to present ourselves, which is what Aquinas says in ST III q.37 a.3 ad 2. Not found at Athanasius's own locus."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2238f3df394925e3f21969aec254a3b4f2ae36c62ee2f2b8b8eadbb3fef16f0b"
+context = "Origen, Hom. in Luc. 14, on Lk 2:21-24: made under the law to redeem those under it. Censured, context only."
+
+[[bindings]]
+source_id = "passage.hippolytus-of-rome.fragmenta-et-homiliae-in-vetus-testamentum.2026-sophia-scriptura-gcs1-greek.12-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ef9faff5df54d9a971729186132894794156ce67836869c4ba06cb1b0ba2c819"
+context = "Hippolytus, fragment on Lk 2:22-24: they brought him up to present him to the Lord; he came under the law, not needing its rites, to redeem those under it. In support of what Cyril and Bede say. Read with the library's English."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-083-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:913ebdf362d6d64fc782c3fda1c5da08f1ffefefc14ce841b1322631743c304d"
+context = "Codex Zacynthius, scholium 83-1, given to Titus: on the days of purification only."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-083-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10780991a1344bcdcdf01a139ea670413bd2e45f1329ec4b6c1b02dbf2be61f2"
+context = "Codex Zacynthius, scholium 83-2, given to Cyril: on the purification only."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.quaestiones-ad-stephanum.2026-sophia-scriptura-pg22-greek.16"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c61e26009abe24f4ffc690286e0efbe0866420d6bfb92e11eaabfa2f55308cae"
+context = "Eusebius, Quaestiones ad Stephanum 16, on the order of events: the child was brought up to Jerusalem on the eighth day, at his circumcision, and the Magi came two years later. It does not name the forty days, and has nothing on the presenting."
+
+[[bindings]]
+source_id = "passage.augustine.quaestiones-in-heptateuchum.zycha-csel-28-2-leipzig-2014.3.40"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:abca0a195a2366b32230f20d0abf4294be004da63a8976510d534b01a688d154"
+context = "Augustine, Quaest. in Hept. III.40, on Lev 12: the offering for the Lord was made by custom of the law, more than of need, and the birds show how poor the Lord willed to be born. In support only."
+
+[[bindings]]
+source_id = "passage.augustine.epistolae-ad-galatas-expositio.2026-09-05-wikisource-migne.30"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aca90d170b8c217b91fb00ed059cfaefc3834f3572d9e51a28453ea843399046"
+context = "Augustine on Gal 4:4-5: he who was made under the law was circumcised, and the lawful victim was offered for him. In support only."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.2.53"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5e8d092293b08b541e6137f8de1c73a61d5e8eb4e1695bfb92025657425c6387"
+context = "Ambrose, De Abraham II.53, on the turtle-dove and the pigeon; it quotes Lk 2:22-24. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.ambrose.hexameron.2014-leipzig-schenkl-csel-32-1.5.62"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2d80922db79cfe3c9c86086859a3efc7fcb951b808a6f5952c79b89322d41e49"
+context = "Ambrose, Hexameron V.62, on the turtle-dove; it quotes Lk 2:24. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.21"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:819459ff6af2a00a9fb3ff559d49ead93c4109f380fc09351e56992883e0a2d4"
+context = "Bede on Lk 2:21, the circumcision; its edge on 2:22 is additional. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.12-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e3ba5ab3b88bb352b7de9be66c62b7c255a945b994c4cd5a6fa987f84a70fb6b"
+context = "Origen, Hom. in Lev. 12.2: Christ advanced in stature of soul by his works. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-leviticum.2026-sophia-scriptura-pg12-latin.12-4"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:59f145887b53cde07cc3676a93e1e99ee783aad8220e492d26f8493b8fa1d24f"
+context = "Origen, Hom. in Lev. 12.4: Joseph gave to the birth only service and affection, and for his faithful service Scripture grants him the name of father. The source of Bede's words on Lk 2:48. Censured, context only; reading 2 credits the words to Bede."
+
+[[bindings]]
+source_id = "passage.origen.fragmenta-in-lucam.2026-sophia-scriptura-pg17-greek.325"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fe9c3bd2c18c2f0bf64f52d08d26e4965c3d58e5a0479c8b8e3b0b6b63ae21ea"
+context = "Origen, fragments on Lk 2:49-51. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.fragmenta-in-lucam.2026-sophia-scriptura-pg17-greek.329"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:06f30a7243caa9c9c30ffdd7b49921e2784c6aea80e830bcdc6aced8eec4304c"
+context = "Origen, fragments, one of them on Lk 2:48. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.fragmenta-in-proverbia.2026-sophia-scriptura-pg17-greek.223"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5f1b2bc3bbf818b5d25992968a060c08ac5847ddd6fc13c1e023cab957f1fb0f"
+context = "Origen, fragments on Prov 23:5-35, read for 23:24-25: there is nothing on those two verses. Censured, context only."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek.3-11"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1a3138176005b728ebad0a4aefc14dd25fef2f1de1228e535d1b9b0673ea65d4"
+context = "Theodoret on Col 3:11-13, read with the library's English. Censured, context only."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek.3-14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a1986b44bde5cb70ff795805376940acde77b76446158ceb520005ab61ba7b7"
+context = "Theodoret on Col 3:14, read with the library's English. Love is like tie-beams. Censured, context only."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek.3-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3f8101799eb37e75fb5c6082faec55c802230ff23865f298469db5c096d39772"
+context = "Theodoret on Col 3:15-16, read with the library's English. Peace is the umpire. Censured, context only."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-colossenses.2026-sophia-scriptura-pg82-greek.3-17"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b8217c8a747dcd670e269112b1192e9e580758b0fa4f5ca6ec0962af38aaeafe"
+context = "Theodoret on Col 3:17-18, read with the library's English. Censured, context only."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-44"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:06bfb5fad05dccc01069b09cc1eabba0de0dcac75b7075d82b1b19a27fac273c"
+context = "Cornelius on Lk 2:44, a paraphrase of the journey. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-45"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aab8c14623eb7913d5640675a593be45591d1d2996afa49b9f224cef22a8f716"
+context = "Cornelius on Lk 2:45: he reports Euthymius and Franciscus Lucas, who thought that the Child by experimental knowledge did not know all the roads, and leaves it to the theologians whether that is well said. In the later judgment on Lk 2:52, scope 8.1."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-47"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f1335cfd0898b2d92b21402ab19bc228fc7a01b1d69ab686c9c09cf654046100"
+context = "Cornelius on Lk 2:47, on the wonder of those who heard him. No claim rests on it."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-tempore-resurrectionis-3.4-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:8df54a6b2b36b17cc34b256afbaa8ee03ef91e872634393c879dc2db6bd74d73"
+context = "Bernard, In tempore Resurrectionis, sermo III.4-5 whole (PL 183:290-292), read on the page images. On Lk 2:46-51: Christ gave up his own counsel, good as it was, for his parents', to heal us of the leprosy of our own counsel. Reading 1, Difficulty. The passage to quote. Research cited it as sections 7-8, which is wrong: the sermon's sections 4 and 5."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-dominica-1-post-octavam-epiphaniae-2.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:a773c3b9c05cc52932149bb174c12bfb7ff094f9c27a5661b3c065df3eb9a842"
+context = "Bernard, Dominica I post octavam Epiphaniae, sermo II.5 whole (PL 183:160), read on the page image. On Jn 2:4, recalling that he went down from Jerusalem with her and was subject to her: he answered so for us, that those who have turned to the Lord should not be troubled by care for their parents. Reading 1, Difficulty. The passage to quote."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-in-tempore-resurrectionis-3.4-5"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:b3717c9c67bd094fc87f07c5b2af74b07494d18ac185d9e3e2650dcf902d8e65"
+context = "The public-domain English of binding 275 (Mount Melleray, II, pp. 203-206), read on the page images and against the Latin. Free and fuller: 'Wisdom incarnate' is Sapientia ipsa, and 'in obedience to His parents' is not in Bernard."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-dominica-1-post-octavam-epiphaniae-2.5"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:c5d5f00f783740d15eb5a06f5083240d19661266770d2ca6da4ba2cf1726d1d2"
+context = "The public-domain English of binding 276 (Mount Melleray, II, pp. 47-49), read on the page images and against the Latin. Free in places. It misprints Luke ii. 31 for ii. 51."
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.octave-of-the-epiphany-meditation-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:2f0685020b217bdf83a3dd5680c981eb72b9b56e0abf38a9758aa3e5c9f21503"
+context = "Alphonsus, The Incarnation, Octave of the Epiphany, Meditation VI, pp. 279-280, read on the page images: the Son of God at Nazareth, 'obeying Joseph and Mary', to teach the love of a hidden life. Reading 1. Grimm's volume names no translator."
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.octave-of-the-epiphany-meditation-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:7ded68bba0d58980a9c609c26e591ef7fbe505842b16431ce7be4b2d9cbb8696"
+context = "The same, Meditation VII, pp. 281-282, read on the page images: Lk 2:52 of a wisdom shown more every day, not acquired. The words on wisdom stand on p. 281. Reading 3, Difficulty."
+
+[[bindings]]
+source_id = "passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.octave-of-the-epiphany-meditation-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:cd95d755ddc49dbfe66cd94b69a8c34ac16ba1e682923eb21e1923858919e15f"
+context = "The same, Meditation VIII, pp. 283-284, read on the page images: the loss in the temple, with the lesson that we must leave our friends and relatives when the glory of God is in question. The prayers that follow, to p. 285, are not in the passage."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-graeca-volume-59.1862-paris.chrysostom-in-ioannem-21-john-2-4-rule"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:5d74e58576a068ba87d9b7a527c12cdf7f0a550daa43662377b8223c58d2a81a"
+context = "The Greek of Chrysostom's rule in Hom. in Io. 21, on Jn 2:4 (PG 59:130), read on the page image. It is the text to quote; the machine-read text of binding 213 differs here only by recognition errors. The English of 1889 is the passage cut at binding 214. Reading 1, Difficulty."
+
+[[bindings]]
+source_id = "passage.ambrose.de-fide.latin-migne-corpus-corporum-web-2026-12-30.2.10.88"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:ae7f174995c89f6e7885fd47fa40bd79b959742c6c4d1ca7bea9815a39c1348e"
+context = "The Latin of Ambrose, De fide II.10.88 whole (PL 16:579), on Lk 2:51: Aliud pietatis, aliud potestatis est. Compared word by word with the page image at binding 284. Its English is cut at binding 111. Supports reading 1."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-16.1845-paris.ia-leaf-n291-2dc03472"
+loci = ["PL 16:579, De fide II.10.88"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:ef54752a8a14465156356db1fe340c156a949faef2ffbdb63504374851c6d171"
+context = "The page of Migne on which De fide II.10.88 was checked: the words agree with binding 283."
+
+[[bindings]]
+source_id = "passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.25.6-ascendo-ad-patrem"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:043f2e10753c1972a6fb1e2b437bfbaa5220f7257bc34cd4cb934c44ad96b8df"
+context = "Gregory the Great, Hom. in Ev. 25.6, the part on Jn 20:17 and 14:28 (PL 76:1193-1194), read on the page image: the Son is less than the Father by the humanity ex qua subjectus erat etiam parentibus in terra. Supports reading 1. The passage to quote."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-24.paris-1865.ia-leaf-n271-5446dd3e"
+loci = ["column-536"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:8074483ab98f3beb2b347152b66109695ecadcd94c6c8acea66bb99fb7414a0a"
+context = "PL 24:536 in the printing of 1865: the page on which Jerome's words on tent and house at binding 232 were checked, from Veniamus ad intelligentiam spiritualem to the words from Ps 26:4. The words agree but for recognition errors in the machine text."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-zachariam.migne-pl-25-paris-1845.ia-leaf-n767-c95ec06b"
+loci = ["3.14.16"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:3c534cf8a3d6ba8f38050a68ab5722c3a19279ea9d6e799fab77686726e3b6b1"
+context = "PL 25:1536 in the printing of 1845: the page on which Jerome's words at binding 234 were checked, from Historiae jecimus fundamenta. It prints Quamdiu in profectu sumus, where the machine text has Quandiu: quote Quamdiu."
+
+[[bindings]]
+source_id = "artifact.jerome.commentarii-in-zachariam.migne-pl-25-paris-1845.ia-leaf-n768-81373fb2"
+loci = ["3.14.16"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:38d1bb73de795fe0eb9c2e15a62f4fcf43a83e2950508c1ed0c0cbd5bbf27ad5"
+context = "PL 25:1537, the next page: the words from Ps 26:4 and the way from the tents to the courts, the house and the temple. The words agree with binding 234."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-14.ccel-web-2026-11-30.ccel-text-5b8d0c65"
+loci = ["Council of Ephesus, the twelve anathemas, notes to the fourth: Cyril, Apologia contra Orientales, on that anathema", "the same notes: Cyril, Quod unus est Christus", "the same notes: Cyril, Adversus Nestorium", "the same notes: Cyril, De recta fide ad Reginas II.16", "the same notes: Cyril, Apologia contra Theodoretum, on that anathema"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2c163b9a6d60e16df3bc5eb6fd336c7b89a00f7ea8ce13e66ca0430eea8d0763"
+context = "Five extracts from Cyril on Lk 2:40 and 2:52 and on ignorance, printed in English in an editor's notes, not the works themselves. The English is A. B. Bruce's, and was compared with the Greek beside it in his book (bindings 317-322). Increase in stature and wisdom belongs to the humanity; the wisdom within was disclosed by degrees, in step with the body. All five are cut from this artifact as passages, which are the ones to quote. Reading 3, Difficulty; scope 8.1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-8.1895-edinburgh-ccel.ccel-complete-4f21a589"
+loci = ["Letter CCXXXVI.1-2, to Amphilochius"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6b4fc47be934f5dd10293c54425531d28993b5515c9146fd0647d5509e1dd22a"
+context = "Basil, Ep. 236.1-2, on Mt 24:36 and Mk 13:32, uses the words of Lk 2:52. He allows the ignorance to be understood of him who received all things by the economy and was advancing in favour and wisdom; his own answer is that the Son knows, from the Father. Cut from this artifact as a passage of the letter, which is the one to quote. Reading 3, Difficulty; scope 8.1."
+
+[[bindings]]
+source_id = "artifact.john-anthony-cramer.catenae-graecorum-patrum-in-novum-testamentum-volume-seven.2016-leipzig-hebrews.complete-hebrews-tei-c4797b1f"
+loci = ["the extract headed Theodoret, On the Incarnation, which begins with Luke and the human mind"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:36408c98b25d789c0b11e226a82ec6776c4471cd79dee97f18cee253f7833989"
+context = "A Greek extract under Theodoret's name in a catena on Hebrews: what advanced in wisdom was not God but the human mind, which goes forward with the years. Censured, context only. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-3.ccel-web-2026-11-30.ccel-text-2216b67e"
+loci = ["Letter CLI", "Eranistes, Dialogue II, at the places on Luke 2:40 and 2:52"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:85c620b26bb3d2a695d3b01e2eb6c8b7722b1ed3a15b4004ea334ff73feeaae6"
+context = "Theodoret, Letter 151: not the Godhead but the human nature increases in stature and wisdom. Eranistes II: the body grew in stature and the reasonable soul in wisdom. Censured, context only. Scope 8.1."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2f7f75fd852847d6c0cc8ba1129ae62b20eedf276c72e223d0f7f6ceaf9d3fe1"
+context = "Theodoret on Ps 15:7: Christ was made wise as man and is the fountain of wisdom as God; he cites Lk 2:52. Censured, context only."
+
+[[bindings]]
+source_id = "artifact.ante-nicene-fathers.volume-4.ccel-web-2026-11-30.ccel-text-b9f385a0"
+loci = ["Tertullian, On Modesty 1"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27e87be0c2cf31e80c6561e56973db5d150b90e01037b6ed592210686cafed37"
+context = "Tertullian, De pudicitia 1: even in Christ knowledge had its stages of growth. One sentence, in a work of his Montanist years. Context only; the study does not use it."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.commentary-on-luke.english-payne-smith-pearse-web-2026-09-05.cyril-on-luke-01-sermons-01-11-text-3081e336"
+loci = ["Sermon V, the editor's notes on Luke 2:52"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d26d00b8b270644187dee196147a6e5c2091ae67b36ef4f6b32e7fd1364a3ad3"
+context = "Payne Smith's notes: the extract on Lk 2:52 that Mai gives to Cyril joins words of his commentary on John 1:14, perhaps a few lines on Luke, and the 28th assertion of the Thesaurus. Scope 8.1 and 10."
+
+[[bindings]]
+source_id = "artifact.maximus-of-turin.homiliae.1862-migne-pl-57.ia-djvu-ocr-acb74efb"
+loci = ["21"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cd7edb567c931394e3993576de080a3bbaae91fade2ff4e9de64060945f8719"
+context = "Homilia XXI, De Epiphania Domini V, PL 57 cols. 265-268, with the editor's note. The homily printed as Maximus's says that the Lord grows in age for himself and in holiness for us; it does not quote Lk 2:52. The editor's note does, and reports Cyril, John of Damascus, Gregory, Amphilochius (from Petavius), Augustine and Epiphanius. OCR. Context only. Scope 8.1 and 10."
+
+[[bindings]]
+source_id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7"
+loci = ["Bruno of Wurzburg, on the Athanasian Creed, at the words Ex anima rationali"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4778aee25531318267265263f4cd2dd69bb05dcae281e5fd650bbf8d6e3433d3"
+context = "PL 142 is catalogued under Berno of Reichenau but prints others too. Here it is Bruno of Wurzburg: Christ had a true soul, in which wisdom could grow, as the Gospel says. OCR. Context only."
+
+[[bindings]]
+source_id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.ia-djvu-ocr-22b781bf"
+loci = ["Hugo Eterianus, De haeresibus Graecorum III", "Peter of Celle, Sermo LXVI, De transfiguratione Domini II"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8364cabda52e3c0490a6ba2aced518d8ebe2c2b59f25ad29727ddb7cd4156904"
+context = "PL 202 is catalogued under John Beleth but prints others too. Hugo Eterianus reports Greeks who say that advanced is said in two senses, truly of age, and of wisdom because he seemed wiser day by day. Peter of Celle says that the nature he took runs its course in time, and cites Lk 2:52. OCR. Context only."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-30.paris-1846.ia-djvu-text-dd20c7b3"
+loci = ["Epistola XVII, Explanatio fidei ad Cyrillum"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e9196de624cd2450dfabd6746ed95bd69e6458145b55feacd39094f674728032"
+context = "A piece printed among those under Jerome's name: Arians, seeing him advance in age and wisdom, thought the Son a creature; these things belong to the flesh, not to the Godhead. OCR. Context only."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1879-volume-10.ia-djvu-text-5bbc7bcd"
+loci = ["vol-x-p-431"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bfd083b532963cfa22190b8186dfb95c140bbf6d290cff974a307a226f3d9fde"
+context = "Guéranger, in the octave of Corpus Christi, says that Wisdom advanced in his manifestation to creatures. OCR. He is not commenting on this Mass."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.02-39-41"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0c11b40a17c9357e7ec2cb019e892cf21e9ddce572b702d57fb2bb1ccb9256bf"
+context = "The Oxford Catena on Lk 2:39-41, read whole. On 2:40 it prints extracts under the names of Athanasius, Cyril, Theophylact and Bede. A lead map only. Scope 3.2."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-romanos.2026-sophia-scriptura-pl17-latin.chapter-1-verse-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:555a930627ec561ea2f62dfa7ef654829c9c97a1724ecf14e16e88ec1a4500b6"
+context = "Ambrosiaster on Rom 1:1: that Jesus advanced in age and wisdom belongs to the man. One clause; it does not say how he advanced."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-70-b"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27074c17c29f450c1f19a2c00a80ee06e08fe1d15cdb9f30c33e86d830e7f578"
+context = "Eusebius on Ps 70:17: he had no schools or teachers, and advanced in age and wisdom by divine power. One clause."
+
+[[bindings]]
+source_id = "passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.19"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20329b7122e3499266c2f08ac8fcb2ba4345238fc634ed135106c54e51e4d9c0"
+context = "Gaudentius, tract. 19, on Lk 2:40: the advance served ours, since the perfect Godhead needed no increase. Supports the common ground; not used by the study."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-9"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f6b96d0449d67323105288ea7ef3dd70411674a29b6fd621eadb0bd28a1ac97c"
+context = "Jerome on Isa 52:13: he is himself wisdom and understanding, who advanced as a child in age and wisdom. One clause; it adds nothing to his other places."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-074"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3c7651a95571b6c7195ee12225427e94af13abcc65bcb456b7febd413bfb6e50"
+context = "Augustine, In Io. tract. 74.3, cites Lk 2:40 for the grace by which the man was taken into the unity of the person. It is what he says at 82.4 of 2:52, and he does not say here how the wisdom filled him."
+
+[[bindings]]
+source_id = "passage.origen.commentariorum-series-in-matthaeum.2026-sophia-scriptura-pg13-latin.55"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:782285b56fc199dd76254a0e9ff2520cb5ac25453829536acdc478ab799e0aa9"
+context = "Origen, Commentariorum series 55, on Mt 24:36: someone will venture to say that the man understood in the Saviour, advancing in wisdom, did not know the day before the economy was fulfilled. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.commentarium-in-matthaeum.2026-sophia-scriptura-pg13-greek.13-26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3cb0d3c9d46fd20199687b05e9061c2e9d5a2a4bae2d6c071f5bd283e1ff7006"
+context = "Origen, In Matt. XIII.26: the Saviour took a human soul, and its advance in wisdom and grace was of its own free will. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-ieremiam.2026-sophia-scriptura-gcs6-greek.1-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f4486f63b00f7a3c3e1f0ed8a58de9447609f76e47264eaadbb7631dcddbf394"
+context = "Origen, Hom. in Ier. 1.7: no one advances who is already perfect; having emptied himself, he was taking back that of which he had emptied himself. Censured, context only."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-ieremiam.2026-sophia-scriptura-gcs6-greek.14-10"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37decd5ce9eb89443f239640304dd3e1d571028953da3ec3f6dce5ef3ab7bb23"
+context = "Origen, Hom. in Ier. 14.10: Jesus advanced in himself, and advances in each of those who receive the advance. Censured, context only."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-ephesios.2026-sophia-scriptura-migne-latin.1.1.22"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e0d5a2e8cf9e542e20c4228ecb4fc131a8c249c673cf3791b7f4001e739f25c7"
+context = "Jerome on Eph 1:22-23: believers make Christ advance in age, wisdom and grace. Of Christ in his members, not of his own advance."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-claude.liber-2-4-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:09f58d6df5de99cfccebd4802ac7c624ea26ac6e5c0f57d0e90ef1cd60f12580"
+context = "Jerome on Gal 4:15-16: in some hearts Christ never advances in age and wisdom. Of Christ in believers. Read in the library's machine English (CC0)."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-24-verse-36"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:79ff191f7f1b9574fe89c867d4aab18bf6d77a822be820aa3bc5ba5ac5fb5dc8"
+context = "Cornelius on Mt 24:36: from his conception Christ was full of wisdom and grace, and so could grow in neither. Shorter and stiffer than what he says on Lk 2:52."
+
+[[bindings]]
+source_id = "artifact.bonaventure.opera-omnia-quaracchi.1893-volume-6.ia-djvu-ocr-e7f54e11"
+loci = ["volume-6"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b680955c68dab3eadbe75bcc07332cc947b21dca4aff86aaabd463c2e554c225"
+context = "Bonaventure, Collationes in Ioannem, on Jn 3:30, sections 2-4: Christ grew in spiritual goods as to evidence more than as to existence; Lk 2:40 is his instance of growth in preaching, by showing the truth. OCR. Reading 3, Difficulty; scope 8.1."
+
+[[bindings]]
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-16.1845-paris.ia-leaf-n639-1a9fd8e0"
+loci = ["PL 16:1275, Epistola LXXXI.11"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:0d1e826365b9abf84f592d939d221bea6f8ee38b3fed2ee992d86b2f815f43d2"
+context = "Ambrose, Ep. 81.11, on the poor and wise boy of Eccl 4:13: Sapiens quoque, ut Evangelium docet; quia proficiebat aetate et sapientia. One clause; he does not say how. Context only. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.roy-j-deferrari.fathers-of-the-church-44.1963-washington.ia-djvu-ocr-aa5ee7ef"
+loci = ["pp. 246-248, The Sacrament of the Incarnation of Our Lord, chapter 7, sections 71-76"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20a748295c4d009da9cf68444df87c396528056a6525cdc094558d69f6829e6f"
+context = "An English of binding 203, printed in 1963 with a copyright notice. It may be cited and not quoted: its rights are not settled (scope 22.2). The English to quote is binding 206."
+
+[[bindings]]
+source_id = "artifact.alexander-balmain-bruce.the-humiliation-of-christ.1881-edinburgh-second-edition.ia-leaf-n384-fe82c2bf"
+loci = ["Bruce, The Humiliation of Christ, 1881, p. 367"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:d1e7aca55d41c7d92789c2f021fcd9fafddce023de73eaeb8621b260a1f458d7"
+context = "The Greek of two of the extracts of Cyril at binding 289, beside the English: Apologeticus contra Orientales, anathema iv, and the opening of Quod unus sit Christus. The English of all five in NPNF II.14 is Bruce's, changed in a few words."
+
+[[bindings]]
+source_id = "artifact.alexander-balmain-bruce.the-humiliation-of-christ.1881-edinburgh-second-edition.ia-leaf-n385-769dfc13"
+loci = ["Bruce, The Humiliation of Christ, 1881, p. 368"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:244d869965b760093ca187c4efc97649906ec19522ae7b4f62ae40f5a136268a"
+context = "The Greek of the rest of Quod unus sit Christus, of Adversus Nestorium, and the opening of Ad reginas II.16, beside Bruce's English. Adversus Nestorium: κατὰ βραχὺ δὲ καὶ ἀναλόγως τῇ τοῦ σώματος ἡλικίᾳ κατευρύνων αὐτὴν. Bruce says that Cyril there answers what Nestorius made of Lk 2:52."
+
+[[bindings]]
+source_id = "artifact.alexander-balmain-bruce.the-humiliation-of-christ.1881-edinburgh-second-edition.ia-leaf-n386-d2ae776e"
+loci = ["Bruce, The Humiliation of Christ, 1881, p. 369"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:d75738793cf69989be538ddbfbcdb703f7670314d5c227c2aafdff842b2b0014"
+context = "The Greek of the rest of Ad reginas II.16, beside Bruce's English: τὸ δοκεῖν πληροῦσθαι σοφίας, to seem to be filled with wisdom. The opening of the extract from the Thesaurus follows (binding 320)."
+
+[[bindings]]
+source_id = "artifact.alexander-balmain-bruce.the-humiliation-of-christ.1881-edinburgh-second-edition.ia-leaf-n387-b18e8e72"
+loci = ["Bruce, The Humiliation of Christ, 1881, p. 370"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:f9b37eeda3d5ce8c76faa0fdb26db9feb4139560af55c5f93db7a521e2d77320"
+context = "Cyril, Thesaurus, assertio 28, an extract in Greek on Lk 2:52: as the body grew he revealed himself little by little, and was called advancing because he seemed wiser to those who saw him; it was rather their admiration that advanced. Bruce's English has 'He concealed Himself' where his Greek has ἀπεκάλυπτεν ἑαυτόν, he revealed himself: do not quote it. Scope 3.2 and 8.1."
+
+[[bindings]]
+source_id = "artifact.alexander-balmain-bruce.the-humiliation-of-christ.1881-edinburgh-second-edition.ia-leaf-n388-5b772f33"
+loci = ["Bruce, The Humiliation of Christ, 1881, p. 371"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:115a102cf43b37762401fed9ae30c41e2761a36a5ab678cb6d2cad037642445b"
+context = "The Greek of the opening of the extract from the Apologeticus contra Theodoretum, anathema iv, beside Bruce's English: to him belong καὶ τὸ εἰδέναι καὶ μέν τοι καὶ τὸ μὴ εἰδέναι δοκεῖν. The page also has Thesaurus, assertio 22, on the day and the hour."
+
+[[bindings]]
+source_id = "artifact.alexander-balmain-bruce.the-humiliation-of-christ.1881-edinburgh-second-edition.ia-leaf-n389-86020a54"
+loci = ["Bruce, The Humiliation of Christ, 1881, p. 372"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-30"
+source_fingerprint = "sha256:cdf793449f62e99344cc4b634e5041ae5b2be9ce29301635ca61e2978be2db47"
+context = "The Greek of the rest of the same extract: ἠγνοηκὼς οὐδὲν, ἀλλ’ εἰδὼς ἅπαντα μετὰ τοῦ Πατρός."
+
+[[bindings]]
+source_id = "artifact.cyril-of-alexandria.de-recta-fide-ad-augustas.2026-sophia-scriptura-pg76-greek.read-page-html-e745fdf9"
+loci = ["Chapter 16, PG 76:1353"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:805b4e96cba266e8f5b18e6093b977bdc3b3ba6032de5144f7a62fa52629b271"
+context = "Cyril, De recta fide ad augustas 16 whole, in the Greek of PG 76 as machine-read, with a machine English. It agrees with Bruce's Greek of the extract. What the extract leaves out: to the nature of the Word it belongs always to be perfect and to be wisdom; and he takes up Lk 2:40 again, of the child who had grace as befits God. The page was fetched again and its hash matched."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p1j-html-bdc270ea"
+loci = ["470-474"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8e43d8d5b90ca2f46d007415c0b155a18694a48b827b60d9839426848c3d30f6"
+context = "The page carries Catechism 456-483, on why the Word became flesh and how the Son of God is man; its library record names only 460. Bound here for 470-474, with notes 101-109, on the human soul and knowledge of Christ. 472 quotes Lk 2:52: a true human knowledge, not unlimited in itself, by which he could increase in wisdom; 473-474: by its union with the Word it knew all that belongs to God. Note 101 is Lk 2:52, note 104 cites Gregory the Great, Ep. X.39 (binding 329), note 105 Maximus and note 109 Mk 13:32. The page was fetched on 31 December 2026 and its hash matched. Restricted: cite and say in our own words. Scope 8.1, 28.3; reading 3, Difficulty."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.010.historical-text-7f9a8862"
+loci = ["Decree of the Holy Office, 5 June 1918, AAS 10:282"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a9e2ed1fe989fedcaba6d3e8b985e050d0df037275851a9507e4d8874739ec4"
+context = "Three propositions on the knowledge of the soul of Christ that cannot be safely taught: that it is not certain that he had the knowledge of the blessed while on earth; that it is not certain that his soul was ignorant of nothing; that a limited knowledge may be received equally. It does not name Lk 2:52 or an acquired knowledge. Public domain; read in OCR, which has certo for certa in the second proposition. Quote the Latin from binding 346, which is read on the page. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.ass.040.historical-text-207ee29a"
+loci = ["Lamentabili, 3 July 1907, propositions 32-35, ASS 40:474"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1d19c24fafe856398f44a452041562e38f2c5c8f17bec245044279fb6905d00b"
+context = "Reproved propositions on the consciousness and knowledge of Christ: 32, 34 and 35 bear on scope 8.1. Public domain; read in OCR. Quote the Latin from binding 347, which is read on the page."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.035.vatican-pdf-80d2c63a"
+loci = ["Pius XII, Mystici Corporis, 29 June 1943, AAS 35:230 (no. 75 of the English web page)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9c51104db3fd7f814d7abf66a713078fd97a6abdbf14d37ea064aeaa435926fc"
+context = "Christ had the beatific vision from his conception, and in it all the members of his mystical body were present to him. Read in the text of the PDF; the English page is binding 344. Restricted: cite and say in our own words. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.acta-papal-archives.aas.048.vatican-pdf-2a2867d8"
+loci = ["Pius XII, Haurietis aquas, 15 May 1956, AAS 48:327-328 (no. 56 of the English web page)"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:76d1617a20bcb1166b4fef3b7d6eeb98670e70b4addb00d5241485df04e13b84"
+context = "The acts of the human will of Christ are lit by a twofold most perfect knowledge, the beatific and the infused; the note cites ST III q.9 aa.1-3. Read in the text of the PDF; the English page is binding 345. Restricted: cite and say in our own words. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
+loci = ["Gregory the Great, Epistle X.39, to Eulogius of Alexandria", "Epistle X.35, to the same, on the Agnoetae, with note 111"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:433322775153c5d222ad80af22a06edfafdf8594ac6b3a0c7e90809c1535a021"
+context = "Gregory, pope and Father, in August 600, on Mk 13:32 against the Agnoetae: Christ knew the day in the nature of his humanity, but not from it; the saying is referred to his body, which we are. It does not cite Lk 2:52. X.35 says that he had answered the same heresy before. Barmby's English, public domain. The part of X.39 on the day and the hour is cut from this artifact as a passage, which is the one to quote. It prints Job xxii. 3 for John 13:3; do not hand that reference on. Scope 8.1; reading 3, Difficulty."
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
+loci = ["416-420", "474-476"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
+context = "Vigilius, Constitutum Inter innumeras sollicitudines, 14 May 553, the anathemas on the humanity of Christ (DS 416-420). Anathema 4 (DS 419) condemns whoever says that the one Christ was ignorant of things to come or of the day of the last judgment, and knew only what the Godhead dwelling in him revealed. DS 474-476 are Latin extracts of the letter at binding 329, read beside its English, which they bear out. Latin of a web Denzinger; the page is restricted, the ancient text public domain. The page was also searched for other acts on this knowledge and for Isa 45:15 (scope 8.5, 10). Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-web-2026-11-30.p-1k-html-922e7da3"
+loci = ["493", "496-503"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27c68991d82e08e0775b11afad360d4e9f05d1e71e7d08cfa9a772e8e0886a40"
+context = "Catechism: Mary free of every personal sin (493); the virginal conception (496-498) and God alone the Father of Jesus (503); her perpetual virginity and the brothers of Jesus (499-501). Restricted: cite and say in our own words. Scope 8.2, 8.3, 8.6."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p1l-html-bf260107"
+loci = ["517", "531-534"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37864ea8b4812ed5540cfeafd15c1d90cfd53f06345f7c448369b0c3f2cfd791"
+context = "Catechism on the hidden life: the obedience to his mother and legal father (532, on Lk 2:51), the finding in the temple, and Mary and Joseph who did not understand but accepted in faith (534, on Lk 2:49-50). Restricted: cite and say in our own words. Scope 8.2, 8.3, 8.6."
+
+[[bindings]]
+source_id = "artifact.papal.john-paul-ii.hf-jp-ii-exh-15081989-redemptoris-custos.2026-12-16-vatican-en.official-html-cbc46fe3"
+loci = ["nos. 7, 8, 15, 16, 21, 22"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3f4b0fb6db0f2c86cd02c703e1209696f73c40a92bf6eb6aa442467da725dbdc"
+context = "John Paul II, apostolic exhortation, 15 August 1989: Joseph is father through his marriage with Mary, in the service of the Child, and truly, though not by begetting. Restricted: cite and say in our own words. Scope 8.2; reading 2, Difficulty."
+
+[[bindings]]
+source_id = "artifact.council-of-trent.canones-et-decreta.1848-waterworth-hanover.session-vi-f5da06b5"
+loci = ["sessio-6-canon-23"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ac5c46226c986da62e6de61ad086d88d6fa97222e8ad468f742a19e1057a7c77"
+context = "Trent, Session VI, 13 January 1547, canon 23. The canon says in passing that the Church holds that the Blessed Virgin avoided all sins, even venial, by a special privilege of God. Waterworth's English of 1848, public domain. Scope 8.3; reading 2, Difficulty."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p7s-html-0eb04d42"
+loci = ["2203-2204"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8ee78f1e3cf13435e73db75b6d3d6bc5fb35f042546380b0733c217bf0d0843a"
+context = "Catechism: the members of the family are equal in dignity (2203); the Christian family is a domestic church (2204). Restricted: cite and say in our own words. Scope 8.6."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p7u-html-121c93a7"
+loci = ["2214-2217"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f317b7f8bf9aa6c2efbb48456aca5ad11cbed3cef3a316b69befe9c5177c5a74"
+context = "Catechism on the obedience of children and its limit in conscience. Restricted: cite and say in our own words. Scope 8.6; reading 1, Difficulty."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p54-html-f69c8363"
+loci = ["1642"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:81a9943d72056f057085535e29fde744724f91684f07b6bd9cc9ae5bef515e12"
+context = "Catechism on the grace of marriage: husband and wife subject to one another out of reverence for Christ. Restricted: cite and say in our own words. Scope 8.6."
+
+[[bindings]]
+source_id = "artifact.second-vatican-council.lumen-gentium.2026-09-29-official-english-web.complete-html-7e0dccd5"
+loci = ["6"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70327141f0e61e49c59eb5c69836cb1ac7d1530d4d88b0ad5b317fe3e786d49f"
+context = "Second Vatican Council, dogmatic constitution, 21 November 1964: the house of God, where his family dwells, among the names of the Church on earth. The page was fetched on 30 December 2026 and its hash matched. Restricted: cite and say in our own words. Scope 8.4; reading 4, Difficulty."
+
+[[bindings]]
+source_id = "artifact.papal.pius-xi.hf-p-xi-enc-19301231-casti-connubii.2026-10-26-vatican-en.official-html-cbe01281"
+loci = ["nos. 26-29"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a386a57041881abadc84c0f04b3ce97ff300729f00f408d8b068daeb775642ba"
+context = "Pius XI, encyclical, 31 December 1930, on the order of love between husband and wife and its limits. The page was fetched on 30 December 2026 and its hash matched. Restricted: cite and say in our own words. Scope 8.6."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p27-html-60f073b5"
+loci = ["756"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:89f3f26eb8040eb0664c1fa1d9072841e25cb9eca5a1c16666638546680f4e8f"
+context = "Catechism, on the images of the Church: it repeats Lumen gentium 6 (binding 338), with the house of God in which his family dwells. The page carries 751-780. Restricted: cite and say in our own words. Scope 8.4; reading 4, Difficulty."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.english-vatican-archive-2003.vatican-eng0015-p7v-html-47df4139"
+loci = ["2232-2233"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ff57545646b9550b10ed12e8029748c1f41ab1cdacd09fea98539ea926a3cdb6"
+context = "Catechism: the ties of family are important but not absolute, for the first calling of the Christian is to follow Jesus. Notes 39-40 cite Mt 10:37, 16:25 and 12:49. Restricted: cite and say in our own words. Scope 8.6; reading 1, Difficulty."
+
+[[bindings]]
+source_id = "artifact.john-paul-ii.novo-millennio-ineunte.2026-12-30-english-vatican.official-html-a4a8a9c7"
+loci = ["24"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0db7434ce2830ae3050903f80e7cb5f71731d4ca55fa917eb32764206ad8c71b"
+context = "John Paul II, apostolic letter, 6 January 2001, no. 24, quoting Lk 2:49 and 2:52: at twelve Jesus already shows that he knows a relation to God that is proper to a son; though his human awareness of his own mystery may have progressed, he knew himself on earth to be the Son of God. Restricted: cite and say in our own words. Scope 8.1; reading 3, Difficulty."
+
+[[bindings]]
+source_id = "artifact.congregation-for-the-doctrine-of-the-faith.notification-sobrino-2006.2026-12-30-english-vatican-web.notification-en-html-c8703610"
+loci = ["V.8"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:92ebf91ba838cc404fc3cf97af686978b77efc9999a1dccfe63101057e54f152"
+context = "Congregation for the Doctrine of the Faith, notification of 26 November 2006, approved by Benedict XVI: the incarnate Son has an intimate and immediate knowledge of the Father, a vision beyond that of faith. It cites Mystici Corporis 75, Novo millennio ineunte 26 and Catechism 473-474; it does not cite Lk 2:52. Restricted: cite and say in our own words. Scope 8.1."
+
+[[bindings]]
+source_id = "artifact.papal.pius-xii.hf-p-xii-enc-29061943-mystici-corporis-christi.2026-10-26-vatican-en.official-html-7c65bb23"
+loci = ["75"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f56c4f8877cf75d89e7798046b738e02b11c8c923d9c2e723678c5fd87115395"
+context = "The Vatican's English of Mystici Corporis, whose paragraph number the study cites; the Acta (binding 327) have none. The address serves two states that differ only in a tag-manager script; the text is the same. Restricted: cite and say in our own words. Scope 8.1, 28.4."
+
+[[bindings]]
+source_id = "artifact.papal.pius-xii.hf-p-xii-enc-15051956-haurietis-aquas.2026-10-26-vatican-en.official-html-76bebb4a"
+loci = ["56"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:445b94d3b1dc1fe6522551ac124ff784fdf8634261d423a73614bd8eaf45ad99"
+context = "The Vatican's English of Haurietis aquas, whose paragraph number the study cites; the Acta (binding 328) have none. The address serves two states that differ only in a tag-manager script; the text is the same. Restricted: cite and say in our own words. Scope 8.1, 28.4."
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.aas.010.1918-acta-aas-010.holy-office-1918-06-05-knowledge-of-christ"
+loci = ["AAS 10:282, decree of the Holy Office of 5 June 1918"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:7ed1d7b2198f800fdc88c05c025d31c15bce2ba772137b5c8a0c079efd6c0c8b"
+context = "The decree of the Holy Office of 5 June 1918 whole, transcribed from the page image. The Latin to quote; binding 325 is the OCR. The three propositions are those that cannot be safely taught, and are not the Church's teaching. Public domain. Scope 8.1."
+
+[[bindings]]
+source_id = "passage.acta-papal-archives.ass.040.1907-acta-ass-040.lamentabili-32-35"
+loci = ["ASS 40:470, 474 and 478, decree Lamentabili, propositions 32-35"]
+role = "official-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:8711707b12bab96ddcd75b1046030d9b38deec195df61c2399e1c4b37d5d291c"
+context = "Lamentabili, propositions 32-35, with the sentence of condemnation and the approval of Pius X, transcribed from the page images. The Latin to quote; binding 326 is the OCR. The propositions are the errors condemned. Public domain. Scope 8.1."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.orationes-contra-arianos.1892-npnf2-4-newman-robertson.3.43"
+loci = ["3.43"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:395af72949ec8548f31f1d6d701b5feef7ad31378074539d8aa2b38006029ba7"
+context = "Athanasius, Contra Arianos III.43 whole, on Mk 13:32 and without Lk 2:52, in Newman's English as revised by Robertson, transcribed from the page image (p. 417). He said that he did not know as man, by reason of the flesh; to be ignorant is the property of human nature. The passage to quote in reading 3's difficulty; binding 58 is the OCR."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.orationes-contra-arianos.1892-npnf2-4-newman-robertson.3.45-46"
+loci = ["3.45-46"]
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:3a76dc956135642dce7dfa680fb744fb522b63488758456491d2fd230f4b646c"
+context = "Athanasius, Contra Arianos III.45-46 whole, on Mk 13:32 and without Lk 2:52, in the same English, transcribed from the page images (pp. 418-419): as man he knows not, and as Word he knows. The passage to quote in reading 3's difficulty; binding 58 is the OCR."
