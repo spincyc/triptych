@@ -70,8 +70,22 @@ class NinthCommonAppointmentTests(unittest.TestCase):
         for target in (TARGET, WRONG_FORM):
             self.assertEqual(rows[target]["state"], "unresolved")
             self.assertIsNone(rows[target]["mass"])
-            self.assertNotIn("calendar_mass_key", rows[target])
+        self.assertNotIn("calendar_mass_key", rows[TARGET])
         self.assertEqual(report["whole_inventory_state"], "unresolved")
+        # Since 2026-11-24 (da95b1f251) the one-martyr form declares its join to the
+        # Common of Martyrs. The slot repeats that declared join, never its source key.
+        self.assertNotIn("calendar_mass_key", self.targets[WRONG_FORM])
+        parent = self.targets[self.targets[WRONG_FORM]["parent_id"]]
+        self.assertEqual((parent["calendar_mass_key"], parent["form_id"]),
+                         ("commune-martyrum", "martyr-one-outside-easter-1"))
+        self.assertEqual((rows[WRONG_FORM]["calendar_mass_key"], rows[WRONG_FORM]["form_id"]),
+                         (parent["calendar_mass_key"], parent["form_id"]))
+        # Holding the joined Mass still does not establish the 2008 correspondence.
+        held = coverage.expectations(self.path, "postconciliar", [{"key": "commune-martyrum"}])
+        rows = {row["id"]: row for row in held["targets"]}
+        self.assertEqual((rows[WRONG_FORM]["state"], rows[WRONG_FORM]["mass"]),
+                         ("unresolved", "commune-martyrum"))
+        self.assertEqual((rows[TARGET]["state"], rows[TARGET]["mass"]), ("unresolved", None))
 
 
 if __name__ == "__main__":

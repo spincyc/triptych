@@ -31,6 +31,11 @@ INVENTORIES = ROOT / "src/sources/inventories"
 ENGLISH = "postconciliar-proper-translations-v1.toml"
 LATIN = "postconciliar-proper-latin-provenance-v1.toml"
 ARTIFACT = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+# Since 2026-11-24 (6f0aefd7bd) the course verses' English is located, not missing:
+# the Canadian bishops' 1993 weekday Lectionary prints it and may not be copied here.
+ENGLISH_1993 = "artifact.catholic-church.ordo-lectionum-missae.canada-1993-weekday-a.calgary-diocesan-pdf-8550b1ce"
+WITHHELD = {"kind": "rights-withheld", "source_id": ENGLISH_1993,
+            "surfaces": ["corpus-data", "public-git", "command-line", "download"]}
 FACT = "lent-5-sunday-john-8-1-11-actually-read"
 # lent-5-tuesday's native n.252 ferial verse, admitted in dc9e7e97b3 under
 # workflows/reviews/modern-source-completion-2026-11-12/next-cohort-six/semen/
@@ -58,6 +63,24 @@ def tool(name):
     sys.modules[loader.name] = module
     loader.exec_module(module)
     return module
+
+
+def real_source_context(check, propers):
+    """Give the overlay checker the real library's Latin and source records.
+
+    The controls copy one calendar and one ledger into a folder with no source
+    library beside them. Only that lookup is supplied; every rule stays active.
+    """
+    context = propers.study_translation_source_context("postconciliar", CALENDARS)
+    load = check.sibling
+
+    def sibling(name):
+        module = load(name)
+        if name == "mass-propers":
+            module.study_translation_source_context = lambda *_, **__: context
+        return module
+
+    return patch.object(check, "sibling", sibling)
 
 
 def document():
@@ -180,11 +203,13 @@ class LentenFerialCourseTests(unittest.TestCase):
             self.assertEqual({k: row[k] for k in ("form_id", "proper", "cycle", "extent", "lang", "availability", "reason")},
                              {"form_id": "main", "proper": "Verse Before the Gospel", "cycle": "all",
                               "extent": "body", "lang": "en", "availability": "unavailable",
-                              "reason": {"kind": "no-exemplar"}})
+                              "reason": WITHHELD})
             for field in ("text", "verses", "incipit", "translations", "takes_from"):
                 self.assertNotIn(field, proper)
             for field in ("source_id", "witness_artifact_id", "witness_passage_id", "incipit", "surfaces", "quarantined_text_sha256"):
                 self.assertNotIn(field, row)
+        source = self.check.source_records()[0][ENGLISH_1993]
+        self.assertEqual((source.data["storage"], source.data["rights_status"]), ("restricted", "restricted"))
 
     def test_lent_five_tuesday_gap_is_a_distinct_native_fourth_role(self):
         mass = self.masses["lent-5-tuesday"]
@@ -237,9 +262,15 @@ class LentenFerialCourseTests(unittest.TestCase):
 
     def test_english_and_latin_census_have_exact_terminal_owners(self):
         coverage = self.mp.english_coverage(CALENDARS, "postconciliar")
-        # 561->564/113->116: postconciliar-three-owner-adoption.json (accepted 2026-10-26).
-        self.assertEqual({k: coverage[k] for k in ("slots", "with_english", "ledgered_untranslated", "rights_restricted")},
-                         {"slots": 564, "with_english": 116, "ledgered_untranslated": 448, "rights_restricted": 0})
+        # 564 slots, 116 with English on 2026-10-26; every later admission raised both
+        # (2,003 and 826 on 2026-12-31). The ledger itself gives the exact figures.
+        ledger = tomllib.loads(self.english_text)
+        self.assertEqual(coverage["with_english"], len(ledger["entries"]))
+        self.assertEqual(coverage["ledgered_untranslated"], len(ledger["untranslated"]))
+        self.assertEqual(coverage["slots"], len(ledger["entries"]) + len(ledger["untranslated"]))
+        self.assertEqual(coverage["rights_restricted"], 0)
+        self.assertGreaterEqual(coverage["slots"], 564)
+        self.assertGreaterEqual(coverage["with_english"], 116)
         for field in ("unaccounted", "outside_the_ledger", "unmatched_records", "stale_translation_records"):
             self.assertEqual(coverage[field], 0)
         source_records, trouble = self.check.source_records()
@@ -247,8 +278,11 @@ class LentenFerialCourseTests(unittest.TestCase):
         records, problems = L.publication_records(CALENDARS, "postconciliar",
             registered_sources={k: dict(v.data) for k, v in source_records.items()})
         self.assertEqual(problems, [])
-        self.assertEqual(len(records), 329)
-        self.assertEqual(len(list(L.body_owners(self.doc))), 329)
+        # One record for each Latin body and none besides; 329 on 2026-10-26, more since.
+        owners = [key for key, _, _ in L.body_owners(self.doc)]
+        self.assertEqual(len(owners), len(set(owners)))
+        self.assertEqual(set(records), set(owners))
+        self.assertGreaterEqual(len(owners), 329)
         self.assertEqual(L.sidecar_problems([CALENDARS / "postconciliar/propers.yaml"],
             inventory_root=INVENTORIES, required=True, registered_source_ids=self.check.source_ids()[0]), [])
 
@@ -266,7 +300,7 @@ class LentenFerialCourseTests(unittest.TestCase):
                 found += 1
                 self.assertEqual(proper["text_status"], {"state": "unavailable", "scope": "proper-body"})
                 self.assertEqual(self.mp.select_texts(proper, "en", availability=args.absences[index]),
-                                 [("", "", "en translation unavailable: not yet sourced; Latin text unavailable")])
+                                 [("", "", "en translation unavailable: rights restricted; Latin text unavailable")])
                 public = next(p for p in self.public_masses[key]["propers"]
                               if p.get("appointment_identity") == proper["appointment_identity"])
                 self.assertFalse(public.get("citations"))
@@ -276,7 +310,7 @@ class LentenFerialCourseTests(unittest.TestCase):
                                  {"state": "unavailable", "held": False, "available": False})
                 self.assertFalse(public["latin"].get("text"))
                 self.assertEqual({p["lang"]: p["status"] for p in public["languages"]},
-                                 {"la": "unavailable", "en": "unavailable", "es": "unavailable"})
+                                 {"la": "unavailable", "en": "rights-withheld", "es": "unavailable"})
                 self.assertTrue(all(not p["held"] and not p["available"] for p in public["languages"]))
             self.assertEqual(found, len(wanted))
 
@@ -302,25 +336,35 @@ class LentenFerialCourseTests(unittest.TestCase):
                 for key, value in row["reason"].items():
                     text += f"{key} = {json.dumps(value)}\n"
             return text
+        self.enterContext(real_source_context(self.check, self.mp))
         with tempfile.TemporaryDirectory(dir=ROOT / ".scratch", prefix="lenten-course-controls-") as folder:
             temp = Path(folder)
             inv = temp / "inventories"
             inv.mkdir()
             path = temp / "postconciliar/propers.yaml"
             path.parent.mkdir()
+            # The copy lacks the review files that some qualified Latin needs. Those
+            # complaints are set aside; each refusal below is the mutation's own.
+            path.write_text(yaml.safe_dump(self.doc, sort_keys=False, allow_unicode=True))
+            (inv / ENGLISH).write_text(render(self.negative_rows))
+            with patch.object(self.check, "OVERLAY_DIR", inv):
+                unchanged = set(self.check.overlay_problems([path])[0])
+            self.assertFalse([e for e in unchanged if "Verse Before the Gospel" in e])
             for mutation, message in (
                 ("wrong-occurrence", "out of range"), ("wrong-cycle", "no source-owned proper"),
                 ("no-exemplar-source", "cannot name source_id"), ("body-incipit", "must not carry incipit"),
-                ("Bible-substitution", "exact English rights-withheld body witness"),
+                ("Bible-substitution", "lacks an exact registered language/target passage binding"),
+                ("Bible-substitution-no-exemplar", "exact English rights-withheld body witness"),
             ):
                 with self.subTest(mutation=mutation):
                     doc = copy.deepcopy(self.doc)
                     rows = copy.deepcopy(self.negative_rows)
                     if mutation == "wrong-occurrence": rows[0]["occurrence"] = 99
                     if mutation == "wrong-cycle": rows[0]["cycle"] = "A"
-                    if mutation == "no-exemplar-source": rows[0]["reason"]["source_id"] = ARTIFACT
+                    if mutation == "no-exemplar-source": rows[0]["reason"] = {"kind": "no-exemplar", "source_id": ARTIFACT}
                     if mutation == "body-incipit": rows[0]["incipit"] = "invalid-test-marker"
-                    if mutation == "Bible-substitution":
+                    if mutation == "Bible-substitution-no-exemplar": rows[0]["reason"] = {"kind": "no-exemplar"}
+                    if mutation.startswith("Bible-substitution"):
                         verse = [p for p in C.mass_index(doc)["lent-3-monday"]["propers"] if p["name"] == "Verse Before the Gospel"][1]
                         verse["source"] = "scripture"
                         verse.pop("text_status")
@@ -329,7 +373,7 @@ class LentenFerialCourseTests(unittest.TestCase):
                     (inv / ENGLISH).write_text(render(rows))
                     with patch.object(self.check, "OVERLAY_DIR", inv):
                         errors, _ = self.check.overlay_problems([path])
-                    self.assertIn(message, "\n".join(errors))
+                    self.assertIn(message, "\n".join(e for e in errors if e not in unchanged))
             for mutation, message in (
                 ("missing-held-marker", "missing entry"), ("invented-removed-hash", "orphan entry"),
             ):

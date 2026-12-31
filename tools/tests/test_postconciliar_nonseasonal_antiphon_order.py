@@ -15,6 +15,12 @@ CASES = {
     'saint-anthony-abbot': (98, 90, 'Matthew', 19, 21),
     'most-holy-name-mary': (132, 124, 'Luke', 1, 48),
 }
+# The Missal's own Latin beside the Bible citation. The third antiphon has had
+# its text since 2026-12-24 (b5da6910f5); the second still has only a citation.
+TEXTS = {
+    'most-holy-name-jesus': 'Domine, Dominus noster, quam admirabile est nomen tuum in universa terra!',
+    'most-holy-name-mary': 'Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus.',
+}
 
 
 class NonseasonalAntiphonOrderTests(unittest.TestCase):
@@ -39,9 +45,9 @@ class NonseasonalAntiphonOrderTests(unittest.TestCase):
                 self.assertLess(names.index('Prayer over the Offerings'), names.index('Communion Antiphon'))
                 self.assertLess(names.index('Communion Antiphon'), names.index('Prayer after Communion'))
                 row, = [r for r in rows if r['name'] == 'Communion Antiphon']
-                if key == 'most-holy-name-jesus':
+                if key in TEXTS:
                     self.assertEqual(row['source'], 'mixed')
-                    self.assertEqual(row['text'], 'Domine, Dominus noster, quam admirabile est nomen tuum in universa terra!')
+                    self.assertEqual(row['text'], TEXTS[key])
                 else:
                     self.assertEqual(row['source'], 'scripture')
                     self.assertNotIn('text', row)

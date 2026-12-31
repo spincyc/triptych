@@ -158,15 +158,28 @@ class PostconciliarColdReviewRemediationTests(unittest.TestCase):
 
         # 1. Zero uncollated Latin elements remain anywhere in postconciliar Ordo Missae
         latin_elements = {k: el for k, el in elements.items() if "latin" in el}
-        self.assertEqual(len(latin_elements), 47)  # Includes two historical dismissal selections.
+        # Every element holds Latin or a typed reason for having none.
+        for key, el in elements.items():
+            self.assertNotEqual("latin" in el, bool(el.get("absent_latin")), key)
+        # Since 2026-12-24 (6f6ea86931) Eucharistic Prayer I also says the great
+        # feasts' own Communicantes and Hanc igitur: 47 elements became 54.
+        feast_communicantes = {
+            f"prex-eucharistica/communicantes-{feast}"
+            for feast in ("nativitate-nocte", "nativitate", "epiphania",
+                          "pascha", "ascensione", "pentecoste")
+        }
+        feast_forms = feast_communicantes | {"prex-eucharistica/hanc-igitur-pascha"}
+        self.assertLessEqual(feast_forms, set(latin_elements))
+        # The earlier 47 include two historical dismissal selections.
+        self.assertGreaterEqual(len(set(latin_elements) - feast_forms), 47)
         uncollated = [k for k, el in latin_elements.items() if el["latin"].get("collation") != "collated"]
         self.assertEqual(uncollated, [])
         word_exact = [k for k, el in latin_elements.items() if el["latin"].get("target_wording") == "word-exact"]
         # Includes the two n. 144 formulas witnessed independently of the modern book.
-        self.assertEqual(len(word_exact), 39)
+        self.assertGreaterEqual(len(set(word_exact) - feast_forms), 39)
 
         # 2. Honest non-word-exact collations for genuine divergences/extents
-        for key in (
+        divergent = {
             "prex-eucharistica/communicantes",
             "prex-eucharistica/supplices",
             "prex-eucharistica/memento-etiam",
@@ -175,7 +188,10 @@ class PostconciliarColdReviewRemediationTests(unittest.TestCase):
             "ritus-communionis/agnus-dei",
             "prex-eucharistica/praefatio-saint-joseph-solemnity",
             "prex-eucharistica/praefatio-saint-joseph-commemoration",
-        ):
+        } | feast_communicantes
+        # No other element may drop its word-exact claim, or gain one, unnoticed.
+        self.assertEqual(set(latin_elements) - set(word_exact), divergent)
+        for key in sorted(divergent):
             self.assertEqual(elements[key]["latin"]["collation"], "collated", key)
             self.assertNotIn("target_wording", elements[key]["latin"], key)
 

@@ -14,8 +14,10 @@ import yaml
 
 if __package__:
     from .test_postconciliar_easter_ferials import context, ROOT, CALENDARS, INVENTORIES, ARTIFACT, L, P, C, tool
+    from .test_postconciliar_lenten_ferial_courses import ENGLISH_1993, WITHHELD, real_source_context
 else:
     from test_postconciliar_easter_ferials import context, ROOT, CALENDARS, INVENTORIES, ARTIFACT, L, P, C, tool
+    from test_postconciliar_lenten_ferial_courses import ENGLISH_1993, WITHHELD, real_source_context
 
 DAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday")
 KEYS = tuple(f"easter-{week}-{day}" for week in (5, 6, 7) for day in DAYS)
@@ -65,7 +67,10 @@ class EasterVViiFerialTests(unittest.TestCase):
         cls.public_masses = {m["key"]: m for m in cls.public["masses"]}
 
     def test_all54_core_bounds_parts_and_existing_acts14_carriers(self):
-        special = {"Acts 14:5-18": "Acts 14:5-17", "Acts 14:19-28": "Acts 14:18-27"}
+        special = {"Acts 14:5-18": "Acts 14:5-17", "Acts 14:19-28": "Acts 14:18-27",
+                   # Since 2026-12-23 (a829fa3556): the Lectionary counts this psalm as the
+                   # Nova Vulgata does; in the older Vulgate the same words stand at 5, 6, 8.
+                   "Psalm 10:4, 5, 7": "Psalm 10:5, 6, 8"}
         count = 0
         for key, refs in zip(KEYS, CORE):
             for role, ref in zip(("First Reading", "Responsorial Psalm", "Gospel"), refs):
@@ -94,7 +99,7 @@ class EasterVViiFerialTests(unittest.TestCase):
         ranges, error = self.tables["vulgate"].apply(control, control["ranges"])
         self.assertFalse(error)
         self.assertEqual(ranges, self.canon.parse_citation("Acts 14:20b-26")["ranges"])
-        for ref in special:
+        for ref in ("Acts 14:5-18", "Acts 14:19-28"):
             entry = self.canon.parse_citation(ref)
             self.assertEqual(self.tables["hebrew"].apply(entry, entry["ranges"]),
                              (entry["ranges"], ""))
@@ -124,28 +129,45 @@ class EasterVViiFerialTests(unittest.TestCase):
             row, = [r for r in rows if r["mass"] == key]
             self.assertEqual({k: row[k] for k in ("form_id", "cycle", "occurrence", "extent", "lang", "reason")},
                 {"form_id": "main", "cycle": "all", "occurrence": 1, "extent": "body", "lang": "en",
-                 "reason": {"kind": "no-exemplar"}})
+                 "reason": WITHHELD})
             for field in ("source_id", "witness_artifact_id", "witness_passage_id", "incipit", "quarantined_text_sha256"):
                 self.assertNotIn(field, row)
+        source = tool("check-calendar-masses").source_records()[0][ENGLISH_1993]
+        self.assertEqual((source.data["storage"], source.data["rights_status"]), ("restricted", "restricted"))
 
     def test_english564_116_448_latin329_no_accounting_errors(self):
         coverage = self.mp.english_coverage(CALENDARS, "postconciliar")
-        # 561->564/113->116: postconciliar-three-owner-adoption.json (accepted 2026-10-26).
-        self.assertEqual({k: coverage[k] for k in ("slots", "with_english", "ledgered_untranslated", "rights_restricted")},
-                         {"slots": 564, "with_english": 116, "ledgered_untranslated": 448, "rights_restricted": 0})
+        # 564 slots, 116 with English on 2026-10-26; every later admission raised both
+        # (2,003 and 826 on 2026-12-31). The ledger itself gives the exact figures.
+        ledger = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
+        self.assertEqual(coverage["with_english"], len(ledger["entries"]))
+        self.assertEqual(coverage["ledgered_untranslated"], len(ledger["untranslated"]))
+        self.assertEqual(coverage["slots"], len(ledger["entries"]) + len(ledger["untranslated"]))
+        self.assertEqual(coverage["rights_restricted"], 0)
+        self.assertGreaterEqual(coverage["slots"], 564)
+        self.assertGreaterEqual(coverage["with_english"], 116)
         for field in ("unaccounted", "outside_the_ledger", "unmatched_records", "stale_translation_records"):
             self.assertEqual(coverage[field], 0)
-        self.assertEqual(len(list(L.body_owners(self.doc))), 329)
-        self.assertEqual(sum(1 for _ in self.mp.masses_of(self.doc)), 619)
-        # 3514->3517: the same adoption's three new Collect nodes.
-        self.assertEqual(sum(1 for _, m in self.mp.masses_of(self.doc) for _ in self.mp.propers_of(m)), 3517)
+        # 329 Latin bodies, 619 Masses and 3,517 Propers on 2026-10-26. The library
+        # grows; it must not lose any, nor own one Latin place twice.
+        owners = [key for key, _, _ in L.body_owners(self.doc)]
+        self.assertEqual(len(owners), len(set(owners)))
+        self.assertGreaterEqual(len(owners), 329)
+        self.assertGreaterEqual(sum(1 for _ in self.mp.masses_of(self.doc)), 619)
+        self.assertGreaterEqual(sum(1 for _, m in self.mp.masses_of(self.doc) for _ in self.mp.propers_of(m)), 3517)
 
     def test_no_incipit_or_bible_fallback_in_projection_and_english_renderer(self):
         from functools import lru_cache
 
         # Each CLI selection reads the same calendar and release ledgers.
-        for name in ("load_calendar", "translation_overlay", "publication_records"):
+        for name in ("load_calendar", "translation_overlay"):
             self.enterContext(patch.object(self.mp, name, lru_cache(maxsize=2)(getattr(self.mp, name))))
+        # Since 2026-10-30 (0b7da814a9) one caller passes the source records, a dict
+        # that no cache can key; that call goes to the real reader each time.
+        read = self.mp.publication_records
+        plain = lru_cache(maxsize=2)(read)
+        self.enterContext(patch.object(self.mp, "publication_records",
+            lambda *args, **given: read(*args, **given) if given else plain(*args)))
         restricted = {"easter-5-friday", "easter-6-monday", "easter-6-tuesday", "easter-7-saturday"}
         ledger = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
         english = {r["mass"]: r["translations"] for r in ledger["entries"]
@@ -267,18 +289,28 @@ class EasterVViiFerialTests(unittest.TestCase):
             source = temp / "postconciliar/propers.yaml"
             source.parent.mkdir()
             source.write_bytes((CALENDARS / "postconciliar/propers.yaml").read_bytes())
+            self.enterContext(real_source_context(check, self.mp))
+            # The copy lacks the review files that some qualified Latin needs. Those
+            # complaints are set aside; each refusal below is the mutation's own.
+            (inv / "postconciliar-proper-translations-v1.toml").write_text("\n[[untranslated]]".join(chunks))
+            with patch.object(check, "OVERLAY_DIR", inv):
+                unchanged = set(check.overlay_problems([source])[0])
+            self.assertFalse([e for e in unchanged if "Gospel Acclamation" in e])
+            reason = "".join(f"{key} = {json.dumps(value)}\n" for key, value in WITHHELD.items())
+            surfaces = f'surfaces = {json.dumps(WITHHELD["surfaces"])}\n'
             for kind, old, new, message in (
                 ("owner", "occurrence = 1", "occurrence = 99", "out of range"),
-                ("source", 'kind = "no-exemplar"', 'kind = "no-exemplar"\nsource_id = "' + ARTIFACT + '"', "cannot name source_id"),
-                ("rights", 'kind = "no-exemplar"', 'kind = "rights-withheld"\nsource_id = "' + ARTIFACT + '"', "requires a nonempty surfaces list"),
+                ("source", 'kind = "rights-withheld"', 'kind = "no-exemplar"', "cannot name source_id"),
+                ("rights", surfaces, "", "requires a nonempty surfaces list"),
             ):
                 with self.subTest(kind=kind):
                     changed = chunks.copy()
+                    self.assertEqual(changed[target].count(old), 1)
                     changed[target] = changed[target].replace(old, new)
                     (inv / "postconciliar-proper-translations-v1.toml").write_text("\n[[untranslated]]".join(changed))
                     with patch.object(check, "OVERLAY_DIR", inv):
                         errors, _ = check.overlay_problems([source])
-                    self.assertIn(message, "\n".join(errors))
+                    self.assertIn(message, "\n".join(e for e in errors if e not in unchanged))
             changed = chunks.copy()
             changed.pop(target)
             (inv / "postconciliar-proper-translations-v1.toml").write_text("\n[[untranslated]]".join(changed))
@@ -290,10 +322,20 @@ class EasterVViiFerialTests(unittest.TestCase):
             proper.pop("text_status")
             proper["verses"] = [self.canon.parse_citation("John 15:15")]
             source.write_text(yaml.safe_dump(changed_doc, sort_keys=False))
+            # Neither the located 1993 English nor a missing exemplar lets a Bible
+            # verse stand for this acclamation.
+            self.assertEqual(chunks[target].count(reason), 1)
+            for swapped, message in (
+                (reason, "lacks an exact registered language/target passage binding"),
+                ('kind = "no-exemplar"\n', "exact English rights-withheld body witness"),
+            ):
+                changed = chunks.copy()
+                changed[target] = changed[target].replace(reason, swapped)
+                (inv / "postconciliar-proper-translations-v1.toml").write_text("\n[[untranslated]]".join(changed))
+                with patch.object(check, "OVERLAY_DIR", inv):
+                    errors, _ = check.overlay_problems([source])
+                self.assertIn(message, "\n".join(e for e in errors if e not in unchanged))
             (inv / "postconciliar-proper-translations-v1.toml").write_text("\n[[untranslated]]".join(chunks))
-            with patch.object(check, "OVERLAY_DIR", inv):
-                errors, _ = check.overlay_problems([source])
-            self.assertIn("exact English rights-withheld body witness", "\n".join(errors))
             changed_doc = copy.deepcopy(self.doc)
             proper = next(p for p in C.mass_index(changed_doc)[NEGATIVE_KEY]["propers"] if p["name"] == "Gospel Acclamation")
             proper["text_status"].pop("body_status")

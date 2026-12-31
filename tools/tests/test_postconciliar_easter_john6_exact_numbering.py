@@ -39,7 +39,9 @@ class EasterExactNumberingTests(unittest.TestCase):
                 ranges, error = self.tables[system].apply(parsed, parsed["ranges"])
                 self.assertFalse(error)
                 self.assertEqual(ranges, self.canon.parse_citation(target)["ranges"])
-        self.assertEqual(row["citations"]["John 6:44-51"], "John 6:44-52")
+        # Since 2026-12-23 (a829fa3556) N.276 also has its own Greek-numbered target.
+        self.assertEqual(row["citations"]["John 6:44-51"],
+                         {"vulgate": "John 6:44-52", "hebrew": "John 6:44-51"})
         for target in row["citations"].values():
             if isinstance(target, dict):
                 self.assertNotIn("hebrew-unnumbered-titles", target)
@@ -93,8 +95,19 @@ class EasterExactNumberingTests(unittest.TestCase):
                 self.assertEqual(ranges, self.canon.parse_citation(target)["ranges"])
 
     def test_n276_and_three_psalm_and_cpdv_and_acts837_refusals_remain(self):
-        for ref in ("John 6:44-51", "John 6:51", "John 6:51-52", "John 6:57",
-                    "John 6:58", "John 6:61", "John 6:63c, 68c"):
+        # Since 2026-12-23 (a829fa3556) these cues have an exact row each. The Missal's
+        # own Vulgate-numbered cues stand one verse lower in a Bible numbered from the Greek.
+        row = next(r for r in self.doc["citation_divergences"] if r["book"] == "John")
+        for ref, target in (("John 6:44-51", "John 6:44-51"), ("John 6:51", "John 6:51"),
+                            ("John 6:51-52", "John 6:51"), ("John 6:57", "John 6:56"),
+                            ("John 6:58", "John 6:57"), ("John 6:63c, 68c", "John 6:63c, 68c")):
+            self.assertEqual(row["citations"][ref]["hebrew"], target)
+            entry = self.canon.parse_citation(ref)
+            self.assertEqual(self.tables["hebrew"].apply(entry, entry["ranges"]),
+                             (self.canon.parse_citation(target)["ranges"], ""))
+        # The chapter itself stays closed: a cue without a row is still refused.
+        for ref in ("John 6:44", "John 6:55", "John 6:61", "John 6:62-63"):
+            self.assertNotIn(ref, row["citations"])
             entry = self.canon.parse_citation(ref)
             ranges, error = self.tables["hebrew"].apply(entry, entry["ranges"])
             self.assertEqual(ranges, [])
@@ -108,7 +121,7 @@ class EasterExactNumberingTests(unittest.TestCase):
                         if entry.get("refused", {}).get("hebrew-unnumbered-titles"):
                             refusals.append((key, proper["name"]))
         self.assertEqual(set(refusals), {("easter-2-monday", "Responsorial Psalm"),
-            ("easter-3-thursday", "Gospel"), ("easter-4-monday", "Responsorial Psalm"),
+            ("easter-4-monday", "Responsorial Psalm"),
             ("easter-4-friday", "Responsorial Psalm")})
         for edition in ("world-english-bible-catholic", "revised-version-1895"):
             config = self.index.EDITIONS[edition]

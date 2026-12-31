@@ -49,8 +49,11 @@ class OrdinaryTime21AntiphonCue(unittest.TestCase):
         citation = self.mp.citation_structure(entry, numbering, self.mp.book_tokens(), self.divergences)
         self.assertEqual(citation["ref"], "John 6:54")
         self.assertEqual(citation["loci"]["vulgate"], [{"chapter": 6, "first": 55, "last": 55}])
-        self.assertNotIn("hebrew", citation["loci"])
-        self.assertIn("unrecorded", citation["refused"]["hebrew"])
+        # Since 2026-12-23 (a829fa3556) this exact cue also has its Greek-numbered
+        # address, which is the corrected number itself: one verse below the Vulgate.
+        for system in ("hebrew", "hebrew-unnumbered-titles"):
+            self.assertEqual(citation["loci"][system], [{"chapter": 6, "first": 54, "last": 54}])
+        self.assertFalse(citation.get("refused"))
 
     def test_old_unrecorded_55_is_not_inherited_as_a_future_default(self):
         # A later source row with raw55 needs its own exact proof. Renaming

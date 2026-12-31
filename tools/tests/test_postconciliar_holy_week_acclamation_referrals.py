@@ -209,9 +209,12 @@ function run(rows, choices) {
     calendar: 'postconciliar', entrance: 'propers', choices
   });
   const events = S.unframedEvents(p.rows, null, p.selections);
-  const choice = events.find(e => e.kind === 'proper_choice');
+  const choices_ = events.filter(e => e.kind === 'proper_choice');
+  const own = choices_.filter(e => e.group === 'holy-week-acclamation');
+  const choice = own[0];
   return {selection: choice.selection, options: choice.options.map(o => o.id),
-    groups: events.filter(e => e.kind === 'proper_choice').length,
+    groups: own.length,
+    others: choices_.filter(e => e !== choice).map(e => [e.group, e.selection]),
     next: events[events.indexOf(choice) + 1].proper.name};
 }
 const out = {
@@ -234,6 +237,11 @@ process.stdout.write(JSON.stringify(out));
         for label in ("implicit", "reversed"):
             self.assertEqual(out[label]["selection"], {"state": "required", "option": None})
             self.assertEqual(out[label]["groups"], 1)
+        # Since 2026-11-24 (23e28f05eb) the optional Prayer over the People is a
+        # second, separate choice; choosing an acclamation must not settle it.
+        for label in ("implicit", "reversed", "monday", "tuesday"):
+            self.assertEqual(out[label]["others"], [
+                ["prayer-over-the-people", {"state": "required", "option": None}]])
         self.assertEqual(out["implicit"]["options"], ["monday", "tuesday"])
         self.assertEqual(out["implicit"]["next"], "Gospel")
         for option in ("monday", "tuesday"):

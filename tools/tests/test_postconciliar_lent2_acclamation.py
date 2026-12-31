@@ -49,7 +49,11 @@ class PostconciliarLentTwoAcclamationTest(unittest.TestCase):
         for field in ("verses", "text", "incipit", "translations", "cycles", "weekday_cycles", "takes_from"):
             self.assertNotIn(field, slot)
         communion = next(p for p in self.mass["propers"] if p["name"] == "Communion Antiphon")
-        self.assertEqual(communion["source"], "scripture")
+        # Since 2026-11-24 (e99c6aa5bc) the antiphon holds the Missal's own Latin
+        # beside its Bible citation. That text never fills the acclamation above.
+        self.assertEqual(communion["source"], "mixed")
+        self.assertEqual(communion["text"],
+                         "Hic est Filius meus dilectus, in quo mihi bene complacui: ipsum audite.")
         self.assertEqual(communion["verses"][0]["ref"], "Matthew 17:5")
 
     def test_english_absence_is_exact_and_latin_quarantine_is_not_fabricated(self):
