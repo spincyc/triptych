@@ -4067,7 +4067,8 @@ class CacheRecoveryTest(ReplayTest):
         self.assertEqual(recovered["fragmentCount"], GEN1_TOTAL)
         asked = [one for one in recovered["fetched"]
                  if one == "structure/catena/01-gen/001.json"]
-        self.assertEqual(len(asked), 2, "the return visit must really ask again")
+        # Two for the lost connection, which the page tries once more itself.
+        self.assertEqual(len(asked), 3, "the return visit must really ask again")
 
     def test_a_failed_fragment_text_retries_and_recovers(self):
         # By shutting and opening the passage, and by the button in its place.
@@ -4081,7 +4082,8 @@ class CacheRecoveryTest(ReplayTest):
                                    "the passage must show its recovered text")
                 asked = [one for one in recovered["fetched"]
                          if one.startswith("structure/catena/text/")]
-                self.assertEqual(len(asked), 2, "the retry must really ask again")
+                # Two for the lost connection, which the page tries once more itself.
+                self.assertEqual(len(asked), 3, "the retry must really ask again")
 
     def test_a_late_text_completion_cannot_touch_the_new_page(self):
         late = self.snapshot("fragment-toggle-race", "late")
@@ -4128,7 +4130,8 @@ class BootstrapFailureTest(ReplayTest):
         self.assertEqual([(one["said"], one["retry"]) for one in failed["failed"]], [(self.SAID, True)])
         self.assertIsNone(failed["bannerText"], "one failure is said once")
         loaded = self.snapshot("bootstrap-retried", "loaded")
-        self.assertEqual(loaded["fetched"].count("structure/catena/index.json"), 2)
+        # Two for the lost connection, which the page tries once more itself.
+        self.assertEqual(loaded["fetched"].count("structure/catena/index.json"), 3)
         self.assertEqual(loaded["referenceText"], "Genesis 1")
 
     SAID = ("The list of books could not be read, so nothing can be opened yet."
@@ -6719,8 +6722,14 @@ class GenuinelyLateStaleWorkTest(ReplayTest):
         for key in self.GUARDED:
             self.assertEqual(after[key], before[key], f"{name}: {key} moved late")
         # And it asked for nothing new on its way past — nor did the settled
-        # route acquire any request ownership it did not already hold.
-        self.assertEqual(after["fetched"], before["fetched"], name)
+        # route acquire any request ownership it did not already hold. A lost
+        # connection is tried once more, for the same file and no other.
+        again = []
+        for step in self.steps_of(name):
+            if step.get("label") == late and step.get("outcome") == "fail":
+                again = [one for one in before["fetched"] if step["path"] in one]
+                self.assertEqual(len(again), 1, name)
+        self.assertEqual(after["fetched"], before["fetched"] + again, name)
         # The release really happened: `released` counts parked requests LET
         # GO, so a late completion that changed nothing is told apart from one
         # that never occurred.
@@ -8869,7 +8878,11 @@ class E1HardeningBacklogTest(unittest.TestCase):
     const fs = require('node:fs');
     const source = fs.readFileSync(process.argv[1], 'utf8');
     const body = '{"text":"OWN TEXT"}';
-    const fetch = async () => ({ ok: true, status: 200,
+    // A response is an object too, so a hostile `then` can take its place before
+    // the document is read. A `sealed` one inherits nothing, which leaves only
+    // the document open to substitution.
+    let sealed = true;
+    const fetch = async () => Object.assign(sealed ? Object.create(null) : {}, { ok: true, status: 200,
       text: async () => body, json: async () => JSON.parse(body) });
     const window = { location: { search: '', hash: '' }, addEventListener() {} };
     const document = { body: { appendChild() {} }, getElementById: () => null,
@@ -8896,13 +8909,17 @@ class E1HardeningBacklogTest(unittest.TestCase):
       Object.defineProperty(Object.prototype, 'then', { configurable: true,
         get() { return undefined; } });
       try { await attempt('inertThen'); } finally { delete Object.prototype.then; }
-      let observed = 0;
-      Object.defineProperty(Object.prototype, 'then', { configurable: true, get() {
-        observed += 1;
-        if (observed % 2 === 1) return undefined;
-        return function (resolve) { resolve({ text: 'HOSTILE SECOND-THEN BODY' }); };
-      } });
-      try { await attempt('alternating'); } finally { delete Object.prototype.then; }
+      for (const name of ['alternating', 'alternatingResponse']) {
+        sealed = name === 'alternating';
+        let observed = 0;
+        Object.defineProperty(Object.prototype, 'then', { configurable: true, get() {
+          observed += 1;
+          if (observed % 2 === 1) return undefined;
+          return function (resolve) { resolve({ text: 'HOSTILE SECOND-THEN BODY' }); };
+        } });
+        try { await attempt(name); } finally { delete Object.prototype.then; }
+      }
+      sealed = true;
       Object.defineProperty(Array.prototype, 'then', { configurable: true,
         get() { return undefined; } });
       try { await attempt('arrayThen'); } finally { delete Array.prototype.then; }
@@ -8924,6 +8941,8 @@ class E1HardeningBacklogTest(unittest.TestCase):
                 self.assertTrue(told[case].startswith("refused:"),
                                 f"{case} handed a value on: {told[case]}")
                 self.assertIn('a "then" on a shared prototype', told[case])
+        # What replaced the response is no response, and is refused as one.
+        self.assertTrue(told["alternatingResponse"].startswith("refused:"), told["alternatingResponse"])
         self.assertNotIn("HOSTILE", json.dumps(told))
 
     @unittest.skipIf(NODE is None, "node is not installed; the model cannot be replayed")

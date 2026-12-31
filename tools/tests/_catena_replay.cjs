@@ -523,6 +523,7 @@ async function run(scenario) {
    * rejects it as a transport failure) — real interleaving, not timing
    * luck. */
   const parked = new Map();
+  const lost = new Set();
   /* How many parked requests have actually been let go. A test that
    * claims nothing stale survived must be able to show that something
    * late really happened. */
@@ -708,6 +709,13 @@ async function run(scenario) {
     const park = named !== undefined
       ? turning[named].indexOf(turn) !== -1
       : (scenario.defer || []).some((piece) => path.includes(piece));
+    /* A LOST CONNECTION STAYS LOST while the page asks again of its own
+     * accord: the shared loader retries a dropped request once, and only then
+     * tells the page. */
+    if (lost.has(path)) {
+      record.outcome = 'failed';
+      throw new Error('the network failed');
+    }
     if (park) {
       record.outcome = 'held';
       return new Promise((resolve, reject) => {
@@ -723,10 +731,13 @@ async function run(scenario) {
 
   const wanted = scripts.filter((src) => !(scenario.without || []).some((piece) => src.includes(piece)))
     .concat(scenario.scripts || []);
+  /* The page waits before it asks again for a dropped file. Its waits keep
+   * their order here and lose their length, so a replay sees what follows. */
+  const unhurried = (act, delay, ...given) => setTimeout(act, 0, ...given);
   const runFile = (file) => {
     const source = fs.readFileSync(pathlib.join(BROWSER, 'catena', file), 'utf8');
-    new Function('window', 'self', 'document', 'fetch', 'location', 'navigator', source)(
-      window, window, document, global.fetch, location, navigator);
+    new Function('window', 'self', 'document', 'fetch', 'location', 'navigator', 'setTimeout', source)(
+      window, window, document, global.fetch, location, navigator, unhurried);
     if (file.endsWith('catena-list.js')) watchList(window, page);
   };
   loadLate(document, scenario, late, runFile);
@@ -1041,6 +1052,7 @@ async function run(scenario) {
       for (const [path, waiting] of Array.from(parked)) {
         if (!path.includes(step.path)) continue;
         parked.delete(path);
+        if (step.outcome === 'fail') lost.add(path);
         for (const one of waiting) {
           released.count += 1;
           if (step.outcome === 'fail') one.reject(new Error('the network failed'));
@@ -1063,6 +1075,7 @@ async function run(scenario) {
       for (const one of texts) if (one.getAttribute('aria-pressed') !== 'true') { one.click(); await settle(); }
     } else throw new Error('no step ' + step.do);
     await settle();
+    lost.clear();
     /* V13: the ownership journal and the projection census travel WITH the
      * snapshot, so a step's sinks and the projection that owns them are read
      * together rather than joined by hand afterwards. */
