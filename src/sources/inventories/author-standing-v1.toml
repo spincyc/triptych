@@ -1563,6 +1563,29 @@ basis_sources = [
 ]
 confession = "Catholic"
 
+# A Father cited in support, added 2026-12-31
+#
+# Epiphanius of Salamis is a supporting author in the Gemini 1962 Holy Family
+# study. The maintainer gave his standing on 2026-12-31. The two Catholic
+# Encyclopedia articles and the 1916 English Martyrology were fetched whole
+# with curl that day and read locally.
+
+[[persons]]
+id = "epiphanius-of-salamis"
+namespaces = ["epiphanius-of-salamis"]
+name = "Epiphanius of Salamis"
+names = ["Epiphanius of Salamis", "St Epiphanius of Salamis", "Saint Epiphanius of Salamis"]
+died = "403"
+standing = "father"
+standing_basis = "'Born at Besanduk, near Eleutheropolis, in Judea, after 310; died in 403', Bishop of Constantia (Salamis), metropolis of Cyprus, from 367; 'His zeal for the monastic life, ecclesiastical learning, and orthodoxy gave him extraordinary authority', and he 'teaches the doctrine of the Catholic theologians of his time' (Catholic Encyclopedia, 'Epiphanius of Salamis'). The Roman Martyrology, in the English translation of the edition printed at Rome in 1914 (Baltimore: John Murphy, 1916), reads at the twelfth day of May: 'At Salamis, in Cyprus, St. Epiphanius, a bishop of great erudition and profound knowledge of the holy Scriptures. He was also admirable for the sanctity of his life, his zeal for the Catholic faith, his charity to the poor, and the gift of miracles.' The Catholic Encyclopedia's 'Fathers of the Church' gives as Fessler's notes of a Father 'orthodox doctrine and learning; holiness of life; (at the present day) a certain antiquity', counts an 'encomium in the Roman Martyrology' among the criteria, and treats 'St. Epiphanius' among the writers of the fourth century. A Father by this file's precedence, and a saint by the cultus the Martyrology records."
+basis_sources = [
+  "https://www.newadvent.org/cathen/13393b.htm",
+  "https://www.newadvent.org/cathen/06001a.htm",
+  "https://archive.org/download/romanmartyrology00cathuoft/romanmartyrology00cathuoft_djvu.txt",
+]
+confession = "Catholic"
+notes = "The Fathers article's survey also names writers who are not Fathers, so his place in it is not the ground of this standing. It calls his history of the heresies 'unfortunately inaccurate' and 'learned but confused' because it does not name its authorities: cite him for doctrine or exegesis, and check him on facts. The Martyrology's Epiphanius of Pavia (21 January) is another man, so 'Epiphanius' alone is not among his names."
+
 # Corporate attribution, 2026-12-17. The conference's page names no
 # individual writer. This entry covers only the identified commentary.
 [[corporate_authors]]
