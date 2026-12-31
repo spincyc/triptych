@@ -232,21 +232,41 @@ let raw = ''; process.stdin.on('data', s => raw += s); process.stdin.on('end', (
       const hook = e.sourceHooks.find(h => h.kind === 'proper-structure');
       const owner = structure.masses.find(m => hook.id.slice(0, hook.id.lastIndexOf('/')) === structure.calendar + '/' + m.key);
       const proper = owner.propers[Number(hook.id.slice(hook.id.lastIndexOf('/') + 1)) - 1];
-      const text = lang === 'la' ? proper.text : (proper.translations || []).length === 1 ? proper.translations[0].text : null;
+      const text = lang === 'la' ? proper.text : (proper.translations || []).find(t => t.lang === lang)?.text;
       return (e.selected.text || null) === (text || null);
     });
+    // No 1962 prayer lacks English since 2026-12-24, so one is taken away here:
+    // its place must stay empty, whatever else the group holds.
+    const withheld = member => {
+      const id = member.sourceHooks.find(h => h.kind === 'proper-structure').id, cut = id.lastIndexOf('/');
+      const poorer = structuredClone(structure);
+      const owner = poorer.masses.find(m => id.slice(0, cut) === poorer.calendar + '/' + m.key);
+      delete owner.propers[Number(id.slice(cut + 1)) - 1].translations;
+      const again = A.adaptDay({request, derived, structure: poorer, ordinary: mode === 'missal' ? ordinary : null});
+      const empty = again.events.flatMap(e => e.orationGroups || []).filter(g => g.kind === 'inseparable')
+        .flatMap(g => g.members).filter(e => e.selected.availability === 'unavailable');
+      return empty.map(e => [e.id === member.id, e.selected.text || null]);
+    };
+    // Where an older book's petition was fitted to the shared ending, the page prints that.
+    const printed = m => {
+      if (!m.executionSource) return m.selected.text;
+      const source = m.executionSource.source, range = source.ranges[0];
+      return source.source_text.slice(range.start, range.end);
+    };
     const renderings = grouped.map(e => {
       const hook = e.sourceHooks.find(h => h.kind === 'proper-structure');
       const proper = mass.propers[Number(hook.id.slice(hook.id.lastIndexOf('/') + 1)) - 1];
       const section = Triptych.renderProper(proper, null, null, {orations: lang,
-        orationGroups: e.orationGroups, eventId: e.id, structure});
+        orationGroups: e.orationGroups, executionSource: e.executionSource || null, eventId: e.id, structure});
       const text = dom.read(section).flatMap(b => b.runs.map(r => r.text)).join(' ').replace(/\s+/g, ' ');
       return {notes: section.querySelectorAll('.inseparable-oration-note').length,
-        membersPresent: e.orationGroups.every(g => g.members.every(m => !m.selected.text || text.includes(m.selected.text.replace(/\s+/g, ' ').trim())))};
+        membersPresent: e.orationGroups.every(g => g.members.every(m => !printed(m) || text.includes(printed(m).replace(/\s+/g, ' ').trim()))),
+        deniesHeld: text.includes('No translation of the whole prayer is held')};
     });
     reports.push({date: derived.date, mode, lang, exact, grouped: grouped.length,
       memberCount: members.length, renderings,
       unavailable: members.filter(e => e.selected.availability === 'unavailable').length,
+      held: lang === 'la' ? null : withheld(members[0]),
       coverage: Triptych.selectedCoverageUnits(result, structure).length,
       originalEvents: result.events.filter(e => e.kind === 'proper').length});
   }
@@ -264,9 +284,12 @@ let raw = ''; process.stdin.on('data', s => raw += s); process.stdin.on('end', (
                 self.assertEqual(report["grouped"], 3)
                 self.assertEqual(report["memberCount"], 6)
                 self.assertTrue(all(r["notes"] == 1 and r["membersPresent"] for r in report["renderings"]))
+                # Every one of these prayers has a whole translation now, so none may be denied.
+                self.assertFalse(any(r["deniesHeld"] for r in report["renderings"]))
                 self.assertGreaterEqual(report["coverage"], report["originalEvents"] + 3)
-                if report["lang"] == "en" and report["date"] != "2060-02-22":
-                    self.assertGreaterEqual(report["unavailable"], 3)
+                self.assertEqual(report["unavailable"], 0)
+                if report["lang"] == "en":
+                    self.assertEqual(report["held"], [[True, None]])
 
     def test_actual_lectern_bridge_consumes_the_same_group_in_read_missal_and_study(self):
         # The optional module root lets pre-admission review run the real bridge

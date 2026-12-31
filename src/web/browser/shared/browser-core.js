@@ -3837,8 +3837,12 @@ window.Triptych = (function () {
     apparatus.appendChild(el('p', 'composed-note historical-ending-cue',
       'Ending in the book: ' + source.source_text.slice(cue.start, cue.end) +
       ' It is not said here, because the two prayers are said under one ending.'));
+    const whole = held.structure && (held.structure.translations || []).some(function (one) {
+      return one.lang === 'en' && one.source_id !== source.source_id;
+    });
     apparatus.appendChild(el('p', 'composed-note', source.source_label +
-      '. An older translation, not approved for liturgical use. No translation of the whole prayer is held for this Missal.'));
+      '. An older translation, not approved for liturgical use.' +
+      (whole ? '' : ' No translation of the whole prayer is held for this Missal.')));
     if (selected.state === 'unresolved') {
       const note = el('p', 'composed-note unit-absence execution-source-unresolved',
         selected.unresolved.map(function (reason) {
