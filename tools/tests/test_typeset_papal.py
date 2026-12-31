@@ -19,6 +19,13 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import _typeset_papal as papal
 
 
+def babel_latin_installed() -> bool:
+    """Whether TeX has the Latin language file, a package some systems split out."""
+    if not shutil.which("kpsewhich"):
+        return False
+    return bool(subprocess.run(["kpsewhich", "latin.ldf"], capture_output=True, text=True).stdout.strip())
+
+
 class ExtractionTests(unittest.TestCase):
     def test_body_headings_signature_notes_and_inline_boundaries_survive(self):
         html = b'''<html><title>Witness</title><nav>Discard navigation</nav>
@@ -451,6 +458,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(receipt["documents"][0]["warnings"], [])
 
     @unittest.skipUnless(shutil.which("xelatex") and shutil.which("pdfinfo") and shutil.which("pdftotext"), "PDF toolchain unavailable")
+    @unittest.skipUnless(babel_latin_installed(), "babel-latin is not installed: `kpsewhich latin.ldf` finds nothing")
     def test_latin_patterns_and_justification_preserve_source_hyphens(self):
         self.payload = ("Extraordinariae proprietates typographicae integram verborum seriem conservant. " * 35
                         + "\n\nSource-owned puncta et re-lectio integra manent.\n")
@@ -468,6 +476,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(document["text"], self.payload)
 
     @unittest.skipUnless(shutil.which("xelatex") and shutil.which("pdfinfo") and shutil.which("pdftotext"), "PDF toolchain unavailable")
+    @unittest.skipUnless(babel_latin_installed(), "babel-latin is not installed: `kpsewhich latin.ldf` finds nothing")
     def test_latin_body_keeps_literal_quotes_and_babel_shorthand_sequences(self):
         self.payload = 'Dicit: "Verba integra" et "aequitas" servantur. Signa "<, "> et "| manent.\n'
         self.payload_path.write_text(self.payload, encoding="utf-8")
@@ -488,6 +497,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(extracted.count('"'), self.payload.count('"'))
 
     @unittest.skipUnless(shutil.which("xelatex") and shutil.which("pdfinfo") and shutil.which("pdftotext"), "PDF toolchain unavailable")
+    @unittest.skipUnless(babel_latin_installed(), "babel-latin is not installed: `kpsewhich latin.ldf` finds nothing")
     def test_latin_display_title_keeps_both_ascii_quotes_independently_of_body_fidelity(self):
         self.doc.update(language="la", title='De "Verba"')
         (self.payload_path.parents[2] / "edition.toml").write_text(

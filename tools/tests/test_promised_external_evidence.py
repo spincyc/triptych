@@ -175,7 +175,7 @@ class PromisedExternalEvidenceTests(unittest.TestCase):
         receipt = self.page_receipt(25)
         receipt["archive_manifest_sha256"] = "0" * 64
         self.write(str(CHECKER.PRINT_PAGES), json.dumps(receipt))
-        self.assertIn("archive identity", "\n".join(self.validate()))
+        self.assertIn("does not bind the current archive index", "\n".join(self.validate()))
 
     def test_print_archive_rejects_unknown_fields_routes_ids_hashes_sizes_and_urls(self):
         self.ledger_text()

@@ -132,6 +132,28 @@ class LiturgySchemaTests(unittest.TestCase):
         (self.root / "src/sources").symlink_to(ROOT / "src/sources", target_is_directory=True)
         return leaf, record(self.root, leaf_id)
 
+    def assert_changed_copy_is_refused_or_never_read(self, name, change, refusal):
+        """A guide on a document type is made from the live chronology, so its
+        carried copy cannot reach a reader; any other guide is made from the
+        copy, which must be exactly what the corpus answers."""
+        leaf, publication = self.chronology_proper()
+        preflight = liturgy._module("tools/check-content-preflight")
+        path = leaf / name
+        live = {one: text for one, text in preflight._read_assembly(leaf, self.root).files(leaf).items()
+                if text is not None and one.is_file()}
+        self.assertIn(path, live)
+        for one, text in live.items():
+            one.write_text(text)
+        with mock.patch.object(preflight, "_read_assembly", return_value=None):
+            self.assertEqual(liturgy.check(self.root, publication), [])
+        changed = change(live[path])
+        self.assertNotEqual(changed, live[path])
+        path.write_text(changed)
+        self.assertEqual(liturgy.check(self.root, publication), [])
+        self.assertEqual(preflight._read_assembly(leaf, self.root).read_text(path), live[path])
+        with mock.patch.object(preflight, "_read_assembly", return_value=None):
+            self.assertIn(refusal, "\n".join(liturgy.check(self.root, publication)))
+
     def test_complete_component_source_graph_passes_without_artifacts(self):
         _, _, _, publication = self.proper()
         self.assertEqual(liturgy.check(self.root, publication), [])
@@ -155,21 +177,19 @@ class LiturgySchemaTests(unittest.TestCase):
         self.assertIn("include graph", "\n".join(liturgy.check(self.root, publication)))
 
     def test_generated_orientation_cannot_drop_an_appointed_row(self):
-        leaf, publication = self.chronology_proper()
-        self.assertEqual(liturgy.check(self.root, publication), [])
+        def without_first_row(text):
+            _, start, end = next(liturgy._calls(text, "chronologyorientationrow", 2))
+            return text[:start] + text[end:]
+
         # The rows live in the generated shared table the generated page inputs.
-        path = leaf / "research/chronology-table.tex"
-        text = path.read_text()
-        _, start, end = next(liturgy._calls(text, "chronologyorientationrow", 2))
-        path.write_text(text[:start] + text[end:])
-        self.assertIn("each generated row once", "\n".join(liturgy.check(self.root, publication)))
+        self.assert_changed_copy_is_refused_or_never_read(
+            "research/chronology-table.tex", without_first_row, "each generated row once")
 
     def test_generated_chronology_keeps_its_typed_relation_to_the_corpus(self):
-        leaf, publication = self.chronology_proper()
-        path = leaf / "research/chronology.toml"
-        text = path.read_text().replace('relation = "composition"', 'relation = "narrated-event"', 1)
-        path.write_text(text)
-        self.assertIn("not what the chronology corpus answers", "\n".join(liturgy.check(self.root, publication)))
+        self.assert_changed_copy_is_refused_or_never_read(
+            "research/chronology.toml",
+            lambda text: text.replace('relation = "composition"', 'relation = "narrated-event"', 1),
+            "not what the chronology corpus answers")
 
     def test_removing_an_element_from_every_component_still_fails_appointment_coverage(self):
         leaf, publication = self.chronology_proper()
