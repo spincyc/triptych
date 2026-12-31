@@ -46,108 +46,173 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
 provider = "claude"
-run_id = "1a232bf78b476838"
+run_id = "929f8f74a4c63973"
 workflow = "proper-study"
-workflow_version = 22
-stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 4
+workflow_version = 26
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 4
-observation_count = 3
+advisory_count = 14
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "929f8f74a4c63973"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-run_id = "1a232bf78b476838"
+iteration = 1
+disposition = "PASS"
+run_id = "929f8f74a4c63973"
 workflow = "proper-study"
-workflow_version = 22
-standing = 4
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 3
+disposition = "PASS"
+run_id = "929f8f74a4c63973"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
 accepted_count = 0
 advisory_count = 4
-observation_count = 3
+observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml (no binding) and research/review-dependencies.toml (no path); adopted at research/context.md lines 60-65 and 492-499"
-problem = "context.md adopts the 1960 Variationes in the registered checked text artifact.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-variationes-christmas-checked-text-0144082f for two claims: the octave day becomes a first-class day (p. 706, n. 6 a), and the name festi Circumcisionis Domini changes to Octava Nativitatis Domini (p. 707, n. 12 a). Its closing list names 'the AAS 52 (1960) checked text' among the authorities research is to bind. No binding names that artifact and review-dependencies.toml does not list it. REVIEW_INPUTS holds only AAS vol. 4 (1912). I read the artifact, and both loci say what context.md reports. The claim is right, but its controlling evidence is outside the research seal."
-required_result = "Bind the AAS 52 checked-text artifact with loci p. 686 (1 ian.), p. 706 n. 6 a and p. 707 n. 12 a, plus p. 709 n. 22 if the 2-5 January rubric is relied on. Mark it inspected and give it a not-commentary disposition row with its binding digest and fingerprint, so that the next research seal contains it."
-repair_target = "research"
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "929f8f74a4c63973"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 3.1 rows Ps 97:1-4, Ps 88:12,15, Tit 2:11-15 and Heb 1:1-2; the section 4 matrix rows for the Introit verse, Gradual, Offertory, Communion, Epistle and Alleluia; section 8.4; interpretations.md reading 3, Difficulty"
-problem = "Two parts. (a) Four chants (the Introit verse, Gradual, Offertory and Communion) come from Ps 97 and Ps 88, and the matrix carries only Augustine and Cassiodorus, both Latin. The 1962 profile's reception-matrix paragraph (guidance/liturgy/roman-1962-propers.md) requires sampling Greek and Latin traditions where available, then medieval Doctors and later canonized or beatified exegetes. Two such witnesses are held and were left 'located, not read within the bound'. Bellarmine (standing doctor) is held in checked English (artifact.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.checked-psalms-7a905d70). His Ps 97:3 says 'all the ends of the earth' is 'not to be read literally', meaning 'a great many from every nation and people', which is directly comparable with the matrix's Augustine row on fines terrae. Athanasius's Expositiones in Psalmos has registered PG 27 Greek and English passage records for Ps 97 (works/athanasius-of-alexandria/expositiones-in-psalmos, passages/97.toml in the pg27-greek and claude editions). (b) For Tit 2:11-15 and Heb 1:1-2, scope says 'Aquinas, Super Tit.: not held as text' and 'Super Hebr.: not held as text'. Both are held. The first is the registered public-domain 1929 Marietti vol. II (artifact.thomas-aquinas.in-omnes-pauli-epistolas-commentaria.1929-marietti-volume-2.ia-facsimile-cf159807). I fetched it (sha256 cf159807... matched), and its text layer has Super Tit. c. 2 on 'adventum gloriae magni Dei et Salvatoris' and Super Hebr. c. 1 on 'Multifarie'. The second is the registered Corpus Thomisticum Super Hebr. cc. 1-6 (artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3), which can be read by the same re-fetch-and-match route research used for ST III qq. 27-39. So the Epistle and the Alleluia have no medieval or Doctoral reception although a Doctor's commentary is held, and Aquinas on Tit 2:13 bears directly on difficulty 8.4."
-required_result = "Read these at their loci: Bellarmine on Ps 97:1-4 and Ps 88:12-15; the Athanasian Expositiones on Ps 97, and on Ps 88 if held; Aquinas Super Tit. c. 2 on 2:11-15; Aquinas Super Hebr. c. 1 on 1:1-2. Bind each witness read and give it a disposition row. Enter each in section 3.1 and the section 4 matrix with what it says, and add Aquinas's reading of Tit 2:13 to 8.4 and to reading 3's Difficulty. Replace the 'not held as text' entries. Where a witness cannot be used, record the concrete reason in place of 'not read within the bound'."
-repair_target = "research"
+[[advisories]]
+stage = "homily-review"
+id = "HOM-013"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 90-91 (the paragraph on the eighth day)"
+problem = "Bede is reported as saying that on the last day 'everything that can decay will be taken away from soul and body together'. His words are 'cum in die judicii cunctis simul animae carnisque corruptionibus exuti' (PL 94:56): on the day of judgment we are stripped of all the corruptions of soul and flesh together, and just before he calls these the corruptions 'quae ob peccata contigerunt', which came because of sins. A soul does not decay, so the English makes him say something odd of it and loses the link with sin on which the speech depends. The day of judgment, which he names in the same sentence, is left out."
+required_result = "Report the sentence in words that fit the soul as well as the body and keep his day of judgment, for example: 'On the day of judgment, Bede says, we shall be truly and fully circumcised, because everything that sin has spoiled in soul and in body will be taken away together.'"
 
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md reading 2: Carrying authors (Bede, lines 190-194), Difficulty (line 243), Four senses, Moral (line 258); research/scope.md section 4 row 'Introit with Lk 2:21 | Bede col. 56' (line 103) and section 8.2 (lines 252-253)"
-problem = "Two parts. (a) Reading 2 quotes 'Quare autem puer ... Jesu, id est, Salvatoris nomen acceperit ... ut etiam nos possimus ejusdem nominis participatione salvari', and the ellipsis removes Bede's main clause. PL 94 col. 56 (tracked OCR, artifact ia-djvu-ocr-518df376, about line 3603) reads: '...nomen acceperit, non expositione ut a nobis possit intelligi, sed sollicita ac vigili eget intentione, ut etiam nos possimus ejusdem nominis participatione salvari.' The purpose clause depends on 'eget intentione': the question needs vigilant attention, so that we too may be saved by sharing the name. The ellipsis turns it into the reason the child received the name, and scope row 103 says exactly that ('that we may be saved by sharing his name'). The Moral sense then states 'those who bear his name are saved by sharing it', which drops both the condition and Bede's 'possimus'. Bede's own answer follows at once: Matt 1:21, he saves from sins, then from corruption and from death. (b) In reading 2's Difficulty and in scope 8.2, Bede's 'Deus Pater non angelum, non archangelum, sed Filium' (col. 53) is offered as an answer to 'In what sense is the Son an \"angel\"?'. At col. 53 Bede is glossing Gal 4:4 ('misit Deus Filium suum factum ex muliere') on the redemption. He is not discussing Isa 9:6 or the title magni consilii Angelus, and no Editorial label marks the application."
-required_result = "Quote Bede's col. 56 sentence with its governing clause, or paraphrase it faithfully: why he was named Jesus needs our vigilant attention, that we too may be saved by sharing the name, and he saves from sins, corruption and death (Matt 1:21). Restate reading 2's Moral sense and scope row 103 to match. In reading 2's Difficulty and scope 8.2, either drop Bede from the 'Angel' question or mark the application Editorial and say that Bede says this of Gal 4:4."
-repair_target = "research"
+[[advisories]]
+stage = "homily-review"
+id = "HOM-014"
+severity = "advisory"
+location = "sections/homily/10-homily.tex line 18 (end of the second paragraph)"
+problem = "'Other saints explain it differently, but they too say that it looked forward to Christ.' Nothing before this has said that Bede, or anyone, held that circumcision looked forward to Christ, so 'they too' points to nothing a listener has heard."
+required_result = "Say it of all of them or drop 'too', for example: 'Other saints explain it differently, but all of them say that it looked forward to Christ.'"
 
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 6, Durandus row (line 179), and the section 10 bullet 'Commentators on this Mass'"
-problem = "The row says Durandus shares only the Gospel, 'Names no other Mass element', and that his chapter turns to the Office. The cited range of the Lyon 1612 OCR (lines 2875-3075) names the Mass at lines 3032-3046. Two Masses are said that day. The first is of the Virgin (Introit Vultum tuum, Communion Simile est regnum caelorum). The second is of the Son (Introit Puer natus est nobis, or in other churches Dum medium silentium). The same lines give 'Epistola est: Apparuit benignitas, quae est ad Tit. 3', 'Euangelium est: Postquam consummati sunt, Luc. 2' and 'Alleluia. Multifarie, Heb. 1', and place the station at St Mary's beyond the Tiber or at the Lateran. His Mass therefore shares the Introit, Alleluia and Gospel with this formulary. It differs in the Epistle (Tit 3:4ff., not Tit 2:11-15) and in the added Marian Mass. The row also reports 'the feast is properly de octava natalis Domini'. Durandus gives that as a reply ('dicitur') and continues 'Sed non aliquid impedit nos dicere quod fiat festum de circumcisione'. The fragment requires each used commentator's element comparison to be confirmed, and this one is wrong."
-required_result = "Correct the Durandus row from OCR lines 3032-3046. It should say that he shares the Introit Puer natus, the Alleluia Multifarie and the Gospel, and differs in the Epistle (Tit 3, Apparuit benignitas) and in the second, Marian Mass (Vultum tuum). Keep his use to elements his Mass shares, and state his position on the feast's title as he gives it."
-repair_target = "research"
+[[advisories]]
+stage = "homily-review"
+id = "HOM-015"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 59-71 and 95-97 (the evening examination and the conclusion)"
+problem = "The speech says, from Bede, that the cutting away is done day by day 'as we practise the virtues', and from St Paul that grace teaches us to deny worldly desires. The practice then offered looks for the sin, is sorry, asks Mary's prayers and goes to sleep. It never asks for the sin to be given up or a virtue practised the next day, though the paragraph opens on New Year resolutions, and the conclusion expects the same sin to be brought back night after night. The step that Bede calls the cutting away is missing, and so is the purpose of not sinning again that the Council of Trent puts in the definition of contrition (Session XIV, chapter 4). Nothing false is said, and the call to persevere is sound."
+required_result = "One plain sentence after 'tell the Lord that you are sorry' that asks for the grace to leave the sin the next day, for example: 'Ask him to help you leave it tomorrow.' The rest of the paragraph and the conclusion can stand."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-016"
+severity = "advisory"
+location = "sections/homily/90-note.tex lines 44-50 ('Connections that no author makes')"
+problem = "The list of the homily's own connections reads as complete ('The homily adds these:') but leaves out three that the speech makes and no cited author does: the Collect's 'fruitful virginity' given as the sign that the child had nothing to be healed (speech, third paragraph); the Secret's prayer for cleansing taken as asking God for the healing we cannot give ourselves (tenth paragraph); and Bede's eighth day set beside the coming awaited in Titus 2:13 (twelfth paragraph). The research record marks the study's links of these kinds as editorial."
+required_result = "Add the three to the list, or word it as a selection ('Among those the homily adds are')."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-017"
+severity = "advisory"
+location = "sections/homily/90-note.tex line 22 (first use) and line 71"
+problem = "'PL' is used from the first bullet of the note onward and is spelled out only in the References, at the entry for Ambrose. The editorial standard asks for an unfamiliar abbreviation to be expanded at first use in each edition."
+required_result = "Write 'Migne, Patrologia Latina (PL) 94:54' at the first citation in the note."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-011"
+severity = "advisory"
+location = "research/source-bindings.toml, for sections/homily/90-note.tex lines 50-53 and 74"
+problem = "The note rests the teaching on Communion and confession on Donovan's Catechism of the Council of Trent. The passages say what the note reports (pp. 166 and 168-169, read in the library's optical text) and the edition is registered, but the guide's research has no binding, disposition or scope entry for it. The production record names this as HOM-011, left to its owner; it is still so."
+required_result = "When the research owner is next at work, add a binding and a disposition for the Donovan edition at pp. 166 and 168-169. The homily needs no change for this."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-005"
+id = "RES-QUOTE-RULE"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 4, row 'Gospel: Lk 2:21 (circumcision) | Ambrose, Exp. in Lc. II.55-57 | D' (line 119)"
-problem = "The row's last two sentences, 'immaculati partus novitate' and 'sanctae Ecclesiae virginis ... immaculatae fecunditatis genitale secretum', come from II.56-57. There Ambrose expounds Lk 2:22-23 (Exod 13:2, 'omne masculinum adaperiens vulvam'), not Lk 2:21. The disposition row and the canonical edges correctly give 2:21-23 and 2:23, and interpretations.md labels the use Editorial. The matrix still files these sentences as direct exegesis of Lk 2:21."
-required_result = "In the Lk 2:21 row, keep II.55 and the first part of II.56 as direct exegesis. Mark the virginal-birth sentences as Ambrose on Lk 2:23, with the role C or illumination, as reading 1 already treats them."
+location = "research/scope.md section 12, lines 829-832; research/interpretations.md lines 45-46, 135-138, 178-180, 318-319, 353-355, 503-504"
+problem = "The two files give opposite rules for the English of the Fathers. Scope section 12 lists 'the CCEL and 1892 English of the Fathers' among texts not checked on a page image, 'to be paraphrased and not quoted until they are'. The header of interpretations.md says that the Fathers are 'quoted from the Nicene and Post-Nicene series in its English', and the readings quote it: Augustine, C. litt. Petiliani II.37, and Ephrem, Hymns on the Nativity XIX.11 (reading 1, support); Athanasius, C. Arianos I.55 (reading 1, Alleluia; reading 2, carrying); Chrysostom, Hom. in Hebr. 2-3 (reading 2); Cyril of Jerusalem, Cat. 15.2 (reading 3, carrying). The ban is also wider than the record's own evidence, since source-dispositions.toml admits several of these English texts as verified passages (Chrysostom on Hebrews 2-3 and on Philippians 6, Augustine In Joh. 24.7, Justin Dial. 41, Irenaeus III.10.2). Scope section 4 likewise quotes Sicard V.6 ('Hic demum est dives'), from cols. 223-224, which the same sentence of section 12 forbids. No wrong wording was found: every one of these English quotations agrees with its registered text, and in this review Athanasius I.55 (NPNF II.4, printed p. 338, Internet Archive selectlibraryofn04schauoft leaf n433) and Cyril 15.2 (NPNF II.7, printed p. 104, selectlibraryofn07schauoft leaf n177) were read on the page and stand as quoted. The study can therefore follow either rule without error, but its author is told two things."
+required_result = "One rule, stated the same way in both files. Either allow brief quotation of the English Fathers at the loci named, saying which rest on a verified passage, which on a page image and which on the registered e-text only; or keep the ban for the loci not checked and turn those quotations in interpretations.md into paraphrase. In either case take the verified passages, Athanasius I.55 and Cyril 15.2 off the list once their pages are recorded, and either check Sicard col. 224 on the image or paraphrase him in scope section 4."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-006"
+id = "RES-DISCOVER-STALE"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 7.1, first paragraph"
-problem = "The paragraph says Puer, cuius imperium super humerum eius and magni consilii Angelus 'agree with the Septuagint as Jerome gives it'. The Latin it then quotes reads parvulus, principatus and nuntius. The agreement is in structure and title, one title standing for the six names, not in wording. The paragraph notes vocatur against vocabitur but not these three differences."
-required_result = "Say that the antiphon agrees with the Septuagint as Jerome renders it in giving one title for the six names. Note that Jerome's Latin of the Septuagint reads parvulus, principatus and nuntius where the antiphon has Puer, imperium and Angelus."
+location = "research/scope.md section 3.1, line 187 (the Lk 2:21 row, third column); section 10, lines 705-711"
+problem = "The Lk 2:21 row says in the present tense that `discover` marks five of its sixteen works 'none registered': Albert, Bonaventure, the Glossa, Nicholas of Lyra and Denis. Rerun in this review (exit 0, sixteen works), the tool marks only Lyra and Denis so, because Albert's, Bonaventure's and the Glossa's volumes were registered on 30 December 2026, as sections 3, 10 and 15 say. The other six passages agree with the tool's present output."
+required_result = "The row says that the tool marked five so when the search was made and marks two, Lyra and Denis, since the registration of 30 December 2026."
 
 [[advisories]]
-stage = "research-review"
-id = "RES-007"
+stage = "study-review"
+id = "STU-22"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml binding 1 (artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf), loci"
-problem = "The binding's loci name the formulary, the Preface, the Communicantes and the first and third Christmas Masses. They omit the Calendarium and Rubricae generales pages that context.md read or located for the occurrence, season and rank: RG 67 and 72 a at PDF 13, and PDF 15-17, 29-33 and 47. Those pages control the occurrence. The artifact is sealed, but the bound loci do not say which pages."
-required_result = "Add the Calendarium and Rubricae generales pages relied on for the occurrence to binding 1's loci, or add a separate binding for them with its disposition row."
+location = "sections/20-eighth-day-cleansing.tex l.17-20"
+problem = "'Ambrose goes on at once to say how he was born' misdescribes the passage. After the question about the child, Ambrose says 'Factus est enim sub Lege; ut eos qui sub Lege essent, lucrifaceret' (II.55). He then speaks of the presentation in Jerusalem, of circumcision as the cleansing of faults and of the eighth day, and comes to the virginal birth only through the law of the first-born, 'omne masculinum adaperiens vulvam' (II.56; Exod 13:2). A reader who opens II.56 finds the eighth-day argument, which the study gives at l.152-154, before the words on the birth. The content reported is accurate; the sequence is not, and Ambrose's own reason for the child's coming under the Law goes unmentioned in a section that asks for that reason."
+required_result = "Describe the order as Ambrose has it, for example: 'A little further on, at the law about first-born sons, Ambrose says how this child was born.' If wanted, add his own reason from II.55: the child was made under the Law to gain those who were under the Law."
 
 [[advisories]]
-stage = "research-review"
-id = "RES-008"
+stage = "study-review"
+id = "STU-23"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md section 9, closing paragraph (around line 293), and section 11"
-problem = "Section 9 says Ps 88 has no traditional-attribution claim and that this is 'an observation ... (section 11)', but section 11 has no such item. The generated Offertory row (chronology-annotations.tex line 60, from src/sources/chronology/orientation.yaml israel.exile.third-captivity) prints 'a captive may lament the fall, or David may speak as Ethan the Ezrahite'. The title the row cites (Ps 88:1, Intellectus Ethan Ezrahitae) ascribes the psalm to Ethan directly, and the bound Haydock passage leaves three options open: Ethan's authorship, David in Ethan's person, and a captive. The printed label omits the first."
-required_result = "Add the item to section 11 for the orientation owner: quote the label, the Haydock passage's three options and the title's direct ascription, so that the page-2 row can be corrected by whoever holds that record."
+location = "sections/20-eighth-day-cleansing.tex l.132"
+problem = "'We may set the psalm beside this.' announces a link without giving its reason. The reason comes only several lines later, when Bellarmine says by what means the salvation was won."
+required_result = "Open with the connection itself, for example: 'The psalm we sing three times today tells how this salvation was won.' The quotations and the sentence that keeps Bellarmine from being credited with the eighth day can stand as they are."
 
-[[observations]]
-stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/context.md lines 187-223 (Dated official witnesses)"
-note = "Context still says 'the three witnesses agree' on the strength of Ordo responses that are held only in an earlier stage's scratch area and are unregistered. Scope 10 and 13.2 correctly rest the occurrence on the Missal and rubrics alone and cite no Ordo, so nothing controlling depends on them."
+[[advisories]]
+stage = "study-review"
+id = "STU-24"
+severity = "advisory"
+location = "sections/10-each-element.tex l.18-20; sections/40-two-appearings.tex l.116-119"
+problem = "Latin is left for the reader to construe in two places. In the first, 'puer', 'imperium' and 'principatus' are contrasted without English, so that 'The sense is unaltered' cannot be judged. In the second, 'juste' and 'pie' are given without the Douay's 'justly' and 'godly'."
+required_result = "Render the words where they stand, for example: 'The antiphon also says puer, a boy, where the Latin Bible has parvulus, a little one, and imperium, rule, where it has principatus, a prince's rule'; and 'sobrie, soberly, with ourselves ...; juste, justly, with our neighbour; pie, in a godly way, with God.'"
 
-[[observations]]
-stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex, Introit row (Isa 9:6)"
-note = "Isa 9:6 carries only the traditional attribution to Isaiah's ministry. It has no prophetic-referent or occasion row, though the corpus gives Isa 7:14 both. This is a shared-corpus gap outside research's ownership, and the row as printed claims nothing false."
+[[advisories]]
+stage = "study-review"
+id = "STU-25"
+severity = "advisory"
+location = "sections/40-two-appearings.tex l.92-93"
+problem = "'As Augustine takes the verse, it looks to the last day. As Bellarmine takes it, it speaks also of the mercy that God is showing to all men now' repeats what the two paragraphs have just said and what their first sentences announced ('Augustine looks to the end'; 'Bellarmine thinks of what goes before that day'). The comparison table states the difference once more."
+required_result = "End the paragraph at Bellarmine's 'we would have been all lost', or replace the two sentences with something not yet said, such as what the difference means for someone who sings the Offertory today."
 
-[[observations]]
-stage = "research-review"
-location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-dispositions.toml rows bede-hom-1-11-ocr and bede-pl94-leaf-n32 to -n34"
-note = "Bede carries all three readings but stays deferred: his sentences are controlled by the registered PL 94 page images, and no passage record exists yet. The source-registration rules permit this. A passage record for Hom. I.11 would let the binding name the verified locus."
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-011"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/20-eighth-day-cleansing.tex, line 17"
+problem = "The expansive study says \"Ambrose goes on at once to say how he was born\", after quoting Exposition of Luke II.55. In II.56 Ambrose first speaks of the presentation in Jerusalem, of what circumcision means and of the eighth day, and comes to the birth only when he reaches the law about first-born sons. The concise study has this right (\"A little further on, at the law about first-born sons\"), so the two documents disagree. The file is outside this packet's REVIEW_SCOPE; the record says that the earlier SYN-004 concerned the expansive study and was left, and this may be the same point."
+required_result = "If the expansive study is next opened for another reason, replace \"goes on at once\" with the order that the concise study gives. Nothing in the concise study needs to change."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-012"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/production-review.md, last item under \"Repairs in iteration 2 of the concise study\"; src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/90-apparatus.tex, References"
+problem = "The record's page count (13) is, as it says, that of the text before the iteration-2 repair. A disposable proof of the present text has 14 pages: the generated date table still runs onto a second sheet, and the fourteenth page holds only the last five references, the revision line and the rights notice. The profile's print target is 10-12 pages. No print edition is requested and the HTML is canonical, so this decides nothing now."
+required_result = "If a print edition is requested, or the concise study is opened again, count the pages anew and correct the record. Shortening the commentary or the appendix by about a dozen lines would probably save the last page; no argument, qualification or source should be dropped for it."

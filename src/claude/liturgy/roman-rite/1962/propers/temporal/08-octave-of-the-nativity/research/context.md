@@ -1,28 +1,34 @@
 # Celebration context and complete appointed inventory
 
-Resolved for the `proper-study` v23 production of the Claude 1962 leaf, run
-`6ecfa939b7ba9a13`, seeded at commit
-`1b90236da1a546ddd8a82b5eb4a8b2ef56a6574a`, on 23 December 2026. The record was
-first written on 16 December 2026 for the unfinished v22 run
-`1a232bf78b476838`. This stage checked it again against the page images, the
-rubrics, the library and the dated Ordos, and corrected it; the last section
-says what changed. The production-plan entry of 2026-12-16 in
+Resolved for the `proper-study` v26 production of the Claude 1962 leaf, run
+`929f8f74a4c63973`, seeded at commit
+`5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335`, on 24 December 2026. The record was
+written on 16 December 2026 for the v22 run `1a232bf78b476838` and corrected on
+23 December for the v23 run `6ecfa939b7ba9a13`, whose research stage then
+corrected and extended the other research records. This stage checked the record
+again against the page images, the rubrics, the library and the dated Ordos, and
+brought it into agreement with that research; the last section says what changed.
+The production-plan entry of 2026-12-16 in
 `guidance/liturgy/propers-production-plan.md` authorizes provider `claude` for
 this identity, named there as the Octave of the Nativity on Friday, 1 January
-2027, as an independent Claude production; that entry covers preparation on the
-feature branch and does not itself decide publication to main. The plan's
+2027, as an independent Claude production; the plan records that on 23 December
+2026 the maintainer extended the decision to publication on `main` once the run
+is accepted, its record archived and the deploy gates pass. The plan's
 *Reference-only publication scope* states that no reference-only target is
 authorized, so this production runs in the ordinary `complete` publication mode
 (`appointed_text_completeness = "complete"`, canonical label *Full PDF*).
 
-`ARGS.research_handoff` is `none`. No other provider's leaf of this identity in
-either language, its release records or any review record of this identity was
-opened, and no postconciliar calendar row or formulary is evidence here; the
-postconciliar Solemnity of Mary on the same civil date is a different
-liturgical object and contributes nothing to this record. This record settles
-what is studied. It holds no study prose, spoken text, timing claim or review
-verdict. The research stage collates the sources and may correct it from
-evidence.
+`ARGS.research_handoff` is
+`workflows/handoffs/claude-christmas-propers-2026-12-23/t08.md`, the stage notes
+of the v23 run. It was read as leads and accepts nothing; what this record takes
+from it was checked in the leaf's own records or at the witness. No other
+provider's leaf of this identity in either language, its release records or any
+review record of this identity was opened, and no postconciliar calendar row or
+formulary is evidence here; the postconciliar Solemnity of Mary on the same civil
+date is a different liturgical object and contributes nothing to this record.
+This record settles what is studied. It holds no study prose, spoken text, timing
+claim or review verdict. The research stage collates the sources and may correct
+it from evidence.
 
 ## Identity, governing books and territory
 
@@ -39,13 +45,16 @@ evidence.
   Vaticanis 1962 (`edition.catholic-church.missale-romanum.vatican-typica-1962`),
   controlled on the page images of
   `artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf`.
-  The copy read in this stage was fetched from the registered source URL on
+  The copy read was fetched from the registered source URL on
   2026-12-23 and matched the registered SHA-256
   `648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a` and
   82,815,941 bytes before any page was read. Every page of this book cited below
   was read on a 200-dpi page image, except the first and third Masses of
   Christmas (110 dpi); the three orations were read again at 400 dpi. The text
-  layer served only to find pages.
+  layer served only to find pages. On 2026-12-24 the file was fetched again,
+  matched the same SHA-256 and length, and every one of these pages was read
+  again: the formulary, the *Calendarium*, the Preface and the *Communicantes* at
+  200 dpi, the rest at 130 dpi. Nothing below had to change.
 - Printed place, heading and rank. The formulary stands in the **Proprium de
   tempore**. Printed p. 32 (PDF 113, read) ends 31 December with St Silvester
   and the orations *Pro octava Nativitatis*. Printed p. 33 (PDF 114, read; the
@@ -206,15 +215,17 @@ low-versus-sung difference in the orations and no alternative form.
 
 **Dated official witnesses.** Three Ordos of institutes that celebrate with the
 1962 books give the day. Each was fetched live on 2026-12-23 (14:22 UTC) and
-read. The library now holds dated records for two of them.
+read, and fetched and read again on 2026-12-24 (11:33 UTC) with the same
+entries. The library holds dated records for two of them.
 
 | Witness | Library record | Entry for 1 January 2027 |
 |---|---|---|
 | ICRSP France, *Ordo*, <https://icrspfrance.fr/ordo.php?d=2027-01-01> | `passage.icrsp-france.ordo.2026-12-16-web.2027-01-01`, over the restricted `artifact.icrsp-france.ordo.2026-12-16-web.html-c7c4e497` | *vendredi 1 janvier 2027*, *Octave de la Nativité de N.-S. Jésus-Christ*, *Temps de la Nativité*, first class, white; Gloria and Credo marked, *Or. pro Papa* marked absent; *Préf. & Comm. Nativ.*; *Messe propre (Puer natus est)*. |
-| FSSPX *Ordo*, texts API, <https://ordo.fsspx.org/api/v1/calendar/2027/1/1/texts> | `artifact.fsspx.ordo.2026-12-16-web.texts-json-acb13e40` (restricted); the response of 2026-12-23 is byte-identical (SHA-256 `acb13e40…`) | *Octave de la Nativité*, rank 1, `albus`, season `nativitatis`; no commemoration, no votive Mass; `firstFriday` true. Its Mass items are the ten formulary elements in the Missal's order with the Preface of the Nativity, not the *Communicantes*. It cites the Gradual as *Ps 97, 3 et 2* where the Missal prints *Ps. 97, 3-4 et 2*; the Missal controls. |
+| FSSPX *Ordo*, texts API, <https://ordo.fsspx.org/api/v1/calendar/2027/1/1/texts> | `artifact.fsspx.ordo.2026-12-16-web.texts-json-acb13e40` (restricted); the responses of 2026-12-23 and 2026-12-24 are byte-identical (SHA-256 `acb13e40…`) | *Octave de la Nativité*, rank 1, `albus`, season `nativitatis`; no commemoration, no votive Mass; `firstFriday` true. Its Mass items are the ten formulary elements in the Missal's order with the Preface of the Nativity, not the *Communicantes*. It cites the Gradual as *Ps 97, 3 et 2* where the Missal prints *Ps. 97, 3-4 et 2*; the Missal controls. |
 | FSSP France, *Ordo du mois*, <https://www.fssp.fr/ordo-du-mois/> | none for this date (the 2026-12-16 edition has passages for 24 and 25 December only) | *Vendredi 1 janvier*, *octave de la nativité de Notre-Seigneur (1ère classe, Blanc)*; *Dimanche 3 janvier*, *fête du Saint Nom de Jésus*. One line a day; its silence on other points is not evidence. |
 
-The ICRSP and FSSP pages change between deliveries: the bytes of 2026-12-23
+The ICRSP and FSSP pages change between deliveries (the bytes of 24 December
+differ again): those of 2026-12-23
 (125,160 bytes, SHA-256
 `b6d4abe96ecef932a62a5cec264a7eb6cb81258e7569c7d48143e68549a911bc`; 188,018
 bytes, SHA-256
@@ -265,9 +276,9 @@ must adopt them or record a reason.
 The table gives each text by its opening or in full as the page prints it,
 without the accents. The word-for-word collation, with conclusions and
 orthography, is in `propers/verified.md` and the machine pulls are in
-`propers/retrieved.txt`, both from the v22 run; this stage compared the twelve
-Latin texts in `propers/verified.md` with the page images and found no
-difference. The formulary prints no Sequence, prophecy, proper *Hanc igitur*,
+`propers/retrieved.txt`; the twelve Latin texts in `propers/verified.md` were
+compared with the page images on 23 and again on 24 December 2026, and no
+difference was found. The formulary prints no Sequence, prophecy, proper *Hanc igitur*,
 *Oratio super populum*, blessing, commemoration or alternative reading active on
 this date. The *Communicantes* is included as its own element because the
 formulary itself directs it and its words name the Virgin's childbearing; the
@@ -297,12 +308,15 @@ observations about wording and boundary. No origin is asserted for any form.
   Deus, Fortis, Pater futuri saeculi, Princeps pacis.* The Missal reads *Puer*
   for *Parvulus enim*, *cuius imperium* for *et factus est principatus*, and
   for the list of names the single title *magni consilii Angelus*, which the
-  Clementine does not carry. The title is the Greek Septuagint's: the registered
-  Swete text reads, at its Isaiah 9:6, *οὗ ἡ ἀρχὴ ἐγενήθη ἐπὶ τοῦ ὤμου αὐτοῦ,
-  καὶ καλεῖται τὸ ὄνομα αὐτοῦ Μεγάλης βουλῆς ἄγγελος*
+  Clementine does not carry. The title is the Septuagint's, in the shorter
+  form that Jerome knew: the registered Swete text reads, at its Isaiah 9:6, *οὗ
+  ἡ ἀρχὴ ἐγενήθη ἐπὶ τοῦ ὤμου αὐτοῦ, καὶ καλεῖται τὸ ὄνομα αὐτοῦ Μεγάλης βουλῆς
+  ἄγγελος*
   (`artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126`,
-  read in this stage; the 1905 printing is registered as
-  `…cambridge-vol-3-1905.toronto-pdf-149fac27` and its page was not read).
+  read again in this stage). The research stage read the 1905 page
+  (`…cambridge-vol-3-1905.toronto-pdf-149fac27`, printed p. 116) and records that
+  other Greek copies add the names after this title, so the study should not say
+  "the Greek" without that limit (`research/scope.md` 7.1).
   Brenton's English carries the verse as its 9:5. The Greek has the present
   *καλεῖται* where the antiphon has *vocabitur*. The psalm verse is Ps 97:1a without
   the title *Psalmus ipsi David* and without 1b.
@@ -367,9 +381,10 @@ with the 1962 page (`guidance/propers-for-agents.md`, "The 1962 Latin").
   Communion. `propers/verified.md` records their collation on page images against
   two registered public-domain printings: the Mame 1922
   (`artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a`,
-  printed pp. 40-41) and the Pustet 1862
-  (`…pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3`, printed pp. 30-31), which
-  is the publication basis. The library now also holds
+  printed pp. 40-41), which is the publication basis, and the Pustet 1862
+  (`…pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3`, printed pp. 30-31), the
+  earlier witness and the control for the Mame's one misprint (*prætitísti* in the
+  Collect). The library also holds
   `passage.catholic-church.missale-romanum.pustet-ratisbon-1862.octava-nativitatis-domini-proprium-pages`
   and the matching 1962 record
   `…vatican-typica-1962.octava-nativitatis-domini-proprium-pages`; both agree
@@ -398,15 +413,18 @@ with the 1962 page (`guidance/propers-for-agents.md`, "The 1962 Latin").
   printed pp. 88-89 under the heading *THE CIRCUMCISION*) is a second
   public-domain English for the three orations. These are those books' own
   English under their attribution, not an approved liturgical translation.
-- **English, the Preface.** Lasance p. 798, held as the verified
+- **English, the Preface and Communicantes.** Lasance's English of the Preface (p.
+  798) is held as the verified
   `passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.english-completion-20261029-ordinary-prefaces-complete-a-nativitate`,
-  is the same book's English and should be read before the study falls back on
-  Latin with a description. Cummiskey 1861 `praefationes-en` (public-domain),
-  Nativity Preface at printed pp. xxix-xxx, is a second; the book's heading for
-  it also names other days, which is that book's rubric and not the 1962 rule.
-  No registered English of the Nativity *Communicantes* was found under
-  Lasance's passages; give it in Latin with a description unless one is read at
-  its locus.
+  and his English of the proper head of the *Communicantes* (pp. 799-800) as
+  `artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.proper-communicantes-heads-en-20261026-57552729`.
+  The research stage read both on the page images; `propers/verified.md` gives
+  their words and their two departures from the Latin of 1962: "dominions and
+  powers" for *Thronis et Dominationibus*, and no Saint Joseph after the proper
+  head. Cummiskey 1861
+  `praefationes-en` (public-domain), Nativity Preface at printed pp. xxix-xxx, is
+  a second English of the Preface; the book's heading for it also names other
+  days, which is that book's rubric and not the 1962 rule.
 - **English, the scriptural elements.** The Douay-Rheims (Challoner) as
   registered (`edition.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581`,
   with `…american-1899-ebible`). The Douay can carry the Gospel and, with the
@@ -427,48 +445,35 @@ imported, so no shared-formulary Makefile dependency is declared.
 
 ## Source plan for research
 
-The v22 run read and bound the principal witnesses; `research/scope.md` sections
-3 to 6 name each one, its locus and what was left unread, and
-`research/source-bindings.toml` binds 77 records, all of whose identifiers
-resolve in the current library. Its second research pass answered four blocking
-review findings, and no review has yet read those repairs. This stage did not
-reread the commentary. The plan is therefore to verify what is held, not to
-retrieve it again:
+**This was the plan of 24 December 2026, before the research of run `929f8f74a4c63973`. It has been carried out.** What
+was searched, read and left unread is in `research/scope.md` (sections 3, 3.1, 6 and 10), and what changed is in its
+sections 18 and 19. The present state (30 December 2026) is this:
 
-| Passage | Read and bound by the v22 run |
+- `discover` has been run again, uncapped, for Isa 9:6, Ps 97:1-4, Tit 2:11-15, Heb 1:1-2, Lk 2:21, Ps 88:12 and Ps
+  88:15. It maps works for every passage. Those it marks "none registered" are named passage by passage in
+  `research/scope.md` 3.1, with the limit the tool sets on that phrase.
+- Honorius, Sicard, Beleth and Amalarius have been searched and read for this day, with Bernold, Berno, Rupert and
+  the Gregorian books (`research/scope.md` 6).
+- `research/source-bindings.toml` binds 266 records, and `research/source-dispositions.toml` has 290 rows for them.
+- `research/interpretations.md` proposes three readings.
+
+The table gives the principal witnesses, those of the plan and those added since. The full list, with loci, is in
+`research/scope.md` 3.1 and 4.
+
+| Passage | Read and bound |
 |---|---|
-| Lk 2:21 (Gospel) | Ambrose, *Exp. in Lc.* II; Bede, *Hom.* I.11, with PL 94 page images; Cyril of Alexandria on Luke; Bernard, *In Circumcisione* 1-2; Aquinas, *ST* III q. 37 and the *Catena*; Origen, *Hom.* XIV, as context |
-| Is 9:6 (Introit) | Jerome and Cyril of Alexandria, *In Isaiam*; Brenton |
-| Ps 97 (Introit verse, Gradual, Communion) | Augustine; Cassiodorus; the Athanasian *Expositiones*; Bellarmine |
-| Ps 88:12, 15 (Offertory) | the same four; the *Expositiones* say nothing of v. 15 |
-| Tit 2:11-15 (Epistle) | Chrysostom; Jerome; Ambrosiaster; Aquinas, *Super Titum*; Cornelius a Lapide on 2:13 |
-| Heb 1:1-2 (Alleluia) | Chrysostom; Aquinas, *Super Hebraeos* |
-| The whole Mass | Guéranger and Schuster (his heading is *Octave of our Lord*); Durandus VI.15, whose Mass shares the Introit, Alleluia and Gospel and has another Epistle |
+| Lk 2:21 (Gospel) | Ambrose, *Exp. in Lc.* II; Bede, *Hom.* I.11, with PL 94 page images, and *In Lucam* I; Cyril of Alexandria on Luke, in English with the Greek as control; Bernard, *In Circumcisione* 1-3; Aquinas, *ST* III q. 37 and the *Catena*; Augustine, Ephrem, Athanasius, Ambrosiaster (*Quaestio* 50), Theophylact and Alphonsus, as support; Bonaventure and Albert, as support; Origen, *Hom.* XIV, and Cornelius a Lapide, as context |
+| Is 9:6 (Introit) | Jerome and Cyril of Alexandria, *In Isaiam*; Aquinas, *Super Isaiam* c. 9 (restricted: brief quotation only); Bernard, *Super Missus est* III.14; on the title, Augustine, Chrysostom, Hilary, Gregory of Nyssa, Gregory of Nazianzus, Leo and Justin; Swete and Brenton for the Septuagint; Eusebius and Cornelius, as context |
+| Ps 97 (Introit verse, Gradual, Communion) | Augustine; Cassiodorus; the Athanasian *Expositiones*; Bellarmine; Leo on 97:2; Athanasius to Marcellinus, Theodoret, Eusebius, Hesychius, Didymus and Origen, as context |
+| Ps 88:12, 15 (Offertory) | Augustine; Cassiodorus; Bellarmine; the *Expositiones*, which say nothing of v. 15; Theodoret, Eusebius and Didymus, as context; Hesychius, who has nothing on either verse |
+| Tit 2:11-15 (Epistle) | Chrysostom; Jerome; Ambrosiaster; Aquinas, *Super Titum*; Cyril of Jerusalem; Augustine; Bernard, *In Nativitate* 4; Theophylact, as support; Theodoret and Cornelius, as context |
+| Heb 1:1-2 (Alleluia) | Chrysostom; Athanasius, *Contra Arianos* I.55; Aquinas, *Super Hebraeos*; Bernard, *In Epiphania* 1; Theophylact, as support; Theodoret and Cornelius, as context |
+| Collect, Preface, *Communicantes* | No Father's exposition found; Leo, *Serm.* 22.2, 22.4 and 24.1, read in the registered Spanish and in Latin, as illumination only |
+| The whole Mass | Guéranger and Schuster (his heading is *Octave of our Lord*); Durandus VI.15, whose Mass shares the Introit, Alleluia and Gospel and has another Epistle; for what they share, Sicard, Beleth, Honorius, Bernold, Berno and Rupert |
 
-Holdings that scope calls absent or that have entered the library since, as
-leads not read here:
-
-- **The Greek of Is 9:6.** Scope sections 3.1, 7 and 11 (item 6) and
-  `propers/verified.md` say that the registered Swete set does not hold Isaiah.
-  It does, as cited above; what its index excludes is Ottley's separate edition.
-- **Aquinas on Is 9.** *Super Isaiam*, chapters 1 (lectio 2) to 33, is registered
-  as the restricted Corpus Thomisticum page
-  `artifact.thomas-aquinas.expositio-super-isaiam-ad-litteram.latin-corpusthomisticum-web-2026-10-06.aquinas-isaiah-html-0ecdbd2b`,
-  which can be fetched and matched as the other Corpus Thomisticum pages were.
-- **Leo the Great.** Scope section 10 says that his Christmas sermons have no
-  tracked text. The complete *Sermones* are now held
-  (`…leo-the-great.sermones.2026-sabbatismus-spanish.bilingual-epub-2ef7c6c0`,
-  Latin and Spanish, remote and licensed). They would be doctrinal illumination
-  of the Collect and *Communicantes*, not exegesis of them.
-- **Bellarmine on Ps 97, explanation 4.** The passage
-  `…2026-09-05-osullivan-ecatholic2000.psalm-97-explanation-4` now rests on
-  `checked-psalms-a2d57f3a`. The `checked-psalms-b4d8349f` that scope section 15
-  names is not in the library.
-
-`tools/commentary-work-index formulary --calendar roman-1962 --mass
-octava-nativitatis-domini` still lists no commentator locus for this Mass (40
-loci compared, none matched). Standing of every carrying author is checked
-against `src/sources/inventories/author-standing-v1.toml`.
+`tools/commentary-work-index formulary --calendar roman-1962 --mass octava-nativitatis-domini`, run on 24 and 30
+December 2026, lists no commentator locus for this Mass (40 loci compared, none matched). The standing of every
+carrying author is checked against `src/sources/inventories/author-standing-v1.toml` (`research/scope.md` 5).
 
 ## Shared records: observations for their owners
 
@@ -495,47 +500,50 @@ reported rather than repaired.
 
 ## Remaining verification for research
 
-- Review the second-pass repairs of the v22 run at their witnesses: the AAS 52
-  binding, the Bellarmine, Athanasian and Aquinas readings, Bede col. 56 and its
-  use in reading 2, and the Durandus comparison
-  (`evaluations/blocking-findings-v1.toml`, RES-001 to RES-008).
-- Correct the Swete statements in `research/scope.md` and `propers/verified.md`,
-  bind the Swete text of Is 9:6, and read the 1905 page if the study quotes the
-  Greek.
-- Correct scope sections 10 and 13, which say that no dated Ordo is registered;
-  bind `passage.icrsp-france.ordo.2026-12-16-web.2027-01-01` if the study cites
-  an Ordo.
-- Add the First Friday rubrics (RGMR 384-386, PDF 26), RGMR 444-453 (PDF 30) and
-  the *Hanc igitur* page (PDF 386) to the loci of the 1962 facsimile binding, and
-  mark its rubric loci as read on page images.
-- Correct the artifact name in scope section 15 and re-pin any binding or
-  disposition whose fingerprint moved when the records came onto current `main`.
-- Read the Lasance English of the Preface before settling how the study gives
-  that element.
-- Decide on the leads above (Aquinas on Is 9; Leo's Christmas sermons) and record
-  the reason for any left unread.
-- Regenerate `research/chronology.toml` and its annotations with the current tool
-  and corpus, and inspect the sources the rows cite. No appointed locus changed.
+This list was written on 24 December 2026. The search it asked for and the disposition rows for the
+bindings are done, and `research/scope.md` (12, 15, 18 and 19) says what was checked again at its witness.
+What remains, or holds for later stages:
+
+- Two registered bilingual files, Leo's *Sermones* and Bernard's *Sermones de tempore*, are served with other bytes
+  than those registered (`research/scope.md` 13, item 5). The Latin of Leo and of Bernard's sermons on the
+  Circumcision now rests on PL 54 and PL 183, not on those files.
+- Bonaventure and Albert the Great on Lk 2:21 were read outside the library and are registered since 30 December
+  2026 (`research/scope.md` 15). The study may quote their checked passages.
+- `research/chronology.toml` and its annotations were current with the corpus on 24
+  December 2026. Check them again after any change to the corpus.
 - Confirm that every authority this record adopts is sealed: the 1962 facsimile
   and its passage records, the AAS 52 checked text, the facsimile-rights
   inventory, the Latin and translations ledgers, the Pustet 1862 and Mame 1922
   witnesses, Cummiskey 1861, the *Communicantes* projection, Lasance with its
   rights inventory, the Clementine and Douay-Rheims texts, the psalm concordance,
-  Swete and Brenton, the Ordo passage if cited, and, as computation inputs,
+  Swete and Brenton, the ICRSP Ordo passage, and, as computation inputs,
   `src/sources/calendars/roman-1962/propers.yaml` and `rubrics.yaml`.
 - Keep `carrying_authors` in `proper-components.toml` in agreement with
   `research/interpretations.md`, and keep machine paths and scratch locations
   out of tracked records.
 
-## What changed on 23 December 2026
+## What changed
 
-- Every rubric and page that the first version had only located on the text layer
-  is now read on a page image. None changed the result.
-- The First Friday is resolved (RGMR 384-386) and the orations that RGMR
-  444-453 can join to the Collect are restated; the first version left
-  out the First Friday and the ritual orations.
-- The Ordos were fetched again and tied to the records the library now holds.
-- The Greek of the Introit's title is read in Swete, whose Isaiah is registered.
-- The study-text routes, source plan and remaining work are restated from the
-  research already in this leaf and from what has since entered the library.
-- The inventory, its loci and the element keys did not change.
+On 30 December 2026, in iteration 1 of the research stage of run `929f8f74a4c63973`: the source plan and the
+remaining verification, which described the state before that run's research, are restated from the present record.
+Nothing else in this file changed.
+
+On 24 December 2026, in run `929f8f74a4c63973`:
+
+- The inventory, its loci, the element keys, the occurrence and the rubrics were
+  checked again and did not change.
+- The run, the handoff and the plan's publication decision are restated.
+- Statements that the research of 23 December had overtaken are replaced: Swete's
+  Isaiah is read and bound, and its title is the shorter Greek's; Lasance's English
+  of the Preface and *Communicantes* is read and bound; Aquinas on Isaiah, Leo and
+  the ICRSP Ordo are no longer unread leads.
+- The publication basis of the scriptural Latin is the Mame 1922, with the Pustet
+  1862 as control, as `propers/verified.md` establishes. This record had named the
+  Pustet.
+- The source plan and the remaining work were rewritten. They then said that
+  `discover` had to be rerun; it has been since.
+
+On 23 December 2026, in run `6ecfa939b7ba9a13`: every rubric and page that the
+first version had only located on the text layer was read on a page image; the
+First Friday (RGMR 384-386) and the orations of RGMR 444-453 were added; the
+Ordos were fetched again and tied to the library's records.
