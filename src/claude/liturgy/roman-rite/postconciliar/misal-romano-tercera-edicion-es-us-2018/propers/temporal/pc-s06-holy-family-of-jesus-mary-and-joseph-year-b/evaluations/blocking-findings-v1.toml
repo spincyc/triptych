@@ -1,0 +1,280 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b"
+provider = "claude"
+run_id = "14aab741725684c4"
+workflow = "proper-study"
+workflow_version = 26
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 19
+observation_count = 2
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "14aab741725684c4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "14aab741725684c4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "14aab741725684c4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 7
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "14aab741725684c4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "14aab741725684c4"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 2
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-101"
+severity = "advisory"
+location = "sections/homilia/90-nota.tex, «Relación con el estudio», second sentence; repeated in research/production-review.md, «Derive-homily, iteration 0», Argument"
+problem = "The note says that the homily takes «la salida de Abraham» from the study's second interpretation. The study tells it in the first: sections/20-bajo-la-ley.tex, line 151 (Hb 11, 8, with Thomas on obeying God in what is not seen, and then Mary and Joseph who obey without having seen what the child will do). The second interpretation, sections/30-el-heredero.tex, has the childless years and does not tell the departure. The next sentence of the note rests on that same passage of the first interpretation."
+required_result = "Name the right place, for example: «Desarrolla la primera interpretación del estudio completo […]; de ella viene también la salida de Abraham. De la segunda toma los años en que Abraham no tuvo hijos; de la tercera, a Simeón y a Ana.» Correct the production record in the next entry."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-102"
+severity = "advisory"
+location = "sections/homilia/90-nota.tex, «Relación con el estudio» and «Lo que es propio de la homilía»"
+problem = "The note lists the connections that come from the study and not from an ancient author, but leaves out two that the speech makes in its own voice: the verse of Baruch in the Communion antiphon applied to the house of Nazareth (10-homilia.tex, «Los primeros con quienes vivió fueron su madre y José…», word for word from sections/20-bajo-la-ley.tex), and Simeon, who saw the Saviour, beside those who are about to receive him in Communion (sections/40-el-signo.tex, «Simeón, Ana y el altar»). A reader of the note cannot tell whose they are."
+required_result = "Add both to the list, for example: «También son del estudio la relación entre la antífona de Baruc y la casa de Nazaret, y la de Simeón, que vio al Salvador, con quienes van a comulgar.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-103"
+severity = "advisory"
+location = "sections/homilia/90-nota.tex, «Celebración, asamblea y extensión», second sentence; «Las dos series de lecturas…», last sentence"
+problem = "Two sentences of the note are faulty Spanish or say the wrong thing. «Siguen el Misal Romano…» has no subject, since the sentence before has only «Homilía»; and «que pueden consultarse en la página de lecturas» covers the Misal too, which that page does not carry. «Se nombra sin decir que se haya cantado» speaks of the Communion antiphon as past, but the homily is preached before Communion."
+required_result = "Rewrite both, for example: «Se siguen el Misal Romano, tercera edición […], y los Leccionarios I, II y III […], n. 17; las lecturas pueden consultarse en la página de la Conferencia de Obispos…» and «La antífona de la Comunión puede sustituirse por otro canto, y por eso se nombra sin decir que se vaya a cantar.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-104"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex: paragraph 4 («Ella había concebido…»); paragraph 10 («El Evangelio de hoy termina en Nazaret, en una casa», «También ustedes se presentan a Dios en su casa», «y Dios lo ve»); paragraph 14 («le presentaron al niño»)"
+problem = "Five short places are less clear to the ear than the rest. In paragraph 4 the reason why the Law did not bind Mary is a contrast, and a bare «y» leaves the listener to supply it; «nadie agradece ese trabajo, y Dios lo ve» loses its contrast in the same way. «Se presentan a Dios en su casa» can be heard as God's house, the church, when it means their own. «Termina en Nazaret, en una casa» gives the Gospel a house that Lc 2, 39-40 does not mention. In «como María y José le presentaron al niño», «le» and «al niño» together can be heard as presenting someone to the child."
+required_result = "If the passages are touched again, plain wording such as: «La Ley hablaba de la mujer que concibe de un varón, y ella, en cambio, había concebido por obra del Espíritu Santo.» «También ustedes, en sus propias casas, se presentan a Dios cuando hacen por amor lo que él manda.» «Muchas veces nadie agradece ese trabajo, pero Dios lo ve.» «El Evangelio de hoy termina en Nazaret, donde el niño fue creciendo.» «Así le presentarán a Dios su familia, como María y José le presentaron el niño.»"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ADV-1"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/context.md, section 'Remaining verification for research' (lines 339-364)"
+problem = "The list mixes finished and open work. It still asks for the Torres Amat scan collation and the Hebrew and Greek comparisons, which scope.md section 2 and propers/verified.md report as done, and it names scope.md, interpretations.md, chronology-inputs.toml, verified.md, manifest.md and review-dependencies.toml as 'files still to be made', though all exist. Only two items are marked done."
+required_result = "Mark the finished items as done, with the record that holds each result, or remove them, so that the list names only what is open: the printed Leccionario, the shorter Colossians in a Spanish book, and the uncollated Misal."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ADV-2"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md section 3, row 'Gn 15; 21 | Ambrose, De Abraham'; src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml, passage.ambrose.de-abraham.1845-migne-pl-14.2.75"
+problem = "De Abraham II, 75 is listed for reading 2, but the row does not say what it says, and the binding calls it 'a later remark on the promise'. The passage is about the handmaid who bears first and Sarah who bears after: from servitude to freedom, and from beginnings to mature virtue. interpretations.md does not use it."
+required_result = "Say in the row and in the binding what II, 75 teaches, or mark it as not used."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-401"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/20-bajo-la-ley.tex:224-226"
+problem = "The paragraph says that the two explanations of Col 3, 18 «coinciden en lo que el Apóstol prohíbe», and the next sentence gives two things as if both were his prohibition: harshness in the husband, which Col 3, 19 does forbid, and «una orden contra Dios no obliga a nadie», which neither verse says. In this section that limit comes from Thomas, who states it of children (cap. 3, lección 4), and in part from Pius XI, Casti connubii 10. The teaching is right; the Apostle is credited with it."
+required_result = "Keep the prohibition for the Apostle and state the limit as the Church's. For example: «Las dos explicaciones coinciden en lo que el Apóstol prohíbe al marido, que es la aspereza. Y con ninguna de las dos está obligada la mujer a obedecer una orden contraria a Dios.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-402"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/40-el-signo.tex:154-159"
+problem = "In the third interpretation Eclo 3, Gn 15, Sal 104 (105) and Sal 127 (128) are set side by side in two short paragraphs whose sentences are hardly joined. Abram «se quejó a él» and the text passes at once to the psalm, without saying what his complaint has to do with Mary or with a house in pain; the promise of Sal 127 is followed by Simeon's blessing with no word linking them. The thought is there (God's blessing and suffering can be in the same house), but the reader has to supply it. The same texts are well used in the other two interpretations, so this is thin and not missing."
+required_result = "State the inference in one sentence for each text. For example: «Abram le dijo a Dios su pena, y Dios no se la reprochó: le renovó la promesa. También una familia que sufre puede quejarse a Dios y seguir creyendo en él.» And: «El salmo 127 (128) llama dichosa a la casa que teme al Señor, y Simeón bendijo a María y a José antes de anunciar la espada: la bendición de Dios no quiere decir que en esa casa no se vaya a sufrir.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-403"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/00-apertura.tex:28-30"
+problem = "The opening presents the second interpretation with «y desde ella se entienden Isaac y las estrellas». A reader who has not yet read section 30 cannot tell what is to be understood about them, or whether «ella» is the joy or the promise."
+required_result = "Say the content. For example: «La segunda es la alegría de Simeón, descendiente de Abraham. San Ireneo la une con la promesa del heredero: el patriarca, que contó las estrellas y recibió a Isaac, deseaba ver el día de Cristo, y Simeón lo vio.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-404"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/20-bajo-la-ley.tex:186-188"
+problem = "Augustine is reported as asking parents to think more about educating their children «que en su número». In Enarr. in Ps. 127, 15 he compares their upbringing with their being born: «magis cogita quomodo nutrias qui nati sunt, quam ut nascantur». Number is not his term there. The rest of the report («la dicha es tener hijos buenos») is exact."
+required_result = "Give his comparison. For example: «san Agustín les pide que piensen más en cómo criar a los hijos que ya nacieron que en que nazcan»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-405"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/30-el-heredero.tex:95"
+problem = "The study says that in the Mass «se escucha que estuvo dispuesto a hacerlo». The bishops' page (read 31 December 2026) has Abraham getting ready to sacrifice Isaac, with the verb «disponerse a», which tells an action begun; «estar dispuesto a» tells only willingness. The contrast the study draws with «ofreció» holds, but the report is slightly off."
+required_result = "Report the action without quoting the Leccionario. For example: «en la Misa se oye que se preparó para sacrificarlo»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-406"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/40-el-signo.tex:143"
+problem = "«Lo último que se canta antes del Evangelio es que la paz de Cristo reine en los corazones» is not exact: that is the first half of the acclamation, which ends with the word of Christ dwelling in the faithful, as sections 05 and 10 say."
+required_result = "Name the acclamation and not its last words. For example: «En las lecturas de todos los años, la aclamación pide que la paz de Cristo reine en los corazones, y pocos minutos después se oye hablar de la espada.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-407"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/30-el-heredero.tex:204"
+problem = "The study's own rendering of Chrysostom reads «hija de Abrahán», while the study's prose, its other own renderings, the Torres Amat and the readings heard at Mass all have «Abraham». Read aloud, it sounds like another name. The title «Sobre Abrahán» is a separate matter and may stay."
+required_result = "Print «Ha llegado a ser hija de Abraham»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex, lines 161-168 (\"Los autores no ven la figura en el mismo lugar. San Hilario de Poitiers la ve en Isaac...\")"
+problem = "Compression dropped a qualification. The paragraph starts from the words «como figura» in Hb 11, 19 and then names Hilary, so he seems to be explaining that verse. His passage (Tratado de los misterios I, 17) is on Genesis; only Chrysostom comments on Hb 11, 19. The accepted study says so (30-el-heredero.tex: «unos al comentar este versículo y otros al leer el Génesis»). Hilary's sentence also counts the ram in the same prefiguration («cuando un carnero se presenta para la consumación de la víctima»), which the study shows by quoting it whole. Here he stands for Isaac alone, against Chrysostom's ram."
+required_result = "The reader can tell that Hilary is reading Genesis and Chrysostom this verse, and Hilary is not set against the ram. For example: «Los autores, unos al comentar este versículo y otros al leer el Génesis, no ponen la figura en el mismo lugar. San Hilario de Poitiers, al leer el Génesis, mira sobre todo a Isaac, a quien su padre llama para ser víctima y que toma la leña del sacrificio, y menciona también el carnero (...). San Juan Crisóstomo, al comentar este versículo, la pone en el carnero, que murió para que Isaac se salvara (...).»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex, lines 172-178 (witness block ambrosio-lc-2-61-espada)"
+problem = "The quotation opens «Y por eso muestra que la prudencia de María no ignoraba el misterio celestial», and nothing before it says who «muestra». The nearest subjects are Ambrose and the sword, so a listener cannot tell that it is Simeon's saying that shows this. The study has the same block with the same gap."
+required_result = "The lead-in names the subject before the block. For example: «Para san Ambrosio, la espada es la palabra de Dios, que examina los pensamientos del corazón (Hb 4, 12). De lo que dice Simeón saca esta conclusión:»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "sections/sintesis/04-temas.tex, lines 55-61; sections/sintesis/10-comentario.tex, line 11"
+problem = "Three isolated phrases are hard to follow by ear, two of them in the paragraph that presents the three interpretations. (a) «por qué cumplieron la Ley un niño que, siendo Dios, la había dado y una madre a quien no obligaba» holds back both subjects and loads each with a clause; the answer then repeats «sin estar obligados». (b) «Abraham creyó que lo sería Cristo» makes the listener go back to find what «lo» means. (c) «Las interpretaciones se apartan en lo que entienden por ofrecer» sounds like people stepping aside; Spanish says «difieren». They do not form a pattern in the rest of the text."
+required_result = "The same sense in plain order. For example: (a) «La primera pregunta es por qué cumplieron la Ley. El niño era Dios y la había dado él mismo; a su madre no la obligaba. Lo hicieron libremente, por nosotros, y una familia aprende de ellos la obediencia que nace del amor». (b) «San Ambrosio dice que Abraham creyó que su heredero sería Cristo». (c) «Las interpretaciones no entienden lo mismo por ofrecer»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "advisory"
+location = "research/chronology-annotations.tex, row-8433b012a0d7b7f2, printed by generated/scriptural-date-location-page.tex (Gen. 15:1-6)"
+problem = "The row for the promise to Abram has only «Textual attestation: Scripture text attested in the 1598 Clementine Vulgate» and «A.D. 1598». It gives no event, place or date for the scene, not even an unresolved state, so a reader who looks up Gn 15 learns nothing about when or where it happened. The next row, Gen. 21:1-3, names its event and gives Abraham's age. This is a usability defect of the shared projection, not of this document."
+required_result = "The owner of the shared Scripture chronology corpus or its projection gives Gn 15, 1-6 a narrated event, or an unresolved state like the one Lc 2, 39-40 has. Nothing changes in this synthesis, and the generated page must not be edited by hand."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Fecha y lugar de los textos bíblicos: first row of the table (page line 694) and its note under Fundamento de cada fecha (line 722)"
+problem = "For Gen. 15:1–6 the Date column gives \"A.D. 1598\", and the note marks it \"preferred\". That is the year of the Clementine Vulgate edition, not a date for the promise or for Genesis. The Context column says so, but only in English, so a Spanish reader who looks at the date can take it for the date of the passage. research/scope.md, section 9, says that the corpus gives no date here. The row comes from the shared chronology corpus; the conversion reproduces it correctly."
+required_result = "When the shared chronology corpus is next revised, the row should not offer the year of an edition as the date of the passage. Until then, one Spanish sentence in the Cronología paragraph of the scope appendix could say that 1598 is the year of the edition and that no date is given for Gn 15."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "Apéndice: la celebración y sus opciones, column ID de variante, at 1280 px"
+problem = "Two keys break inside a word: \"precedenci / a\" and \"plegaria- / eucaristic / a\". At 390 px they do not. The column and its heading come from the shared Spanish style, and the break from the shared reader stylesheet (overflow-wrap: anywhere on code)."
+required_result = "In the shared reader stylesheet, keys in table cells should break only at their hyphens, or the first column should be wide enough for them. Nothing is asked of this guide."
+
+[[observations]]
+stage = "web-review"
+location = "Fecha y lugar de los textos bíblicos, page lines 706 and 760"
+note = "The generated label \"Evangelio, forma larga and Evangelio, forma breve: Luke 2:39–40\" joins two Spanish names with the English \"and\". The fault is in the shared generator; the page announces that table and notes are in English."
+
+[[observations]]
+stage = "web-review"
+location = "Whole study, length"
+note = "My own count of the exposition (opening, each text in its place, three interpretations, comparison), without block quotations, is about 10,600 words, tables and citations included. That is slightly above the rough range of 6,000–10,000, which is there to catch thin drafts. I saw no padding."
