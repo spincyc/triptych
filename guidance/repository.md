@@ -387,7 +387,7 @@ Build recipes declare every render-affecting input and shared-consumer edge,
 isolate concurrent targets, stop on fatal failure, and never expose partial
 output. Every build that typesets a publication edition supplies its
 revision stamp, derived from Git history by `scripts/_edition_revision.py`
-under the rule in `guidance/editorial.md` (§ Revision timestamp), as the
+under the rule in `guidance/editorial/metadata.md` (§ Revision timestamp), as the
 generated `<job>.revision.tex` the shared preamble reads; a build with no stamp
 fails rather than printing none. Such a build therefore needs a full, unshallow
 checkout. Omit build-clock PDF dates and automatic trailer IDs; the only

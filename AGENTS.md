@@ -13,7 +13,7 @@ Read these files before changing document content, structure, or build behavior:
 1. `README.md` for the landing page, which is also the catalog index, `ABOUT.md` for the consumer overview, and the section pages under `library/` for publication listings and supporting records.
 2. `CONTRIBUTING.md` for the public contribution paths and ordinary-language agent workflow.
 3. `LICENSE` and `THIRD_PARTY.md` for the applicable license boundary and excluded source material.
-4. `guidance/editorial.md` for the universal evidence, attribution, metadata, review, and publication standard.
+4. `guidance/editorial.md` for the universal evidence, attribution, metadata, review, and publication standard, and the pages under `guidance/editorial/` that its opening table assigns to your task.
 5. `guidance/repository.md` for source ownership, target paths, mirrored publications, and build rules.
 6. `guidance/document-schemas.md` for the publication manifest, semantic roles, and declared outputs.
 7. The one or more profiles that govern the requested document.

@@ -19,7 +19,7 @@ under [language paths](../repository.md#language-paths) and is cataloged in
 as its English leaf, keeps that leaf's section architecture, and may read that
 leaf's research records only as leads to re-verify; it is written natively in
 Spanish and never translates the English prose. It follows
-[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us),
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial/spanish.md),
 takes every quotation from an identified Spanish witness or the original
 language (`spanishwitness` backed by `research/renderings.toml`; never an
 English-mediated translation), prefers Spanish or original-language primary

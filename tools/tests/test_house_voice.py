@@ -268,7 +268,7 @@ class TheDefectIsRefused(unittest.TestCase):
                     refused(text))
 
     def test_ordinary_book_and_edition_prose_survives_pipeline_rule(self):
-        # Companion negative cases (`guidance/editorial.md`: add a rule only
+        # Companion negative cases (`guidance/editorial/review-and-release.md`: add a rule only
         # with the prose it must not refuse).
         for text in (
                 "Original monochrome graphite illustrations on a white ground "

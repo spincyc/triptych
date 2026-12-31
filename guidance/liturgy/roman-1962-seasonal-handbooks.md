@@ -173,7 +173,7 @@ can pray; a handbook that leaves the reader without printable prayer texts or
 direct primary-source patristic quotations fails review.
 
 Spanish (`es-US`) handbooks additionally follow
-[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us).
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial/spanish.md).
 Where no lawful public-domain Spanish 1962 hand missal is held, print the
 verified public-domain 1962 Latin collects, antiphons, hymns, and Breviary
 prayers alongside clear Spanish explanation, and print public-domain Torres

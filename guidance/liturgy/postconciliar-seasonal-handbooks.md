@@ -57,7 +57,7 @@ notice in Spanish). Citations and original exposition allow a reader to use the
 approved books in the parish and a Bible at home.
 
 Spanish (`es-US`) handbooks follow
-[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us),
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial/spanish.md),
 use direct primary-source `spanishwitness` quotations backed by
 `research/renderings.toml` (never English-mediated patristic translations),
 prefer Spanish or original-language primary links/editions for Spanish readers,

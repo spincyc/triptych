@@ -49,7 +49,7 @@ transubstantiation with the determining words or with a change of accidents.
 alike):** The canonical treatise is a comprehensive theological reference —
 typically **35,000–45,000 words** across every language, never a skeletal
 15,000–18,000-word abridgement. Spanish (`es-US`) editions follow
-[Natural, authentically Catholic Spanish prose (es-US)](../editorial.md#natural-authentically-catholic-spanish-prose-es-us),
+[Natural, authentically Catholic Spanish prose (es-US)](../editorial/spanish.md),
 ground exposition in direct primary-source quotations (`spanishwitness` backed
 by `research/renderings.toml` or documented primary-source Spanish/Latin
 witnesses — never English-mediated patristic translations), prefer Spanish or
@@ -91,7 +91,7 @@ the treatise and inherited provenance.
 ## Profile gate
 
 The universal voice, plain-prose, pedagogical, and blind-reader cold-review
-rules in `guidance/editorial.md` (including § "Natural, authentically Catholic
+rules in `guidance/editorial.md` and `guidance/editorial/spanish.md` (including § "Natural, authentically Catholic
 Spanish prose (es-US)" for Spanish leaves) apply to both the treatise and the
 at-a-glance companion, including expanding or visibly keying abbreviations
 (`ST`, `CCC`/`CEC`, `CIC`, `CCEO`, `OE`, `DS`) on the opening sheet

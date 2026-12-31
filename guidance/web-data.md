@@ -26,7 +26,7 @@ canonical paths, hashes, sizes, dependency addresses and the minimal metadata
 needed to browse: titles, short search incipits, authors, dates, counts, offered
 choices and their qualifications, including their source and provenance notes.
 The document catalogue retains derived revision dates under the
-[editorial timestamp rule](editorial.md#revision-timestamp). Complete passage
+[editorial timestamp rule](editorial/metadata.md#revision-timestamp). Complete passage
 bodies, converted editions and browser reading-body payloads do not enter this
 index. TSV, TOML, YAML, TeX and source-owned fragments remain authoritative;
 the local index is regenerated from their existing owners.
