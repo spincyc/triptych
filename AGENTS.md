@@ -18,6 +18,10 @@ Read these files before changing document content, structure, or build behavior:
 6. `guidance/document-schemas.md` for the publication manifest, semantic roles, and declared outputs.
 7. The one or more profiles that govern the requested document.
 
+A worker dispatched with a workflow packet reads what the packet names, which is
+chosen from these documents for its stage; the driver of the run reads this list
+and `workflows/OPERATOR.md`.
+
 Read `guidance/sources.md` before adding, migrating, storing, or reusing a
 repository-wide external source, corpus, edition, artifact, passage record, or
 publication binding.

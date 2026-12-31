@@ -13,7 +13,7 @@ One production paid for that in the shape the house-voice class is recorded in:
 a References entry describing what a cited edition supplied in terms of
 apparatus the companion does not print took three consecutive evaluation
 rounds, one site at a time, all in one file -- two sites, then three, then one.
-`synthesis-preflight` is the answer `OPERATOR.md` records for `house-voice`,
+`synthesis-preflight` is the answer `OPERATOR-HISTORY.md` records for `house-voice`,
 applied where the companion is written: a gate loop drains a mechanical class
 at no evaluator cost.
 

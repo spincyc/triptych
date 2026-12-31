@@ -19,7 +19,7 @@ rewrote the record, and that advisory now stands nowhere in the tree, while
 the leaves whose last recorded stage is `content-evaluation` still carry their
 content-lane entries.
 
-`OPERATOR.md` records the same failure at v25: every evaluator used to write
+`OPERATOR-HISTORY.md` records the same failure at v25: every evaluator used to write
 this path, and a `web-evaluation` asking for changes replaced the leaf's
 content findings with findings about generated HTML. The answer then was to
 declare the write per stage, and v26 and v28 recreated the loss by giving a

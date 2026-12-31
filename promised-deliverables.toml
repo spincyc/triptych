@@ -4757,7 +4757,7 @@ state = "complete"
   id = "claude-pc-s04-followups-tools"
   criterion = "The shared-tool defects are fixed with tests: section references in unnumbered studies (converter and a version-bound preflight), the orientation-v4 reader-form date page, print-document's work directory, and the web-editions fork guard."
   status = "pass"
-  evidence = ["PROJECT-WORK.md", "workflows/OPERATOR.md", "guidance/scripture-chronology.md", "docs/printing.md"]
+  evidence = ["PROJECT-WORK.md", "workflows/OPERATOR-HISTORY.md", "guidance/scripture-chronology.md", "docs/printing.md"]
 
   [[deliverables.requirements]]
   id = "claude-pc-s04-followups-revision"
@@ -6431,7 +6431,7 @@ state = "complete"
   id = "claude-66-no-pdf-workflow-audit"
   criterion = "Before the run is seeded, every proper-study version-17 stage, gate and post-acceptance step is checked against the no-PDF publication contract, and each defect found is fixed and committed or recorded with its reason."
   status = "pass"
-  evidence = ["workflows/reviews/claude-1962-66-production-2026-11-05/CYCLES.md", "workflows/OPERATOR.md", "scripts/_proper_study.py", "tools/tests/test_workflow_proper_study.py"]
+  evidence = ["workflows/reviews/claude-1962-66-production-2026-11-05/CYCLES.md", "workflows/OPERATOR-HISTORY.md", "scripts/_proper_study.py", "tools/tests/test_workflow_proper_study.py"]
   check = "path_exists"
 
   [[deliverables.requirements]]
@@ -7644,11 +7644,11 @@ state = "complete"
 
   [[deliverables.requirements]]
   id = "register-workflow-v14"
-  criterion = "proper-study version 14 points every author and reviewer at the rule, makes register a reviewed criterion, and is documented in workflows/OPERATOR.md; the workflow test suites' failure sets are unchanged from the baseline."
+  criterion = "proper-study version 14 points every author and reviewer at the rule, makes register a reviewed criterion, and is documented in workflows/OPERATOR-HISTORY.md; the workflow test suites' failure sets are unchanged from the baseline."
   status = "pass"
-  evidence = ["workflows/pipelines/proper-study.json", "workflows/OPERATOR.md", "workflows/fragments/proper-study/review.md"]
+  evidence = ["workflows/pipelines/proper-study.json", "workflows/OPERATOR-HISTORY.md", "workflows/fragments/proper-study/review.md"]
   check = "contains"
-  path = "workflows/OPERATOR.md"
+  path = "workflows/OPERATOR-HISTORY.md"
   needle = "Version 14 applies the 21 October 2026 register correction"
 
   [[deliverables.requirements]]
@@ -8129,7 +8129,7 @@ state = "complete"
   id = "claude-pc-s55-revision-tools"
   criterion = "The shared-tool fixes (orientation-v2 and proper-study version 12, locus-aware references-used and the extended house-voice screen, and the three-column phone layout) are committed before the revision run is seeded, with orientation-v1 output unchanged for every published leaf and no test failing that the recorded baseline passed."
   status = "pass"
-  evidence = ["workflows/OPERATOR.md", "guidance/scripture-chronology.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a/evaluations/proper-study-results/821c824684b0c7a7/seed-manifest.json"]
+  evidence = ["workflows/OPERATOR-HISTORY.md", "guidance/scripture-chronology.md", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a/evaluations/proper-study-results/821c824684b0c7a7/seed-manifest.json"]
   check = "contains"
   path = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s55-twenty-ninth-sunday-in-ordinary-time-year-a/evaluations/proper-study-results/821c824684b0c7a7/seed-manifest.json"
   needle = "\"workflow_version\": 12"
@@ -9781,7 +9781,7 @@ state = "complete"
   id = "workflow-version-after-publication"
   criterion = "After the Claude 1962 Eighteenth Sunday run publishes, the reviewer sentence, the standing pointers and the mandatory authority check reach a new proper-study version (proposal step 7; decisions D5 and D6)."
   status = "pass"
-  evidence = ["workflows/pipelines/proper-study.json", "workflows/OPERATOR.md", "scripts/_proper_study.py", "tools/tests/test_proper_components_v2.py"]
+  evidence = ["workflows/pipelines/proper-study.json", "workflows/OPERATOR-HISTORY.md", "scripts/_proper_study.py", "tools/tests/test_proper_components_v2.py"]
   note = "The needle was the literal version 7 pin until version 8 (2026-10-01) moved it; it is now the mandatory --require-authority gate flag that version 7 introduced, which later versions keep."
   check = "contains"
   path = "workflows/pipelines/proper-study.json"

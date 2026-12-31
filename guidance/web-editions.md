@@ -112,9 +112,10 @@ means three separate, stated things:
    was tracked before 2026-11-04 it is also the date that edition passed the
    former install-tier review.
 
-A proper study's web review (its production workflow's web-evaluation stage)
-is such an inspection and is recorded as one when the run installs its
-publication. A conversion that changes after its inspection is
+In a `proper-study` run the cold reviewer of each document reads its converted
+page, and the run's `publish` step records that as the reader's inspection. The
+record says only what was done: the page was read as converted text, not
+rendered at any width. A conversion that changes after its inspection is
 converter-verified again until someone looks at it.
 
 ## Eligibility
