@@ -81,8 +81,10 @@ class CorpusFoundationPrototypeTests(unittest.TestCase):
             'content="noindex, nofollow, noarchive, nosnippet, noimageindex"',
             self.html,
         )
-        pages = load_public_alpha().web_browser_pages()
-        files = load_public_alpha().web_data_files()
+        tool = load_public_alpha()
+        pages = tool.web_browser_pages()
+        with tool.held_repository_inputs():  # the generated data is readable only while it is held
+            files = tool.web_data_files()
         for mapping in (pages, files):
             self.assertFalse(any("prototypes/corpus-foundation" in str(item) for item in mapping))
             self.assertFalse(any("prototypes/corpus-foundation" in str(item) for item in mapping.values()))
