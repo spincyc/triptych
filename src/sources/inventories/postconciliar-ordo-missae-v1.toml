@@ -4673,8 +4673,10 @@ direction = "Where Vespers were joined to the Mass, the Magnificat with its anti
 
 [[special_mass_frames.seats]]
 id = "pentecost-first-collect"
-anchor = "ritus-initiales/kyrie"
-where = "after"
+# Not after the Kyrie: the third form of the Penitential Act takes its place.
+anchor = "pentecost/address"
+where = "before"
+before_section = true
 propers = ["Collect (before the readings)"]
 
 [[special_mass_frames.seats]]

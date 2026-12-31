@@ -456,8 +456,20 @@ for (const calendar of calendars) {
           // resolve their Ordinary cue and finite seat only with the exact
           // principal Mass, form and rows, as reader-state-adapters supplies.
           const riteContext = {calendar, mass: mass.key, formId: form.id,
-            properRows: prepared.rows};
+            properRows: prepared.rows, properSelections: prepared.selections};
           predicates['proper-rite-context'] = riteContext;
+          // Since 2026-11-24 (7617f31027) the 1962 Easter Vigil's Preface is
+          // seated before the Sanctus that follows a proper Preface, and only
+          // the Mass's own printed appointment says that it has one. Supply it
+          // as the reader's formularyAppointments does for a Mass read by name.
+          const appointments = {};
+          const heldForm = (mass.forms || []).find((one) => one.id === form.id);
+          for (const rows of [mass.ordinary_appointments, heldForm && heldForm.ordinary_appointments]) {
+            for (const [variable, row] of Object.entries(rows || {})) {
+              if (row && typeof row.option === 'string') appointments[variable] = row.option;
+            }
+          }
+          Object.assign(predicates, Seating.predicateFacts({appointments}));
           const shown = Seating.shownElements(ordinary, null, predicates);
           placed = Seating.seatPropers(
             prepared.rows,
