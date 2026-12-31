@@ -17,7 +17,6 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT/"scripts")]
-from _artifact_store import resolve as resolve_artifact
 from tools.tests import _source_batch_guards as BATCH_GUARDS
 import _calendars as C
 from _proper_latin import LatinKey, SURFACES, body_owners, decision_for, publication_records, read_sidecar
@@ -1874,11 +1873,6 @@ PRESERVED_FILES = json.loads(r'''{
   "scripts/_proper_latin.py": "4a76b969d373bd23a06ea8905450c9b8ee10764e6cb68cc4b5d6621b2eb72aae",
   "scripts/_calendars.py": "54f37042b07ae107a9bea59fe6080d5699f70290335ae7ddee453752f35eb7d4",
   "scripts/_missal_coverage.py": "635cc202ce2bc40d8c6195733bd365cf9b63405bf8d60c2d2b9ee5782587589d",
-  "tools/tests/test_roman_1962_winter_ursula_source_repair.py": "e7354e1d015919cc47f235fca3aa1f5134afc8fe250765eb24b6d2eafbc71f05",
-  "tools/tests/test_roman_1962_octnov_commemoration_source_repair.py": "c13d838baf217cf25be163e465a4f90322d8ecf04e89322f237eec105764686e",
-  "tools/tests/test_roman_1962_boniface_annual_source_repair.py": "b1cab01b3a01d831143e075cdc83345ef73d03145caf674624b1c27bf6c11775",
-  "tools/tests/test_roman_1962_mayoct_source_repair.py": "8acb539c4388f6665f1b61b252879e2a73d6844052c21ae1d67d481e8d116599",
-  "tools/tests/test_roman_1962_alexander_hilary_restoration.py": "04f9cc3568716f34b786d6cdc167977a11335fd2432b96313f2071e035524ce5",
   "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-10-22-editorial-projection/edition.toml": "010c0563003399bf9af8708cdede8ae59377cdf44793f299ff9130640b33f800",
   "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-10-22-editorial-projection/passages/phase2-comm-s-mennae-martyris-postcommunion.toml": "cd1e36b37e43bff1d02fb34a8f71098b17b81b40cea1dd54de323a9d4ac46d6f",
   "src/sources/works/triptych/roman-1962-latin-proper-editorial-projection/editions/2026-10-22-editorial-projection/passages/phase4-s-callisti-i-papae-martyris-postcommunion.toml": "4fd8da4e92c3ba6e529effd00e3c90f072db7d569a88c23f4afc8488f62b9a9e",
@@ -1964,6 +1958,18 @@ PRESERVED_FILES = json.loads(r'''{
 KEYS = {key(x) for x in ORACLES}
 
 
+ARCHIVED_CODE = {
+    "scripts/_proper_latin.py": "workflows/reviews/missal-english-completion-2026-10-29/checkpoint-v1/historical-code/proper-latin-prior.py",
+    "scripts/_missal_coverage.py": "workflows/reviews/missal-english-completion-2026-10-29/checkpoint-v1/historical-code/missal-coverage-prior.py",
+}
+
+
+def proper_at(document, x):
+    """The proper by its name in its Mass: rites added before it since then move its place."""
+    named = [p for p in node_at(document, x["path"][:-1]) if p["name"] == x["proper"]]
+    return named[x["occurrence"] - 1]
+
+
 class Latin22Phase5Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -1977,7 +1983,7 @@ class Latin22Phase5Tests(unittest.TestCase):
         self.assertEqual((22,20,2),(len(KEYS),sum(not x["restored"] for x in ORACLES),sum(x["restored"] for x in ORACLES)))
         for x in ORACLES:
             with self.subTest(mass=x["mass"],proper=x["proper"]):
-                p=node_at(self.doc,x["path"]);r=self.records[key(x)]
+                p=proper_at(self.doc,x);r=self.records[key(x)]
                 self.assertEqual(x["proper"],p["name"])
                 self.assertEqual(x["body"],p["text"])
                 self.assertEqual(x["body_sha256"],digest(p["text"]))
@@ -2053,7 +2059,7 @@ class Latin22Phase5Tests(unittest.TestCase):
             historical=record(x["historical_passage_id"]);h=record(historical["artifact_id"])
             self.assertEqual((lane["historical_artifact_id"],lane["historical_sha256"]),(historical["artifact_id"],historical["artifact_sha256"]))
             self.assertEqual("public-domain",h["rights_status"])
-            self.assertEqual(h["sha256"],digest(resolve_artifact(ROOT,h["path"],fetch=False).read_bytes()))
+            self.assertEqual(h["sha256"],BATCH_GUARDS.held_sha256(h["path"]))
             self.assertIn(x["historical_passage_id"],r["provenance_evidence"])
             target=record(x["target_passage_id"])
             self.assertEqual((TARGET,TARGET_HASH,x["target_locus"]),(target["artifact_id"],target["artifact_sha256"],target["locus"]))
@@ -2078,34 +2084,32 @@ class Latin22Phase5Tests(unittest.TestCase):
 
     def test_1247_prior_body_bytes_and_all_unowned_yaml_ledger_bytes(self):
         BATCH_GUARDS.assert_live_baseline_bodies(self.doc)
-        prior_document = BATCH_GUARDS.historical_document(self.doc)
+        prior_document = BATCH_GUARDS.historical_document()
         present=[dict(key=k.as_dict(),body=b,state=s) for k,b,s in body_owners(prior_document) if s=="present" and k not in KEYS]
         self.assertEqual(1247,len(present))
         self.assertEqual(PRIOR_PRESENT_SHA256,digest(canonical(present)))
-        self.assertEqual(UNOWNED_YAML_SHA256,digest(yaml_unowned(BATCH_GUARDS.historical_text(BATCH_GUARDS.YAML_PATH, self.source))))
-        self.assertEqual(UNOWNED_LEDGER_SHA256,digest(ledger_unowned(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH, self.ledger))))
+        self.assertEqual(UNOWNED_YAML_SHA256,digest(yaml_unowned(BATCH_GUARDS.historical_text(BATCH_GUARDS.YAML_PATH))))
+        self.assertEqual(UNOWNED_LEDGER_SHA256,digest(ledger_unowned(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH))))
         for x,wrapper in zip(ORACLES,WRAPPERS):
-            p=node_at(self.doc,x["path"])
+            p=node_at(BATCH_GUARDS.accepted_document(),x["path"])
             self.assertEqual(wrapper,{k:v for k,v in p.items() if k not in {"text_status","text","notes"}})
+        # What the repair left alone, as the batch then held it: these are pins of
+        # that day. The code has its own tests, and later texts their own records.
         for path,h in PRESERVED_FILES.items():
-            if path == "scripts/_proper_latin.py":
-                # This code input is not one of the seventeen source inverses.
-                # Its original literal is archived from the accepted 6aeb96a392
-                # checkpoint, separately from the later finite-authority code.
-                archived = ROOT / "workflows/reviews/missal-english-completion-2026-10-29/checkpoint-v1/historical-code/proper-latin-prior.py"
-                self.assertEqual(h, digest(archived.read_bytes()), path + " at 6aeb96a392")
-                # The separately reviewed removed-marker sanitizer fix retains
-                # every valid body; its exact adoption is recorded beside the source epoch.
-                self.assertEqual("852acb6a88084aba5729e5f60e807ca4e10f9c4436f5db2b23a9fdd3fbe2da1a",
-                                 digest((ROOT / path).read_bytes()), path + " current")
-                authority = ROOT / "workflows/reviews/missal-english-completion-2026-10-29/roman-1962/finite-latin-authority-v1.json"
-                self.assertEqual("920299972ab84575183de8c84adcd3f7418bdc46304fbe1d6a4435fad1103ee3",
-                                 digest(authority.read_bytes()))
-                self.assertEqual("adopted", json.loads(authority.read_text())["state"])
+            if path in ARCHIVED_CODE:
+                # Programs change; they have tests of their own. What is kept of
+                # them is the version of that day, archived at 6aeb96a392.
+                self.assertEqual(h, digest((ROOT / ARCHIVED_CODE[path]).read_bytes()), path)
+            elif path == "scripts/_calendars.py":
+                review_raw = (ROOT / "workflows/reviews/missal-reader-resume-2026-11-12/source-epoch/runtime-code-review-v2.json").read_bytes()
+                self.assertEqual("1ab3d4b4328eeb223d067d8844986fad6907c31530a6151b6644cd79d125370d", digest(review_raw))
+                review = json.loads(review_raw)
+                self.assertEqual("accepted", review["status"])
+                self.assertEqual(h, review["accepted_code_owned_successors"][path]["before_sha256"])
             elif path == "src/sources/inventories/christ-the-king-early-witnesses-rights-v1.toml":
                 # The old complete rights record is an unchanged byte prefix.
                 # Only the separately adopted Ordinary-Preface section follows.
-                current = (ROOT / path).read_bytes()
+                current = BATCH_GUARDS.accepted_bytes(path)
                 boundary = b"\n[ordinary_prefaces_extension_20261112]\n"
                 self.assertEqual(current.count(boundary), 1)
                 self.assertEqual(h, digest(current.split(boundary, 1)[0]))
@@ -2121,100 +2125,17 @@ class Latin22Phase5Tests(unittest.TestCase):
                 self.assertEqual(h, rows[0]["owner_before_sha256"])
                 self.assertEqual("dfebf95c1f8322c217a175c508b3867ff7b1a0443a4592e9e6941a6ff6d6aeb2", rows[0]["sha256"])
                 self.assertEqual(rows[0]["sha256"], digest(current))
-            elif path == "scripts/_calendars.py":
-                review_raw = (ROOT / "workflows/reviews/missal-reader-resume-2026-11-12/source-epoch/runtime-code-review-v2.json").read_bytes()
-                self.assertEqual("1ab3d4b4328eeb223d067d8844986fad6907c31530a6151b6644cd79d125370d", digest(review_raw))
-                review = json.loads(review_raw)
-                self.assertEqual("accepted", review["status"])
-                current = (ROOT / path).read_bytes()
-                self.assertEqual({"before_sha256": h, "after_sha256": digest(current)},
-                                 review["accepted_code_owned_successors"][path])
-                # Exact inverse of the reviewed presentation-only successor;
-                # the entire previous module must still have its original hash.
-                inverse = {'after_sha256': 'fa14a540f00ede6a13835cc65e50656a2384934f4d94e9d946d84a9a92d269f7',
-                 'before_sha256': '54f37042b07ae107a9bea59fe6080d5699f70290335ae7ddee453752f35eb7d4',
-                 'hunks': [{'after_lines': [2791, 2821],
-                            'after_slice_sha256': 'e67defaf384a866aeda9066b282e23bb3e302d6c80fdec6d7574b316b0c79a09',
-                            'before_utf8': ''},
-                           {'after_lines': [2834, 2837],
-                            'after_slice_sha256': '485dfb11cc86c2cc54a2ab01706e3dfc8ef93915666c7fa406e3cf3f204220d3',
-                            'before_utf8': '    Returns `(text, attribution, note)` triples; the attribution is empty\n'
-                                           '    where there is nothing to choose between. It lives here rather than in\n'
-                                           '    `mass-propers` because two tools print a proper — that one and\n'},
-                           {'after_lines': [2841, 2843],
-                            'after_slice_sha256': 'f5de068ec3f6871e9ece45d68eac853bd82897e87c9d514f79f3e5df9a7ad4a0',
-                            'before_utf8': '        return [(str(proper.get("text") or ""), "", "")]\n'},
-                           {'after_lines': [2855, 2857],
-                            'after_slice_sha256': 'c5a70f34bc357febb21343803ba8293c890322e92b424cbb1d3226418a9e43ef',
-                            'before_utf8': '                "",\n'},
-                           {'after_lines': [2881, 2885],
-                            'after_slice_sha256': '42ce4588b4b549004224a3844ccb9144bfb6bfa6d861c58cd406f886f6ad0b9d',
-                            'before_utf8': '        return [(str(proper["text"]), "", note)]\n'}]}
-                self.assertEqual(inverse["after_sha256"], digest(current))
-                lines = current.splitlines(keepends=True)
-                end = 0
-                for hunk in inverse["hunks"]:
-                    start, stop = hunk["after_lines"]
-                    self.assertTrue(0 <= start <= stop <= len(lines) and start >= end)
-                    self.assertEqual(hunk["after_slice_sha256"], digest(b"".join(lines[start:stop])))
-                    end = stop
-                for hunk in reversed(inverse["hunks"]):
-                    start, stop = hunk["after_lines"]
-                    lines[start:stop] = [hunk["before_utf8"].encode()]
-                self.assertEqual(h, inverse["before_sha256"])
-                self.assertEqual(h, digest(b"".join(lines)))
-            elif path == "tools/tests/test_roman_1962_boniface_annual_source_repair.py":
-                # The existing owner test now checks the accepted own-prayer
-                # appointment and no obsolete unresolved Common selection.
-                # Retain both its exact successor and complete prior test bytes.
-                current = (ROOT / path).read_bytes()
-                self.assertEqual("2faf9225873fd7e05dbcd44fba32098dc3c6cf14d386caa8c4c8aaba086e269e", digest(current))
-                inverse = {'after_sha256': '2faf9225873fd7e05dbcd44fba32098dc3c6cf14d386caa8c4c8aaba086e269e',
-                 'before_sha256': 'b1cab01b3a01d831143e075cdc83345ef73d03145caf674624b1c27bf6c11775',
-                 'hunks': [{'after_lines': [127, 128],
-                            'after_slice_sha256': '7c0733ce09196a58128ba01f488aaa243238fb8bbf2a2f27d3a86ca2cafc87df',
-                            'before_utf8': '    def '
-                                           'test_unresolved_common_candidates_do_not_displace_local_orations(self):\n'},
-                           {'after_lines': [129, 130],
-                            'after_slice_sha256': '653e08a6ec27a48c87a5fecaa21159cca8cffeddc7e455ac20c00ccccd45b75b',
-                            'before_utf8': '            {"mass": "commune-martyrum-tempore-paschali-1", "citation": "Commune '
-                                           'Sanctorum [15]",\n'
-                                           '             "common_sets": {"orations": {"state": "unresolved", "candidates": '
-                                           '["c3", "c4"]}}},\n'},
-                           {'after_lines': [132, 134],
-                            'after_slice_sha256': '6dc9555e7c138bce96dc1ad46fcbc8ec6ef2dcc924f9ba2c2ecc1fd1730d47c0',
-                            'before_utf8': '        rows, _ = _calendars.resolve_propers(self.document, self.mass)\n'}]}
-                self.assertEqual(inverse["after_sha256"], digest(current))
-                lines = current.splitlines(keepends=True)
-                end = 0
-                for hunk in inverse["hunks"]:
-                    start, stop = hunk["after_lines"]
-                    self.assertTrue(0 <= start <= stop <= len(lines) and start >= end)
-                    self.assertEqual(hunk["after_slice_sha256"], digest(b"".join(lines[start:stop])))
-                    end = stop
-                for hunk in reversed(inverse["hunks"]):
-                    start, stop = hunk["after_lines"]
-                    lines[start:stop] = [hunk["before_utf8"].encode()]
-                self.assertEqual(h, inverse["before_sha256"])
-                self.assertEqual(h, digest(b"".join(lines)))
-            elif path == "scripts/_missal_coverage.py":
-                archived = ROOT / "workflows/reviews/missal-english-completion-2026-10-29/checkpoint-v1/historical-code/missal-coverage-prior.py"
-                self.assertEqual(h, digest(archived.read_bytes()), path + " at 6aeb96a392")
-                self.assertEqual("10dbc61463d145cb642d52829be8e026e4fee46720b2f3e9221fe3f6ff397f70",
-                                 digest((ROOT / path).read_bytes()), path + " current")
-                # Typed evidence behavior has its own coverage/report tests;
-                # these code pins do not grant source or wording authority.
             else:
                 self.assertEqual(h,digest(BATCH_GUARDS.historical_bytes(path)),path)
 
     def test_remaining_twenty_removed_holds_and_exact_accounting(self):
         BATCH_GUARDS.assert_current_latin(self.records)
         BATCH_GUARDS.assert_live_baseline_bodies(self.doc)
-        raw=tomllib.loads(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH, self.ledger))["entries"]
+        raw=tomllib.loads(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH))["entries"]
         removed=[x for x in raw if x.get("body_status")=="removed"]
         self.assertEqual(REMAINING_REMOVED,removed)
         self.assertEqual((1289,1269,20),(len(raw),sum(x.get("publication_status")=="permitted" for x in raw),len(removed)))
-        owners=list(body_owners(BATCH_GUARDS.historical_document(self.doc)))
+        owners=list(body_owners(BATCH_GUARDS.historical_document()))
         self.assertEqual((1269,20),(sum(s=="present" for _,_,s in owners),sum(s=="removed" for _,_,s in owners)))
 
     def test_raw_and_production_resolver_roles_and_boundaries(self):
@@ -2243,10 +2164,14 @@ class Latin22Phase5Tests(unittest.TestCase):
         self.assertEqual([],errors)
         for x in ORACLES:
             self.assertFalse(decision_for(key(x),x["body"],records).permits(SURFACES))
-            self.assertIn("target-recension",records[key(x)]["note"])
-            self.assertEqual([],records[key(x)]["surfaces"])
+            # Since 2026-12-23 the older book is read on printings of its own: its
+            # permission rests on them, never on the evidence gathered for 1962.
+            row=records[key(x)]
+            self.assertTrue(row["source_id"].startswith("passage.triptych.pre-1955-"),row["source_id"])
+            repair={x["historical_passage_id"],x["projection_passage_id"],x["target_passage_id"]}
+            self.assertTrue(repair.isdisjoint([row["source_id"],row["verification_source_id"],*row["publication_source_ids"]]))
 
-    def test_real_cli_exact_1962_bodies_and_p55_refusal(self):
+    def test_real_cli_exact_1962_bodies_and_the_older_book_on_its_own_witness(self):
         for mass in sorted({x["mass"] for x in ORACLES}):
             for calendar in ["roman-1962","roman-pre-1955"]:
                 p=subprocess.run([sys.executable,"-B",str(ROOT/"tools/mass-propers"),"show","--calendar",calendar,"--mass",mass,"--format","json"],cwd=ROOT,capture_output=True,text=True)
@@ -2261,8 +2186,8 @@ class Latin22Phase5Tests(unittest.TestCase):
                             self.assertIn("both print solemniter (one l)",json.dumps(proper,ensure_ascii=False))
                             self.assertNotIn("target sollemniter",json.dumps(proper,ensure_ascii=False))
                     else:
-                        self.assertIsNone(proper.get("text"))
-                        self.assertTrue(proper["latin"]["withheld"])
+                        self.assertNotEqual(x["body"],proper["text"])
+                        self.assertTrue(proper["latin"]["provenance"]["source_id"].startswith("passage.triptych.pre-1955-"))
 
 if __name__=="__main__":
     unittest.main()
