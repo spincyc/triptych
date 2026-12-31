@@ -49,12 +49,12 @@ provider = "claude"
 run_id = "0415b4d7173bfca7"
 workflow = "proper-study"
 workflow_version = 24
-stage = "homily-review"
+stage = "web-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 1
-advisory_count = 25
+advisory_count = 26
 observation_count = 0
 
 [[stages]]
@@ -103,6 +103,18 @@ workflow_version = 24
 standing = 0
 accepted_count = 1
 advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0415b4d7173bfca7"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[accepted]]
@@ -313,3 +325,11 @@ severity = "advisory"
 location = "sections/concise/10-commentary.tex ll. 139-141"
 problem = "\"There is no moment when he is not yet a king\" is a double negative in the sentence that carries the whole answer of The Child Who Rules. An adult hearing or reading it once has to work out that it means he is a king from the start. This is a single instance; the prose around it is plain."
 required_result = "Say it directly and keep \"one can say\", for example: \"If it means the cross, one can say that he rules by carrying, and that he is a king from the beginning.\""
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-001"
+severity = "advisory"
+location = "Markdown lines 516 and 538 against References, Chronology sources, lines 681-689 (sections/90-apparatus.tex, line 116 and following)"
+problem = "The evidence list cites two sources that the Chronology sources list does not name. Line 516 cites The Catholic Encyclopedia, Volume 9 (1910), for the place where Luke was written, but the entry lists only vols. 3, 4, 8, 11 and 14. Line 538 cites Commentarius in Epistolam ad Titum (2026), Titus, Argumentum, with no author; it is Cornelius a Lapide's commentary as published by lapide.org, and the References give only his Antwerp volume of 1614. A reader cannot learn from the page whose commentary the second is."
+required_result = "Add vol. 9 to the Catholic Encyclopedia entry, and name Lapide's commentary on Titus in the lapide.org presentation beside the 1614 volume, so that every source in the evidence list can be found in the References."
