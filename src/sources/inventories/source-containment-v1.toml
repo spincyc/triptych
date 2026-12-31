@@ -757,7 +757,14 @@ author = "Thomas Aquinas"
 title = "Super Evangelium S. Matthaei lectura"
 whole = true
 locator = "Matthew 20 lectio 1 near OCR physical lines 33,100-33,760"
-basis = "Container title and description. The library holds no record of its own for this commentary; this volume is its only holding."
+basis = "Container title and description. The library has two work records for this commentary, one for each reporter, and this volume does not say who took down which part. Only the excerpts in the next entry are filed under one of them."
+
+[[containers.constituents]]
+author = "Thomas Aquinas"
+title = "Super Evangelium S. Matthaei lectura: reportatio Petri de Andria"
+work_id = "work.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria"
+locator = "excerpts of the exposition of 1:18-24 (printed pp. 17-25, PDF pages 35-43) bounded by segment; the rest of the commentary is not claimed"
+basis = "Segment segment.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1745-venice-bettinelli.matthew-1-18-24-checked-text."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -70724,3 +70731,48 @@ author = "Albert the Great"
 title = "Commentarii in Danielem"
 locator = "pp. 447–653"
 basis = "Fourth title on the contents leaf, following the Baruch index on p. 445."
+
+[[containers]]
+id = "artifact.anonymous.homilia-in-vigilia-nativitatis-domini-cum-esset-desponsata.1941-klostermann-gcs-origenes-12-1.ia-djvu-text-dfafe6ea"
+manifest_sha256 = "1dbd9601bf65a941db635eb2aae3df8d009aa52daff6ad95838ddfbde5526531"
+status = "partial"
+basis = "Origenes Werke XII, 1 (GCS, Leipzig 1941). The title page, the editor’s Vorbemerkung (pp. VII–VIII) and the headings, read in this text layer on 2026-12-30. The Vorbemerkung names three parts: excerpts in early Christian writers, catena fragments, and four Latin homilies on Matthew."
+unresolved = "Part A, Zitate altchristlicher Schriftsteller (from physical line 238), prints places in other writers that quote or report Origen’s lost books on Matthew; they are not mapped here. The authorship of the single catena fragments was not examined: the editor brackets those he could show to be another’s and says that many more remain in doubt."
+
+[[containers.constituents]]
+author = "Origen"
+title = "Fragmenta in evangelium Matthaei"
+work_id = "work.origen.fragmenta-in-evangelium-matthaei"
+scripture = ["Matthew 1:1-28:20"]
+locator = "Part B, nos. 1–572, physical lines 734–18604, pp. 13–235, with the sigla at the foot of p. 12"
+basis = "The headings run from Matth. Inscr. (no. 1) to Matth. 28, 18–20 (no. 572). By the Vorbemerkung, pieces that run beside the Greek books and the Latin Commentariorum series, already used in volumes X and XI, are only registered here with their places. The library’s work record describes eight of these Greek pieces, from PG 17."
+
+[[containers.constituents]]
+author = "Anonymous (transmitted under Origen’s name)"
+title = "Homilia in vigilia Nativitatis Domini: Cum esset desponsata"
+work_id = "work.anonymous.homilia-in-vigilia-nativitatis-domini-cum-esset-desponsata"
+whole = true
+scripture = ["Matthew 1:18-1:25"]
+locator = "Part C, homily 1, physical lines 18671–19137, pp. 239–245"
+basis = "Heading: In vigilia natalis Domini ad nonam, on Matth. 1, 18–25. Klostermann, p. VIII: the four homilies have been held not genuine since Huet."
+
+[[containers.constituents]]
+author = "Anonymous (transmitted under Origen’s name)"
+title = "Homilia dominica tertia post Theophania «Cum descendisset Iesus de monte»"
+scripture = ["Matthew 8:1-8:13"]
+locator = "Part C, homily 2, physical lines 19141–19829, pp. 246–256"
+basis = "Heading of homily 2, on Matth. 8, 1–13. Klostermann, p. VIII: the four homilies have been held not genuine since Huet."
+
+[[containers.constituents]]
+author = "Anonymous (transmitted under Origen’s name)"
+title = "Homilia dominica quarta post Theophania «Ascendente Iesu in naviculam»"
+scripture = ["Matthew 8:23-8:27"]
+locator = "Part C, homily 3, physical lines 19830–20249, pp. 256–262"
+basis = "Heading of homily 3, on Matth. 8, 23–27. Klostermann, p. VIII: the four homilies have been held not genuine since Huet."
+
+[[containers.constituents]]
+author = "Anonymous (transmitted under Origen’s name)"
+title = "Homilia dominica quarta post natale apostolorum «Adtendite a falsis prophetis»"
+scripture = ["Matthew 7:15-7:21"]
+locator = "Part C, homily 4, physical lines 20250–20799, pp. 262–269, to the end of the text layer"
+basis = "Heading of homily 4, on Matth. 7, 15–21. Klostermann, p. VIII: the four homilies have been held not genuine since Huet."

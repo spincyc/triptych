@@ -54075,23 +54075,31 @@ fragments:
   numbering: vulgate
   text_date: 240
   text_date_basis: Origen's thirty-nine Homilies on Luke were preached at Caesarea in Palestine ca. 233–250 (dated ca. 240
-    midpoint; CPG 1451; translated into Latin by Jerome at Bethlehem ca. 389–392). Stated on fragments because existing work.origen.homiliae-in-lucam
-    work.toml carries no composed field.
+    midpoint; CPG 1451; translated into Latin by Jerome at Bethlehem ca. 389–392). Stated on fragments because existing
+    work.origen.homiliae-in-lucam work.toml carries no composed field.
   extent:
     token: Luke
     first_chapter: 3
     first_verse: 23
     last_chapter: 3
     last_verse: 38
-  basis: Expounds Luke 3:23–38 (Luke's ascending genealogy of Jesus and 'about thirty years old'), contrasting it directly
-    with Matthew's descending genealogy (Matt 1:1–16) and its named sinful women and kings to show Christ descending into
-    sinners' condition and ascending after baptism, and comparing Christ at thirty to Joseph gathering heavenly wheat. (PL
-    26 cols. 219–306.) https://sophiascriptura.com/p/origen-homiliae-lucam/28
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 7
+  basis: 'Expounds Luke 3:23–38 (Luke''s ascending genealogy of Jesus and ''about thirty years old''), contrasting it directly
+    with Matthew''s descending genealogy (Matt 1:1–16) and its named sinful women and kings to show Christ descending into
+    sinners'' condition and ascending after baptism, and comparing Christ at thirty to Joseph gathering heavenly wheat.
+    (PL 26 cols. 219–306.) https://sophiascriptura.com/p/origen-homiliae-lucam/28 He explains why Matthew names Thamar,
+    Raab, Ruth and the wife of Uriah, Solomon and Roboam (Matt 1:3–7): the Lord came to take the sins of men on himself,
+    and so in coming down took the person of sinners.'
   english_versions:
   - passage_id: passage.origen.homiliae-in-lucam.2026-sophia-scriptura-claude.28
     coverage: whole
-    basis: The Sophia Scriptura Claude English translation of Homily 28 on Luke translates the complete published Latin unit
-      (PL 26 cols. 219–306) one-to-one and covers the same biblical loci. https://sophiascriptura.com/p/origen-homiliae-lucam/28
+    basis: The Sophia Scriptura Claude English translation of Homily 28 on Luke translates the complete published Latin
+      unit (PL 26 cols. 219–306) one-to-one and covers the same biblical loci. https://sophiascriptura.com/p/origen-homiliae-lucam/28
 - passage_id: passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.29
   work_id: work.origen.homiliae-in-lucam
   work_alias:
@@ -55006,18 +55014,26 @@ fragments:
   numbering: vulgate
   text_date: 240
   text_date_basis: Origen's thirty-nine Homilies on Luke were preached at Caesarea in Palestine ca. 233–250 (dated ca. 240
-    midpoint; CPG 1451; translated into Latin by Jerome at Bethlehem ca. 389–392). Stated on fragments because existing work.origen.homiliae-in-lucam
-    work.toml carries no composed field.
+    midpoint; CPG 1451; translated into Latin by Jerome at Bethlehem ca. 389–392). Stated on fragments because existing
+    work.origen.homiliae-in-lucam work.toml carries no composed field.
   extent:
     token: Luke
     first_chapter: 3
     first_verse: 23
     last_chapter: 3
     last_verse: 38
-  basis: Expounds Luke 3:23–38 (Luke's ascending genealogy of Jesus and 'about thirty years old'), contrasting it directly
-    with Matthew's descending genealogy (Matt 1:1–16) and its named sinful women and kings to show Christ descending into
-    sinners' condition and ascending after baptism, and comparing Christ at thirty to Joseph gathering heavenly wheat. (PL
-    26 cols. 219–306.) https://sophiascriptura.com/p/origen-homiliae-lucam/28
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 7
+  basis: 'Expounds Luke 3:23–38 (Luke''s ascending genealogy of Jesus and ''about thirty years old''), contrasting it directly
+    with Matthew''s descending genealogy (Matt 1:1–16) and its named sinful women and kings to show Christ descending into
+    sinners'' condition and ascending after baptism, and comparing Christ at thirty to Joseph gathering heavenly wheat.
+    (PL 26 cols. 219–306.) https://sophiascriptura.com/p/origen-homiliae-lucam/28 He explains why Matthew names Thamar,
+    Raab, Ruth and the wife of Uriah, Solomon and Roboam (Matt 1:3–7): the Lord came to take the sins of men on himself,
+    and so in coming down took the person of sinners.'
 - passage_id: passage.origen.homiliae-in-lucam.2026-sophia-scriptura-claude.29
   work_id: work.origen.homiliae-in-lucam
   work_alias:

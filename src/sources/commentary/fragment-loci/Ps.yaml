@@ -28569,6 +28569,34 @@ fragments:
     Cyrus's episcopate after his commentaries on Song of Songs, Daniel, Ezekiel, and the Twelve Prophets, as noted in the
     Prologue; CPG 6202; PG 80 cols. 857–1997). Recorded at fragment level because the pinned existing work.toml for work.theodoret-of-cyrus.interpretatio-in-psalmos
     carries no composed field. https://sophiascriptura.com/fathers/theodoret-interpretatio-psalmos/
+- passage_id: passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-21-5
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: No harvested title group identifies Adversus haereses. The five books in the Spanish edition identify
+    Irenaeus and the work.
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the episcopate
+    of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is undated.
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 131
+    first_verse: 11
+    last_chapter: 131
+    last_verse: 11
+  basis: 'Section 3.21.5. Irenaeus explains the oath to David on the fruit of his womb (Ps 131:11): it names the womb and
+    not the loins, because the king was to be born of the Virgin. He joins to it Isaiah’s words to the house of David and
+    the virgin who conceives (Is 7:13–14), and Elizabeth’s words to Mary (Luke 1:42).'
+  additional_extents:
+  - token: Is
+    first_chapter: 7
+    first_verse: 13
+    last_chapter: 7
+    last_verse: 14
+  - token: Luke
+    first_chapter: 1
+    first_verse: 42
+    last_chapter: 1
+    last_verse: 42
 - passage_id: passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-131
   work_id: work.theodoret-of-cyrus.interpretatio-in-psalmos
   work_alias:
@@ -30115,11 +30143,20 @@ fragments:
     first_verse: 49
     last_chapter: 118
     last_verse: 56
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 19
+    last_chapter: 1
+    last_verse: 19
   basis: 'Sermon 7 (Zain) of Ambrose’s Expositio Psalmi CXVIII (Vulgate Ps 118:49–56). Expounds the Hebrew letter Zain (''lead
     yourself'' or ''hither'') and all eight verses of the seventh octonary (Ps 118:49–56): remembering God’s word of hope,
     comfort in humiliation, steadfastness under the mockery of the proud, indignation at sinners forsaking the law, singing
     God’s statutes in the place of pilgrimage, and remembering his name by night. (Michael Petschenig, ed., Sancti Ambrosii
-    opera, pars V, CSEL 62 (Vienna: F. Tempsky, 1913), sections 7.1.1–7.37.1). https://sophiascriptura.com/fathers/ambrose-psalmo-118/6-27-1/#p-7-1-1'
+    opera, pars V, CSEL 62 (Vienna: F. Tempsky, 1913), sections 7.1.1–7.37.1). https://sophiascriptura.com/fathers/ambrose-psalmo-118/6-27-1/#p-7-1-1
+    On the just man, who would sooner accuse himself than disgrace another, he takes Joseph as the example and explains
+    Matt 1:19: being just he would not expose her, though he had as yet heard no oracle, and so spared even the harshness
+    of an accusation.'
   english_versions:
   - passage_id: passage.ambrose.expositio-psalmi-cxviii.2026-sophia-scriptura-claude.sermon-07-zain
     coverage: whole
@@ -30137,11 +30174,20 @@ fragments:
     first_verse: 49
     last_chapter: 118
     last_verse: 56
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 19
+    last_chapter: 1
+    last_verse: 19
   basis: 'Sermon 7 (Zain) of Ambrose’s Expositio Psalmi CXVIII (Vulgate Ps 118:49–56). Expounds the Hebrew letter Zain (''lead
     yourself'' or ''hither'') and all eight verses of the seventh octonary (Ps 118:49–56): remembering God’s word of hope,
     comfort in humiliation, steadfastness under the mockery of the proud, indignation at sinners forsaking the law, singing
     God’s statutes in the place of pilgrimage, and remembering his name by night. (Michael Petschenig, ed., Sancti Ambrosii
-    opera, pars V, CSEL 62 (Vienna: F. Tempsky, 1913), sections 7.1.1–7.37.1). https://sophiascriptura.com/fathers/ambrose-psalmo-118/6-27-1/#p-7-1-1'
+    opera, pars V, CSEL 62 (Vienna: F. Tempsky, 1913), sections 7.1.1–7.37.1). https://sophiascriptura.com/fathers/ambrose-psalmo-118/6-27-1/#p-7-1-1
+    On the just man, who would sooner accuse himself than disgrace another, he takes Joseph as the example and explains
+    Matt 1:19: being just he would not expose her, though he had as yet heard no oracle, and so spared even the harshness
+    of an accusation.'
   work_alias:
     author: Ambrose of Milan
     work: Expositio Psalmi CXVIII
@@ -108614,6 +108660,42 @@ fragments:
     verse numerals differ by one here: his Vers. N is Clementine Vulgate N+1.'
   composition_date_unestablished: The work record work.cassiodorus.expositio-psalmorum carries no composed field, and this
     dated web transcription does not date the exposition of Psalm 88; no printing, retrieval or author-life date is substituted.
+- passage_id: passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-20
+  work_id: work.cassiodorus.expositio-psalmorum
+  work_alias:
+    author: Cassiodorus
+    work: Expositio Psalmorum
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 16
+    last_chapter: 88
+    last_verse: 16
+  basis: 'Sectio 20 carries (Vers. 15.) and the lemma Beatus populus qui intelligit iubilationem: Domine, in lumine vultus
+    tui ambulabunt, Clementine Vulgate Psalm 88:16, and explains both halves of the verse. Cassiodorus’s own Latin in a
+    dated monumenta.ch transcription descending from Migne, PL 70, normalised by the stated transformation and not collated
+    with a page image. Migne’s marginal verse numerals differ by one here: his Vers. N is Clementine Vulgate N+1.'
+  composition_date_unestablished: The work record work.cassiodorus.expositio-psalmorum carries no composed field, and this
+    dated web transcription does not date the exposition of Psalm 88; no printing, retrieval or author-life date is substituted.
+- passage_id: passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-21
+  work_id: work.cassiodorus.expositio-psalmorum
+  work_alias:
+    author: Cassiodorus
+    work: Expositio Psalmorum
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 17
+    last_chapter: 88
+    last_verse: 17
+  basis: 'Sectio 21 carries (Vers. 16.) and the lemma Et in nomine tuo exsultabunt tota die: et in iustitia tua exaltabuntur,
+    Clementine Vulgate Psalm 88:17, and explains it phrase by phrase. Cassiodorus’s own Latin in a dated monumenta.ch transcription
+    descending from Migne, PL 70, normalised by the stated transformation and not collated with a page image. Migne’s marginal
+    verse numerals differ by one here: his Vers. N is Clementine Vulgate N+1.'
+  composition_date_unestablished: The work record work.cassiodorus.expositio-psalmorum carries no composed field, and this
+    dated web transcription does not date the exposition of Psalm 88; no printing, retrieval or author-life date is substituted.
 - passage_id: passage.gregory-of-nyssa.in-ascensionem-christi.1863-migne-pg46.692-ps-23-1-6
   work_id: work.gregory-of-nyssa.in-ascensionem-christi
   no_harvest_alias: The harvest's reviewed groups for Gregory of Nyssa do not include his sermon on the Ascension.
@@ -165895,6 +165977,262 @@ fragments:
   basis: "Augustine, Psalm 46, §10, Latin Wikisource part 5, line 65. Augustine sees the promise of rule over the nations being fulfilled. He interprets the holy throne as heaven and also as the just soul."
   text_date: 412
   text_date_basis: "Augustinus.it, Tavola cronologica, artifact.augustinus-it.enarrationes-chronology.2026-10-23-web-state.whole-html-a2938c5d. Zarb’s provisional dating in the row for 45–49, lines 292–300, places these sermons at Hippo in Lent 412."
+- passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-title
+  work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
+  work_alias:
+    author: Robert Bellarmine
+    work: Explanatio in Psalmos
+  composition_date_unestablished: The explanation of Psalm LXXXVIII in Vivès, II, p. 92, gives no date of composition. The
+    year 1874 dates this edition.
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 1
+    last_chapter: 88
+    last_verse: 53
+  basis: 'Titulus et argumentum of the whole psalm. Bellarmine explains the names in the title (88:1) and divides the psalm:
+    the promise to David, to the printed verse 37 (Clementine 38); that it was not fulfilled in his sons by the flesh, to
+    45 (46); and the prayer that it be fulfilled in Christ, to the end. The passages of Kings, Paralipomenon and Augustine
+    are only cited.'
+- passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-4-5
+  work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
+  work_alias:
+    author: Robert Bellarmine
+    work: Explanatio in Psalmos
+  composition_date_unestablished: The explanation of Psalm LXXXVIII in Vivès, II, pp. 93–94, gives no date of composition.
+    The year 1874 dates this edition.
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 4
+    last_chapter: 88
+    last_verse: 5
+  additional_extents:
+  - token: Ps
+    first_chapter: 88
+    first_verse: 2
+    last_chapter: 88
+    last_verse: 2
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 2
+    last_chapter: 7
+    last_verse: 2
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 5
+    last_chapter: 7
+    last_verse: 5
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 11
+    last_chapter: 7
+    last_verse: 13
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 16
+    last_chapter: 7
+    last_verse: 16
+  - token: Is
+    first_chapter: 9
+    first_verse: 7
+    last_chapter: 9
+    last_verse: 7
+  - token: Luke
+    first_chapter: 1
+    first_verse: 32
+    last_chapter: 1
+    last_verse: 33
+  basis: The one explanation printed under verses 4 and 5, which divide the Clementine’s 88:4–5 at another place. It identifies
+    the mercy sung in 88:2 with the promise made to David through Nathan (2 Kings 7), and says that all of it fits Christ
+    alone, as Isaiah 9:7 and Gabriel in Luke 1:32–33 declare. 1 Machabees 1 is only quoted, for the word testamentum, and
+    receives no extent.
+  english_versions:
+  - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-3
+    coverage: excerpt
+    basis: 'O’Sullivan abridges: the argument is all there, and the closing notes on the Hebrew singular electo meo and
+      on testamentum for pactum are left out.'
+- passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-26
+  work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
+  work_alias:
+    author: Robert Bellarmine
+    work: Explanatio in Psalmos
+  composition_date_unestablished: The explanation of Psalm LXXXVIII in Vivès, II, pp. 98–99, gives no date of composition.
+    The year 1874 dates this edition.
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 27
+    last_chapter: 88
+    last_verse: 27
+  basis: Bellarmine shows that the verse is said of Christ, because David never invokes God as Father in the Psalter. He
+    takes Luke 2:49 and Luke 23:46 as the first and last words of a life spent in calling God Father, and divides the verse’s
+    three titles between Christ’s divinity, humanity and mortality.
+  additional_extents:
+  - token: Luke
+    first_chapter: 2
+    first_verse: 49
+    last_chapter: 2
+    last_verse: 49
+  - token: Luke
+    first_chapter: 23
+    first_verse: 46
+    last_chapter: 23
+    last_verse: 46
+  english_versions:
+  - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-26
+    coverage: excerpt
+    basis: 'O’Sullivan abridges: the argument is all there, and the words on the Hebrew tsur and on the prophets who called
+      God Father are left out.'
+- passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-28
+  work_id: work.robert-bellarmine.commentary-on-the-book-of-psalms
+  work_alias:
+    author: Robert Bellarmine
+    work: Explanatio in Psalmos
+  composition_date_unestablished: The explanation of Psalm LXXXVIII in Vivès, II, pp. 98–99, gives no date of composition.
+    The year 1874 dates this edition.
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 29
+    last_chapter: 88
+    last_verse: 29
+  basis: Bellarmine takes the lasting mercy and the faithful covenant as the promise made to David through Nathan (2 Kings
+    7:12–16), which failed in his earthly line and is kept in Christ. He explains the verse also of Christ himself, whose
+    humanity is never parted from the Word, and hears the same promise in Luke 1:33.
+  additional_extents:
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 12
+    last_chapter: 7
+    last_verse: 16
+  - token: Luke
+    first_chapter: 1
+    first_verse: 33
+    last_chapter: 1
+    last_verse: 33
+  english_versions:
+  - passage_id: passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-88-explanation-28
+    coverage: excerpt
+    basis: O’Sullivan’s English gives nearly the whole explanation, somewhat shortened.
+- passage_id: passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.6-third-nocturn
+  work_id: work.sicard-of-cremona.mitrale
+  no_harvest_alias: No group in work-aliases.yaml names Sicard of Cremona or the Mitrale.
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 2
+    last_chapter: 88
+    last_verse: 2
+  basis: 'Mitrale V.6, two sentences on the third nocturn of Christmas, PL 213, columns 219–220. Sicard says why Misericordias
+    Domini in aeternum cantabo (Psalm 88:2) is the seventh psalm of that night: the mercy sung is that of him who came with
+    sevenfold grace to redeem man, made and fallen on the seventh day. Of the antiphon Ipse invocabit me (Psalm 88:27) he
+    gives only the musical ending, so that verse receives no extent.'
+  composition_date_unestablished: The Migne text gives no year for the chapter, and the work record establishes none.
+- passage_id: passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-title-349-a
+  work_id: work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
+  work_alias:
+    author: Nicholas of Lyra
+    work: Postilla litteralis super totam Bibliam
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 1
+    last_chapter: 88
+    last_verse: 53
+  basis: Note a stands at the head of the psalm. It explains the title (88:1), the matter of the whole psalm, its division,
+    and the plural misericordias of 88:2. Lyra explains the everlasting kingdom of Daniel 7:13–14, Christ’s descent from
+    David in Matthew 1 and Gabriel’s words in Luke 1:32–33 as the fulfilment of what the psalm says. Romans 1 is only cited.
+  additional_extents:
+  - token: Dan
+    first_chapter: 7
+    first_verse: 13
+    last_chapter: 7
+    last_verse: 14
+  - token: Matt
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 17
+  - token: Luke
+    first_chapter: 1
+    first_verse: 32
+    last_chapter: 1
+    last_verse: 33
+- passage_id: passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-04-05-349-f-k
+  work_id: work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
+  work_alias:
+    author: Nicholas of Lyra
+    work: Postilla litteralis super totam Bibliam
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 4
+    last_chapter: 88
+    last_verse: 5
+  basis: The notes carry the lemmata Disposui testamentum, Electis meis, Iurasti dauid seruo meo and Et edi. in gene., Clementine
+    88:4–5. Lyra says that the oath to David is shown fulfilled by Christ’s genealogy in Matthew 1. The books of Kings are
+    only cited for the idolatry of the kings.
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 17
+- passage_id: passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-16-17-350-t-z
+  work_id: work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
+  work_alias:
+    author: Nicholas of Lyra
+    work: Postilla litteralis super totam Bibliam
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 16
+    last_chapter: 88
+    last_verse: 17
+  basis: The notes run from Beatus populus qui scit iubilationem to Et in iusticia tua exaltabuntur, Clementine 88:16–17.
+    Psalm 4 and Deuteronomy 17 are only cited.
+- passage_id: passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-27-350-b
+  work_id: work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
+  work_alias:
+    author: Nicholas of Lyra
+    work: Postilla litteralis super totam Bibliam
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 27
+    last_chapter: 88
+    last_verse: 27
+  basis: The note carries the lemma Ipse inuocauit etc., Clementine 88:27.
+- passage_id: passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-28-30-350-c-351-a
+  work_id: work.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
+  work_alias:
+    author: Nicholas of Lyra
+    work: Postilla litteralis super totam Bibliam
+  numbering: vulgate
+  extent:
+    token: Ps
+    first_chapter: 88
+    first_verse: 28
+    last_chapter: 88
+    last_verse: 30
+  basis: The notes run from Et ego primogenitum ponam illum to Et thronum eius sicut dies celi, Clementine 88:28–30. Lyra
+    explains the faithful covenant as the promise made through Nathan in 2 Kings 7.
+  additional_extents:
+  - token: 2Kings
+    first_chapter: 7
+    first_verse: 12
+    last_chapter: 7
+    last_verse: 16
 - passage_id: passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30.ps26-11-12-and-26
   work_id: work.cassiodorus.expositio-psalmorum
   work_alias:

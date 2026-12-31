@@ -23841,6 +23841,45 @@ fragments:
     coverage: whole
     basis: Direct 1:1 correspondence with the Lapide.org Claude Opus 4.6 English translation at chapter-1-verse-11 across
       the matching unit (4 Latin lines, 4 English lines).
+- passage_id: passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.13-13-14
+  work_id: work.william-durandus.rationale-divinorum-officiorum
+  no_harvest_alias: No group in work-aliases.yaml names William Durandus or his Rationale divinorum officiorum.
+  composition_date_unestablished: The Lyon printing of the chapter gives no year of composition, and the work record establishes
+    none.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 1
+  basis: Rationale VI.13, numbers 13 and 14, on the genealogy read at the night Office of Christmas. Durandus explains son
+    of David, son of Abraham (Matt 1:1) by the promises made to the two, and asks why the line comes down to Joseph and
+    not to Mary (Matt 1:16). The promises he quotes, from Psalm 131:11, Paralipomenon and Genesis, serve that explanation
+    and receive no extent.
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 16
+    last_chapter: 1
+    last_verse: 16
+- passage_id: passage.basil-of-caesarea.in-sanctam-christi-generationem.1857-migne-pg31.4
+  work_id: work.basil-of-caesarea.in-sanctam-christi-generationem
+  no_harvest_alias: No group in work-aliases.yaml names this homily.
+  composition_date_unestablished: The printing gives no date, and the dates proposed for the homily depend on who wrote
+    it, which is disputed.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 21
+  basis: 'Section 4 of the homily, from its beginning to the name Jesus, PG 31, cols. 1464–1465, on Matthew 1:18–21. ATTRIBUTION
+    DISPUTED: Migne prints the homily under Basil’s name among works that the editor held falsely ascribed to him, and note
+    57 (col. 1467) says that it seems either not to be Basil’s or badly corrupted. Mark DelCogliano, its translator of 2022,
+    takes it as Basil’s. It stands here under the name it is printed under, and is not to be cited as Basil’s without saying
+    so.'
 - passage_id: passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum.lapide-org-latin.chapter-1-verse-12
   work_id: work.cornelius-a-lapide.commentarius-in-evangelium-secundum-matthaeum
   work_alias:
@@ -87895,6 +87934,50 @@ fragments:
     first_verse: 29
     last_chapter: 18
     last_verse: 30
+- passage_id: passage.ambrose.de-institutione-virginis.2026-sophia-scriptura-claude.39-40
+  work_id: work.ambrose.de-institutione-virginis
+  no_harvest_alias: No group in work-aliases.yaml names De institutione virginis.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 20
+  additional_extents:
+  - token: Ps
+    first_chapter: 23
+    first_verse: 7
+    last_chapter: 23
+    last_verse: 10
+  basis: Sections 39 and 40. Ambrose explains what Joseph thought when he saw Mary with child (Matt 1:18), that he meant
+    to expose her as guilty (1:19) before the angel warned him (1:20), and that he then kept to the oracle without doubt.
+    He reads the questions of Ps 23:7–10 as those of angels who did not know of the Resurrection. Is 63:1 is only quoted
+    beside them and receives no extent.
+- passage_id: passage.ambrose.de-institutione-virginis.latin-migne-corpus-corporum-web-2026-11-25.39-40
+  work_id: work.ambrose.de-institutione-virginis
+  no_harvest_alias: No group in work-aliases.yaml names De institutione virginis.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 20
+  additional_extents:
+  - token: Ps
+    first_chapter: 23
+    first_verse: 7
+    last_chapter: 23
+    last_verse: 10
+  basis: Sections 39 and 40. Ambrose explains what Joseph thought when he saw Mary with child (Matt 1:18), that he meant
+    to expose her as guilty (1:19) before the angel warned him (1:20), and that he then kept to the oracle without doubt.
+    He reads the questions of Ps 23:7–10 as those of angels who did not know of the Resurrection. Is 63:1 is only quoted
+    beside them and receives no extent.
+  english_versions:
+  - passage_id: passage.ambrose.de-institutione-virginis.2026-sophia-scriptura-claude.39-40
+    coverage: whole
+    basis: The last paragraph of the publisher’s passage 5 begins and ends where sections 39 and 40 do.
 - passage_id: passage.ambrose.de-nabuthae.2014-leipzig-schenkl.20
   work_id: work.ambrose.de-nabuthae
   no_harvest_alias: The 1 Kings book audits name De Nabuthae and De Nabuthae Iezraelita under Ambrose. The chapter-level work
@@ -89258,6 +89341,77 @@ fragments:
     first_verse: 6
     last_chapter: 18
     last_verse: 6
+- passage_id: passage.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1745-venice-bettinelli.matthew-1-18-betrothal
+  work_id: work.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria
+  no_harvest_alias: The group Super Evangelium S. Matthaei lectura in work-aliases.yaml is by Thomas Aquinas, and this work
+    record joins the reporter’s name to his. The two forms of the author’s name do not match, so the group is not named
+    here.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 18
+  basis: Venice 1745, pp. 17–18. Aquinas explains the words of 1:18 as a heading or an epilogue, divides the verse, and
+    asks why Mary was betrothed. The other verses, among them Matt 5:17 and 2 Corinthians 11:2, are only cited.
+  composition_date_unestablished: The volume gives no year for the lectures on Matthew in the pages read. The year 1745
+    dates this printing.
+- passage_id: passage.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1745-venice-bettinelli.matthew-1-19-20-joseph
+  work_id: work.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria
+  no_harvest_alias: The group Super Evangelium S. Matthaei lectura in work-aliases.yaml is by Thomas Aquinas, and this work
+    record joins the reporter’s name to his. The two forms of the author’s name do not match, so the group is not named
+    here.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 19
+    last_chapter: 1
+    last_verse: 20
+  additional_extents:
+  - token: Is
+    first_chapter: 7
+    first_verse: 13
+    last_chapter: 7
+    last_verse: 13
+  basis: Venice 1745, pp. 19–21. The exposition runs from Ioseph autem vir eius to accipere Mariam coniugem tuam, and stops
+    before Quod enim in ea natum est. It explains the title son of David by Isaiah 7:13, where the sign is given to the
+    whole house and not to one person. The other verses are only cited.
+  composition_date_unestablished: The volume gives no year for the lectures on Matthew in the pages read. The year 1745
+    dates this printing.
+- passage_id: passage.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1745-venice-bettinelli.matthew-1-21-22-name
+  work_id: work.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria
+  no_harvest_alias: The group Super Evangelium S. Matthaei lectura in work-aliases.yaml is by Thomas Aquinas, and this work
+    record joins the reporter’s name to his. The two forms of the author’s name do not match, so the group is not named
+    here.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 21
+    last_chapter: 1
+    last_verse: 22
+  basis: Venice 1745, p. 22. The exposition runs from Pariet autem filium to the three reasons why the evangelist brings
+    in the prophecy. The other verses are only cited in support.
+  composition_date_unestablished: The volume gives no year for the lectures on Matthew in the pages read. The year 1745
+    dates this printing.
+- passage_id: passage.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria.1745-venice-bettinelli.matthew-1-24-obedience
+  work_id: work.thomas-aquinas.super-matthaeum-reportatio-petri-de-andria
+  no_harvest_alias: The group Super Evangelium S. Matthaei lectura in work-aliases.yaml is by Thomas Aquinas, and this work
+    record joins the reporter’s name to his. The two forms of the author’s name do not match, so the group is not named
+    here.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 24
+    last_chapter: 1
+    last_verse: 24
+  basis: Venice 1745, pp. 24–25. The opening of the lecture on 1:24, on Joseph’s obedience and its four marks. Et accepit,
+    which it begins to explain next, is left out. The other verses are only cited.
+  composition_date_unestablished: The volume gives no year for the lectures on Matthew in the pages read. The year 1745
+    dates this printing.
 - passage_id: passage.jerome.adversus-helvidium.1893-npnf2-6-ccel.4
   work_id: work.jerome.adversus-helvidium
   no_harvest_alias: None of the harvest's groups for Jerome is Adversus Helvidium.

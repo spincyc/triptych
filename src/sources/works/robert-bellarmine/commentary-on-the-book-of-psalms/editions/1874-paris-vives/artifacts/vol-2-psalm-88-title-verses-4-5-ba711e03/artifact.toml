@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-psalm-88-title-verses-4-5-ba711e03"
+edition_id = "edition.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1874 Paris printing of Bellarmine’s Latin commentary is in the public domain in the United States by publication date. This selection excludes Crampon’s translation and notes and the scan provider’s additions."
+rights_jurisdiction = "United States"
+provenance = "Transcribed and checked against Bellarmini explanatio in the registered Vivès facsimile on 30 December 2026, by Claude Opus 5.6, in the source-registration stage of a Claude proper study of the Vigil of the Nativity. Volume II, Psalm LXXXVIII. Line 1 is Titulus et argumentum, printed p. 92 (PDF 95). Line 2 is the one explanation printed under verses 4 and 5 (Clementine 88:4–5), from p. 93, right column (PDF 96), to p. 94, left column (PDF 97). The volume’s text layer was compared afterwards; the page governs."
+retrieved = "2026-12-30"
+sha256 = "ba711e038d880efdcd30077078d792f5cad0f7bd43840a28fe884900883fa34b"
+byte_size = 3723
+path = "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/vol-2-psalm-88-title-verses-4-5-ba711e03/text.txt"
+derived_from = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+transformation = "Transcribe the Latin commentary from the page images, keeping its quotations but omitting the standalone verse headings and marginal notes. Join divided words, normalize spacing, omit font changes and capitalize small-cap Roman numerals. Each selection occupies one UTF-8 line ending in LF."
+indexable = true
+encoding = "utf-8"
+notes = "The full stop after regni tui in æternum does not show in the scan and is supplied before Quemadmodum. The printing numbers the verses of the Psalm without its title; at Disposui testamentum its number is that of the Clementine."
