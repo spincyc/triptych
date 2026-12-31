@@ -29,6 +29,7 @@ import hashlib
 import importlib.machinery
 import importlib.util
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -2317,6 +2318,34 @@ process.stdin.on('end', () => {
         self.assertEqual(unknown.returncode, 2, unknown.stdout + unknown.stderr)
         self.assertIn("no variant option", unknown.stderr)
 
+    def test_show_prints_the_whole_order_and_says_when_occasional_parts_are_said(self) -> None:
+        """A part only some Masses have is announced once, and nothing after it is lost."""
+        for calendar in ("roman-1962", "roman-pre-1955"):
+            command = ["python3", str(TOOL), "show", "--calendar", calendar]
+            shown, data = (
+                subprocess.run(command + [form], capture_output=True, text=True, cwd=ROOT, check=False)
+                for form in ("--no-rubrics", "--json")
+            )
+            self.assertEqual(shown.returncode, 0, shown.stdout[-400:] + shown.stderr)
+            self.assertEqual(data.returncode, 0, data.stderr)
+            file, = json.loads(data.stdout)["ordinary"]
+            for section in file["sections"]:
+                self.assertIn(f"\n{section['name']}\n", shown.stdout, calendar)
+            occasional = {
+                element["key"] for element in elements(file)
+                if any(row["kind"] == "occasional" for row in element["conditions"] or [])
+            }
+            self.assertTrue(occasional, calendar)
+            stated = [
+                group["text"] for group in file["undated"]["groups"]
+                if occasional.issuperset(group["elements"])
+            ]
+            self.assertTrue(stated, calendar)
+            notices = re.findall(r"\[Not printed without a day: (.*)\]", shown.stdout)
+            self.assertTrue(notices, calendar)
+            self.assertEqual(len(notices), len(set(notices)), calendar)
+            self.assertLessEqual(set(notices), set(stated), calendar)
+
     def test_check_distinguishes_stale_and_current_output_in_both_tiers(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             out = Path(directory)
@@ -4465,11 +4494,17 @@ class FormularyPage(unittest.TestCase):
         # English absence (missal-reader-resume-2026-11-12/postconciliar-ten/
         # source-contract-adoption.json). Every other field of all 11 rows
         # and the whole Advent I projection are unchanged.
+        # Re-pinned 2026-12-31: Advent I's five chants gained the 1962 Missal's
+        # own Latin (8c8103a230) and Lasance and Walsh's English of the whole
+        # chant (4eb420eda7), and every translation a short public label. The
+        # source records of its prayers, Epistle and Gospel have not changed.
+        # In OT XVIII one source record changed: the Communion Antiphon Panem de
+        # caelo gained the Latin of the 1889 Missal and old English (b5da6910f5).
         expected = {
             "roman-1962": (
                 "advent-1",
                 10,
-                "e648631d469125047af4a9a53b89f3204b41f6ba69ea1cbb4ad505b49e30885b",
+                "cb15d499e046ea60cf2c7ff598671c9377361eee944a1e45b3f4be00b3086e9c",
             ),
             # Re-pinned 2026-11-14: the public-domain witness campaign admits
             # the Latin of OT XVIII's Prayer over the Offerings and Prayer
@@ -4478,7 +4513,7 @@ class FormularyPage(unittest.TestCase):
             "postconciliar": (
                 "ot-18",
                 11,
-                "fec36be08b254095edde0c1200486cddf531d84eb73a8e487f0270998ae5e836",
+                "7cafdb8fe39720feb961c0f3702eafdc86c774856a284be246610d144aff5c8d",
             ),
         }
         keys = (
@@ -4503,6 +4538,11 @@ class FormularyPage(unittest.TestCase):
                                  ("project-created", "Triptych study English"))
                 self.assertIn("not approved for liturgical use or recitation", english["caution"])
                 self.assertFalse(epistle["untranslated"])
+                for name in ("Introit", "Gradual", "Alleluia", "Offertory", "Communion"):
+                    chant = next(row for row in rows if row["name"] == name)
+                    self.assertTrue(chant["text"], name)
+                    self.assertEqual([row["public_label"] for row in chant["translations"]],
+                                     ["The New Roman Missal (Lasance and Walsh, 1945)"], name)
             else:
                 for name in ("Prayer over the Offerings", "Prayer after Communion"):
                     proper = next(row for row in rows if row["name"] == name)

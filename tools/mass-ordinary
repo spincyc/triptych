@@ -5854,6 +5854,10 @@ def element_applicability(
                 return False, []
         elif condition["kind"] == "unappointed":
             continue
+        elif condition["kind"] == "occasional":
+            # Only some Masses have this part, and no day says that this one does.
+            # `render_ordinary` says where it stands and when it is said.
+            return False, []
         elif condition["kind"] == "appointed":
             if condition.get("or_unappointed") is True:
                 continue
@@ -5870,6 +5874,26 @@ def element_applicability(
                 f"{condition['kind']!r}"
             )
     return not unresolved, unresolved
+
+
+def occasion_statements(ordinary: dict) -> dict[str, str]:
+    """When each part that only some Masses have is said, by element key.
+
+    The words are the undated page's own; the widest statement over a part comes
+    first, as `occasionGroups` in ordinary-seating.js takes it.
+    """
+    occasional = {
+        element["key"]
+        for section in ordinary["sections"]
+        for element in section["elements"]
+        if any(row["kind"] == "occasional" for row in element.get("conditions") or [])
+    }
+    said: dict[str, str] = {}
+    for group in (ordinary.get("undated") or {}).get("groups") or []:
+        if occasional.issuperset(group["elements"]):
+            for key in group["elements"]:
+                said.setdefault(key, group["text"])
+    return said
 
 
 def render_ordinary(
@@ -5902,6 +5926,7 @@ def render_ordinary(
             if condition.get("kind") == "unappointed" or condition.get("or_unappointed") is True
         }
         notices = witness_notices(one)
+        occasions = occasion_statements(one)
         absence_labels = {row["key"]: row["label"] for row in one.get("absences", [])}
         for line in style.heading(one["title"], rule="="):
             print(line)
@@ -5911,8 +5936,13 @@ def render_ordinary(
             print("")
             for line in style.heading(str(section["name"]), rule="-"):
                 print(line)
+            stated = None
             for element in section["elements"]:
                 visible, unresolved = element_applicability(element, selected, stand_ins)
+                occasion = occasions.get(element["key"])
+                if occasion is not None and occasion != stated:
+                    print(f"  [Not printed without a day: {occasion}]")
+                    stated = occasion
                 for condition in unresolved:
                     predicates = ", ".join(
                         condition.get("predicates")
