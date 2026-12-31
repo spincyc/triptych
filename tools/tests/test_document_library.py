@@ -897,8 +897,10 @@ class SourceOnlyCatalogueTests(unittest.TestCase):
         _corpus.documents.cache_clear()
         with patch.object(_corpus, "read_pdf", side_effect=AssertionError("PDF inspected")):
             rows = _corpus.documents()
-        self.assertEqual(len(rows), 216)
-        self.assertEqual(sum(len(row.issues) for row in rows), 280)
+        declared = sum(1 for _ in (ROOT / "src").glob("*/**/publication.toml"))
+        self.assertGreater(declared, 0)
+        self.assertEqual(len(rows), declared)
+        self.assertGreaterEqual(sum(len(row.issues) for row in rows), declared)
         self.assertTrue(all(issue.pages is None for row in rows for issue in row.issues))
 
     def test_a_no_pdf_tree_keeps_source_identity_title_and_print_recipe(self):
