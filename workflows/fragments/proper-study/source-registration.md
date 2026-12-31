@@ -19,10 +19,29 @@ and the records you add under `src/sources/`.
    against the bytes. Keep lawful files of reasonable size. Otherwise record why
    the source is `remote`, `restricted` or `unavailable`; a source whose text may
    not be kept is still registered by identity and hash.
-3. Bind each source with its role, the loci read, honest states and the
-   fingerprint from `tools/source-library fingerprint <source_id>`.
+3. Bind each source, as below, with the fingerprint that
+   `tools/source-library fingerprint <source_id>` prints.
 4. Fill in `source_id` for each passage. Correct a locus or a misread word that
    the bytes settle. If a passage is not in its source at all, say so in `notes`.
+
+```toml
+schema = 2
+record_type = "bindings"
+document = "{proper}"
+
+[[bindings]]
+source_id = "<the most exact record: passage, artifact or edition>"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]      # only what was done; "verified" also needs verified_on
+context = "<what was read there, and what it supports or settles>"
+source_fingerprint = "<sha256:...>"
+loci = ["<place read>"]
+```
+
+`role` is one of `direct-witness` (an author the guide reports), `textual-control`,
+`official-control` (the Missal, the rubrics or the calendar), `translation-control`,
+`currentness-control`, `rights-control`, `context`, `reception`, `analogue`,
+`bibliographic`, `corpus-boundary`, `negative-search` and `lead`.
 
 ## Say what each binding is for the shared commentary
 

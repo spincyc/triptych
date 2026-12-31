@@ -50,10 +50,8 @@ Read it aloud once, at speaking pace, as a parishioner who has not seen the text
 - What do you now understand in the reading that you did not before? Point to the words of
   the text that made the difference.
 - What exactly are you asked to do? An answer with "or" in it is two homilies.
-- Set the invitation beside those of recent homilies in the series. If it could be exchanged
-  with one of theirs, find the words in this Mass that earn it here, or change it.
-- Imagine other readings in place of these. If the homily would survive, it has not
-  begun from them.
+- Imagine other readings in place of these. If the homily or its invitation would survive,
+  it has not begun from them.
 - After each scene or hard choice, stop one sentence earlier. Keep the short line that
   supplies a reason, as this one does for ignoring a false prophet's directions: "Lightning
   needs no herald, because it shows itself everywhere at once."

@@ -52,7 +52,13 @@ title = "<the Mass>"
 subtitle = "<its Latin title>"
 source-line = "<the Missal, and the Lectionary number if it has one>"
 occasion-line = "<what this study finds, in a phrase>"
-body = [{ component = "opening" }, { component = "appointed-texts" }]
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "<the texts one by one>" },
+  { component = "<each interpretation, in order>" },
+  { component = "<the comparison>" },
+]
 apparatus = [{ component = "study-apparatus" }]
 ```
 
@@ -90,4 +96,5 @@ tools/tpt check-content-preflight --provider {provider} --document {proper} --ed
 python3 scripts/_source_pack.py check --provider {provider} --document {proper} --phase content --edition research
 python3 scripts/_proper_study.py convert --provider {provider} --document {proper} --edition research --run-id <RUN_ID>
 python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition research --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md
+tools/tpt check-content-preflight --provider {provider} --document {proper} --edition research --count
 ```

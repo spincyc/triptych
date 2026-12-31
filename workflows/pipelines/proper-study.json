@@ -150,7 +150,7 @@
         {
           "id": "research-records",
           "command": "python3 scripts/_proper_study.py check --provider {provider} --document {proper} --date {date} --phase research --mode source",
-          "required_result": "Every research record must be present and valid, within its length.",
+          "required_result": "Every research record must be present and valid.",
           "repair_target": "research"
         },
         {

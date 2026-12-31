@@ -338,9 +338,9 @@ verbless fragments do not. Give the coming of God in the flesh, judgment, the
 sacraments and the poor the seriousness the Church gives them, and keep
 calendar arithmetic and legal mechanics in a table, note or appendix.
 
-**Lead with the true thing that astonishes.** Build each major section of a
-teaching or devotional work around at least one connection that stops the
-reader, given plainly with its source. Do not announce it, label it or explain
+**Lead with the true thing that astonishes.** When a source of a
+teaching or devotional work makes a connection that stops the reader, build the
+section around it and give it plainly, with its source. Do not announce it, label it or explain
 it twice.
 
 > *Before:* The Nativity is rich in profound Eucharistic significance.

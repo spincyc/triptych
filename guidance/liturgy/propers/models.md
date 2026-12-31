@@ -156,7 +156,8 @@ After, one paragraph as published:
 > trial itself. The Offertory then sings the command, *Postula a me*, as the gifts are brought to the
 > altar, so that the command to ask is heard while the sacrifice is made ready.
 
-`src/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king/sections/20-lamb-receives-the-kingdom.tex`
+`src/claude/liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king/sections/20-lamb-receives-the-kingdom.tex`,
+which has translated *Postula a me*, "Ask of me", where it first quotes the psalm.
 
 In the first version each text is handed a role, and a reader learns nothing about the Preface from
 being told that it "gives the reading its order". In the second, two texts are present because an

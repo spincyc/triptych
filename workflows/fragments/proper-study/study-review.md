@@ -4,7 +4,10 @@ Decide whether this study is true and worth its reader's time. The concise study
 homily are drawn from it, so what passes here is what they will repeat.
 
 Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
-`guidance/liturgy/propers/`, `study.md` and `models.md`.
+`guidance/liturgy/propers/`, `study.md` and `models.md`. For a postconciliar Mass
+read also "Published text and English" and "Appendix: Liturgical Resolution" in
+`guidance/liturgy/postconciliar-propers.md`, and check that the notice and the appendix are
+printed.
 
 ```sh
 python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition research --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md

@@ -1,16 +1,18 @@
 # Write the concise study
 
-You are the author of a new piece of writing: 5,000 to 6,000 words for a reader who will
+You are the author of a new piece of writing: 3,500 to 4,500 words for a reader who will
 give this Mass half an hour and may never open the expansive study. It succeeds when that
 reader can say how the interpretations answer the same question differently, and why each
 author reads the words as he does. Take the evidence and the arguments from the expansive
 study, and write the sentences afresh.
 
 Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
-`guidance/liturgy/propers/`, `concise.md`, `models.md` and `manifest.md`. Then read the
+`guidance/liturgy/propers/`, `concise.md`, `models.md` and `manifest.md`. For a
+postconciliar Mass read also "Published text and English" in
+`guidance/liturgy/postconciliar-propers.md`, and print its notice here too. Then read the
 expansive study, and keep `research/source-pack.toml` open as you write.
 
-Give about 1,500 of the words to "The Propers: Themes and Movement" and most of the rest to
+Give about 900 of the words to "The Propers: Themes and Movement" and most of the rest to
 the comparison. Write its scope appendix and references short.
 
 Errors enter when a longer argument is shortened: two authors' points merge into one, a
@@ -34,7 +36,8 @@ own tables and lines, and read the file again before each edit.
 ## Before you return
 
 Run these and repair what they report; the next gate runs the same checks. Then read the
-worksheet through, each sentence against its passage. Record the word count.
+worksheet through, each sentence against its passage. Record the word count that the last
+command prints.
 
 ```sh
 tools/tpt document-types refresh --leaf {provider}/{proper}
@@ -43,4 +46,5 @@ tools/tpt check-content-preflight --provider {provider} --document {proper} --ed
 python3 scripts/_source_pack.py check --provider {provider} --document {proper} --phase content --edition synthesis
 python3 scripts/_proper_study.py convert --provider {provider} --document {proper} --edition synthesis --run-id <RUN_ID>
 python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition synthesis --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md
+tools/tpt check-content-preflight --provider {provider} --document {proper} --edition synthesis --count
 ```

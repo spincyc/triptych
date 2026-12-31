@@ -104,6 +104,10 @@ class LengthTests(Companions):
         self.write_provenance(version="26")
         self.write("synthesis", sentence("c", 120))
         self.assertIn("concise study: 120 words", PREFLIGHT.measures(self.leaf, "synthesis"))
+        self.write("homily", sentence("h", 90))
+        self.write("research", sentence("r", 70) + "\\footnote{" + sentence("n", 30) + "}\n")
+        self.assertIn("homily: 90 spoken words", PREFLIGHT.measures(self.leaf, "homily"))
+        self.assertIn("expansive study: 70 words", PREFLIGHT.measures(self.leaf, "research"))
 
 
 class OverlapTests(Companions):

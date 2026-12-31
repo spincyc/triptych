@@ -406,7 +406,7 @@ def format_sources(data: dict, leaf: Path, provider_root: Path,
             labels = re.findall(r"\\item\[([^\W\d_]+)\.\]", senses[0])
             if labels != expected_senses:
                 raise ValueError(f"lane {lane['key']} requires four ordered sense labels: "
-                                 + ", ".join(expected_senses))
+                                 + ", ".join(f"\\item[{sense}.]" for sense in expected_senses))
 
 
 def _leaf_identity_and_root(leaf: Path) -> tuple[str, Path | None]:

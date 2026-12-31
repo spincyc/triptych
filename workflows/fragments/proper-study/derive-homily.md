@@ -14,14 +14,17 @@ making at the same time, and you do not need it.
   or a prayer of this Mass where it moves the question forward.
 - **Report exactly.** "As Augustine says" is heard as fact, with no note to correct it, so
   check each report against its passage. Speak a connection of the preacher's own as his own.
+- **Recall what they heard.** At a postconciliar Mass the assembly has just heard the approved
+  Lectionary, not the Douay–Rheims. Recall its images and events in your own words; if you
+  quote the Douay–Rheims, do not call it what was read. The note carries the notice in
+  "Published text and English", `guidance/liturgy/postconciliar-propers.md`.
 - **Say who the images stand for.** A listener who hears of the light, the king or the
   shepherd should also hear the name of Jesus.
 
 The speech has no headings, stage directions or citations. Read it aloud, or as if aloud,
 before you finish, and mend each sentence that needs a second hearing.
 
-The note also says what in the homily differs from the study, and whose translations are
-used. In the speech and the note, mark each report with the key of its passage.
+In the speech and the note, mark each report with the key of its passage.
 
 ## The files
 
@@ -35,7 +38,7 @@ the file again before each edit.
 ## Before you return
 
 Run these and repair what they report; the next gate runs the same checks. Then read the
-worksheet through, each sentence against its passage. Record the spoken word count, the
+worksheet through, each sentence against its passage. Record the spoken word count that the last command prints, the
 estimated minutes, and the detail of the text on which the speech turns.
 
 ```sh
@@ -45,4 +48,5 @@ tools/tpt check-content-preflight --provider {provider} --document {proper} --ed
 python3 scripts/_source_pack.py check --provider {provider} --document {proper} --phase content --edition homily
 python3 scripts/_proper_study.py convert --provider {provider} --document {proper} --edition homily --run-id <RUN_ID>
 python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition homily --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md
+tools/tpt check-content-preflight --provider {provider} --document {proper} --edition homily --count
 ```

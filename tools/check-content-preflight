@@ -4290,6 +4290,8 @@ READER_TEXT_FROM = ("proper-study", 27)
 # apparatus is references; none of the three is counted, and no footnote is.
 CONCISE_ROLES = ("overview", "themes", "commentary")
 CONCISE_WORDS = (3200, 5000)
+# The expansive study's written parts, without its printed texts and apparatus.
+EXPOSITION = {"front-matter", "proper-treatment", "interpretive-lane"}
 NOTE_WORDS = 250
 # The share of the concise study's eight-word runs, quotations left out, that
 # also stand in its own study. On 2026-12-31 every GPT guide was under 6% and
@@ -4749,7 +4751,16 @@ CHECK_SETS = {
 
 def measures(leaf: Path, edition: str) -> str:
     """The lengths and the overlap as the checks measure them."""
+    def spoken_or_argued(mode: str, kinds: set[str]) -> int:
+        return sum(len(_reader_words((leaf / item["path"]).read_text(encoding="utf-8")))
+                   for item in pack.components(leaf, mode)
+                   if item.get("kind") in kinds
+                   and not str(item["path"]).startswith("generated/"))
+
     lines = []
+    if edition in (RESEARCH_EDITION, CANONICAL_EDITION, LEAF_EDITION):
+        lines.append(f"expansive study: {spoken_or_argued('research', EXPOSITION):,} words of "
+                     f"exposition; planned for 6,000 to 10,000")
     if edition in (SYNTHESIS_EDITION, LEAF_EDITION):
         words = concise_words(leaf)
         share, _passages = companion_overlap(leaf)
@@ -4761,9 +4772,11 @@ def measures(leaf: Path, edition: str) -> str:
                   f"overlap with the study: {share:.1%}; limit "
                   f"{OVERLAP_LIMIT:.0%}"]
     if edition in (HOMILY_EDITION, LEAF_EDITION):
-        lines.append(f"homily note: {homily_note_words(leaf)} words; takes at "
-                     f"most {NOTE_WORDS}")
-    return "\n".join(lines) or "the study has no length to count here"
+        lines += [f"homily: {spoken_or_argued(HOMILY_EDITION, {'homily'}):,} spoken words; "
+                  f"planned for 1,300 to 1,700",
+                  f"homily note: {homily_note_words(leaf)} words; takes at "
+                  f"most {NOTE_WORDS}"]
+    return "\n".join(lines)
 
 
 def main() -> int:

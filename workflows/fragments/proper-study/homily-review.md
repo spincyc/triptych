@@ -3,7 +3,9 @@
 Decide whether this homily is true, and whether a parish could follow it at one hearing.
 
 Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
-`guidance/liturgy/propers/`, `homily.md` and `models.md`.
+`guidance/liturgy/propers/`, `homily.md` and `models.md`. For a postconciliar Mass read also
+"Published text and English" in `guidance/liturgy/postconciliar-propers.md`: the speech never
+presents the Douay–Rheims as the words just proclaimed.
 
 ```sh
 python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition homily --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md

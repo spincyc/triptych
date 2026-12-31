@@ -48,8 +48,8 @@ wrongly take it to say: that this is an objection he answers, that he is explain
 another verse, that the link to today's Gospel is not his. Where rights forbid keeping
 the words, `withheld` gives the reason.
 
-**Register what the documents rely on**, under the
-[source library's rules](../../sources.md). Anything else you read goes under "Read
+**Leave registration to the next stage.** It registers and binds what the source pack
+relies on, from the pack and your retrieval notes. Anything else you read goes under "Read
 but not used" with its author, work, locus, where it was found and its hash if you
 retrieved it, so that a later library pass can pick it up.
 

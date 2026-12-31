@@ -25,10 +25,13 @@ the prose, and [sources](../sources.md) the source library.
 | | Written for | What it gives | Extent |
 | --- | --- | --- | --- |
 | Expansive study | A reader with time and an open Missal | Every appointed text explained once, then two to five interpretations argued in full | 6,000–10,000 words of exposition; 20–50 printed pages |
-| Concise study | An educated reader at one sitting | The same interpretations, compared where their answers differ | 5,000–6,000 words; 10–12 printed pages |
+| Concise study | An educated reader at one sitting | The same interpretations, compared where their answers differ | 3,500–4,500 words; 10–12 printed pages |
 | Homily | An adult parish, hearing it once | One scene or question worked all the way through, ending in one act | 1,300–1,700 spoken words; 10–12 minutes |
 
-These extents hold in every language, whether or not anyone prints a PDF.
+These extents hold in every language, whether or not anyone prints a PDF. Preflight
+enforces the concise study's and the homily note's. For the rest, a document outside
+its range is a sign and not a fault: report what makes it so, the repetition or the
+missing reasoning, and let that decide whether it blocks.
 
 Each document is new writing for its own reader. The concise study and the homily
 select from the expansive study and explain again. Neither introduces a claim that

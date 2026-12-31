@@ -4,7 +4,9 @@ Decide whether this study serves a reader who has nothing else. Read it before y
 expansive study.
 
 Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
-`guidance/liturgy/propers/`, `concise.md` and `models.md`.
+`guidance/liturgy/propers/`, `concise.md` and `models.md`. For a postconciliar Mass
+read also "Published text and English" in `guidance/liturgy/postconciliar-propers.md`, and
+check that its notice stands where it says.
 
 ```sh
 python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition synthesis --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md

@@ -31,7 +31,8 @@ are complete and "Research PDF" otherwise.
 
 Each `[[components]]` entry has a `key`, a `path` used once, a `kind`, the `modes` it
 appears in (`research`, `synthesis`, `homily`), its `element_keys`, and what it
-`depends_on` and `references`.
+`depends_on` and `references`. Within each document, list the components in the order it
+prints them.
 
 | Kind | Mode | How many | Declares |
 | --- | --- | --- | --- |
@@ -84,8 +85,8 @@ sources = ["research/interpretations.md"]
 dimensions, macros or environments of its own.
 
 - Open each interpretation with `\properlane{key}{title}` and close it with one `fourSenses`
-  block, whose items are Literal, Allegorical, Moral and Anagogical (in es-US, Literal,
-  Alegórico, Moral and Anagógico). A short running head is set with `\runninghead{...}`.
+  block, whose items are `\item[Literal.]`, `\item[Allegorical.]`, `\item[Moral.]` and
+  `\item[Anagogical.]` (in es-US, `Literal.`, `Alegórico.`, `Moral.` and `Anagógico.`). A short running head is set with `\runninghead{...}`.
 - Sections have no printed numbers, so link to one by its name, as in
   `\hyperref[sec:date-location]{Scriptural Date and Location}`. `\ref` to a section is refused.
 - An `\input{...}` is written literally. The programs trace the sources by reading them and
@@ -114,9 +115,10 @@ A `[presentation]` table names a different component for each role.
 | `themes` | front-matter | 3 to 4 | The essay "The Propers: Themes and Movement" |
 | `commentary` | integrated-commentary | begins 5 | The comparison |
 
-The chronology component references `research/chronology-annotations.tex` and
-`research/chronology-table.tex`. The expansive study's appendix is the other generated page,
-`generated/scriptural-date-location.tex`. To print a second evidence profile beside the
+The expansive study's appendix of dates is the other generated page,
+`generated/scriptural-date-location.tex`: declare it as a `front-matter` component in
+`research` mode. Both generated pages name `research/chronology-annotations.tex` and
+`research/chronology-table.tex` in their `references`. To print a second evidence profile beside the
 default date, select it in `research/chronology-profile-comparisons.toml` and regenerate:
 
 ```sh
