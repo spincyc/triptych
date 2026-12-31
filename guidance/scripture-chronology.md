@@ -2025,9 +2025,7 @@ orientation table; existing dossiers retain their original interface.
   differently, an unlabelled date true of only some of them. Outside a
   dossier row the form has no standing and meets the era-qualified scan
   above. The Date cell is unchanged and still carries only its generated
-  annotation. The 1962
-  [page-2 rule](liturgy/roman-1962-propers.md#page-2-scriptural-date-and-location)
-  says when a dossier uses the form.
+  annotation.
 
 The second refusal is the one that answers "it does not invent one". A date is
 a well-formed integer, so a wrong one reads exactly like a right one, and no
@@ -2038,11 +2036,12 @@ corpus answers `undated-in-tradition` or `research-pending` there is no
 assertion to name, the cell carries no figure, and the guide states the
 absence — which is this section's own rule, made mechanical.
 
-`workflows/OPERATOR.md` and `workflows/ARCHITECTURE.md` carry the workflow
-side of it. Other consumers remain bound by §14; a consumer outside the
-1962 and explicitly bound postconciliar PC-S adapters has no proper-specific
-wiring yet. The source-neutral chronology corpus remains independently
-queryable without acquiring any liturgical family's ownership or judgments.
+In `proper-study`, the research stage writes the record, its reviewer reads
+each row against its source, and the later gates hold the page to it. Other
+consumers remain bound by §14; a consumer outside the 1962 and explicitly bound
+postconciliar PC-S adapters has no proper-specific wiring yet. The
+source-neutral chronology corpus remains independently queryable without
+acquiring any liturgical family's ownership or judgments.
 
 ---
 

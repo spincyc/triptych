@@ -109,7 +109,7 @@ of them stale; do not take the proposal's list as the set.
 check does not go on `research-preflight`. `proper-components.toml` is first
 written by `author-study`, after that gate, so `--require-authority` starts at
 `study-preflight` and every later content, artifact and publication gate
-repeats it. `workflows/OPERATOR.md`, under `proper-study` version 7, records
+repeats it. `workflows/OPERATOR-HISTORY.md`, under `proper-study` version 7, records
 the reasoning.
 
 **One text under two names, decided 2026-09-23.** Sermo 50, De paralytico

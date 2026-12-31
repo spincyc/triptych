@@ -32,10 +32,10 @@ being read.
 ## Scope boundary
 
 The propers collections are **bounded at the set already published**. The
-maintainer closed them on 2026-07-25. Each provider brings its published propers
-to the current profile — English, two editions apiece — and authors no further
-calendar targets. The reference works, ordinaries, and the comparative study are
-outside this boundary and continue.
+maintainer closed them on 2026-07-25. Each provider maintains its published
+propers and authors no calendar target beyond those authorized below. The
+reference works, ordinaries, and the comparative study are outside this boundary
+and continue.
 
 On 2026-08-19 the maintainer reopened this boundary for exactly three Claude
 targets: the 1962 temporal guides `51`–`53`, the Eleventh through Thirteenth
@@ -60,11 +60,10 @@ be able to place any guide that does get written. They are **not** a queue, and
 an identity with no guide is the normal state of this collection, not debt.
 
 The reasoning is kept because the pressure to resume will recur. The fixed
-inventory runs to roughly five hundred targets, which the canonical-plus-synthesis
-pair doubles; at the depth these guides are authored to, that is not a backlog
-but an asymptote, and the marginal value of the four-hundredth Sunday guide is a
-small fraction of the first. A library that can be finished is worth more than
-one that cannot.
+inventory runs to roughly five hundred targets, each of them three documents; at
+the depth these guides are authored to, that is not a backlog but an asymptote,
+and the marginal value of the four-hundredth Sunday guide is a small fraction of
+the first. A library that can be finished is worth more than one that cannot.
 
 ### Authorized targets
 
@@ -529,7 +528,7 @@ and authorized Gemini's U.S. Spanish Advent I–III proper studies in both rites
 [language paths](../repository.md#language-paths)) — on
 `feature/triptych/spanish`. Each Spanish proper study follows the same terms
 stated for 12 December 2026 and the universal Spanish prose standard in
-`guidance/editorial.md`: written natively in classic, authentically Catholic
+`guidance/editorial/spanish.md`: written natively in classic, authentically Catholic
 U.S. Spanish (*ustedes*) from verified Spanish and original-language witnesses
 while keeping the section architecture of Gemini's English counterpart and
 without translating English prose. For the 1962 Spanish propers, where no
@@ -894,16 +893,9 @@ Catholic Spanish (*ustedes*) without translating English prose.
 
 ### Reference-only publication scope
 
-An additional authorization here replaces full appointed-text reproduction
-with original commentary and precise source locators for the named provider and
-identity. It does not change source rights or waive source verification, complete
-element coverage, the three-document contract, independent review or deployment
-checks. The owning 1962 and three-document profiles define this schema-2 mode.
-
-No reference-only target is currently authorized. On 19 October 2026 the
-maintainer withdrew that scope for GPT F01 and restored the requirement for
-full sourced material. The ordinary F01 production authorization above remains
-active; this withdraws the exception, not the publication target.
+No reference-only target is authorized. [The 1962
+profile](roman-1962-propers.md#authorized-reference-only-studies) says what such a
+study is and gives the exact line that would authorize one here.
 
 ### Withdrawn targets
 
@@ -971,9 +963,10 @@ so they are not made again:
   banded registry; there was nothing to reconstruct.
 - It said the two profiles define a study edition at the bare id and a full-text
   edition at `<id>-full-text`. No `-full-text` leaf, PDF, or release record has
-  ever existed. The pair that was actually built is the canonical leaf and its
-  mechanical `-synthesis` companion, compiled through `proper-components.toml`
-  and owned by [the repository contract](../repository.md).
+  ever existed. The [three-document profile](propers-three-documents.md) owns
+  what a target publishes now, and [the 1962
+  profile](roman-1962-propers.md#guides-on-the-older-two-document-contract) what
+  the older two-document guides keep.
 
 ## Counting rule
 
