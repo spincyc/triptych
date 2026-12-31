@@ -101,12 +101,24 @@ class SeptemberCollectCorrectionTests(unittest.TestCase):
         self.assertIn("withdrawn for this Collect", legacy_target["notes"])
         self.assertIn("Secret/Postcommunion verification is otherwise unchanged", legacy_target["notes"])
 
-    def test_existing_exact_english_absence_is_retained(self):
+    def test_english_translates_the_corrected_latin_and_names_no_printed_source(self):
+        # No printing with this Latin has an English for it, and until 2026-10-30 the ledger
+        # said so. Commit 0b7da814a9 then gave it a reviewed study translation of our own.
         ledger = tomllib.loads((ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml").read_text())
-        rows = [r for r in ledger.get("untranslated", []) if (r.get("mass"),r.get("form_id"),r.get("proper"),r.get("cycle"),r.get("occurrence"),r.get("lang"),r.get("extent")) == (KEY.mass,"main","Collect","all",1,"en","body")]
-        self.assertEqual(1,len(rows))
-        self.assertEqual({"kind":"no-exemplar"},rows[0]["reason"])
-        self.assertEqual("unavailable",rows[0]["availability"])
+        target = (KEY.mass, "main", "Collect", "all", 1)
+        def at_target(rows):
+            return [r for r in rows if (r["mass"], r.get("form_id", "main"), r["proper"], r.get("cycle", "all"), r.get("occurrence", 1)) == target]
+        self.assertEqual([], at_target(ledger.get("untranslated", [])))
+        (row,) = at_target(ledger["entries"])
+        self.assertEqual((HASH, self.row["source_id"]), (row["source_latin_sha256"], row["source_latin_passage_id"]))
+        self.assertNotIn("witness", row)
+        (english,) = row["translations"]
+        self.assertEqual(("en", "project-created"), (english["lang"], english["rights"]))
+        self.assertNotIn("source_id", english)
+        review = json.loads((ROOT / row["translation_review"]).read_text())
+        (reviewed,) = [r for r in review["rows"] if tuple(r["target"]) == target]
+        self.assertEqual("accepted-original", reviewed["review_decision"])
+        self.assertEqual((HASH, text_sha256(english["text"])), (reviewed["source_latin_sha256"], reviewed["english_sha256"]))
 
     def test_actual_cli_raw_and_appointed_collect_publish_correct_bytes(self):
         command=[sys.executable,"-B",str(ROOT/"tools/mass-propers"),"show","--calendar","roman-1962","--mass",KEY.mass,"--format","json"]
