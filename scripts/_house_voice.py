@@ -121,7 +121,7 @@ SECTIONING = re.compile(r"\\section\*?\Z")
 #
 # The homily's terminal note is the fourth, and was added on 2026-10-16 with
 # the rules on the editor's synthesis. It is the homily's terminal apparatus
-# (`guidance/liturgy/propers-three-documents.md`: "each homily
+# (`guidance/liturgy/propers/manifest.md`: "each homily
 # terminal-apparatus component exactly once after it"), which every published
 # homily heads "Note on Sources and Delivery" or "Source and delivery note"
 # and whose leaves describe it as "everything the speech itself must not
@@ -755,3 +755,70 @@ def house_voice(source: str, language: str | None = None
         seen.add((at, label))
         report.append((words.count("\n", 0, at) + 1, label, quotation))
     return report
+
+
+# --- Production facts --------------------------------------------------------
+#
+# How a document was made, counted, checked or timed, wherever it is printed.
+# Unlike the rules above, these are read in the terminal note, the scope
+# appendix and the references too: `house_voice` leaves those alone, and they
+# are where such facts collect. `guidance/liturgy/propers/homily.md` sends them
+# to `research/production-review.md`. Each rule is a form no source, prayer or
+# commentary uses; words that liturgical prose shares with production
+# (`gate`, `commit`, `registered`, `digest`, `collated`) are left out.
+PRODUCTION: tuple[tuple[str, re.Pattern], ...] = (
+    ("a file check is reported",
+     _pattern(r"\b(?:re-?)?hash(?:es|ed|ing)?\b|\bchecksums?\b|\bSHA-?\d+\b"
+              r"|\brecomputed\b|\bbyte (?:length|count)s?\b|\b\d+ ?dpi\b"
+              r"|\bsumas? de verificaci\u00f3n\b|\bhuellas? digital(?:es)?\b")),
+    ("a word count or a timing is reported",
+     _pattern(r"\bword[- ]counts?\b|\bplain count\b"
+              r"|\bwhitespace-delimited\b"
+              r"|\b\d[\d,. ]*(?:--|-|\u2013)?[\d,. ]*(?:spoken |running )?words"
+              r" (?:a|per) minute\b"
+              r"|\b(?:\d{3,}|\d+,\d{3}) (?:spoken |running )?words\b"
+              r"|\b(?:no one has|not been|never been|no delivery has been)"
+              r" (?:delivered or )?timed\b|\bno one has delivered\b"
+              r"|\baudible rehearsal\b"
+              r"|\brecuento de palabras\b|\bpalabras (?:por|al) minuto\b"
+              r"|\b(?:\d{3,}|\d+[., ]\d{3}) palabras\b|\bno cronometrad[oa]s?\b")),
+    ("a production stage or role is named",
+     _pattern(r"\b(?:research|registration|review|evaluation|authoring) stage\b"
+              r"|\bworkflow\b|\bpreflight\b|\bindependent reviewer\b"
+              r"|\bmaintainer(?:s|['\u2019]s)?\b|\belement keys?\b"
+              r"|\bproduction records?\b"
+              r"|\bbefore this (?:condensation|derivation)\b"
+              r"|\bfor this derivation\b"
+              r"|\bflujo de trabajo\b|\betapa de (?:investigaci\u00f3n"
+              r"|registro|revisi\u00f3n)\b|\bmantenedor(?:a|es)?\b")),
+    ("an evidence class is printed as a code",
+     re.compile(r"\b(?:[Cc]lass|[Cc]lase) [A-E]\b(?!\.[ ~]?[A-Z])")),
+    ("a test of the argument is reported",
+     _pattern(r"\b(?:with|under|given) (?:unrelated|other|different) readings,?"
+              r" (?:the|this|its) \w+ (?:does|do|would|could|will) not\b"
+              r"|\b(?:argument|homily|sermon) (?:does|would|could|will)"
+              r" not survive\b(?=\s*[.,;:])")),
+    ("the repository or its library is named",
+     _pattern(r"\b(?:the|this) (?:project['\u2019]s )?repository\b(?!['\u2019]s licen[cs]e)"
+              r"|\bstanding registry\b|\bregister of authorial standing\b"
+              r"|\btracked (?:transcriptions?|texts?|artifacts?|bytes)\b"
+              r"|\b(?:el|este) repositorio\b")),
+)
+RECORD_PATH = re.compile(
+    r"\b(?:research|propers)/[A-Za-z0-9_-]+\.(?:md|toml|tex|txt)\b")
+
+
+def production_vocabulary(source: str) -> list[tuple[int, str, str]]:
+    """Every place the file prints how it was made: `(line, rule, sentence)`."""
+    marked = _uncomment(source).replace("\x00", " ")
+    words = prose(marked)
+    found = [(hit.start(), label, _quote(marked, *hit.span()))
+             for label, rule in PRODUCTION for hit in rule.finditer(words)]
+    found += [(hit.start(), "a research record is named by its path",
+               _quote(marked, *hit.span()))
+              for hit in RECORD_PATH.finditer(marked)]
+    placed: dict[tuple[str, str], int] = {}
+    for at, label, quotation in sorted(found):
+        placed.setdefault((label, quotation), at)
+    return [(words.count("\n", 0, at) + 1, label, quotation)
+            for (label, quotation), at in placed.items()]

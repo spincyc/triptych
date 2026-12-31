@@ -26,6 +26,9 @@ KINDS = {"front-matter", "appointed-text", "proper-treatment", "interpretive-lan
 PRESENTATION_CONTRACT = "interpretive-pagination-v1"
 FORMAT_CONTRACT = "propers-format-v1"
 AUTHORITY_CONTRACT = "authority-standing-v1"
+COVERAGE_CONTRACT = "argued-elements-v1"
+# A lane under that contract argues from at least this many appointed texts.
+ARGUED_ELEMENTS = 3
 AUTHORITY_REGISTRY = Path("src/sources/inventories/author-standing-v1.toml")
 # Decision D1 of 2026-09-22: Fathers, canonized saints (Doctors among them) and
 # the Blessed may carry a reading, and at least one of the two must be a Father
@@ -95,6 +98,43 @@ def authority_contract(data: dict, *, required: bool = False) -> bool:
     if data.get("schema") != 2 or value != AUTHORITY_CONTRACT:
         raise ValueError(f"authority_contract must be {AUTHORITY_CONTRACT!r}")
     return True
+
+
+def coverage_contract(data: dict, *, required: bool = False) -> bool:
+    """Opt in explicitly; without the pin every lane and companion covers the whole Mass."""
+    value = data.get("coverage_contract")
+    if value is None and not required:
+        return False
+    if data.get("schema") != 2 or value != COVERAGE_CONTRACT:
+        raise ValueError(f"coverage_contract must be {COVERAGE_CONTRACT!r}")
+    return True
+
+
+# The names the calendar sources give a reading, in either form and language.
+READING_NAME = re.compile(
+    r"\b(?:Epistle|Lesson|Gospel|Passion|Prophecy|(?:First|Second|Third|Fourth|Fifth|Sixth"
+    r"|Seventh) Reading|Reading|Ep[ií]stola|Lecci[oó]n|Evangelio|Pasi[oó]n|Profec[ií]a"
+    r"|(?:Primera|Segunda|Tercera|Cuarta|Quinta|Sexta|S[eé]ptima) lectura|Lectura)\b", re.I)
+NOT_A_READING = re.compile(
+    r"acclamation|aclamaci[oó]n|\bverse\b|\bvers[ií]culo\b|\bbefore\b|\bantes\b|\blast gospel\b"
+    r"|\b[uú]ltimo evangelio\b|alleluia|aleluya|antiphon|ant[ií]fona|psalm|salmo|preface|prefacio"
+    r"|prayer|oraci[oó]n|blessing over|dismissal", re.I)
+
+
+def reading_elements(leaf: Path) -> set[str]:
+    """The elements that are readings, by the names in the leaf's chronology record.
+
+    The manifest's own keys do not say: a study may call its Gospel "gospel" or
+    "samaritan". Empty where there is no record or it names no reading.
+    """
+    record = leaf / "research/chronology.toml"
+    if not record.is_file():
+        return set()
+    rows = tomllib.loads(record.read_text(encoding="utf-8")).get("elements", [])
+    return {row["key"] for row in rows
+            if isinstance(row, dict) and isinstance(row.get("key"), str)
+            and READING_NAME.search(str(row.get("name", "")))
+            and not NOT_A_READING.search(str(row.get("name", "")))}
 
 
 def authority_lanes(data: dict, repository: Path) -> None:
@@ -905,7 +945,7 @@ def include_graph(entry: Path, leaf: Path, provider_root: Path, *, assembly=None
 
 def audit_v2(data: dict, path: Path, provider_root: Path, *, phase: str = "content",
              edition: str | None = None, build_root: Path | None = None,
-             require_authority: bool = False) -> None:
+             require_authority: bool = False, require_coverage: bool = False) -> None:
     if data.get("schema") != 2:
         raise ValueError("three-edition validation requires schema = 2")
     data = complete(data, path.parent)
@@ -971,12 +1011,18 @@ def audit_v2(data: dict, path: Path, provider_root: Path, *, phase: str = "conte
             visit(dependency, trail | {key})
     for key in records:
         visit(key, set())
+    argued = coverage_contract(data, required=require_coverage)
+    readings = reading_elements(leaf) & set(elements) if argued else set()
     for kind, mode in (("appointed-text", "research"), ("proper-treatment", "research"),
                        ("integrated-commentary", "synthesis"), ("homily", "homily")):
         matches = [item for item in components if item["kind"] == kind]
         if len(matches) != 1 or matches[0]["modes"] != [mode]:
             raise ValueError(f"exactly one {kind} component in {mode} mode is required")
-        if set(matches[0].get("element_keys", [])) != set(elements):
+        covered = set(matches[0].get("element_keys", []))
+        if argued and mode != "research":
+            if not covered:
+                raise ValueError(f"{kind} must declare the elements it uses")
+        elif covered != set(elements):
             raise ValueError(f"{kind} must declare coverage of every element key")
     for mode in MODES:
         if not any(item["kind"] == "terminal-apparatus" and mode in item["modes"] for item in components):
@@ -998,7 +1044,16 @@ def audit_v2(data: dict, path: Path, provider_root: Path, *, phase: str = "conte
             raise ValueError(f"lane {key} requires at least two distinct authors")
         if set(strings(lane.get("senses"), f"lane {key} senses")) != SENSES:
             raise ValueError(f"lane {key} requires all four senses")
-        if set(strings(lane.get("element_keys"), f"lane {key} element_keys")) != set(elements):
+        claimed = set(strings(lane.get("element_keys"), f"lane {key} element_keys"))
+        if argued:
+            if claimed - set(elements):
+                raise ValueError(f"lane {key}: undeclared element key")
+            if len(claimed) < ARGUED_ELEMENTS:
+                raise ValueError(f"lane {key} must argue from at least {ARGUED_ELEMENTS} elements")
+            if readings and not claimed & readings:
+                raise ValueError(f"lane {key} must argue from at least one reading: "
+                                 f"{', '.join(sorted(readings))}")
+        elif claimed != set(elements):
             raise ValueError(f"lane {key} must cover every element key")
         for reference in strings(lane.get("component_keys"), f"lane {key} component_keys"):
             component = records.get(reference)
@@ -1007,8 +1062,10 @@ def audit_v2(data: dict, path: Path, provider_root: Path, *, phase: str = "conte
                 raise ValueError(f"lane {key} must own distinct research interpretive-lane components")
             bound_components.add(reference)
         coverage = set().union(*(set(records[ref].get("element_keys", [])) for ref in lane["component_keys"]))
-        if coverage != set(elements):
-            raise ValueError(f"lane {key} component coverage must include every element key")
+        if coverage != claimed:
+            raise ValueError(f"lane {key} component coverage must "
+                             + ("equal the elements the lane declares" if argued
+                                else "include every element key"))
     if bound_components != {key for key, item in records.items() if item["kind"] == "interpretive-lane"}:
         raise ValueError("every interpretive-lane component must belong to one declared lane")
     lane_source_paths(data, leaf, exists=check_files)

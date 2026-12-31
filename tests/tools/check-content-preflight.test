@@ -36,7 +36,7 @@ trap 'rm -rf "$sandbox"' EXIT INT TERM
 # --list is the enumeration every other assertion is written against.
 run_tool --list >"$sandbox/first.txt"
 listed="$(wc -l <"$sandbox/first.txt" | tr -d ' ')"
-[ "$listed" = 13 ] || fail "--list named $listed checks, expected 13"
+[ "$listed" = 22 ] || fail "--list named $listed checks, expected 22"
 run_tool --list >"$sandbox/second.txt"
 cmp -s "$sandbox/first.txt" "$sandbox/second.txt" || fail "--list is not byte-stable"
 sort -c "$sandbox/first.txt" || fail "--list is not in sorted order"
@@ -648,10 +648,18 @@ write_manifest "$good_relation"
 
 chrono="$sandbox/chrono"
 fourteenth="liturgy/roman-rite/1962/propers/temporal/54-fourteenth-after-pentecost"
-mkdir -p "$chrono/src/gpt/$(dirname "$fourteenth")"
-cp -R "$repo/src/gpt/$fourteenth" "$chrono/src/gpt/$fourteenth"
+# The leaf as it stood before its pages were generated from a document type:
+# the rules below bind the hand-wired leaf, whose chronology record and date
+# cells an author can still get wrong.
+mkdir -p "$chrono"
+git -C "$repo" archive bdb39998e688db84df8d5b3340a4c056f5cb73de -- "src/gpt/$fourteenth" \
+	>"$sandbox/fourteenth.tar" ||
+	fail "the chronology fixture's commit is not in this history"
+tar -x -f "$sandbox/fourteenth.tar" -C "$chrono"
 ln -s "$repo/src/sources" "$chrono/src/sources"
-rm -f "$chrono/src/gpt/$fourteenth/research/chronology.toml"
+# Neither the record nor the projection is there yet; the tool writes both.
+rm -f "$chrono/src/gpt/$fourteenth/research/chronology.toml" \
+	"$chrono/src/gpt/$fourteenth/research/chronology-annotations.tex"
 sed -i.bak 's/{unknown}{unknown}/{proper}{16}/' \
 	"$chrono/src/gpt/$fourteenth/generation-metadata.tex"
 rm -f "$chrono/src/gpt/$fourteenth/generation-metadata.tex.bak"

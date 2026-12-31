@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import bisect
+import contextlib
 import functools
 import re
 import subprocess
@@ -22,7 +23,13 @@ from _corpus import (  # noqa: E402
     PRODUCTION_RE,
     active_tex,
 )
-from _house_voice import house_voice, unscreened  # noqa: E402
+from _house_voice import (  # noqa: E402
+    house_voice,
+    production_vocabulary,
+    prose as unmarked,
+    unscreened,
+)
+import _source_pack as pack  # noqa: E402
 import _spanish_screens as es  # noqa: E402
 from _tooling import Example, with_examples  # noqa: E402
 
@@ -38,13 +45,17 @@ EXAMPLES = {
             "53-thirteenth-after-pentecost",
             (
                 "bindings-valid: 98 bindings, every id registered and every reviewed state fingerprinted as the library computes it",
-                "chronology-annotations-current: research/chronology-annotations.tex carries the complete live projection for 7 scriptural elements and 15 projected candidates",
-                "chronology-claims-supported: 13 generated orientation rows with exact passage reach and complete candidates",
-                "chronology-record-current: 7 scriptural elements, 15 corpus assertions carried, current with the corpus",
+                "chronology-annotations-current: research/chronology-annotations.tex carries the complete live projection for 7 scriptural elements and 22 projected candidates",
+                "chronology-claims-supported: 14 generated orientation rows with exact passage reach and complete candidates",
+                "chronology-record-current: 7 scriptural elements, 22 corpus assertions carried, current with the corpus",
                 "citation-format: not applicable: publication language en-US",
+                "companion-length: not in scope: only a schema-2 proper study has these companions",
+                "companion-overlap: not in scope: only a schema-2 proper study has these companions",
                 "english-leakage: not applicable: publication language en-US",
                 "house-voice: 17 reader-facing files, no sentence taking the guide, its apparatus or the repository as its subject; not screened: sections/50-interpretive.tex:2 marks no \\pfield in 'The Propers: Interpretive Possibilities', so the protected exploratory notice cannot be told from the proposals and no rule ran over that section",
                 "identifiers-resolve: the leaf prints no source identifier",
+                "interpretation-names: not in scope: only a schema-2 proper study has these companions",
+                "production-vocabulary: not in scope: only a schema-2 proper study has these companions",
                 "proposal-fields: not in scope: sections/50-interpretive.tex marks no proposal with \\begin{proposal}, so no proposal's fields can be read from the source",
                 "quotation-sources: not applicable: publication language en-US",
                 "references-used: 29 entries, every one used in the body",
@@ -56,6 +67,18 @@ EXAMPLES = {
                 "unquoted-not-quoted: 0 sources declared unquoted, none attributed a quotation",
             ),
             "the whole preflight over a published leaf; exits 0",
+        ),
+        Example(
+            "tools/check-content-preflight --provider claude --document "
+            "liturgy/roman-rite/1962/propers/temporal/"
+            "05-vigil-of-the-nativity --count",
+            (
+                "concise study: 4,144 words (overview 129, themes 907, commentary 3,108); takes 3,200 to 5,000",
+                "overlap with the study: 4.4%; limit 15%",
+                "homily note: 528 words; takes at most 250",
+            ),
+            "what companion-length and companion-overlap measure, for a leaf "
+            "of any version",
         ),
         Example(
             "tools/check-content-preflight --provider gpt --document "
@@ -1340,14 +1363,17 @@ def check_relation_coverage(leaf: Path, root: Path,
 
     data = load_manifest(manifest)
     if data.get("schema") == 2:
-        from _proper_components import audit_v2
+        from _proper_components import audit_v2, coverage_contract
 
         provider_root = root / "src" / leaf.relative_to(root / "src").parts[0]
         # The schema owns lane coverage. Scope validation checks those record
         # relations without demanding companions a later author will write.
         audit_v2(data, manifest, provider_root, phase="scope")
         return [], (f"{len(data['lanes'])} interpretive lanes, each declaring "
-                    "all four senses and whole-proper component coverage")
+                    "all four senses and " + (
+                        "the elements it argues from"
+                        if coverage_contract(data)
+                        else "whole-proper component coverage"))
     claimed: dict[str, set[str]] = {}
     for component in data.get("components", []):
         claimed.setdefault(component.get("kind", ""), set()).update(
@@ -2841,8 +2867,33 @@ def _annotations_scope(leaf: Path, assembly=None) -> tuple[bool, str]:
     )
 
 
+# Assemblies held while one invocation reads a leaf that nothing is editing;
+# None outside it, when every call reads afresh.
+_held_assemblies: dict | None = None
+
+
+@contextlib.contextmanager
+def one_reading():
+    """Let the chronology checks of one invocation share the corpus's answer."""
+    global _held_assemblies
+    _held_assemblies = {}
+    try:
+        yield
+    finally:
+        _held_assemblies = None
+
+
 def _chronology_assembly(leaf: Path, root: Path):
     """Validate typed generated content before trusting its live projection."""
+    if _held_assemblies is None:
+        return _read_assembly(leaf, root)
+    key = (leaf, root)
+    if key not in _held_assemblies:
+        _held_assemblies[key] = _read_assembly(leaf, root)
+    return _held_assemblies[key]
+
+
+def _read_assembly(leaf: Path, root: Path):
     import _document_types
 
     assembly = _document_types.Assembly(root)
@@ -4228,6 +4279,280 @@ def check_section_references(leaf: Path, root: Path,
                       f"to by number")
 
 
+# --- What the companions print -----------------------------------------------
+#
+# Four checks on the reader text of a proper study, binding from `proper-study`
+# v27 or from the manifest's coverage pin, which that version introduced.
+READER_TEXT_FROM = ("proper-study", 27)
+
+# The concise study's own prose: `[presentation]` names its components. The
+# inventory is the appointed map, the chronology page is generated, and the
+# apparatus is references; none of the three is counted, and no footnote is.
+CONCISE_ROLES = ("overview", "themes", "commentary")
+CONCISE_WORDS = (3200, 5000)
+NOTE_WORDS = 250
+# The share of the concise study's eight-word runs, quotations left out, that
+# also stand in its own study. On 2026-12-31 every GPT guide was under 6% and
+# every Gemini guide under 13%; the Claude guides ran from 2% to 33%, and those
+# above the limit carry over whole sentences.
+OVERLAP_RUN = 8
+OVERLAP_LIMIT = 0.15
+READER_WORD = re.compile(r"\x00|[^\W_]+(?:['\u2019-][^\W_]+)*")
+
+
+def _reader_text_scope(leaf: Path) -> tuple[bool, str]:
+    from _proper_components import COVERAGE_CONTRACT
+
+    if not three_document_study(leaf):
+        return False, "only a schema-2 proper study has these companions"
+    production = _stated_production(leaf)
+    workflow, version = READER_TEXT_FROM
+    if production and production[0] == workflow and production[1] >= version:
+        return True, f"the leaf states {workflow} v{production[1]}"
+    data = tomllib.loads((leaf / MANIFEST).read_text(encoding="utf-8"))
+    if data.get("coverage_contract") == COVERAGE_CONTRACT:
+        return True, f"the leaf pins {COVERAGE_CONTRACT}"
+    return False, (f"the leaf does not state {workflow} v{version} or later "
+                   f"and does not pin {COVERAGE_CONTRACT}")
+
+
+def _reader_words(tex: str, *, notes: bool = False) -> list[str]:
+    return [word.lower() for word in
+            READER_WORD.findall(pack.plain(tex, notes=notes))]
+
+
+def concise_files(leaf: Path) -> dict[str, Path]:
+    """The concise study's written components, by their presentation role."""
+    data = tomllib.loads((leaf / MANIFEST).read_text(encoding="utf-8"))
+    roles = data.get("presentation") or {}
+    paths = {item.get("key"): item.get("path")
+             for item in data.get("components", [])}
+    missing = [role for role in CONCISE_ROLES if not paths.get(roles.get(role))]
+    if missing:
+        raise ValueError(f"[presentation] names no component for "
+                         f"{', '.join(missing)}")
+    return {role: leaf / paths[roles[role]] for role in CONCISE_ROLES}
+
+
+def concise_words(leaf: Path) -> dict[str, int]:
+    return {role: len(_reader_words(path.read_text(encoding="utf-8")))
+            for role, path in concise_files(leaf).items()}
+
+
+HEADING_LINE = re.compile(r"\\(?:sub)*section\*?\{[^{}]*\}")
+
+
+def homily_note_words(leaf: Path) -> int:
+    """The words of the homily's printed note, its reference list left out."""
+    total = 0
+    for item in pack.components(leaf, HOMILY_EDITION):
+        if item.get("kind") != "terminal-apparatus":
+            continue
+        text = pack.uncomment((leaf / item["path"]).read_text(encoding="utf-8"))
+        for heading in (REFERENCES, SPANISH_REFERENCES):
+            start = heading.search(text)
+            if start:
+                after = SECTION.search(text, start.end())
+                text = text[:start.start()] + (
+                    text[after.start():] if after else "")
+        total += len(_reader_words(HEADING_LINE.sub(" ", text), notes=True))
+    return total
+
+
+def _runs(words: list[str]) -> list[tuple[str, ...] | None]:
+    """Every run of `OVERLAP_RUN` words; None where a quotation breaks it."""
+    return [None if pack.GAP in run else run for run in
+            zip(*(words[at:] for at in range(OVERLAP_RUN)))]
+
+
+def companion_overlap(leaf: Path) -> tuple[float, list[tuple[str, str, int]]]:
+    """`(share, [(file, words, length)])`, the longest shared passages first."""
+    study: set = set()
+    for item in pack.components(leaf, RESEARCH_EDITION):
+        if item.get("kind") != "terminal-apparatus":
+            study.update(_runs(_reader_words(pack.without_quotations(
+                (leaf / item["path"]).read_text(encoding="utf-8")))))
+    study.discard(None)
+    total = shared = 0
+    passages = []
+    for path in concise_files(leaf).values():
+        words = _reader_words(pack.without_quotations(
+            path.read_text(encoding="utf-8")))
+        start = None
+        runs = _runs(words) + [None]
+        for at, run in enumerate(runs):
+            total += run is not None
+            if run is not None and run in study:
+                shared += 1
+                start = at if start is None else start
+            elif start is not None:
+                stop = at + OVERLAP_RUN - 1
+                passages.append((path.relative_to(leaf).as_posix(),
+                                 " ".join(words[start:stop]), stop - start))
+                start = None
+    passages.sort(key=lambda one: -one[2])
+    return shared / total if total else 0.0, passages
+
+
+def check_companion_length(leaf: Path, root: Path,
+                           edition: str = LEAF_EDITION
+                           ) -> tuple[list[str], str]:
+    """The concise study and the homily's note keep to their lengths."""
+    bound, why = _reader_text_scope(leaf)
+    if not bound:
+        return [], f"not in scope: {why}"
+    problems, measured = [], []
+    if edition in (SYNTHESIS_EDITION, LEAF_EDITION):
+        words = concise_words(leaf)
+        total = sum(words.values())
+        parts = ", ".join(f"{role} {count:,}" for role, count in words.items())
+        measured.append(f"concise study {total:,} words ({parts})")
+        low, high = CONCISE_WORDS
+        if not low <= total <= high:
+            problems.append(
+                f"the concise study has {total:,} words of reader text "
+                f"({parts}); it takes {low:,} to {high:,}, footnotes, "
+                f"references, the inventory and the generated page not counted")
+    if edition in (HOMILY_EDITION, LEAF_EDITION):
+        note = homily_note_words(leaf)
+        measured.append(f"homily note {note} words")
+        if note > NOTE_WORDS:
+            problems.append(
+                f"the homily's printed note has {note} words; it takes at most "
+                f"{NOTE_WORDS}, its References list not counted")
+    return problems, "; ".join(measured) or (
+        "not applicable: the study has no length of its own here")
+
+
+def check_companion_overlap(leaf: Path, root: Path,
+                            edition: str = LEAF_EDITION
+                            ) -> tuple[list[str], str]:
+    """The concise study is written anew and not cut from its study."""
+    bound, why = _reader_text_scope(leaf)
+    if not bound:
+        return [], f"not in scope: {why}"
+    if edition not in (SYNTHESIS_EDITION, LEAF_EDITION):
+        return [], "not applicable: this measures the concise study"
+    share, passages = companion_overlap(leaf)
+    if share <= OVERLAP_LIMIT:
+        return [], (f"{share:.1%} of the concise study's {OVERLAP_RUN}-word "
+                    f"runs stand in its study (limit {OVERLAP_LIMIT:.0%})")
+    return [f"{share:.1%} of the concise study's {OVERLAP_RUN}-word runs, "
+            f"quotations left out, stand in its study; the limit is "
+            f"{OVERLAP_LIMIT:.0%}. Write these passages anew"] + [
+        f"{where}: {length} words from the study: \"{text[:160]}\""
+        for where, text, length in passages[:12]], ""
+
+
+ORDINAL = r"(?:first|second|third|fourth|fifth|last|former|latter)"
+ORDINALS = (rf"{ORDINAL}(?:\s*(?:,|,?\s*and|or)\s+(?:the\s+)?{ORDINAL})*"
+            r"(?:\s+(?:two|three|four))?")
+SPANISH_ORDINAL = r"(?:primera|segunda|tercera|cuarta|quinta|\u00faltima)"
+INTERPRETATION_BY_NUMBER = re.compile(
+    rf"\b{ORDINALS}\s+interpretations?\b"
+    rf"|\b{SPANISH_ORDINAL}(?:\s*(?:,|y|o|e)\s+(?:la\s+)?{SPANISH_ORDINAL})*"
+    r"\s+interpretaci(?:\u00f3n|ones)\b", re.I)
+# "Reading" is also a lesson of the Mass, so its number is read only in a 1962
+# guide, whose Mass has an Epistle and no First Reading.
+READING_BY_NUMBER = re.compile(rf"\b{ORDINALS}\s+readings?\b", re.I)
+# The number is beside the claim: a heading's title, or a title set in italics
+# or quotation marks within the next words.
+NAMED = re.compile(r"\s*[:\u2014]\s*\S")
+TITLE_NEAR = re.compile(r"\\(?:textit|emph|work)\s*\{|``|[\u201c\u00ab]")
+TITLE_REACH = 70
+# A source's own numbered interpretations are the source's to number; "this
+# second interpretation" points at the one the section is headed with; "no
+# second reading" is not an interpretation at all.
+OF_A_SOURCE = re.compile(
+    r"(?:\b(?i:his|her|their|sus?|this|esta|no|an?|una)|\b[A-Z][\w.]*['\u2019]s?)\s+\Z")
+OF_A_SOURCE_AFTER = re.compile(
+    r"\s+(?:of|by|in|from|de|en)\s+(?:Sts?\.?\s+|San(?:to|ta)?\s+)?[A-Z\u00c0-\u00dd]")
+SOURCE_COUNTS = re.compile(
+    r"\b(?:gives?|gave|offers?|offered|proposes?|proposed|reports?|reported"
+    r"|records?|lists?|knows?|knew|weighs?|distinguishes|da|ofrece|propone"
+    r"|recoge|distingue)\s+(?:two|three|four|five|several|both|dos|tres"
+    r"|cuatro|varias)\s+(?:\w+\s+)?(?:interpretations|readings|explanations"
+    r"|interpretaciones|lecturas|explicaciones)\b", re.I)
+NOT_AN_INTERPRETATION = re.compile(
+    r"\b(?:Office|Matins|nocturn|vigil|lectionary|manuscripts?|variant"
+    r"|Breviary|lesson)\b", re.I)
+
+
+def interpretations_by_number(text: str, readings: bool
+                              ) -> list[tuple[int, str]]:
+    """Every place an interpretation is called by its number alone."""
+    text = pack.uncomment(text)
+    words = unmarked(text)
+    hits = list(INTERPRETATION_BY_NUMBER.finditer(words))
+    if readings:
+        hits += [hit for hit in READING_BY_NUMBER.finditer(words)
+                 if not NOT_AN_INTERPRETATION.search(
+                     words[max(0, hit.start() - 100):hit.end() + 100])]
+    found = []
+    for hit in sorted(hits, key=lambda one: one.start()):
+        before = words[max(0, hit.start() - 500):hit.start()]
+        if (NAMED.match(words, hit.end())
+                or TITLE_NEAR.search(text, hit.end(), hit.end() + TITLE_REACH)
+                or OF_A_SOURCE.search(before)
+                or OF_A_SOURCE_AFTER.match(words, hit.end())
+                or SOURCE_COUNTS.search(before)):
+            continue
+        found.append((text.count("\n", 0, hit.start()) + 1,
+                      " ".join(words[max(0, hit.start() - 50):
+                                     hit.end() + 50]
+                               .replace("\x00", " ").split())))
+    return found
+
+
+def _authored_files(leaf: Path, edition: str) -> list[Path]:
+    """The edition's written files: no entrypoint and nothing generated."""
+    entries = {(leaf / name).resolve()
+               for name in (MAIN_TEX, SYNTHESIS_TEX, HOMILY_TEX)}
+    return [path for path in reader_facing(leaf, edition)
+            if path.resolve() not in entries and not generated_page(leaf, path)
+            and path.name != "chronology-annotations.tex"]
+
+
+def check_interpretation_names(leaf: Path, root: Path,
+                               edition: str = LEAF_EDITION
+                               ) -> tuple[list[str], str]:
+    """Reader prose names an interpretation by its claim, never its number."""
+    bound, why = _reader_text_scope(leaf)
+    if not bound:
+        return [], f"not in scope: {why}"
+    files = _authored_files(leaf, edition)
+    readings = es.is_1962_leaf(leaf, root)
+    problems = []
+    for path in files:
+        where = path.relative_to(leaf).as_posix()
+        for line, saw in interpretations_by_number(
+                edition_text(leaf, path, edition), readings):
+            problems.append(
+                f"{where}:{line}: \"{saw}\" gives an interpretation a number "
+                f"the reader has to look up; name it by what it claims")
+    return problems, (f"{len(files)} files, no interpretation called by its "
+                      f"number")
+
+
+def check_production_vocabulary(leaf: Path, root: Path,
+                                edition: str = LEAF_EDITION
+                                ) -> tuple[list[str], str]:
+    """No printed text says how the document was made, counted or checked."""
+    bound, why = _reader_text_scope(leaf)
+    if not bound:
+        return [], f"not in scope: {why}"
+    files = _authored_files(leaf, edition)
+    problems = []
+    for path in files:
+        where = path.relative_to(leaf).as_posix()
+        for line, saw, quotation in production_vocabulary(
+                edition_text(leaf, path, edition)):
+            problems.append(
+                f"{where}:{line}: {saw}: \"{quotation}\". Leave it out, or "
+                f"keep it in research/production-review.md")
+    return problems, f"{len(files)} files, no production fact printed"
+
+
 # --- The Spanish screens ----------------------------------------------------
 #
 # Four checks that hold an es-US leaf's own Spanish to what an English leaf is
@@ -4386,9 +4711,13 @@ CHECKS = {
     "chronology-claims-supported": check_chronology_claims_supported,
     "chronology-record-current": check_chronology_record_current,
     "citation-format": check_citation_format,
+    "companion-length": check_companion_length,
+    "companion-overlap": check_companion_overlap,
     "english-leakage": check_english_leakage,
     "house-voice": check_house_voice,
     "identifiers-resolve": check_identifiers_resolve,
+    "interpretation-names": check_interpretation_names,
+    "production-vocabulary": check_production_vocabulary,
     "proposal-fields": check_proposal_fields,
     "quotation-sources": check_quotation_sources,
     "references-used": check_references_used,
@@ -4410,6 +4739,31 @@ RUN_CHECKS = {
 }
 
 ALL_CHECKS = sorted({**CHECKS, **RUN_CHECKS})
+
+# What one gate runs together: every check a schema-2 study can fail, with the
+# run's own identity. `proposal-fields` reads a template such a study lacks.
+CHECK_SETS = {
+    "content": tuple(name for name in ALL_CHECKS if name != "proposal-fields"),
+}
+
+
+def measures(leaf: Path, edition: str) -> str:
+    """The lengths and the overlap as the checks measure them."""
+    lines = []
+    if edition in (SYNTHESIS_EDITION, LEAF_EDITION):
+        words = concise_words(leaf)
+        share, _passages = companion_overlap(leaf)
+        low, high = CONCISE_WORDS
+        lines += [f"concise study: {sum(words.values()):,} words ("
+                  + ", ".join(f"{role} {count:,}"
+                              for role, count in words.items())
+                  + f"); takes {low:,} to {high:,}",
+                  f"overlap with the study: {share:.1%}; limit "
+                  f"{OVERLAP_LIMIT:.0%}"]
+    if edition in (HOMILY_EDITION, LEAF_EDITION):
+        lines.append(f"homily note: {homily_note_words(leaf)} words; takes at "
+                     f"most {NOTE_WORDS}")
+    return "\n".join(lines) or "the study has no length to count here"
 
 
 def main() -> int:
@@ -4440,6 +4794,15 @@ def main() -> int:
                              f"sweep with no --check does not run it and "
                              f"passes a leaf that understates its workflow "
                              f"version")
+    parser.add_argument("--check-set", choices=sorted(CHECK_SETS),
+                        help="run a gate's checks in one process and print "
+                             "only those that fail, each under its id; "
+                             f"`content` is every content check and "
+                             f"{RUN_CHECK}, so it needs the --run-* options")
+    parser.add_argument("--count", action="store_true",
+                        help="print the lengths and the overlap that "
+                             "companion-length and companion-overlap judge, "
+                             "for a leaf of any version, and stop")
     parser.add_argument("--list", action="store_true",
                         help="print every check id, one a line")
     parser.add_argument("--run-workflow",
@@ -4471,6 +4834,16 @@ def main() -> int:
         print(f"{ERROR}{exc}", file=sys.stderr)
         return 1
 
+    if args.check and args.check_set:
+        parser.error("give --check or --check-set, not both")
+    if args.count:
+        try:
+            print(measures(leaf, args.edition))
+        except (OSError, ValueError) as exc:
+            print(f"{ERROR}{exc}", file=sys.stderr)
+            return 1
+        return 0
+
     run = {
         "workflow_id": args.run_workflow,
         "workflow_version": args.run_workflow_version,
@@ -4479,7 +4852,13 @@ def main() -> int:
         "seed_commit": args.run_seed_commit,
     }
 
-    selected = [args.check] if args.check else sorted(CHECKS)
+    with one_reading():
+        return run_checks(args, leaf, root, run)
+
+
+def run_checks(args, leaf: Path, root: Path, run: dict) -> int:
+    selected = ([args.check] if args.check else CHECK_SETS[args.check_set]
+                if args.check_set else sorted(CHECKS))
     failed = False
     for name in selected:
         # The edition is named in the output because a log of a gate run has to
@@ -4501,8 +4880,16 @@ def main() -> int:
         # run rather than handed a traceback.
         except (ImportError, OSError, ValueError,
                 tomllib.TOMLDecodeError) as exc:
-            print(f"{ERROR}{label}: {exc}", file=sys.stderr)
             failed = True
+            if args.check_set:
+                print(f"{label}\n  - {exc}")
+            else:
+                print(f"{ERROR}{label}: {exc}", file=sys.stderr)
+            continue
+        if args.check_set:
+            if problems:
+                failed = True
+                print("\n".join([label, *(f"  - {one}" for one in problems)]))
             continue
         if problems:
             failed = True

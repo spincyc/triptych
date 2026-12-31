@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from _tooling import Example, with_examples  # noqa: E402
 from _proper_components import (  # noqa: E402
-    audit_v2, liturgical_family, load_manifest, outputs as proper_outputs, relative_id,
+    audit_v2, coverage_contract, liturgical_family, load_manifest, outputs as proper_outputs, relative_id,
 )
 
 # Captured transcripts, never composed; see scripts/_tooling.py.
@@ -146,11 +146,14 @@ def parse_manifest(path: Path) -> dict:
 
 
 def audit_manifest(path: Path, provider_root: Path, *, phase: str = "content",
-                   edition: str | None = None, build_root: Path | None = None) -> None:
+                   edition: str | None = None, build_root: Path | None = None,
+                   require_coverage: bool = False) -> None:
     data = parse_manifest(path)
     if data["schema"] == 2:
-        audit_v2(data, path, provider_root, phase=phase, edition=edition, build_root=build_root)
+        audit_v2(data, path, provider_root, phase=phase, edition=edition, build_root=build_root,
+                 require_coverage=require_coverage)
         return
+    coverage_contract(data, required=require_coverage)
     leaf = path.parent
     relative = str(leaf.relative_to(provider_root))
     if data["document"] != relative:
@@ -455,6 +458,9 @@ def main() -> int:
     parser.add_argument("--edition", choices=("research", "synthesis", "homily"))
     parser.add_argument("--build-root", type=Path, help="provider build directory (artifacts phase)")
     parser.add_argument("--document")
+    parser.add_argument("--require-coverage-contract", action="store_true",
+                        help="refuse a manifest that does not pin coverage_contract = "
+                             "\"argued-elements-v1\"")
     parser.add_argument("--aux", type=Path)
     parser.add_argument("--list-synthesis", action="store_true")
     parser.add_argument("--list-homily", action="store_true")
@@ -481,7 +487,8 @@ def main() -> int:
             if not path.is_file():
                 raise ValueError(f"missing manifest {path}")
             audit_manifest(path, provider_root, phase=args.phase,
-                           edition=args.edition, build_root=args.build_root)
+                           edition=args.edition, build_root=args.build_root,
+                           require_coverage=args.require_coverage_contract)
         except (OSError, ValueError, tomllib.TOMLDecodeError) as exc:
             errors.append(f"{path}: {exc}")
     notes = []

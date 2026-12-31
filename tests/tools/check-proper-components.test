@@ -34,6 +34,11 @@ summary="$(run_tool --provider gpt)"
 count="$(manifest_count "$summary")"
 [ -n "$count" ] || fail "unrecognized summary line: $summary"
 
+# No leaf published before the coverage contract pins it.
+if run_tool --provider gpt --require-coverage-contract >/dev/null 2>&1; then
+	fail "an unpinned manifest satisfied --require-coverage-contract"
+fi
+
 # The regression this gate exists for. The tool once computed the wrong
 # repository root, discovered no manifests, printed "valid: 0." and exited 0 --
 # a green gate that validated nothing. A zero count is never a pass.
