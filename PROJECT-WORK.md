@@ -2715,8 +2715,14 @@ version 23 runs, which a version 22 run cannot become, verify them afresh.
 By 30 December seven of the English guides had been accepted under version 24:
 the 1962 Vigil, the 1962 Nativity, the postconciliar Vigil, the Mass during the
 Night, the Mass at Dawn, Mary, the Holy Mother of God, and the Holy Family,
-Year B. The two Vigils and Mary are on the public site. The other three English
-guides are in research or review. The Spanish editions of Mary, the Holy Mother
+Year B. The two Vigils, the 1962 Nativity, the Mass at Dawn, the Holy Family and
+Mary are on the public site. The Pages run of `d71343b850`
+([52878774264](https://github.com/spincyc/triptych/actions/runs/52878774264))
+succeeded on 30 December. The live study, concise study and homily of the
+Nativity, the Mass at Dawn and the Holy Family, and their print pages, match the
+local build of that commit byte for byte. Those of the two Vigils and Mary were
+compared with a later local build and differ from it only in navigation, dates
+and print manifests. The other three English guides are in research or review. The Spanish editions of Mary, the Holy Mother
 of God, of the Holy Family, Year B, and of both Vigils have begun; the rest wait
 for their English counterparts or for a free place.
 
