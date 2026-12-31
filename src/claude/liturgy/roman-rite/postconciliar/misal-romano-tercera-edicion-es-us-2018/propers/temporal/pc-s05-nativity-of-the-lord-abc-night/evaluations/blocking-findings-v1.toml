@@ -1,0 +1,250 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night"
+provider = "claude"
+run_id = "4d76da7fe9920798"
+workflow = "proper-study"
+workflow_version = 26
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 14
+observation_count = 4
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "4d76da7fe9920798"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "4d76da7fe9920798"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "PASS"
+run_id = "4d76da7fe9920798"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 5
+disposition = "PASS"
+run_id = "4d76da7fe9920798"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 1
+
+[[stages]]
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+run_id = "4d76da7fe9920798"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 3
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-010"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, third paragraph, last three sentences («El ángel habla de un Señor … ¿Qué clase de rey es este, y cómo va a gobernar?»)"
+problem = "The question that opens the whole argument calls the child a king and asks how he will govern, but nothing said before it has told the hearer that he is a king. The angel's titles in the speech are Salvador, Mesías and Señor, and the sentence just before the question keeps only «un Señor». Isaiah's words on his power come only in the next paragraph. Most hearers will supply the link; the people who seldom come, whom the homily addresses, are the ones least likely to know that Mesías is a king's title."
+required_result = "Let the title that makes him a king be heard before the question, in a few words. For example: «El ángel lo llama Mesías, que es el rey que Dios había prometido a su pueblo, y lo que los pastores van a encontrar es un recién nacido, que no puede ni levantar la cabeza.» The question can then stay as it is."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-011"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, fifth paragraph («Primero son los hombros del pueblo, y encima tienen la vara del opresor. Después son los hombros del niño, y encima tienen el poder. Esta noche los vemos en un recién nacido»)"
+problem = "This is the detail on which the argument rests, and it is heard once. In spoken Spanish «y encima tienen» is first of all the everyday «and on top of that they have», so the ear can miss that the rod and the power lie on the shoulders. In the next sentence «los vemos en un recién nacido» makes the hearer look back for what «los» means, since the shoulders were already said to be the child's."
+required_result = "Say where the weight lies with a verb of carrying or with «sobre», and name the shoulders again. For example: «Isaías habla dos veces de hombros. Primero, de los hombros del pueblo, que cargan con la vara del opresor. Después, de los hombros del niño, y sobre ellos descansa el poder. Esta noche ese niño es un recién nacido, y sus hombros son tan pequeños que caben en la mano de su madre.» Keep the spoken text at 1,300 words or more and correct the count in the note."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-012"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, thirteenth paragraph («acuérdense de que esta noche lo pidieron aquí») and eleventh paragraph («La paz de este niño se recibe de otra manera»)"
+problem = "In both places the reason that joins two sentences is left out. In the thirteenth, the prayer over the offerings asks to be like Christ, but after «Cuando ayuden a esa persona a llevar su carga» the word «lo» is heard as if the assembly had asked to help with that load; that helping is a way of being like him who carried ours is the homily's own step, as the note says, and it is not spoken. In the eleventh, the emperor makes people sign a list and the child's peace «se recibe de otra manera»: a list is not received, so the comparison does not say what differs, namely that peace cannot be imposed."
+required_result = "Speak the missing reason. For example: «… pediremos parecernos a Cristo, que cargó con lo nuestro. Cuando ayuden a esa persona a llevar su carga, acuérdense de que esta noche pidieron parecerse a él.» And: «El emperador podía obligar a la gente a inscribirse en una lista. La paz de este niño no se le impone a nadie: se recibe con buena voluntad.»"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-201"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, Reading 1, Carrying authors: Augustine (lines 83-85) and Ambrose (line 86); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/renderings.toml, key agustin-juan-2-16"
+problem = "Two loci in Reading 1 do not match the bound text. (a) The record gives In Ioannem 2.15-16 for 'the Word was not ashamed to be born of man so that men might be born of God'. Tractate 2.15 has no word about shame. It says: Prius ipsum Verbum voluit nasci ex homine, ut tu securus nascereris ex Deo. The shame is in tractate 3, at 3.6: Si Verbum non erubuit nasci de homine, erubescunt homines nasci de Deo? Tractate 3 is bound as its own passage, but the only rendering key for Augustine on John points to 2, 15-16. The eye-salve and the glory are rightly placed in 2.16. (b) Ambrose is cited at De fide 5.1.24-26, while the bound passage, the disposition and the rendering are 5.1.25-26, and all that the record reports of him stands in 25. The sense of both authors is true and the reading does not change, so this does not gate the run. A study that copies the first locus would print a false reference under a Father's name."
+required_result = "In the study, the concise study and the homily, 'was not ashamed' is cited to In Ioannem 3.6, or the sentence is restated from 2.15: the Word first willed to be born of man, so that you might be born of God without fear. No quotation with 'no se avergonzó' stands under the key agustin-juan-2-16; a quotation from 3.6 has its own key on the bound passage tractate-003. Ambrose is cited at De fide 5.1.25-26. If the research is reopened for any reason, lines 83-86 are corrected in the same way."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-202"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, Reading 1 'Four senses' (line 174) and Reading 2, Collect row (line 290); governing owner shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md, finding N8 (lines 215-217)"
+problem = "The shared owner of the Missal texts records that in 'cuius in terra mysteria lucis agnovimus, eius quoque gaudiis perfruamur in caelo' the relative may be taken of God or of the light, that the Latin allows both, and that no argument may rest on one alone. The Night's own records never repeat this. Reading 1 states its anagogical sense in one of the two constructions only: 'the Collect asks that the light known on earth be our joy in heaven'. The study's author works from interpretations.md, must describe this prayer in Spanish without quoting the Misal, and has no warning there that the description chooses."
+required_result = "The Spanish description of the Collect keeps what both constructions share: having known on earth the mysteries of the light, we ask to enjoy its joys, or God's, in heaven. If a document says that the joy asked for is that of the light itself, or that of God himself, it calls this one way of reading the Latin and rests no step of a reading on it. Honorius's account of the prayer, given to the shepherds, stays his."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-203"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md, section 3.7 (lines 149-159); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, 'Liturgical commentators' (lines 553-572)"
+problem = "The three-document profile asks scope.md to record each liturgical commentator's own heading beside the elements of his Mass that match this formulary and those that differ. Section 3.7 gives a heading for Honorius alone. Rupert III.20, Sicard V.6, Durandus VI.13, Beleth 69, Guéranger and Schuster have none, and the comparison is made once for all seven, in interpretations.md. That common list says that the Gradual and the Communion were others but leaves out the Alleluia, which in the older Mass was again Ps 2:7 where this Mass has Lk 2:10-11, and it does not say that Schuster's Epistle ran to Tit 2:15. I checked every use the records make of the seven: each is of a shared element, and the limits stated for Tecum principium and In splendoribus are right. The gap is in the record and not in the argument."
+required_result = "The documents cite these seven only for the elements that interpretations.md lists as shared. What Rupert or Schuster says of the older Alleluia is not carried over to today's acclamation. If the research is reopened for any reason, section 3.7 gives each commentator's own heading with his matching and differing elements, the Alleluia and the end of the Epistle included."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-204"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md, section 9 (lines 479-483)"
+problem = "Section 9 says that the chronology lists the appointed passages in the order of the Mass. That is true of chronology.toml and of the annotations, but not of the table that the documents print. The generated orientation rows follow the order of the biblical books: Ps 2:7, Psalm 95, Isaiah 9, Luke 2:1-14, the acclamation, the response, John 1:14, and Titus last. The same section tells the study's author what to say beside that table, so the author may repeat the statement about its order."
+required_result = "No sentence beside the table says or implies that its rows follow the order of the Mass; if the order is mentioned, it is called the order of the books of the Bible. The sentence that section 9 asks for, that the Isaiah numbers are the Vulgate's and one higher than those of the Leccionario, is still given."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-401"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/30-dos-venidas.tex:22-24"
+problem = "The study says that in Greek 'la frase empieza y acaba con palabras de una misma raíz'. The sentence begins with the verb (v. 11), but the noun stands in v. 13 and the sentence runs on through v. 14, 'El cual se dió á sí mismo por nosotros…', as the block printed just above shows. The point about the shared root is true and the argument does not depend on where the sentence ends."
+required_result = "The sentence says only that the two words share a root, without placing the second at the end; for example: 'y en griego usa dos palabras de una misma raíz: la gracia se manifestó, y se aguarda la manifestación de la gloria'."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-402"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/20-nacido-hoy.tex:65-66"
+problem = "'El segundo prefacio dice los dos nacimientos con una sola oración': in a study of the Mass, where 'oración' everywhere else means a prayer (oración colecta, oración sobre las ofrendas), the reader first hears 'with a single prayer' and has to go back to understand 'in a single sentence'."
+required_result = "The word is unambiguous; for example: 'El segundo prefacio dice los dos nacimientos en una sola frase'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-501"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex, lines 71-74 (El «hoy» de la fiesta y el tiempo que falta, third paragraph)"
+problem = "The sentence before says that «la gracia se ha manifestado, y todavía aguardamos», and the next says «En griego las dos cosas se dicen con palabras de una misma raíz». Heard as written, the two things are being manifested and awaiting, and those Greek verbs do not share a root. The kinship is between ἐπεφάνη (the grace was manifested) and ἐπιφάνειαν (the manifestation of the glory that is awaited), as the expansive study says (30-dos-venidas.tex, lines 22-24). Compression dropped the noun on which Chrysostom's remark rests. His «dos manifestaciones» in the same sentence lets a reader recover the sense, so this does not block."
+required_result = "Name what is awaited before speaking of the root, for example: «San Pablo mira un tiempo más largo: la gracia se ha manifestado, y todavía aguardamos la manifestación de la gloria. En griego, “se manifestó” y “manifestación” son palabras de una misma raíz, y san Juan Crisóstomo, que leía a Pablo en esa lengua, distingue en la frase dos manifestaciones [...]»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-502"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex, lines 115-117 (end of El Señor que viene en el salmo)"
+problem = "What the interpretation of the king has to say about the psalm is one sentence hung on «además»: «La asamblea oye además que el Señor llega a gobernar, y en la respuesta lo llama Salvador». It follows a remark on the second preface, to which it does not belong, and it leaves unsaid why the two facts are put together, although the section has just asked whether the coming of the Lord is to be feared. The expansive study makes the link (40-el-nino-que-gobierna.tex, lines 189-192)."
+required_result = "Give the sentence its own place and say the link, for example: «En el salmo que oye la asamblea, el Señor viene a gobernar. Entre las estrofas se canta la noticia del ángel, y así el que viene a gobernar recibe el nombre de Salvador»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-503"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex, lines 79-80 and 30-32"
+problem = "Two isolated sentences that a Spanish speaker would not say so, or could hear of the wrong person. «quien hará estas cosas, dice Isaías, es el celo del Señor» uses «quien» of a thing. «San Hilario sigue a san Pablo, que citó el versículo al predicar la Resurrección (Hch 13, 33): de ella habla, según él, el «hoy»» leaves it open whether «él» is Hilary or Paul."
+required_result = "For example: «y todo esto, dice Isaías, lo hará el celo del Señor»; and «San Hilario sigue a san Pablo, que citó el versículo al predicar la Resurrección (Hch 13, 33). Para Hilario, el «hoy» habla de ella, y no del parto de la Virgen»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-006"
+severity = "advisory"
+location = "sections/40-el-nino-que-gobierna.tex, lines 95-97 (page line 488): «Por eso la oración después de la Comunión llama Redentor a un recién nacido, y en ella los rescatados piden su compañía.»"
+problem = "«Por eso» gives the prayer a reason for its wording. The link between the ransom in Titus 2 and the title Redentor is the study's own, and no cited author makes it. The scope appendix says in general that unattributed links belong to these pages, and this is the only place found where one is stated as the prayer's motive."
+required_result = "State what the prayer says without giving its motive. For example: «La oración después de la Comunión llama Redentor a este recién nacido, y en ella los rescatados piden su compañía.»"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-007"
+severity = "advisory"
+location = "sections/10-cada-texto.tex, lines 161-162, and sections/40-el-nino-que-gobierna.tex, lines 163-164 (page lines 232 and 516); sections/30-dos-venidas.tex, line 119, and sections/40-el-nino-que-gobierna.tex, lines 47-48 (page lines 410 and 468)"
+problem = "Two pieces of information are given twice in almost the same words: that the Greek of the critical editions «habla de los hombres en quienes Dios se complace», and that the Communicantes «dice que la Virgen dio el Salvador huic mundo, a este mundo». A reader who goes straight through meets the second as something already read."
+required_result = "Say each once in full and, the second time, only what is new. For example, at page line 516: «Así oye el canto la asamblea, y así lo leían san León, san Agustín y san Gregorio Magno. También quien lee en el griego “los hombres en quienes Dios se complace” encuentra aquí la misma enseñanza: la gracia de Dios va delante de la voluntad y la mueve sin anularla.» And at page line 410: «La gracia se manifestó en el mundo, y en él viven sobria, justa y piadosamente los ancianos, los jóvenes y los esclavos de los que habla la carta.»"
+
+[[observations]]
+stage = "synthesis-review"
+location = "sections/20-nacido-hoy.tex, lines 144-149 (expansive study)"
+note = "The study still says that Gregory of Nyssa «da la razón de esa novedad» and goes on to the return of the captives. In the Greek (II, 9) the return and the rebuilt nature explain the psalm's title, and in the words «canto nuevo» he hears the New Covenant announced. The concise study now reports this more exactly than the study it is drawn from."
+
+[[observations]]
+stage = "web-review"
+location = "Page lines 568-642, «Fecha y lugar de los textos bíblicos»"
+note = "The table and notes come from the shared chronology corpus in English, as the page tells the reader. The rendered HTML carries no lang=\"en\" on them, so a screen reader set to es-US would read the English with Spanish pronunciation. This belongs to the shared converter and corpus, not to this study."
+
+[[observations]]
+stage = "web-review"
+location = "Page lines 652-665, first column of the table of options"
+note = "The required variant ids are shown as code, without accents, and at 1440 px some break inside a word (communican/tes, eucaristic/a). Legible, but the least readable part of the page for a parishioner. A site-wide style matter."
+
+[[observations]]
+stage = "web-review"
+location = "tools/web-edition check --leaf"
+note = "The command ended with exit 1, «publication has no alpha or hold disposition», because the release row is added only at installation. It gave no verdict on this page; the fresh conversion and tools/check-web-edition were used instead."
