@@ -1,0 +1,676 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-01-interpretation-as-subject",
+      "location": "sections/20-hijo-de-david.tex:6, 130; sections/30-jose-el-justo.tex:6; sections/40-la-esposa-y-la-manana.tex:5-6, 16-18; sections/50-comparacion.tex:10-11, 24-28, 37",
+      "problem": "The study's own interpretations are the grammatical subject of sentences that report what they rest on, what they need and how firm they are. This is the self-narration that guidance/editorial.md names ('look at its grammatical subject'; 'the reading as the subject of its own restraint'), and the house-voice screen does not catch its phrases in Spanish. Instances: 20:6 \u00abEsta interpretaci\u00f3n sostiene que\u00bb; 20:130 \u00aby la interpretaci\u00f3n no la necesita\u00bb; 30:6 \u00abEsta interpretaci\u00f3n se apoya en las dos\u00bb; 40:5-6 \u00abEsta interpretaci\u00f3n junta las dos promesas\u00bb; 40:16-18 \u00absobre ello se apoya esta interpretaci\u00f3n\u00bb; 50:24-28 \u00abLa primera necesita a Jos\u00e9\u00bb; 50:37 \u00abSu firmeza no es igual en todos los puntos\u00bb; table row 50:10 \u00abNo pierde nada necesario\u00bb; table row 50:11 \u00abQu\u00e9 depende del texto que se oye en espa\u00f1ol\u00bb, which audits the study's own evidence before the reader. The pattern opens all three interpretations and runs through the comparison. Announcing the three once in the opening (00:22) and writing \u00abseg\u00fan la primera\u00bb where the comparison really compares are not part of the defect.",
+      "repair_target": "study",
+      "required_result": "State the claim and drop the report on the interpretation. Rewrites: (20:4-9) \u00abEl \u00e1ngel llama a Jos\u00e9 hijo de David (Mt 1, 20). En el salmo de esta Misa Dios jura a David una descendencia y un trono sin fin. Ese juramento se cumple en Jes\u00fas, nacido del linaje de David y \u00fanico que por naturaleza llama Padre a Dios; y Jos\u00e9, al ponerle el nombre, lo recibe en la casa a la que se hab\u00eda hecho la promesa.\u00bb (20:130) \u00abEl Evangelio breve no trae la lista, pero conserva lo principal: el \u00e1ngel dice \u201chijo de David\u201d y encarga a Jos\u00e9 que ponga el nombre al ni\u00f1o.\u00bb (30:6) Delete the sentence; \u00abJos\u00e9 es justo porque\u2026\u00bb follows well without it. (40:16-18) \u00abQue Dios se alegra en la ciudad como el esposo con la esposa lo dicen todos los textos antiguos.\u00bb (50:24-26) \u00abSi Jos\u00e9 no es de la casa de David y no hace con el ni\u00f1o lo que hace un padre, el t\u00edtulo que le da el \u00e1ngel queda sin fuerza.\u00bb (50:37) Delete the sentence. Move what row 50:11 says to the scope appendix, or drop it, since sections/05 already says it.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-02-texts-credited-with-inferences",
+      "location": "sections/20-hijo-de-david.tex:4-5, 77-79; sections/30-jose-el-justo.tex:100-102, 185-186; sections/40-la-esposa-y-la-manana.tex:55-57, 98-100; sections/50-comparacion.tex:34-35",
+      "problem": "Prayers and antiphons are attached to the ends of paragraphs and made to say the paragraph's inference. 20:4-5: the Mass \u00abvuelve al salmo\u00bb by means of the angel's title. 20:77-79: the Communicantes \u00abrecuerda ese momento\u2026 por el que el Hijo eterno entr\u00f3 en la familia de David\u00bb; it speaks of Mary's virginity and the birth of the Savior, not of David. 30:100-102: Preface I \u00abdescribe ese paso\u00bb, that is, Joseph's passage from doubt to belief on the angel's word; the Preface goes from God seen to love of the unseen, and Joseph saw nothing. 30:185-186: \u00abLo que \u00e9l y ellos aceptaron de o\u00eddas, dice la ant\u00edfona de la Comuni\u00f3n, lo ver\u00e1 toda carne\u00bb; the antiphon says nothing of Joseph, the shepherds or hearsay. 40:55-57: Preface III \u00abdescribe esa uni\u00f3n\u00bb, the marriage of the Son with the Church; it speaks of an exchange and of no marriage. 40:98-100: the Prayer over the Offerings \u00abpide a los fieles\u00bb; it asks God (the study says so itself at 05:255). 50:34-35: \u00abLa colecta sirve a las tres\u00bb. The general sentence at 90:65-66 that unnamed links are the study's own does not correct a sentence that says the antiphon or Preface says them. The pattern recurs in all three interpretations and in the comparison.",
+      "repair_target": "study",
+      "required_result": "Say what each text says, then draw the inference once, in the study's voice, or leave the text out of that paragraph. Rewrites: (30:183-186) \u00abA Jos\u00e9 la noticia le lleg\u00f3 en secreto; a los pastores se la dio un \u00e1ngel en medio de la noche, y fueron a Bel\u00e9n fiados de su palabra (Lc 2, 15). Todos ellos creyeron antes de ver. La ant\u00edfona de la Comuni\u00f3n anuncia el d\u00eda en que la salvaci\u00f3n de Dios estar\u00e1 a la vista de todos.\u00bb (40:98-100) \u00abEn la oraci\u00f3n sobre las ofrendas los fieles piden a Dios un servicio m\u00e1s pronto para la fiesta que llega. Tambi\u00e9n ellos, como Juan, se preparan para recibir a otro.\u00bb (40:55-57) \u00abEl Prefacio III no habla de bodas, sino de un intercambio: el Verbo toma nuestra debilidad y nos da parte en lo suyo. Si la encarnaci\u00f3n es el desposorio de que habla san Gregorio, ah\u00ed se ve lo que cada uno recibe del otro.\u00bb (30:100-102) \u00abEl Prefacio I da gracias porque, al conocer a Dios en lo visible, llegamos a amar lo que no se ve. Jos\u00e9 tuvo menos que ver: solo una palabra, y la crey\u00f3.\u00bb Do not repair any of these by crediting the link to a Father who does not make it.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-03-joins-and-words-lent-to-named-authors",
+      "location": "sections/40-la-esposa-y-la-manana.tex:52, 126-130; sections/50-comparacion.tex:14-22",
+      "problem": "Four times a named author is given something the cited place does not say. (a) 40:127-129, Sicard: \u00abHoy tenemos el reino \u201cen esperanza\u2026\u201d\u00bb. The checked text (Mitrale V.5, PL 213:217) reads \u00abNatus est ut populum salvum faceret et iniquitatem terrae deleret; hodie in spe per sacramenta gratiae, mane in re per revelationem gloriae\u00bb. What is held in hope is the people's salvation and the blotting out of iniquity. No kingdom stands in that passage, and the study's next sentence, on wickedness being blotted out, needs Sicard's real subject. (b) 40:52, \u00abCirilo dice lo mismo de otra manera\u00bb, placed directly after Gregory's warning that Christ is one person in two natures. At Is 62:5 Cyril says neither that nor that the womb was the bridal chamber; he says the Word came down to make the Church fruitful. (c) 50:17-20, \u00abSan Ambrosio re\u00fane la primera y la tercera\u00bb. In Book III he speaks of David at 8-10 and of Ruth at 30-36; finding both in one genealogy is the study's observation. (d) 50:20-22, \u00abSan Juan Cris\u00f3stomo acerca la segunda y la tercera\u00bb. In homily 4 the sun that lights the earth before its rays explains why Joseph already lived above the law; there is no bridegroom, city or morning of the antiphon there. guidance/editorial.md calls moving an inference from a text to a named author the same defect. Bernard's join at 50:14-17 (Missus II,16) is really his and should stay.",
+      "repair_target": "study",
+      "required_result": "Give each author only what the cited place says. Rewrites: (a) \u00abSicardo de Cremona lo explica al comentar la antigua Misa de esta vigilia, que ten\u00eda las mismas dos ant\u00edfonas y las palabras de la aclamaci\u00f3n. Cristo naci\u00f3 para salvar al pueblo y borrar la iniquidad de la tierra; hoy lo tenemos \u201cen esperanza, por los sacramentos de la gracia\u201d, y por la ma\u00f1ana lo tendremos \u201cen realidad, por la manifestaci\u00f3n de la gloria\u201d.\u00bb (b) \u00abCirilo, al comentar el vers\u00edculo de Isa\u00edas, dice para qu\u00e9 vino el esposo: el Verbo unig\u00e9nito \u201cbaj\u00f3 del cielo para hacer fecunda a la Iglesia\u201d\u2026\u00bb (c, d) \u00abLas tres caben en una misma Misa. San Bernardo re\u00fane las dos primeras cuando escribe\u2026 En la lista de Mateo est\u00e1n David, que recibi\u00f3 la promesa, y Rut, en quien san Ambrosio ve a la Iglesia que viene de las naciones.\u00bb Delete the sentence on Chrysostom.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-04-verdicts-by-name-at-the-main-question",
+      "location": "sections/40-la-esposa-y-la-manana.tex:134-147; the same habit at sections/30-jose-el-justo.tex:40-45",
+      "problem": "The opening asks \u00abcu\u00e1l es la ma\u00f1ana en que se ve su gloria\u00bb (00:20), and the third interpretation turns on the answer. Where the answer is due, 40:134-147 lists six authors in fourteen lines, most with a one-line verdict: Gregorio \u00abpiensa en el juicio\u00bb, Cirilo \u00abpiensa en el Verbo hecho hombre\u00bb, Jer\u00f3nimo \u00aben el Jord\u00e1n\u00bb, Agust\u00edn \u00abadmite los dos tiempos\u00bb, \u00abLo mismo hace Tom\u00e1s\u00bb. The reader learns who holds what and, except for Gregory's clause and Irenaeus at the end, not why. This is the locus of my consequential-difficulty test, and here the study does not pass it. Cyril's reasoning stands at the place already cited (In Isaiam III.4, on Is 40:5) and is left out: he asks how the glory could be seen, and answers that the only-begotten Word always was Lord of glory, that we did not know it, and that we came to know it when he became man and showed himself equal to the Father by commanding creation and raising the dead; so all flesh has already seen the salvation of God. That is the real counterpart to Gregory, and it is what makes the Christmas morning more than a figure of the last day. 30:40-45 opens the question of Joseph's mind with five names in the same way, though the paragraphs after it do reason.",
+      "repair_target": "study",
+      "required_result": "Work the question out through two answers and their reasons, then let Augustine show how both hold; reduce Jerome and Thomas to a clause or a citation. For example: \u00abSan Gregorio Magno se fija en la palabra \u201ctoda\u201d: en esta vida no todos han podido ver a Cristo, y por eso el profeta mira al juicio, donde lo ver\u00e1n los elegidos y los r\u00e9probos (Homil\u00edas sobre los Evangelios 20, 7). San Cirilo se pregunta c\u00f3mo pudo verse esa gloria. El Verbo era desde siempre Se\u00f1or de la gloria, y nosotros no lo sab\u00edamos; lo supimos cuando, hecho hombre, mand\u00f3 a la creaci\u00f3n y resucit\u00f3 a los muertos. Para \u00e9l, la promesa ya se cumpli\u00f3 (Comentario a Isa\u00edas III, 4). San Agust\u00edn acepta las dos cosas: Cristo \u201cse dej\u00f3 ver en cuerpo, y en cuerpo le veremos\u2026\u201d.\u00bb If Cyril is quoted, render the Greek and key it. At 30:40-45 keep one or two authors whose reasoning is given and put the others in the citation: \u00abSan Agust\u00edn piensa que Jos\u00e9 sospech\u00f3 de ella hasta que habl\u00f3 el \u00e1ngel, y con \u00e9l san Juan Cris\u00f3stomo (Homil\u00edas sobre Mateo 4; cf. san Justino, Di\u00e1logo con Trif\u00f3n 78; san Cirilo, sobre Hab 3, 2).\u00bb",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-05-close-rendering-of-liturgical-texts",
+      "location": "sections/05-textos.tex:264-273 (Prefaces I and III), 281-283 (Communicantes), 319-325 (solemn blessing); sections/90-alcance-y-referencias.tex:33-34",
+      "problem": "The packet's contract forbids reconstructing restricted liturgical texts by translation or close paraphrase, and the Spanish rules allow a description only. Four descriptions follow the Latin clause by clause. Preface I: \u00abpor el Verbo encarnado ha brillado una luz nueva, y al conocer a Dios de manera visible somos llevados a amar lo invisible\u00bb renders \u00abper incarnati Verbi mysterium nova\u2026 lux\u2026 infulsit: ut dum visibiliter Deum cognoscimus, per hunc in invisibilium amorem rapiamur\u00bb in order (compared with the tracked ordinary of the older Missal, which has the same Preface). The Communicantes line renders \u00abnoctem sacratissimam\u2026 qua beatae Mariae intemerata virginitas huic mundo edidit Salvatorem\u00bb entire (compared with the tracked records of the older Christmas Mass). Preface III renders the clauses on the exchange, our weakness taken up and the unending honor of our mortal nature one after another (compared with its antecedent in the tracked Veronense; I did not have the 2002 page). The blessing is retold invocation by invocation, recital and petition; its first recital is a translation of the Latin the page itself prints at 05:317. 90:33-34 then says \u00abLas descripciones de las oraciones no son traducciones\u00bb.",
+      "repair_target": "study",
+      "required_result": "Say what each text is about and what it asks, without following its clauses. The table at 00:46-50 already does this well and can be the measure. Rewrites: (Preface I) \u00abEl primero, De Christo luce, \u201cCristo, luz\u201d, da gracias por la luz que trajo la encarnaci\u00f3n y por la fe, que pasa de lo que ve a lo que no ve.\u00bb (Preface III) \u00abEl tercero, De commercio in Incarnatione Verbi, habla de un intercambio: Dios toma lo nuestro y nos da parte en lo suyo.\u00bb (Communicantes) \u00abEn esta Misa usa la forma de la noche, que a\u00f1ade al nombre de la Virgen el recuerdo de su parto virginal.\u00bb (Blessing) \u00abTiene tres invocaciones. Cada una recuerda un don de la Navidad (la luz, la alegr\u00eda anunciada a los pastores, la uni\u00f3n de la tierra con el cielo) y pide que los fieles participen de \u00e9l.\u00bb",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-06-eucharistic-doctrine-stated-loosely",
+      "location": "sections/10-cada-texto.tex:153-155, 184-186",
+      "problem": "\u00abEl pan y el vino que se presentan ser\u00e1n el sacrificio de Cristo\u00bb is not what the Church teaches: bread and wine become the Body and Blood of Christ, and the Eucharist is a sacrifice because it makes present the sacrifice of the cross (Catecismo 1333, 1366-1367, read on vatican.va). \u00abLo que reciben entonces los fieles es el cuerpo de aquel de quien habla Isa\u00edas, bajo la apariencia de pan\u00bb names only the Body and replaces the received word, \u00abespecies\u00bb, with \u00abapariencia\u00bb, which in ordinary Spanish suggests that something merely looks so. The Spanish criteria require doctrine stated with precision in the Church's received vocabulary.",
+      "repair_target": "study",
+      "required_result": "Use the received words. (153-155) \u00abEl pan y el vino que se presentan se convertir\u00e1n en el Cuerpo y la Sangre de Cristo, y en la Eucarist\u00eda se hace presente el sacrificio de la cruz, con el que se llev\u00f3 a cabo esa redenci\u00f3n.\u00bb (184-186) \u00abEl Misal la da para el momento de comulgar. Los fieles reciben entonces al mismo Se\u00f1or de quien habla Isa\u00edas, presente bajo las especies del pan y del vino; su gloria todav\u00eda no se ve.\u00bb Cite the Catecismo numbers and add them to Referencias.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-07-translated-spanish-at-key-sentences",
+      "location": "sections/00-apertura.tex:17-18; sections/30-jose-el-justo.tex:5, 50, 53-54; sections/20-hijo-de-david.tex:22-24, 52; sections/10-cada-texto.tex:67-68",
+      "problem": "Sentences that carry the argument sound translated. (a) \u00abExponer a Mar\u00eda\u00bb / \u00abexponerla\u00bb (00:17, 30:5, 30:50) for traducere. A Hispanic parishioner hears \u00abexponer a alguien\u00bb as putting a person in danger; the sense here is to denounce or shame in public. It stands in the opening question and in the thesis of the second interpretation. The study's own Torres Amat text has \u00abinfamarla\u00bb (05:227), and the text the assembly hears uses another ordinary idiom. (b) \u00abEl hecho de que callara\u00bb (30:53) is the calque the Spanish rules name for refusal. (c) \u00abA David fue al primero y al \u00fanico a quien se anunci\u00f3 con juramento que\u2026\u00bb (20:22-24) must be read twice. (d) \u00abla p\u00e1gina de lecturas pone enseguida la voz del rey\u00bb (20:52) and \u00abseg\u00fan el orden de la p\u00e1gina de lecturas\u00bb (10:67-68) make a web page the actor in the Mass; the notice at 05:13-16 already says where the wording was read.",
+      "repair_target": "study",
+      "required_result": "Rewrite as a native speaker would say it, and look for others of the same kind. (00:17-18) \u00abMateo a\u00f1ade que Jos\u00e9 era justo y que no quiso infamar a Mar\u00eda, y no explica qu\u00e9 pensaba.\u00bb (30:5) \u00abque no quiso infamar a Mar\u00eda (Mt 1, 19)\u00bb. (30:50) \u00abque Jos\u00e9 no quiso denunciarla cuando a\u00fan no hab\u00eda o\u00eddo al \u00e1ngel\u00bb. (30:53) \u00abSan Jer\u00f3nimo, en cambio, cree que Jos\u00e9 no dudaba de ella. Su silencio \u201ces un testimonio de Mar\u00eda\u2026\u201d\u00bb. (20:22-24) \u00abDavid fue el primero y el \u00fanico a quien Dios anunci\u00f3 con juramento que Cristo nacer\u00eda de \u00e9l seg\u00fan la carne.\u00bb (20:52) \u00abEn la Misa, despu\u00e9s del juramento a David, se oye enseguida la voz del rey\u00bb. (10:67-68) \u00abEn la segunda, seg\u00fan el orden en que se canta, sigue hablando de aquel rey\u00bb. Leave the words of published translations as they are.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-08-vespers-antiphon-has-no-rendering-record",
+      "location": "sections/40-la-esposa-y-la-manana.tex:120-124; research/renderings.toml",
+      "problem": "The Magnificat antiphon \u00abCum ortus fuerit sol\u00bb is quoted in Spanish as \u00abtraducci\u00f3n propia\u00bb, but renderings.toml has no key for it, and the sentence gives no page. Research records the text (interpretations.md:578-580; scope.md:201), so the evidence exists and the claim is sound.",
+      "required_result": "Record the rendering with its Latin and locus, or keep only the Latin words and describe the antiphon without quotation marks. Give the Breviary citation at the sentence.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-09-no-Father-heard-at-length",
+      "location": "sections/20-hijo-de-david.tex, 30-jose-el-justo.tex, 40-la-esposa-y-la-manana.tex",
+      "problem": "All 14 quotation blocks are Scripture, in sections/05. The Fathers are quoted often and exactly, but always in clauses set inside the study's sentences, so the reader never hears one of them reason for a paragraph. The Spanish rules prefer the Fathers quoted directly in quotation blocks.",
+      "required_result": "Give one passage per interpretation at length as a keyed block where the argument rests on it, for instance Bernard, En alabanza de la Virgen Madre II, 14 or 16, and Cris\u00f3logo, Serm\u00f3n 145, and cut the paraphrase around it by as much.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-10-four-senses-uneven",
+      "location": "sections/40-la-esposa-y-la-manana.tex:161-163; sections/20-hijo-de-david.tex:215-220",
+      "problem": "In the third interpretation the literal and allegorical senses are one line each. The literal gives Isaiah 62 alone and leaves out what the two antiphons promise, though the interpretation is built on both; the allegorical does not say that the marriage is the incarnation, which is the interpretation's point. In the first, the moral sense reports two remarks of Augustine and names nothing a reader would do or give up.",
+      "required_result": "Complete them from what the section has already shown. For example: \u00abLiteral. Isa\u00edas promete a Si\u00f3n un nombre nuevo y el gozo de Dios como esposo; Mois\u00e9s y el mismo Isa\u00edas anuncian que se ver\u00e1 la gloria del Se\u00f1or.\u00bb \u00abAleg\u00f3rico. El esposo es el Verbo, que al hacerse hombre en el seno de la Virgen uni\u00f3 consigo a la Iglesia.\u00bb Close the first moral sense with its consequence: to give up boasting of family or merit and to trust the promise.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-11-text-comparisons-longer-than-their-use",
+      "location": "sections/05-textos.tex:79-90, 128-138, 163-169, 241-248",
+      "problem": "Four paragraphs compare the heard Spanish with Torres Amat, Hebrew, Greek and Latin word by word. I checked their statements about the heard text against the USCCB page and they are right. Several differences are never used afterwards (Saul's removal, \u00abtrajo\u00bb and \u00abhizo nacer\u00bb, \u00abCristo\u00bb and \u00abJesucristo\u00bb), and the paragraphs read as collation.",
+      "required_result": "Keep the differences the interpretations use (the just one and salvation, the married land, the maker, the dynasty, the repeated oath, \u00aborgullo\u00bb, not hesitating, the emphatic \u00abt\u00fa\u00bb, \u00abhasta que\u00bb) and cut the rest or move them to the appendix.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-12-sandals-as-the-assembly-hears-them",
+      "location": "sections/10-cada-texto.tex:92; sections/40-la-esposa-y-la-manana.tex:82-91",
+      "problem": "The third interpretation argues from the sandal of the law of Moses and of Ruth, but introduces John's saying in the second reading as \u00abdesatar el calzado\u00bb. The USCCB page for this Mass has the word \u00absandalias\u00bb there. The study notes other differences of wording and misses the one that helps it.",
+      "required_result": "Say at 40:82 that the assembly hears John speak of sandals, and use \u00absandalias\u00bb at both places.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-13-learned-detail-without-help",
+      "location": "sections/10-cada-texto.tex:55-61; sections/00-apertura.tex:5-10",
+      "problem": "The lists of Wurzburgo and Murbach, the Liber comitis, Sarum and the Gilbertines are named in five lines with nothing to tell a parishioner what they are. The opening likewise begins with a paragraph of rubric, weekday and book numbers before the question that would draw a reader in.",
+      "required_result": "(10:55-61) \u00abEste cap\u00edtulo se le\u00eda en Roma y en otras Iglesias en la vigilia de Navidad hace m\u00e1s de mil a\u00f1os; casi todas las listas antiguas terminaban en el vers\u00edculo 4. La de hoy a\u00f1ade el 5, con el gozo del esposo.\u00bb Check \u00abRoma\u00bb and \u00abcasi todas\u00bb against the records before using them, and leave the names to Referencias. Begin the opening with the paragraph on the list of names and put the practical facts after it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-14-Blessed-Ildefonso-Schuster",
+      "location": "sections/10-cada-texto.tex:29; sections/90-alcance-y-referencias.tex:43 and the entry under \u00abOtros escritores eclesi\u00e1sticos\u00bb",
+      "problem": "author-standing-v1.toml records Schuster as blessed (beatified 12 May 1996). The study calls him \u00abEl cardenal Ildefonso Schuster, benedictino\u00bb and lists him without the title.",
+      "required_result": "Write \u00abEl beato Ildefonso Schuster, cardenal y benedictino\u00bb at first mention and \u00abBeato Ildefonso Schuster\u00bb in Referencias.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-15-Ambrose-on-what-the-angels-did-not-know",
+      "location": "sections/30-jose-el-justo.tex:47-49",
+      "problem": "\u00ab\u00bfC\u00f3mo pudo un hombre saber el secreto divino que los \u00e1ngeles ignoraban?\u00bb is accurately rendered, but the reader is not told that Ambrose has just argued from the angels' question \u00ab\u00bfQui\u00e9n es este Rey de la gloria?\u00bb, which he takes of the resurrection. Without that, the words seem to say that the angels did not know of the virginal conception, a few lines before an angel announces it to Joseph.",
+      "required_result": "Add the step: \u00abLo disculpa con un argumento: ni siquiera los \u00e1ngeles conoc\u00edan el misterio de la resurrecci\u00f3n, y preguntaban qui\u00e9n era el Rey de la gloria (Sal 23 (24)); \u201c\u00bfc\u00f3mo pudo\u2026?\u201d\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-16-digital-vocabulary-in-the-references",
+      "location": "sections/90-alcance-y-referencias.tex, Referencias (\u00ab(consultada)\u00bb; \u00abcodificaci\u00f3n de biblicalhumanities\u00bb; \u00aben la transcripci\u00f3n de Corpus Corporum reproducida en Wikisource\u00bb)",
+      "problem": "Some entries keep the vocabulary of how the text was obtained. Where a licence asks for the source to be named, the name must stay; the rest is workshop language that editorial.md keeps out of References too.",
+      "required_result": "Cite the edition as a book does, keep the licence credits together under \u00abDerechos y licencias\u00bb, and delete \u00ab(consultada)\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-apertura.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-textos.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-cada-texto.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "son-of-david",
+          "kind": "interpretive-lane",
+          "path": "sections/20-hijo-de-david.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "joseph-the-just",
+          "kind": "interpretive-lane",
+          "path": "sections/30-jose-el-justo.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "bride-and-dawn",
+          "kind": "interpretive-lane",
+          "path": "sections/40-la-esposa-y-la-manana.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "son-of-david",
+            "joseph-the-just",
+            "bride-and-dawn"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparacion.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-long",
+            "gospel-short",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-resolucion-liturgica.tex",
+          "references": [
+            "format.tex",
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-alcance-y-referencias.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Justin Martyr",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joseph-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "joseph-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "bride-and-dawn"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "bride-and-dawn",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/format.tex": "542e59a26dcc34bf29a6dee539478559818f869ce54b305742205b7ff2120f16",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generated/scriptural-date-location.tex": "3bce432d98d00d2802c0e500fb03f28a1f3c0c78b7b18991010866acdf420280",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/instance/manifest.md": "b0190b3cf886c51b72a4dc259ffb477e3daeac122fc503f5137b1fa2e7e1b53a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/main.tex": "72f7256426761187a27d095f20c8a02dfc751572c100c167d8856912dac2a5d6",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md": "f2226ce9115fed4a0b002259ade8e1e311c02f9f1b279c3ea87b29a1c14c4e05",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-annotations.tex": "e382e975c1894280d98286cf59e71c09b0d5ed23e0ab91cfe36f8a91ea15b6e6",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology-table.tex": "5cc9dbc1d9fd3c7e93d2e5511aa86339d805ceff2e7e7f57db123e1335b7e0cb",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/chronology.toml": "7ae2166a74756c917c516abf116b5157d5328fa619d13c3d696954a6d70fc9e4",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/context.md": "8869d966006b0885a1726512a74f8988a024133014ed0680022390cfbba5dff9",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "c8a6cc852238aa1000b5c516230d521f2b226786033865edf8ea61fb1e08a3e7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/renderings.toml": "c84a87307998bdfb720e2c071bf58fbe443b7579324d4b067e43dc7430750efb",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md": "a254431640a3e6f3bed480bb74c8fb7780dbc0b29c97e83fe54e2a80714fcafc",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml": "8c7963cbdd960cd034834ad80706cb77e4353e7abf39b5133c92e5dbd894016e",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/00-apertura.tex": "2329c0dff5a6f40dfdd44fb718ab2b2ad26c6b4c7ff76a89ee2016646501d26b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/05-textos.tex": "89a056b2bb6e960019eaf7b0384157958fc8b8d4121f9650f56d053312163487",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/10-cada-texto.tex": "929774cb479586e9f72186fac572955a1dcd6f14c9163534f958126f0b854001",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/20-hijo-de-david.tex": "8b23512531c4d82bdb0f5ccb0f7c8968fcafa6a571e1bb7555274e9e90130daa",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/30-jose-el-justo.tex": "cd442d605c6fbf56ee1b5c664017e3f862e05ed0568dbecce9c5c02332b55a17",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/40-la-esposa-y-la-manana.tex": "4fcbfc3f881dec70cb0b7891a5050ff9ebc2281871b79ba59ece27627441aa75",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/50-comparacion.tex": "9fc0cefd6fd238d1c12271f8b2ec889e936f9f2185fda10be89bd8ccfdc2472c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/85-resolucion-liturgica.tex": "cb3f5a3481ff379f257ccb16b616f38cd9894b17923de277e6c18bdc25a78d06",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/90-alcance-y-referencias.tex": "09885cd9cb72d94e5b7b694e2566585a93d9038c0ddba867da1213175f8f6d09",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "1b9f16134e98f6db",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Independent cold review, iteration 0, of Claude's Spanish (es-US) expansive study for the Vigil Mass of the Nativity (pc-s05-nativity-of-the-lord-abc-vigil). I read all its sections and its records of texts, interpretations, scope and renderings, and found the 27 sealed inputs unchanged. Source check: every quotation in sections 00-50 from a published Spanish translation stands word for word in the tracked text of the author cited, and I read most of them in context. I compared own renderings and reported arguments with tracked Latin or Greek, or with the tracked English version of the same passage, for Augustine (Ps 88 I.4-5, 15, 17; De consensu II; s. 51.9), Bellarmine, Ambrose (In Lucam III; De institutione 39-40; Ps 118 serm. 7), Chrysostom (Matthew 2-5; Acts 29), Eusebius q. 5, Theodoret, Origen, the Athanasian Expositions, Cyril (Is 40, 62; Hab 3), Aquinas lect. 4 and 6, Bede I.5, Rupert and Sicard. They are faithful except as STU-03 says. What the study says of the proclaimed Spanish readings agrees with the USCCB page, fetched for this review. The content preflight for this leaf exits 0. Limits: for Aquinas on Isaiah and Honorius I had only the Latin quoted in the leaf's records; Lyra, Lapide, Justin, Schuster, Cassiodorus, Eusebius on Ps 88:2, the pseudo-Basil homily and PL 95 hom. 17 were not reopened at source; I had no page of the 2002 Missal and no Spanish Misal; layout was not reviewed. Judgment: three distinct interpretations with real reasoning, about 10,000 words by a plain count that includes citations and tables, disagreements kept honestly, Israel treated justly, good plain Spanish in most places. Consequential-difficulty test: passed at Ps 88:27 (Bellarmine's inference, with his exception and Lyra's answer, 20:50-68) and at Mt 1:19 (Chrysologus, Augustine, Jerome, Bernard, 30:12-80); not passed at Is 40:5, when all flesh sees the glory (40:134-147), where verdicts stand in place of Cyril's available reasoning. Verdict: CHANGES_REQUIRED. Seven blocking findings, all for the study author and all repairable in the prose without new research: self-narration, texts and authors credited with the study's inferences, the list of verdicts, close rendering of four liturgical texts, two loose Eucharistic sentences, and translated Spanish at key sentences."
+}

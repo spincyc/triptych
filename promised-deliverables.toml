@@ -2804,15 +2804,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s05-vigil-2026-12-24-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 26) for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/evaluations/proper-study-results/1b9f16134e98f6db/record.md",
+    "workflows/reviews/claude-es-pc-s05-vigil-production-2026-12-24/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s05-vigil-2026-12-24-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s05-vigil-2026-12-24-main-and-pages"

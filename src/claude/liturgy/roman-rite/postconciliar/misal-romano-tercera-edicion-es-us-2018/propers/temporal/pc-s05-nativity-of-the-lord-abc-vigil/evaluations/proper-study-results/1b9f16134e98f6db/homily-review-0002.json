@@ -1,0 +1,346 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-R2-NOMBRE",
+      "location": "sections/homilia/10-homilia.tex, lines 46-47 (ninth paragraph), and lines 99-100 (last paragraph)",
+      "problem": "The speech says that the angel tells Joseph what name to give 'y por qu\u00e9', and continues: 'Se llamar\u00e1 Jes\u00fas, pues salvar\u00e1 de los pecados a su pueblo.' The reason follows only for someone who knows that the name means 'Dios salva', and the speech never says so. A parishioner who does not know it hears a 'pues' that explains nothing. The conclusion depends on the same step: 'el Juez que esperamos es el que lleva el nombre de Jes\u00fas, porque vino a salvarnos.' The name is what Joseph gives, what is received in Communion and what ends the homily, so this is the one word whose meaning the listener most needs.",
+      "required_result": "Say once, where the angel gives the name, what it means, and add the Catechism's n. 430 to the note and to the Referencias. For example: 'Se llamar\u00e1 Jes\u00fas, que quiere decir \u00abDios salva\u00bb, porque salvar\u00e1 de los pecados a su pueblo.' The Holy See's Spanish of n. 430 reads: 'Jes\u00fas quiere decir en hebreo: \"Dios salva\".' The last paragraph then needs no change.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-R2-MANANA",
+      "location": "sections/homilia/10-homilia.tex, lines 61-68 (twelfth paragraph), lines 92-95 and lines 101-102",
+      "problem": "The entrance antiphon is explained as a promise for Christmas: 'cuando amanezca, veremos su gloria.' Four paragraphs later the Lord's glory 'todav\u00eda no se ve', and the last line sets 'la ma\u00f1ana de su gloria' at the Judgment. The speech never says that the promised morning is that of Christmas and also that of the last day, although both studies say it and the note cites Rupert, who joins the two antiphons in that sense. In the same twelfth paragraph the Judge appears without preparation, straight after 'se nos pide creerlo'. San Bernardo's 'quien lo sabe de verdad' comes from his sermon on this very antiphon, on its word 'sabr\u00e1n', and the listener is not told so. What is said is true, and the last line can be understood from the paragraph before it, but two links of the reasoning are left for the listener to supply.",
+      "required_result": "One short sentence that joins the two mornings, and a clause that says what san Bernardo was explaining. For example, after 'Un d\u00eda Cristo vendr\u00e1 como Juez, y todos lo veremos': 'La ma\u00f1ana que promete la ant\u00edfona de entrada empieza en Navidad y llegar\u00e1 del todo aquel d\u00eda.' And in the twelfth paragraph: 'San Bernardo, al explicar esta misma ant\u00edfona, dec\u00eda que quien sabe de verdad que el Se\u00f1or viene se arrepiente, enmienda la vida y vive atento a no ofenderlo.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-R2-NOTA",
+      "location": "sections/homilia/90-nota.tex, the paragraph after the list of loci, first sentence ('De Sicardo de Cremona y de Ruperto de Deutz se toma solo lo que dicen de textos que tambi\u00e9n est\u00e1n en esta Misa.')",
+      "problem": "The sentence reports the writer's restraint and not something about the sources. A reader cannot tell what 'tambi\u00e9n' is set against, because the note does not say what else the two authors comment on. The two sentences that follow already state what each of them joins, and are correct against Mitrale V, 5 and De divinis officiis III, 13.",
+      "required_result": "Remove the sentence or turn it into the fact it stands for. For example: 'Dos comentaristas medievales de esta vigilia unieron ya algunos de estos textos. Sicardo de Cremona junta la aclamaci\u00f3n con las palabras que explican el nombre de Jes\u00fas, Mt 1, 21 (Mitrale V, 5); Ruperto de Deutz, las dos ant\u00edfonas (De divinis officiis III, 13).'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "research/source-bindings.toml",
+      "note": "There is no binding for the Holy See's Spanish page with Catechism nn. 1333, 1366-1367 and 1413 (p2s2c1a3_sp.html), which the homily's note cites. research/production-review.md records it as owed at publication. I read the page on 31 December 2026 (77,028 bytes, SHA-256 276b605c53b840341fd25e85dd468d0c66998093accd66a5b80d8daf60fe0de9) and the four numbers support what the homily says."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homilia/10-homilia.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homilia/90-nota.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Jerome",
+            "Hilary of Poitiers",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "Athanasius of Alexandria",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "son-of-david",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas",
+            "Justin Martyr",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Peter Chrysologus",
+            "Bernard of Clairvaux",
+            "Ambrose of Milan",
+            "Bede",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "joseph-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "joseph-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons",
+            "Ambrose of Milan",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Irenaeus of Lyons"
+          ],
+          "component_keys": [
+            "bride-and-dawn"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "bride-and-dawn",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/format.tex": "542e59a26dcc34bf29a6dee539478559818f869ce54b305742205b7ff2120f16",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/homily.tex": "aaf5af7e4ef16be2a0cef11b579478b2a68ea9a91c42a17e92bdcc99f9292c59",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/propers/verified.md": "f2226ce9115fed4a0b002259ade8e1e311c02f9f1b279c3ea87b29a1c14c4e05",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/context.md": "8869d966006b0885a1726512a74f8988a024133014ed0680022390cfbba5dff9",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md": "c8a6cc852238aa1000b5c516230d521f2b226786033865edf8ea61fb1e08a3e7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/renderings.toml": "c84a87307998bdfb720e2c071bf58fbe443b7579324d4b067e43dc7430750efb",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/scope.md": "a254431640a3e6f3bed480bb74c8fb7780dbc0b29c97e83fe54e2a80714fcafc",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/source-bindings.toml": "8c7963cbdd960cd034834ad80706cb77e4353e7abf39b5133c92e5dbd894016e",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homilia/10-homilia.tex": "55e0cb8e5a768537be0211e1446218279c88ef5d9798703ccfd0743aba63f841",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/sections/homilia/90-nota.tex": "f50aed24e2e61776ac1e18f2c3767f9d7533fefc7f5a6c19d0a877b6f0f73049",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "1b9f16134e98f6db",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Spanish homily (sections/homilia/10-homilia.tex, 1,387 words by my own count, about ten minutes at 135 words a minute, calculated and not timed) and of its terminal note (90-nota.tex). The speech makes one argument that belongs to this Mass: Joseph's justice is merciful, he believes God's word before he sees the child, and the child he names is the Saviour who will come as Judge. It stands on Mt 1, 18-25, Is 62, Ps 88 (89), Acts 13, the acclamation, both antiphons, the Collect and the Prayer over the Offerings, and would not survive other readings. The Spanish is natural, addressed to ustedes, and can be followed on one hearing; no vosotros, no jargon, no composed prayer, and no Leccionario wording beyond the one expression it explains and declares. Checked at the source: the USCCB Spanish readings page (fetched again, same bytes as recorded); Chrysologus, sermon 145, in Spanish and Latin, with the one quotation exact; Augustine, sermon 51, 9; Jerome on Mt 1, 19; Bernard, Missus est II, 14 and Vigil sermon III; Chrysostom, homily 4, in Greek for the giving of the name and in the library's English for 'his people'; Sicard V, 5 and Rupert III, 13 in Latin; Gregory, homily 20, 7, in Spanish; Cyril on Is 40, 5 in the library's English only; Redemptoris custos 7, 18 and 21; and the Catechism 219, 437, 496-497, 1333, 1366-1367 and 1413 on the Holy See's Spanish pages. The Latin of the Missal was checked only through the shared formulary record, and no printed Misal or Leccionario was seen. The homily-edition content preflight exited 0. No blocking defect. Three advisories: the name Jesus is never explained, the link between tomorrow's morning and the morning of the last day is not said, and one sentence of the note describes the writer's restraint."
+}

@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1b9f16134e98f6db
+COMMIT: aebb0bf7338833ec2d65165dabd62c6e09fc3f53
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"claude","research_handoff":"workflows/handoffs/spanish-christmas-2026-12-30/pc-s05-vigil.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-3","location":"research/interpretations.md: Reading 2, 'What each element contributes', Acclamation row. research/scope.md: section 4, 'Joins that an author makes', and section 5.3, Gospel row for Sicard and Durandus. propers/verified.md: 'Relationship classes'","problem":"The join of the Alleluia verse (iniquity blotted out) with the angel's word at Mt 1:21 (he will save his people from their sins) is marked *(editor)*, which by the record's own rule means that no author read makes it. Two authors who are bound and were read make it, of this Vigil and from elements it shares. Sicard, *Mitrale* V.5: *Natus est ut populum salvum faceret et iniquitatem terr\u00e6 deleret*, which he then says is plain in the Introit, the Gradual and the Alleluia *Crastina die*. Durandus, *Rationale* VI.12, says the same in nearly the same words. The table in section 5.3 gives their Gospel only as 'Mary's betrothal', which hides this.","required_result":"Credit the join to Sicard and Durandus at those places, as support by liturgical commentators on the older Vigil Mass, and keep *(editor)* only for what goes beyond them. Add it to the list of joins in scope.md section 4 and to the relationship classes, and correct the two Gospel cells of section 5.3.","severity":"advisory"},{"id":"RES-4","location":"research/renderings.toml: key ireneo-3-21-5. research/source-dispositions.toml: the deferred row for Bernard's Vigil sermons I-VI (binding 208)","problem":"Two entries were not brought up to date. (1) The note of ireneo-3-21-5 says 'No passage record holds the section yet', and its source_id is the whole artifact. The passage section-3-21-5 now exists, is verified, is bound and admitted, and scope.md section 6.6 reports its registration. (2) The Bernard row lists what was read beyond the four registered passages, and leaves out II.7 (the wedding is ready and the house not yet full) and V.3 (today a child is born, tomorrow the Lord is shown). Reading 3 cites both among its carrying authors' reasoning. Both are in the text as cited; only the row omits them.","required_result":"Point ireneo-3-21-5 to the passage section-3-21-5 and remove the sentence that no record holds it. Name II.7 and V.3, with their use in Reading 3, in the Bernard row.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

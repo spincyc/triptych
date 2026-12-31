@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 1b9f16134e98f6db
+COMMIT: aebb0bf7338833ec2d65165dabd62c6e09fc3f53
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil","provider":"claude","research_handoff":"workflows/handoffs/spanish-christmas-2026-12-30/pc-s05-vigil.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/source-dispositions.toml, bindings 349-351 (Bernard, Vigil sermon III.4, III.5, III.6); research/interpretations.md, Reading 2, rows Entrance antiphon and Collect, and difficulty test 7","problem":"The three dispositions end \"Not used.\" Reading 2 uses these sections for the Entrance antiphon: the knowledge that the Lord will come leads to repentance, amendment and watchfulness (III.3-6). The two records contradict each other. Section III.5 also bears on the Collect, and no record says so. Explaining this antiphon's \u00absabr\u00e9is\u00bb, Bernard says of the soul \u00abaunque teme al Juez, espera en el Salvador\u00bb, and that joy more often shuts fear out. That is the Collect's own pair, Redeemer and Judge, joy and fear, in a sermon for this Vigil. Reading 2 marks the pair as the editor's, and difficulty test 7 looks for it in Augustine on a verse that is not sung.","required_result":"Make the three dispositions say that Reading 2 uses them, and for what. Weigh III.5 for the Collect in Reading 2 and in difficulty test 7. If it is used, state that Bernard comments on the antiphon and does not name the Collect.","severity":"advisory"},{"id":"RES-004","location":"propers/verified.md, table row Acts 13:22","problem":"The row does not record that the page has God give David praise: \u00abde quien hizo esta alabanza\u00bb. The Greek and the Latin have God bear witness to him. The difference matters to Reading 1, which cites Chrysostom, In Acta 29: of all the men he names, Paul praises David alone, because Christ is from him. The Spanish hearer has the word that Chrysostom's remark needs, though on the page the praise is God's and in Chrysostom it is Paul's.","required_result":"Add the difference to the row, with the wording of Torres Amat beside it, and note at Reading 1 that the page's praise is God's while Chrysostom speaks of Paul's.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

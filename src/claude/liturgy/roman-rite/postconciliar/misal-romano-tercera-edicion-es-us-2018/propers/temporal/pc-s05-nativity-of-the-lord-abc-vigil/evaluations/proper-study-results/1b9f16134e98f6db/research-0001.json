@@ -1,0 +1,40 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-vigil/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Read the homily printed under Basil's name (PG 31:1457-1468, page images) and the Catena on Mt 1:19 with its Origen extract; found the extract's source, a Latin homily for this Vigil in PL 95:1162-1167 that is not Origen's. Interpretations, Reading 2, states what each says of Joseph, and also Lapide's objection on Mt 1:18. Scope section 7 has a row for every lead the counterpart left open: read, not held, or left open with the reason. Not read: Chrysostom's first homily on Matthew and three general works on the Psalter (searched only); Peter Lombard has no text on disk.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "Every witness bound through English was looked up in the library. Greek, Latin, French or Italian originals, or published Spanish, now replace them (scope 6.5). Four English texts stay, as checks beside a tracked original or Spanish, and nothing rests on them.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "The nine restricted or unsettled texts were read beside the original and none is set, so translation-control was false of them. They are now context, the role Claude's accepted guides give to such texts. Restricted-not-reproduced passes: see notes.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Each attribution that names a place was compared with the text there. Corrected in interpretations, scope, bindings and renderings: among others Irenaeus III.21.4 (the promise is in III.21.5), Bernard II.13, Bede's second explanation, Hilary on the word father, Eusebius on the women, the new name in Jerome, and Honorius (book IV; the Communion as the second coming).",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Receipts: scope.md section 6.5 (new downloads with URL, bytes and SHA-256; pages registered in the 1962 lane; files matched to a registered hash).",
+    "Coordinator's correction: PL 172:729 has the running head LIB. IV and the chapter is CIII. Corrected in propers/verified.md and in interpretations, renderings, scope, bindings and dispositions; the key honorio-3-103 keeps its name. The words quoted match the page. This also answers RES-007's page-image check. The Rabanus page (PL 107:749) was read in the same lane's file.",
+    "propers/verified.md changed at finding 5 (Gu\u00e9ranger's French printing) and in the table of joins. research/chronology.toml and chronology-annotations.tex carry its hash and were regenerated with the tool; only that hash changed.",
+    "Registration owes: the Latin homily of PL 95 (images n576-n578 and the next page, a checked text, a passage with a Mt 1:18-25 edge); the Latin Catena on Matthew 1 (identity and hash); a passage for Irenaeus III.21.5 in the tracked Spanish; the Honorius IV.103 and Rabanus Mt 1:19 records of commit e951312614, then binding them here; PG 31 leaves n743, n744, n747; Justin's page as delivered on 30 December; a checked text of Durandus VI.13 nos. 13-14. The homily under Basil's name stays deferred until the author register settles its standing.",
+    "Iteration 1 wrote the disposition rows for the bindings that it added or changed; registration should look at them.",
+    "The untracked evaluations/ folder was not changed or read. One file-name search across src/claude passed over it, and over the 1962 Vigil guide's evaluations, and printed file names only. No commit was made.",
+    "Checks on the finished files, through heavy.sh: check-content-preflight --edition research --check restricted-not-reproduced: exit 0 (307 bindings, 37 restricted, none reproduced).",
+    "Full preflight, research edition and leaf: exit 1, only for the study that is not written yet (no Referencias section: references-used, unquoted-not-quoted; and, research edition only, chronology-claims-supported, no orientation table on page two). bindings-valid, quotation-sources, chronology-record-current and chronology-annotations-current pass.",
+    "source-dispositions --mode source: exit 0. proper-chronology record --check and annotations --check: exit 0, after both were regenerated because verified.md changed."
+  ],
+  "stage": "research",
+  "summary": "The four blocking findings are repaired in the research records. The reverence of Joseph is now traced to its witnesses and has its objection beside it, every open counterpart lead is accounted for, English witnesses are replaced by originals or published Spanish, the nine restricted texts have the role of texts consulted, and the attributions named by place were compared with the texts. Honorius is corrected from Gemma animae III.103 to IV.103 on the page image."
+}
