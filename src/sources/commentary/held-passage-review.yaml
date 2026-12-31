@@ -26,7 +26,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   A 2026-12-23 review compares the Latin of Cornelius a Lapide published by Lapide.org with the 1866 Paris
   Vivès printing and holds 625 passages whose wording is not established from the print.
   A 2026-12-30 review records three passages registered for the Mass at Dawn of the Nativity, two of
-  Alphonsus on Titus 3:4 and Schuster on that Mass, which await a correction of their edition or work record.'
+  Alphonsus on Titus 3:4 and Schuster on that Mass, which await a correction of their edition or work record.
+  The same day''s review records Bernold and Sicard on the octave of the Nativity, who explain the day and its
+  chants and no verse.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -47707,3 +47709,15 @@ reviews:
     9:9 as they stand in the older Roman Mass at dawn. The work record lists English beside Italian among its
     original languages, while this English edition names a translator, so an edge is refused. Correct the language
     statement of the work record before adding the edge.
+- passage_id: passage.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.xxxix-octava-domini
+  passage_sha256: 0f136c69fe60d95c2422e0428b79270879ba077c03b62fccb7e29263fddb31fe
+  disposition: no-scripture-commentary
+  basis: Micrologus 39, PL 151:1007, says which Mass and Office the Roman books give to the octave of the
+    Nativity and why Mary is honoured on that day. It explains the choice of chants and the station and
+    expounds no verse.
+- passage_id: passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.7-octava-nativitatis
+  passage_sha256: fbac620957f31e98210943ab2931eee0e83272855a4fd102003898e56aed4fda
+  disposition: no-scripture-commentary
+  basis: Mitrale V.7, PL 213:226, says why the octave of the Nativity is kept and draws the reason from
+    two antiphons of the Office. It names no verse of Scripture. The part of the chapter on the
+    Circumcision is a passage of its own.
