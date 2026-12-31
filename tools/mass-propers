@@ -7082,10 +7082,10 @@ def stanza_paragraphs(body: str, proper: dict) -> str:
 
 
 # The words a unit's typed absence is stated in, keyed by its coverage
-# availability. `ABSENCE_REASONS` in src/web/browser/shared/browser-core.js owns
-# them and tests/tools/mass-propers.test holds this copy to it, so the browser and
-# the terminal give one absence one reason. A rights restriction keeps the reading
-# view's shorter "rights restricted" (`absence_reason`).
+# availability. `ABSENCES` in src/web/browser/shared/browser-core.js lists the same
+# reasons and gives each a sentence; tests/tools/mass-propers.test holds the two
+# lists together. A rights restriction keeps the reading view's shorter "rights
+# restricted" (`absence_reason`).
 ABSENCE_REASONS = {
     "inapplicable": "not part of this rite or branch",
     "absent-in-witness": "not present in this witness",

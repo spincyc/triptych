@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import sys
 import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -67,6 +68,10 @@ class OrationConclusions(unittest.TestCase):
                 self.assertTrue(result["priest_text"].endswith(source["languages"][language]["full_conclusion"]))
         self.assertNotIn(("comm-ss-processi-martiniani-martyrum", "main", "Postcommunion", "all", 1), self.sources)
         self.assertEqual(endings.load_sources(self.calendar_root, "roman-pre-1955", self.owner), {})
+
+    def test_a_calendar_outside_the_repository_needs_no_authority(self):
+        with tempfile.TemporaryDirectory() as elsewhere:
+            self.assertEqual(endings.load_sources(Path(elsewhere) / "calendars", "demo", self.owner), {})
 
     def test_witness_context_and_source_changes_refuse(self):
         key = ("advent-2", "main", "Secret", "all", 1)

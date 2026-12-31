@@ -130,7 +130,9 @@ def validate_public(value, repository, *, authority_rows=None):
 
 
 def load_sources(calendar_root, calendar, owner, *, read_bytes=None):
-    if not AUTHORITY_SHA256:
+    # The authority speaks of these missals only. Any other calendar, such as one
+    # kept outside the repository, has nothing to read in it.
+    if not AUTHORITY_SHA256 or calendar not in supplement.CALENDARS:
         return {}
     calendar_root = Path(calendar_root)
     repository = calendar_root.resolve().parents[2]
