@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/main.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "build-artifacts",
+  "summary": "The three source outputs are valid and no file was changed. document-schema check (--phase content --run-gates) exit 0: 1 document, 3 outputs, 0 content schema errors; document-schema identities exit 0: content 337704897c4b445c, evidence a4b92a7ec70b1fb8, render 43d6d1028216c902, canonical 0bf55918638f5892, synthesis 8284d94d1fb573c0, homily 7cc50a8059ae3eb9. _proper_study.py check --phase artifacts --mode source with the pipeline's flags exit 0; document-types refresh --check exit 0. By git, no study, concise or homily text and no research evidence changed after its accepting commit; the sealed review inputs themselves were not recomputed, which is the artifact gate's work. A disposable trial print through tools/print-document, made at the coordinator's request, exits 0 for all three: study 28 pages, concise study 11, homily 4, with no overfull line, missing character or undefined reference in the final logs. It is not a print acceptance. Seen on the pages and left as they are: study page 25 carries the running head of the appendix that starts on page 26; study page 2 has the guide's name in both running heads; the notes of the concise study's generated date table run on to a nearly empty page 3, so its themes start on page 4 and its commentary on page 6. Not run: the strict source projection, which artifact-gates builds."
+}

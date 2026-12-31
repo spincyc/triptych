@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 3ce678a2dc28bca0
+COMMIT: 3692f014b40b3d777f74618b0e1e0afdd2afebc6
+STAGE: synthesis-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/11-holy-family","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t11.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-103","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/04-themes.tex, lines 83-86, and sections/concise/10-commentary.tex, lines 214-219","problem":"The Secret is told in a word that is not explained. \"Propitiation\" stands in the inventory, the themes and the commentary without a gloss, and the study never says that the victim is Christ, though the commentary's next sentence, on the Child's own offering, depends on it. The expansive study says who the victim is. The prayer also asks its gift through the intercession of the Virgin Mother of God with St Joseph, and in a study of this family that is left out.","required_result":"At the first account of the Secret in the themes, a short clause says what the victim of propitiation is and that he is Christ, and the intercession of Mary and Joseph is named.","severity":"advisory"},{"id":"SYN-104","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/04-themes.tex, lines 90-92, and sections/concise/10-commentary.tex, lines 183-190","problem":"The study never says that a tabernacle is a tent. The Introit's psalm and the Postcommunion have \"tabernacles,\" and the argument about the house of the Lord turns on the difference between a tent for the journey and a house where one stays. A reader who does not know the word cannot see that the Postcommunion calls eternal the very thing that Augustine gives to this life. The expansive study says so in one sentence (sections/50-one-thing-asked.tex, lines 106-107).","required_result":"One clause, at the Postcommunion or in the comparison of tent and house, says that a tabernacle is a tent and that the prayer calls these tents eternal.","severity":"advisory"},{"id":"SYN-105","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/10-commentary.tex, lines 151-153","problem":"\"The infused knowledge\" is given as a term with no explanation, beside \"the vision of the blessed\" and the acquired knowledge. The acquired knowledge is explained in the next sentences; the reader is left to guess what the infused knowledge is, in the paragraph that carries Aquinas's whole distinction.","required_result":"A few words say that infused knowledge is knowledge that God puts into the mind directly, and not by way of the senses.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,454 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-101",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/90-apparatus.tex, lines 16-18 (Texts and translations); the phrases stand in sections/concise/04-themes.tex, lines 84 and 90-91, and sections/concise/10-commentary.tex, line 214",
+      "problem": "The apparatus says, without exception, that the English of the prayers is that of the Lasance missal of 1945. Four phrases quoted from the prayers are not in Lasance. The study quotes the Secret as \"the victim of propitiation,\" \"our families\" and \"firmly,\" and the Postcommunion as \"into the eternal tabernacles.\" Lasance has \"the Victim of Salvation,\" \"establish our households in Thy peace and favor\" (with nothing for firmiter) and \"into our everlasting home\" (propers/verified.md, lines 325-334). They are the study's own renderings of the Latin, and a reader is told that they are Lasance's. In the same way \"in the things that are my Father's\" (04-themes.tex, line 72, and the first heading of the commentary) is not the Douay's, though line 72 does set it beside the Douay. The expansive study's apparatus has the qualification that compression dropped: \"Single phrases quoted from the Latin of the prayers, and the English of the Greek and Hebrew, are this study's own.\"",
+      "repair_target": "synthesis",
+      "required_result": "The paragraph on texts and translations says that single phrases quoted from the Latin of the prayers, and \"in the things that are my Father's,\" are the study's own English, so that every quoted phrase of the Mass is given to its true translator.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-102",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/90-apparatus.tex, line 13",
+      "problem": "The words \"Scriptural Date and Location\" are a link to the label sec:date-location, which the concise study does not contain. Only the expansive study's generated appendix (generated/scriptural-date-location.tex, line 8) sets that label; the generated page that synthesis.tex imports sets none. After three passes the log still reads \"Hyper reference `sec:date-location' on page 10 undefined\" and \"There were undefined references.\" The link leads nowhere, and the print export cannot accept the file: propers-three-documents.md requires settled references, and scripts/_proper_components.py, scripts/_print_document.py and scripts/_native_print_compile.py each treat \"undefined references\" as unsettled.",
+      "repair_target": "synthesis",
+      "required_result": "The sentence names the page in plain words, or links to a label that exists in the concise study, and the concise study typesets with no undefined reference. The generated page is not edited by hand.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-103",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/04-themes.tex, lines 83-86, and sections/concise/10-commentary.tex, lines 214-219",
+      "problem": "The Secret is told in a word that is not explained. \"Propitiation\" stands in the inventory, the themes and the commentary without a gloss, and the study never says that the victim is Christ, though the commentary's next sentence, on the Child's own offering, depends on it. The expansive study says who the victim is. The prayer also asks its gift through the intercession of the Virgin Mother of God with St Joseph, and in a study of this family that is left out.",
+      "required_result": "At the first account of the Secret in the themes, a short clause says what the victim of propitiation is and that he is Christ, and the intercession of Mary and Joseph is named.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-104",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/04-themes.tex, lines 90-92, and sections/concise/10-commentary.tex, lines 183-190",
+      "problem": "The study never says that a tabernacle is a tent. The Introit's psalm and the Postcommunion have \"tabernacles,\" and the argument about the house of the Lord turns on the difference between a tent for the journey and a house where one stays. A reader who does not know the word cannot see that the Postcommunion calls eternal the very thing that Augustine gives to this life. The expansive study says so in one sentence (sections/50-one-thing-asked.tex, lines 106-107).",
+      "required_result": "One clause, at the Postcommunion or in the comparison of tent and house, says that a tabernacle is a tent and that the prayer calls these tents eternal.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-105",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/10-commentary.tex, lines 151-153",
+      "problem": "\"The infused knowledge\" is given as a term with no explanation, beside \"the vision of the blessed\" and the acquired knowledge. The acquired knowledge is explained in the next sentences; the reader is left to guess what the infused knowledge is, in the paragraph that carries Aquinas's whole distinction.",
+      "required_result": "A few words say that infused knowledge is knowledge that God puts into the mind directly, and not by way of the senses.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Alphonsus Liguori",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Alphonsus Liguori"
+          ],
+          "component_keys": [
+            "subject-at-nazareth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "subject-at-nazareth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Leo the Great",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Jerome",
+            "Alfredo Ildefonso Schuster",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "two-fathers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "two-fathers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Bede",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Gregory of Nazianzus",
+            "Cyril of Alexandria",
+            "Hilary of Poitiers",
+            "Gregory the Great",
+            "Alphonsus Liguori",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Bede",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Gregory of Nazianzus",
+            "Cyril of Alexandria",
+            "Hilary of Poitiers",
+            "Gregory the Great",
+            "Alphonsus Liguori",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "hidden-king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Athanasius of Alexandria",
+            "Jerome",
+            "Cassiodorus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Athanasius of Alexandria"
+          ],
+          "component_keys": [
+            "one-thing-asked"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "one-thing-asked",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generated/scriptural-date-location-page.tex": "b2c04e6172fd7119cd69fff818256b89125ac2dd9a1522fecd294d3fe6c8b686",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/propers/verified.md": "300f098f835ffe9c1b7e4748fc162dd9f52b7424c3b173829f7dfa41724fa22d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/chronology-annotations.tex": "b1d9ffdb9e59414620691edd8896d41d7d286b6a10c8951a4b4f9b715394e1b0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/chronology-table.tex": "ac182be01a35eaf34d4371e13d881569e7761789dbf7b68635a2cf32a9615105",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/chronology.toml": "48cc05e9b3cd7d277fafa6c1494cf693935be22d05dd74815434d48b5f01f7f4",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md": "021486d9c7ff4f379f93b4ace2849a20ed1c0dfdd332741512e93ac5c17c11d9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md": "8f1a055e5bc243fb627e84d606eb89a70a7fda49cf19353f44b445d3a611a06f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/01-inventory.tex": "101035a9c591845c4ff754a6439d6e6cc6f5110d331c93581bc94b64b5a1485b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/02-overview.tex": "3bd3c270fed5f4cfc4dae76bbe7eb41151376b0c9bc66b3b84fe33cc1bed3803",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/04-themes.tex": "9fd6551a158802003741ebb6ec2b64fa784a4e16eaaaee46cedc561815a4ce63",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/10-commentary.tex": "3ff4dc4e03d82894b2f5ce74a85c934fc21e450181060e2ed70787a74ffdc590",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/90-apparatus.tex": "61623236747f2e477e95cdfa20911a573dd2b89772ff4526c11b7f93d94cf546",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/synthesis.tex": "47239f1a146fcd68c4cbbe5d746b703713e67fda4c736af1c42f1ee0a51f94a4",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "3ce678a2dc28bca0",
+            "3692f014b40b3d777f74618b0e1e0afdd2afebc6",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Reviewed the concise study of the 1962 Mass of the Holy Family (src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/synthesis.tex and its six components) against the expansive study, research/interpretations.md, parts of research/scope.md and propers/verified.md, and the sources in the library. Verdict: two blocking findings, both in the apparatus and both small; the argument itself is sound. The four answers were recovered from the concise prose before the expansive study was opened, and they agree with it: a son's obedience that is piety and not weakness; two generations of Christ, with Joseph truly father by service and by marriage; a King hidden by the assumed body, whose advance is a showing or the advance of a human mind; and a house that is heaven, or already the Church on earth. The authors meet within each question, the commentary reasons beyond the themes, the differences are kept, and no source-dependent claim was found that the expansive study does not make. Quotations: each was searched in the library; those from published translations stand there word for word, and the study's own renderings of Ambrose, Bede and Jerome were compared with the Latin and are faithful. The Catechism (472-474, 493, 503, 532, 2217), Redemptoris custos 7, 8 and 21, Novo millennio ineunte 24, Mystici Corporis 75 and Lumen gentium 6 were read on the Vatican's pages and Aquinas on Psalms 26 and 29 on the Corpus Thomisticum; they support what is said. Date page, looked up on the typeset table: Gospel Lk 2:42-51, the Finding in the Temple, Jerusalem and then Nazareth, when he was twelve years old; Offertory Lk 2:22, the Presentation, Jerusalem, forty days after the birth; Gradual Ps 26:4, David's reign, Hebron and then Jerusalem, c. 1055-1015 B.C. It is usable. Limits: Catechism 2204, Trent VI canon 23, the Holy Office decree of 1918 and the acts of 1892, 1893 and 1921 were not opened at source; Cornelius on Is 45:15 was read in the library's Latin. A disposable pdflatex trial with a stand-in revision stamp gave 11 pages and no overfull box. In it the notes of the generated date table run on to page 3, so the themes stand on pages 4-5 and the commentary begins on page 6; that belongs to the shared projection, is not charged to this synthesis, and is owed before any print acceptance. The web form of the concise study was not made or seen."
+}

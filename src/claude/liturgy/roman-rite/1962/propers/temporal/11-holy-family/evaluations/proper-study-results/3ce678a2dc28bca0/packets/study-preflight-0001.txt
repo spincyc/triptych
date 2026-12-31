@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 3ce678a2dc28bca0
+COMMIT: 3692f014b40b3d777f74618b0e1e0afdd2afebc6
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/11-holy-family","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t11.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-012","location":"sections/40-hidden-king.tex, lines 55-58; sections/30-two-fathers.tex, lines 96-98","problem":"Two quotations are cut without a mark. The second proposition of 1918 is introduced with 'runs:' and stops at 'nihil ignoravisse'; the proposition goes on, 'sed ab initio cognovisse in Verbo omnia, praeterita, praesentia et futura' and more, which is the half that says how much was denied. Bede on Prov 23:25 loses 'qui te erudivit a parvulo' (who taught you from childhood) from the clause on the priest.","required_result":"Give the rest of the 1918 proposition, at least in English, or mark the cut and do not say that it 'runs' so. Mark the omission in Bede, or translate the clause; the priest who taught the child suits this Mass.","severity":"advisory"},{"id":"STU-013","location":"sections/30-two-fathers.tex, line 51; sections/20-subject-at-nazareth.tex, line 51","problem":"Two Latin words inside quotations from Schuster are left for the reader to construe: 'patria potestas' and 'subditus'.","required_result":"Explain each in a few words where it stands: the authority of a father over his household; 'subject', the word of the Communion.","severity":"advisory"},{"id":"STU-014","location":"sections/40-hidden-king.tex, lines 69-70","problem":"'Pope Vigilius in 553 condemned those who said that Christ was ignorant of that day' gives half of the sentence condemned. The text (Denzinger-Schoenmetzer 419, read at the source of binding 330) is against anyone who says that the one Jesus Christ had ignorance of things to come or of the day of judgment, 'et tanta scire potuisse, quanta ei deitas quasi alteri cuidam inhabitans revelabat': that he could know only as much as the Godhead, dwelling in him as in someone else, revealed to him. The error in view divides Christ in two.","required_result":"Add the second half in a clause: '... and could know only what the Godhead revealed to him, as though it dwelt in another.'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

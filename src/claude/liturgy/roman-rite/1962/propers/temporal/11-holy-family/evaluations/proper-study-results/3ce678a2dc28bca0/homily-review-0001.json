@@ -1,0 +1,366 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-101",
+      "location": "sections/homily/10-homily.tex, last paragraph, last sentence ('may you find Jesus there, as they did'); and the paragraph beginning 'You may tell me', last sentence ('You can go, and leave the rest to Jesus')",
+      "problem": "Two short words that close a thought have no clear referent for someone hearing the speech once. In the last sentence 'there' is meant to be the Father's house of the sentence before, but the words that come between are 'your last hour' and 'may they come to meet you', and neither is a place. It is the final sentence, and the place is what it is about. In the other paragraph 'You can go' follows 'he can be patient with that person too'; it can be heard as leave to walk away, or as the end of Mass, where the sense is 'go to that person'.",
+      "required_result": "Name the place and the person. For example: 'When your last hour comes, may they come to meet you, and may you find Jesus in his Father's house, as they did.' And: 'You can go to that person, and leave the rest to Jesus.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-102",
+      "location": "sections/homily/10-homily.tex, the paragraphs beginning 'In the Alleluia we heard Jesus called a king' and 'In the Gradual we heard the psalmist ask God for one thing'",
+      "problem": "Both paragraphs start a new subject without a spoken step from the one before. The first follows directly on 'If you are a child, tell a grown-up whom you trust', and the listener learns only several sentences later that the King is brought in because he had come down for us before he went down to Nazareth. The second follows on the King hidden under the appearances of bread and wine, and its reason, that some hearers have no family for whom to make the prayer of the Secret, appears only near its middle. Elsewhere the steps are clear ('The Collect uses the same word as St Luke'; 'That path led him up to the temple').",
+      "required_result": "One plain linking sentence or clause at each place. For example: 'This Child who obeyed at Nazareth is a king. We heard it in the Alleluia: ``Truly Thou art a hidden King.''' And: 'Perhaps you have no family at home to think of in that prayer. In the Gradual we heard the psalmist ask God for one thing ...'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-103",
+      "location": "sections/homily/10-homily.tex, the paragraph beginning 'The Collect uses the same word as St Luke', last sentence",
+      "problem": "The Epistle's list 'mercy, benignity, humility, modesty, patience' is all that the speech says about how authority at home is to be used, and it is left in the Douay's words without an explanation. 'Benignity' is not a word most of an adult congregation uses. The study says 'kindness' at the same point (sections/20-subject-at-nazareth.tex, 'The household that learns from him').",
+      "required_result": "Explain the word in passing, for example by adding after the quotation: 'Benignity is kindness.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-104",
+      "location": "sections/homily/10-homily.tex, last paragraph, 'Mary and Joseph once searched for Jesus for three days'",
+      "problem": "By the homily's own second paragraph, and by St Luke, they travelled a day before they looked for him, and it was after three days that they found him. 'Searched for three days' is loose beside that telling. No argument rests on it.",
+      "required_result": "Keep to the Gospel's words, for example: 'Mary and Joseph once looked for Jesus in sorrow, and after three days they found him in his Father's house.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-105",
+      "location": "sections/homily/90-note.tex, 'The homily's own links', first item (the going down to Nazareth was itself the Father's business), with 'The going down'",
+      "problem": "The note rightly gives this link to the homily and to no author. It does not say that Bede, in the sentence which the speech has just paraphrased, sets the two things side by side as different: because they could not follow him in the things that were truly his Father's (in iis quae vere patris ejus essent), he went down and began to stay in the things that were theirs (in his quae illorum erant) (Homilies I.12, PL 94:66). The speech passes from Bede's second phrase to its own statement that Jesus did not leave his Father's business behind. The two can stand together, since Bede calls the subjection a loving dispensation and Catechism 532 sees in it the image of the Son's obedience to his Father, but someone who checks Bede will meet the contrast without having been told of it.",
+      "required_result": "One clause in the note, for example: 'Bede sets the things of the Father and the things that were theirs beside each other as two; that Jesus was about his Father's business in both is the homily's own thought, and Catechism 532 stands near it.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-106",
+      "location": "sections/homily/90-note.tex, 'Authority, obedience and their limit', 'On cruelty and danger at home the homily speaks for itself'",
+      "problem": "The idiom ordinarily means that something needs no explanation. What is meant is that no author is being followed there.",
+      "required_result": "Say that, for example: 'What the homily says of cruelty and danger at home is its own, and no author is cited for it.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Alphonsus Liguori",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Alphonsus Liguori"
+          ],
+          "component_keys": [
+            "subject-at-nazareth"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "subject-at-nazareth",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Leo the Great",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Jerome",
+            "Alfredo Ildefonso Schuster",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "two-fathers"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "two-fathers",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Bede",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Gregory of Nazianzus",
+            "Cyril of Alexandria",
+            "Hilary of Poitiers",
+            "Gregory the Great",
+            "Alphonsus Liguori",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Rupert of Deutz",
+            "Alfredo Ildefonso Schuster",
+            "Cornelius a Lapide"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Bede",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Gregory of Nazianzus",
+            "Cyril of Alexandria",
+            "Hilary of Poitiers",
+            "Gregory the Great",
+            "Alphonsus Liguori",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "hidden-king"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "hidden-king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Athanasius of Alexandria",
+            "Jerome",
+            "Cassiodorus",
+            "Alfredo Ildefonso Schuster"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Bede",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Hilary of Poitiers",
+            "Athanasius of Alexandria"
+          ],
+          "component_keys": [
+            "one-thing-asked"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "one-thing-asked",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/11-holy-family",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/homily.tex": "8e27b75a32a5279341ed641ebae076e34a10ae5025cfe1127ce2f81bb42c44e0",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/propers/verified.md": "300f098f835ffe9c1b7e4748fc162dd9f52b7424c3b173829f7dfa41724fa22d",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/interpretations.md": "021486d9c7ff4f379f93b4ace2849a20ed1c0dfdd332741512e93ac5c17c11d9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/scope.md": "8f1a055e5bc243fb627e84d606eb89a70a7fda49cf19353f44b445d3a611a06f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/homily/10-homily.tex": "c2d8c39a01b716d72ddbd24126d85204ffd8caeabc7ec7408b5f9902bd422837",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/homily/90-note.tex": "9780e2b00e947d66168d646ce8c0ee7af652aa0a1b0a9338f04c8956fa3dc63d",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "3ce678a2dc28bca0",
+            "3692f014b40b3d777f74618b0e1e0afdd2afebc6",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the homily for the Holy Family (homily.tex, sections/homily/10-homily.tex and 90-note.tex): PASS, no blocking finding, six advisories. The speech has one exegetical claim that depends on this Gospel: St Luke puts 'they understood not the word' directly before 'he went down with them', and Bede finds there a reason for the going down; the appeal to spend an evening with someone who does not understand the hearer comes from that, and would not survive another Gospel. It passes through the Cross, the Resurrection and the altar, limits obedience clearly for people who are hurt at home, and ends in hope. Checked: all sealed homily inputs match their hashes; 1,507 spoken words by my count, 11.2 to 12.6 minutes at 135 to 120 words a minute, an estimate and not a timing; every quotation against propers/verified.md or the library's Douay text; Bede, Homilies I.12 and on Lk 2:42-51, and Ambrose on Luke II.63-66 in the library's Latin; Cornelius on Prov 23:25, Is 45:15 and Lk 2:49-51 in Latin; Augustine (Ps 26, second exposition, 6), Bellarmine (26:4 and 26:10), Chrysostom (Homilies on John 21) and Schuster pp. 330-336 in the bound English; Aquinas, Super Psalmos 26 no. 3, Redemptoris custos 7, 8 and 21, and Catechism 503, 532, 534, 756 and 2217 on their web pages, whose hashes match the bound copies. The attributions in the speech and the note are supported, and the disagreements on the Boy's answer and on the house of God are disclosed in the note. The homily was compared with both studies and with the closings of the other Claude 1962 homilies; its invitation repeats none of them. Not checked: the page images of the Missals and of Migne, Lumen gentium 6 apart from its repetition in Catechism 756, any web page or print of the homily, and any spoken delivery."
+}

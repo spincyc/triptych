@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 3ce678a2dc28bca0
+COMMIT: 3692f014b40b3d777f74618b0e1e0afdd2afebc6
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/11-holy-family","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t11.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-004","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/10-commentary.tex lines 117-119","problem":"The sentence on the decree of 1918 is accurate but hard to follow: \"could not be safely taught that this knowledge ... is not established of him ... or that one cannot call it certain that his soul was ignorant of nothing.\" The reader must undo five negatives to learn what was upheld. The expansive study first says it positively (sections/40-hidden-king.tex lines 59-61), and the concise study dropped that sentence.","required_result":"The positive statement comes first. For example: \"In 1918 the Holy Office upheld the teaching that the soul of Christ, while he lived among men, had the knowledge which the blessed have, and was ignorant of nothing. It could not be safely taught, it answered, that this is uncertain.\"","severity":"advisory"},{"id":"SYN-005","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/04-themes.tex, paragraph \"The feast is recent\"; sections/concise/90-apparatus.tex, References","problem":"The history of the feast (1892, 1893, 1921) agrees with the research record but has no source in the concise study, neither in the paragraph nor in the References. The expansive study lists Neminem fugit and the decrees of the Congregation of Rites, and says that they were not compared with the printed pages of the Acta.","required_result":"The References name the three acts used, as the expansive study does, or the paragraph points to the expansive study for them.","severity":"advisory"},{"id":"SYN-006","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/sections/concise/10-commentary.tex line 16","problem":"\"St Bede says that at twelve he began to disclose both\" follows Ambrose's two generations, so \"both\" reads as the two births. Bede speaks of the Lord's twofold nature, and of what he owed to his Father by his divine majesty and to his Mother by the humanity he had assumed. The expansive study adds a sentence that makes this clear, and the concise study does not.","required_result":"Bede's object is named. For example: \"St Bede says that at twelve he began to disclose that he was both God and man.\"","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

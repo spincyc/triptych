@@ -1,0 +1,152 @@
+{
+  "awaiting_result_for": null,
+  "current_stage": "BLOCKED",
+  "disposition": "BLOCKED",
+  "escalations": [],
+  "iteration": 22,
+  "packet_hash": "2af429dd1407e43db8caec003edd761cf4ed5813b03efef6178340a8409230ea",
+  "packet_path": "build/tpt-runs/a189111654698929/packets/research-review-0004.txt",
+  "packets_emitted": 22,
+  "repo_commit": "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+  "results_received": 22,
+  "run_id": "a189111654698929",
+  "stage_failures": {
+    "research-preflight": 0,
+    "research-review": 5,
+    "scope-gate": 0
+  },
+  "stage_iterations": {
+    "research": 5,
+    "research-preflight": 5,
+    "research-review": 5,
+    "resolve-context": 1,
+    "scope-gate": 1,
+    "source-registration": 5
+  },
+  "stage_novel": {
+    "research-preflight": 0,
+    "research-review": 4,
+    "scope-gate": 0
+  },
+  "stage_repeats": {
+    "research-preflight": 0,
+    "research-review": 1,
+    "scope-gate": 0
+  },
+  "standing_findings": [],
+  "transitions": [
+    {
+      "disposition": "PASS",
+      "from": "scope-gate",
+      "to": "resolve-context"
+    },
+    {
+      "disposition": "PASS",
+      "from": "resolve-context",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "BLOCKED"
+    }
+  ],
+  "workflow_digest": "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+  "workflow_id": "proper-study",
+  "workflow_version": 26
+}

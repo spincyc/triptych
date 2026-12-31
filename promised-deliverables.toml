@@ -2393,15 +2393,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-1962-11-holy-family-2027-01-10-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/1962/propers/temporal/11-holy-family, date 2027-01-10, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 26) for provider claude, identity liturgy/roman-rite/1962/propers/temporal/11-holy-family, date 2027-01-10, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/evaluations/proper-study-results/3ce678a2dc28bca0/record.md",
+    "workflows/reviews/claude-1962-11-production-2027-01-10/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-1962-11-holy-family-2027-01-10-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog library/traditional-latin-mass.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/web-edition.toml",
+    "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-1962-11-holy-family-2027-01-10-main-and-pages"

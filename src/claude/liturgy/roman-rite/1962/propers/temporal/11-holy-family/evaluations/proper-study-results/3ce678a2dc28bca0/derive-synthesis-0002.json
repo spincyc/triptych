@@ -1,0 +1,19 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-101",
+      "note": "The appendix lists the five phrases that are the study's own English; every other quoted phrase was matched to the translation the appendix or the References name, or is an own rendering of an author cited 'in Latin'.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-102",
+      "note": "The page is named in plain words; the last log of a three-pass trial has no undefined reference. The generated page was not edited.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "derive-synthesis",
+  "summary": "Repaired the concise study after its second cold review. SYN-101: all 95 quoted phrases of the map, overview, themes and commentary were set beside their source and translation; the paragraph on texts and translations now names the five phrases of the Mass that are the study's own English, gives the rest of the chants and prayers to Lasance and all other Scripture to the Douay, and the heading 'He advanced in wisdom' became 'Advanced in wisdom', the Douay's words. SYN-102: the date page is named in plain words; three pdflatex passes gave 11 pages and a last log with no 'undefined'. The advisories SYN-103 to SYN-105 were also cleared: the victim of propitiation is explained as Christ and the intercession of Mary and Joseph named, a tabernacle is explained as a tent and the Postcommunion's tents called eternal, and infused knowledge is explained. About as many words were cut from the body as were added; the accepted full study was not touched."
+}

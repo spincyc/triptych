@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: a189111654698929
+COMMIT: aebb0bf7338833ec2d65165dabd62c6e09fc3f53
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/11-holy-family","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t11.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-04","location":"research/interpretations.md, reading 4, Comparison (line 736); compare line 356 and reading 4's own argument (lines 536, 574 and 634)","problem":"The comparison says that reading 2 is 'the only one that rests on the Introit'. Reading 4 begins from the Introit's verse, Ps 83:2-3, and quotes Bernard and Jerome on it. The sentence is true only of the Introit's antiphon, Prov 23:24-25.","required_result":"Say 'the Introit's antiphon', here and where line 356 says that reading 2 alone makes the Introit central.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

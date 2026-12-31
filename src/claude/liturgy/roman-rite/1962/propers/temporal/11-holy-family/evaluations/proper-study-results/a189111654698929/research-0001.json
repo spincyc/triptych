@@ -1,0 +1,65 @@
+{
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Read at the bound artifact (hash rechecked): Enarratio I whole and II.1-17, with En. 42.4 and 41.9. Corrected in interpretations.md, reading 4 (table, controlling claim, Augustine, Bellarmine, Bernard, Aquinas, Epistle, Postcommunion, difficulty, allegorical and anagogical senses) and in scope.md 3.1, 4, 5, 8.4, 12 and 17.1; binding 35 and its rows follow. Same fault found and repaired for Aquinas (Super Ps. 29 n. 1), Bernard (In Dedicatione II.4) and Hilary (on Ps 121), whose words on tent or house the record had left out.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": {
+    "advisories": {
+      "RES-002": "Reasons corrected in scope 3.1. Ad Marcellinum 22 (Psalm 83) is recorded and used in reading 4, with 14, 16 and 17 as context, and is kept distinct from the Expositiones. Gregory of Nyssa II.5 and Hilary, Instructio 13, were read at the title that Psalm 83 shares; the rest of both works was searched by word only.",
+      "RES-003": "Gemma animae IV.110 read on the page image and recorded in scope 6.3; it supports readings 1 and 2.",
+      "RES-004": "The denial of weakness is given to Ambrose alone; Bede is given for the human nature the Son took.",
+      "RES-005": "PL 94:67 in interpretations.md and scope.md. The other PL 94 citations were listed; only these two had the sentence at 67-68.",
+      "RES-006": "The two context.md lists are marked as the state at the start of the first research round, with what has since closed."
+    },
+    "checks": "All exit 0: check-content-preflight bindings-valid (179 bindings), chronology-record-current, chronology-annotations-current, restricted-not-reproduced; _proper_study.py source-dispositions; commentary-work-index discover for Ps 26:4, 83:2-3 and 83:5; git diff --check. Not run: the unscoped tools/source-library validate, which belongs to source registration.",
+    "for_source_registration": [
+      "Augustine, En. 26 II.6: cut from line 129 of the artifact of binding 35, with an edge to Ps 26:4 (passage II.6-9 or one of its own); then rebind and finalise row augustine-ps26-enarratio-ii-6-latin.",
+      "Augustine, En. 26 II.10-13: cut from the same line, edge Ps 26:5-6, if quoted; row augustine-ps26-enarratio-ii-10-13-latin.",
+      "Augustine, En. 41.9: cut from the artifact of binding 170; row augustine-ps41-9-latin.",
+      "Augustine, En. 42.4: verified passages in Latin and English are bound (168, 169); confirm their rows.",
+      "Hilary on Ps 121 (171, 172): confirm the rows; decide whether 121.4 earns an edge to Ps 26:4.",
+      "Athanasius, Ad Marcellinum 22, 14, 16, 17 (173-177): confirm the rows. The Greek is machine-read; compare the sentence on Psalm 83 with a page of PG 27 before the study quotes it in Greek.",
+      "Gregory of Nyssa II.5 (178) and Hilary, Instructio (179): confirm the rows; context only.",
+      "Honorius, Gemma animae III.22 and IV.110: register leaves n323 and n365, transcribe, edges Lk 2:42 and Lk 2:48-51; rows honorius-gemma-animae-3-22 and honorius-gemma-animae-4-110.",
+      "Bernard, In Dedicatione II.4: register leaf n267 and transcribe only if the study quotes it; row bernard-in-dedicatione-2-4.",
+      "Aquinas, Super Ps. 29 n. 1: restricted page, no passage; row aquinas-super-psalmos-29-1.",
+      "Bindings 35, 48, 114 and 117 have new loci and notes. Their rows are re-pinned; re-pin again after any further change."
+    ],
+    "receipts": {
+      "files": [
+        {
+          "bytes": 1172116,
+          "held": ".scratch/run/work/holy-family-1962/research-1/dl/n323.jpg",
+          "http": 200,
+          "sha256": "b84d5a97e12caeab796ff4c70507b425554dea3da52b65c168e835446b74b10b",
+          "url": "https://archive.org/download/patrologiaecursu0172mign/page/n323_w1800.jpg",
+          "witness": "Honorius, Gemma animae III.22"
+        },
+        {
+          "bytes": 1091447,
+          "held": ".scratch/run/work/holy-family-1962/research-1/dl/n365.jpg",
+          "http": 200,
+          "sha256": "70c6994a41544a64b78c8a2e1c1c98ac28657a9d035b2afbbf38aa6bd382f351",
+          "url": "https://archive.org/download/patrologiaecursu0172mign/page/n365_w1800.jpg",
+          "witness": "Honorius, Gemma animae IV.110"
+        },
+        {
+          "bytes": 1086295,
+          "held": ".scratch/run/work/holy-family-1962/research-1/dl/pl183-n267.jpg",
+          "http": 200,
+          "sha256": "8865be0871d37ba0a3dfa2826017ee501f89ec0b3e21d4ce8de607bd5329b29f",
+          "url": "https://archive.org/download/patrologiaecursu0183mign/page/n267_w1800.jpg",
+          "witness": "Bernard, In Dedicatione II.4"
+        }
+      ],
+      "record": "research/scope.md, section 19.3"
+    }
+  },
+  "stage": "research",
+  "summary": "Repair round. RES-001 is repaired: Augustine's second exposition of Psalm 26 is now given with II.6 (properly the house is the eternal one, here we have the tent) and II.12-13 (the tent is holy Church), and Bellarmine is recorded as agreeing with it. The disagreement about a dwelling in this life is restated with Augustine's two expositions on different sides. The five advisories are cleared where research owns them: Ad Marcellinum, Hilary on Psalm 121, and Honorius IV.110 are added; the credits to Ambrose and Bede on Luke 2:51, one column of PL 94 and the stale lists in context.md are corrected. Twelve bindings (168-179) and seventeen provisional disposition rows are added."
+}

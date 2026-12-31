@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: a189111654698929
+COMMIT: aebb0bf7338833ec2d65165dabd62c6e09fc3f53
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-10","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/11-holy-family","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t11.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-203","location":"research/scope.md 3.2 (lines 127-131), 10 and 21.2 (lines 1220-1223)","problem":"Scope 3.2 says that the Catena's extracts under Gregory of Nyssa's name 'were not found at their own loci'. The one on Lk 2:52 ('The word also increases in different degrees in those who receive it') is held at its own place, In Canticum hom. 3 (gregory-of-nyssa/homiliae-in-canticum-canticorum, passage 3, Greek and English): the child Jesus, 'who advances differently in those who receive him, in wisdom and stature and grace, is not the same in all'. Likewise the Catena's Chrysostom on Lk 2:47 is the sentence on the twelve-year-old in Hom. in Io. 21, and the record does not say that it was found. Scope 21.2 says that the search for 2:52 had other hits not read through, and names four; it leaves out Basil, Hom. in Ps. 44.4, who refers the advance to the human nature, and Cyril, In Io. on 1:14, who puts it in the growing wonder of those who saw him. None of these changes the account of the disagreement in 8.1.","required_result":"Correct the statement about Gregory of Nyssa in 3.2 and name the place. List Basil and Cyril in 21.2 with one line each on what they say. Whether any of them is used is the author's choice.","severity":"advisory"},{"id":"RES-204","location":"research/scope.md section 4, the row for Theodoret on Ps 83 (line 149)","problem":"The Greek is quoted as \u03bc\u03b5\u03c4\u1f70 \u03c4\u1ff6\u03bd \u1f21\u03bc\u03b5\u03c4\u03ad\u03c1\u03c9\u03bd \u03c0\u03b1\u03af\u03b4\u03c9\u03bd. The registered text has \u03bc\u03b5\u03c4\u1f70 \u03c4\u1ff6\u03bd \u1f21\u03bc\u03b5\u03c4\u03ad\u03c1\u03c9\u03bd \u03c3\u03bf\u03b9 \u03c0\u03c1\u03bf\u03c3\u03b5\u03b4\u03c1\u03b5\u03cd\u03bf\u03bd\u03c4\u03b5\u03c2 \u03c0\u03b1\u03af\u03b4\u03c9\u03bd. Two words are left out of the middle of the quotation and no ellipsis shows it. The English beside it gives their sense ('attending on God'), so the meaning is right.","required_result":"Quote the phrase as it stands, or mark the omission, before the phrase is copied into the study.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

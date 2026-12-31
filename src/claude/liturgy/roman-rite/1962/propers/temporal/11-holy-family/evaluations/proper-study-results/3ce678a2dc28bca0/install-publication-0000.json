@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/main.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "Created the three release records (study, concise study, homily; status alpha), linked them in row 11 of library/traditional-latin-mass.md with one Claude marker, gave the Spanish mirror's planned cell its link to the English study, recorded the passed web review of the study's page as its inspection in web-edition.toml, and added the installation facts to research/production-review.md. No text of the study, concise study, homily or research was changed: the five review seals are identical before and after and equal those of the run. A fresh conversion of the study, made before the first edit, has the reviewed SHA-256 6640533f635064cd4933906ac9ab02b3c102d0d12cac7caa3138352f354c0b3b. On the final state the publication-phase check, the document-library check and web-edition check --leaf (3 reader outputs) exit 0. The public-alpha check exits 1 in this checkout because its browser data are not built (bibles.json missing); with browser data already built elsewhere in the workspace it exits 0. Owed: make prepare-browser-data, make check-sources, and the deployment gates in AGENTS.md. The companion pages have had no web review. Nothing was committed or deployed."
+}
