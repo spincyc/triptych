@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 14aab741725684c4
+COMMIT: d71343b850f82e5fd5706809eac1e8814054546a
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b","provider":"claude","research_handoff":"workflows/handoffs/spanish-christmas-2026-12-30/pc-s06-year-b.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-06","location":"sections/20-bajo-la-ley.tex:90, 109-110, 201-203; sections/30-el-heredero.tex:237-239; sections/40-el-signo.tex:58-59, 138, 141-142, 162-163; sections/10-cada-texto.tex:202","problem":"Isolated places where the Spanish is unclear, stiff or sounds translated, or where a source's image is not credited. 40:138 \u00abpone junto a ella a otro padre\u00bb, said of Mary, is 'another parent' carried over into Spanish. 30:237-238 \u00abencontr\u00f3 a una pariente suya\u00bb reads as Chrysostom's own relative; Abraham's is meant. 20:90 \u00abalgo tan modesto como dos aves, pan y vino\u00bb can be heard as a list with birds on the altar. 40:141-142 \u00abAbraham oy\u00f3 que no extendiera la mano\u00bb is hard to follow aloud. 40:58-59 \u00abPropiamente conocemos en la Escritura divina la cruz como signo\u00bb is stiff for an own rendering. 40:162-163 \u00able pone medida de mercado\u00bb is obscure. 20:109-110 the followers of Photinus are not explained. 20:201-203 the summit that is added and the ropes that hold a ship together are Chrysostom's own comparison (hom. 8 on Colossians), but stand as the study's. 10:202 \u00abtrad. Sabbatismus\u00bb appears long before anything explains it.","required_result":"40:138 \u00abLa lectura optativa pone junto a la madre a un padre.\u00bb 30:237-238 \u00abSan Juan Cris\u00f3stomo reconoce a una hija de Abraham en la madre que ha perdido a un hijo y todav\u00eda da gracias a Dios\u00bb. 20:90 \u00abla Iglesia tiene en el altar pan y vino, una ofrenda tan modesta como las dos aves\u00bb. 40:141-142 \u00abA Abraham una voz le mand\u00f3 detener la mano. Mar\u00eda no oy\u00f3 esa voz.\u00bb 20:202 add \u00abdice \u00e9l\u00bb or \u00abseg\u00fan su comparaci\u00f3n\u00bb. 20:109-110 \u00ablos seguidores de Fotino, que negaban que Cristo existiera antes de nacer de Mar\u00eda\u00bb, once checked. Revise the remaining places in the same repair, and keep research/renderings.toml in step with any changed rendering.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

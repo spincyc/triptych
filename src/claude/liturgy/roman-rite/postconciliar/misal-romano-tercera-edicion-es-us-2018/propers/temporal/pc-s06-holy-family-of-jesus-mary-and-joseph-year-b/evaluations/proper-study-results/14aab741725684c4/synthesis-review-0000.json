@@ -1,0 +1,505 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/sintesis/10-comentario.tex, lines 161-168 (\"Los autores no ven la figura en el mismo lugar. San Hilario de Poitiers la ve en Isaac...\")",
+      "problem": "Compression dropped a qualification. The paragraph starts from the words \u00abcomo figura\u00bb in Hb 11, 19 and then names Hilary, so he seems to be explaining that verse. His passage (Tratado de los misterios I, 17) is on Genesis; only Chrysostom comments on Hb 11, 19. The accepted study says so (30-el-heredero.tex: \u00abunos al comentar este vers\u00edculo y otros al leer el G\u00e9nesis\u00bb). Hilary's sentence also counts the ram in the same prefiguration (\u00abcuando un carnero se presenta para la consumaci\u00f3n de la v\u00edctima\u00bb), which the study shows by quoting it whole. Here he stands for Isaac alone, against Chrysostom's ram.",
+      "required_result": "The reader can tell that Hilary is reading Genesis and Chrysostom this verse, and Hilary is not set against the ram. For example: \u00abLos autores, unos al comentar este vers\u00edculo y otros al leer el G\u00e9nesis, no ponen la figura en el mismo lugar. San Hilario de Poitiers, al leer el G\u00e9nesis, mira sobre todo a Isaac, a quien su padre llama para ser v\u00edctima y que toma la le\u00f1a del sacrificio, y menciona tambi\u00e9n el carnero (...). San Juan Cris\u00f3stomo, al comentar este vers\u00edculo, la pone en el carnero, que muri\u00f3 para que Isaac se salvara (...).\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/sintesis/10-comentario.tex, lines 172-178 (witness block ambrosio-lc-2-61-espada)",
+      "problem": "The quotation opens \u00abY por eso muestra que la prudencia de Mar\u00eda no ignoraba el misterio celestial\u00bb, and nothing before it says who \u00abmuestra\u00bb. The nearest subjects are Ambrose and the sword, so a listener cannot tell that it is Simeon's saying that shows this. The study has the same block with the same gap.",
+      "required_result": "The lead-in names the subject before the block. For example: \u00abPara san Ambrosio, la espada es la palabra de Dios, que examina los pensamientos del coraz\u00f3n (Hb 4, 12). De lo que dice Sime\u00f3n saca esta conclusi\u00f3n:\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/sintesis/04-temas.tex, lines 55-61; sections/sintesis/10-comentario.tex, line 11",
+      "problem": "Three isolated phrases are hard to follow by ear, two of them in the paragraph that presents the three interpretations. (a) \u00abpor qu\u00e9 cumplieron la Ley un ni\u00f1o que, siendo Dios, la hab\u00eda dado y una madre a quien no obligaba\u00bb holds back both subjects and loads each with a clause; the answer then repeats \u00absin estar obligados\u00bb. (b) \u00abAbraham crey\u00f3 que lo ser\u00eda Cristo\u00bb makes the listener go back to find what \u00ablo\u00bb means. (c) \u00abLas interpretaciones se apartan en lo que entienden por ofrecer\u00bb sounds like people stepping aside; Spanish says \u00abdifieren\u00bb. They do not form a pattern in the rest of the text.",
+      "required_result": "The same sense in plain order. For example: (a) \u00abLa primera pregunta es por qu\u00e9 cumplieron la Ley. El ni\u00f1o era Dios y la hab\u00eda dado \u00e9l mismo; a su madre no la obligaba. Lo hicieron libremente, por nosotros, y una familia aprende de ellos la obediencia que nace del amor\u00bb. (b) \u00abSan Ambrosio dice que Abraham crey\u00f3 que su heredero ser\u00eda Cristo\u00bb. (c) \u00abLas interpretaciones no entienden lo mismo por ofrecer\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-004",
+      "location": "research/chronology-annotations.tex, row-8433b012a0d7b7f2, printed by generated/scriptural-date-location-page.tex (Gen. 15:1-6)",
+      "problem": "The row for the promise to Abram has only \u00abTextual attestation: Scripture text attested in the 1598 Clementine Vulgate\u00bb and \u00abA.D. 1598\u00bb. It gives no event, place or date for the scene, not even an unresolved state, so a reader who looks up Gn 15 learns nothing about when or where it happened. The next row, Gen. 21:1-3, names its event and gives Abraham's age. This is a usability defect of the shared projection, not of this document.",
+      "required_result": "The owner of the shared Scripture chronology corpus or its projection gives Gn 15, 1-6 a narrated event, or an unresolved state like the one Lc 2, 39-40 has. Nothing changes in this synthesis, and the generated page must not be edited by hand.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/sintesis/01-inventario.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/sintesis/02-panorama.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/sintesis/04-temas.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/sintesis/10-comentario.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/sintesis/90-aparato.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading-sirach",
+        "first-reading-genesis",
+        "responsorial-psalm-128",
+        "responsorial-psalm-105",
+        "second-reading-colossians",
+        "second-reading-colossians-short",
+        "second-reading-hebrews",
+        "acclamation-colossians",
+        "acclamation-hebrews",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Irenaeus of Lyons",
+            "Hilary of Poitiers",
+            "Bernard of Clairvaux",
+            "Rabanus Maurus",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "under-the-law-in-the-house"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "under-the-law-in-the-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Bede",
+            "Leo the Great",
+            "Clement of Rome",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "heir-of-the-promise"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "heir-of-the-promise",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Basil of Caesarea",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Albert the Great"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Basil of Caesarea",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "sign-and-sword"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "sign-and-sword",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/format.tex": "3d0907c356f9ea47c093bbb1eefbadd0f8d3b428e1d4d658a8cb8eaf483bd0af",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generated/scriptural-date-location-page.tex": "cd7fcb8af7636f86f1e441441b31bf69240aaa9fe69bae8b15cc711f9f797839",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md": "2f1aeb8b7b99f2c419937d85dc0f87e16a749fb04cebb2dd4a5e99f140daa1ce",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-annotations.tex": "c07700ded496bf297fe9c697d51fc08593883f636af84cc0119e5b891079b4be",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology-table.tex": "a814ef1fcb77c82b281548e1be874f25d5fa802866e159f2dac6ef998c8ecc4e",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/chronology.toml": "b2c4ee176c00234fbaf16000cdaa818d65bb0f9fca611d6f826f58c209cfc87c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/context.md": "7c3956f17460382fd7209bcc044b3004ff0f86a2c8fed471264b9d9ae1654936",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md": "6368745d242b0a7c66317dd10c0f58ebc8653a534269074305bf359fabb60cf7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/renderings.toml": "fff0c075e1be026967dabe3bb6469b7bbe3f96804d9c4d2d74d9bde1f46018ea",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md": "ba34bab13eb9bea557bcd34baa6b8b4310dd47e65382b20ea26ec8296e73cf1d",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml": "9e32e2283d2f2937598383b79a3588e163fe03996c3d1b474a70d936dbf0f301",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/sintesis/01-inventario.tex": "927f28936e582fc8ceeb3f0ff4cb78597e7a1e02f0902054c143786ffe4923c2",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/sintesis/02-panorama.tex": "cf03a0114bdb457f525ddf03c4851624461ce83c63a1f376f0b955c6b39edd6a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/sintesis/04-temas.tex": "1b92ffb4ba6b81293b7e0b3dabf1ac0258d048985b3c13ba3bef50ae45daeffe",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/sintesis/10-comentario.tex": "49b054949349563d1544df9a71852dbda369dd20750454dfed2aaf31bbd6297a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/sintesis/90-aparato.tex": "d3dc1e904944105c75946edac7e4f5ecf5a25f29c2409d4129fe6a481b77d1a2",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/synthesis.tex": "c098d8ac9e730184c1a87cfdc36ffdc9a629d4bb58105164724041cfb55007dd",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "14aab741725684c4",
+            "d71343b850f82e5fd5706809eac1e8814054546a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the Spanish (es-US) concise study, synthesis.tex, for the Sagrada Familia, ciclo B, 27 December 2026 (Claude), with its map, four-senses rows, generated date page, themes, commentary and apparatus.\n\nRecovery before the study was consulted: each interpretation gives its own answer in the concise prose alone. (1) La Ley, en la casa: the child who gave the Law, and the mother it did not bind, keep it freely and for us, and a family learns from them the obedience that comes from love; it goes best with the readings of every year and with either Gospel form. (2) El heredero: the heir Abraham awaited is Christ (Ambrose), and Simeon fulfils the patriarch's joy (Irenaeus); it goes with the optional readings. (3) El signo y la espada: the child lays hearts bare and Mary shares what that costs him; it needs the long Gospel and goes with either set of readings. All three agree with the accepted study.\n\nStructure: the map holds every appointed element with its options recognizable; exactly four senses rows follow; then the generated date page, the themes and the commentary, in the required order. The commentary compares authors inside each question (what is offered, who the child is, what faith does before it sees, what is asked of a family, what communicants hope for) and explains reasoning the themes do not give.\n\nEvidence checked: the cited passages were opened in the registered library for Irenaeus, Augustine, Ambrose, Bede, Cyril, Basil, Origen, Hilary, Leo, Bernard, Peter Chrysologus, Chrysostom, Rabanus, Lapide and Thomas (Summa and Colossians). Thomas on Hebrews 11 was fetched and its SHA-256 matches the registered artifact. The Catechism (149, 491-493, 529, 604, 2217), Lumen gentium 58, Arcanum 8, Casti connubii 10, Mulieris dignitatem 24, Redemptoris Mater 16 and Directorio homiletico 121-122 were read in Spanish at the addresses the study names. Every statement about what is heard at Mass was compared with the bishops' Spanish page for the day. The quotations and attributions hold. I found no source-dependent claim absent from the study.\n\nDate-table lookup: Lc 2, 22 from the long Gospel. The table gives the row 'Evangelio, forma larga: Luke 2:22-38; Evangelio, forma breve: Luke 2:22', the occurrence 'The Presentation of Our Lord in the Temple', the place Jerusalem and the date 'Forty days after the birth of Christ', with the composition of Luke in a separate row marked disputed. The lookup succeeds, and verses 39-40 have their own row (return to Nazareth, date unresolved). A second lookup, Gn 15, 1-6, gives no occurrence or place; see SYN-004, which belongs to the shared projection.\n\nExtent: by my count the themes and commentary have about 4,400 words of argument, without the citations in parentheses, the witness captions, the closing table and the footnote; with all of those, about 5,360. That is within the target, and I found no padding.\n\nSpanish: natural and reverent for a Hispanic parish, consistent with ustedes, free of workflow jargon. I found no recurring register fault; the isolated ones are in SYN-003.\n\nLimits: source review only. No print edition was exported, so no pagination is claimed, and I did not inspect a rendered web page. The printed Misal and Leccionarios were not available, so 'en la Misa se oye' was checked against the bishops' web page alone. Nine guide-scoped preflight checks on the synthesis edition exited 0.\n\nVerdict: PASS, with four advisory findings, one of which (SYN-004) belongs to the shared date projection."
+}

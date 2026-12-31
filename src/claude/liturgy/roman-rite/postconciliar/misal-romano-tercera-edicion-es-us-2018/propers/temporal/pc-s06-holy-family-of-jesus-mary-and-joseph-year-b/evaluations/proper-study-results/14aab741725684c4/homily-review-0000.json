@@ -1,0 +1,401 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homilia/90-nota.tex, paragraph \u00abAutores\u00bb, sentence \u00abDe santo Tom\u00e1s de Aquino son la dificultad, la respuesta y la frase entre comillas\u00bb; it bears on sections/homilia/10-homilia.tex, paragraph 6",
+      "problem": "The attribution is wrong, and the leaf's own research says so. The objection is Thomas's (III, q. 37, a. 3, obj. 2). The answer and the quoted sentence are not his own: research/scope.md section 1 lists 'Aquinas on the Presentation quotes a sentence of his own' as a lead that failed ('is older. The Catena gives it to Athanasius'); research/interpretations.md, 'Presented for us', and both rows of research/renderings.toml for this place say the same. The Catena on Lk 2:22-24, under 'Athan.', has the whole reply almost word for word: he was made man and circumcised in the flesh not for himself but to make us gods through grace and that we might be circumcised in the Spirit, 'so for our sakes is He presented to the Lord, that we also might learn to present ourselves to the Lord'. The Dominican English of the Summa also marks the sentence as Athanasius's. The note exists to tell the reader who said what, and this is the one sentence quoted in the whole speech.",
+      "repair_target": "homily",
+      "required_result": "The note gives Thomas only the difficulty and the use of the sentence, and says that the Catena places the answer under Athanasius. For example: \u00abDe santo Tom\u00e1s de Aquino es la dificultad (Suma de Teolog\u00eda III, q. 37, a. 3, obj. 2). La respuesta y la frase entre comillas se traducen aqu\u00ed de su lat\u00edn (ad 2), pero son m\u00e1s antiguas: la Catena aurea, que compil\u00f3 \u00e9l mismo, las pone bajo el nombre de san Atanasio (sobre Lc 2, 22-24).\u00bb Add the Catena to \u00abReferencias\u00bb if it is named. The speech may stay as it is, because Thomas does write the sentence; it should not affirm that Athanasius wrote it, since only the Catena's heading has been checked.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homilia/10-homilia.tex, paragraph 5, \u00aba\u00f1os despu\u00e9s, tambi\u00e9n sin estar obligado, se ofreci\u00f3 al Padre en la cruz por todos los hombres\u00bb; sections/homilia/90-nota.tex, paragraph \u00abAutores\u00bb, last sentence, on the Directorio homil\u00e9tico n. 121",
+      "problem": "'Tambi\u00e9n sin estar obligado' carries over to the cross what the Fathers say of the Law of Moses. Christ was free of that Law; he went to the cross freely and also in obedience to the Father: in Jn 10:18 he lays down his life of his own will and says in the same verse that he has received this command from his Father; he is 'obediente hasta la muerte' (Phil 2:8, in CEC 612), 'Jes\u00fas reemplaza nuestra desobediencia por su obediencia' (CEC, heading before 615; also 606 and 614). The phrase can be defended if it means that he owed no debt and was not forced, but a listener will not hear that limit. The whole speech teaches obedience out of love, and at its decisive sentence it takes the obedience away and leaves only the lack of obligation. It also weakens the application: the hearers are bound by God's commandments, and what they need to hear is that the Son himself obeyed the Father, and did it out of love. No source is given for the phrase. The two studies say 'sin estar obligados' of the Law only, and the expansive study has the missing step from Cyril and from the Directory. The note then misreports that same number. N. 121 says that Christ came to do the Father's will and that this obedience must find a place in every Christian family; Mary and Joseph are its example for Year B, and further on it says that Christ 'ha obedecido hasta la muerte'. The note says that the Directory asks of each family 'la obediencia que Mar\u00eda y Jos\u00e9 muestran en el Templo', and Christ's obedience is gone.",
+      "repair_target": "homily",
+      "required_result": "The sentence on the cross says both things, freedom and obedience. For example: \u00abAquel ni\u00f1o creci\u00f3 en Nazaret, y a\u00f1os despu\u00e9s se ofreci\u00f3 libremente al Padre en la cruz, obediente hasta la muerte, por todos los hombres.\u00bb The note reports n. 121 as it stands. For example: \u00abEl Directorio homil\u00e9tico (n. 121) recuerda que Cristo vino a cumplir la voluntad del Padre y pide que esa obediencia tenga su lugar en cada familia cristiana; para el ciclo B pone el ejemplo de Mar\u00eda y Jos\u00e9, que obedecen la Ley al presentar al ni\u00f1o.\u00bb The note also names the source of the sentence on the cross (Flp 2, 8; Jn 10, 18; CEC 612 and 614).",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homilia/10-homilia.tex, paragraph 8, \u00abYa hab\u00edan profetizado un hombre, una mujer casada y una virgen, dec\u00eda, y ten\u00eda que hacerlo tambi\u00e9n una viuda\u00bb",
+      "problem": "On one hearing this is a riddle. Elizabeth and Mary have not been mentioned as prophesying, and the listener starts looking for the married woman and the virgin while the sentence moves on to its point. Only the note says who they are, and the speech must not depend on the note. Ambrose himself names Simeon in the clause, and names Elizabeth as prophesying a few lines earlier (II, 58).",
+      "required_result": "The persons are named in the speech. For example: \u00abYa hab\u00edan profetizado Sime\u00f3n, Isabel, que era casada, y la Virgen Mar\u00eda. Faltaba una viuda, dec\u00eda el santo, para que ning\u00fan estado de vida quedara fuera.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homilia/10-homilia.tex, paragraph 12, \u00abno esperen a estar seguros\u00bb; paragraph 14, \u00abMientras llevan el pan y el vino al altar, d\u00edganle a Dios\u00bb; paragraph 7, \u00aby esa preocupaci\u00f3n les quita el sue\u00f1o\u00bb",
+      "problem": "Three places are clear to the eye and not to the ear. (a) In a paragraph that has just said \u00abp\u00f3nganse a salvo\u00bb, \u00abestar seguros\u00bb is heard as 'being safe' before it is heard as 'being certain', and this is the one instruction in the speech where a mistake could do harm. (b) \u00abMientras llevan\u2026, d\u00edganle\u00bb has the same verb form for 'they' and for 'ustedes', so it sounds as if the hearers were carrying the gifts. The note has the clear form, \u00abmientras se llevan\u00bb. (c) \u00abEsa preocupaci\u00f3n\u00bb points back to a worry that has not been named: the sentence only says that we do not know what the year will bring.",
+      "required_result": "Each sentence has one meaning when heard. For example: (a) \u00abbusquen a quien pueda protegerla, aunque no tengan la certeza de lo que pasa\u00bb; (b) \u00abMientras se llevan al altar el pan y el vino, d\u00edganle a Dios en silencio\u2026\u00bb; (c) \u00abTampoco nosotros sabemos qu\u00e9 nos espera en el a\u00f1o que est\u00e1 por empezar, y a algunos de ustedes eso les quita el sue\u00f1o\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homilia/10-homilia.tex, paragraph 5, \u00abpara librar a quienes las cumpl\u00edan como siervos. Un siervo obedece porque no le queda m\u00e1s remedio\u00bb",
+      "problem": "Where the longer Gospel is read, the assembly has just heard Simeon call himself God's \u00absiervo\u00bb, and in Catholic Spanish the word is an honour (siervo de Dios, siervo de los siervos de Dios). To say a few minutes later that a siervo obeys because he has no choice sets the sentence against Simeon, whom the speech itself praises. Augustine's phrase is \u00abserviliter tenebantur\u00bb, held as slaves, and research/interpretations.md renders it so.",
+      "required_result": "Use the word that says what Augustine means. For example: \u00abpara librar a quienes las cumpl\u00edan como esclavos. Un esclavo obedece porque no le queda m\u00e1s remedio.\u00bb The summary of Augustine in the note needs no change.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homilia/10-homilia.tex, paragraph 15, \u00abNosotros vamos a recibir en la Comuni\u00f3n a ese mismo Salvador, que muri\u00f3 y resucit\u00f3, y con \u00e9l podremos presentarnos al Padre\u00bb, right after paragraph 14, \u00abhagan esto aunque hoy no vayan a comulgar\u00bb",
+      "problem": "The speech has just spoken with care to those who will not receive Communion and told them that they too can present themselves to God. The next paragraph says \u00abnosotros vamos a recibir\u00bb of everyone, and makes presenting ourselves to the Father follow from Communion. The same people hear themselves left out of the speech's own conclusion.",
+      "required_result": "The conclusion holds for all who are present. For example: \u00abQuienes comulguemos vamos a recibir a ese mismo Salvador, que muri\u00f3 y resucit\u00f3. Y todos los que estamos aqu\u00ed podemos presentarnos con \u00e9l al Padre, porque en esta Misa \u00e9l se ofrece por todos.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "sections/homilia/10-homilia.tex, paragraph 7, \u00abA muchos de nosotros nos trajeron de ni\u00f1os; hoy hemos venido por nuestra cuenta, y cada uno puede decirle a Dios que quiere ser suyo\u00bb; paragraph 5, \u00abPor \u00e9l podemos acercarnos a Dios como hijos\u00bb",
+      "problem": "The speech compares Jesus' presentation with the Hispanic custom of presenting children in church, and speaks of coming to God as his children, and never mentions Baptism. In parishes where the presentation is sometimes taken for Baptism or put in its place, the silence matters; and a baptized adult who 'wants to be his' is his already. The study has the step at hand: Bede goes from the child's circumcision and his journey to the Temple to the Christian who is washed in Baptism and then comes to the altar (homily I, 15).",
+      "required_result": "One clause names Baptism where the adults are addressed. For example: \u00abA muchos de nosotros nos trajeron de ni\u00f1os a bautizar, y desde entonces somos hijos de Dios. Hoy hemos venido por nuestra cuenta, y cada uno puede decirle que quiere vivir como hijo suyo.\u00bb If Bede's thought is used, the note says so.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "sections/homilia/90-nota.tex, paragraph \u00abLo que es propio de la homil\u00eda\u00bb, \u00abSon suyas\u2026 la de las dos aves con el pan y el vino\u00bb",
+      "problem": "The paragraph says that the comparison of the two birds with the bread and wine belongs to the homily. The expansive study makes it (\u00abEn cada Misa llevamos al altar algo tan modesto como aquellas dos aves\u00bb, sections/20-bajo-la-ley.tex) and so does the concise study (sections/sintesis/10-comentario.tex, \u00abson una ofrenda tan modesta como aquellas dos aves\u00bb). It is an editorial link and rests on no author, but it is not the homily's own.",
+      "required_result": "Say what is true of it, for example: \u00abLa comparaci\u00f3n de las dos aves con el pan y el vino viene del estudio y no es de ning\u00fan autor antiguo\u00bb, and keep in the list only what the homily adds.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homilia/10-homilia.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homilia/90-nota.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading-sirach",
+        "first-reading-genesis",
+        "responsorial-psalm-128",
+        "responsorial-psalm-105",
+        "second-reading-colossians",
+        "second-reading-colossians-short",
+        "second-reading-hebrews",
+        "acclamation-colossians",
+        "acclamation-hebrews",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Irenaeus of Lyons",
+            "Hilary of Poitiers",
+            "Bernard of Clairvaux",
+            "Rabanus Maurus",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Bede",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "under-the-law-in-the-house"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "under-the-law-in-the-house",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Hilary of Poitiers",
+            "Bede",
+            "Leo the Great",
+            "Clement of Rome",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "heir-of-the-promise"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "heir-of-the-promise",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Basil of Caesarea",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Albert the Great"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Basil of Caesarea",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "John Chrysostom"
+          ],
+          "component_keys": [
+            "sign-and-sword"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading-sirach",
+            "first-reading-genesis",
+            "responsorial-psalm-128",
+            "responsorial-psalm-105",
+            "second-reading-colossians",
+            "second-reading-colossians-short",
+            "second-reading-hebrews",
+            "acclamation-colossians",
+            "acclamation-hebrews",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion"
+          ],
+          "key": "sign-and-sword",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/format.tex": "3d0907c356f9ea47c093bbb1eefbadd0f8d3b428e1d4d658a8cb8eaf483bd0af",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/homily.tex": "6cee0917c293cf9d1a27147e094061e3ba06bb1adf8eb6048df91ffcaf8938e3",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/propers/verified.md": "2f1aeb8b7b99f2c419937d85dc0f87e16a749fb04cebb2dd4a5e99f140daa1ce",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/context.md": "7c3956f17460382fd7209bcc044b3004ff0f86a2c8fed471264b9d9ae1654936",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/interpretations.md": "6368745d242b0a7c66317dd10c0f58ebc8653a534269074305bf359fabb60cf7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/renderings.toml": "fff0c075e1be026967dabe3bb6469b7bbe3f96804d9c4d2d74d9bde1f46018ea",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md": "ba34bab13eb9bea557bcd34baa6b8b4310dd47e65382b20ea26ec8296e73cf1d",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/source-bindings.toml": "9e32e2283d2f2937598383b79a3588e163fe03996c3d1b474a70d936dbf0f301",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homilia/10-homilia.tex": "81e3c3be776e14b5e5a3d35f2ce2053b361909934b8d56fa78a654eaf83c190a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/sections/homilia/90-nota.tex": "2c2753db15a8075e145edcce07ec4fc5e9e8c8a05a7e8f302a59e29799eb712a",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "14aab741725684c4",
+            "d71343b850f82e5fd5706809eac1e8814054546a",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Spanish homily and its terminal note (sections/homilia/10-homilia.tex, 90-nota.tex). The speech has one clear claim drawn from Lk 2:22 (the Son is presented for us, so that we learn to present ourselves), it would not survive a change of readings, the Spanish is natural for a U.S. Hispanic parish and keeps ustedes throughout, and the count of 1,358 words is right (81 sentences, the longest 35 words); ten minutes is an estimate and no timed reading is claimed. Two blocking defects: the note gives St Thomas an answer and a quoted sentence that the leaf's own research says are older and stand in the Catena under Athanasius; and the sentence on the cross says that Christ offered himself 'sin estar obligado', where Scripture, the Catechism and the Directory number cited in the note speak of his obedience to the Father, while the note reports that number without Christ's obedience. Six advisories follow. Checked: the day's Spanish readings page (HTTP 200) against every echo in the speech; the registered Latin or Spanish of Augustine, Exp. Gal. 30, Thomas III, 37, 3 (obj. 2 and ad 2), Ambrose II, 58-62, Bede on Lk 2:22, Rabanus on Sir 3:14, Lapide on Sir 3:4, Bellarmine and Hilary on Ps 127, the Greek of Cyril on Lk 2:22, the Catena on Lk 2:22-24 in the Oxford English, nos. 120-122 of the Spanish Directory and nos. 606-615 of the Spanish Catechism, and the license records of the editions the note names. Not checked: the printed Misal and Leccionario, which nobody here holds; the Latin and Spanish Catena; the printed pages of the authors. The cases of paragraphs 8 to 12 (widowed, separated, childless, parents who are old or far away, the mistreated) were weighed against the rule on inventories of the listeners' lives and stand, because each hangs on Anna, on Abraham and Sarah or on Sirach."
+}

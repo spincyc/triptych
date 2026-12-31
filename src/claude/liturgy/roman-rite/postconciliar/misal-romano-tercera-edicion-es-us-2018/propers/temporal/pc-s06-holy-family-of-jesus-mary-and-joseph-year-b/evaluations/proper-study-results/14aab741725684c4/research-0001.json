@@ -1,0 +1,44 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "interpretations section 3 (hard point, 'Who answers whom'), scope sections 1 and 5, the note of tomas-st-iii-27-4-ad-2-no-infidelidad, and bindings 83 and 120 now say: Thomas reports Origen for grief, which is not what homily 17 says; he answers 'quidam', from objection 2, whose Questions he takes for Augustine's (Ambrosiaster, q. 77); Lapide answers Origen by name. The objection was read in the Latin file. Same cause elsewhere: Bede is the one Thomas quotes on the opening of the womb; Joseph's fatherhood by marriage is Augustine's reason; Cyril's comment on John 19, 25 is a second sense of the sword and was missing; bindings 75 and 330 were called nameless or left unnamed and their records name Titus and Cyril.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "The negative is gone. Chrysostom, Hom. Heb. 25, is reported from the Greek (God gives as a debtor, and arranges that a man first give his son), with Irenaeus's bold clause, and row crisostomo-hb-25-como-deudor. The limit is given as the study's own, with CEC 604, 706 and 2572. The other negatives were listed by script and read against the bound texts; those that went too far were corrected or narrowed: pardon 'bought' (Rabanus and Lapide), Cyril 'of the Son alone', Ambrose's silence, the family and the Presentation, 'a gift, not a wage' (Ambrosiaster q. 117), and the 'no one joins' rows.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003",
+      "note": "City of God XVI, 32, 1 stands in 'What witnesses infer', 'What answers change', scope section 5 and the matrix, with row agustin-ciudad-16-32-semejanza. The held passages were then searched for each hard point, parallel verses included. Added: Chrysostom, homily 47 on Genesis; Theodoret, question 73; Cyril on John 19 and on Zechariah 13, 7; Ambrose on Ps 37; Chrysostom, 2 Cor hom. 5; Augustine, In Io. 119 and De consensu II; and five witnesses on Ef 5, 21. What was seen by title and not opened is named in scope section 8.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Directorio 120-122 is reported for what it teaches (Col 3, 18 by Ef 5, 21, a reciprocal subjection) before what it allows, and stands among the mutual witnesses in interpretations section 1 and scope sections 1, 3 and 5. The sentence on Ef 5 excepts it. The other Church documents reported were reread by whole paragraph: CEC 1642 joins the mutual witnesses, Lumen gentium 58 and Redemptoris Mater 16 the sword, and Gaudium et spes 48 the care of parents.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-005",
+      "note": "The matrix was rewritten so that each bound witness that was read has a row with what it says and its use or the reason for non-use. A script maps all 294 bindings from no. 52 on to phrases of the matrix: none is without a row and no mapped phrase is missing. Leads that were not read are named after the tables, and the opening sentence says so.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Advisory findings, taken up: RES-006 (third comma after \u00abJerusalem\u00bb, Lc 2, 22; the edition's notes are now given as a choice, not a count). RES-007 (Bede and Cyril on the child's wisdom told apart). RES-008 (Ambrose, In Luc. II, 60, on fall and rising). RES-009 (Thomas's use of Eclo 3, 20, Ambrose on Lc 2, 51 and Augustine on Ps 127, 12 now serve reading 1, with the verses named as not read; the reason for Joseph's fatherhood credited to Augustine). RES-010 (Haimo of Auxerre named in every place).",
+    "OWED by source registration: source-dispositions.toml has 332 rows for 345 bindings. Dispositions are needed for bindings 333-345, and new binding digests for 75, 83, 120, 236, 267, 284, 291, 292, 294, 297, 298 and 330 (1-based; order and indices of the old bindings are unchanged).",
+    "OWED by source registration: for the thirteen newly bound passages, confirm the Scripture edge or the held-passage-review entry. This stage did not check them. All thirteen were already in the library; nothing was downloaded.",
+    "OWED to the keeper of the shared Bible text: three commas of the Torres Amat print missing in the transcription of Luke, after \u00abMar\u00eda\u00bb (2, 16), after \u00abJerusalem\u00bb (2, 22) and after \u00abt\u00f3rtolas\u00bb (2, 24); leaf AI159 0075.",
+    "OWED if wanted: the Spanish of the BAC for tractate 119 and De consensu was not asked for again, since the site refused the requests of iteration 0.",
+    "Several of the added Greek and Latin texts are uncorrected transcriptions. Only the clauses keyed were compared, by script, with the library's file and not with a printed page. Chrysostom's homily 20 on Ephesians was read at Ef 5, 22-28 and where it returns to rank and love; homily 5 on 2 Corinthians at 2, 15.",
+    "Checks: packet SHA-256 matches. tpt source-library validate --bindings (this leaf): exit 0, 345 bindings. tpt check-content-preflight on the leaf: exit 1, with two errors only, references-used and unquoted-not-quoted, both because no Referencias section exists before drafting; bindings-valid, quotation-sources (119 renderings), restricted-not-reproduced and the chronology checks pass. Script comparison of bindings and matrix: nothing missing. The words of the three new rows were compared with the library's files by script (the last apostrophe corrected after it).",
+    "Not run because the brief forbids them: make check-sources, browser data, public site, inventories, whole suites, native print. The evaluations/ folder was not opened."
+  ],
+  "stage": "research",
+  "summary": "Repair of the research record after the first review. The five blocking findings are answered and the five advisory ones taken up. Thirteen bindings were added at the end of source-bindings.toml, two had loci widened and twelve in all had their context (or loci) changed; three renderings rows were added and three notes corrected; the reception matrix now holds every bound and read witness."
+}

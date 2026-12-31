@@ -2942,15 +2942,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s06-holy-family-year-b-2026-12-27-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b, date 2026-12-27, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 26) for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b, date 2026-12-27, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/evaluations/proper-study-results/14aab741725684c4/record.md",
+    "workflows/reviews/claude-es-pc-s06-year-b-production-2026-12-27/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s06-holy-family-year-b-2026-12-27-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s06-holy-family-year-b-2026-12-27-main-and-pages"

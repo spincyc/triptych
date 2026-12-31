@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 14aab741725684c4
+COMMIT: d71343b850f82e5fd5706809eac1e8814054546a
+STAGE: study-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-27","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b","provider":"claude","research_handoff":"workflows/handoffs/spanish-christmas-2026-12-30/pc-s06-year-b.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s06-holy-family-of-jesus-mary-and-joseph-year-b
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-I3-03","location":"sections/00-apertura.tex:32 and sections/40-el-signo.tex:7","problem":"The same sentence stands in the opening and at the head of the third interpretation: \u00abEn el signo y en la espada, san Cirilo, san Beda y san Basilio vieron la cruz\u00bb (only the order of the names changes). It is also too compact for san Basilio. In Carta 260 he reads the sign as the cross, but the sword as the word of God that tests and separates thoughts, which reaches Mary beside the cross; the study says so correctly at 40:113-115.","required_result":"Keep the sentence in one of the two places and word it so that it is true of all three. For example, in the opening: \u00abSan Cirilo, san Beda y san Basilio reconocieron en el signo la cruz, y en las horas de la cruz vieron cumplirse lo de la espada\u00bb. At 40:7 the sentence can go, because the section then tells what each of them says.","severity":"advisory"},{"id":"STU-I3-04","location":"sections/40-el-signo.tex:170","problem":"\u00aben el lat\u00edn de san Ambrosio, que Dios lo despide\u00bb gives as a statement what is a request in the text Ambrose comments. His verse reads \u00abnunc inquit dimitte seruum tuum\u00bb, an imperative, and the advice quoted next (II, 59) speaks to one who wishes to be dismissed.","required_result":"Give the verb as a request: \u00abEn la Misa, Sime\u00f3n dice que ya puede morir en paz; en el lat\u00edn que comenta san Ambrosio, le pide a Dios que lo despida\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
