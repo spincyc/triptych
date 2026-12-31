@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.homilia-de-nativitate-domini.2026-sophia-scriptura-claude.luke-2-english-4ecf93c7"
+edition_id = "edition.jerome.homilia-de-nativitate-domini.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic) to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/jerome-homiliae-variae/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-homiliae-variae/read/"
+provenance = "Extracted on 2026-12-30 from the page artifact.jerome.homilia-de-nativitate-domini.2026-sophia-scriptura-claude.complete-bilingual-html-edfe8192 (sha256 edfe8192d4a2f3df261c91d05b90719bcb3df0c10e65d8a3728f02a762108d9a)."
+retrieved = "2026-12-30"
+sha256 = "4ecf93c72894a7a4edc6f1d277012e390f3b4cb1f2af06d020e236137fd8089f"
+byte_size = 3582
+path = "src/sources/works/jerome/homilia-de-nativitate-domini/editions/2026-sophia-scriptura-claude/artifacts/luke-2-english-4ecf93c7/source.txt"
+derived_from = "artifact.jerome.homilia-de-nativitate-domini.2026-sophia-scriptura-claude.complete-bilingual-html-edfe8192"
+transformation = "Take the English column of the named extent, drop the markup, collapse white space, and write one published paragraph on each LF-terminated UTF-8 line. No word or mark of punctuation is changed."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.epistulae.2026-sophia-scriptura-claude.1-galatians-4-english-1a802498"
+edition_id = "edition.cyril-of-alexandria.epistulae.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic) to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/cyril-alexandria-epistulae/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-epistulae/read/"
+provenance = "Extracted on 2026-12-30 from the page artifact.cyril-of-alexandria.epistulae.2026-sophia-scriptura-claude.complete-bilingual-html-54a74b36 (sha256 54a74b36a211ed7d8e2d547a5d8c88e8fe3b643657dcabf8b507bdb9894ed744)."
+retrieved = "2026-12-30"
+sha256 = "1a802498bb9b59b48d1077024d63155b42b5aef51ce7af040ae87f4243c8aaaa"
+byte_size = 1335
+path = "src/sources/works/cyril-of-alexandria/epistulae/editions/2026-sophia-scriptura-claude/artifacts/1-galatians-4-english-1a802498/source.txt"
+derived_from = "artifact.cyril-of-alexandria.epistulae.2026-sophia-scriptura-claude.complete-bilingual-html-54a74b36"
+transformation = "Take the English column of the named extent, drop the markup, collapse white space, and write one published paragraph on each LF-terminated UTF-8 line. No word or mark of punctuation is changed."
+indexable = true
+encoding = "utf-8"

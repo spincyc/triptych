@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta.cassiodorus-ps66-081aea2e"
+edition_id = "edition.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The retained material is ancient Latin transmitted in Migne's public-domain nineteenth-century printing. Modern markup, alignment and digital apparatus are excluded, following the source library's historical-text treatment of this author."
+rights_jurisdiction = "United States"
+provenance = "Derived on 2026-12-30 from the exact page identified by hash."
+retrieved = "2026-12-30"
+sha256 = "081aea2e1a9c1d7ee12b8d19a08f32565285538840456a83ac43cb56d89189da"
+byte_size = 8986
+path = "src/sources/works/cassiodorus/expositio-psalmorum/editions/2026-12-30-latin-monumenta/artifacts/cassiodorus-ps66-081aea2e/text.txt"
+derived_from = "artifact.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta.psalm-66-html-381763c9"
+transformation = "Select the numbered Latin sections of Psalm 66; leave out the section numbers, translation links and interface; collapse white space; keep the text and its order. One section on each LF-terminated UTF-8 line, so that the line number is the section number."
+indexable = true
+encoding = "utf-8"

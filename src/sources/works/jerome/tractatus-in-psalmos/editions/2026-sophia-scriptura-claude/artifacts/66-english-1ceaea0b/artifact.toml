@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.tractatus-in-psalmos.2026-sophia-scriptura-claude.66-english-1ceaea0b"
+edition_id = "edition.jerome.tractatus-in-psalmos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic) to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/jerome-tractatus-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-tractatus-psalmos/read/"
+provenance = "Extracted on 2026-12-30 from the page artifact.jerome.tractatus-in-psalmos.2026-sophia-scriptura-claude.complete-bilingual-html-3ce4a4b1 (sha256 3ce4a4b1d3295aae98a9f222fa728b68ac4e56ad103c62879208d3170976d921)."
+retrieved = "2026-12-30"
+sha256 = "1ceaea0b0288f327b1b4d0ba3e88091282072b7e816680b5b650af9cac6c783f"
+byte_size = 11660
+path = "src/sources/works/jerome/tractatus-in-psalmos/editions/2026-sophia-scriptura-claude/artifacts/66-english-1ceaea0b/source.txt"
+derived_from = "artifact.jerome.tractatus-in-psalmos.2026-sophia-scriptura-claude.complete-bilingual-html-3ce4a4b1"
+transformation = "Take the English column of the named extent, drop the markup, collapse white space, and write one published paragraph on each LF-terminated UTF-8 line. No word or mark of punctuation is changed."
+indexable = true
+encoding = "utf-8"

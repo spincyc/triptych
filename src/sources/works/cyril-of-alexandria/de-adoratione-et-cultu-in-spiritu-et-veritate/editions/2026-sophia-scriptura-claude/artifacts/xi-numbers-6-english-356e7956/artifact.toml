@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.de-adoratione-et-cultu-in-spiritu-et-veritate.2026-sophia-scriptura-claude.xi-numbers-6-english-356e7956"
+edition_id = "edition.cyril-of-alexandria.de-adoratione-et-cultu-in-spiritu-et-veritate.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic) to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/cyril-alexandria-de-adoratione/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/cyril-alexandria-de-adoratione/read/"
+provenance = "Extracted on 2026-12-30 from the page artifact.cyril-of-alexandria.de-adoratione-et-cultu-in-spiritu-et-veritate.2026-sophia-scriptura-claude.complete-bilingual-html-f0cc2908 (sha256 f0cc2908065fce9748965f3cd768348e13a59919aaa99ecc36881ef8f6430c86)."
+retrieved = "2026-12-30"
+sha256 = "356e795641b457880e49cb1f2a32ff784246d2daed3a3fb16e3fda79827d0556"
+byte_size = 4793
+path = "src/sources/works/cyril-of-alexandria/de-adoratione-et-cultu-in-spiritu-et-veritate/editions/2026-sophia-scriptura-claude/artifacts/xi-numbers-6-english-356e7956/source.txt"
+derived_from = "artifact.cyril-of-alexandria.de-adoratione-et-cultu-in-spiritu-et-veritate.2026-sophia-scriptura-claude.complete-bilingual-html-f0cc2908"
+transformation = "Take the English column of the named extent, drop the markup, collapse white space, and write one published paragraph on each LF-terminated UTF-8 line. No word or mark of punctuation is changed."
+indexable = true
+encoding = "utf-8"

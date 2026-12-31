@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.i.10-checked-text-2ddbe870"
+edition_id = "edition.bede.homiliae-evangelii.1862-migne-pl-94"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one homily as Migne's Patrologia Latina 94 prints it at Paris in 1862, before 1931, which is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n32-915528d0 (sha256 915528d0ba97be88258341c68a58852ac9a567b1f74481ddbb4091a4e0fd2ef4) and artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n33-0b81f822 (sha256 0b81f822fd0cea4ecf49755226b03bae2030a794248ad46d2f674cf29afb8179) and artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n34-f99659a9 (sha256 f99659a9c7bc9ae52f64b74f7d929b0d9a62d207708b4866bf65adf201fac9d2), read whole. The retained optical text artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-djvu-ocr-518df376 (lines 3410-3738) was used as a draft and then compared word by word; where it differs, the page governs."
+retrieved = "2026-12-30"
+sha256 = "2ddbe870c6c7d9e4a63f42b0a2420c00f129076193edcbfa18d5a4fbbe4226c5"
+byte_size = 14228
+path = "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/i.10-checked-text-2ddbe870/bede-homilia-i-10.txt"
+derived_from = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n32-915528d0"
+transformation = "Read the named columns on the page images (local crops of the fetched bytes, enlarged) and transcribe the extent with one or more sentences on each LF-terminated UTF-8 line, each prefixed by a braced locator naming the column or columns; preserve the printing's wording, spelling, ligatures, capitalization and punctuation; join line-end hyphenation; regularize the spacing between words and before punctuation; keep the printing's bracketed variants; omit the title, the running heads and the marginal letters; italics are not marked; small-capital numerals in references are written as capitals. The text runs over cols. 53-58."
+indexable = true
+encoding = "utf-8"

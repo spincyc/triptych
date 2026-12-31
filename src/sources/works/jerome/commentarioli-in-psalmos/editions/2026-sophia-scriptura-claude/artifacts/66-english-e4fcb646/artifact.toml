@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarioli-in-psalmos.2026-sophia-scriptura-claude.66-english-e4fcb646"
+edition_id = "edition.jerome.commentarioli-in-psalmos.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "Sophia Scriptura dedicates its English translation by Claude (Anthropic) to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). https://sophiascriptura.com/fathers/jerome-commentarioli-psalmos/"
+rights_jurisdiction = "United States"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/jerome-commentarioli-psalmos/read/"
+provenance = "Extracted on 2026-12-30 from the page artifact.jerome.commentarioli-in-psalmos.2026-sophia-scriptura-claude.complete-bilingual-html-51bbb2e7 (sha256 51bbb2e7ad1853d3bb98aa00ac51e15853b33fc4b21478eb4903645c0c89ea49)."
+retrieved = "2026-12-30"
+sha256 = "e4fcb646b3f9222bda84128f2299ad3822aaa6e603fd461c8ad29ea214769cbe"
+byte_size = 287
+path = "src/sources/works/jerome/commentarioli-in-psalmos/editions/2026-sophia-scriptura-claude/artifacts/66-english-e4fcb646/source.txt"
+derived_from = "artifact.jerome.commentarioli-in-psalmos.2026-sophia-scriptura-claude.complete-bilingual-html-51bbb2e7"
+transformation = "Take the English column of the named extent, drop the markup, collapse white space, and write one published paragraph on each LF-terminated UTF-8 line. No word or mark of punctuation is changed."
+indexable = true
+encoding = "utf-8"
