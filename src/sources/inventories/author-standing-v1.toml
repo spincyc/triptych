@@ -1586,6 +1586,40 @@ basis_sources = [
 confession = "Catholic"
 notes = "The Fathers article's survey also names writers who are not Fathers, so his place in it is not the ground of this standing. It calls his history of the heresies 'unfortunately inaccurate' and 'learned but confused' because it does not name its authorities: cite him for doctrine or exegesis, and check him on facts. The Martyrology's Epiphanius of Pavia (21 January) is another man, so 'Epiphanius' alone is not among his names."
 
+# A monastic writer cited in support, added 2026-12-31
+#
+# John Cassian is a supporting author in the GPT guides to the Second Sunday in
+# Ordinary Time, Year B. The maintainer gave his standing on 2026-12-31. The
+# Catholic Encyclopedia articles were fetched whole with curl that day and read
+# locally.
+
+[[persons]]
+id = "john-cassian"
+namespaces = ["john-cassian"]
+name = "John Cassian"
+names = ["John Cassian", "St John Cassian", "Saint John Cassian"]
+died = "about 435"
+standing = "ecclesiastical-writer"
+standing_basis = "'A monk and ascetic writer of Southern Gaul, and the first to introduce the rules of Eastern monasticism into the West', born about 360, died about 435, who founded two monasteries at Marseilles about 415; 'Although never formally canonized, St. Gregory the Great regarded him as a saint', and 'At Marseilles his feast is celebrated, with an octave, 23 July, and his name is found among the saints of the Greek Calendar' (Catholic Encyclopedia, 'John Cassian'). The same article says he is 'regarded as the originator of what, since the Middle Ages, has been known as Semipelagianism'. The Catholic Encyclopedia's 'Fathers of the Church' says that 'many of the writers rejected in the Gelasian list lived and died in Catholic communion, but incorrectness in some part of their writings, e.g. the Semipelagian error attributed to Cassian and Faustus', prevented them 'from being spoken of, as Hilary was by Jerome, \"inoffenso pede percurritur\"'. Not entered as a saint, by the maintainer's decision, although he has a local and a Greek cultus."
+basis_sources = [
+  "https://www.newadvent.org/cathen/03404a.htm",
+  "https://www.newadvent.org/cathen/06001a.htm",
+]
+confession = "Catholic"
+notes = "Views of the Semipelagian kind are found 'in his third and fifth, but especially in his thirteenth, \"Conference\"'. St Benedict ordered selections from the Conferences to be read daily, and Cassiodorus recommended them 'with reservations' on free will. The Martyrology has several other men named Cassian, so 'Cassian' alone is not among his names."
+
+[[persons.censures]]
+body = "the decree attributed to Pope Gelasius, De recipiendis et non recipiendis libris"
+year = "early sixth century"
+point = "his Conferences, listed as 'apocryphal', that is, as containing erroneous doctrines"
+source = "https://www.newadvent.org/cathen/03404a.htm"
+
+[[persons.censures]]
+body = "Council of Orange"
+year = "529"
+point = "Semipelagianism, the error traced to him: that the first step to salvation is an act of free will unaided by grace. The article reports the error condemned, not Cassian by name"
+source = "https://www.newadvent.org/cathen/03404a.htm"
+
 # Corporate attribution, 2026-12-17. The conference's page names no
 # individual writer. This entry covers only the identified commentary.
 [[corporate_authors]]
