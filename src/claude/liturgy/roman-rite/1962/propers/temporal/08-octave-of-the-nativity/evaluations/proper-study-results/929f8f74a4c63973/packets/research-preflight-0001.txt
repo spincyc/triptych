@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f
+RUN_ID: 929f8f74a4c63973
+COMMIT: 5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t08.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-CONTEXT-STALE","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/context.md, 'Source plan for research', 'Remaining verification for research' and 'What changed'","problem":"The sections describe the state before this run's research: 95 records bound, 81 disposition rows for 95 bindings, 'The search must be rerun', and Honorius, Sicard, Beleth and Amalarius 'not searched for this Mass'. The files now hold 222 bindings and 246 disposition rows, and scope.md sections 3, 6 and 18 record those searches as done. A later stage that reads context.md first is told that finished work is owed.","required_result":"Restate those paragraphs from the present record, or mark them as the plan of 24 December and point to scope.md for what was done.","severity":"advisory"},{"id":"RES-LAST-DAY","location":"src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md lines 562-564 (reading 3, Gospel)","problem":"The sentence credits 'Bede's eighth age; Augustine' and goes on 'so that the day of the first coming's humility already points to the last day'. Bede's eighth age is the general resurrection and supports this. Augustine's places (Contra Faustum XVI.29; In Johannem 30) refer the eighth day to Christ's own resurrection on the Lord's day, as scope.md section 4 says. The inference to the last day is not marked as the editor's.","required_result":"Let Bede alone carry the last day, give Augustine the Lord's resurrection, and mark the inference Editorial.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

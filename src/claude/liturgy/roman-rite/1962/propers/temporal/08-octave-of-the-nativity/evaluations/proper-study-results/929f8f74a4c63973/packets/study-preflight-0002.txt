@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f
+RUN_ID: 929f8f74a4c63973
+COMMIT: 5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335
+STAGE: study-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t08.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-12","location":"sections/40-two-appearings.tex:61","problem":"'A commentator of the same century, whose name is lost and whom we call Ambrosiaster' opens the paragraph that follows the report of Aquinas (40:57-59), so 'the same century' reads as the thirteenth. The century meant is the fourth, last named at 40:50. The inventory src/sources/inventories/author-standing-v1.toml puts him at Rome under Pope Damasus, 366-384.","required_result":"Name the century: 'A fourth-century commentator, whose name is lost and whom we call Ambrosiaster, divides the names.'","severity":"advisory"},{"id":"STU-13","location":"sections/30-name-and-counsel.tex:86-87","problem":"Bellarmine's last condition is dropped. O'Sullivan's text on Ps 97:3 denies that they have seen 'who, content with habitual faith, never bestow a thought on the Savior, and take no trouble whatever in accomplishing the salvation to be had through him'. The study stops at the thought, so that he seems to judge people on that alone.","required_result":"Add the condition: 'Those who are content with a habit of faith, who never give the Saviour a thought and take no trouble over the salvation to be had through him, cannot be said to have seen.'","severity":"advisory"},{"id":"STU-14","location":"sections/20-eighth-day-cleansing.tex:12-13 and 69; sections/40-two-appearings.tex:64-66","problem":"Three separate sentences tell the reader nothing new or announce an effect. 20:12-13 'For Ambrose the child of the prophecy and the child who is circumcised are the same' repeats the quotation just read. 20:69 'On this day the flesh bleeds' is a short line placed for effect after the Preface, which is not speaking of the circumcision. 40:65 says that the Epistle 'says something startling to a church full of people looking at a crib', which asserts the effect of the words instead of giving them.","required_result":"Delete 20:12-13 from 'For Ambrose' to 'the same', or give the step it stands for. At 20:69 end the paragraph with the Preface, or say plainly that on the eighth day this flesh was cut and bled, as the Gospel reports. At 40:64-66 write: 'We follow Chrysostom, Jerome and Aquinas here. On their account the great God whose coming we await is the child whose birth we are keeping.'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

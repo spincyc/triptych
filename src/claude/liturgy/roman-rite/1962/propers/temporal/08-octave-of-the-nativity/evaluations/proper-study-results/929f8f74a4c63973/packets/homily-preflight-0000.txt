@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f
+RUN_ID: 929f8f74a4c63973
+COMMIT: 5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335
+STAGE: homily-preflight
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2027-01-01","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity","provider":"claude","research_handoff":"workflows/handoffs/claude-christmas-propers-2026-12-23/t08.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

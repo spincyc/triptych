@@ -1,0 +1,509 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-10",
+      "location": "sections/20-eighth-day-cleansing.tex:43-44, 71, 125, 162; sections/30-name-and-counsel.tex:104; sections/40-two-appearings.tex:44-45, 90",
+      "problem": "Links that the study draws are credited to a text of the Mass, and once to a Father. The pattern runs through all three interpretations (guidance/editorial.md, 'A text does what texts do'). (1) 30:104 'Cyril hears the reach of the prophecy in it': in Sermon III (Payne Smith) Cyril explains the name as salvation of every nation and in that passage does not mention the prophecy of Isaias; the link is the study's. (2) 20:71 'The Offertory tells us whose body it is': the Offertory says whose the heavens and the earth are, and says nothing of a body. (3) 20:125 'The psalm has its own way of saying this': 'this' is that the cleansing of Titus 2:14 and the mystery of the rite are both found in baptism, which Ps 97 does not say in any way. (4) 40:90 'The Introit has already mentioned a throne to anyone who remembers how the prophecy goes on': the Introit mentions no throne; Isa 9:7, which it does not sing, does. (5) 20:43-44 'The Alleluia tells us who this free-born one is': 'free-born' is Cyril's word, and the identification is the study's. (6) 20:162 'The Epistle has a word for that in its list': 'that' is Bernard's discretion; Aquinas explains sobrie as measure, and joining the two is the study's step. (7) 40:44-45 'The prayer speaks of it as already given, because through Mary we have received the author of life': the Collect says both things and does not give the second as the reason for the first. Items 1 and 2 are not in the scope appendix's list of the study's own links (90:19-23).",
+      "repair_target": "study",
+      "required_result": "Say each link in the study's own voice, or say only what the text or author says. Plain rewrites: 30:104, 'Cyril explains the name by how far it reaches. It signifies salvation \"not of one only, but of many, or rather of every nation, and of the whole world.\"' (if the prophecy is wanted here, add it as the study's own remark: 'We may set this beside the counsel that Jerome found in Isaias.'); 20:71, 'It is to this child that we sing at the Offertory, \"Thine are the heavens, and thine is the earth.\"'; 20:125, 'We may set the psalm beside this. God has \"made known his salvation,\" and all the ends of the earth have seen it.'; 40:90, 'The prophecy from which the Introit is taken goes on to speak of a throne. The child \"shall sit upon the throne of David,\" says Isaias, ...'. Treat items 5 to 7 in the same way, without repeating one formula. Move no inference to a named author, drop no qualification, and add to 90:19-23 any link kept that is not listed there.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-11",
+      "location": "sections/40-two-appearings.tex:93-96, text and footnote",
+      "problem": "The third interpretation tells the reader of 'a verse once sung with this chant and not in the Mass of 1962: \"Thou hast humbled the proud one\" (Ps 88:11)', and its note places Rupert's comment 'at the Mass of Christmas Day'. guidance/liturgy/propers-three-documents.md, 'Liturgical commentators', says that the readings do not mention a commentator's other chants or the Mass they belonged to, that he is cited in reader-facing prose only for what he says of an element this Mass shares, and that the difference may stand in at most one clause of the scope appendix. The report itself is accurate: at PL 170:82 Rupert says that in the offertory Christ's lordship and power are proclaimed, 'magni et metuendi judicis regisque victoriosi', 'maxime in eo versu, Tu humiliasti sicut vulneratum superbum'. The fault is that the interpretation carries this evidence on a verse that this Mass does not sing.",
+      "repair_target": "study",
+      "required_result": "Take the unsung verse and the name of the other Mass out of 40:93-96 and its note. Either cite Rupert there only for the Offertory itself, for example 'Rupert of Deutz says that this chant proclaims the lordship and power of Christ, \"a great and fearful judge and a victorious king\"' with the note 'De divinis officiis III.22 (PL 170:82); rendered here from the Latin', or leave him out. If he is kept, his qualification must not be lost: put it in one clause of the scope appendix beside the sentence on Rupert at 90:14, for example 'and finds the judge above all in a verse of the Offertory that the 1962 Missal does not print'.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-12",
+      "location": "sections/40-two-appearings.tex:61",
+      "problem": "'A commentator of the same century, whose name is lost and whom we call Ambrosiaster' opens the paragraph that follows the report of Aquinas (40:57-59), so 'the same century' reads as the thirteenth. The century meant is the fourth, last named at 40:50. The inventory src/sources/inventories/author-standing-v1.toml puts him at Rome under Pope Damasus, 366-384.",
+      "required_result": "Name the century: 'A fourth-century commentator, whose name is lost and whom we call Ambrosiaster, divides the names.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-13",
+      "location": "sections/30-name-and-counsel.tex:86-87",
+      "problem": "Bellarmine's last condition is dropped. O'Sullivan's text on Ps 97:3 denies that they have seen 'who, content with habitual faith, never bestow a thought on the Savior, and take no trouble whatever in accomplishing the salvation to be had through him'. The study stops at the thought, so that he seems to judge people on that alone.",
+      "required_result": "Add the condition: 'Those who are content with a habit of faith, who never give the Saviour a thought and take no trouble over the salvation to be had through him, cannot be said to have seen.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-14",
+      "location": "sections/20-eighth-day-cleansing.tex:12-13 and 69; sections/40-two-appearings.tex:64-66",
+      "problem": "Three separate sentences tell the reader nothing new or announce an effect. 20:12-13 'For Ambrose the child of the prophecy and the child who is circumcised are the same' repeats the quotation just read. 20:69 'On this day the flesh bleeds' is a short line placed for effect after the Preface, which is not speaking of the circumcision. 40:65 says that the Epistle 'says something startling to a church full of people looking at a crib', which asserts the effect of the words instead of giving them.",
+      "required_result": "Delete 20:12-13 from 'For Ambrose' to 'the same', or give the step it stands for. At 20:69 end the paragraph with the Preface, or say plainly that on the eighth day this flesh was cut and bled, as the Gospel reports. At 40:64-66 write: 'We follow Chrysostom, Jerome and Aquinas here. On their account the great God whose coming we await is the child whose birth we are keeping.'",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-each-element.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eighth-day-cleansing",
+          "kind": "interpretive-lane",
+          "path": "sections/20-eighth-day-cleansing.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "name-and-counsel",
+          "kind": "interpretive-lane",
+          "path": "sections/30-name-and-counsel.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "two-appearings",
+          "kind": "interpretive-lane",
+          "path": "sections/40-two-appearings.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "eighth-day-cleansing",
+            "name-and-counsel",
+            "two-appearings"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Leo the Great",
+            "Athanasius of Alexandria",
+            "Robert Bellarmine",
+            "Theophylact of Ohrid",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "eighth-day-cleansing"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eighth-day-cleansing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Gregory of Nyssa",
+            "Albert the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "name-and-counsel"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "name-and-counsel",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrosiaster",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "two-appearings"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "two-appearings",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location.tex": "9e76ceca25209dd6030859a16cb6ca408aa9d8efe7f865cee495e455294f63e1",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex": "ca05204342bdf0d4a535fe26899bbf87ce7cef9a30735b0d3eb1a50fdd48729f",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/verified.md": "030a9a1a8b40778d2ca7f947c68492b5a67e8136ee9ad98749c05f9aa61a1444",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex": "c89c030422f5df7b5f31f28d9592d78a55f71f9e2ab425c2e1f3832ead662013",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-table.tex": "33cff95a255d7da346e7b6185eff732660ce1e17a237260a275fc1856fa1092e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology.toml": "92c207e99707416ac9aa575ec46b3fb9080f7f81e8b27698f72af6407ea66bad",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/context.md": "120bc19e00999540249fe6830263246e9af3a600550b3815ee3949880e75b4e2",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md": "c073e30f4d8c015526a83f439ca1801ea9669c6e422131cdedbce44251c62f0e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md": "291df2eafc8bd444ab3690666d530c4ed8d06b9e932d305a6ce90563afc03bcf",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml": "a73d846fbc50da513fc8666ace1c9d4ffac89a4fcbec411a96360bf07cd0ff32",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/00-opening.tex": "3a2a525726a35aca0d11046cb9c2f11b3db70983d54d728a7ef6c3ed207051f9",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/05-appointed-texts.tex": "3844ade369bccd4d2182517ace72459b02c949e7b3a018d85e41c70f7f401fc1",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/10-each-element.tex": "9b5c77f46386bdd02541e86940cdb499fd57c650b571caa1f0bf31f9e1aa1314",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/20-eighth-day-cleansing.tex": "61e83febfcbb42f523768ace28e2440e2d7d0e998a59c5f683a33b80ffa4d92b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/30-name-and-counsel.tex": "dc516d796928e3d4ab7c8c023b3ef73cd231d5d77ba1bb70b3f6023106fb73b4",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/40-two-appearings.tex": "aa09dfd4dcbc0b889fb2ca2fc9128a89036016b6bacfe7080b7c30d852b329ff",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/50-comparison.tex": "9b51a67a85cffd983723c3aaf5a668724edb6fc2a6376ee8b202b4ceb6c5b384",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/90-apparatus.tex": "2210214a7288a970128acbae08189b1abed5ff492b2ae363a03e607181444a48",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f",
+            "929f8f74a4c63973",
+            "5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "Reviewed: the expansive study of the Octave Day of the Nativity, 1962 Missal, for 1 January 2027 (the eight section files and research/production-review.md, with propers/verified.md, research/interpretations.md, the relevant parts of research/scope.md, proper-components.toml and the governing guidance). The seal's hashes for the sections, verified.md and the sealed research files matched. Evidence: I compared the study's reports and quotations with the texts at their loci: Ambrose, Athanasius, Augustine, Bede, Bellarmine (O'Sullivan), Bernard (1921 English, and PL 183 for the Fourth Nativity Sermon and Missus est III.14), Cassiodorus, Chrysostom, Cyril of Alexandria on Luke and on Isaias, Cyril of Jerusalem, Gregory of Nyssa, Jerome, Leo, Albert, Ambrosiaster, Theophylact, Rupert, Gueranger, Schuster, and Aquinas (Summa III q. 37 and q. 70, on Titus, and on Hebrews and Isaias in the Corpus Thomisticum pages, fetched and matched to their registered hashes). The Douay quotations were found in the Douay text, and the appointed texts were read against verified.md. All are faithful except as stated in STU-10 item 1 and STU-13. Argument: three distinct and coherent interpretations, each using all twelve texts where the argument needs them, each with its own four senses and with developed reasoning from more than two Fathers or saints. The authors' disagreements are kept (what the old rite did, what rests on the shoulder, Titus 2:13, what prepares the throne). Consequential-difficulty test, three loci: why the sinless one takes the remedy, Bernard, Third Sermon on the Circumcision 3-4, pp. 437-438, taught at 20:59-63; why the Introit's title is absent from the Hebrew, Jerome on Isa 9:6 and Augustine, Tractate 24.7, taught at 30:10-30; whether Titus 2:13 names one person or two, Chrysostom, Homilies on Titus 5.2, with Jerome, Aquinas and Ambrosiaster, taught at 40:49-66. Each passes. The two defects named STU-01 and STU-02 in the production review do not stand as patterns. Limits: the tracked texts are largely optical or web transcriptions and I did not open page images; Athanasius, Cyril of Jerusalem and Gregory of Nyssa were read in English, Cyril on Isaias in the registered English; no PDF was built and no browser page was viewed. Checks run on this one guide: check-content-preflight, exit 0; check-proper-components, research edition, content phase, exit 0. Verdict: changes required for two defects in the study's prose, links credited to texts and to Cyril that are the study's own (STU-10), and another Mass's verse brought into the third interpretation (STU-11). No evidence is missing."
+}

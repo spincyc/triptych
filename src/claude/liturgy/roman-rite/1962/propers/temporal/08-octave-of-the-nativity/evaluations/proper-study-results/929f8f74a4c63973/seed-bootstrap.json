@@ -1,0 +1,21 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity advance 929f8f74a4c63973 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "adult parish assembly",
+    "date": "2027-01-01",
+    "language": "en-US",
+    "proper": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "provider": "claude",
+    "research_handoff": "workflows/handoffs/claude-christmas-propers-2026-12-23/t08.md"
+  },
+  "packet_hash": "2712b426eb35d0002c06667d51330315d8d25ae339fff2bbc7d6c44697587839",
+  "packet_path": "build/tpt-runs/929f8f74a4c63973/packets/scope-gate-0000.txt",
+  "repo_commit": "5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335",
+  "run_id": "929f8f74a4c63973",
+  "stage": "scope-gate",
+  "workflow_digest": "3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f",
+  "workflow_id": "proper-study",
+  "workflow_version": 26
+}

@@ -1,0 +1,30 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-DISCOVER-RECORD",
+      "note": "Rerun twice for all seven passages with identical output; sections 3, 3.1, 10 and 18 restated, every unheld work named for its passage with the tool's limit. Hesychius 76 is held, was read on Ps 88, has nothing on 88:12 or 88:15, and is bound (233). No command or condition was found that explains the 24 December statement; it is recorded as wrong.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-BERNARD-ANGEL",
+      "note": "nobis restored and the moral sense stated in scope.md section 4 (a row of its own) and in reading 2, in its Carrying authors and Gospel entries; the note of binding 173 had the same fault and is corrected. The Angelo/Angelus join is marked the editor's.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-SYNTHESIS-NAME",
+      "note": "Cyril on the name, Jerome on the title, Augustine on the salvation of Ps 97:3; the convergence is the editor's. The same kind of fusion was corrected in readings 1 and 2 and in the synthesis's sentence on the second appearing.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-UNBOUND-READ",
+      "note": "Every text named in the finding is bound with a disposition row (223-232, 235, 238), and so are the others found read and unbound (233, 234, 236, 237, 239-244). Section 14 states what was read and is not bound, and why.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "The stage's own gate (_proper_study.py check --phase research --require-source-dispositions --mode source) exits 0. The same tool's source-dispositions action in its default print mode exits 1 in this checkout for a missing payload of the Lasance facsimile regions, which is not a change of this stage. Not verified: Albert's pp. 220-222 and 224 were read in OCR only; the Greek and Latin of the context texts read in registered English were not compared. discover's statement of 24 December could not be reproduced. The other unheld works were not sought. Registration is needed before the study quotes Bonaventure or Albert (scope.md 13, item 8). Receipts of the new downloads, all fetched 30 December 2026: <worker-scratch>/work/octave-1962/research-1/dl/bon-n77.jpg and bon-n78.jpg (Bonaventure VII, pp. 54-55), alb-n227.jpg to alb-n232.jpg (Albert XXII, pp. 220-225), pl114-n130.jpg, and the OCR texts bon7.txt, alb22.txt and pl114.txt; bon-n79, bon-n80, alb-n226 and alb-n233 were fetched and not used.",
+  "stage": "research",
+  "summary": "The four blocking findings are repaired and both advisories cleared. discover was run again for the seven passages (exit 0 each) and scope.md 3, 3.1, 10 and 18 restated from its output, with each work marked 'none registered' named as a lead under the tool's own limit. Bernard's I.4 is given as a moral application to us, with nobis, in both files and in binding 173. The synthesis gives Cyril, Jerome and Augustine each his own object. Bindings 223-244 and their 22 disposition rows cover the texts that were read and unbound, and section 14 says what is not bound. Also corrected: Didymus does comment on Ps 88:12 and 88:15b. Bonaventure and Albert on Lk 2:21 were read outside the library and are used in support only. The three readings and their controlling claims stand."
+}

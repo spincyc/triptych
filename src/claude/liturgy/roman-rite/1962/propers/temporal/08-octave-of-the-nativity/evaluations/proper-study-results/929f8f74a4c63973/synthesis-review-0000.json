@@ -1,0 +1,418 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex l. 30; src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/04-themes.tex ll. 13-20",
+      "problem": "Two sentences taken over from the expansive study have lost the heading or sentence that told the reader what they are about. (a) Commentary l. 30, 'Cyril of Alexandria, Bede and Bernard all say that it was done for us', follows a paragraph on the virgin birth that ends 'the same birth', so 'it' points to the birth; the circumcision was last mentioned three paragraphs earlier. In the study the sentence stands under the heading 'Why he took it'. (b) Themes l. 13 opens 'Isaias is speaking of a ravaged country' without saying that this is the prophecy from which the Introit is sung; the Introit is first named in the next paragraph, l. 20.",
+      "required_result": "Name the subject in each place. For example: (a) 'Cyril of Alexandria, Bede and Bernard all say that the circumcision was done for us, and each gives a different reason.' (b) 'The Introit is taken from Isaias, who is speaking of a ravaged country, \"the land of Zabulon, and the land of Nephtali.\"'",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex ll. 124, 250-251, 259-260, 312-313, 331-332",
+      "problem": "Five times the commentary stops to say what an author is not talking about before it draws its own link: l. 124 'Jerome does not quote the psalm here.'; ll. 250-251 'Neither is putting Paul's verse and Luke's together. When we do so, ...'; ll. 259-260 'He is not speaking of the eighth day, but ...'; ll. 312-313 'though he is not speaking of the psalm'; ll. 331-332 'He is not speaking of the prayers of this Mass, but ...'. Three of the five are nearly the same words within about seventy lines. None is needed for a true attribution: each passage already says which text the author is explaining, and 'we may' or 'when we do so' already marks the link as ours at ll. 122, 251, 312. Elsewhere the same commentary marks its inferences in ordinary words with no such disclaimer (ll. 91, 147, 301, 327, 364). The appendix (90-apparatus.tex ll. 24-33) also lists all five links as the study's own. The effect is a recurring defensive tag that turns the reader from the texts to the study's bookkeeping. guidance/editorial.md says that a limit on what may be asserted is met 'by not asserting it, never by disclaiming it in the reader's hearing', and that a repeated marker is 'a new tic'; review.md makes a register pattern that recurs through the document blocking.",
+      "repair_target": "synthesis",
+      "required_result": "Remove the repeated disclaimer and keep each link plainly ours. Plain rewrites: l. 124, delete the sentence and go on 'Leo the Great uses the psalm for the calling of the nations, and he says that it began to come true when ...'. Ll. 250-252, 'If we put Paul's verse beside Luke's, the cleansing that Paul speaks of and the mystery that the rite foretold are both found in baptism.' Ll. 259-260, 'We can find humility, obedience and blood already on the eighth day.' Ll. 312-313, 'What Jerome says on the Epistle may help us.' Ll. 331-332, 'We may hear the Postcommunion in the same way, since we ask there to be made consortes, people with a share.' The repair must not credit any of these links to Jerome, Theophylact, Cyril, Bellarmine or Bede, must not put one new fixed phrase in place of the old one, and must leave the appendix's list of the study's own links in place.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex ll. 157-161 (compare ll. 198-203)",
+      "problem": "'Chrysostom connects reward with the second appearing that Paul awaits' comes about forty lines before the commentary explains that Paul speaks of two appearings, and it carries no note. A reader who has only the concise study meets 'the second appearing' without having been told of a first, and cannot tell which work of Chrysostom is meant.",
+      "required_result": "Either move the paragraph on the Collect after the paragraph on the two appearings (l. 211), or say in a clause what the second appearing is, for example 'Chrysostom connects reward with Christ's second appearing, in glory, which Paul tells us to await', and cite Homilies on Titus 5.1.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-004",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/20-eighth-day-cleansing.tex l. 17 (expansive study), compared with src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex l. 23",
+      "problem": "The two studies differ on where Ambrose speaks of the manner of the birth. The expansive study says that he 'goes on at once to say how he was born'. In Exposition of Luke II.55-56 he first speaks of the Law, of Jerusalem, of circumcision as a cleansing and of the eighth day, and reaches the virgin birth only at the law on first-born sons. The concise study has it right: 'A little further on, at the law about first-born sons'.",
+      "required_result": "Leave the concise sentence as it is. When the expansive study is next open for revision, conform its sentence to the concise one.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-005",
+      "location": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/04-themes.tex l. 81; src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex ll. 40, 193, 210, 219-220, 271, 331, 343-344, 352; src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/90-apparatus.tex ll. 52-65",
+      "problem": "The abbreviations PL, PG and NPNF are used in the notes and references and are nowhere spelled out in this edition. guidance/editorial.md asks that every unfamiliar abbreviation be expanded on first use inside each independent edition. An educated reader who is not a patristics student will not know them.",
+      "required_result": "Expand each once: at the first note, 'Migne, Patrologia Latina (PL) 94:55'; in the references, 'Patrologia Graeca (PG)' at its first entry and 'Nicene and Post-Nicene Fathers (NPNF), second series, vol. 4' at Athanasius.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventory.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-overview.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-themes.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-commentary.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-apparatus.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Leo the Great",
+            "Athanasius of Alexandria",
+            "Robert Bellarmine",
+            "Theophylact of Ohrid",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "eighth-day-cleansing"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eighth-day-cleansing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Gregory of Nyssa",
+            "Albert the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "name-and-counsel"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "name-and-counsel",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrosiaster",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "two-appearings"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "two-appearings",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location-page.tex": "7d9b433f80be10346282476f2436fc1ae2f645eedac62f2e9c312f96d3bd076c",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/verified.md": "030a9a1a8b40778d2ca7f947c68492b5a67e8136ee9ad98749c05f9aa61a1444",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex": "c89c030422f5df7b5f31f28d9592d78a55f71f9e2ab425c2e1f3832ead662013",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-table.tex": "33cff95a255d7da346e7b6185eff732660ce1e17a237260a275fc1856fa1092e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology.toml": "92c207e99707416ac9aa575ec46b3fb9080f7f81e8b27698f72af6407ea66bad",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md": "c073e30f4d8c015526a83f439ca1801ea9669c6e422131cdedbce44251c62f0e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md": "291df2eafc8bd444ab3690666d530c4ed8d06b9e932d305a6ce90563afc03bcf",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/01-inventory.tex": "f86b224cd91ac52ee98d938a5271a98e48f3b324d74a36b2242fae2ae1542045",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/02-overview.tex": "0cd7061ce4bc00ccef3e4645bc8565496aed08b70a4096b4f34d69f3103c1f90",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/04-themes.tex": "010761e93062fce1c5d6bf93779174563130793c2461f54067495aa14b6bb5da",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex": "0fe45f13f91b55153520dd03f4ba51779e87c853d8087e065b2c54d86cca80dc",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/90-apparatus.tex": "79e11d040d5f918aebb25caa8ba1782188f42d3b1ef420ef2df09590160dd1bd",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/synthesis.tex": "f17ff1cdfe4323699fe1f4a83bfcd9c59cd7e3b1caa18e44c140c3637eb8c515",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f",
+            "929f8f74a4c63973",
+            "5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the Claude concise study of the 1962 Octave Day of the Nativity (1 January 2027), synthesis.tex with sections/concise/01, 02, 04, 10 and 90 and the generated date page, read as source against the accepted expansive study, research/interpretations.md, research/scope.md and the cited texts. Verdict: CHANGES_REQUIRED on one register pattern (SYN-002), a repair of five sentences. Structure, sources, comparison and depth are sound. Opening blocks: the map lists all twelve appointed elements in liturgical order; the overview has exactly four sense rows (literal, allegorical, moral, anagogical); the generated date page and the Themes follow in that order, and the commentary starts after them. Date-page lookup: starting from Luke 2:21, the row gives the occurrence (the circumcision and naming, before the journey to Jerusalem), the place (Luke leaves it unnamed) and the date (the eighth day from the Nativity), and a separate row gives composition (Achaia according to an ancient preface, place uncertain; date disputed, c. A.D. 70 or before the end of Paul's Roman imprisonment). A second lookup, Ps 88:12, 15, gives the fall of Jerusalem under Sedecias with its alternative years, and composition before c. 165 B.C. Passage, occurrence, place and date can be paired without leaving the page. Interpretations recovered from the concise prose alone: (1) the sinless child takes a remedy he did not need and begins the cleansing given in baptism and communion; (2) the Father's messenger tells the nations they are to be saved, and the name Jesus says what he does; (3) grace has appeared, the great God will come, and mercy goes before the judgment. They stay distinct where they meet at the Secret and Postcommunion (10-commentary.tex ll. 319-338) and in the closing paragraph (ll. 376-380). Sources: I compared the quotations and paraphrases with the tracked texts of Ambrose, Ambrosiaster, Athanasius (Discourses I.55; Letter to Epictetus 5), Augustine, Bede, Bellarmine, Bernard, Cassiodorus, Chrysostom, Cyril, Gu\u00e9ranger, Jerome, Leo, Theophylact, Albert, and Aquinas on Titus and in the Summa, and found no misquotation. I found no source-dependent claim that is absent from the expansive study, and the qualifications that matter are kept (the Septuagint title in the form Jerome knew, Ambrosiaster's dissent on Titus 2:13, the disagreement on what circumcision conferred, Augustine and Bellarmine on the throne, Jerome's two senses of grace). Limits: Aquinas on Hebrews 1 lect. 1 was checked only against the research record, because the file is registered but its text is not held in the tree. Tracked texts were read, not page images. I ran no tools/tpt check, build or browser rendering, and I did not measure printed length; print pagination is not claimed. By my count the concise text is about 7,060 words without notes, 6,290 of them before the apparatus, within the range of its Claude 1962 siblings."
+}

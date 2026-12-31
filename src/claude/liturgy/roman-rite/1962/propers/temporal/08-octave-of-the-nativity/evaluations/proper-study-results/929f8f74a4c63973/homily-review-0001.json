@@ -1,0 +1,325 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-013",
+      "location": "sections/homily/10-homily.tex lines 90-91 (the paragraph on the eighth day)",
+      "problem": "Bede is reported as saying that on the last day 'everything that can decay will be taken away from soul and body together'. His words are 'cum in die judicii cunctis simul animae carnisque corruptionibus exuti' (PL 94:56): on the day of judgment we are stripped of all the corruptions of soul and flesh together, and just before he calls these the corruptions 'quae ob peccata contigerunt', which came because of sins. A soul does not decay, so the English makes him say something odd of it and loses the link with sin on which the speech depends. The day of judgment, which he names in the same sentence, is left out.",
+      "required_result": "Report the sentence in words that fit the soul as well as the body and keep his day of judgment, for example: 'On the day of judgment, Bede says, we shall be truly and fully circumcised, because everything that sin has spoiled in soul and in body will be taken away together.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-014",
+      "location": "sections/homily/10-homily.tex line 18 (end of the second paragraph)",
+      "problem": "'Other saints explain it differently, but they too say that it looked forward to Christ.' Nothing before this has said that Bede, or anyone, held that circumcision looked forward to Christ, so 'they too' points to nothing a listener has heard.",
+      "required_result": "Say it of all of them or drop 'too', for example: 'Other saints explain it differently, but all of them say that it looked forward to Christ.'",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-015",
+      "location": "sections/homily/10-homily.tex lines 59-71 and 95-97 (the evening examination and the conclusion)",
+      "problem": "The speech says, from Bede, that the cutting away is done day by day 'as we practise the virtues', and from St Paul that grace teaches us to deny worldly desires. The practice then offered looks for the sin, is sorry, asks Mary's prayers and goes to sleep. It never asks for the sin to be given up or a virtue practised the next day, though the paragraph opens on New Year resolutions, and the conclusion expects the same sin to be brought back night after night. The step that Bede calls the cutting away is missing, and so is the purpose of not sinning again that the Council of Trent puts in the definition of contrition (Session XIV, chapter 4). Nothing false is said, and the call to persevere is sound.",
+      "required_result": "One plain sentence after 'tell the Lord that you are sorry' that asks for the grace to leave the sin the next day, for example: 'Ask him to help you leave it tomorrow.' The rest of the paragraph and the conclusion can stand.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-016",
+      "location": "sections/homily/90-note.tex lines 44-50 ('Connections that no author makes')",
+      "problem": "The list of the homily's own connections reads as complete ('The homily adds these:') but leaves out three that the speech makes and no cited author does: the Collect's 'fruitful virginity' given as the sign that the child had nothing to be healed (speech, third paragraph); the Secret's prayer for cleansing taken as asking God for the healing we cannot give ourselves (tenth paragraph); and Bede's eighth day set beside the coming awaited in Titus 2:13 (twelfth paragraph). The research record marks the study's links of these kinds as editorial.",
+      "required_result": "Add the three to the list, or word it as a selection ('Among those the homily adds are').",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-017",
+      "location": "sections/homily/90-note.tex line 22 (first use) and line 71",
+      "problem": "'PL' is used from the first bullet of the note onward and is spelled out only in the References, at the entry for Ambrose. The editorial standard asks for an unfamiliar abbreviation to be expanded at first use in each edition.",
+      "required_result": "Write 'Migne, Patrologia Latina (PL) 94:54' at the first citation in the note.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-011",
+      "location": "research/source-bindings.toml, for sections/homily/90-note.tex lines 50-53 and 74",
+      "problem": "The note rests the teaching on Communion and confession on Donovan's Catechism of the Council of Trent. The passages say what the note reports (pp. 166 and 168-169, read in the library's optical text) and the edition is registered, but the guide's research has no binding, disposition or scope entry for it. The production record names this as HOM-011, left to its owner; it is still so.",
+      "required_result": "When the research owner is next at work, add a binding and a disposition for the Donovan edition at pp. 166 and 168-169. The homily needs no change for this.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "preface",
+        "communicantes",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Leo the Great",
+            "Athanasius of Alexandria",
+            "Robert Bellarmine",
+            "Theophylact of Ohrid",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Bede",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "eighth-day-cleansing"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "eighth-day-cleansing",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Gregory of Nyssa",
+            "Albert the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "name-and-counsel"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "name-and-counsel",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine",
+            "Ambrosiaster",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "Prosper Gu\u00e9ranger"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "two-appearings"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "preface",
+            "communicantes",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "two-appearings",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/homily.tex": "e4989b3497cd041f1be81581f8e4aed298508b5a5e94b7918d875da716947ad3",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/verified.md": "030a9a1a8b40778d2ca7f947c68492b5a67e8136ee9ad98749c05f9aa61a1444",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md": "c073e30f4d8c015526a83f439ca1801ea9669c6e422131cdedbce44251c62f0e",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md": "291df2eafc8bd444ab3690666d530c4ed8d06b9e932d305a6ce90563afc03bcf",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/homily/10-homily.tex": "0008ac299c25c5e717868d45fcc54453b545e51f1247787330507a4457515d2b",
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/homily/90-note.tex": "d6584f40895742b628e7a95f818d7b166b5f2f64f12c4650dc12e2cdeb50aea9",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3cb70e44b5cf1e885ca917a358111b2cf95098408c2d8772283d90ce2e2c955f",
+            "929f8f74a4c63973",
+            "5b67c13085adb6d09b88dbe5ff6b2f7a2feaf335",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the homily for the Octave Day of the Nativity (sections/homily/10-homily.tex and 90-note.tex, bytes as sealed): the speech read straight through as heard, then every quotation and report compared with the library text of Bede's homily I.11 (PL 94), Bernard's three sermons (PL 183 and the 1921 English), Cyril's Sermon III (Payne Smith), Ambrose II.55-56, Aquinas on Titus 2 and ST III q. 70 a. 4, Theophylact on Titus 2:14, the Catechism of the Council of Trent (Donovan), and propers/verified.md. The claim is clear and belongs to this Mass (a sinless child takes the remedy for sin, gives it in baptism, and gives his own remedy at the altar), it would not survive other readings, a word search of the other Claude 1962 homilies found no evening examination in them, and the spoken count is 1,414 words by my own count, an estimate of about 11 to 12 minutes and no timed delivery. No blocking defect was found; six advisories. Limits: optical text and checked transcriptions were read, not page images; Cyril's Greek was not opened; no page was typeset or viewed."
+}

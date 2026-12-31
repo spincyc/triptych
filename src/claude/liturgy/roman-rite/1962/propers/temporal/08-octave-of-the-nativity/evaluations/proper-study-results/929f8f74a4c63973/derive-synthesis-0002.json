@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-006",
+      "note": "tools/check-generation-metadata --provider claude --document liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity exits 0.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "stage": "derive-synthesis",
+  "summary": "SYN-006 repaired: the generation-metadata declaration for author-study iterations 1 and 2 was moved, unchanged, beside the other declaration of its group, a line for this iteration was added, and check-generation-metadata exits 0. The advisories were also cleared: the overview names the Offertory's psalm; the appendix lists the study's own links by interpretation; 37 passages of the concise commentary, 'The throne' above all, are retold in fresh sentences with notes and quoted words unchanged (words in runs of twelve or more shared with the expansive study: 66 to 37 per cent, longest run 174 to 34 words); and the opening of production-review.md is up to date. The expansive study and the research evidence were not changed. No page was typeset or viewed."
+}
