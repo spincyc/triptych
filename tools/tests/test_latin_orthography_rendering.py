@@ -2,7 +2,9 @@
 
 EB Garamond's Latin `locl` rule draws u as v on lang="la" text, so a correct
 source (quaesumus) reached the page as qvaesvmvs. Only a rendered measurement
-sees that: the DOM text was right throughout.
+sees that: the DOM text was right throughout. The font faces switch the rule
+off, but Chromium 159 passes over that, so each style that sets font features
+has to switch it off as well.
 """
 from __future__ import annotations
 
@@ -17,7 +19,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE_CSS = "release/public-alpha/assets/site.css"
-STYLES = ("", 'font-feature-settings:"smcp" 1', "font-style:italic")
+STYLES = ("", 'font-feature-settings:"smcp" 1,"locl" 0', "font-variant-caps:small-caps", "font-style:italic")
 WEIGHTS = (400, 500, 600, 700)
 
 PROBE = """(async()=>{
@@ -39,6 +41,14 @@ PROBE = """(async()=>{
 
 
 class LatinOrthographyRenderingTests(unittest.TestCase):
+    def test_every_style_that_sets_font_features_keeps_latin_letters(self) -> None:
+        sheets = [ROOT / SITE_CSS, *sorted((ROOT / "src/web/browser").rglob("*.css"))]
+        said = [(sheet.relative_to(ROOT).as_posix(), value.strip())
+                for sheet in sheets
+                for value in re.findall(r"font-feature-settings:([^;}]+)", sheet.read_text(encoding="utf-8"))]
+        self.assertGreater(len(said), 10)
+        self.assertEqual([one for one in said if '"locl" 0' not in one[1]], [])
+
     def test_latin_text_keeps_its_own_letters_in_every_weight(self) -> None:
         fonts = {f"assets/{name}": f"release/public-alpha/assets/{name}"
                  for name in re.findall(r'url\("(fonts/[^"]+)"\)', (ROOT / SITE_CSS).read_text(encoding="utf-8"))}

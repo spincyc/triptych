@@ -39,7 +39,8 @@
 
 /* Reading: EB Garamond (400, 400i, 500, 600, 600i; 700/700i mapped to 600/600i).
    Its upright `locl` rule for Latin redraws every u as v on lang="la" text
-   (quaesumus read as qvaesvmvs), so those faces switch it off. */
+   (quaesumus read as qvaesvmvs), so those faces switch it off. Chromium 159
+   passes over that switch, so every rule that sets features repeats it. */
 @font-face {
   font-family: "EB Garamond";
   src: url("fonts/ebgaramond-regular-latin.woff2") format("woff2");

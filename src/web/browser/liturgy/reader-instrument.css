@@ -706,7 +706,7 @@ body:has(.reader-instrument) > .site-footer,
   font-style: italic;
   font-weight: 400;
   font-variant-caps: normal;
-  font-feature-settings: normal;
+  font-feature-settings: "locl" 0;
   line-height: 1.35;
   letter-spacing: 0;
 }
@@ -872,7 +872,7 @@ body:has(.reader-instrument) > .site-footer,
 .reader-instrument .reader-document .commemorated-oration > .proper { max-width: none; margin: 0; }
 .reader-instrument .reader-document .commemorated-oration > .rite-direction { margin: 0.9rem 0 0; }
 .reader-instrument .reader-document .proper-name:has(> .proper-of) { justify-content: flex-start; column-gap: 0.4rem; }
-.reader-instrument .reader-document .proper-of { font-variant-caps: normal; font-feature-settings: normal; letter-spacing: 0; }
+.reader-instrument .reader-document .proper-of { font-variant-caps: normal; font-feature-settings: "locl" 0; letter-spacing: 0; }
 /* Selection in a Proper follows what a copy of it carries: the versicle glyph
  * is text, while labels written for assistive technology and the reader's
  * own claim lines about the text are not. (The Ordinary's dialogue rows keep
@@ -2297,7 +2297,7 @@ body:has(.reader-instrument) > .site-footer,
      Let the section flow, while keeping each heading and claim with its text. */
   .reader-instrument .reader-document .proper { max-width: none; margin: 0 0 0.24in; break-inside: auto; }
   .reader-instrument .reader-document .composed-stanzas > .stanza { break-inside: avoid; }
-  .reader-instrument .reader-document .proper-name { margin-left: 0; padding-left: 0; font-variant-caps: normal; font-feature-settings: normal; letter-spacing: 0; break-after: avoid; }
+  .reader-instrument .reader-document .proper-name { margin-left: 0; padding-left: 0; font-variant-caps: normal; font-feature-settings: "locl" 0; letter-spacing: 0; break-after: avoid; }
   .reader-instrument .reader-document .cycle-name,
   .reader-instrument .reader-document .citation-ref { break-after: avoid; }
   .reader-instrument .reader-document .unit-claim { break-after: avoid; }
@@ -2360,7 +2360,7 @@ body:has(.reader-instrument) > .site-footer,
   .reader-instrument .reader-document .ordinary-turn { grid-template-columns: 0.28in minmax(0, 1fr); justify-content: stretch; align-items: baseline; column-gap: 0.08in; }
   .reader-instrument .reader-document .ordinary-turn > .ordinary-turn-cue { margin: 0; }
   .reader-instrument .reader-document .ordinary-division,
-  .reader-instrument .reader-document .ordinary-head { font-variant-caps: normal; font-feature-settings: normal; letter-spacing: 0; break-after: avoid; }
+  .reader-instrument .reader-document .ordinary-head { font-variant-caps: normal; font-feature-settings: "locl" 0; letter-spacing: 0; break-after: avoid; }
   .reader-instrument .reader-document .ordinary-division { margin: 0.3in 0 0.12in; padding: 0; border-inline: 0; }
   .reader-instrument .reader-document .ordinary-frame > .annotated { max-width: none; margin-left: 0; }
   .reader-instrument .ordinary-choice,
