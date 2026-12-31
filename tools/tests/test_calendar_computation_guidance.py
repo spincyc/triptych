@@ -415,7 +415,6 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
     self.check_mass_catalogs(
       "pc-s05-nativity-of-the-lord-abc", "Nativity of the Lord", "La Natividad del Señor",
       ("vigil", "night", "dawn", "day"),
-      claude_masses=("vigil",),
     )
 
   def test_epiphany_catalogs_link_each_mass_and_its_companions(self):
@@ -424,7 +423,10 @@ class CalendarComputationGuidanceTest(unittest.TestCase):
       ("vigil", "day"),
     )
 
-  def check_mass_catalogs(self, slug, english, spanish, mass_names, *, claude_masses=()):
+  def check_mass_catalogs(self, slug, english, spanish, mass_names):
+    claude = ROOT / ("src/claude/liturgy/roman-rite/postconciliar/"
+                     "roman-missal-third-edition-en-us-2011/propers/temporal")
+    claude_masses = [form for form in mass_names if (claude / f"{slug}-{form}").is_dir()]
     for root, prefix, missal, name, cycle, planned, is_es in (
         (ROOT, "../", "roman-missal-third-edition-en-us-2011",
          english, "Years A, B, and C", "Planned", False),
