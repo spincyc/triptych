@@ -330,6 +330,22 @@ os.execv(
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(int(result.stdout.strip()), inherited_limit)
 
+    def test_reclaimable_file_cache_is_not_counted_as_used_memory(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            mount = Path(temporary) / "cgroup"
+            leaf = mount / "session"
+            leaf.mkdir(parents=True)
+            (leaf / "memory.current").write_text("900", encoding="ascii")
+            (leaf / "memory.max").write_text("1000", encoding="ascii")
+            (leaf / "memory.high").write_text("max", encoding="ascii")
+            self.assertEqual(review.cgroup_memory_probe(mount, leaf), (100, True))
+            (leaf / "memory.stat").write_text(
+                "anon 200\nactive_file 100\ninactive_file 600\n", encoding="ascii"
+            )
+            self.assertEqual(review.cgroup_memory_probe(mount, leaf), (700, True))
+            (leaf / "memory.stat").write_text("inactive_file many\n", encoding="ascii")
+            self.assertEqual(review.cgroup_memory_probe(mount, leaf), (100, True))
+
     def test_cgroup_ancestor_memory_and_cpu_limits(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             mount = Path(temporary) / "cgroup"

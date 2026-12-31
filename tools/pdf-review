@@ -290,6 +290,19 @@ def cgroup_ancestors(mount: Path, leaf: Path) -> list[Path]:
     return result
 
 
+def reclaimable_file_cache(directory: Path) -> int:
+    """File cache the kernel drops before it kills anything in this group.
+
+    `memory.current` counts cache as used, so a group that has only read many
+    files looks full. `inactive_file` is the part reclaimed first. An absent or
+    unreadable `memory.stat` contributes nothing, which keeps the plan safe.
+    """
+
+    text = read_text(directory / "memory.stat")
+    match = re.search(r"^inactive_file (\d+)$", text or "", re.MULTILINE)
+    return int(match.group(1)) if match else 0
+
+
 def cgroup_memory_probe(mount: Path, leaf: Path) -> tuple[int | None, bool]:
     directories = cgroup_ancestors(mount, leaf)
     if not directories:
@@ -304,7 +317,7 @@ def cgroup_memory_probe(mount: Path, leaf: Path) -> tuple[int | None, bool]:
             if observed and directory == mount.resolve():
                 break
             return None, False
-        current = int(current_text)
+        current = max(0, int(current_text) - reclaimable_file_cache(directory))
         for name in ("memory.max", "memory.high"):
             limit, resolved = cgroup_limit(directory / name)
             if not resolved:
