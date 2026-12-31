@@ -139,7 +139,16 @@ def integer(value: object, where: str) -> int:
     return value
 
 
-def rows_by_calendar(payload: dict, key: str, owner: str) -> dict[str, dict]:
+def rows_by_calendar(
+    payload: dict, key: str, owner: str, *, order_only_books: bool = False
+) -> dict[str, dict]:
+    """The one row each complete missal has, by calendar.
+
+    `mass-ordinary` also covers historic books held for their Order of Mass
+    alone. They appoint no Propers, so `mass-propers` lists no calendar for them
+    and there is no missal here to measure; `order_only_books` leaves them out.
+    Everywhere else a calendar outside the families is refused.
+    """
     rows = payload.get(key)
     if not isinstance(rows, list):
         raise Refused(f"{owner}.{key} must be an array")
@@ -157,6 +166,8 @@ def rows_by_calendar(payload: dict, key: str, owner: str) -> dict[str, dict]:
     if missing:
         raise Refused(f"{owner}.{key} omits {', '.join(missing)}")
     extra = sorted(set(indexed) - set(FAMILIES))
+    if order_only_books:
+        return {calendar: indexed[calendar] for calendar in FAMILIES}
     if extra:
         raise Refused(f"{owner}.{key} has unsupported calendars {', '.join(extra)}")
     return indexed
@@ -1049,7 +1060,9 @@ def build_report(propers: dict, placement: dict, ordinary: dict) -> dict:
     )
     english = rows_by_calendar(propers, "english_coverage", "mass-propers")
     placed = rows_by_calendar(placement, "coverage", "calendar-days")
-    ordinaries = rows_by_calendar(ordinary, "coverage", "mass-ordinary")
+    ordinaries = rows_by_calendar(
+        ordinary, "coverage", "mass-ordinary", order_only_books=True
+    )
     latin = propers.get("latin_recension_coverage")
     if latin is not None and not isinstance(latin, dict):
         raise Refused("mass-propers.latin_recension_coverage must be an object or null")

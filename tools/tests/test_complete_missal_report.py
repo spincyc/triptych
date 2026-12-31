@@ -591,9 +591,12 @@ class CompleteMissalReportTests(unittest.TestCase):
 
         pre_1955 = families["roman-pre-1955"]
         expected = pre_1955["structural"]["expected_celebrations"]
-        self.assertEqual(expected["effective_celebrations"], 490)
-        self.assertEqual(expected["effective_mass_rows"], 489)
-        self.assertEqual(expected["lower_bound"], 490)
+        # Never fewer than were held on 2026-12-31; the calendar still grows.
+        self.assertGreaterEqual(expected["effective_celebrations"], 630)
+        self.assertGreaterEqual(expected["effective_mass_rows"], 534)
+        self.assertLessEqual(expected["effective_mass_rows"], expected["effective_celebrations"])
+        self.assertEqual(expected["lower_bound"], expected["effective_celebrations"])
+        self.assertIsNone(expected["count"])
 
         pre_unknown = pre_1955["textual"]["unknown_slots"]
         roman_unknown = families["roman-1962"]["textual"]["unknown_slots"]
@@ -803,6 +806,17 @@ class CompleteMissalReportTests(unittest.TestCase):
                 mutate(reports[2]["coverage"][1])
                 with self.assertRaisesRegex(REPORT.Refused, message):
                     REPORT.build_report(*reports)
+
+    def test_a_book_held_for_its_order_alone_is_left_out_of_the_report(self) -> None:
+        expected = REPORT.build_report(*fixture_reports())
+        propers, placement, ordinary = copy.deepcopy(fixture_reports())
+        book = {**copy.deepcopy(ordinary["coverage"][0]), "calendar": "roman-1570"}
+        ordinary["coverage"].append(book)
+        self.assertEqual(REPORT.build_report(propers, placement, ordinary), expected)
+
+        placement["coverage"].append({**placement["coverage"][0], "calendar": "roman-1570"})
+        with self.assertRaisesRegex(REPORT.Refused, "unsupported calendars roman-1570"):
+            REPORT.build_report(propers, placement, ordinary)
 
     def test_typed_ordinary_unresolved_absence_is_preserved(self) -> None:
         reports = copy.deepcopy(fixture_reports())
