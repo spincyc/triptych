@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/production-review.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "Added the three alpha release records, Claude's Aurora links and one marker in es/library/novus-ordo-liturgy.md, the passed web review as the inspection of the study's page in web-edition.toml, and the publication section of research/production-review.md. The reviewed conversion (SHA-256 f23dcf149a1c17411216276ea4178545a3a3c63f7f70a9477f60d70006f1ab53) is what current sources convert to, and the five review seals are the same before and after. On the final state the publication-phase check, web-edition check --leaf, document-library check, check-web-edition, document-schema check, document-types refresh --check, check-generation-metadata and release-bindings status exit 0; public-alpha check exits 1 with this checkout's own browser data (bibles.json is missing) and 0 with the browser data of the vigil-1962-es checkout. The web pages of the concise study and the homily are converter-verified only. Owed for the push that publishes: make prepare-browser-data, make check-sources and the deployment gates in AGENTS.md."
+}

@@ -1,0 +1,357 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homilia/10-homilia.tex:58-74 (paragraphs \"Esa luz nos pide algo\" to \"Adem\u00e1s, nosotros tenemos m\u00e1s que contar\"), with the same habit at 25-30, 39-42 and 82-85",
+      "problem": "The part of the homily that asks for conversion is reported, not preached. The three-document profile says the response is spoken to the people present, in the second person, and not described in the third; here the people it concerns are always someone else: \"quien quiera conocerla ha de tener\" (58-59), \"Tiene torcido el coraz\u00f3n, seg\u00fan \u00e9l, quien se resiste\" (59-60), \"a quien le responda que no ve ninguna luz\" (60-61), \"quien tiene torcido el coraz\u00f3n puede empezar hoy\" (64), \"para quien lleva tiempo lejos de Dios\" (67). The one imperative, \"Busquen al sacerdote\" (67), then changes person and number in the middle of the counsel, so it seems to be said to everyone and not to the person just described. In the same stretch each step is handed to a saint through one formula: \"San Agust\u00edn, al explicar este mismo salmo, dice que\" (58), \"San Bernardo, en un serm\u00f3n sobre las palabras de san Pablo que hemos o\u00eddo, dice que\" (64-65), \"observa san Beda\" (70), \"san Beda concluye que\" (73), \"San Beda cree que\" (82); it is also the formula of 15 (Ambrose) and 26 (Bede). Saints other than Paul and Luke are named twelve times in 1,389 words, five of them Bede. The reports are faithful to their sources, and paragraphs 8 to 10 are in the preacher's own voice, but from 58 to 85 a listener hears what others said to other people. \"Yo a\u00f1ado una cosa\" (66) marks the boundary between Bernard and the preacher aloud; that boundary belongs in the terminal note, which already records it.",
+      "repair_target": "homily",
+      "required_result": "Preach lines 58-74 to the assembly as ustedes or nosotros, and let the preacher state the steps himself, keeping a saint's name where the listener needs it and not in the same opening formula each time. Keep Augustine's limit (an upright heart) and Bernard's penance. For 58-62, for example: \u00abEsa luz nos pide algo. San Agust\u00edn lo explic\u00f3 al predicar sobre este salmo: para conocerla hace falta un coraz\u00f3n recto. Tenemos torcido el coraz\u00f3n cuando nos resistimos a la voluntad de Dios y queremos doblarlo a \u00e9l hacia la nuestra. Y si alguno de ustedes piensa que no ve ninguna luz, crea primero, le dice san Agust\u00edn; quedar\u00e1 sano, y ver\u00e1.\u00bb For 64-68: \u00abSi ustedes reconocen esta ma\u00f1ana que tienen torcido el coraz\u00f3n, pueden empezar hoy, y se empieza por creer. El Se\u00f1or ha venido como un ni\u00f1o, y san Bernardo recuerda que un ni\u00f1o perdona f\u00e1cilmente. Nos pide poco, aunque nos pide penitencia. Si alguno de ustedes lleva tiempo lejos de Dios, busque al sacerdote en estos d\u00edas de Navidad y confi\u00e9sese.\u00bb Check each changed attribution against its registered passage, and update the word count in the note and the production record.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homilia/10-homilia.tex:39-70 (from \"Hay otro motivo para callarse\" to \"Adem\u00e1s, nosotros tenemos m\u00e1s que contar\")",
+      "problem": "The homily asks who is to tell what the shepherds told, and raises as its second and harder obstacle: \u00abYo no soy qui\u00e9n para hablar de Dios, con la vida que llevo\u00bb. It never answers that. At 41-42 the objection changes from speaking of God to whether the feast is for others, and 44-56 answer only the changed form: the just man is one whom God made just, and the light is not earned. The nearest thing to an answer is \"Con ese pasado fue ap\u00f3stol\" (46-47), which is left without its consequence. Lines 58-68 then ask for an upright heart, faith and confession, so the listener who made the objection may reasonably conclude that he must keep quiet until his life is in order. \"Adem\u00e1s\" (70) resumes the telling as if the point had been settled. The first obstacle, that telling belongs to priests, is answered in so many words at 24-37; this one, on which the use of the psalm and of Titus depends, is not, and at 106-107 the same listener is asked to tell the Gospel at home.",
+      "repair_target": "homily",
+      "required_result": "Say, in one or two plain sentences and before line 58 or at the turn at line 70, what Titus and the psalm change for the person who thinks he may not speak: his past does not oblige him to be silent, because Paul told his own past together with God's mercy. For example, in place of \"Con ese pasado fue ap\u00f3stol\": \u00abCon ese pasado fue ap\u00f3stol, y no lo ocult\u00f3: lo cont\u00f3 junto con la misericordia de Dios.\u00bb; and at the end of 56 or before 70: \u00abTampoco a ustedes la vida que han llevado los obliga a callar. Pueden contar en su casa lo que Dios ha hecho por ustedes.\u00bb Replace \"Adem\u00e1s\" with a link that follows from it, for example \u00abY tenemos m\u00e1s que contar que los pastores.\u00bb Do not turn the answer into a maxim, and list it in the note among what is the homily's own.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homilia/10-homilia.tex:65-66",
+      "problem": "\"Con este ni\u00f1o podemos reconciliarnos por muy poco, aunque no sin penitencia\" is a bare verdict, and by ear \"por muy poco\" can mean \"by a narrow margin\", as in \"se salv\u00f3 por muy poco\", the contrary of what Bernard says. His reason is left out: he is a small child, a child forgives easily, and our penance itself is a very small thing (In Epiphania 1, registered Spanish, source line 149). That reason is what makes the sentence belong to Christmas.",
+      "required_result": "Give the reason and avoid the idiom, as in the second rewrite of HOM-001: \u00absan Bernardo recuerda que un ni\u00f1o perdona f\u00e1cilmente. Nos pide poco, aunque nos pide penitencia.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homilia/10-homilia.tex:83-84",
+      "problem": "\"No quer\u00eda descubrir los secretos de su Hijo, y esperaba a que \u00e9l los diera a conocer\" will be heard by many as \"she did not want to find out her Son's secrets\", and the second half of the sentence favours that mistake. Bede says that she knew them and would not divulge them (secreta Christi quae noverat nemini divulgare volebat).",
+      "required_result": "Use a verb that can only mean telling: \u00abConoc\u00eda los secretos de su Hijo y no quer\u00eda cont\u00e1rselos a nadie; esperaba a que \u00e9l los diera a conocer cuando quisiera.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homilia/10-homilia.tex:76 (and 16, where the word is first used)",
+      "problem": "\"De obras habla igualmente la colecta de hoy\": for a Hispanic parishioner in the United States \"la colecta\" is first of all the money collection, and beside \"obras\" the sentence invites that sense. The explanation was given ten paragraphs earlier. The repository's list of Mass terms gives \u00abOraci\u00f3n colecta\u00bb for the postconciliar Missal.",
+      "required_result": "Name it so that it cannot be mistaken: \u00abDe obras habla tambi\u00e9n la oraci\u00f3n con que empezamos la Misa.\u00bb or \u00abla oraci\u00f3n colecta\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homilia/10-homilia.tex:54 and 97",
+      "problem": "\"Para la Comuni\u00f3n, el Misal trae unas palabras del profeta Zacar\u00edas, con algunos cambios\" is a remark about an edition, and the listener can do nothing with \"con algunos cambios\"; \"El Misal pone al comienzo de esta Misa una ant\u00edfona\" likewise makes the book the speaker. The note's reason, that the antiphons may not be sung, is met by naming the antiphon.",
+      "required_result": "Name the antiphon and drop the textual remark, which the note can carry. For example: \u00abLa ant\u00edfona de la Comuni\u00f3n, con palabras tomadas del profeta Zacar\u00edas, llama otra vez a la hija de Si\u00f3n\u00bb, and \u00abLa ant\u00edfona de entrada de esta Misa anuncia para hoy una luz\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "sections/homilia/10-homilia.tex:29-30 and 113-115",
+      "problem": "Two sentences are hard to follow on one hearing. \"Y a quien tiene a su cargo aunque sea a una o dos personas le pide que las alimente\" holds back its verb behind a long object. \"Invitaba a los suyos a pasar con el deseo a la Bel\u00e9n del cielo, para llegar a ver reinando en el trono del Padre al mismo que los pastores vieron llorar en el pesebre\" (36 words in all) keeps the order of Bede's Latin, and \"pasar con el deseo\" is not something a Spanish speaker says. It opens the last paragraph.",
+      "required_result": "Divide or reorder them. For example: \u00abAunque uno tenga a su cargo a una o dos personas nada m\u00e1s, san Beda le pide que las alimente con la Palabra de Dios, hasta donde le alcancen las fuerzas.\u00bb, and \u00abSan Beda animaba a los suyos a desear la Bel\u00e9n del cielo. All\u00ed esperaban ver reinar, en el trono del Padre, al mismo que los pastores vieron llorar en el pesebre.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "sections/homilia/90-nota.tex:41, 72 and 74",
+      "problem": "The note prints \"USCCB\" and \"CSEL\" without expanding them, although it expands PL and PG; the homily is an edition of its own, and its reader may see no other. At 41 it says that on the page of readings the shepherds \u00abcontaron\u00bb lo que sab\u00edan; the page, read for this review, has them tell what had been said to them of the child, which is also what the spoken text says.",
+      "required_result": "Expand both abbreviations at first use (Conferencia de Obispos Cat\u00f3licos de los Estados Unidos; Corpus Scriptorum Ecclesiasticorum Latinorum), and write \u00abcontaron\u00bb lo que se les hab\u00eda dicho del ni\u00f1o.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "sections/homilia/10-homilia.tex:54, 94-95, 97 and 105",
+      "note": "Four phrases also stand in the same provider's Spanish homily for the Vigil Mass of the Nativity: \"El Misal pone al comienzo de esta Misa una ant\u00edfona\", \"con algunos cambios\", \"El pan y el vino se convertir\u00e1n en el Cuerpo y la Sangre de Cristo\" and \"les propongo una cosa\". The invitations themselves differ and each fits its Mass; a parishioner who hears both homilies will notice the shared frame."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homilia/10-homilia.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homilia/90-nota.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "John Chrysostom",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Bede",
+            "Thomas Aquinas",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "John Chrysostom",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "light-for-the-just"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "light-for-the-just",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Jerome",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Bede",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux",
+            "Cyril of Alexandria",
+            "Augustine of Hippo"
+          ],
+          "component_keys": [
+            "word-seen-and-told"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen-and-told",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "John Chrysostom",
+            "Cyril of Jerusalem"
+          ],
+          "component_keys": [
+            "saviour-to-zion"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "saviour-to-zion",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/format.tex": "402b981c80626b864bde710c716a711451f8f7bf11c1287026e436f18baf346b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/homily.tex": "5e84f90566412f27ec93d81b8bdfeab9343b7c775ceb500c010426c3012d1f8d",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md": "0e913f5b7132262a634aa9d9c2ec0237b8c0342511e608fecdf50abda09a198a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/context.md": "2b05f37391cb7049baacbfc078e24ab976e3a7ecd3aa4ca9f868dc9d12eedd69",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md": "4dbd99ba86ef3602e9fb2a752b0ab9336a7be8f1b955f5be24b5d232ce16c058",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/renderings.toml": "6e19cb0f8cf6d801f2d7fbfe5a982f1556042b908da509a882b8fb78f6c9a304",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/scope.md": "a52f6a0b85977b3cbfcccb14bd44a0dd9cb39814049c8704c1f1a80c91e3f5a4",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/source-bindings.toml": "e09cccdf4f52db05c44dec339e3d82c8fd2003c0442aa7b6843672c4f7f7d2e7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homilia/10-homilia.tex": "8dbf1cfbacb7c6147518f01f6f344cfcfa5f7c847c71f8a3b91f27152d69aa47",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/homilia/90-nota.tex": "868dd61dc52ed44ea5e26dbbf9e7b7286e389e9437e6e6580a829ef534f1aaa3",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "5bcaca9b4e250a0f",
+            "8a9b90e1d559adf82bcab97673b064c74aef5f3b",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the spoken text and terminal note of the es-US homily for the Nativity, Mass at Dawn, against the governing profiles, the Spanish study and its research records. Read beside their registered passages: Bede, Homily I, 6; Augustine, Enarratio 96, 10. 18-19; Ambrose, In Lucam II, 53-54; Bernard, In Epiphania 1; Jerome on Is 62, 10-12; Cyril of Alexandria on Jn 1, 9. Every report is faithful to its source. The echoes of the readings agree with the USCCB Spanish page, which answered one request and was read through a summarising tool, not word by word. The spoken text has 1,389 words by my own count, about ten and a quarter minutes at 135 words a minute; nobody has timed it. The homily is specific to this Mass, has no invented anecdote or composed prayer, and ends on its argument with a fitting invitation. Two defects block it: the passage that asks for conversion is reported in the third person through a run of saints instead of being preached to the assembly, and the listener's objection that his life disqualifies him from speaking of God is raised and never answered. Six advisories concern wording by ear and the note. The Spanish Missal is not held, so prayers were checked against the Latin incipits and the research record only."
+}

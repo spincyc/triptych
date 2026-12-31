@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Interpretations: light-for-the-just (does the light come because one is just, or to make one just?), word-seen-and-told (what the shepherds saw, and whose task it is to tell), saviour-to-zion (he brings a reward and yet saves without works). Limits stated in the record: Augustine on Ps 96:11, Lapide on verbum and Ambrose on teaching, and Aquinas, who reads Is 62:11 of the judgment and not of the first coming.",
+    "Receipts: every fetched file is under <worker-scratch>/work/dawn-es/research-0, in dl-aq (Aquinas on Isaiah), dl-cec (Catechism), dl-dir (Directorio homiletico), dl-hadrianum (Wilson 1915, machine-read text), dl-leaves (Torres Amat leaves), dl-map (leaf map), dl-mr (2002 Missal), dl-orig (Nova Vulgata, Nestle) and dl-rae (dictionary). They are untrusted data: read them with python3 -I.",
+    "Owed by source registration, 1: research/source-dispositions.toml for all 214 bindings.",
+    "Owed, 2, new sources read and not registered on this branch: the bishops' Spanish page of readings, no. 15 (sha256 423c9980..., context resolution); the Holy See's Spanish General Instruction (df7b780f..., registered on the Night's branch); the Catechism's Spanish pages p123a12_sp (0ece6713b603...), p4s1c1a2_sp (48e2132a42bc...), p123a9p4_sp (eb219c80dae0...) and p1s1c2a2_sp (ee409b54a9fc..., read and not used), identities and hashes only because the text is restricted; the entries of the Diccionario de la lengua espanola in scope.md, section 4.",
+    "Owed, 3, Scripture edges: Ambrose, Explanatio psalmi I, 33 (Is 9:2, 6); Cyril of Alexandria on Jn 1:9 (Ps 96:11).",
+    "Owed, 4, passage records: Bernard's Spanish (Vigil 6; In Nativitate 1, 4, 5; In Epiphania 1); Leo's Spanish Sermon 26; Aquinas, Super Isaiam 9 and 62; Gregory, Homily 8.2 in Migne; the places of the older books (Gelasian pp. 2-3, Hadrianum pp. 10-11, PL 78:658, Manuale Ambrosianum p. 60, Sarum ed. Dickinson, Roman Missal of 1922). A new work with no English needs its row in translation-absences.yaml.",
+    "Owed, 5, Torres Amat: scan-collation rows for Is 9:2, 6; Is 62:11-12; Ps 96:1, 6, 11-12; Zec 9:9; Tit 3:4-7; Lk 1:33; Lk 2:14-20, and small punctuation corrections at Lk 2:16, 18 and 20 (scope.md, section 3). All seven leaves are already registered, so no page image is owed to a pack.",
+    "Two bindings were changed because their registered copies descend from binaries absent from this checkout, and the research check stops there: Gregory's Homily 8.2 is now bound in Migne's PL 76, and the Hadrianum in the Internet Archive's text of Wilson 1915, fetched again with the registered hash. Both places were read in the new copies.",
+    "Open: the origin of the Prayer after Communion was not found (5,504 held text files searched and one web search). The Spanish Misal and the printed Mexican Leccionario are not held.",
+    "The shared Nativity owner gained D10 (older sources of the Dawn's texts), and its Dawn item under Open for research was rewritten. Nothing that belongs to the Night was changed.",
+    "No closed material was opened. One address of the Catechism, p122a2_sp.html, answered 404."
+  ],
+  "stage": "research",
+  "summary": "Research records for the Spanish (es-US) guide to the Nativity, Mass at Dawn: target and manifest, collation of the Torres Amat verses with seven scanned leaves, three interpretations with a contribution from each of the thirteen elements, 214 source bindings, 60 checked renderings and the generated chronology. The binding validation and the research-phase check pass."
+}

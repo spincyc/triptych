@@ -1,0 +1,48 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-LAPIDE-VERBUM",
+      "note": "Lapide's whole sentence is reported: the thing is the Word incarnate, and Bede is cited in support. He is out of 'Against them', the disagreement at 2:15 and 'Strongest limit'; his difference from Bede stands at 2:19 only. The other conflicts were read again on both sides; the row on Is 62:11 (Cyril, Aquinas, Lapide, Eusebius) was corrected.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-BERNARD-BETHLEHEM",
+      "note": "Bethlehem as the Church is Cyril's, with Rupert as support; Bernard has the heart firm in faith, under the moral sense. Of the same kind: Gregory left the support of interpretation 2; Irenaeus and Origen are limited to vv. 20 and 16; Rupert (pastors of souls) is parted from Sicard and Durandus (the shepherds); the moral sense is assigned name by name; Rupert V.13 no longer supports interpretation 3; the name Jesus at Is 62:11 is Jerome's.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-JEROME-TITUS-BIRTH",
+      "note": "Jerome is removed from the row. His 'illuxit' at Tit 3:4 is recorded as the wording of his Bible and not as a comment.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-TA-WORKS-OF-JUSTICE",
+      "note": "Corrected in interpretations.md, scope.md, context.md, verified.md and renderings.toml. What the records say that Torres Amat has or lacks was compared with all his appointed verses and the antiphon sources.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-TA-TELLING-V18",
+      "note": "A row for Lk 2:18 was added and the prohibition limited to v. 17 in all five places. The bishops' wording of v. 18 was never noted and the page answered 403, so the records say that no document may state it.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-UNBOUND-WITNESSES",
+      "note": "The five are bound (253-257) with disposition rows, and five more of the same kind (258-262). Loci of bindings 1, 2, 3, 4, 22 and 25 completed.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Advisory findings, all settled. RES-BELLARMINE-PS-96-11: both halves reported at v. 11; the Viv\u00e8s Latin was not read, so he is not quoted. RES-EUSEBIUS-VERSE-2: v. 2 named wherever the join is credited to him; the step to v. 11 is the editor's. RES-FULGEBIT-RECEPTION: Sicard, Durandus and Honorius on the future tense and the dawn, in scope section 8, verified.md finding 6 and interpretation 1. RES-LAPIDE-2-17: both renderings reported. RES-CYRIL-JERUSALEM-GREEK: the Greek was read and bound (262) and 'obliquely' is kept everywhere. RES-LOCUS-FORMS: nine loci of Bernard carry the section; the psalm is Sal 95 (96), 13. RES-STALE-STATES: see the next notes. RES-CHRONOLOGY-CF: instruction to the author added; generated text not edited.",
+    "Shared owner, sentences changed (src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md). (1) D10 header: 'optical text read, not page images' is now 'from optical text; on 31 December 2026 source registration read the pages of the Gelasian, the Hadrianum, the antiphonary, the Manuale Ambrosianum and the Sarum Missal'. (2) D10 Entrance: 'PL 78:658' is now 'PL 78, col. 646 B\u2013C; 658 is the page number of the older edition'. (3) D10 Communion: 'PL 78:658' is now 'PL 78, col. 646 B\u2013C'. (4) Open for research, last item: 'and the page images of the older books' removed.",
+    "The changes to the two verified.md files made the chronology record and annotations stale. Both were written again by the tool with --write; only the two recorded hashes changed.",
+    "Checks on the final text: proper-chronology record --check, exit 0; proper-chronology annotations --presentation orientation-v4 --check, exit 0; source-library validate --bindings, exit 0 (262 bindings); _proper_study.py check --phase research --require-orientation-v4 --require-source-dispositions, exit 0. Earlier runs in this stage exited 1 for the stale hashes and for the locus forms of new bindings 254, 258 and 262; both causes were mended.",
+    "Owed to source registration: a passage of the Greek of Cyril of Jerusalem, Catechesis X.12 (work cyril-of-jerusalem/catechetical-lectures, edition 2026-sophia-scriptura-pg33-greek, unit 10.12, PG 33:677a-c), first words '\u0395\u1f37\u03c2 \u1f10\u03c3\u03c4\u03b9 \u039a\u03cd\u03c1\u03b9\u03bf\u03c2 \u1f38\u03b7\u03c3\u03bf\u1fe6\u03c2 \u03a7\u03c1\u03b9\u03c3\u03c4\u1f78\u03c2', last words '\u1f14\u03ba\u03c1\u03c5\u03c8\u03ad \u03bc\u03b5', compared with the page of PG 33. The work's locus_pattern admits only the Procatechesis and the Mystagogical catecheses, so binding 262 states its locus in the context and has the role reception.",
+    "Owed to the owner of scripts/_proper_chronology.py: an element with several sources is split into rows that lose the Cf. of the inputs (rows 142861a78693133f and 6d151e679f93f760).",
+    "Fetched on 31 December: the Nova Vulgata of Isaiah, Luke and Matthew, canons 1246-1248 and the 2026 calendar, each matching its registered hash. The bishops' page of readings answered 403 to one request and was not asked again."
+  ],
+  "stage": "research",
+  "summary": "Repaired the six blocking findings and settled the eight advisory ones in the research records, propers/verified.md and the out-of-date sentences of the shared Missal owner. Every author named in the interpretations was read again in the bound passage; ten witnesses were bound; the record, annotations, bindings and research-phase checks exit 0 on the final text."
+}

@@ -2729,11 +2729,12 @@ the Day and the 1962 Holy Family wait for the maintainer's push. The first run o
 the 1962 Holy Family stopped on 30 December at its fifth research review: four
 reviews in a row had raised only new findings, and the engine then leaves it to a
 person whether to go another round. The maintainer chose a new run on the same
-research, and that run was accepted on 31 December. Two of the Spanish guides, to
-the 1962 Vigil and to Mary, the Holy Mother of God, were accepted on 31 December
-under version 26 and wait for the push too. The Spanish editions of the Holy
-Family, Year B, of the postconciliar Vigil, of the 1962 Nativity and of the Masses
-during the Night and at Dawn are under way; the rest wait for a free place.
+research, and that run was accepted on 31 December. Three of the Spanish guides, to
+the 1962 Vigil, to Mary, the Holy Mother of God, and to the Mass at Dawn, were
+accepted on 31 December under version 26 and wait for the push too. The Spanish
+editions of the Holy Family, Year B, of the postconciliar Vigil, of the 1962
+Nativity and of the Mass during the Night are under way; the rest wait for a free
+place.
 
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
