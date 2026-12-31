@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-lucae.1864-paris-pg123.luke-2.21-checked-text-753a0e57"
+edition_id = "edition.theophylact-of-ohrid.enarratio-in-evangelium-lucae.1864-paris-pg123"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Theophylact's Greek as printed in a nineteenth-century volume of Migne's Patrologia, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image artifact.theophylact-of-ohrid.enarratio-in-evangelium-lucae.1864-paris-pg123.ia-leaf-n364-f55560a2 (sha256 f55560a2b9c58fc1ca647cc07bb16e9d8af6a0e68a0b911575b3f020e9e53a25), read on the images themselves, column 725. The Internet Archive's optical text of the volume, which is not registered, served only to find the page; its Greek was not relied on."
+retrieved = "2026-12-30"
+sha256 = "753a0e57b1569ec41be67098d6f8fbfde7ba253b2ac76cacc35749acc9506308"
+byte_size = 631
+path = "src/sources/works/theophylact-of-ohrid/enarratio-in-evangelium-lucae/editions/1864-paris-pg123/artifacts/luke-2.21-checked-text-753a0e57/luke-2.21.txt"
+derived_from = "artifact.theophylact-of-ohrid.enarratio-in-evangelium-lucae.1864-paris-pg123.ia-leaf-n364-f55560a2"
+transformation = "Read the named columns on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printing's wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; print the ligature letterforms of the Greek type as ordinary letters, with its accents and breathings; omit the superscript numbers of the variant readings and of the biblical apparatus and the marginal column letters; the facing Latin translation is not transcribed; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"

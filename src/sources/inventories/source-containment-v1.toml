@@ -882,8 +882,8 @@ basis = "The separate title and prologue begin on PDF p. 267. The commentary clo
 id = "work.bonaventure.opera-omnia-quaracchi"
 manifest_sha256 = "62ca04e422222a4c4a6cc436b8a0f9fb3d3ce70a4de9adf107d6a515500008b2"
 status = "partial"
-basis = "Edition notes: 'Volume 6 contains the Commentarius in Ecclesiasten, Commentarius in librum Sapientiae, and works on the Gospel of John.'"
-unresolved = "The 'works on the Gospel of John' are not named; only the index's Commentarius in Evangelium S. Ioannis is listed, with its extent unresolved."
+basis = "Edition notes: 'Volume 6 contains the Commentarius in Ecclesiasten, Commentarius in librum Sapientiae, and works on the Gospel of John.' Volume 7, whose list of contents was read on the page image (leaf n11) on 2026-12-30: the Commentarius in Evangelium S. Lucae from p. 1, with an appendix from p. 605."
+unresolved = "The 'works on the Gospel of John' are not named; only the index's Commentarius in Evangelium S. Ioannis is listed, with its extent unresolved. The two works in the appendix of volume 7, Expositio in Lamentationes Ieremiae (p. 605) and Expositio Orationis Dominicae (p. 652), are not joined to an index title; the volume's Prolegomena call the second doubtful or rather illegitimate."
 
 [[containers.constituents]]
 author = "Bonaventure"
@@ -904,6 +904,14 @@ author = "Bonaventure"
 title = "Commentarius in Evangelium S. Ioannis"
 extent_unresolved = "The edition notes say only 'works on the Gospel of John', without naming them or saying how much of each is printed."
 basis = "Edition notes."
+
+[[containers.constituents]]
+author = "Bonaventure"
+title = "Commentarius in Evangelium S. Lucae"
+work_id = "work.bonaventure.commentarius-in-evangelium-lucae"
+whole = true
+locator = "Quaracchi VII, pp. 1-604; c. 2 nn. 45-49, on Luke 2:21, at pp. 54-56"
+basis = "The volume's title page and list of contents (leaves n10 and n11, read on the page images on 2026-12-30); edition.bonaventure.opera-omnia-quaracchi.1895-volume-7 notes. Only c. 2 nn. 45-49 have been read."
 
 # ---------------------------------------------------------------------------
 # Containers: Nicene and Post-Nicene Fathers
@@ -25437,6 +25445,20 @@ locator = "from col. 231, as the Elenchus lists it"
 basis = "Work description ('Hilary's Tractatus super psalmos (col. 231)')."
 
 [[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-114"
+manifest_sha256 = "736993c999748706392755c807d405d40508a44716b6625b9d755a09e839ccc3"
+status = "partial"
+basis = "Work description, which transcribes the volume's own Elenchus (leaf n9, read on the page image on 2026-12-30)."
+unresolved = "The Elenchus names many other works: on the first twenty psalms (col. 751), the epitome of Rabanus on Leviticus (795), a homily on the opening of Matthew (849), an exposition of the four Gospels (861), De ecclesiasticarum rerum exordiis et incrementis (919), De subversione Jerusalem (965), lives of saints and poems. They are not joined to index titles, and nothing in the volume but cols. 249-250 has been read."
+
+[[containers.constituents]]
+author = "Walafrid Strabo"
+title = "Glossa ordinaria"
+locator = "from col. 9, continued from an earlier volume, with Jeremiah first; Luke 2 at cols. 249-250"
+extent_unresolved = "The Elenchus gives only the opening column, and the books glossed here were not enumerated."
+basis = "Work description, from the Elenchus; artifact.jacques-paul-migne.patrologia-latina-volume-114.1879-paris-garnier.ia-leaf-n130-1a1a3a11, read on the image, which has no gloss on Luke 2:21. The author named is the printing's and the index's; it does not establish who made the Glossa."
+
+[[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-183"
 manifest_sha256 = "1c4e4798fe467d7076140db45742c9d0a3dd099c9d21fe4fbc0c5e08a49d6b1b"
 status = "partial"
@@ -25469,9 +25491,9 @@ basis = "Work description ('the optical text's running heads place the sermons D
 author = "Bernard of Clairvaux"
 title = "Sermones de tempore"
 work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
-scripture = ["Exodus 16:6-16:7"]
-locator = "In vigilia Nativitatis Domini, sermo III, sections 1-3 (cols. 94-96) and the opening of section 7 (cols. 97-98)"
-basis = "Passages bernard-in-vigilia-nativitatis-3.1-3 and -3.7-opening in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page images of leaves n52-n54 on 2026-12-23. The other Vigil sermons, cols. 93-109, are not checked."
+scripture = ["Exodus 16:6-16:7", "Luke 2:21"]
+locator = "In vigilia Nativitatis Domini, sermo III, sections 1-3 (cols. 94-96) and the opening of section 7 (cols. 97-98); In Circumcisione Domini, sermones I-III (cols. 133-138)"
+basis = "Passages bernard-in-vigilia-nativitatis-3.1-3 and -3.7-opening in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page images of leaves n52-n54 on 2026-12-23; passages bernard-in-circumcisione-1.4, -2.2, -2.3 and -3.3 in the same edition, read on the page images of leaves n72-n74 on 2026-12-30. The other Vigil sermons, cols. 93-109, are not checked."
 
 [[containers.constituents]]
 author = "Bernard of Clairvaux"

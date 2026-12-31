@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-circumcisione-1.4-checked-text-61644861"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of a sermon of Bernard of Clairvaux as printed in a nineteenth-century volume of Migne's Patrologia, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n72-d6867af7 (sha256 d6867af7286feb7ac24f09a578c5a718d44f52039bb834fd9bf1d11a1a31df04), read on the images themselves, column 134. The tracked optical text artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734 was used to find the place and compared word by word; where it differs, the page governs."
+retrieved = "2026-12-30"
+sha256 = "61644861d792aea0f6ccd9ed43bbc6061b77694c9d8c774ff4954fb6dbd2020f"
+byte_size = 1080
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-circumcisione-1.4-checked-text-61644861/bernard-in-circumcisione-1.4.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n72-d6867af7"
+transformation = "Read the named columns on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printing's wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; omit the section number, the editors' references in parentheses, the bold numbers of the earlier edition and the column letters; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"

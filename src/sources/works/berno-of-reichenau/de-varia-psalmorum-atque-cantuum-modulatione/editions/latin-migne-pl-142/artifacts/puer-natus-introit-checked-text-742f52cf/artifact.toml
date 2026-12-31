@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.puer-natus-introit-checked-text-742f52cf"
+edition_id = "edition.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces one paragraph of Berno of Reichenau's Latin as printed in a nineteenth-century volume of Migne's Patrologia, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image artifact.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.ia-leaf-n580-2f2f2000 (sha256 2f2f20000324841432aacddedf92234a59b8f226e54b8d6d62483c86c02bb0bf) and artifact.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.ia-leaf-n581-e4105338 (sha256 e410533882b4ea78d4311b86a5fd0d691944c52c74b405534f5cb3ae50be160e), read on the images themselves, columns 1142-1143. The retained optical text of the volume, artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus.latin-migne-pl-142.ia-djvu-ocr-991758f7 (lines 91478-91510), was used to find the place and compared word by word; where it differs, the page governs."
+retrieved = "2026-12-30"
+sha256 = "742f52cf104fc89a03d983979349106d94fee316133bd277e067b43fee9a34c1"
+byte_size = 860
+path = "src/sources/works/berno-of-reichenau/de-varia-psalmorum-atque-cantuum-modulatione/editions/latin-migne-pl-142/artifacts/puer-natus-introit-checked-text-742f52cf/puer-natus-introit.txt"
+derived_from = "artifact.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.ia-leaf-n580-2f2f2000"
+transformation = "Read the named columns on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printing's wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; omit the running heads and the marginal column letters; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"

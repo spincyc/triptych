@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-checked-text-172c0039"
+edition_id = "edition.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Albert's Latin as printed in Borgnet's edition of 1894, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n226-e00fdaf5 (sha256 e00fdaf553fda7db8773a141bd7157a95427b2087a2cadc2eefe85a1080abaa6), artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n227-691f4daa (sha256 691f4daa1e5fecbf03cf07216435ce912c49039c21629dc338c0ff2ed67d790f), artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n229-f94728c1 (sha256 f94728c12fa3543b75a93da061b437d0046d585670a9afd25d36ba2ffc8b7277), artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n230-2ba5f441 (sha256 2ba5f441c2c1c88585faa99dbddc4b0ba7674424c155deca69a2be0547244460) and artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n232-a1f7c216 (sha256 a1f7c216fde555e598796878d2c88dd20f2a95a85acf93a340a9e3ae1863c75a), read on the images themselves, printed pp. 219, 220, 222, 223 and 225. Afterwards it was compared word by word with the optical text of the book, and every difference was a fault of the optical text or came from its mixing of the columns."
+retrieved = "2026-12-30"
+sha256 = "172c0039cd821b4030cd8ebe351f5edd7c60d9dbd0a358a993d3124d0a19c126"
+byte_size = 9108
+path = "src/sources/works/albert-the-great/enarrationes-in-evangelium-lucae/editions/1894-vives-borgnet-volume-22/artifacts/luke-2.21-checked-text-172c0039/luke-2.21.txt"
+derived_from = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n226-e00fdaf5"
+transformation = "Read the named printed pages on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extents with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the wording, spelling, capitalization, quotation marks and punctuation of the print; join line-end hyphenation; omit the superscript note numbers, the notes, the marginal headings and the running heads; italics are not marked; expand nothing. Keep the space that the print sets before colons and exclamation marks, and its ligatures; write as ordinary capitals the numerals that it sets in small capitals. The lemma at the head of each unit is omitted. The text is not continuous: the passage records say what is left out."
+indexable = true
+encoding = "utf-8"

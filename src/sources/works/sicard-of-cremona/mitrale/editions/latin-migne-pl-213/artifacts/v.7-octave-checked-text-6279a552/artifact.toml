@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.7-octave-checked-text-6279a552"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces parts of one chapter of Sicard of Cremona's Latin as printed in a nineteenth-century volume of Migne's Patrologia, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n118-f5e751be (sha256 f5e751bed051cc0f80bc92773a3d371729b22729876c94dc079c7c8d02fc0875) and artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n119-039ced44 (sha256 039ced4485777abdef9f085f8b53e0db64857b5cb7531a9f50cf0eccaa32f198), artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n120-807a4be9 (sha256 807a4be90a584cd72b30992adc7f9a77f0b09dfdc868d005d94f3ce720c777aa), read on the images themselves, columns 225-229. The retained optical text artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-djvu-ocr-ea9fd813 (lines 16643-16960) was used to find the place and compared word by word; where it differs, the page governs."
+retrieved = "2026-12-30"
+sha256 = "6279a5523fd6017f2fde7f39cbd26d712d1c8beb7d2f9b2dccc5a68032c9166b"
+byte_size = 4578
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.7-octave-checked-text-6279a552/v.7-octave.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n118-f5e751be"
+transformation = "Read the named columns on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printing's wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; omit the superscript numbers of the biblical apparatus and the marginal column letters; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"

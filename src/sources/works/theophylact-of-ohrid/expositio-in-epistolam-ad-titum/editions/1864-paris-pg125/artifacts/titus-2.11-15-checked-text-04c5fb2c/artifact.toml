@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.11-15-checked-text-04c5fb2c"
+edition_id = "edition.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Theophylact's Greek as printed in a nineteenth-century volume of Migne's Patrologia, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image artifact.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.ia-leaf-n80-da8d09b2 (sha256 da8d09b26b58881c6f5940e6457c8bc61938650c1dd3e5fa7428c98cde052e64) and artifact.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.ia-leaf-n81-c762d386 (sha256 c762d386b441f51864a21b7eda8d5a36bd9423139fe46e5aa992a9e6d84a8aa6), read on the images themselves, columns 161 and 164. The Internet Archive's optical text of the volume, which is not registered, served only to find the page; its Greek was not relied on."
+retrieved = "2026-12-30"
+sha256 = "04c5fb2c301bb5f012e574710e64ed34c2812cb6a926c4fe843dfaa3ac954353"
+byte_size = 7561
+path = "src/sources/works/theophylact-of-ohrid/expositio-in-epistolam-ad-titum/editions/1864-paris-pg125/artifacts/titus-2.11-15-checked-text-04c5fb2c/titus-2.11-15.txt"
+derived_from = "artifact.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.ia-leaf-n80-da8d09b2"
+transformation = "Read the named columns on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printing's wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; print the ligature letterforms of the Greek type as ordinary letters, with its accents and breathings; omit the superscript numbers of the variant readings and of the biblical apparatus and the marginal column letters; the facing Latin translation is not transcribed; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"

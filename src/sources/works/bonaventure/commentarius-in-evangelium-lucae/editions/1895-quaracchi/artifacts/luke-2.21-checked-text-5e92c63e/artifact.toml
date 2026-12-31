@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-checked-text-5e92c63e"
+edition_id = "edition.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Bonaventure's Latin as printed in the Quaracchi edition of 1895, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n77-493148e2 (sha256 493148e2e85ac26bc9eca228f79c255440f506560ce5842f2cb5d5b187ed77d4), artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n78-a1b35d1a (sha256 a1b35d1a82562a9da4cdb7b889af1f7e826583e9bb8d23f9a0ce81774010e284) and artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n79-a8f74715 (sha256 a8f747154933d72bfc8253e6dd3283cc77712d9f35a8d4ba580619beaf262590), read on the images themselves, printed pp. 54-56. Afterwards it was compared word by word with the optical text of the book, and every difference was a fault of the optical text."
+retrieved = "2026-12-30"
+sha256 = "5e92c63e4da92f45c0c733fa5ed9e891c8236b24ef8b243e57e026a6e1de0e2c"
+byte_size = 6068
+path = "src/sources/works/bonaventure/commentarius-in-evangelium-lucae/editions/1895-quaracchi/artifacts/luke-2.21-checked-text-5e92c63e/luke-2.21.txt"
+derived_from = "artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n77-493148e2"
+transformation = "Read the named printed pages on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extents with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the wording, spelling, capitalization, quotation marks and punctuation of the print; join line-end hyphenation; omit the superscript note numbers, the notes, the marginal headings and the running heads; italics are not marked; expand nothing. The printed paragraph numbers 45 to 49 and the verse reference printed after 45 are omitted; the passage records state them."
+indexable = true
+encoding = "utf-8"
