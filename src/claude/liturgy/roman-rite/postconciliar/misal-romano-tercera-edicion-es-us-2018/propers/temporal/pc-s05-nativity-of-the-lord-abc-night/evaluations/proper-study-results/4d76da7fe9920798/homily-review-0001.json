@@ -1,0 +1,340 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-010",
+      "location": "sections/homilia/10-homilia.tex, third paragraph, last three sentences (\u00abEl \u00e1ngel habla de un Se\u00f1or \u2026 \u00bfQu\u00e9 clase de rey es este, y c\u00f3mo va a gobernar?\u00bb)",
+      "problem": "The question that opens the whole argument calls the child a king and asks how he will govern, but nothing said before it has told the hearer that he is a king. The angel's titles in the speech are Salvador, Mes\u00edas and Se\u00f1or, and the sentence just before the question keeps only \u00abun Se\u00f1or\u00bb. Isaiah's words on his power come only in the next paragraph. Most hearers will supply the link; the people who seldom come, whom the homily addresses, are the ones least likely to know that Mes\u00edas is a king's title.",
+      "required_result": "Let the title that makes him a king be heard before the question, in a few words. For example: \u00abEl \u00e1ngel lo llama Mes\u00edas, que es el rey que Dios hab\u00eda prometido a su pueblo, y lo que los pastores van a encontrar es un reci\u00e9n nacido, que no puede ni levantar la cabeza.\u00bb The question can then stay as it is.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-011",
+      "location": "sections/homilia/10-homilia.tex, fifth paragraph (\u00abPrimero son los hombros del pueblo, y encima tienen la vara del opresor. Despu\u00e9s son los hombros del ni\u00f1o, y encima tienen el poder. Esta noche los vemos en un reci\u00e9n nacido\u00bb)",
+      "problem": "This is the detail on which the argument rests, and it is heard once. In spoken Spanish \u00aby encima tienen\u00bb is first of all the everyday \u00aband on top of that they have\u00bb, so the ear can miss that the rod and the power lie on the shoulders. In the next sentence \u00ablos vemos en un reci\u00e9n nacido\u00bb makes the hearer look back for what \u00ablos\u00bb means, since the shoulders were already said to be the child's.",
+      "required_result": "Say where the weight lies with a verb of carrying or with \u00absobre\u00bb, and name the shoulders again. For example: \u00abIsa\u00edas habla dos veces de hombros. Primero, de los hombros del pueblo, que cargan con la vara del opresor. Despu\u00e9s, de los hombros del ni\u00f1o, y sobre ellos descansa el poder. Esta noche ese ni\u00f1o es un reci\u00e9n nacido, y sus hombros son tan peque\u00f1os que caben en la mano de su madre.\u00bb Keep the spoken text at 1,300 words or more and correct the count in the note.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-012",
+      "location": "sections/homilia/10-homilia.tex, thirteenth paragraph (\u00abacu\u00e9rdense de que esta noche lo pidieron aqu\u00ed\u00bb) and eleventh paragraph (\u00abLa paz de este ni\u00f1o se recibe de otra manera\u00bb)",
+      "problem": "In both places the reason that joins two sentences is left out. In the thirteenth, the prayer over the offerings asks to be like Christ, but after \u00abCuando ayuden a esa persona a llevar su carga\u00bb the word \u00ablo\u00bb is heard as if the assembly had asked to help with that load; that helping is a way of being like him who carried ours is the homily's own step, as the note says, and it is not spoken. In the eleventh, the emperor makes people sign a list and the child's peace \u00abse recibe de otra manera\u00bb: a list is not received, so the comparison does not say what differs, namely that peace cannot be imposed.",
+      "required_result": "Speak the missing reason. For example: \u00ab\u2026 pediremos parecernos a Cristo, que carg\u00f3 con lo nuestro. Cuando ayuden a esa persona a llevar su carga, acu\u00e9rdense de que esta noche pidieron parecerse a \u00e9l.\u00bb And: \u00abEl emperador pod\u00eda obligar a la gente a inscribirse en una lista. La paz de este ni\u00f1o no se le impone a nadie: se recibe con buena voluntad.\u00bb",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homilia/10-homilia.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homilia/90-nota.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/renderings.toml",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+      "element_keys": [
+        "entrance-antiphon-dominus-dixit",
+        "entrance-antiphon-gaudeamus",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Gregory of Nyssa",
+            "Leo the Great",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Gregory of Nyssa",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "born-today"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "born-today",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "two-appearings"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "two-appearings",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Leo the Great",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Gregory of Nyssa",
+            "Irenaeus of Lyons"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Leo the Great",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "child-who-rules"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "child-who-rules",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/format.tex": "f042edfdd011e61cd303077702be3ba6b4e5baa308bad5c62eac02181372c075",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/homily.tex": "447a125a4251ba8c707291baa80eaebadd599fc52875a65834b14666d4cdad0e",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md": "b72276e7c9b571ff50c5ee6efff0bff8cbfea615256e76e765a96fcf65849eb1",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/context.md": "863cf00c4af078823fd2a9c16ad670f31447a5cc4625cd9bd842f1033f4f0316",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md": "7bd07d9f1282167fb16536e9596df60c7d2a8dbfeaf45e271b1d34a95d2f21f0",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/renderings.toml": "e6d479e24a3dc74082b08bf494c1f1ed553f280cf6b5a21396626caa82bd5ce6",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md": "8dd3104dc4ee361bc9f4daa63815ad4b70ae0e53a6c5fe2f9b9985a4160a87d7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/source-bindings.toml": "7b0ba2b5062132e4f4df0b7ddceb7edd34311fe1d8114e8f510706fd8d22f20c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/homilia/10-homilia.tex": "2c3275773bb0cbd636b918ba97dcbfa73d6eb4171453a50a3c49c00204725f2c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/homilia/90-nota.tex": "7a1572abd1ed82232c2aaa6448f14b0e76ab90455bcde9f8aa70cca06565756c",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "4d76da7fe9920798",
+            "3a7a3feff6835583d8b98ca45b491625096a866d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Cold review of the Spanish homily \u00abSobre los hombros de un ni\u00f1o\u00bb for the Mass during the Night and its terminal note: PASS, no blocking finding, three advisories on single sentences that a hearer has to complete. The speech has one argument taken from the appointed texts (Isaiah's two mentions of shoulders, read with Titus 2, 14 and Leo on the way of the cross: this king rules by taking our weight on himself), and its applications to mourning, confession and a neighbour's load follow from it; with other readings the argument would fall. The Spanish is natural, in ustedes, and can be said aloud as written. Checked: the USCCB readings page fetched again (recorded SHA-256 matched), with only \u00abpaz a los hombres de buena voluntad\u00bb and one run of five common words shared; Leo 59, 4 and 29, 1, Bernard Nativity 1, 3-4, Gregory 5, 3, Augustine 193, 2, Ambrose De fide III, 7, 53, Jerome, Cyril and Aquinas on Isaiah 9 in their registered passages; Directorio homil\u00e9tico 117, Catecismo 1165 and IGMR 137 in Spanish; the third interpretation of the study. The spoken text counts 1,303 words, as the note says, at the bottom of the 1,300-1,700 range; the note's nine to ten minutes is arithmetic and no delivery was timed. check-content-preflight --edition homily and check-proper-components exited 0. Compared with Claude's Spanish homilies for Advent I and II in this checkout, the call to confession recurs, but here Bernard on the psalm and the giving of Christ in Titus earn it. Limits: the printed Misal Romano was not seen, and the Fathers' Spanish was not compared with the Latin or Greek beyond the passages registered in those languages."
+}

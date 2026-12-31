@@ -1,0 +1,497 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-101",
+      "location": "sections/sintesis/10-comentario.tex lines 41, 42, 65, 76, 89, 108, 112, 118, 125, 136, 159, 175, 183, 213, 226, 235, 241, 260, 261, 267",
+      "problem": "One formula carries the comparison through the whole commentary. \u00abEn la interpretaci\u00f3n del \u00abhoy\u00bb / de las dos venidas / del rey\u00bb stands twenty times in about 3,090 words, in every one of the eight subjects, and opens ten paragraphs, in \u00abPara qui\u00e9n ha nacido\u00bb and \u00abLa vida que se pide a los fieles\u00bb two in the same section. Read aloud, the commentary sounds like the cells of a table being read out: \u00abEn la interpretaci\u00f3n del \u00abhoy\u00bb, la paz ha llegado ya con el ni\u00f1o. En la interpretaci\u00f3n del rey, la paz es lo que \u00e9l da a los suyos.\u00bb In six places the formula is followed by a verb that only announces an emphasis, and the thing itself comes after it: \u00abse mira lo que dura un reinado\u00bb (76), \u00abimporta que el canto sea nuevo\u00bb (108), \u00abcuenta la palabra que oye la asamblea\u00bb (112), \u00abpesa la palabra \u00abtodos\u00bb\u00bb (175), \u00abse trata de querer lo que \u00e9l quiere\u00bb (241), \u00abimportan los nombres\u00bb (43). The editorial standard names both habits: a fixed formula repeated from paragraph to paragraph is a tic, and a text's importance is shown and not asserted. The labels are not needed to keep the three answers apart. With the names covered, each subject still gives three different answers, because the reasons differ.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the comparison and every report of an author as they are, and let the Father, the verse or the reason introduce most of these sentences. A label may stay where a reader would otherwise not know whose answer is being given, but successive paragraphs do not open with it and the six announcing verbs go. Examples. Line 76: \u00abEl reino de este ni\u00f1o no tiene t\u00e9rmino: el trono de David ser\u00e1 suyo \u00abdesde ahora, y para siempre\u00bb, y quien har\u00e1 estas cosas, dice Isa\u00edas, es el celo del Se\u00f1or.\u00bb Lines 108-110: \u00abEl salmo pide un canto nuevo, y san Gregorio de Nisa explica por qu\u00e9 es nuevo: lo cantan unos cautivos que han vuelto a casa.\u00bb Lines 112-113: \u00abLa asamblea oye que el Se\u00f1or llega a gobernar, y en la respuesta, entre las estrofas, lo llama Salvador.\u00bb Line 175: \u00abA todos, escribe Pablo, se ha manifestado la gracia.\u00bb Lines 260-261: \u00abLa paz ha llegado ya con el ni\u00f1o, y es tambi\u00e9n lo que este rey da a los suyos.\u00bb After the repair each of the three answers can still be told apart in every subject with the names covered.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-102",
+      "location": "sections/sintesis/10-comentario.tex lines 31, 72-73, 101, 138, 169-170, 172, 184, 236, 289; sections/sintesis/04-temas.tex lines 81-82, 103-104",
+      "problem": "Shortening has left a series of sentences that a parishioner hears wrongly the first time, or that nobody would say. (a) 236: \u00abvive, como ordena santo Tom\u00e1s los adverbios de Pablo, sobriamente\u2026\u00bb is heard as \u00abas St Thomas commands\u00bb. (b) 169-170: \u00abel Verbo quiso nacer antes de hombre\u00bb is heard as \u00abbefore being a man\u00bb; Augustine says that the Word willed first to be born of man. (c) 172: \u00abllama intercambio a esa uni\u00f3n\u00bb points to a union that no earlier sentence has named; the sentence before speaks of sons by nature and by grace. (d) 138: \u00abecha la cuenta a cada oyente\u00bb is heard as presenting each hearer with a bill, the opposite of what Ambrose does. (e) 101: \u00abCasiodoro entiende de la \u00faltima venida las dos veces que se dice \u00abviene\u00bb\u00bb has to be read twice. (f) 73: \u00abla luz de que Cristo ir\u00e1 vestido\u00bb is stiff. (g) 184: \u00abel mundo entero se pone en lista\u00bb is not what one says of a census. (h) 289: \u00abDel nacimiento eterno habla despacio solo la interpretaci\u00f3n del \u00abhoy\u00bb\u00bb: an interpretation does not speak slowly. (i) 31: \u00abacepta como literales las tres explicaciones\u00bb comes after four authors, one of whom joins two explanations, and does not say which three. (j) The noun is repeated where Spanish leaves it out: \u00abda gracias por la primera venida y espera la segunda venida\u00bb (72); \u00abde su primera venida puede esperar la segunda venida\u00bb (themes 103-104); \u00abEl primer prefacio\u2026, y el segundo prefacio, porque\u2026\u00bb (themes 81-82). They occur in seven of the eight subjects, in the closing section and in the themes, so this is a pattern and not a slip.",
+      "repair_target": "synthesis",
+      "required_result": "Rewrite each so that it is understood at one hearing, with no change to what is attributed to the author. For example: (a) \u00abel fiel renuncia a la impiedad y vive con sobriedad, con justicia y con piedad; lo primero, explica santo Tom\u00e1s, mira a uno mismo, lo segundo al pr\u00f3jimo y lo tercero a Dios\u00bb; (b) \u00abPrimero quiso el Verbo nacer de hombre, \u00abpara que t\u00fa nacieras de Dios sin temor\u00bb\u00bb; (c) \u00abEl tercer prefacio llama intercambio a lo que sucede en la Encarnaci\u00f3n\u00bb; (d) \u00abSan Ambrosio le dice a cada oyente lo que ha ganado con ello\u00bb; (e) \u00abPara Casiodoro, las dos veces que el vers\u00edculo dice \u00abviene\u00bb hablan de la \u00faltima venida\u00bb; (f) \u00abla luz que vestir\u00e1 a Cristo cuando vuelva\u00bb; (g) \u00abel mundo entero se empadrona por orden de Augusto\u00bb; (h) \u00abSolo la interpretaci\u00f3n del \u00abhoy\u00bb se detiene en el nacimiento eterno\u00bb; (i) \u00abacepta como literales tres explicaciones: la generaci\u00f3n eterna, la Resurrecci\u00f3n y el nacimiento en la carne\u00bb; (j) \u00abda gracias por la primera venida y espera la segunda\u00bb. Then read the commentary and the themes aloud once for others of the same kind.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-103",
+      "location": "sections/sintesis/10-comentario.tex lines 147-149",
+      "problem": "\u00abSan Gregorio Magno explica el pesebre por el alimento\u00bb announces an explanation, and what follows explains Bethlehem, the house of bread, and not the manger. In Gregory the manger matters: the Lord is laid in it to feed all the faithful, \u00ablos santos animales\u00bb, with the wheat of his flesh (Homily 8, 1, read in the registered Sabbatismus passage). The expansive study keeps that step (\u00abse acuesta donde comen los animales\u00bb); here it is lost.",
+      "required_result": "Give the step in a clause, for example: \u00abSan Gregorio Magno piensa en lo que es un pesebre, el lugar donde comen los animales. Cristo, nacido en Bel\u00e9n, que significa casa del pan, se acuesta en \u00e9l para alimentar a los fieles con el trigo de su carne\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-104",
+      "location": "sections/sintesis/10-comentario.tex lines 63-65",
+      "problem": "The Directorio homil\u00e9tico, n. 117, says that with the eyes of faith we must perceive \u00abal mismo Cristo, nacido hoy\u00bb, under the signs of bread and wine. I read it in the registered Spanish PDF, whose SHA-256 matches. The concise study reports \u00abal mismo Cristo que naci\u00f3 en Bel\u00e9n\u00bb, and so leaves out the word \u00abhoy\u00bb in the one place where the subject is that word. The expansive study has the same report (sections/20-nacido-hoy.tex, lines 115-116). Nothing false is said, but the strongest support for the first interpretation is not heard.",
+      "required_result": "Report the Directorio with its own word, for example: \u00abSeg\u00fan el Directorio homil\u00e9tico, en estas Misas hemos de reconocer con la fe, bajo los signos del pan y del vino, al mismo Cristo, \u00abnacido hoy\u00bb (n. 117)\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-105",
+      "location": "sections/sintesis/10-comentario.tex subsections \u00abLa se\u00f1al del pesebre\u00bb (115-149) and \u00abPara qui\u00e9n ha nacido\u00bb (151-179)",
+      "problem": "Six of the eight subjects say how one answer differs from another (Augustine and Ambrose on the psalm, Bernard and Augustine on the judge who comes, strength and cross on the shoulder, three motives for one change of life). These two set the answers one after another and stop. The reader sees that Augustine's flesh as eye-salve, Bernard's teaching child and Ambrose's exchange are different, but is not told what one has that the others lack.",
+      "required_result": "One plain sentence in each that compares, such as: \u00abPara Agust\u00edn la carne del ni\u00f1o cura ahora los ojos; para Bernardo ense\u00f1a a quienes han de recibirlo cuando venga grande.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-106",
+      "location": "sections/sintesis/10-comentario.tex lines 244-245",
+      "problem": "\u00abLa Iglesia ense\u00f1a que la gracia de Dios va delante de la voluntad y la mueve sin anularla\u00bb is the only statement of the Church's teaching in the concise study that gives no place. Neither study cites one, and the Catechism is listed in Referencias only for n. 1165. The doctrine is sound, and Augustine states its first half further on in the section quoted next (Sermon 193, 2: \u00abmisericordia ejus pr\u00e6venit nos\u00bb).",
+      "required_result": "A place for the teaching, supplied through the expansive study if it is not yet in the research records, or the sentence given to Augustine at Sermon 193, 2 for the part he states.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-107",
+      "location": "sections/sintesis/10-comentario.tex line 203; sections/sintesis/90-aparato.tex line 96",
+      "problem": "Cyril of Alexandria on the shoulder is cited as \u00abI, 5\u00bb, while the zeal is cited as \u00abI, 5, 22\u00bb and Referencias lists \u00abI, 5, 21-22\u00bb. The passage on the shoulder is I, 5, 21 (read in the registered Greek), and no sentence names 21.",
+      "required_result": "Cite the shoulder as \u00abI, 5, 21\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "generated/scriptural-date-location-page.tex, passage lookup",
+      "note": "Lookup made on the generated rows. Tit 2, 11-14: Paul's letter, composed possibly on the way to Nicopolis or nearby, with Titus left in Crete; about thirty-three years after the Ascension, alternatives beside it. Lc 2, 1-14: the birth at Bethlehem and the angel's news to the shepherds; proposals of c. 7-3 B.C., with the composition of Luke in a row of its own. In both, passage, occurrence, place and date are found in one row group. The rows and column heads are in English, as the page itself says of the rows."
+    },
+    {
+      "location": "research/production-review.md, Derive-synthesis, iteration 1, Limits",
+      "note": "The record says that in a trial print the generated date sheet runs over to a second page, so that the themes fall on pages 4-5 and the commentary begins on page 6. I made no print and did not confirm it. If it is so, a requested print edition would fail the page-2 rule, and the fault is in the shared projection and not in this synthesis."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/sintesis/01-inventario.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/sintesis/02-panorama.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/sintesis/04-temas.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/sintesis/10-comentario.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/sintesis/90-aparato.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+      "element_keys": [
+        "entrance-antiphon-dominus-dixit",
+        "entrance-antiphon-gaudeamus",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Gregory of Nyssa",
+            "Leo the Great",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Hilary of Poitiers",
+            "Robert Bellarmine"
+          ],
+          "carrying_authors": [
+            "Leo the Great",
+            "Augustine of Hippo",
+            "Ambrose of Milan",
+            "Gregory of Nyssa",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "born-today"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "born-today",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "two-appearings"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "two-appearings",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Leo the Great",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Gregory of Nyssa",
+            "Irenaeus of Lyons"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Gregory the Great",
+            "Leo the Great",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Augustine of Hippo",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "child-who-rules"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "child-who-rules",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/format.tex": "f042edfdd011e61cd303077702be3ba6b4e5baa308bad5c62eac02181372c075",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generated/scriptural-date-location-page.tex": "292d88ebd35d6ecb1e755ba25e88336e1d07e5b5d79045502645d4935e24b616",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md": "b72276e7c9b571ff50c5ee6efff0bff8cbfea615256e76e765a96fcf65849eb1",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/chronology-annotations.tex": "c906d931f9d5a3fd34c63a22c2808250f978ad04ad235c2890379edbb00f0410",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/chronology-table.tex": "a33ed712283564c7307630b0ea933c9f0af33ceebade3d7b78d20619c787327f",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/chronology.toml": "e7c3705b1fc9fa0a499ae1fdf1fb6dd0988b003341272090ee62e88d585e4367",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/context.md": "863cf00c4af078823fd2a9c16ad670f31447a5cc4625cd9bd842f1033f4f0316",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md": "7bd07d9f1282167fb16536e9596df60c7d2a8dbfeaf45e271b1d34a95d2f21f0",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/renderings.toml": "e6d479e24a3dc74082b08bf494c1f1ed553f280cf6b5a21396626caa82bd5ce6",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md": "8dd3104dc4ee361bc9f4daa63815ad4b70ae0e53a6c5fe2f9b9985a4160a87d7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/source-bindings.toml": "7b0ba2b5062132e4f4df0b7ddceb7edd34311fe1d8114e8f510706fd8d22f20c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/sintesis/01-inventario.tex": "6f76bbd94d888033b9c3e56e65623baddfb91ff650303fc54d51b79f68e42786",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/sintesis/02-panorama.tex": "85f5943c4aea11f5261279423982f16571b71fbf39fc5ed1fd7582ce13a68029",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/sintesis/04-temas.tex": "767e1f9498899bc79988b5edb252a78f33749aa788795ad0310fe2bdfec2449c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/sintesis/10-comentario.tex": "b4c1a383fcc4c94a184965cd7636f20b90430bd3697e34b1a633f1276779fc49",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/sintesis/90-aparato.tex": "dd89974b865c82538a86e3ffa7cfe8a24508a4c6962de590777f6089bbea3b02",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/synthesis.tex": "a6413dab962b90bc91691ffdb50cc8743acbd800dc86b6929ca89273901598c1",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "4d76da7fe9920798",
+            "3a7a3feff6835583d8b98ca45b491625096a866d",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Reviewed the concise study of the Misa de la noche (synthesis.tex and its six components) for itself, then against the accepted expansive study and the cited passages. Each interpretation's answer can be recovered from the concise prose alone: the eternal Son's birth made present, in which ours begins; a first coming in mercy that teaches those who await the second; a king whose census is of faith, whose shoulders carry the cross and whose peace needs a will that God gives. All sixteen texts and their options are present, the four sense rows are right, the comparison is real in most subjects, and no quotation, attribution or qualification was found false or strengthened by compression. Checked at their places: Leo 21, 26, 29 and 59; Bernard; Gregory the Great; Jerome; Hilary, his sentence excluding the Virgin birth included; Ambrose De fide and on Luke; Augustine on Ps 2 and 95, Tractate 2, 15-16 and Sermon 193; Cassiodorus; Aquinas; Chrysostom; Cyril of Jerusalem; Gregory of Nyssa; Cyril of Alexandria; Bellarmine; the Directorio n. 117; Benedict XVI 2010 and CEC 1165 through a page reader. What is said of the proclaimed readings agrees with the research records. The USCCB readings page, which had answered 403 to earlier workers, was opened once through a page reader in this review; it answered and agrees too, and nothing here rests on it. Not checked: the printed Spanish Misal and Leccionario, Lapide's sentence on \u00abprimog\u00e9nito\u00bb, and any print or browser rendering. No repository gate was run by this reviewer: the synthesis preflight waited more than ten minutes for a free place and was withdrawn, so the author's recorded exit codes stand unconfirmed. The 22 sealed input files match their recorded hashes. Two recurring faults of register block: one label formula used twenty times, and a series of compressed sentences that are misheard or are not natural Spanish."
+}

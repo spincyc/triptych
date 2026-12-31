@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/main.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "build-artifacts",
+  "summary": "Validated the three outputs of the one publication.toml owner; nothing in the checkout was changed. Named checks: document-schema check --phase content --run-gates exit 0 (0 content schema errors), document-schema identities exit 0. Also exit 0: _proper_study.py check --phase artifacts --mode source (all presentation, format, authority and orientation-v4 flags) and document-types refresh --check (current). Identities: canonical 3f9ba958987e, synthesis ddc30a4f4465, homily 73c8f1b37099, content eff51cd950a7. The strict source projection was not built here; it belongs to artifact-gates. A disposable trial print outside the checkout typeset all three outputs with exit 0: study 29 pages, concise study 12, homily 4; no overfull line, missing character or undefined reference in the final logs, all fonts embedded, and every page was looked at once. In print the concise study's generated date table runs on to page 3 (known, shared template), so its themes stand on pages 4-5 and its commentary begins on page 6. Every Torres Amat quotation was compared with the recorded list of the translator's additions and with six printed leaves: no addition stands unmarked."
+}

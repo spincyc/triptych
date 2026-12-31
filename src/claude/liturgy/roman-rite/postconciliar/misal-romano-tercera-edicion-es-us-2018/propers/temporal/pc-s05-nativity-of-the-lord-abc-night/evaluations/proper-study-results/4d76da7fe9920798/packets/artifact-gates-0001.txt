@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 4d76da7fe9920798
+COMMIT: 3a7a3feff6835583d8b98ca45b491625096a866d
+STAGE: artifact-gates
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-25","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"claude","research_handoff":"workflows/handoffs/spanish-christmas-2026-12-30/pc-s05-night.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+REPAIR_TARGETS: ["research","study","synthesis","homily"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"WEB-002","location":"build/web Markdown line 204; source: sections/10-cada-texto.tex, list of differences in Isa\u00edas 9, item on verse 5","problem":"The line says that the child's names are four \u00aben el hebreo y en la lectura proclamada, cada uno de dos palabras\u00bb. That holds for the Hebrew. In Spanish the last name, Prince of peace, cannot be said in two words, and a parishioner who knows the reading will notice. propers/verified.md records only \u00abfour double names\u00bb.","required_result":"The word count is said of the Hebrew alone, or the names are called double without counting words, for example: \u00ablos nombres del ni\u00f1o son cuatro, todos dobles, en el hebreo y en la lectura proclamada\u00bb.","severity":"advisory"},{"id":"WEB-003","location":"build/web Markdown line 717; source: sections/90-alcance-y-referencias.tex line 135","problem":"The entry for San Agust\u00edn, Enarrationes in Psalmos 2, 6 y 95, 14-15 has one link, to part 1 of the Latin Wikisource text. Part 1 holds the passage on psalm 2 and not the one on psalm 95; that one is in part 10 (both pages were opened and searched).","required_result":"The entry also links part 10, https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/10, for 95, 14-15.","severity":"advisory"},{"id":"WEB-004","location":"build/web Markdown line 743; source: sections/90-alcance-y-referencias.tex line 148","problem":"San Ireneo is the only work credited to Sabbatismus in the references that has no link; the other eight entries link the page of the work.","required_result":"The entry links the Sabbatismus page or file that was used, as the other entries do, if a stable address is on record.","severity":"advisory"},{"id":"WEB-005","location":"build/web Markdown lines 648 and 689; source: sections/85-resolucion-liturgica.tex line 20 and 90-alcance-y-referencias.tex line 118","problem":"The protocol number \u00abProt. n. 170/14\u00bb is set as code, so on the page it appears in typewriter letters on a pink ground in the middle of a sentence, like a computer term.","required_result":"The protocol number is set as ordinary text.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

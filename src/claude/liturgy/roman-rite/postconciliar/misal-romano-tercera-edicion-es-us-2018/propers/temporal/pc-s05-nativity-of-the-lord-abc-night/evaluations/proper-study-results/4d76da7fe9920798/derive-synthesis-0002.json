@@ -1,0 +1,20 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-101",
+      "note": "No sentence of the commentary opens with the formula. The «hoy» interpretation is named twice, where it starts from the Father's word to his Son and in the closing section; the other two are recognised by their authors and reasons. The six announcing verbs are gone.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-102",
+      "note": "All ten kinds mended, and the whole text read sentence by sentence for others. Before-and-after list of every changed passage: <worker-scratch>/work/night-es/derive-synthesis-2/changed-sentences.txt",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": "Advisory findings: SYN-103, SYN-105 and SYN-107 done. SYN-104: the report of the Directorio homilético now begins from the «hoy» of the Christmas Masses, as the expansive study has it; the Directorio's own words «nacido hoy» are absent from the expansive study and so are not quoted. SYN-106: the sentence on grace and the will is the expansive study's own, word for word; that study gives no reference, so the place is still missing upstream. Words: themes 1,321, commentary 3,191, together 4,512. Trial print: 12 pages; the generated date sheet still takes two pages, so the commentary begins on page 6. All synthesis preflight checks exit 0; document-schema exits 2 only because homily.tex does not exist yet.",
+  "stage": "derive-synthesis",
+  "summary": "Repaired the concise study in Spanish after its second cold review. The formula «En la interpretación de…» no longer introduces the comparison: the verse, the author or the reason does. The ten kinds of misheard sentence were rewritten and others of the kind found in the map, overview, themes, commentary and appendix. All seven findings were taken up; structure and order of subjects are unchanged, and the expansive study was not touched."
+}

@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/web-edition.toml",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "Added the three release records (status alpha), the three links in the line Noche of Claude's cell and one publication marker in es/library/novus-ordo-liturgy.md, the passed web review (iteration 1, study page only) as the inspection in web-edition.toml, and the publication entry in research/production-review.md. The study converts to the reviewed bytes, the inputs of the five reviews are unchanged and equal to those the run recorded, and on the final state the publication-phase check, web-edition check --leaf (3 outputs) and document-library check exit 0; public-alpha check exits 1 on this checkout's missing browser data and 0 with another checkout's. Owed: make prepare-browser-data, make check-sources and the deployment gates."
+}

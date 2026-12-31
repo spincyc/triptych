@@ -1,0 +1,49 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/synthesis.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "SYN-001",
+      "note": "10-comentario.tex rewritten from notes on eight subjects. Under each, the prose says which interpretation (the one of \u00abhoy\u00bb, of the two comings, of the king) takes up the difficulty and what changes. A closing section says once what the three share, where they differ, which two Leo, Bernard and Gregory of Nyssa join, and how the three complete one another. Themes and commentary: 1,303 + 3,196 = 4,499 words.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-002",
+      "note": "Ambrose, In Lucam II, 36-37, is quoted again with his question about the rule of the whole world; the Goths and Armenians follow, then what it means for the child's reign, and in the section on peace why an edict cannot give it.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-003",
+      "note": "Ambrose is given only his reproach; Arius's purpose is told in the study's own voice; the Titus of Bostra scholium is no longer cited; the prayer over the offerings is a comparison, not a consequence. Every other report of an author was compared with the expansive study.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-004",
+      "note": "The sentence on Benedict XVI is replaced by the expansive study's sentence on the teaching of the Church.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-005",
+      "note": "The note on renderings names Augustine and Ambrose for the short phrases inside paragraphs; no such phrase of Gregory of Nyssa remains. The other phrases in quotation marks stand in the expansive study.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-006",
+      "note": "The concise study now says only that the proclaimed names are four and that the Vulgate and Torres Amat count six. The slip in sections/10-cada-texto.tex was left, as instructed.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-007",
+      "note": "The named sentences are rewritten, the three questions are put as questions, and the prose was read through for ordinals and pronouns without their noun.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "SYN-008",
+      "note": "Each disputed verse starts from the difficulty and ends with what changes. Names that added nothing were dropped (Irenaeus, Theodoret, Honorius, the scholium); the disagreements on Psalm 2, Psalm 95 (96), the shoulder and the zeal of the Lord are kept with their references.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "stage": "derive-synthesis",
+  "summary": "Repair of Claude's Spanish concise study of the Mass during the Night after its first cold review. All eight blocking findings are repaired. Both advisories are settled too: SYN-009 (Bellarmine's third explanation is named by its content) and SYN-010 (the label II, 36-37 is right again, since words of \u00a7 37 are restored). Changed: sections/sintesis/02-panorama.tex, 04-temas.tex, 10-comentario.tex, 90-aparato.tex, generation-metadata.tex and research/production-review.md; synthesis.tex and generated/ were refreshed and did not change. The expansive study was not touched. The checks of the synthesis preflight exit 0 on the final text; document-schema exits 2 only because homily.tex does not exist yet. A disposable trial print has 12 pages, with the map and the four senses on page 1. Open, not owned by this stage: the generated date sheet takes two pages, and its column heads print in English from src/common."
+}
