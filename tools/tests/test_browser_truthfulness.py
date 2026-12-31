@@ -49,7 +49,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.tests._product_data import browser_data_root
+from tools.tests._product_data import browser_data_root, read_json
+import _gzip_packs  # noqa: E402 - on the path since _product_data
 from _reader_source_products import _reader as source_reader
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -61,20 +62,19 @@ SOURCES = DATA / "structure/sources"
 # readable and 480 words, passage 5 is a facsimile whose bytes are not
 # retained, and they sit next to each other in the dropdown.
 IRENAEUS = "edition.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887"
-EDITION_FILE = SOURCES / "editions/irenaeus/adversus-haereses/1887-roberts-rambaut-coxe-anf1-1887.json"
 ONE_PASSAGE = (
     "edition.adrian-fortescue.ceremonies-of-the-roman-rite-described."
     "burns-oates-washbourne-1917"
 )
-ONE_PASSAGE_FILE = SOURCES / (
-    "editions/adrian-fortescue/ceremonies-of-the-roman-rite-described/"
-    "1917-burns-oates-washbourne-1917.json"
-)
 SEGMENT_EDITION = "edition.catholic-encyclopedia.volume-4.new-york-1908"
-SEGMENT_EDITION_FILE = SOURCES / (
-    "editions/catholic-encyclopedia/volume-4/1908-new-york-1908.json"
-)
 JOSEPHUS = "work.josephus.antiquitates-judaicae"
+# Where the reader's index files each edition; the packs keep it as their key.
+EDITION_PATHS = {
+    IRENAEUS: "irenaeus/adversus-haereses/1887-roberts-rambaut-coxe-anf1-1887.json",
+    ONE_PASSAGE: "adrian-fortescue/ceremonies-of-the-roman-rite-described/"
+                 "1917-burns-oates-washbourne-1917.json",
+    SEGMENT_EDITION: "catholic-encyclopedia/volume-4/1908-new-york-1908.json",
+}
 
 BROWSERS = ("/usr/bin/chromium", "/usr/bin/chromium-browser",
             "/usr/bin/google-chrome-stable", "/usr/bin/google-chrome")
@@ -257,6 +257,12 @@ async function run() {
         await waitFor(cdp, act.until, act.label || act.until);
       } else if (act.do === 'sleep') {
         await sleep(act.ms);
+      } else if (act.do === 'width') {
+        if (act.width) {
+          await cdp.send('Emulation.setDeviceMetricsOverride', {
+            width: act.width, height: 852, deviceScaleFactor: 1, mobile: false
+          });
+        } else await cdp.send('Emulation.clearDeviceMetricsOverride');
       } else if (act.do === 'eval') {
         const value = await evaluate(cdp, act.expression);
         if (act.name) seen[act.name] = value;
@@ -329,6 +335,14 @@ def page(name: str, query: str = "", fragment: str = "") -> str:
     return address + fragment
 
 
+def edition(edition_id: str) -> dict:
+    """One edition's record, from the hashed pack that the page reads it from."""
+    packs = read_json("structure/sources/index.json")["edition_packs"]
+    path = "structure/sources/editions/" + EDITION_PATHS[edition_id]
+    bucket = _gzip_packs.bucket_name(path, packs["buckets"])
+    return read_json(f"{packs['prefix']}{bucket}{packs['suffix']}")[path]
+
+
 def spine(slice_id: str) -> dict:
     return json.loads((ACTS / f"{slice_id}.json").read_text(encoding="utf-8"))
 
@@ -387,7 +401,7 @@ class UnavailableCorpusTests(unittest.TestCase):
             ],
         })["failure"]
         self.assertIn("could not be loaded", seen["error"])
-        self.assertEqual(len(seen["selects"]), 5)
+        self.assertEqual(len(seen["selects"]), 6)
         for control in seen["selects"]:
             self.assertTrue(control["disabled"])
             self.assertIn("Unavailable", control["text"])
@@ -484,7 +498,7 @@ class WithheldPassageTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        passages = json.loads(EDITION_FILE.read_text(encoding="utf-8"))["passages"]
+        passages = edition(IRENAEUS)["passages"]
         # The pair is found by what it is, not by position: a passage added
         # earlier in the edition shifts every index after it.
         withheld_at = next(
@@ -559,13 +573,11 @@ class SourceReaderInteractionTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        cls.single = json.loads(ONE_PASSAGE_FILE.read_text(encoding="utf-8"))
+        cls.single = edition(ONE_PASSAGE)
         cls.single_passage = cls.single["passages"][0]
-        cls.many = json.loads(EDITION_FILE.read_text(encoding="utf-8"))
+        cls.many = edition(IRENAEUS)
         cls.passages = cls.many["passages"]
-        cls.segment_edition = json.loads(
-            SEGMENT_EDITION_FILE.read_text(encoding="utf-8")
-        )
+        cls.segment_edition = edition(SEGMENT_EDITION)
         cls.segment_passage = next(
             passage for passage in cls.segment_edition["passages"]
             if passage.get("segment_id")
@@ -623,6 +635,15 @@ class SourceReaderInteractionTests(unittest.TestCase):
                       return [Math.round(box.width), Math.round(box.height)];
                     })
                 })"""},
+                {"do": "width", "width": 393},
+                {"do": "eval", "name": "phone_sizes", "expression": """JSON.stringify(
+                  Array.from(document.querySelectorAll(
+                    '#reader .back, #passage-select, .passage-nav .step'))
+                    .map((node) => {
+                      const box = node.getBoundingClientRect();
+                      return [Math.round(box.width), Math.round(box.height)];
+                    }))"""},
+                {"do": "width", "width": None},
                 {"do": "eval", "name": "selected", "expression": """(() => {
                   const nav = document.querySelector('.passage-nav');
                   const select = document.getElementById('passage-select');
@@ -794,9 +815,12 @@ class SourceReaderInteractionTests(unittest.TestCase):
         self.assertEqual(state["controller"], first["artifact_id"])
         self.assertEqual(state["currentArtifact"], first["artifact_id"])
         self.assertIn(first["artifact_id"], state["artifactIds"])
+        # `--control-compact`: 36 px beside a mouse, 44 px on a narrow screen.
+        phone = self.state("phone_sizes")
         self.assertTrue(state["targetSizes"])
-        self.assertTrue(all(width >= 44 and height >= 44
-                            for width, height in state["targetSizes"]))
+        self.assertEqual(len(phone), len(state["targetSizes"]))
+        for sizes, least in ((state["targetSizes"], 36), (phone, 44)):
+            self.assertTrue(all(min(size) >= least for size in sizes), (least, sizes))
 
     def test_selecting_preserves_focus_navigation_and_exact_controller(self) -> None:
         state = self.state("selected")
@@ -1199,9 +1223,8 @@ class SliceVocabularyTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.spine = spine("code-of-canon-law")
-        cls.state = json.loads(
-            (ACTS / "code-of-canon-law/state"
-                    "/1983-01-25-sacrae-disciplinae-leges.json").read_text("utf-8"))
+        cls.state = read_json(
+            "structure/act-history/code-of-canon-law/state/1983-01-25-sacrae-disciplinae-leges.json")
         cls.law_seen = drive({
             "delays": [],
             "acts": [
@@ -1216,9 +1239,7 @@ class SliceVocabularyTests(unittest.TestCase):
             ],
         })
         cls.missal = open_slice("latin-missal", "si-quid-est-1634")
-        cls.missal_state = json.loads(
-            (ACTS / "latin-missal/state/1634-09-02-si-quid-est.json")
-            .read_text("utf-8"))
+        cls.missal_state = read_json("structure/act-history/latin-missal/state/1634-09-02-si-quid-est.json")
 
     def test_the_slice_declares_the_words_this_test_holds_it_to(self) -> None:
         self.assertEqual(self.spine["unit_word"], "canon")
@@ -1273,6 +1294,10 @@ class StationMagnitudeTests(unittest.TestCase):
         seen = open_slice(slice_id, station)
         return {row["id"]: row for row in json.loads(seen["captions"])}
 
+    @staticmethod
+    def station(slice_id: str, station: str) -> dict:
+        return next(one["changed"] for one in spine(slice_id)["stations"] if one["id"] == station)
+
     def check(self, slice_id: str, station: str) -> None:
         rows = self.captions(slice_id, station)
         stations = spine(slice_id)["stations"]
@@ -1295,13 +1320,18 @@ class StationMagnitudeTests(unittest.TestCase):
     def test_a_caption_and_the_station_it_labels_do_not_disagree(self) -> None:
         rows = self.captions("latin-missal", "si-quid-est-1634")
         row = rows["si-quid-est-1634"]
-        self.assertEqual(row["caption"], "38 changed")
-        self.assertIn("38 entered", row["label"])
-        self.assertIn("4 masses touched", row["label"])
+        changed = self.station("latin-missal", "si-quid-est-1634")
+        self.assertGreater(changed["units_entered"], 0)
+        self.assertGreater(changed["masses_touched"], 1)
+        moved = sum(changed[key] for key in self.UNIT_KEYS)
+        self.assertEqual(row["caption"], f"{moved} changed")
+        self.assertIn(f"{changed['units_entered']} entered", row["label"])
+        self.assertIn(f"{changed['masses_touched']} masses touched", row["label"])
 
     def test_one_container_touched_is_said_in_the_singular(self) -> None:
         rows = self.captions("latin-missal", "si-quid-est-1634")
-        row = rows["editio-typica-1962"]
+        row = rows["quo-primum-1570"]
+        self.assertEqual(self.station("latin-missal", "quo-primum-1570")["masses_touched"], 1)
         self.assertIn("1 mass touched", row["label"])
         self.assertNotIn("1 masses", row["label"])
 
