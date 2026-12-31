@@ -1371,3 +1371,60 @@ the note under the quotation says.
 - Bede's quotation in the anagogical sense of the second interpretation still stands
   outside the list of senses, without its indentation, for the cause given at
   iteration 0. Words, order and credit are intact.
+
+## Publication
+
+31 December 2026. Install-publication, iteration 0, run `71cd26158a656fc3` of
+proper-study v26, by Claude Opus 5.6 in a fresh Claude Code session. No finding was
+handed to it. It changed no sentence of the study, the concise study or the homily, and
+no research record but this one.
+
+**Reviews.** The dispositions are those in the run's own record. The hash is the start of
+the SHA-256 that the run records for the last result.
+
+| Review | Iterations | Last result |
+| --- | --- | --- |
+| Research | 0 and 1 changes required; 2 pass | `1c6c963e484b12c2` |
+| Expansive study | 0 and 1 changes required; 2, 3, 4 and 5 pass | `2855e562c5117fb0` |
+| Concise study | 0 and 1 changes required; 2 pass; 3 changes required; 4 and 5 pass | `356e5cb4af8cf35a` |
+| Homily | 0 changes required; 1, 2 and 3 pass | `a384d3602d36dbac` |
+| Source checks before the web page | 0 fail; 1 and 2 pass | `7981c4f2602b3b78` |
+| Web page of the expansive study | 0 changes required; 1 pass | `36e2e976975d19fb` |
+
+The inputs of the five reviews were computed before the first edit of this stage and again
+with the catalog, the release records and the inspection in place. Both times each of the
+five sets was the one that the run recorded for the last pass.
+
+**Web page.** The expansive study was converted again from its committed sources before
+anything was edited. The result is the reviewed page byte for byte, SHA-256
+`b17c114d61b229959b0b3bd68355204342f8f12a106fe44b17e19bf6ad692ed3`, as in
+`research/web-artifact.json`. `web-edition.toml` records the passed web review as the
+inspection of that page, with its limits. The web pages of the concise study and the homily
+have had no web review; only the converter's checks cover them.
+
+**Release records.** The study, the concise study and the homily each have one, made with
+`tools/tpt release-bindings add-publication`, with the status `alpha` under the standing
+authorization `perpetual-public-repository-2026`.
+
+**Catalog.** In `es/library/novus-ordo-liturgy.md` the Claude cell of the row «Santa María,
+Madre de Dios», until now `Previsto` with a link to the English study, links the three
+Spanish web pages for Years A, B and C. The page has one publication marker for this guide,
+in Claude's name because ChatGPT is the primary provider. No other cell, row or marker was
+changed, and the English catalog was not touched.
+
+**Advisories.** Twelve stand, none of them blocking: three on the research, two on the
+study, three on the concise study, three on the homily and one on the web page. One more
+finding on the homily was accepted as it is. `evaluations/blocking-findings-v1.toml` has
+them all. They are left as they are, because this stage may not change a reviewed text.
+
+**Print.** No print export was asked for, and none was made.
+
+**Checks.** With these edits in place and before this section was written, the following
+exited 0 for this guide: the publication-phase check of `scripts/_proper_study.py`,
+`tools/tpt web-edition check --leaf` for all three web pages, `check-web-edition`,
+`document-library check`, `document-schema check --phase content`,
+`document-types refresh --check`, `check-generation-metadata` on each of the three outputs
+and, for the whole repository, `release-bindings status`. `tools/tpt public-alpha check`
+exited 1 in this checkout, because the browser data have not been built here. With the
+browser data of another checkout of this repository it exited 0. The checks of the whole
+site and the deployment have not been run.
