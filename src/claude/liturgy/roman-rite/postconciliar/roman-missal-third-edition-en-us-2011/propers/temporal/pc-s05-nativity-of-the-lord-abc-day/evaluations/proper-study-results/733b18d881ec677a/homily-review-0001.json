@@ -1,0 +1,319 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-008",
+      "location": "sections/homily/10-homily.tex, the paragraph beginning 'Someone here may hear that and think of everything that has gone wrong since'",
+      "problem": "The paragraph opens with a baptized person who thinks of what has gone wrong since baptism, and says that the first reading can help. It never says how. The strongest detail, that the ruins are told to be glad before the walls are rebuilt, is not brought to that person, and the paragraph ends by saying which city Jerome means. The note lists as the homily's own link that Isaiah's ruined city can be heard by someone who has fallen since baptism, but the speech leaves the hearer to make it. The order of the two Jerome sentences adds a stumble for one hearing: 'those ruins were restored after the Word was made flesh' follows directly on the burnt city of the captivity, and only the next sentence says that the city meant is the Church.",
+      "required_result": "Say in the preacher's voice how the reading helps the person named at the start, and say that the city is the Church before saying when it was restored. For example: 'Saint Jerome says that this city is the Church, all who would believe through the apostles, and that it was restored after the Word was made flesh and dwelt among us. You belong to that city, and the prophet tells you to be glad before everything in your life has been put right.' The last sentence is already covered by the note's list of the homily's own links. Correct the word count in the note and the production record if the text changes.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "research/source-bindings.toml, Leo, Sermon 26.5; used at sections/homily/90-note.tex, 'Children who make peace', and in the References",
+      "problem": "The note quotes four pieces of Leo's Sermon 26.5 in Latin and cites PL 54, col. 215, but the leaf binds 26.5 only in Feltoe's English. Its binding of the PL 54 machine text names Sermon 59.4 alone. The Latin in the note was compared with that machine text and is right, so the gap is in the evidence record and not in what the reader is told. The production record already leaves it to the research owner.",
+      "required_result": "When the research records are next opened, add Sermon 26.5, col. 215, to the leaf's binding and disposition of the tracked PL 54 text, or bind a checked Latin passage of it.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homily.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-note.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+      "element_keys": [
+        "entrance-antiphon",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel-long",
+        "gospel-short",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Bede",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Robert Bellarmine",
+            "Leo the Great",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Ephrem the Syrian"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Bede",
+            "Jerome",
+            "Bernard of Clairvaux",
+            "Robert Bellarmine"
+          ],
+          "component_keys": [
+            "word-seen"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "word-seen",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Gregory of Nyssa",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Athanasius of Alexandria",
+            "Hilary of Poitiers",
+            "Bede",
+            "Leo the Great",
+            "Justin Martyr",
+            "Ephrem the Syrian",
+            "Gregory of Nazianzus",
+            "Cyril of Jerusalem",
+            "Bernard of Clairvaux"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Cyril of Alexandria",
+            "Gregory of Nyssa",
+            "Robert Bellarmine",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "child-king"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "child-king",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Athanasius of Alexandria",
+            "Bede",
+            "Leo the Great",
+            "Bernard of Clairvaux",
+            "Gregory of Nazianzus",
+            "Hilary of Poitiers",
+            "Irenaeus of Lyons",
+            "Jerome",
+            "Ambrose of Milan",
+            "Gregory of Nyssa",
+            "Thomas Aquinas"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Cyril of Alexandria",
+            "Athanasius of Alexandria",
+            "Bede",
+            "Leo the Great"
+          ],
+          "component_keys": [
+            "born-of-god"
+          ],
+          "element_keys": [
+            "entrance-antiphon",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel-long",
+            "gospel-short",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "born-of-god",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/format.tex": "39debd5053dfbda5305e1534467a56f401786e3f103dfa420799edc2f24b7f38",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/homily.tex": "fba3bbf48af9e91b6c59144d7ee42bce9e49fc178abf250737f9152339c00b51",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/propers/verified.md": "cfb72cdd9d5c765e9d1bccdf7555b4d5b06b3a8719996dd784ff0e8f1e584b95",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md": "e9c1c6ad105fe7bc178bd9e4cf1d23184a62764b7d1829be54590d57da32edf4",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/scope.md": "dca441915bb5de71a1c2333edbce68ac644ee001d589a73a0baaecc862ed040a",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/homily/10-homily.tex": "5cfcb8c5a21196094ef56c55d1e810d898931d2776f5ce15d71fd6d0beb091a1",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/homily/90-note.tex": "cb6d611832979292ec10687017c4af084bec139f5cc12c92651a4edac6798eee",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "733b18d881ec677a",
+            "58af5fc897262fb4825cd99ff26346fcd3760164",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the homily Born of God (sections/homily/10-homily.tex), its note and References (90-note.tex), homily.tex, and the changed production and generation records. PASS: no blocking defect; two advisories. The speech makes one claim from the text, that John tells of our birth from God (1:13) immediately before the Word is made flesh (1:14), and Bede's reason for that order carries it through Hebrews, Isaiah 52, the Collect and the mixing of water and wine to Communion and to Leo's request for peace, which rests on the same verse. It would not survive other readings. It can be spoken as written, invents no anecdote, experience or clerical identity, and keeps the limit between Son by nature and children by grace. Checked against the sources: Bede, Homilies I.7 on John 1:12-14 (checked Latin passages, and the PL 94 machine text for its heading and for John 3:5); Leo, Sermon 26.5 (Feltoe's English and the PL 54 machine text); Jerome on Isaiah 52:9; Chrysostom on Matthew 2.2; Augustine, Tractates on John 2.13 and De peccatorum meritis II.38; Cyprian, Letter 63.13; the Collect, the mixing prayer and the Prayer after Communion as the leaf's audit records their Latin; and interpretations 2 and 3 of the study. The reports are faithful, and the note truthfully marks what is the preacher's own, including how the speech takes Leo's sentence on the Father's heirs. The spoken body counts 1,397 words, 10.7 to 11.6 minutes at 130 to 120 words a minute; that is arithmetic and not a timed delivery. The sealed input hashes matched. Its request to end a quarrel is not repeated in the other homilies of this provider's postconciliar series in the checkout. Limits: the United States Lectionary was not read; no page image, build, web conversion or mechanical check was run; the Missal's Latin was taken from the leaf's audit. research/production-review.md is in the review scope and was read, so the dispositions of the first homily review were seen before this verdict."
+}

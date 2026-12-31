@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 733b18d881ec677a
+COMMIT: 58af5fc897262fb4825cd99ff26346fcd3760164
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/30-child-king.tex, line 43; sections/40-born-of-god.tex, lines 34-35 and 140-142","problem":"In three places a text of the Mass is made to say what the study infers from it, against 'A text does what texts do' in guidance/editorial.md. 'The psalm shows how the peace was won' (30, line 43): the psalm sings of a victory and does not mention peace. 'The same news reaches Jerusalem in the first reading' (40, line 34): Isaiah says that Jerusalem is redeemed, not that a second creation is greater than the first. 'The peace it speaks of is the peace of children with their Father, and the worship it speaks of is what they owe him' (40, lines 140-142): the Prayer over the Offerings speaks of reconciliation and worship and says nothing of children. The inferences are sound and the scope appendix claims unnamed links as the study's own, but these sentences put them in the texts' mouths. There are three in the whole study, so this is not graded as a recurring pattern.","required_result":"State each as the study's inference. For example: 'The peace was won, and the psalm sings of a victory: ``His right hand hath wrought for him salvation'' (Ps 97:1).' And: 'For people who have been made God's children, the peace in this prayer is peace with their Father, and the worship is what they owe him.' And: 'In the first reading it is Jerusalem that is restored. Her deserts are to rejoice, because the Lord ``hath redeemed Jerusalem''.'","severity":"advisory"},{"id":"STU-005","location":"sections/30-child-king.tex, line 35 (Jerome, In Isaiam XIV, on 52:7)","problem":"'Jerome goes from the runner on the mountains straight to the child of the antiphon.' He does come to the child, in the words quoted, but not straight: he first explains the mountains as the apostles, the peace as the reconciling of Gentiles and Jews, and quotes a psalm on the abundance of peace. The join is Jerome's own and the use of it is right; only the adverb overstates it.","required_result":"Drop 'straight', or say what leads him there: 'Jerome, explaining the runner's peace, comes to the child of the antiphon.'","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

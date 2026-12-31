@@ -1,0 +1,33 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "Audit finding 2, its relationship rows, context row 11 and scope 2.2 state fines as a Latin text of Psalm 97:3 in Augustine and Cassiodorus, and Isaiah 52:10 as a likeness. Augustine's Latin is bound and admitted (row 360). The Isaiah 52:10 citation and its generated rows are gone, and scope 8 agrees. The same fault was found and repaired in audit finding 1: imperium is attested in a Latin text of Isaiah 9:6 by Leo, Sermo 59.4; Ambrose has principium or initium.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "note": "The join with Psalm 97 is withdrawn from the Bernard paragraph, the Alleluia row of Interpretation 1 and the list of joins; Psalm 95:2 is named as the nearer wording and a likeness Bernard does not state. Two more of the kind were repaired: Ambrose on Psalm 118 with Hebrews 1:3 (now marked synthesis and off the list), and the Alleluia row of Interpretation 3, classed as documented reception on a sermon that does not quote the verse. The locus for Athanasius is widened to Contra Arianos II.62-64.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-004",
+      "note": "Tractate 2 is bound for 2.5-2.7, 2.9-2.11 and as a whole for 2.1-2.4; De consensu evangelistarum IV.11-12 and Hexameron I.29 and I.33 are read, bound and admitted. The other works that scope 3.11 reported as read without a binding are bound too: 73 new bindings with 73 rows. The index's remaining records are listed in scope 3.11 with a reason each, and the statement on bindings names both unbound groups.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Advisories cleared: the psalm elements are entered as Psalm 97 in Vulgate numbering; Cassiodorus on Psalm 2:7 is labelled Latin; scope gives Psalm 97 for the Clementine and 98 (97) for the Nova Vulgata; scope 8 says that the dates come from the shared chronology corpus.",
+    "New evidence: Eusebius on Psalm 2:7 takes to-day of the begetting in the flesh. He is added in support to Interpretation 2 and scope 3.4; the interpretation's choice is unchanged.",
+    "Index counts now read 57 for Psalm 97 and 67 for Psalm 2:7, from this iteration's run.",
+    "Long homilies and tractates among the new bindings were read at the places that quote an appointed verse, and their rows say so.",
+    "Scope 3.11 had listed Bede on Luke 4:23. No passage record or tracked text of that place was found, so the claim was withdrawn; Bede on Luke 2:21, which quotes John 1:17, was read and bound.",
+    "Two Vatican pages were fetched on 30 December 2026 with a generic client name, HTTP 200, hashes matched: Benedict XVI, 23 December 2009 (Spanish), and Francis, Admirabile signum (English).",
+    "Library fault, not repaired here: the record of Aquinas on 2 Thessalonians (1858 Dessain, volume three) names second-thessalonians.pdf and pages.zip as tracked, but neither is in the checkout and .gitignore excludes the PDF. Binding the passage makes the source-dispositions check exit 1, so it is named in scope 3.11 and not bound."
+  ],
+  "stage": "research",
+  "summary": "The three blocking findings are repaired at every instance found: the antiphons' wording is traced to older Latin texts of their own verses, Bernard is no longer credited with a join to a psalm, and every source that scope.md reports as read in sections 3.1 to 3.11 is now bound and disposed. The four advisories are also cleared, and the chronology record, annotations and table are regenerated."
+}

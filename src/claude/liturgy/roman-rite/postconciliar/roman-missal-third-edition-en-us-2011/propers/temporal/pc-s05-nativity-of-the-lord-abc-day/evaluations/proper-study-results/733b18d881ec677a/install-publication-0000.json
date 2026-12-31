@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/main.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "The study, concise study and homily each have a release record (alpha, standing authorization); this guide's links and its one marker are in library/novus-ordo-liturgy.md, and the Spanish catalogue gives it as planned with a link to the English. web-edition.toml has its reviewed date and the inspection record. The study converts to the reviewed bytes (635e5490a76f...), and the publication-phase check, the conversion of all three web pages, check-web-edition, document-schema with its gates, document-library and release-bindings exit 0. Two things are open. (1) The engine's seal of the web review covers the reviewed date, which check-web-edition requires and the reviewed declaration did not have; the seal has therefore changed, and publication-gates is expected to stop with STALE-WEB-REVIEW and return to generate-web for a new web review of the same page. The other four seals are unchanged. (2) public-alpha check for this guide exits 1 with 'browser data: missing browser data output: bibles.json', because the shared browser data are not built here. Owed to the push: make prepare-browser-data, make check-sources and the deployment gates in AGENTS.md."
+}

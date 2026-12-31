@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: 733b18d881ec677a
+COMMIT: 58af5fc897262fb4825cd99ff26346fcd3760164
+STAGE: research-preflight
+ITERATION: 3
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-BELETH","location":"research/scope.md section 3.10; research/source-dispositions.toml","problem":"John Beleth is not named in the dossier. The library holds his chapter on the three Christmas Masses in checked Latin (Summa de ecclesiasticis officiis LXIX, PL 202, col. 76; passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxix-three-masses). He says that the third Mass joins both births, the Introit Puer natus est for the birth in time and the Gospel In principio for the eternal. Both texts belong to this Mass, and the author-standing registry lists him as an ecclesiastical writer, so he could only support.","required_result":"Beleth is disposed with a reason, and added to the commentator table if he is used.","severity":"advisory"},{"id":"RES-AQUINAS-V14","location":"research/interpretations.md, Interpretation 3, the Aquinas entry (about lines 569-570)","problem":"The entry says that Aquinas gives three reasons why v. 14 follows vv. 12-13. In Super Ioannem c. 1, lect. 7, the first of the three joins v. 14 to 'in propria venit' in v. 11; Chrysostom's joins it to v. 12 and Augustine's to v. 13.","required_result":"The entry says that the three reasons join v. 14 to vv. 11, 12 and 13 in turn, or claims only the two that concern vv. 12-13.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

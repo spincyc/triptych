@@ -1,0 +1,64 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": {
+    "admitted_passage_ids_added": [],
+    "advisories": "RES-205 is cleared.",
+    "changed_rows": {
+      "aquinas-john-1": {
+        "binding": 264,
+        "missing_criteria": [
+          "tracked-text-controller",
+          "passage-record"
+        ]
+      },
+      "durandus-rationale-6-13": {
+        "binding": 282,
+        "missing_criteria": [
+          "verified-transcription",
+          "passage-record"
+        ]
+      },
+      "haydock-notes": {
+        "binding": 286,
+        "missing_criteria": [
+          "author-standing",
+          "verified-transcription",
+          "passage-record"
+        ]
+      },
+      "rupert-de-divinis-officiis-3-22": {
+        "binding": 279,
+        "missing_criteria": [
+          "verified-transcription",
+          "passage-record"
+        ]
+      },
+      "sicard-mitrale-christmas": {
+        "binding": 280,
+        "missing_criteria": [
+          "verified-transcription",
+          "passage-record"
+        ]
+      }
+    },
+    "checks": [
+      "_proper_study.py source-dispositions --mode source: exit 0",
+      "tools/source-library validate --bindings (this leaf): exit 0",
+      "tools/source-library validate (unscoped, once): exit 0"
+    ],
+    "disposition_rows": {
+      "admitted": 342,
+      "deferred": 88,
+      "lead": 1,
+      "not-commentary": 57
+    },
+    "locus_rule": "Row added to src/sources/inventories/source-locus-patterns-v1.toml for work.thomas-aquinas.super-evangelium-ioannis-lectura, pattern 1\\.1[0-6]. The lecture headings of all 21 chapters were counted in the Corpus Thomisticum pages: chapter 1 has sixteen, no other more than eight.",
+    "registered": [],
+    "repair_check": "The authors named in the repair's added statements were checked against the bindings. Two gaps in places were found and closed; no author was without a binding.",
+    "retrievals": "Aquinas on John 1 and Haydock were fetched again; both hashes matched their records. Nothing fetched was added to the repository."
+  },
+  "stage": "source-registration",
+  "summary": "No new source had to be registered. The library's locus rules now admit lectures 10 to 16 on John 1, and binding 264 with its row names loci 1.10 and 1.11. Two bindings whose places fell short of what the repair says were extended (Durandus, by three lines, and Haydock, to Psalm 2:7), and the rows of the liturgical commentators were reconciled with their present use."
+}

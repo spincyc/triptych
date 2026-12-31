@@ -1,0 +1,103 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/source-dispositions.toml",
+  "disposition": "PASS",
+  "iteration": 3,
+  "notes": {
+    "admitted_passage_ids_added": [
+      "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.6",
+      "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-6.6",
+      "passage.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel.2.38",
+      "passage.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.16",
+      "passage.augustine-of-hippo.confessiones.ccel-web-2026-10-13.7.9.13",
+      "passage.augustine-of-hippo.confessiones.ccel-web-2026-10-13.7.9.14",
+      "passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.88",
+      "passage.methodius-of-olympus.symposium.ccel-web-2026-11-30.8.9"
+    ],
+    "bindings": "488. New: 483-488. Rebound: 462. Corrected: 256, 258, 480.",
+    "checks": [
+      "tools/source-library validate --bindings (this leaf): exit 0, 488 bindings",
+      "_proper_study.py source-dispositions --mode source: exit 0",
+      "tools/tpt commentary-work-index audit: exit 0, no error line; none of the errors about Bede's name is left",
+      "tools/source-library validate (unscoped): exit 0",
+      "git diff --check: exit 0",
+      "scripts/_catena.py check: exit 0"
+    ],
+    "copied_from_other_checkouts": {
+      "holy-family-1962": "work, edition and segment of De peccatorum meritis, and its containment entry",
+      "land-dawn": "artifact ia-leaf-n394-f90f0056"
+    },
+    "deferred_after_trial": {
+      "cassiodorus-psalm-96-6": [
+        "passage-record",
+        "verified-transcription"
+      ],
+      "john-of-damascus-fide-orthodoxa-4-14": [
+        "author-standing",
+        "passage-record"
+      ]
+    },
+    "disposition_rows": {
+      "admitted": 364,
+      "deferred": 97,
+      "lead": 1,
+      "not-commentary": 57
+    },
+    "edges_extended_to_psalm_2_7": [
+      "Bede, Expositio on Acts 13:33",
+      "Lapide on Acts 13:33",
+      "Lapide on Acts 13:34",
+      "Gregory of Nyssa on Ecclesiastes, homily 2",
+      "Cyril on John 7:39-42",
+      "Ambrose on Psalm 40:11-14"
+    ],
+    "edges_not_made": "None on Hebrews 1:5: none of these authors expounds it there. Augustine on 1 John, homily 2, also explains Psalm 2:7; it was not on the list and its three edges were left as they are.",
+    "for_the_coordinator": [
+      "The bytes of Cassiodorus on Psalm 96 stand here under edition 2026-12-30-latin-monumenta and in land-nativity and land-dawn under latin-corpus-corporum-monumenta-web-2026-12-24. The library refuses two owners of the same bytes, so the checkouts will collide when they land. Passage ps96-11 of the others holds Psalm 96:6.",
+      "John of Damascus is not in the author-standing registry. A row there would let IV.14 be admitted."
+    ],
+    "held_passage_review": "The preface of Bede's Retractatio: no-scripture-commentary.",
+    "owed": [
+      "make check-catena-accounting",
+      "make check-commentary-corpus and make check-source-inventory, with any refresh of their snapshots; neither was run"
+    ],
+    "page_images": "No ignored image was put in the checkout. The three page images are registered as remote, with address and hash; the downloaded copies are in the scratch folder only.",
+    "registered": [
+      "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.6",
+      "passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-6.6",
+      "passage.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel.2.38",
+      "passage.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.16",
+      "passage.augustine-of-hippo.confessiones.ccel-web-2026-10-13.7.9.13",
+      "passage.augustine-of-hippo.confessiones.ccel-web-2026-10-13.7.9.14",
+      "passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.88",
+      "passage.methodius-of-olympus.symposium.ccel-web-2026-11-30.8.9",
+      "passage.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource.praefatio",
+      "work.augustine.de-peccatorum-meritis-et-remissione",
+      "edition.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel",
+      "segment.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel.book-2",
+      "edition.methodius-of-olympus.symposium.ccel-web-2026-11-30",
+      "segment.methodius-of-olympus.symposium.ccel-web-2026-11-30.complete-text",
+      "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n61-7080fafd",
+      "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.6-checked-text-2429f37b",
+      "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n393-0ee80357",
+      "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n394-f90f0056",
+      "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-6.6-checked-text-db29b702"
+    ],
+    "still_deferred": {
+      "bede-retractatio-preface": [
+        "scripture-extent"
+      ],
+      "hilary-de-trinitate-other-places": [
+        "passage-record"
+      ],
+      "justin-and-irenaeus-other-places": [
+        "passage-record"
+      ],
+      "page images at 483-485": [
+        "tracked-text-controller"
+      ]
+    },
+    "translation_absences": "No row needed: every new passage is English or has its English beside it, and Bede's preface has no edge."
+  },
+  "stage": "source-registration",
+  "summary": "Checked passages now hold the three texts the interpretations rest on: Bernard, In vigilia Nativitatis VI.6, in Latin and English, read on page images; the preface of Bede's Retractatio; and Augustine, De peccatorum meritis II.38. Augustine, De spiritu et littera 16 and Confessions VII.9.13-14, Justin, Dialogue 88, and Methodius, Symposium VIII.9, were added too. Six expositions, each in the original and in English, now have an edge on Psalm 2:7. The rows for bindings 460-482 and the eleven changed ones were read again. Bernard's section stands in col. 112 alone, and its English on pp. 372-373; the records said otherwise and are corrected."
+}

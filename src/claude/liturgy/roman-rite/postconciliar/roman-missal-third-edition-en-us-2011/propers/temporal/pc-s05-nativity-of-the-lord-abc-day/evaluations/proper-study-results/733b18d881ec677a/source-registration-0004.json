@@ -1,0 +1,75 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/source-dispositions.toml",
+  "checks": [
+    {
+      "command": "source-dispositions --mode source",
+      "exit": 0
+    },
+    {
+      "command": "source-library validate --bindings (502 bindings)",
+      "exit": 0
+    },
+    {
+      "command": "_catena.py check",
+      "exit": 0
+    },
+    {
+      "command": "source-library validate, unscoped",
+      "exit": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit": 0
+    }
+  ],
+  "disposition": "PASS",
+  "iteration": 4,
+  "notes": [
+    "Bellarmine's landing entry already has the edges on Psalm 2:7, Hebrews 1:5 and Acts 13:33; all three are warranted.",
+    "Methodius, Symposium VIII.9: the ids differ. Here passage.methodius-of-olympus.symposium.ccel-web-2026-11-30.8.9; on the landing branch passage.methodius-of-olympus.symposium.clark-anf6-ccel-web-2026-11-30.8.9. Same bytes, lines and text. Left as it is; one should be dropped when both land, with the row at binding 474, the Catena entry and the containment basis repointed.",
+    "Aquinas has no edge on Hebrews 1: he cites it and does not explain it. The owed list had expected one.",
+    "The Catena refuses edges for Schuster because his work.toml lists English beside Italian as an original language while the edition names a translator. The passages are in held-passage-review.yaml.",
+    "artifact.toml of bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/ia-leaf-n24-0b9f35e3 has one id and different contents here and on the landing branch. Not in this assignment; not changed."
+  ],
+  "owed": [
+    "make check-catena-accounting",
+    "make check-commentary-corpus",
+    "make check-source-inventory",
+    "regeneration of docs/catena-collection.md and other inventories",
+    "checked passage of Bellarmine's Latin on Psalm 96:7-8 (volume II, p. 157), only if it is to be quoted",
+    "language statement in Schuster's work.toml, then his edges"
+  ],
+  "registered": [
+    "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-psalm-2-1ed1f5c8 (copied)",
+    "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-2-explanation-7 (copied)",
+    "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.psalm-2-nn5-6-checked-text-aeb2571c",
+    "edition.thomas-aquinas.super-psalmos.1863-parma",
+    "segment.thomas-aquinas.super-psalmos.1863-parma.psalm-2-nn5-6-checked-text",
+    "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5",
+    "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n6",
+    "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.christmas-day-first-and-third-mass-checked-text-dc8e86db",
+    "passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.three-masses-and-midnight-mass-pp364-366",
+    "passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.threefold-parousia-pp372-373",
+    "passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.third-mass-in-daylight-pp375-377"
+  ],
+  "rows": {
+    "admitted": [
+      "bellarmine-latin-psalm-2-7 (489)",
+      "aquinas-super-psalmos-2-parma (499)"
+    ],
+    "deferred": [
+      "schuster-mass-of-the-day (284, amended)",
+      "schuster-three-masses-and-midnight (500)",
+      "schuster-third-mass (502)"
+    ],
+    "not-commentary": [
+      "schuster-threefold-parousia (501)"
+    ],
+    "rejected": [
+      "aquinas-super-psalmos-2-7-8 (491)",
+      "augustine-locutiones-5-78 (492)"
+    ]
+  },
+  "stage": "source-registration",
+  "summary": "Checked passages now hold Bellarmine's Latin on Psalm 2:7 (taken over from the landing branch), Aquinas, Super Psalmos 2, nn. 5-6 (Parma XIV, p. 154), and what the guide quotes from Schuster. Justin, Dialogue 88 was replaced by the landing branch's record. Bindings 489-502, their rows and scope section 11 are up to date: 534 rows, of which 372 admitted, 101 deferred, 58 not commentary, 2 rejected, 1 lead."
+}

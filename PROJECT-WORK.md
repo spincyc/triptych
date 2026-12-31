@@ -2712,20 +2712,23 @@ accepted. A usage limit had stopped the first seven English runs in research on
 16 December. Their records were carried onto current `main` on 23 December and
 version 23 runs, which a version 22 run cannot become, verify them afresh.
 
-By 30 December eight of the English guides had been accepted. Seven ran under
+By 31 December nine of the English guides had been accepted. Seven ran under
 version 24: the 1962 Vigil, the 1962 Nativity, the postconciliar Vigil, the Mass
 during the Night, the Mass at Dawn, Mary, the Holy Mother of God, and the Holy
-Family, Year B. The 1962 Octave ran under version 26. The two Vigils, the 1962 Nativity, the Mass at Dawn, the Holy Family and
+Family, Year B. The 1962 Octave and the Mass during the Day ran under version 26.
+The two Vigils, the 1962 Nativity, the Mass at Dawn, the Holy Family and
 Mary are on the public site. The Pages run of `d71343b850`
 ([52878774264](https://github.com/spincyc/triptych/actions/runs/52878774264))
 succeeded on 30 December. The live study, concise study and homily of the
 Nativity, the Mass at Dawn and the Holy Family, and their print pages, match the
 local build of that commit byte for byte. Those of the two Vigils and Mary were
 compared with a later local build and differ from it only in navigation, dates
-and print manifests. Two English guides are unfinished. The Mass during the Day is
-at its concise study. The run of the 1962 Holy Family stopped on 30 December at
-its fifth research review: four reviews in a row had raised only new findings, and
-the engine then leaves it to a person whether to go another round. The Spanish
+and print manifests. The Mass during the Night, the 1962 Octave and the Mass
+during the Day wait for the maintainer's push. One English guide is unfinished,
+the 1962 Holy Family. Its first run stopped on 30 December at its fifth research
+review: four reviews in a row had raised only new findings, and the engine then
+leaves it to a person whether to go another round. The maintainer chose a new run
+on the same research, whose studies are in review. The Spanish
 editions of Mary, the Holy Mother of God, of the Holy Family, Year B, of both
 Vigils, of the 1962 Nativity and of the Masses during the Night and at Dawn have
 begun; the rest wait for their English counterparts or for a free place.

@@ -1,0 +1,25 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-BEDE-TODAY",
+      "note": "Expositio on Acts 13:33 bound in Latin and English and admitted. Interpretation 2 and scope 3.4 report both places. The order and purpose of the Retractatio rest on Bede's own preface (bound); that he changed his mind is marked synthesis. The difficulty no longer counts Bede with Hilary. Lapide on Acts 13:33-34 is bound, admitted and used in support.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-DURANDUS-TODAY",
+      "note": "Scope 6 says what Durandus says and what it does not prove; scope 3.4, 3.10 and the row durandus-rationale-6-13 record that he explains the Epistle by Hebrews 1:5 of the eternal birth; Interpretation 2 uses him in support at this Mass, with Gu\u00e9ranger.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-TEXT-TABLE",
+      "note": "Clementine six names, Douay five; Greek 52:7 'thy salvation'. Also corrected: Psalm 97 title, v. 4 and v. 6; Hebrews 1:1 (Byzantine verse division) and 1:5; the Hebrew names, which Jerome counts as six; and, in 2.1, the three quotations in Hebrews 1:5-6.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 3,
+  "notes": "Source registration owes: (1) Scripture edges to Psalm 2:7 (and Hebrews 1:5 where fitting) for the held passages of Bede's Expositio 13:33, Lapide on Acts 13:33-34, Gregory of Nyssa on Ecclesiastes 2, Cyril on John 7:39-42 and Ambrose on Psalm 40:11-14; their edges are now on the verse each expounds. (2) Checked passages, before the study quotes them: Bernard, In vigilia Nativitatis VI.6 (PL 183, Luddy p. 373), on which Interpretation 1 now rests one account; the preface of Bede's Retractatio; Augustine, De peccatorum meritis II.38; and, if quoted, Confessions VII.9.13-14, De spiritu et littera 16, Justin Dialogue 88, Methodius Symposium VIII.9, John of Damascus IV.14, Cassiodorus on Psalm 96:6. (3) The liturgical commentators (Rupert III.20 and III.22, Sicard, Honorius IV.103-106, Durandus VI.13, Schuster, Gu\u00e9ranger, Beleth 69) are still read in uncorrected machine text. (4) Beleth's held passage has no Scripture edge, because the library judged it an incidental citation. (5) The registered English translations quoted were not collated with their originals, except where the Latin is named beside them. Bindings 460-482 are new; 202, 219, 256, 258, 279-282, 284, 299 and 332 changed and their rows were pinned again. Further quotations found by wording and not bound are listed with reasons in the last two rows of scope.md 3.12. Limits: the word search does not reach a remote file without tracked text; Bernard's columns 111-112 are inferred from the optical text. No fetch was refused and no closed file was opened. Nine files were fetched, all HTTP 200 with matching hashes. Checks: _proper_study.py check --phase research --require-source-dispositions --mode source, exit 0; source-dispositions, exit 0; source-library validate --bindings (482 bindings), exit 0; proper-chronology annotations --presentation orientation-v4 --check, exit 0; git diff --check, exit 0. One blank line in scope.md was removed after the last run of the gate.",
+  "stage": "research",
+  "summary": "The three blocking findings are repaired and both advisories cleared. For the question on which each interpretation turns, the library was searched by verse (discover on Hebrews 1:5, Psalm 2:7, Acts 13:33, John 1:13, John 1:14, Isaiah 52:7-10 and Hebrews 1:1-6, exit 0 each) and by wording, and the whole Christmas chapters of Rupert, Sicard, Honorius, Durandus, Schuster, Gu\u00e9ranger and John Beleth were read. Interpretation 2 now reports Bede's two books, and gives the birth-in-time reading its full weight (Ambrose, Gregory of Nyssa, Cyril, Bede's Expositio, Eusebius, Chrysostom's second remark); it keeps eternity for the word in Hebrews, with Durandus and Gu\u00e9ranger as witnesses at this Mass, and takes the join with the birth from Bede and Schuster. The same kind of gap was found and closed in the other two: Bernard (In vigilia Nativitatis VI.6) gives a third account of the glory in John 1:14, and Augustine (De peccatorum meritis II.38), Cyril (on John 14:20) and Ambrose (on Psalm 37) bear on John 1:13-14. Section 2.2 was compared again with every text and seven cells corrected. RES-BELETH: Beleth is bound, disposed and in the commentator tables. RES-AQUINAS-V14: his three reasons are joined to vv. 11, 12 and 13 in turn. Honorius's chapters are now Gemma animae IV.103-106, the Day's IV.106, in scope.md, the binding and the row (honorius-gemma-4-106)."
+}

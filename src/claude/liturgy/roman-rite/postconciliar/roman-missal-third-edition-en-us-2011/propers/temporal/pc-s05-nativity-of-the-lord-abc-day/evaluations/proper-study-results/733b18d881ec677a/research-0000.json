@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "Receipts. Repository records: every binding resolves by its source_id. Downloads of 30 December are in <worker-scratch>/work/day/research-0/dl; fetch.tsv in <worker-scratch>/work/day/research-0 maps f<n> to the zero-based position the source had in source-bindings.toml before this stage's edit. The two Cassiodorus PDFs are in dl/cas. Current binding digests are in <worker-scratch>/work/day/research-0/digests.txt.",
+    "Owed by source registration, research/source-dispositions.toml (binding_index counts from 1): delete row usccb-readings-page-2025 (index 300); renumber indexes 301-330 to 300-329, and the row numbers named in the file's header comment (307 and above) likewise; repin binding_sha256 and source_fingerprint for indexes 62, 63 and 64 (Eusebius, In Isaiam 9-2, 52-1, 52-2; index 65, Psalm 97, did not move); write rows for the 28 new bindings, indexes 330-357.",
+    "Owed by source registration, passages: Cassiodorus on Psalm 2:7 is bound as a remote Spanish PDF with no passage record. Canonical Scripture edges for the new passages were not checked.",
+    "Checks: source-library validate --bindings exit 0 (357 bindings); proper-chronology record --check and annotations --check exit 0; chronology-table.tex equals the tool's output; git diff --check exit 0. _proper_study.py source-dispositions fails until the rows above are written. _proper_study.py --phase research check exits 1: missing tracked source payload sacramentarium-gregorianum-hadrianum/editions/wilson-1915/artifacts/ia-pdf-96fd93c7/source.pdf. That PDF is ignored by git and absent from this checkout; the check stopped there, so whatever it tests later was not reached.",
+    "Leo's Latin sermons (JSON) and Lombard on Psalm 97 no longer return the registered bytes; the words quoted stand in the new copies."
+  ],
+  "stage": "research",
+  "summary": "Checked the earlier research at its witnesses and revised it. The archived U.S. readings page is out of every record this stage owns, and statements about the U.S. Lectionary's wording are removed or restated from texts read. Text differences were collated again for every appointed verse, with the King James added and Isaiah 52:9 corrected. Discovery was rerun for all nine passages, and new witnesses (Bede, Leo, Bernard, Ambrose, Albert, Cassiodorus and others) were read and used or set aside with a reason. Chronology was regenerated and the bindings validate. The three interpretations keep their claims."
+}

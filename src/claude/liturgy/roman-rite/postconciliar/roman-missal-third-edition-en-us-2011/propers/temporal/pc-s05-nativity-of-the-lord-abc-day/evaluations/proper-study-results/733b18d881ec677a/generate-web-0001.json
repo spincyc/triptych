@@ -1,0 +1,15 @@
+{
+  "artifact_path": "build/web/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "STALE-WEB-REVIEW",
+      "note": "The declaration stands in its final form with its reviewed date, and the page was made afresh from it with unchanged bytes and recorded. The new independent review that the finding also requires is the next stage, web-review; it has not taken place yet.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": "The review went stale because installation (2a9a56614f) changed web-edition.toml. It is the only file among the current content and evidence inputs of the web seal that differs between the review commit 8c1d2f248f and HEAD; the line that counts there is reviewed = \"2026-12-31\", which is kept. The fields inspected, inspected_by and inspection still describe web-review iteration 0 and are left for the installation stage. tools/check-web-edition on this guide and tools/web-edition check on its three readers both exit 0.",
+  "stage": "generate-web",
+  "summary": "Converted the canonical study again from the committed sources (all three editions report uncommitted: false). The new page is byte-identical to the one already reviewed, SHA-256 635e5490a76f78614f0fafc0a844e98868e8bc17533bf8ce356155087de0499e, and snapshot-web wrote the same receipt, so no tracked file changed in this stage."
+}
