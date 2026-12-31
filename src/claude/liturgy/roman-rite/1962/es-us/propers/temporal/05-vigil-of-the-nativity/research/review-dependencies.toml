@@ -1,0 +1,42 @@
+# Records outside this leaf that its research relies on and that
+# research/source-bindings.toml does not already seal. Declared on 30 December
+# 2026 by the research stage (iteration 0) of proper-study run a137535a83628327 and
+# corrected the same day by its source-registration stage (iteration 1). The
+# research stage (iteration 1) added the note on the index of passage loci.
+#
+# - Rights and provenance behind propers/verified.md, the Spanish rights record
+#   that settles why no Spanish of the orations is printed, and the es-US names
+#   of the Mass parts and books.
+# - Titles, calendar and rubric inputs for the occurrence and the appointed loci,
+#   and the expected-target rows of this formulary.
+# - Author standing (research/scope.md 6) and the records behind
+#   commentary-work-index: loci, passages, and what each collected volume holds
+#   (research/scope.md 1 and 13).
+#
+# Not declared: the four research records of the English counterpart. They were
+# read as leads only. Every lead kept was read again at its source, which
+# research/source-bindings.toml binds (research/scope.md 10). They belong to
+# another edition and language of the 1962 books, and no file may be declared as
+# an input across that boundary.
+#
+# Nor declared: the index of passage loci, src/sources/commentary/fragment-loci/.
+# research/scope.md 13.1 compares it as it stood on 30 December 2026 and gives the
+# counts of that day. It grows with every passage the library registers for any
+# guide. What this guide takes from the passages it led to is bound.
+#
+# The chronology engine seals the corpus files it reads, so they are not listed.
+paths = [
+  "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
+  "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/liturgical-spanish-us-rights-v1.toml",
+  "src/sources/inventories/liturgical-terms-es-us-v1.toml",
+  "src/sources/inventories/missal-expected-targets-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/inventories/source-containment-v1.toml",
+  "src/sources/calendars/roman-1962/propers.yaml",
+  "src/sources/calendars/roman-1962/rubrics.yaml",
+  "src/sources/calendars/roman-1962/titles.yaml",
+  "src/sources/calendar-ics/es-US/titles.yaml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+]

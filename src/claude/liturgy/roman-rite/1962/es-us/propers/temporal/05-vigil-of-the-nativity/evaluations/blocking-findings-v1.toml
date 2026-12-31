@@ -1,0 +1,285 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity"
+provider = "claude"
+run_id = "a137535a83628327"
+workflow = "proper-study"
+workflow_version = 26
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 19
+observation_count = 3
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "a137535a83628327"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 1
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "a137535a83628327"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "a137535a83628327"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a137535a83628327"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a137535a83628327"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 2
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-009"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, lines 29-31 (paragraph 5)"
+problem = "«El ángel le quitó los dos temores» says that Joseph had both fears. They are two saints' rival explanations and exclude each other: for Chrysostom he feared offending God by keeping a woman he thought guilty; for Bernard he knew her purity and was in awe of her. The speech has just said «en cambio», and paragraph 3 says that the Gospel does not tell what Joseph thought, so the sentence contradicts what surrounds it."
+required_result = "Say that the angel's words remove whichever fear it was. For example: «Las palabras del ángel quitan cualquiera de los dos temores: María no tenía culpa ninguna, el niño venía del Espíritu Santo, y Dios mismo le mandaba a José que la recibiera.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-010"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, lines 14-20, 27-31 and 33-38 (paragraphs 3, 5 and 6)"
+problem = "The speech goes three times to the saints on Joseph's state of mind before its own argument begins. Bernard's opinion is given twice (unworthy to live with her; frightened by her greatness), and neither time with the reason that serves this homily: in II, 14 Joseph sees in Mary «la señal certísima de la presencia divina» and trembles, which is the fear of receiving God that the Communion paragraph later speaks to. In paragraph 6, Chrysostom's detail that Mary already lived in the house and had been dismissed only in thought is accurate, but the conclusion (if he leaves Mary he leaves the child) does not use it, and a listener has to hold it for nothing. Each statement is correct and can be followed, so this does not block."
+required_result = "Give Bernard's view once with its reason, and let paragraph 6 go straight to its conclusion. For example, in paragraph 3: «San Bernardo dice que José vio en María la señal de que Dios estaba en ella, y que se sintió indigno de vivir a su lado, como aquel centurión que no se creyó digno de que Jesús entrara en su casa.» In paragraph 6: «Recibir a María quería decir que José la tuviera consigo. El Hijo de Dios estaba ya en el seno de María. Si José dejaba a María, dejaba también a ese niño.» Chrysostom's premise and his explanation of «recibir» would then stay together in the note, where they already are. The count stays above 1,300 words."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-011"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, lines 83-86 (paragraph 13)"
+problem = "The longest sentence of the speech (46 words) carries four things at once: the chant borrows its words, it changes them, who spoke them to whom, and the two parts of the announcement. It also returns to the Introito straight after the consecration without telling the listener why; the reason, bread, comes only in the next sentence."
+required_result = "Tell the scene first and divide the sentence. For example: «Una vez, en el desierto, el pueblo de Israel tenía hambre. Moisés y Aarón le dijeron que esa tarde sabría que el Señor lo había sacado de Egipto, y que por la mañana vería la gloria del Señor. De ahí toma el Introito sus palabras, con algunos cambios. A la mañana siguiente, Dios le dio el maná, un pan que nadie había sembrado.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-012"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, lines 63-65 (paragraph 10)"
+problem = "«Dice que ahora lo recibimos con alegría, porque es nuestro Redentor» credits the Collect with a reason it does not give. The Latin is «quem Redemptórem læti suscípimus»: we receive him gladly as Redeemer. The expansive study describes it so («ahora lo reciben con gozo como Redentor»). The sense is sound, but the «porque» is the preacher's."
+required_result = "Report the prayer as it stands. For example: «Dice que ahora lo recibimos con alegría como Redentor nuestro. Y pide que, cuando venga a juzgar, podamos mirarlo sin miedo.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-013"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, line 11 (paragraph 2) and lines 113-115 (paragraph 17)"
+problem = "Two phrases are less natural to the ear than the rest. «No quería exponer a María delante de la gente» sounds like English \"expose\"; in Spanish the verb alone does not say that she would be shamed. «San Bernardo entiende por esa mañana la de un día que no se acaba» makes the listener recover «mañana» from «la» in the middle of a 35-word sentence."
+required_result = "Use plain spoken forms. For example: «no quería que María quedara deshonrada delante de la gente»; and «El Introito dice que por la mañana veremos la gloria del Señor. San Bernardo dice que esa es la mañana de un día que no se acaba, cuando la muerte haya sido vencida para siempre.»"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-AMBROSE-VINDICARE"
+severity = "advisory"
+location = "research/scope.md section 8.3, the item 'They do not say: Hilary, Irenaeus and Ambrose'"
+problem = "The record says that, for Ambrose, Joseph 'would have avenged it had he not acknowledged the mystery'. The Latin (Expositio in Lucam II, CSEL 32.4, in the bound passage) is 'qui posset et dolere iniuriam et uindicare obprobrium, si non agnosceret sacramentum': he could have resented the wrong and avenged the disgrace. Ambrose speaks of what a husband was in a position to do, which is why he is the fuller witness; he does not say what Joseph would have done. The sentence carries no reading, and interpretations.md does not repeat it."
+required_result = "The sentence says that Joseph could have resented the wrong and avenged the disgrace had he not acknowledged the mystery, or is removed."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-020"
+severity = "advisory"
+location = "sections/30-el-justo-y-el-nombre.tex:125-128 (San Ambrosio, In Lucam II, 1-7)"
+problem = "«Otros Padres no dicen qué había pensado José, y se fijan en su testimonio» is true of Hilary but gives only half of Ambrose. In the place the study cites (In Lucam II, 5) Ambrose does explain the word «justo»: \"pulchre autem docuit sanctus Matthaeus quid facere debeat iustus, qui probrum coniugis deprehenderit, ut incruentum ab homicidio, castum ab adulterio praestare se debeat\"; and just before it he says that Joseph wished to dismiss her because he saw with child a woman he had not known. He does not say outright that Joseph believed her guilty, so the sentence is not false, and research/scope.md 8.3 records the point. But the reader of the study's hardest place is left thinking that Ambrose is silent on why a just man would leave her."
+required_result = "Either say in a sentence what Ambrose draws from the verse, for example: «San Ambrosio saca de este pasaje una regla para el justo que descubre la falta de su esposa: ni derrama sangre ni sigue viviendo con ella. No dice que José la creyera culpable, y lo presenta como el testigo más seguro de su castidad»; or limit the opening sentence so that it does not suggest that Ambrose leaves «justo» unexplained."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-021"
+severity = "advisory"
+location = "sections/20-hoy-y-manana.tex:181-183 (San Gregorio Magno, Homiliae in Evangelia 20, 7)"
+problem = "The quoted words «todo hombre en esta vida no pudo ver la salvación de Dios, a saber, a Cristo» keep the Latin word order of the published translation. Read aloud, they say that nobody could see Christ in this life. Gregory means that not everyone could, and his argument for the Last Judgment depends on that. Some forty lines later Simeon sees him. The words agree with the registered passage; the fault is only that they stand without a gloss."
+required_result = "The listener hears «no todos». Paraphrase in place of the quotation, for example: «observa que en esta vida no todos los hombres pudieron ver a Cristo, que es la salvación de Dios»; or keep the quotation and add «es decir, no todos pudieron verlo»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-022"
+severity = "advisory"
+location = "sections/30-el-justo-y-el-nombre.tex:280-282 (los cuatro sentidos, Alegórico)"
+problem = "«José, hijo de David, recuerda la promesa hecha a su antepasado (san Juan Crisóstomo)» changes the subject of Chrysostom's sentence and leaves out Christ. In the homily, and in the study's own lines 141-143, it is the angel who reminds Joseph, by calling him son of David, of the one from whom Christ was to come. As printed, the clause can be heard as Joseph remembering, and it does not say what is fulfilled, which is what makes it an allegorical sense."
+required_result = "Name the angel and the fulfilment, for example: «Al llamar a José hijo de David, el ángel le recuerda la promesa hecha a su antepasado, de quien había de venir Cristo (san Juan Crisóstomo). José guarda el pan vivo, como el antiguo José guardó el trigo (san Bernardo).»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-023"
+severity = "advisory"
+location = "sections/30-el-justo-y-el-nombre.tex:117-120; sections/90-alcance-y-referencias.tex:175-180"
+problem = "Rabano Mauro is introduced as «el monje Rabano Mauro» and listed under «Otros escritores eclesiásticos». The repository's register of authors (author-standing-v1.toml, rabanus-maurus) and this leaf's research/scope.md both class him as a saint, and the study gives every other saint the title."
+required_result = "Give him the title («San Rabano Mauro, monje y después arzobispo de Maguncia») and place his entry in the Referencias where his standing is not contradicted by the heading."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-024"
+severity = "advisory"
+location = "sections/10-cada-texto.tex:49; sections/20-hoy-y-manana.tex:227; sections/30-el-justo-y-el-nombre.tex:33, 104; sections/40-hijo-de-david-rey-de-la-gloria.tex:9-10, 16, 37; sections/50-comparacion.tex:15"
+problem = "A few isolated phrases stop a listener in prose that is otherwise natural. They have different causes and do not make a pattern. (a) 10:49 «fue praedestinatus Hijo de Dios» leaves the Latin word unglossed. (b) 20:227 «con una advertencia dentro». (c) 30:33 «renunció al castigo y hasta a la vergüenza pública» can be heard as José's own shame. (d) 30:104 «consentir con una culpa» is a Latin construction. (e) 40:9-10 «se hace uno cristiano» is ambiguous to the ear. (f) 40:16 «quitar la extrañeza de que» is stiff. (g) 40:37 «Ambrosio dice así del nacimiento de Cristo el versículo» is heard first as «el nacimiento de Cristo el versículo». (h) 50:15 «cuentan con lo mismo» suggests relying on something."
+required_result = "Plain wording at each place, for example: (a) «fue predestinado, praedestinatus, Hijo de Dios con poder»; (b) «Y cantan lo que esperan todavía, y se les advierte que llegará un día en que nadie dejará de verlo»; (c) «renunció al castigo y ni siquiera quiso avergonzarla en público»; (d) «no puede consentir una culpa que conoce»; (e) «y que por esa misma gracia todo hombre llega a ser cristiano»; (f) «le sirve para explicar por qué no debe extrañarnos que Dios haya vivido entre nosotros»; (g) «Ambrosio entiende así, del nacimiento de Cristo, el versículo que hoy canta el Introito»; (h) «Las tres interpretaciones parten de lo mismo»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex l.56-58, 158, 173-174; sections/sintesis/01-inventario.tex l.5; sections/sintesis/04-temas.tex l.13-15, 51-52"
+problem = "Six isolated sentences are stiff or sound translated in otherwise natural Spanish. L.56-58 makes an abstract noun the actor («El saber del que habla Bernardo… mira a un día sin fecha… El de José mira a un niño… y le pide recibirlo»). L.173-174 «Con Crisóstomo, la Epístola enumera… Con Agustín, habla…» follows English use of 'with'. In l.158 «lo lleva» has no clear referent. «La misión de que crean todas las naciones» and «el encargo de que crean todas las naciones» are not how one says it. In the themes, «cada pregunta da lugar a una interpretación de toda la Misa» describes the guide's method."
+required_result = "Say these plainly. For example, l.56-58: «Bernardo habla de un día que nadie sabe cuándo llegará, y por eso pide velar. José espera a un niño que está por nacer, y ha de recibirlo con su madre y ponerle nombre.» L.173-174: «Según Crisóstomo, la Epístola enumera señales para reconocer a Cristo. Según Agustín, habla de una gracia…» Inventory: «de él ha recibido el encargo de llevar la fe a todas las naciones»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex l.6-11, 110, 134, 233"
+problem = "The three interpretations are known only by number. A reader who meets «la primera interpretación» at l.110, just after three explanations of Joseph's motive, or «la segunda» at l.233, has to go back to l.6-11 to recall which is meant. The subtitle of the document has names for them, but nothing ties those names to the numbers."
+required_result = "Give each interpretation a short name in l.6-11 (the subtitle's «Hoy y por la mañana», «El justo y el nombre», «El Rey de la gloria» would serve) and use the name, or a few words of its content, where it returns."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex l.280-286"
+problem = "The paragraph goes from Joseph receiving Mary to Bernard's words on the throne of David without a link. The reader is not told why the throne follows the door, and the section on the gates ends on an unexplained quotation."
+required_result = "Supply the link in a sentence, for example that the child Joseph receives in his house is the King of the psalm and the heir to David's throne; or move the Bernard quotation to the section on the son of David."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex l.201-204"
+problem = "Sicard's preferred explanation is compressed until it is vague: «más verdadera le parece la que lleva a la gloria de la resurrección». In his Latin (Mitrale V, 5) 'today' is the present life and 'morning' is the glory of the resurrection, as the accepted study says. The sentence is not false, but the reader loses the pairing that puts him beside Rupert."
+required_result = "State the pairing, for example: «pero llama más verdadera la explicación en que “hoy” es esta vida y la mañana, la gloria de la resurrección»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "sections/sintesis/90-aparato.tex l.16-18 and 83; sections/sintesis/10-comentario.tex l.31"
+problem = "Small inaccuracies in the apparatus. (a) «Cada cita de un autor lleva el nombre del traductor», but the quotation from Bernard III, 5 at l.31 has no translator beside it. (b) The limit on digital Greek texts names only Chrysostom and Athanasius. research/scope.md section 14 lists Cyril with them as optical-text Greek, and Cyril is quoted here in the guide's own translation. The accepted study has the same omission. (c) «se los leyó» reads awkwardly. (d) CSEL is not expanded."
+required_result = "Add «trad. Sabbatismus» at l.31. Name Cyril in the limit, and correct the study's sentence when that file is next opened. Write, for example, «Las obras de san Juan Crisóstomo, san Atanasio y san Cirilo se leyeron en ediciones griegas digitales que no se compararon con la página impresa». Expand CSEL as Corpus Scriptorum Ecclesiasticorum Latinorum."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-006"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex l.217-219"
+problem = "Jerome appears on Is 40 only for the baptism in the Jordan. The study names him among the authors who support the first interpretation because, in the same place, he says that the Church's teachers still call on people to make the heart's paths straight so as to deserve to see the glory of the Lord. That links conversion with seeing the glory, which is this interpretation's own point. Bernard carries the claim, so it is not lost, but the best support for that link is missing."
+required_result = "If the length allows, add one sentence with that teaching of Jerome, from the study's rendering jeronimo-is-11-caminos."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-0-1"
+severity = "advisory"
+location = "Page lines 289, 317, 323, 387, 431 and 565; sections/20-hoy-y-manana.tex, sections/30-el-justo-y-el-nombre.tex and sections/40-hijo-de-david-rey-de-la-gloria.tex; with the note «El castellano» in sections/90-alcance-y-referencias.tex"
+problem = "Five short running quotations are the study's own renderings but are not said to be so where they stand: Agustín, Enarratio 79, 3 («Si anduvimos errados…»); Crisóstomo, In Matthaeum 10 («toda la tierra y el mar, y la naturaleza humana entera»); Agustín, Sermo 51, 9 («El marido se turba…») and 51, 30 («El padre queda confirmado…»); Gregorio de Nisa, In ascensionem Christi («Y de nuevo es preciso…»). The appendix tells the reader that the quotations of the Fathers «llevan indicado el traductor». Four of the five stand near a block from the same work labelled «traducción propia»; the Chrysostom has no such neighbour. One published translation is in the same case: De civitate Dei XXII, 29 («se dejó ver en cuerpo…», line 323) is José Cayetano Díaz de Beyral's, who is named in the Referencias but not at the quotation. The locus is given each time, the wording agrees with research/renderings.toml, and no wrong translator is credited."
+required_result = "If the source is opened again, add «traducción propia» to the five citations, the Chrysostom first, and «trad. Díaz de Beyral» to the sixth, or word the appendix sentence so that it is true of them."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-0-2"
+severity = "advisory"
+location = "Page line 621, last sentence of the comparison; sections/50-comparacion.tex"
+problem = "«La [Fecha y lugar de los textos bíblicos] reúne lo que se sabe…» puts a feminine article before the title of the appendix and reads as a slip. The page's two other references say «el apéndice Fecha y lugar de los textos bíblicos»."
+required_result = "If the source is opened again, write «El apéndice Fecha y lugar de los textos bíblicos reúne…», as elsewhere."
+
+[[observations]]
+stage = "homily-review"
+location = "publication.toml, [document.homily] pdfsubject (generated into homily.tex)"
+note = "«quien viene al altar puede ser recibido esa misma noche en una persona» can be understood of the communicant who comes up to the altar; naming Jesus («y Jesús, que viene al altar, puede ser recibido…») would remove the doubt."
+
+[[observations]]
+stage = "web-review"
+location = "Section «Fecha y lugar de los textos bíblicos», page lines 623-703"
+note = "The generated chronology table and its notes are in English, and the page says so in Spanish. They come from the shared generator and not from this leaf's prose. The Gradual row for Ex 16, 6-7 stands before the Introit row for the same verses. The rows agree with the annotations in research/chronology-annotations.tex."
+
+[[observations]]
+stage = "web-review"
+location = "Publication preview"
+note = "The PDF action, the language switch and the links to companion documents need the built browser data and were not seen. They remain to be looked at once the site is assembled."

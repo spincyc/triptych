@@ -1,0 +1,196 @@
+schema = 2
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+appointed_text_completeness = "complete"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+# The ten keys of propers/verified.md in liturgical order. The Alleluia is
+# printed in the formulary for a Sunday only and is not said in 2026.
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-date-location"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/00-apertura.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md"]
+
+[[components]]
+key = "appointed-texts"
+kind = "appointed-text"
+path = "sections/05-textos.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "each-element"
+kind = "proper-treatment"
+path = "sections/10-cada-texto.tex"
+modes = ["research"]
+depends_on = ["appointed-texts"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "today-and-morning"
+kind = "interpretive-lane"
+path = "sections/20-hoy-y-manana.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "just-man-and-the-name"
+kind = "interpretive-lane"
+path = "sections/30-el-justo-y-el-nombre.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "son-of-david-king-of-glory"
+kind = "interpretive-lane"
+path = "sections/40-hijo-de-david-rey-de-la-gloria.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/50-comparacion.tex"
+modes = ["research"]
+depends_on = ["today-and-morning", "just-man-and-the-name", "son-of-david-king-of-glory"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "scriptural-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "epistle", "gradual", "gospel", "offertory", "communion"]
+references = ["format.tex", "research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml", "research/scope.md"]
+
+[[components]]
+key = "study-apparatus"
+kind = "terminal-apparatus"
+path = "sections/90-alcance-y-referencias.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-bindings.toml"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/sintesis/01-inventario.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "propers/verified.md"]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/sintesis/02-panorama.tex"
+modes = ["synthesis"]
+depends_on = ["concise-inventory"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "concise-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "epistle", "gradual", "gospel", "offertory", "communion"]
+references = ["format.tex", "research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml"]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/sintesis/04-temas.tex"
+modes = ["synthesis"]
+depends_on = ["concise-overview"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/sintesis/10-comentario.tex"
+modes = ["synthesis"]
+depends_on = ["concise-themes"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/sintesis/90-aparato.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+[[components]]
+key = "homily-body"
+kind = "homily"
+path = "sections/homilia/10-homilia.tex"
+modes = ["homily"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/renderings.toml"]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homilia/90-nota.tex"
+modes = ["homily"]
+depends_on = ["homily-body"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["format.tex", "research/scope.md", "research/renderings.toml"]
+
+[[lanes]]
+key = "today-and-morning"
+authors = ["Bernard of Clairvaux", "Jerome", "Cyril of Alexandria", "Gregory the Great", "Irenaeus of Lyons", "Augustine of Hippo", "John Chrysostom", "Gregory of Nyssa", "Hilary of Poitiers", "Bede", "Cassiodorus", "Rupert of Deutz", "Honorius Augustodunensis", "Sicard of Cremona", "William Durandus"]
+carrying_authors = ["Bernard of Clairvaux", "Jerome", "Cyril of Alexandria", "Gregory the Great"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+component_keys = ["today-and-morning"]
+
+[[lanes]]
+key = "just-man-and-the-name"
+authors = ["John Chrysostom", "Augustine of Hippo", "Jerome", "Bede", "Bernard of Clairvaux", "Peter Chrysologus", "Hilary of Poitiers", "Ambrose of Milan", "Cyril of Alexandria", "Justin Martyr", "Rabanus Maurus", "Thomas Aquinas", "Sicard of Cremona", "Ildefonso Schuster", "John Paul II"]
+carrying_authors = ["John Chrysostom", "Augustine of Hippo", "Jerome", "Bede", "Bernard of Clairvaux", "Peter Chrysologus"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+component_keys = ["just-man-and-the-name"]
+
+[[lanes]]
+key = "son-of-david-king-of-glory"
+authors = ["Gregory of Nyssa", "Ambrose of Milan", "Irenaeus of Lyons", "Augustine of Hippo", "John Chrysostom", "Bernard of Clairvaux", "Athanasius of Alexandria", "Cyril of Alexandria", "Robert Bellarmine", "Thomas Aquinas", "Rupert of Deutz", "Honorius Augustodunensis"]
+carrying_authors = ["Gregory of Nyssa", "Ambrose of Milan", "Irenaeus of Lyons", "Augustine of Hippo", "John Chrysostom", "Bernard of Clairvaux"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+component_keys = ["son-of-david-king-of-glory"]
