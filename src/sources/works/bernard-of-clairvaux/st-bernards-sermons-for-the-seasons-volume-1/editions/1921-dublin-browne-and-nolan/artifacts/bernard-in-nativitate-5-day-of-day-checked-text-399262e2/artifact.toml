@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-nativitate-5-day-of-day-checked-text-399262e2"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences of the Mount Melleray English translation published at Dublin in 1921, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page image artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n437-a2457047 (SHA-256 a2457047bf183edff11ec8b3b36318040dbb133cca203053f55c7f66517873c3) on 2026-12-24; the volume's optical text was used only to find the place. Printed page 416."
+retrieved = "2026-12-24"
+sha256 = "399262e2c21a1b686343db13391b761003a4dd81a1ef54227f309058847ac708"
+byte_size = 813
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/bernard-in-nativitate-5-day-of-day-checked-text-399262e2/bernard-in-nativitate-5-day-of-day.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n437-a2457047"
+transformation = "Transcribe the named sentences from the page image, one sense unit to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta.monumenta-ps2-latin-815c7e7f"
+edition_id = "edition.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The file holds the printed Latin alone. Cassiodorus wrote in the sixth century, and the printing from which the transcription descends, Migne's Patrologia Latina 70, belongs to a series printed between 1844 and 1866. The host's markup, links and scripts are removed."
+rights_jurisdiction = "United States"
+provenance = "Derived by script on 30 December 2026 from the exact page named in derived_from. No source text passed through a language model."
+retrieved = "2026-12-30"
+sha256 = "815c7e7fd73de718967ac1d8633636d2823501b56a069a64e23fb226ead8fd0e"
+byte_size = 23918
+path = "src/sources/works/cassiodorus/expositio-psalmorum/editions/2026-12-30-latin-monumenta/artifacts/monumenta-ps2-latin-815c7e7f/cassiodorus-ps2-latin.txt"
+derived_from = "artifact.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta.monumenta-ps2-30366668"
+transformation = "Keep each table row whose first cell carries the host's sectio anchor. Take its second cell, replace every tag with a space, decode HTML entities, normalise to NFC and collapse white space. Write one UTF-8 line for each sectio: the host's number, a tab and the text. The same script, run on the registered Psalm 88 page of 7 December 2026, reproduced the registered text of that psalm byte for byte."
+encoding = "utf-8"
+indexable = true
+notes = "Vulgate Psalm 2, 27 lines, one for each sectio. Migne's marginal verse numbers stand as (Vers. N.) and his variants and references in square brackets. In this psalm they agree with the Clementine verse numbers at the verses used."

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-nativitate-2.4-novam-commisturam-checked-text-c5aedc79"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences of Bernard's Latin printed at Paris in 1854, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page image artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n66-858c5155 (SHA-256 858c5155c20ddf9616de34a71936f5976e0263ebd0b3702239e3e2f9723c46c3) on 2026-12-24; the volume's optical text was used only to find the place. Column 121. The page prints cunjunctio, which is kept."
+retrieved = "2026-12-24"
+sha256 = "c5aedc797557ee32faa2f14389de5327907c592cb06b82fccae2cd747d1ccc31"
+byte_size = 876
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-nativitate-2.4-novam-commisturam-checked-text-c5aedc79/bernard-in-nativitate-2.4.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n66-858c5155"
+transformation = "Transcribe the named sentences from the page image, one sense unit to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"

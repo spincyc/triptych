@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.psalm-2-nn5-6-checked-text-aeb2571c"
+edition_id = "edition.thomas-aquinas.opera-omnia-volume-14.1863-parma"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The volume was printed in 1863 and is in the United States public domain by date of publication. The file was transcribed from the page image and contains no scan or text-layer matter."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription, made on 2026-12-30, from artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-pdf-aab1181a (SHA-256 aab1181a5bf4152a7d88720042574f8203ec8a5938a4baa709298f32e0c229f2), PDF page 170, printed page 154, both columns. The volume was fetched whole that day and its hash matched. The optical text was used to find the place. The finished text was compared word by word with the Corpus Thomisticum page cps02.html, which gives the Parma text; apart from etc. there written out as et cetera, no word differs."
+retrieved = "2026-12-30"
+sha256 = "aeb2571caa9909c028c2272b4a7e157d13526c71eef09ad54df631efdcb368bd"
+byte_size = 4815
+path = "src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/psalm-2-nn5-6-checked-text-aeb2571c/psalm-2-nn5-6.txt"
+derived_from = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-complete-pdf-aab1181a"
+transformation = "Read on the page image at 300 and 600 dpi and transcribed with one numbered paragraph per LF-terminated UTF-8 line. The printed wording, spelling, capitals, punctuation and inline references are kept. Line-end hyphens are joined and the quotation marks repeated at the head of each line are left out. Worn letters, and two worn full stops (after Hebr and after in me), are restored where the word is clear. The paragraph numbers, running head, page number and italics are omitted."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-vigilia-nativitatis-6.6-checked-text-db29b702"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one paragraph of the Mount Melleray translation of Bernard, in a printing that is dated 1921 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page images ia-leaf-n393-0ee80357 and ia-leaf-n394-f90f0056 of this edition on 2026-12-30; derived_from names the first. The tracked optical text ia-djvu-text-a66ad9a3 was used to find the place."
+retrieved = "2026-12-30"
+sha256 = "db29b702df6bee3ca89a48a59e60ddcf54dec2a800907f9d534f69b7d48173ad"
+byte_size = 1868
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/bernard-in-vigilia-nativitatis-6.6-checked-text-db29b702/bernard-in-vigilia-nativitatis-6.6.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n393-0ee80357"
+transformation = "Transcribe the whole paragraph from the page images, one sentence to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, capitals, punctuation and quotation marks; join words divided at line ends and close the printer's spaces beside quotation marks; leave out italics, running heads and page numbers."
+indexable = true
+encoding = "utf-8"

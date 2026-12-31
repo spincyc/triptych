@@ -1,5 +1,5 @@
 schema: triptych-catena-held-passage-review/v1
-reviewed_on: '2026-12-28'
+reviewed_on: '2026-12-30'
 scope: 'Bounded record-level review of every pre-change unmapped passage with explicit text: 114 verified
   records and 202 inspected records, plus ten Luther passages removed from the active mapping. The controlling
   metadata, text, context and notes determine these dispositions. This is not new image collation, work-wide
@@ -28,7 +28,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   A 2026-12-30 review records three passages registered for the Mass at Dawn of the Nativity, two of
   Alphonsus on Titus 3:4 and Schuster on that Mass, which await a correction of their edition or work record.
   The same day''s review records Bernold and Sicard on the octave of the Nativity, who explain the day and its
-  chants and no verse.'
+  chants and no verse.
+  A 2026-12-30 review adds the preface of Bede''s Retractatio on Acts, which expounds no verse,
+  and three passages of Schuster on Christmas Day, two of which await a correction of their work record.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -47721,3 +47723,29 @@ reviews:
   basis: Mitrale V.7, PL 213:226, says why the octave of the Nativity is kept and draws the reason from
     two antiphons of the Office. It names no verse of Scripture. The part of the chapter on the
     Circumcision is a passage of its own.
+- passage_id: passage.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource.praefatio
+  passage_sha256: 8b63984f4037f75d7548b42e89034321d833e774f972da03e2dc9a4a39dc34a5
+  disposition: no-scripture-commentary
+  basis: 'The preface says why Bede wrote the book: to add what his exposition of Acts had said too briefly and
+    to mend what it had said otherwise than he liked. He names the variants of the Greek copies as a matter for
+    learning only. The verses of Isaiah and Genesis are examples of differences between the Hebrew and the Greek,
+    and none is expounded.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.three-masses-and-midnight-mass-pp364-366
+  passage_sha256: 9bbded20a1ef8bc459cf3842bffd3f2d509d61b16e1228e751e043afa7014d90
+  disposition: needs-admission
+  basis: The checked paragraphs from volume I, pp. 364-366, comment on Psalm 2:7, as the Introit and the Alleluia of the
+    older midnight Mass, and on Psalm 109 as its Gradual. The work record lists English beside
+    Italian among its original languages, while this English edition names a translator, so an edge is refused. Correct
+    the language statement of the work record before adding the edge.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.threefold-parousia-pp372-373
+  passage_sha256: a97068700cafd4faeaa0d1e54f4115529fc36f4d674476eeca7173361cadf81a
+  disposition: no-scripture-commentary
+  basis: The paragraph from volume I, pp. 372-373, sets out three comings of Christ that the Christmas liturgy foreshadows.
+    It quotes and expounds no verse.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.third-mass-in-daylight-pp375-377
+  passage_sha256: f28879551f08e154f1bf5e3bbfc6aa526cad1183806d04dbe82d9a9ccf333287
+  disposition: needs-admission
+  basis: The checked paragraphs from volume I, pp. 375-377, comment on Isaiah 9:6, Hebrews 1:1-12, Psalm 97, John 1:1-14
+    and Psalm 88:12 and 15 as they stand in the older third Mass of Christmas. The work record lists English beside
+    Italian among its original languages, while this English edition names a translator, so an edge is refused. Correct
+    the language statement of the work record before adding the edge.

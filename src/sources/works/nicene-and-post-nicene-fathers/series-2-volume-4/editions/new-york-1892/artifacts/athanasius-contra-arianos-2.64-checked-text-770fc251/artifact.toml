@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.athanasius-contra-arianos-2.64-checked-text-770fc251"
+edition_id = "edition.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences of the English translation published at New York in 1892, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page image artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-leaf-n478-1b30a291 (SHA-256 1b30a2914a701f9b4410832078027a670bb8a33bd0f26b31d58ea4839ae87100) on 2026-12-24; the volume's optical text was used only to find the place. Printed page 383, right column."
+retrieved = "2026-12-24"
+sha256 = "770fc251fe5e00eb4a58558dad64c45742c4d85c987935b6cb3cb3eafec92194"
+byte_size = 483
+path = "src/sources/works/nicene-and-post-nicene-fathers/series-2-volume-4/editions/new-york-1892/artifacts/athanasius-contra-arianos-2.64-checked-text-770fc251/athanasius-contra-arianos-2.64.txt"
+derived_from = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-leaf-n478-1b30a291"
+transformation = "Transcribe the named sentences from the page image, one sense unit to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"

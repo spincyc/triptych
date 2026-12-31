@@ -798,7 +798,7 @@ author = "Thomas Aquinas"
 title = "Postilla super Psalmos"
 work_id = "work.thomas-aquinas.super-psalmos"
 locator = "the exposition the volume title calls 'in Psalmos L'"
-basis = "Container title; the index's alias group for Postilla super Psalmos includes 'expositio in psalmos'. Which psalms the volume reaches the record does not state beyond that title; the extent-gating table in guidance/reading-plan-for-agents.md records the Postilla stopping at Psalm 54."
+basis = "Container title; the index's alias group for Postilla super Psalmos includes 'expositio in psalmos'. Which psalms the volume reaches the record does not state beyond that title; the extent-gating table in guidance/reading-plan-for-agents.md records the Postilla stopping at Psalm 54. Segment segment.thomas-aquinas.super-psalmos.1863-parma.psalm-2-nn5-6-checked-text holds paragraphs 5 and 6 on Psalm 2, printed p. 154."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -1027,6 +1027,14 @@ locator = "CCEL NPNF1-5, lines 12045–15502"
 whole = true
 basis = "Segment segment.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.book-1 contains the one book addressed to Marcellinus, from the title through the final note to chapter 66. On Nature and Grace follows at line 15507."
 
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "De peccatorum meritis et remissione"
+work_id = "work.augustine.de-peccatorum-meritis-et-remissione"
+whole = true
+locator = "CCEL text: Book I is headed at physical line 5635, Book II at 8566 and Book III at 11031. The extract from the Retractations on De spiritu et littera follows Book III."
+basis = "The volume heads the constituent A Treatise on the Merits and Forgiveness of Sins, and on the Baptism of Infants, in three books. Segment segment.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel.book-2 bounds Book II."
+
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-6"
 manifest_sha256 = "ed3eae018d1b07504a5146903ecf63d241ec898e0dbf3f7c2b816fee340f2887"
@@ -1078,6 +1086,14 @@ title = "Sermo XCVIII"
 work_id = "work.augustine.sermo-98"
 locator = "among the 'Homilies on the Gospels'"
 basis = "edition.augustine.sermo-98.english-npnf1-6-new-advent-web-2026-09-05 cites this volume."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Sermo CXXI"
+work_id = "work.augustine.sermo-121"
+whole = true
+locator = "Sermon LXXI of the New Testament lessons, numbered CXXI in the Benedictine edition; CCEL text, physical lines 45389-45504"
+basis = "Segment segment.augustine.sermo-121.ccel-web-2026-09-17.complete-sermon."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-7"
@@ -1381,6 +1397,14 @@ whole = true
 locator = "Letter LIX, To Epictetus, printed pp. 570-574 (section 5 on p. 572, PDF page 668), before Letter LX, to Adelphius."
 basis = "The table of contents lists the letter at p. 570 among the personal letters translated by Archibald Robertson. The heading was read on the page image; sections 1-12 stand in the optical text at lines 86131-86821. Passage athanasius-ad-epictetum-5 is filed under edition.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892."
 
+[[containers.constituents]]
+author = "Athanasius of Alexandria"
+title = "Orationes contra Arianos"
+work_id = "work.athanasius-of-alexandria.orationes-contra-arianos"
+whole = true
+locator = "Four Discourses against the Arians; II.59 on p. 380 and II.64 on p. 383"
+basis = "Passages passage.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.athanasius-contra-arianos-2.59 and athanasius-contra-arianos-2.64, read on the page images. The table of contents lists all four Discourses."
+
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-5"
 manifest_sha256 = "d7f013a1c553bde8d26f95c6d03a7abbad567bb4e1d077ccd55ff94ce9043c0c"
@@ -1412,8 +1436,10 @@ basis = "Description: 'the Great Catechism'; edition.gregory-of-nyssa.oratio-cat
 [[containers.constituents]]
 author = "Gregory of Nyssa"
 title = "Against Eunomius"
+work_id = "work.gregory-of-nyssa.contra-eunomium"
 whole = true
-basis = "Description: 'Against Eunomius'."
+locator = "CCEL text: Book I is headed at physical line 2885 and Book XII at 21359; the Answer to Eunomius' Second Book follows at 22219."
+basis = "Description: 'Against Eunomius'. Segment segment.gregory-of-nyssa.contra-eunomium.2026-12-24-npnf2-5-ccel.4.3 bounds part of Book IV."
 
 [[containers.constituents]]
 author = "Gregory of Nyssa"
@@ -1444,6 +1470,14 @@ work_id = "work.jerome.quaestiones-hebraicae-in-genesim"
 whole = false
 locator = "Preface to the Book of Hebrew Questions, CCEL lines 52378–52464; its heading begins at 52373 and the footnotes follow at 52467."
 basis = "The volume contains only Jerome’s prefatory defence of the versional method, ending with the image of spectres in the dark. The actual questions on Genesis belong to a different component of the Latin print and are absent from this historical English."
+
+[[containers.constituents]]
+author = "Jerome"
+title = "Adversus Iovinianum"
+work_id = "work.jerome.adversus-iovinianum"
+whole = true
+locator = "CCEL text: headed Against Jovinianus at physical line 38615, Book II at 42673; Against Vigilantius follows at 45564."
+basis = "The volume prints both books. Segment segment.jerome.adversus-iovinianum.2026-12-24-npnf2-6-ccel.2.29 bounds one section of Book II."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-7"
@@ -1519,8 +1553,10 @@ unresolved = "'Including' names one work of John of Damascus; his others in the 
 [[containers.constituents]]
 author = "Hilary of Poitiers"
 title = "On the Trinity"
+work_id = "work.hilary-of-poitiers.de-trinitate"
 whole = true
-basis = "Description: 'Hilary of Poitiers on the Trinity'."
+locator = "CCEL text: headed at physical line 10311, Book XII at 25396; the Homilies on the Psalms follow at 26812."
+basis = "Description: 'Hilary of Poitiers on the Trinity'. Segment segment.hilary-of-poitiers.de-trinitate.2026-12-24-npnf2-9-ccel.1.10-11 bounds two sections of Book I."
 
 [[containers.constituents]]
 author = "John of Damascus"
@@ -1568,6 +1604,14 @@ title = "Regula pastoralis"
 work_id = "work.gregory-the-great.regula-pastoralis"
 whole = true
 basis = "edition.gregory-the-great.regula-pastoralis.english-npnf2-12-new-advent-web-2026-09-05."
+
+[[containers.constituents]]
+author = "Leo the Great"
+title = "Epistula XXVIII ad Flavianum"
+work_id = "work.leo-the-great.epistula-28"
+whole = true
+locator = "CCEL text: headed Letter XXVIII at physical line 4586; Letter XXIX follows at 5174."
+basis = "Segment segment.leo-the-great.epistula-28.feltoe-npnf2-12-1895-ccel.28.2 bounds its second chapter."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-13"
@@ -68077,8 +68121,18 @@ unresolved = "The doctrinal and moral treatises are named as groups only and are
 [[containers.constituents]]
 author = "Augustine of Hippo"
 title = "De Trinitate"
+work_id = "work.augustine.de-trinitate"
 whole = true
-basis = "Edition title: 'On the Holy Trinity'."
+locator = "CCEL text: Book I is headed at physical line 987 and Book XV at 16820; the Enchiridion follows at 19432."
+basis = "Edition title: 'On the Holy Trinity'. Segment segment.augustine.de-trinitate.2026-12-24-npnf1-3-ccel.13.9.12 bounds one section of Book XIII."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
+title = "Enchiridion ad Laurentium"
+work_id = "work.augustine.enchiridion-ad-laurentium"
+whole = true
+locator = "CCEL text: title page at physical line 19432, the work headed at 19500 and chapter 1 at 19523."
+basis = "The volume prints the work whole under the heading The Enchiridion. Segment segment.augustine.enchiridion-ad-laurentium.2026-12-24-npnf1-3-ccel.49 bounds chapter 49."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-1-volume-4"

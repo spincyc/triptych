@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-nativitate-5.5-dies-ex-die-checked-text-9676d04d"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences of Bernard's Latin printed at Paris in 1854, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page image artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n70-c03fdcb7 (SHA-256 c03fdcb7eb295bd93819e53ccc7c51c866e13b175581fa7f7b2ec5742228def3) on 2026-12-24; the volume's optical text was used only to find the place. Column 130."
+retrieved = "2026-12-24"
+sha256 = "9676d04d65b0017b31bef52f488654db1d1c2e85e724cd571ef2a252660910b7"
+byte_size = 660
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-nativitate-5.5-dies-ex-die-checked-text-9676d04d/bernard-in-nativitate-5.5.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n70-c03fdcb7"
+transformation = "Transcribe the named sentences from the page image, one sense unit to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.i.7-on-john-1.5-checked-text-ce37b205"
+edition_id = "edition.bede.homiliae-evangelii.1862-migne-pl-94"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed at Paris in 1862, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page image artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n25-7beb65f4 (SHA-256 7beb65f4ba51f77c194d167c82a210ade1171086a0cefc2e3dde6d4795f6128e) on 2026-12-24; the volume's optical text was used only to find the place. Homilia VII, col. 40."
+retrieved = "2026-12-24"
+sha256 = "ce37b205dad883dd40acb00e73b2e72b47bcf163c890275c34fa81b868041a53"
+byte_size = 915
+path = "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/i.7-on-john-1.5-checked-text-ce37b205/bede-i-7-john-1-5.txt"
+derived_from = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n25-7beb65f4"
+transformation = "Transcribe the named sentences from the page image, one sense unit to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"

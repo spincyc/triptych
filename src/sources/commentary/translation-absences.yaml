@@ -41,7 +41,7 @@
 #   not-surveyed          nobody has looked; this is data, not an estimate
 #   no-verified-translation  a bounded search found no eligible English counterpart
 schema: triptych-commentary-translation-absences/v1
-updated: 2026-12-28
+updated: 2026-12-30
 
 question: >-
   for each work the catena holds, is there a public-domain English translation
@@ -807,6 +807,24 @@ absences:
   reason: English versions appeared in 1989 and 2016. No permission to reproduce either translation here was established.
   evidence: 'Thomas Aquinas in English lists both versions under Expositio in Job ad litteram. The Uganda Martyrs University catalogue identifies Anthony Damico as translator of The Literal Exposition on Job (Scholars Press, 1989). The Aquinas Institute credits Brian Thomas Becket Mullady for its 2016 bilingual edition. The online text edited by Joseph Kenny does not establish a separate right of redistribution. https://aquinas-in-english.neocities.org/ https://catalogue.umu.ac.ug/bib/30071 https://www.aquinasinstitute.org/post/announcing-the-release-of-aquinas-s-commentary-on-job https://isidore.co/aquinas/SSJob.htm'
   overturned_by: A public-domain English witness, an applicable open licence or permission to publish an identified translation.
+- work_id: work.thomas-aquinas.super-psalmos
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-30'
+  aliases_searched:
+  - Postilla super Psalmos
+  - Commentary on the Psalms
+  - Commentary on Psalms Aquinas English translation Psalm 2
+  - Aquinas Translation Project
+  reason: The complete translation is of 2022 and in copyright. The other English versions found are modern too, and no
+    permission to publish them was found. No public-domain English was found.
+  evidence: 'Thomas Aquinas in English (https://aquinas-in-english.neocities.org/) lists three under Postilla super
+    Psalmos. They are the Commentary on Psalms by Albert Marie Surmanski, Maria Veritas Marks and John R. Gilhooly (Emmaus
+    Academic, 2022), with its text at https://aquinas.cc/la/en/~Psalm; the versions by Hugh McDonald, Stephen Loughlin
+    and others at DeSales University, marked as in progress; and Matthew Rzeczkowski on the prologue and Psalm 45 (New
+    City Press, 1995). The DeSales host did not answer on 30 December 2026, so whether it has Psalm 2 was not learned.
+    One web search was made and no catalogue was searched.'
+  overturned_by: A redistribution grant or an identified public-domain translation of the passage.
 - work_id: work.alonso-tostado.commentaria-in-quartum-librum-regum
   language: en
   finding: no-verified-translation

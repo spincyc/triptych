@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.bernard-in-nativitate-2-new-seal-checked-text-b15b6ae6"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences of the Mount Melleray English translation published at Dublin in 1921, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Manual transcription read on the page image artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n414-8923a66c (SHA-256 8923a66c65e8cc564faba17a00965b61d57c2aeef81e048c45adce3906e641aa) on 2026-12-24; the volume's optical text was used only to find the place. Printed pages 393-394; the text passes to the second page, image artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n415-04462e17, at resemblance to the mystery."
+retrieved = "2026-12-24"
+sha256 = "b15b6ae6fd83a9f6b5b0c6cd05e9337430d807cc834e7dc9dcffb3a3f87fefd0"
+byte_size = 1236
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-1/editions/1921-dublin-browne-and-nolan/artifacts/bernard-in-nativitate-2-new-seal-checked-text-b15b6ae6/bernard-in-nativitate-2-new-seal.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan.ia-leaf-n414-8923a66c"
+transformation = "Transcribe the named sentences from the page image, one sense unit to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"
