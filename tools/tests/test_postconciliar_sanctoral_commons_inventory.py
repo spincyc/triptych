@@ -38,6 +38,13 @@ REVIEWED_RECIPIENTS = {
 EDITION_1970 = "edition.catholic-church.missale-romanum.vatican-typica-1970"
 EDITION_2008 = "edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008"
 EDITION_2002 = "edition.catholic-church.missale-romanum.vatican-typica-tertia-2002"
+# Since 2026-11-24 (6f0aefd7bd) the published English of the appointed Collect is
+# located at an Australian publisher's: it may be read there, not shown here.
+EMISSAL_WITHHELD = {
+    "kind": "rights-withheld",
+    "source_id": "artifact.catholic-church.missale-romanum.australian-liturgy-us-emissal-2021.publisher-html-4ea52314",
+    "surfaces": ["corpus-data", "public-git", "command-line", "download"],
+}
 EDITION_1861 = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 
 
@@ -182,8 +189,9 @@ def _reviewed_correction_keys(calendar: dict, evidence: dict) -> frozenset[str]:
             row = negatives[0]
             _require_correction(row.get("lang") == "en" and row.get("extent") == "body"
                                 and row.get("availability") == "unavailable"
-                                and row.get("reason") == {"kind": "no-exemplar"},
-                                f"English no-exemplar refusal {key}")
+                                and row.get("reason") == EMISSAL_WITHHELD
+                                and not ({"text", "translations"} & row.keys()),
+                                f"English rights-withheld refusal {key}")
         else:
             raise AssertionError(f"invalid correction evidence: unknown English disposition {key}")
         _require_correction((row.get("form_id"), row.get("cycle"), row.get("occurrence"))
@@ -229,8 +237,9 @@ def _categories(heading: str) -> list[str]:
 
 
 def _heading_from_ordo_note(notes: str) -> str | None:
+    # Since 2026-11-24 (da95b1f251) most notes go on with "the original catalogue entry".
     match = re.search(
-        r"The Ordo heads it (De Communi.*?)(?=, and this repository|"
+        r"The Ordo heads it (De Communi.*?)(?=, and (?:this repository|the original catalogue entry)|"
         r" and notes that|\. |\.$)",
         notes,
         re.DOTALL,
@@ -715,6 +724,7 @@ class PostconciliarSanctoralCommonsInventoryTest(unittest.TestCase):
         for mutation in ("jerome-exact", "jerome-modern", "jerome-wrong-source",
                          "jerome-duplicate", "jerome-missing", "george-positive",
                          "george-missing", "george-duplicate", "george-wrong-reason",
+                         "george-withheld-body",
                          "george-wrong-tuple"):
             changed = copy.deepcopy(self.correction_evidence)
             positives, negatives = changed["english"]["entries"], changed["english"]["untranslated"]
@@ -742,6 +752,8 @@ class PostconciliarSanctoralCommonsInventoryTest(unittest.TestCase):
                 negatives.append(copy.deepcopy(george))
             elif mutation == "george-wrong-reason":
                 george["reason"] = {"kind": "rights-withheld"}
+            elif mutation == "george-withheld-body":
+                george["text"] = "Unreviewed body"
             else:
                 george["cycle"] = "A"
             with self.subTest(mutation=mutation):

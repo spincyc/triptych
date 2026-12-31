@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import hashlib
 import json
 from pathlib import Path
 import tomllib
@@ -10,7 +9,7 @@ import unittest
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _product_data import browser_data_root, read_json
-from _artifact_store import resolve
+from _source_batch_guards import held_file
 
 ROOT = Path(__file__).resolve().parents[2]
 PUS = (
@@ -45,11 +44,12 @@ class PostconciliarOrdinaryDivergenceRecoveryTests(unittest.TestCase):
             with self.subTest(leaf=leaf):
                 artifact_dir = PUS / "artifacts" / f"ia-bookreader-leaf-{leaf}-{suffix}"
                 artifact = load_toml(artifact_dir / "artifact.toml")
-                image = resolve(ROOT, (artifact_dir / f"page-{leaf}.jpg").relative_to(ROOT))
+                # The page images may be delivered from outside Git; the reviewed
+                # delivery entry then answers for the bytes.
+                image_path = (artifact_dir / f"page-{leaf}.jpg").relative_to(ROOT)
                 passage = load_toml(PUS / "passages" / f"ordo-missae-leaf-{leaf}.toml")
 
-                self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), digest)
-                self.assertEqual(image.stat().st_size, size)
+                self.assertEqual(held_file(image_path), (digest, size))
                 self.assertEqual(artifact["sha256"], digest)
                 self.assertEqual(artifact["byte_size"], size)
                 self.assertEqual(artifact["media_type"], "image/jpeg")

@@ -95,7 +95,19 @@ class PostconciliarSanctoralCollectAppointmentTests(unittest.TestCase):
                 for locator in (date, str(ap), str(printed), target_id(date), "2008"):
                     self.assertIn(locator, proper["notes"])
 
-    def test_exact_english_absences_answer_production_slot_identities(self):
+    def test_every_own_collect_has_exactly_one_answer_for_english(self):
+        """Either one admitted English row or one absence, at the slot's own identity.
+
+        On 2026-10-29 (Saint Mary Major, 0b7da814a9) and 2026-11-12 (Saint Turibius,
+        c4da57836c) two of the three gained an English of their own. The third says since
+        2026-11-24 (6f0aefd7bd) at whose site the published English may be read.
+        """
+        admitted = {
+            # The English of a 1915 book, public domain.
+            "dedication-basilica-saint-mary-major": ("antecedent-printing", "public-domain"),
+            # Our own study English of the older Office prayer.
+            "saint-turibius-mogrovejo-bishop": ("variant", "project-created"),
+        }
         overlay, untranslated, stale, _ = self.propers.translation_overlay(
             "postconciliar", ROOT / "src/sources/calendars")
         self.assertEqual(stale, [])
@@ -112,16 +124,36 @@ class PostconciliarSanctoralCollectAppointmentTests(unittest.TestCase):
                 self.assertIs(owner, proper)
                 self.assertEqual(identity, (key, "main", "Collect", "all", 1))
                 matches = self.propers.matching_untranslated_records(
-                    proper, untranslated[self.propers.untranslated_key(identity)],
+                    proper, untranslated.get(self.propers.untranslated_key(identity), []),
                     1, cycle="all", extent="body")
+                entry = self.propers.translation_entry_for(
+                    overlay, self.propers.overlay_key(mass, "", proper, None), identity)
+                if key in admitted:
+                    self.assertEqual(matches, [])
+                    self.assertTrue(entry)
+                    rows = [row for row in self.ledger["entries"]
+                            if (row["mass"], row["proper"]) == (key, "Collect")]
+                    self.assertEqual(len(rows), 1)
+                    english = [t for t in rows[0]["translations"] if t["lang"] == "en"]
+                    self.assertEqual(len(english), 1)
+                    self.assertEqual((rows[0]["relation"], english[0]["rights"]), admitted[key])
+                    # Neither is passed off as the approved English.
+                    self.assertRegex(rows[0]["witness_note"],
+                                     "not approved (liturgical|contemporary) English")
+                    continue
                 self.assertEqual(len(matches), 1)
                 row = matches[0]
                 self.assertEqual(row["lang"], "en")
                 self.assertEqual(row["availability"], "unavailable")
-                self.assertEqual(row["reason"], {"kind": "no-exemplar"})
-                self.assertNotIn("witness_passage_id", row)
-                self.assertFalse(self.propers.translation_entry_for(
-                    overlay, self.propers.overlay_key(mass, "", proper, None), identity))
+                self.assertEqual(row["reason"], {
+                    "kind": "rights-withheld",
+                    "source_id": "artifact.catholic-church.missale-romanum."
+                                 "australian-liturgy-us-emissal-2021.publisher-html-4ea52314",
+                    "surfaces": ["corpus-data", "public-git", "command-line", "download"],
+                })
+                for field in ("text", "translations", "witness_passage_id"):
+                    self.assertNotIn(field, row)
+                self.assertFalse(entry)
 
     def test_source_hierarchy_preserved_and_exact_slots_join(self):
         states = {row["id"]: row["state"] for row in coverage.expectations(

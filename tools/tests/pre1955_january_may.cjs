@@ -1,10 +1,11 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const path = require('node:path');
+const { readProductJSON } = require('./_product_data.cjs');
 const model = require('../../src/web/browser/liturgy/assembly-model.js');
 const edition = 'roman-pre-1955';
-const get = key => require(path.resolve(process.argv[2], 'structure', key + '.json'));
+// The years are packed; the shared reader opens either form.
+const get = key => readProductJSON(process.argv[2], 'src/web/data/structure/' + key + '.json');
 const rubrics = get('rubrics/' + edition);
 const holyName = 'most-holy-name-of-jesus';
 const apostles = 'ss-philippi-iacobi-apostolorum';

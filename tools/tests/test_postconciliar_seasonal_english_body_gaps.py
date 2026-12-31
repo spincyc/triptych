@@ -23,6 +23,7 @@ class ReviewedSeasonalEnglishBodyTests(unittest.TestCase):
  def setUpClass(cls):
   cls.root=ROOT/'src/sources/calendars';cls.records,problems=M._source_library_records(cls.root);assert not problems,problems
   ledger=tomllib.loads((ROOT/'src/sources/inventories/postconciliar-proper-translations-v1.toml').read_text())
+  cls.entries=ledger['entries']
   cls.rows=[r for r in ledger['untranslated'] if r.get('witness_passage_id','').startswith(PREFIX)]
   cls.structure=M.calendar_structure(cls.root,'postconciliar',M.book_tokens());cls.masses={m['key']:m for m in cls.structure['masses']}
  def test_exact_reviewed_targets_retained_bytes_and_wrong_occurrence_refusals(self):
@@ -49,5 +50,12 @@ class ReviewedSeasonalEnglishBodyTests(unittest.TestCase):
   self.assertFalse(any(r['mass']=='most-sacred-heart-jesus' and r['proper']=='Communion Antiphon' and r['occurrence']==2 for r in self.rows))
   for mass,role,occ in [('lent-5-wednesday','Entrance Antiphon',1),('most-sacred-heart-jesus','Communion Antiphon',2)]:
    p=[p for p in self.masses[mass]['propers'] if p['name']==role][occ-1]
-   self.assertNotEqual(p.get('coverage',{}).get('component'),'proper-body')
+   # Since 2026-12-24 (b5da6910f5) both hold a Latin and an English of their own, from older printings.
+   # What is counted is that held body, never a missing English inferred from the neighbouring slot.
+   self.assertFalse(p.get('untranslated'));self.assertFalse(p.get('unavailable_translations'))
+   self.assertEqual((p['source'],p['coverage']['component']),('mixed','proper-body'))
+   self.assertNotIn('body_languages',p['coverage'])
+   self.assertEqual((p['latin']['publication']['basis'],p['latin']['withheld']),('public-domain',False))
+   english=[t for t in p['translations'] if t['lang']=='en'];self.assertEqual([t['rights'] for t in english],['public-domain'])
+   self.assertIn('not the approved English',next(e['witness_note'] for e in self.entries if (e['mass'],e['proper'],e.get('occurrence',1))==(mass,role,occ)))
 if __name__=='__main__':unittest.main()

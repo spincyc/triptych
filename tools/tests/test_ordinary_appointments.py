@@ -484,7 +484,17 @@ class OrdinaryAppointments(unittest.TestCase):
             if path.is_file() and path.suffix in {".toml", ".tsv", ".yaml"}
             and "the_joseph_clause" in path.read_text(encoding="utf-8", errors="replace")
         )
+        # Since 2026-12-23 (37686d9844) the history of the acts quotes the whole
+        # Communicantes of the decree: the 1861 words and the clause, no more.
+        acts_inventory = "src/sources/inventories/latin-missal-acts-v1.toml"
+        acts = tomllib.loads((ROOT / acts_inventory).read_text())
+        quoting = [row for row in acts["departures"] if "the_joseph_clause" in row.get("basis", "")]
+        self.assertEqual([(row["act"], row["unit"]) for row in quoting],
+                         [("sancti-ioseph-canoni-1962", "ordo.canon.communicantes")])
+        quoted = words(quoting[0]["text"])
+        self.assertEqual(quoted, common[:head_end] + public[:2] + clause_words[2:] + ["et"] + public[2:])
         self.assertEqual(cited, [
+            acts_inventory,
             "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
             "src/sources/inventories/roman-1962-ordo-missae-v1.toml",
             maundy_inventory,

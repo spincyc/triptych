@@ -4,8 +4,6 @@ import subprocess
 import sys
 import unittest
 
-from tools.tests._product_data import browser_data_root
-
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _calendars as calendars
@@ -51,7 +49,7 @@ class JanuaryAndMay(unittest.TestCase):
 
     def test_annual_precedence_and_rogation_service_context(self):
         subprocess.run(["node", str(ROOT / "tools/tests/pre1955_january_may.cjs"),
-                        str(browser_data_root())], cwd=ROOT, check=True)
+                        str(ROOT)], cwd=ROOT, check=True)
 
     def test_the_1962_annual_source_keeps_its_january_and_may_appointments(self):
         days = _tool(ROOT, "calendar-days")

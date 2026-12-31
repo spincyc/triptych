@@ -13,11 +13,12 @@ EVIDENCE=ROOT/'src/sources/inventories/postconciliar-seasonal-collation-v1.toml'
 ENGLISH=ROOT/'src/sources/inventories/postconciliar-proper-translations-v1.toml'
 ART='artifact.catholic-church.missale-romanum.2010-english-icel-antiphonary.antiphonary-pdf'
 TARGET='edition.catholic-church.missale-romanum.vatican-typica-tertia-reimpressio-emendata-2008'
-# Gap campaign 2026-11-14 admissions, read from their owning ledgers rather than retyped here.
-_PROV=tomllib.loads((ROOT/'src/sources/inventories/postconciliar-proper-latin-provenance-v1.toml').read_text())['entries']
-# Every later admission the Latin ledger permits (the 2026-11-14 Easter Thursday Communio projection and the gap campaign) holds a body.
-GAP_LATIN={(r['mass'],r['proper']) for r in _PROV if r.get('publication_status')=='permitted'}
-GAP_ENGLISH={(e['mass'],e['proper'],e.get('occurrence',1)) for e in tomllib.loads(ENGLISH.read_text())['entries'] if 'integrate lane' in str(e.get('witness_note',''))+str(e.get('divergence',''))}
+# What was admitted later (the gap campaign of 2026-11-14, the older printings of 2026-12-24, b5da6910f5) is read
+# from the two ledgers that own it. The Latin ledger counts only seats that hold Latin, so a seat is bound by its words.
+PERMITTED_LATIN={}
+for _r in tomllib.loads((ROOT/'src/sources/inventories/postconciliar-proper-latin-provenance-v1.toml').read_text())['entries']:
+ if _r.get('publication_status')=='permitted':PERMITTED_LATIN.setdefault((_r['mass'],_r['proper']),[]).append(_r['text_sha256'])
+ADMITTED_ENGLISH={(e['mass'],e['proper'],e.get('occurrence',1)) for e in tomllib.loads(ENGLISH.read_text())['entries'] if any(t['lang']=='en' for t in e.get('translations',[]))}
 def tool(name):
  loader=SourceFileLoader('_seasonal_recovery_test_'+name.replace('-','_'),str(ROOT/'tools'/name));m=module_from_spec(spec_from_loader(loader.name,loader));sys.modules[loader.name]=m;loader.exec_module(m);return m
 class SeasonalAntiphonRecoveryTests(unittest.TestCase):
@@ -32,17 +33,20 @@ class SeasonalAntiphonRecoveryTests(unittest.TestCase):
     mass=self.masses[f['mass']];rows=[p for p in mass['propers'] if p['name']==f['proper']];p=rows[f['occurrence']-1]
     self.assertEqual(self.owner.source_slot_identity(self.document,mass,'',p,None),(f['mass'],'main',f['proper'],f['occurrence']))
     self.assertIn(f"artifact page {f['artifact_page']} / printed page {f['printed_page']}",p['notes'])
-    self.assertNotIn('incipit',p);self.assertNotIn('translations',p)
-    key=(f['mass'],f['proper']);latin=key in GAP_LATIN;english=(*key,f['occurrence']) in GAP_ENGLISH
-    if latin:self.assertIsInstance(p['text'],str);self.assertNotIn('text_status',p)
-    else:self.assertNotIn('text',p)
+    self.assertNotIn('translations',p)
+    key=(f['mass'],f['proper']);latin='text' in p;english=(*key,f['occurrence']) in ADMITTED_ENGLISH
+    # Every Latin body here is a permitted row of the ledger, and no permitted row is without its seat.
+    self.assertEqual(sorted(hashlib.sha256(r['text'].encode()).hexdigest() for r in rows if 'text' in r),sorted(PERMITTED_LATIN.get(key,[])))
+    if latin:self.assertNotIn('text_status',p)
+    # Since 2026-12-24 (9be2a66500) a body may name its own opening words; without a body there are none to name.
+    if 'incipit' in p:self.assertTrue(latin and p['incipit'] and p['text'].startswith(p['incipit']))
     cue=f['source_citation_cue']
     if cue=='!uncited':
      self.assertEqual(p['source'],'composed');self.assertNotIn('verses',p)
      if not latin:self.assertEqual(p['text_status'],{'state':'unavailable','scope':'proper-body','reasons':[{'kind':'witness-gap','source_id':TARGET}]})
     else:
      expected=[self.canon.parse_citation(c.strip()) for c in cue.removeprefix('Cf. ').split(';;')]
-     # A gap-campaign admission gives the adapted antiphon its own body beside the retained citation.
+     # An admission gives the adapted antiphon its own body beside the retained citation.
      self.assertEqual(p['source'],'mixed' if (latin or english) else 'scripture');self.assertEqual(p['verses'],expected)
      if english and not latin:self.assertEqual(p['text_status'],{'state':'unavailable','scope':'proper-body','reasons':[{'kind':'witness-gap','source_id':TARGET}]})
      if any(e['book']=='Psalms' for e in expected):self.assertEqual(p['psalm_numbering'],'vulgate')

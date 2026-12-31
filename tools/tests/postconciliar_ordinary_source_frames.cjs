@@ -183,8 +183,9 @@ if (mode === 'source') {
   assert.match(translation(communion('beati-ad-cenam'), 'es').reading_note, /omite «nuptiarum»/);
   for (const lang of ['en', 'la']) {
     assert.match(translation(bishopKey, lang).reading_note, /John 20:19/);
-    assert.match(translation(bishopKey, lang).reading_note, /Bishop-only/);
-    assert.match(translation(communion('beati-ad-cenam'), lang).reading_note, /omit/i);
+    // Since 2026-12-24 (aba5154efb) the notes speak in plain words.
+    assert.match(translation(bishopKey, lang).reading_note, /for a bishop only/);
+    assert.match(translation(communion('beati-ad-cenam'), lang).reading_note, /left out|without/);
     assert.match(translation(communion('beati-ad-cenam'), lang).reading_note,
       /nuptiarum|of the wedding/);
     cases++;
@@ -235,14 +236,23 @@ if (mode === 'source') {
           const witness = ordinary.translations.find(row =>
             row.source_id === held.source_id && row.lang === side.lang);
           assert(witness);
-          assert.equal(source[0].textContent, (side.lang === 'es' ? 'Fuente · ' : 'Source: ') + witness.label);
+          // Since 2026-12-24 (aba5154efb) the page names the book by its plain
+          // label; that an older text is not the present Missal's stands in the
+          // note beside it, which is always shown.
+          assert.equal(source[0].textContent, (side.lang === 'es' ? 'Fuente · ' : 'Source: ') +
+            (witness.public_label || witness.label));
+          assert.match(notes[0].textContent, {
+            en: /not approved for liturgical use|not the approved 2011 translation/i,
+            la: /not been compared with the 2008 altar Missal/,
+            es: /Sin aprobación litúrgica/
+          }[side.lang], key + ' is qualified in ' + side.lang);
           const spoken = side.node.querySelectorAll('.ordinary-turn-text');
           assert.equal(spoken.length, held.turns.length);
           assert(spoken.every(span => !span.textContent.includes(held.reading_note)));
           assert.equal(side.node.querySelectorAll('details').length, 0,
             'source qualifications are not hidden in Study');
           if (key === communion('beati-ad-cenam') && side.lang === 'la') {
-            assert.match(source[0].textContent, /Clementine Vulgate \(eBible latVUC\)/);
+            assert.match(source[0].textContent, /Clementine Vulgate/);
           }
         }
       }
@@ -278,8 +288,9 @@ if (mode === 'source') {
   assert.equal(english.turns.length, 6, 'the new study arrangement is sixfold, not ninefold');
   assert.deepEqual(english.turns.map(turn => turn.dialogue_role),
     ['versicle', 'response', 'versicle', 'response', 'versicle', 'response']);
-  assert.match(english.reading_note, /sixfold/i);
-  assert.match(english.reading_note, /not a verbatim.*1861|not.*approved/i);
+  // Plain words since 2026-12-24 (aba5154efb): the six turns are not the book's own.
+  assert.match(english.reading_note, /six turns of the present Mass; the book itself has nine/);
+  assert.match(english.reading_note, /not approved for liturgical use/i);
   for (const language of ['en', 'la', 'es']) for (const option of ['pa-i', 'pa-ii', 'pa-iii']) {
     const choices = {'penitential-act': option};
     const events = adapt(null, language, '2027-01-06', 'solemnity', choices).events;

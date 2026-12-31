@@ -55,15 +55,21 @@ class SeasonalExactCarrierTests(unittest.TestCase):
         cls.masses = {m['key']: m for _, m in propers.masses_of(cls.doc)}
         cls.entries = [e for m in cls.masses.values() for e, _ in propers.numbered_entries(m, cls.doc['psalm_numbering'])]
         cls.tables = tables(cls.doc, cls.entries)
-        cls.loci = {r['book']: r for r in cls.doc['citation_divergences']}
+        # Since 2026-12-23 (a829fa3556) Wisdom has two loci, for chapters 6 and 11 and
+        # for chapters 2 and 9. A citation belongs to exactly one of them.
+        cls.loci = cls.doc['citation_divergences']
         cls.tokens = propers.book_tokens()
+
+    def locus(self, ref):
+        book = canon.parse_citation(ref)['book']
+        held = [r for r in self.loci if r['book'] == book and ref in r.get('citations', {})]
+        self.assertEqual(len(held), 1, ref)
+        return held[0]
 
     def test_only_the_actual_source_refs_get_one_scalar_row_each(self):
         for ref, (mass, role, target) in SPECS.items():
             with self.subTest(ref=ref):
-                book = canon.parse_citation(ref)['book']
-                self.assertIn(ref, self.loci[book]['citations'])
-                self.assertEqual(self.loci[book]['citations'][ref], target)
+                self.assertEqual(self.locus(ref)['citations'][ref], target)
                 appointed = [p for label, p in propers.propers_of(self.masses[mass]) if label == '' and p.get('name') == role]
                 self.assertEqual(len(appointed), 1)
                 self.assertIn(ref, {v['ref'] for v in appointed[0].get('verses', [])})
@@ -144,13 +150,16 @@ class SeasonalExactCarrierTests(unittest.TestCase):
 
     def test_both_existing_haggai_and_all_three_wisdom_rows_stay_exact(self):
         for ref, target in {'Haggai 1:1-8':'Haggai 1:1-8','Haggai 1:15b-2:9':'Haggai 2:1b-10'}.items():
-            self.assertEqual(self.loci['Haggai']['citations'][ref], target)
+            self.assertEqual(self.locus(ref)['citations'][ref], target)
         for ref, target in {'Wisdom 6:1-11':'Wisdom 6:2-12','Wisdom 6:12-16':'Wisdom 6:13-17','Wisdom 11:22-12:2':'Wisdom 11:23-12:2'}.items():
-            self.assertEqual(self.loci['Wisdom']['citations'][ref], target)
-        self.assertEqual(self.loci['Haggai']['chapters'], [1,2])
-        self.assertEqual(self.loci['Wisdom']['chapters'], [6,11])
-        for book in ['Haggai','Wisdom']:
-            self.assertEqual(self.loci[book]['numbering'], {'hebrew':'as-cited'})
+            self.assertEqual(self.locus(ref)['citations'][ref], target)
+        self.assertEqual([r['chapters'] for r in self.loci if r['book'] == 'Haggai'], [[1,2]])
+        wisdom = [r['chapters'] for r in self.loci if r['book'] == 'Wisdom']
+        self.assertIn([6,11], wisdom)
+        chapters = [c for row in wisdom for c in row]
+        self.assertEqual(len(chapters), len(set(chapters)), 'no chapter has two rules')
+        for ref in SPECS:
+            self.assertEqual(self.locus(ref)['numbering'], {'hebrew':'as-cited'})
 
     def test_unlisted_ref_queries_keep_the_existing_refusal_and_fallback(self):
         for ref in ['Haggai 2:10','Haggai 2:8','Wisdom 11:25','Wisdom 11:24-25, 27']:
