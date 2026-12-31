@@ -102,7 +102,8 @@ class SourceSchemaTests(unittest.TestCase):
         families = {row["id"]: row for row in report["families"]}
         self.assertEqual(families["bible-edition"]["members"], 8)
         self.assertEqual(families["reading-plan"]["members"], 1)
-        self.assertEqual(families["reading-plan-volume"]["members"], 6)
+        # Three reading depths, each in two English Bibles and, since 2026-12-16, one Spanish.
+        self.assertEqual(families["reading-plan-volume"]["members"], 9)
         self.assertEqual(families["papal-reader"]["members"], 350)
         self.assertGreater(families["papal-selection"]["records"][0]["selections"], 4831)
         self.assertEqual(len(families), 13)

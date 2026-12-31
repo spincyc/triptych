@@ -15,7 +15,10 @@ fingerprint under the work. The maintainer's sweep of 2026-09-23 widened both.
 Each artifact and segment registered under a work named here is mapped to the
 loci it carries -- read off its own record or tracked bytes where that is
 mechanical, declared in `DECLARED` against a phrase of its record where it is
-not -- and each must match the work's pattern. A holding that maps to no locus
+not -- and each must match the work's pattern. Two kinds of holding carry no
+locus of the work: front matter and indexes, named in `NO_EXPOSITION` against a
+phrase of their record, and parts of a volume that a separately registered
+constituent work takes up as segments of its own. Any other that maps to no locus
 fails: state its extent here in the change that registers it, and widen the
 pattern if it does not fit. The rejected loci are the other half of the
 decision, that a pattern admits what the holdings carry and nothing unrelated.
@@ -83,6 +86,11 @@ LAPIDE_1614_PREFIX = (
     "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas."
     "antwerp-1614."
 )
+LAPIDE_1908 = (
+    "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas."
+    "1908-grant-cobb."
+)
+CASSIODORUS_SPANISH = "artifact.cassiodorus.expositio-psalmorum.2026-12-16-vetera-et-nova-es."
 
 # Holdings whose extent is not mechanical from their bytes, each with a phrase
 # its own record or edition must still carry, so the declaration cannot outlive
@@ -115,6 +123,36 @@ DECLARED = {
         "Commentaria in omnes D. Pauli Epistolas",
         LAPIDE_1614,
     ),
+    **{
+        CASSIODORUS_SPANISH + f"psalms-{first:03}-{first + 24:03}-{digest}": (
+            "provenance",
+            f"Complete installment, Psalms {first}–{first + 24},",
+            PSALTER[first - 1:first + 24],
+        )
+        for first, digest in ((1, "4a8e8538"), (26, "18a9f425"), (51, "07653906"),
+                              (76, "1d85779f"), (101, "5d24ac8f"), (126, "8806a502"))
+    },
+    **{
+        LAPIDE_1908 + f"volume-{name}": ("notes", scope, [
+            f"{book}.{chapter}" for book in books for chapter in range(1, vulgate_chapters(book) + 1)
+        ])
+        for names, scope, books in (
+            (("7-ocr-c9d11cbf", "7-scan-a16992d5"), "1 Corinthians 1–16", ("1Cor",)),
+            (("8-ocr-cf0d5c3e", "8-scan-04e7b2e8"), "2 Corinthians 1–13 and Galatians 1–6", ("2Cor", "Gal")),
+        )
+        for name in names
+    },
+}
+
+# Holdings that print none of the exposition, each with the phrase of its
+# record's provenance that says what it is.
+NO_EXPOSITION = {
+    CASSIODORUS_SPANISH + "introduction-b2bb474b": "General introduction with the translator’s account",
+    CASSIODORUS_SPANISH + "contents-11c68cc8": "General contents.",
+    CASSIODORUS_SPANISH + "biblical-references-11e138e2": "Index of biblical citations.",
+    CASSIODORUS_SPANISH + "patristic-references-77d4deec": "Fathers cited by Cassiodorus.",
+    "artifact.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas."
+    "1891-vives-paris-volume-19.uanl-part-1-3ab1741f": "Opening five scanned pages.",
 }
 
 RUMPFID = re.compile(
@@ -158,6 +196,14 @@ class SourceLocusPatternTests(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.library = SOURCE_LIBRARY.load_library(ROOT)
         cls.records = cls.library.records
+        # What the passages and segments say of each artifact.
+        cls.selected, cls.segments = {}, {}
+        for record in cls.records.values():
+            artifact = record.data.get("artifact_id")
+            if record.record_type == "passage" and artifact and record.data.get("locus"):
+                cls.selected.setdefault(artifact, []).append(record.data["locus"])
+            elif record.record_type == "segment" and artifact:
+                cls.segments.setdefault(artifact, []).append(record)
 
     def work_of(self, record) -> str | None:
         edition = self.records.get(record.data.get("edition_id", ""))
@@ -197,14 +243,26 @@ class SourceLocusPatternTests(unittest.TestCase):
         payload = self.tracked_bytes(record)
         media = record.data.get("media_type", "")
         if payload is not None and psalm and media.startswith("text/plain"):
-            for line in payload.decode("utf-8").splitlines():
-                loci.append(f"{psalm}.{line.split(chr(9), 1)[0]}")
+            # Section number, tab, text; or, since 2026-11-30, section n on line n.
+            for number, line in enumerate(payload.decode("utf-8").splitlines(), 1):
+                section = line.split("\t", 1)[0] if "\t" in line else number
+                loci.append(f"{psalm}.{section}")
         if payload is not None and media == "application/json":
             for page in json.loads(payload)["query"]["allpages"]:
                 listed = LISTED_PSALM.match(page["title"])
                 if listed:
                     loci.append(f"{listed.group(1)}.1")
+        loci += self.selected.get(record.record_id, [])
         return loci
+
+    def elsewhere(self, record) -> bool:
+        """Whether the holding is accounted for without a locus of this work."""
+        phrase = NO_EXPOSITION.get(record.record_id)
+        if phrase is not None:
+            self.assertIn(phrase, record.data["provenance"], record.record_id)
+            return True
+        return any(self.work_of(segment) != self.work_of(record)
+                   for segment in self.segments.get(record.record_id, []))
 
     def declared_loci(self, record) -> list[str]:
         if record.record_id not in DECLARED:
@@ -226,6 +284,9 @@ class SourceLocusPatternTests(unittest.TestCase):
             for record in self.holdings(work_id):
                 loci = self.mechanical_loci(record) + self.declared_loci(record)
                 with self.subTest(holding=record.record_id):
+                    if self.elsewhere(record):
+                        self.assertEqual(loci, [], "it carries a locus after all")
+                        continue
                     self.assertTrue(
                         loci,
                         "no locus is known for this holding: state its extent in "

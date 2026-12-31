@@ -65,5 +65,5 @@ class ScriptureLanguageBodyTests(unittest.TestCase):
   payload={'structure':structure,'cases':cases,'expectedCoverage':{mass['key']:V.summarize(V.proper_units(mass),'selection') for mass in (c['mass'] for c in cases)},'input':{'bibles':json.loads((browser_data_root(ROOT) / 'bibles.json').read_text())}}
   result=subprocess.run(['node',str(ROOT/'tools/tests/scripture_language_body_read.mjs')],input=json.dumps(payload),text=True,capture_output=True,cwd=ROOT)
   self.assertEqual(result.returncode,0,result.stderr)
-  proof=json.loads(result.stdout);self.assertEqual(proof['actualCases'],1);self.assertEqual(proof['actualCarrierRenders'],7)
+  proof=json.loads(result.stdout);self.assertEqual(proof['actualCases'],1);self.assertEqual(proof['actualCarrierRenders'],len(payload['input']['bibles']['bibles']))  # one in each Bible the reader offers
 if __name__=='__main__':unittest.main()

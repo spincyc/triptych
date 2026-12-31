@@ -29,9 +29,11 @@ class WeekdayOrationReaderTests(unittest.TestCase):
             "id": choice, "reason": "The source authorizes these formularies without a default.",
             "options": [{"id": "passion-friday"}, {"id": "comm-septem-dolorum-beatae-mariae-virginis"}]}],
             "events": []}]}}
-        offers = day.offers(day.calendar)
+        # Since 2026-11-26 the chooser is grouped: the offers, the headings where there is more than one kind, a hint.
+        offers, headings, _ = day.offers(day.calendar)
         self.assertEqual([one[0][3] for one in offers], [
             "passion-friday", "comm-septem-dolorum-beatae-mariae-virginis"])
+        self.assertEqual(headings, {})
         app = Mock()
         with patch.object(Day, "app", new_callable=PropertyMock, return_value=app), patch.object(day, "load") as reload:
             day.action_choose()
@@ -67,7 +69,10 @@ class WeekdayOrationReaderTests(unittest.TestCase):
         day.views = {"postconciliar": {"rows": [{"orationChoices": {
             "locus": "IGMR 363", "options": [{"id": "ot-2", "label": "Second Sunday in Ordinary Time"}]},
             "orationSelection": {"owner": "ot-2"}, "events": []}]}}
-        self.assertEqual(day.offers("postconciliar")[0][0][2:4], ("weekday-orations", "ot-2"))
+        offers, headings, hint = day.offers("postconciliar")
+        self.assertEqual(offers[0][0][2:4], ("weekday-orations", "ot-2"))
+        self.assertEqual(headings, {0: "Weekday Prayers (IGMR 363)"})
+        self.assertIn("Nothing is chosen by order", hint)
         day.date = date(2026, 1, 13)
         self.assertNotIn("orationMass", day.options_for("postconciliar"))
         self.assertNotIn("orationMass", day.options_for("roman-1962"))
