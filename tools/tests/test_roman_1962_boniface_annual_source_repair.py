@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _calendars
 from _proper_latin import LatinKey, SURFACES, decision_for, read_sidecar, text_sha256
+from tools.tests._source_batch_guards import held_file
 
 MASS = "comm-s-bonifatii-martyris"
 PROJECT = "triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-22"
@@ -98,9 +99,10 @@ class BonifaceAnnualSourceRepairTests(unittest.TestCase):
 
     def test_retained_historical_page_is_exact_and_has_complete_parent_chain(self):
         artifact = record(PDF)
-        data = (ROOT / artifact["path"]).read_bytes()
-        self.assertEqual(PDF_HASH, hashlib.sha256(data).hexdigest())
-        self.assertEqual((110089, 1, "public-domain"), (len(data), artifact["page_count"], artifact["rights_status"]))
+        # The page image is delivered from an archive that a checkout need not hold.
+        self.assertEqual((PDF_HASH, 110089), held_file(artifact["path"]))
+        self.assertEqual((1, "public-domain"), (artifact["page_count"], artifact["rights_status"]))
+        self.assertEqual(PDF_HASH, artifact["sha256"])
         self.assertEqual(110089, artifact["byte_size"])
         parent = record(artifact["derived_from"])
         self.assertEqual("363d6fc3f556bf596f3b56d4efcb7be849b7e9904304ba886b7977c39e8f7474", parent["sha256"])
@@ -137,14 +139,33 @@ class BonifaceAnnualSourceRepairTests(unittest.TestCase):
             self.assertEqual([(own, None)], matching)
         self.assertFalse(any(name.startswith(("Collect (", "Secret (", "Postcommunion (")) for _, p, _ in rows for name in [p["name"]]))
 
-    def test_existing_english_postcommunion_absence_is_not_invented(self):
+    def test_english_postcommunion_is_this_projects_own_and_names_no_printed_source(self):
+        # No printed English of this prayer was found, and until 2026-10-30 the
+        # ledger said so (witness-gap). Commit 0b7da814a9 then gave it a reviewed
+        # study translation. It must say that it is ours, rest on this exact Latin,
+        # and not pass for a historical printing.
         ledger = tomllib.loads((ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml").read_text())
-        rows = [r for r in ledger.get("untranslated", []) if
-                (r.get("mass"), r.get("form_id"), r.get("proper"), r.get("cycle"), r.get("occurrence"), r.get("lang"), r.get("extent")) ==
-                (MASS, "main", "Postcommunion", "all", 1, "en", "body")]
-        self.assertEqual(1, len(rows))
-        self.assertEqual("unavailable", rows[0]["availability"])
-        self.assertEqual("witness-gap", rows[0]["reason"]["kind"])
+        target = (MASS, "main", "Postcommunion", "all", 1)
+
+        def at_target(rows):
+            return [r for r in rows if
+                    (r["mass"], r.get("form_id", "main"), r["proper"], r.get("cycle", "all"), r.get("occurrence", 1)) == target]
+
+        self.assertEqual([], at_target(ledger.get("untranslated", [])))
+        (row,) = at_target(ledger["entries"])
+        (english,) = [t for t in row["translations"] if t["lang"] == "en"]
+        self.assertEqual("project-created", english["rights"])
+        self.assertNotIn("source_id", english)
+        for claim in ("witness", "printed_page", "publication_artifact_id"):
+            self.assertNotIn(claim, row)
+        self.assertEqual(HASH, row["source_latin_sha256"])
+        self.assertEqual("passage." + PROJECT + ".boniface-postcommunion", row["source_latin_passage_id"])
+        self.assertEqual([PROJECT_ARTIFACT, PDF], row["source_latin_publication_source_ids"])
+        review = json.loads((ROOT / row["translation_review"]).read_text())
+        (reviewed,) = [r for r in review["rows"] if tuple(r["target"]) == target]
+        self.assertEqual("accepted-as-supplied-study-translation", reviewed["review_decision"])
+        self.assertEqual((HASH, text_sha256(english["text"])),
+                         (reviewed["source_latin_sha256"], reviewed["english_sha256"]))
 
     def test_actual_cli_raw_and_appointed_prayers_publish_same_body(self):
         result = subprocess.run(

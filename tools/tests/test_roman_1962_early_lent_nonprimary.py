@@ -7,7 +7,7 @@ The before-Mass ashes rite, eight separately collated Ember Saturday Oratio
 nodes and selected-candidate Tract eligibility are outside these repair hunks.
 """
 from __future__ import annotations
-import collections,copy,importlib.machinery,importlib.util,sys,tomllib,unittest
+import collections,copy,hashlib,importlib.machinery,importlib.util,json,sys,tomllib,unittest
 from pathlib import Path
 import yaml
 ROOT=Path(__file__).resolve().parents[2]
@@ -81,6 +81,8 @@ def locator_phrases(key,name,unit,pdf,printed):
  return (f'Proprium de tempore, printed p. {printed}, PDF p. {pdf}, unit {unit},',)
 # Every NEW_APPOINTMENTS prayer's no-exemplar absence became one confirmed Lasance 1945 entry (c6c0fefcf, 290629ed5,
 # eeab39fef, 3cd51e852; [[accepted]] in src/sources/inventories/roman-1962-english-recovery-2026-10-23.toml).
+# The two MIXED chants followed: the Introit from the 1946 printing (7f90fc376a, 2026-11-25), the hymn as a reviewed
+# study translation that names no printed source (0b7da814a9, 2026-10-30).
 
 def owning_tool(name):
  loader=importlib.machinery.SourceFileLoader('early_lent_'+name,str(ROOT/'tools'/name))
@@ -138,16 +140,25 @@ class EarlyLentNonprimary(unittest.TestCase):
    if (key,fid,name) in received:
     self.assertEqual((matches,len(entries)),([],1),(key,fid,name))
     self.assertEqual(([t['lang'] for t in entries[0]['translations']],entries[0]['witness'],entries[0]['collation_result']),(['en'],'lasance-1945','confirmed'),(key,fid,name));continue
-   self.assertEqual(entries,[],(key,fid,name))
-   self.assertEqual(len(matches),1,(key,fid,name));self.assertEqual(matches[0]['reason'],{'kind':'no-exemplar'})
- def test_generic_frames_are_explicitly_unavailable_and_specialized_frames_remain(self):
+   self.assertEqual((matches,len(entries)),([],1),(key,fid,name))
+   entry=entries[0];english,=[t for t in entry['translations'] if t['lang']=='en']
+   if key=='lent-3-thursday':
+    self.assertEqual((english['rights'],entry['witness'],entry['collation_result']),('public-domain','lasance-1945-printing-1946','confirmed'));continue
+   self.assertEqual(english['rights'],'project-created');self.assertNotIn('source_id',english);self.assertNotIn('witness',entry)
+   review=json.loads((ROOT/entry['translation_review']).read_text())
+   row,=[r for r in review['rows'] if (r['mass'],r['form_id'],r['proper'],r['cycle'],r['occurrence'])==(key,fid,name,'all',1)]
+   self.assertEqual((row['original_study_english'],row['target_latin_sha256'],row['english_sha256']),('accepted',entry['source_latin_sha256'],hashlib.sha256(english['text'].encode()).hexdigest()))
+ def test_generic_frames_hold_and_ember_masses_have_their_own_lesson_frames(self):
   # These 19 generic frames were withheld only because the Ordo Missae left
   # the Lenten ferial Oratio super populum unplaced. Since dc9e7e97b3 the
   # inventory declares that seat (proper rite oratio-super-populum, passage
   # ...vatican-typica-1962.oratio-super-populum-placement-actors-20261112;
   # RGMR 506; Ritus servandus XI.2-3) and withdrew that not_decided_here
   # clause, so each generic frame now holds and the prayer is seated by an
-  # exact rite appointment. The specialized Ember frames remain withheld.
+  # exact rite appointment. The two Ember masses stayed withheld for their
+  # preliminary lessons until 79ce1bc506 (2026-11-24) declared a lesson frame
+  # for each form: the lessons and prayers before the second greeting, then
+  # the Collect, the reading and the chants, in the source's own order.
   inventory=tomllib.loads((ROOT/'src/sources/inventories/roman-1962-ordo-missae-v1.toml').read_text())
   self.assertEqual([slot['rite'] for slot in inventory['slots'] if 'rite' in slot],['oratio-super-populum'])
   rite=next(r for r in inventory['proper_rites'] if r['id']=='oratio-super-populum')
@@ -157,7 +168,16 @@ class EarlyLentNonprimary(unittest.TestCase):
    self.assertNotIn('ordinary_frame',masses(self.document)[key],key)
    self.assertIn((key,'main','Oratio super populum',1),seated,key)
   for key in ['lent-1-ember-saturday','lent-1-ember-wednesday']:
-   frame=masses(self.document)[key]['ordinary_frame'];self.assertEqual(frame['applicability'],'unavailable');self.assertTrue(frame['basis'])
+   mass=masses(self.document)[key];self.assertNotIn('ordinary_frame',mass,key)
+   forms=[f['id'] for f in mass.get('forms',[])] or ['main']
+   frames={f['form_id']:f for f in inventory['lesson_frames'] if f['mass']==key}
+   self.assertEqual(sorted(frames),sorted(forms),key)
+   for fid,frame in frames.items():
+    with self.subTest(mass=key,form=fid):
+     self.assertTrue(frame['locus'])
+     framed=['Introit',*frame['preliminary'],frame['collect'],frame['reading'],*frame['chants'],'Gospel']
+     self.assertEqual([p['name'] for p in source_propers(self.document,key,fid)][:len(framed)],framed)
+     self.assertNotIn('ordinary_frame',next((f for f in mass.get('forms',[]) if f['id']==fid),{}))
  def test_omission_and_plausible_wrong_citation_are_detected(self):
   omitted=copy.deepcopy(self.document);mass=masses(omitted)['ash-wednesday'];mass['propers']=[p for p in mass['propers'] if p['name']!='Oratio super populum']
   self.assertIn(('ash-wednesday','Oratio super populum','source appointment'),appointment_problems(omitted))

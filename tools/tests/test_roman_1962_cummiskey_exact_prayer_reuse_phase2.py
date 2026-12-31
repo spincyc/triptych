@@ -14,6 +14,8 @@ import tomllib
 import unittest
 from unittest import mock
 
+from tools.tests._source_batch_guards import english_part
+
 ROOT = Path(__file__).resolve().parents[2]
 CALENDARS = ROOT / "src/sources/calendars"
 LEDGER = ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml"
@@ -96,9 +98,11 @@ class CummiskeyExactPrayerReusePhase2Tests(unittest.TestCase):
         sys.modules[spec.name] = cls.propers
         loader.exec_module(cls.propers)
         cls.document = tomllib.loads(LEDGER.read_text())
-        cls.overlay, _, cls.stale, cls.witnesses = cls.propers.translation_overlay(
+        overlay, _, cls.stale, cls.witnesses = cls.propers.translation_overlay(
             "roman-1962", CALENDARS
         )
+        # The loader now joins Spanish to some rows; these cases are about the English.
+        cls.overlay = {key: english_part(row) for key, row in overlay.items()}
         cls.entries = {
             key: row for key, row in cls.overlay.items()
             if row.get("publication_artifact_id") == ARTIFACT
@@ -353,18 +357,21 @@ class CummiskeyExactPrayerReusePhase2Tests(unittest.TestCase):
         self.assertEqual([sha(t["text"]) for t in served["translations"]],
                          ["477de70209b91ea3ae16ca9caffbebc481aa704ec066456c436129c997c98cc5"])
         self.assertNotIn(PREFIX, served["passage_id"] + served["publication_artifact_id"])
-        # The phase-2 censuses were (1427, 219, 1208) and (1378, 206, 1172); these
-        # are the current_coverage of the accepted receipt
-        # workflows/reviews/missal-reader-completion-2026-10-26/source-review-final-source180.json.
-        for calendar, expected in (
-            ("roman-1962", (1448, 1188, 260)),
-            ("roman-pre-1955", (1391, 1168, 223)),
+        # The phase-2 censuses were (1427, 219, 1208) and (1378, 206, 1172). These
+        # floors are the coverage of the accepted receipt
+        # workflows/reviews/missal-reader-completion-2026-10-26/source-review-final-source180.json;
+        # the Missals have gained Masses and English since (f9b6ed3940, 2026-12-24,
+        # left no 1962 text without English), so nothing may fall below them and
+        # every text is either in English or recorded as untranslated.
+        for calendar, slots, with_english in (
+            ("roman-1962", 1448, 1188),
+            ("roman-pre-1955", 1391, 1168),
         ):
             census = self.propers.english_coverage(CALENDARS, calendar)
-            self.assertEqual(
-                (census["slots"], census["with_english"], census["ledgered_untranslated"]),
-                expected,
-            )
+            self.assertGreaterEqual(census["slots"], slots, calendar)
+            self.assertGreaterEqual(census["with_english"], with_english, calendar)
+            self.assertEqual(census["with_english"] + census["ledgered_untranslated"],
+                             census["slots"], calendar)
             for field in ("unaccounted", "outside_the_ledger", "unmatched_records",
                           "stale_translation_records", "rights_restricted"):
                 self.assertEqual(census[field], 0, (calendar, field))

@@ -42,6 +42,11 @@ EXPECTED = {
 RECEIVED = {
     ('commune-unius-martyris-2', 'main', 'Alleluia', 'all', 1): 'lasance-1945',
     ('commune-plurimorum-martyrum-3', 'main', 'Alleluia', 'all', 1): 'lasance-1945',
+    # 7f90fc376a (2026-11-25) read the other three in the 1946 printing. Since
+    # f9b6ed3940 (2026-12-24) every text of the 1962 Missal has English.
+    ('commune-confessoris-pontificis-1', 'main', 'Alleluia (Tempore paschali)', 'all', 1): 'lasance-1945-printing-1946',
+    ('commune-non-virginum-1', 'main', 'Alleluia (Tempore paschali)', 'all', 1): 'lasance-1945-printing-1946',
+    ('commune-non-virginum-2', 'main', 'Alleluia (Tempore paschali)', 'all', 1): 'lasance-1945-printing-1946',
 }
 
 
@@ -113,11 +118,21 @@ class Roman1962CommonNewEnglishAbsencesTest(unittest.TestCase):
         self.assertEqual(unaccounted(self.slots, self.overlay, self.untranslated), [])
 
     def test_losing_the_whole_4312_english_absence_is_detected(self):
+        # No real absence is left, so this one is made up: the slot's English is
+        # taken away and an absence of the November form put in its place.
         identity = ('commune-confessoris-pontificis-1', 'main', 'Alleluia (Tempore paschali)', 'all', 1)
-        reduced = copy.deepcopy(self.untranslated)
+        overlay = {k: v for k, v in self.overlay.items() if k != identity}
+        self.assertEqual(len(overlay), len(self.overlay) - 1)
+        made_up = dict(zip(('mass', 'form_id', 'proper', 'cycle', 'occurrence'), identity),
+                       lang='en', extent='body', availability='unavailable', reason={'kind': 'no-exemplar'},
+                       note='Made up for this control.')
+        self.assertEqual(MP.untranslated_record_identity(made_up), identity)
         key = MP.untranslated_key(identity)
-        reduced[key] = [r for r in reduced.get(key, []) if MP.untranslated_record_identity(r) != identity]
-        self.assertEqual(unaccounted(self.slots, self.overlay, reduced), [identity])
+        absences = copy.deepcopy(self.untranslated)
+        absences[key] = [*absences.get(key, []), made_up]
+        self.assertEqual(unaccounted(self.slots, overlay, absences), [])
+        absences[key] = [r for r in absences[key] if MP.untranslated_record_identity(r) != identity]
+        self.assertEqual(unaccounted(self.slots, overlay, absences), [identity])
 
 
 if __name__ == '__main__':

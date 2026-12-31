@@ -194,6 +194,7 @@ class TestRoman1962ColdReviewRemediation(unittest.TestCase):
         total_la = 0
         exact_la = 0
         non_exact_keys = set()
+        outside_the_missal = set()
         upgraded_en_found = set()
         for sec in sections:
             for elem in sec["elements"]:
@@ -213,6 +214,10 @@ class TestRoman1962ColdReviewRemediation(unittest.TestCase):
                         exact_la += 1
                     else:
                         non_exact_keys.add(key)
+                    if sec["key"] == "preces-post-missam":
+                        outside_the_missal.add(key)
+                        for row in la_rows:
+                            self.assertTrue(row["reading_note"].startswith("Not in the Missal."), key)
                     if key in UPGRADED_ORDINARY_LA_KEYS:
                         self.assertTrue(
                             is_exact,
@@ -230,12 +235,19 @@ class TestRoman1962ColdReviewRemediation(unittest.TestCase):
                         spans = en_row.get("conditional_spans", [])
                         self.assertTrue(any(s.get("text") == "(this day)" for s in spans))
 
-        self.assertEqual(total_la, 188)
-        self.assertEqual(exact_la, 185)
+        # 188 and 185 on 2026-11-25. Since then e95f3b50d7 (2026-12-23) added the
+        # sprinkling, the people's Communion and the prayers after Low Mass, and
+        # 5ea05d14a7 (2026-12-24) the answer after the Epistle; none was lost.
+        self.assertGreaterEqual(total_la, 188)
+        self.assertGreaterEqual(exact_la, 185)
+        # The prayers after Low Mass are not the Missal's, so no Latin of theirs
+        # can be exact to it. Any other text that is not exact is named here.
+        self.assertTrue(outside_the_missal)
         self.assertEqual(
             non_exact_keys,
-            {
+            outside_the_missal | {
                 "praeparatio/gloria-in-excelsis-heading",
+                "oblatio/deo-gratias-post-epistolam",
                 "praefatio/praefatio-sancto-ioseph",
                 "conclusio/dominus-vobiscum-ante-postcommunionem",
             },
