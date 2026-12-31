@@ -242,20 +242,6 @@ absences:
     section on truth springing from the earth
     (https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3AAGSTNSRMNS06).
   overturned_by: A redistribution grant or a verified public-domain rendering of section 1.
-- work_id: work.augustine.epistulae
-  language: en
-  finding: no-verified-translation
-  checked_on: '2026-12-30'
-  aliases_searched:
-  - Letters of St. Augustine
-  - Augustine, Letter 127
-  - Epistula 127
-  reason: The public-domain English of the letters that this library holds is a selection, and it leaves out letter 127,
-    the one that stands in the Catena. Later complete translations were not looked for.
-  evidence: The held CCEL text of Nicene and Post-Nicene Fathers, first series, volume 1 (edition.nicene-and-post-nicene-fathers.series-1-volume-1.2026-10-13-ccel-web),
-    goes from Letter CXXVI at line 42718 to Letter CXXX at line 43125. The list of the letters at https://www.newadvent.org/fathers/1102.htm,
-    read on 30 December 2026, likewise has none numbered 127.
-  overturned_by: An identified public-domain or openly licensed English translation of the letter.
 - work_id: work.cassiodorus.expositio-psalmorum
   language: en
   finding: in-copyright
@@ -1846,3 +1832,15 @@ also_found:
     University Press, 2023), ISBN 9780192843975, gives a separately copyrighted facing-page translation and Greek edition.
     No permission to reproduce that expression was identified. Publisher’s copyright page: https://api.pageplace.de/preview/DT0400.9780192873347_A46571987/preview-9780192873347_A46571987.pdf'
   checked_on: '2026-12-03'
+
+- work_id: work.augustine.epistulae
+  language: en
+  finding: acquired-partial-public-domain
+  checked_on: '2026-12-31'
+  acquisition: The library holds sections 149.33 and 153.9 in the CC0 English that Claude, an AI model, made for Sophia
+    Scriptura (edition.augustine.epistulae.2026-sophia-scriptura-claude). Its record says that the site has all the
+    letters; letter 127, which stands in the Catena, was not read there. The public-domain English in the Nicene and
+    Post-Nicene Fathers, first series, volume 1, is a selection without letter 127. The held CCEL text
+    (edition.nicene-and-post-nicene-fathers.series-1-volume-1.2026-10-13-ccel-web) goes from Letter CXXVI at line 42718
+    to Letter CXXX at line 43125, and the list at https://www.newadvent.org/fathers/1102.htm, read on 30 December
+    2026, has no letter of that number. https://sophiascriptura.com/fathers/augustine-epistulae/
