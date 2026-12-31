@@ -1795,6 +1795,14 @@ work_id = "work.anonymous.first-homily-on-the-annunciation"
 whole = true
 basis = "edition.anonymous.first-homily-on-the-annunciation.english-salmond-anf6-1886."
 
+[[containers.constituents]]
+author = "Methodius of Olympus"
+title = "The Banquet of the Ten Virgins; or Concerning Chastity"
+work_id = "work.methodius-of-olympus.symposium"
+whole = true
+locator = "CCEL text: headed at physical line 28899; Concerning Free-Will follows at line 33809."
+basis = "Headings read in the retained text. Segment segment.methodius-of-olympus.symposium.clark-anf6-ccel-web-2026-11-30.discourse-8-chapter-9 bounds one chapter of it."
+
 [[containers]]
 id = "work.ante-nicene-fathers.volume-9"
 manifest_sha256 = "8ec59fbca221d392cde58cde072ddf1e58cbb7e534611a48e32b2f9024ecf337"
@@ -70220,6 +70228,61 @@ work_id = "work.cyril-of-alexandria.commentary-on-luke"
 locator = "Mai II, pp. 120–125 and 128–133 (PDF 138–143 and 146–151). The two lemmata for Luke 2:7 on pp. 122–124 concern the firstborn and the manger. Under Luke 2:22 the extracts return to the naming of Jesus on p. 129."
 extent_unresolved = "Only the indicated pages were checked. The catena excerpts do not establish the original extent of the homilies."
 basis = "The segments segment.cyril-of-alexandria.commentary-on-luke.mai-rome-1844.luke-2-pages-120-125 and segment.cyril-of-alexandria.commentary-on-luke.mai-rome-1844.luke-2-pages-128-133 give the Greek alongside Mai’s Latin."
+[[containers]]
+id = "artifact.ambrose.de-fide.1879-ballerini-milan.ia-djvu-text-52a3fd10"
+manifest_sha256 = "004874666017234821c65357686e8a138236ec2a0d303174252da2bacd13581b"
+status = "partial"
+basis = "Volume 4 of Ballerini's edition of all Ambrose's works. The works are named by the running headings of the text layer, listed by script on 2026-12-30."
+unresolved = "By its headings the volume also prints De virginibus, De virginitate, Exhortatio virginitatis, De lapsu virginis consecratae, De sacramentis, De paenitentia, De incarnationis dominicae sacramento and a fragment De sacramento regenerationis, which have no work record in the library. Its own table of contents was not read."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De officiis"
+work_id = "work.ambrose.de-officiis"
+locator = "Text layer, running headings between physical lines 902 and 15451."
+extent_unresolved = "Only the running headings were read, not where the text begins and ends."
+basis = "Running headings in the text layer."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De viduis"
+work_id = "work.ambrose.de-viduis"
+locator = "Text layer, running headings between physical lines 20293 and 22916."
+extent_unresolved = "Only the running headings were read, not where the text begins and ends."
+basis = "Running headings in the text layer."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De institutione virginis"
+work_id = "work.ambrose.de-institutione-virginis"
+locator = "Text layer, running headings between physical lines 27068 and 29754."
+extent_unresolved = "Only the running headings were read, not where the text begins and ends."
+basis = "Running headings in the text layer."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De mysteriis"
+work_id = "work.ambrose.de-mysteriis"
+locator = "Text layer, running headings between physical lines 37150 and 38654."
+extent_unresolved = "Only the running headings were read, not where the text begins and ends."
+basis = "Running headings in the text layer."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De fide"
+work_id = "work.ambrose.de-fide"
+locator = "Text layer, running headings between physical lines 50403 and 67770."
+extent_unresolved = "Only the running headings were read, not where the text begins and ends."
+basis = "Running headings in the text layer."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Spiritu Sancto"
+work_id = "work.ambrose.de-spiritu-sancto"
+locator = "Text layer, running headings between physical lines 68166 and 80000."
+extent_unresolved = "Only the running headings were read, not where the text begins and ends."
+basis = "Running headings in the text layer."
+
 [[containers]]
 id = "artifact.sedulius.carmen-paschale.1885-huemer-csel-10.ia-djvu-ocr-9b78ca34"
 manifest_sha256 = "4d9671c9001c9315bb044a40bf8d1a8746d43226c04c3b6ac6f8c696137bdb81"
