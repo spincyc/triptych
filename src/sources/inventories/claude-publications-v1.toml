@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "claude"
 audited_on = "2026-12-31"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 101
-source_surface_file_count = 4974
-snapshot = "sha256:2962c16e511225f5594640940dcb9346e3a75ea2a2780e93c1c101746e094bf7"
+publication_count = 102
+source_surface_file_count = 5090
+snapshot = "sha256:8789791dfda39c8ebc3dab11545f3b83e60920c341513b01f114a2e1187b72da"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -844,6 +844,20 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"
+relationship = "local"
+[[documents.record_owners]]
+id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
+relationship = "source-owner"
+
+[[documents]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+main = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+publication_kind = "proper-instance"
+source_mode = "mixed"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "magisterial", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
 relationship = "local"
 [[documents.record_owners]]
 id = "owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"
@@ -18539,19 +18553,25 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
-sha256 = "52923b76603deb0f824b2c297575bff02241f371209d9b68288ecc68864c2926"
+sha256 = "3771defb33cefa4dd85ea1167398189eaf426175e945536b06f85ab5c1138b19"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
-sha256 = "19b81269a688670089c422145a0530818bf5237e66be058e9734974272c7cbe9"
+sha256 = "771f06e51c4c75959b61ba80b718fd806e10f9ade2450bf7e1426fc9877d12ce"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2026.md"
 sha256 = "fbaa4ebd2bfbcfdfb396ec4e59c23de45e9b22abf2c691b98d1d7ef66825dc5e"
+kind = "edition-registry"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2027.md"
+sha256 = "9bbcdc03b0c4a9875f9b5baa061b3590ba8f77db488b8789c339ce3caca12560"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
@@ -19648,6 +19668,690 @@ kind = "rendered-content"
 owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s02-second-sunday-of-advent-year-b"]
 
 [[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/blocking-findings-v1.toml"
+sha256 = "e1bd19212c47f86749b24029ac22e64ed400b37c80c3dfc1875f471a373a4d24"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/artifact-gates-0000.txt"
+sha256 = "e3783b9c40ab8cebcc8bdb1e4dc9ed2b1e8a739bc554426bbf34a9979ca674ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/artifact-gates-0001.txt"
+sha256 = "9e2dfa968d1856b4ace2e4cd6c098c8e791eb641b261ef1e4a127f19417abec7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/artifact-gates-0002.txt"
+sha256 = "7f40a2ba9e0c57d59b4d6a5a09f381035ca857eca293d0cb5df7d8e2f20ceac0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/author-study-0000.txt"
+sha256 = "1df7d3d1c9e653b6d78b580829117471b5ecbb055dde61f6d9401095a8a6864d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/author-study-0001.txt"
+sha256 = "057ea09d6ef5c63d2bda4c2d654617856230efb1a672bec815c59b1fdcb43166"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/author-study-0002.txt"
+sha256 = "1019e2b01c88b0e125c426325974d831b8d7923ab68499f1b56d5dce7a48bc42"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/author-study-0003.txt"
+sha256 = "77a16ee7fe9d5a7ad41eabc7a8acae06c01856ec53ab8a8009c5a5b569c22de1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/author-study-0004.txt"
+sha256 = "5a0f02eb81d8a6b49ca32bcdedf76836508c80a2b5f37b8072222e61dc1122cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/author-study-0005.txt"
+sha256 = "9d805737cb075cb154c49496b8a27b8601da2eb1005cf2f7ba22e3c34fd0d38d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/build-artifacts-0000.txt"
+sha256 = "e824d5a520db77c095b3e324bb79c6d7b20d20934a5bf4d28436345de66b4f77"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/build-artifacts-0001.txt"
+sha256 = "2b4d934d2103f0c2656c65d52c8c5607ef98ccf3272a1c9dd1e69253ae10e9bc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/build-artifacts-0002.txt"
+sha256 = "ffcbc2c74e2d18df1be752092d1b1f863c91c923adc7d9bdf90a85a7e8e1bffa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-homily-0000.txt"
+sha256 = "e6d6ece64a722af0533351cd4e6e990bc40a5f8b4f60a831425bf4c9305a9150"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-homily-0001.txt"
+sha256 = "268eea795eaf6d18be995521748844d0c4bad607e1763c3c80cbcdaf80ae0c56"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-homily-0002.txt"
+sha256 = "7cead93444bf64ea1e5548f320a676f03eff33c001ec080f0d14a2863bd8c0e2"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-homily-0003.txt"
+sha256 = "38c02ac194890cbdaf7b099a8c0918b67cca593d064a376b9ff6856664bf8ed6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-synthesis-0000.txt"
+sha256 = "f5d1ebd77310d4f6beb1c34c6b111f4c1551e58391feb9e6a9c9e8118050ff79"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-synthesis-0001.txt"
+sha256 = "2c687335eb6e73405433913147f37e795ed63dda03ebcd02f211c34587f0686d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-synthesis-0002.txt"
+sha256 = "d48a6d53d487526787bf57d21aa56fcae9ce48144cfa9056ed501ccbf2a8829c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-synthesis-0003.txt"
+sha256 = "44c2bf2e45df03b69f9de94dde43716ede4b20dc9db09f99e24d3614060c3601"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-synthesis-0004.txt"
+sha256 = "0b981a29dbfc7741f1c18c3b5b40b7afff568b8378261ad268875da2be37eb5b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/derive-synthesis-0005.txt"
+sha256 = "f02341b55472c29e843eb3e3d5fb62705ee3806ddc59e67c47a2148b6be2c5e7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/generate-web-0000.txt"
+sha256 = "ae2c9862bbbe43855138e22421ecbd90b38db830aa431b88405976abfc1fd8d0"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/generate-web-0001.txt"
+sha256 = "b37e1c178901eeaf02a0e18b0fb86f36afe6f19a869426df44301d00240d40bf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-preflight-0000.txt"
+sha256 = "07c29648f10ec05422bc369dfbb86a8e58694c3a746a362fa55ae2fc92d5e0e6"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-preflight-0001.txt"
+sha256 = "1fc05f0453882bfb1c0d221a3987683c5460c8860cb248139aa7ff2fb6f8e281"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-preflight-0002.txt"
+sha256 = "555961f58efafe7b32733f7b113949a1090988d902ada1feb833fddf36aef335"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-preflight-0003.txt"
+sha256 = "f01ea10a5c0d8a04d3dbc8e58656f4b6974daa6ff132b445863909097d16f635"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-review-0000.txt"
+sha256 = "c5d33cb5bfa9565d73c58f15a208bb33bea6c0a7d58780c693f6f354a509369a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-review-0001.txt"
+sha256 = "ed06cf3683945bf68133f387e29c30cafca1048b49bec81cbda96e7bdd26a9db"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-review-0002.txt"
+sha256 = "956d2eeb501f0c8fa5b37112fb93a03395d04b0fe24d2f7bea3c323caf077977"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/homily-review-0003.txt"
+sha256 = "6bb05a0798ba2c686e63c4dd00c096bf48dc6b4081e14fb22a375673bf0b4888"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/install-publication-0000.txt"
+sha256 = "a2fc1ac59a71057c6425b5176c6de27e6ef28059efe33de62ee8b42d3e6cba66"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/publication-gates-0000.txt"
+sha256 = "ad0ee9360722e08eec9b41556743a28c26a81a3e27ac5b024027c4324e422a87"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-0000.txt"
+sha256 = "33d922153cad997cc9c6b11bd9b3ff7f4965bd655bf68686abb0ec72179088e5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-0001.txt"
+sha256 = "edcb4210017247287a3ef131554dc3fbff1d3e5d288d27d1be863449b6298091"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-0002.txt"
+sha256 = "21504b42af2a4ba676bb9cd0cc80bab3a5221f1c39a17eab7c4d0b0189dd0c60"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-preflight-0000.txt"
+sha256 = "1bc9c9cc005181794345df8329afb019e6f0c998af26a362c02f5b2addbe459b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-preflight-0001.txt"
+sha256 = "61f95c404c5040fd0b2291f9955febd88c410b2d6df4dbbb5b7f89cf0b94667e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-preflight-0002.txt"
+sha256 = "00718c9bb2feed853ef2d155d704b1eb463a68b50a7c0a6d2976050000940b7d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-review-0000.txt"
+sha256 = "d5440040ca4101e177a84ab84a5eb23bc52006d46060c7f3923b765c9a03aea5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-review-0001.txt"
+sha256 = "bb60af75b90c0898b9d1851d969cef010ce97d3bac5f495a1003e0cc35b8ad9f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/research-review-0002.txt"
+sha256 = "88503c60644ae0f57d36b33a231094f38b94eb3eca3c35121caf339f91b34d84"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/resolve-context-0000.txt"
+sha256 = "30152b62458fc4db18097cbfaa4df049fcafd9072d02587c2e6ba3adf5490a55"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/scope-gate-0000.txt"
+sha256 = "3312f5ff0a5adbbf573d880a4b8410e9be2194da34f948aba7e7fef582d32b07"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/source-registration-0000.txt"
+sha256 = "eda2c650568a52c79f8a0ad973a3a836ef0aaa0a4b33e0fd6d7a5c086a381ae7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/source-registration-0001.txt"
+sha256 = "1c3f782af0d9f560fad1675ffb46523b425cef24dca529d0e1279c381d4cd71c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/source-registration-0002.txt"
+sha256 = "375ec0597987d34093bd235e4cc1ab64f133116f87bfcb036e5b40565f94250b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-preflight-0000.txt"
+sha256 = "359e28473bfc9142a70510e80b604e5f6f8789b94f0df891637dd8b616b72537"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-preflight-0001.txt"
+sha256 = "d8a394252866bcf46c28f8fda5779ed130c953813014ba7ccb8d107975b2f431"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-preflight-0002.txt"
+sha256 = "8e3a08fe126d3e0c27ae9010d4dd182abab50ba284a0ef0c40f8d2d8229ab1bf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-preflight-0003.txt"
+sha256 = "8d20056bdde9c54e09850887d8725241c0086f69f6c85f812e9a5e60f249bd95"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-preflight-0004.txt"
+sha256 = "82d859360d3cd0c3b615522917adb5fc3fa8871fcb6f7eae0b22689a7b199f6b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-preflight-0005.txt"
+sha256 = "9673a69af35671291370ea8bfd89699e2936f6544ca356f580adf88b367d9381"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-review-0000.txt"
+sha256 = "5983f07696074706946570471ed1bf8d950bc56bd069d6f80d5bd87393c9e663"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-review-0001.txt"
+sha256 = "2e5d1de55a501cddfb2609806b0a057bd8dc79576abe70d066a1ba38968f2c51"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-review-0002.txt"
+sha256 = "0e88168223fbaa6151c66347f825c2591bb5ff8e37353648f6d5d9efa2f90379"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-review-0003.txt"
+sha256 = "837230035d1fd342ed1d7b60641bf6cbfe6bfbfe4464435aaa42853e6611bd51"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-review-0004.txt"
+sha256 = "6559a38aba3942a46bea8b53075afd551aa672c404108a57402b25ab66ed19cc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/study-review-0005.txt"
+sha256 = "b215b00997a733f0a3669b34b8a0e6a66a4be4fc602115b0aaaaf45c6f0959d9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-preflight-0000.txt"
+sha256 = "7c0b594e618be6350a040427bad38f3191c917afc9c73b4d5f11ba47686ff801"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-preflight-0001.txt"
+sha256 = "9bf9e6f359d19cc058e1041b57e238ff459348956271495141e14b26f80ce9fc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-preflight-0002.txt"
+sha256 = "b0dbf22f07b515511ec552d9c837c5cac85459c429bca837b6b45d4af9e19511"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-preflight-0003.txt"
+sha256 = "fe74db07d3a57fe250a04b45b7011b4dcc304fce36948a6bc1fd809cef988aa3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-preflight-0004.txt"
+sha256 = "de8986d4ba1ca27c03a079f3709fc87037528fe4fa45807ce3d42558bb3e0265"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-preflight-0005.txt"
+sha256 = "bf1fd6b0e3ad270dd7f44468bf8d83da0c65757913ad22a3fa07c8d887e269ec"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-review-0000.txt"
+sha256 = "1cdd7e901df308ae25077c7453ddb37f48dba2bef609d921e5440785f7a4f4f8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-review-0001.txt"
+sha256 = "a922f5044e451d4776594c76a65adafcbe1473a7ed5bc3b0aa620f6200351080"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-review-0002.txt"
+sha256 = "1eb15a234601581152bff9c70fac52b5505562370b2585cb009841ec6c1ac551"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-review-0003.txt"
+sha256 = "6ae4ec26b3a081d6b21e3f36023d92e81f682fe9bd319819c0a29e18bdedaff5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-review-0004.txt"
+sha256 = "dd2d6d14aa2bb592897644d6f04bede74ee8904a76d1e6bfc679b995947fed99"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/synthesis-review-0005.txt"
+sha256 = "cb55ebe01508d7e6bef29890f8c598f7ca833138b35b8e0d0b069eb26391bd1a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/web-review-0000.txt"
+sha256 = "7dcd275f22b3c8b756bdf80120c7a3e0de0f6c70c6ee39f6f14e661759b30011"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/packets/web-review-0001.txt"
+sha256 = "e8455a4aad974a5bc5aabcd190620ba14cad5aa33254f2f6ea3897082302e080"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/record.md"
+sha256 = "4a64e448d5c8faf0a5a49dc21d00487ce3ec68784c0360288c86cfc04d306e0a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location-page.tex"
+sha256 = "07931685edfb155765e849c4522095855386464d70ef59ec1f56c8c8f01e5bef"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location.tex"
+sha256 = "6d0799c53e5429def0e935cf045d153f07cde16853a0f394f181074ecbb35ca8"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex"
+sha256 = "b93675aee985889e14034a11665ba6f29fbcebb096de325ed8f2a8eb2f29ab37"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/instance/manifest.md"
+sha256 = "c9b0d9121a1bd5e23512f9d47b2204cba22541486627db061f1f2876b640dc33"
+kind = "instance-manifest"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex"
+sha256 = "61b38e4bf6fc1981c5f0545ba36f04e63f162c77ceceb18bf06b26c70fa53dd4"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/proper-components.toml"
+sha256 = "b6bebc7b8bf3a8c64183f77f5aa0a71d98197c9930097590385d1f22611d5521"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+sha256 = "37ea670c40b0dfe3914c6203042aa1576e52e24f65cd1ce581dadffbbbe0079b"
+kind = "proper-verification"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/publication.toml"
+sha256 = "1aac7736bda23bcb60684722e381e96363bbab02f6a8e4ce41a18d8dc4d70a93"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex"
+sha256 = "10a102f6ad94176593419c27f22fed75d2a570cc8e1fbcb196aa11b3ad588d2b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-inputs.toml"
+sha256 = "fd5e94051e8739d8fac16615871080ed7bf576c2b0692145aae15555c84f15a3"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex"
+sha256 = "c893b312738de9b3364ef3749480be4ddeb2e5e7c6a12c17597d56dcb9cffbe7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml"
+sha256 = "0b878c64d0745202399e089bf881ca38945134f5f8a04e29f1089a0fbf48435b"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/context.md"
+sha256 = "584946976e604df134b7cc42c135f109b860f1965bd2aedba766bc593959eb2c"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md"
+sha256 = "9a533f217ab3590390ef0774b8a56e886ff2c7b64f87aee4961823113ffca6fa"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md"
+sha256 = "7665b0ee9dfe25df9fe08bb4a4ea83f2bb2475a0f4986298954f106c76a0f421"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/renderings.toml"
+sha256 = "34bb2700c7f2f7cd04f42cdfda7d1a85fac66c9e0603d612fc50844986504ad7"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/review-dependencies.toml"
+sha256 = "a2415e799413d40874f3135ea816c0556c8f3bd9c03d198ff1d9c5261bd4e04d"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md"
+sha256 = "afac1c68dac71250d4ad66510d6a33afba02a295b4dfe770d7918def4cbe969d"
+kind = "research-scope"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml"
+sha256 = "d7d451a9701661802d731775646e354b02dd520588421650ccbd08c6e429c26b"
+kind = "source-binding"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/source-dispositions.toml"
+sha256 = "d8ec80fea1601cd62c23a0d31e716d206f014ea110c844672d8e69a3718b2b48"
+kind = "research-record"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/00-apertura.tex"
+sha256 = "3a0188686500b45655a6e0b38a29db02333920f3e0cb80bcafbe3ad5263f0234"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/05-textos.tex"
+sha256 = "b23d9b797c62ee34fe26c21bad4d38d213cef3edf733ef385b7ad041339930cb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/10-cada-texto.tex"
+sha256 = "ac1050577a9dec8d55298f2a5948ad034952e64690865b930566af503b8c7efa"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/20-hecho-de-mujer.tex"
+sha256 = "ec1a0151ddee98f00d5f22cf2812a313e13b05326b8b1e7acb0ace92c9b9f072"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/30-el-nombre-de-jesus.tex"
+sha256 = "8e27e319c1fb701715291ab611dad9e5b4b6f6e99710e41d832c5eec28ff6638"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/40-maria-guardaba.tex"
+sha256 = "be9cbc0d2815efc79987a46a06854556670de3720660ae32dc22361c30f6d0bf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/50-comparacion.tex"
+sha256 = "d36df636ed75d35588b4b355dbdb1a730fddcef2f522f4fd27ca49941d4ab923"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/85-resolucion-liturgica.tex"
+sha256 = "282a69aa2081aac740a9045100f1bd197bcbe6a15a8a322a39f0f2056542c78e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/90-aparato.tex"
+sha256 = "4f7cc5449a7579a0ecf73d2b6e17fd09e67701eb01e8ec5dadc8c47ffa64d392"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/01-inventario.tex"
+sha256 = "d2a5ceeb68aa3c0979d99540f218bcaf03b6844cb45431ff63272e124135cfeb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/02-panorama.tex"
+sha256 = "88620e8604f9a7ab05b9b9d28cb888fec90bb5bf2ae21c6d39e33c4f3f69fb6a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/04-temas.tex"
+sha256 = "887390094d96ba34a18a1e1bcdcfa818076853979eae6695beae40c2fa2ab092"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/10-comentario.tex"
+sha256 = "5cfff2cde29a602e2245d5a1e219646d56b7e92bf33d4727244095a7b4582715"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/90-aparato.tex"
+sha256 = "41c9d5634e3abf3d899d031fec45b655c468debc683523bd4ac23fbfc8135e47"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/10-homilia.tex"
+sha256 = "85d4a2e056f8200282084932a7f3765c4cd2d903d51d1d3db0d9f4d46dfa1100"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/90-nota.tex"
+sha256 = "8f3641bfa2e7b48872f55cee599f15d5fbeed50ff856d212cc81964b4e3f973c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex"
+sha256 = "574d49420b9b3833c9733a6e82ec866c457d407cc8f8b39a6cbe3e154bfd2d55"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/web-edition.toml"
+sha256 = "522fd8f91817e66ae6286a0c46504ceb7d490e6b6fa89340de3ba2782081aec7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"]
+
+[[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md"
 sha256 = "f5fa2ac82dd7502d208a8315a9d87a6652a885caa23bb0cead34a07c79e581d5"
 kind = "proper-verification"
@@ -19656,6 +20360,12 @@ owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-e
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md"
 sha256 = "291d0c8aa68a8fdb9abadae693634e47e8b9436cd153fa331deba15221d90568"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+sha256 = "03cd20e449fc1cc8e2f5c3aa05377fc60656c66b21c5c2779ef72d3f9f4db35b"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
