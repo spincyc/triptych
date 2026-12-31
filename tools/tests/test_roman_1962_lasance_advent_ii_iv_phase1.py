@@ -12,6 +12,8 @@ import tomllib
 import unittest
 from unittest import mock
 
+from tools.tests._source_batch_guards import english_part
+
 ROOT = Path(__file__).resolve().parents[2]
 CALENDARS = ROOT / 'src/sources/calendars'
 LEDGER = ROOT / 'src/sources/inventories/roman-1962-proper-translations-v1.toml'
@@ -165,11 +167,12 @@ class LasanceAdventIIIVPhase1Tests(unittest.TestCase):
         overlay, untranslated, stale, witnesses = propers.translation_overlay('roman-1962', CALENDARS)
         self.assertEqual(stale, [])
         self.assertEqual(witnesses[EDITION]['witness_relation'], 'antecedent')
-        lefebvre = overlay['advent-2', 'main', 'Collect', 'all', 1]
+        # The loader has joined Spanish to these rows since 2026-12-16; the ledger holds the English.
+        lefebvre = english_part(overlay['advent-2', 'main', 'Collect', 'all', 1])
         self.assertEqual((lefebvre['witness'], [t['source_id'] for t in lefebvre['translations']]),
                          ('lefebvre-1925', [LEFEBVRE]))
         for mass, proper in ACTIVE:
-            row = overlay[mass, 'main', proper, 'all', 1]
+            row = english_part(overlay[mass, 'main', proper, 'all', 1])
             self.assertEqual(row['publication_artifact_id'], ARTIFACT)
             self.assertEqual(row['publication_artifact_sha256'], ARTIFACT_SHA)
             self.assertEqual(row['translations'], self.entries[mass, proper]['translations'])
