@@ -3,9 +3,9 @@ record_type = "publication-source-inventory"
 provider = "claude"
 audited_on = "2026-12-30"
 discovery_rule = "src/claude/**/main.tex"
-publication_count = 98
-source_surface_file_count = 4731
-snapshot = "sha256:0b5952938aeb7ac965e67e0995febd95d1e3c3e1197bd07c2cbd7f71422b693d"
+publication_count = 99
+source_surface_file_count = 4798
+snapshot = "sha256:8fe0745967ab28537046a9bd7d5a36b5a138f164f0139b4e4f1e634cd16cadd9"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -36,11 +36,6 @@ roots = ["src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edici
 id = "owner.liturgy.roman-rite.postconciliar.roman-missal-third-edition-en-us-2011-propers"
 kind = "edition-proper-owner"
 roots = ["src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared", "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/general-calendar/shared"]
-
-[[owners]]
-id = "owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"
-kind = "research-only-leaf"
-roots = ["src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[owners]]
 id = "owner.research.liturgy.roman-rite.1962.propers.temporal.11-holy-family"
@@ -527,6 +522,17 @@ inventory_state = "sources-categorized"
 source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "repository-internal", "scholastic", "scripture", "secondary"]
 [[documents.record_owners]]
 id = "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"
+relationship = "local"
+
+[[documents]]
+id = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
+main = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex"
+publication_kind = "canonical"
+source_mode = "local"
+inventory_state = "sources-categorized"
+source_categories = ["finding-aid", "historical-primary", "institutional-current", "liturgical", "patristic", "prayer-devotional", "repository-internal", "scholastic", "scripture", "secondary"]
+[[documents.record_owners]]
+id = "liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"
 relationship = "local"
 
 [[documents]]
@@ -9286,81 +9292,483 @@ owners = ["liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/blocking-findings-v1.toml"
-sha256 = "d88a697fa1f5e5f295110cb4989fad2cbfeb6f128dee8c131ab3b32600608d93"
+sha256 = "a79ee1ecd630f59c27042e7ce312f9fca9d6a452afd2c7bdd5218f6e443810ff"
 kind = "rendered-content"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/artifact-gates-0000.txt"
+sha256 = "6ccdd3427908c7f231eba33395b108db874692e6ae0d37242b372fe17837606e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/author-study-0000.txt"
+sha256 = "a6839346f092423ab9000dae5f95387bb544e5a475d8a921fbb980ea1658ed70"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/author-study-0001.txt"
+sha256 = "8f9d7a85de59b15e61b9799c71cbe4408d15e4f7e28c97a9fa849659af060fcf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/author-study-0002.txt"
+sha256 = "64cf14309a90a2d5bafb871066d3fe206b4aac6c27d8e7f77b2a302e1ceeeebf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/author-study-0003.txt"
+sha256 = "573cdcf8d2e55c9d257fa65ccf52ba0f7817b430366c3549cbff88121ebdfdcf"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/build-artifacts-0000.txt"
+sha256 = "dceb56a973b1ee042fbcf8a347f091730223e7a1bcf5aeb3ea81e60793c019fc"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/derive-homily-0000.txt"
+sha256 = "9b97613087f97741ae3ec2e70669fc0a5315b63532a183439a47ed575545a084"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/derive-homily-0001.txt"
+sha256 = "d03045a22e1c3509110ab3f79849cb4213d88c3b03b77e457c6791d7b74b7c2d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/derive-synthesis-0000.txt"
+sha256 = "50c58fdfcd99584cd8c6ae293d433d71cee9b15a0532945a89aacce1e26893a7"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/derive-synthesis-0001.txt"
+sha256 = "8b577b5233705358feb920634a5e0437bb9c48ac9d1461cbbbab464b63150968"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/derive-synthesis-0002.txt"
+sha256 = "45ddfb4dc3dd894d0092a1eb263ac62b38a7088724cac1d00389da4245c538bd"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/generate-web-0000.txt"
+sha256 = "cd779ae0d6a589b8f933011f6f0bf2c54c8102567dbed72755e79048015310ed"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/homily-preflight-0000.txt"
+sha256 = "6f63914888845a610e49a21a6ea660ec2baed15dfc37d7a5848462d6fc2a301d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/homily-preflight-0001.txt"
+sha256 = "b02d35e0a7ab18d8eeb0cc6757476334c4290764c2d2ce3a8f300eb18a866ed5"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/homily-review-0000.txt"
+sha256 = "de8527848c44b904993e802d7b1264c436f61dfbe65551336353ac5ef5ef3409"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/homily-review-0001.txt"
+sha256 = "3dbee8cd7735292a1b0827c8ac32c55728f4765feb3984ad39bc2a68c667acbe"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/install-publication-0000.txt"
+sha256 = "c794cd61d4dd7976bcb7aa95b7948bef89d292a32bce381e4ead0b8c20ebfb92"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/publication-gates-0000.txt"
+sha256 = "448beb607b902b4a0debdca12f7e9beacd3cb0645a6743462aa3e38cbe00243e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/research-0000.txt"
+sha256 = "1af3b4167d1f688b80e81452a3730f54ae7e18e4a6c16ff9ddf8e13059a06334"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/research-0001.txt"
+sha256 = "25876d4937f836d079cf54a7f388e30c0439600371f1d20c7c18ab039dfee4eb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/research-preflight-0000.txt"
+sha256 = "22c39b57d059f794eba22212e0093c629fe53d675ef5264554f709216465db72"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/research-preflight-0001.txt"
+sha256 = "0ce2f4320b0d28b219f5b196a9bc3066134acfaa088859ac662837a36918816e"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/research-review-0000.txt"
+sha256 = "7d25492ee260f336ff4bf7f90affe2fe794703bd59e7639541b2a1524942c111"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/research-review-0001.txt"
+sha256 = "0eb673f8837ef9839568e83ce73c72d9e22caba219f3cbb8e2d2a2c20ffc3929"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/resolve-context-0000.txt"
+sha256 = "42f349fdb194bdb0a0f335ed9257075123196a046ffcff997136ff27568ae412"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/scope-gate-0000.txt"
+sha256 = "2712b426eb35d0002c06667d51330315d8d25ae339fff2bbc7d6c44697587839"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/source-registration-0000.txt"
+sha256 = "32e4a1ebabb53aec925a95a88f4e276bb80d87bd01383ed69499c694ec9d5d97"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/source-registration-0001.txt"
+sha256 = "48cfb3b391d7a6e99084610f584c6080e812ba8c84623469cc68841d1e7a9a82"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-preflight-0000.txt"
+sha256 = "0c02648637c3a02875e2a8968cb4f7d3404bacbd98d21b72569c1a218ec54339"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-preflight-0001.txt"
+sha256 = "36b734627d3e4062797ac8cb38a57f492e31ef46a1999f84a8b7003efa917070"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-preflight-0002.txt"
+sha256 = "a236f00bde84efa07f58b06d00b7909522db2f476d88b490682b7bc00248fa8c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-preflight-0003.txt"
+sha256 = "45a0a4ae7c5b697ff625b21526def4b1d71e0966bba52636d61da17c5911a243"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-review-0000.txt"
+sha256 = "d5034afae978267bccc8369c88570456ce801c1a8dd159405ea4cddefec55010"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-review-0001.txt"
+sha256 = "365a5086d41529bd4149c69cea3cd7613b769b1e9dd7f4a32f2a15454fa5bf88"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-review-0002.txt"
+sha256 = "1c05fad1f7ddbbb808c6bdcf5c6739e04fa6d51fabbf640ba42c88084e28ee62"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/study-review-0003.txt"
+sha256 = "52419455c760208417f2cbc1f335b59447e7411b0944baa45191aae3922b119a"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/synthesis-preflight-0000.txt"
+sha256 = "7a9a87abf662ee5de99eae83daaf85bac39891debc59c8ad5b1d6c826e5ba8a4"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/synthesis-preflight-0001.txt"
+sha256 = "a80795bd4b821b2b174e4b22d41489be2ecab5638910db56af3dad65711e3dc9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/synthesis-preflight-0002.txt"
+sha256 = "f79c6d893075935e660fe1725171e282f979a772c19f870226bea26536ee6d51"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/synthesis-review-0000.txt"
+sha256 = "dbff30f3abb419dafdf8ce8cecb159585fe0a047508e201693378ac94cc9b345"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/synthesis-review-0001.txt"
+sha256 = "88ffde0fcbef3d03d34933fa0603be2389d6adc39599b9f41513505d0d63bbcb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/synthesis-review-0002.txt"
+sha256 = "dc17eac35180b13ee13cb0e5dd4d5f80affd87dc2d1b087bc7a84f2e3c13eeca"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/packets/web-review-0000.txt"
+sha256 = "4ed4d4a4d9055f827bd573b94b1b86f2443ad4f21111dc530627fe41fa1bdb63"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/evaluations/proper-study-results/929f8f74a4c63973/record.md"
+sha256 = "06addf3d2a5a482ad014b8b0627c7485cc27ba4d48b63975c119e6a44529ad52"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location-page.tex"
+sha256 = "7d9b433f80be10346282476f2436fc1ae2f645eedac62f2e9c312f96d3bd076c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/generated/scriptural-date-location.tex"
+sha256 = "9e76ceca25209dd6030859a16cb6ca408aa9d8efe7f865cee495e455294f63e1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/homily.tex"
+sha256 = "e4989b3497cd041f1be81581f8e4aed298508b5a5e94b7918d875da716947ad3"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/main.tex"
+sha256 = "ca05204342bdf0d4a535fe26899bbf87ce7cef9a30735b0d3eb1a50fdd48729f"
+kind = "publication-main"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/proper-components.toml"
+sha256 = "7266d8a3e4d4c8982ed7ef624ca6eba409459e55332b2718571d763a06ea9c28"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/retrieved.txt"
 sha256 = "bfd9fc1c6b63b88ce9efb95218d35a2512136954bfc80b7a7738fd219ca81e70"
 kind = "local-evidence-payload"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/propers/verified.md"
 sha256 = "030a9a1a8b40778d2ca7f947c68492b5a67e8136ee9ad98749c05f9aa61a1444"
 kind = "proper-verification"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/publication.toml"
+sha256 = "f4509cf663ff7112eaa4663664769a21cb6840c945af51f75cff7bda105c2aa6"
+kind = "publication-contract"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-annotations.tex"
 sha256 = "c89c030422f5df7b5f31f28d9592d78a55f71f9e2ab425c2e1f3832ead662013"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology-table.tex"
 sha256 = "33cff95a255d7da346e7b6185eff732660ce1e17a237260a275fc1856fa1092e"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/chronology.toml"
 sha256 = "92c207e99707416ac9aa575ec46b3fb9080f7f81e8b27698f72af6407ea66bad"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/context.md"
-sha256 = "9c1735c907164e7629a6f4ef90f95028a82100c0de8ee67be8493afc08c819a8"
+sha256 = "120bc19e00999540249fe6830263246e9af3a600550b3815ee3949880e75b4e2"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/interpretations.md"
-sha256 = "b291c4dc795abfecf5ce680a952570cb279d57c8c6e1b762a0815be27368407c"
+sha256 = "c073e30f4d8c015526a83f439ca1801ea9669c6e422131cdedbce44251c62f0e"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/production-review.md"
+sha256 = "19f2cf5cd67e6134d6076463df060aa6f0f6072d21ca7d14d080fbec232cb723"
+kind = "research-record"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/review-dependencies.toml"
 sha256 = "4deb71cf291abf05d9a194ac5458cb62ad306b01c85c3012a4f8a97bd6ec0573"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/scope.md"
-sha256 = "a25d1d7c56c1cd0e7e6d6f9f70508176865632beab2e5c0a48c98a6b68e2b75f"
+sha256 = "291df2eafc8bd444ab3690666d530c4ed8d06b9e932d305a6ce90563afc03bcf"
 kind = "research-scope"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-bindings.toml"
-sha256 = "f4a3b0eaea3d00efd64ff243d1cdbef107f401dd34ea6209829aac8f80853da8"
+sha256 = "66667a37ab07f9487787f39804dcf07b9758c3aeea39a83cf1ea6ca8d8ab6939"
 kind = "source-binding"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/source-dispositions.toml"
-sha256 = "a0743931bccc7042de01d23131118e2bd25ba4b759322e231c17bd095db34d4a"
+sha256 = "d440003c6e7bcf47b78facefc5aee31b27db590266a47d391df2d88bb23de16c"
 kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
-path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/research/status.toml"
-sha256 = "2f05fd1135a80d6e5c9a3ebee9d6fd34eb41b5b6adf2cd547987b7cd0531dbbe"
-kind = "research-record"
-owners = ["owner.research.liturgy.roman-rite.1962.propers.temporal.08-octave-of-the-nativity"]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/00-opening.tex"
+sha256 = "39166d6f11f5b31d4f5d0bbfcb4643889de79f526591e6fb49c91ded01d4ab08"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/05-appointed-texts.tex"
+sha256 = "3844ade369bccd4d2182517ace72459b02c949e7b3a018d85e41c70f7f401fc1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/10-each-element.tex"
+sha256 = "082c962a7bda53bafc571f9e25b9d845353a14e0f31d5dc67d8c746987f4156c"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/20-eighth-day-cleansing.tex"
+sha256 = "518f2584049277cf8b79f98d5590524937fa91dacefad54ae82e699bdc0daa3f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/30-name-and-counsel.tex"
+sha256 = "430e72561ab4d0ae95a4c4c8a498a5857f51bdbc0db53d3b97a3bd7fec5c9fdb"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/40-two-appearings.tex"
+sha256 = "e0aeff07185c41a6a019d99bb884343a5f3da114550676cf3ab20e20a8cc9f4f"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/50-comparison.tex"
+sha256 = "34650034bb1f004c81dad5587fcae38ecb0bbcfb5907228f5cd628bc21f9f636"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/90-apparatus.tex"
+sha256 = "ba5f9c148afbce5bd54ccea5598338defc314a0cbf8d24a60a2ad959ba361493"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/01-inventory.tex"
+sha256 = "f86b224cd91ac52ee98d938a5271a98e48f3b324d74a36b2242fae2ae1542045"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/02-overview.tex"
+sha256 = "17d426af2662174459cb7ff3788ce9db9ef95957ab76d4c6d9842172638363f1"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/04-themes.tex"
+sha256 = "67e693990bc6edb147f635be89c908ff396626c1415b1759458400d3259b44b9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/10-commentary.tex"
+sha256 = "b1876728ead83ff60e93259445faf1073548ccd95768ecac1300dd8543b651ba"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/concise/90-apparatus.tex"
+sha256 = "07ae4bf67453838d65f25bc14d5ec182b28cf202b171b78ca3054aa034e7eb6d"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/homily/10-homily.tex"
+sha256 = "0008ac299c25c5e717868d45fcc54453b545e51f1247787330507a4457515d2b"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/sections/homily/90-note.tex"
+sha256 = "d6584f40895742b628e7a95f818d7b166b5f2f64f12c4650dc12e2cdeb50aea9"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/synthesis.tex"
+sha256 = "f17ff1cdfe4323699fe1f4a83bfcd9c59cd7e3b1caa18e44c140c3637eb8c515"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity/web-edition.toml"
+sha256 = "bb52a3c1136ccbcda05c8856eb53b2f8729ef83fa5562b6e17a5b09c4a6acc48"
+kind = "rendered-content"
+owners = ["liturgy/roman-rite/1962/propers/temporal/08-octave-of-the-nativity"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/1962/propers/temporal/11-holy-family/evaluations/blocking-findings-v1.toml"
