@@ -1,0 +1,21 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-I4-001",
+      "note": "Both passages of interpretations.md, scope.md section 3 and section 8 item 4, and binding 76 now say principium at De fide 3.7.53 and 4.1.6 and De patriarchis 31, initium at De interpellatione 4.17, principatus at De Abraham 1.77, and mark 'government' at 4.1.6 as the translation's. The contrast is removed. No Latin De fide is registered, so the Latin is cited from the addresses and hashes in scope.md section 6. Source registration must renew the two b076 disposition rows.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 5,
+  "notes": [
+    "Advisories. RES-I4-002: Cassiodorus 16 checked in the registered text ('Ipsa enim terra exsultare potest in adventu Iudicis sui') and added in both places. RES-I4-003: iteration 4's research edits were committed on 2026-12-24 and only its dispositions on 2026-12-30, so the headers were right about iterations 1-4; iteration 5, 30 December, is added. The dispositions header, lines 5-8, is registration's to correct. RES-I4-004: left to the study stage.",
+    "Rows to renew in source-dispositions.toml, stale by digest: b076-nicene-and-post-nicene-fathers-series-2-volume-10-five-sections (binding 76; drop 'not a government') and b076-nicene-and-post-nicene-fathers-series-2-volume-10-book-4 (binding 76; the reason must not give 'the government' as Ambrose's word).",
+    "Rows to write: binding 391 (Bellarmine, Paris 1874 vol. 2, PDF pp. 155-156, printed pp. 152-153, Psalm 95:11-13) and binding 392 (Leo, Sermo 26.2, passage leo-sermo-26-2-christmas-es). Both were appended, so indexes 1-390 are unchanged.",
+    "To register, then bind and give a row: Ambrose, De fide, Latin (PL 16), 3.7.53, 3.8.54-57, 4.1.6, 5.1.24-25. Receipts, fetched 2026-12-30: https://la.wikisource.org/w/index.php?title=De_fide_ad_Gratianum&action=raw, revision 176743, 399060 bytes, sha256 4590cdb78a9e9f67a7e30f84fd54802263b06aad9d73e6142211a78bb532bed9; https://sophiascriptura.com/data/idx/text/ambrose-fide.json, 771834 bytes, sha256 16990ffcadefe5f248e49d1bbcb3586628f0a77da30e83ad2927f9aa955ab797; https://archive.org/details/sanctiambrosiime0004vari, optical text, 3055831 bytes, sha256 52a3fd102adc51dc727bf28f2ec04dd1bd81380c577a710b5ea6e447392cae95. Copies are in <worker-scratch>/work/night/research-5/dl/. No page image was read; CSEL 78 was not opened.",
+    "Study stage: sections/40-child-who-rules.tex lines 27-28 say Ambrose has 'beginning' 'in one place'; sections/30-two-appearings.tex lines 28-37 follow Bellarmine without his second, simpler explanation."
+  ],
+  "stage": "research",
+  "summary": "Ambrose's Isaiah has principium at De fide 3.7.53 and 4.1.6; 'the government' at 4.1.6 is the NPNF translator's word. Corrected in interpretations.md, scope.md and source-bindings.toml. The other claims about an author's wording that rested on a translation were compared with the Greek or Latin, with the exceptions named in scope.md section 1; two more were corrected (Leo 26.2; Bellarmine on Psalm 95:13). Cassiodorus on verse 11 was added and the dates were made exact."
+}

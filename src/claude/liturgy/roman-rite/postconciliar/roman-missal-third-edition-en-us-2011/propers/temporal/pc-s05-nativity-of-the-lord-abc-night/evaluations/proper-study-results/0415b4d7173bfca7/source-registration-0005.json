@@ -1,0 +1,332 @@
+{
+  "admitted_passage_ids": [
+    "passage.ambrose.de-fide.1845-migne-pl16.3.7.53",
+    "passage.ambrose.de-fide.1845-migne-pl16.3.8.54-58",
+    "passage.ambrose.de-fide.1845-migne-pl16.4.1.6",
+    "passage.ambrose.de-fide.1845-migne-pl16.5.1.25-26",
+    "passage.ambrose.de-fide.1896-npnf2-10-ccel.4.1.6",
+    "passage.ambrose.de-paradiso.2014-leipzig-schenkl.29",
+    "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.4-43",
+    "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.2",
+    "passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.14.8",
+    "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002",
+    "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003",
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.13",
+    "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.4.1",
+    "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-12",
+    "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-14",
+    "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6-government",
+    "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21",
+    "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-01-05",
+    "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-07-08",
+    "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-2",
+    "passage.gaudentius-of-brescia.tractatus.2015-leipzig-migne-pl-20.13",
+    "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-2",
+    "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-14",
+    "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-57",
+    "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-2",
+    "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-11",
+    "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12",
+    "passage.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.5",
+    "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4"
+  ],
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/source-dispositions.toml",
+  "checks": [
+    {
+      "command": "python3 scripts/_proper_study.py source-dispositions --mode source --provider claude (this guide)",
+      "exit": 0
+    },
+    {
+      "command": "tools/source-library validate --bindings (this guide, 439 bindings)",
+      "exit": 0
+    },
+    {
+      "command": "python3 scripts/_catena.py check",
+      "exit": 1,
+      "note": "30 errors, all 'no_harvest_alias contradicts a known harvest group'. None names a record added by this stage."
+    },
+    {
+      "command": "tools/source-library validate (unscoped, once, after the last record edit)",
+      "exit": 1,
+      "note": "One error: pc-s07-mary-holy-mother-of-god-abc/research/source-bindings.toml bindings[70].source_fingerprint must be sha256:058436900e4c92e37cc3fcad68ed5b0eab76f5d2afea3f3c3986d2dd77cebddf (Nova Vulgata, Hebrews). Another guide, unchanged in this checkout; not repaired."
+    },
+    {
+      "command": "Transcription of De fide in PL 16 (1845)",
+      "result": "Read against the page images, and compared word by word by a script with two digital texts of PL 16. They agree but for one misspelt word in one and one word left out in the other."
+    },
+    {
+      "command": "Second fetch of the comparison files (bindings 397-439)",
+      "result": "Same SHA-256 as the first fetch for every data file, web page, optical text and Garnier page image. The two PG 36 page images were not fetched a second time; the copies held agree with their records."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "b391-robert-bellarmine-commentary-on-the-book-of-psalms-latin",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller",
+        "verified-transcription"
+      ]
+    },
+    {
+      "id": "b392-jacques-paul-migne-patrologia-latina-volume-54",
+      "missing_criteria": [
+        "constituent-work-record",
+        "scripture-edge"
+      ]
+    },
+    {
+      "id": "b397-john-cassian-de-incarnatione-domini-contra-nestorium",
+      "missing_criteria": [
+        "author-standing",
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b398-tertullian-adversus-marcionem",
+      "missing_criteria": [
+        "author-standing",
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b399-tertullian-adversus-iudaeos",
+      "missing_criteria": [
+        "author-identity",
+        "author-standing",
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b400-justin-martyr-first-apology",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b401-justin-martyr-dialogus-cum-tryphone",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b402-methodius-of-olympus-symposium",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b403-gregory-of-nazianzus-orationes",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b404-gregory-of-nazianzus-orationes",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b405-gregory-of-nazianzus-orationes-sections-1-2",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller",
+        "verified-transcription"
+      ]
+    },
+    {
+      "id": "b405-gregory-of-nazianzus-orationes-section-13",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller",
+        "verified-transcription"
+      ]
+    },
+    {
+      "id": "b405-gregory-of-nazianzus-orationes-sections-4-17",
+      "missing_criteria": [
+        "scripture-extent",
+        "passage-record",
+        "tracked-text-controller",
+        "verified-transcription"
+      ]
+    },
+    {
+      "id": "b406-leo-the-great-sermones-sermons-26-59",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b406-leo-the-great-sermones-sermons-22-24-27-54",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b411-thomas-aquinas-summa-theologiae-census",
+      "missing_criteria": [
+        "passage-record"
+      ]
+    },
+    {
+      "id": "b411-thomas-aquinas-summa-theologiae-two-articles",
+      "missing_criteria": [
+        "scripture-extent",
+        "passage-record"
+      ]
+    },
+    {
+      "id": "b412-thomas-aquinas-summa-theologiae",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b413-ambrose-de-fide-three-places",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b413-ambrose-de-fide-book-4",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b414-ambrose-de-fide-three-places",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b414-ambrose-de-fide-book-4",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b415-ambrose-de-fide",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller",
+        "verified-transcription"
+      ]
+    },
+    {
+      "id": "b415-ambrose-de-fide-book-4",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller",
+        "verified-transcription"
+      ]
+    },
+    {
+      "id": "b416-ambrose-de-fide",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b417-ambrose-de-fide",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b418-ambrose-de-fide",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    },
+    {
+      "id": "b419-ambrose-de-fide",
+      "missing_criteria": [
+        "passage-record",
+        "tracked-text-controller"
+      ]
+    }
+  ],
+  "disposition": "PASS",
+  "ignored_source_binaries_added": [],
+  "iteration": 5,
+  "notes": [
+    "Binding 391: Bellarmine comments on 'quia venit, quoniam venit judicare terram' under his verse 12; the Clementine Vulgate prints the words in verse 13. Read on the page images of pp. 152-153. interpretations.md speaks of the psalm's last verse in the guide's own numbering and was left.",
+    "Beyond the texts named in section 6, twenty originals held by the library were read at the words compared with the English, and bound: scope.md section 6 lists them. Only those words were read afresh, not the whole of each text.",
+    "Fault in a shared record, not repaired: work.cyril-of-jerusalem.catechetical-lectures has a locus_pattern that admits only the Procatechesis and the Mystagogical lectures, so its Greek text (artifact ...2026-sophia-scriptura-pg33-greek.complete-greek-json-165ed5d1) cannot be bound at 11.5 or 15.1-2. Those places were read in Greek; they are not claimed in scope.md, and the English stays bound as 75.",
+    "The files of Leo and of Gregory at Sophia Scriptura no longer match the hashes registered on 14 December. The state of 30 December is registered beside them. Binding 71 still names the older state of Leo.",
+    "The comparison files are registered as remote or restricted: address, length and hash, no bytes kept.",
+    "scope.md sections 1, 3, 6 and 12 were brought into line. One line of interpretations.md had been corrected before: De fide is bound in English and in Latin.",
+    "Owed, and not run here: make check-sources and the source inventories, which the new records leave out of date."
+  ],
+  "registered": [
+    "artifact.ambrose.de-fide.1845-migne-pl16.3.7.53-checked-text-f3f68de1",
+    "artifact.ambrose.de-fide.1845-migne-pl16.3.8.54-58-checked-text-df577126",
+    "artifact.ambrose.de-fide.1845-migne-pl16.4.1.6-checked-text-1cb9d2a9",
+    "artifact.ambrose.de-fide.1845-migne-pl16.5.1.25-26-checked-text-00e32c2d",
+    "artifact.ambrose.de-fide.1845-migne-pl16.ia-leaf-n301-d678ba39",
+    "artifact.ambrose.de-fide.1845-migne-pl16.ia-leaf-n302-19916dee",
+    "artifact.ambrose.de-fide.1845-migne-pl16.ia-leaf-n310-6830edea",
+    "artifact.ambrose.de-fide.1845-migne-pl16.ia-leaf-n328-e98d1c17",
+    "artifact.ambrose.de-fide.1879-ballerini-milan.ia-djvu-text-52a3fd10",
+    "artifact.ambrose.de-fide.1880-garnier-pl16.ia-leaf-n316-8353f9cf",
+    "artifact.ambrose.de-fide.1880-garnier-pl16.ia-leaf-n325-00e241b5",
+    "artifact.ambrose.de-fide.1880-garnier-pl16.ia-leaf-n343-7e5743ec",
+    "artifact.ambrose.de-fide.1880-garnier-pl16.ia-leaf-n344-ca31ffd2",
+    "artifact.ambrose.de-fide.2026-12-30-latin-wikisource.wikitext-4590cdb7",
+    "artifact.ambrose.de-fide.2026-sophia-scriptura-pl16-latin.complete-latin-json-16990ffc",
+    "artifact.gregory-of-nazianzus.orationes.1858-migne-pg-36.ia-leaf-0169-7f82114a",
+    "artifact.gregory-of-nazianzus.orationes.1858-migne-pg-36.ia-leaf-0170-5d8c2198",
+    "artifact.gregory-of-nazianzus.orationes.2026-sophia-scriptura-pg35-36-greek.complete-greek-json-a5d16f7f",
+    "artifact.john-cassian.de-incarnatione-domini-contra-nestorium.2026-sophia-scriptura-csel17-latin.complete-latin-json-5476959f",
+    "artifact.justin-martyr.dialogus-cum-tryphone.2026-sophia-scriptura-archambault-greek.complete-greek-json-65c836be",
+    "artifact.justin-martyr.first-apology.2026-sophia-scriptura-rauschen-greek.complete-greek-json-d1c36450",
+    "artifact.leo-the-great.sermones.2026-sophia-scriptura-pl54-latin.complete-latin-json-e736537a",
+    "artifact.methodius-of-olympus.symposium.2026-sophia-scriptura-gcs27-greek.complete-greek-json-6b895d27",
+    "artifact.tertullian.adversus-iudaeos.2026-sophia-scriptura-oehler-latin.complete-latin-json-5ad71286",
+    "artifact.tertullian.adversus-marcionem.2026-sophia-scriptura-csel47-latin.complete-latin-json-4fc36c52",
+    "artifact.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-83-2026-12-30.sth4083-html-892c7abd",
+    "edition.ambrose.de-fide.1845-migne-pl16",
+    "edition.ambrose.de-fide.1879-ballerini-milan",
+    "edition.ambrose.de-fide.1880-garnier-pl16",
+    "edition.ambrose.de-fide.2026-12-30-latin-wikisource",
+    "edition.ambrose.de-fide.2026-sophia-scriptura-pl16-latin",
+    "edition.john-cassian.de-incarnatione-domini-contra-nestorium.2026-sophia-scriptura-csel17-latin",
+    "edition.justin-martyr.dialogus-cum-tryphone.2026-sophia-scriptura-archambault-greek",
+    "edition.justin-martyr.first-apology.2026-sophia-scriptura-rauschen-greek",
+    "edition.methodius-of-olympus.symposium.2026-sophia-scriptura-gcs27-greek",
+    "edition.tertullian.adversus-iudaeos.2026-sophia-scriptura-oehler-latin",
+    "edition.tertullian.adversus-marcionem.2026-sophia-scriptura-csel47-latin",
+    "edition.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-83-2026-12-30",
+    "passage.ambrose.de-fide.1845-migne-pl16.3.7.53",
+    "passage.ambrose.de-fide.1845-migne-pl16.3.8.54-58",
+    "passage.ambrose.de-fide.1845-migne-pl16.4.1.6",
+    "passage.ambrose.de-fide.1845-migne-pl16.5.1.25-26",
+    "passage.ambrose.de-fide.1896-npnf2-10-ccel.4.1.6",
+    "work.john-cassian.de-incarnatione-domini-contra-nestorium",
+    "work.tertullian.adversus-iudaeos"
+  ],
+  "rejected": [],
+  "stage": "source-registration",
+  "summary": "Every text that scope.md section 6 names as fetched or read for comparison is now registered or found in the library, bound, and given its disposition rows. The guide has 439 bindings and 469 rows. The Latin of Ambrose, De fide 3.7.53, 3.8.54-58, 4.1.6 and 5.1.25-26 stands as four passages transcribed from page images of PL 16 (1845), bound as 393-396. Bindings 397-439 are the comparison texts: Cassian, Tertullian, Adversus Iudaeos, Justin, Methodius, Gregory of Nazianzus, Leo, Severian, Augustine, Aquinas, four further states of De fide, and 20 originals already held as passages. The context of binding 391 now says verse 12, and its row was renewed. The guide's own checks pass; two shared checks fail on records outside this guide."
+}

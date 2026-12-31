@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v24
+WORKFLOW_DIGEST: a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823
+RUN_ID: 0415b4d7173bfca7
+COMMIT: 3cd1ad8752c3ea666c8e93a307fe055f4301f888
+STAGE: research-preflight
+ITERATION: 4
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"2026-12-25","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night","provider":"claude","research_handoff":"none"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-FORMA-GLOSS","location":"sections/00-opening.tex line 76; sections/05-appointed-texts.tex line 211; also 20 line 155, 30 line 137, 40 line 73 and 50 line 17","problem":"The Latin word forma in the Prayer over the Offerings carries part of the argument in all three interpretations, and it is never put into English. The first two places leave it bare, and the reader has to gather its sense from the quotation of Philippians in section 10 (lines 125-128). The other Latin words taken from the prayers are glossed where they first appear.","required_result":"The word is explained once at its first use and again in section 05. For example, at 05, line 211: \"what we hope to receive is Christ's forma, his form\".","severity":"advisory"},{"id":"STU-FOLLOWED-HERE","location":"sections/20-born-today.tex line 52; sections/40-child-who-rules.tex line 32","problem":"Two sentences report the study's own procedure: \"Augustine's sense comes first here, and Chrysostom's after it\" and \"Leo, Gregory and Aquinas are followed here\". They are the last traces of the pattern the previous round found throughout, and they are isolated now.","required_result":"Each says the thing itself. For example, 20, line 52: begin with \"The child was the Son of God before this night, and on this night the same Son is born as man. Augustine's sense speaks of the first and Chrysostom's of the second.\" 40, line 32: \"The cross is the reading of Leo, Gregory and Aquinas.\" The preceding clause, on there being no moment when he is not yet a king, stays the study's own inference and is not to be given to them.","severity":"advisory"},{"id":"STU-SIGN-WORDING","location":"sections/10-texts-in-setting.tex line 106","problem":"\"The sign they receive is no wonder\" can be read as \"it is no wonder that they receive a sign\". The meaning is that the sign is not a miracle.","required_result":"The sentence says so. For example: \"The sign they are given is not a miracle. It is a baby in swaddling clothes who is lying in a manger, and by that they will know him.\"","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

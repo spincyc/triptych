@@ -1,0 +1,631 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-201",
+      "location": "sections/05-appointed-texts.tex:194-195",
+      "problem": "The note says that the Greek and the proclaimed text \"say in verse 2 only that the enrolment took place while Quirinius governed Syria\". Both also call it the first enrolment. The contrast meant is with \"made by Cyrinus\", but \"only\" denies more than that, and a reader may take \"first\" in the printed Douay-Rheims for something the other texts lack. No argument rests on it.",
+      "required_result": "Say what those texts have, for example: \"In verse 2 the Greek and the proclaimed text say that this was the first enrolment and that it took place while Quirinius governed Syria; they do not say that he made it.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-202",
+      "location": "sections/20-born-today.tex:173-174",
+      "problem": "The anagogical sense says that Augustine ends his comment on Psalm 105 \"with the body made immortal and God praised face to face\". At 105.37 the body is Christ's body, the Church: \"Ipsa est tertia consummatio corporis Christi ... usque ad ipsius corporis immortalitatem, regnum sempiternum perfecte laudantium ... facie ad faciem contemplantium\". The sentence as printed will be read of each person's body. It is also not where the comment ends: a long passage on the Antichrist follows.",
+      "required_result": "Name whose body it is and drop \"ends\", for example: \"In his comment on Psalm 105, where he speaks of the Day from the Day, Augustine looks to the body of Christ, the faithful joined to their Head, made immortal and praising God for ever, because they see him face to face.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-203",
+      "location": "sections/20-born-today.tex:46-48; sections/50-comparison.tex:30-35",
+      "problem": "\"Say it once\" is missed in two places. In section 20 the sentences from \"They differ over which birth\" to \"the raising up of Jesus\" repeat what the three paragraphs before them have just said of Augustine, Ambrose, Chrysostom and Hilary. The comparison then lists the same positions a third time, with those on Psalm 96:13, the shoulder and the good will, each already set out in its own section. These are two places, not a habit of the whole study.",
+      "required_result": "In section 20 keep the first sentence, that all four confess the eternal Son truly born of Mary, and go straight to those who wrote about this Mass. In section 50 say what each disagreement changes for the interpretation that uses it, without listing every author's position again.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-204",
+      "location": "sections/40-child-who-rules.tex:23-29",
+      "problem": "Leo, Gregory of Nazianzus, Ephrem, Aquinas and Ambrose follow one another on the shoulder with about a sentence each. Only Leo's and Ambrose's words show any reasoning; Gregory, Ephrem and Aquinas are three names for one verdict. The next paragraph does draw the consequence, so this is one crowded passage and not the way the section argues.",
+      "required_result": "Give Leo's point its room (the wood of the cross is a mockery to the wicked and the sceptre of his power to the faithful), keep Ambrose for his different word, and put Gregory, Ephrem and Aquinas in one sentence as agreeing.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-205",
+      "location": "sections/40-child-who-rules.tex:108, with sections/05-appointed-texts.tex:304 and sections/10-texts-in-setting.tex:145-146",
+      "problem": "Sections 05 and 10 say that the solemn blessing asks for God's peace and \"his good will\". Section 40 says that it asks \"for God's peace and for good will together\". In section 40 the question is whose good will the angels mean, so the change of wording matters there: a reader cannot tell whether the blessing is being used for God's favour or for a good will given to us.",
+      "required_result": "Use one description of \"suae pacis et bonae voluntatis\" in all three places. If section 40 takes the phrase of a good will given to us, say there that this is how the study takes it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-206",
+      "location": "sections/05-appointed-texts.tex:277-279, with sections/10-texts-in-setting.tex:142",
+      "problem": "Section 05 says that the words the Communion Antiphon leaves out are those \"which say whose glory it is\". Section 10 says, rightly, that the antiphon ends on \"eius\", \"his\", and that the glory was the Word's. So the antiphon does say whose glory it is; what it leaves out is what kind of glory.",
+      "required_result": "In section 05 write, for example: \"It does not have the words 'the only begotten of the Father', which say what glory it is.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-207",
+      "location": "sections/40-child-who-rules.tex:111-113",
+      "problem": "\"God, he adds elsewhere\" introduces Leo's Sermon 26.5 after Sermon 26.3. It is the same sermon, as the two references show.",
+      "required_result": "Write \"later in the same sermon\".",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-208",
+      "location": "research/scope.md:226, with sections/30-two-appearings.tex:36-39",
+      "problem": "The study reports Bellarmine's judgment that both comings are the more probable sense (\"quod et nobis probabilius esse videtur\", on Psalm 95:9, p. 152 of the 1874 volume). The report is true to the page, which I read. The research row for Bellarmine records only his remark on the last words, and production-review.md says that the record lacks the other. The study is right and the record is behind it.",
+      "required_result": "Add the judgment at verse 9 to the Bellarmine row in scope.md and to his entry on Psalm 95 in interpretations.md.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-209",
+      "location": "sections/85-liturgical-resolution.tex:28 (outside REVIEW_SCOPE)",
+      "problem": "\"No local choice was supplied for the options below, and none is assumed\" speaks of what the production was given. A reader of the appendix wants to know that the choices are open.",
+      "required_result": "Write, for example: \"The options below are left open; each is for the celebrating community to choose.\"",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-210",
+      "location": "sections/10-texts-in-setting.tex:41-43",
+      "problem": "\"Dominus dixit ad me\" is said to stand \"in the margin of the Hadrianum, the sacramentary sent from Rome to Charlemagne\". The chant cues are not part of that book. They were written by another scribe in the margins of one ninth-century copy (Codex Ottobonianus 313, as Wilson and the shared Nativity record, finding 6, say), and that record warns that they do not date the chants to the eighth century. As printed, the sentence lets a reader think that the book Charlemagne received had the chant.",
+      "required_result": "Say where the cue is, for example: \"A ninth-century copy of the Hadrianum, the sacramentary sent from Rome to Charlemagne, has it in the margin beside the prayers of this night.\"",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "opening",
+          "kind": "front-matter",
+          "path": "sections/00-opening.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "appointed-texts",
+          "kind": "appointed-text",
+          "path": "sections/05-appointed-texts.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "appointed-texts"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "each-element",
+          "kind": "proper-treatment",
+          "path": "sections/10-texts-in-setting.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "born-today",
+          "kind": "interpretive-lane",
+          "path": "sections/20-born-today.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "two-appearings",
+          "kind": "interpretive-lane",
+          "path": "sections/30-two-appearings.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "each-element"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "child-who-rules",
+          "kind": "interpretive-lane",
+          "path": "sections/40-child-who-rules.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "born-today",
+            "two-appearings",
+            "child-who-rules"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "comparison",
+          "kind": "front-matter",
+          "path": "sections/50-comparison.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "scriptural-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "liturgical-resolution",
+          "kind": "terminal-apparatus",
+          "path": "sections/85-liturgical-resolution.tex",
+          "references": [
+            "format.tex",
+            "instance/manifest.md",
+            "research/context.md",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "study-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/90-apparatus.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/context.md",
+            "research/scope.md",
+            "research/interpretations.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+      "element_keys": [
+        "entrance-antiphon-dominus-dixit",
+        "entrance-antiphon-gaudeamus",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface-nativity-i",
+        "preface-nativity-ii",
+        "preface-nativity-iii",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Hilary of Poitiers",
+            "Cyril of Jerusalem",
+            "Robert Bellarmine",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Gregory the Great"
+          ],
+          "carrying_authors": [
+            "Augustine of Hippo",
+            "Leo the Great",
+            "Cyril of Alexandria",
+            "John Chrysostom",
+            "Thomas Aquinas"
+          ],
+          "component_keys": [
+            "born-today"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "born-today",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Jerusalem",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Leo the Great",
+            "Gregory of Nazianzus",
+            "Robert Bellarmine",
+            "Jerome"
+          ],
+          "carrying_authors": [
+            "Cyril of Jerusalem",
+            "John Chrysostom",
+            "Thomas Aquinas",
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Leo the Great",
+            "Gregory of Nazianzus"
+          ],
+          "component_keys": [
+            "two-appearings"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "two-appearings",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Alphonsus Liguori",
+            "Leo the Great",
+            "Bonaventure",
+            "Gregory the Great",
+            "Cyril of Alexandria",
+            "Gregory of Nazianzus",
+            "Ephrem the Syrian",
+            "Augustine of Hippo",
+            "Bede"
+          ],
+          "carrying_authors": [
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Alphonsus Liguori",
+            "Leo the Great",
+            "Bonaventure",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "child-who-rules"
+          ],
+          "element_keys": [
+            "entrance-antiphon-dominus-dixit",
+            "entrance-antiphon-gaudeamus",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface-nativity-i",
+            "preface-nativity-ii",
+            "preface-nativity-iii",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "child-who-rules",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/format.tex": "ef76443f89006fe2c0b24ccc359820994d9ac90dd37758b26e3484ffbbeb585b",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generated/scriptural-date-location.tex": "3dcaeeabb4824aba3542e4df9d37068b7ed07cf49255337df53451023933343e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/instance/manifest.md": "788a8fa9c88e96b3b6af4e3986de195a0d685f1fcd328b0c2e88620ef23d1a00",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/main.tex": "7e62cbfab1223b1c8040e8dac62df90c729c2e849d6add2b40ec83f7419cbe2f",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md": "3787c0b4ce991e50d4a50bfc52661278976f5efadfcfef04caec8f3bfa0e1cc6",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/chronology-annotations.tex": "f0c73b748e7d81593b62a30be28ca68a8a77116db5244c1d931e5772f6c6bb27",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/chronology-table.tex": "4390d0a109b3af5515a4b7fd393e5c9e4e6c77fbb8ec4df93895faa7b7c23ade",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/chronology.toml": "69d6c7c0eebc567749d199043d26f217a7eb6268b0d7c7cd5a98c606dfe484a7",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/context.md": "5c66d13bfc3aecd7c213ad876ac4d9e8810ac46ef3a073052989bb4c2d58c179",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md": "54df288ab05f9818dd90ac92c6e70c53127d95d3c866bd9112398e19339d27ba",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md": "ccba7b05c5d39583567398553748808c885d81ed27b9c1d2e229c2107601bde3",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/source-bindings.toml": "520b4a99f9abbf8c1b543f8f3effe9702c950d008908a32d07149c3db118c0b5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/00-opening.tex": "c8c191f0c311c6fd9a3489d6a6a58767f6e0d6775a0692157d5fd279d23548f7",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/05-appointed-texts.tex": "2d8a8774a5ad60329cc6b7df1c82e433a74753a88742fc99a688fd9da37cc341",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/10-texts-in-setting.tex": "b0bcc731c8d6c32c766dea72b5d1ee66820d443897ba408fd078be405dca1d1e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/20-born-today.tex": "d49146691e6b371ea69b0b6dd7d2d6490c10849179a19adc9ba6e62fa1a2feb5",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/30-two-appearings.tex": "9723a428950ebcd949a095606c1a9e1d7788b91fb2891c2b1ec1248463e3ee08",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/40-child-who-rules.tex": "c8d6c537468f80814fdd993962fc699d1fd2feb7e70bb51ed4245d6d5aad7572",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/50-comparison.tex": "7cb9b978a7c0fe0ff543ebb7e1d06e429dfd31158f7b1941fc16b0bf5336be29",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/85-liturgical-resolution.tex": "bceba1020a868d7a13f0203172d81d7ea5d57f6050667710051c2629fc8d342e",
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/sections/90-apparatus.tex": "bcfc775c14bb5b07d5a4ed9dd739c9026b267bd52f3bfcff098a74647ae990d9",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "24",
+            "a9ad3266dd87928c1db2cfdb7b4dee20cec7a5c07b8d1e20fe064190ef84d823",
+            "0415b4d7173bfca7",
+            "3cd1ad8752c3ea666c8e93a307fe055f4301f888",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "provider": "claude",
+    "review": "study",
+    "schema": 1
+  },
+  "stage": "study-review",
+  "summary": "PASS. Artifact: the expansive study of PC-S05-ABC-NIGHT at checkout HEAD d73c47ed8e, sections 00-50, 85 and 90, read whole with context.md, scope.md, interpretations.md, the manifest, propers/verified.md, and production-review.md. The mode is rights-limited, not reference-only, and the production plan authorizes the identity for Claude. The three interpretations are distinct, each treats all sixteen elements and has its own four senses, and each develops the reasoning of at least two Fathers or saints. None opens or closes with a roll call. Consequential difficulties tested at the cited places. (1) Psalm 2:7, whose day: Augustine, En. in Ps. 2.6, allows the birth in time and prefers the eternal one because 'hodie' signifies presence; Ambrose, De fide V.1.24-25, keeps the word for the flesh against Arius; both inferences are reported truly and made intelligible. (2) Psalm 96:13, which coming: Cassiodorus on Psalm 95 (title, division, vv. 3, 11-13) argues from the doubled 'venit'; Augustine, En. 95.14, puts the first coming in the preachers; Bellarmine's Latin (Paris 1874, pp. 152-153, artifact hash matched) has both 'probabilius' and 'simplicior et fortasse magis litteralis'. All pass. (3) Isaiah 9:5/6, the shoulder: Cyril, In Isaiam 1.5.21, calls the cross persuasive and prefers strength; Jerome gives both; Leo 59.4 and Aquinas, Super Isaiam 9, take the cross; Ambrose reads 'principium'. All pass. I also compared with their sources the study's citations of Leo, Bernard, Jerome, Cyril of Jerusalem, Cyril on Luke, Chrysostom, Gregory of Nazianzus, Gregory the Great, Ephrem, Bede, Hilary on the verse, Rupert, Honorius, Schuster, Gueranger, Lapide, Liguori, Bonaventure, Aquinas on the Psalms, Isaiah, John, Titus and in the Summa, Benedict XVI's six homilies, Homiletic Directory 113, the Hadrianum, the Gelasian, the Verona prayers, the Breviary responsory, and the Wurzburg and Murbach lists. No false or misattributed quotation was found; one paraphrase of Augustine needs its subject named (STU-202). Limits: the current Missal, Ordo lectionum, General Instruction, 1970 Missal and Graduale were not fetched again, and what the study says of them was checked against the leaf's own records; several Latin texts are optical transcriptions; Cyril on Isaiah was read in English only; the rows of source-bindings.toml and source-dispositions.toml were used to find the sources and were not audited one by one. No build, print or repository gate was run. Ten advisories, none blocking: small inaccuracies, one repetition found in two places, one crowded passage, one gap in the research record and one sentence outside the review scope."
+}

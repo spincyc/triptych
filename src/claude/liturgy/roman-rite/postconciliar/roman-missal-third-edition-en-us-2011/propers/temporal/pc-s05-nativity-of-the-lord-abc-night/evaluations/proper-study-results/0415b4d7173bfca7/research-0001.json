@@ -1,0 +1,34 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001-COMMENTATOR-COMPARISON",
+      "note": "Rupert III.20, Honorius Gemma III.7 and III.104 and Sacramentarium 92, the homily III.95, Beleth 69, Sicard V.6, Durandus VI.13, Guéranger pp. 184-193 and Schuster pp. 362-368 were reread whole. scope.md 3.8 now gives each one's own heading, the elements this Mass shares, those that differ or that he does not name, and his conclusion. Honorius has no Offertory or Communion for this Mass; Durandus's Epistle is Romans 1, with Titus 2 only as other churches' use; Isaiah 9 is in Honorius, Sicard and Durandus only; Beleth and III.95 name no element. The dependent statements in scope.md 3.9, 7, 8 (items 1 and 8) and 12 and in interpretations.md were corrected.",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002-LEO-21-ORDER",
+      "note": "The prayer goes from conduct to company, Leo 21.3 from company to conduct; the row says so and claims no likeness of order. Every other statement of shared order or wording was checked at its source. Also corrected: Leo 21.1 beside Gaudeamus omnes (order reversed, hodie said of a different thing); Leo 21.2 on forma and substantia (two sentences, not one); Augustine 187.3-4; Leo 22.2 beside Preface II; Leo 29.1 (he keeps vobis); Titus 2 beside the Prayer after Communion (no longer 'exact in sense'); Justin beside Ephrem; and the claim that Benedict XVI joined Isaiah 9, Titus 2 and Luke 2 at all three Masses (true of 2011 only).",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-003-MATRIX-OMISSIONS",
+      "note": "A script compared bindings, matrix rows and disposition rows both ways, with each binding's stated use. The eight bound passages missing from the matrix now have rows. In the other direction, bindings were added for the 2011 and 2012 homilies read whole, two notes of Challoner, Origen's fragment 9 on John, Theodoret's argument to Titus, Augustine on Psalm 90 and, as a lead only, Paul Turner's page; Ephrem's Epiphany hymn VII.8-9 was added to binding 74. Final run: 379 bindings, 183 rows, no fault, except that bindings 372-379 have no disposition row yet. The match of row to binding uses a hand-made table of patterns in the script.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "FOR THE NEXT STAGE, bindings changed (role unchanged; loci or context changed), whose dispositions must be reread and pins renewed: 35, 36, 54, 55, 57, 73, 74, 82, 94, 102, 131, 135, 136, 148, 158, 159, 212, 213, 214, 215, 229, 236, 238, 239, 252, 253, 254, 255, 256, 257, 258, 259, 260, 266, 267, 269, 274, 276, 277, 279, 286, 303, 309. Loci changed only at 55 and 74. New bindings needing a row: 372, 373 (Benedict XVI 2011, 2012), 374 (Paul Turner, lead, cataloged only, no fingerprint), 375, 376 (Challoner on Ps 95:1 and Luke 2:7), 377 (Origen), 378 (Theodoret), 379 (Augustine on Ps 90).",
+    "FOR THE NEXT STAGE, disposition rows whose content should be reread although the binding did not change: 56 (gives Durandus a Titus 2:11 extent; he expounds Romans 1 and only mentions Titus 2), 319 (gives Beleth a Psalm 2:7 extent; he does not quote it for this Mass), and 53 and 58 beside the new table.",
+    "Advisories: RES-004 cleared (languages, stated use and, where the native locus form allows, loci; bindings 54, 73 and 82 must keep their native loci, so the exact places stand in their contexts). RES-005 Leo XIII and Pius XI placed. RES-006 item 8 rewritten and Guéranger p. 186 used in support in the third reading. RES-007 dates corrected from the generated table and the direction to the guide removed. RES-008 Leo 29.3 corrected. RES-009 the Collect row of the third reading rewritten. RES-010 the older Qui tecum recorded in scope.md 3.9 and verified.md finding 3 (one copy of the Hadrianum, C, has per dominum).",
+    "Checks: packet hash OK; source-library validate --bindings exit 0 (379); chronology record and annotations regenerated because verified.md changed (one hash line each), then --check exit 0 for both; _proper_study.py check scope and research, --mode source, exit 0; source-dispositions exit 1 at the first changed pin (35), expected; check-content-preflight exit 1 only because the leaf prints no References section yet, as before this pass.",
+    "Receipts: <worker-scratch>/s05n/w/research-1/ (recon.py and recon.log, names.py, uses.py, bind1.py, ed_scope.py, ed_int.py, chk-*.log, *.orig.* copies of the files before this pass, dl/turner.html).",
+    "Paul Turner's page was fetched twice on 24 December (HTTP 200). It differs from the registered state, whose bytes are not kept; two fetches differ from each other in page counters. The registration stage may register the served state.",
+    "Tool observation: tools/source-library fingerprint <id> fails in this checkout because git-ignored page images and PDFs of unrelated works are absent (Augustine De praedestinatione, the Pustet 1862 Missal, Gregory of Nyssa In Ascensionem). Fingerprints were computed through the tool's own source_fingerprint function instead.",
+    "Owed elsewhere: standing rows for Benedict XVI, Leo XIII, Newman, Bruno of Würzburg, Cassian, Tertullian and Aphrahat; the shared formulary record's finding 8 (Durandus called older than Sicard for Crastina die); a passage record for Honorius, Sacramentarium 92."
+  ],
+  "stage": "research",
+  "summary": "Repair pass. The three blocking findings were checked at their sources; all are right and repaired, with every other instance of the same fault that was found. All seven advisories were judged right and cleared. The bindings, chronology and research-phase checks pass. source-dispositions fails, as expected, until the next stage renews its pins."
+}
