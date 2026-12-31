@@ -3,6 +3,7 @@ from pathlib import Path
 from importlib.machinery import SourceFileLoader
 from importlib.util import spec_from_loader, module_from_spec
 import copy,hashlib,json,re,sys,tomllib,unicodedata,unittest
+import _english_recovery_guards as recovery
 ROOT=Path(__file__).resolve().parents[2]
 CAL=ROOT/"src/sources/calendars"
 LEDGER=ROOT/"src/sources/inventories/roman-1962-proper-translations-v1.toml"
@@ -49,7 +50,7 @@ class EnglishRecoveryNextStrictTableTests(unittest.TestCase):
  def setUpClass(cls):
   l=SourceFileLoader('english_next_strict_table_propers',str(ROOT/'tools/mass-propers'));s=spec_from_loader(l.name,l);cls.p=module_from_spec(s);sys.modules[s.name]=cls.p;l.exec_module(cls.p)
   cls.doc=cls.p.load_calendar(CAL,'roman-1962');cls.overlay,cls.absent,cls.stale,cls.witnesses=cls.p.translation_overlay('roman-1962',CAL);cls.records,cls.trouble=cls.p._source_library_records(CAL)
-  cls.entries={k:r for k,r in cls.overlay.items()if r.get('publication_artifact_id')==ARTIFACT};cls.slots={}
+  cls.entries=recovery.recovered_entries(cls.overlay,ARTIFACT);cls.slots={}
   for _,m in cls.p.masses_of(cls.doc):
    for f,b,taken in cls.p.appointed_propers(cls.doc,m):
     owner=cls.p.source_slot_identity(cls.doc,m,f,b,taken)
@@ -66,8 +67,10 @@ class EnglishRecoveryNextStrictTableTests(unittest.TestCase):
   first=min(x[0]for x in found);best=[r for r in found if r[0]==first];self.assertEqual(len(best),1);return best[0]
  def test_exact_new_owner_set_and_preserved_previous_entries(self):
   self.assertFalse(self.stale);self.assertFalse(self.trouble);self.assertEqual(set(self.entries),set(ORACLES));ledger=tomllib.loads(LEDGER.read_text())
-  audit=tomllib.loads((ROOT/'src/sources/inventories/roman-1962-english-recovery-2026-10-23.toml').read_text());later={tuple(r['target'])for r in audit['accepted']if r.get('batch')not in ['core193', 'core39', 'phase1', 'phase2', 'phase3', 'holyweek6-ready1945-5', None]}
-  previous=[r for r in ledger['entries']if self.p.translation_record_identity(r,self.doc)not in ORACLES and self.p.translation_record_identity(r,self.doc)not in later]
+  later={tuple(r['target'])for r in recovery.audit()['accepted']if r.get('batch')not in ['core193', 'core39', 'phase1', 'phase2', 'phase3', 'holyweek6-ready1945-5', None]}
+  # The ledger has grown since: what this batch left alone is counted in the ledger of its own time,
+  # and recovered_entries() has asked the live one for each of those records.
+  previous=[r for r in recovery.recorded_ledger()['entries']if self.p.translation_record_identity(r,self.doc)not in ORACLES and self.p.translation_record_identity(r,self.doc)not in later]
   self.assertEqual(len(previous),780);self.assertEqual(sha(q(sorted(previous,key=q))),PREVIOUS_ENTRIES_SHA)
   missing={self.p.translation_record_identity(r,self.doc)for r in ledger.get('untranslated',[])};self.assertFalse(missing&set(ORACLES))
   for k,r in self.entries.items():self.assertEqual(sha(self.slots[k]['text']),ORACLES[k][0]);self.assertEqual(sha(r['translations'][0]['text']),ORACLES[k][1])

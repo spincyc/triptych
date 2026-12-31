@@ -11,6 +11,9 @@ import tomllib
 import unicodedata
 import unittest
 
+import _english_recovery_guards as recovery
+from _source_batch_guards import held_sha256, later
+
 ROOT = Path(__file__).resolve().parents[2]
 CAL = ROOT / "src/sources/calendars"
 LEDGER = ROOT / "src/sources/inventories/roman-1962-proper-translations-v1.toml"
@@ -324,14 +327,19 @@ class EnglishRecovery20261023Tests(unittest.TestCase):
         cls.doc = cls.p.load_calendar(CAL, "roman-1962")
         cls.overlay, cls.absent, cls.stale, cls.witnesses = cls.p.translation_overlay("roman-1962", CAL)
         cls.records, cls.trouble = cls.p._source_library_records(CAL)
-        cls.entries = {k: r for k, r in cls.overlay.items() if r.get("publication_artifact_id") == ARTIFACT}
-        cls.slots = {}
-        for _, mass in cls.p.masses_of(cls.doc):
-            for form, proper, taken in cls.p.appointed_propers(cls.doc, mass):
-                owner = cls.p.source_slot_identity(cls.doc, mass, form, proper, taken)
-                for identity, body in cls.p.coverage_slot_units(proper, owner):
-                    cls.slots[identity] = body
+        cls.entries = recovery.recovered_entries(cls.overlay, ARTIFACT)
+        cls.slots = cls.slots_of(cls.doc)
         cls.latin = tomllib.loads(LATIN_LEDGER.read_text())["entries"]
+
+    @classmethod
+    def slots_of(cls, document):
+        slots = {}
+        for _, mass in cls.p.masses_of(document):
+            for form, proper, taken in cls.p.appointed_propers(document, mass):
+                owner = cls.p.source_slot_identity(document, mass, form, proper, taken)
+                for identity, body in cls.p.coverage_slot_units(proper, owner):
+                    slots[identity] = body
+        return slots
 
     def test_exact_owner_set_replaces_only_genuine_absences(self):
         self.assertFalse(self.stale)
@@ -378,22 +386,21 @@ class EnglishRecovery20261023Tests(unittest.TestCase):
                 self.assertIn(row["verification_source_id"], self.entries[key]["witness_note"])
 
     def test_text_free_audit_replays_preservation_and_current_gap_denominator(self):
-        audit_path = ROOT / "src/sources/inventories/roman-1962-english-recovery-2026-10-23.toml"
-        audit = tomllib.loads(audit_path.read_text())
+        audit = recovery.audit()
         self.assertEqual(audit["record_type"], "roman-1962-english-recovery-audit")
         self.assertEqual({tuple(r["target"]) for r in audit["accepted"] if r.get("batch", "phase1") == "phase1"}, set(ORACLES))
         self.assertEqual(sum(r.get("comparison_batch", "phase1") == "phase1" for r in audit["rejected_comparisons"]), 44)
+        # Its hashes and its count of gaps are of 2026-10-26, and are checked in the files of that day.
         for record in audit["input_snapshots"]:
-            self.assertEqual(sha((ROOT / record["path"]).read_bytes()), record["after_sha256"])
-        for record in audit["source_postimages"]:
-            # THIRD_PARTY.md is the shared disclosure every stream appends to
-            # (the papal sources added a section in 1277f02baf, removing no
-            # line); test_lasance_artifact_rights pins this recovery's text.
-            if record["path"] == "THIRD_PARTY.md":
-                self.assertTrue((ROOT / record["path"]).is_file())
-                continue
-            self.assertEqual(sha((ROOT / record["path"]).read_bytes()), record["sha256"])
-        missing = {k: b for k, b in self.slots.items() if k not in self.overlay
+            self.assertEqual(sha(recovery.recorded_bytes(record["path"])), record["after_sha256"])
+        postimages = {r["path"]: r["sha256"] for r in audit["source_postimages"]}
+        self.assertEqual(recovery.recorded_hashes(postimages), postimages)
+        slots = self.slots_of(recovery.recorded_calendar())
+        held = recovery.recorded_english()
+        untranslated = {recovery.identity(r) for r in recovery.recorded_ledger()["untranslated"]}
+        self.assertFalse(set(held) & untranslated)
+        self.assertEqual(set(slots), set(held) | untranslated)
+        missing = {k: b for k, b in slots.items() if k not in held
                    and self.p.slot_family(b.get("name")) in ("Collect", "Secret", "Postcommunion")}
         recorded = {}
         for group in audit["remaining_groups"]:
@@ -405,12 +412,42 @@ class EnglishRecovery20261023Tests(unittest.TestCase):
         for key, body in missing.items():
             self.assertEqual(recorded[key], sha(body["text"]) if body.get("text") else "not-held")
         outcome = audit["outcome"]
-        coverage = self.p.english_coverage(CAL, "roman-1962")
         self.assertEqual((outcome["represented_english_slots"], outcome["positive_english"], outcome["untranslated_english"]),
-                         (coverage["slots"], coverage["with_english"], coverage["ledgered_untranslated"]))
+                         (len(slots), len(held), len(untranslated)))
         self.assertEqual(outcome["untranslated_prayer_owners"], len(missing))
         self.assertEqual(outcome["untranslated_prayer_owners_with_latin"], sum(bool(b.get("text")) for b in missing.values()))
         self.assertEqual(outcome["untranslated_prayers_without_latin"], sum(not bool(b.get("text")) for b in missing.values()))
+
+    def test_the_live_library_keeps_what_the_audit_recorded(self):
+        audit = recovery.audit()
+        recovery.assert_recorded_english_is_held(self.overlay)
+        recovery.assert_recorded_latin_is_held(self.slots)
+        for row in audit["accepted"]:
+            key = tuple(row["target"])
+            with self.subTest(target=key):
+                self.assertEqual(sha(recovery.recorded_english()[key]["translations"][0]["text"]), row["english_sha256"])
+        # The source records and page images stay as they were. The calendars, ledgers and
+        # documents beside them grow with the library, and need only still be there.
+        for record in audit["source_postimages"]:
+            path = record["path"]
+            if path.startswith("src/sources/works/"):
+                change = later()["source_files"].get(path)
+                self.assertEqual(held_sha256(path), change["sha256"] if change else record["sha256"], path)
+            else:
+                self.assertTrue((ROOT / path).is_file(), path)
+        # Since 2026-12-24 every text of the 1962 Missal has English, so no gap of the audit is left.
+        ledger = tomllib.loads(LEDGER.read_text())
+        missing = {self.p.translation_record_identity(r, self.doc) for r in ledger.get("untranslated", [])}
+        self.assertFalse(missing & set(self.overlay))
+        self.assertEqual(set(self.slots) - set(self.overlay), missing)
+        for group in audit["remaining_groups"]:
+            for target in group["targets"]:
+                self.assertIn(tuple(target), self.overlay)
+        coverage = self.p.english_coverage(CAL, "roman-1962")
+        self.assertEqual((coverage["slots"], coverage["with_english"], coverage["ledgered_untranslated"]),
+                         (len(self.slots), len(self.overlay), len(missing)))
+        self.assertGreaterEqual(coverage["with_english"], audit["outcome"]["positive_english"])
+        self.assertLessEqual(coverage["ledgered_untranslated"], audit["outcome"]["untranslated_english"])
 
     def test_exact_bounded_publication_bindings_and_english_negative_control(self):
         artifact = self.records[ARTIFACT]
