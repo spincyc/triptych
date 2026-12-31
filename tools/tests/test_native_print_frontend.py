@@ -22,11 +22,20 @@ class NativeAdmissionTests(unittest.TestCase):
         cls.documents = native.admitted_documents(ROOT)
 
     def test_exact_public_universe_excludes_holds_and_unadvertised_papal_sources(self):
-        self.assertEqual(Counter(identity.partition(":")[0] for identity in self.documents),
-                         {"publication": 611, "bible": 8, "papal": 350, "reading-plan": 9})
+        # The publications grow (611 on 2026-12-16, 1,097 on 2026-12-31), so they are
+        # held to the release records: every one not on hold, and no other.
+        released = {path.relative_to(ROOT / "release/publications").with_suffix("").as_posix():
+                    json.loads(path.read_bytes())["status"]
+                    for path in (ROOT / "release/publications").glob("**/*.json")}
+        self.assertEqual(set(released.values()), {"alpha", "hold"})
+        self.assertEqual({identity for identity in self.documents if identity.startswith("publication:")},
+                         {"publication:" + leaf for leaf, status in released.items() if status == "alpha"})
+        self.assertEqual(Counter(identity.partition(":")[0] for identity in self.documents
+                                 if not identity.startswith("publication:")),
+                         {"bible": 8, "papal": 350, "reading-plan": 9})
         self.assertNotIn("bible:knox", self.documents)
         selected = {(row["document"], row["edition"]) for row in self.documents.values()}
-        self.assertEqual(len(selected), 978)
+        self.assertEqual(len(selected), len(self.documents))
         self.assertIn("bible:torres-amat", self.documents)
         for tier in ("landmarks", "story", "full-account"):
             self.assertIn(f"reading-plan:narrative-spine-{tier}-torres-amat", self.documents)

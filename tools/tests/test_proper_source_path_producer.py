@@ -47,6 +47,9 @@ def fixture():
     mass = C.read_yaml(FIXTURE) if FIXTURE is not None else C.mass_index(source)["lent-3"]
     source["sections"] = {"seasonal": {"kind": "seasonal", "masses": [mass]}}
     source.pop("citation_divergences", None)  # outside this one-Mass projection
+    # Likewise calendar-wide, and checked against every citation in it.
+    source.pop("citation_recensions", None)
+    source.pop("psalm_verse_counts", None)
     return source, mass
 
 
@@ -60,12 +63,31 @@ def complete_translation_overlay(mod):
     return patch.object(mod, "translation_overlay", side_effect=complete)
 
 
+# Added from 2026-11-24 on: each reads a record of the whole calendar and
+# checks every Mass it names, so each is given the whole calendar here.
+CALENDAR_RECORDS = ("missal_witness_links", "votive_chant_sources", "memorial_prayer_sources",
+                    "memorial_readings", "psalm_responses", "january_prayer_sources")
+
+
+def complete_calendar_records(mod):
+    """The real loaders, checked against the full calendar, not the one Mass."""
+    load_calendar = mod.load_calendar
+
+    def complete(loader):
+        return lambda root, calendar, _document, *rest: loader(root, calendar, load_calendar(root, calendar), *rest)
+    return [patch.object(mod, name, side_effect=complete(getattr(mod, name)))
+            for name in CALENDAR_RECORDS if hasattr(mod, name)]
+
+
 def structure(source, mod=MP):
     # Finite conclusion and actor-sequence owners validate the complete
     # catalogue; they own nothing in this one-Mass projection.
+    records = complete_calendar_records(mod)
     with contextlib.ExitStack() as stack:
         stack.enter_context(complete_translation_overlay(mod))
         stack.enter_context(patch.object(mod, "load_calendar", return_value=source))
+        for context in records:
+            stack.enter_context(context)
         for name in ("_oration_endings", "_source_local_actor_sequences"):
             if hasattr(mod, name):
                 stack.enter_context(patch.object(getattr(mod, name), "load_sources", return_value={}))

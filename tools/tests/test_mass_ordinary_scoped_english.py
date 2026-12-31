@@ -56,7 +56,8 @@ class ScopedEnglishOrdinary(unittest.TestCase):
             "name": "Synthetic Joseph Preface", "absent_latin": "no-latin",
             "english": self.blocks[0], "english_alternatives": [self.blocks[1]],
         }
-        self.absences = {"no-latin": {"kind": "witness-gap", "label": "No Latin witness"}}
+        self.absences = {"no-latin": {"kind": "witness-gap", "label": "No Latin witness"},
+                         "es-unheld": {"kind": "no-exemplar", "label": "Sin texto en español"}}
 
     def resolve(self, entry=None, restricted=None):
         return self.tool.from_inventory(
@@ -68,6 +69,8 @@ class ScopedEnglishOrdinary(unittest.TestCase):
         source = {"schema": self.tool.SCHEMA, "calendar": "roman-1962",
                   "title": "Synthetic frame", "advisory": "Synthetic only",
                   "derived_from": "Synthetic source",
+                  # Since 2026-12-16 every element has Spanish text or a stated absence.
+                  "spanish_absences": {"es-unheld": ["preface/joseph"]},
                   "sections": [{"key": "preface", "elements": [entry or self.entry]}]}
         with patch.object(self.tool, "read_toml", return_value=source), \
              patch.object(self.tool, "restricted_witness_table", return_value={}), \

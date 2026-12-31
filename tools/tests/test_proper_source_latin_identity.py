@@ -3,7 +3,7 @@ import copy
 import argparse
 from importlib.machinery import SourceFileLoader
 from pathlib import Path
-from types import MappingProxyType
+from types import MappingProxyType, SimpleNamespace
 import os
 import sys
 import unittest
@@ -40,11 +40,13 @@ def record(body=BODY, *, permitted=True):
 
 
 def projected(document, records):
+    # Since 2026-11-25 the producer drops each numbering table's citation tool
+    # (`canon`) before it caches the table, so the stand-in needs that slot.
     with mock.patch.object(P, "load_calendar", return_value=document), \
          mock.patch.object(P, "oration_relations", return_value={}), \
          mock.patch.object(P, "translation_overlay", return_value=({}, {}, [], {})), \
          mock.patch.object(P, "publication_records", return_value=(records, [])), \
-         mock.patch.object(P, "Divergences", return_value=object()):
+         mock.patch.object(P, "Divergences", side_effect=lambda *_, **__: SimpleNamespace(canon=object())):
         return P.calendar_structure(ROOT / "src/sources/calendars", "demo", {})["masses"]
 
 

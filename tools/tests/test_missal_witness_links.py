@@ -60,14 +60,17 @@ class MissalWitnessLinks(unittest.TestCase):
             return {int(row["url"].split("#page=")[1]): row["locus"]
                     for row in links[key, "main"]}
 
-        for key, entry, common, chants, name in [
-                ("comm-s-telesphori-papae-martyris", 152, 970, 971, "Sacerdotes Dei"),
-                ("comm-s-hygini-papae-martyris", 163, 969, 969, "Statuit")]:
+        # Since 2026-12-24 both days follow the decree of 9 January 1942: the
+        # link opens the Mass the calendar gives, and the dated page still says
+        # which older Mass the witness itself prints there.
+        for key, entry, older in [
+                ("comm-s-telesphori-papae-martyris", 152, "Sacerdotes Dei"),
+                ("comm-s-hygini-papae-martyris", 163, "Statuit")]:
             witness = pages(key)
-            self.assertEqual(set(witness), {entry, common, chants, 969, 975})
-            self.assertIn(name, witness[entry])
-            self.assertIn(name, witness[common])
-            self.assertIn("Epistles and Gospel", witness[975])
+            self.assertEqual(set(witness), {entry, 1022})
+            self.assertIn("older Mass, " + older, witness[entry])
+            self.assertIn("decree of 9 January 1942, which gives Si diligis me", witness[entry])
+            self.assertIn("The Mass this calendar gives the day. Si diligis me", witness[1022])
         self.assertEqual(set(pages("s-pii-v-papae-confessoris")), {710, 1022, 1023})
         self.assertIn("Collect", pages("s-pii-v-papae-confessoris")[710])
         ambiguous = pages("comm-s-pii-i-papae-martyris")
@@ -174,33 +177,27 @@ class MissalWitnessLinks(unittest.TestCase):
                     }.items() for role, page in pages.items()}
         expected["vigil-nativity-lord", "main", "Alleluia"] = ("coldrev-1962-vigil-nativity-alleluia-la", "132")
         expected["lent-3-thursday", "main", "Introit"] = ("english-completion-20261029-temporal4-lent3-thursday-introit", "237")
-        for role, page in (("Collect", "158"), ("Secret", "159"), ("Postcommunion", "160")):
-            expected["vigil-epiphany", "main", role + " (S. Telesphori)"] = ("vigil-epiphany-telesphorus-" + role.lower(), page)
+        # Since 2026-12-24 the older prayers of Telesphorus and of Mark are no
+        # longer linked: both days now take the Common of Supreme Pontiffs.
+        for role in ("Collect", "Secret", "Postcommunion"):
             expected["vigil-epiphany", "main", role + " (De S. Maria)"] = ("vigil-epiphany-mary-" + role.lower(), "150")
         for role, page in (("Collect", "879"), ("Secret", "880"), ("Postcommunion", "880")):
             expected["vigil-saint-matthias", "main", role] = ("vigil-saint-matthias-" + role.lower(), page)
-        mark = "comm-s-marci-papae-confessoris"
-        for role in ("Collect", "Secret", "Postcommunion"):
-            expected[mark, "main", role] = ("october-mark-" + role.lower(), "847")
         self.assertEqual(roles, expected)
         inline = {(mass, target["role"]): row for (mass, _form), group in links.items()
                   for row in group if row.get("text") for target in row["proper_targets"]}
         self.assertEqual(set(inline), {(mass, role) for mass, form, role in expected
-                                       if mass in {"vigil-epiphany", "vigil-saint-matthias", mark}})
+                                       if mass in {"vigil-epiphany", "vigil-saint-matthias"}})
         self.assertTrue(all(row["edition_label"] == "Tours, Mame (1922)" for row in inline.values()))
         matthias = "vigil-saint-matthias"
         self.assertTrue(inline[matthias, "Collect"]["text"].startswith("Da, quǽsumus, omnípotens Deus"))
         self.assertTrue(inline[matthias, "Collect"]["text"].endswith("Per."))
         for role in ("Secret", "Postcommunion"):
             self.assertTrue(inline[matthias, role]["text"].endswith("Per Dóminum."))
-        self.assertIn("preces nostras: et, interveniénte", inline[mark, "Collect"]["text"])
-        self.assertIn("sacrátæ plebis", inline[mark, "Secret"]["text"])
-        self.assertTrue(inline[mark, "Postcommunion"]["text"].endswith("Per Dóminum nostrum."))
         mary = inline["vigil-epiphany", "Collect (De S. Maria)"]["text"]
         self.assertIn("præstitísti", mary)
         self.assertIn("fœcúnda", mary)
         self.assertTrue(mary.endswith("Qui tecum."))
-        self.assertTrue(inline["vigil-epiphany", "Postcommunion (S. Telesphori)"]["text"].endswith("Per Dóminum."))
         self.assertTrue(inline["vigil-epiphany", "Postcommunion (De S. Maria)"]["text"].endswith("Per eúmdem Dóminum."))
 
     def test_published_prayer_links_require_the_exact_language_role_and_form(self):

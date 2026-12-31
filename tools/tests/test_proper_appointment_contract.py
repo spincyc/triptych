@@ -182,6 +182,9 @@ class ProducerAndCliTests(unittest.TestCase):
     def test_producer_exposes_only_needed_exact_coordinates_and_facts(self):
         source, mass = fixture()
         source.pop("citation_divergences", None)
+        # Since 2026-12-23 the calendar also names the books it cites in another
+        # recension (Tobit), which this one Common does not cite.
+        source.pop("citation_recensions", None)
         # The fixture emits one Common. The execution records and facsimile
         # links are checked against the complete calendar in their own tests.
         with (

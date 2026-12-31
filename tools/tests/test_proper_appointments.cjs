@@ -599,7 +599,9 @@ test('framed seating conserves alternatives and uses the source principal anchor
   const prepared = prepare(fixture(), {entrance: 'day', date: '2026-04-15', season: 'paschaltide'});
   const slots = ['Introit', 'Collect', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Communion', 'Postcommunion'];
   const file = {slots: slots.map((name) => ({key: name, anchor: name, where: 'after', propers: name === 'Alleluia' ? ['Alleluia', 'Tract'] : [name], qualified: true}))};
-  const shown = slots.map((name) => ({element: {key: name}}));
+  // Every shown part belongs to a section; since 2026-12-24 its heading is chosen by what the Mass has.
+  const section = {key: 'contract-section', name: 'Contract section'};
+  const shown = slots.map((name) => ({section, element: {key: name}}));
   const placed = S.seatPropers(prepared.rows, S.seats(file, shown), null, prepared.selections);
   assert.equal(placed.broke, false);
   const events = S.massEvents(shown, placed);

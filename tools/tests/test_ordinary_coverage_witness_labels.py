@@ -83,7 +83,9 @@ for (const translations of [[en,la],[la,en]]) {
         source_id = 'edition.synthetic-bilingual'
         witnesses = {(source_id,lang):{'lang':lang,'label':label,'rights':'public-domain'}
                      for lang,label in [('en','Synthetic English witness'),('la','Synthetic Latin witness')]}
-        element = {'key':'fixture/one','alternatives':[], 'absent':{'english':None,'latin':None},
+        # Since 2026-12-23 the generator reads each element's own conditions; the
+        # inventory reader always states them, empty where there are none.
+        element = {'key':'fixture/one','alternatives':[], 'conditions':[], 'absent':{'english':None,'latin':None},
                    'translations':[{'lang':lang,'source_id':source_id,'text':'Synthetic '+lang,
                                     'relation':'antecedent','collation':'uncollated','rights':'public-domain'}
                                    for lang in ['en','la']]}

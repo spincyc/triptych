@@ -104,21 +104,25 @@ class AnnotationProjectionTests(unittest.TestCase):
         self.assertIn("(1 and 2 Corinthians; Galatians), 56",
                       {claim["label"] for claim in projected})
 
-    def test_ecce_advenit_queries_the_petition_and_displays_the_printed_verse(self) -> None:
+    def test_ecce_advenit_queries_and_displays_the_verse_of_the_petition(self) -> None:
+        # The Missal numbers the petition verse 1; the Clementine counts the
+        # inscription alone as 1. Since 2026-12-23 the calendar itself names the
+        # verse whose words are sung, so the display and the query agree on 2.
         for slug in ("10-epiphany-of-the-lord", "12-baptism-of-the-lord"):
             for locale in ("", "es-us/"):
                 with self.subTest(slug=slug, locale=locale):
                     doc = f"liturgy/roman-rite/1962/{locale}propers/temporal/{slug}"
                     found = chronology.dossier(doc, provider="gpt")
                     introit = found.element("introit")
-                    self.assertIn("Psalms 71:1", introit.refs)
+                    self.assertIn("Psalms 71:2", introit.refs)
+                    self.assertNotIn("Psalms 71:1", introit.refs)
                     self.assertIn("Ps.71.2", introit.loci)
                     self.assertNotIn("Ps.71.1", introit.loci)
                     rows = [row for row in chronology.orientation_rows(found, chronology.ORIENTATION_V4)
                             if any("Ps.71.2" in p.loci for p in row.passages)]
                     self.assertTrue(rows)
                     for row in rows:
-                        self.assertIn("Introit: Ps. 71:1 (Vg.; Heb. 72)", row.passage_display)
+                        self.assertIn("Introit: Ps. 71:2 (Vg.; Heb. 72)", row.passage_display)
                     self.assertEqual(found.element("offertory").loci, ("Ps.71.10", "Ps.71.11"))
 
     def test_nativity_keeps_the_three_masses_distinct_in_both_languages(self) -> None:
