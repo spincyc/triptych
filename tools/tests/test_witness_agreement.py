@@ -376,14 +376,7 @@ class PageImageProvenanceGate(unittest.TestCase):
         )
         historical_unavailable = {(row["mass"], row["proper"], row["reason"]["kind"])
                                   for row in historical["untranslated"]}
-        unavailable = {
-            (
-                row["mass"],
-                row["proper"],
-                row["reason"]["kind"],
-            )
-            for row in self.document.get("untranslated", [])
-        }
+        self.assertEqual([], self.document.get("untranslated", []))
         for proper in (
             "Collect (Altera oratio)",
             "Secret",
@@ -396,7 +389,13 @@ class PageImageProvenanceGate(unittest.TestCase):
                 historical_unavailable,
             )
             if proper not in {"Secret", "Postcommunion"}:
-                self.assertIn(("commune-summorum-pontificum", proper, "rights-withheld"), unavailable)
+                # English since, made by this project. The withheld insert is
+                # still not its source.
+                own, = [row for row in self.document["entries"]
+                        if (row["mass"], row["proper"]) == ("commune-summorum-pontificum", proper)]
+                self.assertEqual({"project-created"}, {t["rights"] for t in own["translations"]})
+                self.assertNotIn("artifact_id", own)
+                propers.validate_study_translation_binding(own, "roman-1962", propers.DEFAULT_ROOT, SIDECAR)
         self.assertIn(
             ("s-ioannis-mariae-vianney-confessoris", "Collect", "witness-gap"),
             historical_unavailable,
@@ -803,7 +802,9 @@ class TheCorpusItself(unittest.TestCase):
             if row.get("collated"):
                 self.assertTrue(str(row["collated"]).strip())
             else:
-                self.assertTrue(row["translation_review"])
+                # A study text may name the review that read it, and then truly.
+                if "translation_review" in row:
+                    self.assertTrue((ROOT / row["translation_review"]).is_file(), row["translation_review"])
                 self.assertTrue(all(t["rights"] == "project-created" for t in row["translations"]))
                 propers.validate_study_translation_binding(
                     row, "roman-1962", propers.DEFAULT_ROOT, SIDECAR, context=context)

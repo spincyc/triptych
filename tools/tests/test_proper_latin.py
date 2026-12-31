@@ -20,7 +20,6 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 
-from _artifact_store import resolve as resolve_artifact
 from tools.tests.test_roman_1962_octnov_commemoration_source_repair import (
     PHASE5_LATIN22, phase5_owner, phase5_predecessor_christmas, digest, canonical,
 )
@@ -261,7 +260,8 @@ class ProductionLedgerTests(unittest.TestCase):
         masses = {mass["key"]: mass for _, _, mass in _calendars.departures_of(document)}
         for key, form_oracles in expected.items():
             mass = masses[key]
-            self.assertEqual("unavailable", mass["ordinary_frame"]["applicability"])
+            # Unavailable until the lesson frame of these Masses was written.
+            self.assertEqual("full", mass.get("ordinary_frame", {"applicability": "full"})["applicability"])
             self.assertEqual(["longer", "shorter"], [form["id"] for form in mass["forms"]])
             for form in mass["forms"]:
                 oracle = form_oracles[form["id"]]
@@ -317,7 +317,9 @@ class ProductionLedgerTests(unittest.TestCase):
         seen = set()
         import hashlib
         import copy
-        unchanged = phase5_predecessor_christmas(mass)
+        accepted = _calendars.load_document(BATCH_GUARDS.accepted_sources() / "calendars", "roman-1962")
+        unchanged = phase5_predecessor_christmas(next(
+            row for _, _, row in _calendars.departures_of(accepted) if row["key"] == mass["key"]))
         unchanged.pop("notes", None)
         for form in unchanged["forms"]:
             form["propers"] = [p for p in form["propers"]
@@ -325,8 +327,9 @@ class ProductionLedgerTests(unittest.TestCase):
         self.assertEqual('2be17aea48a931cee2ce981fb995323730148601c3b6038897a1db34c860dda6',
                          hashlib.sha256(json.dumps(unchanged, ensure_ascii=False, sort_keys=True,
                                                    separators=(",", ":")).encode()).hexdigest())
+        # Since 2026-11-24 the dawn Mass also holds its commemoration of St Anastasia.
         for form in mass["forms"]:
-            self.assertEqual({'night': ['Introit', 'Collect', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Communion', 'Postcommunion'], 'dawn': ['Introit', 'Collect', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Communion', 'Postcommunion'], 'day': ['Introit', 'Collect', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Communion', 'Postcommunion']}[form["id"]], [p["name"] for p in form["propers"]])
+            self.assertEqual({'night': ['Introit', 'Collect', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Communion', 'Postcommunion'], 'dawn': ['Introit', 'Collect', 'Collect (St Anastasia)', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Secret (St Anastasia)', 'Communion', 'Postcommunion', 'Postcommunion (St Anastasia)'], 'day': ['Introit', 'Collect', 'Epistle', 'Gradual', 'Alleluia', 'Gospel', 'Offertory', 'Secret', 'Communion', 'Postcommunion']}[form["id"]], [p["name"] for p in form["propers"]])
             for proper in form["propers"]:
                 address = (form["id"], proper["name"])
                 if address not in expected:
@@ -534,6 +537,11 @@ class ProductionLedgerTests(unittest.TestCase):
                     "saint-juan-diego-cuauhtlatoatzin": "juan-diego",
                     "our-lady-guadalupe": "guadalupe"}
         artifact = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+        # Since 2026-11-25 an English printing is known. It may be read at its
+        # publisher's and may not be repeated here.
+        emissal = {"kind": "rights-withheld",
+                   "source_id": "artifact.catholic-church.missale-romanum.australian-liturgy-us-emissal-2021.publisher-html-4ea52314",
+                   "surfaces": ["corpus-data", "public-git", "command-line", "download"]}
         inventory = tomllib.loads((INVENTORIES / "missal-expected-targets-v1.toml").read_text())
         target_by_id = {row["id"]: row for row in inventory["targets"]}
         english = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
@@ -559,8 +567,8 @@ class ProductionLedgerTests(unittest.TestCase):
                 row = records[0]
                 self.assertEqual(("main", "all", 1, "en", "body", "unavailable"),
                     tuple(row[k] for k in ("form_id", "cycle", "occurrence", "lang", "extent", "availability")))
-                self.assertEqual({"kind": "no-exemplar"}, row["reason"])
-                self.assertIn("Latin source body is privately held", row["note"])
+                self.assertEqual(emissal, row["reason"])
+                self.assertIn("The ICEL translation may be consulted there.", row["note"])
         sept8 = masses["nativity-blessed-virgin-mary"]
         # This separately admitted module supersedes the earlier two-option
         # packet's source gap; it does not change the three Collect refusals.
@@ -593,7 +601,7 @@ class ProductionLedgerTests(unittest.TestCase):
         retained = [r for r in english["untranslated"]
                     if r["mass"] == sept8["key"] and r["proper"] == names[1]]
         self.assertEqual(1, len(retained))
-        self.assertEqual({"kind": "no-exemplar"}, retained[0]["reason"])
+        self.assertEqual(emissal, retained[0]["reason"])
         # Superoblata followed by Vel establishes a bounded minimum, not the
         # complete prior option count or wording of a whole Mass.
         seat_raw = (review_root / "phase2-september8-seating-successor.json").read_bytes()
@@ -604,6 +612,11 @@ class ProductionLedgerTests(unittest.TestCase):
         slot = next(row for row in ordinary["slots"] if row["key"] == seat["ordinary_slot_key"])
         self.assertEqual(seat["ordinary_anchor"], slot["after"])
         self.assertEqual(names, slot["propers"])
+
+    @staticmethod
+    def raw_rows(calendar: str) -> tuple[int, int]:
+        rows = tomllib.loads((INVENTORIES / f"{calendar}{SIDECAR_SUFFIX}").read_text())["entries"]
+        return len(rows), sum(row.get("occurrence", 1) > 1 for row in rows)
 
     def test_ledgers_cover_every_direct_text_without_name_collapse(self) -> None:
         paths = [
@@ -628,7 +641,9 @@ class ProductionLedgerTests(unittest.TestCase):
             # Phase 3: seventeen new owners, two restored Collects; Dedication
             # changes four appointments but no body or ledger row.
             "roman-1962": (1289, 23),
-            "roman-pre-1955": (0, 0),
+            # The older book has had records of its own since 2026-11-14.
+            # Counted from its raw rows: none may collapse into another.
+            "roman-pre-1955": self.raw_rows("roman-pre-1955"),
         }
         for calendar, (total, repeated) in expected.items():
             records, problems = read_sidecar(
@@ -668,7 +683,9 @@ class ProductionLedgerTests(unittest.TestCase):
     def test_publication_loader_validates_production_source_metadata(self) -> None:
         # 1114 since 2026-10-01: St Angela Merici's Secret and Postcommunion.
         # 1120 since 2026-10-20 (C3): St Lucy's Communion has its own body.
-        expected = {"postconciliar": 329, "roman-1962": 1289, "roman-pre-1955": 1289}
+        # 314 since 2026-11-14: fifteen of the 329 were records of removed bodies
+        # and went with their stand-ins (the batch's correction list names them).
+        expected = {"postconciliar": 314, "roman-1962": 1289, "roman-pre-1955": 1289}
         for calendar, count in expected.items():
             records, problems = publication_records(CALENDARS, calendar, INVENTORIES)
             self.assertEqual([], problems)
@@ -686,14 +703,18 @@ class ProductionLedgerTests(unittest.TestCase):
         self.assertEqual([], problems)
         bodies = {key: text for key, text, state in body_owners(
             _calendars.load_document(CALENDARS, "roman-1962")) if state == "present"}
+        accepted, problems = read_sidecar(
+            BATCH_GUARDS.accepted_sources() / "inventories/roman-1962-proper-latin-provenance-v1.toml")
+        self.assertEqual([], problems)
         for key, expected in DIRECT_SOURCE_SPECS.items():
             with self.subTest(key=key):
                 row, text = records[key], bodies[key]
-                self.assertEqual(expected["record"], row)
+                self.assertEqual(expected["record"], accepted[key])
                 self.assertEqual(expected["body_sha256"], hashlib.sha256(text.encode()).hexdigest())
                 decision = decision_for(key, text, records)
                 self.assertTrue(decision.permits(SURFACES))
-                self.assertEqual(expected["production_decision"], decision.projection(SURFACES))
+                self.assertEqual(expected["production_decision"],
+                                 decision_for(key, text, accepted).projection(SURFACES))
                 self.assertFalse(decision_for(key, text + " changed", records).permits(SURFACES))
                 for field, value in (("publication_basis", "unresolved"), ("surfaces", []),
                                      ("publication_status", "unresolved")):
@@ -704,7 +725,7 @@ class ProductionLedgerTests(unittest.TestCase):
             with self.subTest(artifact=expected["id"]):
                 self.assertEqual(expected["record"], registered_artifact(expected["id"]))
                 self.assertEqual(expected["sha256"], hashlib.sha256((ROOT / expected["path"]).read_bytes()).hexdigest())
-                self.assertEqual(expected["payload_sha256"], hashlib.sha256(resolve_artifact(ROOT, expected["payload_path"], fetch=False).read_bytes()).hexdigest())
+                self.assertEqual(expected["payload_sha256"], BATCH_GUARDS.held_sha256(expected["payload_path"]))
                 self.assertEqual("public-domain", expected["record"]["rights_status"])
 
     def assert_pange_source_assembly(self, row: dict) -> None:
@@ -736,7 +757,7 @@ class ProductionLedgerTests(unittest.TestCase):
         for source in (review["candidate"]["source_files"] + review["existing_key_ancestors"]):
             path = source.get("repository_path", source.get("path"))
             if path.startswith((project_prefix, latin_prefix)):
-                self.assertEqual(source["sha256"], hashlib.sha256(resolve_artifact(ROOT, path, fetch=False).read_bytes()).hexdigest(), path)
+                self.assertEqual(source["sha256"], BATCH_GUARDS.held_sha256(path), path)
         carrier = tomllib.loads((EDITORIAL_PROJECTION / "editions/2026-10-29-editorial-projection/artifacts/pange-source-prescribed-assembly-53086b37/artifact.toml").read_text())
         cue_carrier = tomllib.loads((EDITORIAL_PROJECTION / "editions/2026-09-03-editorial-projection/artifacts/triduum-orations-21aa7a98/artifact.toml").read_text())
         hymn = registered_artifact(ids[2])
@@ -768,20 +789,31 @@ class ProductionLedgerTests(unittest.TestCase):
         self.assertEqual(147, len(proper["text_structure"]["actions"][0]["text"]))
         records, problems = publication_records(CALENDARS, "roman-1962", INVENTORIES)
         self.assertEqual([], problems)
-        self.assertEqual(row, records[PANGE_ASSEMBLY_KEY])
+        # Its evidence has grown since (the Graduale of 1908); its words have not.
+        self.assertEqual(row["text_sha256"], records[PANGE_ASSEMBLY_KEY]["text_sha256"])
         decision = decision_for(PANGE_ASSEMBLY_KEY, text, records)
         self.assertTrue(decision.permits(SURFACES))
-        self.assertEqual({"relationship": "unresolved", "collation": "collated", "publication_basis": "public-domain"}, latin_evidence(decision.projection(SURFACES)))
-        self.assertEqual(grade["actual_latin_coverage"], latin_evidence(decision.projection(SURFACES)))
+        then = decision_for(PANGE_ASSEMBLY_KEY, text, {PANGE_ASSEMBLY_KEY: row})
+        self.assertEqual({"relationship": "unresolved", "collation": "collated", "publication_basis": "public-domain"}, latin_evidence(then.projection(SURFACES)))
+        self.assertEqual(grade["actual_latin_coverage"], latin_evidence(then.projection(SURFACES)))
+        self.assertEqual("exact-target", latin_evidence(decision.projection(SURFACES))["relationship"])
         self.assertFalse(decision_for(PANGE_ASSEMBLY_KEY, text + " changed", records).permits(SURFACES))
 
     def test_production_ledgers_publish_only_the_exact_historical_recoveries(self) -> None:
+        # This closes the partition of the accepted batch, so it reads the
+        # calendars and ledgers of that batch. test_ledgers_cover_every_direct_text
+        # holds the live ledger to it, and publication_records checks every live
+        # row, the later ones included.
+        calendars = BATCH_GUARDS.accepted_sources() / "calendars"
+        inventories = BATCH_GUARDS.accepted_sources() / "inventories"
         permitted = []
         nonpermitted = []
         for calendar in ("postconciliar", "roman-1962", "roman-pre-1955"):
-            records, _ = read_sidecar(INVENTORIES / f"{calendar}{SIDECAR_SUFFIX}")
-            if calendar != "roman-pre-1955":
-                BATCH_GUARDS.assert_current_latin(records, calendar)
+            records, _ = read_sidecar(inventories / f"{calendar}{SIDECAR_SUFFIX}")
+            self.assertEqual(
+                BATCH_GUARDS.fixture()["latin_current_rows"].get(calendar) if calendar != "roman-pre-1955" else {},
+                {BATCH_GUARDS.key_string(key): BATCH_GUARDS.digest(BATCH_GUARDS.canonical(row))
+                 for key, row in records.items()})
             for key, row in records.items():
                 (permitted if row["publication_status"] == "permitted" else nonpermitted).append(
                     (calendar, key, row)
@@ -801,7 +833,7 @@ class ProductionLedgerTests(unittest.TestCase):
         calendar_masses = {
             mass["key"]
             for section in yaml.safe_load(
-                (CALENDARS / "roman-1962/propers.yaml").read_text(encoding="utf-8")
+                (calendars / "roman-1962/propers.yaml").read_text(encoding="utf-8")
             )["sections"].values()
             for mass in section["masses"]
         }
@@ -874,7 +906,7 @@ class ProductionLedgerTests(unittest.TestCase):
         self.assertEqual(expected_rows, modern)
         modern_records, problems = publication_records(CALENDARS, "postconciliar", INVENTORIES)
         self.assertEqual([], problems)
-        document = yaml.safe_load((CALENDARS / "postconciliar/propers.yaml").read_text())
+        document = yaml.safe_load((calendars / "postconciliar/propers.yaml").read_text())
         bodies = dict(text_owners(document))
         for key, expected_body_hash in modern_bodies.items():
             with self.subTest(modern_owner=key):
@@ -1219,11 +1251,14 @@ class ProductionLedgerTests(unittest.TestCase):
 
         work = tomllib.loads((EDITORIAL_PROJECTION / "work.toml").read_text())
         self.assertEqual("Triptych contributors", work["responsible"])
+        # An edition may take in more artifacts later; those are not this batch's.
+        accepted_files = BATCH_GUARDS.accepted_projection_files()
         artifacts = {
             row["id"]: row
             for path in EDITORIAL_PROJECTION.glob(
                 "editions/*/artifacts/*/artifact.toml"
             )
+            if path.relative_to(ROOT).as_posix() in accepted_files
             for row in [tomllib.loads(path.read_text())]
         }
         passages = {

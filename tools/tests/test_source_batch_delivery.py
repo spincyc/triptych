@@ -17,6 +17,7 @@ class DeliveryGuardTests(unittest.TestCase):
     write = baseline.SourceBatchGuardTests.write
     save = baseline.SourceBatchGuardTests.save
     tearDown = baseline.SourceBatchGuardTests.tearDown
+    forget = staticmethod(baseline.SourceBatchGuardTests.forget)
     def setUp(self):
         baseline.SourceBatchGuardTests.setUp(self)
         self.prefix = 'src/sources/works/francis-xavier-lasance/book/editions/1900-print/artifacts/scan/'

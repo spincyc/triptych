@@ -18,7 +18,6 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
-from _artifact_store import resolve as resolve_artifact
 from tools.tests import _source_batch_guards as BATCH_GUARDS
 import _calendars as C
 from _proper_latin import LatinKey, SURFACES, body_owners, decision_for, read_sidecar
@@ -1712,7 +1711,7 @@ def _phase5_key(row):
 def _phase5_source_postimages():
     # Frozen from the independently accepted corrected source, not a live oracle.
     for path, expected in PHASE5_SOURCE_POSTIMAGES.items():
-        _phase5_require(digest(resolve_artifact(ROOT,path,fetch=False).read_bytes()) == expected, path)
+        _phase5_require(BATCH_GUARDS.held_sha256(path) == expected, path)
 
 
 def _phase5_validate_node(node, spec):
@@ -1773,8 +1772,7 @@ def _phase5_predecessor_document_legacy(document):
                         "six-field calendar owner " + str(key))
     _phase5_require(digest(canonical(document)) == PHASE5_CURRENT_DOCUMENT,
                     "complete current calendar wrappers before masking")
-    ledger = (ROOT / PHASE5_LEDGER_PATH).read_text()
-    phase5_predecessor_ledger(ledger)
+    phase5_predecessor_ledger(BATCH_GUARDS.accepted_bytes(PHASE5_LEDGER_PATH).decode())
     _phase5_source_postimages()
     result = copy.deepcopy(document)
     for spec in PHASE5_LATIN22:
@@ -1879,8 +1877,8 @@ def phase5_predecessor_christmas(mass):
 class Phase5PredecessorGuardTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.yaml_source = (ROOT / "src/sources/calendars/roman-1962/propers.yaml").read_text()
-        cls.ledger_source = (ROOT / PHASE5_LEDGER_PATH).read_text()
+        cls.yaml_source = BATCH_GUARDS.accepted_bytes(BATCH_GUARDS.YAML_PATH).decode()
+        cls.ledger_source = BATCH_GUARDS.accepted_bytes(PHASE5_LEDGER_PATH).decode()
         cls.document = yaml.load(cls.yaml_source, Loader=yaml.CSafeLoader)
 
     def test_exact_whole_predecessors_not_new_historical_digests(self):
@@ -2006,8 +2004,7 @@ class OctNovCommemorationSourceRepairTests(unittest.TestCase):
 
     def test_historical_payload_is_exact_fourteen_page_parented_extract(self):
         artifact = record(HIST_ARTIFACT)
-        payload = resolve_artifact(ROOT,artifact["path"],fetch=False).read_bytes()
-        self.assertEqual((HIST_HASH, 2981377), (digest(payload), len(payload)))
+        self.assertEqual((HIST_HASH, 2981377), BATCH_GUARDS.held_file(artifact["path"]))
         self.assertEqual((14, "public-domain", "tracked"),
                          (artifact["page_count"], artifact["rights_status"], artifact["storage"]))
         parent = record(artifact["derived_from"])
@@ -2075,7 +2072,7 @@ class OctNovCommemorationSourceRepairTests(unittest.TestCase):
         self.assertIn("lexical mismatch", historical["notes"])
 
     def test_no_other_calendar_words_appointments_or_contexts_change(self):
-        d = phase5_predecessor_document(self.document)
+        d = phase5_predecessor_document(BATCH_GUARDS.accepted_document())
         for section in d["sections"].values():
             for mass in section["masses"]:
                 mass["propers"] = [p for p in mass.get("propers", [])
@@ -2085,20 +2082,19 @@ class OctNovCommemorationSourceRepairTests(unittest.TestCase):
         self.assertEqual("a469d7f3b1c9c3d875eb61042af59f22f3527bb952deb0dce87a820c3c0dee1c", digest(canonical(d)))
 
     def test_other_provenance_rows_remain_exact_and_delta_is_eighteen(self):
-        rows = tomllib.loads((ROOT / "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml").read_text())["entries"]
         predecessor_rows = tomllib.loads(phase5_predecessor_ledger(
-            (ROOT / PHASE5_LEDGER_PATH).read_text()))["entries"]
+            BATCH_GUARDS.accepted_bytes(PHASE5_LEDGER_PATH).decode()))["entries"]
         self.assertEqual(1269, len(predecessor_rows))
         unowned = [r for r in predecessor_rows if (r["mass"], r["proper"]) not in KEYS]
         self.assertEqual("555c3d0866875122302b5d48219887c21f82438bdcd569ef139a6579d54f6a9c", digest(canonical(unowned)))
         BATCH_GUARDS.assert_live_baseline_bodies(self.document)
-        current_prior_records = BATCH_GUARDS.historical_latin_records(self.records)
+        self.assertEqual(1289, len(BATCH_GUARDS.historical_latin_records(self.records)))
+        current_prior_records = BATCH_GUARDS.accepted_prior_records()
         historical_rows = tomllib.loads(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH))["entries"]
         self.assertEqual(1289, len(historical_rows))
-        owners = list(body_owners(BATCH_GUARDS.historical_document(self.document)))
-        # historical_latin_records selects original owner IDs but keeps their
-        # CURRENT rows. Replay raw statuses separately, applying only the
-        # original declared defaults rather than current admission validation.
+        owners = list(body_owners(BATCH_GUARDS.historical_document()))
+        # The batch's own rows for the original owners. Replay raw statuses
+        # separately, applying only the original declared defaults.
         original = tomllib.loads(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH))
         raw_records = {LatinKey.from_mapping(row): {**original["defaults"], **row}
                        for row in original["entries"]}

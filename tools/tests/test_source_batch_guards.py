@@ -1,5 +1,5 @@
 """Synthetic controls for exact source inputs and historical preservation replay."""
-import copy,hashlib,json,tempfile,unittest
+import copy,hashlib,json,tempfile,tomllib,unittest
 from pathlib import Path
 from unittest import mock
 import yaml
@@ -7,7 +7,7 @@ from tools.tests import _source_batch_guards as G
 from tools.tests import test_roman_1962_octnov_commemoration_source_repair as L
 class SourceBatchGuardTests(unittest.TestCase):
  def setUp(self):
-  self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name);self.oldroot=G.ROOT;G.ROOT=self.root;G.fixture.cache_clear()
+  self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name);self.oldroot=(G.ROOT,G.ACCEPTED_REVISION);G.ROOT,G.ACCEPTED_REVISION=self.root,None;self.forget()
   self.before={G.YAML_PATH:b'value: before\n',G.LATIN_PATH:b'body = "before"\n'}
   self.after={G.YAML_PATH:b'value: after\n',G.LATIN_PATH:b'body = "after"\n'}
   files={};pins=[]
@@ -17,7 +17,9 @@ class SourceBatchGuardTests(unittest.TestCase):
   self.receipt='workflows/reviews/fixture/source-acceptance.json';receipt={'status':'accepted','scope':'missal-source-batch','source_input_manifest_sha256':G.digest(raw)};rr=json.dumps(receipt).encode();self.write(self.receipt,rr)
   self.data={'schema':'triptych-test-source-batch/v1','acceptance':{'status':'accepted','receipt_path':self.receipt,'receipt_sha256':G.digest(rr)},'source_input_manifest_path':self.manifest,'source_input_manifest_sha256':G.digest(raw),'files':files,'current_roman_document_sha256':G.digest(G.canonical({'value':'after'}))}
   self.save()
- def tearDown(self):G.ROOT=self.oldroot;G.fixture.cache_clear();self.temp.cleanup()
+ def tearDown(self):G.ROOT,G.ACCEPTED_REVISION=self.oldroot;self.forget();self.temp.cleanup()
+ @staticmethod
+ def forget():G.fixture.cache_clear();G.later.cache_clear()
  def write(self,path,data):
   p=self.root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
  def save(self):
@@ -63,7 +65,7 @@ class SourceBatchGuardTests(unittest.TestCase):
   receipt=json.dumps({'status':'accepted','scope':'missal-source-batch','source_input_manifest_sha256':G.digest(raw)}).encode();self.write(self.receipt,receipt);self.data['acceptance']['receipt_sha256']=G.digest(receipt);self.save()
   G.assert_current_projection_source_files()
   self.write(old,b'changed prior source\n')
-  with self.assertRaisesRegex(AssertionError,'exact current project-projection source file'):G.assert_current_projection_source_files()
+  with self.assertRaisesRegex(AssertionError,'changed without a recorded correction: source_files'):G.assert_current_projection_source_files()
   self.write(old,b'old source\n');self.write(prefix+'unlisted.txt',b'unlisted\n')
   with self.assertRaisesRegex(AssertionError,'source-file identities'):G.assert_current_projection_source_files()
   (self.root/(prefix+'unlisted.txt')).unlink();(self.root/old).unlink()
@@ -115,4 +117,55 @@ class SourceBatchGuardTests(unittest.TestCase):
   for public,private,value,want in cases:
    with self.subTest(public=public),mock.patch.object(L,private,return_value='restored')as legacy:
     self.assertEqual(getattr(L,public)(value),'restored');legacy.assert_called_once_with(want)
+class Key:
+ def __init__(self,mass):self.mass=mass
+ def as_dict(self):return {'mass':self.mass,'proper':'Secret'}
+class LaterChangeTests(unittest.TestCase):
+ """What the library may do with an accepted text after the batch."""
+ write,save,tearDown=SourceBatchGuardTests.write,SourceBatchGuardTests.save,SourceBatchGuardTests.tearDown
+ forget=staticmethod(SourceBatchGuardTests.forget)
+ def setUp(self):
+  SourceBatchGuardTests.setUp(self)
+  self.one,self.two=Key('one'),Key('two');name=G.key_string(self.one)
+  self.data['latin_current_rows']={'roman-1962':{name:'row'}}
+  self.data['latin_current_bodies']={name:{'state':'present','body_sha256':G.digest('Accepted.')}}
+  self.data['roman_current_english_positive']={G.canonical(['one']):G.digest(G.canonical({'text':'Accepted.'}))}
+  self.data['english_coverage']={'roman-1962':{'slots':2,'with_english':1,'ledgered_untranslated':1}}
+  self.save()
+ def correct(self,kind,key,sha):
+  data={'latin':{},'english':{},'source_files':{},'retired':{}};data[kind][key]={'sha256':sha,'commit':'0123456789 2026-12-23 Correct a word'}
+  self.write(G.LATER_PATH,json.dumps(data).encode());G.later.cache_clear()
+ def latin(self,text):return {self.one:{'text_sha256':G.digest(text)}}
+ def test_the_library_may_grow_but_never_lose_an_accepted_text(self):
+  G.assert_current_latin({**self.latin('Accepted.'),self.two:{'text_sha256':G.digest('New.')}})
+  with self.assertRaisesRegex(AssertionError,'accepted Latin record is lost'):G.assert_current_latin({self.two:{'text_sha256':G.digest('New.')}})
+  G.assert_current_english_entries({('one',):{'text':'Accepted.'},('two',):{'text':'New.'}})
+  with self.assertRaisesRegex(AssertionError,'accepted English record is lost'):G.assert_current_english_entries({('two',):{'text':'New.'}})
+  G.assert_current_english_coverage({'slots':3,'with_english':3},'roman-1962')
+  with self.assertRaisesRegex(AssertionError,'English coverage fell'):G.assert_current_english_coverage({'slots':3,'with_english':0},'roman-1962')
+ def test_an_accepted_text_changes_only_to_its_recorded_correction(self):
+  with self.assertRaisesRegex(AssertionError,'without a recorded correction'):G.assert_current_latin(self.latin('Corrected.'))
+  with self.assertRaisesRegex(AssertionError,'without a recorded correction'):G.assert_current_english_entries({('one',):{'text':'Corrected.'}})
+  self.correct('latin',G.key_string(self.one),G.digest('Corrected.'));G.assert_current_latin(self.latin('Corrected.'))
+  for text in ('Accepted.','Changed again.'):
+   with self.subTest(text=text),self.assertRaisesRegex(AssertionError,'without a recorded correction'):G.assert_current_latin(self.latin(text))
+  self.correct('english',G.canonical(['one']),G.digest(G.canonical({'text':'Corrected.'})));G.assert_current_english_entries({('one',):{'text':'Corrected.'}})
+ def test_only_a_named_record_may_be_retired(self):
+  name=G.key_string(self.one);self.write(G.LATER_PATH,json.dumps({'latin':{},'english':{},'source_files':{},'retired':{'roman-1962':{name:'0123456789 2026-11-14 Drop a record of no body'}}}).encode());G.later.cache_clear()
+  G.assert_current_latin({});self.data['latin_current_rows']['roman-1962'][G.key_string(self.two)]='row';self.save()
+  with self.assertRaisesRegex(AssertionError,'accepted Latin record is lost'):G.assert_current_latin({})
+ def test_a_correction_without_its_commit_is_refused(self):
+  self.write(G.LATER_PATH,json.dumps({'latin':{'k':{'sha256':'a'*64,'commit':''}},'english':{},'source_files':{},'retired':{}}).encode());G.later.cache_clear()
+  with self.assertRaisesRegex(AssertionError,'states its hash and its commit'):G.later()
+class AcceptedRevisionTests(unittest.TestCase):
+ def test_the_accepted_commit_still_holds_every_replayed_file(self):
+  data=G.fixture();self.assertEqual(len(data['files']),17)
+  for relative,spec in data['files'].items():self.assertEqual(G.digest(G.accepted_bytes(relative)),spec['after_sha256'],relative)
+ def test_every_retired_record_was_of_a_body_the_library_does_not_hold(self):
+  for calendar,retired in G.later()['retired'].items():
+   accepted={G.canonical({f:r.get(f,1 if f=='occurrence'else'')for f in ('course','cycle','form','mass','occurrence','proper')}):r for r in tomllib.loads(G.accepted_bytes(f'src/sources/inventories/{calendar}-proper-latin-provenance-v1.toml').decode())['entries']}
+   self.assertEqual({'removed'},{accepted[key]['body_status']for key in retired})
+ def test_a_clone_without_that_commit_skips_and_never_passes(self):
+  with self.assertRaises(unittest.SkipTest):G._accepted_blob(G.ROOT,'0'*40,G.YAML_PATH)
+  with self.assertRaises(FileNotFoundError):G._accepted_blob(G.ROOT,G.ACCEPTED_REVISION,'no/such/file')
 if __name__=='__main__':unittest.main()

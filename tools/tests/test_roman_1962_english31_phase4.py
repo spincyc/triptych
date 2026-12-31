@@ -1009,17 +1009,20 @@ def accepted_albert_relabel():
 
 def prior_english_row(entries,key):
  """A frozen prior row, with each accepted metadata successor replaced by its exact predecessor."""
- # The rows corrected on 2026-12-23 are read as they stood before that date.
- row=prior_english(entries[key])
+ # A row corrected since the batch is read as the batch accepted it, and only
+ # if the batch's correction list names the correction.
+ source_batch.assert_current_english_entries(entries)
+ row=source_batch.accepted_english()[key]
  for target,accepted in ((HOLY_NAME,accepted_holy_name_locator),(BAPTISMAL_WATER,accepted_baptismal_water_note)):
   if key==target:
    before,after=accepted()
-   if row!=after:raise AssertionError("accepted successor is not installed exactly: "+repr(key))
+   # One of the two came with the batch, the other after it.
+   if row not in (before,after):raise AssertionError("accepted row is neither the declared predecessor nor its successor: "+repr(key))
    return before
  if key[0]=="s-alberti-magni-episcopi-confessoris-ecclesiae":
+  # Relabelled after the batch, so the accepted row is the predecessor.
   before,after=accepted_albert_relabel()[key]
-  if row!=after:raise AssertionError("accepted successor is not installed exactly: "+repr(key))
-  return before
+  if row!=before:raise AssertionError("accepted predecessor is not the relabelled one: "+repr(key))
  return row
 
 COVERAGE = {'roman-1962': (1427, 219, 1208), 'roman-pre-1955': (1378, 206, 1172)}
@@ -1175,7 +1178,7 @@ class English31SourceTests(unittest.TestCase):
   key=("advent-2","main","Collect","all",1)
   self.assertNotIn(key,historical)
   if key in self.entries:
-   self.assertEqual(self.overlay[key],self.entries[key])
+   self.assertEqual(source_batch.english_part(self.overlay[key]),self.entries[key])
   else:
    self.assertNotIn(key,self.overlay)
 

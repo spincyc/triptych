@@ -56,7 +56,8 @@ def structure():
             # recursive publication boundary as the actual CLI Proper carrier.
             row = PUBLISHER.rights_safe_copy(proper)
             row.update(form=form, form_id="main", cycles={}, translations=[])
-            row["citations"] = [{"ref": verse["ref"]} for verse in row.get("verses", [])]
+            # A verse the Missal does not cite carries no reference to publish.
+            row["citations"] = [{"ref": verse["ref"]} for verse in row.get("verses", []) if "ref" in verse]
             rows.append(row)
         masses.append({"key": key, "kind": "sanctoral" if key in COMMEMORATIONS else "seasonal",
                        "propers": rows})
@@ -65,15 +66,14 @@ def structure():
 
 
 HARNESS = r"""
-const productFixturePath = file => require(require('path').join(root, 'tools/tests/_product_data.cjs')).repositoryPath(root, file);
-
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=process.argv[1], modules=process.argv[2];
+const {readProductJSON}=require(path.join(root,'tools/tests/_product_data.cjs'));
 const A=require(path.join(modules,'src/web/browser/liturgy/reader-state-adapters.js'));
 const C=require(path.join(modules,'src/web/browser/liturgy/reader-state.js'));
 const M=require(path.join(root,'src/web/browser/liturgy/assembly-model.js'));
-const year=JSON.parse(fs.readFileSync(productFixturePath(path.join(root,'src/web/data/structure/calendar/roman-1962/2026.json'))));
-const rubrics=JSON.parse(fs.readFileSync(productFixturePath(path.join(root,'src/web/data/structure/rubrics/roman-1962.json'))));
+const year=readProductJSON(root,'src/web/data/structure/calendar/roman-1962/2026.json');
+const rubrics=readProductJSON(root,'src/web/data/structure/rubrics/roman-1962.json');
 const clone=x=>JSON.parse(JSON.stringify(x));
 const derive=date=>M.derive({date,year,rubrics});
 function request(date,key,entrance='day') {
@@ -134,7 +134,7 @@ let raw='';process.stdin.on('data',chunk=>raw+=chunk);process.stdin.on('end',()=
   }
  } else if(input.mode==='negatives') {
   const unused=['2026-11-30','2026-12-02','2026-12-03','2026-12-04','2026-12-07',
-   '2026-12-08','2026-12-11','2026-12-21','2026-12-24'];
+   '2026-12-08','2026-12-11','2026-12-21'];
   for(const date of unused){const d=derive(date),b=d.options[0],advertised=year.ferial_formulary[date][0].key;
    assert(['feast','vigil-or-octave-day'].includes(b.winner.nature));
    const readable=b.readable.filter(r=>r.key===advertised);
@@ -148,6 +148,13 @@ let raw='';process.stdin.on('data',chunk=>raw+=chunk);process.stdin.on('end',()=
    }else{
     assert.throws(()=>A.adaptDay({request:request(date,advertised),derived:d,structure:s}),/not held on this Day branch/);
     checks.push({date,advertised,notReadable:true});}}
+  // 24 December is a vigil of the first class, never a weekday of Advent (RG 30 a):
+  // since 2026-12-09 the calendar offers it no Sunday's Mass at all.
+  {const date='2026-12-24',d=derive(date);
+   assert.equal(year.ferial_formulary[date],undefined);
+   assert.equal(d.options[0].winner.nature,'vigil-or-octave-day');
+   assert.throws(()=>A.adaptDay({request:request(date,'advent-4'),derived:d,structure:s}),/not held on this Day branch/);
+   checks.push({date,noFerialMass:true});}
   for(const date of ['2026-12-16','2026-12-18','2026-12-19']){const d=derive(date),b=d.options[0];
    assert.equal(b.winner.nature,'feria');assert.equal(b.winner.source,'index');assert.equal(b.winner.formulary,null);
    assert.throws(()=>A.adaptDay({request:request(date,'advent-3'),derived:d,structure:s}),/not held on this Day branch/);
@@ -241,7 +248,7 @@ class AdventFerialUse(unittest.TestCase):
         self.assertEqual([(r["artifact_page"], r["printed_page"], r["column"]) for r in ledger["source_contrasts"]], [(459, "378", "L")])
 
     def test_original_advent_latin_and_english_gap_are_preserved_by_frozen_source_replay(self):
-        historical = G.historical_document(SOURCE)
+        historical = G.historical_document()
         former = [row for row in C.mass_index(historical)["advent-3"]["propers"]
                   if row["name"] == "Alleluia"]
         self.assertEqual(len(former), 1)

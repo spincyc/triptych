@@ -52,11 +52,13 @@ class CurrentSourceBatchLatinTests(unittest.TestCase):
  def test_every_prior_body_and_disposition_is_exact_except_declared_repairs(self):
   G.assert_current_latin(self.records);G.assert_live_baseline_bodies(self.document)
   baseline=self.frozen['latin_baseline_bodies'];corrected=set(self.frozen['corrected_latin_keys'])
-  self.assertEqual(set(self.bodies)-set(baseline),set(self.frozen['new_latin_keys']))
+  accepted=self.frozen['latin_current_bodies']
+  self.assertEqual(set(accepted)-set(baseline),set(self.frozen['new_latin_keys']))
   for identity,want in baseline.items():
    if identity in corrected:continue
    with self.subTest(identity=identity):
-    _,body,state=self.bodies[identity];self.assertEqual({'state':state,'body_sha256':G.digest(body)if body is not None else None},want)
+    self.assertEqual(accepted[identity],want)
+    _,body,state=self.bodies[identity];self.assertEqual({'state':state,'body_sha256':G.digest(body)if body is not None else None},G.expected_latin_body(identity))
   removed={identity for identity,v in baseline.items()if v['state']=='removed'}
   self.assertEqual(len(removed),20)
   # Anthony's prior restoration remains. The finite-sixteen adoption adds
@@ -67,7 +69,10 @@ class CurrentSourceBatchLatinTests(unittest.TestCase):
   # prayers and direct-Latin Palm ordinal4. Other removed owners keep refusal.
   restored=removed & corrected
   self.assertEqual(restored,RESTORED_IDENTITIES)
-  for identity in removed-restored:
+  # Later commits printed nine more of them; the correction list names each.
+  since={identity for identity in removed-restored if G.expected_latin_body(identity)['state']=='present'}
+  self.assertEqual(len(since),9)
+  for identity in removed-restored-since:
    key,body,state=self.bodies[identity];self.assertEqual(state,'removed');self.assertFalse(decision_for(key,'Invented body.',self.validated).permits(SURFACES))
  def test_every_explicit_new_or_corrected_body_has_current_six_surface_proof(self):
   self.assertEqual(len(HISTORICAL_FINITE['scopes']),16)
@@ -83,7 +88,7 @@ class CurrentSourceBatchLatinTests(unittest.TestCase):
   for identity in self.frozen['new_latin_keys']+self.frozen['corrected_latin_keys']:
    with self.subTest(identity=identity):
     key,body,state=self.bodies[identity];self.assertEqual(state,'present')
-    self.assertEqual(G.digest(body),self.frozen['latin_current_bodies'][identity]['body_sha256'])
+    self.assertEqual(G.digest(body),G.expected_latin_body(identity)['body_sha256'])
     row=self.validated[key]
     basis='qualified-nonoriginal-adaptation'if identity in QUALIFIED_IDENTITIES else'public-domain'
     self.assertEqual((row['provenance_status'],row['publication_status'],row['publication_basis']),('collated','permitted',basis))
@@ -92,7 +97,7 @@ class CurrentSourceBatchLatinTests(unittest.TestCase):
  def test_superseded_corrected_bodies_are_refused_by_actual_current_permissions(self):
   # Historical text is used only as the explicit negative control; all positive
   # bodies and publication records above come from the actual current corpus.
-  historical=G.historical_document(self.document)
+  historical=G.historical_document()
   prior={G.key_string(k):body for k,body,state in body_owners(historical)if state=='present'}
   proof_only=set();restored=set()
   for identity in self.frozen['corrected_latin_keys']:

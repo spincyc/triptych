@@ -1,7 +1,8 @@
-"""Exact current source-epoch assertions for historical regression tests.
+"""Assertions on single prayers for the regression tests of the 1962 recovery.
 
-The accepted source manifest chooses each current state. These helpers grant no
-publication permission and never treat a body and an absence as interchangeable.
+The accepted source batch fixes the words of the texts it held; a text found
+since is checked against its own live record. These helpers grant no publication
+permission and never treat a body and an absence as interchangeable.
 """
 from __future__ import annotations
 
@@ -11,7 +12,7 @@ from functools import lru_cache
 from tools.tests import _source_batch_guards as source_batch
 
 
-ENGLISH_LEDGER = "src/sources/inventories/roman-1962-proper-translations-v1.toml"
+ENGLISH_LEDGER = source_batch.ENGLISH_PATH
 
 
 @lru_cache(maxsize=1)
@@ -39,16 +40,17 @@ def assert_current_latin_body_or_gap(testcase, mass, proper, node, *, form="",
                                      occurrence=1):
     """Keep a reviewed exact body or the source's exact typed witness gap.
 
-    The accepted fixture decides which state is required. A newly present body
-    must reproduce its accepted hash and pass the real six-surface permission
-    join; an absent owner never permits invented wording or a weaker gap.
+    A body the batch accepted must reproduce its accepted hash, and one recorded
+    since must reproduce its record's; both pass the real six-surface permission
+    join. An absent owner never permits invented wording or a weaker gap.
     """
     from _proper_latin import LatinKey, SURFACES, decision_for, text_sha256
 
     key = LatinKey(mass, form, proper, "", "", occurrence)
-    expected = source_batch.fixture()["latin_current_bodies"].get(
-        source_batch.key_string(key))
+    expected = source_batch.expected_latin_body(source_batch.key_string(key))
     records = _current_latin_records()
+    if expected is None and records.get(key, {}).get("text_sha256"):
+        expected = {"state": "present", "body_sha256": records[key]["text_sha256"]}
     if expected is None:
         document = _current_roman_document()
         masses = [one for section in document["sections"].values()
@@ -96,16 +98,13 @@ def _english_ledger_from_raw(raw):
 def assert_current_english_owner(testcase, key, ledger, propers, overlay,
                                  witnesses, *, latin_sha256=None,
                                  independent_oracles=()):
-    """Require the one accepted current dictionary and its literal publication.
+    """Require the one current ledger row and its literal publication.
 
     Optional independent oracle groups contain ``(oracle-map, artifact-id, hash)``;
     their values begin with the Latin and English body hashes. A caller supplying
     them requires exactly one matching source oracle for each admitted body.
     """
-    accepted = source_batch.fixture()
     raw = (source_batch.ROOT / ENGLISH_LEDGER).read_bytes()
-    source_batch.require(source_batch.digest(raw) == accepted["files"][ENGLISH_LEDGER]["after_sha256"],
-                         "entire accepted English ledger before state assertion")
     source_batch.assert_current_english_entries(overlay)
     expected = _english_owners(_english_ledger_from_raw(raw), key)
     testcase.assertEqual(1, len(expected), key)

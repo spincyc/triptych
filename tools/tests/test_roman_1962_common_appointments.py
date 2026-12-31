@@ -84,11 +84,15 @@ class CommonAppointments(unittest.TestCase):
             with self.assertRaises(AssertionError):
                 assert_current_latin_body_or_gap(self, key, "Alleluia", corrupt)
         key = "commune-confessoris-pontificis-1"
-        gap = proper(key, "Alleluia (Tempore paschali)")
-        self.assertEqual("unavailable", assert_current_latin_body_or_gap(
-            self, key, "Alleluia (Tempore paschali)", gap))
-        for corrupt in ({**gap, "text": "Invented source body."},
-                        {**gap, "text_status": {**gap["text_status"], "reasons": []}}):
+        # Held since 2026-12-23, when the last of these gaps was filled. A gap
+        # may no more take the place of a body than invented words may.
+        held = proper(key, "Alleluia (Tempore paschali)")
+        self.assertEqual("present", assert_current_latin_body_or_gap(
+            self, key, "Alleluia (Tempore paschali)", held))
+        gap = {k: v for k, v in held.items() if k != "text"}
+        for corrupt in ({**held, "text": "Invented source body."}, gap,
+                        {**gap, "text_status": {"state": "unavailable", "scope": "proper-body",
+                                                "reasons": [{"kind": "no-exemplar"}]}}):
             with self.assertRaises(AssertionError):
                 assert_current_latin_body_or_gap(self, key, "Alleluia (Tempore paschali)", corrupt)
 

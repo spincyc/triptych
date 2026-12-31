@@ -12,7 +12,6 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
-from _artifact_store import resolve as resolve_artifact
 from tools.tests import _source_batch_guards as BATCH_GUARDS
 import _calendars as C
 from tools.tests.test_roman_1962_octnov_commemoration_source_repair import (
@@ -888,8 +887,7 @@ class WinterUrsulaSourceRepairTests(unittest.TestCase):
     def test_historical_extract_rights_parent_hashes_and_exact_page_maps(self):
         for name,lane in LANES.items():
             art = record(lane["historical_id"])
-            payload = resolve_artifact(ROOT,art["path"],fetch=False).read_bytes()
-            self.assertEqual((lane["pdf_hash"],lane["pdf_byte_size"]),(digest(payload),len(payload)))
+            self.assertEqual((lane["pdf_hash"],lane["pdf_byte_size"]),BATCH_GUARDS.held_file(art["path"]))
             self.assertEqual(("public-domain","tracked",len(lane["pages"])),
                              (art["rights_status"],art["storage"],art["page_count"]))
             parent = record(art["derived_from"])
@@ -938,7 +936,7 @@ class WinterUrsulaSourceRepairTests(unittest.TestCase):
                 self.assertEqual((r["body"],None),(matches[0][0]["text"],matches[0][1]))
 
     def test_nontarget_yaml_bytes_notes_and_provenance_bytes_stay_pinned(self):
-        source = (ROOT/"src/sources/calendars/roman-1962/propers.yaml").read_text()
+        source = BATCH_GUARDS.accepted_bytes(BATCH_GUARDS.YAML_PATH).decode()
         source = phase5_predecessor_yaml(source)
         lines = source.splitlines(keepends=True)
         cursor = 0
@@ -950,7 +948,7 @@ class WinterUrsulaSourceRepairTests(unittest.TestCase):
         self.assertEqual(UNCHANGED_YAML_SPAN_HASHES,hashes)
         for mass,h in NOTE_HASHES.items():
             self.assertEqual(h,digest(self.index[mass]["notes"]))
-        ledger = (ROOT/"src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml").read_text()
+        ledger = BATCH_GUARDS.accepted_bytes(BATCH_GUARDS.LATIN_PATH).decode()
         ledger = phase5_predecessor_ledger(ledger)
         parts = re.split(r"(?m)^\[\[entries\]\]\n",ledger)
         unowned = parts[0]
@@ -962,13 +960,13 @@ class WinterUrsulaSourceRepairTests(unittest.TestCase):
 
     def test_exact_current_owner_counts_keep_other_unknowns(self):
         BATCH_GUARDS.assert_live_baseline_bodies(self.document)
-        prior_records = BATCH_GUARDS.historical_latin_records(self.records)
-        owners = list(body_owners(BATCH_GUARDS.historical_document(self.document)))
+        self.assertEqual(1289, len(BATCH_GUARDS.historical_latin_records(self.records)))
+        prior_records = BATCH_GUARDS.accepted_prior_records()
+        owners = list(body_owners(BATCH_GUARDS.historical_document()))
         self.assertEqual((1289,1269,20),(len(prior_records),sum(s=="present" for _,_,s in owners),
                                       sum(s=="removed" for _,_,s in owners)))
-        # historical_latin_records selects original owner IDs but keeps their
-        # CURRENT rows. Replay raw statuses separately, applying only the
-        # original declared defaults rather than current admission validation.
+        # The batch's own rows for the original owners. Replay raw statuses
+        # separately, applying only the original declared defaults.
         original = tomllib.loads(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH))
         raw_records = {LatinKey.from_mapping(row): {**original["defaults"], **row}
                        for row in original["entries"]}

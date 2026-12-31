@@ -208,7 +208,7 @@ class LasanceCommonsEasterPhase3Tests(unittest.TestCase):
                 self.assertEqual(row.get("incipit"), self.bodies[target].get("incipit"))
                 self.assertEqual(row["witness"], "lasance-1945")
                 self.assertEqual(row["collation_result"], "confirmed")
-                self.assertEqual(row["translations"], [{
+                self.assertEqual(source_batch.english_part(row)["translations"], [{
                     "lang": "en", "rights": "public-domain",
                     "source_id": EDITION, "text": source[2],
                 }])
@@ -309,7 +309,7 @@ class LasanceCommonsEasterPhase3Tests(unittest.TestCase):
                 self.assertEqual(verify["verified_on"], "2026-10-22")
                 self.assertEqual(publish["verified_on"], "2026-10-22")
                 self.propers.validate_translation_publication_binding(
-                    row, CALENDARS, LEDGER, self.witnesses
+                    source_batch.english_part(row), CALENDARS, LEDGER, self.witnesses
                 )
         self.assertEqual(len(verifications), 7)
         self.assertEqual(len(list((EDITION_PATH / "passages").glob("verify-phase3-*.toml"))), 7)
@@ -346,7 +346,7 @@ class LasanceCommonsEasterPhase3Tests(unittest.TestCase):
                 key = identity(pair)
                 self.assertNotIn(key, self.entries)
                 if key in current:
-                    self.assertEqual(self.overlay[key], current[key])
+                    self.assertEqual(source_batch.english_part(self.overlay[key]), current[key])
                 else:
                     self.assertNotIn(key, self.overlay)
         gap = source_batch.historical_english_absence(identity(("advent-2", "Collect")))

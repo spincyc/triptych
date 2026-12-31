@@ -10,7 +10,6 @@ import tomllib
 import unittest
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
-from _artifact_store import resolve as resolve_artifact
 from tools.tests import _source_batch_guards as BATCH_GUARDS
 import _calendars as C
 from _proper_latin import LatinKey, SURFACES, body_owners, decision_for, publication_records, read_sidecar
@@ -132,27 +131,14 @@ UNOWNED_LEDGER_BYTES = "654728b0769082f1046384746d7c654054d9ff9e83a59821d3f696ff
 
 NOTE_HASHES = {'comm-s-nicomedis-martyris': '75987dd97ce97f95ab9ed31be055a9f82e6137b82a3fc780ed53af4a29689556', 'comm-s-sabinae-martyris': 'dddbb5f273b1a6b2fe71ea38b9fd70ded14651d996c35b7ff787c490ec602709', 'comm-ss-felicis-simplicii-faustini-beatricis': '0ebb181cd2a2a5db9c5ae346fa36f032d9386279b4f275a3ec1b51ba2bcdbc1d', 's-annae-matris-beatae-mariae-virginis': 'a1f24574d5326fbb84e423731e94fd86c1fa24cfb90fb5affcf3269d3ddb9949', 'comm-ss-euphemiae-virginis-luciae-geminiani': '4bbb527fabcf595b80e6ab3b545de17ef9c97053816925267f6f19145a0329d0', 's-brunonis-confessoris': 'ae203f26e6ada51158ed29b2b72a48498bd3bc417837f5b3538c1f1a3cd292c1', 's-callisti-i-papae-martyris': 'ae203f26e6ada51158ed29b2b72a48498bd3bc417837f5b3538c1f1a3cd292c1', 's-francisci-borgiae-confessoris': 'ae203f26e6ada51158ed29b2b72a48498bd3bc417837f5b3538c1f1a3cd292c1', 's-hieronymi-presbyteri-confessoris-ecclesiae-doctoris': 'ae203f26e6ada51158ed29b2b72a48498bd3bc417837f5b3538c1f1a3cd292c1', 's-hilarii-episcopi-confessoris-ecclesiae-doctoris': '07b24be9340e6e367c60b4b766c9a0a54dd4719eaee1bfd59b37d6b942fd5e03', 's-venantii-martyris': 'da14ce8930befa3c78f4ef9d29ccc9909b2886fd1ed974e34df1d68b7c2b6c43'}
 
-# 2026-11-14: the missal designator registry took over the book's name, and the
-# pre-1955 index's two restated name lines became a two-line pointer to it
-# (guidance/missals.md section 10). Undoing exactly that header change must
-# restore the guarded bytes; any other change still fails.
-DESIGNATOR_POINTER = (
-    b"# The book this calendar transcribes is named by its row in\n"
-    b"# src/sources/inventories/missal-designators-v1.toml; do not restate it here.\n"
-)
-DESIGNATOR_PREDECESSORS = {
-    "src/sources/calendars/roman-pre-1955/propers.yaml": (
-        b"edition: Missale Romanum, editio typica Vaticana 1920\n"
-        b"edition_short: Pre-1955 Missal\n"
-    ),
+# This repair left the older book alone. Since December that book has had texts
+# and records of its own, so its two whole files are no longer held to their bytes;
+# test_inherited_two_word_corrections_are_not_pre1955_target_attestation keeps the
+# rule that mattered.
+OLDER_BOOK = {
+    "src/sources/calendars/roman-pre-1955/propers.yaml",
+    "src/sources/inventories/roman-pre-1955-proper-latin-provenance-v1.toml",
 }
-
-
-def designator_inverse(path, data):
-    before = DESIGNATOR_PREDECESSORS.get(path)
-    if before is None or data.count(DESIGNATOR_POINTER) != 1:
-        return data
-    return data.replace(DESIGNATOR_POINTER, before, 1)
 
 
 class CommonVirginIIWordRepairTests(unittest.TestCase):
@@ -201,8 +187,7 @@ class CommonVirginIIWordRepairTests(unittest.TestCase):
         historical = record(ORACLES[0]["historical_passage_id"])
         self.assertEqual([[1,2]],historical["artifact_page_ranges"])
         extract = record(lane["historical_id"])
-        pdf = resolve_artifact(ROOT,extract["path"],fetch=False).read_bytes()
-        self.assertEqual((lane["pdf_hash"],lane["pdf_byte_size"]),(digest(pdf),len(pdf)))
+        self.assertEqual((lane["pdf_hash"],lane["pdf_byte_size"]),BATCH_GUARDS.held_file(extract["path"]))
         self.assertEqual("public-domain",extract["rights_status"])
         self.assertIn("698, 699",extract["transformation"])
     def test_old9778_byte_artifact_and_all43_passage_bindings_are_immutable(self):
@@ -210,8 +195,10 @@ class CommonVirginIIWordRepairTests(unittest.TestCase):
         successors = {p: c for p, c in accepted_note_digest_successors().items() if p in IMMUTABLE_GUARDS}
         self.assertEqual({NOTE_DIGEST_GUARDED}, set(successors))
         for p,h in IMMUTABLE_GUARDS.items():
+            if p in OLDER_BOOK:
+                continue
             if p not in successors:
-                self.assertEqual(h,digest(designator_inverse(p,(ROOT/p).read_bytes())),p)
+                self.assertEqual(h,digest((ROOT/p).read_bytes()),p)
                 continue
             change = successors[p]
             self.assertEqual((h, digest((ROOT/p).read_bytes())), (change["before_file_sha256"], change["after_file_sha256"]), p)
@@ -228,7 +215,7 @@ class CommonVirginIIWordRepairTests(unittest.TestCase):
         self.assertIn(change["verified_current_body_sha256"], change["after_record"]["notes"])
         self.assertIn(change["stale_note_body_sha256"], change["before_record"]["notes"])
     def test_all_other_calendar_nodes_appointments_and_exact_ledger_bytes_unchanged(self):
-        d = phase5_predecessor_document(self.document)
+        d = phase5_predecessor_document(BATCH_GUARDS.accepted_document())
         for sec in d["sections"].values():
             for m in sec["masses"]:
                 if m["key"] in NOTE_HASHES:
@@ -236,7 +223,7 @@ class CommonVirginIIWordRepairTests(unittest.TestCase):
                     m.pop("notes")
                 m["propers"] = [p for p in m.get("propers",[]) if (m["key"],p["name"]) not in ALL_KEYS]
         self.assertEqual(UNOWNED_YAML,digest(canonical(d)))
-        ledger = (ROOT/"src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml").read_text()
+        ledger = BATCH_GUARDS.accepted_bytes(BATCH_GUARDS.LATIN_PATH).decode()
         ledger = phase5_predecessor_ledger(ledger)
         parts = re.split(r"(?m)^\[\[entries\]\]\n",ledger)
         unowned = parts[0]
@@ -246,13 +233,13 @@ class CommonVirginIIWordRepairTests(unittest.TestCase):
                 unowned += "[[entries]]\n"+part
         self.assertEqual(UNOWNED_LEDGER_BYTES,digest(unowned))
         BATCH_GUARDS.assert_live_baseline_bodies(self.document)
-        prior_records = BATCH_GUARDS.historical_latin_records(self.records)
-        owners = list(body_owners(BATCH_GUARDS.historical_document(self.document)))
+        self.assertEqual(1289,len(BATCH_GUARDS.historical_latin_records(self.records)))
+        prior_records = BATCH_GUARDS.accepted_prior_records()
+        owners = list(body_owners(BATCH_GUARDS.historical_document()))
         self.assertEqual((1289,1269,20),(len(prior_records),sum(s=="present" for _,_,s in owners),sum(s=="removed" for _,_,s in owners)))
         self.assertEqual(1244,sum(s=="present" and (k.mass,k.proper) not in ALL_KEYS for k,p,s in owners))
-        # historical_latin_records selects original owner IDs but keeps their
-        # CURRENT rows. Replay raw statuses separately, applying only the
-        # original declared defaults rather than current admission validation.
+        # The batch's own rows for the original owners. Replay raw statuses
+        # separately, applying only the original declared defaults.
         original = tomllib.loads(BATCH_GUARDS.historical_text(BATCH_GUARDS.LATIN_PATH))
         raw_records = {LatinKey.from_mapping(row): {**original["defaults"], **row}
                        for row in original["entries"]}
@@ -313,8 +300,14 @@ class CommonVirginIIWordRepairTests(unittest.TestCase):
         self.assertEqual([],errors)
         for r in ORACLES:
             self.assertEqual(r["body"],prayer(index,r)["text"])
-            self.assertEqual("unresolved",records[key(r)]["publication_status"])
-            self.assertIn("not established",records[key(r)]["note"])
+            # Since 2026-12-23 the older book is read on printings of its own. Its
+            # permission rests on them, and never on the evidence of this repair.
+            row = records[key(r)]
+            self.assertTrue(row["source_id"].startswith("passage.triptych.pre-1955-commons-latin-projection."))
+            repair = {lane[k] for lane in LANES.values() for k in ("project_id","historical_id")}
+            self.assertTrue(repair.isdisjoint(row["publication_source_ids"]))
+            self.assertNotEqual(r["target_passage_id"],row["verification_source_id"])
+            # Its own words are another spelling: the repaired 1962 text is not they.
             self.assertFalse(decision_for(key(r),r["body"],records).permits(SURFACES))
 
 if __name__ == "__main__":
