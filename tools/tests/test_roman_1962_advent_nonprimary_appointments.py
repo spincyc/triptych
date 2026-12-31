@@ -36,9 +36,12 @@ NEW_BODIES = [('advent-3', 'Alleluia'), ('advent-ember-wednesday', 'Oratio'),
 # src/sources/inventories/roman-1962-english-recovery-2026-10-23.toml).
 ADMITTED_BODIES = {
     ('advent-3', 'Alleluia'): '0188d53c71815633e8cf11e8d8a245f74e98481cafb978ebe38348733b0b3ccc',
-    ('advent-ember-wednesday', 'Oratio'): '74e442a42a44911f7dcfddf187a9ca60803e4cf8cd1eb0dd12e989bbc8d9e20a'}
+    ('advent-ember-wednesday', 'Oratio'): '74e442a42a44911f7dcfddf187a9ca60803e4cf8cd1eb0dd12e989bbc8d9e20a',
+    # 0b7da814a9, 2026-10-30: the weekday Introit, with its English of 1946.
+    ('mass-of-the-first-sunday-after-epiphany', 'Introit'): 'b88ee0082ae7dc4b9d8199df2660d98c9f31ac691153825b791eccbe898973a1'}
 ADMITTED_ENGLISH = {('advent-3', 'Alleluia'): 'lasance-1945',
-                    ('advent-ember-wednesday', 'Oratio'): 'lefebvre-1925'}
+                    ('advent-ember-wednesday', 'Oratio'): 'lefebvre-1925',
+                    ('mass-of-the-first-sunday-after-epiphany', 'Introit'): 'lasance-1945-printing-1946'}
 
 
 def masses(document):
@@ -75,7 +78,11 @@ def problems(document):
     offertory = next(p for p in by_key['advent-4']['propers'] if p['name'] == 'Offertory')
     expected = [{'book': 'Luke', 'ranges': [{'begin': {'chapter': 1, 'verse': 28},
                                           'end': {'chapter': 1, 'verse': 28}}],
-                 'ref': 'Luke 1:28'}]
+                 'ref': 'Luke 1:28'},
+                # The chant ends with these words of Elizabeth. The Missal prints no
+                # reference for them, so this one carries no `ref` (2026-12-06).
+                {'book': 'Luke', 'ranges': [{'begin': {'chapter': 1, 'verse': 42},
+                                          'end': {'chapter': 1, 'verse': 42}}]}]
     if offertory['verses'] != expected:
         errors.append(('advent-4', 'Offertory', 'printed citation'))
     introit = next(p for p in by_key['mass-of-the-first-sunday-after-epiphany']['propers']

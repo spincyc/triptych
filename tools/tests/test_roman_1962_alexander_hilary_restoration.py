@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts")]
 import _calendars as C
 from _proper_latin import LatinKey, SURFACES, body_owners, decision_for, publication_records, read_sidecar
+from tools.tests import _source_batch_guards as BATCH_GUARDS
 from tools.tests.test_roman_1962_octnov_commemoration_source_repair import record, digest, canonical, phase5_owner
 def key(r):
     return LatinKey(r["mass"], "", r["proper"], "", "", 1)
@@ -133,8 +134,7 @@ class SourceRepairTests(unittest.TestCase):
             self.assertEqual(r["body"],"".join("".join(lines[a-1:b]) for a,b in passage["physical_line_ranges"]))
             historical = record(r["historical_passage_id"])
             extract = record(historical["artifact_id"])
-            pdf = (ROOT/extract["path"]).read_bytes()
-            self.assertEqual((lane["pdf_hash"],lane["pdf_byte_size"]),(digest(pdf),len(pdf)))
+            self.assertEqual((lane["pdf_hash"],lane["pdf_byte_size"]),BATCH_GUARDS.held_file(extract["path"]))
             self.assertEqual("public-domain",extract["rights_status"])
             self.assertEqual(lane["parent_hash"],record(extract["derived_from"])["sha256"])
             self.assertIn(", ".join(map(str,lane["pages"])),extract["transformation"])
@@ -150,7 +150,7 @@ class SourceRepairTests(unittest.TestCase):
             for r in [r for r in ORACLES if r["mass"] == mass]:
                 found = [(p,o) for _,p,o in rows if C.proper_family(p["name"]) == r["proper"]]
                 self.assertEqual([(r["body"],None)],[(p["text"],o) for p,o in found])
-    def test_real_cli_same_1962_bytes_no_pre1955_published_body_or_attestation(self):
+    def test_real_cli_same_1962_bytes_and_the_older_book_on_its_own_witness(self):
         pre,errors = publication_records(ROOT/"src/sources/calendars","roman-pre-1955")
         self.assertEqual([],errors)
         for mass in sorted({r["mass"] for r in ORACLES}):
@@ -163,10 +163,13 @@ class SourceRepairTests(unittest.TestCase):
                     if calendar == "roman-1962":
                         self.assertEqual(r["body"],p["text"])
                     else:
-                        self.assertIsNone(p.get("text"))
-                        self.assertTrue(p["latin"]["withheld"])
+                        # Since 2026-12-23 the older book is read on printings of its own.
+                        self.assertNotEqual(r["body"],p["text"])
                         self.assertFalse(decision_for(key(r),r["body"],pre).permits(SURFACES))
-                        self.assertIn("target-recension",pre[key(r)]["note"])
+                        row = pre[key(r)]
+                        self.assertTrue(row["source_id"].startswith("passage.triptych.pre-1955-"),row["source_id"])
+                        repair = {r["historical_passage_id"],r["projection_passage_id"],r["target_passage_id"]}
+                        self.assertTrue(repair.isdisjoint([row["source_id"],row["verification_source_id"],*row["publication_source_ids"]]))
 
     def test_two_removed_postcommunions_do_not_clear_other_doctor_or_papal_gaps(self):
         self.assertEqual(2,len(ORACLES))

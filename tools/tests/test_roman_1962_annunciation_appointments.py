@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+from hashlib import sha256
 import json
 from pathlib import Path
 import shutil
@@ -72,42 +73,49 @@ class Roman1962AnnunciationAppointmentTests(unittest.TestCase):
         for locator in ('576','495','2326','2328'):
             self.assertIn(locator,tract['basis'])
 
-    def test_mixed_alleluia_has_no_invented_whole_body_or_english_binding(self):
+    @staticmethod
+    def dispositions(ledger):
+        """What the ledger says of this Alleluia's whole English: a text, an absence, or both."""
+        place = {'mass':MASS,'form_id':'main','proper':'Alleluia','cycle':'all','occurrence':1}
+        return [(section,row) for section in ('entries','untranslated')
+                for row in ledger.get(section,[])
+                if all(row.get(k)==v for k,v in place.items()) and row.get('extent','body')=='body'
+                and (section=='untranslated' and row['lang']=='en'
+                     or any(one['lang']=='en' for one in row.get('translations',[])))]
+
+    def test_mixed_alleluia_has_the_missals_own_body_and_one_english_disposition(self):
         proper = self.propers['Alleluia']
         self.assertEqual(proper['source'],'mixed')
-        self.assertNotIn('text',proper)
-        self.assertEqual(proper['text_status'],{
-            'state':'unavailable','scope':'proper-body','reasons':[{'kind':'no-exemplar'}]})
-        identity = {'mass':MASS,'form_id':'main','proper':'Alleluia','cycle':'all',
-                    'occurrence':1,'lang':'en','extent':'body'}
-        matches = [(section,row) for section in ('entries','untranslated')
-                   for row in self.translations.get(section,[])
-                   if all(row.get(k)==v for k,v in identity.items())]
+        # Read on the page of 1862 and the 1962 Missal's on 2026-10-29: the second verse,
+        # which no Bible holds, is there in the Missal's words.
+        self.assertNotIn('text_status',proper)
+        self.assertIn('Virga Jesse floruit: Virgo Deum et hominem genuit',proper['text'])
+        self.assertEqual([v['ref'] for v in proper['verses']],['Luke 1:28'])
+        matches = self.dispositions(self.translations)
         self.assertEqual(len(matches),1)
         section,row = matches[0]
-        self.assertEqual(section,'untranslated')
-        self.assertEqual(row['availability'],'unavailable')
-        self.assertEqual(row['reason'],{'kind':'no-exemplar'})
+        # Made here from that Latin, and never passed off as a printed translation.
+        self.assertEqual(section,'entries')
+        self.assertEqual(row['source_latin_sha256'],sha256(proper['text'].encode()).hexdigest())
+        self.assertEqual([(t['lang'],t['rights']) for t in row['translations']],[('en','project-created')])
+        self.assertNotIn('witness',row)
 
     def test_exact_positive_binding_and_absence_cannot_coexist(self):
         identity = {'mass':MASS,'form_id':'main','proper':'Alleluia','cycle':'all',
                     'occurrence':1,'lang':'en','extent':'body'}
         mutated = copy.deepcopy(self.translations)
-        positive = copy.deepcopy(mutated['entries'][0])
-        positive.update(identity)
-        mutated['entries'].append(positive)
-        matches = [(section,row) for section in ('entries','untranslated')
-                   for row in mutated.get(section,[])
-                   if all(row.get(k)==v for k,v in identity.items())]
+        mutated.setdefault('untranslated',[]).append(
+            dict(identity,availability='unavailable',reason={'kind':'no-exemplar'}))
+        matches = self.dispositions(mutated)
         self.assertEqual(len(matches),2)
         self.assertEqual({section for section,_ in matches},{'entries','untranslated'})
-        # Run the actual real-ledger guard against the injected exact positive
-        # binding plus absence; this must fail rather than ignoring entries.
+        # Run the actual real-ledger guard against the held English plus the
+        # injected absence; this must fail rather than ignoring either.
         original = self.translations
         self.translations = mutated
         try:
             with self.assertRaises(AssertionError):
-                self.test_mixed_alleluia_has_no_invented_whole_body_or_english_binding()
+                self.test_mixed_alleluia_has_the_missals_own_body_and_one_english_disposition()
         finally:
             self.translations = original
 
