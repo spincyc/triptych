@@ -131,9 +131,17 @@ assert not editions, list(editions)[:3]
 assert len(readable) + len(withheld) == spine["counted"]["passages"]
 
 # A reading follows its exact edition and controlling artifact in both directions.
+# Words the Catena publishes are not published twice: their entry here is only a
+# pointer to the chapter that carries them.
 written = set()
-for key, payload in packed("text", 512):
-    assert key == payload["id"] and key not in withheld, key
+for key, payload in packed("text", 256):
+    assert key not in withheld, key
+    if set(payload) == {"part"}:
+        assert payload["part"].startswith("structure/catena/parts/"), key
+        assert payload["part"].endswith(".json.gz"), key
+        written.add(key)
+        continue
+    assert key == payload["id"], key
     assert payload["text"].strip(), key
     assert (payload["edition_path"], payload["edition_id"], payload["artifact_id"],
             payload["rights"]) == readable[key], key

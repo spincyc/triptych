@@ -41,11 +41,11 @@ sandbox="$(mktemp -d)"
 trap 'rm -rf "$sandbox"' EXIT INT TERM
 
 # Every published leaf both providers hold must resolve. A proper this tool
-# cannot address is a proper the contract cannot be enforced on. EVERY leaf
-# directory is asked, not only the ones carrying a manifest: skipping on
-# `proper-components.toml` dropped ritual/m01-nuptial-mass, the one leaf that
-# could not be answered for at all, and a skipped leaf looks exactly like a
-# passing one.
+# cannot address is a proper the contract cannot be enforced on. Published means
+# `publication.toml`, never `proper-components.toml`: skipping on that manifest
+# dropped ritual/m01-nuptial-mass, the one leaf that could not be answered for
+# at all, and a skipped leaf looks exactly like a passing one. A leaf with
+# neither a publication record nor a `main.tex` is a study still in research.
 leaves=0
 ritual=0
 for provider in gpt claude; do
@@ -53,7 +53,12 @@ for provider in gpt claude; do
 		[ -d "$leaf" ] || continue
 		slug="${leaf#"$repo/src/$provider/"}"
 		slug="${slug%/}"
-		[ -f "$leaf/main.tex" ] || fail "leaf with no main.tex: src/$provider/$slug"
+		if [ ! -f "$leaf/publication.toml" ]; then
+			[ ! -f "$leaf/main.tex" ] ||
+				fail "guide with no publication record: src/$provider/$slug"
+			continue
+		fi
+		[ -f "$leaf/main.tex" ] || fail "published leaf with no main.tex: src/$provider/$slug"
 		run_tool loci --provider "$provider" --document "$slug" >/dev/null ||
 			fail "published leaf refused: src/$provider/$slug"
 		leaves=$((leaves + 1))

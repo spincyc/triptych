@@ -18,7 +18,7 @@ fail() {
 # "TRACKED COMPLETE" from the summary line, or empty when unrecognizable.
 ledger_counts() {
 	printf '%s\n' "$1" | sed -n \
-		's/^Promised-deliverable ledger valid: \([0-9][0-9]*\) tracked, \([0-9][0-9]*\) complete\.$/\1 \2/p'
+		's/^Promised-deliverable ledger valid: \([0-9][0-9]*\) tracked, \([0-9][0-9]*\) complete\. Historical archived-PDF page checks: [0-9][0-9]*; no current render measured\.$/\1 \2/p'
 }
 
 run_tool --help >/dev/null

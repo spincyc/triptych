@@ -139,7 +139,8 @@ reject uses nonesuch.source
 reject fingerprint nonesuch.source
 
 # A search boundary with no indexable artifact is an error, not a zero count.
-reject search "$work" Petrum
+# The work has searchable text in other editions; this edition has none.
+reject search "$edition" Petrum
 
 # Malformed invocations are refused before any work is done.
 reject nosuchverb

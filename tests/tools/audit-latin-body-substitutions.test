@@ -6,10 +6,13 @@ repo="$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)"
 tool="$repo/tools/tpt"
 tool_id="audit-latin-body-substitutions"
 
-# The summary is written to stderr, not stdout: this tool reports rather than
-# emitting data, so its line is diagnostic. Captured accordingly.
+sandbox="$(mktemp -d)"
+trap 'rm -rf "$sandbox"' EXIT INT TERM
+
+# Each candidate is a line on stdout; the summary is one line on stderr. They
+# are kept apart, because their order in a merged stream is not fixed.
 run_tool() {
-	"$tool" "$tool_id" "$@" 2>&1
+	"$tool" "$tool_id" "$@" 2>"$sandbox/summary"
 }
 
 run_tool --help >/dev/null
@@ -17,14 +20,15 @@ run_tool --help >/dev/null
 # The tool reports and never edits: `mutates: false` in the registry is a
 # promise about the tree, so the gate holds it to that rather than to its word.
 before="$(cd "$repo" && git status --porcelain)"
-summary="$(run_tool)"
+report="$(run_tool)"
+summary="$(cat "$sandbox/summary")"
 after="$(cd "$repo" && git status --porcelain)"
 if [ "$before" != "$after" ]; then
 	echo "the audit changed the working tree; it is declared read-only" >&2
 	exit 1
 fi
 
-# The summary is the tool's whole contract: four counts, in one line.
+# The summary is four counts, in one line.
 case "$summary" in
 *" bodies, "*" distinct tokens, "*" known forms, "*" to read on a page image")
 	;;
@@ -33,6 +37,14 @@ case "$summary" in
 	exit 1
 	;;
 esac
+
+# The last count is the number of candidates listed above it.
+listed="$(printf '%s\n' "$report" | grep -c '	reads as	' || true)"
+counted="$(printf '%s\n' "$summary" | sed 's/.* known forms, \([0-9]*\) to read.*/\1/')"
+if [ "$listed" != "$counted" ]; then
+	echo "the summary counts $counted candidates but $listed are listed" >&2
+	exit 1
+fi
 
 # The 1962 calendar carries the Latin bodies, so the audit has something to
 # read there. A zero-body answer would mean it stopped finding the corpus.
@@ -45,7 +57,7 @@ fi
 # Deterministic: the same corpus answers the same way twice. The report is
 # built from a token frequency table, and an unstable one would put a different
 # set of candidates in front of a reader each run.
-if [ "$summary" != "$(run_tool)" ]; then
+if [ "$report" != "$(run_tool)" ] || [ "$summary" != "$(cat "$sandbox/summary")" ]; then
 	echo "two runs over an unchanged corpus disagreed" >&2
 	exit 1
 fi
@@ -53,7 +65,8 @@ fi
 # Every calendar it accepts answers, including the ones that record no Latin
 # body at all. Those must say so with counts rather than fail.
 for calendar in postconciliar roman-pre-1955; do
-	line="$(run_tool --calendar "$calendar")"
+	run_tool --calendar "$calendar" >/dev/null
+	line="$(cat "$sandbox/summary")"
 	case "$line" in
 	*" bodies, "*" distinct tokens, "*" known forms, "*" to read on a page image")
 		;;
