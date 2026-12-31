@@ -359,3 +359,63 @@ manifest, declaration, generation record or converter file was changed. This sec
   check runs this command.
 - **Not looked at.** The page was not viewed in a browser at any width. That belongs to the
   web review.
+
+## Install-publication, iteration 0, 30 December 2026: the guide listed and its reviews recorded
+
+**Provenance.** Claude Opus 5.6 (`claude-opus-5-6`), install-publication stage of
+`proper-study` v24, run `0415b4d7173bfca7`. No finding was forwarded. No sentence of the
+study, the concise study or the homily was changed, and no research record but this one.
+
+- **Reviews.** The dispositions are those in the run's own record. The hash is the start
+  of the SHA-256 of the last result.
+
+  | Review | Iterations | Last result |
+  | --- | --- | --- |
+  | Research | 0, 2 and 4 changes required; 1, 3 and 5 pass | `ef7770daa241957c` |
+  | Expansive study | 0 and 1 changes required; 2 pass | `0d7955923bfb18d2` |
+  | Concise study | 0 changes required; 1 pass | `438355174156220a` |
+  | Homily | 0 pass | `4ec8b3766e8e4024` |
+  | Source checks before the web page | 0 pass | `97af5c9c6c70bfc4` |
+  | Web page of the expansive study | 0 pass | `b96813bfef91eae8` |
+
+  Between the commit that passed the homily and this stage only three files of the leaf
+  changed: this record, the engine's record of findings and the web receipt.
+- **Web page.** Before anything was edited, the expansive study was converted again from
+  its committed sources. The result is the reviewed page byte for byte, SHA-256
+  `3b498efc76608b204e2b5f73382ee24da898c5a6e3472c8d21a98486bd1d1c34`, as in
+  `research/web-artifact.json`. `web-edition.toml` records the passed web review as the
+  inspection of that page, with its limits: selected parts were viewed at 1280 and 390
+  pixels with the site's renderer, layout and stylesheet, and not in the full site build.
+  The web pages of the concise study and the homily have had no web review. The
+  converter's checks are all that covers them.
+- **Release records.** The study, the concise study and the homily each have one, made
+  with the repository's release tool, with the status `alpha` under the standing
+  authorization `perpetual-public-repository-2026`.
+- **Catalog.** In `library/novus-ordo-liturgy.md` the Claude cell of the row for the
+  Nativity of the Lord, until now `Planned` on this branch, links the three web pages under
+  Mass during the Night. The page has one publication marker for this Mass in Claude's
+  name. In the Spanish catalog, `es/library/novus-ordo-liturgy.md`, the Claude cell of the
+  same row gives the *Misa de la noche* as planned (`Previsto`), with a link to the English
+  study. No other cell, row or marker was changed. The rows for this Mass in the edition's
+  registry were written with the research and were not changed.
+- **Advisories.** Twenty-six stand, none of them blocking, and
+  `evaluations/blocking-findings-v1.toml` has them all. The one from the web review is that
+  the list of chronology sources in the study's References does not name volume 9 of the
+  *Catholic Encyclopedia* or Lapide's commentary on Titus as lapide.org gives it, which the
+  evidence list cites. All twenty-six are left as they are, because this stage may not
+  change a reviewed text or its research.
+- **Print.** No print export was asked for, and none was made.
+- **Checks passed.** The document schema of the three outputs with its owning gates, the
+  web-edition declaration, the release bindings, and the comparison of the Spanish catalog
+  page with the English. The inputs that the engine seals for each of the five reviews were
+  computed before and after this stage's edits. They are the same, and equal those of the
+  last reviews. After the edits the study still converts to the reviewed bytes.
+- **Publication gate.** Three of its four checks stop on this branch before they reach
+  this guide, at an unfinished guide that has a `main.tex` and no `web-edition.toml`
+  (`05-vigil-of-the-nativity`, 1962). They are the publication phase of the three-document
+  check, the document library and the conversion of the web readers. Each was run again in a
+  private view of the checkout in which the seven unfinished Claude guides looked empty, and
+  passed; all three web pages of this guide convert there with every fidelity check. No
+  file of those guides was touched. The fourth, `public-alpha check`, needs the generated
+  browser data, which this stage may not build, and has given no verdict. The gate itself
+  and the checks of the whole site come after this record.
