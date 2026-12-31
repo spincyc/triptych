@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+  "disposition": "PASS",
+  "iteration": 1,
+  "stage": "build-artifacts",
+  "summary": "The three source outputs validate (document-schema check --run-gates, identities, source-output contract, document-types refresh --check and generation metadata all exit 0), and disposable proofs of all three editions now typeset: full study 36 pages, concise study 12, homily 5, with no overfull line, missing character or undefined reference; every page was looked at once. No sealed text was changed and only research/production-review.md was written. Remaining layout points, none stopping the print: the rights notice alone on full study p. 36 (src/common/document-types/proper-study-v1/closing/colophon.tex asks for only 3 lines); seven quotation introductions parted from their quotations on full study pp. 9, 10, 12, 17, 18, 21, 22 (sections/10-cada-texto.tex:146 and 204, 20-hecho-de-mujer.tex:58, 30-el-nombre-de-jesus.tex:58 and 113, 40-maria-guardaba.tex:18 and 74); and the concise study's five lines of date notes alone on p. 3, so that themes stand on pp. 4-5 and commentary begins on p. 6 instead of 3-4 and 5. The strict source projection and the sealed-review comparison are left to artifact-gates."
+}

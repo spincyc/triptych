@@ -1,0 +1,425 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-21",
+      "location": "sections/concise/04-temas.tex, lines 73-75",
+      "problem": "Thomas's last reason for the circumcision is given as \u00abque carga con la Ley para aliviar de su peso a otros\u00bb. \u00abAliviar\u00bb can mean only to lighten. Thomas says that Christ frees others from the burden (ST III, 37, 1: \u00abut, legis onus in se sustinens, alios a legis onere liberaret\u00bb) and cites Gal 4, 4-5, the second reading. The full study has \u00ablibrar de \u00e9l a los dem\u00e1s\u00bb.",
+      "required_result": "Say that others are freed, for example: \u00aby la \u00faltima, que carga con el peso de la Ley para librar de \u00e9l a los dem\u00e1s\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-22",
+      "location": "sections/concise/10-comentario.tex, lines 258-265",
+      "problem": "The last section runs through the three interpretations in turn, each under the same label: \u00abLa interpretaci\u00f3n del \u00abhecho de mujer\u00bb entiende\u2026\u00bb, \u00abLa interpretaci\u00f3n del Nombre se detiene\u2026\u00bb, \u00abLa interpretaci\u00f3n de Mar\u00eda une\u2026\u00bb. Elsewhere the labels help the reader to compare; here, one after another, they sound like a roll call just where the study should end on receiving Communion.",
+      "required_result": "Let the author or the antiphon open at least two of the three. For example: \u00abAtanasio pone el vers\u00edculo junto a la circuncisi\u00f3n. Fue circuncidado el cuerpo, y el Verbo, que estaba en \u00e9l, no cambi\u00f3 (Carta a Epicteto 5). El Hijo nacido de Mar\u00eda es, pues, el mismo que reciben los fieles.\u00bb And: \u00abLas ant\u00edfonas de entrada no dec\u00edan \u00abJes\u00fas\u00bb; la de la Comuni\u00f3n empieza por ese nombre, el que se le dio el d\u00eda en que empez\u00f3 a derramar su sangre.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-23",
+      "location": "sections/concise/10-comentario.tex, lines 96 and 223",
+      "problem": "Two one-sentence links interrupt the authors around them. Line 96, \u00abSon tambi\u00e9n sacerdotes los que pronuncian en N\u00fameros la bendici\u00f3n de Dios\u00bb, stands between Ambrose and Bede and does not say what the likeness teaches. Line 223, \u00abLa segunda ant\u00edfona junta tambi\u00e9n a Isa\u00edas con Gabriel\u00bb, stands between Bede's explanation and Lapide's rejection of it, so the disagreement is broken in two.",
+      "required_result": "Line 96: give the reason or cut the sentence, for example \u00abTambi\u00e9n en N\u00fameros recibe el pueblo por boca de los sacerdotes lo que viene de Dios.\u00bb Line 223: move the sentence to where Isaiah and Gabriel are first named (lines 211-212), for example \u00abSon las dos voces que junta la segunda ant\u00edfona de entrada\u00bb, or cut it.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-24",
+      "location": "sections/concise/10-comentario.tex, lines 270-272",
+      "problem": "The closing sentence calls the Bethlehem above \u00abcasa del pan vivo\u00bb without saying that the name Bel\u00e9n means \u00abcasa del pan\u00bb. A parishioner who does not know this misses why Bede passes from Bethlehem to bread, which is the point of ending the section on Communion there. Bede's Latin makes the step itself: \u00abBethleem supernam, id est, domum panis vivi\u00bb (Hom. I, 6).",
+      "required_result": "Add a short explanation, for example: \u00abBel\u00e9n significa \u00abcasa del pan\u00bb, y Beda nos exhorta a ir tambi\u00e9n a la de arriba, \u00abcasa del pan vivo\u00bb, para que\u2026\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 2,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/concise/01-inventario.tex",
+          "references": [
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/concise/02-panorama.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-b",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "communion-antiphon"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/concise/04-temas.tex",
+          "references": [
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/concise/10-comentario.tex",
+          "references": [
+            "research/interpretations.md",
+            "research/renderings.toml",
+            "research/scope.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/concise/90-aparato.tex",
+          "references": [
+            "propers/verified.md",
+            "research/scope.md",
+            "research/interpretations.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+      "element_keys": [
+        "entrance-antiphon-a",
+        "entrance-antiphon-b",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bede",
+            "Gregory of Nazianzus",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "made-of-a-woman"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "made-of-a-woman",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Rabanus Maurus",
+            "Hilary of Poitiers",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Jerome",
+            "Hilary of Poitiers"
+          ],
+          "component_keys": [
+            "his-name-was-called-jesus"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "his-name-was-called-jesus",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Bede",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "mary-kept-all-these-words"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mary-kept-all-these-words",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generated/scriptural-date-location-page.tex": "07931685edfb155765e849c4522095855386464d70ef59ec1f56c8c8f01e5bef",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md": "37ea670c40b0dfe3914c6203042aa1576e52e24f65cd1ce581dadffbbbe0079b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-annotations.tex": "10a102f6ad94176593419c27f22fed75d2a570cc8e1fbcb196aa11b3ad588d2b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology-table.tex": "c893b312738de9b3364ef3749480be4ddeb2e5e7c6a12c17597d56dcb9cffbe7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/chronology.toml": "0b878c64d0745202399e089bf881ca38945134f5f8a04e29f1089a0fbf48435b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md": "9a533f217ab3590390ef0774b8a56e886ff2c7b64f87aee4961823113ffca6fa",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/renderings.toml": "34bb2700c7f2f7cd04f42cdfda7d1a85fac66c9e0603d612fc50844986504ad7",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md": "afac1c68dac71250d4ad66510d6a33afba02a295b4dfe770d7918def4cbe969d",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/01-inventario.tex": "26c8cafc00dde782aab746ffa33f47d5ef43c3e76e87d0c10b177f6d2a32665f",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/02-panorama.tex": "88620e8604f9a7ab05b9b9d28cb888fec90bb5bf2ae21c6d39e33c4f3f69fb6a",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/04-temas.tex": "ff7cef8db5b0d45ba447f4405adfe97cc48d1f39ffb8b7165b88483c1f8e151c",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/10-comentario.tex": "4b40178d556f37d82bd64775ac3fc976a9a05b98aac983f5baf5c45ebf1babad",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/concise/90-aparato.tex": "41c9d5634e3abf3d899d031fec45b655c468debc683523bd4ac23fbfc8135e47",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/synthesis.tex": "574d49420b9b3833c9733a6e82ec866c457d407cc8f8b39a6cbe3e154bfd2d55",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "71cd26158a656fc3",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the Spanish (es-US) concise study for Santa Mar\u00eda, Madre de Dios, 1 January 2027 (PC-S07-ABC), iteration 2: the inventory, four sense rows, themes, comparative commentary, appendix and generated date page. I read the concise study first and stated each interpretation's answer from its prose alone. \u00abHecho de mujer\u00bb: \u00abhecho\u00bb is said of the nature the eternal Son took, so Mary is mother of God's Son, and we recover adoption because the only Son shared our nature. The Name: God's face and blessing are Christ, whose Name is given with the wound that begins salvation and is borne by the baptized. Mary who keeps the Word: she compared what she had read and heard with what she saw (Jerome, Bede), or her own experience with the shepherds' report (Lapide), and is a teacher for those who receive the Word. These match the accepted full study. Evidence checked: all eight block quotations against the full study and research/renderings.toml (seven identical, Bede Hom. I, 10 identical but for a marked cut that does not change the sense); the reports of named authors against the held or freshly fetched texts of Augustine, Jerome, Ambrose, Hilary, Chrysostom, Cyril (De adoratione XI, Letter 1, Isaiah, Luke), Athanasius, Irenaeus, Bede, Rabanus, Bernard, Lapide, Thomas (Gal 4 lect. 2-3, Heb 1 lect. 1, ST III 37, 1-2) and Benedict XVI (1 January 2012). They support the wording, with one small weakening (SYN-21). Real disagreements stay disagreements: what Mary compared, and what \u00abayer\u00bb means. No source-dependent claim goes beyond the full study. The fourteen texts are all mapped, there are exactly four sense rows, authors are interleaved under six subjects, and the commentary goes beyond the opening page. Extent by my count: about 4,480 words without block quotations and 4,970 with them, at the top of the range; the recorded counts (4,480 and 4,950) agree. Date-table lookup: starting from \u00abSegunda lectura: Gal. 4:4-7\u00bb, the row gives the Epistle to the Galatians, written from Ephesus, Rome, another Greek city or Antioch (place uncertain), proposals c. A.D. 49-58; starting from \u00abEvangelio: Luke 2:21\u00bb, the Circumcision and naming of Jesus, place left unnamed by Luke, on the eighth day from the Nativity. Both lookups succeed without ambiguity. The entries are in English, which the page and the appendix say; that belongs to the shared projection. The Spanish was judged by reading: it is natural and dignified, speaks from within the faith, uses no \u00ablectura\u00bb for an interpretation and no banned jargon, and gives both psalm numbers. I weighed the repeated labels \u00abLa interpretaci\u00f3n de\u2026\u00bb and do not report them as a pattern, because a comparison of three needs them; only their run in the last section is noted (SYN-22). The descriptions of the readings share no run of five or more words with the USCCB page except \u00aby le pusieron el nombre\u00bb and the Torres Amat quotation; the descriptions of the collect, the prayers over the offerings and after Communion and two antiphons share only received phrases and titles with one unofficial missalette. generation-metadata.tex keeps every earlier iteration label and production-review.md keeps every recorded word count. Limits: Bellarmine and Cyril's fragment on Heb 1, 2 were compared with the research records and full study only; Lumen gentium 53, the Ordenaci\u00f3n n. 95 and the Normas n. 35 were not opened again; no printed Misal or Leccionario was seen; no page was rendered, so page fit and the print proof are not judged. Verdict: PASS, with four advisories."
+}

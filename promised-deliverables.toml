@@ -2963,15 +2963,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s07-mary-mother-of-god-2027-01-01-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc, date 2027-01-01, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 26) for provider claude, identity liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc, date 2027-01-01, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/evaluations/proper-study-results/71cd26158a656fc3/record.md",
+    "workflows/reviews/claude-es-pc-s07-production-2027-01-01/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s07-mary-mother-of-god-2027-01-01-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog es/library/novus-ordo-liturgy.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/web-edition.toml",
+    "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-pc-s07-mary-mother-of-god-2027-01-01-main-and-pages"

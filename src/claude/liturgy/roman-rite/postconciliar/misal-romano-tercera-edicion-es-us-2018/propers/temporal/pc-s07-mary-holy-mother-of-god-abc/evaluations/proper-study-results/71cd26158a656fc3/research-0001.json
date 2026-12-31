@@ -1,0 +1,26 @@
+{
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "outcome": "repaired"
+    },
+    {
+      "id": "RES-002",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Files changed: src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md, scope.md, renderings.toml, source-bindings.toml.",
+    "Advisories. RES-003: both named places are corrected, and the grouped credits in the \u00abWho says it\u00bb notes and the element tables were checked name by name. RES-004: the head of renderings.toml states the ustedes form, and the two named rows note their plural verbs. RES-005: the Moral sense of the third reading gives each author his own act.",
+    "renderings.toml went from 93 to 107 rows. Fourteen are new and six have changed notes. Every extent between \u00ab \u00bb in those twenty rows was found in its source text by script.",
+    "source-bindings.toml: no binding was added or removed, and no locus, state or fingerprint changed. The context line of seven bindings (57, 83, 123, 127, 130, 206, 232) now names the clause the readings use.",
+    "Owed by source registration: (1) re-pin binding_sha256 for those seven rows of source-dispositions.toml, because the digest covers the context line; the stage's own computation shows exactly these seven out of date, and the reasons of rows 57, 127 and 232 should be read again with the new contexts. (2) Consider the further Scripture relations now relied on: Bede Hom. I, 10 with Is 65, 15-16 and Acts 4, 12; Bernard Circ. I and II with Phil 2, 9-10; Cyril De adoratione XI with Nm 6, 27 and Phil 2, 9; Cyril on Lk 2, 21 with Mt 28, 19. Existing edges were not checked one by one for these. (3) Its closing unscoped source-library validate. No new source, passage or artifact is needed.",
+    "Not run: the source-dispositions action, which would refuse the seven rows until they are re-pinned; the unscoped library validate; make check-catena-accounting.",
+    "Limits. Lyra, Denis, Sc\u00edo, Calmet, Fillion, Bellarmine, the BAC Summa and the modern Spanish translations of Chrysostom were not opened again. Luis de Le\u00f3n's text, Cyril's fragment in the Hebrews catena and Thomas on Isaiah were not compared again either; the clauses reported from them are unchanged. Jerome on Is 65, 15-16 is held and was not read; scope.md section 8 says so.",
+    "The untracked evaluations/ folder was not opened."
+  ],
+  "stage": "research",
+  "summary": "The three readings stand and are repaired at both blocking points, with the same questions asked of the rest of the record. RES-001: section 2 of interpretations.md now rests its central join on older authors, each with his own clause. Bede (Hom. I, 10): the faithful are blessed (Is 65, 15-16) and saved (Acts 4, 12) in a name taken from Christ's, and the child is named Jesus so that we may be saved by sharing that Name. Cyril: we are blessed in the Name of God, the lifted face is the Name above every name, and at Lk 2, 21 the Name is the salvation of every nation. Bernard: the child's Name is the Name above every name. Cyril and Bernard meet at Phil 2, 9. The true limit is kept: no older author read quotes Nm 6, 27 beside Lk 2, 21, and that pairing is the editor's step. The same question was put to every other step called the editor's, modern or weak. Augustine on Ps 66, 8 (blessing in the Name of Christ, with adoption), Hilary and Jerome on Ps 66, Irenaeus III, 10, 2, Rabanus on Nm 6, 25, Leo, Sermon 26, 2, and Ambrose at Lk 2, 19 now have the clauses they state. RES-002: the hard point at Gal 4, 4 keeps two questions apart: how the Son can be called made, and why Mary is Mother of God. The second gives Thomas's middle step, that whoever is made of a woman is her son. Other reported arguments were compared with their sources, and missing steps were restored for Irenaeus, Chrysostom, Athanasius, Cyril's Letter 1, Augustine and Thomas on adoption. The advisories on grouped credits, the form of address and the Moral sense were also cleared."
+}

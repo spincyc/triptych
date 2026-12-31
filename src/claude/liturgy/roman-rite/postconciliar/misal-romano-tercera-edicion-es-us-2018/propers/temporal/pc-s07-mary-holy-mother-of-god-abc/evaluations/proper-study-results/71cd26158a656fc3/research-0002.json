@@ -1,0 +1,22 @@
+{
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-I1-BEDE-NAME",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 2,
+  "notes": [
+    "Files changed, under src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc: research/interpretations.md, scope.md, renderings.toml, source-bindings.toml, source-dispositions.toml (four reasons only), chronology.toml and chronology-annotations.tex (by the tool), and propers/verified.md.",
+    "Rows that had lost words they need, beyond Bede's: among others leon-serm-26-4-llame-padre (read alone as a wish), beda-lc-2-21-salvados, beda-hom-1-10-circuncision-diaria (a subject without its verb), hilario-sal-66-8-toda-lengua, crisostomo-hb-33-siempre-el-mismo (its third member), atanasio-epicteto-5-circuncidado (its positive half), cirilo-nm-6-26-nombre (the lifted face itself), lapide-lc-2-19-contra-beda, tomas-gal-4-l2-naturaleza, belarmino-sal-66-rostro and luis-de-leon-jesus-todo-lo-del.",
+    "Advisories. RES-I1-CYRIL-LIFTED-FACE: both summaries corrected. RES-I1-BEDE-WHOLE-MAN: corrected, in scope.md too. RES-I1-SEDULIUS-NUMEN: the variant is in scope.md section 2.4 and in the row, which says that no argument may rest on it. The page image was read again: the second manuscript corrected over the line bears the siglum \u03a5, not T as the review has it. Observation: verified.md line 98 now calls the pairing of Nm 6, 27 with Lk 2, 21 a source-grounded synthesis.",
+    "Owed by source registration: pin binding_sha256 again for rows 93 (Irenaeus III, 22, 1), 140 (Thomas III, 37, 2 ad 1), 144 (Lapide on Lk 2, 19) and 232 (Bede, Hom. I, 10) of source-dispositions.toml. Their context lines changed: 232 for the finding, and the other three because they did not say what the passage says. The reasons of the four rows are already corrected here; read them again. No binding was added or removed, and no locus, state or fingerprint changed. Then its closing unscoped source-library validate.",
+    "chronology.toml and chronology-annotations.tex carry the hash of propers/verified.md, so the edit there made both stale. The tool rewrote them; only that hash changed in each. chronology-table.tex did not change.",
+    "Extents. Those between \u00ab \u00bb in the rows outside Torres Amat were looked for by script in the registered text, or in the copies research fetched for restricted texts, and found, except in four rows compared by eye instead: Sedulius, Denis and Bellarmine on the page image, Sc\u00edo in the scanned text. Lyra was also read on the image. Nothing was fetched in this iteration.",
+    "Checks on the final files, each exit 0: check-content-preflight bindings-valid, chronology-record-current, chronology-annotations-current, citation-format, house-voice, identifiers-resolve, restricted-not-reproduced, quotation-sources, spanish-verb-forms. The two chronology checks exited 1 before the tool rewrote their files. binding-digests exited 0: exactly rows 93, 140, 144 and 232 are out of date.",
+    "Not run: the source-dispositions action, which refuses the four rows until they are pinned; the unscoped library validate; make check-catena-accounting. The modified file under evaluations/ was neither opened nor changed."
+  ],
+  "stage": "research",
+  "summary": "RES-I1-BEDE-NAME is repaired in all eight places from the Latin of PL 94, 56. Why the child is called Jesus needs no explaining, since the angel has told it; it needs our careful attention, so that we too may be saved by sharing the Name. The keyed extent now runs from \u00abQuare autem puer\u00bb to \u00abparticipatione salvari\u00bb, and its note says that the last clause depends on our attention. The same fault was then looked for in every keyed extent outside the Torres Amat rows. Forty-six of the 107 rows were lengthened or had their notes corrected, and the statements in interpretations.md and scope.md that rest on them were compared again. That changed what is said of Bernard on taking the Name in vain, Hilary on Ps 66, 8, Augustine on Ps 66, 9, Chrysostom on Heb 13, 8, Athanasius on the circumcised body, Bede on Lk 2, 21 and Jerome on Lk 2, 19. The three advisories and the observation on verified.md are cleared. The three readings and their support are unchanged."
+}

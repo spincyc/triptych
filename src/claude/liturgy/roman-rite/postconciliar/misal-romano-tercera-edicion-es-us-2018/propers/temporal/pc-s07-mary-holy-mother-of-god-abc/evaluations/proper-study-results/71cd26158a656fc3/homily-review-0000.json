@@ -1,0 +1,342 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-DOC-001",
+      "location": "sections/homily/10-homilia.tex, lines 85-90 (end of the paragraph \u00abQuisi\u00e9ramos que la bendici\u00f3n de Dios nos ahorrara las penas\u00bb and start of \u00abEste a\u00f1o habr\u00e1 d\u00edas\u00bb)",
+      "problem": "The speech has just told how Mary heard a great promise and had a manger before her. The next sentence is \u00abEste a\u00f1o habr\u00e1 d\u00edas en que tambi\u00e9n a nosotros nos costar\u00e1 creer que Dios nos ha bendecido\u00bb. On one hearing, \u00abtambi\u00e9n a nosotros\u00bb can only mean \u00abas it did her\u00bb: the assembly is told, on her own solemnity, that Mary found it hard to believe that God had blessed her. The Gospel does not say so and no author used says so. The accepted concise study says the reverse (\u00abNinguno supone que hasta entonces no creyera\u00bb), research/interpretations.md bars letting \u00abshe learned\u00bb become \u00abshe doubted\u00bb, and Lapide on Lc 2, 19, whom the note says the homily approaches, praises there her \u00abfirmissimae fidei et spei\u00bb.",
+      "repair_target": "homily",
+      "required_result": "Keep the likeness between her situation and ours, and give the difficulty in believing to us alone. For example: \u00abEste a\u00f1o tambi\u00e9n nosotros tendremos delante cosas muy distintas de las que esper\u00e1bamos, y habr\u00e1 d\u00edas en que nos costar\u00e1 creer que Dios nos ha bendecido\u00bb. Or simply: \u00abEste a\u00f1o habr\u00e1 d\u00edas en que a nosotros s\u00ed nos costar\u00e1 creer que Dios nos ha bendecido\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-PAS-001",
+      "location": "sections/homily/10-homilia.tex, lines 69-72 (Bernard on the circumcision), 89-92 (the hard days) and 96-103 (offerings and Communion)",
+      "problem": "The speech never mentions the Lord's death or resurrection; the only \u00abcruz\u00bb in it is the sign traced on a child's forehead. The gap shows where the argument needs it. Bernard's sentence says that Jesus \u00abya entonces empez\u00f3 a salvarnos, derramando su sangre por nosotros\u00bb, and the listener is not told where that beginning led. The consolation for the hard days then rests only on Jesus having known \u00abla pobreza y el dolor\u00bb as a child, which gives company in suffering but no reason for hope. The three-document profile has the homily's movement lead \u00abthrough Christ's Paschal mystery to Eucharistic participation and daily life\u00bb, and this one goes from the crib to the altar without it. The accepted study already has the material: the blood that began to be shed on the eighth day is offered on the altar, and for Cyril and Bede the eighth day is the day of the resurrection.",
+      "repair_target": "homily",
+      "required_result": "Say in one or two plain sentences, where the argument already stands, that the blood begun on the eighth day was given on the cross and that the risen Lord is the one who looks on us and is received in Communion. For example, after Bernard: \u00abLo que empez\u00f3 aquel d\u00eda lo acab\u00f3 en la cruz, y al tercer d\u00eda resucit\u00f3\u00bb. And in the hard days: \u00abEl rostro con que nos mira es el de Jes\u00fas, que desde ni\u00f1o supo lo que son la pobreza y el dolor, que muri\u00f3 por nosotros y que vive\u00bb. Do not add a new theme or a second application; the count has room up to 1,700 words. Update the word count in the note and in production-review.md.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-SRC-001",
+      "location": "sections/homily/90-nota.tex, lines 35-49 (\u00abLo que es propio de la homil\u00eda\u00bb), with 10-homilia.tex lines 23-26, 36-39 and 74-78",
+      "problem": "The note says \u00abNi la misa ni los autores citados establecen las relaciones siguientes, salvo donde se indica\u00bb, and then claims as the homily's own three connections that authors it cites do make. (1) \u00abEl rostro de que habla Cirilo, visto por los pastores en el Ni\u00f1o\u00bb: this is the central image of the speech. Benedict XVI, in the very homily the note cites, first describes the blessing as standing in the light that comes from God's face and then says that the shepherds of Bethlehem \u00abtuvieron esta misma experiencia\u00bb, before the \u00abni\u00f1o acostado en el pesebre\u00bb. The note reports only that the blessing comes from the name and the human face. The audit says his homily was not opened again at this stage. (2) \u00abLa comparaci\u00f3n con la cara de quien se alegra o se ofende\u00bb: Jerome, on the same petition in Psalm 66, 2, says \u00abNon illum tristem videamus, sed gaudentem [...] non eum sentiamus iudicem, sed patrem\u00bb (Tractatus in Psalmos 66, Morin III.2, p. 31, in the bound passage). (3) \u00abEl salmo, aplicado a los pa\u00edses de donde vienen los fieles\u00bb: the speech sees the psalm's wish that the peoples know God's salvation fulfilled where the name of Jesus is invoked. That is Jerome's argument on v. 3 (\u00abQuocumque humanus sermo esse potest, ibi Iesus resonat\u00bb, p. 32), and the accepted concise study reports it. Only the application to the parishioners' countries is new. The note therefore misstates who said what on the points that carry the speech.",
+      "repair_target": "homily",
+      "required_result": "Correct the three entries so that each says what the author gives and what the homily adds, and add Jerome's homily on Psalm 66 (Morin, Anecdota Maredsolana III, 2) to the Referencias. For example: \u00abel rostro de que habla Cirilo, visto por los pastores en el Ni\u00f1o; Benedicto XVI, en su homil\u00eda del 1 de enero de 2012, dice ya que los pastores estuvieron ante el Ni\u00f1o en la presencia de Dios y de su bendici\u00f3n, y que esta viene del nombre de Jes\u00fas y de su rostro humano; la homil\u00eda lo une a lo que dice Cirilo\u00bb. And: \u00abel salmo, aplicado a los pa\u00edses de donde vienen los fieles; san Jer\u00f3nimo (Homil\u00eda sobre el Salmo 66) dice que lo pedido en \u00e9l se ha cumplido, porque el nombre de Jes\u00fas resuena adondequiera que llega la palabra humana\u00bb. Read each remaining entry of the list against the source before leaving it as the homily's own. The speech itself need not name Jerome or Benedict.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-ORA-001",
+      "location": "sections/homily/10-homilia.tex, lines 48-57 (paragraph \u00abHoy la llamamos Madre de Dios\u00bb)",
+      "problem": "The doctrine is right and the last three sentences teach it well, but the way there is harder to follow by ear than anything else in the speech. (a) \u00abHoy la llamamos Madre de Dios. Hubo un tiempo en que algunos no quer\u00edan darle ese t\u00edtulo\u00bb can be heard as \u00abnowadays we call her so\u00bb, as if the title were late. (b) \u00abMadre del hombre\u00bb can be heard as mother of mankind. (c) Cyril answers that the one born of her \u00abest\u00e1 por encima de la Ley\u00bb, but the speech has left out Paul's \u00abnacido bajo la Ley\u00bb, so the Law arrives unexplained; it is taken up only two paragraphs later. (d) \u00abUna vez demostrado que Cristo es Dios y que esa carne es suya, dec\u00eda, con toda raz\u00f3n llamaremos\u00bb is the syntax of a treatise, and no listener has heard the demonstration.",
+      "required_result": "A paragraph that can be followed on one hearing, faithful to Letter 1. For example: \u00abEn esta fiesta la Iglesia la llama Madre de Dios. Algunos, hace siglos, no quer\u00edan darle ese t\u00edtulo. Dec\u00edan que era madre de un hombre, y nada m\u00e1s\u00bb. And: \u00abSan Pablo dice que el Hijo enviado por Dios naci\u00f3 de una mujer y naci\u00f3 bajo la Ley. Cirilo preguntaba qui\u00e9n es ese Hijo, y respond\u00eda: el mismo que, como Dios, est\u00e1 por encima de la Ley. Si Cristo es Dios, dec\u00eda, y esa carne es suya, con toda raz\u00f3n llamamos Madre de Dios a la santa Virgen\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-ORA-002",
+      "location": "sections/homily/10-homilia.tex, lines 92-103 (the collect, then the prayer over the offerings)",
+      "problem": "Two prayers are summarized one after the other (\u00abEn ella le pedimos\u00bb, \u00abEn ella nos gloriamos\u00bb). The second brings in a new subject, that God begins and completes, which is tied neither to the face nor to the blessing, so the thread drops just before the altar. \u00abLe habla a Dios como al que comienza todos los bienes y los lleva hasta el final\u00bb is also stiff and sounds translated.",
+      "required_result": "Say the thought in ordinary Spanish and tie it to the blessing already explained. For example: \u00abDentro de poco llevaremos al altar el pan y el vino, y reconoceremos que Dios comienza todo lo bueno y lo lleva a t\u00e9rmino. A nosotros empez\u00f3 a bendecirnos el d\u00eda en que nos bautizaron, y hoy nos alimenta para continuar su obra\u00bb. The sentence asked for in HOM-PAS-001 may stand here. Keep clear of the wording of the Misal.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-REG-001",
+      "location": "sections/homily/10-homilia.tex, lines 28, 90, 117 and 119",
+      "problem": "Four small stumbles for a Hispanic listener. Line 90, \u00abEn esos d\u00edas \u00e9l no nos habr\u00e1 volteado la cara\u00bb: the future perfect is bookish and \u00ab\u00e9l\u00bb is left without its name. Line 117, \u00abpara su hijo, para su esposa o para su madre\u00bb: it assumes that the one who blesses is a husband, though the paragraph before has just told both spouses to do it. Line 119, \u00abDios bendecir\u00e1 a los suyos\u00bb: it can be heard as God's own people instead of the listeners' families. Line 28, \u00ablleguen a saber c\u00f3mo salva\u00bb: the verb ends the sentence without a subject.",
+      "required_result": "For example: \u00abEn esos d\u00edas Dios no nos voltea la cara\u00bb; \u00abpara sus hijos, para su esposo o su esposa, para su madre\u00bb; \u00abUstedes pondr\u00e1n la mano, y Dios bendecir\u00e1 a su familia\u00bb; \u00ablleguen a saber c\u00f3mo salva Dios\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-NOT-001",
+      "location": "sections/homily/90-nota.tex, lines 13, 32-33 and 71-72",
+      "problem": "\u00abEs un c\u00e1lculo; nadie la ha cronometrado\u00bb: \u00abla\u00bb has no noun near it, since the subject is \u00abel texto hablado\u00bb. \u00abA todos se los refiere con palabras de la homil\u00eda\u00bb is not accurate: the speech names only Cyril and Bernard, and Thomas, listed among \u00abtodos\u00bb, is never named in it. \u00abEl serm\u00f3n de Bernardo se ley\u00f3 en la traducci\u00f3n de Sabbatismus y en el lat\u00edn que la acompa\u00f1a\u00bb tells how the work was done instead of which text is followed.",
+      "required_result": "For example: \u00abEs un c\u00e1lculo; nadie ha cronometrado la homil\u00eda\u00bb. \u00abEn la predicaci\u00f3n solo se nombra a Cirilo y a Bernardo, y sus ideas se dicen con palabras de la homil\u00eda, sin citarlos a la letra\u00bb. \u00abPara el serm\u00f3n de Bernardo se sigue la traducci\u00f3n de Sabbatismus\u00bb. Keep the CC BY-SA attribution in the Referencias as it is.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "postconciliar",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homily/10-homilia.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homily/90-nota.tex",
+          "references": [
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/scope.md"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+      "element_keys": [
+        "entrance-antiphon-a",
+        "entrance-antiphon-b",
+        "collect",
+        "first-reading",
+        "responsorial-psalm",
+        "second-reading",
+        "gospel-acclamation",
+        "gospel",
+        "prayer-over-offerings",
+        "preface",
+        "communicantes",
+        "communion-antiphon",
+        "prayer-after-communion",
+        "solemn-blessing"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Jerome",
+            "Irenaeus of Lyons",
+            "John Chrysostom",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Ambrose of Milan",
+            "Bede",
+            "Gregory of Nazianzus",
+            "Leo the Great"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "Thomas Aquinas",
+            "Cyril of Alexandria"
+          ],
+          "component_keys": [
+            "made-of-a-woman"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "made-of-a-woman",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Cyril of Alexandria",
+            "Rabanus Maurus",
+            "Hilary of Poitiers",
+            "Jerome",
+            "Augustine of Hippo",
+            "Bernard of Clairvaux",
+            "Thomas Aquinas",
+            "Bede",
+            "Ambrose of Milan"
+          ],
+          "carrying_authors": [
+            "Cyril of Alexandria",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Jerome",
+            "Hilary of Poitiers"
+          ],
+          "component_keys": [
+            "his-name-was-called-jesus"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "his-name-was-called-jesus",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Jerome",
+            "Ambrose of Milan",
+            "Thomas Aquinas",
+            "Bernard of Clairvaux",
+            "Bede",
+            "Cyril of Alexandria"
+          ],
+          "carrying_authors": [
+            "Jerome",
+            "Bede",
+            "Ambrose of Milan",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "mary-kept-all-these-words"
+          ],
+          "element_keys": [
+            "entrance-antiphon-a",
+            "entrance-antiphon-b",
+            "collect",
+            "first-reading",
+            "responsorial-psalm",
+            "second-reading",
+            "gospel-acclamation",
+            "gospel",
+            "prayer-over-offerings",
+            "preface",
+            "communicantes",
+            "communion-antiphon",
+            "prayer-after-communion",
+            "solemn-blessing"
+          ],
+          "key": "mary-kept-all-these-words",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+    "files": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/homily.tex": "b93675aee985889e14034a11665ba6f29fbcebb096de325ed8f2a8eb2f29ab37",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md": "37ea670c40b0dfe3914c6203042aa1576e52e24f65cd1ce581dadffbbbe0079b",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md": "9a533f217ab3590390ef0774b8a56e886ff2c7b64f87aee4961823113ffca6fa",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md": "afac1c68dac71250d4ad66510d6a33afba02a295b4dfe770d7918def4cbe969d",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/10-homilia.tex": "f6260a930942971201df8d4140cdf6efc8d90660fbfb406f6d4800ac75403ed0",
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/sections/homily/90-nota.tex": "f8b5f93884e12b8a89bc03496355e7d0b6950022973ded6d3cf74cb86e38bfd8",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "71cd26158a656fc3",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s07-mary-holy-mother-of-god-abc",
+        "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the es-US homily for Santa Mar\u00eda, Madre de Dios (sections/homily/10-homilia.tex, 1,370 spoken words by my count, and 90-nota.tex) against the USCCB Spanish readings page for 1 January 2027, the bound Greek of Cyril (De adoratione XI; Letter 1; on Lc 2, 21), Bernard (In circumcisione II, 3), Thomas on Gal 4, Lapide on Lc 2, 19, Jerome on Psalm 66, Benedict XVI's homily of 1 January 2012 and the two accepted studies. The argument (the blessing asks for God's face, the Father's face is the Son, the shepherds have it before them in Mary's child, and the faithful carry the blessing home) belongs to this Mass and is mostly in natural parish Spanish, and what the speech attributes to Cyril and Bernard is faithful. Three repairable defects block: one word makes Mary find it hard to believe, the consolation never mentions the Lord's death and resurrection, and the note claims as the homily's own three connections that the authors it cites make. Limits: the printed Misal and Leccionario were not seen, the Latin of the orations was judged from the tracked formulary record, the pace is an estimate, and no web or print output was viewed."
+}

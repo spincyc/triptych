@@ -1,0 +1,15 @@
+{
+  "disposition": "PASS",
+  "iteration": 2,
+  "notes": [
+    "Row 140 (Thomas III, 37, 2 ad 1): the reply explains Zechariah's name Oriens (Zech 6:12) beside the three names of Isaiah, so the context and reason now name both prophets, and the reason lists all the prophetic extents that the edge holds: Is 7:14, 8:3 and 9:6, Zech 6:12.",
+    "Row 144 (Lapide on Lk 2:19): he rejects Bede's prophets in his first sentence, but in his last he has Mary compare the swaddling clothes with the prophet's words in Ps 103:2. The context and reason now say so, as scope.md and interpretations.md already did.",
+    "Row 232 (Bede, Hom. I.10): agrees with the Latin of PL 94, 55-56. The passage has one edge record, in Luke.yaml, with extents at Lk 2:21, Gal 4:4-5 and Is 65:15-16. Its basis does not say that the name was given so that we may be saved by sharing it.",
+    "New pins: 93 9f5d071f, 140 af9b329d, 144 80d1bf2b, 232 0086636a (first eight digits). No source fingerprint, locus, state, relationship or disposition changed. Admitted passages are the same as before for these rows.",
+    "Checks on the final files: source-dispositions --mode source, exit 0; source-library validate --bindings, exit 0, 234 bindings. Every source_id and original_source_id in renderings.toml was looked up among the record ids under src/sources/works and found.",
+    "Not run: the unscoped source-library validate, because no file under src/sources/ changed in this stage or in the research repair before it. No source inventory was made out of date.",
+    "The three advisories were cleared by the research repair; this stage changed nothing for them."
+  ],
+  "stage": "source-registration",
+  "summary": "The reasons and contexts of rows 93, 140, 144 and 232 were read against their passages. Rows 93 and 232 say what the passages say and stand. Rows 140 and 144 were made more exact, and binding_sha256 was pinned again for exactly these four rows. The Scripture edge of Bede, Hom. I.10 does not repeat the misreading and was not changed. No source, passage, edge or artifact was added, and nothing under src/sources/ changed."
+}

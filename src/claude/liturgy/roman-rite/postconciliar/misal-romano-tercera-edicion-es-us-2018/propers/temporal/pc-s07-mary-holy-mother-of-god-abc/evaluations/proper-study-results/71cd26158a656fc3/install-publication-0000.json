@@ -1,0 +1,7 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+  "disposition": "PASS",
+  "iteration": 0,
+  "stage": "install-publication",
+  "summary": "Installed the reviewed Spanish guide to Santa Mar\u00eda, Madre de Dios: three alpha release records (study, concise study, homily), the Claude cell of its row and one claude: marker in es/library/novus-ordo-liturgy.md, the passed web review recorded in web-edition.toml as the inspection of the study's page only, and a Publication section in research/production-review.md. The study reconverts to the reviewed bytes (SHA-256 b17c114d61b2...), and the five review seals (research, study, synthesis, homily, web) are identical before the first edit and after the last and equal to those the run recorded. On the final state these exited 0: the publication-phase check of scripts/_proper_study.py, web-edition check --leaf (3 reader outputs), document-library check, check-web-edition, document-schema check, document-types refresh --check, release-bindings status and check-generation-metadata on each output. public-alpha check exited 1 in this checkout because its browser data are not built (bibles.json is missing); with the browser data of the sibling checkout vigil-1962-es it exited 0. Owed, and not run: make prepare-browser-data, make check-sources and the deployment gates. No reviewed text was changed, no PDF was built and nothing was committed."
+}

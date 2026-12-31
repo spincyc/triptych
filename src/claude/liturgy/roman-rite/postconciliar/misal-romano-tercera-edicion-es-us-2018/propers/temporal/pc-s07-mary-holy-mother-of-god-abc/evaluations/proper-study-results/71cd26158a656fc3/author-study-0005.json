@@ -1,0 +1,14 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/main.tex",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "WEB-001",
+      "note": "The added clause is outside the brackets, in the translator's italics, and the note names it and \u00abJesu-Christo\u00bb as the translator's.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 5,
+  "stage": "author-study",
+  "summary": "WEB-001 repaired. In the quotation of Heb 1, 2 the translator's words \u00aby cuanto ha existido en ellos\u00bb now stand after the brackets, in the italics that mark Torres Amat's additions elsewhere, and the note names both additions (\u00abJesu-Christo\u00bb and this clause) and says that the clause belongs to the part not sung. Lines changed: sections/05-textos.tex, line 142 (quotation) and lines 145-148 (note, formerly 145-146); one contribution line added at the end of generation-metadata.tex (line 15); a section for this iteration added at the end of research/production-review.md. All nine Torres Amat block quotations of the full study, and the Torres Amat phrases inside sentences of the full study, the concise study and the homily, were compared with the inventory of additions in research/renderings.toml: no other addition stands unmarked, in any of the three. In the concise study the only Torres Amat phrase quoted is Nm 6, 27 (sections/concise/04-temas.tex, line 103), which has no addition; the homily quotes no translation of the Bible. No argument of the study rests on an added word, and no sentence states a number of additions. The page images were not read again; the comparison rests on the registered verse files and the recorded inventory. Checks on the final text, exit 0 each: document-types refresh --check; _proper_study.py content phase, research edition; web-edition probe; the sixteen content preflights of the study gate and provenance-matches-run; check-generation-metadata; document-schema source and content. No print build and no browser rendering. Owed: research/web-artifact.json describes the page before this repair, so generate-web and web review must follow. Research records not changed: research/context.md, lines 175 and 283, name only the addition \u00abJesu-Christo\u00bb at Heb 1, 2; renderings.toml, scope.md and verified.md have both."
+}
