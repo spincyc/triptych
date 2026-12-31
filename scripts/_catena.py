@@ -1183,62 +1183,102 @@ def load_edges(root: Path = ROOT) -> dict[str, Any]:
 
 
 _SHARD_ROW = re.compile(rb"^- ", re.M)
+_PASSAGE_NAME = re.compile(rb"passage\.[\w.-]+")
 
 
-def _shard_rows(body: bytes, names: set[str], works: set[str]) -> dict[int, dict[str, Any]] | None:
-    """One shard's rows whose text holds a wanted name, by position.
+class _ShardRows:
+    """One shard's rows, each parsed alone and only when a wanted name is in it.
 
     A shard is a two-key mapping whose `fragments` is a block sequence, so a
-    line opening with "- " opens a row and each row parses alone. `works` asks
-    only whether some row of that work carries a `work_alias`, so one is
-    enough. None means the text is not laid out that way and the caller must
-    parse the whole shard.
+    line opening with "- " opens a row. The passage names are listed once, and
+    every later question is asked of that list instead of the text: a name made
+    only of name characters lies wholly inside one listed token.
     """
-    head, marker, rows = body.partition(b"\nfragments:\n")
-    if not marker or not rows.startswith(b"- "):
-        return None
-    yaml_mod = _yaml()
-    loader = getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader)
-    starts = [match.start() for match in _SHARD_ROW.finditer(rows)]
-    parsed: dict[int, dict[str, Any]] = {}
 
-    def places(needle: bytes):
-        at, last = rows.find(needle), -1
+    def __init__(self, body: bytes) -> None:
+        self._head, marker, self._rows = body.partition(b"\nfragments:\n")
+        self._laid_out = bool(marker) and self._rows.startswith(b"- ")
+        self._parsed: dict[int, dict[str, Any]] = {}
+        self._starts: list[int] | None = None
+
+    def _index(self) -> bool:
+        """Index the text on the first question. False: the header is not this schema's."""
+        yaml_mod = _yaml()
+        header = yaml_mod.load(self._head.decode("utf-8"),
+                               Loader=getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader))
+        if not isinstance(header, dict) or header.get("schema") != SCHEMA:
+            return False
+        self._starts = [match.start() for match in _SHARD_ROW.finditer(self._rows)]
+        self._places: dict[bytes, list[int]] = {}
+        for match in _PASSAGE_NAME.finditer(self._rows):
+            self._places.setdefault(match[0], []).append(match.start())
+        self._names = sorted(self._places)
+        # A name can also begin inside a token, after its first character.
+        self._nested = [name for name in self._names if name.find(b"passage.", 1) > 0]
+        return True
+
+    def _row_at(self, place: int) -> int:
+        return bisect.bisect_right(self._starts, place) - 1
+
+    def _end(self, index: int) -> int:
+        return self._starts[index + 1] if index + 1 < len(self._starts) else len(self._rows)
+
+    def _scanned(self, needle: bytes):
+        at, last = self._rows.find(needle), -1
         while at >= 0:
-            index = bisect.bisect_right(starts, at) - 1
+            index = self._row_at(at)
             if index != last:
                 yield index
             last = index
-            at = rows.find(needle, at + len(needle))
+            at = self._rows.find(needle, at + len(needle))
 
-    def row(index: int) -> dict[str, Any]:
-        if index not in parsed:
-            end = starts[index + 1] if index + 1 < len(starts) else len(rows)
-            one = yaml_mod.load(rows[starts[index]:end].decode("utf-8"), Loader=loader)
+    def _holding(self, name: bytes) -> set[int]:
+        """The rows whose text holds *name*, whole or within a longer name."""
+        if _PASSAGE_NAME.fullmatch(name) is None:
+            return set(self._scanned(name))
+        tokens = [token for token in self._nested if name in token]
+        for at in range(bisect.bisect_left(self._names, name), len(self._names)):
+            if not self._names[at].startswith(name):
+                break
+            tokens.append(self._names[at])
+        return {self._row_at(place) for token in tokens for place in self._places[token]}
+
+    def _row(self, index: int) -> dict[str, Any]:
+        if index not in self._parsed:
+            yaml_mod = _yaml()
+            one = yaml_mod.load(self._rows[self._starts[index]:self._end(index)].decode("utf-8"),
+                                Loader=getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader))
             if not isinstance(one, list) or len(one) != 1 or not isinstance(one[0], dict):
                 raise ValueError("a shard row did not parse alone")
-            parsed[index] = one[0]
-        return parsed[index]
+            self._parsed[index] = one[0]
+        return self._parsed[index]
 
-    try:
-        header = yaml_mod.load(head.decode("utf-8"), Loader=loader)
-        if not isinstance(header, dict) or header.get("schema") != SCHEMA:
+    def holding(self, names: set[str], works: set[str]) -> dict[int, dict[str, Any]] | None:
+        """The rows that hold a wanted name, and all read before, by position.
+
+        `works` asks only whether some row of that work carries a `work_alias`,
+        so one is enough. None means the text is not laid out as rows and the
+        caller must parse the whole shard.
+        """
+        if not self._laid_out:
             return None
-        for name in names:
-            for index in places(name.encode("utf-8")):
-                row(index)
-        for work in works:
-            for index in places(b"work_id: " + work.encode("utf-8")):
-                end = starts[index + 1] if index + 1 < len(starts) else len(rows)
-                if rows.find(b"\n  work_alias:", starts[index], end) < 0:
-                    continue
-                found = row(index)
-                if found.get("work_id") == work and isinstance(found.get("work_alias"), dict):
-                    break
-    except (ValueError, yaml_mod.YAMLError):
-        # An alias to another row, or anything else a row alone cannot mean.
-        return None
-    return parsed
+        try:
+            if self._starts is None and not self._index():
+                return None
+            for name in names:
+                for index in self._holding(name.encode("utf-8")):
+                    self._row(index)
+            for work in works:
+                for index in self._scanned(b"work_id: " + work.encode("utf-8")):
+                    if self._rows.find(b"\n  work_alias:", self._starts[index], self._end(index)) < 0:
+                        continue
+                    found = self._row(index)
+                    if found.get("work_id") == work and isinstance(found.get("work_alias"), dict):
+                        break
+        except (ValueError, _yaml().YAMLError):
+            # An alias to another row, or anything else a row alone cannot mean.
+            return None
+        return self._parsed
 
 
 def edges_naming(root: Path, identifiers: Iterable[str]) -> dict[str, Any]:
@@ -1262,7 +1302,7 @@ def edges_naming(root: Path, identifiers: Iterable[str]) -> dict[str, Any]:
         members = entry.get("passage_ids") if isinstance(entry, dict) else None
         if isinstance(members, list) and names & {str(one) for one in members}:
             names.update(str(one) for one in members)
-    bodies = {rel: (root / rel).read_bytes() for rel in shards}
+    texts = {rel: _ShardRows((root / rel).read_bytes()) for rel in shards}
     held: dict[Path, dict[int, dict[str, Any]]] = {rel: {} for rel in shards}
     whole: set[Path] = set()
     new_names, new_works = set(names), set()
@@ -1271,7 +1311,7 @@ def edges_naming(root: Path, identifiers: Iterable[str]) -> dict[str, Any]:
         for rel in shards:
             if rel in whole:
                 continue
-            rows = _shard_rows(bodies[rel], new_names, new_works)
+            rows = texts[rel].holding(new_names, new_works)
             if rows is None:
                 shard = _load_yaml(root / rel)
                 if (not isinstance(shard, dict) or shard.get("schema") != SCHEMA

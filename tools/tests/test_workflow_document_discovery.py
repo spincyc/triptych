@@ -130,17 +130,21 @@ class ListingTests(unittest.TestCase):
                     homes, f"{document} has no {discovery['marker']}")
 
     def test_a_leaf_without_the_marker_is_not_listed(self):
-        """Discovery names what can actually be run, not every directory."""
+        """Discovery names what can actually be run, not every directory.
+
+        An id names no provider, so one marked leaf lists it even where
+        another provider's directory for the same document is only begun.
+        """
         engine = WorkflowEngine(ROOT, ROOT / "workflows")
         marker = self.workflow["document_discovery"]["marker"]
-        without = [
-            "/".join(p.relative_to(ROOT).parts[2:])
-            for p in ROOT.glob(self.workflow["document_discovery"]["search"])
-            if p.is_dir() and not (p / marker).is_file()
-        ]
-        for document in without:
-            with self.subTest(document=document):
-                self.assertNotIn(document, engine.list_documents(self.workflow))
+        marked, unmarked = set(), set()
+        for path in ROOT.glob(self.workflow["document_discovery"]["search"]):
+            if path.is_dir():
+                document = "/".join(path.relative_to(ROOT).parts[2:])
+                (marked if (path / marker).is_file() else unmarked).add(document)
+        listed = set(engine.list_documents(self.workflow))
+        self.assertEqual(listed & (unmarked - marked), set())
+        self.assertLessEqual(marked, listed)
 
 
 class ShorthandTests(unittest.TestCase):

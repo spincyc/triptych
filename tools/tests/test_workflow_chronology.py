@@ -549,7 +549,8 @@ class GateCommandTests(unittest.TestCase):
                              return_value=(True, True, "test contract")),
                 patch.object(module, "_annotations_scope",
                              return_value=(False, "legacy route")),
-                patch.object(module, "_corpus_answer", return_value=found),
+                patch.object(module, "_corpus_answer_and_projection",
+                             return_value=(found, None)),
                 patch.object(module, "_wiring",
                              return_value=SimpleNamespace(
                                  APPOINTED="appointed")),

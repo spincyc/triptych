@@ -5,6 +5,7 @@ nonoriginality classifier. Any different owner, body, proof, controller,
 surface or authority needs a separately reviewed successor. The project-created
 carrier never supplies rights in the underlying third-party Latin.
 """
+from collections.abc import Mapping
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -238,6 +239,64 @@ def artifact_problems(root, artifact, *, sources=None):
 
 
 _UNSELECTED_TEXT = object()
+_signatures_held = ((), {})
+
+
+def _reading_signatures():
+    """Every value by which a finite method recognizes a reading, as sets.
+
+    Held while each method still offers the very same recognition objects.
+    """
+    global _signatures_held
+    methods = finite_postconciliar._METHODS
+    offered = (finite_20261029.RECOGNITION, finite_20261029._scopes(),
+               *(method.RECOGNITION for method in methods))
+    if len(offered) != len(_signatures_held[0]) or any(
+            one is not held for one, held in zip(offered, _signatures_held[0])):
+        roman, general = [*offered[0], *offered[1]], [one for group in offered[2:] for one in group]
+        both = roman + general
+        _signatures_held = (offered, {
+            "passages": frozenset(one["source_id"] for one in both),
+            "artifacts": frozenset(one["artifact_id"] for one in both),
+            "payloads": frozenset(one["artifact_payload_sha256"] for one in both),
+            # The Roman bodies are hashed with a terminal LF, the others without.
+            "bodies_lf": frozenset(one["body_sha256"] for one in roman),
+            "bodies": frozenset(one["body_sha256"] for one in general)})
+    return _signatures_held[1]
+
+
+def _outside_finite_methods(passage, artifact, text):
+    """True only where no finite method can claim this reading.
+
+    The reviewed methods hash the selected body once per signature. Nearly
+    every reading in the library matches none, so it is hashed once here and
+    those methods judge the rest. Anything unusual is theirs to judge.
+    """
+    artifact = {} if artifact is None else artifact
+    if any(not isinstance(one, Mapping) or hasattr(one, "data") for one in (passage, artifact)):
+        return False
+    if any(finite_20261029.PRIOR_ROUTES.values()):
+        return False
+    known = _reading_signatures()
+    for value, claimed in ((passage.get("id"), known["passages"]),
+                           (artifact.get("id"), known["artifacts"]),
+                           (artifact.get("sha256"), known["payloads"])):
+        if isinstance(value, str) and value in claimed:
+            return False
+    stated = str(artifact.get("rights_basis") or "") + "\n" + str(artifact.get("notes") or "")
+    if any(method.METHOD_ID in stated or method.ADOPTION_PATH in stated
+           for method in (finite_20261029, *finite_postconciliar._METHODS)):
+        return False
+    if not isinstance(text, str):
+        return True
+    try:
+        body = sha256(text.encode("utf-8"))
+    except UnicodeError:
+        return False
+    if body.hexdigest() in known["bodies"]:
+        return False
+    body.update(b"\n")
+    return body.hexdigest() not in known["bodies_lf"]
 
 
 def reading_problems(root, passage, artifact, *, sources=None, text=_UNSELECTED_TEXT):
@@ -251,12 +310,13 @@ def reading_problems(root, passage, artifact, *, sources=None, text=_UNSELECTED_
     selected = {}
     if text is not _UNSELECTED_TEXT:
         arguments["text"] = selected["text"] = text
-    if finite_postconciliar.claims_reading(passage, artifact, **selected):
-        return finite_postconciliar.reading_problems(root, passage, artifact, **arguments)
-    legacy_passage = _legacy_passage_exact(passage, artifact)
-    if (not legacy_passage
-            and finite_20261029.claims_reading(passage, artifact, **selected)):
-        return finite_20261029.reading_problems(root, passage, artifact, **arguments)
+    if not _outside_finite_methods(passage, artifact, text):
+        if finite_postconciliar.claims_reading(passage, artifact, **selected):
+            return finite_postconciliar.reading_problems(root, passage, artifact, **arguments)
+        legacy_passage = _legacy_passage_exact(passage, artifact)
+        if (not legacy_passage
+                and finite_20261029.claims_reading(passage, artifact, **selected)):
+            return finite_20261029.reading_problems(root, passage, artifact, **arguments)
     artifact = artifact or {}
     passage_id = passage.get("id")
     scope = next((one for one in SCOPES if one["source_id"] == passage_id), None)

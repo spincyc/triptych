@@ -84,6 +84,45 @@ class QualifiedLatinTests(unittest.TestCase):
                           {"publication_source_ids": [{}]}):
             self.assertTrue(Q.row_problems({"publication_basis": Q.BASIS, **malformed}))
 
+    def test_only_readings_no_finite_method_claims_skip_the_finite_methods(self):
+        """The one-hash screen agrees with the reviewed methods it spares."""
+        methods = (finite, *Q.finite_postconciliar._METHODS)
+        plain = ({"id": "passage.plain"}, {"id": "artifact.plain", "sha256": "0" * 64}, "plain words")
+        cases = [plain, (*plain[:2], Q._UNSELECTED_TEXT), (*plain[:2], None),
+                 (plain[0], None, "plain words"), (*plain[:2], "\ud800"),
+                 (types.SimpleNamespace(data=plain[0]), *plain[1:]),
+                 (plain[0], {"id": ["unhashable"], "sha256": None}, "plain words")]
+        for method in methods:
+            for field in ("rights_basis", "notes"):
+                for marker in (method.METHOD_ID, method.ADOPTION_PATH):
+                    cases.append((plain[0], {**plain[1], field: f"under {marker}."}, plain[2]))
+            for one in method.RECOGNITION:
+                cases += [({"id": one["source_id"]}, *plain[1:]),
+                          (plain[0], {**plain[1], "id": one["artifact_id"]}, plain[2]),
+                          (plain[0], {**plain[1], "sha256": one["artifact_payload_sha256"]}, plain[2])]
+        for passage, artifact, text in cases:
+            claimed = False
+            for method in methods:
+                try:
+                    claimed |= method.claims_reading(passage, artifact, text=text)
+                except UnicodeError:
+                    claimed = True
+            with self.subTest(passage=str(passage)[:120], artifact=str(artifact)[:160]):
+                if claimed:
+                    self.assertFalse(Q._outside_finite_methods(passage, artifact, text))
+        self.assertTrue(Q._outside_finite_methods(*plain))
+
+    def test_a_recognized_body_reaches_its_method_under_any_other_name(self):
+        """Every body a method recognizes, with the terminator that method hashes."""
+        passage, artifact, text = {"id": "passage.plain"}, {"id": "artifact.plain"}, "some words"
+        for method in (finite, *Q.finite_postconciliar._METHODS):
+            body = {**method.RECOGNITION[0], "body_sha256": method._selected_sha256(text)}
+            with patch.object(method, "RECOGNITION", (body,)):
+                self.assertTrue(method.claims_reading(passage, artifact, text=text))
+                self.assertFalse(Q._outside_finite_methods(passage, artifact, text))
+                self.assertTrue(Q._outside_finite_methods(passage, artifact, text + "x"))
+        self.assertTrue(Q._outside_finite_methods(passage, artifact, text))
+
     def test_ordinary_project_created_artifacts_keep_existing_meaning(self):
         self.assertEqual(Q.artifact_problems(ROOT, {
             "edition_id":"edition.other", "rights_status":"project-created",

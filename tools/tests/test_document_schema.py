@@ -393,6 +393,27 @@ outputs = ["synthesis"]
         with self.assertRaisesRegex(schema.SchemaError, "no canonical metadata record"):
             schema._evidence_ancestry(self.root, {binding}, validated_toml=checked)
 
+    def test_a_caller_that_brings_no_record_still_sees_an_edit(self):
+        source = self.leaf / "research/ordinary.toml"
+        source.write_text('description = "held for the process"\n')
+        with mock.patch.object(schema.tomllib, "loads", wraps=schema.tomllib.loads) as parse:
+            for _ in range(3):
+                schema._evidence_ancestry(self.root, {source})
+            self.assertLessEqual(parse.call_count, 1)
+        source.write_text("description = [")
+        with self.assertRaises(schema.tomllib.TOMLDecodeError):
+            schema._evidence_ancestry(self.root, {source})
+
+    def test_an_unknown_source_id_costs_one_library_walk(self):
+        with mock.patch.object(schema, "_scan_source_index", return_value={}) as walk:
+            with self.assertRaisesRegex(schema.SchemaError, "no canonical metadata record"):
+                schema._evidence_ancestry(self.root, set(), source_ids={"work.none.such"})
+            self.assertEqual(walk.call_count, 1)
+            # The index is now from an earlier question, so it is walked afresh.
+            with self.assertRaisesRegex(schema.SchemaError, "no canonical metadata record"):
+                schema._evidence_ancestry(self.root, set(), source_ids={"work.none.such"})
+            self.assertEqual(walk.call_count, 2)
+
     def test_review_dependency_metadata_changes_evidence_not_content(self):
         dependency = self.root / "src/sources/inventories/rights.toml"
         dependency.parent.mkdir(parents=True)

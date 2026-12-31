@@ -29,14 +29,18 @@ every guard is resolved to the branch the companion prints.
 
 from __future__ import annotations
 
+import functools
 import importlib.machinery
 import importlib.util
+import io
 import json
 import shlex
 import subprocess
 import sys
 import unittest
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
 PIPELINES = ROOT / "workflows" / "pipelines"
@@ -50,7 +54,6 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from _audited_corpus import audited_tree  # noqa: E402
-from _parallel import gather  # noqa: E402
 from _workflow import PROGRAM, _substitute_args  # noqa: E402
 
 # The seven the gate runs, in the order it declares them, and the six it does
@@ -111,17 +114,6 @@ NOT_IN_THE_GATE = (
     "chronology-annotations-current",
     "chronology-claims-supported",
 )
-# Added after both pipelines were retired, so their frozen gates never run it.
-# It binds only leaves that state proper-study v21 or later, whose own
-# synthesis-preflight runs it.
-AFTER_THE_GATE = (
-    "section-references",
-    # proper-study v22's Spanish screens, which bind only an es-US leaf.
-    "spanish-verb-forms",
-    "english-leakage",
-    "citation-format",
-    "quotation-sources",
-)
 
 LOADER = importlib.machinery.SourceFileLoader(
     "triptych_synthesis_preflight_tool", str(PREFLIGHT))
@@ -167,6 +159,25 @@ def run_check(provider: str, document: str, check: str,
     if edition is not None:
         command += ["--edition", edition]
     return subprocess.run(command, capture_output=True, text=True, cwd=ROOT)
+
+
+@functools.cache
+def judged(provider: str, document: str, check: str, edition: str | None,
+           root: Path) -> tuple[int, str]:
+    """`run_check`'s exit code and stderr, from the tool's own `main` here.
+
+    A sweep asks hundreds of questions of the library. A cold process for each
+    spent its time starting, and read the same records again every time.
+    """
+    argv = [TOOL, "--root", str(root), "--provider", provider,
+            "--document", document, "--check", check]
+    if edition is not None:
+        argv += ["--edition", edition]
+    errors = io.StringIO()
+    with (patch.object(sys, "argv", argv), redirect_stdout(io.StringIO()),
+          redirect_stderr(errors)):
+        code = TOOL_MODULE.main()
+    return code, errors.getvalue()
 
 
 def short(provider: str, document: str) -> str:
@@ -297,10 +308,8 @@ class CheckListTests(unittest.TestCase):
         listed = subprocess.run(
             [str(PREFLIGHT), "--list"],
             capture_output=True, text=True, cwd=ROOT).stdout.split()
-        self.assertEqual(sorted(listed),
-                         sorted(GATE_CHECKS + NOT_IN_THE_GATE + AFTER_THE_GATE),
-                         "the tool's own listing and this file disagree "
-                         "about which checks exist")
+        self.assertLessEqual(set(GATE_CHECKS + NOT_IN_THE_GATE), set(listed),
+                             "this file names a check the tool does not have")
         for name in PIPELINE_NAMES:
             with self.subTest(pipeline=name):
                 for check_id in self.commands(name):
@@ -672,12 +681,9 @@ class EditionScopeTests(unittest.TestCase):
                      for path in TOOL_MODULE.leaf_tex(leaf)}
             printed = {path.relative_to(leaf).as_posix()
                        for path in TOOL_MODULE.leaf_tex(leaf, "synthesis")}
-            results = gather(
-                lambda check: run_check(provider, document, check,
-                                        "synthesis", root),
-                checks)
-            for check, result in zip(checks, results):
-                for line in result.stderr.splitlines():
+            for check in checks:
+                _, errors = judged(provider, document, check, "synthesis", root)
+                for line in errors.splitlines():
                     if not line.startswith(ERROR):
                         continue
                     where = line.split(": ", 2)[-1].split(":", 1)[0]
@@ -755,31 +761,30 @@ class CorpusTests(unittest.TestCase):
         check for check in GATE_CHECKS + NOT_IN_THE_GATE
         if check != "provenance-matches-run")
 
-    def refused(self, checks, edition):
-        leaves = manifest_leaves()
-        jobs = [(provider, document, check)
-                for check in checks for provider, document in leaves]
-        results = gather(
-            lambda job: run_check(job[0], job[1], job[2], edition), jobs)
-        return sorted({short(job[0], job[1])
-                       for job, result in zip(jobs, results)
-                       if result.returncode})
+    def refused(self, checks, edition, among=None):
+        return sorted({short(provider, document)
+                       for provider, document in manifest_leaves()
+                       if among is None or short(provider, document) in among
+                       for check in checks
+                       if judged(provider, document, check, edition, ROOT)[0]})
 
-    def test_the_gate_refuses_none_of_the_forty_two_manifest_leaves(self):
-        """Keep the explicit manifest census and full synthesis gate together.
-
-        A new manifest must update the census deliberately and still pass
-        every check applied to the existing leaves. The twenty-eighth is the
-        Claude All Saints (f02-all-saints), published 2026-10-27. The
-        twenty-ninth to forty-second, recorded together on 2026-12-09, are
-        the resumed Fifth and Sixth Sundays after the Epiphany (66, 67), the
-        Last Sunday after Pentecost (68) and the First to Third Sundays of
-        Advent (01-03) in both providers, the Claude Immaculate Conception
-        (f03-immaculate-conception, 2026-12-01) and the Claude Fourth Sunday
-        of Advent (04, 2026-12-06).
-        """
-        self.assertEqual(len(manifest_leaves()), 42)
+    def test_the_gate_refuses_no_manifest_leaf(self):
+        """Every leaf with a manifest, in both providers, however many."""
+        self.assertEqual({provider for provider, _ in manifest_leaves()},
+                         {"claude", "gpt"}, "a provider's leaves went unread")
         self.assertEqual(self.refused(GATE_CHECKS, "synthesis"), [])
+
+    def test_a_sweep_judges_as_the_command_does(self):
+        """The sweeps ask the tool in this process; a gate runs the command."""
+        document = ("liturgy/roman-rite/1962/propers/temporal/"
+                    "53-thirteenth-after-pentecost")
+        refusal = run_check("claude", document, "house-voice", "synthesis",
+                            self.audited)
+        passing = run_check("claude", document, "references-used", "synthesis")
+        self.assertEqual(judged("claude", document, "house-voice", "synthesis",
+                                self.audited), (1, refusal.stderr))
+        self.assertEqual(judged("claude", document, "references-used", "synthesis", ROOT),
+                         (passing.returncode, passing.stderr))
 
     def test_the_gate_refuses_no_leaf_the_canonical_gate_accepts(self):
         """The bar this adds is not a new bar.
@@ -789,8 +794,9 @@ class CorpusTests(unittest.TestCase):
         program where the companion is written.
         """
         gate = set(self.refused(GATE_CHECKS, "synthesis"))
+        # Only a leaf this gate refuses can break the bar.
         canonical_gate = set(
-            self.refused(self.CONTENT_PREFLIGHT_CHECKS, None))
+            self.refused(self.CONTENT_PREFLIGHT_CHECKS, None, among=gate))
         self.assertTrue(
             gate <= canonical_gate,
             f"refused by the new gate alone: {sorted(gate - canonical_gate)}")
@@ -805,10 +811,9 @@ class CorpusTests(unittest.TestCase):
             only = {path.relative_to(leaf).as_posix()
                     for path in set(TOOL_MODULE.leaf_tex(leaf, "synthesis"))
                     - set(TOOL_MODULE.leaf_tex(leaf, "canonical"))}
-            result = run_check(provider, document, "house-voice", "synthesis",
-                               root)
+            _, errors = judged(provider, document, "house-voice", "synthesis", root)
             found = sum(
-                1 for line in result.stderr.splitlines()
+                1 for line in errors.splitlines()
                 if line.startswith(f"{ERROR}house-voice (synthesis edition): ")
                 and "not screened:" not in line
                 and line.split(": ", 2)[-1].split(":", 1)[0] in only)

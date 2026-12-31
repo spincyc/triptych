@@ -2146,6 +2146,15 @@ class FragmentLociShardingTests(unittest.TestCase):
                              ["passage.a.w.la.1", "passage.a.w.en.1", "passage.a.w.la.3"])
             self.assertEqual(read("passage.b.v.la.1"), ["passage.b.v.la.1"])
             self.assertEqual(read("passage.none.such"), [])
+            # Text that holds a name inside a longer one is read too.
+            rows = _catena._ShardRows((cdir / "fragment-loci/Gen.yaml").read_bytes())
+            self.assertEqual(sorted(rows.holding({"passage.a.w.la"}, set())), [0, 1])
+            self.assertEqual(sorted(rows.holding({"passage.b"}, set())), [0, 1, 2])
+            nested = _catena._ShardRows(
+                b"schema: " + _catena.SCHEMA.encode() + b"\nfragments:\n"
+                b"- note: from-passage.x.passage.y.1\n- note: passage.y.10\n- note: b.v only\n")
+            self.assertEqual(sorted(nested.holding({"passage.y.1"}, set())), [0, 1])
+            self.assertEqual(sorted(nested.holding({"b.v"}, set())), [0, 1, 2])
             # A row that borrows another row's node cannot be parsed alone.
             self.assertIn("*id001", (cdir / "fragment-loci/Ex.yaml").read_text(encoding="utf-8"))
             self.assertEqual(read("passage.c.u.la.2"), [row["passage_id"] for row in shards["Ex"]])

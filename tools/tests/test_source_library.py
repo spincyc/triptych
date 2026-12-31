@@ -164,6 +164,20 @@ class SourceLibraryTests(unittest.TestCase):
             library = SOURCE_LIBRARY.named_library(self.root)
             self.assertEqual(library.records[PASSAGE_ID].path.name, "010-006.toml")
 
+    def test_an_id_is_told_from_its_namesake_without_a_library_walk(self) -> None:
+        from unittest.mock import patch
+
+        import _document_schema
+
+        passages = "src/sources/works/augustine/enarrationes/editions/migne/passages"
+        stem = "passage.augustine.enarrationes.migne"
+        for name, source_id in (("97-1", f"{stem}.97-1"), ("97.1", f"{stem}.97.1")):
+            self.write(f"{passages}/{name}.toml", f'id = "{source_id}"\n')
+        with patch.object(_document_schema, "_scan_source_index", side_effect=AssertionError("walked")):
+            index = _document_schema._LazySourceIndex(self.root)
+            self.assertEqual(index[f"{stem}.97.1"].name, "97.1.toml")
+            self.assertEqual(index[f"{stem}.97-1"].name, "97-1.toml")
+
     def test_ids_that_omit_their_directory_are_found_without_a_library_walk(self) -> None:
         from unittest.mock import patch
 

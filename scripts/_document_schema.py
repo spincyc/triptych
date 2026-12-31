@@ -64,6 +64,8 @@ _SOURCE_INDEX: dict[Path, dict[str, Path]] = {}
 _SOURCE_MODULE = None
 _FILE_HASHES: dict[Path, tuple[tuple, bytes]] = {}
 _REGISTRIES: dict[Path, tuple[tuple, dict]] = {}
+# Digests of texts that parsed as TOML. Content is the key, so an edit is a new text.
+_VALIDATED_TOML: set[bytes] = set()
 INPUT_RE = re.compile(r"\\(?:input|include)\s*\{([^{}]+)\}")
 INHERIT_RE = re.compile(r"\\AIInheritedGenerationMetadata\{([^{}]+)\}")
 
@@ -1451,20 +1453,20 @@ def _canonical_source_path(root: Path, source_id: str) -> Path | None:
         return _search_edition_dirs(os.path.join(works, "anonymous", parts[1], "editions"), kind, [], source_id)
     if len(parts) < 4:
         return None
-    # Exact fast-path check first (single stat for canonical unprefixed directories).
+    # The canonical place first. One edition can hold both `97-1.toml` and
+    # `97.1.toml`, so the declared id decides; a namesake is passed over.
+    edition_dir = works / parts[1] / parts[2] / "editions" / parts[3]
+    places = []
     if kind == "edition" and len(parts) == 4:
-        candidate = works / parts[1] / parts[2] / "editions" / parts[3] / "edition.toml"
-        if candidate.is_file():
-            return candidate
+        places = [edition_dir / "edition.toml"]
     elif kind == "artifact" and len(parts) >= 5:
-        candidate = works / parts[1] / parts[2] / "editions" / parts[3] / "artifacts" / parts[-1] / "artifact.toml"
-        if candidate.is_file():
-            return candidate
+        places = [edition_dir / "artifacts" / parts[-1] / "artifact.toml"]
     elif kind in {"segment", "passage"} and len(parts) >= 5:
-        for sep in ("-", "."):
-            candidate = works / parts[1] / parts[2] / "editions" / parts[3] / (kind + "s") / (sep.join(parts[4:]) + ".toml")
-            if candidate.is_file():
-                return candidate
+        places = [edition_dir / (kind + "s") / (sep.join(parts[4:]) + ".toml") for sep in ("-", ".")]
+    for candidate in places:
+        hit = _match_toml_id(str(candidate), source_id)
+        if hit is not None:
+            return hit
     # Work-scoped fallback for date-prefixed edition dirs, papal works, and renamed slugs.
     tail_parts = parts[4:] if len(parts) >= 5 else []
     if parts[1] == "papal" and len(parts) >= 5:
@@ -1582,6 +1584,8 @@ def _source_metadata_edges(path: Path, module) -> tuple[str | None, tuple[str, .
 def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
                        validated_toml: set[bytes] | None = None) -> set[Path]:
     """Follow declared owners and source-library ancestry, without payload IO."""
+    if validated_toml is None:
+        validated_toml = _VALIDATED_TOML
     evidence = {p for p in evidence if p.name not in OPERATIONAL_RECORDS}
     result = set(evidence)
     source_ids = set(source_ids)
@@ -1606,16 +1610,13 @@ def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
                     result.add(dependency)
                     pending.append(dependency)
             continue
+        # Other TOMLs contribute their bytes, but have no edges to follow.
+        # Validate every distinct text once, retaining only its digest.
         text = path.read_text(encoding="utf-8")
-        if validated_toml is not None:
-            # Other TOMLs contribute their bytes, but have no edges to follow.
-            # Validate every distinct text once, retaining only its digest.
-            digest = hashlib.sha256(text.encode("utf-8")).digest()
-            if digest not in validated_toml:
-                tomllib.loads(text)
-                validated_toml.add(digest)
-            continue
-        tomllib.loads(text)
+        digest = hashlib.sha256(text.encode("utf-8")).digest()
+        if digest not in validated_toml:
+            tomllib.loads(text)
+            validated_toml.add(digest)
     if not source_ids:
         return result
     module = _source_module()
@@ -1645,8 +1646,11 @@ def _evidence_ancestry(root: Path, evidence: set[Path], *, source_ids=(),
                     deps = cand_deps
         if path is None:
             if index is None:
+                walked = root not in _SOURCE_INDEX
                 index = _source_index(root)
-            if source_id not in index:
+            else:
+                walked = False
+            if source_id not in index and not walked:
                 index = _source_index(root, refresh=True)
             if source_id not in index:
                 raise SchemaError(f"bound source has no canonical metadata record: {source_id}")
