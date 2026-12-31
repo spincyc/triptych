@@ -1,0 +1,128 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Written on 2026-12-30 by the research stage (iteration 0) of proper-study run
+# 71cd26158a656fc3. Citations are those of research/context.md (the Ordo
+# lectionum Missae no. 18 and the es-US owner's formulary). Missal elements are
+# owned by the es-US shared owner, Lectionary elements by this leaf. The refs
+# are the chronology tool's citation form; the documents print the Spanish
+# liturgical style. Nothing was copied from the English leaf's file.
+#
+# - Second Entrance antiphon: the Missal prints Cf. Is 9, 1. 5; Lc 1, 33 (2008
+#   numbering). The refs give the Vulgate numbers, 9:2 and 9:6, for the same
+#   verses. Both are adaptations.
+# - Psalm: the Ordo's Vulgate number 66 (Hebrew 67), same verse numbers.
+# - Acclamation: the Ordo prints Hebr 1, 1-2 without Cf., though it shortens the
+#   verses (context.md), so the relationship is the printed one, appointed.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+calendar = "postconciliar"
+formula = "PC-S07-ABC"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon-a"
+name = "Antífona de entrada (primera)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "No printed locator. The words come from Sedulius, Carmen paschale II.63-64, a fifth-century poem, not from Scripture."
+
+[[elements]]
+key = "entrance-antiphon-b"
+name = "Antífona de entrada (otra opción)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 9:2, 6", citation = "Isaiah 9:2, 6", system = "vulgate", kind = "adaptation" },
+  { ref = "Cf. Luke 1:33", citation = "Luke 1:33", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Numbers 6:22-27", citation = "Numbers 6:22-27", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Psalm 66:2-3, 5, 6, 8", citation = "Psalm 66:2-3, 5, 6, 8", system = "vulgate", kind = "appointed" },
+  { ref = "Psalm 66:2a", citation = "Psalm 66:2a", system = "vulgate", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Galatians 4:4-7", citation = "Galatians 4:4-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel-acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Hebrews 1:1-2", citation = "Hebrews 1:1-2", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/propers/verified.md"
+citations = [
+  { ref = "Luke 2:16-21", citation = "Luke 2:16-21", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator."
+
+[[elements]]
+key = "preface"
+name = "Prefacio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface with no scriptural locator."
+
+[[elements]]
+key = "communicantes"
+name = "Communicantes (con el Canon Romano)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed insertion of the Roman Canon with no scriptural locator."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = [
+  { ref = "Hebrews 13:8", citation = "Hebrews 13:8", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Bendición solemne (opcional)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed blessing with no scriptural locator."

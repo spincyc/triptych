@@ -1,0 +1,223 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc"
+provider = "claude"
+run_id = "71cd26158a656fc3"
+workflow = "proper-study"
+workflow_version = 26
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 12
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 3
+disposition = "PASS"
+run_id = "71cd26158a656fc3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 1
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 2
+disposition = "PASS"
+run_id = "71cd26158a656fc3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 5
+disposition = "PASS"
+run_id = "71cd26158a656fc3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 5
+disposition = "PASS"
+run_id = "71cd26158a656fc3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 1
+disposition = "PASS"
+run_id = "71cd26158a656fc3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[accepted]]
+stage = "homily-review"
+id = "HOM-304"
+severity = "accepted"
+location = "sections/homily/90-nota.tex, lines 7-118"
+problem = "The three-document profile asks for a brief source-and-delivery note. This one, without its references, is about as long as the speech (some 1,500 words), and the list of the homily's own links names for each one what an author had already said."
+required_result = "Nothing in this run. If the note is ever rewritten, keep the loci, the word count, the relation to the study and the rights paragraph, and shorten the list to the links that a reader could mistake for an author's."
+accepted_because = "The statements checked are true, and the length comes from saying exactly which link is whose. Cutting it would reopen settled attributions to save a reader some lines that are never spoken, and no reader is misled by them."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-301"
+severity = "advisory"
+location = "sections/homily/10-homilia.tex, lines 58-59 and 69-73"
+problem = "The speech explains the name Jesus as «Dios salva», says that God sent his Son to «rescatarnos» and that Jesus began to save us by shedding his blood, but never says from what. The word «pecado» occurs nowhere in the speech. The angel's own reason for the Name (Mt 1, 21) is quoted by Hilary, Jerome and Bede in the research records for this Mass. A listener hears of salvation beside new-year hardships and may take it as relief from them."
+required_result = "One clause where the Name is explained, for example: «Jesús, que quiere decir “Dios salva”, porque venía a salvarnos de nuestros pecados». Or, at lines 71-73: «Lo que empezó ese día lo cumplió años más tarde, cuando murió en la cruz por nuestros pecados y resucitó al tercer día». One of the two is enough; if Mt 1, 21 is used, add it to the list of biblical places in the note."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-302"
+severity = "advisory"
+location = "sections/homily/10-homilia.tex, lines 90-91"
+problem = "«María nunca dejó de creer. A nosotros sí nos costará, algunos días, creer…» The contrastive «sí» answers a statement that was not made, that believing cost Mary nothing. Catechism 149, which the note cites, says that her faith did not waver through her last trial; it does not say that it was without cost."
+required_result = "Keep the two facts without the implied third, for example: «María nunca dejó de creer. A nosotros nos costará, algunos días, creer que Dios nos ha bendecido», or «Nosotros, algunos días, vamos a batallar para creer que Dios nos ha bendecido»."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-303"
+severity = "advisory"
+location = "sections/homily/90-nota.tex, lines 96 and 131; research/source-bindings.toml"
+problem = "The note rests a doctrinal sentence of the speech on Catechism 149, read on the Holy See's Spanish page. The sentence is right: the page, fetched again for this review, has the hash that production-review.md records. But that page has no record in the source library and no binding in this leaf, which binds the Catechism only at the page for the circumcision. The production record already says that this is owed. In the same way, Cyril's sentence in Letter 1 on mothers and their children (note, lines 50-51) is correct in the Greek, but the binding of that letter names only the place on Gal 4."
+required_result = "Register the Spanish page p1s1c3a1_sp.html and bind it at no. 149, and add the passage on mothers to the loci of Cyril's Letter 1, when the research owner is next open. No sentence of the homily needs to change."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-AUG-GAL-RECIPERE"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/interpretations.md, section 1, Augustine item (lines 104-107); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/renderings.toml, key agustin-exp-gal-30-primogenito"
+problem = "The record says 'We receive adoption'. In the same section 30 Augustine insists on the verb: Paul wrote recipiamus and not accipiamus, 'ut significaret hoc nos amisisse in Adam', to show that we had lost this in Adam. The note for the block rendering warns about factus ex muliere but not about recipimus, so a drafter working from it could print plain 'recibimos' and lose a point the author himself makes. The restricted BAC row beside it has 'recuperamos'."
+required_result = "The note on agustin-exp-gal-30-primogenito says that recipimus means receiving back what was lost in Adam and is to be rendered so ('recuperamos', 'volvemos a recibir'), and the Augustine item in interpretations.md says the same in a clause."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-CYR-IS9-SHOULDER"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md, Isaiah 9 table, line 219"
+problem = "The row reports of Cyril on Isaiah: 'The shoulder bears the cross'. In his text (In Isaiam I, 5, PG 70) the cross is what some think; he calls that view plausible and not to be despised, and then gives his own: the shoulder signifies strength. The row makes another reader's sense his. No interpretation or rendering rests on it."
+required_result = "The row says that Cyril reports and allows the cross as the view of some and himself takes the shoulder to signify strength."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-ORIGEN-CENSURE"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s07-mary-holy-mother-of-god-abc/research/scope.md, section 4, ecclesiastical writers (lines 236-242)"
+problem = "The section tells the documents to state Theodoret's censure if he is named, and bars Theodore. It lists Origen and Didymus in the same class with no such note, although src/sources/inventories/author-standing-v1.toml records censures for both, tied to Constantinople II. The stage criteria name Origen beside Theodoret. Both are structure-only here, so no reader is misled unless a document names them."
+required_result = "One sentence in section 4 says that if Origen or Didymus is named in a document, the recorded censure is stated once, in the terms of the standing record, which leaves the conciliar status of the anathemas against Origen unsettled."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-501"
+severity = "advisory"
+location = "sections/05-textos.tex, lines 7-8, with the Heb 1, 1-2 block and its note (lines 137-148)"
+problem = "The opening rule says that the words not read or sung at the Mass stand in brackets and italics. In the Hebrews block the unsung clause «y cuanto ha existido en ellos» stands after the closing bracket, so by that rule it looks sung. The note below corrects this, but the rule itself never says what italics without brackets mean in the Torres Amat blocks, and each note has to explain it again."
+required_result = "The opening rule covers both markings, so that no block contradicts it. For example: «Entre corchetes van las palabras que no se leen o no se cantan en la misa. Las que van en cursiva sin corchetes las añadió el traductor, y alguna pertenece a una parte que no se canta; la nota lo advierte.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-502"
+severity = "advisory"
+location = "sections/50-comparacion.tex, «Cuatro puntos en que difieren los autores», second point (the sentence on Cirilo, Números 6, 26)"
+problem = "The paragraph is about the Name of Jesus, and says that Cyril sees the Father «concediéndoselo» when he glorifies him. In De adoratione XI Cyril says only that the Father gave the Son «el nombre que está sobre todo nombre»; he does not say there that this name is Jesus. Bernard makes that identification (En la Circuncisión II, 4). Section 30 quotes both exactly, so the reader has the evidence, but the comparison lends Cyril Bernard's step."
+required_result = "The sentence gives Cyril his own words and leaves the identification to Bernard. For example: «Cirilo (La adoración XI), sobre Números 6, 26, dice que el Padre, al glorificar al Hijo, le concedió “el nombre que está sobre todo nombre”; que ese nombre es el de Jesús lo dice Bernardo.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-501"
+severity = "advisory"
+location = "sections/concise/04-temas.tex, ll. 31-32 and 37-38"
+problem = "Two isolated sentences read less easily than those around them. «Pide una sola cosa, la de sentir que ella intercede por nosotros» is stiff: «la de sentir» is not how a parishioner would say it. In «Dios enseña a Moisés cómo bendecirán a Israel los sacerdotes, y él es el sujeto de cada frase», «él» stands nearer to Moses than to God, and the reader has to go on to the next clause to know who is meant."
+required_result = "If the file is opened again: «Pide una sola cosa: sentir que ella intercede por nosotros»; and «... los sacerdotes, y Dios mismo es el sujeto de cada frase»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-502"
+severity = "advisory"
+location = "sections/concise/10-comentario.tex, l. 243"
+problem = "«Jerónimo observa además, en ese comentario suyo, que la Escritura llama clamor al gemido de Moisés» is clumsy. «En ese comentario suyo» reads as an inserted reference, and because Thomas's commentary has just been cited, the reader must look back to see which one is meant. The report itself is correct."
+required_result = "If the file is opened again: «Jerónimo añade en su comentario que la Escritura llama clamor al gemido de Moisés, que no había dicho nada (Éx 14, 15)», or another plain sentence that says once whose commentary it is."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-503"
+severity = "advisory"
+location = "sections/concise/10-comentario.tex, ll. 269-270, against ll. 125-127 and 132-133"
+problem = "The short paragraph on the Communion antiphon repeats two things already said under «El octavo día»: that the entrance antiphons do not contain the name Jesus, and that on the day of his circumcision the Child began to shed his blood. Only the remark that the Communion antiphon begins with the Name is new."
+required_result = "If the file is opened again, keep the new remark and drop the repetition, for example: «La antífona de la Comunión empieza por el nombre de Jesús, el que se le dio al Niño al octavo día». Nothing else depends on the paragraph."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-002"
+severity = "advisory"
+location = "Web Markdown, «El Nombre de Jesús y la bendición de Dios», «Los cuatro sentidos», entry «Anagógico»: block quotation of Beda, Homilías sobre los Evangelios I, 10 (beda-hom-1-10-rostro-del-creador); cause in tools/web-edition"
+problem = "The quotation belongs to the anagogical entry, but the converter indents it by two columns. The site's Markdown renderer therefore closes the definition list first and sets the quotation after it, at the main margin. Seen at 1280 and 390 pixels. It still follows directly on the sentence that introduces it, so words, order, credit and sense are intact."
+required_result = "The converter indents the continuation of a definition-list entry as the site's renderer requires, as it already does for bulleted and numbered items, so that a quotation inside a sense stays inside that entry. No change to the study's text is needed."
