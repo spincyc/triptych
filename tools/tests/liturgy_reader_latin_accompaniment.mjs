@@ -142,11 +142,18 @@ test('a missing Latin body never suppresses held English and both missing sides 
   assert.equal(classes(empty,'composed').length,0); assert.equal(classes(empty,'unit-absence').length,2);
 });
 
-test('multiple English witnesses remain unresolved while the Latin side remains readable', () => {
-  const node=render(owner({translations:[{lang:'en',source_id:'w1',rights:'public-domain',text:'First choice.'},{lang:'en',source_id:'w2',rights:'public-domain',text:'Second choice.'}]}));
+test('of two English versions the first is set and the other stands folded under it', () => {
+  const texts=[{lang:'en',source_id:'w1',rights:'public-domain',text:'First choice.'},{lang:'en',source_id:'w2',rights:'public-domain',text:'Second choice.'}];
+  const node=render(owner({translations:texts}));
   assert.match(sides(node)[0].textContent,/Latin sentinel/);
-  assert.match(sides(node)[1].textContent,/Choose a witness/);
-  assert.doesNotMatch(node.textContent,/First choice|Second choice/);
+  assert.equal((node.textContent.match(/First choice/g)||[]).length,1);
+  const others=classes(sides(node)[1],'other-version'); assert.equal(others.length,1);
+  assert.match(others[0].textContent,/^Another version: /);
+  assert.match(others[0].textContent,/Second choice/); assert.doesNotMatch(others[0].textContent,/First choice/);
+  // Versions that cannot be told apart by their source are not offered at all.
+  const unnamed=render(owner({translations:texts.map(({source_id,...row})=>row)}));
+  assert.match(sides(unnamed)[1].textContent,/no translation was selected/);
+  assert.doesNotMatch(unnamed.textContent,/First choice|Second choice/);
 });
 
 test('held Pentecost Sequence preserves each language’s checked stanza count without inferred alignment', () => {
