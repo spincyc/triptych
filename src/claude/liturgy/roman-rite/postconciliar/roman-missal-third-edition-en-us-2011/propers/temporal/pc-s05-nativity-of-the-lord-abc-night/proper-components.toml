@@ -1,0 +1,225 @@
+schema = 2
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+chronology_presentation = "orientation-v4"
+# The sixteen keys of instance/manifest.md and propers/verified.md, in liturgical
+# order. The two Entrance Antiphons and the three Prefaces are appointed
+# alternatives, the Communicantes is conditional and the solemn blessing optional.
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+
+# Physical-page roles of the concise companion's fixed opening; its components are
+# written at the derive-synthesis stage.
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-date-location"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+# --- Research study (main.tex) ---
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/00-opening.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md"]
+
+[[components]]
+key = "appointed-texts"
+kind = "appointed-text"
+path = "sections/05-appointed-texts.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/context.md"]
+
+[[components]]
+key = "each-element"
+kind = "proper-treatment"
+path = "sections/10-texts-in-setting.tex"
+modes = ["research"]
+depends_on = ["appointed-texts"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md"]
+
+[[components]]
+key = "born-today"
+kind = "interpretive-lane"
+path = "sections/20-born-today.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "two-appearings"
+kind = "interpretive-lane"
+path = "sections/30-two-appearings.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "child-who-rules"
+kind = "interpretive-lane"
+path = "sections/40-child-who-rules.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/50-comparison.tex"
+modes = ["research"]
+depends_on = ["born-today", "two-appearings", "child-who-rules"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md"]
+
+# Generated from the chronology record. The composed texts carry no biblical date
+# and no key here.
+
+[[components]]
+key = "scriptural-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
+references = ["format.tex", "research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml", "research/scope.md"]
+
+[[components]]
+key = "liturgical-resolution"
+kind = "terminal-apparatus"
+path = "sections/85-liturgical-resolution.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "instance/manifest.md", "research/context.md", "propers/verified.md"]
+
+[[components]]
+key = "study-apparatus"
+kind = "terminal-apparatus"
+path = "sections/90-apparatus.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/source-bindings.toml"]
+
+# --- Concise study (synthesis.tex), written at the derive-synthesis stage ---
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/concise/01-inventory.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md"]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/concise/02-overview.tex"
+modes = ["synthesis"]
+depends_on = ["concise-inventory"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "concise-date-location"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
+references = ["format.tex", "research/chronology-annotations.tex", "research/chronology-table.tex", "research/chronology.toml"]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/concise/04-themes.tex"
+modes = ["synthesis"]
+depends_on = ["concise-overview"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md"]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/concise/10-commentary.tex"
+modes = ["synthesis"]
+depends_on = ["concise-themes"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md"]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/concise/90-apparatus.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/scope.md", "research/interpretations.md"]
+
+# --- Homily (homily.tex), written at the derive-homily stage ---
+
+[[components]]
+key = "homily-body"
+kind = "homily"
+path = "sections/homily/10-homily.tex"
+modes = ["homily"]
+depends_on = []
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md"]
+
+[[components]]
+key = "homily-note"
+kind = "terminal-apparatus"
+path = "sections/homily/90-note.tex"
+modes = ["homily"]
+depends_on = ["homily-body"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/scope.md"]
+
+# --- Interpretations of the whole Mass ---
+#
+# `authors` names every Father, Doctor or saint whose own exegesis the section
+# develops, as src/sources/inventories/author-standing-v1.toml names them;
+# `carrying_authors` names those on whose checked reasoning it rests.
+# Cassiodorus, Rupert, Honorius, Lapide, Gueranger, Schuster and Benedict XVI
+# are cited in support only and are not listed.
+
+[[lanes]]
+key = "born-today"
+authors = ["Augustine of Hippo", "Leo the Great", "Cyril of Alexandria", "John Chrysostom", "Thomas Aquinas", "Ambrose of Milan", "Hilary of Poitiers", "Cyril of Jerusalem", "Robert Bellarmine", "Bernard of Clairvaux", "Jerome", "Gregory the Great"]
+carrying_authors = ["Augustine of Hippo", "Leo the Great", "Cyril of Alexandria", "John Chrysostom", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+component_keys = ["born-today"]
+
+[[lanes]]
+key = "two-appearings"
+authors = ["Cyril of Jerusalem", "John Chrysostom", "Thomas Aquinas", "Augustine of Hippo", "Bernard of Clairvaux", "Leo the Great", "Gregory of Nazianzus", "Robert Bellarmine", "Jerome"]
+carrying_authors = ["Cyril of Jerusalem", "John Chrysostom", "Thomas Aquinas", "Augustine of Hippo", "Bernard of Clairvaux", "Leo the Great", "Gregory of Nazianzus"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+component_keys = ["two-appearings"]
+
+[[lanes]]
+key = "child-who-rules"
+authors = ["Ambrose of Milan", "Thomas Aquinas", "Bernard of Clairvaux", "Jerome", "Alphonsus Liguori", "Leo the Great", "Bonaventure", "Gregory the Great", "Cyril of Alexandria", "Gregory of Nazianzus", "Ephrem the Syrian", "Augustine of Hippo", "Bede"]
+carrying_authors = ["Ambrose of Milan", "Thomas Aquinas", "Bernard of Clairvaux", "Jerome", "Alphonsus Liguori", "Leo the Great", "Bonaventure", "Gregory the Great"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["entrance-antiphon-dominus-dixit", "entrance-antiphon-gaudeamus", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface-nativity-i", "preface-nativity-ii", "preface-nativity-iii", "communicantes", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+component_keys = ["child-who-rules"]

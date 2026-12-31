@@ -1,0 +1,151 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Citations are those of instance/manifest.md and propers/verified.md. The Night
+# formulary's own antiphons and prayers are collated in this leaf, and so are the
+# Lectionary elements; the Prefaces, Communicantes and blessing are collated by
+# the shared Nativity owner. Written on 2026-12-23 by the research stage
+# (iteration 0) of proper-study run 0415b4d7173bfca7 (v24), Claude Opus 5.6.
+#
+# - Entrance antiphons: two appointed alternatives, keyed separately. The first
+#   is Psalm 2:7, printed without Cf. and word for word; the number is the same
+#   in both psalm numberings. The second is composed and has no locator.
+# - First reading: the United States Lectionary, the Ordo and the Nova Vulgata
+#   print Isaiah 9:1-6. The adapter has one address system for books other than
+#   the Psalms, the Vulgate's, where the same words are 9:2-7. So the query says
+#   9:2-7. Entering 9:1-6 there would ask for the verse on Galilee, which is not
+#   read, and leave out the last verse, which is.
+# - Psalm: the United States witnesses print Psalm 96 (Hebrew numbering); the
+#   Ordo prints Ps 95. The verse numbers agree. The response adapts Luke 2:11
+#   (hodie first, nobis for vobis, the city of David left out); the Ordo and the
+#   readings page cite it without Cf., so the ref is printed without it here.
+# - Alleluia verse: adapted from Luke 2:10-11 and cited without Cf.
+# - Gospel: one form.
+# - Communion antiphon: two clauses of John 1:14, cited without Cf. The clause
+#   "and dwelt among us" and the end of the verse are not sung.
+# - Orations, Prefaces, Communicantes and blessing: composed texts.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night"
+calendar = "postconciliar"
+formula = "PC-S05-ABC-NIGHT"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon-dominus-dixit"
+name = "Entrance Antiphon (first)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "Psalm 2:7", citation = "Psalm 2:7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "entrance-antiphon-gaudeamus"
+name = "Entrance Antiphon (alternative)"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed antiphon printed after Vel with no scriptural locator in the Latin or the altar book. It calls all to rejoice because the Saviour is born, and says that peace has come down from heaven today; it is the wording of no verse."
+
+[[elements]]
+key = "collect"
+name = "Collect"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator, an old prayer of the night Mass of Christmas in the Hadrianum and the Old Gelasian. It addresses God as the one who has lit up this night; it is the wording of no verse."
+
+[[elements]]
+key = "first-reading"
+name = "First Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "Isaiah 9:2-7", citation = "Isaiah 9:2-7", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Responsorial Psalm"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "Psalm 96:1-2a, 2b-3, 11-12, 13", citation = "Psalm 96:1-2a, 2b-3, 11-12, 13", system = "hebrew", kind = "appointed" },
+  { ref = "Luke 2:11", citation = "Luke 2:11", system = "vulgate", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Second Reading"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "Titus 2:11-14", citation = "Titus 2:11-14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Alleluia Verse"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "Luke 2:10-11", citation = "Luke 2:10-11", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Gospel"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "Luke 2:1-14", citation = "Luke 2:1-14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Prayer over the Offerings"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. It asks that those who offer may be found in the form of him in whom our substance is with God, an image that recalls Philippians 2 without quoting it."
+
+[[elements]]
+key = "preface-nativity-i"
+name = "Preface I of the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface on Christ as light, with no scriptural locator; one of three appointed alternatives."
+
+[[elements]]
+key = "preface-nativity-ii"
+name = "Preface II of the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface on the restoring of all things in the incarnation, with no scriptural locator; one of three appointed alternatives."
+
+[[elements]]
+key = "preface-nativity-iii"
+name = "Preface III of the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed Preface on the exchange in the incarnation of the Word, with no scriptural locator; one of three appointed alternatives."
+
+[[elements]]
+key = "communicantes"
+name = "Proper Communicantes"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed insert of the Roman Canon with no scriptural locator; it recalls the night of the Virgin's childbearing."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Communion Antiphon"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = [
+  { ref = "John 1:14", citation = "John 1:14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Prayer after Communion"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator; a Christmas prayer of the Verona collection and of the Hadrianum's night Mass. It asks for a life worthy of the Redeemer's company and is the wording of no verse."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Solemn Blessing for the Nativity of the Lord"
+owner = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+citations = []
+non_scriptural_reason = "Optional composed blessing of three invocations and the Trinitarian blessing, with no scriptural locator; its shepherds and angel recall Luke 2:8-14 without quoting it."

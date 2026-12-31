@@ -1,0 +1,38 @@
+# Evidence this guide's research reads outside the leaf and outside its source
+# bindings. Written on 24 December 2026 by the research stage of proper-study v24
+# run 0415b4d7173bfca7 (Claude Opus 5.6, claude-opus-5-6).
+#
+# - The Nativity of the Lord directory is the shared Missal owner for the Prefaces,
+#   the Communicantes and the solemn blessing.
+# - The edition registry holds the index and the formula dispositions, with
+#   this target's row, and the dated occurrences.
+# - The two postconciliar calendar files are finding aids for the day.
+# - The proper inventories and rights records settle which texts may be printed.
+# - The author-standing registry decides which authors carry a reading. The three
+#   commentary files are the finding aids described in scope.md, section 1.
+# - The chronology files are the data on which chronology-inputs.toml draws.
+# - The last paths are the verse texts used for boundaries and for the chronology.
+paths = [
+  "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord",
+  "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/registry",
+  "src/sources/calendars/postconciliar/propers.yaml",
+  "src/sources/calendars/postconciliar/rubrics.yaml",
+  "src/sources/inventories/postconciliar-proper-translations-v1.toml",
+  "src/sources/inventories/postconciliar-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/liturgical-english-rights-v1.toml",
+  "src/sources/inventories/postconciliar-latin-rights-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/commentary/held-passage-review.yaml",
+  "src/sources/chronology/profiles.yaml",
+  "src/sources/chronology/events.yaml",
+  "src/sources/chronology/composition.yaml",
+  "src/sources/chronology/bindings.yaml",
+  "src/sources/chronology/gaps.yaml",
+  "src/sources/chronology/orientation.yaml",
+  "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/book-index-fcad78c2",
+  "src/sources/bibles/clementine-vulgate/chapters",
+  "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581",
+  "src/sources/works/convocation-of-canterbury/revised-version/editions/ebible-eng-rv",
+]

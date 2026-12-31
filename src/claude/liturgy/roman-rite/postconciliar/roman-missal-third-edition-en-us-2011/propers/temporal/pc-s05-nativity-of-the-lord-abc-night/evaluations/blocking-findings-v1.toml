@@ -1,0 +1,315 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night"
+provider = "claude"
+run_id = "0415b4d7173bfca7"
+workflow = "proper-study"
+workflow_version = 24
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 1
+advisory_count = 25
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0415b4d7173bfca7"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 5
+disposition = "PASS"
+run_id = "0415b4d7173bfca7"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "0415b4d7173bfca7"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 0
+advisory_count = 10
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 1
+disposition = "PASS"
+run_id = "0415b4d7173bfca7"
+workflow = "proper-study"
+workflow_version = 24
+standing = 0
+accepted_count = 1
+advisory_count = 5
+observation_count = 0
+
+[[accepted]]
+stage = "synthesis-review"
+id = "SYN-106"
+severity = "accepted"
+location = "The concise study as a whole: 04-themes.tex and 10-commentary.tex"
+problem = "The study is longer than the profile's word figure. By my count the themes pages have about 1,600 words and the commentary about 4,950, table and citations included, against roughly 3,200-4,500 for the concise study. The scope note and References add about 1,200."
+required_result = "Nothing to change: the length stands. Later revisions should not add to it."
+accepted_because = "The extra length is reasoning and not padding: each section of the commentary sets out a real disagreement or a step that an interpretation needs, and I found only one short passage to cut (SYN-104). Other Claude concise studies in this series have commentaries of about 3,200 to 5,300 words. Cutting to the figure would take out authors' reasons or qualifications, and a reader is not misled by the length."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 104-108 (the paragraph beginning 'At the beginning of this Mass'); 90-note.tex lines 58-61"
+problem = "This is the one place where the reasoning goes missing. The Collect, Christ's presence on the altar and the Prayer after Communion follow one another as three facts about the Mass, and the speech never says what they have to do with the argument. The Collect has the same two halves as Paul's sentence, light known here and enjoyed in heaven, and the accepted study calls attention to this ('Knowing now and enjoying then'). The altar stands between the two comings that the homily has been speaking of. A listener who hears it once is left to find both links. The profile asks for a meaningful relation between the Scriptures and the Mass's prayer, and here it is only implied by the order of the sentences. Nothing said is false and the argument stands without it."
+required_result = "State the relation once, in the preacher's own voice, and record it in the note as the homily's own. For example: 'At the beginning of this Mass we spoke to God about the light of this night. That prayer, like Paul, looks at what has come and at what is still to come. We know the light here on earth, though much about it is still hidden from us, and we asked that we may enjoy it in heaven. While we wait for him to come in glory, he comes to us on this altar, as truly as he was in the manger, under the appearances of bread and wine.' Recount the spoken words in the note and the production audit afterwards."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-002"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 107-108 ('After Communion we will ask God that we, who are glad to keep our Redeemer's birth, may live in a way that is worthy of it, and so come to be with him.')"
+problem = "The sentence renders the whole petition of the Prayer after Communion clause by clause in the order of the Latin (qui nativitatem Redemptoris nostri frequentare gaudemus / dignis conversationibus / ad eius ... consortium), and in the praying form 'that we, who ..., may ...'. The postconciliar profile allows a description of what an oration asks and says not to supply a rendering of the project's own. The study's description of the same prayer (05-appointed-texts.tex) keeps clearly on the right side of that line; this sentence is close to it. It does not follow the approved English wording, and earlier homilies in the series describe prayers in much the same way. At 33 words with a relative clause inside the request, it is also one of the two hardest sentences to take in at one hearing."
+required_result = "Say what the prayer asks in separate plain sentences that do not reproduce its syntax. For example: 'After Communion we will ask God for his help to live in a way that suits this feast. Paul has told us what such a life is like. The prayer hopes that it will bring us at last into our Redeemer's company.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-003"
+severity = "advisory"
+location = "sections/homily/90-note.tex lines 49-50 ('Confession and Communion') and the list as a whole; sections/homily/10-homily.tex lines 79-86 and 106-107"
+problem = "The speech gives people a practical instruction, to confess grave sin before Communion, and counts giving up Mass among grave sins. The note says only that these sentences 'state the Church's teaching' and gives no place where a reader can find it. The sentence on Christ's presence on the altar, 'as truly as he was in the manger, under the appearances of bread and wine', has no entry in the note at all, though the note's heading is 'Where each part comes from'."
+required_result = "Give the loci and list the Catechism in the References: Catechism of the Catholic Church, nos. 1385 and 1457 (confession of grave sin before Communion), no. 2181 (deliberately failing in the Sunday obligation) and no. 1374 (Christ truly, really and substantially present). All four were read for this review and support the sentences. Add a short entry for the sentence on the altar."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-004"
+severity = "advisory"
+location = "sections/homily/90-note.tex lines 25-27"
+problem = "The note reports that Benedict XVI 'thinks that the shepherds were waiting for God' and then marks as the homily's own the statement that they had not gone to look for a light. In the 2005 homily the next sentences say more: 'they were waiting for God. Their watchfulness was a kind of readiness ... They were waiting for a light which would show them the way.' That is the part that bears on the homily's sentence about light. Waiting for a light and going to look for one are different things, so the homily's comparison stands, but the note leaves out the words a reader would most want to weigh against it."
+required_result = "Report the whole of it. For example: 'He says that the shepherds were waiting for God, and for a light to show them the way. That they had not gone to look for one, as Chrysostom says of Isaiah's people, is the homily's own comparison.'"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-005"
+severity = "advisory"
+location = "sections/homily/90-note.tex lines 47 and 65; References, entries for Augustine and Bernard"
+problem = "Two details of citation are loose. 'Augustine's sentence is translated from the Latin' does not say whose translation it is; the editorial standard asks that a work's own rendering be said to be its own. And Bernard's words on Titus 2:13 in the fourth Christmas sermon stand on p. 410 alone; p. 409 has the preceding passage on humility and not the glory of Titus."
+required_result = "Write 'Augustine's sentence is given in the homily's own English of the Latin', and cite the fourth sermon at p. 410."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-006"
+severity = "advisory"
+location = "sections/homily/10-homily.tex lines 37-39 ('He said that the rod of the cruel ruler is broken, ... and he is called Prince of Peace.')"
+problem = "At 42 words this is the longest sentence of the speech, where the average is about 15. It puts four things in one breath, the rod, the boots and clothes on the fire, the child as the reason, and the title Prince of Peace, and the next two short sentences depend on the listener having kept the second and the third apart."
+required_result = "Divide it so that the reason stands by itself. For example: 'He said that the rod of the cruel ruler is broken. The soldiers' boots and the clothes stained with blood will be thrown on the fire. And he gave the reason: a child is born to us, and he is called Prince of Peace.'"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-501-CYRIL-JERUSALEM-VARIANT"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, Reading 1, 'Cyril of Jerusalem (Cat. 11.5, English)', and 'The consequential-difficulty test', Psalm 2:7; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md sections 3.1 and 8 item 1"
+problem = "Cyril is cited without qualification for the eternal sense of today. The bound volume (NPNF 2.7, note 1259, on this passage) reports 'a remarkable various reading' in Codd. Roe and Casaubon with the reverse sense: 'Thou art' is timeless and eternal, 'today' is recent and not eternal, said of the birth in time. The note adds that this other interpretation is found in many Fathers, as in Tertullian and Methodius. The received text, which the library's Greek of PG 33 also has, supports the record, and Augustine and Aquinas carry the eternal sense without Cyril, so no conclusion is false."
+required_result = "Where Cyril is cited for today, say in one clause that the received text is followed and that two manuscripts named in the bound volume's note give today to the birth in time."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-502-NYSSA-ON-TODAY"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md section 3.1, row 'Gregory of Nyssa, In inscr. Psalmorum, 2.8, 2.11', and section 8 item 1; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/source-bindings.toml, context of passage.gregory-of-nyssa.in-inscriptiones-psalmorum.2026-sophia-scriptura-claude.2-8; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, 'The consequential-difficulty test', Psalm 2:7"
+problem = "At 2.8 Gregory expounds the very word Reading 1 turns on: the psalm 'speaks there of the birth through flesh of him who was born \"today\" for our sake (and \"today\" is a part of time), but who is always from the Father and in the Father'. The disposition reason reports this rightly and admits it as direct exegesis. The matrix row gives only 'the psalm's place in the order; the Son came down into today', the binding context says 'on the titles of the Psalms; read, not used', and he is missing from those who give today to the flesh in scope section 8 and in the difficulty test. The four places disagree about one witness; the list of positions itself stays true."
+required_result = "Make the matrix row and the binding context say what 2.8 says of today, and either name Gregory of Nyssa with Ambrose, Chrysostom and Eusebius for the flesh or state why he is not used."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-503-PREFACE-II-RESPONSORY"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/scope.md section 3.9, row preface-nativity-ii; src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, the preface-nativity-ii rows of Readings 1 and 3"
+problem = "The record gives Leo, Sermo 22.2, as the only earlier form of Preface II. The Preface's last clause, et hominem perditum ad caelestia regna revocaret (2002 Latin Missal, confirmed), is almost word for word the first responsory of Christmas Matins: Hodie nobis caelorum Rex de Virgine nasci dignatus est, ut hominem perditum ad caelestia regna revocaret. It is printed in Gueranger's Christmas volume, already bound, straight after the lesson from Isaiah 9. The record already traces the alternative entrance antiphon to another responsory of the same Matins. This one opens with hodie nobis and bears on Readings 1 and 3."
+required_result = "Add the responsory to the preface-nativity-ii row of scope section 3.9 as a verbal likeness, not as a proved source, with its locus bound; or state why it is left out."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-504-AQUINAS-ISAIAH-RANGE"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-night/research/interpretations.md, Reading 3, the Thomas Aquinas bullet ('He expounds v. 2/3 first of the Assyrian')"
+problem = "The bullet gives one verse, while 'Four senses' in the same reading gives vv. 1-4/2-5. Aquinas (Super Isaiam 9, lect. 1) reads the Assyrian wars from Primo tempore through the burning of the spoils, up to Parvulus enim, so the longer range is right."
+required_result = "Give the bullet the same range as 'Four senses', vv. 1-4/2-5."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-201"
+severity = "advisory"
+location = "sections/05-appointed-texts.tex:194-195"
+problem = "The note says that the Greek and the proclaimed text \"say in verse 2 only that the enrolment took place while Quirinius governed Syria\". Both also call it the first enrolment. The contrast meant is with \"made by Cyrinus\", but \"only\" denies more than that, and a reader may take \"first\" in the printed Douay-Rheims for something the other texts lack. No argument rests on it."
+required_result = "Say what those texts have, for example: \"In verse 2 the Greek and the proclaimed text say that this was the first enrolment and that it took place while Quirinius governed Syria; they do not say that he made it.\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-202"
+severity = "advisory"
+location = "sections/20-born-today.tex:173-174"
+problem = "The anagogical sense says that Augustine ends his comment on Psalm 105 \"with the body made immortal and God praised face to face\". At 105.37 the body is Christ's body, the Church: \"Ipsa est tertia consummatio corporis Christi ... usque ad ipsius corporis immortalitatem, regnum sempiternum perfecte laudantium ... facie ad faciem contemplantium\". The sentence as printed will be read of each person's body. It is also not where the comment ends: a long passage on the Antichrist follows."
+required_result = "Name whose body it is and drop \"ends\", for example: \"In his comment on Psalm 105, where he speaks of the Day from the Day, Augustine looks to the body of Christ, the faithful joined to their Head, made immortal and praising God for ever, because they see him face to face.\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-203"
+severity = "advisory"
+location = "sections/20-born-today.tex:46-48; sections/50-comparison.tex:30-35"
+problem = "\"Say it once\" is missed in two places. In section 20 the sentences from \"They differ over which birth\" to \"the raising up of Jesus\" repeat what the three paragraphs before them have just said of Augustine, Ambrose, Chrysostom and Hilary. The comparison then lists the same positions a third time, with those on Psalm 96:13, the shoulder and the good will, each already set out in its own section. These are two places, not a habit of the whole study."
+required_result = "In section 20 keep the first sentence, that all four confess the eternal Son truly born of Mary, and go straight to those who wrote about this Mass. In section 50 say what each disagreement changes for the interpretation that uses it, without listing every author's position again."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-204"
+severity = "advisory"
+location = "sections/40-child-who-rules.tex:23-29"
+problem = "Leo, Gregory of Nazianzus, Ephrem, Aquinas and Ambrose follow one another on the shoulder with about a sentence each. Only Leo's and Ambrose's words show any reasoning; Gregory, Ephrem and Aquinas are three names for one verdict. The next paragraph does draw the consequence, so this is one crowded passage and not the way the section argues."
+required_result = "Give Leo's point its room (the wood of the cross is a mockery to the wicked and the sceptre of his power to the faithful), keep Ambrose for his different word, and put Gregory, Ephrem and Aquinas in one sentence as agreeing."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-205"
+severity = "advisory"
+location = "sections/40-child-who-rules.tex:108, with sections/05-appointed-texts.tex:304 and sections/10-texts-in-setting.tex:145-146"
+problem = "Sections 05 and 10 say that the solemn blessing asks for God's peace and \"his good will\". Section 40 says that it asks \"for God's peace and for good will together\". In section 40 the question is whose good will the angels mean, so the change of wording matters there: a reader cannot tell whether the blessing is being used for God's favour or for a good will given to us."
+required_result = "Use one description of \"suae pacis et bonae voluntatis\" in all three places. If section 40 takes the phrase of a good will given to us, say there that this is how the study takes it."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-206"
+severity = "advisory"
+location = "sections/05-appointed-texts.tex:277-279, with sections/10-texts-in-setting.tex:142"
+problem = "Section 05 says that the words the Communion Antiphon leaves out are those \"which say whose glory it is\". Section 10 says, rightly, that the antiphon ends on \"eius\", \"his\", and that the glory was the Word's. So the antiphon does say whose glory it is; what it leaves out is what kind of glory."
+required_result = "In section 05 write, for example: \"It does not have the words 'the only begotten of the Father', which say what glory it is.\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-207"
+severity = "advisory"
+location = "sections/40-child-who-rules.tex:111-113"
+problem = "\"God, he adds elsewhere\" introduces Leo's Sermon 26.5 after Sermon 26.3. It is the same sermon, as the two references show."
+required_result = "Write \"later in the same sermon\"."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-208"
+severity = "advisory"
+location = "research/scope.md:226, with sections/30-two-appearings.tex:36-39"
+problem = "The study reports Bellarmine's judgment that both comings are the more probable sense (\"quod et nobis probabilius esse videtur\", on Psalm 95:9, p. 152 of the 1874 volume). The report is true to the page, which I read. The research row for Bellarmine records only his remark on the last words, and production-review.md says that the record lacks the other. The study is right and the record is behind it."
+required_result = "Add the judgment at verse 9 to the Bellarmine row in scope.md and to his entry on Psalm 95 in interpretations.md."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-209"
+severity = "advisory"
+location = "sections/85-liturgical-resolution.tex:28 (outside REVIEW_SCOPE)"
+problem = "\"No local choice was supplied for the options below, and none is assumed\" speaks of what the production was given. A reader of the appendix wants to know that the choices are open."
+required_result = "Write, for example: \"The options below are left open; each is for the celebrating community to choose.\""
+
+[[advisories]]
+stage = "study-review"
+id = "STU-210"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex:41-43"
+problem = "\"Dominus dixit ad me\" is said to stand \"in the margin of the Hadrianum, the sacramentary sent from Rome to Charlemagne\". The chant cues are not part of that book. They were written by another scribe in the margins of one ninth-century copy (Codex Ottobonianus 313, as Wilson and the shared Nativity record, finding 6, say), and that record warns that they do not date the chants to the eighth century. As printed, the sentence lets a reader think that the book Charlemagne received had the chant."
+required_result = "Say where the cue is, for example: \"A ninth-century copy of the Hadrianum, the sacramentary sent from Rome to Charlemagne, has it in the margin beside the prayers of this night.\""
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-101"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex ll. 31-37 (Authors and connections), with sections/concise/10-commentary.tex ll. 272-273"
+problem = "The scope note says that where the commentary links two texts of the Mass and names no author, \"the link is the study's own\". The commentary sets the angels' song of peace beside Isaiah's Prince of Peace and names nobody. Benedict XVI makes that link in his homily at this Mass in 2005 (the third part, on the word \"peace\"), and the accepted study credits him with it in its own scope note. The accepted study also says something more careful: no author was found in the works read, and others may have made the link. Shortening dropped that qualification. The list of links beside it is also uneven. It names Isaiah's child with the angel's words (Ambrose), which the concise study never reports, and leaves Bellarmine out of Psalm 96 with the birth of Christ, although the commentary reports him at ll. 163-165. This is advisory because no author's words are misreported and no interpretation rests on the note; the error gives an author too little credit."
+required_result = "Restore the qualification, for example: \"Where the commentary links two texts of the Mass and names no author, none was found in the works read for it, and others may have made the link\", keeping the exception for the response and the Alleluia verse. Credit Isaiah's Prince of Peace with the angels' song to Benedict XVI, in the list or at l. 272. Add Bellarmine to Psalm 96 with the birth of Christ, and drop the Ambrose entry or report his link in the commentary."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-102"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex ll. 128-129"
+problem = "Jerome's two explanations of the shoulder (the cross he carried, or the power of God's arm) have no locus. Every other author in the paragraph has one, and the accepted study gives this one. The References entry covers 9:1-7 as a whole, so a reader cannot tell where in it to look."
+required_result = "Add the locus the accepted study has: \\work{Commentary on Isaiah} III, on 9:6."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-103"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex ll. 190-192, with the table at ll. 315-316"
+problem = "Augustine's advice to be merciful before the judge comes (95.15) closes the paragraph on The Child Who Rules. The closing table gives the same saying to Two Appearings as its moral sense, and so does the accepted study. A reader who is learning which interpretation asks what meets the saying under one title and then finds it under another."
+required_result = "Move the sentence \"If you want to have him merciful ... in plenty (95.15)\" to the end of the Two Appearings paragraph, after l. 185, naming Augustine again there. Leave \"because he gave the price for the whole\" with its locus in The Child Who Rules."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-104"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex ll. 214-215"
+problem = "The paragraph on Bernard and the manger ends with two sentences on \"Fear not\", which say that these were the first words to the shepherds and that the Alleluia verse leaves the fear out while the Gospel keeps both. The themes pages have already said that the Alleluia verse leaves out \"Fear not\" (04-themes.tex ll. 59-60). Nothing is concluded from it here, so the reader looks for a point about Two Appearings that is not made."
+required_result = "End the paragraph at \"the child whom the shepherds were sent to find\", or say in one plain sentence what the angel's \"Fear not\" does for Two Appearings, using only what the accepted study already says."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-105"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex ll. 139-141"
+problem = "\"There is no moment when he is not yet a king\" is a double negative in the sentence that carries the whole answer of The Child Who Rules. An adult hearing or reading it once has to work out that it means he is a king from the start. This is a single instance; the prose around it is plain."
+required_result = "Say it directly and keep \"one can say\", for example: \"If it means the cross, one can say that he rules by carrying, and that he is a king from the beginning.\""
