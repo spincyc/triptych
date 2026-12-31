@@ -1,0 +1,21 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.epistolae-ad-romanos-inchoata-expositio.2026-sophia-scriptura-claude.checked-text-58c257c9"
+edition_id = "edition.augustine.epistolae-ad-romanos-inchoata-expositio.2026-sophia-scriptura-claude"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "The site says that its translations, notes and data are in the public domain under CC0 1.0, and that the original-language texts keep the licence of their edition (https://sophiascriptura.com/about/ and https://sophiascriptura.com/fathers/augustine-epistulae-romanos-inchoata/, read 30 December 2026). The Latin is not retained."
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/data/idx/text/augustine-epistulae-romanos-inchoata.json"
+retrieved = "2026-12-30"
+provenance = "The English of sections 4, 5, 6, from the retained JSON extract."
+sha256 = "58c257c93e975aa623bee19beb758511593c01516f504514bba4f53af77f2639"
+byte_size = 10031
+path = "src/sources/works/augustine/epistolae-ad-romanos-inchoata-expositio/editions/2026-sophia-scriptura-claude/artifacts/checked-text-58c257c9/source.txt"
+derived_from = "artifact.augustine.epistolae-ad-romanos-inchoata-expositio.2026-sophia-scriptura-claude.english-json-d403022e"
+transformation = "Write each paragraph of the English field on one LF-terminated UTF-8 line, with runs of white space made one space. No word or punctuation mark is changed."
+encoding = "utf-8"
+indexable = true

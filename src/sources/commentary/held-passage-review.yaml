@@ -30,7 +30,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   The same day''s review records Bernold and Sicard on the octave of the Nativity, who explain the day and its
   chants and no verse.
   A 2026-12-30 review adds the preface of Bede''s Retractatio on Acts, which expounds no verse,
-  and three passages of Schuster on Christmas Day, two of which await a correction of their work record.'
+  and three passages of Schuster on Christmas Day, two of which await a correction of their work record.
+  A 2026-12-30 review for a Spanish study of the Vigil of the Nativity adds section 19 of Jerome against
+  Helvidius and one reply of Summa Theologiae III q. 29 a. 2, which expound no verse.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -47756,3 +47758,15 @@ reviews:
     of Christ in body and of his members by charity, and how the Church is both in spirit. He uses words of Matthew 9:15,
     Matthew 12:50 and 1 Timothy 1:5 in his own sentences and explains none of them here. He expounds Matthew 12:46-50 in
     chapters 3 and 5, which this passage does not contain; a passage of those chapters would take that Scripture link.
+- passage_id: passage.jerome.adversus-helvidium.1845-migne-pl23.19
+  passage_sha256: 40143aa6838aeaee2690f9d266f4316ce9763951dbdcc012419112455fc6b8ad
+  disposition: no-scripture-commentary
+  basis: PL 23, col. 203A-B. Jerome argues from what Scripture says and does not say that Mary did not marry after
+    the birth and that Joseph too lived in virginity. He names no verse and expounds none. Section 4 of the same
+    tract, on Matthew 1:18-24 and Luke 2, has its own Catena link.
+- passage_id: passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-29-2-reply-1
+  passage_sha256: e04f7efe12c3db439cc17442ff27024363eac80bddbac76ce4da0c98b8c93080
+  disposition: no-scripture-commentary
+  basis: Summa theologiae III, q. 29, a. 2, ad 1. One sentence on the sense in which Jerome, against Helvidius,
+    uses the word husband. It expounds Jerome and no verse. The corpus of the article, on Matthew 1:20, has its own
+    Catena link.

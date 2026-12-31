@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jerome.adversus-helvidium.1845-migne-pl23.4-checked-text-bba83f0b"
+edition_id = "edition.jerome.adversus-helvidium.1845-migne-pl23"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The ancient Latin and the Paris printing of 1845 are in the United States public domain (the parent leaf's rights_basis gives the reasoning). Only Jerome's words and the printing's references and bracketed variants are transcribed, with no host markup and no optical text."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Checked on 2026-12-30 against the page images ia-leaf-n94 (cols. 185-186) and ia-leaf-n95 (cols. 187-188) of this edition; derived_from names the first. It was compared by script with the web text of the same printing, https://la.wikisource.org/w/index.php?title=De_virginitate_B._Mariae_(Hieronymus)&action=raw, fetched on 2026-12-30 (52,166 bytes, SHA-256 c48ffeb1ebcdea182ff03c9cd2b32c113eb3be6102bfd9f3b68848d4769965fc); the page was followed. The two differ in one word, apart from ligatures: the page has patrem eum dixerint, the web text patrem cum dixerint."
+retrieved = "2026-12-30"
+sha256 = "bba83f0bbf4b937bc146806960c47912ea8508c0091276b708d5235d287dcaa9"
+byte_size = 6369
+path = "src/sources/works/jerome/adversus-helvidium/editions/1845-migne-pl23/artifacts/4-checked-text-bba83f0b/4.txt"
+derived_from = "artifact.jerome.adversus-helvidium.1845-migne-pl23.ia-leaf-n94-be69bd2a"
+transformation = "Read on the page images, in crops of the unmodified bytes, and written with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator. The printed wording, spelling, ligatures, capitals, punctuation, Scripture references and bracketed variants are kept; the printer's spaces before punctuation are closed and line-end hyphens are joined. Italics, small capitals, note marks, running heads, column letters, the section number and Vallarsi's page numbers in the text are omitted. The editors' heading of the section, Hieronymus. Præpositio ante quid ostendit. Maria quare virgo sponsata conceperit, is omitted. A locator names the column in which its line begins."
+indexable = true
+encoding = "utf-8"

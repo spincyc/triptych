@@ -395,6 +395,65 @@ fragments:
     first_verse: 23
     last_chapter: 3
     last_verse: 23
+- passage_id: passage.rabanus-maurus.commentariorum-in-matthaeum.1864-migne-pl107.1-1-19
+  work_id: work.rabanus-maurus.commentariorum-in-matthaeum
+  work_alias:
+    author: Rabanus Maurus
+    work: Commentariorum in Matthaeum libri VIII
+  composition_date_unestablished: The work record establishes no date of composition.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 19
+    last_chapter: 1
+    last_verse: 19
+  basis: PL 107, cols. 748–749, the comment on Matthew 1:19 entire, from its lemma to the next. Isaiah’s prophecy
+    of the virgin and Peter’s words in Luke 5:8 are used in support and receive no extent.
+- passage_id: passage.augustine.epistulae.2026-sabbatismus-es.153.9
+  work_id: work.augustine.epistulae
+  no_harvest_alias: The Augustine groups in work-aliases.yaml include no group for his collected letters.
+  composition_date_unestablished: The Spanish edition gives no year for this letter, and the work record none.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 20
+  basis: Letter 153 §9 entire. Augustine explains why Joseph, who took Mary for an adulteress, is called just for
+    not wishing to expose her, and what the angel taught him. He sets him beside the judges of the adulteress of
+    John 8, whom Christ called back to mercy without rejecting the Law.
+  additional_extents:
+  - token: John
+    first_chapter: 8
+    first_verse: 3
+    last_chapter: 8
+    last_verse: 7
+  english_versions:
+  - passage_id: passage.augustine.epistulae.2026-sophia-scriptura-claude.153.9
+    coverage: whole
+    basis: Section 9 entire, a machine translation from the Latin of CSEL 44; the Spanish and the English cover the same section. https://sophiascriptura.com/p/augustine-epistulae/153-9
+- passage_id: passage.augustine.epistulae.2026-sophia-scriptura-claude.153.9
+  work_id: work.augustine.epistulae
+  no_harvest_alias: The Augustine groups in work-aliases.yaml include no group for his collected letters.
+  composition_date_unestablished: The English edition gives no year for this letter, and the work record none.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 20
+  basis: Letter 153 §9 entire, in English. Augustine explains why Joseph, who took Mary for an adulteress, is called just for
+    not wishing to expose her, and what the angel taught him. He sets him beside the judges of the adulteress of
+    John 8, whom Christ called back to mercy without rejecting the Law.
+  additional_extents:
+  - token: John
+    first_chapter: 8
+    first_verse: 3
+    last_chapter: 8
+    last_verse: 7
 - passage_id: passage.bernard-of-clairvaux.homiliae-super-missus-est.1921-dublin-luddy.3.11
   work_id: work.bernard-of-clairvaux.homiliae-super-missus-est
   work_alias:
@@ -86159,6 +86218,41 @@ fragments:
   basis: "NPNF I.6, Sermon I, sections 16-21. Augustine quotes and explains the angel's words in Matt 1:20-21: Joseph is Mary's husband, and is told to name a child not of his seed. He goes through Luke 2:42-51, on Mary's 'Thy father and I', the Lord's answer and his obedience to both parents. In section 20 he explains Christ's question about David's son (Matt 22:42-46) by 'according to the flesh' in Rom 1:3. Texts cited only in support have no range here."
   composition_date_unestablished: The work record has no composed year. The sermon's opening places it soon after a
     festival of the Lord's Nativity and names no year.
+- passage_id: passage.augustine.sermo-51.1845-migne-pl38.51.16-21
+  work_id: work.augustine.sermo-51
+  no_harvest_alias: The harvest has no reviewed group for Augustine's Sermo 51.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 21
+  additional_extents:
+  - token: Matt
+    first_chapter: 22
+    first_verse: 42
+    last_chapter: 22
+    last_verse: 46
+  - token: Luke
+    first_chapter: 2
+    first_verse: 42
+    last_chapter: 2
+    last_verse: 51
+  - token: Rom
+    first_chapter: 1
+    first_verse: 3
+    last_chapter: 1
+    last_verse: 3
+  basis: PL 38, cols. 342-345, sections 16-21. Augustine explains the angel's words to Joseph (Matt 1:20-21), the finding
+    in the Temple, Mary's 'Thy father and I' and the subjection to both parents (Luke 2:42-51), and Christ's question about
+    David's son (Matt 22:42-46) with Rom 1:3.
+  composition_date_unestablished: The work record has no composed year. The sermon's opening places it soon after a festival
+    of the Lord's Nativity and names no year.
+  english_versions:
+  - passage_id: passage.augustine.sermo-51.ccel-web-2026-09-17.51.16-21
+    coverage: whole
+    basis: MacMullen's sections 16-21 carry the same numbers and bounds as the Latin.
 - passage_id: passage.augustine.sermo-51.ccel-web-2026-09-17.51.26-30
   work_id: work.augustine.sermo-51
   no_harvest_alias: The harvest has no reviewed group for Augustine's Sermo 51.
@@ -86183,6 +86277,59 @@ fragments:
   basis: "NPNF I.6, Sermon I, sections 26-30. Augustine compares 'Jacob begat Joseph' (Matt 1:16) with 'the son of Heli' (Luke 3:23) and explains them by birth and by adoption or kinship. In section 30 he explains 'Being a just man' (Matt 1:19), the angel's command to name the child (1:20-21), and 'supposed' in Luke 3:23. The texts on adoption and the naming of John are cited in support and have no range here."
   composition_date_unestablished: The work record has no composed year. The sermon's opening places it soon after a
     festival of the Lord's Nativity and names no year.
+- passage_id: passage.augustine.sermo-51.1845-migne-pl38.51.26-29
+  work_id: work.augustine.sermo-51
+  no_harvest_alias: The harvest has no reviewed group for Augustine's Sermo 51.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 16
+    last_chapter: 1
+    last_verse: 16
+  additional_extents:
+  - token: Luke
+    first_chapter: 3
+    first_verse: 23
+    last_chapter: 3
+    last_verse: 23
+  basis: PL 38, cols. 348-350, sections 26-29 entire. Augustine sets 'Jacob begot Joseph' (Matt 1:16) beside 'who was
+    of Heli' (Luke 3:23) and explains both by birth and by adoption or kinship. The texts on adoption are cited in
+    support and receive no extent.
+  composition_date_unestablished: The work record has no composed year, and the printed columns give no date for these
+    sections.
+  english_versions:
+  - passage_id: passage.augustine.sermo-51.ccel-web-2026-09-17.51.26-30
+    coverage: whole
+    basis: MacMullen's sections 26-29 carry the same numbers and bounds as the Latin. His section 30 follows them in this
+      passage.
+- passage_id: passage.augustine.sermo-51.1845-migne-pl38.51.30
+  work_id: work.augustine.sermo-51
+  no_harvest_alias: The harvest has no reviewed group for Augustine's Sermo 51.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 19
+    last_chapter: 1
+    last_verse: 21
+  additional_extents:
+  - token: Luke
+    first_chapter: 3
+    first_verse: 23
+    last_chapter: 3
+    last_verse: 23
+  basis: PL 38, cols. 350-351, section 30 entire. Augustine takes the just man of Matt 1:19 with his just wife, to whose
+    justice the Holy Spirit gave a son, and quotes the angel's words in verses 20-21 to show that Joseph too is told
+    to name the child. He then explains why Joseph was supposed to be the father (Luke 3:23). Luke 1:31, 1:59-63,
+    2:7 and 2:48 are quoted or used in support and receive no extent.
+  composition_date_unestablished: The work record has no composed year, and the printed columns give no date for this
+    section.
+  english_versions:
+  - passage_id: passage.augustine.sermo-51.ccel-web-2026-09-17.51.26-30
+    coverage: whole
+    basis: MacMullen's section 30, the last in this passage, carries the same number and bounds as the Latin. Sections
+      26-29 come before it.
 - passage_id: passage.john-chrysostom.homiliae-in-matthaeum.1888-prevost-riddle-npnf1-10-ccel.57.1-two-advents
   work_id: work.john-chrysostom.homiliae-in-matthaeum
   work_alias:
@@ -88963,6 +89110,274 @@ fragments:
   - passage_id: passage.leo-the-great.sermones.feltoe-npnf2-12-1895-ccel.51.8
     coverage: whole
     basis: "Both extend the instruction from the three apostles to the whole Church, repeat the Father’s command and close with the doxology."
+- passage_id: passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-9-2
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: No harvested title group identifies Adversus haereses. The five books in the Spanish edition identify
+    Irenaeus and the work.
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the episcopate
+    of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is undated.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 23
+  basis: Section 3.9.2. Irenaeus asks which Lord’s angel speaks in Matt 1:20 and answers from Matt 2:15 and 1:22–23. He
+    applies to the virgin’s child the oath of Ps 131:10–11 and the star of Num 24:17, and explains the coming of the Magi
+    and their three gifts (Matt 2:2, 11).
+  additional_extents:
+  - token: Matt
+    first_chapter: 2
+    first_verse: 2
+    last_chapter: 2
+    last_verse: 2
+  - token: Matt
+    first_chapter: 2
+    first_verse: 11
+    last_chapter: 2
+    last_verse: 11
+  - token: Matt
+    first_chapter: 2
+    first_verse: 15
+    last_chapter: 2
+    last_verse: 15
+  - token: Ps
+    first_chapter: 131
+    first_verse: 10
+    last_chapter: 131
+    last_verse: 11
+  - token: Num
+    first_chapter: 24
+    first_verse: 17
+    last_chapter: 24
+    last_verse: 17
+- passage_id: passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-16-2
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: No harvested title group identifies Adversus haereses. The five books in the Spanish edition identify
+    Irenaeus and the work.
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the episcopate
+    of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is undated.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 23
+  basis: Section 3.16.2. Irenaeus explains Matt 1:1 by the promises to David and Abraham, Matt 1:18 as removing suspicion,
+    and Matt 1:20–23 as the fulfilment of the promise to the fathers. He argues from the name Christ alone in Matt 1:18
+    that Jesus and Christ are one.
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 1
+- passage_id: passage.peter-chrysologus.sermones.2026-sabbatismus-spanish.sermo-145
+  work_id: work.peter-chrysologus.sermones
+  work_alias:
+    author: Peter Chrysologus
+    work: Sermones
+  composition_date_unestablished: The work record dates the collection to the fifth century only, and this Spanish edition
+    gives no closer date of the sermon.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 21
+  basis: 'Sermo 145, whole, Spanish lines 1106–1113. Chrysologus expounds Matthew 1:18–21: how Joseph is just, why he thought
+    of dismissing Mary, son of David, the child of the Holy Spirit, and the name Jesus. The extents are those of the Latin
+    passage: he applies to Mary’s child the oath of Ps 131:11, argues from the glory of the Word made flesh (John 1:14),
+    and glosses Emmanuel (Matt 1:23).'
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 23
+    last_chapter: 1
+    last_verse: 23
+  - token: Ps
+    first_chapter: 131
+    first_verse: 11
+    last_chapter: 131
+    last_verse: 11
+  - token: John
+    first_chapter: 1
+    first_verse: 14
+    last_chapter: 1
+    last_verse: 14
+- passage_id: passage.jerome.commentariorum-in-evangelium-matthaei.2026-sabbatismus-spanish.liber-1-1
+  work_id: work.jerome.commentariorum-in-evangelium-matthaei
+  work_alias:
+    author: Jerome
+    work: Commentariorum in Matthaeum Libri IV
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 1
+    last_chapter: 1
+    last_verse: 16
+  basis: Sabbatismus, Spanish lines 7–14, the translation of the Latin unit on Matt 1:1–16 (PL 26:22a–23c). Jerome explains
+    the order of names in Matt 1:1 by the promises to Abraham and David, the women of the genealogy, the omitted kings,
+    the two Jechoniahs and the word husband in Matt 1:16.
+  english_versions:
+  - passage_id: passage.jerome.commentariorum-in-evangelium-matthaei.2026-sophia-scriptura-claude.liber-1-1
+    coverage: whole
+    basis: The English follows the complete Latin unit, as the Latin passage’s own edge records. The Spanish follows the
+      same Latin unit.
+- passage_id: passage.gregory-the-great.homiliae-in-evangelia.2026-sabbatismus-spanish.38.3
+  work_id: work.gregory-the-great.homiliae-in-evangelia
+  work_alias:
+    author: Gregory the Great
+    work: Homiliae in Evangelia
+  composition_date_unestablished: The work description places the collection around 590–592. The Spanish text gives no year
+    for this homily.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 22
+    first_verse: 2
+    last_chapter: 22
+    last_verse: 4
+  basis: Homily XXXVIII §3 entire, Spanish line 392, on the king, his son’s wedding and the two sendings of the servants.
+    Gregory reads the wedding as the union of the Son with human nature in the Virgin’s womb, without two persons, and with
+    the Church. He applies to the Virgin’s womb the bridegroom’s chamber of Ps 18:6.
+  additional_extents:
+  - token: Ps
+    first_chapter: 18
+    first_verse: 6
+    last_chapter: 18
+    last_verse: 6
+- passage_id: passage.jerome.adversus-helvidium.1893-npnf2-6-ccel.4
+  work_id: work.jerome.adversus-helvidium
+  no_harvest_alias: None of the harvest's groups for Jerome is Adversus Helvidium.
+  text_date: 383
+  text_date_basis: The volume's introduction says that the tract appeared about 383, when Jerome and Helvidius were both
+    at Rome and Damasus was Pope.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 20
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 24
+    last_chapter: 1
+    last_verse: 24
+  - token: Luke
+    first_chapter: 2
+    first_verse: 27
+    last_chapter: 2
+    last_verse: 27
+  - token: Luke
+    first_chapter: 2
+    first_verse: 41
+    last_chapter: 2
+    last_verse: 41
+  - token: Luke
+    first_chapter: 2
+    first_verse: 43
+    last_chapter: 2
+    last_verse: 43
+  - token: Luke
+    first_chapter: 2
+    first_verse: 48
+    last_chapter: 2
+    last_verse: 48
+  basis: Section 4. Jerome expounds 'before they came together' (Matthew 1:18) and the title of wife in 1:20 and 1:24. He
+    then quotes Luke 2:27, 2:41, 2:43 and Mary's words in 2:48 to say in what sense Joseph is called father and parent.
+    The laws of Deuteronomy and Isaiah 7:14 are cited as proofs and receive no edge.
+- passage_id: passage.jerome.adversus-helvidium.1845-migne-pl23.4
+  work_id: work.jerome.adversus-helvidium
+  no_harvest_alias: None of the harvest's groups for Jerome is Adversus Helvidium.
+  text_date: 383
+  text_date_basis: Vallarsi's Admonitio in PL 23, cols. 183-184, puts the book in 383. Jerome was in Rome with Damasus from
+    the end of 382, Damasus died at the end of 384, and Letter 22, of the first part of 384, already speaks of the book.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 20
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 24
+    last_chapter: 1
+    last_verse: 24
+  - token: Luke
+    first_chapter: 2
+    first_verse: 27
+    last_chapter: 2
+    last_verse: 27
+  - token: Luke
+    first_chapter: 2
+    first_verse: 33
+    last_chapter: 2
+    last_verse: 33
+  - token: Luke
+    first_chapter: 2
+    first_verse: 41
+    last_chapter: 2
+    last_verse: 41
+  - token: Luke
+    first_chapter: 2
+    first_verse: 43
+    last_chapter: 2
+    last_verse: 43
+  - token: Luke
+    first_chapter: 2
+    first_verse: 48
+    last_chapter: 2
+    last_verse: 48
+  basis: Section 4, PL 23, cols. 185-188B. Jerome expounds 'before they came together' (Matt 1:18) and the title of wife
+    in 1:20 and 1:24. He then quotes Luke 2:27, 2:33, 2:41, 2:43 and Mary's words in 2:48 to say in what sense Joseph is
+    called father. The laws of Deuteronomy, Isaiah 7:14 and Luke 1:34 are cited as proofs and receive no edge.
+  english_versions:
+  - passage_id: passage.jerome.adversus-helvidium.1893-npnf2-6-ccel.4
+    coverage: excerpt
+    basis: The English was read against the Latin. It follows the section from beginning to end, but it leaves out the quotation
+      of Luke 2:33, which stands in the Latin between those of 2:27 and 2:41.
+    book: Matt
+- passage_id: passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-29-1-corpus
+  work_id: work.thomas-aquinas.summa-theologiae
+  no_harvest_alias: The aliases for Thomas Aquinas include neither Summa theologiae nor Summa theologica.
+  composition_date_unestablished: The work record and the Latin text of III, question 29, give no date for the composition
+    of this article.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 18
+    last_chapter: 1
+    last_verse: 18
+  basis: Thomas gives the reasons why Christ was born of a betrothed virgin. The article rests on Matt 1:18, 'when his mother
+    Mary was betrothed to Joseph', which the sed contra quotes with Luke 1:27. The corpus itself quotes no verse. Among
+    the reasons is that Joseph should bring the child up, and for this he is called his father.
+- passage_id: passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-29-2-corpus
+  work_id: work.thomas-aquinas.summa-theologiae
+  no_harvest_alias: The aliases for Thomas Aquinas include neither Summa theologiae nor Summa theologica.
+  composition_date_unestablished: The work record and the Latin text of III, question 29, give no date for the composition
+    of this article.
+  numbering: vulgate
+  extent:
+    token: Matt
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 20
+  basis: 'Thomas explains why the angel calls Mary the wife of Joseph (Matt 1:20): the marriage was true by the union of
+    souls and the consent of both, and had its second perfection in the bringing up of the child, though not in union of
+    the flesh.'
 - passage_id: passage.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895.christmas-handbooks-leo-sermo-36.1
   work_id: work.leo-the-great.sermones
   no_harvest_alias: Leo’s reviewed harvest group is his sermons on the Lord’s Passion. This sermon concerns the Epiphany.
