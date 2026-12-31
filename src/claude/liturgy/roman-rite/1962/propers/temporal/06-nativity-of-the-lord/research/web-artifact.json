@@ -1,7 +1,19 @@
 {
-  "document": "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord",
+  "schema": 2,
   "provider": "claude",
-  "schema": 1,
-  "sha256": "1265476e7aecf87853590ab88522e8a590f0325ff98e06b1c979be8c362e8f03",
-  "web": "build/web/claude/liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord.md"
+  "document": "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord",
+  "outputs": {
+    "canonical": {
+      "id": "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord",
+      "sha256": "81b900b05dad9ef969703244539d356d2ef04280a7cab88690b6dfe01fcd9f85"
+    },
+    "synthesis": {
+      "id": "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-synthesis",
+      "sha256": "eb485882d76b0a8acf639daab5517cdd6778190c0ca0c206d04a66500daacc2e"
+    },
+    "homily": {
+      "id": "liturgy/roman-rite/1962/propers/temporal/06-nativity-of-the-lord-homily",
+      "sha256": "3c235b79e6349befc76d966681ef3da99f4a743ffb5ee167a434e2676b12005b"
+    }
+  }
 }
