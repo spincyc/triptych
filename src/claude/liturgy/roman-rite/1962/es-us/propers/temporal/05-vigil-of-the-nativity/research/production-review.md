@@ -290,3 +290,57 @@ Spanish page with Mt 1:18-24 (18 December 2026) refused a script, so the compari
 script was not repeated; nine phrases of the retelling were put to the page through a
 reading tool, which reported one of four words in common («pensó dejarla en secreto»,
 unchanged from iteration 0). No PDF was built and no web page of the guide was inspected.
+
+## Publication
+
+31 December 2026. Install-publication, iteration 0, run a137535a83628327 of proper-study
+v26, by Claude Opus 5.6 in a fresh Claude Code session. No finding was handed to it. It
+changed no sentence of the study, the concise study or the homily, and no research record
+but this one.
+
+**Reviews.** The dispositions are those in the run's own record. The hash is the start of
+the SHA-256 that the run records for the last result.
+
+| Review | Iterations | Last result |
+| --- | --- | --- |
+| Research | 0 changes required; 1 pass; 2 changes required; 3 pass | `ed5aa87c8b810a49` |
+| Expansive study | 0 and 1 changes required; 2 pass | `0008e5fdad85cf5f` |
+| Concise study | 0 pass | `384ca4f148615e6b` |
+| Homily | 0 changes required; 1 pass | `d4c101983ffe01df` |
+| Source checks before the web page | 0 pass | `97af5c9c6c70bfc4` |
+| Web page of the expansive study | 0 pass | `c53cad3158853fd1` |
+
+The inputs of the five reviews were computed before and after the edits of this stage. Each
+of the five sets is the same before and after.
+
+**Web page.** The expansive study was converted again from its committed sources before
+anything was edited. The result is the reviewed page byte for byte, SHA-256
+`c45b66ee4c6e8d9970eee1f0d6a2e95790fa97ee08656e227679295c5a5048aa`, as in
+`research/web-artifact.json`. `web-edition.toml` records the passed web review as the
+inspection of that page, with its limits. The web pages of the concise study and the homily
+have had no web review; only the converter's checks cover them.
+
+**Release records.** The study, the concise study and the homily each have one, made with
+`tools/release-bindings add-publication`, with the status `alpha` under the standing
+authorization `perpetual-public-repository-2026`.
+
+**Catalog.** In `es/library/traditional-latin-mass.md` the Claude cell of row 05, until now
+`Previsto` with a link to the English study, links the three Spanish web pages. The page has
+one publication marker for this guide, in Claude's name because ChatGPT is the primary
+provider. No other cell, row or marker was changed, and the English catalog was not touched.
+
+**Advisories.** Nineteen stand, none of them blocking: one on the research, five on the
+study, six on the concise study, five on the homily and two on the web page.
+`evaluations/blocking-findings-v1.toml` has them all. They are left as they are, because
+this stage may not change a reviewed text.
+
+**Print.** No print export was asked for, and none was made.
+
+**Checks.** With the edits in place, these exited 0 for this guide: the publication-phase
+check of `scripts/_proper_study.py`, the conversion check of all three web pages,
+`check-web-edition`, `document-library check`, `document-schema check --phase content`,
+`document-types refresh --check` and, for the whole repository, `release-bindings status`
+and `check-generation-metadata`. The public-release check stops in this checkout, because
+the browser data have not been built here. With the browser data of another checkout of this
+repository it exits 0, and it includes the comparison of the Spanish catalog with the
+English one. The checks of the whole site and the deployment come after this record.
