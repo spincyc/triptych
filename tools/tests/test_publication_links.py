@@ -1,7 +1,6 @@
 """A catalog identity marker cannot replace a reader's publication link."""
 from __future__ import annotations
 
-from collections import Counter
 import re
 import unittest
 
@@ -47,7 +46,7 @@ class PublicationLinksTest(unittest.TestCase):
             self.fixture.root / "build/public-alpha/site",
         )
         self.assertEqual(len(errors), 1)
-        self.assertIn("copied PDF is not reachable", errors[0])
+        self.assertIn("publication is not reachable from library/test.html", errors[0])
 
     def test_commented_out_pdf_link_is_not_visible_catalog_ownership(self) -> None:
         for comment in ("<!-- [PDF](../pdf/gpt/work.pdf) -->",
@@ -61,19 +60,31 @@ class PublicationLinksTest(unittest.TestCase):
 
 
 class RepositoryPublicationLinksTest(unittest.TestCase):
-    def test_every_released_pdf_has_one_visible_link_in_its_own_catalog(self) -> None:
-        tool = fixtures.load_tool()
+    def test_every_released_edition_has_one_visible_link_in_its_own_catalog(self) -> None:
+        """An edition with a PDF owns its PDF link, one without owns its Read link.
+
+        Each language has its own library; another language's may point here as well.
+        """
+        tool, root = fixtures.load_tool(), fixtures.REPOSITORY_ROOT
         included = tool.included_publications(tool.publication_map(tool.load_manifest()), False)
-        links = {}
-        for catalog in sorted({row["catalog"] for row in included.values()}):
-            text = (fixtures.REPOSITORY_ROOT / catalog).read_text(encoding="utf-8")
-            # HTML comments establish ownership, never reader-visible links.
-            visible = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
-            links[catalog] = Counter(tool.PDF_LINK_RE.findall(visible))
+        own = {kind: {} for kind in ("pdf", "web")}
+        for prefix in ["", *(language.prefix for language in tool._site_chrome.prefixed_languages())]:
+            for path in sorted((root / prefix / "library").glob("*.md")):
+                catalog = path.relative_to(root).as_posix()
+                language = tool._site_chrome.path_language(catalog).tag
+                text = path.read_text(encoding="utf-8")
+                # A row that only refers to an edition says so, and does not own it.
+                rows = [line for line in text.splitlines() if "triptych-publication-reference:" not in line]
+                # HTML comments establish ownership, never reader-visible links.
+                visible = re.sub(r"<!--.*?-->", "", "\n".join(rows), flags=re.DOTALL)
+                for kind, pattern in (("pdf", tool.PDF_LINK_RE), ("web", tool.WEB_LINK_RE)):
+                    for identity in pattern.findall(visible):
+                        if tool._site_languages.publication_language(identity[1]) == language:
+                            own[kind].setdefault(identity, []).append(catalog)
         for identity, publication in included.items():
             with self.subTest(identity=identity):
-                self.assertEqual(links[publication["catalog"]][identity], 1)
-                self.assertEqual(sum(rows[identity] for rows in links.values()), 1)
+                homes = own["pdf"].get(identity) or own["web"].get(identity)
+                self.assertEqual(homes, [tool.publication_catalog(identity, publication)])
 
     def test_named_provider_columns_link_only_their_own_editions(self) -> None:
         for catalog in sorted((fixtures.REPOSITORY_ROOT / "library").glob("*.md")):

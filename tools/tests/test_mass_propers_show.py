@@ -15,23 +15,35 @@ ROOT = Path(__file__).resolve().parents[2]
 
 class MassPropersShowTests(unittest.TestCase):
     def test_bible_passages_carry_local_wording_claims(self) -> None:
-        result = subprocess.run(
-            [
-                str(ROOT / "tools/mass-propers"), "show", "--calendar", "roman-1962",
-                "--mass", "s-luciae-virginis-martyris", "--bible", "clementine-vulgate",
-                "--lang", "la", "--format", "text",
-            ],
-            cwd=ROOT, capture_output=True, text=True, check=True,
-        )
-        def section(name: str, following: str) -> str:
-            return result.stdout.split(f"\n{name}\n", 1)[1].split(f"\n{following}\n", 1)[0]
+        def show(mass: str) -> str:
+            return subprocess.run(
+                [
+                    str(ROOT / "tools/mass-propers"), "show", "--calendar", "roman-1962",
+                    "--mass", mass, "--bible", "clementine-vulgate",
+                    "--lang", "la", "--format", "text",
+                ],
+                cwd=ROOT, capture_output=True, text=True, check=True,
+            ).stdout
 
-        alleluia = section("Alleluia", "Gospel")
-        communion = section("Communion", "Postcommunion")
-        collect = section("Collect", "Epistle")
+        def section(shown: str, name: str, following: str) -> str:
+            return shown.split(f"\n{name}\n", 1)[1].split(f"\n{following}\n", 1)[0]
 
-        self.assertIn("Bible reconstruction · Missal wording not established", alleluia)
-        self.assertLess(alleluia.index("Bible reconstruction"), alleluia.index("Speciosus forma"))
+        lucy = show("s-luciae-virginis-martyris")
+        alleluia = section(lucy, "Alleluia", "Gospel")
+        communion = section(lucy, "Communion", "Postcommunion")
+        collect = section(lucy, "Collect", "Epistle")
+
+        # Since 2026-12-23 (8c8103a230) St Lucy's Alleluia has the Missal's own
+        # words, so the Bible verse stands beside them and is no reconstruction.
+        # St Pius X's Alleluia still has only its citation.
+        reconstructed = section(show("s-pii-x-papae-confessoris"), "Alleluia", "Gospel")
+        self.assertIn("Bible reconstruction · Missal wording not established", reconstructed)
+        self.assertLess(reconstructed.index("Bible reconstruction"), reconstructed.index("Parasti in conspectu"))
+        self.assertNotIn("shown separately from the Missal text", reconstructed)
+        self.assertIn("Bible text · clementine-vulgate · shown separately from the Missal text", alleluia)
+        self.assertLess(alleluia.index("Bible text"), alleluia.index("Speciosus forma"))
+        self.assertLess(alleluia.index("Speciosus forma"), alleluia.index("Alleluia, alleluia. ℣. Diffusa est"))
+        self.assertNotIn("Bible reconstruction", alleluia)
         self.assertIn("Bible text · clementine-vulgate · shown separately from the Missal text", communion)
         self.assertLess(communion.index("Bible text"), communion.index("Sin* Principes"))
         self.assertLess(communion.index("Sin* Principes"), communion.index("quasi qui invenit spolia multa"))

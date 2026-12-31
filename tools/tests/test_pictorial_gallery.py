@@ -175,7 +175,10 @@ class PictorialGalleryTest(unittest.TestCase):
         # the entire corpus to ask about this single generated page.
         with ExitStack() as stack:
             for name in ("included_document_pages", "included_web_figures", "source_print_pages",
-                         "publication_reader_routes", "web_data_files", "web_browser_pages"):
+                         "publication_reader_routes", "web_data_files", "web_browser_pages",
+                         # Since 2026-12-12 (95badbddf6) Bible chapters are packed
+                         # from browser data, which this gallery does not read.
+                         "bible_book_pack_sources"):
                 stack.enter_context(mock.patch.object(self.tool, name, return_value={}))
             stack.enter_context(mock.patch.object(self.tool, "native_print_pages", return_value={"pages": {}}))
             stack.enter_context(mock.patch.object(self.tool, "native_tex_catalog", return_value={"assets": {}}))
@@ -538,6 +541,8 @@ class PostconciliarPictorialGalleryTest(unittest.TestCase):
             for name in (
                 "included_document_pages", "included_web_figures", "source_print_pages",
                 "publication_reader_routes", "web_data_files", "web_browser_pages",
+                # Since 2026-12-12 (95badbddf6), as in the 1962 gallery's test above.
+                "bible_book_pack_sources",
             ):
                 stack.enter_context(mock.patch.object(self.tool, name, return_value={}))
             stack.enter_context(mock.patch.object(self.tool, "native_print_pages", return_value={"pages": {}}))

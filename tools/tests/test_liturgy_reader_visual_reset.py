@@ -450,6 +450,20 @@ class LiturgyReaderVisualResetTest(unittest.TestCase):
                 dependency = b'<script src="day-study.js"></script>\n'
                 self.assertEqual(source.count(dependency), 1, name)
                 source = source.replace(dependency, b"", 1)
+            if name == "reader-visual-reset.css":
+                # 2026-11-23 (2361a7d58e): the three font stacks became the
+                # site's shared type roles. Put them back, so that the original
+                # visual bytes stay pinned and only these lines may differ.
+                for shared, original in (
+                    (b"  --vr-serif: var(--serif);\n",
+                     b'  --vr-serif: Charter, "Bitstream Charter", "Iowan Old Style", Baskerville, Georgia, serif;\n'),
+                    (b"  --vr-sans: var(--sans);\n",
+                     b'  --vr-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;\n'),
+                    (b"  --vr-mono: var(--mono);\n",
+                     b"  --vr-mono: ui-monospace, SFMono-Regular, Consolas, monospace;\n"),
+                ):
+                    self.assertEqual(source.count(shared), 1, name)
+                    source = source.replace(shared, original, 1)
             self.assertEqual(hashlib.sha256(source).hexdigest(), digest, name)
 
 

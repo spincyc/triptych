@@ -28,6 +28,9 @@ SOURCE_COMMANDS = {
     ("tools/tpt", "artifact-store", "check"),
     ("tools/tpt", "snapshot-store", "check"),
     ("scripts/_papal_input_receipt.py", "check"),
+    # A deployment gate since 2026-12-24 (d2f4e67e48), when the Catena page was
+    # rebuilt: a passage whose Scripture reference is broken must not be published.
+    ("scripts/_catena.py", "check"),
     ("tools/tpt", "document-library", "check"),
     ("tools/tpt", "source-library", "validate"),
     ("tools/tpt", "calendar-days", "check"),

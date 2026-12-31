@@ -3,7 +3,6 @@
 
 from __future__ import annotations
 
-import json
 import tomllib
 import unittest
 from pathlib import Path
@@ -13,7 +12,7 @@ import yaml
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import read_edition
 
 ROOT = Path(__file__).resolve().parents[2]
 EDITION_DIR = (
@@ -29,8 +28,9 @@ ACQUISITION = (
     ROOT
     / "src/sources/inventories/postconciliar-sanctoral-acquisition-v1.toml"
 )
+# Edition records are packed since 2026-12-12 (ae175ad49e).
 STRUCTURE_EDITION = (
-    browser_data_root(ROOT) / 'structure/sources/editions/catholic-church/missale-romanum/1922-1922-tours-mame-editio-quarta-iuxta-typicam.json'
+    "catholic-church/missale-romanum/1922-1922-tours-mame-editio-quarta-iuxta-typicam.json"
 )
 
 EDITION_ID = (
@@ -149,27 +149,40 @@ class Mame1922WitnessTests(unittest.TestCase):
             "acquisition question for Bede and Rita is closed",
             acquisition["open_items"]["historical_oration_collation"],
         )
-        rita_notes = masses["saint-rita-cascia-religious"]["notes"]
+        rita = masses["saint-rita-cascia-religious"]
         bede_notes = masses["saint-bede-venerable-priest-doctor-church"]["notes"]
-        fatima_notes = masses["our-lady-fatima"]["notes"]
+        fatima = masses["our-lady-fatima"]
+        # Since 2026-11-24 (da95b1f251) the notes of Rita and Fatima name the
+        # 2002 Missal, which has a proper Collect for each, and Rita's no longer
+        # names the 1922 antecedent. That finding stands in the acquisition
+        # record and the passage itself. The Collects are held and withheld:
+        # neither their words nor a historical prayer may stand in the calendar.
         self.assertIn(
-            "1922-tours-mame-editio-quarta-iuxta-typicam."
-            "saint-rita-cascia-pro-aliquibus-locis",
-            rita_notes,
+            "Rita in Missae pro aliquibus locis",
+            " ".join(acquisition["open_items"]["historical_oration_collation"].split()),
         )
+        for mass in (rita, fatima):
+            with self.subTest(mass=mass["key"]):
+                self.assertIn("2002 Missal supplies a proper Collect", mass["notes"])
+                self.assertIn("complete 2008 formulary remains unverified", mass["notes"])
+                self.assertEqual([proper["name"] for proper in mass["propers"]], ["Collect"])
+                collect = mass["propers"][0]
+                self.assertEqual(collect["text_status"]["state"], "unavailable")
+                self.assertEqual(collect["text_status"]["body_status"], "held-unpublished")
+                self.assertEqual(
+                    [reason["kind"] for reason in collect["text_status"]["reasons"]],
+                    ["rights-withheld"],
+                )
+                self.assertFalse({"text", "translations", "incipit"} & set(collect))
         self.assertIn(
             "1922-tours-mame-editio-quarta-iuxta-typicam.saint-bede-venerable",
             bede_notes,
         )
-        self.assertNotIn("1922-tours-mame", fatima_notes)
-        self.assertIn("No exact", fatima_notes)
-        self.assertIn("exemplar is carried or acquired", fatima_notes)
-        self.assertIn("no exact target-edition", rita_notes)
-        self.assertIn("exemplar is carried", rita_notes)
+        self.assertNotIn("1922-tours-mame", fatima["notes"])
         self.assertIn("no prayer body is imported", bede_notes)
 
     def test_browser_source_binding_is_identity_only(self) -> None:
-        structure = json.loads(STRUCTURE_EDITION.read_text(encoding="utf-8"))
+        structure = read_edition(STRUCTURE_EDITION, ROOT)
 
         self.assertEqual(structure["edition"]["id"], EDITION_ID)
         # Four passages were registered with the witness on 2026-08-27
@@ -186,7 +199,10 @@ class Mame1922WitnessTests(unittest.TestCase):
         tracked = sorted(PASSAGES.glob("*.toml"))
         # The Order of Mass registered from this printing on 2026-12-23 adds 83:
         # one passage for each of its 82 units and one for the page facsimile.
-        self.assertEqual(len(tracked), 264)
+        # Holy Week before 1955 (2026-12-23) and the older Latin of prayers and
+        # antiphons (2026-12-24, b5da6910f5 and others) keep adding to them, so
+        # 264 is the least there may be; the lists themselves are compared below.
+        self.assertGreaterEqual(len(tracked), 264)
         recoveries = {
             "comm-septem-dolorum-beatae-mariae-virginis-orations.toml": "artifact PDF p. 677",
             "s-hilarii-episcopi-confessoris-ecclesiae-doctoris-orations.toml": "artifact PDF p. 904",
@@ -205,8 +221,9 @@ class Mame1922WitnessTests(unittest.TestCase):
         )
         # Since 2026-10-20 most new passages bind bounded derivative artifacts
         # of this edition rather than the whole PDF. Each binding must match its
-        # tracked passage record; the whole remote PDF (57 passages: the 50 above
-        # plus seven from 0c66f19e3, 2eee59d23, e7b48b050 and f3f59d483) stays
+        # tracked passage record; the whole remote PDF (at first 57 passages: the
+        # 50 above plus seven from 0c66f19e3, 2eee59d23, e7b48b050 and f3f59d483;
+        # more since 2026-12-23) stays
         # identity-only, and only tracked public-domain derivatives are readable.
         self.assertEqual(
             {passage["id"]: passage["artifact_id"] for passage in structure["passages"]},
@@ -217,7 +234,7 @@ class Mame1922WitnessTests(unittest.TestCase):
             for record in map(load, (EDITION_DIR / "artifacts").glob("*/artifact.toml"))
         }
         whole = [p for p in structure["passages"] if p["artifact_id"] == ARTIFACT_ID]
-        self.assertEqual(len(whole), 57)
+        self.assertGreaterEqual(len(whole), 57)
         for passage in whole:
             self.assertFalse(passage["readable"])
             self.assertEqual(passage["withheld"], "storage")
