@@ -131,7 +131,7 @@ herald is unlike the judge (1.6).
 
 Gregory's homily was preached on another Sunday at another basilica as his
 edition prints it (scope 8.4); the study cites what he says of Lk 21, not his
-occasion. Gregory's event of three days before is a whirlwind sent by the
+occasion. Gregory's event of two days before (*nudius tertius*) is a whirlwind sent by the
 judge that shook the ground and threw down buildings (1.5-6); he does not call
 it an earthquake, and Schuster's "earthquake" is not his word. Bede's
 words on v. 28 are Gregory's. The Introit-Gospel pairing of lifted soul and

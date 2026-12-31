@@ -972,3 +972,20 @@ each end (owner: the chronology projection). The study's "a household before
 dawn" for Chrysostom on Rom 13:12 stands as advisory STU-025 for the study.
 The standing advisories of every review remain in
 `evaluations/blocking-findings-v1.toml` for their owners.
+
+## Corrections after publication, 31 December 2026
+
+Claude (`claude-opus-5-6`), working from the bound sources; no independent
+review followed.
+
+- Gregory's storm (*Homiliae in Evangelia* I.1.5) struck *nudius tertius*, the
+  day before yesterday. The study, the concise study and
+  `research/interpretations.md` said three days before; they now say two.
+  "Three days before" is Schuster's phrase (`research/scope.md`).
+- `sections/10-each-element.tex` said both closing sayings of the Gospel are
+  sealed by *Amen*. Only Lk 21:32 opens *Amen dico vobis* (`propers/verified.md`).
+  This is SYN-007, reported above and left unrepaired.
+- The homily's printed note is cut from about 1,800 words to about 200. It had
+  printed production facts (word-count method, hash checks). The full list of
+  loci and paraphrases it carried is in commit `d71343b850`,
+  `sections/homily/90-note.tex`. The spoken text is unchanged.
