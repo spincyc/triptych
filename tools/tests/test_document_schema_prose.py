@@ -159,6 +159,24 @@ class ProseChecks(unittest.TestCase):
                  "\\end{document}\n")
         self.assertEqual([], reader_surface_hygiene(self.root, record))
 
+    def test_a_mass_guide_is_read_although_it_stands_under_propers(self):
+        from _document_schema import reader_surface_hygiene
+
+        record = self.record()
+        leaf = "liturgy/roman-rite/1962/propers/temporal/example"
+        record.update(leaf=leaf, id=f"gpt/{leaf}", source_dir=f"src/gpt/{leaf}", source_format="latex")
+        record["outputs"] = [{"id": record["id"], "role": "canonical", "entrypoint": "main.tex",
+                              "source_path": f"{record['source_dir']}/main.tex"}]
+        leak = "The drawings are normalized to 8-bit grayscale.\n"
+        self.put(record, "main.tex", "\\input{sections/one}\n\\input{propers/verified}\n")
+        self.put(record, "propers/verified.tex", leak)
+        self.put(record, "sections/one.tex", "The Church prays.\n")
+        self.assertEqual([], reader_surface_hygiene(self.root, record))
+        self.put(record, "sections/one.tex", leak)
+        errors = reader_surface_hygiene(self.root, record)
+        self.assertEqual(1, len(errors), errors)
+        self.assertIn("sections/one.tex:1", errors[0])
+
 
 if __name__ == "__main__":
     unittest.main()

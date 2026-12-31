@@ -1868,12 +1868,16 @@ def reader_surface_hygiene(root: Path, record: dict) -> list[str]:
     root = Path(root).resolve()
     closure, _ = _literal_closure(root, record)
     common = (root / "src" / "common").resolve()
+    leaf_dir = (root / record["source_dir"]).resolve()
     errors: list[str] = []
     for path in sorted(closure):
         resolved = path.resolve()
         if resolved.suffix != ".tex" or resolved.is_relative_to(common):
             continue
-        if resolved.name in {"format.tex", "generation-metadata.tex"} or set(resolved.parts) & AUDIT_DIRS:
+        # Every Mass guide stands under a directory named `propers`; only the
+        # leaf's own audit directories are left out.
+        inside = resolved.relative_to(leaf_dir) if resolved.is_relative_to(leaf_dir) else resolved
+        if resolved.name in {"format.tex", "generation-metadata.tex"} or set(inside.parts) & AUDIT_DIRS:
             continue
         if not resolved.is_file():
             continue
