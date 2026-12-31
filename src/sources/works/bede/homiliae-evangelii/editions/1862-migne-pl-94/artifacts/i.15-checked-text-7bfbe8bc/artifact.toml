@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.i.15-checked-text-7bfbe8bc"
+edition_id = "edition.bede.homiliae-evangelii.1862-migne-pl-94"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one homily of Bede's Latin as Migne prints it in Patrologia Latina volume 94, in a printing that is dated 1862 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 by Claude Opus 5.6 from the page images ia-leaf-n45-9cbc2b36, ia-leaf-n46-084ff940, ia-leaf-n47-468fc784, registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-ocr-518df376 was then compared by script; where it differs, the page was read again and governs."
+retrieved = "2026-12-30"
+sha256 = "7bfbe8bccc493bb80f49119afe9ed82b5e8036f8a1a3f064991f020ba12f0c33"
+byte_size = 12848
+path = "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/i.15-checked-text-7bfbe8bc/bede-homilia-i-15.txt"
+derived_from = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n45-9cbc2b36"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the whole homily with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the column; preserve the printed wording, spelling, ligatures, capitalization, punctuation, inline references and the variants Migne prints in brackets; join line-end hyphenation; omit italics, running heads, column letters and footnotes."
+indexable = true
+encoding = "utf-8"
