@@ -66,8 +66,11 @@ test('held Transfiguration cycles independently resolve their source-qualified G
   assert.equal(view.dimension, 'lectionary-cycle');
   assert.equal(view.calendarResults, null);
   assert.equal(view.units.length, fixture.expected.unitCount);
+  // Since 2026-11-24 the record also appoints the three prayers of the Mass, whether or not their words may be shown.
   assert.deepEqual(view.units.map((unit) => unit.semanticSlot),
-    ['entrance-antiphon', 'reading-1', 'responsorial-psalm', 'reading-2', 'gospel-acclamation', 'gospel', 'communion-antiphon']);
+    ['entrance-antiphon', 'collect', 'reading-1', 'responsorial-psalm', 'reading-2', 'gospel-acclamation', 'gospel',
+      'prayer-over-offerings', 'communion-antiphon', 'prayer-after-communion']);
+  assert.equal(view.units.length, structure.masses.find((mass) => mass.key === 'transfiguration-lord').propers.length);
   const gospel = view.units.find((unit) => unit.semanticSlot === 'gospel');
   assert.deepEqual(gospel.sides.map((cell) => cell.status), ['text-held', 'text-held']);
   assert.deepEqual(gospel.sides.map((cell) => cell.event.selected.cycle), ['A', 'B']);
@@ -75,7 +78,7 @@ test('held Transfiguration cycles independently resolve their source-qualified G
     [['Matthew 17:1-9'], ['Mark 9:2-10']]);
   for (const cell of gospel.sides) {
     assert.equal(cell.event.selected.bible, 'douay-rheims');
-    assert.equal(cell.event.sourceHooks[0].id, 'postconciliar/transfiguration-lord/006');
+    assert.equal(cell.event.sourceHooks[0].id, 'postconciliar/transfiguration-lord/007');
   }
   assert.equal(JSON.stringify(prepared), snapshot);
 });

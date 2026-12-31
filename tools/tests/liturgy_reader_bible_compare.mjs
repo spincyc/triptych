@@ -39,23 +39,70 @@ function input(value = hash) {
     sides:state.comparison.sides.map(descriptor => ({ id:descriptor.id, structure,
       result:Adapters.adaptPropers({ request:PropersCompare.sideRequest(state, descriptor), structure }) })) };
 }
+/* A small document that behaves as a browser's where the reader relies on it: an
+   appended fragment gives up its nodes, every node knows its parent, and a
+   selector that is not understood fails instead of finding nothing. */
 class Element {
   constructor(tag, text = '') {
-    this.tagName=tag; this.nodeType=tag==='#text'?3:1; this.nodeValue=tag==='#text'?text:null;
-    this._text=tag==='#text'?'':text; this.children=[]; this.className=''; this.attrs={}; this.dataset={};
-    this.lang=''; this.hidden=false; this.style={};
-    this.classList={ add:(...names)=>{this.className+=' '+names.join(' ');}, remove:()=>{}, toggle:()=>{} };
+    this.tagName=tag; this.nodeType=tag==='#text'?3:tag==='#fragment'?11:1; this.nodeValue=tag==='#text'?text:null;
+    this.childNodes=[]; this.className=''; this.attrs={}; this.dataset={}; this.lang=''; this.hidden=false; this.style={};
+    // The parent is no part of what a node says, and must not be serialised with it.
+    Object.defineProperty(this,'parentNode',{value:null,writable:true});
   }
-  appendChild(node) { this.children.push(node); return node; }
-  append(...nodes) { nodes.forEach(node=>this.appendChild(node)); }
-  replaceChildren(...nodes) { this.children=[]; this._text=''; this.append(...nodes); }
+  get children() { return this.childNodes.filter(node=>node.nodeType===1); }
+  get parentElement() { return this.parentNode?.nodeType===1?this.parentNode:null; }
+  get firstChild() { return this.childNodes[0]||null; }
+  get lastChild() { return this.childNodes.at(-1)||null; }
+  get classList() {
+    const held=()=>this.className.split(/\s+/).filter(Boolean);
+    return { add:(...names)=>{this.className=[...new Set([...held(),...names])].join(' ');},
+      remove:(...names)=>{this.className=held().filter(name=>!names.includes(name)).join(' ');},
+      contains:name=>held().includes(name) };
+  }
+  insertAt(index, node) {
+    const nodes=node.nodeType===11?node.childNodes.splice(0):[node];
+    if (node.nodeType!==11) node.remove();
+    nodes.forEach(one=>{one.parentNode=this;});
+    this.childNodes.splice(index,0,...nodes); return node;
+  }
+  appendChild(node) { return this.insertAt(Infinity,node); }
+  append(...nodes) { nodes.forEach(node=>this.appendChild(typeof node==='string'?new Element('#text',node):node)); }
+  after(node) { this.parentNode.insertAt(this.parentNode.childNodes.indexOf(this)+1,node); }
+  remove() {
+    if (this.parentNode) this.parentNode.childNodes.splice(this.parentNode.childNodes.indexOf(this),1);
+    this.parentNode=null;
+  }
+  replaceChildren(...nodes) { [...this.childNodes].forEach(node=>node.remove()); this.append(...nodes); }
   setAttribute(key,value) { this.attrs[key]=String(value); }
-  getAttribute(key) { return this.attrs[key]??null; }
+  getAttribute(key) {
+    if (key==='lang') return this.lang||null;
+    return this.attrs[key]??this.dataset[key.replace(/^data-/,'').replace(/-([a-z])/g,(_all,one)=>one.toUpperCase())]??null;
+  }
   addEventListener() {}
-  querySelectorAll() { return []; }
-  get lastChild() { return this.children.at(-1)||null; }
-  get textContent() { return this.nodeValue??this._text+this.children.map(node=>node.textContent).join(''); }
-  set textContent(value) { this._text=String(value); this.children=[]; }
+  matches(selector) {
+    return selector.split(',').some(one=>{
+      const parts=one.trim().match(/^[a-z][a-z0-9]*|\.[\w-]+|\[[\w-]+(?:="[^"]*")?\]|:not\(\.[\w-]+\)/g)||[];
+      assert.equal(parts.join(''),one.trim(),'a selector this document does not know: '+selector);
+      return parts.every(part=>{
+        if (part[0]==='.') return this.classList.contains(part.slice(1));
+        if (part[0]===':') return !this.classList.contains(part.slice(6,-1));
+        if (part[0]!=='[') return this.tagName===part;
+        const [,key,,value]=/^\[([\w-]+)(="([^"]*)")?\]$/.exec(part), held=this.getAttribute(key);
+        return value===undefined?held!==null:held===value;
+      });
+    });
+  }
+  closest(selector) { return this.matches(selector)?this:this.parentElement?.closest(selector)||null; }
+  querySelectorAll(selector) {
+    if (selector.startsWith(':scope > ')) return this.children.filter(node=>node.matches(selector.slice(9)));
+    return this.children.flatMap(node=>[...(node.matches(selector)?[node]:[]),...node.querySelectorAll(selector)]);
+  }
+  querySelector(selector) { return this.querySelectorAll(selector)[0]||null; }
+  get textContent() { return this.nodeValue??this.childNodes.map(node=>node.textContent).join(''); }
+  set textContent(value) {
+    if (this.nodeType===3) { this.nodeValue=String(value); return; }
+    this.replaceChildren(...(String(value)?[new Element('#text',String(value))]:[]));
+  }
 }
 function runtime() {
   const document={ createElement:tag=>new Element(tag), createTextNode:text=>new Element('#text',text),
@@ -171,7 +218,8 @@ test('all non-Bible side selections and strict recension dimension remain guarde
     p=>{p.sides[1].result.request.alternative={id:'other'};}
   ]) { const prepared=input(); mutate(prepared); assert.throws(()=>Comparison.compare(prepared)); }
   const recension=input(); recension.comparison.dimension='recension';
-  assert.throws(()=>Comparison.compare(recension),/Propers comparison/);
+  // Since 2026-12-24 the refusal names what Compare can set side by side; two missals are not among them.
+  assert.throws(()=>Comparison.compare(recension),/Compare sets side by side two translations, two Bibles, two languages, two years or two readings$/);
   const Assembly = require(modulePath('assembly-model.js'));
   const spec = read('tools/tests/fixtures/liturgy-reader-comparison/v1/day-2026-11-22.json');
   const day = {comparison:spec.comparison,sides:spec.comparison.sides.map(side=>{

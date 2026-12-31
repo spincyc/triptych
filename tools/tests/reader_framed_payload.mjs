@@ -48,8 +48,17 @@ function dayInput(date,extra={}) {
   derived:Model.derive({date,rubrics,year}),index};
 }
 
+/* Since 2026-11-24 the Ordinary seats the Gloria and the Creed by their rubrics, and since 2026-12-24
+   the record lists what a Mass opened by its name decides of them. No date is given on this page, so
+   exactly the hymns that the record leaves to the day stay open, and nothing else may. */
+function hymnsLeftToTheDay(mass){
+ const row=ordinary.hymn_rules.primary[mass.key],own=row&&['ritual','requiem','votive'].includes(row.use)?row:{};
+ return ['creed','gloria'].filter(hymn=>typeof own[hymn]!=='boolean'&&
+  !ordinary.hymns_by_name[hymn].said.includes(mass.key)&&!ordinary.hymns_by_name[hymn].left_out.includes(mass.key));
+}
+
 test('every eligible Propers Mass has exact full-context and seated-result parity',async(t)=>{
- let masses=0,states=0;
+ let masses=0,states=0,settled=0;
  assert.ok(Payload.framedMass(full.masses.find(m=>m.key==='pentecost'),propersParsed(full.masses.find(m=>m.key==='pentecost'))));
  for(const mass of full.masses){
   const parsed=propersParsed(mass);if(!Payload.framedMass(mass,parsed))continue;masses++;
@@ -59,9 +68,13 @@ test('every eligible Propers Mass has exact full-context and seated-result parit
    const p=propersParsed(mass,{'ordinary-lang':lang,bible});
    const a=normalize('propers',p,full),b=normalize('propers',p,split);assert.deepEqual(a,b);
    const x=A.adaptPropers({request:a.state,structure:full,ordinary}),y=A.adaptPropers({request:b.state,structure:split,ordinary});
-   assert.deepEqual(y,x,mass.key);assert.deepEqual(y.unresolvedChoices,[]);assert.deepEqual(y.ordinaryUnresolved,[]);states++;
+   assert.deepEqual(y,x,mass.key);assert.deepEqual(y.unresolvedChoices,[]);states++;
+   const open=hymnsLeftToTheDay(mass);if(!open.length)settled++;
+   assert.deepEqual([...new Set(y.ordinaryUnresolved.flatMap(row=>row.condition.predicates))].sort(),open.map(hymn=>'1962-office-'+hymn),mass.key);
+   for(const row of y.ordinaryUnresolved)assert.equal(row.condition.locus,ordinary.hymn_rules.locus,mass.key);
   }
  }
+ assert.ok(settled>0&&settled<states,'both a Mass that decides its hymns and one that leaves them to the day');
  t.diagnostic(`${masses} complete Mass payloads; ${states} exact language/Bible states`);
 });
 

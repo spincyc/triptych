@@ -192,6 +192,10 @@ test('existing eager globals satisfy all modes and retain the Ordinary API witho
 test('Day Compare can initialize before shared modules and build using their later-loaded APIs',async()=>{
   const held=harness();
   vm.runInContext(source(LITURGY+'day-compare.js'),held.context);
+  // Since 2026-12-23 Compare names a missal as the shared core does, which every Day page loads before the mode loader.
+  Object.assign(held.context,{location:{search:'',hash:'',pathname:'/'},URLSearchParams,addEventListener(){}});
+  Object.assign(held.context.document,{addEventListener(){},documentElement:{lang:'en'}});
+  vm.runInContext(source('src/web/browser/shared/browser-core.js'),held.context);
   const day=held.context.TriptychDayCompare;
   held.runtime.compare();
   await assert.rejects(day.build({}),/semantic and view modules/);
@@ -210,9 +214,11 @@ test('Day Compare can initialize before shared modules and build using their lat
     load:async()=>({}),Model:{derive:()=>derived},
     structures:{primary:{masses:[{key:'held'}]},peer:{masses:[{key:'held'}]}},
     Adapters:{dayPageRequest:state=>state,adaptDayPage({request}){return {request,resolved:{edition:request.edition.id,formulary:'held'}};}},
-    bibles:[{id:'fixed'}],missals:[],T:{citationsOf:()=>[],fetchFragments:async()=>({fragments:new Map()})}});
+    bibles:[{id:'fixed'}],missals:[{id:'primary',edition:'Roman Missal, first edition',short:'First'},{id:'peer',label:'Peer missal'}],T:{citationsOf:()=>[],fetchFragments:async()=>({fragments:new Map()})}});
   assert.equal(built.view,view); assert.equal(built.rendered,rendered);
   assert.equal(compared.sides.length,2); assert.equal(presented.sides.length,2);
+  assert.deepEqual(Array.from(presented.sides,side=>[side.label,side.shortLabel]),
+    [['Roman Missal, first edition','First'],['Peer missal','Peer missal']]);
 });
 
 test('modern shells load no Compare code and no mode sheet; the loader owns them',()=>{
