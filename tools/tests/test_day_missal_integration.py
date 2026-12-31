@@ -64,7 +64,8 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertIn("const frameEvents = OrdinaryRenderer.nestGroups((result.events || []).map(", candidate)
         self.assertIn("event.kind === 'proper-choice'", candidate)
         self.assertIn("OrdinaryRenderer.renderSemanticFrame(frameEvents", candidate)
-        self.assertIn("OrdinaryRenderer.renderElement(raw, ordinary, undefined,", candidate)
+        self.assertIn("window.OrdinarySeating.appointedFormularyElement(raw, ordinary, rite, {", candidate)
+        self.assertIn("OrdinaryRenderer.renderElement(element, ordinary, undefined,", candidate)
         self.assertIn("{ calendar: state.edition.id, formulary: mass && mass.key }", candidate)
         self.assertIn("T.renderProper", candidate)
         self.assertIn("window.TriptychOrdinaryRenderer", public)
@@ -113,14 +114,20 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertEqual((len(post["sections"]), post_elements, len(post["slots"])), (7, 90, 12))
         self.assertEqual(roman.get("variants", []), [])
         groups = {row["group"]: row for row in post["variants"]}
-        self.assertEqual(set(groups), {"penitential-act", "creed", "eucharistic-prayer"})
+        self.assertEqual(set(groups), {
+            "penitential-act", "creed", "eucharistic-prayer",
+            "salutatio-form", "private-preparation", "dismissal-form",
+        })
+        # The default is the form the Missal prints first, stated and not inferred.
+        for name, group in groups.items():
+            with self.subTest(group=name):
+                self.assertEqual(
+                    [row["id"] for row in group["options"] if row.get("default")],
+                    [group["options"][0]["id"]],
+                )
         self.assertEqual(
             [row["id"] for row in groups["eucharistic-prayer"]["options"]],
             ["ep-i", "ep-ii", "ep-iii", "ep-iv"],
-        )
-        self.assertEqual(
-            [row["id"] for row in groups["eucharistic-prayer"]["options"] if row.get("default")],
-            ["ep-i"],
         )
 
     def test_semantic_location_races_contents_and_details_have_owned_paths(self) -> None:
@@ -138,9 +145,9 @@ class DayMissalIntegrationTests(unittest.TestCase):
         self.assertIn("restoreSemanticLocation", shell)
         for branch_token in (
             "function locationPrefix(branch, multiple)",
-            "function resultStateForBranch(state, branch, multiple)",
+            "Adapters.dayPageRequest(state, branch, derived.options)",
             "const territorial = /^territory\\/[^/]+\\//.exec(eventId)",
-            "if (/^(?:proper|proper-choice)\\//.test(eventId)) return location",
+            "if (/^(?:proper|proper-choice|january-prayer)\\//.test(eventId)) return location",
             "runtime.branches.find(function (row) { return row.prefix === prefix; })",
             "id: (prefix || '') + event.id",
             "group.dataset.optionBranch === (held.focus.branch || '')",

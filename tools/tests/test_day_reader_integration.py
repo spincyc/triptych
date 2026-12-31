@@ -28,8 +28,12 @@ STATE_JS = LITURGY / "reader-state.js"
 ROBOTS = "noindex, nofollow, noarchive, nosnippet, noimageindex"
 
 FROZEN_SOURCE_HASHES = {
+    # 2026-12-31: the accepted sheet of 2026-08-04 (e7195cd8...) with the site's
+    # shared fonts (2361a7d58e), the held page, its notices and the choice
+    # buttons (ab61d00da7), the line for other missals (885c7a29b9) and the
+    # lighter dock label (95a85e7709).
     "src/web/browser/liturgy/reader-shell.css":
-        "e7195cd86ed4fc4a8455e97369702239eb22d709a13d3d8462d7759c01fe814a",
+        "86d51f34787a90aaf106655331f008c18de46272d69676ef10f07722876398ea",
     "src/web/browser/liturgy/reader-visual-reset-day.html":
         "9eaf989080af7458f8a028bdccc1ee8ab3af02501bb81917c24ca5d61dd3e290",
     "src/web/browser/liturgy/reader-visual-reset-propers.html":
@@ -587,12 +591,24 @@ console.log(JSON.stringify({cases,negatives,settled}));
                 self.assertEqual(source.count(dependency), 1, path)
                 self.assertIn(dependency + b'<script src="reader-state-adapters.js"></script>', source, path)
                 source = source.replace(dependency, b"", 1)
+            if Path(path).name == "reader-visual-reset.css":
+                # 2026-11-23: the oracle takes its three type families from the
+                # site's shared sheet (2361a7d58e).
+                for shared, own in (
+                    (b"var(--serif)", b'Charter, "Bitstream Charter", "Iowan Old Style", Baskerville, Georgia, serif'),
+                    (b"var(--sans)", b'Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'),
+                    (b"var(--mono)", b"ui-monospace, SFMono-Regular, Consolas, monospace"),
+                ):
+                    self.assertEqual(source.count(shared), 1, path)
+                    source = source.replace(shared, own, 1)
             actual = hashlib.sha256(source).hexdigest()
             self.assertEqual(actual, expected, path)
         public_renderer = text(LITURGY / "day.js")
         self.assertIn("window.TriptychOrdinaryRenderer", public_renderer)
         self.assertIn("renderSemanticFrame", public_renderer)
-        self.assertIn("if (!reading || !controls) return", public_renderer)
+        # It only presents: loading it starts no page of its own.
+        for start in ("getElementById", "DOMContentLoaded", "window.location"):
+            self.assertNotIn(start, public_renderer)
 
     def test_live_routes_expose_source_owned_locus_and_current_map_hooks(self) -> None:
         for page in (LITURGY / "day.html", HTML):
