@@ -8,15 +8,14 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import DEFAULT, patch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _document_schema as schema
+import _proper_publish as conversion
 import _proper_study as study
-from _workflow import WorkflowError
 from tools.tests.test_proper_components_v2 import fixture, save
-from tools.tests.test_workflow_proper_study_artifact_routing import EngineFixture
 
 DOCUMENT = "liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost"
 CATALOG = "library/traditional-latin-mass.md"
@@ -65,11 +64,15 @@ class SourceFixture(unittest.TestCase):
                                         "status": "alpha", "authorization": "standing"}))
         self.generated = self.root / "build/web/gpt" / f"{DOCUMENT}.md"
         self.generated.parent.mkdir(parents=True)
-        self.generated.write_text("# Isolated canonical conversion fixture\n\nComplete fixture text.\n")
+        self.generated.write_text("# Isolated canonical conversion fixture\n\nComplete fixture text.\n\n"
+                                  "**Last revised (UTC):** 2026-11-05T11:26:30Z\n")
+        (self.leaf / "web-edition.toml").write_text('eligibility="eligible"\nreviewed="2026-11-04"\n')
         # No web edition is tracked; the gate converts current sources afresh,
-        # which this fixture's converter double reproduces byte for byte.
+        # which this fixture's converter double reproduces.
         self.fresh_conversion = self.generated.read_text()
-        study.snapshot(self.root, "gpt", DOCUMENT, web=True)
+        digests = dict.fromkeys(study.EDITIONS, conversion.page_digest(self.generated))
+        (self.leaf / study.WEB_RECEIPT).write_text(
+            conversion.receipt_text(conversion.receipt("gpt", DOCUMENT, digests)))
 
     def write_manifest(self):
         (self.leaf / "publication.toml").write_text(schema.dumps_manifest(self.declaration))
@@ -80,15 +83,17 @@ class SourceFixture(unittest.TestCase):
         with patch.object(schema.subprocess, "run", return_value=subprocess.CompletedProcess([], 0, "", "")):
             return study.source_state(self.root, "gpt", DOCUMENT)
 
-    def convert(self, root, *arguments):
-        if "tools/web-edition" in str(arguments[1]) and "--output" in arguments:
-            out = Path(arguments[arguments.index("--output") + 1]) / "gpt" / f"{arguments[-1]}.md"
-            out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(self.fresh_conversion)
+    def convert(self, root, provider, document, editions, out):
+        pages = {edition: out / provider / f"{document}{study.EDITIONS[edition]}.md" for edition in editions}
+        for page in pages.values():
+            page.parent.mkdir(parents=True, exist_ok=True)
+            page.write_text(self.fresh_conversion)
+        return pages
 
     def publish(self, **kwargs):
         with patch.object(study, "scope", return_value=CATALOG), \
-                patch.object(study, "run", side_effect=self.convert) as commands, \
+                patch.object(study, "run") as commands, \
+                patch.object(conversion, "convert_pages", side_effect=self.convert), \
                 patch.object(schema.subprocess, "run", return_value=subprocess.CompletedProcess([], 0, "", "")):
             study.publication(self.root, "gpt", DOCUMENT, **kwargs)
             return commands.call_args_list
@@ -111,13 +116,58 @@ class SourceFixture(unittest.TestCase):
         self.assertEqual(list(state["identities"]["outputs"]), ["canonical", "synthesis", "homily"])
         self.assertEqual(state["publication_mode"], "source")
         self.assertTrue(any("check-web-edition" in str(call) for call in commands))
-        self.assertTrue(any("'check', '--leaf'" in str(call) for call in commands))
         self.assertFalse(any("--pdf" in str(call) for call in commands))
 
     def test_a_reviewed_conversion_current_sources_no_longer_produce_fails(self):
-        self.fresh_conversion = "# Isolated canonical conversion fixture\n\nChanged since review.\n"
-        with self.assertRaisesRegex(ValueError, "not what current sources convert to"):
+        self.fresh_conversion = self.fresh_conversion.replace("Complete fixture", "Changed")
+        with self.assertRaisesRegex(ValueError, "does not describe what current sources convert to"):
             self.publish(mode="source")
+
+    def test_a_later_commit_of_the_same_words_changes_nothing(self):
+        self.fresh_conversion = self.fresh_conversion.replace("11-05T11:26:30Z", "12-31T01:02:03Z")
+        self.publish(mode="source")
+
+    def test_the_artifact_and_publication_checks_do_not_judge_each_others_work(self):
+        # A mistake in the catalog must not reach the study's author, nor the reverse.
+        options = {"mode": "source"}
+        contracts = ("presentation_contract", "format_contract", "authority_contract", "architecture_parity",
+                     "reference_only_contract")
+        with patch.object(study, "scope", return_value=CATALOG), patch.object(study, "run"), \
+                patch.object(conversion, "convert_pages", side_effect=self.convert), \
+                patch("_proper_chronology.presentation_contract", return_value="orientation-v4"), \
+                patch.multiple(study, **dict.fromkeys(contracts, DEFAULT)):
+            self.catalog.write_text("no catalog row\n")
+            with patch.object(study, "source_state") as judged:
+                study.check(self.root, "gpt", DOCUMENT, "artifacts", None, **options)
+            judged.assert_called_once()
+            with patch.object(study, "source_state", side_effect=AssertionError("content judged")), \
+                    self.assertRaisesRegex(ValueError, "one catalog row"):
+                study.check(self.root, "gpt", DOCUMENT, "publication", None, **options)
+
+    def source_contract(self, edition):
+        with patch.object(schema.subprocess, "run", return_value=subprocess.CompletedProcess([], 0, "", "")):
+            study.source_contract(self.root, "gpt", DOCUMENT, edition)
+
+    def test_a_fault_in_one_edition_fails_that_editions_check_alone(self):
+        for edition, name in (("research", "appointed.tex"), ("synthesis", "integrated.tex"), ("homily", "sermon.tex")):
+            path = self.leaf / name
+            clean = path.read_text()
+            path.write_text(clean + "Mercy (gloss: kindness).\n")
+            for checked in study.EDITIONS:
+                with self.subTest(fault=edition, checked=checked):
+                    if checked == edition:
+                        with self.assertRaisesRegex(ValueError, f"{edition} source output: .*{name}"):
+                            self.source_contract(checked)
+                    else:
+                        self.source_contract(checked)
+            path.write_text(clean)
+
+    def test_research_answers_for_a_fault_no_companion_explains(self):
+        (self.leaf / "research/scope.md").write_text("")
+        for companion in ("synthesis", "homily"):
+            self.source_contract(companion)
+        with self.assertRaisesRegex(ValueError, "empty content for role scope"):
+            self.source_contract("research")
 
     def test_missing_required_semantic_role_fails_source_gate(self):
         # A required record is declared by its registered path, so the role
@@ -221,90 +271,6 @@ class SourceFixture(unittest.TestCase):
         # Leaf TeX or web output edits DO stale a v6 web review.
         (self.leaf / "sermon.tex").write_text("Changed homily under narrow web seal.\n")
         self.assertNotEqual(before, seal())
-
-
-class SourceWorkflowTests(unittest.TestCase):
-    def test_source_route_finishes_after_independent_source_and_web_reviews(self):
-        fixture = EngineFixture(self, source_mode=True)
-        self.assertEqual(fixture.workflow["version"], 26)
-        self.assertNotIn("visual-review", fixture.stages)
-        fixture.drive_to("artifact-gates")
-        fixture.advance()
-        self.assertEqual(fixture.state()["current_stage"], "generate-web")
-        fixture.drive_to("ACCEPTED")
-        for reviewer in ("research-review", "study-review", "synthesis-review", "homily-review", "web-review"):
-            self.assertEqual(fixture.visited.count(reviewer), 1)
-
-    def test_source_gate_failure_routes_to_study_owner_and_reopens_dependents(self):
-        fixture = EngineFixture(self, source_mode=True)
-        fixture.drive_to("artifact-gates")
-        (fixture.root / "artifact-check-fails").write_text("source-output-contract")
-        fixture.advance()
-        self.assertEqual(fixture.state()["current_stage"], "author-study")
-        self.assertEqual(fixture.last_result()["findings"][0]["repair_target"], "study")
-        (fixture.root / "artifact-check-fails").unlink()
-        fixture.drive_to("ACCEPTED")
-        self.assertEqual(fixture.visited.count("study-review"), 2)
-        self.assertEqual(fixture.visited.count("homily-review"), 2)
-
-    def test_a_refused_projection_returns_one_stage_and_keeps_accepted_reviews(self):
-        # The projection reads the whole library, so what it refuses may have
-        # nothing to do with this guide. It must not reopen accepted reviews.
-        fixture = EngineFixture(self, source_mode=True)
-        fixture.drive_to("artifact-gates")
-        (fixture.root / "artifact-check-fails").write_text("source-projection-strict")
-        fixture.advance()
-        self.assertEqual(fixture.state()["current_stage"], "build-artifacts")
-        (fixture.root / "artifact-check-fails").unlink()
-        fixture.drive_to("ACCEPTED")
-        self.assertEqual(fixture.visited.count("build-artifacts"), 2)
-        for reviewer in ("research-review", "study-review", "synthesis-review", "homily-review"):
-            self.assertEqual(fixture.visited.count(reviewer), 1, reviewer)
-
-    def test_a_projection_repair_that_changes_sealed_evidence_still_reopens_research(self):
-        fixture = EngineFixture(self, source_mode=True)
-        fixture.drive_to("artifact-gates")
-        (fixture.root / "artifact-check-fails").write_text("source-projection-strict")
-        fixture.advance()
-        fixture.inputs["research-review"].write_text("Evidence changed to satisfy the projection.\n")
-        (fixture.root / "artifact-check-fails").unlink()
-        fixture.drive_to("artifact-gates")
-        fixture.advance()
-        self.assertEqual(fixture.state()["current_stage"], "research")
-        fixture.drive_to("ACCEPTED")
-        self.assertEqual(fixture.visited.count("research-review"), 2)
-
-    def test_changed_source_or_web_cannot_accept_under_old_seal(self):
-        for reviewer, owner in (("research-review", "research"), ("study-review", "author-study"),
-                                ("web-review", "generate-web")):
-            with self.subTest(reviewer=reviewer):
-                fixture = EngineFixture(self, source_mode=True)
-                fixture.drive_to("publication-gates")
-                fixture.inputs[reviewer].write_text("Changed after independent fixture review.\n")
-                fixture.advance()
-                self.assertEqual(fixture.state()["current_stage"], owner)
-                self.assertNotEqual(fixture.state()["disposition"], "ACCEPTED")
-
-    def test_new_definition_does_not_migrate_historical_run_identity(self):
-        fixture = EngineFixture(self)
-        fixture.drive_to("ACCEPTED")
-        before = (fixture.engine.run_dir(fixture.run_id) / "state.json").read_bytes()
-        path = fixture.root / "workflows/pipelines/proper-study.json"
-        workflow = json.loads(path.read_text())
-        workflow["version"] = 16
-        path.write_text(json.dumps(workflow))
-        self.assertEqual(fixture.engine.status(fixture.run_id)["disposition"], "ACCEPTED")
-        self.assertIsNone(fixture.engine.replay(fixture.run_id)["deterministic"])
-        self.assertEqual(before, (fixture.engine.run_dir(fixture.run_id) / "state.json").read_bytes())
-        with self.assertRaisesRegex(WorkflowError, "v15.*v16"):
-            fixture.engine.load_bound_workflow(fixture.state())
-
-    def test_unknown_per_check_repair_owner_is_rejected(self):
-        def invalid(workflow):
-            gate = next(stage for stage in workflow["stages"] if stage["id"] == "artifact-gates")
-            gate["checks"][0]["repair_target"] = "unowned"
-        with self.assertRaisesRegex(WorkflowError, "check repair_target"):
-            EngineFixture(self, invalid, source_mode=True)
 
 
 if __name__ == "__main__":

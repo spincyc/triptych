@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import functools
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -16,7 +17,7 @@ from pathlib import Path
 
 from _proper_components import (include_graph, lane_source_paths, validate_liturgical_family,
                                 presentation_contract, format_contract, authority_contract,
-                                pagination_aux_files, load_manifest)
+                                coverage_contract, pagination_aux_files, load_manifest)
 from _corpus import active_tex, REVISION_RE, CONTRIBUTION_RE, PRODUCTION_RE, INHERITANCE_RE
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,9 +56,15 @@ SOURCE_DISPOSITIONS_CONTRACT = "proper-study-v5"
 # content/evidence identities so unrelated global scripts, Makefiles, language
 # chrome, or other-book Catena shards never invalidate a completed review.
 NARROW_SEAL_CONTRACT = "proper-study-v6"
+# v7 (proper-study version 27) seals a registry every guide shares by the rows this
+# leaf uses (`REGISTRY_ROWS`), and gives the study, synthesis and homily reviews the
+# converted page their reviewer reads, by its stamp-free digest.
+USED_ROWS_CONTRACT = "proper-study-v7"
 RESEARCH_REVIEW_CONTRACTS = (RESEARCH_REVIEW_CONTRACT, CHRONOLOGY_READS_CONTRACT,
-                           SOURCE_DISPOSITIONS_CONTRACT, NARROW_SEAL_CONTRACT)
+                           SOURCE_DISPOSITIONS_CONTRACT, NARROW_SEAL_CONTRACT,
+                           USED_ROWS_CONTRACT)
 WEB_REVIEW_CONTRACTS = (NARROW_SEAL_CONTRACT,)
+DOCUMENT_REVIEW_CONTRACTS = (USED_ROWS_CONTRACT,)
 ALL_REVIEW_CONTRACTS = RESEARCH_REVIEW_CONTRACTS
 SOURCE_DISPOSITIONS = "research/source-dispositions.toml"
 # The per-leaf record of every quotation's witness, language and voice in a
@@ -717,7 +724,13 @@ def source_dispositions(root: Path, provider: str, document: str, *,
 
 
 def research_dependencies(root: Path, provider: str, document: str, *,
-                          metadata_only: bool = False) -> set[Path]:
+                          metadata_only: bool = False,
+                          registries_out: set[Path] | None = None) -> set[Path]:
+    """The declared evidence outside the leaf.
+
+    With `registries_out`, a registry that is sealed by its used rows goes there
+    and is not in the result.
+    """
     leaf = leaf_path(root, provider, document)
     record = leaf / "research/review-dependencies.toml"
     declared = tomllib.loads(record.read_text()).get("paths")
@@ -737,6 +750,9 @@ def research_dependencies(root: Path, provider: str, document: str, *,
         if canonical_owner is not None and (resolved == canonical_owner
                                              or resolved.is_relative_to(canonical_owner)):
             shared_owner = True
+        if registries_out is not None and path.is_file() and sealed_by_rows(name):
+            registries_out.add(path)
+            continue
         if metadata_only:
             from _document_schema import evidence_metadata
             selected = evidence_metadata(root, [path])
@@ -746,10 +762,388 @@ def research_dependencies(root: Path, provider: str, document: str, *,
             raise ValueError(f"empty evidence dependency: {name}")
         for item in selected:
             validate_liturgical_family(leaf, root / "src" / provider, item)
+        if registries_out is not None:
+            held = {item for item in selected if sealed_by_rows(item.relative_to(root).as_posix())}
+            registries_out.update(held)
+            selected = set(selected) - held
         paths.update(selected)
     if "/postconciliar/" in document and not shared_owner:
         raise ValueError("postconciliar research must bind its edition's canonical shared Missal formulary owner")
     return paths
+
+
+# Registries that every guide shares. A `proper-study-v7` seal binds the rows this leaf uses,
+# because the rest of each file changes whenever any other guide is worked on. For each table
+# the entry says which fields identify a row, and by what kind of name (`UsedNames`). None marks
+# prose and audit counts that no row depends on. A table this list does not name is sealed whole.
+_BY_MASS = (("mass", "mass"),)
+_MASS_ENTRIES = {"entries": _BY_MASS}
+_CHRONOLOGY = "src/sources/chronology/"
+_COMMENTARY = "src/sources/commentary/"
+_INVENTORIES = "src/sources/inventories/"
+_CALENDARS = "src/sources/calendars/"
+_CALENDAR_PROPERS = {
+    "sections.*.masses": (("mass", "key"),), "sections.*.reader_notes": None,
+    "proper_order_exceptions": _BY_MASS, "conventions": None, "open_collation_items": None}
+_CALENDAR_RUBRICS = {
+    # A day's rank decides which of the rows for dated celebrations is its own, so all are kept.
+    "assignment": (("mass", "keys"), ("mass-pattern", "key_matches"), ("stated", "dated")),
+    "appointed_across": (("mass", "keys"), ("mass", "prints.mass")),
+    "overrides": (("mass", "key"), ("mass", "omitted_when_with")),
+    "worked_cases": (("mass", "expect.winner"), ("mass", "expect.commemorated")),
+    "mass_choices": (("mass", "among.mass"),), "dedication_anniversary_context": None,
+    "known_absences": None, "not_decided_here": None, "unsettled": None, "divergences": None}
+# An Ordinary holds locators, not texts. What a guide takes from it is the appointed Preface and
+# Communicantes, the rules for Gloria and Creed, and the elements and witnesses it names; the rest
+# lays out the reader's page.
+_ORDO = {"lesson_frames": _BY_MASS, "special_mass_frames": _BY_MASS,
+         "sections.elements": (("id", "key"),), "witnesses": (("id", "id"),),
+         "restricted_witnesses": (("id", "id"),), "ordinary_witness_links": (("id", "source_id"),),
+         **dict.fromkeys(("not_decided_here", "spanish_absences", "undated", "slots", "moved",
+                          "dismissal", "absences", "variants", "proper_rites", "ordinary_usage",
+                          "lesson_frame_cues"))}
+_SCOPED = (("scripture", "scope"),)
+REGISTRY_ROWS: dict[str, dict[str, tuple | None]] = {
+    _COMMENTARY + "fragment-loci.yaml": {
+        "author_aliases": (("author", "source_library"), ("author", "harvest")),
+        "parallels": (("id", "passage_ids"),), "fragments": (("id", "passage_id"),), "shards": None},
+    _COMMENTARY + "fragment-loci/*.yaml": {"fragments": (("id", "passage_id"),)},
+    _COMMENTARY + "held-passage-review.yaml": {"reviews": (("id", "passage_id"),)},
+    _COMMENTARY + "work-extents.yaml": {"extents": (("id", "work_id"),)},
+    _COMMENTARY + "translation-absences.yaml": {
+        "absences": (("id", "work_id"),), "also_found": (("id", "work_id"),)},
+    _COMMENTARY + "work-aliases.yaml": {
+        "review.*": (("id", "work_id"), ("titled", "work"), ("titled", "title"),
+                     ("titled", "titles"), ("author", "also")),
+        "groups": (("titled", "work"), ("titled", "titles"))},
+    _COMMENTARY + "passage-commentary-index.yaml": {"passages": (("scripture", "passage"),)},
+    _COMMENTARY + "septuagint-native-fragments.yaml": {
+        "fragments": (("id", "passage_id"), ("id", "artifact_id"))},
+    _COMMENTARY + "mass-commentary-corpus.yaml": {
+        "masses": (("mass", "calendar+mass_key"),), "passages": (("mass", "masses"),),
+        "refused_loci": _BY_MASS, "corpus": (("id", "work_id"),), "lead_scope_counts": None,
+        "chapter_matched_passages": None, "misrouted_citations": None},
+    _INVENTORIES + "author-standing-v1.toml": {
+        "persons": (("namespace", "namespaces"), ("author", "names")),
+        "corporate_authors": (("id", "work_id"),)},
+    _INVENTORIES + "source-containment-v1.toml": {
+        "identities": (("id", "work_id"),), "not_containers": (("id", "id"),),
+        "containers": (("id", "id"), ("within", "constituents", ("id", "work_id")))},
+    _INVENTORIES + "catena-whole-work-reviews-v1.toml": {
+        "expressions": (("id", "work_id"), ("id", "edition_id"), ("id", "artifact_id"))},
+    _INVENTORIES + "missal-expected-targets-v1.toml": {
+        "slices": None, "boundaries": None, "targets": (("mass", "calendar_mass_key"),)},
+    _INVENTORIES + "missal-designators-v1.toml": {
+        "missals": (("id", "key"),), "leads": (("id", "key"),), "not_listed": None},
+    _INVENTORIES + "roman-1962-proper-latin-provenance-v1.toml": _MASS_ENTRIES,
+    _INVENTORIES + "postconciliar-proper-latin-provenance-v1.toml": _MASS_ENTRIES,
+    _INVENTORIES + "roman-1962-missal-witness-links-v1.toml": _MASS_ENTRIES,
+    _INVENTORIES + "postconciliar-missal-witness-links-v1.toml": _MASS_ENTRIES,
+    _INVENTORIES + "postconciliar-emissal-proper-links-v1.toml": {
+        **_MASS_ENTRIES, "unmapped": _BY_MASS},
+    _INVENTORIES + "roman-1962-proper-translations-v1.toml": {
+        **_MASS_ENTRIES, "execution_sources": (("mass", "target"),),
+        "name_execution_sources": (("mass", "target"),)},
+    _INVENTORIES + "postconciliar-proper-translations-v1.toml": {
+        **_MASS_ENTRIES, "untranslated": _BY_MASS, "english_quarantine.baseline": _BY_MASS},
+    _INVENTORIES + "roman-1962-ordo-missae-v1.toml": _ORDO,
+    _INVENTORIES + "postconciliar-ordo-missae-v1.toml": _ORDO,
+    _CALENDARS + "roman-1962/propers.yaml": _CALENDAR_PROPERS,
+    _CALENDARS + "postconciliar/propers.yaml": _CALENDAR_PROPERS,
+    _CALENDARS + "roman-1962/rubrics.yaml": _CALENDAR_RUBRICS,
+    _CALENDARS + "postconciliar/rubrics.yaml": _CALENDAR_RUBRICS,
+    _CALENDARS + "roman-1962/titles.yaml": {"titles": (("mass", "*"),)},
+    _CALENDARS + "postconciliar/titles.yaml": {"titles": (("mass", "*"),)},
+    _CHRONOLOGY + "events.yaml": {"events": (("id", "id"),)},
+    _CHRONOLOGY + "composition.yaml": {"units": (("id", "id"), *_SCOPED)},
+    _CHRONOLOGY + "bindings.yaml": {"bindings": (("id", "event"), *_SCOPED)},
+    _CHRONOLOGY + "gaps.yaml": {"gaps": _SCOPED},
+    _CHRONOLOGY + "orientation.yaml": {
+        "subject_labels": (("id", "*"),), "contexts": _SCOPED, "settings": (("id", "*"),),
+        "calendar_estimates": (("id", "subject"),)},
+}
+# Beside these, a provider's edition registry: a table row is this leaf's when it names the
+# leaf's slug, a paragraph when it names this formula or none. A paragraph that names several,
+# or that lists what the production plan authorizes, grows with every guide.
+EDITION_REGISTRY_RE = re.compile(
+    r"src/[a-z]+/liturgy/roman-rite/[^/]+/[^/]+/propers/registry/[^/]+\.md")
+# The scalars that decide how a row is read. Dates, counts and descriptions are not among them.
+REGISTRY_READING_KEYS = ("schema", "numbering", "calendar", "psalm_numbering",
+                         "translations_schema", "greek_edition_id", "default_profile")
+SOURCE_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._+-]*[A-Za-z0-9]")
+FORMULA_KEY_RE = re.compile(r"\bPC-[A-Z]+\d+")
+
+
+def registry_code(slug: str) -> str:
+    """The id a leaf's slug begins with: `06`, `F03`, `PC-S05`."""
+    parts = slug.upper().split("-")
+    return "-".join(parts[:2]) if parts[0] == "PC" else parts[0]
+
+
+def calendar_code(root: Path, code: str) -> str | None:
+    """The id a calendar gives a General Calendar feast: `PC-G03` is its `pc-12-08`."""
+    registry = root / "guidance/liturgy/postconciliar-propers-registry.md"
+    if not code.startswith("PC-") or not registry.is_file():
+        return None
+    row = re.search(rf"^\| {re.escape(code)} \| `[^`]+` \| ([A-Z][a-z]+ \d{{1,2}}) \|",
+                    registry.read_text(encoding="utf-8"), re.MULTILINE)
+    return row and datetime.datetime.strptime(f"2000 {row[1]}", "%Y %B %d").strftime("pc-%m-%d")
+
+
+def registry_tables(name: str) -> dict[str, tuple | None] | None:
+    """How the shared registry at this repository path is divided, or None for any other file."""
+    if name in REGISTRY_ROWS:
+        return REGISTRY_ROWS[name]
+    parent, _, leaf = name.rpartition("/")
+    return REGISTRY_ROWS.get(f"{parent}/*{Path(leaf).suffix}")
+
+
+def sealed_by_rows(name: str) -> bool:
+    return registry_tables(name) is not None or EDITION_REGISTRY_RE.fullmatch(name) is not None
+
+
+def _registry(root: Path, path: Path) -> dict:
+    """One registry, parsed; the parsed form is kept by content, because the largest hold 11 MB."""
+    import _parsed_cache
+
+    if path.suffix == ".toml":
+        cache = _parsed_cache.Records(root)
+        try:
+            data, _ = cache.load(str(path))
+        finally:
+            cache.close()
+    else:
+        import yaml
+
+        data = _parsed_cache.load_yaml(path, root, yaml)
+    if not isinstance(data, dict):
+        raise ValueError(f"shared registry is not a table: {path.relative_to(root)}")
+    return data
+
+
+class UsedNames:
+    """What this leaf's own research records name, by the kinds registries identify rows with.
+
+    A source brings its edition and work with it, because a registry may describe either: a
+    bound or cited source by its declared ancestry, any other by the parts of its id. A Mass
+    brings the Masses whose formularies it takes texts from, and those that the formulary it
+    shares with its sister Masses (`formularies`) names.
+    """
+
+    SOURCE_KINDS = frozenset({"work", "edition", "artifact", "segment", "passage", "corpus"})
+
+    def __init__(self, root: Path, leaf: Path, records, formularies=()) -> None:
+        self.root = root
+        self.leaf = leaf
+        self.slug = leaf.name
+        self.text = self._read(records)
+        self.ids = set(SOURCE_ID_RE.findall(self.text))
+        self.ids.update(f"work.{author}.{work}" for author, work in
+                        re.findall(r"src/sources/works/([a-z0-9-]+)/([a-z0-9-]+)", self.text))
+        sources = [name.split(".") for name in self.ids
+                   if name.split(".")[0] in self.SOURCE_KINDS and name.count(".") > 1]
+        self.ids.update(f"work.{parts[1]}.{parts[2]}" for parts in sources)
+        self.ids.update(f"edition.{'.'.join(parts[1:4])}" for parts in sources if len(parts) > 3)
+        self._ancestry(leaf)
+        self.namespaces = {parts[1] for parts in (name.split(".") for name in self.ids)
+                           if len(parts) > 2 and parts[0] in self.SOURCE_KINDS}
+        self.words = f" {self._folded(self.text)} "
+        chronology = tomllib.loads((leaf / "research/chronology.toml").read_text(encoding="utf-8"))
+        self.calendar = chronology.get("calendar")
+        self.chapters = {(token, int(chapter)) for item in chronology.get("elements", [])
+                         for token, chapter in (locus.split(".")[:2] for locus in item.get("loci", []))
+                         if chapter.isdigit()}
+        self.books = {token for token, _ in self.chapters}
+        self.own_rows: set[str] = set()
+        self.masses = self._masses(chronology.get("mass"), f"{self.text}\n{self._read(formularies)}")
+
+    @staticmethod
+    def _read(records) -> str:
+        return "\n".join(path.read_text(encoding="utf-8", errors="replace") for path in sorted(records)
+                         if path.suffix in {".toml", ".md", ".tex", ".txt", ".yaml", ".json"})
+
+    def _ancestry(self, leaf: Path) -> None:
+        library_tool, library = _source_library(self.root, metadata_only=True)
+        bindings = tomllib.loads((leaf / "research/source-bindings.toml").read_text(encoding="utf-8"))
+        pending = [item["source_id"] for item in bindings.get("bindings", [])]
+        pending.extend(_chronology_cited_sources(leaf / "research/chronology.toml"))
+        seen = set()
+        while pending:
+            name = pending.pop()
+            if name in seen:
+                continue
+            seen.add(name)
+            record = library.records.get(name)
+            if record is None:
+                raise ValueError(f"unregistered source named by the research: {name}")
+            pending.extend(library_tool._dependency_ids(record))
+        self.ids.update(seen)
+
+    def _masses(self, own: str | None, text: str) -> set[str]:
+        calendar = self.root / _CALENDARS / str(self.calendar) / "propers.yaml"
+        if not calendar.is_file():
+            return {own} if own else set()
+        rows = {row["key"]: row for section in _registry(self.root, calendar).get("sections", {}).values()
+                for row in section.get("masses", [])}
+        # A bare word such as "ascension" is prose; a quoted key is a reference.
+        quoted = set(re.findall(r"[`\"']([a-z0-9]+(?:-[a-z0-9]+)*)[`\"']", text))
+        # The chronology may state the formula ("PC-S03-A"); the calendar row states its registry id.
+        code = registry_code(self.slug)
+        codes = {code.casefold(), calendar_code(self.root, code)}
+        self.own_rows = {key for key, row in rows.items()
+                         if key == own or str(row.get("registry", "")).casefold() in codes}
+        named = quoted & rows.keys() | self.own_rows | ({own} if own else set())
+        pending, found = list(named), set()
+
+        def sources(node):
+            if isinstance(node, dict):
+                taken = node.get("takes_from")
+                if isinstance(taken, dict) and isinstance(taken.get("mass"), str):
+                    yield taken["mass"]
+                for value in node.values():
+                    yield from sources(value)
+            elif isinstance(node, list):
+                for value in node:
+                    yield from sources(value)
+
+        while pending:
+            key = pending.pop()
+            if key not in found:
+                found.add(key)
+                pending.extend(sources(rows.get(key)))
+        return found
+
+    @functools.cached_property
+    def _book_tokens(self) -> dict[str, str]:
+        import _canon
+
+        return {book["name"]: book["token"] for book in _canon.books(self.root)}
+
+    @staticmethod
+    def _folded(text: str) -> str:
+        return " ".join(re.findall(r"\w+", text.casefold()))
+
+    def uses(self, kind: str, value) -> bool:
+        """Whether a registry field of this kind names something the leaf uses."""
+        if isinstance(value, list):
+            return any(self.uses(kind, one) for one in value)
+        if kind == "scripture" and isinstance(value, dict):
+            chapter = value.get("chapter")
+            return value.get("book") in self.books if chapter is None else any(
+                book == value.get("book") and chapter <= used <= value.get("through", chapter)
+                for book, used in self.chapters)
+        if kind == "stated":
+            return bool(value)
+        if not isinstance(value, str) or not value:
+            return False
+        if kind == "id":
+            return value in self.ids
+        if kind == "namespace":
+            return value in self.namespaces
+        if kind == "author":
+            return f" {self._folded(value)} " in self.words
+        if kind == "mass":
+            calendar, separator, key = value.rpartition("::")
+            return (not separator or calendar == self.calendar) and key.split(":")[0] in self.masses
+        if kind == "mass-pattern":
+            return any(re.search(value, key) for key in self.masses)
+        if kind == "scripture":
+            book, _, chapter = value.rpartition(" ")
+            return chapter.isdigit() and (self._book_tokens.get(book), int(chapter)) in self.chapters
+        raise ValueError(f"unknown registry name kind: {kind}")
+
+
+def _selected_rows(names: UsedNames, rows, fields: tuple) -> list:
+    """The rows a leaf uses, in an order that does not depend on where the registry keeps them."""
+    def held(row, field: str):
+        if "+" in field:
+            return "::".join(str(row.get(part)) for part in field.split("+"))
+        for part in field.split("."):
+            row = [one.get(part) for one in row if isinstance(one, dict)] if isinstance(row, list) \
+                else row.get(part) if isinstance(row, dict) else None
+        return row
+
+    selected = []
+    if isinstance(rows, dict):  # a table keyed by the name itself
+        selected = [{key: value} for key, value in rows.items()
+                    if any(names.uses(kind, key) for kind, _ in fields)]
+        rows = []
+    for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("a shared registry table holds something other than rows")
+        used = False
+        for kind, field, *inner in fields:
+            if kind == "within":
+                kept = _selected_rows(names, row.get(field, []), tuple(inner))
+                row = {**row, field: kept}
+                used = used or bool(kept)
+            elif kind == "titled":  # a title is a work's only beside its author
+                used = used or (names.uses("author", row.get("author"))
+                                and names.uses("author", held(row, field)))
+            else:
+                used = used or names.uses(kind, held(row, field))
+        if used:
+            selected.append(row)
+    return sorted(selected, key=_canonical)
+
+
+def _canonical(value) -> str:
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False, default=str)
+
+
+def registry_selection(root: Path, path: Path, names: UsedNames) -> dict:
+    """The part of one shared registry that this leaf's research uses."""
+    name = path.relative_to(root).as_posix()
+    if registry_tables(name) is None:
+        return _edition_registry_selection(path, names)
+    if name == f"{_CALENDARS}{names.calendar}/propers.yaml" and not names.own_rows:
+        raise ValueError(f"{names.leaf.relative_to(root)} declares {name}, which has no row for its own "
+                         f"Mass, {registry_code(names.slug)}")
+    data = dict(_registry(root, path))
+    selection: dict = {}
+    for table, fields in registry_tables(name).items():
+        *outer, last = table.split(".")
+        holders = [data]
+        for part in outer:
+            holders = [value for holder in holders if isinstance(holder, dict)
+                       for value in (holder.values() if part == "*" else [holder.get(part)])]
+            holders = [one for holder in holders for one in
+                       (holder if isinstance(holder, list) else [holder])]
+        rows = []
+        for holder in holders:
+            if isinstance(holder, dict):
+                for key in list(holder) if last == "*" else [last]:
+                    value = holder.get(key)
+                    if fields is not None and value:
+                        rows.extend(_selected_rows(names, value, fields))
+        if fields is not None:
+            selection[table] = sorted(rows, key=_canonical)
+        if not outer:
+            data.pop(last, None)
+        else:
+            data.pop(outer[0], None)
+    for key, value in data.items():
+        if key in REGISTRY_READING_KEYS or isinstance(value, (dict, list)):
+            selection[key] = value
+    return selection
+
+
+def _edition_registry_selection(path: Path, names: UsedNames) -> dict:
+    formula = registry_code(names.slug)
+    rows, paragraphs = [], []
+    for block in re.split(r"\n\s*\n", path.read_text(encoding="utf-8")):
+        lines = [line.strip() for line in block.splitlines()]
+        table = [line for line in lines if line.startswith("|")]
+        rows.extend(line for line in table if f"`{names.slug}`" in line)
+        prose = "\n".join(line for line in lines if not line.startswith("|"))
+        if (prose and set(FORMULA_KEY_RE.findall(prose)) <= {formula}
+                and "propers-production-plan.md" not in prose):
+            paragraphs.append(prose)
+    return {"rows": sorted(rows), "paragraphs": sorted(paragraphs)}
+
+
+def registry_rows_digest(root: Path, path: Path, names: UsedNames) -> str:
+    return hashlib.sha256(_canonical(registry_selection(root, path, names)).encode("utf-8")).hexdigest()
 
 
 def postconciliar_shared_owner(root: Path, provider: str, document: str) -> Path:
@@ -889,7 +1283,8 @@ def _chronology_cited_sources(chronology_path: Path) -> list[str]:
 
 
 def review_inputs(root: Path, provider: str, document: str, review: str, *,
-                  review_contract: str | None = None, mode: str = "print") -> dict:
+                  review_contract: str | None = None, mode: str = "print",
+                  run_id: str | None = None) -> dict:
     """Stable evidence scope for each independent review, sealed by the engine.
 
     Later editions are absent from earlier content scopes. Final metadata and
@@ -905,8 +1300,18 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
             pass
         elif review == "web" and review_contract in WEB_REVIEW_CONTRACTS:
             pass
+        elif (review in {"study", "synthesis", "homily"}
+              and review_contract in DOCUMENT_REVIEW_CONTRACTS):
+            pass
         else:
-            raise ValueError(f"review-contract {review_contract} applies only to research review")
+            applies = ("research, study, synthesis and homily" if review_contract in DOCUMENT_REVIEW_CONTRACTS
+                       else "research")
+            raise ValueError(f"review-contract {review_contract} applies only to {applies} review")
+    used_rows = review_contract == USED_ROWS_CONTRACT
+    if used_rows and not metadata_only:
+        raise ValueError(f"{review_contract} seals source publication; use --mode source")
+    registries: set[Path] = set()
+    formularies: list[Path] = []
     paths: set[Path] = set()
     value = {"schema": 1, "provider": provider, "document": document, "review": review}
     if review == "research":
@@ -919,7 +1324,11 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
                 raise ValueError(f"missing research review input: {name}")
         for directory in ("propers", "instance"):
             paths.update(path for path in (leaf / directory).rglob("*") if path.is_file())
-        paths.update(research_dependencies(root, provider, document, metadata_only=metadata_only))
+        records = {path for path in paths if "evaluations" not in path.parts}
+        dependencies = research_dependencies(root, provider, document, metadata_only=metadata_only,
+                                             registries_out=registries if used_rows else None)
+        formularies = [path for path in dependencies if "shared" in path.relative_to(root).parts]
+        paths.update(dependencies)
         paths.update(bound_evidence(root, leaf / "research/source-bindings.toml", metadata_only=metadata_only))
         if review_contract in RESEARCH_REVIEW_CONTRACTS:
             for name in ("research/chronology.toml", "research/chronology-annotations.tex"):
@@ -928,7 +1337,7 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
                     raise ValueError(f"{review_contract} research review requires canonical "
                                      f"chronology input: {name}")
             value["review_contract"] = review_contract
-            if review_contract == NARROW_SEAL_CONTRACT:
+            if review_contract in {NARROW_SEAL_CONTRACT, USED_ROWS_CONTRACT}:
                 cited = _chronology_cited_sources(leaf / "research/chronology.toml")
                 paths.update(source_evidence(root, cited, "chronology source", metadata_only=metadata_only))
                 value["chronology_cited_sources"] = cited
@@ -954,8 +1363,18 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
                     value["source_admission_computation_inputs"] = source_admission_computation_inputs(root)
         if metadata_only:
             from _document_schema import evidence_metadata
-            paths = evidence_metadata(root, paths)
+            # The declared dependencies are already resolved. Followed again from
+            # their record, every registry in it would be read and sealed whole.
+            declared = {leaf / "research/review-dependencies.toml"} if used_rows else set()
+            paths = evidence_metadata(root, paths - declared) | declared
             value["publication_mode"] = "source"
+        if used_rows:
+            names = UsedNames(root, leaf, records, formularies=formularies)
+            for path in registries:
+                validate_liturgical_family(leaf, root / "src" / provider, path)
+            value["registry_rows"] = {path.relative_to(root).as_posix(): registry_rows_digest(root, path, names)
+                                      for path in sorted(registries)}
+            paths -= registries
     elif review in {"study", "synthesis", "homily"}:
         data = manifest(leaf)
         mode = "research" if review == "study" else review
@@ -964,7 +1383,18 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
         selected = [item for item in data["components"] if mode in item["modes"]]
         value["component_contract"] = {
             key: data[key] for key in ("schema", "document", "calendar", "element_keys", "lanes")}
-        if presentation_contract(data):
+        if used_rows:
+            value["review_contract"] = review_contract
+            # Every pin the manifest states (`..._contract` and its like) decides what a
+            # reviewer checks. The page roles are the concise study's alone, and an
+            # entrypoint belongs to its own edition, whose source is sealed by its bytes.
+            value["component_contract"].update(
+                (key, stated) for key, stated in data.items()
+                if isinstance(stated, (str, int)) and not key.endswith("entrypoint"))
+            if review == "synthesis" and presentation_contract(data):
+                value["component_contract"]["presentation"] = data["presentation"]
+            value["pages"] = sealed_page(root, provider, document, mode, run_id)
+        elif presentation_contract(data):
             value["component_contract"]["presentation_contract"] = data["presentation_contract"]
             value["component_contract"]["presentation"] = data["presentation"]
         value["component_contract"]["components"] = [
@@ -1017,6 +1447,22 @@ def review_inputs(root: Path, provider: str, document: str, review: str, *,
     if sealed_language is not None:
         value["language"] = sealed_language
     return value
+
+
+def sealed_page(root: Path, provider: str, document: str, edition: str,
+                run_id: str | None) -> dict[str, str]:
+    """The run's converted page of one edition, by the digest that ignores its revision stamp."""
+    import _proper_publish
+
+    if run_id is None:
+        raise ValueError(f"a {USED_ROWS_CONTRACT} review of a document needs --run-id: "
+                         "it seals that run's converted page")
+    page = _proper_publish.run_page(root, run_id, provider, document, edition)
+    if not page.is_file():
+        raise ValueError(f"the run has no converted {edition} page: {page.relative_to(root)}; run "
+                         f"`python3 scripts/_proper_study.py convert --provider {provider} "
+                         f"--document {document} --edition {edition} --run-id {run_id}`")
+    return {page.relative_to(root).as_posix(): _proper_publish.page_digest(page)}
 
 
 def snapshot(root: Path, provider: str, document: str, *, web: bool = False) -> None:
@@ -1107,6 +1553,45 @@ def source_state(root: Path, provider: str, document: str, *, run_gates: bool = 
             "document": document, "identities": full}
 
 
+def edition_faults(root: Path, provider: str, document: str, edition: str) -> list[str]:
+    """What is wrong in one edition's own source output, for its author to repair."""
+    import _document_schema
+
+    record = _document_schema.load_manifest(root, leaf_path(root, provider, document) / "publication.toml")
+
+    def hygiene(name: str) -> list[str]:
+        role = "canonical" if name == "research" else name
+        return _document_schema.reader_surface_hygiene(
+            root, {**record, "outputs": [item for item in record["outputs"] if item["role"] == role]})
+
+    # A section a companion shares with the study is the study's.
+    shared = [] if edition == "research" else hygiene("research")
+    faults = [fault for fault in hygiene(edition) if fault not in shared]
+    for tool, *options in (("check-proper-components", "--phase", "content"), ("check-content-preflight",)):
+        result = subprocess.run(
+            [sys.executable, str(root / "tools" / tool), "--root", str(root), "--provider", provider,
+             "--document", document, "--edition", edition, *options],
+            cwd=root, capture_output=True, text=True, check=False)
+        if result.returncode:
+            faults.append(result.stderr.strip() or result.stdout.strip() or f"{tool} failed")
+    return faults
+
+
+def source_contract(root: Path, provider: str, document: str, edition: str | None) -> None:
+    """The whole source contract, or the part of it that one edition's author can repair.
+
+    `research` also answers for whatever no companion alone explains.
+    """
+    if edition is not None:
+        faults = edition_faults(root, provider, document, edition)
+        if faults:
+            raise ValueError(f"{edition} source output: " + "\n".join(faults))
+        if edition != "research" or any(edition_faults(root, provider, document, companion)
+                                        for companion in ("synthesis", "homily")):
+            return
+    source_state(root, provider, document)
+
+
 PROVIDER_LABELS = {"gpt": "GPT", "claude": "Claude", "gemini": "Gemini"}
 PROVIDER_COLUMNS = {"ChatGPT": "gpt", "Claude": "claude", "Gemini": "gemini"}
 # A catalog links its readers relative to its own directory: `../web/...` from
@@ -1166,29 +1651,36 @@ def catalog_cell_providers(text: str, row: str, row_links: list[str], primary: s
 
 
 def publication(root: Path, provider: str, document: str, *, mode: str = "print") -> None:
+    """The release records, the catalog and the web receipt.
+
+    In source mode nothing here judges the documents: `check --phase artifacts` holds
+    their source contract, so a mistake in a record never reaches the study's author.
+    """
     catalog = scope(root, provider, document)
     if mode == "source":
-        source_state(root, provider, document)
+        pass
     elif mode == "print":
         artifacts(root, provider, document)
     else:
         raise ValueError("publication mode must be source or print")
     leaf = leaf_path(root, provider, document)
-    data = manifest(leaf)
     text = (root / catalog).read_text()
     release = json.loads((root / "release/public-alpha.json").read_text())
     up = catalog_root_link(catalog)
     row_links = []
     for output_mode, suffix in EDITIONS.items():
         output = document + suffix
-        if data["outputs"].get(output_mode) != output:
-            raise ValueError(f"incorrect {output_mode} output id")
         if mode == "print":
+            if manifest(leaf)["outputs"].get(output_mode) != output:
+                raise ValueError(f"incorrect {output_mode} output id")
             installed = root / "pdf" / provider / f"{output}.pdf"
             if digest(installed) != digest(root / "build" / provider / f"{output}.pdf"):
                 raise ValueError(f"installed {output_mode} differs from reviewed build")
         from _document_schema import release_record
-        record = release_record(root, root / "release/publications" / provider / f"{output}.json")
+        path = root / "release/publications" / provider / f"{output}.json"
+        if not path.is_file():
+            raise ValueError(f"missing release record for {output_mode}: {path.relative_to(root)}")
+        record = release_record(root, path)
         if (record.get("schema_version"), record.get("id"), record.get("catalog"),
             record.get("status")) != (1, output, catalog, "alpha") or record.get("authorization") not in release.get("authorizations", {}):
             raise ValueError(f"release record does not authorize {output_mode} for this catalog")
@@ -1211,6 +1703,11 @@ def publication(root: Path, provider: str, document: str, *, mode: str = "print"
     marker = f"<!-- triptych-publication-id: {publication_id} -->"
     if text.splitlines().count(marker) != 1:
         raise ValueError("catalog must carry exactly one canonical publication marker")
+    if mode == "source":
+        import _proper_publish
+
+        _proper_publish.check_conversion(root, provider, document)
+        return
     # No copy of a web edition is tracked: the site converts it from the TeX
     # when it is built (guidance/web-editions.md). The reviewed conversion is
     # current only while a fresh conversion of today's sources is the same
@@ -1240,13 +1737,16 @@ def check(root: Path, provider: str, document: str, phase: str,
           require_format: bool = False, require_authority: bool = False,
           require_orientation: bool = False, require_orientation_v2: bool = False,
           require_orientation_v3: bool = False, require_orientation_v4: bool = False,
-          require_source_dispositions: bool = False, mode: str = "print",
-          expected_language: str | None = None, handoff: str | None = None) -> None:
+          require_source_dispositions: bool = False, require_coverage: bool = False,
+          mode: str = "print", expected_language: str | None = None, handoff: str | None = None) -> None:
     if mode not in {"source", "print"}:
         raise ValueError("publication mode must be source or print")
     scope(root, provider, document, expected_language=expected_language, handoff=handoff)
     leaf = leaf_path(root, provider, document)
     if phase == "scope":
+        return
+    if phase == "publication" and mode == "source":
+        publication(root, provider, document, mode=mode)
         return
     reference_only_contract(root, provider, document, require_manifest=phase != "research")
     if phase == "research":
@@ -1281,6 +1781,7 @@ def check(root: Path, provider: str, document: str, phase: str,
     # Declaration only: the component checker below tests each lane's carrying
     # authors wherever the manifest declares the contract.
     authority_contract(manifest(leaf), required=require_authority)
+    coverage_contract(manifest(leaf), required=require_coverage)
     from _proper_chronology import presentation_contract as chronology_presentation
     declared = chronology_presentation(
         leaf, required=require_orientation or require_orientation_v2 or require_orientation_v3,
@@ -1295,7 +1796,7 @@ def check(root: Path, provider: str, document: str, phase: str,
         components(root, provider, document, "content", edition)
     elif phase == "artifacts":
         if mode == "source":
-            source_state(root, provider, document)
+            source_contract(root, provider, document, edition)
         else:
             artifacts(root, provider, document)
     elif phase == "publication":
@@ -1306,7 +1807,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("identity", "language", "check", "snapshot", "snapshot-web",
                                           "seal", "source-dispositions", "binding-digests",
-                                          "handoff"))
+                                          "handoff", "convert", "publish", "renew-web-receipt"))
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--provider", choices=("gpt", "claude", "gemini"), default="gpt")
     parser.add_argument("--document", required=True)
@@ -1320,6 +1821,8 @@ def main() -> int:
                         help="require the shared proper typography contract (proper-study v6)")
     parser.add_argument("--require-authority", action="store_true",
                         help="require the author-standing contract (proper-study v7)")
+    parser.add_argument("--require-coverage", action="store_true",
+                        help="require lanes and companions to declare what they argue from (proper-study v27)")
     parser.add_argument("--require-orientation", action="store_true",
                         help="require generated passage/subject/date rows (proper-study v10)")
     parser.add_argument("--require-orientation-v2", action="store_true",
@@ -1347,6 +1850,9 @@ def main() -> int:
     parser.add_argument("--review", choices=("research", "study", "synthesis", "homily", "visual", "web"))
     parser.add_argument("--review-contract", choices=ALL_REVIEW_CONTRACTS,
                         help="explicit versioned review seal; omitted for historical review receipts")
+    parser.add_argument("--run-id",
+                        help="[convert, publish, seal --review-contract proper-study-v7] the workflow "
+                             "run that holds the converted pages")
     args = parser.parse_args()
     root = args.root.resolve()
     try:
@@ -1356,8 +1862,25 @@ def main() -> int:
             datetime.date.fromisoformat(args.date)
         if args.action == "seal":
             print(json.dumps(review_inputs(root, args.provider, args.document, args.review,
-                                           review_contract=args.review_contract, mode=args.mode),
+                                           review_contract=args.review_contract, mode=args.mode,
+                                           run_id=args.run_id),
                              sort_keys=True, separators=(",", ":")))
+            return 0
+        if args.action in {"convert", "publish", "renew-web-receipt"}:
+            import _proper_publish
+
+            if args.action == "renew-web-receipt":
+                print(_proper_publish.renew_receipt(root, args.provider, args.document))
+            elif args.run_id is None:
+                raise ValueError(f"{args.action} requires --run-id")
+            elif args.action == "publish":
+                changed = _proper_publish.publish(root, args.provider, args.document, args.run_id)
+                print("\n".join(f"wrote {name}" for name in changed) or "nothing to change")
+            elif args.edition is None:
+                raise ValueError("convert requires --edition")
+            else:
+                page = _proper_publish.convert(root, args.provider, args.document, args.edition, args.run_id)
+                print(page.relative_to(root))
             return 0
         if args.action == "binding-digests":
             path = leaf_path(root, args.provider, args.document) / "research/source-bindings.toml"
@@ -1395,7 +1918,7 @@ def main() -> int:
         else:
             check(root, args.provider, args.document, args.phase, args.edition,
                   require_presentation=args.require_presentation, require_format=args.require_format,
-                  require_authority=args.require_authority,
+                  require_authority=args.require_authority, require_coverage=args.require_coverage,
                   require_orientation=args.require_orientation,
                   require_orientation_v2=args.require_orientation_v2,
                   require_orientation_v3=args.require_orientation_v3,
