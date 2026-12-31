@@ -546,9 +546,13 @@ default_data_root = committed_data_root
 
 
 def assert_working_output(root: Path, target: Path) -> Path:
-    """Ensure a producer destination follows no symlinks and avoids tracked src/web/data."""
+    """Ensure a producer destination follows no symlinks and avoids tracked src/web/data.
+
+    A relative destination is the caller's: it starts from the working
+    directory, as a shell user means it, and never from the repository.
+    """
     root = _absolute(root)
-    target = _absolute(target if Path(target).is_absolute() else root / target)
+    target = _absolute(target)
     existing = target
     while not existing.exists() and not existing.is_symlink():
         existing = existing.parent

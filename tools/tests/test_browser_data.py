@@ -2,6 +2,7 @@
 """Focused tests for Make-driven deterministic browser-data staging."""
 from __future__ import annotations
 
+import contextlib
 import json
 import os
 from pathlib import Path
@@ -43,6 +44,16 @@ class BrowserDataRootTests(unittest.TestCase):
         link.symlink_to(real_dir, target_is_directory=True)
         with self.assertRaisesRegex(bd.DataError, "symlink|unsafe"):
             bd.assert_working_output(self.root, link / "out")
+
+    def test_a_relative_output_starts_from_the_working_directory(self):
+        elsewhere = self.root / "elsewhere"
+        elsewhere.mkdir()
+        with contextlib.chdir(elsewhere):
+            self.assertEqual(bd.assert_working_output(self.root, Path("out")),
+                             Path(os.path.abspath("out")))
+            self.assertNotEqual(bd.assert_working_output(self.root, Path("out")), self.root / "out")
+        with contextlib.chdir(self.root), self.assertRaisesRegex(bd.DataError, "outside tracked src/web/data"):
+            bd.assert_working_output(self.root, Path("src/web/data/bibles.json"))
 
     def test_rights_stripping_removes_only_generated_sha_rows(self):
         before = (
