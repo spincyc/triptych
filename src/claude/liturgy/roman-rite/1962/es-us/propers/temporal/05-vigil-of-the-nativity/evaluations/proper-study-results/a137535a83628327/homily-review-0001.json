@@ -1,0 +1,332 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "HOM-009",
+      "location": "sections/homilia/10-homilia.tex, lines 29-31 (paragraph 5)",
+      "problem": "\u00abEl \u00e1ngel le quit\u00f3 los dos temores\u00bb says that Joseph had both fears. They are two saints' rival explanations and exclude each other: for Chrysostom he feared offending God by keeping a woman he thought guilty; for Bernard he knew her purity and was in awe of her. The speech has just said \u00aben cambio\u00bb, and paragraph 3 says that the Gospel does not tell what Joseph thought, so the sentence contradicts what surrounds it.",
+      "required_result": "Say that the angel's words remove whichever fear it was. For example: \u00abLas palabras del \u00e1ngel quitan cualquiera de los dos temores: Mar\u00eda no ten\u00eda culpa ninguna, el ni\u00f1o ven\u00eda del Esp\u00edritu Santo, y Dios mismo le mandaba a Jos\u00e9 que la recibiera.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-010",
+      "location": "sections/homilia/10-homilia.tex, lines 14-20, 27-31 and 33-38 (paragraphs 3, 5 and 6)",
+      "problem": "The speech goes three times to the saints on Joseph's state of mind before its own argument begins. Bernard's opinion is given twice (unworthy to live with her; frightened by her greatness), and neither time with the reason that serves this homily: in II, 14 Joseph sees in Mary \u00abla se\u00f1al cert\u00edsima de la presencia divina\u00bb and trembles, which is the fear of receiving God that the Communion paragraph later speaks to. In paragraph 6, Chrysostom's detail that Mary already lived in the house and had been dismissed only in thought is accurate, but the conclusion (if he leaves Mary he leaves the child) does not use it, and a listener has to hold it for nothing. Each statement is correct and can be followed, so this does not block.",
+      "required_result": "Give Bernard's view once with its reason, and let paragraph 6 go straight to its conclusion. For example, in paragraph 3: \u00abSan Bernardo dice que Jos\u00e9 vio en Mar\u00eda la se\u00f1al de que Dios estaba en ella, y que se sinti\u00f3 indigno de vivir a su lado, como aquel centuri\u00f3n que no se crey\u00f3 digno de que Jes\u00fas entrara en su casa.\u00bb In paragraph 6: \u00abRecibir a Mar\u00eda quer\u00eda decir que Jos\u00e9 la tuviera consigo. El Hijo de Dios estaba ya en el seno de Mar\u00eda. Si Jos\u00e9 dejaba a Mar\u00eda, dejaba tambi\u00e9n a ese ni\u00f1o.\u00bb Chrysostom's premise and his explanation of \u00abrecibir\u00bb would then stay together in the note, where they already are. The count stays above 1,300 words.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-011",
+      "location": "sections/homilia/10-homilia.tex, lines 83-86 (paragraph 13)",
+      "problem": "The longest sentence of the speech (46 words) carries four things at once: the chant borrows its words, it changes them, who spoke them to whom, and the two parts of the announcement. It also returns to the Introito straight after the consecration without telling the listener why; the reason, bread, comes only in the next sentence.",
+      "required_result": "Tell the scene first and divide the sentence. For example: \u00abUna vez, en el desierto, el pueblo de Israel ten\u00eda hambre. Mois\u00e9s y Aar\u00f3n le dijeron que esa tarde sabr\u00eda que el Se\u00f1or lo hab\u00eda sacado de Egipto, y que por la ma\u00f1ana ver\u00eda la gloria del Se\u00f1or. De ah\u00ed toma el Introito sus palabras, con algunos cambios. A la ma\u00f1ana siguiente, Dios le dio el man\u00e1, un pan que nadie hab\u00eda sembrado.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-012",
+      "location": "sections/homilia/10-homilia.tex, lines 63-65 (paragraph 10)",
+      "problem": "\u00abDice que ahora lo recibimos con alegr\u00eda, porque es nuestro Redentor\u00bb credits the Collect with a reason it does not give. The Latin is \u00abquem Redempt\u00f3rem l\u00e6ti susc\u00edpimus\u00bb: we receive him gladly as Redeemer. The expansive study describes it so (\u00abahora lo reciben con gozo como Redentor\u00bb). The sense is sound, but the \u00abporque\u00bb is the preacher's.",
+      "required_result": "Report the prayer as it stands. For example: \u00abDice que ahora lo recibimos con alegr\u00eda como Redentor nuestro. Y pide que, cuando venga a juzgar, podamos mirarlo sin miedo.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-013",
+      "location": "sections/homilia/10-homilia.tex, line 11 (paragraph 2) and lines 113-115 (paragraph 17)",
+      "problem": "Two phrases are less natural to the ear than the rest. \u00abNo quer\u00eda exponer a Mar\u00eda delante de la gente\u00bb sounds like English \"expose\"; in Spanish the verb alone does not say that she would be shamed. \u00abSan Bernardo entiende por esa ma\u00f1ana la de un d\u00eda que no se acaba\u00bb makes the listener recover \u00abma\u00f1ana\u00bb from \u00abla\u00bb in the middle of a 35-word sentence.",
+      "required_result": "Use plain spoken forms. For example: \u00abno quer\u00eda que Mar\u00eda quedara deshonrada delante de la gente\u00bb; and \u00abEl Introito dice que por la ma\u00f1ana veremos la gloria del Se\u00f1or. San Bernardo dice que esa es la ma\u00f1ana de un d\u00eda que no se acaba, cuando la muerte haya sido vencida para siempre.\u00bb",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "publication.toml, [document.homily] pdfsubject (generated into homily.tex)",
+      "note": "\u00abquien viene al altar puede ser recibido esa misma noche en una persona\u00bb can be understood of the communicant who comes up to the altar; naming Jesus (\u00aby Jes\u00fas, que viene al altar, puede ser recibido\u2026\u00bb) would remove the doubt."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homilia/10-homilia.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homilia/90-nota.tex",
+          "references": [
+            "format.tex",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory of Nyssa",
+            "Hilary of Poitiers",
+            "Bede",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "today-and-morning"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "today-and-morning",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Justin Martyr",
+            "Rabanus Maurus",
+            "Thomas Aquinas",
+            "Sicard of Cremona",
+            "Ildefonso Schuster",
+            "John Paul II"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "just-man-and-the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "just-man-and-the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david-king-of-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david-king-of-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/format.tex": "08f442f322eff02fd9577ea752a17303942271a769405774dddd0f74ec4011ff",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/homily.tex": "4958f035330b37c8a99be93adb8a5f390af3d57663c5cc7acbc7e9cc8652246a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "a227209c0733c40cabfa81676a41882cff03b0de025d926d5b3074c3ac611cfe",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "6ec45ffe2577512bf323664d8409ac63906d0e8b5b5eb3d0d80c95e7656d515a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/renderings.toml": "6a9aab197f1461fe00b17f90064f290dceafee11c2fe0443e8de28fe071d4e8a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "c297cfd3cd7a76cedf7dc635da6f63487398996cdd36ddd1e5587873b838e6dc",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/homilia/10-homilia.tex": "97d9795023e19aeda47075fc2368849669fba54b91de9f78817839ed326c11c1",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/homilia/90-nota.tex": "143da17e05390aeedd67a150a6115866ae3227bdc0126d6f3ac7a361828bba41",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "a137535a83628327",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed sections/homilia/10-homilia.tex and 90-nota.tex, with the homily's metadata and production record. The speech was read straight through as a parish would hear it, then checked. Its argument (Joseph is told not to fear receiving Mary, and with her the child; the Collect calls the same Christ Redeemer and Judge; he is received at the altar and tonight in a person) depends on this Mass and would not survive other readings. Every attribution in the speech and note was compared with the bound passages: Augustine, Sermo 51, 9-10; Jerome on Mt 1:18-21; Bernard, Super Missus est II, 14-16 and In vigilia Nativitatis III, 2-5 and 7; Chrysostom, In Matthaeum 4, in Greek; Ambrose, De mysteriis 53; Gregory the Great, Homily 20, 7; Gregory of Nyssa on the manna; Rupert III, 13; Honorius IV, 103. All are supported, and the one quotation matches its witness word for word. The orations were compared with the Latin in propers/verified.md, and Ex 16 and Mt 25 with Torres Amat. A script count gives 1442 words, about 10.7 minutes at 135 a minute: an estimate, not a timing. Limits: the Missal pages and printed editions were not opened, the Greek is digital text with optical-reading faults, no web page or PDF was inspected, and the mechanical gates were not rerun. No blocking defect remains; five advisories and one observation are recorded."
+}

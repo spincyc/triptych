@@ -1,0 +1,16 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "iteration": 0,
+  "notes": [
+    "No findings. Checks: source-library validate --bindings rc 0 (163 bindings); proper-chronology record --check rc 0; annotations --presentation orientation-v4 --check rc 0; rendering_problems of scripts/_spanish_screens.py: 95 records, 0 problems.",
+    "Receipts for source registration are under <worker-scratch>/work/vigil-1962-es/research-0: dl/pl35 (n380, n392, n393, n394), dl/pl107 (n378), dl/cass (a.pdf, b.pdf), dl/denis (two optical texts), dl/ta, dl/pl24, dl/aq, dl/cap. Leaves AI158 0207, AI159 0014 and AI159 0076 are in dl/ta; the leaves read by the context stage are in the sibling folder resolve-context-0/ta. Addresses, sizes and hashes: research/scope.md 12.",
+    "Owed to source registration: passages for the places listed in research/scope.md 11 (Spanish Bernard Vigil II.8 and III, Chrysologus 145, Jerome Is 40, Irenaeus, Augustine Civ. XXII.29 and Ep. 153.9, Rabanus Mt 1, Augustine Inchoata expositio); registration of the page images of PL 35 and PL 107 and of the re-encoded Torres Amat leaves; source-dispositions.toml.",
+    "The bound PL 107 OCR is corrupt at the rendered Rabanus sentence; the words come from page image n378 and need that image registered. The PL 35 binding names the whole PDF, which was not fetched; pages were read from the same item.",
+    "The Sabbatismus Spanish of Jerome on Is 40:3-5 omits the end of the section; an own rendering from the Latin supplies it.",
+    "Italics of Torres Amat Ex 16:15 were not checked on the scan; key ta-ex-16-15 says so.",
+    "Refused: augustinus.it HTTP 999; clerus.org HTTP 502 twice. Not opened: Theophylact on Romans (PG 124), the 1922 Mame."
+  ],
+  "stage": "research",
+  "summary": "The ten appointed texts are collated on page images with no discrepancy; provenance, chronology, reception, disagreements, three interpretations, 95 Spanish renderings and 163 source bindings are recorded. Every counterpart lead kept was read again at its source. New witnesses change three disagreements: when all flesh sees God's salvation, praedestinatus in Augustine, and Rabanus on Joseph."
+}

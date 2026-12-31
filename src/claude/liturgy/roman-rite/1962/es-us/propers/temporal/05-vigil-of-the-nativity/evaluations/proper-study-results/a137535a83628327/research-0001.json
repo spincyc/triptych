@@ -1,0 +1,22 @@
+{
+  "artifact_path": "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md",
+  "disposition": "PASS",
+  "finding_dispositions": [
+    {
+      "id": "RES-001",
+      "note": "All nine named passages are bound and placed; every other index entry on the ranges is bound or grouped with a reason; (a) to (d) corrected in scope.md 3, 4, 8.4, 8.6 and in interpretations.md readings 1, 2 and 3.",
+      "outcome": "repaired"
+    }
+  ],
+  "iteration": 1,
+  "notes": [
+    "Advisories. RES-002: Irenaeus III.16.3 is now in scope.md 8.5 and in reading 3, difficulty 1; the statement that no author read makes Jesus become God's Son at Easter stays, with the words 'as if he had not been so before', because Cornelius quotes Anselm on the humanity glorified. RES-003: a heading row in scope.md 7, copied from the sources read. RES-004: rabano-mt-1-indigno reworded without 'sacramento'.",
+    "Owed by source registration. (1) Rows in source-dispositions.toml for bindings 199 to 234. The rows for 1 to 198 still match their digests. (2) A Latin passage for Augustine, Sermo 51.30, PL 38:350-351, transcribed from the page, with page images n181 and n182 and an edge to Mt 1:19-21. Reading 2 wants to quote it. Only then may a renderings key be added; proposed Spanish: «El Espíritu Santo, que descansaba en la justicia de los dos, a los dos les dio el Hijo» and «Por eso el ángel dice a los dos que le pongan nombre al niño». No Latin of it is quoted in the records.",
+    "Receipts: <worker-scratch>/work/vigil-1962-es/research-1/dl/pl38-n181.jpg (sha256 8396a64636ef292e320e5a92eccfb973cdb8933954530ff088f984e3ce528610) and pl38-n182.jpg (sha256 b6f5a7b18443e77a5bf4ddadf4b6b3cf47fae50a6ff95a488724a34d6d84cd63); addresses in scope.md 12. Comparison scripts and output: index.py, groups.py, index.json, counts.json in the same scratch folder.",
+    "Checks: index comparison rerun after the edits, 475 entries, none left over; source-library validate --bindings rc 0 (234 bindings); _proper_study.py binding-digests rc 0; rendering_problems of scripts/_spanish_screens.py: 98 records, 0 problems; the Latin of the three new keys and of the Rabanus key matched letter for letter in the registered passages; git diff --check rc 0.",
+    "Limits. A place in a group is not a claim that the passage was read; Cornelius's prefaces were not opened. Augustine, En. 5.13 and Sermo 51.16-21 and 26-29, were read in English only and are paraphrased. The index covers passages already joined to a verse, not everything the library holds.",
+    "review-dependencies.toml does not list src/sources/commentary/fragment-loci/, and says why: those files change with every passage registered for any guide, and what was taken from them is bound. If the engine or a reviewer wants them sealed, thirteen files name these passages."
+  ],
+  "stage": "research",
+  "summary": "RES-001 repaired and the three advisories cleared. The index of passage loci was compared by script with the bindings for the eight verse ranges and five neighbouring ranges: 475 entries, of which 147 are bound and 328 fall in seven groups with their reasons (scope.md 13.1). Section 1 now claims that comparison and no more. Thirty-six bindings were added at the end. Ambrose on the census now carries Ps 23:1 beside Gregory of Nyssa; Augustine has his second places on Lk 3:6 (En. 97.2-3) and on Joseph's justice with the giving of the name (Sermo 51.30); Ambrosiaster's 'principis vestri' and its sense are in the difficulties, as context. The three readings keep their questions and answers."
+}

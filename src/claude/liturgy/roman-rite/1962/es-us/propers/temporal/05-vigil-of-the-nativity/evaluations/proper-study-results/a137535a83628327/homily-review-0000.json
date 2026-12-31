@@ -1,0 +1,355 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homilia/10-homilia.tex lines 27-31 (with line 7); sections/homilia/90-nota.tex lines 23-24 and 44-45",
+      "problem": "The speech takes from Chrysostom the explanation on which its argument turns, and hides that he pictures the scene the other way round. In the same homily (In Matthaeum 4, on Mt 1:18) he says that Matthew did not write \u00abbefore she was brought into the bridegroom's house\u00bb, because she was already inside: \u03ba\u03b1\u1f76 \u03b3\u1f70\u03c1 \u1f14\u03bd\u03b4\u03bf\u03bd \u1f26\u03bd ... \u1f1c\u03bd\u03b4\u03bf\u03bd \u03bf\u1f56\u03bd \u03ba\u03b1\u1f76 \u03b1\u1f50\u03c4\u1f74 \u03bc\u03b5\u03c4\u1f70 \u03c4\u03bf\u1fe6 \u1f38\u03c9\u03c3\u1f74\u03c6 \u1f26\u03bd; it was the custom, he says, to have the betrothed in the house. On v. 19 the thing that seemed against the law is to keep her inside, \u03ba\u03b1\u03c4\u03ad\u03c7\u03b5\u03b9\u03bd \u1f14\u03bd\u03b4\u03bf\u03bd. So on v. 20 his \u1f14\u03bd\u03b4\u03bf\u03bd \u03ba\u03b1\u03c4\u03ad\u03c7\u03b5\u03b9\u03bd, \u03ba\u03ac\u03c4\u03b5\u03c7\u03b5, means that Joseph is to keep in his house a woman who is already there and whom he had sent away only in thought. The homily has said at line 7 that they did not yet live together, gives his explanation without his premise, and at once concludes \u00abSi Jos\u00e9 no la recib\u00eda a ella, el Hijo de Dios no entrar\u00eda en su casa\u00bb. On Chrysostom's account the Son of God was already in that house. The listener also loses the reasoning: if she had never lived there, \u00abporque Jos\u00e9, en su pensamiento, ya la hab\u00eda despedido\u00bb does not explain why \u00abrecibir\u00bb means to have her inside. The note calls the conclusion the homily's own but does not say that the Father cited for the step before it thinks otherwise. The registered Greek passage shows this; no new research is needed.",
+      "repair_target": "homily",
+      "required_result": "The speech and the note no longer set Chrysostom's explanation beside a scene and a conclusion that he denies. Either state his premise and draw a conclusion that holds on both accounts, or keep from him only what does not depend on it (that God is the one who gives her to Joseph) and explain \u00abrecibir\u00bb in the preacher's own voice from Mt 1:20 and 24. One way: \u00abSan Juan Cris\u00f3stomo piensa que Mar\u00eda ya viv\u00eda en casa de Jos\u00e9, y explica as\u00ed la palabra \u201crecibir\u201d: que la conserve consigo, porque en su pensamiento Jos\u00e9 ya la hab\u00eda despedido. Y a\u00f1ade que es Dios quien se la entrega. El Hijo de Dios estaba ya en el seno de Mar\u00eda, y si Jos\u00e9 la dejaba a ella, lo dejaba tambi\u00e9n a \u00e9l.\u00bb Another: \u00abRecibir a Mar\u00eda era llevarla a vivir a su casa. San Juan Cris\u00f3stomo dice que es Dios quien se la entrega a Jos\u00e9. El Hijo de Dios estaba ya en el seno de Mar\u00eda; si Jos\u00e9 no la recib\u00eda a ella, tampoco lo recib\u00eda a \u00e9l.\u00bb The note then says, at Cris\u00f3stomo, that for him the betrothed already lived in Joseph's house (on Mt 1:18). Check lines 35-36 and 78-80 for consistency with the choice made, and correct the word count in the note and in production-review.md.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-002",
+      "location": "sections/homilia/10-homilia.tex lines 2-3, 46, 74, 93 and 104; sections/homilia/90-nota.tex lines 13-14, 31, 34, 43 and 51",
+      "problem": "The Introit is \u00abel canto de entrada\u00bb in all five places and is never called by its name. The Spanish review of a 1962 homily asks that the chants be named as this Mass names them, and the shared list of terms gives Introito for it. Every other part is named here (Ep\u00edstola, Evangelio, Colecta, Ofertorio, Secreta, Comuni\u00f3n), and the Colecta and the Secreta are even introduced by name. In a Hispanic parish in the United States \u00abel canto de entrada\u00bb is the hymn the choir and people sing as Mass begins. A listener can take \u00abel canto de entrada nos dice\u00bb, \u00abnos anuncia\u00bb, \u00abtoma sus palabras de\u00bb, \u00abdice que la tierra entera es del Se\u00f1or\u00bb and \u00abpromete todav\u00eda m\u00e1s\u00bb as said of that hymn, and these sentences frame the whole speech. The note, for its part, says only \u00abIntroito\u00bb and \u00abHodie scietis\u00bb, so a reader who goes from the speech to the note is not told that they are the same text.",
+      "repair_target": "homily",
+      "required_result": "The chant is named Introito in the speech, explained once where it first appears, and called by that name afterwards. For lines 2-4: \u00abEl Introito, el canto propio con que empieza esta Misa, nos dice dos cosas: que hoy sabremos que el Se\u00f1or viene a salvarnos, y que por la ma\u00f1ana veremos su gloria.\u00bb For line 46: \u00abJos\u00e9 supo qui\u00e9n ven\u00eda, y el Introito nos anuncia que hoy lo sabremos nosotros.\u00bb For line 93: \u00abEl Introito de hoy dice que la tierra entera es del Se\u00f1or, con todos los que viven en ella.\u00bb The same at lines 74 and 104, with fewer mentions if the paragraph allows it.",
+      "severity": "blocking"
+    },
+    {
+      "id": "HOM-003",
+      "location": "sections/homilia/10-homilia.tex lines 74-76 (with lines 2-4); sections/homilia/90-nota.tex lines 30-32",
+      "problem": "\u00abEl canto de entrada toma sus palabras de un anuncio que Mois\u00e9s y Aar\u00f3n le hicieron\u00bb comes after the listener has been told that the chant says the Lord is coming to save us, so he will suppose that Moses said so. In Ex 16:6-7 the people will know that evening that the Lord brought them out of Egypt. The research record asks that Exodus be named with the statement that the words are adapted, and the accepted study says that the antiphon does not reproduce the verse and changes the time and content of the announcement. Neither the speech nor the note says it. The step to the manna does not depend on the difference, and Rupert too says that the chant is taken from Exodus with little change; so this does not block.",
+      "required_result": "One clause says that the words are adapted. For example: \u00abEl Introito toma sus palabras, con algunos cambios, de lo que Mois\u00e9s y Aar\u00f3n le anunciaron en el desierto a un pueblo con hambre: que esa tarde sabr\u00eda que el Se\u00f1or lo hab\u00eda sacado de Egipto, y que por la ma\u00f1ana ver\u00eda su gloria.\u00bb Or keep the speech short with \u00abtoma sus palabras, con algunos cambios, de un anuncio\u2026\u00bb and put the difference in the note.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-004",
+      "location": "sections/homilia/10-homilia.tex lines 13-20, 22-25 and 60-62",
+      "problem": "The chief comparison of the speech is between Joseph's fear and ours: \u00abA Jos\u00e9, el \u00e1ngel le quit\u00f3 el miedo dici\u00e9ndole qui\u00e9n era el ni\u00f1o. A nosotros nos hace falta recordar qui\u00e9n es el Juez.\u00bb The listener is never told what Joseph feared. Lines 13-18 give three saints in three one-sentence verdicts on why he meant to leave, and nothing is done with them afterwards except the centurion; so the comparison has to be taken on trust. The sources at hand say what the fear was. Chrysostom, in the passage the speech already uses (In Matthaeum 4, on \u00abno temas\u00bb), says the angel's words show that Joseph was afraid of offending God by keeping an adulteress; Bernard (Super Missus est II, 14) says that Mary's dignity filled him with fear. The link between his fear and ours is rightly recorded in the note as the homily's own.",
+      "required_result": "After the angel's command, one or two sentences say what the fear was and why the angel's reason removes it. For example: \u00abSan Juan Cris\u00f3stomo explica qu\u00e9 tem\u00eda Jos\u00e9: ofender a Dios si se quedaba con ella. San Bernardo piensa que tem\u00eda acercarse a algo tan santo. A los dos temores responde lo que dijo el \u00e1ngel: el ni\u00f1o viene del Esp\u00edritu Santo, y Dios quiere que Jos\u00e9 los reciba.\u00bb The last sentence is the preacher's own, and the note says so.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-005",
+      "location": "sections/homilia/10-homilia.tex lines 104-106",
+      "problem": "\u00abEl canto de entrada promete todav\u00eda m\u00e1s: la ma\u00f1ana de un d\u00eda que no se acaba, cuando la muerte haya sido vencida para siempre\u00bb gives the chant what Bernard says about it (In vigilia Nativitatis III, 2 and 7). The chant says only that in the morning you will see his glory, and at line 4 the listener has heard that as tomorrow morning. No reason is given for the change of meaning, though the speech has already introduced Bernard's sermon on this very chant. The note has the attribution.",
+      "required_result": "The larger morning is given to the one who explains it. For example: \u00abMa\u00f1ana celebraremos que el Hijo de Dios naci\u00f3 de Mar\u00eda. San Bernardo, en aquel mismo serm\u00f3n, espera una ma\u00f1ana todav\u00eda mayor, la de un d\u00eda que no se acaba, cuando la muerte haya sido vencida para siempre. Entonces veremos la gloria del Se\u00f1or.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-006",
+      "location": "sections/homilia/10-homilia.tex lines 38-39",
+      "problem": "\u00abComo hombre, naci\u00f3 de la familia de David, que es la familia de Jos\u00e9\u00bb explains the descent according to the flesh by Joseph alone, when the speech has just taught that the child is not Joseph's by generation. A listener is left either thinking of Joseph as the source of that descent or asking how it can be. Bernard, in a section the note already cites (Super Missus est II, 16), says that Mary too was of David's house and that in her the promise to David was fulfilled; Jerome, on Mt 1:20, says that Joseph is called son of David so that Mary's descent may be shown too.",
+      "required_result": "The sentence names Mary. For example: \u00abComo hombre, naci\u00f3 de Mar\u00eda, y san Bernardo ense\u00f1a que tanto ella como Jos\u00e9 eran de la familia de David.\u00bb The note then adds II, 16 for this point.",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-007",
+      "location": "sections/homilia/10-homilia.tex lines 67-72",
+      "problem": "This is the one paragraph that becomes a list of parts of the Mass. \u00abViene a este altar\u00bb is followed by what the Offertory orders and announces, then \u00abLuego el sacerdote dice en voz baja\u2026\u00bb, without a word on what the King's entry has to do with the altar. \u00abManda levantar las puertas\u00bb is also an odd image for someone who hears it once, since doors are opened. The connection is made only in the note.",
+      "required_result": "The preacher says the connection in his own voice and explains the image. For example: \u00abMientras se preparan el pan y el vino se canta el Ofertorio, un vers\u00edculo de un salmo en que se manda abrir las puertas, porque va a entrar el Rey de la gloria. Ese Rey es el que vendr\u00e1 a este altar.\u00bb",
+      "severity": "advisory"
+    },
+    {
+      "id": "HOM-008",
+      "location": "sections/homilia/10-homilia.tex lines 13 and 28; sections/homilia/90-nota.tex lines 14 and 51",
+      "problem": "Small faults of Spanish. \u00abLos santos no explican todos de la misma manera por qu\u00e9 quer\u00eda dejarla\u00bb is stiff in its order. \u00abQue la tenga dentro de su casa\u00bb sounds like shutting her in; the Greek is to keep her with him. In the note the Latin phrases Hodie scietis and Domini est terra stand untranslated for a parish reader.",
+      "required_result": "\u00abNo todos los santos explican de la misma manera por qu\u00e9 quer\u00eda dejarla.\u00bb \u00abQue la conserve en su casa\u00bb or \u00abque la conserve consigo\u00bb, as HOM-001 is settled. In the note: \u00abdel Introito, Hodie scietis, \u201choy sabr\u00e1n\u201d\u00bb and \u00abDomini est terra, \u201cdel Se\u00f1or es la tierra\u201d\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "observations": [
+    {
+      "location": "research/interpretations.md, reading 2 (John Chrysostom); research/scope.md 8.3.2; sections/10-cada-texto.tex lines 90-94",
+      "note": "None of these records that Chrysostom, In Matthaeum 4 on Mt 1:18, holds that the betrothed Mary already lived in Joseph's house. The study says in its own voice \u00abA\u00fan no viv\u00edan juntos\u00bb and cites Chrysostom, In Matthaeum 4, in the next sentence for another point. The study claims nothing false of him, but the difference is worth recording with the other limits, since the homily met it unwarned."
+    }
+  ],
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-body",
+          "kind": "homily",
+          "path": "sections/homilia/10-homilia.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md",
+            "research/interpretations.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "homily-body"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "homily-note",
+          "kind": "terminal-apparatus",
+          "path": "sections/homilia/90-nota.tex",
+          "references": [
+            "format.tex",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory of Nyssa",
+            "Hilary of Poitiers",
+            "Bede",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "today-and-morning"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "today-and-morning",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Justin Martyr",
+            "Rabanus Maurus",
+            "Thomas Aquinas",
+            "Sicard of Cremona",
+            "Ildefonso Schuster",
+            "John Paul II"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "just-man-and-the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "just-man-and-the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david-king-of-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david-king-of-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/format.tex": "08f442f322eff02fd9577ea752a17303942271a769405774dddd0f74ec4011ff",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/homily.tex": "4958f035330b37c8a99be93adb8a5f390af3d57663c5cc7acbc7e9cc8652246a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "a227209c0733c40cabfa81676a41882cff03b0de025d926d5b3074c3ac611cfe",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "6ec45ffe2577512bf323664d8409ac63906d0e8b5b5eb3d0d80c95e7656d515a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/renderings.toml": "6a9aab197f1461fe00b17f90064f290dceafee11c2fe0443e8de28fe071d4e8a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "c297cfd3cd7a76cedf7dc635da6f63487398996cdd36ddd1e5587873b838e6dc",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/homilia/10-homilia.tex": "908efd10ebe753d56b5703952efa9be69fb912bd3db60d6158cb80419b118c2a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/homilia/90-nota.tex": "34a320c18e5368c392e85d2fa9d54072c42bb9f361c4f517d8d6de882ab5a2fa",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "a137535a83628327",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "homily",
+    "schema": 1
+  },
+  "stage": "homily-review",
+  "summary": "Reviewed the Spanish homily of the 1962 Vigil of the Nativity (sections/homilia/10-homilia.tex) and its note (90-nota.tex): read whole as speech, then checked against the Missal's Latin, the research records, the parts of the accepted studies it touches, and the registered passages of every author named in the speech or the note. It is a real homily on this Mass: Joseph told not to fear to receive Mary, the Collect's Redeemer and Judge, Communion, and one practicable response; the words are plain and mostly native, ustedes is constant, there is no jargon, invented anecdote or composed prayer, and the count of 1327 words (about ten minutes at 135 a minute, not timed) is right. Two defects block. Chrysostom's explanation of \u00abrecibir\u00bb rests on his view that Mary already lived in Joseph's house, which the speech contradicts without saying so in the scene before it and in the conclusion it draws from him. And the Introit is called \u00abcanto de entrada\u00bb all five times and never named. Six advisories follow. Limits: Chrysostom and Gregory of Nyssa were read in the library's optical Greek, and the other passages in its registered texts, not on page images; the comparison with the USCCB's Spanish page was not repeated; no gate, web page or PDF was run or inspected; nobody has delivered the speech aloud."
+}

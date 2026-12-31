@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v26
+WORKFLOW_DIGEST: 3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b
+RUN_ID: a137535a83628327
+COMMIT: aebb0bf7338833ec2d65165dabd62c6e09fc3f53
+STAGE: research-preflight
+ITERATION: 2
+EXECUTION: program
+ARGS: {"audience":"asamblea parroquial hispana de adultos en los Estados Unidos","date":"2026-12-24","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity","provider":"claude","research_handoff":"workflows/handoffs/spanish-christmas-2026-12-30/t05.md"}
+DOCUMENT_ROOT: src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/scope.md 8.5 (lines 215-226); research/interpretations.md reading 3, difficulty 1 (line 378)","problem":"The answers on praedestinatus (Rm 1:4) are listed from Chrysostom, Ambrosiaster, Augustine and Aquinas. Irenaeus III.16.3 is left out, though he carries this reading, is bound, and explains the verse there: \u00abdestinado Hijo de Dios... en poder seg\u00fan el Esp\u00edritu de santidad, por la resurrecci\u00f3n de los muertos, para ser primog\u00e9nito de los muertos\u00bb. As the list stands, the link with the resurrection looks like Augustine's alone.","required_result":"Add Irenaeus III.16.3 to the answer that ties the word to the resurrection and the first-born from the dead, in both places, and keep the statement that no author read makes Jesus become God's Son at Easter.","severity":"advisory"},{"id":"RES-003","location":"research/scope.md section 7 (lines 146-169)","problem":"guidance/liturgy/propers-three-documents.md asks that scope.md record each liturgical commentator's own heading beside the elements that match and those that differ. The table gives the loci and the elements but no heading. Nothing turns on it here, since each treats this same day: Rupert has De officio ejusdem diei, Honorius De vigilia Nativitatis Domini, Sicard In vigilia natalis Domini, Durandus De vigilia nativitatis Domini.","required_result":"Add a row or a sentence with the heading each author gives, those of Gu\u00e9ranger and Schuster included, copied from the source that was read.","severity":"advisory"},{"id":"RES-004","location":"research/renderings.toml key rabano-mt-1-indigno (lines 907-915)","problem":"Rabanus writes \"virtutem mysterii et sacramentum quoddam magnificum\". The proposed Spanish has \u00abun sacramento grandioso\u00bb. A parish reader will take \u00absacramento\u00bb for one of the seven; here the word means a hidden, holy reality, and interpretations.md itself paraphrases it as \"a great mystery\". The rendering also drops quoddam.","required_result":"Render the sense in plain Spanish, for example: \u00abQuer\u00eda dejarla porque reconoc\u00eda en ella el poder de un misterio, una realidad sagrada y grandiosa, a la que se ten\u00eda por indigno de acercarse\u00bb; or keep \u00absacramento\u00bb and explain it.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

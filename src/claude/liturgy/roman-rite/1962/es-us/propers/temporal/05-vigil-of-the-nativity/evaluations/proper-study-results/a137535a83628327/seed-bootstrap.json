@@ -1,0 +1,21 @@
+{
+  "bootstrap_version": 1,
+  "instructions": "EXECUTION POLICY: PROGRAM GATE\n\nThis stage is run by tpt. Do not start any subagent for it.\n\n1. This stage is a program gate. No AI worker runs it.\n2. Run: tools/tpt proper-study liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity advance a137535a83628327 --run-gate\n3. Follow the next packet tpt emits.\n4. Stop only at ACCEPTED or BLOCKED.",
+  "iteration": 0,
+  "normalized_args": {
+    "audience": "asamblea parroquial hispana de adultos en los Estados Unidos",
+    "date": "2026-12-24",
+    "language": "es-US",
+    "proper": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+    "provider": "claude",
+    "research_handoff": "workflows/handoffs/spanish-christmas-2026-12-30/t05.md"
+  },
+  "packet_hash": "f21083c7aee55f66c0c781a02dfc048b0fae0a62a42504de347d6ffc2226e0ab",
+  "packet_path": "build/tpt-runs/a137535a83628327/packets/scope-gate-0000.txt",
+  "repo_commit": "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+  "run_id": "a137535a83628327",
+  "stage": "scope-gate",
+  "workflow_digest": "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+  "workflow_id": "proper-study",
+  "workflow_version": 26
+}

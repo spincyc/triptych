@@ -1,0 +1,431 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/sintesis/10-comentario.tex l.56-58, 158, 173-174; sections/sintesis/01-inventario.tex l.5; sections/sintesis/04-temas.tex l.13-15, 51-52",
+      "problem": "Six isolated sentences are stiff or sound translated in otherwise natural Spanish. L.56-58 makes an abstract noun the actor (\u00abEl saber del que habla Bernardo\u2026 mira a un d\u00eda sin fecha\u2026 El de Jos\u00e9 mira a un ni\u00f1o\u2026 y le pide recibirlo\u00bb). L.173-174 \u00abCon Cris\u00f3stomo, la Ep\u00edstola enumera\u2026 Con Agust\u00edn, habla\u2026\u00bb follows English use of 'with'. In l.158 \u00ablo lleva\u00bb has no clear referent. \u00abLa misi\u00f3n de que crean todas las naciones\u00bb and \u00abel encargo de que crean todas las naciones\u00bb are not how one says it. In the themes, \u00abcada pregunta da lugar a una interpretaci\u00f3n de toda la Misa\u00bb describes the guide's method.",
+      "required_result": "Say these plainly. For example, l.56-58: \u00abBernardo habla de un d\u00eda que nadie sabe cu\u00e1ndo llegar\u00e1, y por eso pide velar. Jos\u00e9 espera a un ni\u00f1o que est\u00e1 por nacer, y ha de recibirlo con su madre y ponerle nombre.\u00bb L.173-174: \u00abSeg\u00fan Cris\u00f3stomo, la Ep\u00edstola enumera se\u00f1ales para reconocer a Cristo. Seg\u00fan Agust\u00edn, habla de una gracia\u2026\u00bb Inventory: \u00abde \u00e9l ha recibido el encargo de llevar la fe a todas las naciones\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/sintesis/10-comentario.tex l.6-11, 110, 134, 233",
+      "problem": "The three interpretations are known only by number. A reader who meets \u00abla primera interpretaci\u00f3n\u00bb at l.110, just after three explanations of Joseph's motive, or \u00abla segunda\u00bb at l.233, has to go back to l.6-11 to recall which is meant. The subtitle of the document has names for them, but nothing ties those names to the numbers.",
+      "required_result": "Give each interpretation a short name in l.6-11 (the subtitle's \u00abHoy y por la ma\u00f1ana\u00bb, \u00abEl justo y el nombre\u00bb, \u00abEl Rey de la gloria\u00bb would serve) and use the name, or a few words of its content, where it returns.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/sintesis/10-comentario.tex l.280-286",
+      "problem": "The paragraph goes from Joseph receiving Mary to Bernard's words on the throne of David without a link. The reader is not told why the throne follows the door, and the section on the gates ends on an unexplained quotation.",
+      "required_result": "Supply the link in a sentence, for example that the child Joseph receives in his house is the King of the psalm and the heir to David's throne; or move the Bernard quotation to the section on the son of David.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-004",
+      "location": "sections/sintesis/10-comentario.tex l.201-204",
+      "problem": "Sicard's preferred explanation is compressed until it is vague: \u00abm\u00e1s verdadera le parece la que lleva a la gloria de la resurrecci\u00f3n\u00bb. In his Latin (Mitrale V, 5) 'today' is the present life and 'morning' is the glory of the resurrection, as the accepted study says. The sentence is not false, but the reader loses the pairing that puts him beside Rupert.",
+      "required_result": "State the pairing, for example: \u00abpero llama m\u00e1s verdadera la explicaci\u00f3n en que \u201choy\u201d es esta vida y la ma\u00f1ana, la gloria de la resurrecci\u00f3n\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-005",
+      "location": "sections/sintesis/90-aparato.tex l.16-18 and 83; sections/sintesis/10-comentario.tex l.31",
+      "problem": "Small inaccuracies in the apparatus. (a) \u00abCada cita de un autor lleva el nombre del traductor\u00bb, but the quotation from Bernard III, 5 at l.31 has no translator beside it. (b) The limit on digital Greek texts names only Chrysostom and Athanasius. research/scope.md section 14 lists Cyril with them as optical-text Greek, and Cyril is quoted here in the guide's own translation. The accepted study has the same omission. (c) \u00abse los ley\u00f3\u00bb reads awkwardly. (d) CSEL is not expanded.",
+      "required_result": "Add \u00abtrad. Sabbatismus\u00bb at l.31. Name Cyril in the limit, and correct the study's sentence when that file is next opened. Write, for example, \u00abLas obras de san Juan Cris\u00f3stomo, san Atanasio y san Cirilo se leyeron en ediciones griegas digitales que no se compararon con la p\u00e1gina impresa\u00bb. Expand CSEL as Corpus Scriptorum Ecclesiasticorum Latinorum.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-006",
+      "location": "sections/sintesis/10-comentario.tex l.217-219",
+      "problem": "Jerome appears on Is 40 only for the baptism in the Jordan. The study names him among the authors who support the first interpretation because, in the same place, he says that the Church's teachers still call on people to make the heart's paths straight so as to deserve to see the glory of the Lord. That links conversion with seeing the glory, which is this interpretation's own point. Bernard carries the claim, so it is not lost, but the best support for that link is missing.",
+      "required_result": "If the length allows, add one sentence with that teaching of Jerome, from the study's rendering jeronimo-is-11-caminos.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "component_contract": {
+      "calendar": "roman-1962",
+      "components": [
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-inventory",
+          "kind": "front-matter",
+          "path": "sections/sintesis/01-inventario.tex",
+          "references": [
+            "format.tex",
+            "propers/verified.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-inventory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-overview",
+          "kind": "front-matter",
+          "path": "sections/sintesis/02-panorama.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "epistle",
+            "gradual",
+            "gospel",
+            "offertory",
+            "communion"
+          ],
+          "key": "concise-date-location",
+          "kind": "front-matter",
+          "path": "generated/scriptural-date-location-page.tex",
+          "references": [
+            "format.tex",
+            "research/chronology-annotations.tex",
+            "research/chronology-table.tex",
+            "research/chronology.toml"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-overview"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-themes",
+          "kind": "front-matter",
+          "path": "sections/sintesis/04-temas.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md"
+          ]
+        },
+        {
+          "depends_on": [
+            "concise-themes"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-commentary",
+          "kind": "integrated-commentary",
+          "path": "sections/sintesis/10-comentario.tex",
+          "references": [
+            "format.tex",
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "depends_on": [],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "concise-apparatus",
+          "kind": "terminal-apparatus",
+          "path": "sections/sintesis/90-aparato.tex",
+          "references": [
+            "format.tex",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+      "element_keys": [
+        "introit",
+        "collect",
+        "epistle",
+        "gradual",
+        "alleluia",
+        "gospel",
+        "offertory",
+        "secret",
+        "communion",
+        "postcommunion"
+      ],
+      "lanes": [
+        {
+          "authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Gregory of Nyssa",
+            "Hilary of Poitiers",
+            "Bede",
+            "Cassiodorus",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis",
+            "Sicard of Cremona",
+            "William Durandus"
+          ],
+          "carrying_authors": [
+            "Bernard of Clairvaux",
+            "Jerome",
+            "Cyril of Alexandria",
+            "Gregory the Great"
+          ],
+          "component_keys": [
+            "today-and-morning"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "today-and-morning",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus",
+            "Hilary of Poitiers",
+            "Ambrose of Milan",
+            "Cyril of Alexandria",
+            "Justin Martyr",
+            "Rabanus Maurus",
+            "Thomas Aquinas",
+            "Sicard of Cremona",
+            "Ildefonso Schuster",
+            "John Paul II"
+          ],
+          "carrying_authors": [
+            "John Chrysostom",
+            "Augustine of Hippo",
+            "Jerome",
+            "Bede",
+            "Bernard of Clairvaux",
+            "Peter Chrysologus"
+          ],
+          "component_keys": [
+            "just-man-and-the-name"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "just-man-and-the-name",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        },
+        {
+          "authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux",
+            "Athanasius of Alexandria",
+            "Cyril of Alexandria",
+            "Robert Bellarmine",
+            "Thomas Aquinas",
+            "Rupert of Deutz",
+            "Honorius Augustodunensis"
+          ],
+          "carrying_authors": [
+            "Gregory of Nyssa",
+            "Ambrose of Milan",
+            "Irenaeus of Lyons",
+            "Augustine of Hippo",
+            "John Chrysostom",
+            "Bernard of Clairvaux"
+          ],
+          "component_keys": [
+            "son-of-david-king-of-glory"
+          ],
+          "element_keys": [
+            "introit",
+            "collect",
+            "epistle",
+            "gradual",
+            "alleluia",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion"
+          ],
+          "key": "son-of-david-king-of-glory",
+          "senses": [
+            "literal",
+            "allegorical",
+            "moral",
+            "anagogical"
+          ],
+          "sources": [
+            "research/interpretations.md",
+            "research/scope.md",
+            "research/source-bindings.toml",
+            "research/renderings.toml"
+          ]
+        }
+      ],
+      "presentation": {
+        "chronology": "concise-date-location",
+        "commentary": "concise-commentary",
+        "inventory": "concise-inventory",
+        "overview": "concise-overview",
+        "themes": "concise-themes"
+      },
+      "presentation_contract": "interpretive-pagination-v1",
+      "schema": 2
+    },
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity",
+    "files": {
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/format.tex": "08f442f322eff02fd9577ea752a17303942271a769405774dddd0f74ec4011ff",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generated/scriptural-date-location-page.tex": "7cd04f67174eb4151efec00891f0d62101cbab6af76e9fd013357b30440bcedc",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/propers/verified.md": "a227209c0733c40cabfa81676a41882cff03b0de025d926d5b3074c3ac611cfe",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/chronology-annotations.tex": "a1a3b5815329449dbe085b1fcdfbdb8227918c5fe76539a3d3b7573f9376f01e",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/chronology-table.tex": "92546a96aa4a98290b4a64ae216fde3861919e39535ede8ff914f450a4096182",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/chronology.toml": "9efd1b145cfc9cdf8c520a3d6cdb42d2a43d8bec0056445e05daf122853557e2",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/interpretations.md": "6ec45ffe2577512bf323664d8409ac63906d0e8b5b5eb3d0d80c95e7656d515a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/renderings.toml": "6a9aab197f1461fe00b17f90064f290dceafee11c2fe0443e8de28fe071d4e8a",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/scope.md": "c297cfd3cd7a76cedf7dc635da6f63487398996cdd36ddd1e5587873b838e6dc",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/source-bindings.toml": "d69ad80ef4ef2878755191c857c5e9ca1c9167a95118a8a5d684f9b79d1c12bf",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/sintesis/01-inventario.tex": "92401a14cc9d65aeea27ca9950ffab17aee5de01117c85e73326a3fa67e5ac22",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/sintesis/02-panorama.tex": "8f0a4824ad775ca070088bfe440e524b062b089ab5159e3156701c890648ab2f",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/sintesis/04-temas.tex": "85c7ceb8572941d691815e9ae03df4fa374c1b3042ef250b5a83f83d282e8b07",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/sintesis/10-comentario.tex": "596021ae8d3c2b168c81cd2fa325294c03130f6f0642ff5958d9dabcdee970fc",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/sections/sintesis/90-aparato.tex": "7ec20191baec5279ba8f8f61701ebcdb81c898371b5c6091a26e5be84697dd09",
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/synthesis.tex": "3637bc71cbc0de37970587f6e5d7eef83f5c753ab3d40fb548020f02003f2fce",
+      "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+      "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+      "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+      "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+      "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3"
+    },
+    "generation_provenance": {
+      "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/generation-metadata.tex": {
+        "inheritance": [],
+        "production": [
+          [
+            "proper-study",
+            "26",
+            "3b524a6d19df5980ca690bb96ab62b16063d814580590c05f30f0272caea733b",
+            "a137535a83628327",
+            "aebb0bf7338833ec2d65165dabd62c6e09fc3f53",
+            "unknown"
+          ]
+        ]
+      }
+    },
+    "language": {
+      "decided": {
+        "counterpart": "liturgy/roman-rite/1962/propers/temporal/05-vigil-of-the-nativity",
+        "edition_locale": "es-us",
+        "prefix": "es/"
+      },
+      "tag": "es-US"
+    },
+    "provider": "claude",
+    "review": "synthesis",
+    "schema": 1
+  },
+  "stage": "synthesis-review",
+  "summary": "Artifact: the concise study (synthesis.tex, sections/sintesis/ 01, 02, 04, 10 and 90, and the generated date page) of the es-US 1962 guide to the Vigil of the Nativity, 24 December 2026. All 21 sealed files hash as REVIEW_INPUTS gives them. Verdict: PASS, with six advisories and no blocking defect. Opening: the inventory names all ten elements, the Sunday-only Alleluia marked as omitted in 2026; four sense rows follow in order, then the generated date page, the themes, and the commentary. Interpretations: each one's distinct answer can be recovered from this document alone (who truly knows that the Lord comes is converted and keeps watch, and the morning is above all eternal life; Joseph is just in how he treats what he does not understand, and the name says the child saves from sins; David's son is God's Son and enters as King a world already his). The commentary is organised by question and sets the authors against one another inside each question: three explanations of Joseph's motive, Augustine and Bernard on his titles with the Church's teaching stated, Chrysostom and the early and late Augustine on praedestinatus, the morning, when all flesh sees, and which gates. It goes beyond the themes and does not repeat them. Evidence: the ten block quotations match their keys in research/renderings.toml word for word. The inline quotations match too, except Rm 1, 2, whose words the record does not list; they agree with the accepted study's printed text. Paraphrases were read against the registered texts of Bernard, Peter Chrysologus, Jerome, Augustine, Irenaeus, Chrysostom, Gregory of Nyssa, Ambrose, Athanasius, Cyril, Bede, Gregory the Great, Rupert, Honorius, Sicard, Bellarmine and Leo XIII. Aquinas on Romans 1 and Redemptoris custos 7 and 21 were read on their public pages, whose bytes equal the registered hashes. Schuster was checked only against research/scope.md 7.1. No evidence is upgraded and no new source-dependent claim was found. Extent, by my own count: themes about 1,180 words and commentary about 3,260, so about 4,440 of exposition; the two opening tables add about 540 and the apparatus about 1,000. Spanish: read whole as a parishioner would hear it. It is plain, Catholic and native, without the listed jargon; the stiff sentences are isolated (SYN-001). Date-page lookup, in the table source: Mt 1, 18-21 leads to one Gospel group, where an angel tells Joseph in a dream to take Mary, Matthew names no place, date unresolved, with composition on its own line at c. A.D. 40-68; Rm 1, 1-6 leads to Paul's letter to Rome, probably from Corinth or Cenchreae, c. A.D. 57-58. Occurrence, place and date pair without searching another column. The rows are in English, as the page itself says; that belongs to the shared projection. Checks: twelve content-preflight checks on the synthesis edition exited 0. Limits: no PDF or web page was rendered, so nothing is claimed about pagination or appearance. Digital texts were not compared with printed pages."
+}

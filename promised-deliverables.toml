@@ -2660,15 +2660,21 @@ state = "in_progress"
 
   [[deliverables.requirements]]
   id = "claude-es-1962-05-vigil-nativity-2026-12-24-native-acceptance"
-  criterion = "A real proper-study version-22 run for provider claude, identity liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  criterion = "A real proper-study run (version 26) for provider claude, identity liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity, date 2026-12-24, reaches ACCEPTED with every required fresh cold review, and its results are archived in the leaf with a cycles record."
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/evaluations/proper-study-results/a137535a83628327/record.md",
+    "workflows/reviews/claude-es-1962-05-production-2026-12-24/CYCLES.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-1962-05-vigil-nativity-2026-12-24-reviewed-publications"
   criterion = "The expansive study, concise study and homily sources pass their gates and reviews; the web reader conversion is reviewed and current; the catalog es/library/traditional-latin-mass.md, the inventories and the release records are current and the publication gates pass."
-  status = "open"
-  evidence = ["PROJECT-WORK.md"]
+  status = "pass"
+  evidence = [
+    "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/web-edition.toml",
+    "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/05-vigil-of-the-nativity/research/production-review.md",
+  ]
 
   [[deliverables.requirements]]
   id = "claude-es-1962-05-vigil-nativity-2026-12-24-main-and-pages"

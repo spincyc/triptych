@@ -2728,10 +2728,12 @@ during the Day wait for the maintainer's push. One English guide is unfinished,
 the 1962 Holy Family. Its first run stopped on 30 December at its fifth research
 review: four reviews in a row had raised only new findings, and the engine then
 leaves it to a person whether to go another round. The maintainer chose a new run
-on the same research, whose studies are in review. The Spanish
-editions of Mary, the Holy Mother of God, of the Holy Family, Year B, of both
-Vigils, of the 1962 Nativity and of the Masses during the Night and at Dawn have
-begun; the rest wait for their English counterparts or for a free place.
+on the same research, whose full study is accepted and whose concise study is in
+review. The first of these Spanish guides, to the 1962 Vigil, was accepted on 31 December
+under version 26 and waits for the push too. The Spanish editions of Mary, the
+Holy Mother of God, of the Holy Family, Year B, of the postconciliar Vigil, of the
+1962 Nativity and of the Masses during the Night and at Dawn are under way; the
+rest wait for a free place.
 
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
