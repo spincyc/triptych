@@ -73,7 +73,10 @@ const completeSharedSlots={
  '2026-10-21':{la:[],en:[]}
 };
 for(const [date,languages]of Object.entries(completeSharedSlots))for(const language of ['la','en'])for(const mode of ['read','missal']) {
- const result=adapt(date,mode,language),complete=languages[language];assert.equal(prayers(result).length,3);
+ const request=requestFor(date,mode,language),complete=languages[language];
+ // On the Friday of Passion Week the reader is asked which Mass is said; these are the feria's prayers.
+ if(date==='2026-03-27')request.selectedReadableFormulary={id:'passion-friday'};
+ const result=A.adaptDay({request,derived:derive(date),structure,ordinary:mode==='missal'?ordinary:null});assert.equal(prayers(result).length,3);
  for(const event of prayers(result))assertSharedExecution(event,language,complete.includes(event.editionSlotLabel));
  assert.equal(result.explicitAbsences.filter(absence=>absence.reason==='intermediate-conclusion-spans-unbound').length,3-complete.length);
  for(const member of flat(result))if(language==='la')assert.equal(member.selected.text,raw(member).text);
@@ -167,11 +170,16 @@ assert.deepEqual(S.orationPlan(rows,{...context,active:false}),[]);checks++;
 const nameless=clone(structure);
 for(const mass of nameless.masses)for(const proper of mass.propers)delete proper.said_words;
 assert.ok(adapt('2026-03-04','read','la',nameless).explicitAbsences.some(a=>a.reason==='source-name-placeholder-unbound'));checks++;
-// A modern transfer reference inherited by a pre1955 year is not new authority.
+// The order of the prayers in an older year rests on the older book's own rubrics,
+// never on the 1962 rules it inherits its texts under.
 const legacyYear=load('src/web/data/structure/calendar/roman-pre-1955/2021.json');
 const legacyRubrics=load('src/web/data/structure/rubrics/roman-pre-1955.json');
 const legacy=M.derive({date:'2021-05-15',year:legacyYear,rubrics:legacyRubrics});
-assert.equal(legacy.options.length,1);assert.equal(legacy.options[0].oration_execution,undefined);checks++;
+assert.equal(legacy.options.length,1);
+const older=legacy.options[0].oration_execution;
+assert.equal(older.principal,'s-ioannis-baptistae-la-salle-confessoris');
+assert.deepEqual(older.commemorated,['within-octave-ascension']);
+assert.match(older.locus,/^Bonn General Rubrics /);assert.doesNotMatch(JSON.stringify(older),/RGMR|1962/);checks++;
 if(process.argv[3]) {
  const payload=JSON.parse(fs.readFileSync(process.argv[3]));const date=payload.date;
  const request=requestFor(date,'missal',process.argv[4]||'la');const derived=derive(date);

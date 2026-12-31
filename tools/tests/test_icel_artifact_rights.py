@@ -14,7 +14,7 @@ from pathlib import Path
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import read_edition
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE_READER = ROOT / "tools" / "source-reader"
@@ -26,12 +26,8 @@ ARTIFACT_ROOT = (
 MISSAL_ROOT = ROOT / "src/sources/works/catholic-church/missale-romanum/editions"
 ANTIPHONARY_ROOT = MISSAL_ROOT / "2010-english-icel-antiphonary"
 CBCEW_ROOT = MISSAL_ROOT / "2011-english-cbcew-excerpts"
-ANTIPHONARY_PROJECTION = (
-    browser_data_root(ROOT) / 'structure/sources/editions/catholic-church/missale-romanum/2010-2010-english-icel-antiphonary.json'
-)
-CBCEW_PROJECTION = (
-    browser_data_root(ROOT) / 'structure/sources/editions/catholic-church/missale-romanum/2011-2011-english-cbcew-excerpts.json'
-)
+ANTIPHONARY_PROJECTION = "catholic-church/missale-romanum/2010-2010-english-icel-antiphonary.json"
+CBCEW_PROJECTION = "catholic-church/missale-romanum/2011-2011-english-cbcew-excerpts.json"
 TRANSLATION_LEDGER = (
     ROOT / "src/sources/inventories/postconciliar-proper-translations-v1.toml"
 )
@@ -506,8 +502,8 @@ class IcelAndCbcewPdfRightsTests(unittest.TestCase):
                 self.assertNotIn("text", passage)
 
     def test_source_reader_projection_preserves_the_file_layer(self) -> None:
-        antiphonary = json.loads(ANTIPHONARY_PROJECTION.read_text(encoding="utf-8"))
-        cbcew = json.loads(CBCEW_PROJECTION.read_text(encoding="utf-8"))
+        antiphonary = read_edition(ANTIPHONARY_PROJECTION, ROOT)
+        cbcew = read_edition(CBCEW_PROJECTION, ROOT)
 
         self.assertEqual(
             collections.Counter(row["rights"] for row in antiphonary["artifacts"]),
@@ -527,17 +523,19 @@ class IcelAndCbcewPdfRightsTests(unittest.TestCase):
             ),
             sorted(EXPECTED_ANTIPHONARY_PASSAGE_STATES),
         )
+        # A withheld passage names its file, and the file states the rights.
+        rights = {row["id"]: row["rights"] for row in antiphonary["artifacts"] + cbcew["artifacts"]}
         for passage in antiphonary["passages"]:
             with self.subTest(passage=passage["id"]):
                 self.assertFalse(passage["readable"])
                 self.assertEqual(passage["withheld"], "rights")
-                self.assertEqual(passage["rights"], "restricted")
+                self.assertEqual(rights[passage["artifact_id"]], "restricted")
                 self.assertNotIn("text", passage)
 
         self.assertEqual(len(cbcew["passages"]), 1)
         local_grant = cbcew["passages"][0]
         self.assertFalse(local_grant["readable"])
-        self.assertEqual(local_grant["rights"], "unresolved")
+        self.assertEqual(rights[local_grant["artifact_id"]], "unresolved")
         self.assertEqual(local_grant["withheld"], "rights")
 
 

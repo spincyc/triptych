@@ -386,6 +386,12 @@ def make_rules(text: str) -> tuple[dict[str, tuple[str, str]], dict[str, str]]:
     variables = {
         found.group(1): found.group(2) for found in MAKE_ASSIGNMENT.finditer(joined)
     }
+    # make/browser-data.mk names one target a data family through `eval`, and
+    # one pattern rule builds them all.
+    builder = re.search(r"(?m)^\$\(BROWSER_DATA_STAMPS\)/%\.stamp:.*\n((?:\t.*\n?)+)", joined)
+    if builder and "$(eval browser-data-$(family):" in joined:
+        for family in variables["BROWSER_DATA_FAMILIES"].split():
+            rules.setdefault(f"browser-data-{family}", ("", builder.group(1)))
     return rules, variables
 
 
@@ -469,7 +475,7 @@ class GateTests(unittest.TestCase):
     def test_calendar_day_target_invokes_check_mode(self) -> None:
         text = project_makefile()
         day = make_reached("check-calendar-days", text)
-        self.assertIn("prepare-browser-data", day)
+        self.assertIn("$(BROWSER_DATA_STAGE) build", day["browser-data-calendar"])
         self.assertIn("tools/tpt calendar-days check", day["deployment-calendar-days"])
 
     def test_development_and_deployment_share_missal_checks(self) -> None:
@@ -489,7 +495,8 @@ class GateTests(unittest.TestCase):
         heading = re.search(r"\ncheck-deployment-sources:([^\n]*)\n", text)
         self.assertIsNotNone(heading, "check-deployment-sources has no target")
         reached = make_reached("check-deployment-sources", text)
-        required = {"prepare-browser-data", "deployment-source-gates",
+        required = {"browser-data-calendar", "browser-data-propers", "browser-data-rubrics",
+                    "browser-data-ordinary", "deployment-source-gates",
                     "check-document-schemas",
                     "check-artifact-delivery", "check-snapshot-delivery",
                     "check-papal-inputs", "check-source-graph",
@@ -501,7 +508,7 @@ class GateTests(unittest.TestCase):
         self.assertNotIn("check-curriculum-rights", reached)
         body = "\n".join(recipe for _, recipe in sorted(reached.items()))
         for command in (
-            "$(BROWSER_PRODUCTS_TOOL) build",
+            "$(BROWSER_DATA_STAGE) build",
             "$(DOCUMENT_SCHEMA_TOOL) check", "$(ARTIFACT_STORE_TOOL) check",
             "$(SNAPSHOT_STORE_TOOL) check", "scripts/_papal_input_receipt.py check",
             "$(SOURCE_LIBRARY_TOOL) validate",
@@ -609,6 +616,7 @@ class GateTests(unittest.TestCase):
         self.assertTrue(installed_locks, "Pages installs no requirement lock")
 
         distribution_imports = {
+            "deflate": {"deflate"},
             "markdown": {"markdown"},
             "pyyaml": {"yaml"},
         }

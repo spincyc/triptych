@@ -118,15 +118,14 @@ class HeldAnselmTargetTests(unittest.TestCase):
             self.assertEqual(structured['loci'][addressing], [{'chapter': 6, 'first': 63, 'last': 63},
                                                              {'chapter': 6, 'first': 68, 'last': 68}])
         self.assertEqual(ENTRY['ranges'][0]['begin']['part'], 'b')
-        self.assertEqual(set(tables['hebrew'].addressed), {
-            (REF, 'hebrew'),
-            ('Malachi 2:6', 'hebrew'),
-            ('John 6:69, 70', 'hebrew'),
-            ('Acts 7:58', 'hebrew'),
-            *((f'John 6:{span}', 'hebrew') for span in
-              ['1-15', '16-21', '22-29', '30-35', '35-40', '52-59', '60-69']),
-        })
-        other = canon.parse_citation('John 6:51')
+        # A reference has a Hebrew place only where the calendar rules on that very reference.
+        ruled = {ref for locus in document['citation_divergences']
+                 for ref, target in locus['citations'].items()
+                 if isinstance(target, dict) and 'hebrew' in target}
+        self.assertIn(REF, ruled)
+        self.assertEqual(set(tables['hebrew'].addressed), {(ref, 'hebrew') for ref in ruled})
+        self.assertNotIn('John 6:65', ruled)
+        other = canon.parse_citation('John 6:65')
         self.assertIn('unrecorded', propers.citation_structure(other, 'hebrew', propers.book_tokens(), tables)['refused']['hebrew'])
 
     def test_all_seven_held_editions_carry_the_two_sayings(self):

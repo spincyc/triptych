@@ -71,12 +71,14 @@ ASSERTION_COUNTS = {
     "propers_reader_integration_browser.mjs": 71,
 }
 
-# Review-only prototype harnesses serve the tracked tree directly rather than
-# the preview artifact, and each keeps its floor in its own test module
-# (test_corpus_foundation_prototype.py), so they are accounted for here without
+# These harnesses serve the tracked tree directly rather than the preview
+# artifact, and each keeps its floor in the test module that runs it (such as
+# test_corpus_foundation_prototype.py), so they are accounted for here without
 # a preview requirement or a duplicate contract.
 PROTOTYPE_HARNESSES = frozenset({
     "corpus_foundation_prototype_browser.mjs",
+    # test_liturgy_lazy.py runs this one over the browser data it is given.
+    "liturgy_lazy_browser.mjs",
     # test_missal_exemplar_parity.py runs and checks this source-served probe.
     "missal_exemplar_parity_browser.mjs",
 })

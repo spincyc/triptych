@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { browserDataRoot, repositoryPath } from './_product_data.cjs';
+import { readProductJSON, repositoryPath } from './_product_data.cjs';
 
 /* Focused real-browser contract for first-class Day and Proper-form choices. */
 
@@ -1166,8 +1166,8 @@ async function main() {
 }
 
 if (process.argv.includes('--check-fixtures')) {
-  const read = async (kind, edition) => readFile(resolve(browserDataRoot(ROOT),
-    'structure', kind, edition + '.json'), 'utf8');
+  const read = async (kind, edition) => JSON.stringify(readProductJSON(ROOT,
+    'src/web/data/structure/' + kind + '/' + edition + '.json'));
   const { T, A } = readerTools(ROOT);
   const forms = JSON.parse(withAuthoredForms(await read('propers', 'postconciliar')));
   const mass = forms.masses.find(row => row.key === 'advent-1');

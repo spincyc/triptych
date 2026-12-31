@@ -60,6 +60,26 @@ CORE = (
 )
 PRESERVED = {"easter-2-friday", "easter-3-monday"}
 UNAVAILABLE = set(KEYS) - PRESERVED
+# OLM 272 has a Latin text of its own from Lasance. For five other days the only
+# English found stands in a lectionary whose rights are reserved.
+LATIN = {"easter-2-saturday"}
+RESTRICTED = {"easter-3-wednesday", "easter-3-saturday", "easter-4-wednesday",
+              "easter-4-thursday", "easter-4-saturday"}
+CANADA = "artifact.catholic-church.ordo-lectionum-missae.canada-1993-weekday-a.calgary-diocesan-pdf-8550b1ce"
+
+
+def once(function):
+    """Remember a reader's answer; its arguments may hold tables that cannot be hashed."""
+    held = {}
+
+    def read(*args, registered_sources=None, **named):
+        key = (args, repr(sorted(named.items())), registered_sources is None)
+        if key not in held:
+            if registered_sources is not None:
+                named["registered_sources"] = registered_sources
+            held[key] = function(*args, **named)
+        return held[key]
+    return read
 
 
 @lru_cache(maxsize=1)
@@ -111,23 +131,23 @@ class EasterFerialTests(unittest.TestCase):
                 count += 1
         self.assertEqual(count, 54)
 
-    def test_sixteen_units_are_held_not_published_and_exact_english_no_exemplar(self):
+    def test_fifteen_latin_units_are_held_and_five_have_no_english_to_publish(self):
         rows = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())["untranslated"]
         rows = [r for r in rows if r["mass"] in KEYS and r["proper"] == "Gospel Acclamation"]
-        self.assertEqual({r["mass"] for r in rows}, UNAVAILABLE)
-        self.assertEqual(len(rows), 16)
+        self.assertEqual(sorted(r["mass"] for r in rows), sorted(RESTRICTED))
         for row in rows:
-            proper = next(p for p in self.masses[row["mass"]]["propers"] if p["name"] == row["proper"])
+            self.assertEqual({k: row[k] for k in ("form_id", "cycle", "occurrence", "extent", "lang")},
+                {"form_id": "main", "cycle": "all", "occurrence": 1, "extent": "body", "lang": "en"})
+            self.assertEqual((row["reason"]["kind"], row["reason"]["source_id"]), ("rights-withheld", CANADA))
+            for key in ("witness_artifact_id", "witness_passage_id", "incipit", "quarantined_text_sha256"):
+                self.assertNotIn(key, row)
+        for mass in sorted(UNAVAILABLE - LATIN):
+            proper = next(p for p in self.masses[mass]["propers"] if p["name"] == "Gospel Acclamation")
             self.assertEqual(proper["source"], "composed")
             self.assertEqual(proper["text_status"], {"state": "unavailable", "scope": "proper-body",
                 "body_status": "held-unpublished", "reasons": [{"kind": "rights-withheld", "source_id": ARTIFACT}]})
-            self.assertEqual({k: row[k] for k in ("form_id", "cycle", "occurrence", "extent", "lang", "reason")},
-                {"form_id": "main", "cycle": "all", "occurrence": 1, "extent": "body", "lang": "en",
-                 "reason": {"kind": "no-exemplar"}})
             for key in ("text", "incipit", "verses", "translations", "takes_from"):
                 self.assertNotIn(key, proper)
-            for key in ("source_id", "witness_artifact_id", "witness_passage_id", "incipit", "quarantined_text_sha256"):
-                self.assertNotIn(key, row)
         for key in PRESERVED:
             proper = next(p for p in self.masses[key]["propers"] if p["name"] == "Gospel Acclamation")
             self.assertEqual(proper["source"], "scripture")
@@ -157,23 +177,26 @@ class EasterFerialTests(unittest.TestCase):
         self.assertNotIn("verses", gospels[1])
         self.assertNotIn("proper_appointment_facts", self.doc)
 
-    def test_english564_116_448_latin329_no_accounting_errors(self):
+    def test_every_english_and_latin_place_is_accounted_for_once(self):
+        """The totals are counted from the two ledgers, so they move with them."""
         coverage = self.mp.english_coverage(CALENDARS, "postconciliar")
-        # 561->564/113->116: postconciliar-three-owner-adoption.json (accepted 2026-10-26).
-        self.assertEqual({k: coverage[k] for k in ("slots", "with_english", "ledgered_untranslated", "rights_restricted")},
-                         {"slots": 564, "with_english": 116, "ledgered_untranslated": 448, "rights_restricted": 0})
-        for field in ("unaccounted", "outside_the_ledger", "unmatched_records", "stale_translation_records"):
-            self.assertEqual(coverage[field], 0)
-        self.assertEqual(len(list(L.body_owners(self.doc))), 329)
+        ledger = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
+        self.assertEqual((coverage["with_english"], coverage["ledgered_untranslated"]),
+                         (len(ledger["entries"]), len(ledger["untranslated"])))
+        self.assertEqual(coverage["slots"], len(ledger["entries"]) + len(ledger["untranslated"]))
+        for field in ("rights_restricted", "unaccounted", "outside_the_ledger", "unmatched_records",
+                      "stale_translation_records"):
+            self.assertEqual(coverage[field], 0, field)
+        latin = tomllib.loads((INVENTORIES / "postconciliar-proper-latin-provenance-v1.toml").read_text())
+        self.assertEqual(len(list(L.body_owners(self.doc))), len(latin["entries"]))
 
     def test_no_bible_fallback_in_public_or_resolved_english(self):
         # Each CLI selection reads the same calendar and release ledgers.
         for name in ("load_calendar", "translation_overlay", "publication_records"):
-            self.enterContext(patch.object(self.mp, name, lru_cache(maxsize=2)(getattr(self.mp, name))))
+            self.enterContext(patch.object(self.mp, name, once(getattr(self.mp, name))))
         # OLM 272 has independent Lasance Latin and English releases. The
         # other ten English texts are study translations of antecedents.
-        restricted = {"easter-3-wednesday", "easter-3-saturday", "easter-4-wednesday",
-                      "easter-4-thursday", "easter-4-saturday"}
+        restricted = RESTRICTED
         ledger = tomllib.loads((INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text())
         english = {r["mass"]: r["translations"] for r in ledger["entries"]
                    if r["mass"] in UNAVAILABLE and r["proper"] == "Gospel Acclamation"}
@@ -238,12 +261,12 @@ class EasterFerialTests(unittest.TestCase):
         self.assertIn("unresolved", record["context"])
         self.assertIn("no established independent lawful whole-unit", record["notes"])
 
-    def test_new_n272_gap_rejects_forged_english_and_latin_dispositions(self):
+    def test_a_day_without_english_rejects_forged_english_and_latin_dispositions(self):
         check = tool("check-calendar-masses")
         english = (INVENTORIES / "postconciliar-proper-translations-v1.toml").read_text()
         chunks = english.split("\n[[untranslated]]")
         target = next(i for i, chunk in enumerate(chunks[1:], 1)
-            if (r := tomllib.loads("[[untranslated]]" + chunk)["untranslated"][0])["mass"] == "easter-2-saturday"
+            if (r := tomllib.loads("[[untranslated]]" + chunk)["untranslated"][0])["mass"] == "easter-3-wednesday"
             and r["proper"] == "Gospel Acclamation")
         with tempfile.TemporaryDirectory(dir=ROOT / ".scratch", prefix="easter-gap-controls-") as folder:
             temp = Path(folder)
@@ -252,21 +275,20 @@ class EasterFerialTests(unittest.TestCase):
             path = temp / "postconciliar/propers.yaml"
             path.parent.mkdir()
             for mutation, message in (("occurrence", "out of range"),
-                ("English-source", "cannot name source_id"), ("Bible-fallback", "exact English rights-withheld")):
+                ("English-source", "cannot name source_id"), ("Bible-fallback", "Scripture body absence lacks an exact registered")):
                 with self.subTest(mutation=mutation):
                     doc = copy.deepcopy(self.doc)
                     changed = chunks.copy()
                     if mutation == "occurrence":
                         changed[target] = changed[target].replace("occurrence = 1", "occurrence = 99")
                     elif mutation == "English-source":
-                        changed[target] = changed[target].replace('kind = "no-exemplar"',
-                            'kind = "no-exemplar"\nsource_id = "' + ARTIFACT + '"')
+                        changed[target] = changed[target].replace('kind = "rights-withheld"', 'kind = "no-exemplar"')
                     else:
-                        proper = next(p for p in C.mass_index(doc)["easter-2-saturday"]["propers"]
+                        proper = next(p for p in C.mass_index(doc)["easter-3-wednesday"]["propers"]
                                       if p["name"] == "Gospel Acclamation")
                         proper["source"] = "scripture"
                         proper.pop("text_status")
-                        proper["verses"] = [self.canon.parse_citation("John 6:16-21")]
+                        proper["verses"] = [self.canon.parse_citation("John 6:35-40")]
                     path.write_text(yaml.safe_dump(doc, sort_keys=False))
                     (inv / "postconciliar-proper-translations-v1.toml").write_text("\n[[untranslated]]".join(changed))
                     with patch.object(check, "OVERLAY_DIR", inv):
@@ -278,7 +300,7 @@ class EasterFerialTests(unittest.TestCase):
             with patch.object(self.mp, "inventory_root", return_value=inv):
                 self.assertEqual(self.mp.english_coverage(CALENDARS, "postconciliar")["unaccounted"], 1)
             doc = copy.deepcopy(self.doc)
-            proper = next(p for p in C.mass_index(doc)["easter-2-saturday"]["propers"]
+            proper = next(p for p in C.mass_index(doc)["easter-3-wednesday"]["propers"]
                           if p["name"] == "Gospel Acclamation")
             proper["text_status"].pop("body_status")
             path.write_text(yaml.safe_dump(doc, sort_keys=False))

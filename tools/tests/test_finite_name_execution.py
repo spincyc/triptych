@@ -5,6 +5,7 @@ import hashlib
 import importlib.machinery
 import importlib.util
 import json
+from collections import defaultdict
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
@@ -88,7 +89,7 @@ class FiniteNameExecution(unittest.TestCase):
         module=ast.parse((ROOT/'tools/public-alpha').read_bytes())
         functions=[n for n in module.body if isinstance(n,ast.FunctionDef) and n.name in {'validate_propers_read_payload_sources','_validate_proper_read_calendar'}]
         class ReleaseError(Exception): pass
-        namespace={'Path':Path,'PurePosixPath':PurePosixPath,'json':json,'hashlib':hashlib,'re':re,'ReleaseError':ReleaseError}
+        namespace={'Path':Path,'PurePosixPath':PurePosixPath,'json':json,'hashlib':hashlib,'re':re,'ReleaseError':ReleaseError,'ROOT':ROOT,'defaultdict':defaultdict}
         exec(compile(ast.Module(body=functions,type_ignores=[]),'<actual public transport>','exec'),namespace)
         validate=namespace['validate_propers_read_payload_sources']
         scratch=ROOT/'.scratch';scratch.mkdir(exist_ok=True)

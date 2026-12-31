@@ -243,7 +243,9 @@ class EditionDepartureTests(unittest.TestCase):
         )
         # The witness the numbering is read from needs nothing moved.
         self.assertEqual(shape(answers["douay"])[0], ("Ps", 115, 10, 10))
-        self.assertEqual(answers["chapters"], [{"book": "Ps", "chapter": 115}])
+        # The people's response, Psalm 116:9, stands in this edition's Psalm 114.
+        self.assertEqual(answers["chapters"],
+                         [{"book": "Ps", "chapter": 115}, {"book": "Ps", "chapter": 114}])
         verses = answers["render"]["verses"]
         self.assertIn("Credidi, propter quod locutus sum", verses[0])
         self.assertNotIn("in atriis domus Domini", verses[0])

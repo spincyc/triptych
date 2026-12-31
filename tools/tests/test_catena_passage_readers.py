@@ -313,8 +313,8 @@ class PassageBrowserTest(unittest.TestCase):
         from textual.widgets import OptionList, Static
 
         data = browser_data_root()
-        # Luke 24:50-53 holds Aquinas's English Catena Aurea; Bede on Luke gained a
-        # partial English counterpart so its absence moved to also_found.
+        # Luke 24:50-53 holds Aquinas's English Catena Aurea among other English
+        # works; the library grows, so the test asks for this one and not for a count.
         luke_req = {"id": 1, "adapter": "catena", "fn": "view",
                     "args": ["Luke", 24, "douay-rheims", "translation:en", "50-53"]}
         luke_done = subprocess.run([NODE, str(ROOT / "scripts/lectern/bridge.js"), str(data)],
@@ -322,8 +322,9 @@ class PassageBrowserTest(unittest.TestCase):
         luke_reply = json.loads(luke_done.stdout)
         self.assertTrue(luke_reply["ok"], luke_reply)
         luke_view = luke_reply["value"]
-        self.assertEqual(len(luke_view["chain"]["fragments"]), 1)
-        self.assertIn("Aquinas", luke_view["chain"]["fragments"][0]["author"])
+        aquinas = [row for row in luke_view["chain"]["fragments"] if "Aquinas" in row["author"]]
+        self.assertEqual(len(aquinas), 1)
+        self.assertIn("catena-aurea-in-lucam", aquinas[0]["id"])
 
         # Genesis 1:1-5 holds admitted English fragments alongside chapter translation
         # research notes (including Augustine's Locutionum in Heptateuchum).
@@ -368,8 +369,8 @@ class PassageBrowserTest(unittest.TestCase):
                     self.assertTrue(owner.has_class("absences-shown"))
                     notes = str(owner.query_one("#catena-absences-text", Static).render())
                     self.assertIn("Augustine", notes)
-                    # Single-author Luke 24:50-53 auto-opens its sole author group.
-                    owner.show(luke_view)
+                    # Where one author speaks on the verses, the sole group opens by itself.
+                    owner.show({**luke_view, "chain": {**luke_view["chain"], "fragments": aquinas}})
                     await pilot.pause()
                     self.assertEqual(owner.opened_groups, {0})
         asyncio.run(terminal())

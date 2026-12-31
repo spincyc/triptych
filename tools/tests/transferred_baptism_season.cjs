@@ -8,7 +8,8 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const model = require('../../src/web/browser/liturgy/assembly-model.js');
-const get = key => require(path.resolve(process.argv[2], 'structure', key + '.json'));
+const { readProductJSON } = require('./_product_data.cjs');
+const get = key => readProductJSON(path.resolve(process.argv[2]), path.join('structure', key + '.json'));
 const rubrics = get('rubrics/postconciliar');
 const year = get('calendar/postconciliar/2023');
 const moved = 'epiphany-transferred-to-sunday';

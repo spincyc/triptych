@@ -262,8 +262,14 @@ class CompleteMissalDeterminismTests(unittest.TestCase):
                     [row.get("key") for row in rows],
                     f"{calendar} mass keys",
                 )
+                # Two entries are prayers for the weekdays of a week that has no
+                # Sunday Mass, so the registry of Masses gives them no number.
+                self.assertEqual(
+                    [row["key"] for row in rows if not row.get("registry")],
+                    ["ot-1", "ot-34"] if calendar == "postconciliar" else [],
+                )
                 self.assert_unique_ids(
-                    [row.get("registry") for row in rows],
+                    [row["registry"] for row in rows if row.get("registry")],
                     f"{calendar} registry IDs",
                 )
 
