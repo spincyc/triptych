@@ -61,14 +61,14 @@ def current_study_source():
 
 
 def assert_current_english_owner(test, identity):
-    """An original owner may be filled only by its exact accepted source row."""
+    """An owner the accepted batch filled keeps that row; one filled since stands on its own."""
     positive, absent = current_english_owners()
     frozen = G.fixture()
     key = G.canonical(identity)
     test.assertNotEqual(identity in positive, identity in absent, identity)
     if identity in positive:
         row = positive[identity]
-        test.assertEqual(G.digest(G.canonical(row)), frozen["roman_current_english_positive"][key])
+        test.assertIn(G.expected_english_sha256(key), (None, G.digest(G.canonical(row))), identity)
         translations = [value for value in row["translations"] if value["lang"] == "en"]
         test.assertTrue(translations, identity)
         for value in translations:
@@ -593,7 +593,8 @@ class RealCorpusCoverageTests(unittest.TestCase):
                              languages["la"]["relationship"])
             expected_english = assert_current_english_owner(self, (name, "main", role, "all", 1))
             self.assertEqual("available" if expected_english else "not-sourced", languages["en"]["availability"])
-            self.assertEqual([(r["text"], r["source_id"]) for r in proper["translations"]],
+            # Spanish stands beside the English since 2026-12-16.
+            self.assertEqual([(r["text"], r["source_id"]) for r in proper["translations"] if r["lang"] == "en"],
                              [(r["text"], r["source_id"]) for r in expected_english])
         self.assertNotIn("Tract", [p["name"] for p in mass["propers"]])
         self.assertEqual("composed", found["Communion"]["source"])
@@ -895,55 +896,47 @@ class ExpectedInventoryTests(unittest.TestCase):
         historical = tomllib.loads(G.historical_text(ledger_path))
         propers = tool("mass-propers")
         ledger = tomllib.loads((ROOT / ledger_path).read_text(encoding="utf-8"))
-        withheld = [row for row in ledger.get("untranslated", []) if row["reason"]["kind"] == "rights-withheld"]
-        self.assertEqual({row["mass"] for row in withheld}, {"commune-summorum-pontificum"})
+        # Since 2026-12-24 every text of this Missal has English.
+        self.assertEqual(ledger.get("untranslated", []), [])
         old_withheld = [row for row in historical.get("untranslated", [])
                         if row["reason"]["kind"] == "rights-withheld"]
         self.assertEqual(len(old_withheld), 5)
         self.assertEqual({row["mass"] for row in old_withheld}, {"commune-summorum-pontificum"})
-        self.assertEqual({row["proper"] for row in withheld}, {
-            "Collect (Altera oratio)", "Secret (Altera secreta)",
-            "Postcommunion (Altera postcommunio)",
-        })
-        old_ids = {propers.translation_record_identity(row) for row in old_withheld}
-        current_ids = {propers.translation_record_identity(row) for row in withheld}
-        self.assertLess(current_ids, old_ids)
-        for identity in old_ids - current_ids:
-            self.assertTrue(assert_current_english_owner(self, identity))
-        for row in withheld:
-            identity = propers.translation_record_identity(row)
-            self.assertEqual(G.digest(G.canonical(row)),
-                             G.fixture()["roman_current_english_absence"][G.canonical(identity)])
-            self.assertNotIn("text", row)
+        for row in old_withheld:
+            translations = assert_current_english_owner(self, propers.translation_record_identity(row))
+            self.assertTrue(translations)
+            # The three that were still withheld in November were translated here;
+            # the withheld printing did not supply them.
+            if row["proper"] in {"Collect (Altera oratio)", "Secret (Altera secreta)",
+                                 "Postcommunion (Altera postcommunio)"}:
+                self.assertEqual({value["rights"] for value in translations}, {"project-created"})
         historical_retyped = [row for row in historical.get("untranslated", []) if "(C2 gap G3)" in row["note"]]
         self.assertEqual({row["reason"]["kind"] for row in historical_retyped}, {"no-exemplar"})
         original_ids = {propers.translation_record_identity(row) for row in historical_retyped}
-        retyped = [row for row in ledger.get("untranslated", []) if "(C2 gap G3)" in row["note"]]
-        remaining = {propers.translation_record_identity(row) for row in retyped}
-        admitted = {identity for identity in original_ids if assert_current_english_owner(self, identity)}
-        self.assertEqual(remaining, original_ids - admitted)
-        for row in retyped:
-            self.assertEqual(row["reason"]["kind"], "no-exemplar")
+        for identity in original_ids:
+            self.assertTrue(assert_current_english_owner(self, identity), identity)
         # Urban was the final G3 gap in the preceding accepted epoch. Its
         # exact current study binding closes it; it is not silently removed.
         urban = ("comm-s-urbani-i-papae-martyris", "main", "Collect", "all", 1)
         self.assertIn(urban, original_ids)
         self.assertTrue(assert_current_english_owner(self, urban))
-        self.assertEqual(remaining, set())
 
     def test_reviewed_missing_owner_and_role_joins_are_the_exact_source_delta(self):
         propers = tool("mass-propers")
         document = propers.load_calendar(ROOT / "src/sources/calendars", "roman-1962")
-        historical = G.historical_document(document)
-        inventory = ROOT / "src/sources/inventories/missal-expected-targets-v1.toml"
-        def states(value):
+        historical, accepted = G.historical_document(), G.accepted_document()
+        targets = "inventories/missal-expected-targets-v1.toml"
+        def states(value, inventory=G.accepted_sources() / targets):
             return {row["id"]: row["state"] for row in coverage.expectations(
                 inventory, "roman-1962", [mass for _, mass in propers.masses_of(value)])["targets"]}
-        before, current = states(historical), states(document)
+        before, current, live = states(historical), states(accepted), states(document, ROOT / "src/sources" / targets)
         changed = {key for key in current if current[key] != before[key]}
         self.assertEqual(changed, REVIEWED_20261026_SOURCE_JOINS)
         for key in changed:
             self.assertEqual((before[key], current[key]), ("not-represented", "represented"))
+        # The calendar has grown since; nothing the batch represented is gone.
+        self.assertEqual([], [key for key, state in current.items()
+                              if state == "represented" and live.get(key) != "represented"])
 
     def test_ember_advent_lent_english_owners_keep_each_source_form_and_oratio_occurrence(self):
         expected = set([('advent-ember-saturday', 'longer', 'Collect', 1), ('advent-ember-saturday', 'longer', 'Oratio', 1), ('advent-ember-saturday', 'longer', 'Oratio', 2), ('advent-ember-saturday', 'longer', 'Oratio', 3), ('advent-ember-saturday', 'longer', 'Oratio', 4), ('advent-ember-saturday', 'longer', 'Oratio', 5), ('advent-ember-saturday', 'longer', 'Postcommunion', 1), ('advent-ember-saturday', 'longer', 'Secret', 1), ('advent-ember-saturday', 'shorter', 'Collect', 1), ('advent-ember-saturday', 'shorter', 'Oratio', 1), ('advent-ember-saturday', 'shorter', 'Postcommunion', 1), ('advent-ember-saturday', 'shorter', 'Secret', 1), ('lent-1-ember-saturday', 'longer', 'Collect', 1), ('lent-1-ember-saturday', 'longer', 'Oratio', 1), ('lent-1-ember-saturday', 'longer', 'Oratio', 2), ('lent-1-ember-saturday', 'longer', 'Oratio', 3), ('lent-1-ember-saturday', 'longer', 'Oratio', 4), ('lent-1-ember-saturday', 'longer', 'Oratio', 5), ('lent-1-ember-saturday', 'longer', 'Oratio', 6), ('lent-1-ember-saturday', 'longer', 'Postcommunion', 1), ('lent-1-ember-saturday', 'longer', 'Secret', 1), ('lent-1-ember-saturday', 'shorter', 'Collect', 1), ('lent-1-ember-saturday', 'shorter', 'Oratio', 1), ('lent-1-ember-saturday', 'shorter', 'Oratio', 2), ('lent-1-ember-saturday', 'shorter', 'Postcommunion', 1), ('lent-1-ember-saturday', 'shorter', 'Secret', 1)])
@@ -1612,6 +1605,12 @@ state = "unenumerated"
             document = propers.load_calendar(root, calendar)
             source_masses = propers._calendars.mass_index(document)
             overlay, absent, stale, witnesses = propers.translation_overlay(calendar, root)
+            # The older Missal may hold a printed English of its own (15aa293a7f, 2026-12-24);
+            # elsewhere it reads the English of 1962.
+            native = {} if calendar == "roman-1962" else {
+                (row["mass"], row["form_id"], row["proper"], row["cycle"], row["occurrence"]): row["translations"]
+                for row in tomllib.loads((ROOT / "src/sources/inventories/roman-pre-1955-proper-translations-v1.toml")
+                                         .read_text())["entries"]}
             for mass_key in masses:
                 mass = source_masses[mass_key]
                 appointed = [row for row in propers.appointed_propers(document, mass)
@@ -1623,6 +1622,14 @@ state = "unenumerated"
                     identity = propers.source_slot_identity(document, mass, form, proper, origin)
                     self.assertEqual(identity, (mass_key, "main", proper["name"], 1))
                     expected = assert_current_english_owner(self, (mass_key, "main", proper["name"], "all", 1))
+                    own = [row for row in native.get((mass_key, "main", proper["name"], "all", 1), [])
+                           if row["lang"] == "en"]
+                    if own:
+                        # One text, either printed or this project's own and then naming no source.
+                        self.assertEqual([(row["rights"], bool(row.get("source_id"))) for row in own],
+                                         [("public-domain", True) if own[0].get("source_id")
+                                          else ("project-created", False)])
+                        expected = own
                     key = propers.overlay_key(mass, form, proper, origin)
                     self.assertEqual(key, (mass_key, "", proper["name"]))
                     carried = propers.carry_translations(calendar, key, proper, overlay, stale, identity, witnesses)
