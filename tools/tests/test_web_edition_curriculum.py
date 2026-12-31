@@ -317,7 +317,9 @@ class TypesetAgreementTests(unittest.TestCase):
                 # The closing timestamp and rights notice are the shared
                 # preamble's; the converter appends the web's own.
                 text = "\n".join(lines).split("Last revised (UTC)")[0]
-                typeset = Counter(words(re.sub(r"(\w)-\n\s*(\w)", r"\1\2", text)))
+                # A word broken at a line's end is joined again. A stem alone in the last
+                # column of a table ("vulp-", two spaces or more before it) is whole.
+                typeset = Counter(words(re.sub(r"(?<!\w)(?<!  )(\w+)-\n\s*(\w)", r"\1\2", text)))
                 selected = Counter(selected_words(curriculum.selection(ROOT, "gpt", leaf, DRIVER)["body"]))
                 # Hyphenation rejoining leaves a few compounds unsplit.
                 missing = {word: count for word, count in (typeset - selected).items()

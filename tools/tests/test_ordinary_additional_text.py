@@ -141,7 +141,9 @@ class OrdinaryAdditionalText(unittest.TestCase):
         path = ROOT / "src/sources/inventories/postconciliar-ordo-missae-v1.toml"
         inventory = self.tool.read_toml(path)
         inventory["sections"][0]["additional_texts"] = [self.entry]
-        with patch.object(self.tool, "read_toml", return_value=inventory):
+        read = self.tool.read_toml
+        with patch.object(self.tool, "read_toml",
+                          side_effect=lambda one: inventory if one == path else read(one)):
             with self.assertRaisesRegex(self.tool.SourceError, "artifact-only additional_texts"):
                 self.tool.calendar_structure(ROOT / "src/sources", path, library)
 
