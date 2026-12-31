@@ -155,3 +155,48 @@ Converted on 31 December 2026 in proper-study run `3ce678a2dc28bca0`, stage `gen
 with `tools/tpt web-edition` from the expansive study as committed; its revision stamp is 2026-12-31T10:01:56Z. No source text was
 changed for the conversion. `research/web-artifact.json` records the SHA-256 of the generated page, which begins 6640533f635064cd.
 The concise study and the homily were not converted in this stage.
+
+## Installation
+
+Stage `install-publication`, iteration 0, on 31 December 2026 in proper-study run `3ce678a2dc28bca0` (model `claude-opus-5-6`). No
+finding was handed to it. It changed no sentence of the study, the concise study or the homily, and no research record but this one.
+It entered the guide in the catalogues of this checkout. It deployed nothing.
+
+**Reviews.** The results are those in the run's own state. The hash is the start of the SHA-256 of the last result.
+
+| Review | Iterations | Last result |
+| --- | --- | --- |
+| Research | 0 pass | `f98bcefd7214b221` |
+| Expansive study | 0 and 1 changes required; 2 pass; 3 changes required; 4 pass | `6962cace159543cf` |
+| Concise study | 0 and 1 changes required; 2 pass | `0c8a48bbb9a5d827` |
+| Homily | 0 changes required; 1 pass | `418692d8e162923b` |
+| Source checks before the web page (program gate) | 0 pass | `97af5c9c6c70bfc4` |
+| Web page of the expansive study | 0 pass | `6726913d6cd84519` |
+
+Before anything was edited, the inputs of the five reviews were computed again. Each set equals the one the run recorded when it
+sent out the review that passed.
+
+**Web page.** Before anything was edited, the expansive study was converted again. The result is the reviewed page byte for byte,
+SHA-256 `6640533f635064cd4933906ac9ab02b3c102d0d12cac7caa3138352f354c0b3b`, as in `research/web-artifact.json`. `web-edition.toml`
+records the passed web review as the inspection of that page, with the widths at which it was opened and what was not looked at. The
+web pages of the concise study and the homily have had no web review; only the converter's checks cover them.
+
+**Release records.** The study, the concise study and the homily have one each, made with `tools/release-bindings add-publication`,
+with the status `alpha` under the standing authorization `perpetual-public-repository-2026`.
+
+**Catalogue.** In `library/traditional-latin-mass.md` the Claude cell of row 11, until now `Planned`, links the three web pages, and
+the page has one publication marker for this guide in Claude's name. In `es/library/traditional-latin-mass.md` the Claude cell of
+the same row stays planned (`Previsto`) and links the English study. No other cell, row or marker was changed.
+
+**Advisories.** Eighteen stand, none of them blocking: four on the research, three on the study, four on the concise study, six on the
+homily and one on the web page. They are in `evaluations/blocking-findings-v1.toml`. They were left as they are, because a reviewed
+text may not change in this stage.
+
+**Checks.** With the records and links in place, and before this section was written, these passed: the publication-phase check for
+10 January 2027, the document-library check, the web conversion of all three outputs with every fidelity check, the web-edition
+declaration, the document schema, the generated documents and the release bindings. The public-release check stopped in this checkout,
+because the browser data are not built here. With browser data already built elsewhere in the same workspace it passed; that check also
+compares the Spanish catalogue with the English one.
+
+**Not done.** The publication gate itself, the browser data, `make check-sources`, and the build and checks of the whole site. No print
+edition was asked for, and no PDF was built or inspected in this stage.
