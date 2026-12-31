@@ -1620,9 +1620,32 @@ year = "529"
 point = "Semipelagianism, the error traced to him: that the first step to salvation is an act of free will unaided by grace. The article reports the error condemned, not Cassian by name"
 source = "https://www.newadvent.org/cathen/03404a.htm"
 
+# A liturgical-commentary author the coverage test reported, added 2026-12-31.
+# The maintainer approved the row. The volume was fetched whole with curl that
+# day from its library record's source URL, and its title page was read as an
+# image.
+
+[[persons]]
+id = "p-j-b-de-herdt"
+namespaces = ["p-j-b-de-herdt"]
+name = "P. J. B. de Herdt"
+names = ["P. J. B. de Herdt", "P.J.B. de Herdt"]
+died = "Not stated in the cited title page"
+standing = "ecclesiastical-writer"
+standing_basis = "The title page of Sacrae liturgiae praxis, juxta ritum Romanum, tomus III, sixth edition (Louvain: Vanlinthout, 1877), names him 'P. J. B. De Herdt, canonici ecclesiae metropolitanae Mechliniensis, S. Liturg. Academ. R. cens.': a canon of the metropolitan church of Mechelen. No higher standing is claimed."
+basis_sources = ["https://cdn.restorethe54.com/media/pdf/sacrae-liturgiae-praxis-juxta-ritum-romanum-vol3-1903.pdf#page=8"]
+confession = "Catholic"
+
 # Corporate attribution, 2026-12-17. The conference's page names no
 # individual writer. This entry covers only the identified commentary.
 [[corporate_authors]]
 work_id = "work.united-states-conference-of-catholic-bishops.commentary-on-the-proper-prayers-of-advent"
 name = "United States Conference of Catholic Bishops"
 source = "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/advent/commentary-on-advent-proper-prayers"
+
+# Corporate attribution, 2026-12-31. The guide is signed by the Federation's
+# Region 7. This entry covers only the identified commentary.
+[[corporate_authors]]
+work_id = "work.federation-of-diocesan-liturgical-commissions.navigating-the-roman-missal-third-edition"
+name = "Federation of Diocesan Liturgical Commissions, Region 7"
+source = "https://www.evdio.org/uploads/2/6/3/0/26308718/fdlc7-navigatingrm3--all.pdf"
