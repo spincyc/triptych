@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import copy
 import json
 import os
 import subprocess
@@ -17,7 +18,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from _workflow import WorkflowEngine
 
 DOCUMENT = "liturgy/roman-rite/1962/propers/temporal/61-twenty-first-after-pentecost"
-CHECK = "study-web-conversion"
+CHECK = "web-conversion"
 
 
 @unittest.skipUnless(shutil.which("pandoc"), "pandoc is not installed")
@@ -29,7 +30,7 @@ class StudyWebPreflightTests(unittest.TestCase):
         for directory in ("scripts", "src/common", "workflows/fragments", "workflows/schema"):
             shutil.copytree(ROOT / directory, self.root / directory,
                             ignore=shutil.ignore_patterns("__pycache__"))
-        for name in ("tools/tpt", "tools/web-edition", "tmt.json",
+        for name in ("tools/tpt", "tools/web-edition", "tools/check-web-edition", "tmt.json",
                      "requirements-public-alpha.txt", "workflows/pipelines/proper-study.json"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -43,6 +44,7 @@ class StudyWebPreflightTests(unittest.TestCase):
         # replaces like the validator: a 1962 identity is in the default language.
         pipeline["argument_schema"]["language"]["derived"] = "echo en-US"
         self.stages = {stage["id"]: stage for stage in pipeline["stages"]}
+        self.production = copy.deepcopy(self.stages)
         gate = self.stages["study-preflight"]
         self.assertEqual(gate["fail_transition"], "author-study")
         self.assertEqual(gate["pass_transition"], "study-review")
@@ -63,7 +65,7 @@ class StudyWebPreflightTests(unittest.TestCase):
         (self.leaf / "proper-components.toml").write_text(
             'schema = 2\nformat_contract = "propers-format-v1"\n'
             'element_keys = ["collect"]\n'
-            'synthesis_entrypoint = "synthesis.tex"\nhomily_entrypoint = "homily.tex"\n'
+            'appointed_text_completeness = "complete"\n'
             '[[components]]\nkey = "texts"\npath = "sections/texts.tex"\n'
             'modes = ["research"]\n'
             '[[components]]\nkey = "concise"\npath = "sections/concise.tex"\n'
@@ -79,6 +81,9 @@ class StudyWebPreflightTests(unittest.TestCase):
             "\\end{document}\n")
         (self.leaf / "generation-metadata.tex").write_text(
             "\\AIModelContribution{test-model}{effort=high}{Test CLI 1.0}\n")
+        (self.leaf / "web-edition.toml").write_text(
+            f'schema = 1\nrecord_type = "web-edition"\ndocument = "{DOCUMENT}"\n'
+            'eligibility = "eligible"\nblocking_constructs = []\nreviewed = "2026-01-01"\n')
         self.write_source(r"\section{Collect}\label{proper-collect} Appointed prayer.")
         # The converter derives the edition's revision stamp from git history.
         git = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@example.invalid",
@@ -127,8 +132,7 @@ class StudyWebPreflightTests(unittest.TestCase):
                 f"study-preflight-{iteration:04d}-{CHECK}.log").read_text()
 
     def output(self):
-        return (self.engine.run_dir(self.run_id) / "artifacts/study-web-probe/gpt" /
-                f"{DOCUMENT}.md")
+        return (self.engine.run_dir(self.run_id) / "web/gpt" / f"{DOCUMENT}.md")
 
     def assert_refused(self, diagnostic):
         out = self.probe()
@@ -137,7 +141,7 @@ class StudyWebPreflightTests(unittest.TestCase):
         state = self.engine.load_state(self.run_id)
         self.assertFalse(any(packet["stage"] == "study-review"
                              for packet in state["packet_hashes"]))
-        self.assertIn("GATE-STUDY-WEB-CONVERSION",
+        self.assertIn("GATE-WEB-CONVERSION",
                       state["findings_forwarded_ids"]["author-study"])
 
     def test_valid_research_converts_before_future_companions_exist(self):
@@ -148,6 +152,31 @@ class StudyWebPreflightTests(unittest.TestCase):
         self.assertFalse((self.leaf / "research/web-artifact.json").exists())
         self.assertFalse((self.root / "web").exists())
         self.assertFalse((self.root / "build/web").exists())
+
+    def test_each_companion_gate_converts_its_own_edition(self):
+        self.assertEqual(self.probe()["stage"], "study-review", self.log())
+        for edition, component in (("synthesis", "concise"), ("homily", "spoken")):
+            (self.leaf / f"sections/{component}.tex").write_text(
+                f"\\section{{Fixture}} The {edition} fixture's own words.\n")
+            (self.leaf / f"{edition}.tex").write_text(
+                "\\input{common/preamble}\n\\input{common/propers-format}\n"
+                f"\\hypersetup{{pdftitle={{{edition}}},pdfsubject={{Synthetic}}}}\n"
+                "\\begin{document}\n"
+                f"\\input{{{DOCUMENT}/sections/{component}}}\n"
+                f"\\input{{{DOCUMENT}/generation-metadata}}\n"
+                "\\end{document}\n")
+        for edition in ("synthesis", "homily"):
+            with self.subTest(edition=edition):
+                command, = [check["command"]
+                            for check in self.production[f"{edition}-preflight"]["checks"]
+                            if check["id"] == CHECK]
+                command = command.replace("{provider}", "gpt").replace(
+                    "{proper}", DOCUMENT).replace("{run.run_id}", self.run_id)
+                done = subprocess.run(command, shell=True, cwd=self.root,
+                                      capture_output=True, text=True)
+                self.assertEqual(done.returncode, 0, done.stderr)
+                page = self.output().with_name(f"{self.output().stem}-{edition}.md")
+                self.assertIn(f"The {edition} fixture", page.read_text())
 
     def test_missing_label_returns_to_author_before_review(self):
         self.write_source("\\section{Collect} Prayer.\n% \\label{proper-collect}")

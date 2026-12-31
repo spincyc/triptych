@@ -7,7 +7,6 @@ import importlib.util
 import io
 import json
 import shutil
-import subprocess
 import sys
 import tempfile
 import unittest
@@ -17,10 +16,8 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 import _proper_study as study
-import _workflow
-from _workflow import WorkflowEngine, WorkflowError
+from _workflow import WorkflowEngine
 from tools.tests.test_proper_components_v2 import fixture as component_fixture, save as save_components
-from tools.tests.test_workflow_proper_study_artifact_routing import legacy_workflow
 
 SCRATCH = ROOT / ".scratch/authoring-pipeline"
 SCRATCH.mkdir(parents=True, exist_ok=True)
@@ -57,7 +54,9 @@ class DefinitionTests(unittest.TestCase):
                     gate = self.stages[gate["next"]]
                 self.assertEqual(gate["type"], "gate")
                 self.assertEqual(gate["pass_transition"], review)
-                self.assertEqual(self.stages[review]["effort"], "xhigh")
+                # The guide itself is judged at the highest effort.
+                self.assertEqual(self.stages[review].get("effort", "high"),
+                                 "xhigh" if author in ("research", "author-study") else "high")
                 self.assertIn("proper-study/review.md", self.stages[review]["fragments"])
 
     def test_upstream_repair_cannot_skip_downstream_authors_and_reviews(self):
@@ -71,9 +70,10 @@ class DefinitionTests(unittest.TestCase):
             entry = self.stages[stage]
             stage = entry.get("next", entry.get("pass_transition"))
         for required in ("study-review", "derive-synthesis", "synthesis-review",
-                         "derive-homily", "homily-review", "artifact-gates", "web-review"):
+                         "derive-homily", "homily-review", "source-gates", "publish",
+                         "publication-gates"):
             self.assertIn(required, visited)
-        self.assertLess(visited.index("web-review"), visited.index("install-publication"))
+        self.assertNotIn("install-publication", visited)
 
     def test_no_legacy_two_page_or_gallery_gate(self):
         pipeline = json.dumps(self.workflow)
@@ -83,21 +83,11 @@ class DefinitionTests(unittest.TestCase):
             for fragment in stage.get("fragments", []):
                 self.assertTrue((ROOT / "workflows/fragments" / fragment).is_file())
 
-    def test_the_contract_keeps_the_four_senses_apart_from_the_retired_quotas(self):
-        """Version 8. Version 7 coordinated all three under one "no global
-        substitute" clause, which reads as requiring a gallery and a proposal
-        quota of every interpretation; the GPT postconciliar Twenty-seventh
-        Sunday run needed a recorded clarification to read it as the
-        three-document profile intends."""
+    def test_every_ai_stage_carries_the_contract_and_no_retired_quota(self):
         text = " ".join((ROOT / "workflows/fragments/proper-study/contract.md")
                         .read_text(encoding="utf-8").split())
         self.assertNotIn("four senses, mandatory cultural gallery, or exploratory-proposal quota",
                          text)
-        self.assertIn("Each interpretation carries its own literal, allegorical, moral, and "
-                      "anagogical senses, and no global four-senses table substitutes for them.",
-                      text)
-        self.assertIn("mandatory cultural gallery and exploratory-proposal quotas do not apply "
-                      "to this workflow, and nothing in it reinstates them", text)
         self.assertTrue(all("proper-study/contract.md" in stage.get("fragments", [])
                             for stage in self.stages.values() if stage["type"] != "gate"))
 
@@ -107,8 +97,8 @@ class DefinitionTests(unittest.TestCase):
                  for check in stage.get("checks", [])
                  if "scripts/_proper_study.py check" in check["command"]
                  and any("--phase " + name in check["command"]
-                         for name in ("content", "artifacts", "publication"))]
-        self.assertEqual(len(gates), 5)
+                         for name in ("content", "artifacts"))]
+        self.assertEqual(len(gates), 6)
         self.assertTrue(all("--require-orientation-v4" in command for command in gates))
         fragments = ROOT / "workflows/fragments/proper-study"
         self.assertIn("--presentation orientation-v4 --write", (fragments / "research.md").read_text())
@@ -323,211 +313,32 @@ class LauncherTests(unittest.TestCase):
             launcher._workflow_seed(self.engine, "proper", TLM, ["--date", "2026-09-20"])
 
 
-class ExecutionTests(unittest.TestCase):
-    """Exercise routing using fixture verdicts; never seed a production run."""
-
-    def test_homily_upstream_finding_reopens_all_dependent_reviews(self):
+class PacketArgumentTests(unittest.TestCase):
+    def test_the_request_reaches_the_first_author(self):
         with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
             root = Path(directory)
             shutil.copytree(ROOT / "workflows", root / "workflows")
-            pipeline_path = root / "workflows/pipelines/proper-study.json"
-            pipeline = json.loads(pipeline_path.read_text())
+            path = root / "workflows/pipelines/proper-study.json"
+            pipeline = json.loads(path.read_text())
             pipeline["document_discovery"].pop("validator")
-            # The language is derived by a repository command, which a fixture
-            # replaces like the validator: a 1962 identity is in the default language.
+            # A repository command derives the language; a fixture answers for it.
             pipeline["argument_schema"]["language"]["derived"] = "echo en-US"
-            for stage in pipeline["stages"]:
-                if "review_input_command" in stage:
-                    stage["review_input_command"] = "python3 -c 'import json; print(json.dumps({\"fixture\": \"stable\"}))'"
-                for check in stage.get("checks", []):
-                    check["command"] = "true"
-            pipeline_path.write_text(json.dumps(pipeline))
+            for check in pipeline["stages"][0]["checks"]:
+                check["command"] = "true"
+            path.write_text(json.dumps(pipeline))
             engine = WorkflowEngine(root, root / "workflows")
             engine.standing_findings_root = None
             with patch.object(engine, "get_repo_commit", return_value="a" * 40):
-                seeded = engine.seed("proper-study", {
+                run_id = engine.seed("proper-study", {
                     "proper": TLM, "date": "2026-09-20", "audience": "adult parish assembly",
-                    "research_handoff": ".scratch/family-research/dossier.md"})
-            self.assertEqual(seeded["normalized_args"]["date"], "2026-09-20")
-            run_id = seeded["run_id"]
-            stages = {stage["id"]: stage for stage in pipeline["stages"]}
-            submitted, rejected_once = [], False
-            for index in range(100):
-                state = engine.load_state(run_id)
-                if state["disposition"]:
-                    self.assertEqual(state["disposition"], "ACCEPTED")
-                    break
-                current = state["current_stage"]
-                if current == "resolve-context":
-                    packet_text = (root / state["packet_hashes"][-1]["path"]).read_text()
-                    for expected in ('"date":"2026-09-20"',
-                                     '"audience":"adult parish assembly"',
-                                     '"research_handoff":".scratch/family-research/dossier.md"'):
-                        self.assertIn(expected, packet_text)
-                if stages[current]["type"] == "gate":
-                    engine.advance(run_id, run_gate=True)
-                    continue
-                packet = state["packet_hashes"][-1]
-                body = {"stage": current, "iteration": packet["iteration"],
-                        "disposition": "PASS", "summary": "Fixture result only."}
-                if stages[current]["type"] == "evaluator":
-                    body["findings"] = []
-                if current == "homily-review" and not rejected_once:
-                    rejected_once = True
-                    body.update(disposition="CHANGES_REQUIRED", findings=[{
-                        "id": "HOM-FIXTURE-001", "severity": "blocking",
-                        "location": "study argument", "problem": "fixture upstream defect",
-                        "required_result": "repair the study and rederive both companions",
-                        "repair_target": "study"}])
-                forwarded = state.get("findings_forwarded_ids", {}).get(current, [])
-                if forwarded:
-                    body["finding_dispositions"] = [
-                        {"id": value, "outcome": "repaired"} for value in forwarded]
-                path = root / f"result-{index}.json"
-                path.write_text(json.dumps(body))
-                engine.advance(run_id, result_path=str(path))
-                submitted.append(current)
-            else:
-                self.fail("fixture workflow did not terminate")
-            for stage in ("author-study", "study-review", "derive-synthesis",
-                          "synthesis-review", "derive-homily", "homily-review"):
-                self.assertEqual(submitted.count(stage), 2, stage)
-            self.assertEqual(submitted.count("research-review"), 1)
-            self.assertEqual(submitted.count("visual-review"), 0)
-            self.assertEqual(submitted.count("web-review"), 1)
-
-
-
-class ReviewSealExecutionTests(unittest.TestCase):
-    def setUp(self):
-        temporary = tempfile.TemporaryDirectory(dir=SCRATCH)
-        self.addCleanup(temporary.cleanup)
-        self.root = Path(temporary.name)
-        shutil.copytree(ROOT / "workflows", self.root / "workflows")
-        path = self.root / "workflows/pipelines/proper-study.json"
-        pipeline = legacy_workflow(json.loads(path.read_text()))
-        pipeline["document_discovery"].pop("validator")
-        # The language is derived by a repository command, which a fixture
-        # replaces like the validator: a 1962 identity is in the default language.
-        pipeline["argument_schema"]["language"]["derived"] = "echo en-US"
-        for stage in pipeline["stages"]:
-            if "review_input_command" in stage:
-                name = stage["id"].removesuffix("-review")
-                (self.root / (name + ".txt")).write_text("original")
-                stage["review_input_command"] = (
-                    "python3 -c 'import json,pathlib; print(json.dumps({\"input\": pathlib.Path(\""
-                    + name + ".txt\").read_text()}))'")
-            for check in stage.get("checks", []):
-                check["command"] = "true"
-        path.write_text(json.dumps(pipeline))
-        self.engine = WorkflowEngine(self.root, self.root / "workflows")
-        self.engine.standing_findings_root = None
-        with patch.object(self.engine, "get_repo_commit", return_value="a" * 40):
-            self.run_id = self.engine.seed("proper-study", {"proper": TLM})["run_id"]
-        self.stages = {stage["id"]: stage for stage in pipeline["stages"]}
-        self.submitted = []
-
-    def advance(self, supplied=None):
-        state = self.engine.load_state(self.run_id)
-        stage = state["current_stage"]
-        if self.stages[stage]["type"] == "gate":
-            return self.engine.advance(self.run_id, run_gate=True)
-        body = {"stage": stage, "iteration": state["packet_hashes"][-1]["iteration"],
-                "disposition": "PASS", "summary": "Fixture verdict, not production evidence."}
-        if self.stages[stage]["type"] == "evaluator":
-            body["findings"] = []
-        forwarded = state.get("findings_forwarded_ids", {}).get(stage, [])
-        if forwarded:
-            body["finding_dispositions"] = [{"id": value, "outcome": "repaired"} for value in forwarded]
-        body.update(supplied or {})
-        path = self.root / "result.json"
-        path.write_text(json.dumps(body))
-        result = self.engine.advance(self.run_id, result_path=str(path))
-        self.submitted.append(stage)
-        return result
-
-    def drive_to(self, target):
-        for _ in range(100):
-            current = self.engine.load_state(self.run_id)["current_stage"]
-            if current == target:
-                return
-            self.assertNotIn(current, ("ACCEPTED", "BLOCKED"))
-            self.advance()
-        self.fail("fixture did not reach " + target)
-
-    def test_changed_study_cannot_accept_and_routes_through_all_downstream_reviews(self):
-        self.drive_to("publication-gates")
-        (self.root / "study.txt").write_text("changed after artifact and cold reviews")
-        self.advance()
-        self.assertEqual(self.engine.load_state(self.run_id)["current_stage"], "author-study")
-        self.drive_to("ACCEPTED")
-        for stage in ("study-review", "synthesis-review", "homily-review", "visual-review", "web-review"):
-            self.assertEqual(self.submitted.count(stage), 2, stage)
-        self.assertEqual(self.submitted.count("research-review"), 1)
-        # Historical replay checks the stored seal, not today's changed source.
-        with patch.object(self.engine, "get_repo_commit", return_value="a" * 40):
-            self.engine.seed("proper-study", {"proper": TLM})
-
-    def test_changed_during_dispatch_rejects_pass_and_replay_stays_stable(self):
-        self.drive_to("study-review")
-        dispatched = self.engine.load_state(self.run_id)
-        before = self.engine.replay(self.run_id)
-        (self.root / "study.txt").write_text("changed while reviewer works")
-        self.assertEqual(before, self.engine.replay(self.run_id))
-        self.advance()
-        state = self.engine.load_state(self.run_id)
-        self.assertEqual(state["current_stage"], "author-study")
-        body = json.loads((self.root / state["result_hashes"][-1]["path"]).read_text())
-        self.assertEqual(body["disposition"], "CHANGES_REQUIRED")
-        self.assertEqual(body["review_inputs"], {"input": "original"})
-        # On re-review the seal may drift outside the revised content.
-        # The engine's own finding must survive the same scope check as an authored one.
-        stage = self.stages["study-review"]
-        self.engine._check_review_scope(dispatched, stage, body, ["study.txt"])
-        del body["findings"][-1]["out_of_scope_reason"]
-        with self.assertRaisesRegex(WorkflowError, "without saying why now"):
-            self.engine._check_review_scope(dispatched, stage, body, ["study.txt"])
-
-    def test_research_seal_uses_gate_budget_and_still_refuses_timeouts(self):
-        state = self.engine.load_state(self.run_id)
-        workflow = self.engine.load_bound_workflow(state)
-        for name, budget in (("research-review", _workflow.GATE_TIMEOUT_SECONDS),
-                             ("study-review", 600)):
-            stage = self.stages[name]
-            command = stage["review_input_command"]
-            with self.subTest(stage=name), patch.object(
-                    _workflow, "_run_gate_command",
-                    side_effect=subprocess.TimeoutExpired(command, budget)) as run:
-                with self.assertRaisesRegex(WorkflowError, "cannot seal review inputs"):
-                    self.engine._review_inputs(workflow, stage, state)
-                run.assert_called_once_with(command, self.root, timeout=budget)
-
-    def test_worker_cannot_choose_its_own_seal(self):
-        self.drive_to("research-review")
-        with self.assertRaisesRegex(WorkflowError, "reserved"):
-            self.advance({"review_inputs": {"input": "forged"}})
-
-    def test_terminal_audit_refuses_stale_review_even_when_gate_is_stubbed(self):
-        self.drive_to("publication-gates")
-        (self.root / "research.txt").write_text("changed evidence")
-        stage = self.stages["publication-gates"]
-        state = self.engine.load_state(self.run_id)
-        fake = {"stage": stage["id"], "iteration": state["packet_hashes"][-1]["iteration"],
-                "disposition": "PASS", "findings": []}
-        with patch.object(self.engine, "_run_gate", return_value=fake), \
-             self.assertRaisesRegex(WorkflowError, "STALE-RESEARCH-REVIEW"):
-            self.advance()
-
-    def test_artifact_and_web_mutations_route_to_their_actual_owners(self):
-        self.drive_to("publication-gates")
-        (self.root / "visual.txt").write_text("rebuilt PDF and refreshed mutable receipt")
-        (self.root / "web.txt").write_text("regenerated web and refreshed mutable receipt")
-        self.advance()
-        self.assertEqual(self.engine.load_state(self.run_id)["current_stage"], "build-artifacts")
-        self.drive_to("ACCEPTED")
-        self.assertEqual(self.submitted.count("study-review"), 1)
-        self.assertEqual(self.submitted.count("visual-review"), 2)
-        self.assertEqual(self.submitted.count("web-review"), 2)
+                    "research_handoff": ".scratch/family-research/dossier.md"})["run_id"]
+            engine.advance(run_id, run_gate=True)
+            state = engine.load_state(run_id)
+            self.assertEqual(state["current_stage"], "research")
+            packet = (root / state["packet_hashes"][-1]["path"]).read_text()
+            for expected in ('"date":"2026-09-20"', '"audience":"adult parish assembly"',
+                             '"research_handoff":".scratch/family-research/dossier.md"'):
+                self.assertIn(expected, packet)
 
 
 class ResearchSealTests(unittest.TestCase):
@@ -678,7 +489,6 @@ class EvidenceAndMetadataTests(unittest.TestCase):
         self.assertTrue(any("document has no main.tex" in error for error in errors), errors)
         (target / "main.tex").write_text("% Proper-study source owner reserved; author-study supplies the document.\n")
         self.assertEqual(SOURCE_LIBRARY.load_library(fixture.root).errors, [])
-        self.assertIn("if `main.tex` does not yet exist", (ROOT / "workflows/fragments/proper-study/resolve-context.md").read_text())
 
     def test_bound_source_ancestor_and_payload_bytes_are_included(self):
         fixture = self.source_fixture()

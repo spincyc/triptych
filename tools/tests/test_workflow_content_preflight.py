@@ -111,10 +111,13 @@ CHECKS = (LEAF_CHECKS + STRUCTURAL_CHECKS + (RUN_CHECK,)
 # it. It binds only leaves that state `proper-study` v21 or later, and that
 # workflow's study, synthesis and homily preflights run it. The four Spanish
 # screens followed with v22; they bind only an es-US leaf and say "not
-# applicable" of any other.
+# applicable" of any other. The last four bind v27 or later.
 LATER_CHECKS = ("section-references", "spanish-verb-forms", "english-leakage",
-                "citation-format", "quotation-sources")
-LATER_STAGES = ("study-preflight", "synthesis-preflight", "homily-preflight")
+                "citation-format", "quotation-sources", "companion-length",
+                "companion-overlap", "interpretation-names",
+                "production-vocabulary")
+LATER_STAGES = {"study-preflight": "research", "synthesis-preflight": "synthesis",
+                "homily-preflight": "homily"}
 # The five names a gate command may substitute from the run itself, and the
 # option each is handed to the tool as.
 RUN_PLACEHOLDERS = {
@@ -231,11 +234,15 @@ class TopologyTests(unittest.TestCase):
             "not declare never runs at all")
         study = json.loads((ROOT / "workflows/pipelines/proper-study.json")
                            .read_text(encoding="utf-8"))
-        declared = {stage["id"]: {check["id"] for check in stage.get("checks", [])}
+        commands = {stage["id"]: [check["command"] for check in stage.get("checks", [])
+                                  if f"tools/tpt {TOOL} " in check["command"]]
                     for stage in study["stages"]}
-        for name in LATER_STAGES:
+        # Proper-study asks for the whole content set of an edition at once, so
+        # the tool alone says which checks are in it.
+        for name, edition in LATER_STAGES.items():
             with self.subTest(stage=name):
-                self.assertLessEqual(set(LATER_CHECKS), declared[name])
+                command, = commands[name]
+                self.assertIn(f"--edition {edition} --check-set content ", command)
 
     def test_every_check_is_one_command_over_the_run_s_own_arguments(self):
         commands = check_commands()

@@ -590,6 +590,11 @@ class AuthorityGateTests(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("authority_contract must be", errors)
 
+    def test_a_manifest_without_the_coverage_pin_fails_the_gate(self):
+        code, errors = self.gate("--require-coverage")
+        self.assertEqual(code, 1)
+        self.assertIn("coverage_contract must be", errors)
+
     def test_without_the_flag_a_historical_manifest_still_passes(self):
         self.assertEqual(self.gate(), (0, ""))
 
@@ -608,22 +613,109 @@ class AuthorityGateTests(unittest.TestCase):
 
         The proposal of 2026-09-22 put the flag on `research-preflight`; a new
         leaf has no `proper-components.toml` there, and the research phase never
-        reads one, so the requirement starts at `study-preflight` and every later
-        content, artifact and publication gate repeats it.
+        reads one, so the requirement starts at `study-preflight`, and the gate that
+        closes the source phase repeats it.
         """
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         self.assertGreaterEqual(pipeline["version"], 7)
         checks = {check["command"].split("--phase ")[1].split()[0] + ":" + stage["id"]: check["command"]
                   for stage in pipeline["stages"] for check in stage.get("checks", [])
                   if "scripts/_proper_study.py check" in check["command"]}
-        required = {key for key, command in checks.items() if "--require-authority" in command}
-        self.assertEqual(required, {"content:study-preflight", "content:synthesis-preflight",
-                                    "content:homily-preflight", "artifacts:artifact-gates",
-                                    "publication:publication-gates"})
-        self.assertEqual(set(checks) - required, {"scope:scope-gate", "research:research-preflight"})
+        for flag in ("--require-authority", "--require-coverage"):
+            required = {key for key, command in checks.items() if flag in command}
+            self.assertEqual(required, {"content:study-preflight", "content:synthesis-preflight",
+                                        "content:homily-preflight", "artifacts:source-gates"}, flag)
         order = [stage["id"] for stage in pipeline["stages"]]
         self.assertLess(order.index("author-study"), order.index("study-preflight"))
         self.assertLess(order.index("research-preflight"), order.index("author-study"))
+
+
+class CoverageContractTests(ProperV2Tests):
+    """`argued-elements-v1`: lanes and companions declare what they use."""
+
+    def setUp(self):
+        super().setUp()
+        self.data["coverage_contract"] = components.COVERAGE_CONTRACT
+
+    def chronology(self, **names):
+        (self.path.parent / "research/chronology.toml").write_text("".join(
+            f"[[elements]]\nkey = {json.dumps(key)}\nname = {json.dumps(name)}\n"
+            for key, name in names.items()))
+
+    def declare(self, *elements, lane=0):
+        self.data["lanes"][lane]["element_keys"] = list(elements)
+        key = self.data["lanes"][lane]["key"]
+        next(item for item in self.data["components"]
+             if item["key"] == key)["element_keys"] = list(elements)
+
+    def component(self, kind):
+        return next(item for item in self.data["components"] if item["kind"] == kind)
+
+    # The inherited rule is the one this contract replaces.
+    def test_each_lane_requires_every_sense_and_element(self):
+        self.data["lanes"][0]["senses"].pop()
+        with self.assertRaisesRegex(ValueError, "four senses"):
+            self.audit()
+
+    def test_a_subset_passes_only_under_the_pin(self):
+        self.declare("introit", "collect", "gospel")
+        self.component("integrated-commentary")["element_keys"] = ["gospel"]
+        self.component("homily")["element_keys"] = ["gospel", "collect"]
+        self.audit()
+        del self.data["coverage_contract"]
+        with self.assertRaisesRegex(ValueError, "every element"):
+            self.audit()
+
+    def test_a_lane_argues_from_three_elements(self):
+        self.declare("introit", "gospel")
+        with self.assertRaisesRegex(ValueError, "at least 3 elements"):
+            self.audit()
+
+    def test_a_lane_argues_from_a_reading_where_the_record_names_one(self):
+        self.declare("introit", "collect", "communion")
+        self.audit()
+        self.chronology(introit="Introit", gospel="Gospel")
+        with self.assertRaisesRegex(ValueError, "at least one reading: gospel"):
+            self.audit()
+
+    def test_a_lane_and_its_components_declare_the_same_elements(self):
+        self.data["lanes"][0]["element_keys"] = ["introit", "collect", "gospel"]
+        with self.assertRaisesRegex(ValueError, "equal the elements the lane declares"):
+            self.audit()
+
+    def test_the_study_still_covers_every_element(self):
+        for kind in ("appointed-text", "proper-treatment"):
+            with self.subTest(kind=kind):
+                item = self.component(kind)
+                kept, item["element_keys"] = item["element_keys"], ["gospel"]
+                with self.assertRaisesRegex(ValueError, "every element key"):
+                    self.audit()
+                item["element_keys"] = kept
+
+    def test_the_companions_declare_something(self):
+        for kind in ("integrated-commentary", "homily"):
+            with self.subTest(kind=kind):
+                item = self.component(kind)
+                kept, item["element_keys"] = item["element_keys"], []
+                with self.assertRaises(ValueError):
+                    self.audit()
+                item["element_keys"] = kept
+
+    def test_the_pin_is_exact_and_can_be_required(self):
+        self.audit(require_coverage=True)
+        del self.data["coverage_contract"]
+        with self.assertRaisesRegex(ValueError, "coverage_contract must be"):
+            self.audit(require_coverage=True)
+        self.data["coverage_contract"] = "argued-elements-v2"
+        with self.assertRaisesRegex(ValueError, "coverage_contract must be"):
+            self.audit()
+
+    def test_reading_names_are_told_from_the_texts_around_them(self):
+        self.chronology(a="Primera lectura", b="Aclamación antes del Evangelio",
+                        c="Gospel, long form", d="Gospel Acclamation", e="Epistle",
+                        f="Preface of the Passion of the Lord", g="Verse before the Gospel",
+                        h="Passion according to Matthew", i="Collect")
+        self.assertEqual(components.reading_elements(self.path.parent), {"a", "c", "e", "h"})
 
 
 if __name__ == "__main__":

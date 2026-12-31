@@ -275,7 +275,7 @@ class ProperFormatTests(unittest.TestCase):
         checks = [check["command"] for stage in pipeline["stages"]
                   for check in stage.get("checks", [])
                   if "--require-presentation" in check["command"]]
-        self.assertEqual(len(checks), 5)
+        self.assertEqual(len(checks), 4)
         self.assertTrue(all("--require-format" in command for command in checks))
         with patch.object(study, "scope"), patch.object(study, "manifest", return_value={"schema": 2}):
             with self.assertRaisesRegex(ValueError, "format_contract"):

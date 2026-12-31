@@ -17,6 +17,7 @@ bounds, and stop conditions.
 """
 from __future__ import annotations
 
+import calendar
 import copy
 import difflib
 import fcntl
@@ -30,6 +31,7 @@ import signal
 import subprocess
 import time
 import tomllib
+from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
@@ -87,6 +89,32 @@ REPAIRS = "repairs"
 # `seed` refuses it, and everything a recorded run needs keeps working.
 RETIRED = "retired"
 RETIRED_KEYS = frozenset({"on", "successor", "reason"})
+
+# The command that prints what a review reads, as one JSON object. An evaluator
+# that declares it is *sealed*: its packet names the stored seal, its PASS holds
+# only while the seal still matches, and it is told what moved and what it said
+# before.
+SEALED = "review_input_command"
+# A linear stage that is passed over on re-entry when no finding is addressed
+# to it. The next reviewer judges its unchanged work against what moved.
+SKIP_WHEN_UNADDRESSED = "skip_when_unaddressed"
+# False on a program gate that acts rather than judges, and whose failure sends
+# the run to a worker instead of back to it: the accepting gate checks what it
+# left behind, so its last result need not be PASS.
+REQUIRED_FOR_ACCEPTANCE = "required_for_acceptance"
+# The linear stage whose first packet a stage's packet comes with, so that the
+# host can start both. The early result is used only if the packet is the same
+# when the run gets there.
+LOOKAHEAD = "lookahead"
+# Set only by the engine, on the finding that says a review's inputs moved: the
+# review to run again where it stands.
+STALE_REVIEW = "stale_review"
+# How much of a failing command's output its finding quotes. One command can
+# report several checks, and the repairing worker reads nothing else of it.
+GATE_PROBLEM_LIMIT = 3000
+# What `advance --usage` may state, all optional.
+USAGE_COUNTS = ("input_tokens", "output_tokens", "cached_tokens")
+USAGE_KEYS = ("model", *USAGE_COUNTS, "seconds")
 
 # The only join a fan-out stage may request. Every declared lane is required,
 # lane findings are preserved verbatim under their lane identity in the
@@ -184,7 +212,7 @@ STANDING_FINDINGS_PATH = "evaluations/blocking-findings-v1.toml"
 # of it. Only escalations survived, and only because they are written from the
 # run's whole ledger rather than from one stage's result.
 #
-# `OPERATOR.md` records the same loss at v25, when every evaluator wrote this
+# `OPERATOR-HISTORY.md` records the same loss at v25, when every evaluator wrote this
 # path and a `web-evaluation` replaced the leaf's content findings with
 # findings about generated HTML. Declaring the write per stage answered it
 # then; v26 and v28 recreated it by giving a second stage the declaration. Per
@@ -976,6 +1004,8 @@ class WorkflowEngine:
                 run_id, run_dir / "manifest.json",
                 _canonical_json_bytes(manifest),
             )
+            if "seal" in packet:
+                (run_dir / "seals").mkdir()
             for path, payload in self._packet_writes(packet) + [
                 (run_dir / "bootstrap.json", bootstrap_bytes),
                 (run_dir / "events.jsonl", events),
@@ -1253,6 +1283,31 @@ class WorkflowEngine:
                     f"bound workflow and recorded state"
                 )
 
+    def _lookahead_path(self, run_id: str, target: str, iteration: int) -> Path:
+        """Named by the iteration of the stage it came with: each is evidence."""
+        return self.run_dir(run_id) / "lookahead" / f"{target}-with-{iteration:04d}.txt"
+
+    def _verify_lookahead(
+        self, run_id: str, stage: dict[str, Any], record: dict[str, Any],
+        counts: dict[str, int], packets: list[dict[str, Any]],
+    ) -> None:
+        """A look-ahead is recorded exactly when it is due, and told truly."""
+        target = stage.get(LOOKAHEAD)
+        ahead = record.get(LOOKAHEAD)
+        due = target is not None and not counts.get(target)
+        sound = (ahead is not None) == due
+        if ahead is not None and sound:
+            path = self._lookahead_path(run_id, target, record["iteration"])
+            sound = (
+                ahead.get("stage") == target
+                and ahead.get("path") == path.relative_to(self.repo_root).as_posix()
+                and path.is_file() and not path.is_symlink()
+                and hashlib.sha256(path.read_bytes()).hexdigest() == ahead.get("hash")
+            )
+        before = packets[:packets.index(record)]
+        if not sound or record.get("early_result") != _early_result(before, record):
+            raise WorkflowError(f"run {run_id}: look-ahead evidence is inconsistent")
+
     def _verify_seed_replay_state(
         self, workflow: dict[str, Any], state: dict[str, Any]
     ) -> None:
@@ -1327,14 +1382,19 @@ class WorkflowEngine:
                 raise WorkflowError(
                     f"run {run_id}: recorded packet hash is inconsistent"
                 )
-            if stages[stage].get("review_input_command"):
-                seal = record.get("review_inputs")
-                line = "REVIEW_INPUTS: " + json.dumps(seal, sort_keys=True, separators=(",", ":"))
-                if not isinstance(seal, dict) or line not in path.read_text().splitlines():
-                    raise WorkflowError(f"run {run_id}: review seal disagrees with hashed packet")
+            if stages[stage].get(SEALED):
+                reference = record.get("review_inputs")
+                line = "REVIEW_INPUTS: " + json.dumps(
+                    reference, sort_keys=True, separators=(",", ":"))
+                if not isinstance(reference, dict) \
+                        or line not in path.read_text().splitlines():
+                    raise WorkflowError(
+                        f"run {run_id}: review seal disagrees with hashed packet")
+                self._read_seal(run_id, stage, iteration, reference)
             self._verify_recorded_lane_files(
                 run_id, record, packets_dir, f"{stage}-{iteration:04d}", ".txt"
             )
+            self._verify_lookahead(run_id, stages[stage], record, counts, packets)
             counts[stage] = iteration + 1
         if stage_iterations != counts:
             raise WorkflowError(
@@ -1355,6 +1415,7 @@ class WorkflowEngine:
             "stage_blocking_ids": {}, "stage_blocking_targets": {},
             "findings_forwarded_by": {}, "findings_forwarded_ids": {},
             "unrepaired_for": {}, "unrepaired_notes": {}, "escalations": [],
+            "result_hashes": [], "packet_hashes": packets,
         }
         for index, (result, transition) in enumerate(zip(results, transitions)):
             packet = packets[index]
@@ -1400,7 +1461,7 @@ class WorkflowEngine:
                 body, self.load_schema(self.schema_name_for(stage)),
                 stage["type"],
             )
-            if stage.get("review_input_command") and body.get("review_inputs") != packet.get("review_inputs"):
+            if stage.get(SEALED) and body.get("review_inputs") != packet.get("review_inputs"):
                 raise WorkflowError(f"run {run_id}: review result seal disagrees with its packet")
             self._record_escalations(
                 audit_state, stage, body, packet["iteration"]
@@ -1414,70 +1475,37 @@ class WorkflowEngine:
                     f"run {run_id}: result metadata disagrees with its "
                     f"recorded JSON"
                 )
-            if stage["type"] in (LINEAR, BOUNDED_REVISION):
-                if disposition == PASS:
-                    # Replayed for the same reason the live path runs it: the
-                    # repeat budget below is charged from what a reviser
-                    # reported, so an audit that skipped the report would
-                    # re-derive different counters and refuse a sound run.
-                    self._record_repair_outcomes(audit_state, stage, body)
-                expected_target = (
-                    stage["next"] if disposition == PASS else BLOCKED
-                )
-            elif stage["type"] == EVALUATOR:
-                if disposition == PASS:
-                    self._clear_failures(audit_state, stage)
-                    expected_target = stage["pass_transition"]
-                elif disposition == CHANGES_REQUIRED:
-                    route = _repair_route(stage, body)
-                    expected_target = (
-                        BLOCKED
-                        if self._failure_budget_spent(audit_state, stage, body)
-                        else (route["transition"] if route is not None
-                              else stage["fail_transition"])
-                    )
-                else:
-                    expected_target = BLOCKED
-            else:
-                if disposition == PASS:
-                    self._clear_failures(audit_state, stage)
-                    expected_target = stage["pass_transition"]
-                else:
-                    expected_target = (
-                        BLOCKED
-                        if self._failure_budget_spent(audit_state, stage, body)
-                        else ((_repair_route(stage, body) or {}).get("transition", stage["fail_transition"]))
-                    )
-            target = transition["to"]
-            if target != expected_target:
+            # The engine's own routing and successor rules, over the recorded
+            # results and seals: two implementations of one rule would drift.
+            target, _, reason = self._route(workflow, stage, body, audit_state)
+            audit_state["result_hashes"].append(result)
+            following = packets[index + 1] if index + 1 < len(packets) else {}
+            passed_over = transition.get("via") or []
+
+            def recorded_seal(entered: dict[str, Any]) -> str | None:
+                for step in passed_over:
+                    if isinstance(step, dict) and step.get("stage") == entered["id"]:
+                        return step.get("sha256")
+                if following.get("stage") == entered["id"]:
+                    return (following.get("review_inputs") or {}).get("sha256")
+                return None
+
+            target, via = self._resolve_successor(
+                run_id, workflow, audit_state, stage, body, target,
+                recorded_seal,
+            )
+            if transition != self._transition_record(
+                    stage, target, disposition, reason, via):
                 raise WorkflowError(
                     f"run {run_id}: transition target disagrees with its "
                     f"recorded result"
                 )
-            # The same forwarding record the live path keeps, so the next
-            # revision result replayed here is charged to the same owner.
-            audit_prior = self._extract_prior_findings(body, stage)
-            audit_blocking = [
-                str(f.get("id", "(unidentified)")) for f in audit_prior
-                if f.get("severity") == "blocking"
-            ]
-            if audit_blocking:
-                audit_state.setdefault(
-                    "findings_forwarded_by", {}
-                )[target] = stage["id"]
-                audit_state.setdefault(
-                    "findings_forwarded_ids", {}
-                )[target] = sorted(set(audit_blocking))
-            else:
-                audit_state.setdefault(
-                    "findings_forwarded_by", {}
-                ).pop(target, None)
-                audit_state.setdefault(
-                    "findings_forwarded_ids", {}
-                ).pop(target, None)
+            self._record_forwarding(
+                audit_state, stage, target,
+                [] if via else self._extract_prior_findings(body, stage),
+            )
             if target not in (ACCEPTED, BLOCKED):
-                if index + 1 >= len(packets) \
-                        or packets[index + 1]["stage"] != target:
+                if following.get("stage") != target:
                     raise WorkflowError(
                         f"run {run_id}: transition does not lead to its packet"
                     )
@@ -1497,6 +1525,12 @@ class WorkflowEngine:
             raise WorkflowError(
                 f"run {run_id}: novel-round counts disagree with results"
             )
+        for key, what in (("review_returns", "gates awaiting a review"),
+                          ("stage_moved", "moved-input counts")):
+            if (state.get(key) or {}) != (audit_state.get(key) or {}):
+                raise WorkflowError(
+                    f"run {run_id}: {what} disagree with results"
+                )
         # An escalation is the one thing a run produces that outlives it, so
         # the ledger has to be what the results actually said rather than
         # whatever the state file now holds.
@@ -1529,7 +1563,45 @@ class WorkflowEngine:
     def advance(self, run_id: str, result_path: str | None = None,
                 run_gate: bool = False,
                 lane_results: list[tuple[str, str]] | None = None,
+                through_gates: bool = False,
+                usage: dict[str, Any] | None = None,
                 ) -> dict[str, Any]:
+        """Advance one stage, and with `through_gates` every gate after it.
+
+        `usage` is what the host says the worker cost. It is checked before
+        anything moves and recorded only as an event.
+        """
+        if usage is not None:
+            _validate_usage(usage)
+            if run_gate:
+                raise WorkflowError("a gate uses no model; do not pass usage")
+        response = self._advance_once(
+            run_id, result_path, run_gate, lane_results, usage)
+        gates: list[dict[str, Any]] = []
+        while through_gates and response["disposition"] is None:
+            state = self.load_state(run_id)
+            workflow = self.load_bound_workflow(state)
+            waiting = self._get_stage(workflow, state["current_stage"])
+            if waiting["type"] != GATE:
+                break
+            try:
+                response = self._advance_once(run_id, None, True, None, None)
+            except WorkflowError as error:
+                raise WorkflowError(
+                    f"run {run_id} is recorded up to gate {waiting['id']}, "
+                    f"which could not run; correct the cause and use "
+                    f"--run-gate: {error}"
+                ) from error
+            gates.append(self.load_state(run_id)["transitions"][-1])
+        if through_gates:
+            response["gates_run"] = gates
+        return response
+
+    def _advance_once(
+        self, run_id: str, result_path: str | None, run_gate: bool,
+        lane_results: list[tuple[str, str]] | None,
+        usage: dict[str, Any] | None,
+    ) -> dict[str, Any]:
         """Validate a result and emit the next packet (or terminal state).
 
         For `single` linear/evaluator/bounded-revision stages: requires
@@ -1545,6 +1617,7 @@ class WorkflowEngine:
         not be given its next packet stays at the stage it can still be driven
         from.
         """
+        started = time.monotonic()
         state = self.load_state(run_id)
         if state["disposition"] is not None:
             raise WorkflowError(
@@ -1615,7 +1688,7 @@ class WorkflowEngine:
         # Everything below builds a candidate successor against a copy of the
         # state. Nothing durable changes until it is complete.
         pending = copy.deepcopy(state)
-        transition, block_reason = self._determine_transition(
+        transition, block_reason, reason = self._determine_transition(
             workflow, stage, result, pending
         )
         if transition == ACCEPTED:
@@ -1624,17 +1697,28 @@ class WorkflowEngine:
         result_write = self._prepare_result(pending, result, stage)
         lane_writes = self._prepare_lane_results(pending, stage, lane_bodies)
 
+        # A seal is costly, and the one that decided reuse is the one the
+        # packet then carries.
+        seals: dict[str, dict[str, Any]] = {}
+
+        def current_seal(entered: dict[str, Any]) -> str:
+            seals[entered["id"]] = self._review_inputs(
+                workflow, entered, pending)
+            return _seal_digest(seals[entered["id"]])
+
+        transition, via = self._resolve_successor(
+            run_id, workflow, pending, stage, result, transition,
+            current_seal,
+        )
+        pending["transitions"].append(self._transition_record(
+            stage, transition, result["disposition"], reason, via))
+        event = {
+            "usage": usage, "via": via, "reason": reason, "started": started,
+        }
+
         if transition in (ACCEPTED, BLOCKED):
             pending["disposition"] = transition
             pending["current_stage"] = transition
-            # A terminal move is recorded like any other: the transition list is
-            # the run's own account of how it got where it is, and the move that
-            # ended it is the one an auditor asks about first.
-            pending["transitions"].append({
-                "from": stage["id"],
-                "to": transition,
-                "disposition": result["disposition"],
-            })
             # Before the commit, not after. This write is outside the run's
             # transaction either way, and raising after the commit reported
             # failure on a run that had already advanced: the packet was on
@@ -1648,7 +1732,7 @@ class WorkflowEngine:
             # evaluation -- the one that spent the budget -- unrecorded.
             self._record_standing_findings(workflow, pending, stage, result)
             self._commit(run_id, pending, [result_write] + lane_writes)
-            self._emit_result_event(run_id, stage, result, transition)
+            self._emit_result_event(run_id, stage, result, transition, event)
             if transition == ACCEPTED:
                 self._emit_event(run_id, {
                     "event": "accepted",
@@ -1681,39 +1765,13 @@ class WorkflowEngine:
         # never recorded at a stage whose guidance could not be produced.
         next_stage = self._get_stage(workflow, transition)
         pending["current_stage"] = transition
-        pending["transitions"].append({
-            "from": stage["id"],
-            "to": transition,
-            "disposition": result["disposition"],
-        })
-        prior_findings = self._extract_prior_findings(result, stage)
-        # Remember who owns the findings this transition hands on, so that the
-        # receiving stage's repair report can be charged back to the stage that
-        # raised them. Without this the reviser's account of what it could not
-        # fix would have nowhere to land, and the budget would be back to
-        # guessing from ids.
-        blocking_forwarded = [
-            str(f.get("id", "(unidentified)")) for f in prior_findings
-            if f.get("severity") == "blocking"
-        ]
-        forwarded_by = pending.setdefault("findings_forwarded_by", {})
-        forwarded_ids = pending.setdefault("findings_forwarded_ids", {})
-        if blocking_forwarded:
-            forwarded_by[transition] = stage["id"]
-            forwarded_ids[transition] = sorted(set(blocking_forwarded))
-        else:
-            forwarded_by.pop(transition, None)
-            forwarded_ids.pop(transition, None)
-        carried_findings = self._carried_findings(
-            run_id, workflow, pending, next_stage, prior_findings, fresh=result
+        self._record_forwarding(
+            pending, stage, transition,
+            [] if via else self._extract_prior_findings(result, stage),
         )
-        advisory_findings = self._outstanding_advisories(
-            run_id, workflow, pending, fresh_stage=stage, fresh_result=result
-        )
-        packet = self._compile_stage_packets(
-            workflow, next_stage, pending, self.run_dir(run_id),
-            prior_findings, carried_findings,
-            advisory_findings=advisory_findings,
+        packet = self._current_stage_packets(
+            run_id, workflow, pending, fresh=result,
+            seal=seals.get(transition),
         )
         self._stage_packet(pending, packet)
         # The packet is written before the result that produced it, so that a
@@ -1725,10 +1783,10 @@ class WorkflowEngine:
             self._packet_writes(packet) + [result_write] + lane_writes,
         )
 
-        self._emit_result_event(run_id, stage, result, transition)
+        self._emit_result_event(run_id, stage, result, transition, event)
         self._emit_packet_event(run_id, packet)
 
-        return {
+        response = {
             "run_id": run_id,
             "stage": transition,
             "iteration": packet["iteration"],
@@ -1740,6 +1798,13 @@ class WorkflowEngine:
                 workflow, next_stage, pending, packet
             ),
         }
+        if via:
+            response["via"] = via
+        record = pending["packet_hashes"][-1]
+        for key in (LOOKAHEAD, "early_result"):
+            if key in record:
+                response[key] = record[key]
+        return response
 
     # --- Status and inspection ---
 
@@ -1786,6 +1851,8 @@ class WorkflowEngine:
             "packets_emitted": len(state["packet_hashes"]),
             "results_received": len(state["result_hashes"]),
             "transitions": state["transitions"],
+            **{key: state[key] for key in ("review_returns", "stage_moved")
+               if state.get(key)},
         }
 
     def replay(self, run_id: str) -> dict[str, Any]:
@@ -1817,9 +1884,6 @@ class WorkflowEngine:
             })
             return report
         workflow = self.load_bound_workflow(state)
-        stage = self._get_stage(workflow, state["current_stage"])
-        prior_findings, carried_findings, advisory_findings = \
-            self._load_prior_findings_for_current(run_id, state, workflow)
         # stage_iterations was incremented after the last packet was compiled,
         # so recompile at the iteration that packet used.
         iteration = (
@@ -1827,14 +1891,16 @@ class WorkflowEngine:
             if last_pkt and last_pkt["stage"] == state["current_stage"]
             else state["stage_iterations"].get(state["current_stage"], 0)
         )
-        packet = self._compile_stage_packets(
-            workflow, stage, state, self.run_dir(run_id), prior_findings,
-            carried_findings, iteration=iteration,
-            advisory_findings=advisory_findings,
+        packet = self._current_stage_packets(
+            run_id, workflow, state, iteration=iteration
         )
         deterministic = (
             packet["hash"] == last_pkt["hash"] if last_pkt else True
         )
+        if LOOKAHEAD in packet:
+            deterministic = deterministic and (
+                (last_pkt or {}).get(LOOKAHEAD, {}).get("hash")
+                == packet[LOOKAHEAD]["hash"])
         lanes = []
         if packet.get("lanes"):
             recorded = {
@@ -2045,8 +2111,14 @@ class WorkflowEngine:
         lane: dict[str, Any] | None = None,
         lane_index: int | None = None,
         advisory_findings: list[dict[str, Any]] | None = None,
+        earlier_findings: list[dict[str, Any]] | None = None,
+        seal: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         """Deterministically compile a guidance packet, writing nothing.
+
+        `seal` is a sealed review's evidence when the caller has just computed
+        it. A packet already recorded is recompiled from its stored seal, never
+        from the tree.
 
         The caller decides when the bytes become durable, so that compiling a
         packet cannot itself advance a run, and replay can recompile the
@@ -2089,12 +2161,20 @@ class WorkflowEngine:
         args = state["normalized_args"]
 
         review_inputs = None
-        if stage.get("review_input_command"):
-            previous = next((record for record in state["packet_hashes"]
+        if stage.get(SEALED):
+            recorded = next((record for record in state["packet_hashes"]
                              if record["stage"] == stage["id"]
                              and record["iteration"] == stage_iteration), None)
-            review_inputs = (previous["review_inputs"] if previous else
-                             self._review_inputs(workflow, stage, state))
+            if recorded is not None:
+                review_inputs = recorded["review_inputs"]
+                seal = self._read_seal(
+                    state["run_id"], stage["id"], stage_iteration,
+                    review_inputs)
+            else:
+                if seal is None:
+                    seal = self._review_inputs(workflow, stage, state)
+                review_inputs = self._seal_reference(
+                    state["run_id"], stage["id"], stage_iteration, seal)
 
         # Build header
         header_lines = [
@@ -2163,23 +2243,31 @@ class WorkflowEngine:
             )
 
         # What moved since this stage last read the document. Absent on the
-        # first evaluation of a run, which reads everything: that read is the
-        # one worth its cost, and it is the one this exists to stop repeating.
-        #
-        # A run that blocked while converging did so because five cold lanes
-        # re-read thirty-five settled pages at maximum effort every round, and
-        # a capable cold reader of a dense document never runs out of true
-        # things to say. Eight rounds, eight failures, one repeat, nothing ever
-        # reported unrepairable, and some nine million subagent tokens. The
-        # fix is not a duller reader; it is telling the reader where the work
-        # since its last read actually happened.
-        scope = self._review_scope(state, stage)
+        # first evaluation of a run, which reads everything. A cold reader of a
+        # dense document never runs out of true things to say, so a later round
+        # is told where the work since its last read happened.
+        scope = (self._seal_scope(workflow, state, stage, review_inputs, seal)
+                 if stage.get(SEALED) else self._review_scope(state, stage))
         if scope is not None:
             header_lines.append(
                 "REVIEW_SCOPE: " + json.dumps(
                     scope, separators=(",", ":")
                 )
             )
+        ahead_of = next((other for other in workflow["stages"]
+                         if other.get(LOOKAHEAD) == stage["id"]), None)
+        if ahead_of is not None:
+            # What this work rests on, so that a packet compiled early and the
+            # same packet compiled on arrival differ if it was judged anew.
+            header_lines.append("ACCEPTED_REVIEWS: " + json.dumps({
+                review: packet["review_inputs"]["sha256"]
+                for review, packet in self._accepted_reviews(
+                    workflow, state, ahead_of, len(state["result_hashes"])
+                ).items()
+            }, sort_keys=True, separators=(",", ":")))
+        if stage.get(SEALED):
+            header_lines.append("EARLIER_FINDINGS: " + json.dumps(
+                earlier_findings or [], sort_keys=True, separators=(",", ":")))
         if prior_findings:
             header_lines.append(
                 f"PRIOR_FINDINGS: {json.dumps(prior_findings, sort_keys=True, separators=(',', ':'))}"
@@ -2256,6 +2344,7 @@ class WorkflowEngine:
         }
         if review_inputs is not None:
             compiled["review_inputs"] = review_inputs
+            compiled["seal"] = seal
         if lane is not None:
             compiled["lane"] = lane["id"]
             compiled["lane_index"] = lane_index
@@ -2271,6 +2360,8 @@ class WorkflowEngine:
         carried_findings: list[dict[str, Any]] | None = None,
         iteration: int | None = None,
         advisory_findings: list[dict[str, Any]] | None = None,
+        earlier_findings: list[dict[str, Any]] | None = None,
+        seal: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         """Compile a stage's packet and, for a fan-out stage, its lane packets.
 
@@ -2283,6 +2374,7 @@ class WorkflowEngine:
         packet = self._compile_packet(
             workflow, stage, state, run_dir, prior_findings, carried_findings,
             iteration=iteration, advisory_findings=advisory_findings,
+            earlier_findings=earlier_findings, seal=seal,
         )
         packet["lanes"] = [
             self._compile_packet(
@@ -2297,9 +2389,18 @@ class WorkflowEngine:
 
     def _packet_writes(self, packet: dict[str, Any]) -> list[tuple[Path, bytes]]:
         """The packet files a transition must store, parent first."""
-        return [(packet["path"], packet["bytes"])] + [
+        writes = [(packet["path"], packet["bytes"])] + [
             (lane["path"], lane["bytes"]) for lane in packet.get("lanes", [])
         ]
+        if "seal" in packet:
+            writes.append((
+                self.repo_root / packet["review_inputs"]["path"],
+                _canonical_json_bytes(packet["seal"]),
+            ))
+        if LOOKAHEAD in packet:
+            ahead = packet[LOOKAHEAD]
+            writes.append((self.repo_root / ahead["path"], ahead["bytes"]))
+        return writes
 
     def _stage_packet(
         self, state: dict[str, Any], packet: dict[str, Any]
@@ -2313,6 +2414,12 @@ class WorkflowEngine:
         }
         if "review_inputs" in packet:
             record["review_inputs"] = packet["review_inputs"]
+        if LOOKAHEAD in packet:
+            record[LOOKAHEAD] = {
+                key: packet[LOOKAHEAD][key] for key in ("stage", "hash", "path")}
+        early = _early_result(state["packet_hashes"], record)
+        if early is not None:
+            record["early_result"] = packet["early_result"] = early
         if packet.get("lanes"):
             record["lanes"] = [
                 {
@@ -2344,20 +2451,110 @@ class WorkflowEngine:
 
     def _emit_result_event(
         self, run_id: str, stage: dict[str, Any],
-        result: dict[str, Any], transition: str,
+        result: dict[str, Any], transition: str, facts: dict[str, Any],
     ) -> None:
-        self._emit_event(run_id, {
+        """Record the result, and what the stage cost where anything knows it.
+
+        `elapsed_seconds` runs from the packet to this result, so for a gate it
+        is the gate's own time and for a worker the whole dispatch;
+        `engine_seconds` is this advance alone.
+        """
+        iteration = result["iteration"]
+        issued = next((
+            _event_seconds(event) for event in reversed(self._events(run_id))
+            if event.get("event") == "packet"
+            and event.get("stage") == stage["id"]
+            and event.get("iteration") == iteration), None)
+        event = {
             "event": "result",
             "stage": stage["id"],
+            "iteration": iteration,
             "disposition": result["disposition"],
             "transition": transition,
+            "engine_seconds": round(time.monotonic() - facts["started"], 1),
             "timestamp": _utc_timestamp(),
-        })
+        }
+        if issued is not None:
+            event["elapsed_seconds"] = max(0, int(time.time() - issued))
+        for key in ("usage", "via", "reason"):
+            if facts[key]:
+                event[key] = facts[key]
+        self._emit_event(run_id, event)
+
+    def _events(self, run_id: str) -> list[dict[str, Any]]:
+        """The run's events that can be read; none of them is evidence."""
+        path = self.run_dir(run_id) / "events.jsonl"
+        events = []
+        try:
+            lines = path.read_text(encoding="utf-8").splitlines()
+        except (OSError, UnicodeError):
+            return []
+        for line in lines:
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            if isinstance(event, dict):
+                events.append(event)
+        return events
+
+    def usage(self, run_id: str) -> dict[str, Any]:
+        """What each stage of a run cost, from its packets and its events."""
+        state = self.load_state(run_id)
+        # Older engines wrote result events without an iteration; the nth
+        # result of a stage answers its nth packet.
+        answered: dict[tuple[Any, Any], dict[str, Any]] = {}
+        seen: dict[Any, int] = {}
+        for event in self._events(run_id):
+            if event.get("event") != "result":
+                continue
+            name = event.get("stage")
+            answered[(name, event.get("iteration", seen.get(name, 0)))] = event
+            seen[name] = seen.get(name, 0) + 1
+        rows: dict[str, dict[str, Any]] = {}
+        for record in state["packet_hashes"]:
+            row = rows.setdefault(record["stage"], {
+                "stage": record["stage"], "runs": 0, "ai": True,
+                "models": [], "packet_bytes": 0,
+            })
+            row["runs"] += 1
+            for entry in [record, *record.get("lanes", [])]:
+                try:
+                    payload = (self.repo_root / entry["path"]).read_bytes()
+                except OSError:
+                    continue
+                row["packet_bytes"] += len(payload)
+                if f"\nEXECUTION: {PROGRAM}\n".encode() in payload[:4096]:
+                    row["ai"] = False
+            event = answered.get((record["stage"], record["iteration"]), {})
+            stated = event.get("usage")
+            stated = stated if isinstance(stated, dict) else {}
+            model = stated.get("model")
+            if model and model not in row["models"]:
+                row["models"].append(model)
+            for key, value in (
+                *((key, stated.get(key)) for key in (*USAGE_COUNTS, "seconds")),
+                ("elapsed_seconds", event.get("elapsed_seconds")),
+                ("engine_seconds", event.get("engine_seconds")),
+            ):
+                if type(value) in (int, float):
+                    row[key] = round(row.get(key, 0) + value, 1)
+        stages = list(rows.values())
+        totals: dict[str, Any] = {
+            "ai_dispatches": sum(row["runs"] for row in stages if row["ai"]),
+            "gate_runs": sum(row["runs"] for row in stages if not row["ai"]),
+        }
+        for key in ("packet_bytes", *USAGE_COUNTS, "seconds",
+                    "elapsed_seconds", "engine_seconds"):
+            values = [row[key] for row in stages if key in row]
+            if values:
+                totals[key] = round(sum(values), 1)
+        return {"run_id": run_id, "stages": stages, "totals": totals}
 
     # --- Internal: result handling ---
 
     def _review_inputs(self, workflow, stage, state):
-        """Compute declared review evidence; only the engine may seal it."""
+        """Compute declared review evidence from the tree; only tpt may seal."""
         command = _substitute_args(stage["review_input_command"],
                                    _gate_substitutions(workflow, state), quote=True)
         # The proper-study research seal repeats the gate's library and
@@ -2374,8 +2571,142 @@ class WorkflowEngine:
         except (OSError, ValueError, subprocess.TimeoutExpired) as error:
             raise WorkflowError(f"{stage['id']}: cannot seal review inputs: {error}") from error
 
-    def _stale_reviews(self, workflow, state, review_input_stages=None):
-        """Check selected seals in order; omission checks every sealed review."""
+    def _seal_reference(
+        self, run_id: str, stage_id: str, iteration: int, seal: dict[str, Any],
+    ) -> dict[str, Any]:
+        """What a packet, its record and its result carry in place of a seal."""
+        files = seal.get("files")
+        return {
+            "files": len(files) if isinstance(files, dict) else 0,
+            "path": self._seal_path(run_id, stage_id, iteration),
+            "sha256": _seal_digest(seal),
+        }
+
+    def _seal_path(self, run_id: str, stage_id: str, iteration: int) -> str:
+        path = self.run_dir(run_id) / "seals" / f"{stage_id}-{iteration:04d}.json"
+        return path.relative_to(self.repo_root).as_posix()
+
+    def _read_seal(
+        self, run_id: str, stage_id: str, iteration: int,
+        reference: dict[str, Any],
+    ) -> dict[str, Any]:
+        """The stored seal a reference names, or fail closed."""
+        expected = self._seal_path(run_id, stage_id, iteration)
+        path = self.repo_root / expected
+        if reference.get("path") != expected or path.is_symlink() \
+                or path.parent.is_symlink() or not path.is_file():
+            raise WorkflowError(
+                f"run {run_id}: the seal of {stage_id} iteration {iteration} "
+                f"is missing or not where its packet says"
+            )
+        if hashlib.sha256(path.read_bytes()).hexdigest() \
+                != reference.get("sha256"):
+            raise WorkflowError(
+                f"run {run_id}: the seal of {stage_id} iteration {iteration} "
+                f"no longer matches its recorded hash"
+            )
+        return _read_json(path)
+
+    def _accepted_reviews(
+        self, workflow: dict[str, Any], state: dict[str, Any],
+        stage: dict[str, Any], count: int,
+    ) -> dict[str, dict[str, Any]]:
+        """The packets of the sealed reviews before `stage` that then stood.
+
+        `count` is how many of the run's results to look back over; a review
+        stands when the last of them that is its own is a PASS.
+        """
+        earlier = set()
+        for other in workflow["stages"]:
+            if other["id"] == stage["id"]:
+                break
+            if other.get(SEALED):
+                earlier.add(other["id"])
+        standing: dict[str, dict[str, Any]] = {}
+        # The nth result answers the nth packet.
+        for result, packet in zip(state["result_hashes"][:count],
+                                  state["packet_hashes"]):
+            if result["stage"] in earlier:
+                if result["disposition"] == PASS:
+                    standing[result["stage"]] = packet
+                else:
+                    standing.pop(result["stage"], None)
+        return standing
+
+    def _superseded_reviews(
+        self, workflow: dict[str, Any], state: dict[str, Any],
+        stage: dict[str, Any],
+    ) -> list[str]:
+        """The reviews before `stage` that stood otherwise at its last result."""
+        results = state["result_hashes"]
+        last = max(index for index, entry in enumerate(results)
+                   if entry["stage"] == stage["id"])
+        then, now = (
+            {sid: packet["review_inputs"]["sha256"] for sid, packet
+             in self._accepted_reviews(workflow, state, stage, count).items()}
+            for count in (last, len(results)))
+        return [other["id"] for other in workflow["stages"]
+                if then.get(other["id"]) != now.get(other["id"])]
+
+    def _seal_scope(
+        self, workflow: dict[str, Any], state: dict[str, Any],
+        stage: dict[str, Any], reference: dict[str, Any],
+        seal: dict[str, Any],
+    ) -> list[str] | None:
+        """What moved between what this review last judged and this packet.
+
+        Both sides are the review's own seal and the seals of the reviews
+        before it that stood at the time, all as dispatched and stored, so an
+        edit made while the last reviewer was reading is still named. None on
+        the first round.
+        """
+        if not stage.get("review_scope"):
+            return None
+        results = state["result_hashes"]
+        last = max((index for index, entry in enumerate(results)
+                    if entry["stage"] == stage["id"]), default=None)
+        if last is None:
+            return None
+        run_id = state["run_id"]
+        judged = state["packet_hashes"][last]
+
+        def read(packet: dict[str, Any]) -> dict[str, Any]:
+            return self._read_seal(run_id, packet["stage"],
+                                   packet["iteration"], packet["review_inputs"])
+
+        def digests(own: dict[str, Any], count: int) -> dict[str, set[str]]:
+            seen: dict[str, set[str]] = {}
+            upstream = self._accepted_reviews(workflow, state, stage, count)
+            for evidence in [own, *map(read, upstream.values())]:
+                for name, digest in _seal_files(evidence).items():
+                    seen.setdefault(name, set()).add(digest)
+            return seen
+
+        before = read(judged)
+        then, now = digests(before, last), digests(seal, len(results))
+        root = state.get("document_root") or ""
+        moved = sorted(
+            name[len(root) + 1:] if root and name.startswith(root + "/")
+            else name
+            for name in set(then) | set(now) if then.get(name) != now.get(name)
+        )
+        if not moved and judged["review_inputs"]["sha256"] != reference["sha256"]:
+            # Something other than a file moved; name the part of the seal.
+            moved = sorted(key for key in set(before) | set(seal)
+                           if before.get(key) != seal.get(key))
+        return moved
+
+    def _stale_reviews(self, workflow, state, review_input_stages=None,
+                       first=False):
+        """The sealed reviews that no longer hold.
+
+        Either their accepted inputs are no longer the tree's, or a review
+        before them, on which they rested, was accepted anew since.
+
+        A gate asks for the first only: each is reviewed again before the next
+        is looked at, and naming all of them every time would count the later
+        ones as refused again.
+        """
         latest = {record["stage"]: record for record in state["result_hashes"]}
         findings = []
         stages = workflow["stages"]
@@ -2383,7 +2714,23 @@ class WorkflowEngine:
             by_id = {other["id"]: other for other in stages}
             stages = [by_id[sid] for sid in review_input_stages]
         for other in stages:
-            if not other.get("review_input_command"):
+            if not other.get(SEALED):
+                continue
+            if first and findings:
+                break
+            finding = {
+                "id": "STALE-" + other["id"].upper(), "severity": "blocking",
+                "check": "review-inputs", "location": other["id"],
+                "repair_target": other["review_input_repair_target"],
+            }
+            try:
+                current = self._review_inputs(workflow, other, state)
+            except WorkflowError as error:
+                # Nothing can be reviewed until its owner repairs it.
+                findings.append({
+                    **finding, "problem": str(error),
+                    "required_result": "Repair the owning deliverable so that its review inputs can be sealed.",
+                })
                 continue
             record = latest.get(other["id"])
             try:
@@ -2392,18 +2739,20 @@ class WorkflowEngine:
                 path = self.repo_root / record["path"]
                 if hashlib.sha256(path.read_bytes()).hexdigest() != record["hash"]:
                     raise WorkflowError("recorded review result hash changed")
-                body = _read_json(path)
-                if body.get("review_inputs") == self._review_inputs(workflow, other, state):
-                    continue
-                detail = "current input bytes differ from the accepted review"
+                accepted = _read_json(path).get("review_inputs") or {}
+                if accepted.get("sha256") != _seal_digest(current):
+                    detail = "current input bytes differ from the accepted review"
+                else:
+                    superseded = self._superseded_reviews(workflow, state, other)
+                    if not superseded:
+                        continue
+                    detail = (f"it rested on what {', '.join(superseded)} "
+                              f"accepted, which has since been accepted anew")
             except (OSError, WorkflowError) as error:
                 detail = str(error)
             findings.append({
-                "id": "STALE-" + other["id"].upper(), "severity": "blocking",
-                "check": "review-inputs", "location": other["id"],
-                "problem": detail,
-                "required_result": "Repair or restore the owning deliverable and obtain a new independent review of its current bytes.",
-                "repair_target": other["review_input_repair_target"],
+                **finding, STALE_REVIEW: other["id"], "problem": detail,
+                "required_result": "A new independent review of the current bytes.",
             })
         return findings
 
@@ -2426,31 +2775,51 @@ class WorkflowEngine:
         schema = self.load_schema(self.schema_name_for(stage))
         _validate_result(result, schema, stage["type"])
         self._verify_result_answers_packet(result, stage, state)
-        if stage.get("review_input_command"):
+        if stage.get(SEALED):
             if "review_inputs" in result:
                 raise WorkflowError("review_inputs is reserved for engine-owned evidence")
-            packet = _current_packet(state, stage["id"])
-            sealed = packet["review_inputs"]
-            workflow = self.load_bound_workflow(state)
-            try:
-                unchanged = sealed == self._review_inputs(workflow, stage, state)
-            except WorkflowError:
-                unchanged = False
+            if any(STALE_REVIEW in finding for finding in result["findings"]):
+                raise WorkflowError(f"{STALE_REVIEW} is reserved for the engine's own findings")
+            sealed = _current_packet(state, stage["id"])["review_inputs"]
             result["review_inputs"] = sealed
-            if result["disposition"] == PASS and not unchanged:
-                result["disposition"] = CHANGES_REQUIRED
-                result["findings"].append({
-                    "id": "STALE-" + stage["id"].upper(), "severity": "blocking",
-                    "location": stage["id"],
-                    "problem": "Review inputs changed after this cold review packet was dispatched.",
-                    "out_of_scope_reason": (
-                        "The packet covered the earlier inputs. The engine detected this mismatch "
-                        "when it checked the submitted verdict against the current inputs."
-                    ),
-                    "required_result": "Stabilize the owning deliverable and obtain a new independent review.",
-                    "repair_target": stage["review_input_repair_target"],
-                })
+            if result["disposition"] == PASS:
+                self._withdraw_moved_pass(stage, state, result, sealed)
         return result
+
+    def _withdraw_moved_pass(
+        self, stage: dict[str, Any], state: dict[str, Any],
+        result: dict[str, Any], sealed: dict[str, Any],
+    ) -> None:
+        """A PASS on inputs that moved while they were read is not a PASS.
+
+        The review runs again; only when its inputs can no longer be sealed
+        does the run go to their owner. Findings the reviewer did raise stand
+        whatever moved, so CHANGES_REQUIRED never comes here.
+        """
+        finding = {
+            "id": "STALE-" + stage["id"].upper(), "severity": "blocking",
+            "location": stage["id"],
+            "repair_target": stage["review_input_repair_target"],
+        }
+        try:
+            current = self._review_inputs(
+                self.load_bound_workflow(state), stage, state)
+        except WorkflowError as error:
+            finding.update({
+                "problem": str(error),
+                "required_result": "Repair the owning deliverable so that its review inputs can be sealed.",
+                "out_of_scope_reason": "The engine could not seal the inputs when the verdict arrived.",
+            })
+        else:
+            if _seal_digest(current) == sealed["sha256"]:
+                return
+            finding.update({
+                STALE_REVIEW: stage["id"],
+                "problem": "Review inputs changed after this review packet was dispatched.",
+                "required_result": "A new independent review of the current bytes.",
+            })
+        result["disposition"] = CHANGES_REQUIRED
+        result["findings"].append(finding)
 
     def _verify_result_answers_packet(
         self, result: dict[str, Any], stage: dict[str, Any],
@@ -2733,31 +3102,29 @@ class WorkflowEngine:
         stage: dict[str, Any],
         result: dict[str, Any],
         state: dict[str, Any],
-    ) -> tuple[str, str | None]:
-        """The next stage id, and the reason if that next state is BLOCKED.
+    ) -> tuple[str, str | None, str | None]:
+        """Refuse a verdict that contradicts itself or the run, then route it.
 
-        The reason is returned rather than written into the result: the result
-        is the record of what a worker submitted, and the engine's account of
-        why a run stopped is not part of it.
-
-        Only the failure counters in the state passed here are mutated, and
-        that state is the caller's uncommitted copy.
+        Returns what `_route` returns. Only the counters in the state passed
+        here are mutated, and that state is the caller's uncommitted copy.
         """
-        # The scope this result was judged against, read before the update
-        # below resets it. An evaluator's own result clears its baseline --
-        # it has just read the whole document -- so reading afterwards would
-        # always find an empty scope and the discipline could never fire.
-        scope_judged = self._review_scope(state, stage)
-        # Keep the scoping evaluators' baselines and diffs current. Done on
-        # every recorded result, because the edits that become the next
-        # evaluation's scope are made by the revision stages, not by the
-        # evaluator itself.
+        # Read before the update below resets it: an evaluator's own result
+        # clears its baseline.
+        if stage.get(SEALED):
+            packet = _current_packet(state, stage["id"])
+            reference = packet["review_inputs"]
+            scope_judged = self._seal_scope(
+                workflow, state, stage, reference,
+                self._read_seal(state["run_id"], stage["id"],
+                                packet["iteration"], reference),
+            )
+        else:
+            scope_judged = self._review_scope(state, stage)
+        # On every result, because the edits that become the next evaluation's
+        # scope are made by the revision stages.
         self._update_review_scope(workflow, state, stage)
-        # An accepted judgement is the run's, not the round's: it binds every
-        # later evaluation of the same stage. Accumulated rather than replaced,
-        # because each evaluation reports only what it saw this time and a
-        # judgement does not stop holding because a later lane did not restate
-        # it.
+        # Accepting a defect binds every later evaluation of the same stage,
+        # so the ids accumulate; a later round need not restate them.
         accepted_now = sorted(
             str(finding.get("id", ""))
             for finding in result.get("findings", []) or []
@@ -2773,46 +3140,29 @@ class WorkflowEngine:
         disposition = result.get("disposition", "")
 
         if stage["type"] in (LINEAR, BOUNDED_REVISION):
-            if disposition == BLOCKED:
-                return BLOCKED, (
-                    f"worker at stage {stage['id']} returned BLOCKED: "
-                    f"{result.get('summary', '(no summary)')}"
-                )
-            if disposition != PASS:
+            if disposition not in (PASS, BLOCKED):
                 kind = "linear" if stage["type"] == LINEAR else "revision"
                 raise WorkflowError(
                     f"{kind} stage {stage['id']} requires disposition PASS or "
                     f"BLOCKED, got {disposition}"
                 )
-            self._record_repair_outcomes(state, stage, result)
-            return stage["next"], None
-
-        if stage["type"] == EVALUATOR:
-            if disposition == PASS:
-                # A PASS carrying a blocking finding passes the transition and
-                # then fails the acceptance audit, at the one place the run
-                # cannot be repaired from: no revision path re-enters an
-                # upstream evaluator, so the run wedges rather than blocking.
-                # Refuse it here, while the run is still drivable.
-                standing = sorted(
-                    str(finding.get("id", "(unidentified)"))
-                    for finding in result.get("findings", []) or []
-                    if finding.get("severity") == "blocking"
+        elif stage["type"] == EVALUATOR:
+            standing = sorted(
+                str(finding.get("id", "(unidentified)"))
+                for finding in result.get("findings", []) or []
+                if finding.get("severity") == "blocking"
+            )
+            if disposition == PASS and standing:
+                # It would pass here and fail the acceptance audit, where no
+                # revision path re-enters this evaluator.
+                raise WorkflowError(
+                    f"evaluator {stage['id']} returned {PASS} while its "
+                    f"own findings still stand as blocking: "
+                    f"{', '.join(standing)}. Resolve them, or return "
+                    f"{CHANGES_REQUIRED}."
                 )
-                if standing:
-                    raise WorkflowError(
-                        f"evaluator {stage['id']} returned {PASS} while its "
-                        f"own findings still stand as blocking: "
-                        f"{', '.join(standing)}. Resolve them, or return "
-                        f"{CHANGES_REQUIRED}."
-                    )
-                self._clear_failures(state, stage)
-                return stage["pass_transition"], None
             if disposition == CHANGES_REQUIRED:
-                if not any(
-                    finding.get("severity") == "blocking"
-                    for finding in result.get("findings", []) or []
-                ):
+                if not standing:
                     raise WorkflowError(
                         f"evaluator {stage['id']} returned "
                         f"{CHANGES_REQUIRED} with no blocking finding; asking "
@@ -2822,35 +3172,207 @@ class WorkflowEngine:
                     )
                 self._check_accepted_not_reraised(state, stage, result)
                 self._check_review_scope(state, stage, result, scope_judged)
-                spent = self._failure_budget_spent(state, stage, result)
-                if spent:
-                    return BLOCKED, spent
-                route = _repair_route(stage, result)
-                if route is not None:
-                    return route["transition"], None
-                return stage["fail_transition"], None
+            elif disposition not in (PASS, BLOCKED):
+                raise WorkflowError(
+                    f"evaluator {stage['id']} returned invalid disposition: "
+                    f"{disposition}"
+                )
+        elif stage["type"] == GATE:
+            if disposition not in (PASS, FAIL):
+                raise WorkflowError(
+                    f"gate {stage['id']} returned invalid disposition: "
+                    f"{disposition}"
+                )
+        else:
+            raise WorkflowError(f"unknown stage type: {stage['type']}")
+        return self._route(workflow, stage, result, state)
+
+    @staticmethod
+    def _review_entry(
+        workflow: dict[str, Any], stage: dict[str, Any], review: str,
+    ) -> str:
+        """Where the run goes to have `review` done again.
+
+        The gate that leads to it, if there is one: what that gate makes for
+        the reviewer, such as the converted page, came from the old inputs.
+        """
+        return next((
+            other["id"] for other in workflow["stages"]
+            if other["type"] == GATE and other["id"] != stage["id"]
+            and other["pass_transition"] == review), review)
+
+    @staticmethod
+    def _review_return(
+        workflow: dict[str, Any], gate: str, review: str,
+    ) -> str:
+        """The gate a repeated `review` returns to, when `gate` sent it.
+
+        The first after it that verifies it: every program stage between that
+        one and `gate` worked from the bytes the old review accepted.
+        """
+        ids = [stage["id"] for stage in workflow["stages"]]
+        return next((
+            stage["id"] for stage in workflow["stages"][ids.index(review) + 1:]
+            if stage.get("verify_review_inputs")
+            and review in stage.get("review_input_stages", ids)), gate)
+
+    def _route(
+        self, workflow: dict[str, Any], stage: dict[str, Any],
+        result: dict[str, Any], state: dict[str, Any],
+    ) -> tuple[str, str | None, str | None]:
+        """Where a valid result sends the run, charging the budgets it spends.
+
+        Returns the next stage id, why the run is BLOCKED if it is, and what
+        makes the move other than the stage's declared one. The replay audit
+        calls this too, over the recorded results.
+        """
+        sid = stage["id"]
+        disposition = result["disposition"]
+        if stage["type"] in (LINEAR, BOUNDED_REVISION):
             if disposition == BLOCKED:
-                return BLOCKED, None
-            raise WorkflowError(
-                f"evaluator {stage['id']} returned invalid disposition: "
-                f"{disposition}"
-            )
+                return BLOCKED, (
+                    f"worker at stage {sid} returned BLOCKED: "
+                    f"{result.get('summary', '(no summary)')}"
+                ), None
+            self._record_repair_outcomes(state, stage, result)
+            return stage["next"], None, None
+        returns = state.setdefault("review_returns", {})
+        if disposition == PASS:
+            self._clear_failures(state, stage)
+            gate = returns.pop(sid, None)
+            if gate is not None:
+                return gate, None, "returned-to-gate"
+            return stage["pass_transition"], None, None
+        if disposition == BLOCKED:
+            return BLOCKED, None, None
+        moved = _stale_review(result)
+        if moved is not None:
+            spent = self._moved_budget_spent(state, stage, moved)
+            if spent:
+                return BLOCKED, spent, None
+            entry = self._review_entry(workflow, stage, moved)
+            if stage["type"] == GATE:
+                returns[moved] = self._review_return(workflow, sid, moved)
+                return entry, None, "stale-review"
+            return entry, None, "inputs-moved"
+        # A repair changes what the gate asked about, so the review it sent
+        # the run to follows its ordinary path from here.
+        returns.pop(stage["pass_transition"] if stage["type"] == GATE else sid,
+                    None)
+        spent = self._failure_budget_spent(state, stage, result)
+        if spent:
+            return BLOCKED, spent, None
+        route = _repair_route(stage, result)
+        return (route["transition"] if route is not None
+                else stage["fail_transition"]), None, None
 
-        if stage["type"] == GATE:
-            if disposition == PASS:
-                self._clear_failures(state, stage)
-                return stage["pass_transition"], None
-            if disposition == FAIL:
-                spent = self._failure_budget_spent(state, stage, result)
-                if spent:
-                    return BLOCKED, spent
-                route = _repair_route(stage, result)
-                return (route["transition"] if route else stage["fail_transition"]), None
-            raise WorkflowError(
-                f"gate {stage['id']} returned invalid disposition: {disposition}"
-            )
+    @staticmethod
+    def _moved_budget_spent(
+        state: dict[str, Any], stage: dict[str, Any], review: str,
+    ) -> str | None:
+        """Bound how often one review's inputs may move under one stage.
 
-        raise WorkflowError(f"unknown stage type: {stage['type']}")
+        Kept apart from the failure budgets: nothing was judged, so nothing
+        failed to converge.
+        """
+        counts = state.setdefault("stage_moved", {}).setdefault(stage["id"], {})
+        counts[review] = counts.get(review, 0) + 1
+        if counts[review] < stage["max_iterations"]:
+            return None
+        return (
+            f"the inputs of {review} moved {counts[review]} times before "
+            f"{stage['id']} could rest on a review of them. Something outside "
+            f"the run is writing those files: its seals under the run "
+            f"directory say which. Stop that, and seed a fresh run."
+        )
+
+    @staticmethod
+    def _transition_record(
+        stage: dict[str, Any], target: str, disposition: str,
+        reason: str | None, via: list[dict[str, Any]],
+    ) -> dict[str, Any]:
+        record: dict[str, Any] = {
+            "from": stage["id"], "to": target, "disposition": disposition,
+        }
+        if reason:
+            record["reason"] = reason
+        if via:
+            record["via"] = via
+        return record
+
+    def _resolve_successor(
+        self, run_id: str, workflow: dict[str, Any], state: dict[str, Any],
+        source: dict[str, Any], result: dict[str, Any], target: str,
+        seal_digest: Callable[[dict[str, Any]], str | None],
+    ) -> tuple[str, list[dict[str, Any]]]:
+        """Pass over the stages that have nothing to do; name each and why.
+
+        A linear stage may declare that it is skipped when it has passed
+        before and no finding is addressed to it. A sealed review is not
+        dispatched again when its evidence, and the evidence the reviews
+        before it accepted, are what they were at its last PASS. The result
+        is already in `state`, and the audit asks the same question with the
+        recorded seals.
+        """
+        via: list[dict[str, Any]] = []
+        results = state["result_hashes"]
+        while target not in (ACCEPTED, BLOCKED):
+            stage = self._get_stage(workflow, target)
+            if any(step["stage"] == target for step in via):
+                raise WorkflowError(
+                    f"run {run_id}: {target} was passed over and reached "
+                    f"again with no stage dispatched between"
+                )
+            if stage.get(SKIP_WHEN_UNADDRESSED):
+                prior = ([] if via
+                         else self._extract_prior_findings(result, source))
+                if (not prior
+                        and any(entry["stage"] == target
+                                and entry["disposition"] == PASS
+                                for entry in results)
+                        and not self._carried_findings(
+                            run_id, workflow, state, stage, prior,
+                            fresh=result)):
+                    via.append({"stage": target, "action": "skipped"})
+                    target = stage["next"]
+                    continue
+            if stage.get(SEALED):
+                digest = seal_digest(stage)
+                last = max((index for index, entry in enumerate(results)
+                            if entry["stage"] == target), default=None)
+                if last is not None and results[last]["disposition"] == PASS:
+                    packet = state["packet_hashes"][last]
+                    if (digest == packet["review_inputs"]["sha256"]
+                            and not self._superseded_reviews(
+                                workflow, state, stage)):
+                        via.append({
+                            "stage": target, "action": "reused",
+                            "iteration": packet["iteration"],
+                            "sha256": digest,
+                        })
+                        target = (state.setdefault("review_returns", {})
+                                  .pop(target, None)
+                                  or stage["pass_transition"])
+                        continue
+            break
+        return target, via
+
+    @staticmethod
+    def _record_forwarding(
+        state: dict[str, Any], source: dict[str, Any], target: str,
+        prior: list[dict[str, Any]],
+    ) -> None:
+        """Remember whose findings `target` was handed, for its repair report."""
+        ids = sorted({str(finding.get("id", "(unidentified)"))
+                      for finding in prior
+                      if finding.get("severity") == "blocking"})
+        for key, value in (("findings_forwarded_by", source["id"]),
+                           ("findings_forwarded_ids", ids)):
+            held = state.setdefault(key, {})
+            if ids:
+                held[target] = value
+            else:
+                held.pop(target, None)
 
     def _verify_final_acceptance(
         self, workflow: dict[str, Any], stage: dict[str, Any],
@@ -2881,12 +3403,17 @@ class WorkflowEngine:
         for entry in state["result_hashes"]:
             latest[entry["stage"]] = entry
 
+        acting = set()
         for other in workflow["stages"]:
             if other["id"] == stage["id"]:
                 continue
             if other["type"] not in (EVALUATOR, GATE):
                 continue
             entry = latest.get(other["id"])
+            if other.get(REQUIRED_FOR_ACCEPTANCE) is False:
+                acting.add(other["id"])
+                if entry is not None:
+                    continue
             if entry is None:
                 problems.append(
                     f"{other['id']} has produced no result; a required check "
@@ -2912,7 +3439,7 @@ class WorkflowEngine:
                 continue
             if entry is not latest.get(entry["stage"]):
                 continue
-            if entry["stage"] == stage["id"]:
+            if entry["stage"] in acting | {stage["id"]}:
                 # The accepting gate's last recorded result is the refusal that
                 # sent the run round for revision. Its checks have just been
                 # rerun and passed; that run, not the record of the earlier
@@ -3053,7 +3580,8 @@ class WorkflowEngine:
                 f"round, and the record of that judgement is in the leaf's "
                 f"standing findings file. Re-raising it spends an iteration "
                 f"reversing a decision rather than finding anything. If the "
-                f"judgement was wrong, escalate it."
+                f"judgement was wrong, escalate it. A different defect needs "
+                f"an id this run has not used."
             )
 
     def _check_review_scope(
@@ -3102,7 +3630,7 @@ class WorkflowEngine:
             if finding.get("severity") != "blocking":
                 continue
             finding_id = str(finding.get("id", "")) or "(unidentified)"
-            if finding_id in standing:
+            if finding_id in standing or STALE_REVIEW in finding:
                 continue
             location = str(finding.get("location", ""))
             if any(name and name in location for name in scope):
@@ -3130,6 +3658,9 @@ class WorkflowEngine:
     ) -> None:
         """Keep each scoping evaluator's baseline, and its diff, in run state.
 
+        For evaluators that seal nothing; a sealed one compares its stored
+        seals instead (`_seal_scope`).
+
         Called once per recorded result, whatever the stage. An evaluator that
         scopes resets its own baseline: it has just read the whole document, so
         nothing stands between it and what it saw. Every scoping stage's diff
@@ -3146,7 +3677,7 @@ class WorkflowEngine:
         """
         scoping = [
             entry["id"] for entry in workflow["stages"]
-            if entry.get("review_scope")
+            if entry.get("review_scope") and not entry.get(SEALED)
         ]
         if not scoping:
             return
@@ -3155,7 +3686,7 @@ class WorkflowEngine:
             return
         baselines = state.setdefault("stage_scope_baseline", {})
         changed = state.setdefault("stage_scope_changed", {})
-        if stage.get("review_scope"):
+        if stage["id"] in scoping:
             baselines[stage["id"]] = current
             changed[stage["id"]] = []
         for stage_id in scoping:
@@ -3199,6 +3730,7 @@ class WorkflowEngine:
         state.setdefault("stage_blocking_targets", {}).pop(stage["id"], None)
         state.setdefault("unrepaired_for", {}).pop(stage["id"], None)
         state.setdefault("unrepaired_notes", {}).pop(stage["id"], None)
+        (state.get("stage_moved") or {}).pop(stage["id"], None)
 
     def _record_standing_findings(
         self, workflow: dict[str, Any], state: dict[str, Any],
@@ -3286,7 +3818,9 @@ class WorkflowEngine:
         # may hold another stage's word about this leaf, and that word is not
         # this stage's to spend.
         existing = _read_standing_record(target)
-        all_findings = result.get("findings", []) or []
+        # Inputs that moved say nothing about the document.
+        all_findings = [f for f in result.get("findings", []) or []
+                        if STALE_REVIEW not in f]
         findings = [
             f for f in all_findings if f.get("severity") == "blocking"
         ]
@@ -3577,91 +4111,29 @@ class WorkflowEngine:
         state: dict[str, Any], stage: dict[str, Any],
         result: dict[str, Any],
     ) -> str | None:
-        """Charge `max_iterations` for repair that was tried and failed.
+        """Charge the failure budgets; the reason once one is spent, or None.
 
-        Returns the block reason once a budget is spent, otherwise None.
+        Three counters, all consecutive: a PASS clears them.
 
-        Counting visits let a stage that keeps passing spend its own revision
-        budget: a run that re-entered a gate three times on its way through an
-        unrelated revision loop was blocked by that gate's first real failure,
-        with no revision attempted. Counting failures fixed that and left a
-        second confusion in place: it could not tell a loop from progress. A
-        real run repaired nine of ten findings, raised different ones against a
-        substantially rewritten document, and was scored exactly as if it had
-        raised the same ten again.
+        `stage_repeats`, bounded by `max_iterations`, counts rounds that came
+        back with a finding a repair did not clear. The reviser is the one who
+        knows that: it was given the findings and tried them, and reports each
+        in `finding_dispositions`. An evaluator that is not shown its earlier
+        findings cannot know which ids they used, so an id in common proves
+        nothing and is read only where no reviser reports. A sealed evaluator
+        is shown them and told to keep an id only for the same defect, so
+        there a repeated id counts whatever was reported; and a gate's ids are
+        its check ids, so the same check refusing again always counts. A
+        repaired finding and a fresh one cost nothing. The first failure of a streak is
+        charged, or every declared limit would be one looser than it says.
 
-        Charging repetition instead was the next attempt, and it read the
-        repetition off finding ids. That is the version this replaces, and it
-        was wrong in a way that looked exactly like a verdict on the document.
-        Run `90dcdddcb6780e60` converged the whole way -- seven blocking
-        findings, then eleven, then seven, each iteration clearing the set
-        before it and reaching further into the leaf -- and blocked at 3/3 with
-        four ids named as still unrepaired. Every one of those four named a
-        different defect in a different file each iteration, and the earlier
-        ones were gone from the document. It was stopped at half the
-        allowance its own ceiling granted it.
+        `stage_novel`, bounded by `max_novel_iterations` where declared, counts
+        consecutive rounds that raised only new findings: a review that does
+        not terminate says nothing against the document.
 
-        Nothing the lanes did caused that and nothing they could have done
-        would have prevented it. A fan-out evaluator's lane packets carry an
-        empty `PRIOR_FINDINGS` by design, and lanes are told not to read
-        earlier results, so **no lane can know which ids an earlier iteration
-        used**. Id collision across iterations is guaranteed by the
-        architecture. An id is a handle a lane minted for its own report; it
-        is not an identity for a defect, and comparing ids across iterations
-        compares nothing.
-
-        So the signal moves to the only actor that can hold it. An evaluator
-        re-reading a document cannot distinguish a defect that resisted repair
-        from a different defect wearing the same id. The reviser can: it was
-        given the findings, it attempted them, and it knows which it could not
-        clear. `finding_dispositions` on a revision result carries that per
-        finding, `_record_repair_outcomes` records it against the stage whose
-        findings were routed there, and this reads it back.
-
-        Two counters, both consecutive and both cleared by a pass:
-
-        `stage_repeats` is what `max_iterations` bounds. An iteration charges
-        it when the reviser reported at least one finding it attempted and
-        could not repair. Findings that were repaired, and fresh findings
-        raised against a changed document, cost nothing -- that is progress,
-        and progress is what the budget exists to permit. The first failure of
-        a streak is charged, because it has no repair report behind it and
-        because leaving it free would quietly loosen every `max_iterations` in
-        every workflow by one iteration.
-
-        Where no report exists the id comparison stays, because it is the only
-        signal there is and removing it would bound such a stage by
-        `max_total_iterations` alone -- silently doubling every limit an
-        operator declared. Ground truth displaces the heuristic exactly where
-        it exists and nowhere else. `content-revision` reports, so the stage
-        this was all about no longer reads ids; a fan-out `research` re-entry
-        does not, so it still does, with the same unreliability it always had.
-        The way to retire the heuristic for a route is to make its repairing
-        stage able to report, not to delete the only bound it has.
-
-        A gate keeps the id comparison whatever a reviser says, and here the
-        heuristic is not a heuristic. What makes an id untrustworthy is that an
-        AI evaluator mints it for its own report and cannot know what an
-        earlier iteration used. A gate's findings are a program's: the id is a
-        check id, the same check refusing the same leaf produces it again, and
-        a repeat is the tool re-running and refusing again after a repair was
-        claimed. That is better evidence of a loop than the claim is of
-        progress, and it is the one place where the reviser's word should not
-        displace a measurement.
-
-        `stage_failures` counts every consecutive failure and is bounded by
-        `max_total_iterations`, default twice `max_iterations`. Without it a
-        stage whose reviser reports total success forever never terminates,
-        and an optimistic reviser is now the failure mode this has to catch.
-        Twice is chosen because the repeat budget ends any stage whose repairs
-        are failing, so this ceiling is reached only by a stage doing genuine
-        new work every time; doubling grants that stage as many iterations
-        again as the operator already declared, and no more. For
-        `content-evaluation` that is six under `proper-finish`, which declares
-        three, and eight under `proper`, which declares four — around nine to
-        twelve hours and some fifteen to twenty million subagent tokens for one
-        document, which is a real bound; three was demonstrably too few and
-        unbounded is not a bound.
+        `stage_failures` counts every failure and is bounded by
+        `max_total_iterations`, twice `max_iterations` unless declared, so
+        that a reviser who always reports success does not run for ever.
         """
         stage_id = stage["id"]
         standing = state.setdefault("stage_blocking_ids", {})
@@ -3723,7 +4195,12 @@ class WorkflowEngine:
             if current_owners.get(finding_id)
             == previous_owners.get(finding_id)
         )
-        looping = unrepaired if reported else repeated
+        # A sealed evaluator is shown its earlier findings and told to keep an
+        # id only for the same defect, so there a repeated id is evidence
+        # whatever the reviser reported.
+        looping = (sorted(set(unrepaired) | set(repeated))
+                   if stage.get(SEALED)
+                   else unrepaired if reported else repeated)
         repeats = state.setdefault("stage_repeats", {})
         spent = repeats.get(stage_id, 0)
         if previous is None or looping:
@@ -3772,7 +4249,15 @@ class WorkflowEngine:
         ceiling = stage.get("max_total_iterations", 2 * max_iter)
         label = "gate " if stage["type"] == GATE else ""
         if spent >= max_iter:
-            if reported and unrepaired:
+            if repeated and stage.get(SEALED):
+                why = (
+                    f" The reviewer, who was shown its earlier findings, "
+                    f"raised these again: {', '.join(repeated)}"
+                )
+                if unrepaired:
+                    why += (f". The reviser had reported these not repaired: "
+                            f"{', '.join(unrepaired)}")
+            elif reported and unrepaired:
                 detail = "; ".join(
                     f"{fid}: {notes[fid]}" if notes.get(fid) else fid
                     for fid in unrepaired
@@ -3808,22 +4293,40 @@ class WorkflowEngine:
             )
         max_novel = stage.get("max_novel_iterations")
         if max_novel is not None and fresh >= max_novel:
+            if repeated:
+                # Only an evaluator that is not shown its earlier findings
+                # reaches here with ids in common.
+                new = (
+                    f"{fresh} consecutive rounds failed although the reviser "
+                    f"reported every earlier finding repaired. Ids used in the "
+                    f"last two rounds: {', '.join(repeated)}; this reviewer "
+                    f"cannot see earlier ids, so read the findings to learn "
+                    f"whether a defect stands"
+                )
+            else:
+                new = (
+                    f"{fresh} consecutive rounds raised only findings no "
+                    f"earlier round had raised, against a document whose "
+                    f"earlier findings were "
+                    + ("all reported repaired" if reported
+                       else "not raised again")
+                )
             return (
-                f"review did not terminate for {label}{stage_id}: "
-                f"{fresh} consecutive rounds raised only findings no earlier "
-                f"round had raised, against a document whose earlier findings "
-                f"were all repaired. The repeat budget stands at "
-                f"{spent}/{max_iter} and the absolute ceiling at "
-                f"{count}/{ceiling}, so nothing here says the document is "
-                f"failing: it says a cold read of it does not run out of true "
-                f"things to say. Read the standing findings and decide whether "
-                f"they are worth another round; seed a fresh run over the same "
-                f"leaf to continue, or accept the document as it stands. This "
-                f"stop is a question for a person, not a verdict on the leaf."
+                f"review did not terminate for {label}{stage_id}: {new}. The "
+                f"repeat budget stands at {spent}/{max_iter} and the absolute "
+                f"ceiling at {count}/{ceiling}, so nothing here says the "
+                f"document is failing: it says a cold read of it does not run "
+                f"out of true things to say. Read the standing findings and "
+                f"decide whether they are worth another round; seed a fresh "
+                f"run over the same leaf to continue, or accept the document "
+                f"as it stands. This stop is a question for a person, not a "
+                f"verdict on the leaf."
             )
         if count >= ceiling:
             if not repeated:
                 seen = ""
+            elif stage.get(SEALED):
+                seen = f" Raised again in the last round: {', '.join(repeated)}."
             elif stage["type"] == GATE:
                 seen = (
                     f" Checks refused in consecutive rounds: "
@@ -3838,6 +4341,8 @@ class WorkflowEngine:
                     f"which defect wears it."
                 )
             budget = (
+                f"only {spent - 1} of those rounds came back with something "
+                f"unrepaired" if spent > 1 else
                 "no round reported a repair it could not make"
                 if reported else
                 "no round raised what the round before it raised"
@@ -3874,38 +4379,23 @@ class WorkflowEngine:
         """
         if stage["type"] in (EVALUATOR, GATE):
             if result.get("disposition") in (CHANGES_REQUIRED, FAIL):
-                findings = result.get("findings", [])
-                # Forward only blocking findings, verbatim
-                forwarded = [
-                    f for f in findings
+                blocking = [
+                    f for f in result.get("findings", [])
                     if f.get("severity") == "blocking"
+                    and STALE_REVIEW not in f
                 ]
+                if not stage.get(REPAIR_ROUTES):
+                    return blocking
+                # Only the findings that lead where the run goes. Matched by
+                # destination, not by target, because two owners can share one
+                # reviser, and a check that names no owner belongs to the
+                # stage's `fail_transition`. The rest are carried to their
+                # owners (`_carried_findings`).
                 route = _repair_route(stage, result)
-                if route is not None:
-                    # Only the findings whose own route leads where this one
-                    # does travel it. A finding for an owner reached by another
-                    # route is not carried across the regeneration its own
-                    # route would trigger; the fresh evaluation afterwards
-                    # raises it again if it still holds, which is the whole
-                    # reason the evaluation is fresh.
-                    #
-                    # Two owners can share one reviser: `synthesis-evaluation`
-                    # routes `derivation` and `seam` alike to
-                    # `synthesis-revision`. Matching the winning target alone
-                    # handed that reviser its seam findings only as carried
-                    # ones, which it owes no disposition, so a seam repair that
-                    # failed round after round never charged the repeat budget
-                    # and the run ran to its ceiling instead.
-                    same = {
-                        other[REPAIR_TARGET]
-                        for other in stage.get(REPAIR_ROUTES, [])
-                        if other["transition"] == route["transition"]
-                    }
-                    forwarded = [
-                        f for f in forwarded
-                        if f.get(REPAIR_TARGET) in same
-                    ]
-                return forwarded
+                chosen = (route["transition"] if route is not None
+                          else stage["fail_transition"])
+                return [f for f in blocking
+                        if _finding_destination(stage, f) == chosen]
         if stage["type"] == LINEAR and _stage_lanes(stage) \
                 and result.get("disposition") == PASS:
             return list(result.get("findings", []) or [])
@@ -3948,20 +4438,11 @@ class WorkflowEngine:
         run_id: str,
         workflow: dict[str, Any],
         state: dict[str, Any],
-        fresh_stage: dict[str, Any] | None = None,
-        fresh_result: dict[str, Any] | None = None,
+        fresh: dict[str, Any] | None = None,
     ) -> list[dict[str, Any]]:
         """Every advisory still waiting for a stage that will edit a document.
 
-        `_extract_advisory_findings` made advisories travel, and they travel to
-        whichever stage the route chose. Where the route chooses two revisers
-        in succession that is one stage too few: `content-evaluation` routed to
-        `brief-revision`, its advisories went to the reviser that edits the
-        brief, and `content-revision` -- the stage that edits the files those
-        advisories name -- was dispatched next with a wholly empty packet.
-        Observed three times on one leaf.
-
-        An advisory is therefore outstanding until the stage that raised it
+        An advisory is outstanding until the stage that raised it
         speaks again, and every reviser between those two points receives it.
         Derived, never consumed, exactly as the carried list is: delivering an
         advisory marks nothing, and what ends its life is its own evaluator
@@ -3969,8 +4450,6 @@ class WorkflowEngine:
         emptied as packets were compiled would make every packet that read it
         unreplayable.
         """
-        if fresh_stage is not None and fresh_stage["type"] in (EVALUATOR, GATE):
-            return self._extract_advisory_findings(fresh_result or {}, fresh_stage)
         # Per raising stage, not per run. Reading back only to the most recent
         # evaluator of any stage made another evaluator's PASS end advisories
         # it never saw: `study-review` filed three against the leaf's prose,
@@ -3994,8 +4473,10 @@ class WorkflowEngine:
                 continue
             if latest.get("disposition") not in (CHANGES_REQUIRED, FAIL):
                 continue
-            recorded = self._read_recorded_result(
-                run_id, latest, state["current_stage"]
+            recorded = (
+                fresh if fresh is not None and latest is results[-1]
+                else self._read_recorded_result(
+                    run_id, latest, state["current_stage"])
             )
             for finding in self._extract_advisory_findings(recorded, source):
                 finding_id = str(finding.get("id"))
@@ -4037,7 +4518,7 @@ class WorkflowEngine:
         computes, from the recorded run alone, which findings are still
         waiting for the stage about to run:
 
-        - only from each routed evaluator's *most recent* result, because a
+        - only from each routed evaluator's or gate's *most recent* result, because a
           later evaluation of the same document supersedes an earlier one
           entirely;
         - only findings whose `repair_target` this stage declares in
@@ -4052,8 +4533,6 @@ class WorkflowEngine:
         Routing is untouched. This changes who hears, not where the run goes.
         """
         targets = set(stage.get(REPAIRS) or [])
-        if not targets:
-            return []
         results = state.get("result_hashes") or []
         if not results:
             return []
@@ -4073,7 +4552,12 @@ class WorkflowEngine:
                     index = position
             if index is None:
                 continue
-            if results[index]["disposition"] != CHANGES_REQUIRED:
+            if results[index]["disposition"] not in (CHANGES_REQUIRED, FAIL):
+                continue
+            # A finding with no target, which only a gate can raise, is owned
+            # by the gate's own `fail_transition`.
+            unowned = evaluator["fail_transition"]
+            if not targets and stage["id"] != unowned:
                 continue
             body = (
                 fresh if fresh is not None and index == len(results) - 1
@@ -4082,16 +4566,20 @@ class WorkflowEngine:
                 )
             )
             for finding in body.get("findings", []) or []:
-                if finding.get("severity") != "blocking":
+                if finding.get("severity") != "blocking" \
+                        or STALE_REVIEW in finding:
                     continue
                 target = finding.get(REPAIR_TARGET)
-                if target not in targets:
+                if (target not in targets if target is not None
+                        else stage["id"] != unowned):
                     continue
+                owning = (owners.get(target, set()) if target is not None
+                          else {unowned})
                 finding_id = str(finding.get("id"))
                 if finding_id in seen:
                     continue
                 answered = any(
-                    entry["stage"] in owners.get(target, set())
+                    entry["stage"] in owning
                     for entry in results[index + 1:]
                 )
                 if answered:
@@ -4100,50 +4588,113 @@ class WorkflowEngine:
                 carried.append(finding)
         return carried
 
-    def _load_prior_findings_for_current(
-        self, run_id: str, state: dict[str, Any], workflow: dict[str, Any]
-    ) -> tuple[
-        list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]
-    ]:
-        """Rebuild both finding lists the current packet was compiled with.
+    def _current_stage_packets(
+        self, run_id: str, workflow: dict[str, Any], state: dict[str, Any],
+        fresh: dict[str, Any] | None = None,
+        seal: dict[str, Any] | None = None, iteration: int | None = None,
+    ) -> dict[str, Any]:
+        """Compile the packet of the stage the last transition leads to.
 
-        Whatever `_extract_prior_findings` and `_carried_findings` put in the
-        packet has to be reconstructible from the record alone, or a replay of
-        that packet would recompile different bytes than the run emitted. So
-        this asks those same functions the same questions, about the transition
-        that produced the current stage: one rule decides what is forwarded,
-        and one rule reproduces it. Two rules that had to agree did not stay
-        agreed.
-
-        The carried list is derived, never consumed. Delivering a finding does
-        not mark it delivered anywhere; what makes it stop being outstanding is
-        its owner producing a result, which is already in the record. A store
-        that emptied as packets were compiled would make every packet that read
-        it unreplayable.
+        The one way a packet after the first is compiled, by `advance` and by
+        `replay`, so that everything in it is reconstructible from the record.
+        `fresh` is the last result when it is not on disk yet. Nothing here is
+        consumed by being delivered: a finding stops being outstanding when
+        its owner produces a result, which the record holds.
         """
-        current = state["current_stage"]
-        stage = self._get_stage(workflow, current)
+        stage = self._get_stage(workflow, state["current_stage"])
+        prior, carried, advisory, earlier = self._findings_for_current(
+            run_id, workflow, state, stage, fresh)
+        packet = self._compile_stage_packets(
+            workflow, stage, state, self.run_dir(run_id), prior, carried,
+            iteration=iteration, advisory_findings=advisory,
+            earlier_findings=earlier, seal=seal,
+        )
+        target = stage.get(LOOKAHEAD)
+        if target is not None and not state["stage_iterations"].get(target):
+            # With no findings: if any are addressed to it by the time the run
+            # gets there, the packet differs and the early result is dropped.
+            ahead = self._compile_stage_packets(
+                workflow, self._get_stage(workflow, target), state,
+                self.run_dir(run_id), [], iteration=0,
+            )
+            packet[LOOKAHEAD] = {
+                "stage": target, "hash": ahead["hash"], "bytes": ahead["bytes"],
+                "path": self._lookahead_path(
+                    run_id, target, packet["iteration"],
+                ).relative_to(self.repo_root).as_posix(),
+            }
+        return packet
+
+    def _findings_for_current(
+        self, run_id: str, workflow: dict[str, Any], state: dict[str, Any],
+        stage: dict[str, Any], fresh: dict[str, Any] | None,
+    ) -> tuple[list[dict[str, Any]], ...]:
+        """The prior, carried, advisory and earlier findings of this packet."""
         transitions = state.get("transitions") or []
         results = state.get("result_hashes") or []
         if not transitions or not results \
-                or transitions[-1].get("to") != current:
-            return [], [], []
+                or transitions[-1].get("to") != stage["id"]:
+            return [], [], [], []
         source = self._get_stage(workflow, transitions[-1]["from"])
-        # Whether anything can be forwarded at all is decided by the stage and
-        # its disposition, before the recorded result is opened. Otherwise a
-        # replay of a stage that forwards nothing fails on a file it would
-        # never have read, and `replay` is the tool an operator reaches for
-        # when a run is already in trouble.
+        # Decided from the record before the result is opened: a replay of a
+        # stage that forwards nothing must not fail on a file it never needed.
+        prior: list[dict[str, Any]] = []
         if _may_forward(source, transitions[-1].get("disposition")):
-            result = self._read_recorded_result(run_id, results[-1], current)
-            prior = self._extract_prior_findings(result, source)
-        else:
-            result, prior = None, []
-        advisory = self._outstanding_advisories(run_id, workflow, state)
+            if fresh is None:
+                fresh = self._read_recorded_result(
+                    run_id, results[-1], stage["id"])
+            if not transitions[-1].get("via"):
+                prior = self._extract_prior_findings(fresh, source)
+        advisory = self._outstanding_advisories(
+            run_id, workflow, state, fresh=fresh)
         carried = self._carried_findings(
-            run_id, workflow, state, stage, prior, fresh=result
-        )
-        return prior, carried, advisory
+            run_id, workflow, state, stage, prior, fresh=fresh)
+        earlier = self._earlier_findings(run_id, state, stage, fresh)
+        return prior, carried, [f for f in advisory if f not in earlier], earlier
+
+    def _earlier_findings(
+        self, run_id: str, state: dict[str, Any], stage: dict[str, Any],
+        fresh: dict[str, Any] | None,
+    ) -> list[dict[str, Any]]:
+        """What a sealed review said before, for the next one to answer.
+
+        The blocking findings of its last result, each with the outcome a
+        reviser reported; that result's advisories; and every finding it has
+        accepted in this run, which it may not raise again.
+        """
+        results = state["result_hashes"]
+        own = [index for index, entry in enumerate(results)
+               if entry["stage"] == stage["id"]]
+        if not stage.get(SEALED) or not own:
+            return []
+
+        def body(index: int) -> dict[str, Any]:
+            if fresh is not None and index == len(results) - 1:
+                return fresh
+            return self._read_recorded_result(
+                run_id, results[index], stage["id"])
+
+        said = [finding for finding in body(own[-1])["findings"]
+                if STALE_REVIEW not in finding]
+        reports: dict[str, dict[str, Any]] = {}
+        for index in range(own[-1] + 1, len(results)):
+            for entry in body(index).get("finding_dispositions") or []:
+                reports[entry["id"]] = entry
+        earlier = []
+        for finding in said:
+            if finding.get("severity") == "blocking":
+                report = reports.get(finding["id"], {})
+                earlier.append({
+                    **finding, "outcome": report.get("outcome", "not-reported"),
+                    **({"note": report["note"]} if report.get("note") else {}),
+                })
+        earlier += [f for f in said if f.get("severity") == "advisory"]
+        accepted: dict[str, dict[str, Any]] = {}
+        for index in own:
+            for finding in body(index)["findings"]:
+                if finding.get("severity") == ACCEPTED_SEVERITY:
+                    accepted[finding["id"]] = finding
+        return earlier + [accepted[key] for key in sorted(accepted)]
 
     def _read_recorded_result(
         self, run_id: str, entry: dict[str, Any], current: str
@@ -4209,7 +4760,8 @@ class WorkflowEngine:
         stage_iter = _current_packet(state, stage["id"])["iteration"]
         log_dir = self.run_dir(run_id) / "gate-logs"
         if stage.get("verify_review_inputs"):
-            stale = self._stale_reviews(workflow, state, stage.get("review_input_stages"))
+            stale = self._stale_reviews(
+                workflow, state, stage.get("review_input_stages"), first=True)
             if stale:
                 return {"disposition": FAIL, "findings": stale,
                         "stage": stage["id"], "iteration": stage_iter}
@@ -4240,7 +4792,8 @@ class WorkflowEngine:
                         "severity": "blocking",
                         "check": check_id,
                         "problem": (
-                            f"command exited {proc.returncode}: {detail[:500]}"
+                            f"command exited {proc.returncode}: "
+                            f"{detail[:GATE_PROBLEM_LIMIT]}"
                         ),
                         "required_result": check.get(
                             "required_result",
@@ -4317,6 +4870,12 @@ class WorkflowEngine:
         doc = state["normalized_args"].get(doc_arg, "<doc-id>") if doc_arg \
             else "<doc-id>"
         prefix = f"tools/tpt {workflow['id']} {shlex.quote(doc)}"
+        # A retired run's bootstrap is compared with these bytes.
+        onward = "" if workflow.get(RETIRED) else " --through-gates"
+        usage = "" if workflow.get(RETIRED) else (
+            " [--usage '{\"model\":...,\"input_tokens\":...,"
+            "\"output_tokens\":...,\"cached_tokens\":...,\"seconds\":...}']"
+        )
         if stage["type"] == GATE:
             return (
                 f"EXECUTION POLICY: PROGRAM GATE\n"
@@ -4324,7 +4883,7 @@ class WorkflowEngine:
                 f"This stage is run by tpt. Do not start any subagent for it.\n"
                 f"\n"
                 f"1. This stage is a program gate. No AI worker runs it.\n"
-                f"2. Run: {prefix} advance {run_id} --run-gate\n"
+                f"2. Run: {prefix} advance {run_id} --run-gate{onward}\n"
                 f"3. Follow the next packet tpt emits.\n"
                 f"4. Stop only at ACCEPTED or BLOCKED."
             )
@@ -4338,6 +4897,30 @@ class WorkflowEngine:
         )
 
         lanes = packet.get("lanes") or []
+        ahead = packet.get(LOOKAHEAD)
+        early = packet.get("early_result")
+        note = ""
+        if ahead:
+            note = (
+                f"\n\nLOOK-AHEAD: you may start {ahead['stage']} now as well, "
+                f"with one more fresh subagent given exactly the contents of "
+                f"{ahead['path']}. If you already started one on a packet with "
+                f"hash {ahead['hash']}, keep that one. Let both finish before "
+                f"step 4: they write in the same leaf, and the next gate reads "
+                f"all of it. Keep the early result until tpt asks for "
+                f"{ahead['stage']}."
+            )
+        elif early == "submit":
+            note = (
+                "\n\nLOOK-AHEAD: this packet is identical to the one compiled "
+                "early. If you ran that one, do not start another subagent; "
+                "submit its result at step 4."
+            )
+        elif early == "discard":
+            note = (
+                "\n\nLOOK-AHEAD: this packet differs from the one compiled "
+                "early. Discard any early result and run this one."
+            )
         if not lanes:
             return (
                 f"EXECUTION POLICY: SINGLE\n"
@@ -4352,9 +4935,10 @@ class WorkflowEngine:
                 f"3. Require its structured result as JSON at a path you "
                 f"choose. The result must carry \"stage\": \"{stage['id']}\" "
                 f"and \"iteration\": {packet['iteration']}.\n"
-                f"4. Run: {prefix} advance {run_id} --result <path>\n"
+                f"4. Run: {prefix} advance {run_id} --result <path>{onward}{usage}\n"
                 f"5. Follow the next packet tpt emits.\n"
                 f"6. Stop only at ACCEPTED or BLOCKED."
+                f"{note}"
             )
 
         count = len(lanes)
@@ -4413,7 +4997,7 @@ class WorkflowEngine:
             f"choose. Each result must carry \"stage\": \"{stage['id']}\", "
             f"\"iteration\": {packet['iteration']}, \"lane\": its own lane id, "
             f"and \"lane_packet_hash\": that lane's lane_packet_hash above.\n"
-            f"4. Run: {prefix} advance {run_id} {flags}\n"
+            f"4. Run: {prefix} advance {run_id} {flags}{onward}{usage}\n"
             f"5. Follow the next packet tpt emits.\n"
             f"6. Stop only at ACCEPTED or BLOCKED.\n"
             f"\n"
@@ -4562,7 +5146,7 @@ def _validate_workflow(data: dict[str, Any], path: Path) -> None:
             if "checks" not in stage or not isinstance(stage["checks"], list):
                 raise WorkflowError(f"{path}: {sid}: gate stage requires 'checks' list")
 
-        if "review_input_command" in stage:
+        if SEALED in stage:
             if (stype != EVALUATOR or _stage_lanes(stage)
                     or not isinstance(stage["review_input_command"], str)
                     or not stage["review_input_command"].strip()
@@ -4591,6 +5175,20 @@ def _validate_workflow(data: dict[str, Any], path: Path) -> None:
     # Validate transitions point to valid stages or terminal states
     accepting = []
     stages_by_id = {stage["id"]: stage for stage in data["stages"]}
+    order = list(stages_by_id)
+    for stage in data["stages"]:
+        if LOOKAHEAD not in stage:
+            continue
+        ahead = stages_by_id.get(stage[LOOKAHEAD])
+        if (ahead is None or not order.index(stage["id"])
+                or order.index(ahead["id"]) <= order.index(stage["id"])
+                or any(one["type"] != LINEAR or _stage_lanes(one)
+                       for one in (stage, ahead))):
+            raise WorkflowError(
+                f"{path}: {stage['id']}: '{LOOKAHEAD}' names a later {LINEAR} "
+                f"stage run by one agent, from another such stage that is not "
+                f"the first"
+            )
     for stage in data["stages"]:
         sid = stage["id"]
         for selected_id in stage.get("review_input_stages", []):
@@ -4660,12 +5258,25 @@ def _validate_repairs(
 def _validate_stage_flags(
     path: Path, sid: str, stage: dict[str, Any]
 ) -> None:
-    """The two per-stage declarations this engine reads are booleans."""
-    for key in ("reports_repairs", "records_standing_findings"):
+    """The per-stage switches are booleans, on stages they mean something to."""
+    for key in ("reports_repairs", "records_standing_findings",
+                SKIP_WHEN_UNADDRESSED, REQUIRED_FOR_ACCEPTANCE):
         if key in stage and not isinstance(stage[key], bool):
             raise WorkflowError(
                 f"{path}: {sid}: '{key}' must be true or false"
             )
+    if stage.get(SKIP_WHEN_UNADDRESSED) and (
+            stage["type"] != LINEAR or not stage.get(REPAIRS)):
+        raise WorkflowError(
+            f"{path}: {sid}: '{SKIP_WHEN_UNADDRESSED}' needs a {LINEAR} stage "
+            f"that declares what it '{REPAIRS}'; otherwise no finding could be "
+            f"addressed to it"
+        )
+    if REQUIRED_FOR_ACCEPTANCE in stage and stage["type"] != GATE:
+        raise WorkflowError(
+            f"{path}: {sid}: only a {GATE} may declare "
+            f"'{REQUIRED_FOR_ACCEPTANCE}'"
+        )
 
 
 def _validate_iteration_bounds(
@@ -5266,6 +5877,36 @@ def _repair_route(
     return None
 
 
+def _finding_destination(
+    stage: dict[str, Any], finding: dict[str, Any]
+) -> str:
+    """The stage one blocking finding of a routed stage is for."""
+    for route in stage[REPAIR_ROUTES]:
+        if route[REPAIR_TARGET] == finding.get(REPAIR_TARGET):
+            return route["transition"]
+    return stage["fail_transition"]
+
+
+def _early_result(
+    before: list[dict[str, Any]], record: dict[str, Any]
+) -> str | None:
+    """Whether a stage's first packet is the one last compiled ahead for it."""
+    if record["iteration"]:
+        return None
+    for earlier in reversed(before):
+        ahead = earlier.get(LOOKAHEAD) or {}
+        if ahead.get("stage") == record["stage"]:
+            return "submit" if ahead["hash"] == record["hash"] else "discard"
+    return None
+
+
+def _stale_review(result: dict[str, Any]) -> str | None:
+    """The review this result says must run again where it stands, if any."""
+    return next((finding[STALE_REVIEW]
+                 for finding in result.get("findings") or []
+                 if STALE_REVIEW in finding), None)
+
+
 def _validate_repair_routes(
     path: Path, sid: str, stype: str, stage: dict[str, Any]
 ) -> None:
@@ -5277,10 +5918,10 @@ def _validate_repair_routes(
     """
     if REPAIR_ROUTES not in stage:
         return
-    if stype != EVALUATOR and not (stype == GATE and stage.get("verify_review_inputs") is True):
+    if stype not in (EVALUATOR, GATE):
         raise WorkflowError(
-            f"{path}: {sid}: only an {EVALUATOR} stage may declare "
-            f"'{REPAIR_ROUTES}' unless it is a gate verifying sealed review inputs; {sid} is a {stype} stage"
+            f"{path}: {sid}: only an {EVALUATOR} or a {GATE} stage may "
+            f"declare '{REPAIR_ROUTES}'; {sid} is a {stype} stage"
         )
     routes = stage[REPAIR_ROUTES]
     if not isinstance(routes, list) or not routes:
@@ -5687,7 +6328,9 @@ def _run_gate_command(command: str, cwd: Path,
     timeout is raised.
     """
     limit = GATE_TIMEOUT_SECONDS if timeout is None else timeout
+    # A check may quote bytes that are not text.
     with subprocess.Popen(command, shell=True, cwd=cwd, text=True,
+                          encoding="utf-8", errors="replace",
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                           start_new_session=True) as proc:
         try:
@@ -5744,6 +6387,60 @@ def _canonical_json_bytes(value: dict[str, Any]) -> bytes:
 
 
 _LANE_ID_CHARS = frozenset("abcdefghijklmnopqrstuvwxyz0123456789-")
+
+
+def _seal_digest(seal: dict[str, Any]) -> str:
+    """The hash of a seal's canonical JSON, which is the hash of its file."""
+    return hashlib.sha256(_canonical_json_bytes(seal)).hexdigest()
+
+
+def _seal_files(seal: dict[str, Any]) -> dict[str, str]:
+    """Every repository path a seal names, with a digest of what it says of it.
+
+    `files` is the usual place. Another field may also be keyed by path, such
+    as the rows this leaf uses of a shared registry.
+    """
+    found: dict[str, str] = {}
+    for value in seal.values():
+        if not isinstance(value, dict):
+            continue
+        for name, stated in value.items():
+            if "/" not in name:
+                continue
+            text = stated if isinstance(stated, str) else json.dumps(
+                stated, sort_keys=True, separators=(",", ":"))
+            found[name] = found.get(name, "") + text + "\n"
+    return found
+
+
+def _validate_usage(usage: Any) -> None:
+    """Refuse a usage report that is not the few facts it may state."""
+    if not isinstance(usage, dict):
+        raise WorkflowError("usage must be a JSON object")
+    unknown = sorted(set(usage) - set(USAGE_KEYS))
+    if unknown:
+        raise WorkflowError(
+            f"usage has unknown keys: {', '.join(unknown)}; it may state "
+            f"{', '.join(USAGE_KEYS)}"
+        )
+    if "model" in usage and not (
+            isinstance(usage["model"], str) and usage["model"].strip()):
+        raise WorkflowError("usage.model must be a nonempty string")
+    for key in (*USAGE_COUNTS, "seconds"):
+        value = usage.get(key, 0)
+        kinds = (int, float) if key == "seconds" else (int,)
+        if type(value) not in kinds or not 0 <= value < float("inf"):
+            raise WorkflowError(f"usage.{key} must be a non-negative "
+                                f"{'number' if key == 'seconds' else 'integer'}")
+
+
+def _event_seconds(event: dict[str, Any]) -> float | None:
+    """An event's timestamp as seconds since the epoch, if it has one."""
+    try:
+        return calendar.timegm(
+            time.strptime(event["timestamp"], "%Y-%m-%dT%H:%M:%SZ"))
+    except (KeyError, TypeError, ValueError):
+        return None
 
 
 def _is_sha256(value: Any) -> bool:

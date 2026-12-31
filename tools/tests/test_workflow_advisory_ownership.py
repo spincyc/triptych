@@ -58,7 +58,7 @@ STUDY_REVIEW = "study-review"
 RESEARCH_REVIEW = "research-review"
 REVIEW_STAGES = [
     "research-review", "study-review", "synthesis-review",
-    "homily-review", "web-review",
+    "homily-review",
 ]
 
 
@@ -194,12 +194,15 @@ class ReviewSeveritiesTests(unittest.TestCase):
                               self.schema(stage)["optional_finding_fields"])
 
     def test_the_fragment_that_documents_them_reaches_these_stages(self):
-        fragment = (ROOT / "workflows" / "fragments" / "common"
-                    / "result-format.md").read_text(encoding="utf-8")
-        self.assertIn("\"severity\": \"accepted\"", fragment)
+        fragment = (ROOT / "workflows/fragments/proper-study/result-review.md"
+                    ).read_text(encoding="utf-8")
         for stage in pipeline("proper-study")["stages"]:
             if stage["id"] in REVIEW_STAGES:
-                self.assertIn("common/result-format.md", stage["fragments"])
+                self.assertIn("proper-study/result-review.md", stage["fragments"])
+                schema = self.schema(stage["id"])
+                for word in (*schema["finding_enums"]["severity"], "accepted_because",
+                             "escalated_to", "out_of_scope_reason"):
+                    self.assertIn(f"`{word}`", fragment)
 
 
 class ReviewScopeTests(unittest.TestCase):

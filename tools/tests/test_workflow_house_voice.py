@@ -1089,10 +1089,8 @@ class RootCauseTests(unittest.TestCase):
         said where to record that the guide was not inventing it, so the
         disclaimer went into the prose instead."""
         text = flat(PROFILE.read_text(encoding="utf-8"))
-        self.assertIn("These are constraints on what may be asserted, and "
-                      "they are satisfied by not asserting it", text)
-        self.assertIn("it does not tell the reader that its observation does "
-                      "not prove a compiler's intention", text)
+        self.assertIn("they are met by not making the claim, never by telling "
+                      "the reader that it is not being made", text)
 
     def test_the_no_side_rule_is_bounded_to_what_it_governs(self):
         """R6: written about recensions and reforms, it read as a general
@@ -1186,15 +1184,8 @@ class GuidanceOwnershipTests(unittest.TestCase):
             with self.subTest(label=label):
                 self.assertIn(label, self.editorial)
 
-    def test_the_profile_points_at_the_owner_and_states_only_deltas(self):
-        """One owner, a bold pointer, deltas only - the house pattern."""
-        self.assertIn("**The house voice is owned by "
-                      "[`guidance/editorial.md`](../editorial.md)",
-                      self.profile)
-        self.assertIn("Both govern every reader-facing word of a proper "
-                      "guide, and both are revised there and not here",
-                      self.profile)
-        self.assertIn("Four deltas apply to this genre", self.profile)
+    def test_the_profile_points_at_the_owner(self):
+        self.assertIn("[Editorial](../editorial.md)", self.profile)
 
     def test_the_profile_does_not_restate_the_universal_rule(self):
         """A long parallel formulation in two files is two rules tomorrow."""
@@ -1207,55 +1198,18 @@ class GuidanceOwnershipTests(unittest.TestCase):
                              '"State the finding, not the process that '
                              'produced it".', ""))
 
-    def test_the_profile_exempts_the_sections_that_qualify_by_design(self):
-        self.assertIn("are qualification by design, and the declarative rule "
-                      "does not reach them", self.profile)
-        self.assertIn("What it reaches is their register leaking into the "
-                      "body", self.profile)
-
-    def test_the_profile_delta_reaches_every_reader_facing_section(self):
-        """The delta named five sections, so page 2, the gallery and the
-        exploratory proposals were told the rules did not apply to them
-        while criterion 12 was widened to judge them."""
-        for section in ("Scriptural Date and Location",
-                        "The Propers: Notable and Quotable",
-                        "the proposals of `The Propers: Interpretive "
-                        "Possibilities`"):
-            with self.subTest(section=section):
-                self.assertIn(section, self.profile)
-        self.assertIn("Both rules reach every reader-facing word",
-                      self.profile)
-        self.assertIn("never reach that required content", self.profile)
-
     def test_the_profile_does_not_require_the_limits_to_be_signposted(self):
         """The surviving incentive: a signpost scan could only recover the
         principal limits if the limits were printed as signposts, which is
         the fault, and is what produced the `Control retained` column."""
         self.assertNotIn("decisive evidence, and principal limits",
                          self.profile)
-        self.assertIn("Do not make the limits recoverable by scan",
-                      self.profile)
-        self.assertIn("a table column that prints the discipline",
-                      self.profile)
-        self.assertIn("a requirement that a scan surface the limits is how "
-                      "a guide is driven to write one", self.profile)
-
-    def test_the_profile_gate_can_reject_a_violation(self):
-        self.assertIn("the reader-facing body states its findings rather than "
-                      "the editorial process behind them and speaks from "
-                      "within the Catholic tradition", self.profile)
-
-    def test_the_profile_requires_direct_unlabelled_thesis_prose(self):
-        self.assertIn("thesis stated directly as prose", self.profile)
-        self.assertIn("One such structural meta-label is a defect even when "
-                      "it appears once", self.profile)
-        self.assertIn("distinct from the recurrence threshold for process "
-                      "narration", self.profile)
+        self.assertIn("they are met by not making the claim, never by telling "
+                      "the reader that it is not being made", self.profile)
 
     def test_the_profile_keeps_the_secular_gallery(self):
-        self.assertIn("A secular, ironic, political, or hostile afterlife is "
-                      "the point of an entry there and is never removed for "
-                      "being secular", self.profile)
+        self.assertIn("A secular or hostile use is the point of an entry and "
+                      "is not removed for being secular", self.profile)
 
 
 # ---------------------------------------------------------------------------

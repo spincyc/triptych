@@ -1,61 +1,26 @@
-# Publish the reviewed source and web family
+# Finish the publication
 
-Validate `publication.toml`, all three declared output entrypoints, the exact
-source/evidence review closure, and current source identities before publishing.
-Follow `guidance/document-schemas.md`; do not create or install PDFs to satisfy
-this source/HTML stage. No generated PDF belongs in Git or the ordinary site
-artifact. A changed source or evidence closure returns to its actual review
-owner; a receipt cannot renew acceptance.
+`publish` converts the three pages and writes their records, the release records and
+the catalog row. It has stopped at something it could not decide, or a later check has
+refused its work; `PRIOR_FINDINGS` says which. Settle that one point, then run it again
+until it exits 0. It is safe to repeat.
 
-There is no web edition to install. The site converts this study and its
-synthesis and homily companions from their canonical TeX whenever it is built,
-and no copy of their text is tracked (`guidance/web-editions.md`). Confirm that
-the reviewed conversion `build/web/{provider}/{proper}.md` is still exactly what
-current sources convert to. Record the passed web review in the leaf's
-`web-edition.toml` as its inspection: `inspected` (the review date),
-`inspected_by` (the reviewing provider and run) and `inspection` (the method and
-conversion hash), following `guidance/web-editions.md`. A companion reader is
-converter-verified unless a review of its own conversion passed.
+```sh
+python3 scripts/_proper_study.py publish --provider {provider} --document {proper} --run-id <RUN_ID>
+```
 
-Create or confirm one per-publication release record for each declared source
-output using the repository's release tooling. The catalog is
-`library/traditional-latin-mass.md` for 1962 and
-`library/novus-ordo-liturgy.md` for postconciliar. Read and preserve correct
-existing records. Their paths determine the exact output IDs, and the schema
-registry determines the owning catalog. Write the release decisions, `status`
-and applicable standing `authorization`, without repeating derived fields;
-generated print hashes are separate.
+The point is usually the catalog row:
 
-Wire the existing Sunday's row to the canonical reader and any actually
-available reader-facing formats in the manifest's declared order. Keep source
-and review apparatus in its owning records. Change only this provider's entries
-in the correct cycle cell; preserve other providers and cycles. Add exactly one
-canonical publication marker using the primary-provider rule in
-`release/public-alpha.json`. Do not create extra rows for companions or links
-to absent PDFs.
+- The catalog is `library/traditional-latin-mass.md` for a 1962 Mass and
+  `library/novus-ordo-liturgy.md` for a postconciliar one.
+- Use the row this Mass already has, and in a cyclic calendar the cell of its cycle.
+  Change only this provider's links: study, concise study and homily, each to its web
+  page, in the form of the neighbouring rows. Link no PDF.
+- Where one cell holds several providers' links, each label names its provider.
+- The page carries one line `<!-- triptych-publication-id: <id> -->` for this guide.
+  `<id>` is `{proper}` for the provider named under `provider` in
+  `release/public-alpha.json`, and `{provider}:{proper}` for any other.
 
-Once all three output declarations and release decisions exist, run
-`tools/tpt web-edition check --leaf {provider}/{proper}`. Do not build the
-browser data, the site or a release here. They cover the whole repository, and
-the push that publishes this guide builds them once for every guide it carries:
-`make prepare-browser-data` under `guidance/web-data.md`, `make check-sources`,
-then the deployment gates in `AGENTS.md`. Say in your result that they are
-owed. Ordinary leaf
-publications do not rewrite `release/public-alpha.json` or its rights record.
-Record completed source and web reviews and publication facts in the production
-audit using actual engine results and receipts, never invented acceptance.
-
-The terminal gate checks this leaf's source/schema/metadata contracts,
-independent source and web review identities, exact release records, catalog
-links, document-library leaf entry, and web conversion freshness. Corpus-wide
-deployment checks remain in `make check-deployment-sources` and `make
-release-check`; this family's acceptance does not approve an unrelated
-publication or deployment. On a failed gate sent here, repair wiring only.
-Report stale reviewed inputs so production returns to their proper boundary.
-
-If the packet also requests print export, use the separate printing workflow in
-`docs/printing.md`. Only selected outputs are exported. A print review covers
-exact bytes after real full-page inspection and all applicable profile gates;
-source or HTML acceptance alone does not supply that review. Return concrete
-source/web paths and records, any separate print receipt, or BLOCKED with the
-real obstacle.
+The accepted documents, their evidence and other providers' entries stay as they are.
+If the obstacle lies in one of them, return `BLOCKED` with the exact message. Site,
+browser-data and release builds cover every guide and run once, at the push.

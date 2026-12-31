@@ -170,6 +170,26 @@ owning profile and [repository print-review contract](../guidance/repository.md#
 including exact page/duplex requirements and a receipt for the actual output
 and pages inspected. Keep generated files and review rasters outside Git.
 
+### Reviewing the print edition of a Mass's guide
+
+`guidance/liturgy/propers/manifest.md` states what each page of a proper study must hold.
+Build all the editions you are reviewing, make their page images with `tools/pdf-review`,
+and look at every page at full size. Then check what no program can see:
+
+- The type is legible, headings keep one hierarchy, and nothing is clipped, overlaps, or
+  spills a few lines onto an empty page.
+- On the concise study's page 2, look up one passage at normal reading size. You should
+  find its event, place and date without searching another column.
+- The map, the four senses, the essay and the commentary stand on the pages the manifest
+  assigns them because the writing fits, not through padding, reduced type or altered page
+  numbers.
+- The homily has a full-width title, a speech in two columns whose paragraphs are easy to
+  find again after looking up, and its note at full width. The two studies have no columns.
+- Notes, running heads and the closing rights notice are present and unobtrusive.
+
+A fault in the layout belongs to the owner of that document's TeX, or to the shared format
+if other guides have it too. Record the receipt's hash and the pages you looked at.
+
 Exact binary source evidence is optional local data, resolved through
 `src/sources/artifact-delivery.json`. To inspect it offline, obtain the
 relevant verified archive and explicitly hydrate it as described in

@@ -48,7 +48,6 @@ TLM = "liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost"
 TLM_01 = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-advent"
 ES_TLM_01 = "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent"
 HANDOFFS = "workflows/handoffs/spanish-advent-2026-12-12"
-SPANISH_CHECKS = ("spanish-verb-forms", "english-leakage", "citation-format", "quotation-sources")
 
 SCRATCH = ROOT / ".scratch/proper-study-language"
 SCRATCH.mkdir(parents=True, exist_ok=True)
@@ -167,8 +166,7 @@ class DefinitionTests(unittest.TestCase):
         self.workflow = WorkflowEngine(ROOT, ROOT / "workflows").load_workflow("proper-study")
         self.stages = {stage["id"]: stage for stage in self.workflow["stages"]}
 
-    def test_version_23_derives_language_and_never_takes_it(self):
-        self.assertEqual(self.workflow["version"], 26)
+    def test_the_definition_derives_language_and_never_takes_it(self):
         language = self.workflow["argument_schema"]["language"]
         self.assertEqual(language["derived"],
                          "python3 scripts/_proper_study.py language --document {proper}")
@@ -186,25 +184,21 @@ class DefinitionTests(unittest.TestCase):
                 attached[sid] = entry["fragments"]
         self.assertTrue(all("proper-study/contract-es.md" in fragments
                             for fragments in attached.values()))
-        for sid in ("resolve-context", "research", "research-review", "author-study",
-                    "study-review", "derive-synthesis", "synthesis-review", "derive-homily",
-                    "homily-review", "web-review", "install-publication"):
-            self.assertIn(sid, attached)
-        for sid in ("study-review", "synthesis-review", "homily-review", "web-review",
-                    "research-review"):
+        self.assertEqual(set(attached), {sid for sid, stage in self.stages.items()
+                                         if stage["type"] != "gate"})
+        for sid in ("study-review", "synthesis-review", "homily-review", "research-review"):
             self.assertIn("proper-study/review-es.md", attached[sid])
+        for sid in ("author-study", "study-review", "derive-synthesis", "synthesis-review",
+                    "derive-homily", "homily-review"):
+            self.assertIn("proper-study/spanish-authoring-es.md", attached[sid])
 
-    def test_every_content_preflight_runs_the_spanish_screens(self):
+    def test_every_preflight_runs_the_content_set_that_holds_the_spanish_screens(self):
         for sid, edition in (("study-preflight", "research"), ("synthesis-preflight", "synthesis"),
                              ("homily-preflight", "homily")):
-            ids = [check["id"] for check in self.stages[sid]["checks"]]
             with self.subTest(stage=sid):
-                for check in SPANISH_CHECKS:
-                    self.assertIn(check, ids)
-                    command = next(item["command"] for item in self.stages[sid]["checks"]
-                                   if item["id"] == check)
-                    self.assertIn(f"--edition {edition} --check {check}", command)
-                self.assertEqual(ids.index("spanish-verb-forms"), ids.index("section-references") + 1)
+                command, = [check["command"] for check in self.stages[sid]["checks"]
+                            if "check-content-preflight" in check["command"]]
+                self.assertIn(f"--edition {edition} --check-set content ", command)
 
 
 class LanguageDerivationTests(unittest.TestCase):
@@ -611,20 +605,6 @@ class Spanish1962AndComponentFixesTests(unittest.TestCase):
               {"id": "theology/es-us/sacraments", "relationship": "render-import"}],
              "canonical"),
         )
-
-    def test_spanish_fragments_cover_both_postconciliar_and_1962(self):
-        frags = ROOT / "workflows/fragments/proper-study"
-        self.assertIn("liturgy/roman-rite/1962/es-us/propers/",
-                      (frags / "contract-es.md").read_text(encoding="utf-8"))
-        self.assertIn("Missale Romanum",
-                      (frags / "resolve-context-es.md").read_text(encoding="utf-8"))
-        self.assertIn("Alegórico",
-                      (frags / "author-study-es.md").read_text(encoding="utf-8"))
-        self.assertIn("Missale Romanum",
-                      (frags / "derive-homily-es.md").read_text(encoding="utf-8"))
-        install = (frags / "install-publication-es.md").read_text(encoding="utf-8")
-        self.assertIn("es/library/novus-ordo-liturgy.md", install)
-        self.assertIn("es/library/traditional-latin-mass.md", install)
 
 
 if __name__ == "__main__":

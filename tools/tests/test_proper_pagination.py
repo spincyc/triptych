@@ -205,13 +205,13 @@ class PaginationTests(unittest.TestCase):
         with patch.object(study, "scope"), self.assertRaisesRegex(ValueError, "presentation_contract"):
             study.check(self.root, "gpt", "proper", "content", "research", require_presentation=True)
 
-    def test_v3_pipeline_requires_contract_in_all_content_and_terminal_gates(self):
+    def test_the_pipeline_requires_the_contract_in_every_content_gate(self):
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         self.assertGreaterEqual(pipeline["version"], 3)
         gates = [check["command"] for stage in pipeline["stages"] for check in stage.get("checks", [])
                  if "scripts/_proper_study.py check" in check["command"]
-                 and any("--phase " + name in check["command"] for name in ("content", "artifacts", "publication"))]
-        self.assertEqual(len(gates), 5)
+                 and any("--phase " + name in check["command"] for name in ("content", "artifacts"))]
+        self.assertEqual(len(gates), 6)
         self.assertTrue(all("--require-presentation" in command for command in gates))
 
     def rebuild(self, root, clock):
@@ -354,7 +354,8 @@ class PaginationTests(unittest.TestCase):
         path = self.leaf / "chronology.tex"
         original = path.read_text()
         cell = "\\chronodate{gospel}{\\chronologyannotation{gospel}}"
-        with patch.object(preflight, "_corpus_answer", return_value=found):
+        with patch.object(preflight, "_corpus_answer_and_projection",
+                          return_value=(found, None)):
             self.assertEqual(preflight.check_chronology_claims_supported(
                 self.leaf, self.root, "synthesis")[0], [])
             path.write_text(original.replace(cell, ""))
@@ -374,7 +375,8 @@ class PaginationTests(unittest.TestCase):
         # The expansive study can develop a separate historical appendix; its
         # cell is not a duplicate row on the concise physical page two.
         (self.leaf / "treatment.tex").write_text(cell)
-        with patch.object(preflight, "_corpus_answer", return_value=found):
+        with patch.object(preflight, "_corpus_answer_and_projection",
+                          return_value=(found, None)):
             for edition in ("research", "synthesis", "leaf"):
                 with self.subTest(edition=edition):
                     problems, _ = preflight.check_chronology_claims_supported(

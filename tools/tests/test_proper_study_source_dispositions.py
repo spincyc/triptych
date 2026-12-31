@@ -516,16 +516,18 @@ composed_basis="Synthetic fixture date only."
 
 
 class WorkflowHandoffTests(unittest.TestCase):
-    def test_new_runs_must_register_sources_then_pass_the_engine_gate_and_v6_seal(self):
+    def test_new_runs_must_register_sources_then_pass_the_engine_gate_and_v7_seal(self):
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         stages = {stage["id"]: stage for stage in pipeline["stages"]}
-        self.assertGreaterEqual(pipeline["version"], 24)
+        self.assertGreaterEqual(pipeline["version"], 27)
         self.assertEqual(stages["research"]["next"], "source-registration")
         self.assertEqual(stages["source-registration"]["next"], "research-preflight")
-        checks = stages["research-preflight"]["checks"]
-        self.assertIn("--require-source-dispositions", checks[0]["command"])
-        self.assertIn("--review-contract proper-study-v6", stages["research-review"]["review_input_command"])
-        self.assertIn("--review-contract proper-study-v6", stages["web-review"]["review_input_command"])
+        checks = {check["id"]: check["command"] for check in stages["research-preflight"]["checks"]}
+        self.assertIn("_proper_study.py source-dispositions ", checks["source-dispositions"])
+        for review in ("research", "study", "synthesis", "homily"):
+            command = stages[f"{review}-review"]["review_input_command"]
+            self.assertIn(f"--review-contract {study.USED_ROWS_CONTRACT}", command)
+            self.assertEqual("--run-id" in command, review != "research")
         pub_checks = {c["id"]: c["command"] for c in stages["publication-gates"]["checks"]}
         self.assertNotIn("release-bindings", pub_checks)
         self.assertNotIn("document-library structure --check", pub_checks["document-catalogue"])
@@ -552,7 +554,7 @@ class WorkflowHandoffTests(unittest.TestCase):
                     self.assertIsNone(wide.search(commands))
         strict = [name for name in order for check in stages[name].get("checks", [])
                   if "source-reader structure --strict" in check["command"]]
-        self.assertEqual(["artifact-gates"], strict)
+        self.assertEqual(["source-gates"], strict)
 
     def test_research_check_enforces_dispositions_when_the_pipeline_requests_it(self):
         with patch.object(study, "scope"), patch.object(study, "reference_only_contract"), \

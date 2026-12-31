@@ -1,36 +1,32 @@
 # Review the concise study
 
-Read the concise study independently, then compare it to the accepted
-expansive study and exact cited evidence. Does its own reader understand the
-alternatives? Do authors and readings meet within each relevant question, or
-are they merely recapped in successive blocks? Are all controlling claims
-present, material differences preserved, and complementary readings described
-without theatrical conflict? Did compression silently upgrade evidence or
-remove a qualification? Are its length and apparatus truly concise?
+Decide whether this study serves a reader who has nothing else. Read it before you open the
+expansive study.
 
-Require the complete opening semantic blocks in the established order. For a
-requested print edition, require approximately 10–12 physical pages with the
-established first four:
-the complete appointed map followed by exactly four senses overview rows on
-page 1; the generated Scriptural Date and Location sheet alone on page 2; two complete,
-substantive pages of The Propers: Themes and Movement on pages 3–4; developed
-interleaved commentary beginning on page 5. Check the actual material and
-settled physical-page evidence, not just labels or declared roles. Source/HTML
-review checks the same content and relationships without claiming pagination.
-Every appointed option remains recognizable. The overview cannot replace the full
-study's individual four-sense distillations. Page 2 is generated and preflight has proved it current: do not review its
-wording. Use the profile's passage-to-occurrence/place/date lookup on the
-actual table to judge that the page is usable, and record the concrete lookup
-and outcome; a usability defect belongs to the shared projection, not to this
-synthesis. Reject padding elsewhere.
+Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
+`guidance/liturgy/propers/`, `concise.md` and `models.md`.
 
-Check that it introduces no new source-dependent claim and that the four-sense
-distinctions remain clear where they affect the argument. Judge it as a useful
-finished document, never as a teaser that requires the study to be understood.
-Recover each interpretation's distinct answer from this prose before consulting
-the expansive study. Check whether the developed commentary explains and
-compares reasoning beyond the thematic opening, rather than repeating its
-conclusions. Sentences asserting that the texts turn, cohere or are ordered
-supply padding, however full a rendered page looks.
-Use `SYN-` findings with `research`, `study`, or `synthesis` according to the
-actual owner. An upstream repair reruns this derivation and its cold review.
+```sh
+python3 scripts/_source_pack.py worksheet --provider {provider} --document {proper} --edition synthesis --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md
+```
+
+The page to read is `build/tpt-runs/<RUN_ID>/web/{provider}/{proper}-synthesis.md`.
+
+From this document alone, write in `summary` what each interpretation answers and where they
+part. Then compare it with the expansive study and the passages, apply the reading test in
+`concise.md`, and ask besides:
+
+- **Did shortening change a claim?** Look for merged authors, lost qualifications, examples
+  turned into conclusions, and any claim the expansive study does not make.
+- **Do the interpretations meet?** Under each question the reader should find the answers
+  side by side with their reasons. A difference of emphasis is not presented as a dispute.
+- **Is the map complete**, with options marked, and does each of the four overview rows say
+  something particular to this Mass?
+- **Can the date table be used?** Look up one passage, and give the event, place and date
+  you found in `summary`. A fault in the table's form is an `escalation`, and a wrong date
+  belongs to `research`.
+- **What should go?** Look for repeated points and texts brought in only to be mentioned.
+
+Use `SYN-` ids. The repair target is `research` when a record or passage is wrong, `study`
+when this document faithfully repeats a fault of the expansive study, and `synthesis` for its
+own writing.

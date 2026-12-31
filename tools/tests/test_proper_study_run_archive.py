@@ -201,6 +201,53 @@ class Fixture(unittest.TestCase):
         return path, result
 
 
+class SealAndUsageTests(Fixture):
+    """Runs of version 27: a packet names its seal, and the engine reports cost."""
+
+    SEAL = f"build/tpt-runs/{RUN}/seals/research-review-0001.json"
+
+    def build(self) -> None:
+        super().build()
+        self.manifest["workflow_version"] = 27
+        self.write_json("manifest.json", self.manifest)
+        seal = self.root / self.SEAL
+        seal.parent.mkdir(exist_ok=True)
+        seal.write_bytes(b'{"files":{"a/b":"1"}}')
+        self.reference = {"files": 1, "path": self.SEAL, "sha256": sha(seal.read_bytes())}
+        self.state["packet_hashes"][-1]["review_inputs"] = self.reference
+        self.write_json("state.json", self.state)
+        (self.root / "engine" / "usage.json").write_text(
+            json.dumps({"run_id": RUN, "stages": [], "totals": {}}) + "\n")
+
+    def test_the_seal_and_the_usage_report_are_kept_and_named(self) -> None:
+        dest = self.archived()
+        self.assertEqual((dest / "seals/research-review-0001.json").read_bytes(),
+                         (self.root / self.SEAL).read_bytes())
+        self.assertEqual((dest / "usage.json").read_bytes(),
+                         (self.root / "engine/usage.json").read_bytes())
+        record = (dest / "record.md").read_text()
+        self.assertIn("`seals/` holds", record)
+        self.assertIn("`usage.json` is", record)
+
+    def test_an_altered_or_misplaced_seal_is_refused(self) -> None:
+        (self.root / self.SEAL).write_bytes(b"{}")
+        self.assertIn("review seal hash mismatch", self.refusal())
+        self.reference["path"] = f"build/tpt-runs/{RUN}/state.json"
+        self.write_json("state.json", self.state)
+        self.assertIn("recorded outside", self.refusal())
+
+    def test_an_older_run_holds_neither(self) -> None:
+        self.manifest["workflow_version"] = 26
+        self.write_json("manifest.json", self.manifest)
+        # Version 26 held the whole seal in the packet record.
+        self.state["packet_hashes"][-1]["review_inputs"] = {"files": {"a/b": "1"}}
+        self.write_json("state.json", self.state)
+        dest = self.archived()
+        self.assertFalse((dest / "seals").exists())
+        self.assertFalse((dest / "usage.json").exists())
+        self.assertNotIn("usage.json", (dest / "record.md").read_text())
+
+
 class ArchiveContentTests(Fixture):
     def test_the_leaf_archive_holds_the_engine_bytes_exactly(self) -> None:
         dest = self.archived()

@@ -1,7 +1,6 @@
 """Execute proper-study recipes in isolated fixtures, never production runs."""
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import shlex
@@ -34,11 +33,8 @@ class IsolatedRecipeTests(unittest.TestCase):
         temporary = tempfile.TemporaryDirectory(prefix="proper-study-recipes-", dir=parent)
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
-        for name in ("tools/tpt", "tools/web-edition", "tools/pdf-review", "tmt.json",
-                     "scripts/_tooling.py", "scripts/_corpus.py", "scripts/_workflow.py", "scripts/_document_schema.py",
-                     "scripts/_proper_study.py", "scripts/_proper_components.py", "scripts/_markdown_render.py",
-                     "scripts/_edition_revision.py", "scripts/_document_types.py", "scripts/web-shim.tex",
-                     "scripts/_web_edition_figures.py"):
+        for name in ("tools/tpt", "tools/pdf-review", "tmt.json", "scripts/_tooling.py",
+                     "scripts/_corpus.py", "scripts/_workflow.py"):
             target = self.root / name
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / name, target)
@@ -51,27 +47,10 @@ class IsolatedRecipeTests(unittest.TestCase):
         for name in ("TMPDIR", "TMP", "TEMP"):
             self.environment[name] = str(temporary_root)
 
-    def commit_sources(self):
-        """The converter derives each edition's revision stamp from git history."""
-        git = dict(os.environ, GIT_AUTHOR_NAME="t", GIT_AUTHOR_EMAIL="t@example.invalid",
-                   GIT_COMMITTER_NAME="t", GIT_COMMITTER_EMAIL="t@example.invalid",
-                   GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1")
-        if not (self.root / ".git").exists():
-            subprocess.run(["git", "init", "-q"], cwd=self.root, env=git, check=True)
-        subprocess.run(["git", "add", "-A", "src"], cwd=self.root, env=git, check=True)
-        subprocess.run(["git", "commit", "-q", "-m", "fixture"], cwd=self.root, env=git, check=True)
-
     def require_tools(self, *names):
         missing = [name for name in names if shutil.which(name) is None]
         if missing:
             self.skipTest("real recipe smoke requires " + ", ".join(missing))
-
-    def command(self, fragment, prefix, *, provider="gpt"):
-        lines = (ROOT / "workflows/fragments/proper-study" / fragment).read_text().splitlines()
-        recipe = next(line.strip() for line in lines if line.strip().startswith(prefix))
-        recipe = recipe.replace("{provider}", provider).replace("{proper}", DOCUMENT)
-        recipe = recipe.replace("<run-id>", FIXTURE_RUN).replace("<iteration>", "0")
-        return shlex.split(recipe)
 
     def execute(self, arguments):
         result = subprocess.run(arguments, cwd=self.root, env=self.environment,
@@ -79,30 +58,6 @@ class IsolatedRecipeTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0,
                          f"{shlex.join(arguments)}\n{result.stdout}\n{result.stderr}")
         return result
-
-    def test_real_conversion_lands_at_snapshot_path_once_per_provider(self):
-        self.require_tools("pandoc")
-        for provider in ("gpt", "claude"):
-            with self.subTest(provider=provider):
-                leaf = self.root / "src" / provider / DOCUMENT
-                leaf.mkdir(parents=True)
-                (leaf / "main.tex").write_text(
-                    "\\documentclass{article}\n"
-                    "\\hypersetup{pdftitle={Command recipe fixture}}\n"
-                    "\\begin{document}\n\\section{Collect and Readings}\n"
-                    "The fixture preserves the Collect and the reading in one paragraph.\n"
-                    "\\end{document}\n")
-                self.commit_sources()
-                converted = self.execute(self.command("generate-web.md", "tools/tpt web-edition", provider=provider))
-                expected = self.root / "build/web" / provider / f"{DOCUMENT}.md"
-                self.assertTrue(expected.is_file(), converted.stdout)
-                self.assertFalse((self.root / "build/web" / provider / provider).exists())
-                self.assertIn("The fixture preserves the Collect", expected.read_text())
-                self.execute(self.command("generate-web.md", "python3 scripts/_proper_study.py snapshot-web", provider=provider))
-                receipt = json.loads((leaf / "research/web-artifact.json").read_text())
-                self.assertEqual(receipt["web"], expected.relative_to(self.root).as_posix())
-                self.assertEqual(receipt["sha256"], hashlib.sha256(expected.read_bytes()).hexdigest())
-                self.assertFalse((self.root / "web").exists(), "recipe must not install a web edition")
 
     def test_legacy_renderer_replaces_only_its_child_and_preserves_sibling_evidence(self):
         self.require_tools("pdflatex", "pdftoppm", "magick", "kpsewhich")

@@ -1,19 +1,7 @@
-# Spanish catalog
+# The Spanish catalog
 
-Select the family catalog by the identity's rite, and record that catalog in
-the publication's release records:
-
-- **Postconciliar (`misal-romano-tercera-edicion-es-us-2018`)**:
-  `es/library/novus-ordo-liturgy.md`, not `library/novus-ordo-liturgy.md`. Wire
-  this provider's cell of the Sunday's row with its cycle label (for example,
-  `Año B: [Estudio](…) · [Síntesis](…) · [Homilía](…)`), with links
-  relative to `es/library/` (`../../web/{provider}/…`), replacing the cell's
-  «Previsto».
-- **1962 (`liturgy/roman-rite/1962/es-us/propers/...`)**:
-  `es/library/traditional-latin-mass.md`, not
-  `library/traditional-latin-mass.md`. Wire this provider's cell of the
-  proper's row as `[Estudio](…) · [Síntesis](…) · [Homilía](…)` (no
-  three-year cycle label), with links relative to `es/library/`
-  (`../../web/{provider}/…`), replacing the cell's «Previsto».
-
-Change nothing else in the row or in the English catalog.
+The catalog is `es/library/novus-ordo-liturgy.md` for a postconciliar Mass and
+`es/library/traditional-latin-mass.md` for a 1962 one. The English catalogs stay as they are.
+In this provider's cell, replace «Previsto» with
+`[Estudio](…) · [Síntesis](…) · [Homilía](…)`, linked relative to `es/library/` as
+`../../web/{provider}/…`. A postconciliar cell begins with its cycle: `Año B: `.

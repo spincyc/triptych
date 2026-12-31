@@ -805,11 +805,11 @@ class DeclarationOrderTests(unittest.TestCase):
                     engine_for(repo).load_workflow("adv-wf")
                 self.assertIn(message, str(caught.exception))
 
-    def test_only_an_evaluator_may_route_a_repair(self):
+    def test_a_linear_stage_may_not_route_a_repair(self):
         repo = self.make_routed_repo(stage_id="stage-a")
         with self.assertRaises(WorkflowError) as caught:
             engine_for(repo).load_workflow("adv-wf")
-        self.assertIn("only an evaluator stage may declare", str(caught.exception))
+        self.assertIn("only an evaluator or a gate stage may declare", str(caught.exception))
 
     def test_a_route_may_not_name_accepted(self):
         repo = self.make_routed_repo(routes=[

@@ -66,6 +66,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ERROR = "proper-study-run-archive error: "
 WORKFLOW_ID = "proper-study"
 TERMINAL = ("ACCEPTED", "BLOCKED")
+USAGE = "usage.json"
+USAGE_SINCE = 27  # the first workflow version whose archive keeps it
 RUN_ID = re.compile(r"[0-9a-f]{16}")
 RUNS = PurePosixPath("build") / "tpt-runs"
 RESULTS_DIR = PurePosixPath("evaluations") / "proper-study-results"
@@ -274,15 +276,18 @@ PACKET_JSON_LINE = re.compile(r"([A-Z][A-Z0-9_]*): ([\[{].*)")
 # The archive's layout, which the committed archives already have. A reader
 # who has opened one leaf's archive can open every other, and the reproduction
 # check (archive an accepted run with --output and `diff -r` it against the
-# committed copy) holds only while the names do not move.
+# committed copy) holds only while the names do not move. `seals/` and
+# `usage.json` belong to runs of version 27 or later, so older ones reproduce.
 #
 #   <result>.json          every engine-retained result, byte for byte
 #   packets/<packet>.txt   the packet each result answered, byte for byte
+#   seals/<packet>.json    the evidence a review packet names by path and hash
 #   seed-bootstrap.json    the run's bootstrap.json
 #   seed-manifest.json     the run's manifest.json
 #   interventions/*.json   the driver's recorded interventions
 #   terminal-status.json   `tpt proper-study <proper> status <run>`, stdout
 #   terminal-replay.json   `tpt proper-study <proper> replay <run>`, stdout
+#   usage.json             `tpt proper-study <proper> usage <run> --json`, stdout
 #   record.md              the table below and what each file is
 
 
@@ -373,10 +378,10 @@ def verified(root: Path, record: dict, kind: str, home: PurePosixPath) -> tuple[
     return path.name, data
 
 
-def engine(root: Path, proper: str, verb: str, run_id: str) -> bytes:
+def engine(root: Path, proper: str, verb: str, run_id: str, *options: str) -> bytes:
     """What the engine itself prints for this run, as the bytes it printed."""
     completed = subprocess.run(
-        [str(root / "tools" / "tpt"), WORKFLOW_ID, proper, verb, run_id],
+        [str(root / "tools" / "tpt"), WORKFLOW_ID, proper, verb, run_id, *options],
         cwd=root,
         capture_output=True,
     )
@@ -482,6 +487,12 @@ def collect(root: Path, run_id: str) -> Archive:
         files[result_name] = data
         name, data = verified(root, packet, "packet", run_rel / "packets")
         files[f"packets/{name}"] = data
+        seal = packet.get("review_inputs")
+        # Before version 27 the packet held its seal whole.
+        if isinstance(seal, dict) and {"path", "sha256"} <= set(seal):
+            name, data = verified(root, {**packet, "path": seal["path"], "hash": seal["sha256"]},
+                                  "review seal", run_rel / "seals")
+            files[f"seals/{name}"] = data
         rows.append(Row(str(key[0]), int(key[1]), str(record.get("disposition", "")),
                         str(packet["hash"]), str(record["hash"]), result_name))
     if len(packets) != len(rows):
@@ -1277,6 +1288,11 @@ def record_text(archive: Archive, cycles: str, receipt: dict | None = None) -> s
         "saved packet's integrity, which it confirms.",
         "",
     ]
+    if any(name.startswith("seals/") for name in archive.files):
+        lines += ["`seals/` holds the evidence each review packet names by path and SHA-256.", ""]
+    if archive.manifest.get("workflow_version", 0) >= USAGE_SINCE:
+        lines += [f"`{USAGE}` is what each stage cost, as far as the driver and the engine "
+                  "recorded it. No verdict rests on it.", ""]
     return "\n".join(lines)
 
 
@@ -1369,6 +1385,8 @@ def archive_run(root: Path, run_id: str, cycles: str, output: str | None,
         files[f"terminal-{verb}.json"] = engine_report(
             root, archive.proper, verb, archive.run_id, archive.disposition
         )
+    if archive.manifest.get("workflow_version", 0) >= USAGE_SINCE:
+        files[USAGE] = engine(root, archive.proper, "usage", archive.run_id, "--json")
     receipt = None
     if (redact_repository_paths or redact_operation_handles or relativize_artifact_paths
             or scratch is not None or home is not None or redact_repository_ancestors
@@ -1406,7 +1424,8 @@ def main(argv: list[str] | None = None) -> int:
             "names, evaluations/proper-study-results/RUN_ID/: every result and its\n"
             "packet, each verified against the hash state.json recorded; the seed\n"
             "bootstrap and manifest; the driver's interventions; the engine's own\n"
-            "terminal status and replay; and record.md, which tabulates them.\n\n"
+            "terminal status, replay and usage; the seals its reviews name; and\n"
+            "record.md, which tabulates them.\n\n"
             "Refuses a run that is not ACCEPTED or BLOCKED, any byte that no longer\n"
             "hashes to its record, and a destination that already holds anything.\n"
             "Everything is read and verified before anything is written, and the\n"

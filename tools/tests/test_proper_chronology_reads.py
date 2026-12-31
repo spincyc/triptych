@@ -365,11 +365,11 @@ class SealCompositionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unregistered chronology source"):
             self.seal()
 
-    def test_the_current_pipeline_uses_v6_narrow_seals_and_keeps_v4_only_for_research(self):
+    def test_the_current_pipeline_seals_every_review_and_keeps_v4_only_for_research(self):
         pipeline = json.loads((ROOT / "workflows/pipelines/proper-study.json").read_text())
         selected = [stage["id"] for stage in pipeline["stages"]
-                    if "--review-contract proper-study-v6" in stage.get("review_input_command", "")]
-        self.assertEqual(selected, ["research-review", "web-review"])
+                    if "--review-contract proper-study-v7" in stage.get("review_input_command", "")]
+        self.assertEqual(selected, ["research-review", "study-review", "synthesis-review", "homily-review"])
         with self.assertRaisesRegex(ValueError, "only to research"):
             study.review_inputs(self.root, "gpt", self.document, "study",
                                 review_contract=study.CHRONOLOGY_READS_CONTRACT)

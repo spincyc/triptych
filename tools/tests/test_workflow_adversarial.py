@@ -123,6 +123,9 @@ FRAGMENTS = {
 }
 
 GIT_ENV = {
+    # One date, so that equal trees have equal commits.
+    **dict.fromkeys(("GIT_AUTHOR_DATE", "GIT_COMMITTER_DATE"),
+                    "2026-01-01T00:00:00+00:00"),
     "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t",
     "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@t",
 }
