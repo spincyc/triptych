@@ -29,7 +29,6 @@ import hashlib
 import importlib.machinery
 import importlib.util
 import json
-import re
 import shutil
 import subprocess
 import tempfile
@@ -2318,33 +2317,30 @@ process.stdin.on('end', () => {
         self.assertEqual(unknown.returncode, 2, unknown.stdout + unknown.stderr)
         self.assertIn("no variant option", unknown.stderr)
 
-    def test_show_prints_the_whole_order_and_says_when_occasional_parts_are_said(self) -> None:
-        """A part only some Masses have is announced once, and nothing after it is lost."""
+    def test_show_prints_the_whole_order_and_says_when_each_part_is_said(self) -> None:
+        """Without a date the terminal decides nothing, as the Order of Mass page does."""
         for calendar in ("roman-1962", "roman-pre-1955"):
-            command = ["python3", str(TOOL), "show", "--calendar", calendar]
+            command = ["python3", str(TOOL), "show", "--calendar", calendar, "--lang", "la"]
             shown, data = (
-                subprocess.run(command + [form], capture_output=True, text=True, cwd=ROOT, check=False)
-                for form in ("--no-rubrics", "--json")
+                subprocess.run(command + form, capture_output=True, text=True, cwd=ROOT, check=False)
+                for form in ([], ["--json"])
             )
             self.assertEqual(shown.returncode, 0, shown.stdout[-400:] + shown.stderr)
             self.assertEqual(data.returncode, 0, data.stderr)
+            self.assertNotIn("applicability unresolved:", shown.stdout)
             file, = json.loads(data.stdout)["ordinary"]
-            for section in file["sections"]:
-                self.assertIn(f"\n{section['name']}\n", shown.stdout, calendar)
-            occasional = {
-                element["key"] for element in elements(file)
-                if any(row["kind"] == "occasional" for row in element["conditions"] or [])
-            }
-            self.assertTrue(occasional, calendar)
-            stated = [
-                group["text"] for group in file["undated"]["groups"]
-                if occasional.issuperset(group["elements"])
-            ]
-            self.assertTrue(stated, calendar)
-            notices = re.findall(r"\[Not printed without a day: (.*)\]", shown.stdout)
-            self.assertTrue(notices, calendar)
-            self.assertEqual(len(notices), len(set(notices)), calendar)
-            self.assertLessEqual(set(notices), set(stated), calendar)
+            printed = " ".join(shown.stdout.split())
+            for group in file["undated"]["groups"]:
+                self.assertIn(" ".join(f"[{group['text']}]".split()), printed, calendar)
+            for element in elements(file):
+                latin = [row for row in element["translations"] or [] if row["lang"] == "la"]
+                if element["key"] in file["undated"]["not_shown"] or not latin:
+                    continue
+                if "applicability" in latin[0]:
+                    # Words for one day only; the statement above them says so.
+                    continue
+                words = latin[0]["text"].split("\n")[0].removeprefix("P. ").removeprefix("R. ")
+                self.assertIn(" ".join(words.split()[:2]), printed, (calendar, element["key"]))
 
     def test_check_distinguishes_stale_and_current_output_in_both_tiers(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

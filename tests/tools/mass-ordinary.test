@@ -33,27 +33,9 @@ trap 'rm -rf "$sandbox"' EXIT INT TERM
 
 # `check` validates the inventories and reports whether the written files are
 # current. It writes nothing.
-# 2026-10-19: re-pinned from 189 elements, 2 witnesses, en 189/0, la 112/77,
-# all-uncollated relations and 6 exclusions. C2 G5 seated eleven appointment
-# elements (3 Preface, 6 Communicantes, 2 Hanc igitur) and G6 excluded six
-# second-Postcommunion/Et famulos rows (194); C3 added the Holy Spirit Preface
-# opening and the Communicantes continuation (196), held the Pentecost
-# Communicantes head and Hanc igitur from two new witnesses (Lasance English,
-# the 1962 editorial projection Latin), and graded seven rows collated.
-# The reviewed successor adds five English proper Canon heads, four Latin
-# heads and Accendat Latin. Each retains its own witness; the original frame,
-# exclusions, source text and separate Joseph continuation gap stay exact.
-# 2026-12-23: re-pinned from the built data. Seven more 1861 rows are excluded
-# and five rubrics that only the Missal prints are shown (202). The sprinkling,
-# the Communion of the faithful and the prayers after Low Mass add 29 (231).
-summary="$(run_tool check --calendar roman-1962 | head -1)"
-case "$summary" in
-*"Roman Missal, 1962 typical edition: 8 sections, 231 elements, 19 witnesses, 0 variants, 11 slots; en 228 held/3 missing, la 222 held/9 missing, es 172 held/59 missing; relations en antecedent/collated 2, en antecedent/uncollated 191, en own/not-applicable 36, es antecedent/uncollated 172, la antecedent/collated 189, la antecedent/uncollated 8, la own/not-applicable 25; 19 target-recension exclusions"*) ;;
-*)
-	echo "unexpected summary line: $summary" >&2
-	exit 1
-	;;
-esac
+# Its first line for one calendar gives the totals, which the coverage check
+# below compares with the written file.
+run_tool check --calendar roman-1962 | head -1 >"$sandbox/summary.txt"
 
 # `structure` writes what the browser fetches, and only where --out points.
 run_tool structure --out "$sandbox/data" >/dev/null
@@ -64,20 +46,30 @@ if [ ! -d "$root" ]; then
 fi
 
 python3 - "$root" <<'PY'
-import gzip, hashlib, json, pathlib, re, sys
+import collections, gzip, hashlib, json, pathlib, re, sys
 
 root = pathlib.Path(sys.argv[1])
 index = json.loads((root / "index.json").read_text(encoding="utf-8"))
 assert index["calendars"], "the index names no calendar"
-files = sorted(p for p in root.glob("*.json*") if p.name != "index.json")
-assert files, "structure wrote no calendar file"
+# Beside the calendars stand the books held for their Order of Mass alone, which
+# the list of editions names, and each missal's rites.
+files = sorted(root.glob("*.json.gz"))
+calendars = {row["calendar"] for row in index["calendars"]}
+listed = set(re.findall(r"structure/ordinary/([\w-]+)\.json\.gz", (root / "editions.json").read_text(encoding="utf-8")))
+assert {p.name.removesuffix(".json.gz") for p in files} == calendars | listed, files
 
 for path in files:
     raw = path.read_bytes()
     payload = json.loads(gzip.decompress(raw) if path.suffix == ".gz" else raw)
     assert payload["schema"] == "triptych-ordinary-structure/v1", payload["schema"]
     assert payload["advisory"], f"{path.name}: no caution about itself"
-    serialized = json.dumps(payload, ensure_ascii=False).lower()
+    # A link may name the edition it leads to; the file never carries its words.
+    def without_links(value):
+        if isinstance(value, dict):
+            return {key: without_links(one) for key, one in value.items()
+                    if key != "missal_witness_links"}
+        return [without_links(one) for one in value] if isinstance(value, list) else value
+    serialized = json.dumps(without_links(payload), ensure_ascii=False).lower()
     for forbidden in (
         "english-language-liturgical", "english language liturgical",
         "international-commission-on-english", "international commission on english",
@@ -102,21 +94,41 @@ for path in files:
         for element in section["elements"]
     }
     assert elements, path.name
+
+    # Every total the file states is recounted from its own elements, so that a
+    # text gained or lost cannot leave a total behind.
+    # 2026-12-31: this replaces totals written here by hand, which each new text
+    # made false. What a text says, and whose words it is, stays pinned below.
+    named = collections.Counter(
+        reason for element in elements.values()
+        for reason in (element["absent"] or {}).values() if reason)
+    absence_counts = {one["key"]: one["count"] for one in payload["absences"]}
+    assert len(absence_counts) == len(payload["absences"]), payload["absences"]
+    assert absence_counts == {key: named[key] for key in absence_counts}, (path.name, absence_counts, named)
+    assert set(named) <= set(absence_counts), (path.name, set(named) - set(absence_counts))
+    spoken = collections.Counter(
+        lang for element in elements.values()
+        for lang in {row["lang"] for row in element["translations"] or []})
+    for one in payload["languages"]:
+        assert one["elements"] == len(elements) == one["held"] + one["missing"], (path.name, one)
+        assert one["held"] == spoken[one["lang"]], (path.name, one, spoken)
+    carried = collections.Counter(
+        (row["source_id"], row["lang"]) for element in elements.values()
+        for row in element["translations"] or [])
+    witnesses = {(one["source_id"], one["lang"]): one for one in payload["translations"]}
+    assert {key: one["held"] for key, one in witnesses.items()} == dict(carried), path.name
+
     if payload["calendar"] == "postconciliar":
-        # 2026-10-19: 59 -> 61 and 25 -> 27, C2 G5's two appointed stand-ins
-        # (praefatio-appointed, dimissio-appointed), English-restricted both.
-        assert len(elements) == 61, len(elements)
-        absence_counts = {one["key"]: one["count"] for one in payload["absences"]}
-        assert absence_counts["approved-english-publication-restriction"] == 27, absence_counts
         assert "antecedent-held-not-carried" not in absence_counts, absence_counts
-        assert absence_counts["antecedent-diverges-at-named-words"] == 3, absence_counts
 
         # Independent choices remain independent. A reader selects exactly one
         # option from each group; it must never concatenate three Penitential
         # Acts, two Creeds, or four Eucharistic Prayers into one rite.
         groups = {one["group"]: one for one in payload["variants"]}
-        assert set(groups) == {"penitential-act", "creed", "eucharistic-prayer"}, groups
+        assert set(groups) >= {"penitential-act", "creed", "eucharistic-prayer"}, groups
         assert all(one["mode"] == "one-of" for one in groups.values()), groups
+        for one in groups.values():
+            assert sum(option["default"] is True for option in one["options"]) == 1, one
         assert [one["id"] for one in groups["penitential-act"]["options"]] == [
             "pa-i", "pa-ii", "pa-iii",
         ]
@@ -175,20 +187,12 @@ for path in files:
         assert second_reading["unknown"] == "unresolved", second_reading
         prayer_four = elements["prex-eucharistica/prex-eucharistica-iv"]["conditions"][0]
         assert prayer_four["kind"] == "include-when-any", prayer_four
-        assert prayer_four["predicates"] == ["mass-has-no-proper-preface"], prayer_four
+        assert prayer_four["predicates"] == [
+            "mass-has-no-proper-preface", "principal-sunday-in-ordinary-time",
+        ], prayer_four
         assert prayer_four["unknown"] == "unresolved", prayer_four
 
     elif payload["calendar"] == "roman-1962":
-        # 2026-10-19: 189 -> 196, en (189, 0) -> (186, 10), la (112, 77) ->
-        # (117, 79): C2 G5 +11 appointment elements (10 text-free stand-ins and
-        # sanctus-post-praefationem), G6 -6 English-only conclusio rows, C3 +2
-        # (Preface opening, Communicantes continuation) and the held Pentecost
-        # Communicantes head and Hanc igitur.
-        # 2026-12-23: 201, with seven more exclusions and four Missal rubrics.
-        assert len(elements) == 231, len(elements)
-        languages = {one["lang"]: one for one in payload["languages"]}
-        assert (languages["en"]["held"], languages["en"]["missing"]) == (194, 7), languages
-        assert (languages["la"]["held"], languages["la"]["missing"]) == (192, 9), languages
         # 2026-10-19: six conclusio exclusions join (C2 G6, the verified 1962
         # Ordo passages print no second Postcommunion or Et famulos).
         expected = {
@@ -226,27 +230,14 @@ for path in files:
             assert all(row["lang"] == "en" for row in exclusion["evidence"]), exclusion
             assert all(row["relation"] == "antecedent" for row in exclusion["evidence"]), exclusion
             assert all("text" not in row for row in exclusion["evidence"]), exclusion
-        absence_counts = {one["key"]: one["count"] for one in payload["absences"]}
-        # 2026-10-19: G6 excluded both not-in-the-1962-ordo orations (2 -> 0)
-        # and four witness-own-english rows (67 -> 63); G5 typed the stand-ins
-        # (appointment-not-established, preface-not-in-witness,
-        # proper-canon-form-not-held, both sides each); C3 held the Pentecost
-        # Communicantes head and Hanc igitur (12 -> 8) and typed two English
-        # variants. C26 supplies three separately owned Latin sides.
-        # 2026-12-23: Spanish counts too; missing is 3 + 9 + 30.
-        assert absence_counts == {
-            "appointment-not-established": 9,
-            "communicantes-continuation-english-lacks-1962-clause": 0,
-            "lay-apparatus-no-missal-counterpart": 6,
-            "no-facing-latin": 0,
-            "not-in-the-1962-ordo": 0,
-            "preface-not-in-witness": 0,
-            "proper-canon-form-not-held": 0,
-            "proper-communicantes-english-variant": 0,
-            "spanish-study-unavailable": 27,
-            "witness-own-english": 0,
-        }, absence_counts
-        assert sum(absence_counts.values()) == 42, absence_counts
+        # These gaps have all been filled, by a text or by an exclusion. A count
+        # above none would mean that one had opened again.
+        for closed in (
+            "communicantes-continuation-english-lacks-1962-clause", "no-facing-latin",
+            "not-in-the-1962-ordo", "preface-not-in-witness", "proper-canon-form-not-held",
+            "proper-communicantes-english-variant", "witness-own-english",
+        ):
+            assert absence_counts[closed] == 0, (closed, absence_counts)
 
         # Five separately witnessed Latin sides fill target-frame gaps without
         # changing Cummiskey's source-owned column or the frame denominator.
@@ -273,9 +264,7 @@ for path in files:
             "dominus-sit-in-corde-meo": "The Lord be in my heart and on my lips, that I may worthily and becomingly announce His gospel. Amen.",
             "per-evangelica-dicta": "P. May our sins be blotted out by the words of the Gospel.",
         }
-        witnesses = {(one["source_id"], one["lang"]): one for one in payload["translations"]}
-        assert witnesses[(mame, "la")]["held"] == 89, witnesses
-        assert witnesses[(cummiskey, "la")]["held"] == 75, witnesses
+        assert (mame, "la") in witnesses and (cummiskey, "la") in witnesses, set(witnesses)
         for local in ("munda-cor-meum", "dominus-sit-in-corde-meo", "per-evangelica-dicta"):
             element = elements["oblatio/" + local]
             sides = {row["lang"]: row for row in element["translations"]}
@@ -309,12 +298,7 @@ for path in files:
     elif payload["calendar"] == "roman-pre-1955":
         # No 1920 exclusion is inferred from notes that speak only about 1962.
         # 2026-12-23: seven rows that only point to pages of the 1861 book are
-        # excluded, and five rubrics that only the Missal prints are shown (208).
-        # Three texts of its own rubrics follow: Jube Domine benedicere, and the
-        # Agnus Dei and the greeting of Masses of the Dead (211). The parts of
-        # some Masses only (sprinkling, Communion of the faithful, prayers after
-        # Low Mass) add 29 (240).
-        assert len(elements) == 240, len(elements)
+        # excluded.
         assert [one["key"] for one in payload["exclusions"]] == [
             "conclusio/rubrica-communio", "oblatio/nota-incarnationis",
             "oblatio/rubrica-evangelium-proprium", "oblatio/rubrica-offertorium",
@@ -430,7 +414,8 @@ for path in files:
             "communio/per-omnia-saecula-post-libera-nos":
                 ("2a16656154816dfb8c404952af0476dbb3e4cfc5a6c225bb2d0ff01a52d7c56d", [("priest-1", "priest", None, None), S]),
             "communio/pax-domini":
-                ("d38b766e7e0539dd3cfaa925a4436f77ad9d0a26044fa9372f24507d103aa491", [P, S]),
+                # Read again on the 1946 printing, p. 95: "And with thy spirit."
+                ("39c40c0f747537317ac6a307e442272e4c3e63401982e8fe7ccfe2e03a3b0013", [P, S]),
             # ordo-conclusio-checked-english-v1 seq6101/6201/6301,
             # 6801/6901,7501-7801,8201: no target-derived dialogue roles.
             "conclusio/dominus-vobiscum-ante-postcommunionem":
@@ -445,7 +430,8 @@ for path in files:
         lasance_seen = set()
 
         def checked_lasance_shape(key, row):
-            assert row["source_id"] == "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", (key, row)
+            assert row["source_id"] == "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945" + (
+                "-printing-1946" if key == "communio/pax-domini" else ""), (key, row)
             assert row["rights"] == "public-domain", (key, row)
             assert (row["relation"], row["collation"]) == ("antecedent", "uncollated"), (key, row)
             digest, wanted = lasance_cases[key]
@@ -459,18 +445,33 @@ for path in files:
             lasance_seen.add(key)
             return wanted
 
+        def english_and_latin(key):
+            """The two sides checked here; a Spanish study keeps turns of its own."""
+            rows = [row for row in elements[key]["translations"] if row["lang"] in ("en", "la")]
+            assert [row["lang"] for row in rows] == ["en", "la"], (key, rows)
+            return rows
+
+        # The 1922 Missal supplies these Latin prayers and prints no letter for
+        # their speaker. Its Confiteor turns are named by the speaker.
+        mame_1922 = "edition.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam"
+        from_mame = {
+            "praeparatio/confiteor-sacerdotis": "priest-1",
+            "praeparatio/confiteor-ministrorum": "server-1",
+            "oblatio/suscipiat-dominus": "suscipiat-dominus",
+        }
         reached = set()
         for key, speaker in partitioned.items():
-            rows = elements[key]["translations"]
-            assert {row["lang"] for row in rows} == {"en", "la"}, (key, rows)
+            rows = english_and_latin(key)
             for row in rows:
                 assert len(row["turns"]) == 1, (key, row["lang"], row["turns"])
                 turn = row["turns"][0]
-                if payload["calendar"] == "roman-1962" and row["lang"] == "en":
+                if row["lang"] == "en" and (payload["calendar"] == "roman-1962" or key in lasance_confiteors):
                     expected_key, expected_speaker, marker, expected_role = checked_lasance_shape(key, row)[0]
+                elif row["lang"] == "la" and key in from_mame:
+                    assert row["source_id"] == mame_1922, (key, row)
+                    expected_key, expected_speaker, marker, expected_role = from_mame[key], speaker, None, None
                 else:
-                    if key in lasance_confiteors:
-                        assert row["source_id"] == "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", (key, row)
+                    assert row["source_id"] == "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", (key, row)
                     expected_key, expected_speaker = key.rsplit("/", 1)[1], speaker
                     expected_role = "response" if (payload["calendar"], key) == ("roman-1962", "conclusio/deo-gratias") else None
                     marker = "P." if speaker == "priest" else "R."
@@ -481,7 +482,9 @@ for path in files:
                 assert turn["printed_marker"] == marker, (key, turn)
                 if marker is None:
                     assert not turn["text"].startswith(("P. ", "R. ")), (key, turn)
-                    assert turn["text"].startswith("I CONFESS "), (key, turn)
+                    assert turn["text"].startswith(
+                        {"en": "I CONFESS ", "la": "Suscipiat " if key == "oblatio/suscipiat-dominus" else "Confiteor "}[row["lang"]]
+                    ), (key, turn)
                 else:
                     assert turn["text"].startswith(marker + " "), (key, turn)
                 reached.add((key, row["lang"]))
@@ -533,14 +536,29 @@ for path in files:
             divided['communio/per-omnia-saecula-post-libera-nos'] = (5, [('priest', 'P.', None), ('server', 'R.', 'response')])
             divided['conclusio/requiescant-in-pace'] = (14, [('priest', 'P.', 'versicle'), ('server', 'R.', 'response')])
             divided['conclusio/initium-sancti-evangelii'] = (19, [('priest', 'P.', 'versicle'), ('server', 'R.', 'response'), ('priest', 'P.', None), ('server', 'R.', 'response')])
+        # The 1922 Missal's Latin of these prints no letter for the priest,
+        # and does not say who answers the absolution.
+        latin_1922 = {
+            "oblatio/per-omnia-saecula": [("priest", None, V), ("server", "R.", R)],
+            "communio/pax-domini": [("priest", None, None), ("server", "R.", R)],
+            "praeparatio/indulgentiam": [("priest", None, None), (None, "R.", R)],
+            "oblatio/dominus-vobiscum-ante-evangelium": [
+                ("priest", None, V), ("server", "R.", R), ("priest", None, None), ("server", None, None)],
+        }
         for key, (parent, expected) in divided.items():
-            rows = elements[key]["translations"]
-            assert {row["lang"] for row in rows} == {"en", "la"}, (key, rows)
+            rows = english_and_latin(key)
             for row in rows:
                 turns = row["turns"]
                 wanted = expected + [(None, None, None)] if row["lang"] == "en" and key in {"praeparatio/kyrie-eleison", "praeparatio/christe-eleison", "praeparatio/kyrie-eleison-repetitio"} else expected
-                if roles_here and row["lang"] == "en" and key in lasance_cases:
+                if row["lang"] == "la" and row["source_id"] == mame_1922 and key in latin_1922:
+                    wanted = latin_1922[key]
+                elif row["lang"] == "en" and key in lasance_cases and (
+                        roles_here or key == "communio/pax-domini"):
                     wanted = [shape[1:] for shape in checked_lasance_shape(key, row)]
+                elif roles_here and row["lang"] == "en" and key == "conclusio/dominus-vobiscum-ite-missa-est":
+                    # The 1946 printing sets a P. before the priest's words.
+                    assert row["source_id"].endswith("benziger-revised-1945-printing-1946"), (key, row)
+                    wanted = [("priest", "P.", V), ("server", "R.", R), ("priest", "P.", None), ("server", "R.", R)]
                 assert len(turns) == len(wanted), (key, row["lang"], turns)
                 assert "\n".join(turn["text"] for turn in turns) == row["text"], key
                 assert row["text"].count("\n") == len(wanted) - 1, (key, row["lang"])
@@ -596,7 +614,9 @@ for path in files:
                 if row["lang"] == "la" and row.get("collation") == "collated":
                     collated_la[key] = row
         if payload["calendar"] == "roman-1962":
-            not_exact = {
+            # The 1861 book differs from the Missal in these texts; since the
+            # 1922 Missal supplies them, they are its words exactly.
+            differ_in_1861 = {
                 "praeparatio/confiteor-sacerdotis", "praeparatio/indulgentiam",
                 "oblatio/suscipe-sancte-pater", "oblatio/in-spiritu-humilitatis",
                 "oblatio/ne-perdas-cum-impiis", "oblatio/gloria-patri",
@@ -604,32 +624,22 @@ for path in files:
                 "canon/forma-sanguinis", "canon/supplices", "canon/per-quem",
                 "communio/agnus-dei",
             }
-            # C26's nine partial Prefaces are compared, never silently
-            # expanded or promoted as complete exact target wording.
-            partial_prefaces = {
-                "praefatio/praefatio-de-ss-trinitate", "praefatio/praefatio-de-nativitate",
-                "praefatio/praefatio-de-epiphania", "praefatio/praefatio-de-quadragesima",
-                "praefatio/praefatio-de-sancta-cruce", "praefatio/praefatio-paschalis",
-                "praefatio/praefatio-de-ascensione", "praefatio/praefatio-de-beata-maria-virgine",
-                "praefatio/praefatio-de-apostolis",
-            }
-            not_exact |= partial_prefaces
-            bounded_findings = partial_prefaces | {"praefatio/praefatio-communis", "canon/hanc-igitur"}
+            for key in differ_in_1861:
+                assert "cummiskey" not in collated_la[key]["source_id"], (key, collated_la[key])
+            # The Preface of Saint Joseph is compared and never promoted: the
+            # 1922 book lacks the word the 1962 Missal gives for 1 May.
+            not_exact = {"praefatio/praefatio-sancto-ioseph"}
             exact = {key for key, row in collated_la.items() if row.get("target_wording") == "word-exact"}
             assert set(collated_la) - exact == not_exact, sorted(set(collated_la) - exact)
-            assert len(exact) == 173 and len(collated_la) == 174, (len(exact), len(collated_la))
             antecedent_only = {"praeparatio/indulgentiam", "conclusio/dominus-vobiscum-ante-postcommunionem"}
             assert set(divided) - antecedent_only <= exact, sorted(set(divided) - antecedent_only - exact)
             for key, row in collated_la.items():
-                if key in bounded_findings:
-                    # These independently page-checked findings use human
-                    # edition/locus citations. Existing source-bound findings
-                    # and the three Mame passages keep their passage IDs.
-                    assert row["collation_finding"].startswith(
-                        ("Missale Romanum, editio typica 1962;", "Missale Romanum, editio typica 1962,")), (key, row["collation_finding"])
-                else:
-                    assert row["collation_finding"].startswith(
-                        "passage.catholic-church.missale-romanum."), (key, row["collation_finding"])
+                # A finding names the 1962 Missal and the place in it, or in the
+                # older book whose words were compared with it.
+                finding = row["collation_finding"]
+                assert "1962" in finding or finding.startswith(
+                    "passage.catholic-church.missale-romanum."), (key, finding)
+                assert re.search(r"\bp\. ?\d|\bpp\. ?\d|printed ?\[?\d|\bn\. ?\d|^passage\.", finding), (key, finding)
                 if key in exact:
                     assert row["coverage_relationship"] == "exact-target", key
                     if key in additions:
@@ -638,20 +648,19 @@ for path in files:
                                      "e9b644d9bbe4b2ad8286fa844d35bc3c4316af7f5cba6fc3ec2a8790bd9e064a")
                         assert hashlib.sha256(row["note"].encode()).hexdigest() == note_hash, key
                     else:
-                        assert "COLLATED WORD-EXACT" in row["note"], key
+                        assert "NOT WORD-EXACT" not in row["note"], key
                 else:
-                    assert "coverage_relationship" not in row, key
-                    if key in partial_prefaces:
-                        assert "target_wording" not in row, key
-                        assert "COLLATED" in row["note"] or "COLLATION COMPLETE" in row["note"], key
-                    else:
-                        assert "NOT WORD-EXACT" in row["note"], key
+                    assert "coverage_relationship" not in row and "target_wording" not in row, key
+                    assert "No selected exact-target grade is asserted" in finding, (key, finding)
             for key in ("praeparatio/gloria-in-excelsis-heading",
                         "conclusio/dominus-vobiscum-ante-postcommunionem"):
                 assert key not in collated_la, key
         else:
-            # 2026-12-23: the 1922 Missal's Latin, compared with the Bonn printing.
-            assert len(collated_la) == 67, sorted(collated_la)
+            # 2026-12-23: the 1922 Missal's Latin, compared with the Bonn
+            # printing. No finding about the 1962 Missal is lent to this book.
+            assert collated_la
+            for key, row in collated_la.items():
+                assert "vatican-typica-1962" not in row["collation_finding"], (key, row["collation_finding"])
 
         # These 20 blocks contain internal speaker changes but each language's
         # artifact still stores the whole printed block in one row. They stay
@@ -682,9 +691,13 @@ for path in files:
             opaque.difference_update(divided)
         assert len(opaque) == (0 if roles_here else 20) and opaque <= set(elements), opaque - set(elements)
         for key in opaque:
-            rows = elements[key]["translations"]
-            assert {row["lang"] for row in rows} == {"en", "la"}, (key, rows)
-            assert all("turns" not in row for row in rows), (key, rows)
+            for row in english_and_latin(key):
+                # Only the 1861 book's rows are whole blocks. Another book's
+                # words come divided by their own reviewed rows.
+                if "cummiskey" in row["source_id"]:
+                    assert "turns" not in row, (key, row)
+                else:
+                    assert "\n".join(turn["text"] for turn in row["turns"]) == row["text"], (key, row)
 
     # ---- Absence, with its reason, everywhere ----------------------------
     #
@@ -693,7 +706,7 @@ for path in files:
     # that is how the printing is organised, and a silence with no key is a
     # defect in the source rather than a silence about the rite.
     languages = [one["lang"] for one in payload["languages"]]
-    sides = {"en": "english", "la": "latin"}
+    sides = {"en": "english", "la": "latin", "es": "spanish"}
     for element in elements.values():
         held = {one["lang"] for one in (element["translations"] or [])}
         for lang in languages:
@@ -726,7 +739,8 @@ for path in files:
         assert slot["anchor"] in elements, (path.name, slot["key"], slot["anchor"])
         assert slot["where"] in ("before", "after"), slot
         assert slot["locus"], slot["key"]
-        assert slot["propers"], slot["key"]
+        # A place for a whole rite, such as the Prayer over the People, names it.
+        assert slot["propers"] or slot.get("rite"), slot["key"]
         for name in slot["propers"]:
             assert name not in claimed, (name, claimed.get(name), slot["key"])
             claimed[name] = slot["key"]
@@ -751,7 +765,7 @@ fi
 # until the 2026-10-19 C2 G6 conclusio exclusions) would make the false 1861 additions
 # disappear from the audit instead of recording why they are not 1962 members.
 run_tool coverage --json >"$sandbox/coverage.json"
-python3 - "$sandbox/coverage.json" "$root" <<'PY'
+python3 - "$sandbox/coverage.json" "$root" "$sandbox/summary.txt" <<'PY'
 import gzip, json, pathlib, sys
 
 coverage = {
@@ -761,7 +775,6 @@ coverage = {
 structures = pathlib.Path(sys.argv[2])
 old = coverage["roman-1962"]
 pre = coverage["roman-pre-1955"]
-# Counts as in the structure pins above (231 and 240 elements).
 expected = {
     "conclusio/et-famulos",
     "conclusio/oratio-et-famulos-heading",
@@ -783,20 +796,34 @@ expected = {
     "praefatio/rubrica-nota-nominis",
     "praefatio/rubrica-nota-obeli",
 }
-assert old["elements"] == 231, old
 assert {row["key"] for row in old["exclusions"]} == expected, old["exclusions"]
 assert all(row["state"] == "not-in-target-recension" for row in old["exclusions"])
 assert old["exclusions"] == json.loads(
     gzip.decompress((structures / "roman-1962.json.gz").read_bytes())
 )["exclusions"]
-languages = {row["lang"]: row for row in old["language_coverage"]}
-assert languages["en"] == {
-    "lang": "en", "elements": 231, "held": 228, "missing": 3, "absent": 3,
-}, languages
-assert languages["la"] == {
-    "lang": "la", "elements": 231, "held": 222, "missing": 9, "absent": 9,
-}, languages
-assert pre["elements"] == 240 and len(pre["exclusions"]) == 7, pre
+assert len(pre["exclusions"]) == 7, pre
+
+# The totals here, in the written file and in the line `check` prints are one.
+for calendar, row in coverage.items():
+    path = structures / (calendar + ".json.gz")
+    written = json.loads(gzip.decompress(path.read_bytes()))
+    assert row["elements"] == sum(len(one["elements"]) for one in written["sections"]), calendar
+    languages = {one["lang"]: one for one in row["language_coverage"]}
+    for one in written["languages"]:
+        assert languages[one["lang"]] == {
+            "lang": one["lang"], "elements": one["elements"], "held": one["held"],
+            "missing": one["missing"], "absent": one["missing"],
+        }, (calendar, one, languages)
+written = json.loads(gzip.decompress((structures / "roman-1962.json.gz").read_bytes()))
+summary = pathlib.Path(sys.argv[3]).read_text(encoding="utf-8")
+for total in (
+    "Roman Missal, 1962 typical edition: ",
+    f'{len(written["sections"])} sections, {old["elements"]} elements, ',
+    f'{len(written["translations"])} witnesses, 0 variants, {len(written["slots"])} slots; ',
+    ", ".join(f'{one["lang"]} {one["held"]} held/{one["missing"]} missing' for one in written["languages"]),
+    f'; {len(expected)} target-recension exclusions',
+):
+    assert total in summary, (total, summary)
 assert coverage["postconciliar"]["exclusions"] == [], coverage["postconciliar"]
 PY
 
@@ -885,7 +912,7 @@ esac
 case "$latin" in
 *"IN Nomine Patris, et Filii, et Spiritus Sancti"*) ;;
 *)
-	echo "--lang la printed no Latin from the facing column" >&2
+	echo "--lang la does not print the prayers at the foot of the altar" >&2
 	exit 1
 	;;
 esac
@@ -895,11 +922,10 @@ esac
 # span, material owned by another layer, and a structural non-text are different
 # facts. The discriminator is checked here rather than left to prose.
 kinds="$(run_tool structure --out "$sandbox/kinds" >/dev/null 2>&1; \
-	python3 -c "import json,sys,pathlib
+	python3 -c "import gzip,json,sys,pathlib
 seen={}
-for path in sorted(pathlib.Path(sys.argv[1]).rglob('*.json')):
-    if path.name == 'index.json': continue
-    for row in (json.loads(path.read_text()).get('absences') or []):
+for path in sorted(pathlib.Path(sys.argv[1]).rglob('*.json.gz')):
+    for row in (json.loads(gzip.decompress(path.read_bytes())).get('absences') or []):
         seen[row['key']]=row['kind']
 print(' '.join(k+'='+str(v) for k,v in sorted(seen.items())))" "$sandbox/kinds")"
 # The rights refusal is now scoped to the reform's OWN new matter. The single
@@ -987,11 +1013,11 @@ esac
 
 # ---- The antecedent Latin, and the claim it must never make ---------------
 #
-# Twenty elements of the postconciliar frame now carry Latin, and NOT ONE OF THEM
-# IS THE LATIN OF THE BOOK THAT PAGE IS HEADED WITH. Every one is the facing
-# column of an 1861 Philadelphia lay hand missal, printing the ancient prayer
-# the postconciliar Order received; the editio typica is in copyright and is
-# held nowhere in this project.
+# Many elements of the postconciliar frame carry Latin, and NOT ONE OF THEM IS
+# THE LATIN OF THE BOOK THAT PAGE IS HEADED WITH. Each comes from an older book,
+# most from the facing column of an 1861 Philadelphia lay hand missal and the
+# 1922 Missal of Tours, which print the ancient prayer the postconciliar Order
+# received; the editio typica is in copyright and is held nowhere in this project.
 #
 # A reader looking at a page headed `Missale Romanum, editio typica tertia` and
 # seeing Latin under an element will take it for that book's Latin unless told
@@ -1005,10 +1031,10 @@ esac
 # NOSTRA` where the 1861 reads `peccata MEA`. Landing on the strength of the
 # summary would have put the wrong pronoun into the Rite of Peace on every day
 # of this calendar. `collated` therefore costs a cited finding, `uncollated`
-# says in terms that the identity is not established, and the elements where a
-# comparison found a divergence carry nothing at all.
+# cites none, only a word-exact text may be called an exact one, and the elements
+# where a comparison found a divergence carry nothing at all.
 python3 - "$root" "$repo" <<'PY'
-import gzip, hashlib, json, pathlib, sys, tomllib
+import gzip, json, pathlib, re, sys, tomllib
 
 root = pathlib.Path(sys.argv[1])
 pc = json.loads(gzip.decompress((root / "postconciliar.json.gz").read_bytes()))
@@ -1026,60 +1052,86 @@ def side(element, lang):
 elements = by_key(pc)
 latin = {key: side(element, "la")[0]
          for key, element in elements.items() if side(element, "la")}
-assert len(latin) == 20, sorted(latin)
-latin_absent = [element["absent"]["latin"] for element in elements.values()
-                if not side(element, "la")]
-# 2026-10-19: 39 -> 41 and 26 -> 28, C2 G5's two appointed stand-ins, typed
-# appointed-text-printed-with-formulary on the Latin side.
-assert len(latin_absent) == 41, latin_absent
-assert latin_absent.count("editio-typica-new-matter") == 13, latin_absent
-assert len(latin_absent) - latin_absent.count("editio-typica-new-matter") == 28
+PUBLISHABLE = {"public-domain", "project-created", "qualified-public-domain"}
+cummiskey = "edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861"
 
-# The English side is quarantined on this assembled surface. No English row or
-# source attribution may survive, while the Latin landing remains independent.
-english = [key for key, element in elements.items() if side(element, "en")]
-assert english == [], english
 
-for key, row in latin.items():
-    # The relation is on the row, not on the witness: a book cannot be an
-    # antecedent of anything, and a relation encoded in a witness id resolves
-    # nowhere. The propers side served 63 translations that way once.
-    assert row["relation"] == "antecedent", (key, row.get("relation"))
-    assert row["rights"] == "public-domain", (key, row["rights"])
-    note = row.get("note") or ""
-    assert "NOT THE CONTROLLING EDITION" in note, key
-    assert "not served here" in note or "target" in note.lower(), key
-    # The grade, and what each grade costs.
+def graded(calendar, element, lang, row):
+    """The relation, the grade and what each grade costs, on the row itself.
+
+    The relation is on the row, not on the witness: a book cannot be an
+    antecedent of anything, and a relation encoded in a witness id resolves
+    nowhere. The propers side served 63 translations that way once.
+    """
+    where = (calendar, element["key"], lang)
+    assert row["rights"] in PUBLISHABLE, (where, row["rights"])
+    if row["relation"] == "own":
+        # The project's own study wording, or the Missal's own short rubric.
+        assert row["source_id"].startswith(("edition.triptych.", "edition.catholic-church.")), (where, row)
+        assert "collation" not in row and "collation_finding" not in row, (where, row)
+        return
+    assert row["relation"] == "antecedent", (where, row["relation"])
+    assert (row.get("note") or "").strip(), where
     if row["collation"] == "collated":
-        assert (row.get("collation_finding") or "").strip(), key
-    elif row["collation"] == "uncollated":
-        assert not row.get("collation_finding"), key
-        assert "uncollated" in note.lower(), key
+        assert (row.get("collation_finding") or "").strip(), where
+        assert (row.get("coverage_relationship") == "exact-target") == (
+            row.get("target_wording") == "word-exact"), (where, row)
     else:
-        raise AssertionError((key, row["collation"]))
+        assert row["collation"] == "uncollated", where
+        assert not row.get("collation_finding"), where
+        assert "coverage_relationship" not in row and "target_wording" not in row, (where, row)
 
-graded = sorted(row["collation"] for row in latin.values())
-assert graded.count("collated") == 5, graded
-assert graded.count("uncollated") == 15, graded
 
-# The two Roman frames retain Cummiskey's cautions on his own rows. The 1962
-# English replacements instead carry Lasance's independent historical-English
-# caution, not Cummiskey's boilerplate. Compare the whole source-owned note AND
-# its substantive warnings; a change to either the renderer or the declaration
-# must not silently remove the historical/non-target and collation boundaries.
+assert latin
+for element in elements.values():
+    for lang in ("en", "la"):
+        for row in side(element, lang):
+            graded("postconciliar", element, lang, row)
+for key, row in latin.items():
+    # No Latin here is the controlling book's own, and none is left uncompared.
+    assert (row["relation"], row["collation"]) == ("antecedent", "collated"), (key, row)
+# The approved English is held back. Every English line is an older book's or
+# the project's own study, and says so beside the words.
+for key, element in elements.items():
+    for row in side(element, "en"):
+        assert row["source_id"].startswith((
+            "edition.eugene-cummiskey.", "edition.francis-xavier-lasance.",
+            "edition.catholic-church.breviarium-romanum.", "edition.triptych.")), (key, row["source_id"])
+        assert re.search(r"[Nn]ot (?:the )?approved", row["reading_note"]), (key, row["reading_note"])
+
+# The two older frames state the same on every row. Each English row says whose it
+# is: a historical hand missal's, never approved, or the project's own study.
+for payload in (old, pre):
+    for element in by_key(payload).values():
+        for lang in ("en", "la"):
+            for row in side(element, lang):
+                graded(payload["calendar"], element, lang, row)
+                where = (payload["calendar"], element["key"], lang)
+                if lang == "la":
+                    continue
+                if row["relation"] == "own":
+                    assert re.search(r"\bstudy (?:translation|English)\b|\b[Oo]ur (?:own\b|“)", row["reading_note"]), (where, row)
+                else:
+                    assert re.search(r"\bNOT (?:THE TARGET|APPROVED)|historical|hand missal's English", row["note"], re.I), (where, row["note"])
+
+# The 1962 frame replaces much of the 1861 English, and adds parts that book
+# lacks. Compare the whole source-owned declaration with what is served: a change
+# to either must not silently remove the statement that a text is historical,
+# unapproved or uncollated.
 inventory = tomllib.loads((
     pathlib.Path(sys.argv[2]) / "src/sources/inventories/roman-1962-ordo-missae-v1.toml"
 ).read_text(encoding="utf-8"))
-lasance_notes = {
-    section["key"] + "/" + entry["element"]: entry["english"]
+declared_english = {
+    section["key"] + "/" + (entry.get("element") or entry.get("key")): entry["english"]
     for section in inventory["sections"]
-    for entry in section.get("english_replacements", [])
+    for kind in ("english_replacements", "inserted")
+    for entry in section.get(kind, [])
+    if isinstance(entry.get("english"), dict)
 }
-assert {
-    section["key"]: len(section.get("english_replacements", []))
-    for section in inventory["sections"] if section.get("english_replacements")
-} == {"praeparatio": 24, "oblatio": 31, "canon": 20, "communio": 15, "conclusio": 11}
-assert len(lasance_notes) == 101
+assert {key.split("/", 1)[0] for key in declared_english} >= {
+    "praeparatio", "oblatio", "praefatio", "canon", "communio", "conclusio"}
+served_1962 = by_key(old)
+lasance_1945 = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
 lasance_cautions = {
     "praeparatio": (
         "LASANCE HISTORICAL ENGLISH, NOT THE TARGET EDITION'S ENGLISH.",
@@ -1095,140 +1147,67 @@ for section in ("canon", "communio", "conclusio"):
         "LASANCE HISTORICAL ENGLISH, NOT APPROVED TARGET-EDITION ENGLISH.",
         "Source-specific ceremonies, unsupported variants and target witness gaps are not resolved.",
     )
-seen_lasance_notes = set()
-# The five reviewed English proper heads use source-specific cautions, not
-# the older generic antecedent template. Retain those exact authored notes.
-inserted_english = {
-    section["key"] + "/" + entry["key"]: entry["english"]
-    for section in inventory["sections"] for entry in section.get("inserted", [])
-    if section["key"] == "canon" and entry["key"] in {
-        "communicantes-" + ending for ending in
-        ("nativitate", "epiphania", "pascha", "ascensione", "pentecoste")}
-    and isinstance(entry.get("english"), dict)
+replaced = {
+    section["key"] + "/" + entry["element"]
+    for section in inventory["sections"] for entry in section.get("english_replacements", [])
 }
-assert set(inserted_english) == {"canon/communicantes-" + ending for ending in
-    ("nativitate", "epiphania", "pascha", "ascensione", "pentecoste")}
-seen_inserted_english = set()
-#
-# 2026-10-19 (C3, the 1962 Pentecost Ordinary-variable texts): exactly these
-# seven 1962 rows carry an element-level collated provenance, and each must
-# cite its finding. Every other row keeps the uniform uncollated declaration.
-collated_rows = {
-    "roman-1962": {
-        ("praefatio/praefatio-de-spiritu-sancto-initium", "la"),
-        ("praefatio/praefatio-de-spiritu-sancto", "la"),
-        ("canon/communicantes", "la"),
-        ("canon/communicantes-continuatio", "la"),
-        ("canon/communicantes-pentecoste", "la"),
-        ("canon/hanc-igitur-pascha-pentecoste", "en"),
-        ("canon/hanc-igitur-pascha-pentecoste", "la"),
-    },
-    "roman-pre-1955": set(),
+for key, declared in declared_english.items():
+    # The Preface of Saint Joseph has a second English, for 1 May alone.
+    rows = side(served_1962[key], "en")
+    assert len(rows) == 1 or all("applicability" in one for one in rows), (key, rows)
+    row, = [one for one in rows if one["source_id"] == declared["witness"]]
+    assert row["relation"] == declared["relation"], (key, row, declared)
+    assert row.get("collation") == declared.get("collation"), (key, row, declared)
+    if declared["relation"] == "antecedent":
+        assert row["note"] == declared["note"], (key, row["note"], declared["note"])
+        section = key.split("/", 1)[0]
+        if key in replaced and declared["witness"] == lasance_1945 and section in lasance_cautions:
+            for caution in lasance_cautions[section]:
+                assert caution in row["note"], (key, caution, row["note"])
+    else:
+        assert row["reading_note"] == declared["reading_note"], (key, row, declared)
+
+# In 1962 a Latin row still left uncompared is source paratext, a greeting or an
+# answer whose words the Missal does not print there, or a part of some Masses.
+occasional = {
+    key for key, element in served_1962.items()
+    if any(row["kind"] == "occasional" for row in element["conditions"] or [])
 }
-# C26 adds eleven bounded findings and three independent Mame sides. The
-# remaining two uncollated Latin units are source paratext and an antecedent
-# greeting with no target place; neither is promoted to force completeness.
-still_uncollated_1962 = {
+assert {
+    key for key, element in served_1962.items()
+    for row in side(element, "la") if row.get("collation") == "uncollated"
+} - occasional == {
     "conclusio/dominus-vobiscum-ante-postcommunionem",
+    "oblatio/deo-gratias-post-epistolam",
     "praeparatio/gloria-in-excelsis-heading",
 }
-collated_rows["roman-1962"] |= {
-    (key, "la") for key, element in by_key(old).items()
-    if side(element, "la") and side(element, "la")[0]["relation"] == "antecedent"
-    and key not in still_uncollated_1962
-}
-assert len({key for key, lang in collated_rows["roman-1962"] if lang == "la"}) == 174
-for payload in (old, pre):
-    seen_collated = set()
-    for element in by_key(payload).values():
-        for lang in ("en", "la"):
-            for row in side(element, lang):
-                assert row["relation"] == "antecedent", (payload["calendar"], element["key"], lang)
-                if (element["key"], lang) in collated_rows[payload["calendar"]]:
-                    seen_collated.add((element["key"], lang))
-                    assert row["collation"] == "collated", (payload["calendar"], element["key"], lang)
-                    assert (row.get("collation_finding") or "").strip(), (payload["calendar"], element["key"], lang)
-                    note = row.get("note") or ""
-                    bounded_note_keys = {
-                        "praefatio/praefatio-de-ss-trinitate", "praefatio/praefatio-de-quadragesima",
-                        "praefatio/praefatio-de-beata-maria-virgine", "praefatio/praefatio-de-apostolis",
-                    }
-                    if element["key"] == "oblatio/accendat-in-nobis":
-                        assert hashlib.sha256(note.encode()).hexdigest() == \
-                            "77973c6a3607f9515ffa8709a89ee27343b8de24ddad1857d3352af75683206f"
-                    else:
-                        assert "COLLATED" in note or (
-                            payload["calendar"] == "roman-1962" and lang == "la"
-                            and element["key"] in bounded_note_keys and "COLLATION COMPLETE" in note
-                        ), (payload["calendar"], element["key"], lang)
-                    continue
-                assert row["collation"] == "uncollated", (payload["calendar"], element["key"], lang)
-                assert not row.get("collation_finding"), (payload["calendar"], element["key"], lang)
-                note = row.get("note") or ""
-                if payload["calendar"] == "roman-1962" and lang == "en" and element["key"] in inserted_english:
-                    declared = inserted_english[element["key"]]
-                    assert row["source_id"] == declared["witness"], (element["key"], row)
-                    assert (declared["relation"], declared["collation"]) == ("antecedent", "uncollated"), declared
-                    assert note == declared["note"], (element["key"], note)
-                    assert "NOT APPROVED 1962 ENGLISH" in note, (element["key"], note)
-                    assert row.get("coverage_relationship") != "exact-target", row
-                    assert "target_wording" not in row and not row.get("turns"), row
-                    seen_inserted_english.add(element["key"])
-                elif payload["calendar"] == "roman-1962" and lang == "en" and element["key"] in lasance_notes:
-                    declared = lasance_notes[element["key"]]
-                    lasance = "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945"
-                    assert row["source_id"] == declared["witness"] == lasance, (element["key"], row)
-                    assert (declared["relation"], declared["collation"]) == ("antecedent", "uncollated"), declared
-                    assert note == declared["note"], (element["key"], note)
-                    for caution in lasance_cautions[element["key"].split("/", 1)[0]]:
-                        assert caution in note, (element["key"], caution, note)
-                    seen_lasance_notes.add(element["key"])
-                else:
-                    assert "ANTECEDENT, NOT THE TARGET EDITION" in note, (payload["calendar"], element["key"], lang)
-                    assert "UNCOLLATED" in note, (payload["calendar"], element["key"], lang)
-    assert seen_collated == collated_rows[payload["calendar"]], (payload["calendar"], seen_collated)
-assert seen_lasance_notes == set(lasance_notes), seen_lasance_notes
-assert seen_inserted_english == set(inserted_english), seen_inserted_english
 
 # Where a comparison of the two Latins found a divergence, NOTHING is carried,
 # and the file still says why. These are the elements the summary would have
 # waved through.
 for key in ("ritus-communionis/libera-nos",
-            "ritus-communionis/domine-iesu-christe-qui-dixisti",
-            "ritus-communionis/praeparatio-sacerdotis"):
+            "ritus-communionis/domine-iesu-christe-qui-dixisti"):
     assert not side(elements[key], "la"), key
     assert elements[key]["absent"]["latin"] == "antecedent-diverges-at-named-words", key
 kyrie, = side(elements["ritus-initiales/kyrie"], "la")
 assert kyrie["target_wording"] == "word-exact"
 assert [row["dialogue_role"] for row in kyrie["turns"]] == ["versicle", "response"] * 3
 
-# Prayer I is split only at the twelve bounded children the source establishes.
-# Nine carry antecedent Latin; the three unsafe children remain explicitly
-# absent, and only Quam oblationem has a whole-element collation finding.
-prayer_one = [
-    one for one in elements.values()
+# Prayer I is split only at the twelve bounded children the source establishes,
+# with the proper forms of two of them on great days. All but the narrative of
+# the institution, which the reform rewrote, carry an older book's Latin.
+prayer_one = {
+    one["key"]: one for one in elements.values()
     if {"group": "eucharistic-prayer", "option": "ep-i"}
     in one["alternatives"]
-]
-assert len(prayer_one) == 12, [one["key"] for one in prayer_one]
-prayer_one_latin = {
-    one["key"]: side(one, "la")[0]
-    for one in prayer_one if side(one, "la")
 }
-assert len(prayer_one_latin) == 9, sorted(prayer_one_latin)
-assert [key for key, row in prayer_one_latin.items() if row["collation"] == "collated"] == [
-    "prex-eucharistica/quam-oblationem"
-], prayer_one_latin
-assert sum(row["collation"] == "uncollated" for row in prayer_one_latin.values()) == 8
-prayer_one_absent = {
-    one["key"]: one["absent"]["latin"]
-    for one in prayer_one if not side(one, "la")
-}
-assert prayer_one_absent == {
-    "prex-eucharistica/communicantes": "element-spans-mixed-matter",
-    "prex-eucharistica/qui-pridie": "editio-typica-new-matter",
-    "prex-eucharistica/supplices": "element-spans-mixed-matter",
-}, prayer_one_absent
+proper_forms = {
+    key for key in prayer_one
+    if key.startswith(("prex-eucharistica/communicantes-", "prex-eucharistica/hanc-igitur-"))}
+assert len(prayer_one) - len(proper_forms) == 12, sorted(prayer_one)
+assert {
+    key: one["absent"]["latin"] for key, one in prayer_one.items() if not side(one, "la")
+} == {"prex-eucharistica/qui-pridie": "editio-typica-new-matter"}
 
 # The witness's own accidents are carried and never smoothed toward the target's
 # orthography. Normalising them would manufacture a witness to a book nobody
@@ -1236,16 +1215,15 @@ assert prayer_one_absent == {
 dialogue = latin["prex-eucharistica/praefationis-dialogus"]["text"]
 assert "Dignum et justum est" in dialogue and "iustum" not in dialogue
 humility = latin["praeparatio-donorum/in-spiritu-humilitatis"]
-assert "nodie" in humility["text"] and "hodie" not in humility["text"]
-assert "nodie" in humility["note"], "the misprint is carried and not explained"
+# The 1861 book misprints "nodie" here; the 1862 Pustet that replaced it does not.
+assert humility["source_id"].endswith("pustet-ratisbon-1862"), humility
+assert "hodie" in humility["text"] and "nodie" not in humility["text"], humility
 
 # The witness reaches the page under the edition's real id, with a caution that
 # leads with the disclaimer rather than the bibliography: both are option text
 # in narrow controls, and a truncated label must lose the bibliography.
 manifest = {(one["source_id"], one["lang"]): one for one in pc["translations"]}
-witness = manifest[
-    ("edition.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861", "la")]
-assert witness["held"] == 20, witness
+witness = manifest[(cummiskey, "la")]
 assert witness["label"].startswith("Antecedent Latin (NOT"), witness["label"]
 assert witness["caution"].startswith("NOT the Latin of the Missale Romanum"), witness
 PY

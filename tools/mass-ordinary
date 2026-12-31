@@ -5856,7 +5856,6 @@ def element_applicability(
             continue
         elif condition["kind"] == "occasional":
             # Only some Masses have this part, and no day says that this one does.
-            # `render_ordinary` says where it stands and when it is said.
             return False, []
         elif condition["kind"] == "appointed":
             if condition.get("or_unappointed") is True:
@@ -5876,24 +5875,16 @@ def element_applicability(
     return not unresolved, unresolved
 
 
-def occasion_statements(ordinary: dict) -> dict[str, str]:
-    """When each part that only some Masses have is said, by element key.
+def undated_statements(ordinary: dict, key: str) -> list[dict]:
+    """What a Missal read without a date says of one part, the widest group first.
 
-    The words are the undated page's own; the widest statement over a part comes
-    first, as `occasionGroups` in ordinary-seating.js takes it.
+    The `undated` table says when each part that a date decides is said. The
+    Order of Mass page prints every part under those words, and so does `show`.
     """
-    occasional = {
-        element["key"]
-        for section in ordinary["sections"]
-        for element in section["elements"]
-        if any(row["kind"] == "occasional" for row in element.get("conditions") or [])
-    }
-    said: dict[str, str] = {}
-    for group in (ordinary.get("undated") or {}).get("groups") or []:
-        if occasional.issuperset(group["elements"]):
-            for key in group["elements"]:
-                said.setdefault(key, group["text"])
-    return said
+    groups = [
+        group for group in ordinary["undated"]["groups"] if key in group["elements"]
+    ]
+    return sorted(groups, key=lambda group: -len(group["elements"]))
 
 
 def render_ordinary(
@@ -5926,7 +5917,6 @@ def render_ordinary(
             if condition.get("kind") == "unappointed" or condition.get("or_unappointed") is True
         }
         notices = witness_notices(one)
-        occasions = occasion_statements(one)
         absence_labels = {row["key"]: row["label"] for row in one.get("absences", [])}
         for line in style.heading(one["title"], rule="="):
             print(line)
@@ -5936,13 +5926,23 @@ def render_ordinary(
             print("")
             for line in style.heading(str(section["name"]), rule="-"):
                 print(line)
-            stated = None
+            stated: list[dict] = []
             for element in section["elements"]:
-                visible, unresolved = element_applicability(element, selected, stand_ins)
-                occasion = occasions.get(element["key"])
-                if occasion is not None and occasion != stated:
-                    print(f"  [Not printed without a day: {occasion}]")
-                    stated = occasion
+                indent = "  "
+                if one.get("undated"):
+                    if element["key"] in one["undated"]["not_shown"]:
+                        continue
+                    visible, unresolved = True, []
+                    covering = undated_statements(one, element["key"])
+                    for depth, group in enumerate(covering):
+                        if group not in stated:
+                            print("")
+                            for line in wrap_text(f"[{group['text']}]", "  " * (depth + 1)):
+                                print(line)
+                    stated = covering
+                    indent += "  " * len(covering)
+                else:
+                    visible, unresolved = element_applicability(element, selected, stand_ins)
                 for condition in unresolved:
                     predicates = ", ".join(
                         condition.get("predicates")
@@ -5956,7 +5956,7 @@ def render_ordinary(
                 if not visible:
                     continue
                 for line in element_lines(
-                    element, lang, style, indent="  ",
+                    element, lang, style, indent=indent,
                     show_rubrics=show_rubrics, why=verbose, notices=notices,
                     absence_labels=absence_labels,
                 ):
