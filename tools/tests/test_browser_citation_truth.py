@@ -70,20 +70,18 @@ import unittest
 from pathlib import Path
 from urllib.parse import quote
 
-from tools.tests._product_data import browser_data_root
+from tools.tests._product_data import browser_data_root, read_edition
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = browser_data_root(ROOT)
 ACTS = DATA / "structure/act-history"
-SOURCES = DATA / "structure/sources"
 BROWSER_SOURCE = ROOT / "src/web/browser"
 
 # The edition the deep-link defect was reproduced on. It holds eighteen
 # passages, the first of them withheld, so opening "passage one" instead of the
 # passage asked for was visible as a refusal standing under the wrong locus.
 IRENAEUS = "edition.irenaeus.adversus-haereses.roberts-rambaut-coxe-anf1-1887"
-EDITION_FILE = (SOURCES / "editions/irenaeus/adversus-haereses"
-                / "1887-roberts-rambaut-coxe-anf1-1887.json")
+EDITION_FILE = "irenaeus/adversus-haereses/1887-roberts-rambaut-coxe-anf1-1887.json"
 
 BROWSERS = ("/usr/bin/chromium", "/usr/bin/chromium-browser",
             "/usr/bin/google-chrome-stable", "/usr/bin/google-chrome")
@@ -405,7 +403,7 @@ class DeepLinkedPassageTests(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        passages = json.loads(EDITION_FILE.read_text(encoding="utf-8"))["passages"]
+        passages = read_edition(EDITION_FILE)["passages"]
         cls.first = passages[0]
         # A passage well inside the edition and with a locus of its own, so
         # that "the page opened passage one instead" is unmistakable.
@@ -664,7 +662,8 @@ class MapLabelTests(unittest.TestCase):
         # not imply that the slice supplies a complete missal.
         script = source("history/history.js")
         printed = [line for line in script.splitlines()
-                   if "missal" in line.lower() and "*" not in line
+                   # The address of the Git history names its repository, not a slice.
+                   if "missal" in line.lower().replace("acta-missalis", "") and "*" not in line
                    and not line.lstrip().startswith("//")]
         self.assertEqual(printed, [])
 
@@ -928,7 +927,7 @@ class InvalidHashControlTests(unittest.TestCase):
         law = json.loads(self.seen["law"])
         self.assertNotEqual(law["index"], -1)
         self.assertEqual(law["value"], "")
-        self.assertEqual(law["options"][law["index"]], "Any")
+        self.assertEqual(law["options"][law["index"]], "All bodies of law")
 
 
 LOOK_UP = """(() => {

@@ -1182,7 +1182,7 @@ class TimelineControllerTests(unittest.TestCase):
         self.assertTrue(any(link["href"] == "../sources/#edition=edition.fixture.1210" for link in got_timeline["timeline-detail"]["links"]))
         self.assertTrue(any(link["href"] == "../liturgy/day.html#missal=roman-1962" for link in got_timeline["timeline-detail"]["links"]))
         got_cat = CatalogueControllerTests().drive(data, hash="#record=example")
-        self.assertIn("Elsewhere in this Missal Timeline", got_cat["catalogue-detail"]["text"])
+        self.assertIn("Elsewhere in this history", got_cat["catalogue-detail"]["text"])
         self.assertTrue(any("view=timeline" in link["href"] and "stage=second" in link["href"]
                             for link in got_cat["catalogue-detail"]["links"]))
         self.assertTrue(any("view=catalogue" in link["href"] and "#compare=example-comp" in link["href"]

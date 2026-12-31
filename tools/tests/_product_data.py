@@ -68,6 +68,16 @@ def read_json(relative: str | Path, root: Path = ROOT):
     return json.loads(raw.decode("utf-8"))
 
 
+def read_edition(relative: str, root: Path = ROOT) -> dict:
+    """One edition's record (`works/…/edition.json`) from the hashed pack that holds it."""
+    from _gzip_packs import bucket_name
+
+    packs = read_json("structure/sources/index.json", root)["edition_packs"]
+    path = "structure/sources/editions/" + relative
+    bucket = bucket_name(path, packs["buckets"])
+    return read_json(f"{packs['prefix']}{bucket}{packs['suffix']}", root)[path]
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 2:
         raise SystemExit("usage: _product_data.py [REPOSITORY_ROOT]")

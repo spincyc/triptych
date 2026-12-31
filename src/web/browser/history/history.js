@@ -2891,7 +2891,7 @@
       catalogueData.cross_references.by_record_id[row.id];
     if (xref && ((xref.stages && xref.stages.length) || (xref.comparisons && xref.comparisons.length))) {
       const box = T.el('section', 'history-xref-box');
-      box.appendChild(T.el('h4', null, 'Elsewhere in this Missal Timeline'));
+      box.appendChild(T.el('h4', null, 'Elsewhere in this history'));
       const list = T.el('ul', 'history-xref-list');
       (xref.stages || []).forEach(function (st) {
         const item = T.el('li', null);
