@@ -1,0 +1,230 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day"
+provider = "claude"
+run_id = "733b18d881ec677a"
+workflow = "proper-study"
+workflow_version = 26
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 14
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "733b18d881ec677a"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 4
+disposition = "PASS"
+run_id = "733b18d881ec677a"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 1
+disposition = "PASS"
+run_id = "733b18d881ec677a"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "733b18d881ec677a"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "733b18d881ec677a"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "sections/homily/10-homily.tex, the paragraph beginning 'Someone here may hear that and think of everything that has gone wrong since'"
+problem = "The paragraph opens with a baptized person who thinks of what has gone wrong since baptism, and says that the first reading can help. It never says how. The strongest detail, that the ruins are told to be glad before the walls are rebuilt, is not brought to that person, and the paragraph ends by saying which city Jerome means. The note lists as the homily's own link that Isaiah's ruined city can be heard by someone who has fallen since baptism, but the speech leaves the hearer to make it. The order of the two Jerome sentences adds a stumble for one hearing: 'those ruins were restored after the Word was made flesh' follows directly on the burnt city of the captivity, and only the next sentence says that the city meant is the Church."
+required_result = "Say in the preacher's voice how the reading helps the person named at the start, and say that the city is the Church before saying when it was restored. For example: 'Saint Jerome says that this city is the Church, all who would believe through the apostles, and that it was restored after the Word was made flesh and dwelt among us. You belong to that city, and the prophet tells you to be glad before everything in your life has been put right.' The last sentence is already covered by the note's list of the homily's own links. Correct the word count in the note and the production record if the text changes."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-007"
+severity = "advisory"
+location = "research/source-bindings.toml, Leo, Sermon 26.5; used at sections/homily/90-note.tex, 'Children who make peace', and in the References"
+problem = "The note quotes four pieces of Leo's Sermon 26.5 in Latin and cites PL 54, col. 215, but the leaf binds 26.5 only in Feltoe's English. Its binding of the PL 54 machine text names Sermon 59.4 alone. The Latin in the note was compared with that machine text and is right, so the gap is in the evidence record and not in what the reader is told. The production record already leaves it to the research owner."
+required_result = "When the research records are next opened, add Sermon 26.5, col. 215, to the leaf's binding and disposition of the tracked PL 54 text, or bind a checked Latin passage of it."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-schuster-alleluia-setting"
+severity = "advisory"
+location = "research/interpretations.md, lines 380-383 (Interpretation 2, Schuster on the midnight Alleluia)"
+problem = "The sentence says that Schuster 'hears the Word speak it in the weakness of his flesh, to the Father'. On p. 366 (binding 500) the Word repeats the verse 'in the infirmity of his flesh, amid the calumnies and blasphemies of his foes', and 'calls upon the infallible testimony of that Father who had begotten him'. The Father is the witness he invokes against enemies, not the one he addresses. The table in scope.md section 3.10 has it rightly ('calls on the Father')."
+required_result = "Bring the sentence into line with scope.md section 3.10, for example: 'he hears the Word say it in the weakness of his flesh, among his enemies, and call on the Father who had begotten him already in eternity ...'."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-to-day-list-chrysostom-theodoret"
+severity = "advisory"
+location = "research/scope.md section 3.4, the 'To-day' list (lines 315-359); research/interpretations.md lines 517-523"
+problem = "The list says that authors who say two things stand under two heads, but three things are missing. (a) Chrysostom's 'second remark' on Hebrews 1:5 is under Birth in the flesh, and his first, that the verse 'expresses nothing else than from [the time] that God is' (homily 2, binding 120), is under no head, though interpretations.md lines 347-350 report both. His second remark says 'with reference to the flesh' and does not name the birth. (b) Theodoret on Hebrews 1:5 (binding 124) says that to-day signifies 'not the eternal begetting, but the begetting joined to time'. His disposition row reports this and the list omits him. (c) Bellarmine (binding 489) and Lapide on Acts 13:33 (binding 463) both name Chrysostom beside Hilary for the resurrection. The record notes that Lapide's naming of Bede is not borne out by Bede, but does not say that this naming of Chrysostom differs from what his homily on Hebrews says."
+required_result = "Enter Chrysostom's first remark under Eternity, and describe the second in his own terms, as said of the flesh he took. Enter Theodoret as a censured writer who supports nothing. State in one sentence that Bellarmine and Lapide name Chrysostom for the resurrection and that the homily on Hebrews does not say it. In interpretations.md keep 'one of his two remarks' and say 'of the flesh' for him."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-registration-headers-incomplete"
+severity = "advisory"
+location = "research/source-bindings.toml, header lines 73-78; research/source-dispositions.toml, header lines 32-62"
+problem = "Both header histories stop at the research stage of iteration 4. Bindings 499-502 and their rows, which the source-registration stage then added, are not mentioned, so 'the last ten bindings, from Bellarmine's Latin on Psalm 2:7 onward' no longer describes the last fourteen. scope.md section 11 does record that stage's work. The key in the dispositions header also does not define the disposition 'rejected' (two rows, bindings 491 and 492) or three missing criteria that the rows use: 'work-original-language' (500, 502), 'redistribution-right' (491) and 'clause-in-vulgate-verse' (492)."
+required_result = "Add the iteration 4 source-registration stage to both headers, naming bindings 499-502, and define 'rejected' and the three criteria in the dispositions key."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-006"
+severity = "advisory"
+location = "sections/10-texts-in-setting.tex lines 96-98"
+problem = "The paragraph traces the prologue's descent in six stages that end when the Word 'is made flesh' (v. 14), and then says that in the longer form the descent is interrupted 'twice' by John the Baptist. Only the first notice (vv. 6-8) falls inside those stages. The second (v. 15) comes after v. 14, when the descent as the paragraph describes it is over. A reader who checks the printed Gospel finds one interruption."
+required_result = "The sentence places the two notices where they stand. For example: 'In the longer form John the Baptist, who is \"not the light\", interrupts the descent once (vv. 6-8), and he is heard again when the Word has been made flesh (v. 15).'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-007"
+severity = "advisory"
+location = "sections/20-word-seen.tex lines 76-78; sections/90-apparatus.tex line 43"
+problem = "The study says that Cassiodorus calls Ps 97:3 a promise kept, 'and the promise was Isaiah's', and goes straight on to 'Isaiah's line' in Cyril, which is Is 52:10. The apparatus then lists Cassiodorus among authors who link texts of this Mass. A reader will take it that he quotes the first reading. He names Isaiah, but the words he quotes are 'Videbit omnis caro salutare Dei', which are those of Luke 3:6; the reference to Is 52:10 is his edition's. The reviewed research says so in its limits on Interpretation 1 (research/interpretations.md, lines 274-277), and the study has dropped the qualification. The argument does not depend on it, because Cyril and Jerome make the link between Isaiah 52:10 and the psalm."
+required_result = "Both places keep the qualification that the research records. For example, in section 20: 'He also calls the verse a promise kept. The promise was Isaiah's, he says, and he quotes it in the words that Luke gives, \"all flesh shall see the salvation of God\" (Lk 3:6).' In the apparatus: 'Cassiodorus finds in Psalm 97:3 a promise of Isaiah fulfilled, but quotes it in the words of Luke 3:6; the reference to Isaiah 52:10 is his editor's.'"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-008"
+severity = "advisory"
+location = "sections/40-born-of-god.tex lines 56-58"
+problem = "Chrysostom is reported as saying that it is 'much harder' for God to become man than for man to be called a son of God. His sentence is qualified: 'it is much harder, as far as human reasoning goes, for God to become man' (Homilies on Matthew 2.2, in the translation the study uses). Without those words he appears to say that something is hard for God."
+required_result = "The qualification is restored in the quotation or the paraphrase. For example: 'since it is \"much harder, as far as human reasoning goes\", for God to become man than for man to be called a son of God, we should \"no longer doubt\"'."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-009"
+severity = "advisory"
+location = "sections/90-apparatus.tex lines 41-48 (Relations among the texts); sections/10-texts-in-setting.tex lines 87-89"
+problem = "The apparatus credits Rupert of Deutz with one link, the Alleluia verse with John 1:9, and says that any link given without an author's name is the study's own. At the place the study cites (De divinis officiis III.22) Rupert does much more. On the third Mass as he had it he applies the beautiful feet and the peace of Is 52:7 to the Gospel; he says of the child of the Introit 'Hoc illud est brachium', quoting Is 52:10; he adds Heb 1:1-2 and 'viderunt omnes fines terrae' from Psalm 97; and he concludes that all of these agree with the Gospel. So the link between Is 52:10 and Ps 97:3, with which the study opens and names no author, is one that a cited author had made. The research records this chain (research/interpretations.md, 'Author interpretation and editor's synthesis'; research/scope.md, table of the seven commentators). The reader is not told of the nearest thing to a whole-Mass exposition that the evidence holds, and it bears directly on the first interpretation."
+required_result = "The apparatus credits Rupert with the chain, as reception of the Mass he had, and the sentence about unnamed links is true of what the study leaves unnamed. For example: 'Rupert, explaining the older Mass, sets the child of Isaiah 9:6, Isaiah 52:7 and 10, the opening of Hebrews and Psalm 97:3 beside the first chapter of John, and says that they all agree with it.' A sentence giving his argument in the first interpretation would serve the reader further, provided he is not presented as commenting on the present Mass."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-010"
+severity = "advisory"
+location = "sections/30-child-king.tex lines 113-116"
+problem = "After naming the authors who take 'to-day' of the birth, the study warns a preacher: 'It would be wrong to say that they speak for all the Fathers, or that the birth is what Hebrews is proving.' Nobody in the section says either thing. The three preceding paragraphs have already shown that the Fathers differ, and Bellarmine's argument about Hebrews has just been given. The sentence is a caution about what may be claimed, where guidance/editorial.md asks that the limit be kept without announcing it. This is an isolated instance."
+required_result = "The limit is stated as a fact about the texts, without the warning. For example: 'A preacher who does the same has Ambrose, Gregory of Nyssa, Cyril of Alexandria and Bede's first book with him, though Hebrews itself is proving something else.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-013"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/concise/90-apparatus.tex, lines 33-34 ('Rupert and Schuster explain an older form of the Christmas Mass of the day, and are cited only for what it shares with this one') and line 41 ('Rupert, on the older Mass, sets')"
+problem = "The profile (guidance/liturgy/propers-three-documents.md, 'Liturgical commentators') keeps a commentator's differing Mass to research/scope.md and at most one clause of the expansive study's scope appendix, and says that the concise study does not mention the Mass his other chants belonged to. research/scope.md records that Rupert's and Schuster's Mass had another Offertory and gradual. The scope note mentions that Mass twice. The statements are true, they name no other chant and they mislead nobody, and the commentary itself is clean, so this does not hold the study."
+required_result = "The scope note keeps its bound without describing the commentators' Mass. For example: 'None of the authors comments on this Mass as it now stands, and each, Rupert and Schuster among them, is cited only for what he says of a text appointed here'; and later 'Rupert sets the child of Isaiah 9:6 ... beside the beginning of John'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-014"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/concise/10-commentary.tex, lines 91-92 ('By his account a congregation that sings this response today is singing about itself')"
+problem = "Leo (Sermon 36.1) says that what the wise men began is carried on now in the enlightenment of all who are called, and quotes Isaiah 52:10. He says nothing of the psalm or of a congregation singing it. The conclusion follows from him and is a good one, but it is the study's own, and 'By his account' gives it to Leo."
+required_result = "The sentence is worded as the study's inference from Leo, for example: 'If Leo is right, a congregation that sings this response today is singing about itself.'"
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-01"
+severity = "advisory"
+location = "Conversion line 400, 'Born of God because God was born'; source sections/40-born-of-god.tex line 53 (Athanasius, Against the Arians II.59)"
+problem = "The quotation inside the quotation opens with a closing mark: “’The Word became flesh,’ that He might make man capable of Godhead”. The conversion follows its source, which types the inner opening mark as an apostrophe. It is the only such mark in the file."
+required_result = "The inner quotation opens with ‘, so that the reader sees “‘The Word became flesh,’ that He might make man capable of Godhead”. In the source the inner opening mark is a grave accent, separated from the outer pair by a thin space. The change alters the study source, so it belongs to the next revision that opens it; the conversion is then made again."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-02"
+severity = "advisory"
+location = "web-edition.toml of this leaf"
+problem = "The declaration has no `reviewed` date, and tools/tpt check-web-edition --provider claude --document <this leaf> exits 1 with 'reviewed must be an ISO date YYYY-MM-DD: None'. The inspected Markdown is not affected. The install instructions name the three inspection fields but not this one, so it could be missed."
+required_result = "When the publication is installed, web-edition.toml carries `reviewed` as well as `inspected`, `inspected_by` and `inspection`, and check-web-edition exits 0."
