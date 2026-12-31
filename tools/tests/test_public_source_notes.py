@@ -54,6 +54,17 @@ class PublicSourceNotes(unittest.TestCase):
         self.assertEqual(tool.public_source_notes({"public_label": "A book (1900)", "caution": "Long."}),
                          {"public_label": "A book (1900)"})
 
+    def test_the_terminal_prints_the_same_note_as_the_page(self) -> None:
+        tool = mass_propers()
+        row = {"lang": "en", "text": "Stir up.", "caution": "Retained Latin UTF-8 SHA-256 " + "a" * 64,
+               "public_note": "Not approved for liturgical use.", "wording_note": "One word differs."}
+        whole = "Not approved for liturgical use.\n\nOne word differs."
+        for select in (tool.select_texts, tool._calendars.texts_of):
+            self.assertEqual(select({"text": "Excita.", "translations": [row]}, "en")[0][2], whole)
+            # Without a short note the full record still says what it must.
+            bare = {"lang": "en", "text": "Stir up.", "caution": "The full record."}
+            self.assertEqual(select({"text": "Excita.", "translations": [bare]}, "en")[0][2], "The full record.")
+
     @unittest.skipUnless(shutil.which("node"), "node is required")
     def test_a_part_s_note_is_told_apart_into_direction_remark_and_page(self) -> None:
         source = (ROOT / "src/web/browser/shared/browser-core.js").read_text(encoding="utf-8")

@@ -3947,6 +3947,20 @@ def _latin_source_presentation(proper: dict) -> tuple[str, str]:
     return (f"Latin source: {source}" if source else ""), note.strip()
 
 
+def translation_note(translation: dict) -> str:
+    """What a reader is told about one translation, as the site tells it.
+
+    The witness's short note stands before its `caution`, which is the full
+    record of its rights and sources; a remark on the wording follows either.
+    """
+    return "\n\n".join(
+        part for part in (
+            translation.get("public_note") or translation.get("caution"),
+            translation.get("wording_note"),
+        ) if isinstance(part, str) and part
+    )
+
+
 def texts_of(
     proper: dict, lang: str, witness: str | None = None
 ) -> list[tuple[str, str, str]]:
@@ -3982,8 +3996,7 @@ def texts_of(
                 str(translation.get("text") or ""),
                 (str(translation.get("source_label") or translation.get("source_id") or "")
                  if lang == "es" else str(translation.get("source_id") or "this project") if named else ""),
-                translation["caution"]
-                if isinstance(translation.get("caution"), str) else "",
+                translation_note(translation),
             )
             for translation in found
         ]
