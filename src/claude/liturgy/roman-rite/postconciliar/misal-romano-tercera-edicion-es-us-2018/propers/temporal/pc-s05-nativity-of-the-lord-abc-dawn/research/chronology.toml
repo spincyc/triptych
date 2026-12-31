@@ -1,0 +1,1424 @@
+# Generated. Do not edit.
+#
+# What the Scripture chronology corpus answers about this proper's appointed
+# loci, written by `tools/tpt proper-chronology record` and held
+# against the corpus by `check-content-preflight`. Every chronology claim
+# here is the corpus's, carried so that the guide's prose can be regenerated
+# without re-researching the fact: `guidance/scripture-chronology.md` §14.
+#
+# `formulary` is `appointed` when the reviewed edition input appoints this identity a Mass
+# formulary, and `no-calendar-formulary` when it does not — a ritual Mass,
+# appointed by a rite rather than by a day, which the calendar sources here do
+# not encode. In that state the record lists no element, `formulary_reason`
+# says why, and no date may be supplied from anywhere else to fill the gap.
+#
+# `label` is the source's own words and the only value a manually authored
+# guide may display. `date` is the normalized form, for comparison and never
+# for a manual page. The sole permitted display exception is the deterministic
+# `tools/tpt proper-chronology annotations` projection: it may render its
+# concise `display_label` because the same generated contract retains the raw
+# `label` and claim `profile`. No manual consumer may mint or edit one. An
+# element's `claims` are the full audit union of assertions resolved at any of
+# its appointed loci; each claim's nested `reaches` records every locus, corpus
+# scope, and inheritance route by which it was returned. `publication_claims`
+# is the exact across-all-loci intersection that the generated one-cell
+# annotation may display. `status` and `reason` summarize the audit answer;
+# `publication_status` and `publication_reason` describe that safe
+# intersection. An element with no `status` cites no Scripture; one whose
+# publication status is
+# `undated-in-tradition` or `research-pending` has no date to print, and the
+# guide states that absence rather than filling it. `nonuniform` means its loci
+# have chronology but share no one assertion an element-wide Date cell could
+# truthfully print.
+
+
+schema = 2
+record_type = "proper-chronology"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn"
+calendar = "postconciliar"
+mass = "PC-S05-ABC-DAWN"
+system = "vulgate"
+profile = "catholic-comprehensive-v1"
+formulary = "appointed"
+formulary_reason = ""
+generated_by = "tools/tpt proper-chronology record"
+appointment_notes = ["entrance-antiphon: Cf. Isaiah 9:2, 6; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "entrance-antiphon: Cf. Luke 1:33; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "collect: Composed oration with no scriptural locator.", "first-reading: Isaiah 62:11-12; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "responsorial-psalm: Psalm 96:1, 6, 11-12; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "responsorial-psalm: Psalm 96:1; response; vulgate numbering; canonical verse queries, not appointed wording.", "second-reading: Titus 3:4-7; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "acclamation: Luke 2:14; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "gospel: Luke 2:15-20; appointed; vulgate numbering; canonical verse queries, not appointed wording.", "prayer-over-offerings: Composed oration with no scriptural locator.", "preface: Prefaces I, II and III of the Nativity, three appointed alternatives: composed texts with no scriptural locator.", "communicantes: The proper Communicantes of the Nativity, day form, said only with Eucharistic Prayer I: a composed text with no scriptural locator.", "communion-antiphon: Cf. Zechariah 9:9; adaptation; vulgate numbering; canonical verse queries, not appointed wording.", "prayer-after-communion: Composed oration with no scriptural locator.", "solemn-blessing: The optional solemn blessing of the Nativity. It recalls the joy announced to the shepherds (Luke 2:10) and prints no citation; it is a composed text."]
+
+[[appointment_dependencies]]
+path = "guidance/liturgy/postconciliar-propers-registry.md"
+sha256 = "8163e787adc040e2f94c53395c13aaf1e00d76621f838df6c20dc6a13cfc814f"
+
+[[appointment_dependencies]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
+sha256 = "6b1112ced363d17f6e805983503684a8c01a0231d68ff5919a8ddfc4130b841c"
+
+[[appointment_dependencies]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
+sha256 = "93ad0d95dd2624405f9abac52b9bb28a96495adc28e95934ac77ca14b34744a8"
+
+[[appointment_dependencies]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/instance/manifest.md"
+sha256 = "cd2466042acfdf6d59b58ee638e658d03e5acc17300e673c9a53981e25a2b899"
+
+[[appointment_dependencies]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/propers/verified.md"
+sha256 = "0e913f5b7132262a634aa9d9c2ec0237b8c0342511e608fecdf50abda09a198a"
+
+[[appointment_dependencies]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/chronology-inputs.toml"
+sha256 = "768d28e4b157eaf9498e8ba6ccaeb4b78374a3c0e1d85c5577563a7c271bf9cd"
+
+[[appointment_dependencies]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
+sha256 = "ba198a0f14c0eb0473f61a6a8d77f93b0f3b06372d43a9b1fcdf0bfb3dbfaf14"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+refs = ["Cf. Isaiah 9:2, 6", "Cf. Luke 1:33"]
+loci = ["Is.9.2", "Is.9.6", "Luke.1.33"]
+status = "dated"
+reason = ""
+publication_status = "nonuniform"
+publication_reason = "No single chronology assertion applies across every appointed locus (Is.9.2=attribution-only, Is.9.6=attribution-only, Luke.1.33=dated); the element-wide Date cell must not print a locus-specific claim."
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.annunciation"
+title = "Gabriel visits Mary at Nazareth"
+label = "In Elizabeth’s sixth month"
+date = "In Elizabeth’s sixth month, before the Visitation"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "scripture"
+profile = "catholic-traditional-v1"
+sources = ["bible:douay-rheims:Luke.1.24", "bible:douay-rheims:Luke.1.26", "bible:douay-rheims:Luke.1.27", "bible:douay-rheims:Luke.1.35", "bible:douay-rheims:Luke.1.36", "bible:douay-rheims:Luke.1.38"]
+
+[[elements.claims.reaches]]
+locus = "Luke.1.33"
+inherited = false
+scope = "Luke.1.26-38"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.9.2"
+inherited = true
+scope = "Is"
+
+[[elements.claims.reaches]]
+locus = "Is.9.6"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+refs = ["Isaiah 62:11-12"]
+loci = ["Is.62.11", "Is.62.12"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.third-isaiah-oracles"
+title = "Oracles in Isaiah 56–66"
+label = "postexilic period"
+date = "after the Babylonian exile"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Is.62.11"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.claims.reaches]]
+locus = "Is.62.12"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Is.62.11"
+inherited = true
+scope = "Is"
+
+[[elements.claims.reaches]]
+locus = "Is.62.12"
+inherited = true
+scope = "Is"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.third-isaiah-oracles"
+title = "Oracles in Isaiah 56–66"
+label = "postexilic period"
+date = "after the Babylonian exile"
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-09-21.isaiah-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Is.62.11"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.publication_claims.reaches]]
+locus = "Is.62.12"
+inherited = true
+scope = "Is.56 Is.57 Is.58 Is.59 Is.60 Is.61 Is.62 Is.63 Is.64 Is.65 Is.66"
+
+[[elements.publication_claims]]
+relation = "traditional-attribution"
+subject = "israel.prophets.isaias-traditional-era"
+title = "Isaias (ministry in Souvay's traditional account)"
+label = "no prophecies appear to be later than 701 B.C."
+date = "740 B.C.-701 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08179b-d4ee13fd-article-text"]
+
+[[elements.publication_claims.reaches]]
+locus = "Is.62.11"
+inherited = true
+scope = "Is"
+
+[[elements.publication_claims.reaches]]
+locus = "Is.62.12"
+inherited = true
+scope = "Is"
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+refs = ["Psalm 96:1, 6, 11-12", "Psalm 96:1"]
+loci = ["Ps.96.1", "Ps.96.6", "Ps.96.11", "Ps.96.12"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps"
+
+[[elements.claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps.96"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps.96"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps.96"
+
+[[elements.claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps.96"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "critical.psalms.latest-composition-boundary"
+title = "The latest composition boundary shared by the Psalms"
+label = "there is no sure way of dating any Psalm. […] not as late as the Maccabean period (ca. 165)"
+date = "before c. 165 B.C."
+precision = "boundary"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "catholic-critical"
+profile = "catholic-critical-v1"
+sources = ["passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction", "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps"
+
+[[elements.publication_claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims]]
+relation = "prophetic-referent"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps.67 Ps.95 Ps.96 Ps.97"
+
+[[elements.publication_claims]]
+relation = "traditional-attribution"
+subject = "israel.monarchy.david-traditional-era"
+title = "David (reign in the usual chronology)"
+label = "reigned from 1055 to 1015 B.C."
+date = "1055 B.C.-1015 B.C."
+precision = "range"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology", "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"]
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.1"
+inherited = true
+scope = "Ps.96"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.11"
+inherited = true
+scope = "Ps.96"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.12"
+inherited = true
+scope = "Ps.96"
+
+[[elements.publication_claims.reaches]]
+locus = "Ps.96.6"
+inherited = true
+scope = "Ps.96"
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+refs = ["Titus 3:4-7"]
+loci = ["Tit.3.4", "Tit.3.5", "Tit.3.6", "Tit.3.7"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "(1 Timothy; Titus), second arrest, 66"
+date = "66 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "64"
+date = "about 64 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-catalogue"]
+
+[[elements.claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "about thirty-three years after our Lord’s ascension"
+date = "about thirty-three years after the Ascension"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-introduction"]
+
+[[elements.claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "anno Christi 58"
+date = "58 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"]
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "(1 Timothy; Titus), second arrest, 66"
+date = "66 A.D."
+precision = "year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"]
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "64"
+date = "about 64 A.D."
+precision = "approximate-year"
+disposition = "alternate"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-catalogue"]
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.epistle-to-titus"
+title = "The Epistle to Titus"
+label = "about thirty-three years after our Lord’s ascension"
+date = "about thirty-three years after the Ascension"
+precision = "relative"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.titus-introduction"]
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.4"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.5"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.6"
+inherited = true
+scope = "Tit"
+
+[[elements.publication_claims.reaches]]
+locus = "Tit.3.7"
+inherited = true
+scope = "Tit"
+
+[[elements]]
+key = "acclamation"
+name = "Aclamación antes del Evangelio"
+refs = ["Luke 2:14"]
+loci = ["Luke.2.14"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.14"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.14"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.14"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.14"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.14"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.14"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.14"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.14"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+refs = ["Luke 2:15-20"]
+loci = ["Luke.2.15", "Luke.2.16", "Luke.2.17", "Luke.2.18", "Luke.2.19", "Luke.2.20"]
+status = "dated"
+reason = ""
+publication_status = "dated"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.15"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.15"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.15"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.claims.reaches]]
+locus = "Luke.2.15"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.16"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.17"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.18"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.19"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.claims.reaches]]
+locus = "Luke.2.20"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "About the year 70"
+date = "about 70 A.D."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.15"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.gospel-of-luke"
+title = "The Gospel of St Luke"
+label = "Evangelium Lucae praecessisse librum Actuum Apostolorum"
+date = "before the Acts of the Apostles, and therefore before the end of the Roman imprisonment, and not as late as the destruction of Jerusalem"
+precision = "relative"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.15"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.16"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.17"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.18"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.19"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.20"
+inherited = true
+scope = "Luke"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "the year of Rome 750 which he styles 3 B.C."
+date = "3 B.C."
+precision = "year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "reported-traditional"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.15"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.16"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.17"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.18"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.19"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.20"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims]]
+relation = "narrated-event"
+subject = "life-of-christ.nativity"
+title = "The Nativity of Our Lord"
+label = "probably the year 7 B.C."
+date = "about 7 B.C."
+precision = "approximate-year"
+disposition = "disputed"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"]
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.15"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.16"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.17"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.18"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.19"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements.publication_claims.reaches]]
+locus = "Luke.2.20"
+inherited = false
+scope = "Matt.1.25 Luke.2.1-20"
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Oración sobre las ofrendas"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "preface"
+name = "Prefacio"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communicantes"
+name = "Communicantes propio"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+refs = ["Cf. Zechariah 9:9"]
+loci = ["Zach.9.9"]
+status = "composition-only"
+reason = ""
+publication_status = "composition-only"
+publication_reason = ""
+
+[[elements.claims]]
+relation = "composition"
+subject = "composition.book-of-zacharias"
+title = "The Prophecy of Zacharias"
+label = "The time of part first is the second and fourth years of the reign of Darius in Babylon (520 and 522 B.C.). The time of part second is probably toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.)"
+date = "522 B.C.-485 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-15.new-york-1912.newadvent-15741b-434202d2"]
+
+[[elements.claims.reaches]]
+locus = "Zach.9.9"
+inherited = true
+scope = "Zach"
+
+[[elements.publication_claims]]
+relation = "composition"
+subject = "composition.book-of-zacharias"
+title = "The Prophecy of Zacharias"
+label = "The time of part first is the second and fourth years of the reign of Darius in Babylon (520 and 522 B.C.). The time of part second is probably toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.)"
+date = "522 B.C.-485 B.C."
+precision = "range"
+disposition = "preferred"
+answerability = "answerable"
+basis_class = "traditional-catholic"
+profile = "catholic-traditional-v1"
+sources = ["artifact.catholic-encyclopedia.volume-15.new-york-1912.newadvent-15741b-434202d2"]
+
+[[elements.publication_claims.reaches]]
+locus = "Zach.9.9"
+inherited = true
+scope = "Zach"
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""
+
+[[elements]]
+key = "solemn-blessing"
+name = "Bendición solemne"
+refs = []
+loci = []
+status = ""
+reason = ""
+publication_status = ""
+publication_reason = ""

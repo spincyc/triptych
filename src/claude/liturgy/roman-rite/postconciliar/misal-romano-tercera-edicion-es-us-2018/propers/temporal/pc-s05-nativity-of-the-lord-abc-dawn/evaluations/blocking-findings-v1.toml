@@ -1,0 +1,406 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn"
+provider = "claude"
+run_id = "5bcaca9b4e250a0f"
+workflow = "proper-study"
+workflow_version = 26
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 36
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "5bcaca9b4e250a0f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 7
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "5bcaca9b4e250a0f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 7
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "5bcaca9b4e250a0f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 9
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5bcaca9b4e250a0f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 9
+observation_count = 0
+
+[[stages]]
+stage = "web-review"
+iteration = 0
+disposition = "PASS"
+run_id = "5bcaca9b4e250a0f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-201"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 36-44 and 64 (paragraphs 8 and 11, last sentences)"
+problem = "The listener objects in the present («con la vida que llevo»). He is answered with Paul's past and told that his life up to today does not keep him from speaking of God: «Cuenten en su casa lo que él ha hecho por ustedes». Three paragraphs later, after the call to confession, he hears «Después podrán contar en su casa lo bueno que ha sido Dios con ustedes». The words are nearly the same as before, and «después podrán» can be heard as leave to speak that begins only after confession. Most hearers will understand that they will then have more to tell, so the sense is not lost."
+required_result = "After confession, say what is new to tell and leave no suggestion that permission starts there. For example: «Cuando vuelvan de confesarse, tendrán en casa una cosa más que contar: que Dios los ha perdonado.» The end of paragraph 8 can then stand as it is."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-202"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 32-34 (paragraph 7)"
+problem = "«no fue un sacerdote, sino la madre o la abuela». In a Hispanic parish «la madre», heard straight after «un sacerdote», is first taken for the religious sister. The bare article is also not how these listeners name their own mother."
+required_result = "«Quizá la primera persona que les habló a ustedes de este niño no fue un sacerdote, sino su mamá o su abuela.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-203"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 55-56 (paragraph 10) and 105 (paragraph 19)"
+problem = "Two sentences sound translated or written rather than spoken. «pretendemos que Dios se doble hacia nosotros» follows Augustine's curvare ad te word for word, and in Spanish a person who «se dobla» bends over. «Deseemos también llegar a la Belén del cielo» is a bookish exhortation at the point where the speech should be warmest."
+required_result = "Say both as a preacher would. For example: «Tenemos torcido el corazón cuando nos resistimos a lo que Dios quiere y pretendemos que sea él quien se acomode a nosotros.» And: «También nosotros queremos llegar un día a la Belén del cielo.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-204"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 60-62 (paragraph 11); sections/homilia/90-nota.tex lines 15-16 and 23-24"
+problem = "The note says that the homily takes Saint Bernard's warning from the third interpretation, and gives it as: what is easy now will be hard later. The speech has only the first half, «Ahora es fácil reconciliarnos con él», so «ahora» has nothing to stand against and the listener is not told why today matters."
+required_result = "Either say the other half, for example «Ahora es fácil reconciliarnos con él, y más adelante será difícil. Pero hace falta la penitencia: arrepentirnos de nuestros pecados.», or make the note say that the speech keeps only the child who is contented with little and the need for penance."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-205"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 90-95 (paragraph 17)"
+problem = "One paragraph asks a single hearing to hold four steps: the Communion antiphon calls Zion, Zion is the Church, the one received is the child of the manger, and the last prayer asks for faith and love as Mary had them. The last two sentences come after the paragraph has reached its point, and Mary returns two paragraphs after the speech has left her. The prayer after Communion sounds added so that it is not left out."
+required_result = "End the paragraph at «el mismo que los pastores encontraron en el pesebre». If the last prayer is kept, put it where Mary is the subject, at the end of paragraph 15, for example: «Eso mismo pediremos en la última oración de la Misa: conocer con fe el misterio de este nacimiento y amarlo más.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-206"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 97-108 (paragraphs 18 and 19)"
+problem = "The speech has already gone from the altar to the family table when the last sentence takes the listeners back to the altar and then home a second time: «vamos a acercarnos al altar, y después volveremos a casa». The ending loses some of its force by retracing the way."
+required_result = "Finish in one direction. For example: «Con esa esperanza volveremos hoy a casa con alegría, a contar lo que hemos oído.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-207"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 36-37 and 60-64 (paragraphs 8 and 11)"
+problem = "The three-document profile asks that a homily's invitation be compared with recent ones in the series. Claude's Spanish homily for the Mass during the Night, read in its working checkout, also has a listener who speaks of «la vida que he llevado», answers him with Saint Bernard's child who is not to be feared, and calls him to confession. The chief invitation here, to tell the Gospel at home, is this Mass's own; the call to confession repeats a step that the same parish may have heard a few hours before."
+required_result = "If the passage is touched, let the call to confession grow from what is read at this Mass. Titus names baptism, so for example: «San Pablo nos ha recordado el bautismo. Si después de bautizados se han alejado de Dios, vuelvan: él los perdona en la confesión.» The upright heart of the psalm can stay as the way into it."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-101"
+severity = "advisory"
+location = "research/context.md, table of the Spanish readings page, row Lc 2, 18; research/scope.md section 2 (rows Lk 2:18 and, absent, Tit 3:7) and section 10; research/interpretations.md, interpretation 2, Gospel row"
+problem = "The records say that the page's wording at Lk 2:18 was not noted and that no document may say how it words the verse. The gap can now be closed: on 31 December 2026 the page answered HTTP 200 with the registered hash 423c9980. At v. 18 it has «cuantos los oían» marvelling. So the hearers hear the shepherds, but the verse does not name what was told, as Torres Amat, the Latin and the Greek do. The same table also has no row for Tit 3:7, where the page puts the inheritance in the future, when the hope is realised; interpretation 3 says there that we are heirs in hope."
+required_result = "Record both facts from the registered page and lift the prohibition at v. 18. State that on the page the telling is said at v. 17 and only presupposed at v. 18, so an argument from what the shepherds told at v. 18 names Torres Amat, the Latin or the Greek. Add the Tit 3:7 row with its bearing on interpretation 3. Quote single words only."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-102"
+severity = "advisory"
+location = "research/interpretations.md, interpretation 1, paragraph on Bellarmine; research/scope.md section 5.3; binding 153 and its disposition reason"
+problem = "The records say that on Ps 33:6 Bellarmine takes the light of Ps 96:11 as gladness and, in a higher sense, as the grace that makes just. In the bound passage he cites Ps 96:11 only to show that light signifies gladness. The higher and mystical sense, the grace of justification, is given to the words of Ps 33:6 itself, «come ye to him … and be enlightened»."
+required_result = "Say that he quotes Ps 96:11 for the light of gladness, and that the higher sense of justification belongs to Ps 33:6. His own comment on Ps 96:11 (explanation 11) still supports the interpretation and needs no change."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-103"
+severity = "advisory"
+location = "research/interpretations.md, interpretation 1, Gospel row (Bede, Homily I.6)"
+problem = "The row has Bede say that «on this day» a light has risen for the upright of heart. His words are «hodierno tempori servatum est, quando exortum est»: the privilege of angels appearing with light was kept for the present time, in contrast with the whole Old Testament. The records elsewhere limit every claim about today, so this wording could be carried into prose as Bede's word about the feast day."
+required_result = "Give his sense as the present time, the age of Christ's birth set against the Old Testament, and do not use the line as a patristic «hoy» of Christmas Day."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-104"
+severity = "advisory"
+location = "research/scope.md section 1 (The library's index), section 7 (Index gaps) and section 12; the comment in research/review-dependencies.toml on the passage index"
+problem = "Section 1 says that passage-commentary-index.yaml was compared with every appointed verse and gave 406 entries. That file lists works by chapter, about 129 for the eight chapters concerned, and at those chapters has none of the Athanasius, Hippolytus or Hilary-on-the-Psalms entries that section 12 sorts. Verse links of that kind stand in src/sources/commentary/fragment-loci/, where a fresh count gives 423 today. The sweep itself is real, but its source is misnamed and a reader could not repeat it. Section 7's list of index-named works with no text held also leaves out several, among them Procopius and Haymo on Isaiah, Euthymius and Bruno on the Psalms, Estius on Titus and Maldonado on Luke."
+required_result = "Name the file or files the count came from, with the date of the count, and name them in the review-dependencies comment as finding aids. Keep the chapter index for the list of works not held, and either complete that list or say that it is a selection."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-105"
+severity = "advisory"
+location = "research/interpretations.md, interpretation 3 (Cyril of Jerusalem) and interpretation 1 (Ambrose, Explanatio psalmi I, 33); research/scope.md section 11; research/renderings.toml"
+problem = "Cyril of Jerusalem is a carrying author, and the record says that no document may drop his «obliquely», yet renderings.toml has no entry for Catechesis X.12 and section 11 does not say whether a Spanish translation is registered (the one registered covers only 15.1-3). The records also leave out the reason he gives for the veiling, the killing of the Lord by the Jews («Κυριοκτόνον τῶν Ἰουδαίων»). In the same way Ambrose's «nobis qui credimus» goes on «non Iudaeis qui non crediderunt … non haereticis». An author working from the records alone would meet neither context."
+required_result = "Add X.12 to section 11, and add an own rendering bound to the Greek of binding 262 if the study is to quote it. State both contexts briefly, with a direction that the study reports the veiled name and the birth for those who believe without repeating the polemic or implying that the text was read whole without it."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-106"
+severity = "advisory"
+location = "research/scope.md section 5.8; research/interpretations.md, Prayer over the Offerings rows"
+problem = "Section 5.8 says that the Directorio homilético speaks of this Mass at nos. 114 and 116. No. 117 quotes this Mass's Prayer over the Offerings and explains it with the word «hoy» and the exchange made present in the Eucharist, and no. 119 quotes this Mass's Gospel on Mary. context.md and binding 3 list both numbers. It is the one official comment the records hold on a prayer of this formulary, and the section on the prayers omits it; the interpretations give that prayer only as the editor's reading."
+required_result = "Add nos. 117 and 119 to section 5.8 and note at the Prayer over the Offerings that the Directory joins it to the Eucharistic exchange, as an official pastoral aid and not a Father. Its Spanish of the prayer is another translation and is not quoted as the Misal's."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-107"
+severity = "advisory"
+location = "research/interpretations.md, interpretation 1, First reading row (Cyril of Alexandria)"
+problem = "The row says without condition that for Cyril Zion has received mercy and been justified in faith. In In Isaiam V.5 he offers two readings: if one takes the old Zion, understand her as already shown mercy and justified in faith; if the new, the Church, she too may be called Zion's daughter. scope.md section 5.2 keeps the alternative."
+required_result = "Add the condition: he says it of the old Zion, as one of two readings, the other being the Church."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-201"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/20-la-luz.tex:190"
+problem = "«La oración final… vuelve a pedir fe y caridad» says that an earlier prayer had already asked for them. None did: the Collect takes the faith for granted (quod per fidem fulget in mente) and asks for works, and the Prayer over the Offerings asks for quod divinum est."
+required_result = "Drop «vuelve a»: «La oración final, dicha cuando ya se ha comulgado, pide fe y caridad.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-202"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/10-cada-texto.tex:145"
+problem = "The Directorio homilético, n. 117, is said to dwell on this prayer («se detiene en esta oración:»), and what follows the colon reads as its comment on it. In the registered Spanish PDF the number speaks of «hoy» in the Christmas Masses generally, takes the admirabile commercium from the Collect of the Mass of the Day, and quotes the dawn prayer as one of three examples, beside the Night's prayer and Preface III."
+required_result = "Say that the Directory cites this prayer as an example. For instance: «El Directorio homilético… cita esta oración entre sus ejemplos cuando explica que la palabra «hoy» de las Misas de Navidad…»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-203"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/30-la-palabra.tex:32"
+problem = "Two of the study's own renderings can be heard in the wrong sense. (a) 30-la-palabra.tex:32, «veamos cómo se ha hecho por nosotros» (Bede, quomodo pro nobis factum est), can be heard as «made by us». (b) 20-la-luz.tex:26, «no fueron ellos los primeros en correr hacia la luz» (Chrysostom, οὐκ αὐτοὶ πρότεροι τῷ φωτὶ προσέδραμον), can be heard as saying that others ran before them, when the point is that the light moved first."
+required_result = "Reword both from the original. For instance: (a) «La Palabra que existía desde siempre, veamos cómo fue hecha para bien nuestro»; (b) «no corrieron ellos primero hacia la luz»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-204"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/40-el-salvador.tex:56"
+problem = "Isolated sentences that a parishioner would stumble on; they form no pattern. 40-el-salvador.tex:56-57 «no lo dicen todo cada uno» is not good Spanish. 40-el-salvador.tex:84 «para quienes corresponde que los reciban» is stiff. 30-la-palabra.tex:91-92 «comienza también por los ministros. De los de Belén dice:» leaves «los de Belén» without a clear noun. 10-cada-texto.tex:163 «la primera Misa de Navidad en que se nombra el día» is obscure, because the «día» meant is the «día santísimo» of the Communicantes. 50-comparacion.tex:16 «Dios se mueve primero» is odd said of God."
+required_result = "Rewrite them plainly. For instance: «ni el Apóstol ni los ángeles lo dicen todo»; «los premios para quienes deben recibirlos»; «De los pastores de Belén dice:»; «Esta es la primera Misa de Navidad que dice «día» y no «noche»»; «En las tres Dios da el primer paso»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-205"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/20-la-luz.tex:9"
+problem = "The opening answer says that Cyril of Alexandria speaks «al explicar el versículo mismo del salmo». Lines 68-69 say, correctly, that he meets the verse while explaining the prologue of John, where he is arguing for the divinity of the Son."
+required_result = "Make the opening agree with the body. For instance: «San Cirilo de Alejandría, que cita ese mismo versículo del salmo al explicar el prólogo de san Juan, hace ver que…»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-206"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/40-el-salvador.tex:112"
+problem = "The section says twice, in nearly the same words, that Jerome lets Is 62, 11 be understood also of the first coming (lines 71-72 and 112-113). The words that Mt 21, 5 shares with Is 62, 11 are likewise told in 10-cada-texto.tex:170-171, 40-el-salvador.tex:178-179 and 90-alcance-y-referencias.tex:60."
+required_result = "Keep Jerome's statement once, or let the second place say only how he differs from Aquinas. In section 40 use the Matthew parallel for the argument without telling it again."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-207"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/20-la-luz.tex:186"
+problem = "«En el altar ocurre algo parecido» promises a likeness to the order of light first and works after, but the paragraph does not say what the likeness is. The sentence on the Communion antiphon (lines 188-190) adds nothing to a section about works."
+required_result = "State the likeness in one clause (what the faithful bring is answered by a gift that they could not give themselves), and give the antiphon a bearing on the argument or a shorter mention."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-208"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/30-la-palabra.tex:220"
+problem = "Two items of the four senses have no footing in the body of this interpretation: Bethlehem as the Church where the bread from heaven is offered each day (Cyril of Alexandria on Luke), and seeking Christ without sloth (Ambrose on Luke). Both are true to the registered passages, but the reader meets them only in the list, without a locus."
+required_result = "Bring each into the body in a clause with its locus, or give the locus in the list."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-209"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/research/source-bindings.toml"
+problem = "The study now reports Bellarmine (Vivès 1874, t. 2, p. 158), Lapide on Lk 2:17 and 2:19, and Summa III, q. 83, a. 2, ad 2 from their Latin. The bindings still name only the English versions of Bellarmine and Lapide and have none for that Latin of the Summa. production-review.md:175-180 records this as owed. The three Latin texts were read in this review and support the reports."
+required_result = "Bind the three Latin witnesses, and correct the matching entries in research/scope.md, when the research records are next opened."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 17-21; sections/sintesis/90-aparato.tex lines 25-26"
+problem = "The study says that Matthew cites Isaiah 9 'cuando Jesús empieza a predicar en Galilea' (sections/20-la-luz.tex line 20). The concise study drops that clause, so in a Christmas guide a reader will probably take Matthew's citation, and Chrysostom's comment on it, to be about the birth. The apparatus then names the authors who were not speaking of Christmas in the light passages (Augustine, Cyril, Ambrose) and leaves out Chrysostom, whose In Matthaeum 14 is on the preaching in Galilee. No sentence is false and the argument does not depend on it, but the context was lost in compression. The study's own appendix (sections/90-alcance-y-referencias.tex line 32) has the same omission."
+required_result = "Restore the clause, e.g. 'San Mateo cita ese versículo cuando Jesús empieza a predicar en Galilea, en una forma que dice que estaba sentado en tinieblas', and add san Juan Crisóstomo to the list in the apparatus (and in the study's appendix when it is next opened)."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 87-89"
+problem = "'lo que los pastores supieron de Dios' is most naturally heard as 'what the shepherds knew about God'. Bede's words are 'arcana quae divinitus agnoverant', what they had learned from God. The study's block quotation, 'los secretos que habían conocido por Dios', made this clear and is not in the concise study."
+required_result = "Say that God made it known, e.g. 'Con esa misma palabra llama Beda a lo que Dios había dado a conocer a los pastores.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 38-39"
+problem = "'su respuesta es la de quien lee la Misa desde ese pregón' is hard to follow for a reader who does not have the three interpretations in mind, and it makes Cyril's comment on Isaiah 62 the answer of someone interpreting this whole Mass. The interpretation is the study's; Cyril is one of its sources. The apparatus says so in general terms, but this sentence blurs it."
+required_result = "State the dependence in the other direction, e.g. 'La recompensa de Isaías la explica también san Cirilo de Alejandría, esta vez al comentar el pregón a Sión. De esa explicación parte la interpretación que empieza por Isaías.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-004"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 80-81"
+problem = "'acercarse como está' has no goal, and in 'No la verá quien la quiere' the pronoun has no near antecedent: the last feminine nouns are 'ira', 'avaricia', 'codicia' and 'sensualidad', with a block quotation in between. The study has 'acercarse a esta luz como está'."
+required_result = "Name the light again, e.g. 'El que reconoce que tiene el corazón torcido puede, por tanto, acercarse a esa luz como está, si cree. No la verá quien la quiere sin dejar de resistirse a Dios.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-005"
+severity = "advisory"
+location = "sections/sintesis/01-inventario.tex line 3; sections/sintesis/10-comentario.tex line 126; sections/sintesis/90-aparato.tex line 98; generated date table, row 'Is. 9:2,6'"
+problem = "The same verses of Isaiah 9 carry two numberings: 9, 1. 5 in the inventory (Nova Vulgata) and 9, 6 in the commentary and 9:2,6 in the date table (Torres Amat and the Clementine). The study explains this (sections/05-textos.tex lines 38-39); the concise study does not, so a reader who looks up 'Is 9, 1. 5' in Torres Amat finds other verses."
+required_result = "Add one clause to the note at 04-temas.tex lines 10-17 or to 'Los textos' in the apparatus, e.g. 'En Isaías 9, Torres Amat numera 2 y 6 lo que la Nova Vulgata numera 1 y 5.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-006"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 53-55; sections/sintesis/90-aparato.tex line 85"
+problem = "'podemos merecer de verdad (n. 2010)': the Spanish text of n. 2010 at vatican.va supports that nobody merits the first grace and that afterwards, moved by the Holy Spirit and charity, we can merit; it does not say 'de verdad'. The true merit ('un verdadero mérito') is in n. 2009. The doctrine is right and the number is incomplete. The study has the same locus (sections/40-el-salvador.tex lines 95-96)."
+required_result = "Cite nn. 2009-2010 here and in the reference list, or drop 'de verdad'. Correct the study in the same way when it is next opened."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-007"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 283-285"
+problem = "'encuentra también aquí a los pastores del Evangelio' supposes that the reader knows Sicard also finds the shepherds in the entrance antiphon. The concise study never says so; its account of Sicard on that antiphon (04-temas.tex lines 35-38) gives only the red sky and the promise of the Law."
+required_result = "Remove 'también aquí', e.g. 'Sicardo de Cremona, que comenta el canto, encuentra en él a los pastores del Evangelio, y pone la antífona en su boca'."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-008"
+severity = "advisory"
+location = "sections/sintesis/04-temas.tex lines 19-24"
+problem = "The paragraph that introduces the three interpretations opens three sentences running with 'En la interpretación que parte de…'. Read aloud it sounds like a form being filled in, at the point where the reader first meets the three answers. It is confined to this paragraph."
+required_result = "Vary the openings and keep the content, e.g. 'La primera parte del salmo y de la carta a Tito: la luz amanece antes de que nadie la merezca, y hace justo a quien la recibe con fe. La segunda parte del Evangelio: los pastores ven en el niño a la Palabra de Dios, y lo que se ha visto se cuenta y se guarda.'"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-009"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex lines 158-160; sections/sintesis/90-aparato.tex lines 50-52"
+problem = "Bernard's sentence is closed with a full stop after 'sino dada'. In the Sabbatismus translation it goes on: '; no profetizada, sino presentada.' The licence note says the extracts are given 'sin cambios'. The sense is not altered, but the cut is not shown. The study has the same cut."
+required_result = "Print the last member, or mark the cut with '[…]'."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-01"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/10-cada-texto.tex:59 (web: «Primera lectura: el pregón a la hija de Sión», first paragraph)"
+problem = "The page says that Isaiah 62, 6-10 ends with the order «de abrir las puertas, preparar el camino y quitar las piedras». Verse 10 does not order the gates to be opened; it orders people to pass through them. Torres Amat has «Salid pues, salid fuera de las puertas de Jerusalem, preparad el camino al pueblo», and the Clementine has «Transite, transite per portas». A reader who opens the Bible at that verse will not find what the page reports."
+required_result = "Report the order as the verse has it, for example «con la orden de salir por las puertas, preparar el camino y quitar las piedras»."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-02"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/05-textos.tex:18-20 (web: «Los textos de la Misa», second introductory paragraph)"
+problem = "«Traduce la Vulgata antigua; donde la Nova Vulgata dice otra cosa, se advierte; de ella toma su latín el Ordo lectionum Missae» strings three statements with semicolons, and «de ella» can be taken for either Vulgate. This is where a parishioner learns why the study text and the text heard at Mass differ, so the reference should be plain."
+required_result = "Split the sentence and name the Nova Vulgata as the source of the Ordo's Latin."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-03"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/85-resolucion-liturgica.tex:17 (web: «Apéndice: la celebración y sus opciones», second paragraph)"
+problem = "The decree number «Prot. n. 170/14» is set in typewriter type. On the web page it appears as a red code box in the middle of a sentence of ordinary prose, as if it were a computer term."
+required_result = "Set the decree number in ordinary text."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-04"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/30-la-palabra.tex:54 and src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-dawn/sections/40-el-salvador.tex:59, 158, 166 (web: the four quotation labels «San Bernardo, Sermón I en la Epifanía»)"
+problem = "Four quotations from Bernard's first Epiphany sermon give no paragraph, while the labels for his Nativity and Vigil sermons do; the reference list gives only «Epifanía I, 1-4». In the registered Migne text the peace is in no. 2, the name of Saviour in no. 3, and the other two quotations in no. 4."
+required_result = "Add the paragraph number to the four labels, as in the other labels for Bernard's sermons."
