@@ -567,10 +567,14 @@ def _opening_of(proper: dict[str, Any]) -> str:
 
     A short incipit is a prefix of many prayers -- "Omnipotens sempiterne Deus"
     opens a dozen Collects -- so a commentator's longer quotation is compared
-    with the prayer's own words wherever they are held.
+    with the prayer's own words wherever they are held. A sung Alleluia prints
+    its refrain and a versicle sign before the verse; a commentator names it by
+    the verse, so the opening starts there.
     """
-    text = " ".join(str(proper.get("text") or "").split())
-    return " ".join(text.split()[:16]) if text else _incipit_of(proper)
+    words = str(proper.get("text") or "").split()
+    while words and normalize_words(words[0]) in ([], ["alleluia"]):
+        words.pop(0)
+    return " ".join(words[:16]) if words else _incipit_of(proper)
 
 
 class MassElement(NamedTuple):
