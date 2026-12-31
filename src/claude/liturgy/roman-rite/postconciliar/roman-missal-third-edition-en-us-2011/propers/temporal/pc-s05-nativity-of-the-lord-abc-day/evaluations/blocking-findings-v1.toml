@@ -50,11 +50,11 @@ run_id = "733b18d881ec677a"
 workflow = "proper-study"
 workflow_version = 26
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 14
+advisory_count = 15
 observation_count = 0
 
 [[stages]]
@@ -107,14 +107,14 @@ observation_count = 0
 
 [[stages]]
 stage = "web-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "733b18d881ec677a"
 workflow = "proper-study"
 workflow_version = 26
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[advisories]]
@@ -217,14 +217,22 @@ required_result = "The sentence is worded as the study's inference from Leo, for
 stage = "web-review"
 id = "WEB-01"
 severity = "advisory"
-location = "Conversion line 400, 'Born of God because God was born'; source sections/40-born-of-god.tex line 53 (Athanasius, Against the Arians II.59)"
-problem = "The quotation inside the quotation opens with a closing mark: “’The Word became flesh,’ that He might make man capable of Godhead”. The conversion follows its source, which types the inner opening mark as an apostrophe. It is the only such mark in the file."
-required_result = "The inner quotation opens with ‘, so that the reader sees “‘The Word became flesh,’ that He might make man capable of Godhead”. In the source the inner opening mark is a grave accent, separated from the outer pair by a thin space. The change alters the study source, so it belongs to the next revision that opens it; the conversion is then made again."
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/40-born-of-god.tex, line 53 (web page, \"Born of God because God was born\", the quotation from Athanasius, Against the Arians II.59)"
+problem = "The quotation inside the quotation opens with a closing mark: the page prints “’The Word became flesh,’ that He might make man capable of Godhead”. The source has an apostrophe where an opening single mark belongs. It is the only case on the page, and the production record already lists it under this identifier."
+required_result = "At the study's next revision, the inner quotation opens with an opening single mark, so that the page prints “‘The Word became flesh,’ that He might make man capable of Godhead”."
 
 [[advisories]]
 stage = "web-review"
-id = "WEB-02"
+id = "WEB-03"
 severity = "advisory"
-location = "web-edition.toml of this leaf"
-problem = "The declaration has no `reviewed` date, and tools/tpt check-web-edition --provider claude --document <this leaf> exits 1 with 'reviewed must be an ISO date YYYY-MM-DD: None'. The inspected Markdown is not affected. The install instructions name the three inspection fields but not this one, so it could be missed."
-required_result = "When the publication is installed, web-edition.toml carries `reviewed` as well as `inspected`, `inspected_by` and `inspection`, and check-web-edition exits 0."
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/90-apparatus.tex, last item under \"Chronology sources\", and the Rights paragraph of the scope appendix"
+problem = "The References say that the New American Bible, Revised Edition, introductions to Isaiah, the Psalms and John are \"protected, and described only\". The date evidence on the same page quotes two of them word for word, “there is no sure way of dating any Psalm. [...] not as late as the Maccabean period (ca. 165)” and “probably dates from between A.D. 90 and 100”. It also cites the introduction to the Song of Songs, which the item leaves out. The Rights paragraph does not name this Bible among the protected works."
+required_result = "The item says that short phrases are quoted and names the Song of Songs introduction, and the Rights paragraph lists the New American Bible, Revised Edition, among the protected works from which short phrases are given."
+
+[[advisories]]
+stage = "web-review"
+id = "WEB-04"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/90-apparatus.tex, second item under \"Chronology sources\" (web page, References), compared with the date evidence for Hebrews"
+problem = "The date evidence for Hebrews cites the \"Douay Rheims Edition of the Holy Catholic Bible with a Comprehensive Catholic Commentary, William Peter Feeney 2014 Memorial Edition\", pp. 1581 and 1660. The References give the same source only as George Leo Haydock's notes to the Douay–Rheims Bible, with no edition. A reader who follows the page numbers cannot tell that the two are one book."
+required_result = "The References item names the edition that the date evidence cites, so that the two can be matched."

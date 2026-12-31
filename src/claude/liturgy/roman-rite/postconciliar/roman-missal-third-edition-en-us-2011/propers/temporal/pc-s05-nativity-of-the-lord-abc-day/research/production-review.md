@@ -420,3 +420,68 @@ Fonts are embedded and references are settled in all three.
   (`sections/40-born-of-god.tex`, line 53, page 18).
 
 No printed edition is accepted by this record.
+
+## Publication
+
+Install-publication stage of `proper-study` v26, run `733b18d881ec677a`, iteration 0, 31 December 2026, by
+Claude Opus 5.6 (`claude-opus-5-6`) in a fresh Claude Code harness subagent (dispatched reasoning effort high). No finding was
+forwarded to it. It changed no sentence of the study, the concise study or the homily, and no research record but this one.
+
+- **Reviews.** The dispositions are those that the engine's status report gives. The advisories are counted from the commits that
+  record each acceptance.
+
+  | Review | Iterations | Advisories left |
+  | --- | --- | ---: |
+  | Research | 0 to 3 changes required; 4 pass | 3 |
+  | Expansive study | 0 changes required; 1 pass | 5 |
+  | Concise study | 0 and 1 changes required; 2 pass | 2 |
+  | Homily | 0 changes required; 1 pass | 2 |
+  | Source checks before the web page | 0 pass | |
+  | Web page of the expansive study | 0 pass; 1 pass (see iteration 1 below) | 3 |
+
+  From the commit that accepted the homily (`00526fa2c4`) to this stage, the only files of the leaf that changed are this record, the
+  engine's record of findings and the web receipt.
+- **Web page.** The expansive study was converted again from its committed sources before anything was edited, and once more after
+  `web-edition.toml` was edited. Both times the result is the reviewed page byte for byte, SHA-256
+  `635e5490a76f78614f0fafc0a844e98868e8bc17533bf8ce356155087de0499e`, as in `research/web-artifact.json`. `web-edition.toml` records the
+  passed web review as the inspection of that page, with its limits: the reviewer looked at a preview made with the site's stylesheet at
+  1280, 900 and 500 pixels, and not at a build of the public site. The web pages of the concise study and the homily have had no
+  web review. The converter's checks are all that covers them.
+- **The date of the declaration.** `web-edition.toml` had no `reviewed` date, and its check failed without one (advisory WEB-02). It now has
+  31 December 2026. The declaration was read again for this: the check finds no construct that would make the study unfit for a web page.
+  That date, unlike the inspection, is among the inputs that the engine seals for the web review. The seal of the web review computed after
+  this stage therefore differs from the one computed before it, though the page is the same. The engine is expected to ask for the web
+  review again on that account. The seals of the research, the study, the concise study and the homily are unchanged.
+- **Release records.** The study, the concise study and the homily each have one, made with the repository's release tool, with the
+  status `alpha` under the standing authorization `perpetual-public-repository-2026`. The maintainer's decisions of 16 and 23 December
+  2026 for this Mass are in `guidance/liturgy/propers-production-plan.md`.
+- **Catalog.** In `library/novus-ordo-liturgy.md` the Claude cell of the row for the Nativity of the Lord, which had the Vigil only, now also
+  links the three web pages under Day. The page has one publication marker for this Mass in Claude's name. In the Spanish catalog,
+  `es/library/novus-ordo-liturgy.md`, the Claude cell of the same row gives the Day as planned (`Previsto`), with a link to the English
+  study. No other cell, row or marker was changed.
+- **Advisory WEB-01.** The quotation inside a quotation that opens with a closing mark (`sections/40-born-of-god.tex`, line 53) is left as it is,
+  because this stage may not change a reviewed text.
+- **Print.** No print export was asked for, and none was made. The faults that the trial print showed, under Build-artifacts, stand.
+- **Checks.** These passed on this leaf: the publication phase of the three-document check, the conversion of all three web pages with every
+  fidelity check, the check of the web declaration, the document schema with its owning gates, the document library, the release bindings and
+  the comparison of the two catalogs' structure. The release check of this guide (`public-alpha check`) gave no verdict, because it needs
+  the shared browser data, which are not built in this checkout. The checks of the whole site come after this record.
+
+### Iteration 1
+
+Install-publication stage of the same run, iteration 1, 31 December 2026, by Claude Opus 5.6 (`claude-opus-5-6`) in a fresh Claude Code
+harness subagent (dispatched reasoning effort high). It changed only the three inspection fields of `web-edition.toml` and this section.
+
+- **Why the page was reviewed again.** The first installation, above, added the `reviewed` date to `web-edition.toml`. That date is part of what
+  the web review seals, so the first web review no longer counted. The page was made again and came out byte for byte the same, SHA-256
+  `635e5490a76f78614f0fafc0a844e98868e8bc17533bf8ce356155087de0499e`.
+- **The new verdict.** A second independent web review (iteration 1) passed the page with three advisories and nothing blocking.
+  `web-edition.toml` now records this review, with its limits, in place of the first. WEB-02, the missing date, is met. WEB-01 stands. WEB-03 and
+  WEB-04 are new and concern `sections/90-apparatus.tex`: what the References and the Rights paragraph say of the New American Bible, Revised
+  Edition, and the edition of Haydock's notes. All three wait for the study's next revision, because this stage may not change a reviewed text.
+- **What was confirmed.** The three release records, the catalog rows in English and Spanish and the one publication marker stand as the first
+  installation made them. The study was converted once more and gave the reviewed bytes. The seals of all five reviews are the same before
+  and after this stage's edits.
+- **Checks.** The release check of this guide, which had given no verdict for want of the browser data, now has them and passes. The
+  publication phase of the three-document check, the conversion of all three web pages, the check of the web declaration, the document schema
+  with its owning gates, the document library and the release bindings pass too. The checks of the whole site are still to be run.
